@@ -43,4 +43,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE F<br> 			MUNICÍPIO: Jacobina - Bahia<br> 			LOCALIDADE: Fazenda Sossego, Distrito de Itapeipu</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>   8.742.769,40 </p> 			</td> 			<td> 			<p>           387.284,95 </p> 			</td> 			<td> 			<p>114°46'35"</p> 			</td> 			<td> 			<p>29,80</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>   8.742.756,91 </p> 			</td> 			<td> 			<p>           387.312,01 </p> 			</td> 			<td> 			<p>204°47'17"</p> 			</td> 			<td> 			<p>18,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>   8.742.740,02 </p> 			</td> 			<td> 			<p>           387.304,21 </p> 			</td> 			<td> 			<p>294°46'35"</p> 			</td> 			<td> 			<p>29,80</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>   8.742.752,51 </p> 			</td> 			<td> 			<p>           387.277,15 </p> 			</td> 			<td> 			<p>24°47'17"</p> 			</td> 			<td> 			<p>18,60</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 96,80m<br> 			Área total: 554,47m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br>IMÓVEL: Estação Elevatória de Esgoto - EEE F<br>MUNICÍPIO: Jacobina - Bahia<br>LOCALIDADE: Fazenda Sossego, Distrito de Itapeipu</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.742.769,40</td><td>387.284,95</td><td>114°46'35"</td><td>29,80</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.742.756,91</td><td>387.312,01</td><td>204°47'17"</td><td>18,60</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.742.740,02</td><td>387.304,21</td><td>294°46'35"</td><td>29,80</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.742.752,51</td><td>387.277,15</td><td>24°47'17"</td><td>18,60</td></tr>
+<tr><td colspan="6">Perímetro: 96,80m<br>Área total: 554,47m²</td></tr>
+</table>

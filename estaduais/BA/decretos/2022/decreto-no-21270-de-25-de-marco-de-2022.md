@@ -45,4 +45,14 @@ Secretário de Infraestrutura Hídrica e Saneamento
 
 em exercício
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Chaminé de Equilíbrio (E-2697)<br> 			MUNICÍPIO: Maracás - Bahia<br> 			LOCALIDADE: Rodovia BA-026, Km 223+650m </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>341.417,7264</p> 			</td> 			<td> 			<p>8.523.432,2843</p> 			</td> 			<td> 			<p>87°50'30"</p> 			</td> 			<td> 			<p>1,96</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>341.419,6820</p> 			</td> 			<td> 			<p>8.523.432,3580</p> 			</td> 			<td> 			<p>147°45'60"</p> 			</td> 			<td> 			<p>18,08</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>341.429,3236</p> 			</td> 			<td> 			<p>8.523.417,0672</p> 			</td> 			<td> 			<p>207°50'20"</p> 			</td> 			<td> 			<p>1,70</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>341.428,5297</p> 			</td> 			<td> 			<p>8.523.415,5640</p> 			</td> 			<td> 			<p>267°46'00"</p> 			</td> 			<td> 			<p>18,08</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>341.410,4667</p> 			</td> 			<td> 			<p>8.523.414,8595</p> 			</td> 			<td> 			<p>327°50'26"</p> 			</td> 			<td> 			<p>2,34</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>341.409,2204</p> 			</td> 			<td> 			<p>8.523.416,8417</p> 			</td> 			<td> 			<p>28°50'48"</p> 			</td> 			<td> 			<p>17,63</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 202,93m²<br> 			Perímetro: 59,78m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Chaminé de Equilíbrio (E-2697)<br>MUNICÍPIO: Maracás - Bahia<br>LOCALIDADE: Rodovia BA-026, Km 223+650m</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>341.417,7264</td><td>8.523.432,2843</td><td>87°50'30"</td><td>1,96</td></tr>
+<tr><td>V2</td><td>V3</td><td>341.419,6820</td><td>8.523.432,3580</td><td>147°45'60"</td><td>18,08</td></tr>
+<tr><td>V3</td><td>V4</td><td>341.429,3236</td><td>8.523.417,0672</td><td>207°50'20"</td><td>1,70</td></tr>
+<tr><td>V4</td><td>V5</td><td>341.428,5297</td><td>8.523.415,5640</td><td>267°46'00"</td><td>18,08</td></tr>
+<tr><td>V5</td><td>V6</td><td>341.410,4667</td><td>8.523.414,8595</td><td>327°50'26"</td><td>2,34</td></tr>
+<tr><td>V6</td><td>V1</td><td>341.409,2204</td><td>8.523.416,8417</td><td>28°50'48"</td><td>17,63</td></tr>
+<tr><td colspan="6">Área: 202,93m²<br>Perímetro: 59,78m</td></tr>
+</table>

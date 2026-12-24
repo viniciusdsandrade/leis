@@ -99,4 +99,27 @@ Secretário da Segurança Pública
 
 ANEXO ÚNICO
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>Botuporã</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>Caculé</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>Caetité</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>Candiba</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>Carinhanha</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>Feira da Mata</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>Guanambi</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>Ibiassucê</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>Igaporã</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>Iuiu</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>Jacaraci</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>Lagoa Real</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>Licínio de Almeida</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>Malhada</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>Matina</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>Mortugaba</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>Palmas de Monte Alto</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18</p> 			</td> 			<td> 			<p>Pindaí</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>19</p> 			</td> 			<td> 			<p>Riacho de Santana</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>20</p> 			</td> 			<td> 			<p>Rio do Antônio</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>21</p> 			</td> 			<td> 			<p>Sebastião Laranjeiras</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>22</p> 			</td> 			<td> 			<p>Tanque Novo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>23</p> 			</td> 			<td> 			<p>Urandi</p> 			</td> 		</tr> 	</tbody> </table>
+| 1 | Botuporã |
+| --- | --- |
+| 2 | Caculé |
+| 3 | Caetité |
+| 4 | Candiba |
+| 5 | Carinhanha |
+| 6 | Feira da Mata |
+| 7 | Guanambi |
+| 8 | Ibiassucê |
+| 9 | Igaporã |
+| 10 | Iuiu |
+| 11 | Jacaraci |
+| 12 | Lagoa Real |
+| 13 | Licínio de Almeida |
+| 14 | Malhada |
+| 15 | Matina |
+| 16 | Mortugaba |
+| 17 | Palmas de Monte Alto |
+| 18 | Pindaí |
+| 19 | Riacho de Santana |
+| 20 | Rio do Antônio |
+| 21 | Sebastião Laranjeiras |
+| 22 | Tanque Novo |
+| 23 | Urandi |

@@ -22,7 +22,12 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados, na conformidade dos quadros em anexo , que integram o presente Decreto, o 3º Plano Trimestral de Aplicação da Secretaria abaixo indicada:
 
-<table>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA/ÓRGÃO</p>   </td>   <td colspan="3">   <p>RECURSOS ACUMULADOS DO 3° PTA</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL         (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>19.00</p>   </td>   <td>   <p>SAÚDE</p>   </td>   <td>   <p>12.692.489</p>   </td>   <td>   <p>31.782.084</p>   </td>   <td>   <p>44.474.573</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>                 125.024.085</p>   </td>   <td>   <p>                       84.129.807</p>   </td>   <td>   <p>               209.153.892</p>   </td>  </tr> </table>
+<table>
+<tr><td>CÓDIGO</td><td>SECRETARIA/ÓRGÃO</td><td colspan="3">RECURSOS ACUMULADOS DO 3° PTA</td></tr>
+<tr><td></td><td></td><td>ORDINÁRIOS</td><td>VINCULADOS</td><td>TOTAL (R$1,00)</td></tr>
+<tr><td>19.00</td><td>SAÚDE</td><td>12.692.489</td><td>31.782.084</td><td>44.474.573</td></tr>
+<tr><td></td><td>ACUMULADO DO ESTADO</td><td>125.024.085</td><td>84.129.807</td><td>209.153.892</td></tr>
+</table>
 
 **Art. 2º** - Os demais projetos e atividades constantes do Plano Trimestral de Aplicação, continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 

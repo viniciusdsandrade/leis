@@ -38,7 +38,10 @@ III - o item 38 do inciso II do art. 353, produzindo efeitos a partir de 01/03/2
 
 IV - o item 41 do Anexo 88, produzindo efeitos a partir de 01/03/2010:
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td> <p>MVA</p> </td> </tr> <tr>   <td> <p>AQUISIÇÕES NA INDÚSTRIA</p> </td> <td> <p>AQUISIÇÕES NO ATACADO</p> </td> </tr> <tr> <td> <p>41</p> </td> <td> <p>Artigos de Papelaria listados no Anexo único do Prot. ICMS 109/09 e no Anexo único do Prot. ICMS 28/10</p> </td> <td> <p>As constantes no Anexo único do Protocolo ICMS 28/10</p> </td> </tr> <tr>      </tr> </tbody> </table>
+| ITEM | MERCADORIA | MVA |
+| --- | --- | --- |
+| AQUISIÇÕES NA INDÚSTRIA | AQUISIÇÕES NO ATACADO |  |
+| 41 | Artigos de Papelaria listados no Anexo único do Prot. ICMS 109/09 e no Anexo único do Prot. ICMS 28/10 | As constantes no Anexo único do Protocolo ICMS 28/10 |
 
 **Art. 2º** - Os contribuintes atacadistas, revendedores e varejistas, deverão, a fim de ajustar seus estoques dos produtos relacionados no item 38 do inciso II do art. 353 do RICMS, incluídos na substituição tributária, adotar as seguintes providências (Protocolo ICMS 28/10):
 

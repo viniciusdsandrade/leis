@@ -43,4 +43,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Reservatório Elevado de Distribuição - RED 200m³ - Nova Conquista<br> 			MUNICÍPIO: Santo Amaro - Bahia<br> 			LOCALIDADE: Distrito de Oliveira dos Campinhos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>524.953,5588</p> 			</td> 			<td> 			<p>8.620.068,8131</p> 			</td> 			<td> 			<p>144º13'58"</p> 			</td> 			<td> 			<p>16,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>524.962,9107</p> 			</td> 			<td> 			<p>8.620.055,8307</p> 			</td> 			<td> 			<p>51º52'19"</p> 			</td> 			<td> 			<p>26,78 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>524.983,9784</p> 			</td> 			<td> 			<p>8.620.072,3666</p> 			</td> 			<td> 			<p>322º15'26"</p> 			</td> 			<td> 			<p>16,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>524.974,1845</p> 			</td> 			<td> 			<p>8.620.085,0189</p> 			</td> 			<td> 			<p>231º50'35"</p> 			</td> 			<td> 			<p>26,23 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 423,92m²<br> 			Perímetro: 85,01m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Reservatório Elevado de Distribuição - RED 200m³ - Nova Conquista<br>MUNICÍPIO: Santo Amaro - Bahia<br>LOCALIDADE: Distrito de Oliveira dos Campinhos</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>524.953,5588</td><td>8.620.068,8131</td><td>144º13'58"</td><td>16,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>524.962,9107</td><td>8.620.055,8307</td><td>51º52'19"</td><td>26,78</td></tr>
+<tr><td>V3</td><td>V4</td><td>524.983,9784</td><td>8.620.072,3666</td><td>322º15'26"</td><td>16,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>524.974,1845</td><td>8.620.085,0189</td><td>231º50'35"</td><td>26,23</td></tr>
+<tr><td colspan="6">Área: 423,92m²<br>Perímetro: 85,01m</td></tr>
+</table>

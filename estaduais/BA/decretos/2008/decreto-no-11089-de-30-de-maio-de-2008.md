@@ -222,7 +222,11 @@ VII - na cessão onerosa de meios das redes de telecomunicações, inclusive por
 
 XXXVI - o item 31 do Anexo 88 (Prot. ICMS 41/08), produzindo efeitos a partir de 1º de junho de 2008:
 
-<table> <tbody> <tr> <td rowspan="2"> <p>ITEM</p> </td> <td rowspan="2"> <p>MERCADORIA</p> </td> <td colspan="2"> <p>MVA (%)</p> </td> </tr> <tr> <td> <p>AQUISIÇÕES NA INDÚSTRIA</p> </td> <td> <p>AQUISIÇÕES NO ATACADO</p> </td> </tr> <tr> <td> <p>31</p> </td> <td> <p>PEÇAS, COMPONENTES E ACESSÓRIOS PARA VEÍCULOS AUTOMOTORES</p> </td> <td colspan="2"> <p>1) nas saídas internas de fabricante de veículos automotores para atender índice de fidelidade ou de fabricante de veículos, máquinas e equipamentos agrícolas rodoviários, cuja distribuição seja efetuada de forma exclusiva, mediante contrato de fidelidade: 26,50%</p> <p>2) nas demais saídas internas: 40%</p> <p>3) nas aquisições interestaduais efetuadas nos termos do item 1, tributadas pela alíquota de 7%: 41,70%</p> <p>4) nas aquisições interestaduais efetuadas nos termos do item 1, tributadas pela alíquota de 12%: 34,10%</p> <p>5) nas demais aquisições interestaduais tributadas pela alíquota de 7%: 56,90%</p> <p>6) nas demais aquisições interestaduais tributadas pela alíquota de 12%: 48,40%</p> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td rowspan="2">ITEM</td><td rowspan="2">MERCADORIA</td><td colspan="2">MVA (%)</td></tr>
+<tr><td>AQUISIÇÕES NA INDÚSTRIA</td><td>AQUISIÇÕES NO ATACADO</td></tr>
+<tr><td>31</td><td>PEÇAS, COMPONENTES E ACESSÓRIOS PARA VEÍCULOS AUTOMOTORES</td><td colspan="2">1) nas saídas internas de fabricante de veículos automotores para atender índice de fidelidade ou de fabricante de veículos, máquinas e equipamentos agrícolas rodoviários, cuja distribuição seja efetuada de forma exclusiva, mediante contrato de fidelidade: 26,50%<br>2) nas demais saídas internas: 40%<br>3) nas aquisições interestaduais efetuadas nos termos do item 1, tributadas pela alíquota de 7%: 41,70%<br>4) nas aquisições interestaduais efetuadas nos termos do item 1, tributadas pela alíquota de 12%: 34,10%<br>5) nas demais aquisições interestaduais tributadas pela alíquota de 7%: 56,90%<br>6) nas demais aquisições interestaduais tributadas pela alíquota de 12%: 48,40%</td></tr>
+</table>
 
 **Art. 2º** - Ficam acrescentados ao Regulamento do ICMS, aprovado pelo Decreto nº 6.284 , de 14 de março de 1997, os seguintes dispositivos:
 
@@ -248,7 +252,11 @@ III - o inciso XL ao caput do art. 87:
 
 XL de 01/06/08 até 31/05/09, das operações internas com os produtos de ótica, constantes nas posições da NCM abaixo indicadas, de forma que a carga tributária incidente corresponda a um percentual efetivo de 12 % (doze por cento):
 
-<table> <tbody> <tr> <td> <p>CÓDIGO NCM</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr> <tr> <td> <p>9001.40 e 9001.50;</p> </td> <td> <p>lentes para óculos</p> </td> </tr> <tr> <td> <p>9003</p> </td> <td> <p>armações para óculos e artigos semelhantes, e suas partes</p> </td> </tr> <tr> <td> <p>9004</p> </td> <td> <p>óculos para correção, proteção ou outros fins, e artigos semelhantes;</p> </td> </tr> </tbody> </table>
+| CÓDIGO NCM | DESCRIÇÃO |
+| --- | --- |
+| 9001.40 e 9001.50; | lentes para óculos |
+| 9003 | armações para óculos e artigos semelhantes, e suas partes |
+| 9004 | óculos para correção, proteção ou outros fins, e artigos semelhantes; |
 
 IV - o § 2º ao art. 189, renumerando o seu parágrafo único para § 1º, mantida sua redação:
 
@@ -256,7 +264,9 @@ IV - o § 2º ao art. 189, renumerando o seu parágrafo único para § 1º, mant
 
 V - o item 22 do Anexo 86, produzindo efeitos a partir de 1º de junho de 2008 (Prot. ICMS 41/08):
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td> <p>ACORDO</p> </td> <td> <p>ESTADOS SIGNATÁRIOS</p> </td> <td> <p>BASE DE CÁLCULO</p> </td> <td> <p>M.V.A. Ajustada</p> </td> </tr> <tr> <td> <p>22</p> </td> <td> <p>PEÇAS, COMPONENTES E ACESSÓRIOS PARA VEÍCULOS AUTOMOTORES</p> </td> <td> <p>Protocolo ICMS 41/08</p> </td> <td> <p>AL, AP, AM, BA, MA, MT, MG, PA, PR, PI, RS, SC, SP e DF,</p> </td> <td> <p>Ver <em>caput</em> e § 1º da cláusula 2º do protocolo</p> <p>41/08</p> </td> <td> <p>Ver §§ 2º e 3º da</p> <p>cláusula segunda do protocolo 41/08</p> </td> </tr> </tbody> </table>
+| ITEM | MERCADORIA | ACORDO | ESTADOS SIGNATÁRIOS | BASE DE CÁLCULO | M.V.A. Ajustada |
+| --- | --- | --- | --- | --- | --- |
+| 22 | PEÇAS, COMPONENTES E ACESSÓRIOS PARA VEÍCULOS AUTOMOTORES | Protocolo ICMS 41/08 | AL, AP, AM, BA, MA, MT, MG, PA, PR, PI, RS, SC, SP e DF, | Ver *caput* e § 1º da cláusula 2º do protocolo<br>41/08 | Ver §§ 2º e 3º da<br>cláusula segunda do protocolo 41/08 |
 
 **Art. 3º** - Os contribuintes atacadistas ou revendedores, inclusive varejistas, devido à inclusão no regime de antecipação tributária de outras peças, componentes e acessórios destinados a veículos automotores que não constavam da relação do item 30 do inciso II do art. 353 do RICMS, deverão, a fim de ajustar seus estoques às regras de antecipação, adotar as seguintes providências:
 

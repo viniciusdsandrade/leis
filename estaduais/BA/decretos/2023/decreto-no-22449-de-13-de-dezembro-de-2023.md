@@ -47,4 +47,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 15.011,37m²<br> 			LOCALIDADE: BA-375, Km 14, s/n<br> 			MUNICÍPIO: Caldeirão Grande - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord.Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord.Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8782058,56</p> 			</td> 			<td> 			<p>356963,03</p> 			</td> 			<td> 			<p>134°28'39''</p> 			</td> 			<td> 			<p>127,14</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8781969,48</p> 			</td> 			<td> 			<p>357053,75</p> 			</td> 			<td> 			<p>223°55'48''</p> 			</td> 			<td> 			<p>117,39</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8781884,94</p> 			</td> 			<td> 			<p>356972,31</p> 			</td> 			<td> 			<p>316°22'29''</p> 			</td> 			<td> 			<p>133,52</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8781981,59</p> 			</td> 			<td> 			<p>356880,19</p> 			</td> 			<td> 			<p>47°06'13''</p> 			</td> 			<td> 			<p>113,08</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 491,14m<br> 			Área Total: 15.011,37m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 15.011,37m²<br>LOCALIDADE: BA-375, Km 14, s/n<br>MUNICÍPIO: Caldeirão Grande - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord.Norte (m)</strong></td><td><strong>Coord.Leste (m)</strong></td><td><strong>Azimute</strong></td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8782058,56</td><td>356963,03</td><td>134°28'39''</td><td>127,14</td></tr>
+<tr><td>P-02</td><td>8781969,48</td><td>357053,75</td><td>223°55'48''</td><td>117,39</td></tr>
+<tr><td>P-03</td><td>8781884,94</td><td>356972,31</td><td>316°22'29''</td><td>133,52</td></tr>
+<tr><td>P-04</td><td>8781981,59</td><td>356880,19</td><td>47°06'13''</td><td>113,08</td></tr>
+<tr><td colspan="5">Perímetro: 491,14m<br>Área Total: 15.011,37m²</td></tr>
+</table>

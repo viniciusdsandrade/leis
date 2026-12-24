@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Reservatório Elevado de 75m³<br> 			MUNICÍPIO: Belo Campo - Bahia<br> 			LOCALIDADE: Sítio Sabiá, Zona Rural</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>271.815,58</p> 			</td> 			<td> 			<p>8.329.409,96</p> 			</td> 			<td> 			<p>165°56'56"</p> 			</td> 			<td> 			<p>9,31</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>271.817,84</p> 			</td> 			<td> 			<p>8.329.400,93</p> 			</td> 			<td> 			<p>255°58'32"</p> 			</td> 			<td> 			<p>11,80</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>271.806,39</p> 			</td> 			<td> 			<p>8.329.398,07</p> 			</td> 			<td> 			<p>345°59'37"</p> 			</td> 			<td> 			<p>9,30</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>271.804,14</p> 			</td> 			<td> 			<p>8.329.407,09</p> 			</td> 			<td> 			<p>75º54"60"</p> 			</td> 			<td> 			<p>11,79</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 109,75m²<br> 			Perímetro: 42,20m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Reservatório Elevado de 75m³<br>MUNICÍPIO: Belo Campo - Bahia<br>LOCALIDADE: Sítio Sabiá, Zona Rural</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>271.815,58</td><td>8.329.409,96</td><td>165°56'56"</td><td>9,31</td></tr>
+<tr><td>V2</td><td>V3</td><td>271.817,84</td><td>8.329.400,93</td><td>255°58'32"</td><td>11,80</td></tr>
+<tr><td>V3</td><td>V4</td><td>271.806,39</td><td>8.329.398,07</td><td>345°59'37"</td><td>9,30</td></tr>
+<tr><td>V4</td><td>V1</td><td>271.804,14</td><td>8.329.407,09</td><td>75º54"60"</td><td>11,79</td></tr>
+<tr><td colspan="6">Área: 109,75m²<br>Perímetro: 42,20m</td></tr>
+</table>

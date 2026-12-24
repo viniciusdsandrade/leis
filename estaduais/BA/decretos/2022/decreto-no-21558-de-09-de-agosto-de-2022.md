@@ -47,4 +47,12 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO(Alterado pelo Decreto 21.993 de 20 de abril de 2023.)<br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 14.700,30m²<br> 			LOCALIDADE: Rua Everaldo Souza Pereira, s/n<br> 			MUNICÍPIO: Antônio Cardoso - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte(m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8625918,47</p> 			</td> 			<td> 			<p>486821,62</p> 			</td> 			<td> 			<p>159º34'20,12''</p> 			</td> 			<td> 			<p>105,58</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8625819,53</p> 			</td> 			<td> 			<p>486858,47</p> 			</td> 			<td> 			<p>253º05'34,54''</p> 			</td> 			<td> 			<p>137,58</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8625779,52</p> 			</td> 			<td> 			<p>486726,84</p> 			</td> 			<td> 			<p>337º34'23,18''</p> 			</td> 			<td> 			<p>105,98</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8625877,48</p> 			</td> 			<td> 			<p>486686,41</p> 			</td> 			<td> 			<p>73º08'5,63''</p> 			</td> 			<td> 			<p>141,29</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 490,42m<br> 			Área total: 14.700,30m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO(Alterado pelo Decreto 21.993 de 20 de abril de 2023.)<br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 14.700,30m²<br>LOCALIDADE: Rua Everaldo Souza Pereira, s/n<br>MUNICÍPIO: Antônio Cardoso - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte(m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8625918,47</td><td>486821,62</td><td>159º34'20,12''</td><td>105,58</td></tr>
+<tr><td>P-02</td><td>8625819,53</td><td>486858,47</td><td>253º05'34,54''</td><td>137,58</td></tr>
+<tr><td>P-03</td><td>8625779,52</td><td>486726,84</td><td>337º34'23,18''</td><td>105,98</td></tr>
+<tr><td>P-04</td><td>8625877,48</td><td>486686,41</td><td>73º08'5,63''</td><td>141,29</td></tr>
+<tr><td colspan="5">Perímetro: 490,42m<br>Área total: 14.700,30m²</td></tr>
+</table>

@@ -48,7 +48,12 @@ Secretário do Meio Ambiente
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>243892,5</p>   </td>   <td>   <p>8822646,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>243885,5</p>   </td>   <td>   <p>8822646,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>243885,5</p>   </td>   <td>   <p>8822639,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>243892,5</p>   </td>   <td>   <p>8822639,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 243892,5 | 8822646,5 | 7,00m | 90º |
+| M 02 | 243885,5 | 8822646,5 | 7,00m | 180º |
+| M 03 | 243885,5 | 8822639,5 | 7,00m | 270º |
+| M 04 | 243892,5 | 8822639,5 | 7,00m | 360º |
 
 ## ANEXO II — UMBURANAS / BAIXA DA ONÇA
 
@@ -56,7 +61,12 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>240804,5</p>   </td>   <td>   <p>8816819,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>240797,5</p>   </td>   <td>   <p>8816819,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>240797,5</p>   </td>   <td>   <p>8816812,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>240804,5</p>   </td>   <td>   <p>8816812,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 240804,5 | 8816819,5 | 7,00m | 90º |
+| M 02 | 240797,5 | 8816819,5 | 7,00m | 180º |
+| M 03 | 240797,5 | 8816812,5 | 7,00m | 270º |
+| M 04 | 240804,5 | 8816812,5 | 7,00m | 360º |
 
 ## ANEXO III — UMBURANAS / BARRIGUADAS DO DOUTOR ANIBAL
 
@@ -64,7 +74,12 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>244230,5</p>   </td>   <td>   <p>8804924,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>244223,5</p>   </td>   <td>   <p>8804924,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>244223,5</p>   </td>   <td>   <p>8804917,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>244230,5</p>   </td>   <td>   <p>8804917,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 244230,5 | 8804924,5 | 7,00m | 90º |
+| M 02 | 244223,5 | 8804924,5 | 7,00m | 180º |
+| M 03 | 244223,5 | 8804917,5 | 7,00m | 270º |
+| M 04 | 244230,5 | 8804917,5 | 7,00m | 360º |
 
 ## ANEXO IV — UMBURANAS / RODOLEIRO
 
@@ -72,4 +87,9 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>230443,5</p>   </td>   <td>   <p>8824829,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>230436,5</p>   </td>   <td>   <p>8824829,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>230436,5</p>   </td>   <td>   <p>8824822,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>230443,5</p>   </td>   <td>   <p>8824822,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 230443,5 | 8824829,5 | 7,00m | 90º |
+| M 02 | 230436,5 | 8824829,5 | 7,00m | 180º |
+| M 03 | 230436,5 | 8824822,5 | 7,00m | 270º |
+| M 04 | 230443,5 | 8824822,5 | 7,00m | 360º |

@@ -43,4 +43,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE 02<br> 			MUNICÍPIO: Nazaré - Bahia<br> 			LOCALIDADE: Rua Benedito Francisco dos Santos, Bairro do Apaga Fogo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>499.916,3121</p> 			</td> 			<td> 			<p>8.559.269,3923</p> 			</td> 			<td> 			<p>  90°03'20"</p> 			</td> 			<td> 			<p>25,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>499.941,3122</p> 			</td> 			<td> 			<p>8.559.269,3681</p> 			</td> 			<td> 			<p>180°00'02"</p> 			</td> 			<td> 			<p>19,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>499.941,3120</p> 			</td> 			<td> 			<p>8.559.249,8649</p> 			</td> 			<td> 			<p>269°59'59"</p> 			</td> 			<td> 			<p>20,68</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>499.920,6345</p> 			</td> 			<td> 			<p>8.559.249,8648</p> 			</td> 			<td> 			<p>347°31'08"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 445,68m²<br> 			Perímetro: 85,18m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br>IMÓVEL: Estação Elevatória de Esgoto - EEE 02<br>MUNICÍPIO: Nazaré - Bahia<br>LOCALIDADE: Rua Benedito Francisco dos Santos, Bairro do Apaga Fogo</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>499.916,3121</td><td>8.559.269,3923</td><td>90°03'20"</td><td>25,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>499.941,3122</td><td>8.559.269,3681</td><td>180°00'02"</td><td>19,50</td></tr>
+<tr><td>V3</td><td>V4</td><td>499.941,3120</td><td>8.559.249,8649</td><td>269°59'59"</td><td>20,68</td></tr>
+<tr><td>V4</td><td>V1</td><td>499.920,6345</td><td>8.559.249,8648</td><td>347°31'08"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área: 445,68m²<br>Perímetro: 85,18m</td></tr>
+</table>

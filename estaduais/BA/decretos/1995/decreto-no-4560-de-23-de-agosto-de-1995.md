@@ -22,7 +22,16 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados, na conformidade dos quadros em anexo , que integram o presente Decreto, o 3º Plano Trimestral de Aplicação das Secretarias abaixo indicadas:
 
-<table>  <tr>   <td colspan="4">   <p></p>   </td>   <td>   <p>(R$ 1,00)</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td colspan="3">   <p>RECURSOS ACUMULADOS DO 3º PTA</p>   </td>  </tr>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA/ÓRGÃO</p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p>11.00</p>   </td>   <td>   <p>EDUCAÇÃO</p>   </td>   <td>   <p>18.433.483</p>   </td>   <td>   <p>21.779.233</p>   </td>   <td>   <p>40.212.716</p>   </td>  </tr>  <tr>   <td>   <p>14.00</p>   </td>   <td>   <p>GOVERNO</p>   </td>   <td>   <p>2.180.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>2.180.000</p>   </td>  </tr>  <tr>   <td>   <p>21.00</p>   </td>   <td>   <p>TRABALHO E AÇÃO SOCIAL</p>   </td>   <td>   <p>5.724.070</p>   </td>   <td>   <p>1.952.140</p>   </td>   <td>   <p>7.676.210</p>   </td>  </tr>  <tr>   <td>   <p>23.00</p>   </td>   <td>   <p>CULTURA E TURISMO</p>   </td>   <td>   <p>6.150.700</p>   </td>   <td>   <p></p>   </td>   <td>   <p>6.150.700</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>129.331.533</p>   </td>   <td>   <p>84.236.937</p>   </td>   <td>   <p>213.568.470</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="4"></td><td>(R$ 1,00)</td></tr>
+<tr><td></td><td></td><td colspan="3">RECURSOS ACUMULADOS DO 3º PTA</td></tr>
+<tr><td>CÓDIGO</td><td>SECRETARIA/ÓRGÃO</td><td>ORDINÁRIOS</td><td>VINCULADOS</td><td>TOTAL</td></tr>
+<tr><td>11.00</td><td>EDUCAÇÃO</td><td>18.433.483</td><td>21.779.233</td><td>40.212.716</td></tr>
+<tr><td>14.00</td><td>GOVERNO</td><td>2.180.000</td><td></td><td>2.180.000</td></tr>
+<tr><td>21.00</td><td>TRABALHO E AÇÃO SOCIAL</td><td>5.724.070</td><td>1.952.140</td><td>7.676.210</td></tr>
+<tr><td>23.00</td><td>CULTURA E TURISMO</td><td>6.150.700</td><td></td><td>6.150.700</td></tr>
+<tr><td></td><td>ACUMULADO DO ESTADO</td><td>129.331.533</td><td>84.236.937</td><td>213.568.470</td></tr>
+</table>
 
 **Art. 2º** - Os demais projetos e atividades constantes do Plano Trimestral de Aplicação, continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 

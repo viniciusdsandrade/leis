@@ -46,4 +46,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong> (Redação de acordo com o Decreto nº 22.215 de 15 de agosto de 2023.)<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Reservatório Apoiado de Distribuição - RAD Km-4 - 250m³<br> 			MUNICÍPIO: Jequié - Bahia<br> 			LOCALIDADE: Fazenda Ponta da Lagoa Comprida, Zona do Carro Quebrado (atual Km-4)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>379.243,7330</p> 			</td> 			<td> 			<p>8.465.947,7699</p> 			</td> 			<td> 			<p>118°33'15"</p> 			</td> 			<td> 			<p>25,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>379.265,6921</p> 			</td> 			<td> 			<p>8.465.935,8202</p> 			</td> 			<td> 			<p>28°08'13"</p> 			</td> 			<td> 			<p>30,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>379.279,8398</p> 			</td> 			<td> 			<p>8.465.962,2755</p> 			</td> 			<td> 			<p>298°33'10"</p> 			</td> 			<td> 			<p>25,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>379.257,8794</p> 			</td> 			<td> 			<p>8.465.974,2252</p> 			</td> 			<td> 			<p>208°08'05"</p> 			</td> 			<td> 			<p>30,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 750,00m²<br> 			Perímetro: 110,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong> (Redação de acordo com o Decreto nº 22.215 de 15 de agosto de 2023.)<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Reservatório Apoiado de Distribuição - RAD Km-4 - 250m³<br>MUNICÍPIO: Jequié - Bahia<br>LOCALIDADE: Fazenda Ponta da Lagoa Comprida, Zona do Carro Quebrado (atual Km-4)</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>379.243,7330</td><td>8.465.947,7699</td><td>118°33'15"</td><td>25,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>379.265,6921</td><td>8.465.935,8202</td><td>28°08'13"</td><td>30,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>379.279,8398</td><td>8.465.962,2755</td><td>298°33'10"</td><td>25,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>379.257,8794</td><td>8.465.974,2252</td><td>208°08'05"</td><td>30,00</td></tr>
+<tr><td colspan="6">Área: 750,00m²<br>Perímetro: 110,00m</td></tr>
+</table>

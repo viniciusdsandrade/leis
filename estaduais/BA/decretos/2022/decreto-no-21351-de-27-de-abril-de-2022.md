@@ -43,4 +43,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE - 03<br> 			MUNICÍPIO: Gandu - Bahia<br> 			LOCALIDADE: Rua Domingos Ramos Dias</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>447.082,5658</p> 			</td> 			<td> 			<p>8.480.174,7857</p> 			</td> 			<td> 			<p>46°51'54"</p> 			</td> 			<td> 			<p>      8,10 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>447.088,4767</p> 			</td> 			<td> 			<p>8.480.180,3238</p> 			</td> 			<td> 			<p>136°51'56"</p> 			</td> 			<td> 			<p>    19,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>447.101,4673</p> 			</td> 			<td> 			<p>8.480.166,4585</p> 			</td> 			<td> 			<p>226°51'56"</p> 			</td> 			<td> 			<p>      8,10 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>447.095,5563</p> 			</td> 			<td> 			<p>8.480.160,9204</p> 			</td> 			<td> 			<p>316°51'57"</p> 			</td> 			<td> 			<p>    19,00 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 153,90m²<br> 			Perímetro: 54,20m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto - EEE - 03<br>MUNICÍPIO: Gandu - Bahia<br>LOCALIDADE: Rua Domingos Ramos Dias</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>447.082,5658</td><td>8.480.174,7857</td><td>46°51'54"</td><td>8,10</td></tr>
+<tr><td>V2</td><td>V3</td><td>447.088,4767</td><td>8.480.180,3238</td><td>136°51'56"</td><td>19,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>447.101,4673</td><td>8.480.166,4585</td><td>226°51'56"</td><td>8,10</td></tr>
+<tr><td>V4</td><td>V1</td><td>447.095,5563</td><td>8.480.160,9204</td><td>316°51'57"</td><td>19,00</td></tr>
+<tr><td colspan="6">Área: 153,90m²<br>Perímetro: 54,20m</td></tr>
+</table>

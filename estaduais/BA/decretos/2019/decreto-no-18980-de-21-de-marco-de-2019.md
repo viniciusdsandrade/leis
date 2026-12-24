@@ -42,4 +42,14 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: Rede Coletora de Esgoto<br> MUNICÍPIO: Itaberaba - Bahia<br> LOCALIDADE: Rua Lauro Farane de Freitas, nº 162 - Bairro Caititu </p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V-1</p> </td> <td> <p>V-2</p> </td> <td> <p>8.614.782,5157</p> </td> <td> <p>358.491,0577</p> </td> <td> <p>  84°10'48"</p> </td> <td> <p>84,936</p> </td> </tr> <tr> <td> <p>V-2</p> </td> <td> <p>V-3</p> </td> <td> <p>8.614.791,1284</p> </td> <td> <p>358.575,5559</p> </td> <td> <p>359°44'28"</p> </td> <td> <p>6,000</p> </td> </tr> <tr> <td> <p>V-3</p> </td> <td> <p>V-4</p> </td> <td> <p>8.614.797,1283</p> </td> <td> <p>358.575,5288</p> </td> <td> <p>264°58'57"</p> </td> <td> <p>10,000</p> </td> </tr> <tr> <td> <p>V-4</p> </td> <td> <p>V-5</p> </td> <td> <p>8.614.796,2537</p> </td> <td> <p>358.565,5671</p> </td> <td> <p>174°24'25"</p> </td> <td> <p>2,511</p> </td> </tr> <tr> <td> <p>V-5</p> </td> <td> <p>V-6</p> </td> <td> <p>8.614.793,7549</p> </td> <td> <p>358.565,8118</p> </td> <td> <p>264°10'45"</p> </td> <td> <p>75,744</p> </td> </tr> <tr> <td> <p>V-6</p> </td> <td> <p>V-1</p> </td> <td> <p>8.614.786,0732</p> </td> <td> <p>358.490,4579</p> </td> <td> <p>170°25'47"</p> </td> <td> <p>3,608</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 331,02m²<br> Perímetro: 182,80m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Itaberaba - Bahia<br>LOCALIDADE: Rua Lauro Farane de Freitas, nº 162 - Bairro Caititu</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V-1</td><td>V-2</td><td>8.614.782,5157</td><td>358.491,0577</td><td>84°10'48"</td><td>84,936</td></tr>
+<tr><td>V-2</td><td>V-3</td><td>8.614.791,1284</td><td>358.575,5559</td><td>359°44'28"</td><td>6,000</td></tr>
+<tr><td>V-3</td><td>V-4</td><td>8.614.797,1283</td><td>358.575,5288</td><td>264°58'57"</td><td>10,000</td></tr>
+<tr><td>V-4</td><td>V-5</td><td>8.614.796,2537</td><td>358.565,5671</td><td>174°24'25"</td><td>2,511</td></tr>
+<tr><td>V-5</td><td>V-6</td><td>8.614.793,7549</td><td>358.565,8118</td><td>264°10'45"</td><td>75,744</td></tr>
+<tr><td>V-6</td><td>V-1</td><td>8.614.786,0732</td><td>358.490,4579</td><td>170°25'47"</td><td>3,608</td></tr>
+<tr><td colspan="6">Área Total: 331,02m²<br>Perímetro: 182,80m</td></tr>
+</table>

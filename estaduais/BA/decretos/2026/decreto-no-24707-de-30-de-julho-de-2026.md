@@ -43,4 +43,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br> 			IMÓVEL: Rede Coletora de Esgoto - B08<br> 			MUNICÍPIO: Riachão do Jacuípe - Bahia<br> 			LOCALIDADE: Av. Beira Rio, Alto do Cruzeiro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>457.814,5983</p> 			</td> 			<td> 			<p>8.695.147,9864</p> 			</td> 			<td> 			<p>134°51'03"</p> 			</td> 			<td> 			<p>22,79</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>457.830,7581</p> 			</td> 			<td> 			<p>8.695.131,9105</p> 			</td> 			<td> 			<p>243°11'41"</p> 			</td> 			<td> 			<p> 5,27</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>457.826,0565</p> 			</td> 			<td> 			<p>8.695.129,5350</p> 			</td> 			<td> 			<p>314°51'05"</p> 			</td> 			<td> 			<p>22,73</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>457.809,9434</p> 			</td> 			<td> 			<p>8.695.145,5647</p> 			</td> 			<td> 			<p>  62°30'52"</p> 			</td> 			<td> 			<p>  5,25</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 113,80m²<br> 			Perímetro: 56,04m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br>IMÓVEL: Rede Coletora de Esgoto - B08<br>MUNICÍPIO: Riachão do Jacuípe - Bahia<br>LOCALIDADE: Av. Beira Rio, Alto do Cruzeiro</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>457.814,5983</td><td>8.695.147,9864</td><td>134°51'03"</td><td>22,79</td></tr>
+<tr><td>V2</td><td>V3</td><td>457.830,7581</td><td>8.695.131,9105</td><td>243°11'41"</td><td>5,27</td></tr>
+<tr><td>V3</td><td>V4</td><td>457.826,0565</td><td>8.695.129,5350</td><td>314°51'05"</td><td>22,73</td></tr>
+<tr><td>V4</td><td>V1</td><td>457.809,9434</td><td>8.695.145,5647</td><td>62°30'52"</td><td>5,25</td></tr>
+<tr><td colspan="6">Área: 113,80m²<br>Perímetro: 56,04m</td></tr>
+</table>

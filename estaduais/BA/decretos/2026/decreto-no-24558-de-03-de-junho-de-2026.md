@@ -49,4 +49,16 @@ Joaquim Belarmino Cardoso Neto
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: Ampliação da Unidade Escolar<br> 			ÁREA: 6.465,93m²<br> 			LOCALIDADE: BA-120, s/n<br> 			MUNICÍPIO: Santa Terezinha - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8588624,77</p> 			</td> 			<td> 			<p>443818,63</p> 			</td> 			<td> 			<p>146°28'48''</p> 			</td> 			<td> 			<p>102,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8588539,02</p> 			</td> 			<td> 			<p>443875,43</p> 			</td> 			<td> 			<p>237°06'34''</p> 			</td> 			<td> 			<p>60,24</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8588506,31</p> 			</td> 			<td> 			<p>443824,85</p> 			</td> 			<td> 			<p>237°08'59''</p> 			</td> 			<td> 			<p>10,78</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8588500,46</p> 			</td> 			<td> 			<p>443815,79</p> 			</td> 			<td> 			<p>237°08'5''</p> 			</td> 			<td> 			<p>2,12</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8588499,31</p> 			</td> 			<td> 			<p>443814,01</p> 			</td> 			<td> 			<p>330°47'11''</p> 			</td> 			<td> 			<p>52,84</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8588545,43</p> 			</td> 			<td> 			<p>443788,22</p> 			</td> 			<td> 			<p>330°44'59''</p> 			</td> 			<td> 			<p>14,51</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-07</p> 			</td> 			<td> 			<p>8588558,09</p> 			</td> 			<td> 			<p>443781,13</p> 			</td> 			<td> 			<p>330°23'52''</p> 			</td> 			<td> 			<p>15,45</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-08</p> 			</td> 			<td> 			<p>8588571,52</p> 			</td> 			<td> 			<p>443773,50</p> 			</td> 			<td> 			<p>40°16'54''</p> 			</td> 			<td> 			<p>69,80</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área total: 6.465,93m²<br> 			Perímetro: 328,61m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: Ampliação da Unidade Escolar<br>ÁREA: 6.465,93m²<br>LOCALIDADE: BA-120, s/n<br>MUNICÍPIO: Santa Terezinha - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8588624,77</td><td>443818,63</td><td>146°28'48''</td><td>102,86</td></tr>
+<tr><td>P-02</td><td>8588539,02</td><td>443875,43</td><td>237°06'34''</td><td>60,24</td></tr>
+<tr><td>P-03</td><td>8588506,31</td><td>443824,85</td><td>237°08'59''</td><td>10,78</td></tr>
+<tr><td>P-04</td><td>8588500,46</td><td>443815,79</td><td>237°08'5''</td><td>2,12</td></tr>
+<tr><td>P-05</td><td>8588499,31</td><td>443814,01</td><td>330°47'11''</td><td>52,84</td></tr>
+<tr><td>P-06</td><td>8588545,43</td><td>443788,22</td><td>330°44'59''</td><td>14,51</td></tr>
+<tr><td>P-07</td><td>8588558,09</td><td>443781,13</td><td>330°23'52''</td><td>15,45</td></tr>
+<tr><td>P-08</td><td>8588571,52</td><td>443773,50</td><td>40°16'54''</td><td>69,80</td></tr>
+<tr><td colspan="5">Área total: 6.465,93m²<br>Perímetro: 328,61m</td></tr>
+</table>

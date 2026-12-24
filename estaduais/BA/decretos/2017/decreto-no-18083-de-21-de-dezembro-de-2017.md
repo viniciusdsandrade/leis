@@ -44,4 +44,13 @@ Secretário da Saúde
 
 ANEXO ÚNICO
 
-<table> <tbody> <tr> <td> <p>Ponto</p> </td> <td> <p>Coord.Norte(m)</p> </td> <td> <p>Coord.Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância(m)</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>8.763.432,284</p> </td> <td> <p>332.443,436</p> </td> <td> <p>296[º]49'45"</p> </td> <td> <p>125,240</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>8.763.488,808</p> </td> <td> <p>332.331,678</p> </td> <td> <p>26[º]50'01"</p> </td> <td> <p>113,315</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>8.763.589,922</p> </td> <td> <p>332.382,828</p> </td> <td> <p>116[º]49'47"</p> </td> <td> <p>126,778</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>8.763.532,701</p> </td> <td> <p>332.495,959</p> </td> <td> <p>207[º]36'42"</p> </td> <td> <p>113,324</p> </td> </tr> <tr> <td>  </td> <td>  </td> <td>  </td> <td>  </td> <td>  </td> </tr> <tr> <td colspan="2"> <p>Perímetro: 478,657m</p> </td> <td>  </td> <td>  </td> <td>  </td> </tr> <tr> <td colspan="2"> <p>Área total: 14.273,910m²</p> </td> <td>  </td> <td>  </td> <td>  </td> </tr> </tbody> </table>
+<table>
+<tr><td>Ponto</td><td>Coord.Norte(m)</td><td>Coord.Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>1</td><td>8.763.432,284</td><td>332.443,436</td><td>296[º]49'45"</td><td>125,240</td></tr>
+<tr><td>2</td><td>8.763.488,808</td><td>332.331,678</td><td>26[º]50'01"</td><td>113,315</td></tr>
+<tr><td>3</td><td>8.763.589,922</td><td>332.382,828</td><td>116[º]49'47"</td><td>126,778</td></tr>
+<tr><td>4</td><td>8.763.532,701</td><td>332.495,959</td><td>207[º]36'42"</td><td>113,324</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">Perímetro: 478,657m</td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">Área total: 14.273,910m²</td><td></td><td></td><td></td></tr>
+</table>

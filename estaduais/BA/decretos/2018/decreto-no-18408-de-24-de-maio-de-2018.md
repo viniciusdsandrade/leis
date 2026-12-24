@@ -42,4 +42,14 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: Duas Adutoras de Água Tratada e uma Adutora de Água Bruta<br> MUNICÍPIO: Maetinga - Bahia<br> LOCALIDADE: Fazenda Lagoa do Monte Alegre</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Ângulos Internos</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.376.908,5675</p> </td> <td> <p>230.566,4009</p> </td> <td> <p>109[º]07'56"</p> </td> <td> <p>7,29</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.376.894,9250</p> </td> <td> <p>230.943,3103</p> </td> <td> <p>92[º]04'23"</p> </td> <td> <p>377,16</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.376.878,1957</p> </td> <td> <p>230.832,3394</p> </td> <td> <p>261[º]25'37"</p> </td> <td> <p>112,22</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V5</p> </td> <td> <p>8.376.888,6983</p> </td> <td> <p>230.562,6534</p> </td> <td> <p>272[º]13'49"</p> </td> <td> <p>269,89</p> </td> </tr> <tr> <td> <p>V5</p> </td> <td> <p>V6</p> </td> <td> <p>8.376.895,4719</p> </td> <td> <p>230.543,1274</p> </td> <td> <p>289[º]07'54"</p> </td> <td> <p>20,67</p> </td> </tr> <tr> <td> <p>V6</p> </td> <td> <p>V1</p> </td> <td> <p>8.376.910,9576</p> </td> <td> <p>230.559,5112</p> </td> <td> <p>46[º]36'51"</p> </td> <td> <p>22,54</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 6.888,18m²<br> Perímetro: 809,78m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Duas Adutoras de Água Tratada e uma Adutora de Água Bruta<br>MUNICÍPIO: Maetinga - Bahia<br>LOCALIDADE: Fazenda Lagoa do Monte Alegre</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Ângulos Internos</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.376.908,5675</td><td>230.566,4009</td><td>109[º]07'56"</td><td>7,29</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.376.894,9250</td><td>230.943,3103</td><td>92[º]04'23"</td><td>377,16</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.376.878,1957</td><td>230.832,3394</td><td>261[º]25'37"</td><td>112,22</td></tr>
+<tr><td>V4</td><td>V5</td><td>8.376.888,6983</td><td>230.562,6534</td><td>272[º]13'49"</td><td>269,89</td></tr>
+<tr><td>V5</td><td>V6</td><td>8.376.895,4719</td><td>230.543,1274</td><td>289[º]07'54"</td><td>20,67</td></tr>
+<tr><td>V6</td><td>V1</td><td>8.376.910,9576</td><td>230.559,5112</td><td>46[º]36'51"</td><td>22,54</td></tr>
+<tr><td colspan="6">Área Total: 6.888,18m²<br>Perímetro: 809,78m</td></tr>
+</table>

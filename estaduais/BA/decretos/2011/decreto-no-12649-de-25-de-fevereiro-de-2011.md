@@ -44,12 +44,34 @@ Secretário do Meio Ambiente
   
 ANEXO I
 
-<table> <tbody> <tr> <td colspan="6"> <p>Cansanção - Pau de Colher Reservatório</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>N</p> </td> <td> <p>E</p> </td> <td> <p>AZIMUTES</p> </td> <td> <p>DISTÂNCIA</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>8811639,5</p> </td> <td> <p>429028,5</p> </td> <td> <p>90º</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>8811639,5</p> </td> <td> <p>429021,5</p> </td> <td> <p>180º</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>8811632,5</p> </td> <td> <p>429021,5</p> </td> <td> <p>270º</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>8811632,5</p> </td> <td> <p>429028,5</p> </td> <td> <p>360º</p> </td> <td> <p>7,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">Cansanção - Pau de Colher Reservatório</td></tr>
+<tr><td>PONTOS</td><td>N</td><td>E</td><td>AZIMUTES</td><td>DISTÂNCIA</td></tr>
+<tr><td>M 01</td><td>8811639,5</td><td>429028,5</td><td>90º</td><td>7,00m</td></tr>
+<tr><td>M 02</td><td>8811639,5</td><td>429021,5</td><td>180º</td><td>7,00m</td></tr>
+<tr><td>M 03</td><td>8811632,5</td><td>429021,5</td><td>270º</td><td>7,00m</td></tr>
+<tr><td>M 04</td><td>8811632,5</td><td>429028,5</td><td>360º</td><td>7,00m</td></tr>
+</table>
 
 ## ANEXO II
 
-<table> <tbody> <tr> <td colspan="6"> <p>Cansanção - Pau de Colher Poço</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>N</p> </td> <td> <p>E</p> </td> <td> <p>AZIMUTES</p> </td> <td> <p>DISTÂNCIA</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>8822422,5</p> </td> <td> <p>446833,5</p> </td> <td> <p>90º</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>8822422,5</p> </td> <td> <p>446826,5</p> </td> <td> <p>180º</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>8822415,5</p> </td> <td> <p>446826,5</p> </td> <td> <p>270º</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>8822415,5</p> </td> <td> <p>446833,5</p> </td> <td> <p>360º</p> </td> <td> <p>7,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">Cansanção - Pau de Colher Poço</td></tr>
+<tr><td>PONTOS</td><td>N</td><td>E</td><td>AZIMUTES</td><td>DISTÂNCIA</td></tr>
+<tr><td>M 01</td><td>8822422,5</td><td>446833,5</td><td>90º</td><td>7,00m</td></tr>
+<tr><td>M 02</td><td>8822422,5</td><td>446826,5</td><td>180º</td><td>7,00m</td></tr>
+<tr><td>M 03</td><td>8822415,5</td><td>446826,5</td><td>270º</td><td>7,00m</td></tr>
+<tr><td>M 04</td><td>8822415,5</td><td>446833,5</td><td>360º</td><td>7,00m</td></tr>
+</table>
 
 ## ANEXO III
 
-<table> <tbody> <tr> <td colspan="10"> <p>Cansanção - Várzea Cumprida Reservatório</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td colspan="2"> <p>N</p> </td> <td colspan="2"> <p>E</p> </td> <td colspan="2"> <p>AZIMUTES</p> </td> <td colspan="2"> <p>DISTÂNCIA</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>8808175,5</p> </td> <td colspan="2"> <p>449671,5</p> </td> <td colspan="2"> <p>90º</p> </td> <td colspan="2"> <p>7,00m</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>8808175,5</p> </td> <td colspan="2"> <p>449664,5</p> </td> <td colspan="2"> <p>180º</p> </td> <td colspan="2"> <p>7,00m</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>8808168,5</p> </td> <td colspan="2"> <p>449664,5</p> </td> <td colspan="2"> <p>270º</p> </td> <td colspan="2"> <p>7,00m</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>8808168,5</p> </td> <td colspan="2"> <p>449671,5</p> </td> <td colspan="2"> <p>360º</p> </td> <td colspan="2"> <p>7,00m</p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="10">Cansanção - Várzea Cumprida Reservatório</td></tr>
+<tr><td>PONTOS</td><td colspan="2">N</td><td colspan="2">E</td><td colspan="2">AZIMUTES</td><td colspan="2">DISTÂNCIA</td></tr>
+<tr><td>M 01</td><td>8808175,5</td><td colspan="2">449671,5</td><td colspan="2">90º</td><td colspan="2">7,00m</td></tr>
+<tr><td>M 02</td><td>8808175,5</td><td colspan="2">449664,5</td><td colspan="2">180º</td><td colspan="2">7,00m</td></tr>
+<tr><td>M 03</td><td>8808168,5</td><td colspan="2">449664,5</td><td colspan="2">270º</td><td colspan="2">7,00m</td></tr>
+<tr><td>M 04</td><td>8808168,5</td><td colspan="2">449671,5</td><td colspan="2">360º</td><td colspan="2">7,00m</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>

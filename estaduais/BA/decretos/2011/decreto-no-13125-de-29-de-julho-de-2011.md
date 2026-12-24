@@ -48,7 +48,12 @@ Secretário do Meio Ambiente
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>388609,5</p>   </td>   <td>   <p>8710687,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>388602,5</p>   </td>   <td>   <p>8710687,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>388602,5</p>   </td>   <td>   <p>8710680,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>388609,5</p>   </td>   <td>   <p>8710680,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 388609,5 | 8710687,5 | 7,00m | 90º |
+| M 02 | 388602,5 | 8710687,5 | 7,00m | 180º |
+| M 03 | 388602,5 | 8710680,5 | 7,00m | 270º |
+| M 04 | 388609,5 | 8710680,5 | 7,00m | 360º |
 
 ## ANEXO II — VÁRZEA DA ROÇA / SÍTIO VELHO
 
@@ -56,7 +61,12 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>390208,5</p>   </td>   <td>   <p>8714996,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>390201,5</p>   </td>   <td>   <p>8714996,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>390201,5</p>   </td>   <td>   <p>8714989,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>390208,5</p>   </td>   <td>   <p>8714989,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 390208,5 | 8714996,5 | 7,00m | 90º |
+| M 02 | 390201,5 | 8714996,5 | 7,00m | 180º |
+| M 03 | 390201,5 | 8714989,5 | 7,00m | 270º |
+| M 04 | 390208,5 | 8714989,5 | 7,00m | 360º |
 
 ## ANEXO III — VÁRZEA DA ROÇA / CHICO DE LOZINHA
 
@@ -64,4 +74,9 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>378305,5</p>   </td>   <td>   <p>8712955,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>378298,5</p>   </td>   <td>   <p>8712955,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>378298,5</p>   </td>   <td>   <p>8712948,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>378305,5</p>   </td>   <td>   <p>8712948,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 378305,5 | 8712955,5 | 7,00m | 90º |
+| M 02 | 378298,5 | 8712955,5 | 7,00m | 180º |
+| M 03 | 378298,5 | 8712948,5 | 7,00m | 270º |
+| M 04 | 378305,5 | 8712948,5 | 7,00m | 360º |

@@ -42,12 +42,52 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO I</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: LOCAÇÃO DA ELEVATÓRIA<br> MUNICÍPIO: CAETITÉ<br> LOCALIDADE: PASSAGEM DE AREIA<br> DATUM: WGS-84<br> MERIDIANO CENTRAL: 45º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8683208,93</p> </td> <td> <p>791060,98</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8683208,93</p> </td> <td> <p>791067,98</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8683201,93</p> </td> <td> <p>791067,98</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8683201,93</p> </td> <td> <p>791060,98</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28,00m<br> Área total = 49,00m² - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO I</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: LOCAÇÃO DA ELEVATÓRIA<br>MUNICÍPIO: CAETITÉ<br>LOCALIDADE: PASSAGEM DE AREIA<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 45º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8683208,93</td><td>791060,98</td><td>90º00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8683208,93</td><td>791067,98</td><td>180º00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8683201,93</td><td>791067,98</td><td>270º00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8683201,93</td><td>791060,98</td><td>360º00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 28,00m<br>Área total = 49,00m² - 0.00490ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO II</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: LOCAÇÃO DO RESERVATÓRIO<br> MUNICÍPIO: CAETITÉ<br> LOCALIDADE: PASSAGEM DE AREIA<br> DATUM: WGS-84<br> MERIDIANO CENTRAL: 45º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8461755,2</p> </td> <td> <p>788759,74</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8461755,2</p> </td> <td> <p>788766,74</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8461748,2</p> </td> <td> <p>788766,74</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8461748,2</p> </td> <td> <p>788759,74</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28,00m<br> Área total = 49,00m² - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO II</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: LOCAÇÃO DO RESERVATÓRIO<br>MUNICÍPIO: CAETITÉ<br>LOCALIDADE: PASSAGEM DE AREIA<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 45º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8461755,2</td><td>788759,74</td><td>90º00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8461755,2</td><td>788766,74</td><td>180º00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8461748,2</td><td>788766,74</td><td>270º00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8461748,2</td><td>788759,74</td><td>360º00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 28,00m<br>Área total = 49,00m² - 0.00490ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO III</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: LOCAÇÃO DA ELEVATÓRIA<br> MUNICÍPIO: CAETITÉ<br> LOCALIDADE: TANQUINHO DE AROEIRA E TIGRE<br> DATUM: WGS-84<br> MERIDIANO CENTRAL: 45º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8443555,21</p> </td> <td> <p>751657,04</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8443555,21</p> </td> <td> <p>751664,04</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8443548,21</p> </td> <td> <p>751664,04</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8443548,21</p> </td> <td> <p>751657,04</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28,00m<br> Área total = 49,00m² - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO III</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: LOCAÇÃO DA ELEVATÓRIA<br>MUNICÍPIO: CAETITÉ<br>LOCALIDADE: TANQUINHO DE AROEIRA E TIGRE<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 45º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8443555,21</td><td>751657,04</td><td>90º00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8443555,21</td><td>751664,04</td><td>180º00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8443548,21</td><td>751664,04</td><td>270º00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8443548,21</td><td>751657,04</td><td>360º00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 28,00m<br>Área total = 49,00m² - 0.00490ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO IV</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: LOCAÇÃO DOS RESERVATÓRIOS E UNIDADE DE DESSALINIZAÇÃO<br> MUNICÍPIO: CAETITÉ<br> LOCALIDADE: TANQUINHO DE AROEIRA E TIGRE<br> DATUM: WGS-84<br> MERIDIANO CENTRAL: 45º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8441156,26</p> </td> <td> <p>751716,75</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>14,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8441156,26</p> </td> <td> <p>751730,75</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8441149,26</p> </td> <td> <p>751730,75</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>14,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8441149,26</p> </td> <td> <p>751716,75</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 42,00m<br> Área total = 98,00m² - 0.00980ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO IV</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: LOCAÇÃO DOS RESERVATÓRIOS E UNIDADE DE DESSALINIZAÇÃO<br>MUNICÍPIO: CAETITÉ<br>LOCALIDADE: TANQUINHO DE AROEIRA E TIGRE<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 45º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8441156,26</td><td>751716,75</td><td>90º00'00"</td><td>14,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8441156,26</td><td>751730,75</td><td>180º00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8441149,26</td><td>751730,75</td><td>270º00'00"</td><td>14,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8441149,26</td><td>751716,75</td><td>360º00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 42,00m<br>Área total = 98,00m² - 0.00980ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO V</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: RESERVATÓRIOS E UNIDADE DE DESSALINIZAÇÃO<br> MUNICÍPIO: CAETITÉ<br> LOCALIDADE: TANQUINHO DE AROEIRA E TIGRE<br> DATUM: WGS-84<br> MERIDIANO CENTRAL: 45º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8442464,08</p> </td> <td> <p>752543,3</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>14,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8442464,08</p> </td> <td> <p>752557,3</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8442457,08</p> </td> <td> <p>752557,3</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>14,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8442457,08</p> </td> <td> <p>752543,3</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 42,00m<br> Área total = 98,00m² - 0.00980ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO V</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIOS E UNIDADE DE DESSALINIZAÇÃO<br>MUNICÍPIO: CAETITÉ<br>LOCALIDADE: TANQUINHO DE AROEIRA E TIGRE<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 45º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8442464,08</td><td>752543,3</td><td>90º00'00"</td><td>14,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8442464,08</td><td>752557,3</td><td>180º00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8442457,08</td><td>752557,3</td><td>270º00'00"</td><td>14,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8442457,08</td><td>752543,3</td><td>360º00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 42,00m<br>Área total = 98,00m² - 0.00980ha</td></tr>
+</table>

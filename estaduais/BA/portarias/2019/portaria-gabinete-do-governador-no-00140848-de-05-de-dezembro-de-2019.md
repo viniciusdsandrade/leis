@@ -17,7 +17,9 @@ PORTARIA Nº 00140848 DE 05 DE DEZEMBRO DE 2019
 
 **O(A) Chefe de Gabinete do Governador do(a) GABINETE DO GOVERNADOR - GAB GOV,** no uso de suas atribuições e tendo em vista o disposto no(a) art. 116 da Lei nº 6.677, de 26 de setembro de 1994, **resolve** averbar, nos registros funcionais do(s) servidor(es) do Quadro de Pessoal do(a) GAB GOV, o tempo de serviço prestado à Administração Pública:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Matrícula</p> 			</td> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>Cargo</p> 			</td> 			<td> 			<p>Órgão</p> 			</td> 			<td> 			<p>Poder/Esfera</p> 			</td> 			<td> 			<p>Data Início</p> 			</td> 			<td> 			<p>Data Fim</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> 92020588</p> 			</td> 			<td> 			<p><strong> TATIANE NEPOMUCENO SANTOS</strong></p> 			</td> 			<td> 			<p> Assistente III/Qd Espec</p> 			</td> 			<td> 			<p> CASA CIVIL</p> 			</td> 			<td> 			<p> Executivo/Estado</p> 			</td> 			<td> 			<p> 02.01.2019</p> 			</td> 			<td> 			<p> 25.10.2019</p> 			</td> 		</tr> 	</tbody> </table>
+| Matrícula | Nome | Cargo | Órgão | Poder/Esfera | Data Início | Data Fim |
+| --- | --- | --- | --- | --- | --- | --- |
+| 92020588 | **TATIANE NEPOMUCENO SANTOS** | Assistente III/Qd Espec | CASA CIVIL | Executivo/Estado | 02.01.2019 | 25.10.2019 |
 
 Finalidade: PARA FINS DE ADICIONAL DE TEMPO DE SERVIÇO
 

@@ -19,7 +19,9 @@ A DIRETORA EXECUTIVA, DA FUNDAÇÃO DE ENSINO E PESQUISA EM CIÊNCIAS DA SAÚDE,
 
 **Art. 1º** Descentralizar a execução do crédito orçamentário, na forma a seguir especificada:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>DE: 			</p></td> 			<td> 			<p>UO: 23.203 FUNDAÇÃO DE ENSINO E PESQUISA EM CIÊNCIAS DA SAÚDE – FEPECS  			</p><p>UG: 170.203 FUNDAÇÃO DE ENSINO E PESQUISA EM CIÊNCIAS DA SAÚDE – FEPECS 			</p></td> 		</tr> 		<tr> 			<td> 			<p>PARA: 			</p></td> 			<td> 			<p>PARA: UO: 23.901 FUNDO DE SAÚDE DO DISTRITO FEDERAL  			</p><p>UG: 170.901 FUNDO DE SAÚDE DO DISTRITO FEDERAL 			</p></td> 		</tr> 	</tbody> </table>
+| DE: | UO: 23.203 FUNDAÇÃO DE ENSINO E PESQUISA EM CIÊNCIAS DA SAÚDE – FEPECS<br>UG: 170.203 FUNDAÇÃO DE ENSINO E PESQUISA EM CIÊNCIAS DA SAÚDE – FEPECS |
+| --- | --- |
+| PARA: | PARA: UO: 23.901 FUNDO DE SAÚDE DO DISTRITO FEDERAL<br>UG: 170.901 FUNDO DE SAÚDE DO DISTRITO FEDERAL |
 
 I - OBJETO: A prestação do serviço: manutenção predial no âmbito das unidades desta FEPECS (Asa Norte e Samambaia), no período de 01/05/2023 à 31/10/2023, constante no contrato de prestação de serviços - Contrato nº 047801/2022 SES/DF, Lote 02, sendo descentralizado o valor disponibilizado à Fundação de Ensino e Pesquisa em Ciências da Saúde (FEPECS) por meio da Lei nº 7.212, de 30 de dezembro de 2022, que aprova a Lei Orçamentária Anual do Distrito Federal para o exercício de 2023, em cumprimento às Decisões nº 1.297/2014 e nº 1.490/2015 do Tribunal de Contas do Distrito Federal (TCDF).
 
@@ -27,7 +29,9 @@ II - VIGÊNCIA: data de início da publicação até seu término.
 
 III - PT: 12.122.8202.2396.0068 - CONSERVAÇÃO DAS ESTRUTURAS FÍSICAS DE EDIFICAÇÕES PÚBLICAS - FEPECS - DISTRITO FEDERAL.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>NATUREZA DE DESPESA 			</p></td> 			<td> 			<p>FONTE 			</p></td> 			<td> 			<p>VALOR (R$) 			</p></td> 		</tr> 		<tr> 			<td> 			<p>33.90.39 			</p></td> 			<td> 			<p>100 			</p></td> 			<td> 			<p>R$ 900.000,00 			</p></td> 		</tr> 	</tbody> </table>
+| NATUREZA DE DESPESA | FONTE | VALOR (R$) |
+| --- | --- | --- |
+| 33.90.39 | 100 | R$ 900.000,00 |
 
 **Art. 2º** Esta Portaria Conjunta entra em vigor na data de sua publicação.
 

@@ -43,4 +43,13 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO </strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 14.704,77m²<br> 			LOCALIDADE: Av. Paulo Villa, s/n<br> 			MUNICÍPIO: Bonito - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord. Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord. Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P15</p> 			</td> 			<td> 			<p>8.676.266,115</p> 			</td> 			<td> 			<p>253.518,146</p> 			</td> 			<td> 			<p>153°52'47,09''</p> 			</td> 			<td> 			<p>152,08</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P16</p> 			</td> 			<td> 			<p>8.676.129,563</p> 			</td> 			<td> 			<p>253.585,102</p> 			</td> 			<td> 			<p>241°41'6,71''</p> 			</td> 			<td> 			<p>119,06</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P17</p> 			</td> 			<td> 			<p>8.676.073,091</p> 			</td> 			<td> 			<p>253.480,287</p> 			</td> 			<td> 			<p>336°20'44,01''</p> 			</td> 			<td> 			<p>100,92</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P18</p> 			</td> 			<td> 			<p>8.676.165,534</p> 			</td> 			<td> 			<p>253.439,795</p> 			</td> 			<td> 			<p>37°55'6,19''</p> 			</td> 			<td> 			<p>90,17</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P19</p> 			</td> 			<td> 			<p>8.676.236,668</p> 			</td> 			<td> 			<p>253.495,208</p> 			</td> 			<td> 			<p>37°55'1,75''</p> 			</td> 			<td> 			<p>37,33</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 499,56m<br> 			Área Total: 14.704,77m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 14.704,77m²<br>LOCALIDADE: Av. Paulo Villa, s/n<br>MUNICÍPIO: Bonito - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord. Norte (m)</strong></td><td><strong>Coord. Leste (m)</strong></td><td><strong>Azimute</strong></td><td>Distância (m)</td></tr>
+<tr><td>P15</td><td>8.676.266,115</td><td>253.518,146</td><td>153°52'47,09''</td><td>152,08</td></tr>
+<tr><td>P16</td><td>8.676.129,563</td><td>253.585,102</td><td>241°41'6,71''</td><td>119,06</td></tr>
+<tr><td>P17</td><td>8.676.073,091</td><td>253.480,287</td><td>336°20'44,01''</td><td>100,92</td></tr>
+<tr><td>P18</td><td>8.676.165,534</td><td>253.439,795</td><td>37°55'6,19''</td><td>90,17</td></tr>
+<tr><td>P19</td><td>8.676.236,668</td><td>253.495,208</td><td>37°55'1,75''</td><td>37,33</td></tr>
+<tr><td colspan="5">Perímetro: 499,56m<br>Área Total: 14.704,77m²</td></tr>
+</table>

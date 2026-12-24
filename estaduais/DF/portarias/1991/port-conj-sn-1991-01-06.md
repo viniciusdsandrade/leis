@@ -29,7 +29,12 @@ RESOLVEM:
 
 2 — O Grupo de que trata esta Portaria será integrado pelos seguintes servidores:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>- CARMEN LÚCIA PEREIRA CARMONA 			</p></td> 			<td> 			<p>Mat. 31.235-5 			</p></td> 		</tr> 		<tr> 			<td> 			<p>- ED COELHO DA COSTA TOURINHO 			</p></td> 			<td> 			<p>Mat. 59.027-4 			</p></td> 		</tr> 		<tr> 			<td> 			<p>- VALTAMIR CONSTANTINO 			</p></td> 			<td> 			<p>Mat. 59.037-1 			</p></td> 		</tr> 		<tr> 			<td> 			<p>- IVO CLÁUDIO DE SOUZA 			</p></td> 			<td> 			<p>Mat. 762-5 			</p></td> 		</tr> 		<tr> 			<td> 			<p>- CLÓVIS EMÍLIO COSTA NOGUEIRA 			</p></td> 			<td> 			<p>Mat. 32.670-4 			</p></td> 		</tr> 	</tbody> </table>
+| - CARMEN LÚCIA PEREIRA CARMONA | Mat. 31.235-5 |
+| --- | --- |
+| - ED COELHO DA COSTA TOURINHO | Mat. 59.027-4 |
+| - VALTAMIR CONSTANTINO | Mat. 59.037-1 |
+| - IVO CLÁUDIO DE SOUZA | Mat. 762-5 |
+| - CLÓVIS EMÍLIO COSTA NOGUEIRA | Mat. 32.670-4 |
 
 **NEWTON DE CASTRO**
 

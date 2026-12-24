@@ -35,7 +35,9 @@ Redação anterior: "Art. 1º - O item 2 do inciso II do caput do art. 353 do Re
 
 **Art. 2º** - Fica acrescentado o item 23 ao Anexo 86 do Regulamento do ICMS, aprovado pelo Decreto nº 6.284, de 14 de março de 1997, com a seguinte redação (Prots. ICMS 134/08 e 14/06):
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td> <p>ACORDO</p> </td> <td> <p>ESTADOS SIGNATÁRIOS</p> </td> <td> <p>BASE DE CÁLCULO</p> </td> <td> <p>M.V.A. Ajustada</p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> <p>23</p> </td> <td> <p>VERMUTES E OUTROS VINHOS DE UVAS FRESCAS AROMATIZADOS POR PLANTAS OU SUBSTÂNCIAS AROMÁTICAS, CLASSIFICADOS NA POSIÇÃO NCM 2205; E BEBIDAS ALCOÓLICAS CLASSIFICADAS NA POSIÇÃO NCM 2208, EXCETO AGUARDENTE DE CANA E DE MELAÇO</p> </td> <td> <p>Prot. ICMS 14/06</p> </td> <td> <p>AL, AP, BA, CE, MA, MT, MG, MS, PB,PE, PI, RN, SE e TO</p> </td> <td> <p>Ver  a cláusula quarta do protocolo ICMS 14/06</p> </td> <td> <p>De acordo com o § 2º da cláusula quarta do protocolo 14/06: interna  - 29,04% Alíq origem 7%: 64,40% Alíq origem 12%: 55,56%</p> </td> </tr> </tbody> </table>
+| ITEM | MERCADORIA | ACORDO | ESTADOS SIGNATÁRIOS | BASE DE CÁLCULO | M.V.A. Ajustada |
+| --- | --- | --- | --- | --- | --- |
+| 23 | VERMUTES E OUTROS VINHOS DE UVAS FRESCAS AROMATIZADOS POR PLANTAS OU SUBSTÂNCIAS AROMÁTICAS, CLASSIFICADOS NA POSIÇÃO NCM 2205; E BEBIDAS ALCOÓLICAS CLASSIFICADAS NA POSIÇÃO NCM 2208, EXCETO AGUARDENTE DE CANA E DE MELAÇO | Prot. ICMS 14/06 | AL, AP, BA, CE, MA, MT, MG, MS, PB,PE, PI, RN, SE e TO | Ver a cláusula quarta do protocolo ICMS 14/06 | De acordo com o § 2º da cláusula quarta do protocolo 14/06: interna - 29,04% Alíq origem 7%: 64,40% Alíq origem 12%: 55,56% |
 
 Retificado pelo art. 10 do Decreto nº 11.470, de 18 de março de 2009. "Art. 10 - Na coluna "MVA Ajustada" do art. 2º do Decreto nº 11.462, de 10 de março de 2009,  
 onde se lê "... cláusula segunda..."  
@@ -43,7 +45,9 @@ leia-se "... cláusula quarta...".
 
 **Art. 3º** - Fica revigorado o item 2 do Anexo 88, com a seguinte redação:
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td> <p>M.V.A.%</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>Bebidas alcoólicas classificadas nas posiçõesão NCM 2205 e 2208, exceto aguardente de cana e de melaço</p> </td> <td> <p>Do Sul/Sudeste, exceto do Espírito Santo: 64,40%; Dos Demais Estados e do Espírito Santo: 55,56%; Internas: 29,04 %;</p> </td> </tr> </tbody> </table>
+| ITEM | MERCADORIA | M.V.A.% |
+| --- | --- | --- |
+| 2 | Bebidas alcoólicas classificadas nas posiçõesão NCM 2205 e 2208, exceto aguardente de cana e de melaço | Do Sul/Sudeste, exceto do Espírito Santo: 64,40%; Dos Demais Estados e do Espírito Santo: 55,56%; Internas: 29,04 %; |
 
 **Art. 4º** - O caput do art. 3º-F do Decreto nº 7.799 , de 02 de maio de 2000, passa a vigorar com a seguinte redação:
 

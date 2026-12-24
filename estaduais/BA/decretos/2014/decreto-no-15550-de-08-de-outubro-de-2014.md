@@ -42,4 +42,13 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="7"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL:ADUTORA/REDE DE DISTRIBUIÇÃO<br> MUNICÍPIO: PINDAÍ<br> LOCALIDADE: DINARTE<br> ÁREA: 142,63m²<br> PERÍMETRO: 144.627m</p> </td> </tr> <tr> <td> <p>SEG</p> </td> <td> <p>UTM X1</p> </td> <td> <p>UTM Y1</p> </td> <td> <p>UTM X2</p> </td> <td> <p>UTM Y2</p> </td> <td> <p>Distância</p> </td> <td> <p>Azimute</p> </td> </tr> <tr> <td> <p>01--02</p> </td> <td> <p>755878,94</p> </td> <td> <p>8398717,65</p> </td> <td> <p>755875,93</p> </td> <td> <p>8398709,63</p> </td> <td> <p>8,56</p> </td> <td> <p>20033"22'</p> </td> </tr> <tr> <td> <p>02--03</p> </td> <td> <p>755875,93</p> </td> <td> <p>8398709,63</p> </td> <td> <p>755851,92</p> </td> <td> <p>8398651,62</p> </td> <td> <p>62,79</p> </td> <td> <p>20228"46'</p> </td> </tr> <tr> <td> <p>03--04</p> </td> <td> <p>755851,92</p> </td> <td> <p>8398651,62</p> </td> <td> <p>755850,08</p> </td> <td> <p>8398652,38</p> </td> <td> <p>2</p> </td> <td> <p>29228"46'</p> </td> </tr> <tr> <td> <p>04--05</p> </td> <td> <p>755850,08</p> </td> <td> <p>8398652,38</p> </td> <td> <p>755874,07</p> </td> <td> <p>8398710,37</p> </td> <td> <p>62,75</p> </td> <td> <p>2228"46'</p> </td> </tr> <tr> <td> <p>05--06</p> </td> <td> <p>755874,07</p> </td> <td> <p>8398710,37</p> </td> <td> <p>755877,06</p> </td> <td> <p>8398718,35</p> </td> <td> <p>8,53</p> </td> <td> <p>2033"22'</p> </td> </tr> <tr> <td> <p>06--01</p> </td> <td> <p>755877,06</p> </td> <td> <p>8398718,35</p> </td> <td> <p>755878,94</p> </td> <td> <p>8398717,65</p> </td> <td> <p>2</p> </td> <td> <p>11033"22'</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL:ADUTORA/REDE DE DISTRIBUIÇÃO<br>MUNICÍPIO: PINDAÍ<br>LOCALIDADE: DINARTE<br>ÁREA: 142,63m²<br>PERÍMETRO: 144.627m</td></tr>
+<tr><td>SEG</td><td>UTM X1</td><td>UTM Y1</td><td>UTM X2</td><td>UTM Y2</td><td>Distância</td><td>Azimute</td></tr>
+<tr><td>01--02</td><td>755878,94</td><td>8398717,65</td><td>755875,93</td><td>8398709,63</td><td>8,56</td><td>20033"22'</td></tr>
+<tr><td>02--03</td><td>755875,93</td><td>8398709,63</td><td>755851,92</td><td>8398651,62</td><td>62,79</td><td>20228"46'</td></tr>
+<tr><td>03--04</td><td>755851,92</td><td>8398651,62</td><td>755850,08</td><td>8398652,38</td><td>2</td><td>29228"46'</td></tr>
+<tr><td>04--05</td><td>755850,08</td><td>8398652,38</td><td>755874,07</td><td>8398710,37</td><td>62,75</td><td>2228"46'</td></tr>
+<tr><td>05--06</td><td>755874,07</td><td>8398710,37</td><td>755877,06</td><td>8398718,35</td><td>8,53</td><td>2033"22'</td></tr>
+<tr><td>06--01</td><td>755877,06</td><td>8398718,35</td><td>755878,94</td><td>8398717,65</td><td>2</td><td>11033"22'</td></tr>
+</table>

@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação de Tratamento de Água<br> 			MUNICÍPIO: Aiquara - Bahia<br> 			LOCALIDADE: Sitio Esperança, Zona da Preguiça</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>403.968,2283</p> 			</td> 			<td> 			<p>8.437.165,6504</p> 			</td> 			<td> 			<p>293[º]58'37''</p> 			</td> 			<td> 			<p>42,69</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>403.929,2201</p> 			</td> 			<td> 			<p>8.437.182,9991</p> 			</td> 			<td> 			<p>24[º]04'32''</p> 			</td> 			<td> 			<p>68,29</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>403.957,0775</p> 			</td> 			<td> 			<p>8.437.245,3467</p> 			</td> 			<td> 			<p>109[º]16'09''</p> 			</td> 			<td> 			<p>43,39</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>403.998,0379</p> 			</td> 			<td> 			<p>8.437.231,0272</p> 			</td> 			<td> 			<p>204[º]30'41''</p> 			</td> 			<td> 			<p>71,85</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 3.010,04m²</p>  			<p>Perímetro: 226,22m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação de Tratamento de Água<br>MUNICÍPIO: Aiquara - Bahia<br>LOCALIDADE: Sitio Esperança, Zona da Preguiça</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>403.968,2283</td><td>8.437.165,6504</td><td>293[º]58'37''</td><td>42,69</td></tr>
+<tr><td>V2</td><td>V3</td><td>403.929,2201</td><td>8.437.182,9991</td><td>24[º]04'32''</td><td>68,29</td></tr>
+<tr><td>V3</td><td>V4</td><td>403.957,0775</td><td>8.437.245,3467</td><td>109[º]16'09''</td><td>43,39</td></tr>
+<tr><td>V4</td><td>V1</td><td>403.998,0379</td><td>8.437.231,0272</td><td>204[º]30'41''</td><td>71,85</td></tr>
+<tr><td colspan="6">Área: 3.010,04m²<br>Perímetro: 226,22m</td></tr>
+</table>

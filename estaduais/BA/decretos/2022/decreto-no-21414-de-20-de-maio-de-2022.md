@@ -43,4 +43,14 @@ Marcus Benício Foltz Cavalcanti
 
 Secretário de Infraestrutura
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong></p> 			</td> 		</tr> 		<tr> 			<td rowspan="2"> 			<p>VÉRTICES</p> 			</td> 			<td colspan="2"> 			<p>COORDENADAS (UTM)</p> 			</td> 			<td colspan="2"> 			<p>COORDENADAS (GEOGRÁFICAS)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>N (m)</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>Latitude</p> 			</td> 			<td> 			<p>Longitude</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>8.561.283,310</p> 			</td> 			<td> 			<p>602.603,350</p> 			</td> 			<td> 			<p>13°0'45,256" S</p> 			</td> 			<td> 			<p>44°3'13,777" W</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>8.560.915,360</p> 			</td> 			<td> 			<p>604.401,820</p> 			</td> 			<td> 			<p>13°0'57,013" S</p> 			</td> 			<td> 			<p>44°2'14,031" W</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>8.560.523,480</p> 			</td> 			<td> 			<p>604.321,640</p> 			</td> 			<td> 			<p>13°1'09,778" S</p> 			</td> 			<td> 			<p>44°2'16,643" W</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>8.560.710,570</p> 			</td> 			<td> 			<p>603.407,840</p> 			</td> 			<td> 			<p>13°1'03,801" S</p> 			</td> 			<td> 			<p>44°2'47,001" W</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>8.560.891,420</p> 			</td> 			<td> 			<p>602.523,170</p> 			</td> 			<td> 			<p>13°0'58,022" S</p> 			</td> 			<td> 			<p>44°3'16,390" W</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área: 734.166,22m²<br> 			Perímetro: 4.471,44m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong></td></tr>
+<tr><td rowspan="2">VÉRTICES</td><td colspan="2">COORDENADAS (UTM)</td><td colspan="2">COORDENADAS (GEOGRÁFICAS)</td></tr>
+<tr><td>N (m)</td><td>E (m)</td><td>Latitude</td><td>Longitude</td></tr>
+<tr><td>P1</td><td>8.561.283,310</td><td>602.603,350</td><td>13°0'45,256" S</td><td>44°3'13,777" W</td></tr>
+<tr><td>P2</td><td>8.560.915,360</td><td>604.401,820</td><td>13°0'57,013" S</td><td>44°2'14,031" W</td></tr>
+<tr><td>P3</td><td>8.560.523,480</td><td>604.321,640</td><td>13°1'09,778" S</td><td>44°2'16,643" W</td></tr>
+<tr><td>P4</td><td>8.560.710,570</td><td>603.407,840</td><td>13°1'03,801" S</td><td>44°2'47,001" W</td></tr>
+<tr><td>P5</td><td>8.560.891,420</td><td>602.523,170</td><td>13°0'58,022" S</td><td>44°3'16,390" W</td></tr>
+<tr><td colspan="5">Área: 734.166,22m²<br>Perímetro: 4.471,44m</td></tr>
+</table>

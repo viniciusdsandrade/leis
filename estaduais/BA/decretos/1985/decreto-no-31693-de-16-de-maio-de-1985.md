@@ -54,12 +54,41 @@ PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 16 de maio de 1985.
 
 ## ANEXO I — TABELA DE NÍPEIS SALARIAIS DO PESSOAL CONTRATADO DA ADMIMISTRAÇÃO CENTRALIZADA – VIGÊNCIA: 01.05.35
 
-<table> <tbody> <tr> <td> <p>GRUPOS DE ESCOLARIDADE NÍVEIS SALARIAIS</p> </td> <td> <p>I</p> </td> <td> <p>II</p> </td> <td> <p>III</p> </td> <td> <p>IV</p> </td> <td> <p>V</p> </td> <td> <p>VI</p> </td> <td> <p>VII</p> </td> </tr> <tr> <td> <p>GRUPO V – Funções de Nível Elementar 1º Grau – 4ª série</p> </td> <td> <p>333.120</p> </td> <td> <p>333.960</p> </td> <td> <p>334.994</p> </td> <td> <p>336.028</p> </td> <td> <p>337.062</p> </td> <td> <p>333.096</p> </td> <td> <p>339.132</p> </td> </tr> <tr> <td> <p>GRUPO VI- Funções de Nível Ginasial 1º Grau - 8a. série</p> </td> <td> <p>340.166</p> </td> <td> <p>341.200</p> </td> <td> <p>342.234</p> </td> <td> <p>343.266</p> </td> <td> <p>356.382</p> </td> <td> <p>369.500</p> </td> <td> <p>382.618</p> </td> </tr> <tr> <td> <p>GRUPO III – Funções Técnicas de Nível Médio – 2º Grau</p> </td> <td> <p>383.546</p> </td> <td> <p>405.232</p> </td> <td> <p>459.494</p> </td> <td> <p>513.763</p> </td> <td> <p>563.032</p> </td> <td> <p>622.234</p> </td> <td> <p>676.546</p> </td> </tr> <tr> <td> <p>GRUPO II – Funções de Nível Técnico Científico, sem especialização</p> </td> <td> <p>811.470</p> </td> <td> <p>923.810</p> </td> <td> <p>1.036.150</p> </td> <td> <p>1.148.486</p> </td> <td> <p>1.260.826</p> </td> <td> <p>1.373.160</p> </td> <td> <p>1.485.506</p> </td> </tr> <tr> <td> <p>GRUPO I - Funções de Nível Técnico Científico, com especialização</p> </td> <td> <p>1.530.628</p> </td> <td> <p>1.583.270</p> </td> <td> <p>1.635.912</p> </td> <td> <p>1.688.556</p> </td> <td> <p>1.756.780</p> </td> <td> <p>1.809.422</p> </td> <td> <p>1.846.488</p> </td> </tr> </tbody> </table>
+| GRUPOS DE ESCOLARIDADE NÍVEIS SALARIAIS | I | II | III | IV | V | VI | VII |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| GRUPO V – Funções de Nível Elementar 1º Grau – 4ª série | 333.120 | 333.960 | 334.994 | 336.028 | 337.062 | 333.096 | 339.132 |
+| GRUPO VI- Funções de Nível Ginasial 1º Grau - 8a. série | 340.166 | 341.200 | 342.234 | 343.266 | 356.382 | 369.500 | 382.618 |
+| GRUPO III – Funções Técnicas de Nível Médio – 2º Grau | 383.546 | 405.232 | 459.494 | 513.763 | 563.032 | 622.234 | 676.546 |
+| GRUPO II – Funções de Nível Técnico Científico, sem especialização | 811.470 | 923.810 | 1.036.150 | 1.148.486 | 1.260.826 | 1.373.160 | 1.485.506 |
+| GRUPO I - Funções de Nível Técnico Científico, com especialização | 1.530.628 | 1.583.270 | 1.635.912 | 1.688.556 | 1.756.780 | 1.809.422 | 1.846.488 |
 
 ## ANEXO II — ESTRUTURA DE FUNÇOES E NÍVEIS SALARIAIS DO GRUPO OCUPACIONAL SAÚDE
 
-<table> <tbody> <tr> <td> <p>DEMOMIMAÇAO</p> </td> <td> <p>FUNÇOES</p> </td> <td> <p>NÍVEIS</p> </td> <td> <p>SALÁRIOS</p> </td> </tr> <tr> <td> <p>ATIVIDADES DE NÍVEL SUPERIOR</p> </td> <td> <p>Sanitarista</p> </td> <td> <p>1</p> </td> <td> <p>2.088.761</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>.</p> </td> <td> <p>2</p> </td> <td> <p>2.509.535</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p></p> </td> <td> <p>3</p> </td> <td> <p>3.129.514</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>Assistente Social, Enfermeiro, Farmacêutico, Médico. Nutricionista, Odontólogo, Psicólogo, Técnico em Reabilitação e Veterinário.</p> </td> <td> <p>1</p> </td> <td> <p>1.249.693</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p></p> </td> <td> <p>2</p> </td> <td> <p>1.469.011</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p></p> </td> <td> <p>3</p> </td> <td> <p>1.797.990</p> </td> </tr> <tr> <td> <p>ATIVIDADES DE NÍVEL MÉDIO</p> </td> <td> <p>Agente de Serviços de Saúde, Auxiliar de Enfermagem, Técnico em Laboratório e Técnico em Radiologia</p> </td> <td> <p>1</p> </td> <td> <p>472.234</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p></p> </td> <td> <p>2</p> </td> <td> <p>508.122</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p></p> </td> <td> <p>3</p> </td> <td> <p>544.010</p> </td> </tr> </tbody> </table>
+| DEMOMIMAÇAO | FUNÇOES | NÍVEIS | SALÁRIOS |
+| --- | --- | --- | --- |
+| ATIVIDADES DE NÍVEL SUPERIOR | Sanitarista | 1 | 2.088.761 |
+|  | . | 2 | 2.509.535 |
+|  |  | 3 | 3.129.514 |
+|  | Assistente Social, Enfermeiro, Farmacêutico, Médico. Nutricionista, Odontólogo, Psicólogo, Técnico em Reabilitação e Veterinário. | 1 | 1.249.693 |
+|  |  | 2 | 1.469.011 |
+|  |  | 3 | 1.797.990 |
+| ATIVIDADES DE NÍVEL MÉDIO | Agente de Serviços de Saúde, Auxiliar de Enfermagem, Técnico em Laboratório e Técnico em Radiologia | 1 | 472.234 |
+|  |  | 2 | 508.122 |
+|  |  | 3 | 544.010 |
 
 ## ANEXO III — GRUPO OCUPACIONAL SAÚDE - QUADRO DE FUNÇÕES TRANSPOSTAS
 
-<table> <tbody> <tr> <td> <p>CÓDIGO ANTERIOR</p> </td> <td> <p>NOMENCLATURA</p> </td> <td> <p>NOMENCLATURA TRANSPOSTA</p> </td> <td> <p>CÓDIGO ATUAL</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p></p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>97002 e 92002</p> </td> <td> <p>Assistente Social</p> </td> <td> <p>Assistente Social</p> </td> <td> <p>92002</p> </td> </tr> <tr> <td> <p>97008 e 92008</p> </td> <td> <p>Enfermeiro</p> </td> <td> <p>Enfermeiro</p> </td> <td> <p>92008</p> </td> </tr> <tr> <td> <p>97015 e 92015</p> </td> <td> <p>Farmacêutico</p> </td> <td> <p>Farmacêutico</p> </td> <td> <p>92015</p> </td> </tr> <tr> <td> <p>97018 e 92018</p> </td> <td> <p>Nutricionista</p> </td> <td> <p>Nutricionista</p> </td> <td> <p>92018</p> </td> </tr> <tr> <td> <p>91019 e 92019</p> </td> <td> <p>Odontólogo</p> </td> <td> <p>Odontólogo</p> </td> <td> <p>92019</p> </td> </tr> <tr> <td> <p>91020 e 92020</p> </td> <td> <p>Psicólogo</p> </td> <td> <p>Psicólogo</p> </td> <td> <p>92020</p> </td> </tr> <tr> <td> <p>91025 e 92025</p> </td> <td> <p>Técnico em Reabilitação</p> </td> <td> <p>Técnico em Reabilitação</p> </td> <td> <p>92025</p> </td> </tr> <tr> <td> <p>91026 e 92026</p> </td> <td> <p>Veterinário</p> </td> <td> <p>Veterinário</p> </td> <td> <p>92026</p> </td> </tr> <tr> <td> <p>93007</p> </td> <td> <p>Agente de Serviços de Saúde</p> </td> <td> <p>Agente de Serviços de Saúde</p> </td> <td> <p>93007</p> </td> </tr> <tr> <td> <p>93009</p> </td> <td> <p>Auxiliar de Enfermagem</p> </td> <td> <p>Auxiliar de Enfermagem</p> </td> <td> <p>93009</p> </td> </tr> <tr> <td> <p>93013</p> </td> <td> <p>Técnico em Laboratório</p> </td> <td> <p>Técnico em Laboratório</p> </td> <td> <p>93013</p> </td> </tr> <tr> <td> <p>93015</p> </td> <td> <p>Técnico em Radiologia</p> </td> <td> <p>Técnico em Radiologia</p> </td> <td> <p>93015</p> </td> </tr> </tbody> </table>
+| CÓDIGO ANTERIOR | NOMENCLATURA | NOMENCLATURA TRANSPOSTA | CÓDIGO ATUAL |
+| --- | --- | --- | --- |
+| 97002 e 92002 | Assistente Social | Assistente Social | 92002 |
+| 97008 e 92008 | Enfermeiro | Enfermeiro | 92008 |
+| 97015 e 92015 | Farmacêutico | Farmacêutico | 92015 |
+| 97018 e 92018 | Nutricionista | Nutricionista | 92018 |
+| 91019 e 92019 | Odontólogo | Odontólogo | 92019 |
+| 91020 e 92020 | Psicólogo | Psicólogo | 92020 |
+| 91025 e 92025 | Técnico em Reabilitação | Técnico em Reabilitação | 92025 |
+| 91026 e 92026 | Veterinário | Veterinário | 92026 |
+| 93007 | Agente de Serviços de Saúde | Agente de Serviços de Saúde | 93007 |
+| 93009 | Auxiliar de Enfermagem | Auxiliar de Enfermagem | 93009 |
+| 93013 | Técnico em Laboratório | Técnico em Laboratório | 93013 |
+| 93015 | Técnico em Radiologia | Técnico em Radiologia | 93015 |

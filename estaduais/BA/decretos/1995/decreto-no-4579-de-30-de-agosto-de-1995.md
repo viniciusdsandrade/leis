@@ -26,7 +26,16 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos a seguir enumerados, dos Prefeitos Municipais, que declararam a Situação de Emergência nos respectivos municípios:
 
-<table>  <tr>   <td>   <p>Abaré</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>005/95</p>   </td>   <td>   <p>Matina</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>06/95</p>   </td>  </tr>  <tr>   <td>   <p>Água Fria</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>335/95</p>   </td>   <td>   <p>Nordestina</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>156/95</p>   </td>  </tr>  <tr>   <td>   <p>Anagé</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>09/95</p>   </td>   <td>   <p>Quijingue</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>134/95</p>   </td>  </tr>  <tr>   <td>   <p>Aracatu</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>420/95</p>   </td>   <td>   <p>Riachão do Jacuípe</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>366/95</p>   </td>  </tr>  <tr>   <td>   <p>Araci</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>1.163/95</p>   </td>   <td>   <p>Rio do Antonio</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>22/95</p>   </td>  </tr>  <tr>   <td>   <p>Boninal</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>720/95</p>   </td>   <td>   <p>Rio do Pires</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>012/95</p>   </td>  </tr>  <tr>   <td>   <p>Capela do Alto Alegre</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>018/95</p>   </td>   <td>   <p>Tanquinho</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>366/95</p>   </td>  </tr>  <tr>   <td>   <p>Lajedinho</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>09/95</p>   </td>   <td>   <p>Tucano</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>12/95</p>   </td>  </tr>  <tr>   <td>   <p>Malhada</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>093/95</p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>  </tr> </table>
+| Abaré | Dec. nº | 005/95 | Matina | Dec. nº | 06/95 |
+| --- | --- | --- | --- | --- | --- |
+| Água Fria | Dec. nº | 335/95 | Nordestina | Dec. nº | 156/95 |
+| Anagé | Dec. nº | 09/95 | Quijingue | Dec. nº | 134/95 |
+| Aracatu | Dec. nº | 420/95 | Riachão do Jacuípe | Dec. nº | 366/95 |
+| Araci | Dec. nº | 1.163/95 | Rio do Antonio | Dec. nº | 22/95 |
+| Boninal | Dec. nº | 720/95 | Rio do Pires | Dec. nº | 012/95 |
+| Capela do Alto Alegre | Dec. nº | 018/95 | Tanquinho | Dec. nº | 366/95 |
+| Lajedinho | Dec. nº | 09/95 | Tucano | Dec. nº | 12/95 |
+| Malhada | Dec. nº | 093/95 |  |  |  |
 
 **Art. 2º** - Este Decreto entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

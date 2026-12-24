@@ -22,21 +22,49 @@ DECRETA
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, no Tribunal de Justiça, crédito suplementar no valor de R$1.991.709,00 (hum milhão, novecentos e noventa e um mil, setecentos e nove reais), a ser consignado à seguinte atividade:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR               (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>04.01</p>   </td>   <td>   <p>02070216.029</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>1.991.709</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 04.01 | 02070216.029 | 3.4.00.00 | 1.991.709 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico do Poder Judiciário da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR        (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>04.01</p>   </td>   <td>   <p>02070216.029</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>20</p>   </td>   <td>   <p>1.991.709</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 04.01 | 02070216.029 | 3.4.11.41 | 20 | 1.991.709 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta do excesso de arrecadação do Estado, no corrente exercício, conforme do processo nº 28.680/95-SEPLANTEC.
 
 **Art. 3º** - Em decorrência do disposto no artigo 1º, fica aberto ao Orçamento vigente no Instituto Pedro Ribeiro de Administração Judiciária-IPRAJ, o crédito suplementar que será consignado às seguintes atividades:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>04.60</p>   </td>   <td>   <p>02070214.005</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>20</p>   </td>   <td>   <p>86.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02070214.012</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>20</p>   </td>   <td>   <p>326.709</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02070214.019</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>20</p>   </td>   <td>   <p>1.084.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02040134.057</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>20</p>   </td>   <td>   <p>90.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02040134.059</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>20</p>   </td>   <td>   <p>325.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02070214.052</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>20</p>   </td>   <td>   <p>30.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15844924.002</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>20</p>   </td>   <td>   <p>50.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p></p>   </td>   <td>   <p>1.991.709</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 04.60 | 02070214.005 | 3.4.00.00 | 20 | 86.000 |
+|  | 02070214.012 | 3.4.00.00 | 20 | 326.709 |
+|  | 02070214.019 | 3.4.00.00 | 20 | 1.084.000 |
+|  | 02040134.057 | 3.4.00.00 | 20 | 90.000 |
+|  | 02040134.059 | 3.4.00.00 | 20 | 325.000 |
+|  | 02070214.052 | 3.4.00.00 | 20 | 30.000 |
+|  | 15844924.002 | 3.4.00.00 | 20 | 50.000 |
+|  |  | TOTAL |  | 1.991.709 |
 
 **§ 1º** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>04.60</p>   </td>   <td>   <p>02070214.005</p>   </td>   <td>   <p>3.4.90.92</p>   </td>   <td>   <p>20</p>   </td>   <td>   <p>86.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02070214.012</p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>20</p>   </td>   <td>   <p>45.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>20</p>   </td>   <td>   <p>281.709</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02070214.019</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>20</p>   </td>   <td>   <p>196.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>20</p>   </td>   <td>   <p>72.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>20</p>   </td>   <td>   <p>30.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>20</p>   </td>   <td>   <p>786.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02040134.057</p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>20</p>   </td>   <td>   <p>15.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>20</p>   </td>   <td>   <p>75.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02040134.059</p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>20</p>   </td>   <td>   <p>50.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>20</p>   </td>   <td>   <p>275.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02070214.052</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>20</p>   </td>   <td>   <p>30.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15844924.002</p>   </td>   <td>   <p>3.4.90.41</p>   </td>   <td>   <p>20</p>   </td>   <td>   <p>50.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>1.991.709</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 04.60 | 02070214.005 | 3.4.90.92 | 20 | 86.000 |
+|  | 02070214.012 | 3.4.90.36 | 20 | 45.000 |
+|  |  | 3.4.90.39 | 20 | 281.709 |
+|  | 02070214.019 | 3.4.90.30 | 20 | 196.000 |
+|  |  | 3.4.90.33 | 20 | 72.000 |
+|  |  | 3.4.90.36 | 20 | 30.000 |
+|  |  | 3.4.90.39 | 20 | 786.000 |
+|  | 02040134.057 | 3.4.90.36 | 20 | 15.000 |
+|  |  | 3.4.90.39 | 20 | 75.000 |
+|  | 02040134.059 | 3.4.90.36 | 20 | 50.000 |
+|  |  | 3.4.90.39 | 20 | 275.000 |
+|  | 02070214.052 | 3.4.90.39 | 20 | 30.000 |
+|  | 15844924.002 | 3.4.90.41 | 20 | 50.000 |
+|  |  |  | TOTAL | 1.991.709 |
 
 **§ 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta do excesso de arrecadação da Entidade, no corrente exercício, conforme consta do processo nº 28.680/95-SEPLANTEC.
 

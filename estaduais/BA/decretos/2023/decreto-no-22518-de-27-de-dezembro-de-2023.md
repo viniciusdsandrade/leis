@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Tanque de Amortecimento Unidirecional - TAU E3311 (Lote 01)<br> 			MUNICÍPIO: Maracás - Bahia<br> 			LOCALIDADE: Loteamento Vitrine, Alto da Lajinha, Lote 01 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>345.330,8070</p> 			</td> 			<td> 			<p>8.515.205,1360</p> 			</td> 			<td> 			<p>352°33'34"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>345.329,5120</p> 			</td> 			<td> 			<p>8.515.215,0520</p> 			</td> 			<td> 			<p>258°12'43"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>345.309,9330</p> 			</td> 			<td> 			<p>8.515.210,9660</p> 			</td> 			<td> 			<p>172°33'11"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>345.311,2290</p> 			</td> 			<td> 			<p>8.515.201,0510</p> 			</td> 			<td> 			<p>78°12'51"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 200,00m²<br> 			Perímetro: 60,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Tanque de Amortecimento Unidirecional - TAU E3311 (Lote 01)<br>MUNICÍPIO: Maracás - Bahia<br>LOCALIDADE: Loteamento Vitrine, Alto da Lajinha, Lote 01</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>345.330,8070</td><td>8.515.205,1360</td><td>352°33'34"</td><td>10,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>345.329,5120</td><td>8.515.215,0520</td><td>258°12'43"</td><td>20,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>345.309,9330</td><td>8.515.210,9660</td><td>172°33'11"</td><td>10,00</td></tr>
+<tr><td>V4</td><td>V5</td><td>345.311,2290</td><td>8.515.201,0510</td><td>78°12'51"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área: 200,00m²<br>Perímetro: 60,00m</td></tr>
+</table>

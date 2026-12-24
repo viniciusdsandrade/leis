@@ -22,15 +22,31 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento da Seguridade, na Fundação de Hematologia e Hemoterapia da Bahia - HEMOBA, o crédito suplementar no valor de R$230.500,00 (duzentos e trinta mil e quinhentos reais), a ser consignado às seguintes atividades:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR              (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>19.70</p>   </td>   <td>   <p>13750214.019</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>23.500</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>13754294.734</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>207.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>230.500</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 19.70 | 13750214.019 | 3.4.00.00 | 23.500 |
+|  | 13754294.734 | 3.4.00.00 | 207.000 |
+|  |  | TOTAL | 230.500 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>19.70</p>   </td>   <td>   <p>13750214.019</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>23.500</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>13754294.734</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>207.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>230.500</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 19.70 | 13750214.019 | 3.4.90.30 | 40 | 23.500 |
+|  | 13754294.734 | 3.4.90.30 | 40 | 207.000 |
+|  |  |  | TOTAL | 230.500 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente da Entidade, às seguintes atividades:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>19.70</p>   </td>   <td>   <p>15844294.002</p>   </td>   <td>   <p>3.4.90.41</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>3.600</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15824924.003</p>   </td>   <td>   <p>3.4.90.41</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>3.600</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>13750334.005</p>   </td>   <td>   <p>3.4.90.92</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>16.100</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>13750214.006</p>   </td>   <td>   <p>3.4.90.91</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>9.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>13750214.012</p>   </td>   <td>   <p>3.4.90.35</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>18.200</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>13750214.010</p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>180.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>230.500</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 19.70 | 15844294.002 | 3.4.90.41 | 40 | 3.600 |
+|  | 15824924.003 | 3.4.90.41 | 40 | 3.600 |
+|  | 13750334.005 | 3.4.90.92 | 40 | 16.100 |
+|  | 13750214.006 | 3.4.90.91 | 40 | 9.000 |
+|  | 13750214.012 | 3.4.90.35 | 40 | 18.200 |
+|  | 13750214.010 | 4.5.90.52 | 40 | 180.000 |
+|  |  |  | TOTAL | 230.500 |
 
 **Art. 3º** - Este Decreto entra em vigor na data da sua publicação, retroagindo seus efeitos a 01 de outubro do corrente ano.
 

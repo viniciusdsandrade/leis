@@ -42,10 +42,42 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO I</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: LOCAÇÃO DA ELEVATÓRIA<br> MUNICÍPIO: CANARANA<br> LOCALIDADE: MUQUÉM DO PEIXE<br> DATUM: WGS-84<br> MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8705264,66</p> </td> <td> <p>191804,2</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8705264,66</p> </td> <td> <p>191811,2</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8705257,66</p> </td> <td> <p>191811,2</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8705257,66</p> </td> <td> <p>191804,2</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28,00m<br> Área total = 49,00m² - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO I</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: LOCAÇÃO DA ELEVATÓRIA<br>MUNICÍPIO: CANARANA<br>LOCALIDADE: MUQUÉM DO PEIXE<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8705264,66</td><td>191804,2</td><td>90º00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8705264,66</td><td>191811,2</td><td>180º00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8705257,66</td><td>191811,2</td><td>270º00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8705257,66</td><td>191804,2</td><td>360º00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 28,00m<br>Área total = 49,00m² - 0.00490ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO II</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: LOCAÇÃO DO RESERVATÓRIO E UNIDADE DE DESSALINIZAÇÃO<br> MUNICÍPIO: CANARANA<br> LOCALIDADE: MUQUÉM DO PEIXE<br> DATUM: WGS-84<br> MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8705243,37</p> </td> <td> <p>191204,04</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>14,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8705243,37</p> </td> <td> <p>191218,04</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8705236,37</p> </td> <td> <p>191218,04</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>14,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8705236,37</p> </td> <td> <p>191204,04</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 42,00m<br> Área total = 98,00m² - 0.00980ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO II</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: LOCAÇÃO DO RESERVATÓRIO E UNIDADE DE DESSALINIZAÇÃO<br>MUNICÍPIO: CANARANA<br>LOCALIDADE: MUQUÉM DO PEIXE<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8705243,37</td><td>191204,04</td><td>90º00'00"</td><td>14,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8705243,37</td><td>191218,04</td><td>180º00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8705236,37</td><td>191218,04</td><td>270º00'00"</td><td>14,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8705236,37</td><td>191204,04</td><td>360º00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 42,00m<br>Área total = 98,00m² - 0.00980ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO III</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: LOCAÇÃO DA ELEVATÓRIA<br> MUNICÍPIO: CANARANA<br> LOCALIDADE: RECIFE DO SALOBRO<br> DATUM: WGS-84<br> MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8684724,65</p> </td> <td> <p>204153,71</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8684724,65</p> </td> <td> <p>204160,71</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8684717,65</p> </td> <td> <p>204160,71</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8684717,65</p> </td> <td> <p>204153,71</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28,00m<br> Área total = 49,00m² - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO III</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: LOCAÇÃO DA ELEVATÓRIA<br>MUNICÍPIO: CANARANA<br>LOCALIDADE: RECIFE DO SALOBRO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8684724,65</td><td>204153,71</td><td>90º00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8684724,65</td><td>204160,71</td><td>180º00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8684717,65</td><td>204160,71</td><td>270º00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8684717,65</td><td>204153,71</td><td>360º00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 28,00m<br>Área total = 49,00m² - 0.00490ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO IV</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: LOCAÇÃO DO RESERVATÓRIO<br> MUNICÍPIO: CANARANA<br> LOCALIDADE: RECIFE DO SALOBRO<br> DATUM: WGS-84<br> MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8683832,97</p> </td> <td> <p>204153,27</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8683832,97</p> </td> <td> <p>204160,27</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8683825,97</p> </td> <td> <p>204160,27</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8683825,97</p> </td> <td> <p>204153,27</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28,00m<br> Área total = 49,00m² - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO IV</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: LOCAÇÃO DO RESERVATÓRIO<br>MUNICÍPIO: CANARANA<br>LOCALIDADE: RECIFE DO SALOBRO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8683832,97</td><td>204153,27</td><td>90º00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8683832,97</td><td>204160,27</td><td>180º00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8683825,97</td><td>204160,27</td><td>270º00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8683825,97</td><td>204153,27</td><td>360º00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 28,00m<br>Área total = 49,00m² - 0.00490ha</td></tr>
+</table>

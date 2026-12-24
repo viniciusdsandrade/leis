@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO </strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Água Tratada<br> 			MUNICÍPIO: Macajuba - Bahia<br> 			LOCALIDADE: Fazenda Dois Irmãos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>357.070,3151 </p> 			</td> 			<td> 			<p>8.662.570,3517 </p> 			</td> 			<td> 			<p>141°38'56"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>357.082,7247 </p> 			</td> 			<td> 			<p>8.662.554,6672 </p> 			</td> 			<td> 			<p>231°38'57"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>357.067,0402 </p> 			</td> 			<td> 			<p>8.662.542,2577 </p> 			</td> 			<td> 			<p>321°38'57"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>357.054,6306 </p> 			</td> 			<td> 			<p>8.662.557,9422 </p> 			</td> 			<td> 			<p>51°38'57"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 400,00m²<br> 			Perímetro: 80,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Água Tratada<br>MUNICÍPIO: Macajuba - Bahia<br>LOCALIDADE: Fazenda Dois Irmãos</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>357.070,3151</td><td>8.662.570,3517</td><td>141°38'56"</td><td>20,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>357.082,7247</td><td>8.662.554,6672</td><td>231°38'57"</td><td>20,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>357.067,0402</td><td>8.662.542,2577</td><td>321°38'57"</td><td>20,00</td></tr>
+<tr><td>V4</td><td>V5</td><td>357.054,6306</td><td>8.662.557,9422</td><td>51°38'57"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área: 400,00m²<br>Perímetro: 80,00m</td></tr>
+</table>

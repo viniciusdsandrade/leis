@@ -43,4 +43,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE 07 - Área 03<br> 			MUNICÍPIO: Nazaré - Bahia<br> 			LOCALIDADE: Loteamento Novo, Rua "B”, Lote nº 31, Alto do Curtume, Bairro Muritiba</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>499.784,9622</p> 			</td> 			<td> 			<p>8.558.946,6181</p> 			</td> 			<td> 			<p>90°00'01"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>499.804,9621</p> 			</td> 			<td> 			<p>8.558.946,6180</p> 			</td> 			<td> 			<p>180°00'03"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>499.804,9620</p> 			</td> 			<td> 			<p>8.558.939,6182</p> 			</td> 			<td> 			<p>269°59'59"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>499.784,9621</p> 			</td> 			<td> 			<p>8.558.939,6181</p> 			</td> 			<td> 			<p>00°00'03"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 140,00m²<br> 			Perímetro: 54,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto - EEE 07 - Área 03<br>MUNICÍPIO: Nazaré - Bahia<br>LOCALIDADE: Loteamento Novo, Rua "B”, Lote nº 31, Alto do Curtume, Bairro Muritiba</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>499.784,9622</td><td>8.558.946,6181</td><td>90°00'01"</td><td>20,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>499.804,9621</td><td>8.558.946,6180</td><td>180°00'03"</td><td>7,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>499.804,9620</td><td>8.558.939,6182</td><td>269°59'59"</td><td>20,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>499.784,9621</td><td>8.558.939,6181</td><td>00°00'03"</td><td>7,00</td></tr>
+<tr><td colspan="6">Área: 140,00m²<br>Perímetro: 54,00m</td></tr>
+</table>

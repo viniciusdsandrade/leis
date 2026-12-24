@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Extravasor de Estação Elevatória de Esgoto - EEE-01<br> 			MUNICÍPIO: Itiúba - Bahia<br> 			LOCALIDADE: Rua Hildete Rodrigues, s/n, Bairro Padre Eduardo Clemente. </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>405.689,538</p> 			</td> 			<td> 			<p>8.818.718,389</p> 			</td> 			<td> 			<p>137[º]49'21"</p> 			</td> 			<td> 			<p>3,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>405.691,552</p> 			</td> 			<td> 			<p>8.818.716,166</p> 			</td> 			<td> 			<p>227[º]49'21"</p> 			</td> 			<td> 			<p>13,61</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>405.681,466</p> 			</td> 			<td> 			<p>8.818.707,027</p> 			</td> 			<td> 			<p>326[º]44'58"</p> 			</td> 			<td> 			<p>3,04</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>405.679,801</p> 			</td> 			<td> 			<p>8.818.709,567</p> 			</td> 			<td> 			<p>47[º]49'21"</p> 			</td> 			<td> 			<p>13,14</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 40,12m²<br> 			Perímetro: 32,79m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Extravasor de Estação Elevatória de Esgoto - EEE-01<br>MUNICÍPIO: Itiúba - Bahia<br>LOCALIDADE: Rua Hildete Rodrigues, s/n, Bairro Padre Eduardo Clemente.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>405.689,538</td><td>8.818.718,389</td><td>137[º]49'21"</td><td>3,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>405.691,552</td><td>8.818.716,166</td><td>227[º]49'21"</td><td>13,61</td></tr>
+<tr><td>V3</td><td>V4</td><td>405.681,466</td><td>8.818.707,027</td><td>326[º]44'58"</td><td>3,04</td></tr>
+<tr><td>V4</td><td>V1</td><td>405.679,801</td><td>8.818.709,567</td><td>47[º]49'21"</td><td>13,14</td></tr>
+<tr><td colspan="6">Área: 40,12m²<br>Perímetro: 32,79m</td></tr>
+</table>

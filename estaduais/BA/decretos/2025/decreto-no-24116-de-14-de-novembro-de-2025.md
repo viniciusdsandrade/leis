@@ -43,4 +43,13 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Rede Coletora de Esgoto - C03<br> 			MUNICÍPIO: Riachão do Jacuípe - Bahia<br> 			LOCALIDADE: Bairro da Bela Vista</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>456.812,3738</p> 			</td> 			<td> 			<p>8.695.336,6109</p> 			</td> 			<td> 			<p>110°07'58''</p> 			</td> 			<td> 			<p>174,21</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>456.975,9426</p> 			</td> 			<td> 			<p>8.695.276,6467</p> 			</td> 			<td> 			<p>217°21'07''</p> 			</td> 			<td> 			<p>1,70</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>456.974,9140</p> 			</td> 			<td> 			<p>8.695.275,2990</p> 			</td> 			<td> 			<p>212°48'58"</p> 			</td> 			<td> 			<p>3,34</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>456.973,1046</p> 			</td> 			<td> 			<p>8.695.272,4931</p> 			</td> 			<td> 			<p>290°05'32"</p> 			</td> 			<td> 			<p>172,85</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>456.810,7708</p> 			</td> 			<td> 			<p>8.695.331,8737</p> 			</td> 			<td> 			<p>18°41'42''</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 856,66m²<br> 			Perímetro: 357,10m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto - C03<br>MUNICÍPIO: Riachão do Jacuípe - Bahia<br>LOCALIDADE: Bairro da Bela Vista</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>456.812,3738</td><td>8.695.336,6109</td><td>110°07'58''</td><td>174,21</td></tr>
+<tr><td>V2</td><td>V3</td><td>456.975,9426</td><td>8.695.276,6467</td><td>217°21'07''</td><td>1,70</td></tr>
+<tr><td>V3</td><td>V4</td><td>456.974,9140</td><td>8.695.275,2990</td><td>212°48'58"</td><td>3,34</td></tr>
+<tr><td>V4</td><td>V5</td><td>456.973,1046</td><td>8.695.272,4931</td><td>290°05'32"</td><td>172,85</td></tr>
+<tr><td>V5</td><td>V1</td><td>456.810,7708</td><td>8.695.331,8737</td><td>18°41'42''</td><td>5,00</td></tr>
+<tr><td colspan="6">Área: 856,66m²<br>Perímetro: 357,10m</td></tr>
+</table>

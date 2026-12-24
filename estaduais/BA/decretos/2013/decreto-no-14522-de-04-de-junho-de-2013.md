@@ -44,8 +44,33 @@ Secretário de Desenvolvimento Urbano
 
 ## ANEXO I
 
-<table>  <tr>  <th> Poligonal Utilidade Pública - SAD 6 9 </th>   </tr>  <tr>  <td> ÁREA 01 </td>   </tr>  <tr>  <td> Pontos </td>   <td> X </td>   <td> Y </td>   </tr>  <tr>  <td> Ponto 01 </td>   <td> 449201,7575 </td>   <td> 8348881,6843 </td>   </tr>  <tr>  <td> Ponto 02 </td>   <td> 449244,5707 </td>   <td> 8348867,8268 </td>   </tr>  <tr>  <td> Ponto 03 </td>   <td> 449240,6421 </td>   <td> 8348855,6892 </td>   </tr>  <tr>  <td> Ponto 04 </td>   <td> 449239,3660 </td>   <td> 8348848,5600 </td>   </tr>  <tr>  <td> Ponto 05 </td>   <td> 449227,5000 </td>   <td> 8348851,3010 </td>   </tr>  <tr>  <td> Ponto 06 </td>   <td> 449208,1093 </td>   <td> 8348857,4450 </td>   </tr>  <tr>  <td> Ponto 07 </td>   <td> 449195,5770 </td>   <td> 8348862,0678 </td>   </tr>  <tr>  <td> Ponto 08 </td>   <td> 449195,5986 </td>   <td> 8348862,6561 </td>   </tr>  <tr>  <td> Área da Poligonal: </td>   <td> 941,53m² </td>   </tr>  </table>
+| Poligonal Utilidade Pública - SAD 6 9 |  |  |
+| --- | --- | --- |
+| ÁREA 01 |  |  |
+| Pontos | X | Y |
+| Ponto 01 | 449201,7575 | 8348881,6843 |
+| Ponto 02 | 449244,5707 | 8348867,8268 |
+| Ponto 03 | 449240,6421 | 8348855,6892 |
+| Ponto 04 | 449239,3660 | 8348848,5600 |
+| Ponto 05 | 449227,5000 | 8348851,3010 |
+| Ponto 06 | 449208,1093 | 8348857,4450 |
+| Ponto 07 | 449195,5770 | 8348862,0678 |
+| Ponto 08 | 449195,5986 | 8348862,6561 |
+| Área da Poligonal: | 941,53m² |  |
 
 ## ANEXO II
 
-<table>  <tr>  <th> Poligonal Utilidade Pública - SAD 6 9 </th>   </tr>  <tr>  <td> ÁREA 02 </td>   </tr>  <tr>  <td> Pontos </td>   <td> X </td>   <td> Y </td>   </tr>  <tr>  <td> Ponto 01 </td>   <td> 449359,7715 </td>   <td> 8348866,8398 </td>   </tr>  <tr>  <td> Ponto 02 </td>   <td> 449486,3243 </td>   <td> 8348879,3733 </td>   </tr>  <tr>  <td> Ponto 03 </td>   <td> 449493,6874 </td>   <td> 8348860,3151 </td>   </tr>  <tr>  <td> Ponto 04 </td>   <td> 449479,4392 </td>   <td> 8348856,2154 </td>   </tr>  <tr>  <td> Ponto 05 </td>   <td> 449460,9308 </td>   <td> 8348853,5530 </td>   </tr>  <tr>  <td> Ponto 06 </td>   <td> 449435,2920 </td>   <td> 8348850,7364 </td>   </tr>  <tr>  <td> Ponto 07 </td>   <td> 449420,5891 </td>   <td> 8348849,3282 </td>   </tr>  <tr>  <td> Ponto 08 </td>   <td> 449395,6205 </td>   <td> 8348847,7897 </td>   </tr>  <tr>  <td> Ponto 09 </td>   <td> 449359,9155 </td>   <td> 8348845,7396 </td>   </tr>  <tr>  <td> Área da Poligonal: </td>   <td> 2.957,28m² </td>   </tr>  </table>
+| Poligonal Utilidade Pública - SAD 6 9 |  |  |
+| --- | --- | --- |
+| ÁREA 02 |  |  |
+| Pontos | X | Y |
+| Ponto 01 | 449359,7715 | 8348866,8398 |
+| Ponto 02 | 449486,3243 | 8348879,3733 |
+| Ponto 03 | 449493,6874 | 8348860,3151 |
+| Ponto 04 | 449479,4392 | 8348856,2154 |
+| Ponto 05 | 449460,9308 | 8348853,5530 |
+| Ponto 06 | 449435,2920 | 8348850,7364 |
+| Ponto 07 | 449420,5891 | 8348849,3282 |
+| Ponto 08 | 449395,6205 | 8348847,7897 |
+| Ponto 09 | 449359,9155 | 8348845,7396 |
+| Área da Poligonal: | 2.957,28m² |  |

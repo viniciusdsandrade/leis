@@ -42,6 +42,42 @@ Francisco De Souza Andrade Netto
 
 Secretário da Segurança Pública
 
-<table>  <tr>   <td>   <p>/#DEC_1_566_Anexo_I#/ANEXO I   ÁREA DE ATUAÇÃO DAS CIRETRAN'S E DAS REGIÕES DE TRÂNSITO - RETRAN'S, QUE AS   INTEGRAM</p>   </td>  </tr>  <tr>   <td>   <p>12ª Circunscrição Regional de Trânsito - 12ª CIRETRAN   SEDE: Cidade de Itamaraju</p>   </td>  </tr>  <tr>   <td>   <p>1ª Região de Trânsito - RETRAN 01/02   SEDE: Cidade de Itamaraju   MUNICÍPIOS DE: Jucuruçu                                    Prado                                      Vereda</p>   </td>  </tr>  <tr>   <td>   <p>24ª Circunscrição Regional de Trânsito - 24ª CIRETRAN   SEDE: Cidade de Teixeira de Freitas</p>   </td>  </tr>  <tr>   <td>   <p>1ª Região de Trânsito - RETRAN 01/24   SEDE: Cidade de Teixeira de Freitas   MUNICÍPIOS DE: Alcobaça                                      Caravelas                                      Mucuri                                    Nova   Viçosa</p>   </td>  </tr>  <tr>   <td>   <p>2ª Região de Trânsito - RETRAN 02/24   SEDE: Cidade de Medeiros Neto   MUNICÍPIOS DE: Ibirapuã                                      Itanhém                                      Lagedão                            </p>   </td>  </tr> </table>
+/#DEC\_1\_566\_Anexo\_I#/ANEXO I ÁREA DE ATUAÇÃO DAS CIRETRAN'S E DAS REGIÕES DE TRÂNSITO - RETRAN'S, QUE AS INTEGRAM
 
-<table>  <tr>   <td colspan="2">   <p>/#DEC_1_566_Anexo_II#/DEPARTAMENTO ESTADUAL DE TRÂNSITO   ANEXO II</p>   </td>  </tr>  <tr>   <td>   <p>1ª   CIRETRAN</p>   </td>   <td>   <p>SANTO AMARO</p>   </td>  </tr>  <tr>   <td>   <p>2ª   CIRETRAN</p>   </td>   <td>   <p>ALAGOINHAS</p>   </td>  </tr>  <tr>   <td>   <p>3ª   CIRETRAN</p>   </td>   <td>   <p>FEIRA DE SANTANA</p>   </td>  </tr>  <tr>   <td>   <p>4ª   CIRETRAN</p>   </td>   <td>   <p>VITÓRIA DA CONQUISTA</p>   </td>  </tr>  <tr>   <td>   <p>5ª   CIRETRAN</p>   </td>   <td>   <p>ITABUNA</p>   </td>  </tr>  <tr>   <td>   <p>6ª   CIRETRAN</p>   </td>   <td>   <p>PAULO AFONSO</p>   </td>  </tr>  <tr>   <td>   <p>7ª   CIRETRAN</p>   </td>   <td>   <p>JEQUIÉ</p>   </td>  </tr>  <tr>   <td>   <p>8ª   CIRETRAN</p>   </td>   <td>   <p>JUAZEIRO</p>   </td>  </tr>  <tr>   <td>   <p>9ª   CIRETRAN</p>   </td>   <td>   <p>ITABERABA</p>   </td>  </tr>  <tr>   <td>   <p>10ª   CIRETRAN</p>   </td>   <td>   <p>BARREIRAS</p>   </td>  </tr>  <tr>   <td>   <p>11ª CIRETRAN</p>   </td>   <td>   <p>SANTO ANTÔNIO DE JESUS</p>   </td>  </tr>  <tr>   <td>   <p>12ª CIRETRAN</p>   </td>   <td>   <p>ITAMARAJU</p>   </td>  </tr>  <tr>   <td>   <p>13ª CIRETRAN</p>   </td>   <td>   <p>ILHÉUS</p>   </td>  </tr>  <tr>   <td>   <p>14ª CIRETRAN</p>   </td>   <td>   <p>EUCLIDES DA CUNHA</p>   </td>  </tr>  <tr>   <td>   <p>15ª CIRETRAN</p>   </td>   <td>   <p>IRECÊ</p>   </td>  </tr>  <tr>   <td>   <p>16ª CIRETRAN</p>   </td>   <td>   <p>GUANAMBI</p>   </td>  </tr>  <tr>   <td>   <p>17ª CIRETRAN</p>   </td>   <td>   <p>SANTA MARIA DA VITÓRIA</p>   </td>  </tr>  <tr>   <td>   <p>18ª CIRETRAN</p>   </td>   <td>   <p>BRUMADO</p>   </td>  </tr>  <tr>   <td>   <p>19ª CIRETRAN</p>   </td>   <td>   <p>ITAPETINGA</p>   </td>  </tr>  <tr>   <td>   <p>20ª CIRETRAN</p>   </td>   <td>   <p>JACOBINA</p>   </td>  </tr>  <tr>   <td>   <p>21ª CIRETRAN</p>   </td>   <td>   <p>IPIRÁ</p>   </td>  </tr>  <tr>   <td>   <p>22ª CIRETRAN</p>   </td>   <td>   <p>EUNÁPOLIS</p>   </td>  </tr>  <tr>   <td>   <p>23ª CIRETRAN</p>   </td>   <td>   <p>VALENÇA</p>   </td>  </tr>  <tr>   <td>   <p>24ª CIRETRAN</p>   </td>   <td>   <p>TEIXEIRA DE FREITAS</p>   </td>  </tr> </table>
+12ª Circunscrição Regional de Trânsito - 12ª CIRETRAN SEDE: Cidade de Itamaraju
+
+1ª Região de Trânsito - RETRAN 01/02 SEDE: Cidade de Itamaraju MUNICÍPIOS DE: Jucuruçu Prado Vereda
+
+24ª Circunscrição Regional de Trânsito - 24ª CIRETRAN SEDE: Cidade de Teixeira de Freitas
+
+1ª Região de Trânsito - RETRAN 01/24 SEDE: Cidade de Teixeira de Freitas MUNICÍPIOS DE: Alcobaça Caravelas Mucuri Nova Viçosa
+
+2ª Região de Trânsito - RETRAN 02/24 SEDE: Cidade de Medeiros Neto MUNICÍPIOS DE: Ibirapuã Itanhém Lagedão
+
+<table>
+<tr><td colspan="2">/#DEC_1_566_Anexo_II#/DEPARTAMENTO ESTADUAL DE TRÂNSITO ANEXO II</td></tr>
+<tr><td>1ª CIRETRAN</td><td>SANTO AMARO</td></tr>
+<tr><td>2ª CIRETRAN</td><td>ALAGOINHAS</td></tr>
+<tr><td>3ª CIRETRAN</td><td>FEIRA DE SANTANA</td></tr>
+<tr><td>4ª CIRETRAN</td><td>VITÓRIA DA CONQUISTA</td></tr>
+<tr><td>5ª CIRETRAN</td><td>ITABUNA</td></tr>
+<tr><td>6ª CIRETRAN</td><td>PAULO AFONSO</td></tr>
+<tr><td>7ª CIRETRAN</td><td>JEQUIÉ</td></tr>
+<tr><td>8ª CIRETRAN</td><td>JUAZEIRO</td></tr>
+<tr><td>9ª CIRETRAN</td><td>ITABERABA</td></tr>
+<tr><td>10ª CIRETRAN</td><td>BARREIRAS</td></tr>
+<tr><td>11ª CIRETRAN</td><td>SANTO ANTÔNIO DE JESUS</td></tr>
+<tr><td>12ª CIRETRAN</td><td>ITAMARAJU</td></tr>
+<tr><td>13ª CIRETRAN</td><td>ILHÉUS</td></tr>
+<tr><td>14ª CIRETRAN</td><td>EUCLIDES DA CUNHA</td></tr>
+<tr><td>15ª CIRETRAN</td><td>IRECÊ</td></tr>
+<tr><td>16ª CIRETRAN</td><td>GUANAMBI</td></tr>
+<tr><td>17ª CIRETRAN</td><td>SANTA MARIA DA VITÓRIA</td></tr>
+<tr><td>18ª CIRETRAN</td><td>BRUMADO</td></tr>
+<tr><td>19ª CIRETRAN</td><td>ITAPETINGA</td></tr>
+<tr><td>20ª CIRETRAN</td><td>JACOBINA</td></tr>
+<tr><td>21ª CIRETRAN</td><td>IPIRÁ</td></tr>
+<tr><td>22ª CIRETRAN</td><td>EUNÁPOLIS</td></tr>
+<tr><td>23ª CIRETRAN</td><td>VALENÇA</td></tr>
+<tr><td>24ª CIRETRAN</td><td>TEIXEIRA DE FREITAS</td></tr>
+</table>

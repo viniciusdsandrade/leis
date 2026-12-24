@@ -22,7 +22,10 @@ D E C R E T A
 
 **Art. 1.º** - Fica alterado, na conformidade do quadro anexo , que integra o presente decreto, o Plano Especial de Aplicação do órgão em Regime Especial de Administração Direta abaixo indicado:
 
-<table>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>DENOMINAÇÃO</p>   </td>   <td>   <p>TOTAL (R$ 1,00)</p>   </td>  </tr>  <tr>   <td>   <p>11.52</p>   </td>   <td>   <p>Instituto Anísio Teixeira - IAT</p>   </td>   <td>   <p>13.189.356</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>TOTAL ACUMULADO DO ESTADO</p>   </td>   <td>   <p>218.399.326</p>   </td>  </tr> </table>
+| CÓDIGO | DENOMINAÇÃO | TOTAL (R$ 1,00) |
+| --- | --- | --- |
+| 11.52 | Instituto Anísio Teixeira - IAT | 13.189.356 |
+|  | TOTAL ACUMULADO DO ESTADO | 218.399.326 |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação.
 

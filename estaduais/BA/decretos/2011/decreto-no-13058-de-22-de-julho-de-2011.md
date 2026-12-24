@@ -48,7 +48,12 @@ Secretário do Meio Ambiente
 
 POÇO
 
-<table> <tbody> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>536250,5</p> </td> <td> <p>8510913,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>536243,5</p> </td> <td> <p>8510913,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>536243,5</p> </td> <td> <p>8510906,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>536250,5</p> </td> <td> <p>8510906,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 536250,5 | 8510913,5 | 7,00m | 90º |
+| M 02 | 536243,5 | 8510913,5 | 7,00m | 180º |
+| M 03 | 536243,5 | 8510906,5 | 7,00m | 270º |
+| M 04 | 536250,5 | 8510906,5 | 7,00m | 360º |
 
 ## ANEXO II — CORRENTINA - CABECEIRA GRANDE DO GRILO
 
@@ -56,7 +61,12 @@ POÇO
 
 POÇO
 
-<table> <tbody> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>534281,5</p> </td> <td> <p>8511284,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>534274,5</p> </td> <td> <p>8511284,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>534274,5</p> </td> <td> <p>8511277,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>534281,5</p> </td> <td> <p>8511277,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 534281,5 | 8511284,5 | 7,00m | 90º |
+| M 02 | 534274,5 | 8511284,5 | 7,00m | 180º |
+| M 03 | 534274,5 | 8511277,5 | 7,00m | 270º |
+| M 04 | 534281,5 | 8511277,5 | 7,00m | 360º |
 
 ## ANEXO III — CORRENTINA - LOTEAMENTO DO AEROPORTO
 
@@ -64,7 +74,12 @@ POÇO
 
 POÇO
 
-<table> <tbody> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>541475,5</p> </td> <td> <p>8520767,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>541468,5</p> </td> <td> <p>8520767,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>541468,5</p> </td> <td> <p>8520760,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>541475,5</p> </td> <td> <p>8520760,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 541475,5 | 8520767,5 | 7,00m | 90º |
+| M 02 | 541468,5 | 8520767,5 | 7,00m | 180º |
+| M 03 | 541468,5 | 8520760,5 | 7,00m | 270º |
+| M 04 | 541475,5 | 8520760,5 | 7,00m | 360º |
 
 ## ANEXO IV — CORRENTINA - SANTO ANTONIO
 
@@ -72,4 +87,9 @@ POÇO
 
 POÇO
 
-<table> <tbody> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>534502,5</p> </td> <td> <p>8543617,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>534495,5</p> </td> <td> <p>8543617,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>534495,5</p> </td> <td> <p>8543610,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>534502,5</p> </td> <td> <p>8543610,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 534502,5 | 8543617,5 | 7,00m | 90º |
+| M 02 | 534495,5 | 8543617,5 | 7,00m | 180º |
+| M 03 | 534495,5 | 8543610,5 | 7,00m | 270º |
+| M 04 | 534502,5 | 8543610,5 | 7,00m | 360º |

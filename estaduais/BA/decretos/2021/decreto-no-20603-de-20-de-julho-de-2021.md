@@ -46,4 +46,18 @@ Jerônimo Rodrigues Souza
 
 Secretário da Educação
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			LOCALIDADE: Rua Almerindo O. Lima, s/n<br> 			MUNICÍPIO: Araci</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância<br> 			(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.746.472,00</p> 			</td> 			<td> 			<p>504.083,00</p> 			</td> 			<td> 			<p>101°04'13"</p> 			</td> 			<td> 			<p>46,87</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.746.463,00</p> 			</td> 			<td> 			<p>504.129,00</p> 			</td> 			<td> 			<p>202°22'48"</p> 			</td> 			<td> 			<p>11,20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.746.452,64</p> 			</td> 			<td> 			<p>504.124,74</p> 			</td> 			<td> 			<p>202°22'48"</p> 			</td> 			<td> 			<p>11,20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.746.442,29</p> 			</td> 			<td> 			<p>504.120,47</p> 			</td> 			<td> 			<p>199°59'46"</p> 			</td> 			<td> 			<p>13,08</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>8.746.430,00</p> 			</td> 			<td> 			<p>504.116,00</p> 			</td> 			<td> 			<p>197°21'14"</p> 			</td> 			<td> 			<p>11,20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>8.746.419,31</p> 			</td> 			<td> 			<p>504.112,66</p> 			</td> 			<td> 			<p>197°21'14"</p> 			</td> 			<td> 			<p>9,58</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>8.746.410,16</p> 			</td> 			<td> 			<p>504.109,80</p> 			</td> 			<td> 			<p>272°00'56"</p> 			</td> 			<td> 			<p>67,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>8.746.412,55</p> 			</td> 			<td> 			<p>504.042,02</p> 			</td> 			<td> 			<p>13°06'51"</p> 			</td> 			<td> 			<p>38,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>8.746.450,52</p> 			</td> 			<td> 			<p>504.050,86</p> 			</td> 			<td> 			<p>99°45'05"</p> 			</td> 			<td> 			<p>32,61</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>8.746.445,00</p> 			</td> 			<td> 			<p>504.083,00</p> 			</td> 			<td> 			<p>0°00'00"</p> 			</td> 			<td> 			<p>27,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área: 3.414,118m²<br> 			Perímetro: 269,56m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>LOCALIDADE: Rua Almerindo O. Lima, s/n<br>MUNICÍPIO: Araci</td></tr>
+<tr><td>Estação</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>1</td><td>8.746.472,00</td><td>504.083,00</td><td>101°04'13"</td><td>46,87</td></tr>
+<tr><td>2</td><td>8.746.463,00</td><td>504.129,00</td><td>202°22'48"</td><td>11,20</td></tr>
+<tr><td>3</td><td>8.746.452,64</td><td>504.124,74</td><td>202°22'48"</td><td>11,20</td></tr>
+<tr><td>4</td><td>8.746.442,29</td><td>504.120,47</td><td>199°59'46"</td><td>13,08</td></tr>
+<tr><td>5</td><td>8.746.430,00</td><td>504.116,00</td><td>197°21'14"</td><td>11,20</td></tr>
+<tr><td>6</td><td>8.746.419,31</td><td>504.112,66</td><td>197°21'14"</td><td>9,58</td></tr>
+<tr><td>7</td><td>8.746.410,16</td><td>504.109,80</td><td>272°00'56"</td><td>67,83</td></tr>
+<tr><td>8</td><td>8.746.412,55</td><td>504.042,02</td><td>13°06'51"</td><td>38,99</td></tr>
+<tr><td>9</td><td>8.746.450,52</td><td>504.050,86</td><td>99°45'05"</td><td>32,61</td></tr>
+<tr><td>10</td><td>8.746.445,00</td><td>504.083,00</td><td>0°00'00"</td><td>27,00</td></tr>
+<tr><td colspan="5">Área: 3.414,118m²<br>Perímetro: 269,56m</td></tr>
+</table>

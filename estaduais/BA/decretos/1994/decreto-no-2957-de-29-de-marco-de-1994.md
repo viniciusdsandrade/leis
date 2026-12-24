@@ -40,4 +40,12 @@ Secretário do Planejamento, Ciência e Tecnologia
 
 ANEXO ÚNICO
 
-<table>  <tr>   <td>   <p>PONTO DA POLIGONAL</p>   </td>   <td colspan="2">   <p>COORDENADAS</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>E</p>   </td>  </tr>  <tr>   <td>   <p>P1</p>   </td>   <td>   <p>8.579.968,00</p>   </td>   <td>   <p>557.622,00</p>   </td>  </tr>  <tr>   <td>   <p>P2</p>   </td>   <td>   <p>8.580.246,00</p>   </td>   <td>   <p>557.733,00</p>   </td>  </tr>  <tr>   <td>   <p>P3</p>   </td>   <td>   <p>8.580.286,00</p>   </td>   <td>   <p>557.665,00</p>   </td>  </tr>  <tr>   <td>   <p>P4</p>   </td>   <td>   <p>8.580.082,00</p>   </td>   <td>   <p>577.464,00</p>   </td>  </tr>  <tr>   <td>   <p>P5</p>   </td>   <td>   <p>8.579.968,00</p>   </td>   <td>   <p>577.622,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>PONTO DA POLIGONAL</td><td colspan="2">COORDENADAS</td></tr>
+<tr><td></td><td>N</td><td>E</td></tr>
+<tr><td>P1</td><td>8.579.968,00</td><td>557.622,00</td></tr>
+<tr><td>P2</td><td>8.580.246,00</td><td>557.733,00</td></tr>
+<tr><td>P3</td><td>8.580.286,00</td><td>557.665,00</td></tr>
+<tr><td>P4</td><td>8.580.082,00</td><td>577.464,00</td></tr>
+<tr><td>P5</td><td>8.579.968,00</td><td>577.622,00</td></tr>
+</table>

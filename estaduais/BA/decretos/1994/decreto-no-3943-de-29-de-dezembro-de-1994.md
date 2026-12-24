@@ -22,21 +22,29 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Secretaria da Educação e Cultura, o crédito suplementar no valor de R$454.675,00 (quatrocentos e cinqüenta e quatro mil, seiscentos e setenta e cinco reais), a ser consignado à seguinte atividade:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR              (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>11.02</p>   </td>   <td>   <p>08442056.216</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>454.675</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 11.02 | 08442056.216 | 4.5.00.00 | 454.675 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR        (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>11.02</p>   </td>   <td>   <p>08442056.216</p>   </td>   <td>   <p>4.5.11.42</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>454.675</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 11.02 | 08442056.216 | 4.5.11.42 | 00 | 454.675 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta do excesso de arrecadação do Estado, no corrente exercício conforme consta do processo 30945/94 - SEPLANTEC.
 
 **Art. 3º** - Em decorrência do disposto no artigo 1º, fica aberto ao Orçamento vigente na Universidade do Estado da Bahia - UNEB, o crédito suplementar que será consignado à seguinte atividade:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR              (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>11.61</p>   </td>   <td>   <p>08442054.320</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>454.675</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 11.61 | 08442054.320 | 4.5.00.00 | 454.675 |
 
 **§ 1º** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE </p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>11.61</p>   </td>   <td>   <p>08442054.320</p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>454.675</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 11.61 | 08442054.320 | 4.5.90.52 | 00 | 454.675 |
 
 **§ 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta do excesso de arrecadação da Entidade, no corrente exercício conforme consta do processo 34657/94 - SEPLANTEC.
 

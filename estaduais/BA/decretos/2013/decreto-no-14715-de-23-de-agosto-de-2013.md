@@ -42,10 +42,62 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO I</p>   <p>IMÓVEL: LOCAÇÃO DA ELEVATÓRIA</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: ITUAÇU</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>LOCALIDADE: ÁGUA DE REGA</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>DATUM: WGS-84</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MERIDIANO CENTRAL: 39º00"</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8479188,5</p>   </td>   <td>   <p>258268,5</p>   </td>   <td>   <p>90º 00' 00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8479188,5</p>   </td>   <td>   <p>258275,5</p>   </td>   <td>   <p>180º 00' 00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8479181,5</p>   </td>   <td>   <p>258275,5</p>   </td>   <td>   <p>270º 00' 00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8479181,5</p>   </td>   <td>   <p>258268,5</p>   </td>   <td>   <p>360º 00' 00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro = 28.00m</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Área total = 49.00m²    - 0.00490ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO I<br>IMÓVEL: LOCAÇÃO DA ELEVATÓRIA</td></tr>
+<tr><td colspan="6">MUNICÍPIO: ITUAÇU</td></tr>
+<tr><td colspan="6">LOCALIDADE: ÁGUA DE REGA</td></tr>
+<tr><td colspan="6">DATUM: WGS-84</td></tr>
+<tr><td colspan="6">MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8479188,5</td><td>258268,5</td><td>90º 00' 00"</td><td>7.00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8479188,5</td><td>258275,5</td><td>180º 00' 00"</td><td>7.00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8479181,5</td><td>258275,5</td><td>270º 00' 00"</td><td>7.00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8479181,5</td><td>258268,5</td><td>360º 00' 00"</td><td>7.00m</td></tr>
+<tr><td colspan="6">Perímetro = 28.00m</td></tr>
+<tr><td colspan="6">Área total = 49.00m² - 0.00490ha</td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO II</p>   <p>IMÓVEL: LOCAÇÃO DO RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: ITUAÇU</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>LOCALIDADE: ÁGUA DE REGA</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>DATUM: WGS-84</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MERIDIANO CENTRAL: 39º00"</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8479009,5</p>   </td>   <td>   <p>258847,5</p>   </td>   <td>   <p>90º 00' 00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8479009,5</p>   </td>   <td>   <p>258854,5</p>   </td>   <td>   <p>180º 00' 00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8479002,5</p>   </td>   <td>   <p>258854,5</p>   </td>   <td>   <p>270º 00' 00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8479002,5</p>   </td>   <td>   <p>258847,5</p>   </td>   <td>   <p>360º 00' 00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro = 28.00m</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Área total = 49.00m²    - 0.00490ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO II<br>IMÓVEL: LOCAÇÃO DO RESERVATÓRIO</td></tr>
+<tr><td colspan="6">MUNICÍPIO: ITUAÇU</td></tr>
+<tr><td colspan="6">LOCALIDADE: ÁGUA DE REGA</td></tr>
+<tr><td colspan="6">DATUM: WGS-84</td></tr>
+<tr><td colspan="6">MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8479009,5</td><td>258847,5</td><td>90º 00' 00"</td><td>7.00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8479009,5</td><td>258854,5</td><td>180º 00' 00"</td><td>7.00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8479002,5</td><td>258854,5</td><td>270º 00' 00"</td><td>7.00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8479002,5</td><td>258847,5</td><td>360º 00' 00"</td><td>7.00m</td></tr>
+<tr><td colspan="6">Perímetro = 28.00m</td></tr>
+<tr><td colspan="6">Área total = 49.00m² - 0.00490ha</td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO III</p>   <p>IMÓVEL: LOCAÇÃO DA ELEVATÓRIA</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: ITUAÇU</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>LOCALIDADE: LINHA DO OURO</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>DATUM: WGS-84</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MERIDIANO CENTRAL: 39º00"</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8483860,5</p>   </td>   <td>   <p>255166,5</p>   </td>   <td>   <p>90º 00' 00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8483860,5</p>   </td>   <td>   <p>255173,5</p>   </td>   <td>   <p>180º 00' 00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8483853,5</p>   </td>   <td>   <p>255173,5</p>   </td>   <td>   <p>270º 00' 00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8483853,5</p>   </td>   <td>   <p>255166,5</p>   </td>   <td>   <p>360º 00' 00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro = 28.00m</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Área total = 49.00m²    - 0.00490ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO III<br>IMÓVEL: LOCAÇÃO DA ELEVATÓRIA</td></tr>
+<tr><td colspan="6">MUNICÍPIO: ITUAÇU</td></tr>
+<tr><td colspan="6">LOCALIDADE: LINHA DO OURO</td></tr>
+<tr><td colspan="6">DATUM: WGS-84</td></tr>
+<tr><td colspan="6">MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8483860,5</td><td>255166,5</td><td>90º 00' 00"</td><td>7.00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8483860,5</td><td>255173,5</td><td>180º 00' 00"</td><td>7.00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8483853,5</td><td>255173,5</td><td>270º 00' 00"</td><td>7.00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8483853,5</td><td>255166,5</td><td>360º 00' 00"</td><td>7.00m</td></tr>
+<tr><td colspan="6">Perímetro = 28.00m</td></tr>
+<tr><td colspan="6">Área total = 49.00m² - 0.00490ha</td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO IV</p>   <p>IMÓVEL: LOCAÇÃO DO RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: ITUAÇU</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>LOCALIDADE: LINHA DO OURO</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>DATUM: WGS-84</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MERIDIANO CENTRAL: 39º00"</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8484026,5</p>   </td>   <td>   <p>255206,5</p>   </td>   <td>   <p>90º 00' 00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8484026,5</p>   </td>   <td>   <p>255213,5</p>   </td>   <td>   <p>180º 00' 00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8484019,5</p>   </td>   <td>   <p>255213,5</p>   </td>   <td>   <p>270º 00' 00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8484019,5</p>   </td>   <td>   <p>255206,5</p>   </td>   <td>   <p>360º 00' 00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro = 28.00m</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Área total  = 49.00m²    - 0.00490ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO IV<br>IMÓVEL: LOCAÇÃO DO RESERVATÓRIO</td></tr>
+<tr><td colspan="6">MUNICÍPIO: ITUAÇU</td></tr>
+<tr><td colspan="6">LOCALIDADE: LINHA DO OURO</td></tr>
+<tr><td colspan="6">DATUM: WGS-84</td></tr>
+<tr><td colspan="6">MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8484026,5</td><td>255206,5</td><td>90º 00' 00"</td><td>7.00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8484026,5</td><td>255213,5</td><td>180º 00' 00"</td><td>7.00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8484019,5</td><td>255213,5</td><td>270º 00' 00"</td><td>7.00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8484019,5</td><td>255206,5</td><td>360º 00' 00"</td><td>7.00m</td></tr>
+<tr><td colspan="6">Perímetro = 28.00m</td></tr>
+<tr><td colspan="6">Área total = 49.00m² - 0.00490ha</td></tr>
+</table>

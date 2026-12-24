@@ -47,4 +47,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 14.432,12m²<br> 			LOCALIDADE:  Rodovia Glória Paulo Afonso, s/n<br> 			MUNICÍPIO: Glória - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte (m)</p> 			</td> 			<td> 			<p>Coord.Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8966605,03</p> 			</td> 			<td> 			<p>581136,63</p> 			</td> 			<td> 			<p>160[º]16'39''</p> 			</td> 			<td> 			<p>170,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8966445,00</p> 			</td> 			<td> 			<p>581194,00</p> 			</td> 			<td> 			<p>230[º]21'21''</p> 			</td> 			<td> 			<p>90,91</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8966387,00</p> 			</td> 			<td> 			<p>581124,00</p> 			</td> 			<td> 			<p>340[º]36'9''</p> 			</td> 			<td> 			<p>170,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8966547,35</p> 			</td> 			<td> 			<p>581067,54</p> 			</td> 			<td> 			<p>50[º]08'35''</p> 			</td> 			<td> 			<p>90,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 520,91m<br> 			Área Total: 14.432,12m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 14.432,12m²<br>LOCALIDADE: Rodovia Glória Paulo Afonso, s/n<br>MUNICÍPIO: Glória - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte (m)</td><td>Coord.Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8966605,03</td><td>581136,63</td><td>160[º]16'39''</td><td>170,00</td></tr>
+<tr><td>P-02</td><td>8966445,00</td><td>581194,00</td><td>230[º]21'21''</td><td>90,91</td></tr>
+<tr><td>P-03</td><td>8966387,00</td><td>581124,00</td><td>340[º]36'9''</td><td>170,00</td></tr>
+<tr><td>P-04</td><td>8966547,35</td><td>581067,54</td><td>50[º]08'35''</td><td>90,00</td></tr>
+<tr><td colspan="5">Perímetro: 520,91m<br>Área Total: 14.432,12m²</td></tr>
+</table>

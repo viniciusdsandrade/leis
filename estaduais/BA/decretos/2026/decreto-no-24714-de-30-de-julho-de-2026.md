@@ -43,4 +43,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: Candeias - Bahia<br> 			LOCALIDADE: Travessa David Caldeira, s/n, Malembá</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>549.724,0996</p> 			</td> 			<td> 			<p>8.598.255,8199</p> 			</td> 			<td> 			<p>301°04'50"</p> 			</td> 			<td> 			<p>  2,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>549.722,3867</p> 			</td> 			<td> 			<p>8.598.256,8524</p> 			</td> 			<td> 			<p>  31°04'49"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>549.732,7115</p> 			</td> 			<td> 			<p>8.598.273,9813</p> 			</td> 			<td> 			<p>121°04'50"</p> 			</td> 			<td> 			<p>  2,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>549.734,4244</p> 			</td> 			<td> 			<p>8.598.272,9488</p> 			</td> 			<td> 			<p>211°04'49"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 40,00m²<br> 			Perímetro: 44,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Candeias - Bahia<br>LOCALIDADE: Travessa David Caldeira, s/n, Malembá</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>549.724,0996</td><td>8.598.255,8199</td><td>301°04'50"</td><td>2,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>549.722,3867</td><td>8.598.256,8524</td><td>31°04'49"</td><td>20,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>549.732,7115</td><td>8.598.273,9813</td><td>121°04'50"</td><td>2,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>549.734,4244</td><td>8.598.272,9488</td><td>211°04'49"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área: 40,00m²<br>Perímetro: 44,00m</td></tr>
+</table>

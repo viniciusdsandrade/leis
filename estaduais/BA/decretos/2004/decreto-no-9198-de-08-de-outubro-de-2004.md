@@ -64,7 +64,9 @@ Recursos Próprios do Tesouro Estadual
 
 Valor em R$ 1,00
 
-<table> <tbody> <tr> <td> <p>SECRETARIA</p> </td> <td> <p>Limite da Despesa de Custeio Administrativo</p> </td> </tr> <tr> <td> <p>Secretaria da Segurança Pública</p> </td> <td> <p>87.029.900,00</p> </td> </tr> </tbody> </table>
+| SECRETARIA | Limite da Despesa de Custeio Administrativo |
+| --- | --- |
+| Secretaria da Segurança Pública | 87.029.900,00 |
 
 9.198
 

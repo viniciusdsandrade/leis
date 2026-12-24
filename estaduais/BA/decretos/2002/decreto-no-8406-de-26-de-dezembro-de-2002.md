@@ -28,7 +28,12 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de Situação de Emergência a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Anguera</p>   </td>   <td>   <p>024, de 27 de novembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Retirolândia</p>   </td>   <td>   <p>157, de 25 de outubro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Sebastião Laranjeiras</p>   </td>   <td>   <p>011, de 18 de dezembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Utinga</p>   </td>   <td>   <p>006, de 09 de dezembro de 2002</p>   </td>  </tr> </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Anguera | 024, de 27 de novembro de 2002 |
+| Retirolândia | 157, de 25 de outubro de 2002 |
+| Sebastião Laranjeiras | 011, de 18 de dezembro de 2002 |
+| Utinga | 006, de 09 de dezembro de 2002 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

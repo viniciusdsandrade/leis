@@ -186,7 +186,73 @@ PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 31 de agosto de 1981.
 
 A N E X O I
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>ÓRGÃO</p> 			</td> 			<td> 			<p>CARGO</p> 			</td> 			<td> 			<p>SÍMBOLO</p> 			</td> 			<td> 			<p>QUANTIDADE</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Casa Civil do Gabinete do Governador</p> 			</td> 			<td> 			<p>CHEFE DE SEÇÃO</p> 			</td> 			<td> 			<p>5F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Chefe de Seção - SEAG</p> 			</td> 			<td> 			<p>4F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Secretário-Assistente</p> 			</td> 			<td> 			<p>2F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Casa Militar do Gabinete do Governador</p> 			</td> 			<td> 			<p>CHEFE DE SEÇÃO</p> 			</td> 			<td> 			<p>5F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Chefe de Seção - SEAG</p> 			</td> 			<td> 			<p>4F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Secretário-Assistente</p> 			</td> 			<td> 			<p>2F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Departamento das Municipalidades</p> 			</td> 			<td> 			<p>CHEFE DE SEÇÃO</p> 			</td> 			<td> 			<p>5F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Chefe de Seção - SEAG</p> 			</td> 			<td> 			<p>4F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Secretário-Assistente</p> 			</td> 			<td> 			<p>2F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Auditoria Geral do Estado</p> 			</td> 			<td> 			<p>CHEFE CE SBÇÜD</p> 			</td> 			<td> 			<p>5F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Chefe de Seção - SEAG</p> 			</td> 			<td> 			<p>4F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Secretário-Assistente</p> 			</td> 			<td> 			<p>2F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Procuradoria Geral do Estado</p> 			</td> 			<td> 			<p>CHEFE CE SBÇÜO</p> 			</td> 			<td> 			<p>5F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Chefe de Seção - SEAG</p> 			</td> 			<td> 			<p>4F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Secretário-Assistente</p> 			</td> 			<td> 			<p>2F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Procuradoria Geral da Justiça</p> 			</td> 			<td> 			<p>CHEFE DE SEÇÃO</p> 			</td> 			<td> 			<p>5F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Chefe de Seção - SEAG</p> 			</td> 			<td> 			<p>4F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Secretário-Assistente</p> 			</td> 			<td> 			<p>2F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gabinete do Vice-Governador</p> 			</td> 			<td> 			<p>CHEFE DE SEÇÃO</p> 			</td> 			<td> 			<p>5F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Chefe de Seção - SEAG</p> 			</td> 			<td> 			<p>4F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Secretário-Assistente</p> 			</td> 			<td> 			<p>2F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Secretaria Extraordinária para Assuntos de Comunicação Social</p> 			</td> 			<td> 			<p>CHEFE DE SEÇÃO</p> 			</td> 			<td> 			<p>5F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Chefe de Seção - SEAG</p> 			</td> 			<td> 			<p>4F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Secretário-Assistente</p> 			</td> 			<td> 			<p>2F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ÓRGÃO</p> 			</td> 			<td> 			<p>CARGO</p> 			</td> 			<td> 			<p>SÍMBOLO</p> 			</td> 			<td> 			<p>QUANTIDADE</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Secretaria da Justiça</p> 			</td> 			<td> 			<p>CEFE DE SEÇÃO</p> 			</td> 			<td> 			<p>5F</p> 			</td> 			<td> 			<p>02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Chefe da Seção - SEAG</p> 			</td> 			<td> 			<p>4F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Secretário-Assistente</p> 			</td> 			<td> 			<p>2F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Secretaria das Minas e Energia</p> 			</td> 			<td> 			<p>CHSE BE SEÇÃO</p> 			</td> 			<td> 			<p>5F</p> 			</td> 			<td> 			<p>02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Chefe de Seção - SBSG</p> 			</td> 			<td> 			<p>4F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Secretário-Assistente</p> 			</td> 			<td> 			<p>2F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Secretaria do Saneamento e Recursos Hídricos</p> 			</td> 			<td> 			<p>CHEFE DE SEÇÃO</p> 			</td> 			<td> 			<p>5F</p> 			</td> 			<td> 			<p>02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Chefe de Seção - SEBG</p> 			</td> 			<td> 			<p>4F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Secretário-Assistente</p> 			</td> 			<td> 			<p>2F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Secretaria dos Transportes e</p> 			</td> 			<td> 			<p>CHEFE DE SEÇÃO</p> 			</td> 			<td> 			<p>5F</p> 			</td> 			<td> 			<p>02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Chefe de Seção - SEAG</p> 			</td> 			<td> 			<p>4F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Secretário-Assistente</p> 			</td> 			<td> 			<p>2F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Departamento de Administração Geral - DBG</p> 			</td> 			<td> 			<p>CHEFE DE SEÇÃO</p> 			</td> 			<td> 			<p>5F</p> 			</td> 			<td> 			<p>02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Chefe de Seção - SEAG</p> 			</td> 			<td> 			<p>4F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Secretário-Assistente</p> 			</td> 			<td> 			<p>2P</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Secretaria de Planejamento, Ciência e Tecnologia</p> 			</td> 			<td> 			<p>CHEFE DE SEÇÃO</p> 			</td> 			<td> 			<p>5F</p> 			</td> 			<td> 			<p>03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Chefe de Seção - SEAG</p> 			</td> 			<td> 			<p>4F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Secretário-Assistente</p> 			</td> 			<td> 			<p>2F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Secretaria da Agricultura</p> 			</td> 			<td> 			<p>CHEFE DE SEÇÃO</p> 			</td> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Chefe de Seção - SEAG</p> 			</td> 			<td> 			<p>4F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Secretário-Assistente</p> 			</td> 			<td> 			<p>2F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Secretaria de Educação e Cultura</p> 			</td> 			<td> 			<p>CHEFE DE SEÇÃO</p> 			</td> 			<td> 			<p>5F</p> 			</td> 			<td> 			<p>03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Chefe de Seção - SEAG</p> 			</td> 			<td> 			<p>4F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Secretário-Assistente</p> 			</td> 			<td> 			<p>2F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ÓRGÃO</p> 			</td> 			<td> 			<p>CARGO</p> 			</td> 			<td> 			<p>SÍMBOLO</p> 			</td> 			<td> 			<p>QUANTIDADE</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Secretaria da Fazenda</p> 			</td> 			<td> 			<p>CEHFE DE SEÇÃO</p> 			</td> 			<td> 			<p>5F</p> 			</td> 			<td> 			<p>03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Chefe de Seção - SEAG</p> 			</td> 			<td> 			<p>4F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Secretário-Assistente</p> 			</td> 			<td> 			<p>2F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Secretaria da Indústria e Comércio</p> 			</td> 			<td> 			<p>CHEFE DE SEÇÃO</p> 			</td> 			<td> 			<p>5F</p> 			</td> 			<td> 			<p>03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Chefe de Seção - SEAG</p> 			</td> 			<td> 			<p>4F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Secretário-Assistente</p> 			</td> 			<td> 			<p>2F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Secretaria da Segurança Pública</p> 			</td> 			<td> 			<p>CHEFE DE SEÇÃO</p> 			</td> 			<td> 			<p>5F</p> 			</td> 			<td> 			<p>03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Chefe de Seção - SEAG</p> 			</td> 			<td> 			<p>4F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Secretário-Assistente</p> 			</td> 			<td> 			<p>2F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Secretaria do Trabalho e Bem Estar Social</p> 			</td> 			<td> 			<p>CHEFE DE SEÇÃO</p> 			</td> 			<td> 			<p>5F</p> 			</td> 			<td> 			<p>03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Chefe de Seção - SEAG</p> 			</td> 			<td> 			<p>4F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Secretário- Assistente</p> 			</td> 			<td> 			<p>2F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Secretaria da Saúde</p> 			</td> 			<td> 			<p>CHEFE DE SEÇÃO</p> 			</td> 			<td> 			<p>5F</p> 			</td> 			<td> 			<p>03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Chefe de Seção - SEAG</p> 			</td> 			<td> 			<p>4F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Secretário-Assistente</p> 			</td> 			<td> 			<p>2F</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 	</tbody> </table>
+| ÓRGÃO | CARGO | SÍMBOLO | QUANTIDADE |
+| --- | --- | --- | --- |
+| Casa Civil do Gabinete do Governador | CHEFE DE SEÇÃO | 5F | 01 |
+|  | Chefe de Seção - SEAG | 4F | 01 |
+|  | Secretário-Assistente | 2F | 01 |
+| Casa Militar do Gabinete do Governador | CHEFE DE SEÇÃO | 5F | 01 |
+|  | Chefe de Seção - SEAG | 4F | 01 |
+|  | Secretário-Assistente | 2F | 01 |
+| Departamento das Municipalidades | CHEFE DE SEÇÃO | 5F | 01 |
+|  | Chefe de Seção - SEAG | 4F | 01 |
+|  | Secretário-Assistente | 2F | 01 |
+| Auditoria Geral do Estado | CHEFE CE SBÇÜD | 5F | 01 |
+|  | Chefe de Seção - SEAG | 4F | 01 |
+|  | Secretário-Assistente | 2F | 01 |
+| Procuradoria Geral do Estado | CHEFE CE SBÇÜO | 5F | 01 |
+|  | Chefe de Seção - SEAG | 4F | 01 |
+|  | Secretário-Assistente | 2F | 01 |
+| Procuradoria Geral da Justiça | CHEFE DE SEÇÃO | 5F | 01 |
+|  | Chefe de Seção - SEAG | 4F | 01 |
+|  | Secretário-Assistente | 2F | 01 |
+| Gabinete do Vice-Governador | CHEFE DE SEÇÃO | 5F | 01 |
+|  | Chefe de Seção - SEAG | 4F | 01 |
+|  | Secretário-Assistente | 2F | 01 |
+| Secretaria Extraordinária para Assuntos de Comunicação Social | CHEFE DE SEÇÃO | 5F | 01 |
+|  | Chefe de Seção - SEAG | 4F | 01 |
+|  | Secretário-Assistente | 2F | 01 |
+| ÓRGÃO | CARGO | SÍMBOLO | QUANTIDADE |
+| Secretaria da Justiça | CEFE DE SEÇÃO | 5F | 02 |
+|  | Chefe da Seção - SEAG | 4F | 01 |
+|  | Secretário-Assistente | 2F | 01 |
+| Secretaria das Minas e Energia | CHSE BE SEÇÃO | 5F | 02 |
+|  | Chefe de Seção - SBSG | 4F | 01 |
+|  | Secretário-Assistente | 2F | 01 |
+| Secretaria do Saneamento e Recursos Hídricos | CHEFE DE SEÇÃO | 5F | 02 |
+|  | Chefe de Seção - SEBG | 4F | 01 |
+|  | Secretário-Assistente | 2F | 01 |
+| Secretaria dos Transportes e | CHEFE DE SEÇÃO | 5F | 02 |
+|  | Chefe de Seção - SEAG | 4F | 01 |
+|  | Secretário-Assistente | 2F | 01 |
+| Departamento de Administração Geral - DBG | CHEFE DE SEÇÃO | 5F | 02 |
+|  | Chefe de Seção - SEAG | 4F | 01 |
+|  | Secretário-Assistente | 2P | 01 |
+| Secretaria de Planejamento, Ciência e Tecnologia | CHEFE DE SEÇÃO | 5F | 03 |
+|  | Chefe de Seção - SEAG | 4F | 01 |
+|  | Secretário-Assistente | 2F | 01 |
+| Secretaria da Agricultura | CHEFE DE SEÇÃO | SP | 03 |
+|  | Chefe de Seção - SEAG | 4F | 01 |
+|  | Secretário-Assistente | 2F | 01 |
+| Secretaria de Educação e Cultura | CHEFE DE SEÇÃO | 5F | 03 |
+|  | Chefe de Seção - SEAG | 4F | 01 |
+|  | Secretário-Assistente | 2F | 01 |
+| ÓRGÃO | CARGO | SÍMBOLO | QUANTIDADE |
+| Secretaria da Fazenda | CEHFE DE SEÇÃO | 5F | 03 |
+|  | Chefe de Seção - SEAG | 4F | 01 |
+|  | Secretário-Assistente | 2F | 01 |
+| Secretaria da Indústria e Comércio | CHEFE DE SEÇÃO | 5F | 03 |
+|  | Chefe de Seção - SEAG | 4F | 01 |
+|  | Secretário-Assistente | 2F | 01 |
+| Secretaria da Segurança Pública | CHEFE DE SEÇÃO | 5F | 03 |
+|  | Chefe de Seção - SEAG | 4F | 01 |
+|  | Secretário-Assistente | 2F | 01 |
+| Secretaria do Trabalho e Bem Estar Social | CHEFE DE SEÇÃO | 5F | 03 |
+|  | Chefe de Seção - SEAG | 4F | 01 |
+|  | Secretário- Assistente | 2F | 01 |
+| Secretaria da Saúde | CHEFE DE SEÇÃO | 5F | 03 |
+|  | Chefe de Seção - SEAG | 4F | 01 |
+|  | Secretário-Assistente | 2F | 01 |
 
 ANTONIO CARLOS MAGALHÃES
 

@@ -44,4 +44,13 @@ Secretário do Meio Ambiente
 
 ANEXO ÚNICO
 
-<table>  <tr>   <td colspan="6">   <p>Cálculo Analítico de   Área, Azimute, Lados, Coordenadas Geográficas e UTM</p>   <p>IMÓVEL:  ACESSO PARA   CAPTAÇÃO</p>   <p>PROPRIETÁRIO: JOSÉ   ORLEANS NASCIMENTO</p>   <p>MUNICÍPIO: PLANALTINO</p>   <p>LOCALIDADE: NOVA ITAIPE</p>   <p>DATUM: WGS84</p>   <p>MERID. CENTRAL: 39º EGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação (01)</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M05</p>   </td>   <td>   <p>M06</p>   </td>   <td>   <p>8548616.27</p>   </td>   <td>   <p>373774.73</p>   </td>   <td>   <p>135º00'00"</p>   </td>   <td>   <p>5,00</p>   </td>  </tr>  <tr>   <td>   <p>M06</p>   </td>   <td>   <p>M07</p>   </td>   <td>   <p>8548612.73</p>   </td>   <td>   <p>373778.27</p>   </td>   <td>   <p>227º10'29"</p>   </td>   <td>   <p>60,00</p>   </td>  </tr>  <tr>   <td>   <p>M07</p>   </td>   <td>   <p>M08</p>   </td>   <td>   <p>8548571.88</p>   </td>   <td>   <p>373734.19</p>   </td>   <td>   <p>317º10'29"</p>   </td>   <td>   <p>5,00</p>   </td>  </tr>  <tr>   <td>   <p>M08</p>   </td>   <td>   <p>M05</p>   </td>   <td>   <p>8548575.55</p>   </td>   <td>   <p>373730.79</p>   </td>   <td>   <p>47º10'29"</p>   </td>   <td>   <p>60,00</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>Perímetro:              130,00m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área Total:             300,00m²     0,0300Ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: ACESSO PARA CAPTAÇÃO<br>PROPRIETÁRIO: JOSÉ ORLEANS NASCIMENTO<br>MUNICÍPIO: PLANALTINO<br>LOCALIDADE: NOVA ITAIPE<br>DATUM: WGS84<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação (01)</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M05</td><td>M06</td><td>8548616.27</td><td>373774.73</td><td>135º00'00"</td><td>5,00</td></tr>
+<tr><td>M06</td><td>M07</td><td>8548612.73</td><td>373778.27</td><td>227º10'29"</td><td>60,00</td></tr>
+<tr><td>M07</td><td>M08</td><td>8548571.88</td><td>373734.19</td><td>317º10'29"</td><td>5,00</td></tr>
+<tr><td>M08</td><td>M05</td><td>8548575.55</td><td>373730.79</td><td>47º10'29"</td><td>60,00</td></tr>
+<tr><td colspan="2">Perímetro: 130,00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Área Total: 300,00m² 0,0300Ha</td><td></td><td></td><td></td></tr>
+</table>

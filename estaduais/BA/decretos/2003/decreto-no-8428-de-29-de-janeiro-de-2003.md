@@ -28,7 +28,11 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de Situação de Emergência a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Miguel Calmon</p>   </td>   <td>   <p>338, de 25 de novembro de   2002</p>   </td>  </tr>  <tr>   <td>   <p>Muquém do São Francisco</p>   </td>   <td>   <p>017, de 20 de dezembro de   2002</p>   </td>  </tr>  <tr>   <td>   <p>Ruy Barbosa</p>   </td>   <td>   <p>084, de 23 de dezembro de   2002</p>   </td>  </tr>   </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Miguel Calmon | 338, de 25 de novembro de 2002 |
+| Muquém do São Francisco | 017, de 20 de dezembro de 2002 |
+| Ruy Barbosa | 084, de 23 de dezembro de 2002 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

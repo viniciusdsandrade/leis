@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Poço<br> 			MUNICÍPIO: Nova Viçosa - Bahia<br> 			LOCALIDADE: Fazenda Floresta, à margem da BR-101, Km 934</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>409.694,3099</p> 			</td> 			<td> 			<p>8.011.142,4522</p> 			</td> 			<td> 			<p>147º21'25"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>409.697,0069</p> 			</td> 			<td> 			<p>8.011.138,2420</p> 			</td> 			<td> 			<p>57º21'25"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>409.701,2171</p> 			</td> 			<td> 			<p>8.011.140,9390</p> 			</td> 			<td> 			<p>327º21'25"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>409.698,5201</p> 			</td> 			<td> 			<p>8.011.145,1492</p> 			</td> 			<td> 			<p>237º21'25"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 25,00m²<br> 			Perímetro: 20,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Poço<br>MUNICÍPIO: Nova Viçosa - Bahia<br>LOCALIDADE: Fazenda Floresta, à margem da BR-101, Km 934</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>409.694,3099</td><td>8.011.142,4522</td><td>147º21'25"</td><td>5,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>409.697,0069</td><td>8.011.138,2420</td><td>57º21'25"</td><td>5,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>409.701,2171</td><td>8.011.140,9390</td><td>327º21'25"</td><td>5,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>409.698,5201</td><td>8.011.145,1492</td><td>237º21'25"</td><td>5,00</td></tr>
+<tr><td colspan="6">Área: 25,00m²<br>Perímetro: 20,00m</td></tr>
+</table>

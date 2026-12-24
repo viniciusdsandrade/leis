@@ -47,4 +47,12 @@ Eures Ribeiro Pereira
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 12.789,00m²<br> 			LOCALIDADE: Fazenda Morro Verde, próximo à Rua Francilina Gonçalves, Bairro Colina<br> 			MUNICÍPIO: Pintadas - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord.Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord.Leste</strong><br><strong> 			(m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p>Distância<br> 			(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p> 8.694.285,27</p> 			</td> 			<td> 			<p> 401.970,68</p> 			</td> 			<td> 			<p> 178°36'49"</p> 			</td> 			<td> 			<p>126,94</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p> 8.694.158,42</p> 			</td> 			<td> 			<p> 401.973,75</p> 			</td> 			<td> 			<p> 267°56'37"</p> 			</td> 			<td> 			<p>  99,53</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.694.154,85</p> 			</td> 			<td> 			<p> 401.874,32</p> 			</td> 			<td> 			<p> 357°55'57"</p> 			</td> 			<td> 			<p>128,12</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p> 8.694.282,82</p> 			</td> 			<td> 			<p> 401.869,70</p> 			</td> 			<td> 			<p>   88°36'37"</p> 			</td> 			<td> 			<p>101,04</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro:  455,63m<br> 			Área Total: 12.789,00m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 12.789,00m²<br>LOCALIDADE: Fazenda Morro Verde, próximo à Rua Francilina Gonçalves, Bairro Colina<br>MUNICÍPIO: Pintadas - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord.Norte (m)</strong></td><td><strong>Coord.Leste</strong><br><strong>(m)</strong></td><td><strong>Azimute</strong></td><td>Distância<br>(m)</td></tr>
+<tr><td>1</td><td>8.694.285,27</td><td>401.970,68</td><td>178°36'49"</td><td>126,94</td></tr>
+<tr><td>2</td><td>8.694.158,42</td><td>401.973,75</td><td>267°56'37"</td><td>99,53</td></tr>
+<tr><td>3</td><td>8.694.154,85</td><td>401.874,32</td><td>357°55'57"</td><td>128,12</td></tr>
+<tr><td>4</td><td>8.694.282,82</td><td>401.869,70</td><td>88°36'37"</td><td>101,04</td></tr>
+<tr><td colspan="5">Perímetro: 455,63m<br>Área Total: 12.789,00m²</td></tr>
+</table>

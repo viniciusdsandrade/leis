@@ -47,4 +47,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 3.270,07m²<br> 			LOCALIDADE: Rua Daniel Quintino Lopes, s/n, Bairro Centro<br> 			MUNICÍPIO: Umburanas – Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 			<td> 			<p>Ponto</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8813189,10</p> 			</td> 			<td> 			<p>246330,33</p> 			</td> 			<td> 			<p>127°13'28''</p> 			</td> 			<td> 			<p>102,49</p> 			</td> 			<td> 			<p>P-01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8813127,10</p> 			</td> 			<td> 			<p>246411,94</p> 			</td> 			<td> 			<p>222°47'28''</p> 			</td> 			<td> 			<p>32,47</p> 			</td> 			<td> 			<p>P-02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8813103,27</p> 			</td> 			<td> 			<p>246389,88</p> 			</td> 			<td> 			<p>307°21'43''</p> 			</td> 			<td> 			<p>100,60</p> 			</td> 			<td> 			<p>P-03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8813164,32</p> 			</td> 			<td> 			<p>246309,92</p> 			</td> 			<td> 			<p>39°28'35''</p> 			</td> 			<td> 			<p>32,10</p> 			</td> 			<td> 			<p>P-04</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 267,67m<br> 			Área Total: 3.270,07m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 3.270,07m²<br>LOCALIDADE: Rua Daniel Quintino Lopes, s/n, Bairro Centro<br>MUNICÍPIO: Umburanas – Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância(m)</td><td>Ponto</td></tr>
+<tr><td>P-01</td><td>8813189,10</td><td>246330,33</td><td>127°13'28''</td><td>102,49</td><td>P-01</td></tr>
+<tr><td>P-02</td><td>8813127,10</td><td>246411,94</td><td>222°47'28''</td><td>32,47</td><td>P-02</td></tr>
+<tr><td>P-03</td><td>8813103,27</td><td>246389,88</td><td>307°21'43''</td><td>100,60</td><td>P-03</td></tr>
+<tr><td>P-04</td><td>8813164,32</td><td>246309,92</td><td>39°28'35''</td><td>32,10</td><td>P-04</td></tr>
+<tr><td colspan="6">Perímetro: 267,67m<br>Área Total: 3.270,07m²</td></tr>
+</table>

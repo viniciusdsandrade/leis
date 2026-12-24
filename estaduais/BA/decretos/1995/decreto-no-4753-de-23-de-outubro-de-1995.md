@@ -22,23 +22,41 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Secretaria do Trabalho e Ação Social, o crédito suplementar no valor de R$170.000,00 (cento e setenta mil reais), a ser consignado ao seguinte projeto e atividade:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR               (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>21.02</p>   </td>   <td>   <p>11633535.918</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>50.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>11633536.851</p>   </td>   <td>   <p>4.6.00.00</p>   </td>   <td>   <p>120.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>170.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 21.02 | 11633535.918 | 3.4.00.00 | 50.000 |
+|  | 11633536.851 | 4.6.00.00 | 120.000 |
+|  |  | TOTAL | 170.000 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>21.02</p>   </td>   <td>   <p>11633535.918</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>50.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>11633536.851</p>   </td>   <td>   <p>4.6.11.42</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>120.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>170.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 21.02 | 11633535.918 | 3.4.11.41 | 00 | 50.000 |
+|  | 11633536.851 | 4.6.11.42 | 00 | 120.000 |
+|  |  |  | TOTAL | 170.000 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo ao seguinte projeto:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>22.01</p>   </td>   <td>   <p>03091831.952</p>   </td>   <td>   <p>4.5.90.99</p>   </td>   <td>   <p>01</p>   </td>   <td>   <p>170.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 22.01 | 03091831.952 | 4.5.90.99 | 01 | 170.000 |
 
 **Art. 3º** - Em decorrência do disposto no artigo 1º, fica aberto ao Orçamento vigente no Instituto de Artesanato Visconde de Mauá - MAUÁ, o crédito suplementar que será consignado ao seguinte projeto e atividade:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR               (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>21.61</p>   </td>   <td>   <p>11633533.968</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>50.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>11633534.853</p>   </td>   <td>   <p>4.6.00.00</p>   </td>   <td>   <p>120.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>170.000</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 21.61 | 11633533.968 | 3.4.00.00 | 50.000 |
+|  | 11633534.853 | 4.6.00.00 | 120.000 |
+|  |  | TOTAL | 170.000 |
 
 Parágrafo 1º - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>21.61</p>   </td>   <td>   <p>11633533.968</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>50.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>11633534.853</p>   </td>   <td>   <p>4.6.90.62</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>120.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p></p>   </td>   <td>   <p>170.000</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 21.61 | 11633533.968 | 3.4.90.39 | 00 | 50.000 |
+|  | 11633534.853 | 4.6.90.62 | 00 | 120.000 |
+|  |  | TOTAL |  | 170.000 |
 
 Parágrafo 2º - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta do excesso de arrecadação da Entidade, no corrente exercício, conforme consta do processo nº 28.817/95 - SEPLANTEC.
 

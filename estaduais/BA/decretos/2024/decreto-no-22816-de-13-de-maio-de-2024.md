@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Tanque de Amortecimento Unidirecional - TAU 01<br> 			MUNICÍPIO: Jacobina - Bahia<br> 			LOCALIDADE: Fazenda Caldeirão</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>345.950,44</p> 			</td> 			<td> 			<p>8.743.285,93</p> 			</td> 			<td> 			<p>132º55"58"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>345.965,08</p> 			</td> 			<td> 			<p>8.743.272,31</p> 			</td> 			<td> 			<p>222º54"48"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>345.951,46</p> 			</td> 			<td> 			<p>8.743.257,66</p> 			</td> 			<td> 			<p>312º55"58"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>345.936,82</p> 			</td> 			<td> 			<p>8.743.271,28</p> 			</td> 			<td> 			<p>42º54"48"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 400,00m²<br> 			Perímetro: 80,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Tanque de Amortecimento Unidirecional - TAU 01<br>MUNICÍPIO: Jacobina - Bahia<br>LOCALIDADE: Fazenda Caldeirão</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>345.950,44</td><td>8.743.285,93</td><td>132º55"58"</td><td>20,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>345.965,08</td><td>8.743.272,31</td><td>222º54"48"</td><td>20,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>345.951,46</td><td>8.743.257,66</td><td>312º55"58"</td><td>20,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>345.936,82</td><td>8.743.271,28</td><td>42º54"48"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área: 400,00m²<br>Perímetro: 80,00m</td></tr>
+</table>

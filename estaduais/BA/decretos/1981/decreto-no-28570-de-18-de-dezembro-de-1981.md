@@ -32,7 +32,10 @@ UNIVERSIDADE DE FEIRA DE SANTANA
 
 REENQUADRAMENTO DE PROFESSORES
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>NOME</p> 			</td> 			<td> 			<p>SITUAÇÃO ATUAL</p> 			</td> 			<td> 			<p>CARGA HORÃRIA</p> 			</td> 			<td> 			<p>RETIFICAÇÃO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>JOSÉ LUIZ GOMES</p> 			</td> 			<td> 			<p>ASSISTENTE NÍVEL 04</p> 			</td> 			<td> 			<p>40</p> 			</td> 			<td> 			<p>TITULAR 01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RAQUEL MARIA PEPE</p> 			</td> 			<td> 			<p>ADJUNTO NÍVEL 02</p> 			</td> 			<td> 			<p>20</p> 			</td> 			<td> 			<p>TITULAR 01</p> 			</td> 		</tr> 	</tbody> </table>
+| NOME | SITUAÇÃO ATUAL | CARGA HORÃRIA | RETIFICAÇÃO |
+| --- | --- | --- | --- |
+| JOSÉ LUIZ GOMES | ASSISTENTE NÍVEL 04 | 40 | TITULAR 01 |
+| RAQUEL MARIA PEPE | ADJUNTO NÍVEL 02 | 20 | TITULAR 01 |
 
 ANTONIO CARLOS MAGALHÃES
 

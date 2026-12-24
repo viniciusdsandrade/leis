@@ -58,72 +58,599 @@ TABELA DE NÍVEIS SALARIAIS
 
 CONTRATADOS ANEXO I
 
-<table> 	<tbody> 		<tr> 			<td rowspan="2"> 			<p>GRUPO DE ESCOLARIDADE</p> 			</td> 			<td colspan="7"> 			<p>NÍVEIS SALARIAIS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>I</p> 			</td> 			<td> 			<p>II</p> 			</td> 			<td> 			<p>III</p> 			</td> 			<td> 			<p>IV</p> 			</td> 			<td> 			<p>V</p> 			</td> 			<td> 			<p>VI</p> 			</td> 			<td> 			<p>VII</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>GRUPO V - Funções de Nível Elementar ou 1º GRAU (4a. Serie)</p> 			</td> 			<td> 			<p>3.500,00</p> 			</td> 			<td> 			<p>3.780,00</p> 			</td> 			<td> 			<p>4.060,00</p> 			</td> 			<td> 			<p>4.340,00</p> 			</td> 			<td> 			<p>4.620,00</p> 			</td> 			<td> 			<p>4.900,00</p> 			</td> 			<td> 			<p>5.180,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>GRUPO IV - Funções de Nível Ginasial ou 1º GRAU (8a. Serie)</p> 			</td> 			<td> 			<p>4.914,00</p> 			</td> 			<td> 			<p>5.749,00</p> 			</td> 			<td> 			<p>6.584,00</p> 			</td> 			<td> 			<p>7.419,00</p> 			</td> 			<td> 			<p>8.254,00</p> 			</td> 			<td> 			<p>9.089,00</p> 			</td> 			<td> 			<p>9.924,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>GRUPO 111 - Funções Técnicas de Nível Médio ou 2º GRAU</p> 			</td> 			<td> 			<p>9.100,00</p> 			</td> 			<td> 			<p>10.696,00</p> 			</td> 			<td> 			<p>12.292,00</p> 			</td> 			<td> 			<p>13.888,00</p> 			</td> 			<td> 			<p>15.484,00</p> 			</td> 			<td> 			<p>17.080,00</p> 			</td> 			<td> 			<p>18.676,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>GRUPO 11 - Funções de Nível Técnico Científico s/ especialização</p> 			</td> 			<td> 			<p>23.240,00</p> 			</td> 			<td> 			<p>27.440,00</p> 			</td> 			<td> 			<p>31.640,00</p> 			</td> 			<td> 			<p>35.840,00</p> 			</td> 			<td> 			<p>40.040,00</p> 			</td> 			<td> 			<p>44.240,00</p> 			</td> 			<td> 			<p>48.440,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>GRUPO 1 - Funções de Nível Técnico Científico c/ especialização</p> 			</td> 			<td> 			<p>49.900,00</p> 			</td> 			<td> 			<p>51.640,00</p> 			</td> 			<td> 			<p>53.380,00</p> 			</td> 			<td> 			<p>55.120,00</p> 			</td> 			<td> 			<p>58.860,00</p> 			</td> 			<td> 			<p>58.600,00</p> 			</td> 			<td> 			<p>60.340,00</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td rowspan="2">GRUPO DE ESCOLARIDADE</td><td colspan="7">NÍVEIS SALARIAIS</td></tr>
+<tr><td>I</td><td>II</td><td>III</td><td>IV</td><td>V</td><td>VI</td><td>VII</td></tr>
+<tr><td>GRUPO V - Funções de Nível Elementar ou 1º GRAU (4a. Serie)</td><td>3.500,00</td><td>3.780,00</td><td>4.060,00</td><td>4.340,00</td><td>4.620,00</td><td>4.900,00</td><td>5.180,00</td></tr>
+<tr><td>GRUPO IV - Funções de Nível Ginasial ou 1º GRAU (8a. Serie)</td><td>4.914,00</td><td>5.749,00</td><td>6.584,00</td><td>7.419,00</td><td>8.254,00</td><td>9.089,00</td><td>9.924,00</td></tr>
+<tr><td>GRUPO 111 - Funções Técnicas de Nível Médio ou 2º GRAU</td><td>9.100,00</td><td>10.696,00</td><td>12.292,00</td><td>13.888,00</td><td>15.484,00</td><td>17.080,00</td><td>18.676,00</td></tr>
+<tr><td>GRUPO 11 - Funções de Nível Técnico Científico s/ especialização</td><td>23.240,00</td><td>27.440,00</td><td>31.640,00</td><td>35.840,00</td><td>40.040,00</td><td>44.240,00</td><td>48.440,00</td></tr>
+<tr><td>GRUPO 1 - Funções de Nível Técnico Científico c/ especialização</td><td>49.900,00</td><td>51.640,00</td><td>53.380,00</td><td>55.120,00</td><td>58.860,00</td><td>58.600,00</td><td>60.340,00</td></tr>
+</table>
 
 ## ANEXO II — GRUPO I - FUNÇÕES DE NÍVEL TÉCNICO CIENTÍFICO, COM ESPECIALIZAÇÃO
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>NOMENCLATURA</p> 			</td> 			<td> 			<p>CÓDIGO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ARQUITETO</p> 			</td> 			<td> 			<p>91001</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ASSISTENTE SOCIAL</p> 			</td> 			<td> 			<p>91002</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BACHAREL EM DIREITO</p> 			</td> 			<td> 			<p>91003</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BIBLIOTECÁRIO</p> 			</td> 			<td> 			<p>9100*</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BÍOLOGO</p> 			</td> 			<td> 			<p>91005</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CONTADOR</p> 			</td> 			<td> 			<p>91006</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ECONOMISTA</p> 			</td> 			<td> 			<p>91007</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ENFERMEIRO</p> 			</td> 			<td> 			<p>91008</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ENGENHEIRO AGRÔNOMO</p> 			</td> 			<td> 			<p>91009</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ENGENHEIRO ACRIMENSOR</p> 			</td> 			<td> 			<p>91010</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ENGENHEIRO CIVIL</p> 			</td> 			<td> 			<p>91011</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ENGENHEIRO ELETRICISTA</p> 			</td> 			<td> 			<p>91012</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ENGº DE MINAS E METALURGIA</p> 			</td> 			<td> 			<p>91013</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ESTATÍSTICO</p> 			</td> 			<td> 			<p>91014</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>FARMACÊUTICO</p> 			</td> 			<td> 			<p>91015</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>GEÓLOGO</p> 			</td> 			<td> 			<p>91016</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>JORNALISTA</p> 			</td> 			<td> 			<p>91017</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>NUTRICIONISTA</p> 			</td> 			<td> 			<p>91018</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ODONTÓLOGO</p> 			</td> 			<td> 			<p>91019</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PSICÓLOOO</p> 			</td> 			<td> 			<p>91020</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>QUÍMICO</p> 			</td> 			<td> 			<p>91021</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SOCIÓLOCO</p> 			</td> 			<td> 			<p>91022</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TÉCNICO DE ADMINISTRAÇÃO</p> 			</td> 			<td> 			<p>91023</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TÉCNICO DE NÍVEL SUPERIOR</p> 			</td> 			<td> 			<p>91024</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TÉCNICO EM REABILITAÇÃO</p> 			</td> 			<td> 			<p>91025</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>VETERINÁRIO</p> 			</td> 			<td> 			<p>91026</p> 			</td> 		</tr> 	</tbody> </table>
+| NOMENCLATURA | CÓDIGO |
+| --- | --- |
+| ARQUITETO | 91001 |
+| ASSISTENTE SOCIAL | 91002 |
+| BACHAREL EM DIREITO | 91003 |
+| BIBLIOTECÁRIO | 9100\* |
+| BÍOLOGO | 91005 |
+| CONTADOR | 91006 |
+| ECONOMISTA | 91007 |
+| ENFERMEIRO | 91008 |
+| ENGENHEIRO AGRÔNOMO | 91009 |
+| ENGENHEIRO ACRIMENSOR | 91010 |
+| ENGENHEIRO CIVIL | 91011 |
+| ENGENHEIRO ELETRICISTA | 91012 |
+| ENGº DE MINAS E METALURGIA | 91013 |
+| ESTATÍSTICO | 91014 |
+| FARMACÊUTICO | 91015 |
+| GEÓLOGO | 91016 |
+| JORNALISTA | 91017 |
+| NUTRICIONISTA | 91018 |
+| ODONTÓLOGO | 91019 |
+| PSICÓLOOO | 91020 |
+| QUÍMICO | 91021 |
+| SOCIÓLOCO | 91022 |
+| TÉCNICO DE ADMINISTRAÇÃO | 91023 |
+| TÉCNICO DE NÍVEL SUPERIOR | 91024 |
+| TÉCNICO EM REABILITAÇÃO | 91025 |
+| VETERINÁRIO | 91026 |
 
 GRUPO II - FUNÇÕES DE NÍVEL TÉCNICO CIENTÍFICO, SEM ESPECIALIZAÇÃO
 
-<table> 	<tbody> 		<tr> 			<td colspan="4"> 			<p>TABELA DE CORRESPONDÊNCIA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CÓDIGO ANTERIOR</p> 			</td> 			<td> 			<p>NOMENCLATURA ANTERIOR</p> 			</td> 			<td> 			<p>NOMENCLATURA ATUAL</p> 			</td> 			<td> 			<p>CÓDIGO ATUAL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9029</p> 			</td> 			<td> 			<p>Arquiteto</p> 			</td> 			<td> 			<p>ARQUITETO</p> 			</td> 			<td> 			<p>92001</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9039</p> 			</td> 			<td> 			<p>Assistente Social</p> 			</td> 			<td> 			<p>ASSISTENTE SOCIAL</p> 			</td> 			<td> 			<p>92002</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7009</p> 			</td> 			<td> 			<p>Bacharel</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>-</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9369</p> 			</td> 			<td> 			<p>Advogado</p> 			</td> 			<td> 			<p>BACHAREL EM DIREITO</p> 			</td> 			<td> 			<p>92003</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6379</p> 			</td> 			<td> 			<p>Assessor Jurídico</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>-</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4079</p> 			</td> 			<td> 			<p>Bibliotecário</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7839</p> 			</td> 			<td> 			<p>Téc. em Biblioteconomia</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>-</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4359</p> 			</td> 			<td> 			<p>Téc. em Documentação</p> 			</td> 			<td> 			<p>BIBLIOTECÁRIO</p> 			</td> 			<td> 			<p>92004</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2489</p> 			</td> 			<td> 			<p>Biblioteconomista</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9599</p> 			</td> 			<td> 			<p>Biólogo</p> 			</td> 			<td> 			<p>BIÓLOCO</p> 			</td> 			<td> 			<p>92005</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9539</p> 			</td> 			<td> 			<p>Biologista</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9079</p> 			</td> 			<td> 			<p>Contador</p> 			</td> 			<td> 			<p>CONTADOR</p> 			</td> 			<td> 			<p>92006</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1959</p> 			</td> 			<td> 			<p>Economista Doméstico</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9109</p>  			<p>9379</p> 			</td> 			<td> 			<p>Economista</p>  			<p>Assessor Econômico</p> 			</td> 			<td> 			<p>ECONOMISTA</p> 			</td> 			<td> 			<p>92007</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9100</p> 			</td> 			<td> 			<p>Economista</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9119</p> 			</td> 			<td> 			<p>Enfermeiro</p> 			</td> 			<td> 			<p>ENFERMEIRO</p> 			</td> 			<td> 			<p>92008</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9579</p> 			</td> 			<td> 			<p>Engenheiro Agrônomo</p> 			</td> 			<td> 			<p>ENGENHEIRO AGRÔNOMO</p> 			</td> 			<td> 			<p>92009</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9019</p> 			</td> 			<td> 			<p>Agrônomo</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9139</p> 			</td> 			<td> 			<p>Engenheiro Agrimensor</p> 			</td> 			<td> 			<p>ENGENHEIRO AGRIMENSOR</p> 			</td> 			<td> 			<p>92010</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9129</p> 			</td> 			<td> 			<p>Engenheiro</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9149</p> 			</td> 			<td> 			<p>Engenheiro Civil</p> 			</td> 			<td> 			<p>ENGENHEIRO CIVIL</p> 			</td> 			<td> 			<p>92011</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="4">TABELA DE CORRESPONDÊNCIA</td></tr>
+<tr><td>CÓDIGO ANTERIOR</td><td>NOMENCLATURA ANTERIOR</td><td>NOMENCLATURA ATUAL</td><td>CÓDIGO ATUAL</td></tr>
+<tr><td>9029</td><td>Arquiteto</td><td>ARQUITETO</td><td>92001</td></tr>
+<tr><td>9039</td><td>Assistente Social</td><td>ASSISTENTE SOCIAL</td><td>92002</td></tr>
+<tr><td>7009</td><td>Bacharel</td><td></td><td>-</td></tr>
+<tr><td>9369</td><td>Advogado</td><td>BACHAREL EM DIREITO</td><td>92003</td></tr>
+<tr><td>6379</td><td>Assessor Jurídico</td><td></td><td>-</td></tr>
+<tr><td>4079</td><td>Bibliotecário</td><td></td><td></td></tr>
+<tr><td>7839</td><td>Téc. em Biblioteconomia</td><td></td><td>-</td></tr>
+<tr><td>4359</td><td>Téc. em Documentação</td><td>BIBLIOTECÁRIO</td><td>92004</td></tr>
+<tr><td>2489</td><td>Biblioteconomista</td><td></td><td></td></tr>
+<tr><td>9599</td><td>Biólogo</td><td>BIÓLOCO</td><td>92005</td></tr>
+<tr><td>9539</td><td>Biologista</td><td></td><td></td></tr>
+<tr><td>9079</td><td>Contador</td><td>CONTADOR</td><td>92006</td></tr>
+<tr><td>1959</td><td>Economista Doméstico</td><td></td><td></td></tr>
+<tr><td>9109<br>9379</td><td>Economista<br>Assessor Econômico</td><td>ECONOMISTA</td><td>92007</td></tr>
+<tr><td>9100</td><td>Economista</td><td></td><td></td></tr>
+<tr><td>9119</td><td>Enfermeiro</td><td>ENFERMEIRO</td><td>92008</td></tr>
+<tr><td>9579</td><td>Engenheiro Agrônomo</td><td>ENGENHEIRO AGRÔNOMO</td><td>92009</td></tr>
+<tr><td>9019</td><td>Agrônomo</td><td></td><td></td></tr>
+<tr><td>9139</td><td>Engenheiro Agrimensor</td><td>ENGENHEIRO AGRIMENSOR</td><td>92010</td></tr>
+<tr><td>9129</td><td>Engenheiro</td><td></td><td></td></tr>
+<tr><td>9149</td><td>Engenheiro Civil</td><td>ENGENHEIRO CIVIL</td><td>92011</td></tr>
+</table>
 
 GRUPO II - FUNÇÕES DE NÍVEL TÉCNICO CIENTÍFICO, SEM ESPECIALIZAÇÃO
 
-<table> 	<tbody> 		<tr> 			<td colspan="4"> 			<p>TABELA DE CORRESPONDÊNCIAS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CÓDIGO</p>  			<p>ANTERIOR</p> 			</td> 			<td> 			<p>NOMENCLATURA ANTERIOR</p> 			</td> 			<td> 			<p>NOMENCLATURA ATUAL</p> 			</td> 			<td> 			<p>CÓDIGO</p>  			<p>ATUAL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>ENGENHEIRO EISTRICISTA</p> 			</td> 			<td> 			<p>92012</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>ENGODE MINAS E METALURGIA</p> 			</td> 			<td> 			<p>92013</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8219</p>  			<p>9210</p> 			</td> 			<td> 			<p>Estatístico</p>  			<p>Estatístico</p> 			</td> 			<td> 			<p>ESTATÍSTICO</p> 			</td> 			<td> 			<p>92014</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9229</p> 			</td> 			<td> 			<p>Farmacêutico</p> 			</td> 			<td> 			<p>FARMACÊUTICO</p> 			</td> 			<td> 			<p>92015</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9239</p> 			</td> 			<td> 			<p>Geólogo</p> 			</td> 			<td> 			<p>GEÓLOGO</p> 			</td> 			<td> 			<p>92016</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7589</p> 			</td> 			<td> 			<p>Téc. em Comunicação</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4249</p> 			</td> 			<td> 			<p>Redator</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4369</p> 			</td> 			<td> 			<p>Repórter</p> 			</td> 			<td> 			<p>JORNALISTA</p> 			</td> 			<td> 			<p>92017</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4389</p> 			</td> 			<td> 			<p>Jornalista</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4399</p> 			</td> 			<td> 			<p>Repórter Cinematográfico</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9289</p> 			</td> 			<td> 			<p>Nutricionista</p> 			</td> 			<td> 			<p>NUTRICIONISTA</p> 			</td> 			<td> 			<p>92016</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9099</p> 			</td> 			<td> 			<p>Dentista</p> 			</td> 			<td> 			<p>ODONTÓLOOO</p> 			</td> 			<td> 			<p>92019</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9469</p> 			</td> 			<td> 			<p>Psicotécnico</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9299</p> 			</td> 			<td> 			<p>Psicólogo</p> 			</td> 			<td> 			<p>PSICÓLOGO</p> 			</td> 			<td> 			<p>92020</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9299</p> 			</td> 			<td> 			<p>Psicologista</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9310</p> 			</td> 			<td> 			<p>Químico</p> 			</td> 			<td> 			<p>QUÍMICO</p> 			</td> 			<td> 			<p>92021</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9479</p> 			</td> 			<td> 			<p>Sociólogo</p> 			</td> 			<td> 			<p>SOCIÓLOGO</p> 			</td> 			<td> 			<p>92022</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1169</p> 			</td> 			<td> 			<p>Técnico de Adm.</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1160</p> 			</td> 			<td> 			<p>Técnico de Adm.</p> 			</td> 			<td> 			<p>TÉCNICO DE ADMINISTRAÇÃO</p> 			</td> 			<td> 			<p>92023</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1161</p> 			</td> 			<td> 			<p>Técnico de Adm.</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="4">TABELA DE CORRESPONDÊNCIAS</td></tr>
+<tr><td>CÓDIGO<br>ANTERIOR</td><td>NOMENCLATURA ANTERIOR</td><td>NOMENCLATURA ATUAL</td><td>CÓDIGO<br>ATUAL</td></tr>
+<tr><td></td><td>-</td><td>ENGENHEIRO EISTRICISTA</td><td>92012</td></tr>
+<tr><td></td><td>-</td><td>ENGODE MINAS E METALURGIA</td><td>92013</td></tr>
+<tr><td>8219<br>9210</td><td>Estatístico<br>Estatístico</td><td>ESTATÍSTICO</td><td>92014</td></tr>
+<tr><td>9229</td><td>Farmacêutico</td><td>FARMACÊUTICO</td><td>92015</td></tr>
+<tr><td>9239</td><td>Geólogo</td><td>GEÓLOGO</td><td>92016</td></tr>
+<tr><td>7589</td><td>Téc. em Comunicação</td><td></td><td></td></tr>
+<tr><td>4249</td><td>Redator</td><td></td><td></td></tr>
+<tr><td>4369</td><td>Repórter</td><td>JORNALISTA</td><td>92017</td></tr>
+<tr><td>4389</td><td>Jornalista</td><td></td><td></td></tr>
+<tr><td>4399</td><td>Repórter Cinematográfico</td><td></td><td></td></tr>
+<tr><td>9289</td><td>Nutricionista</td><td>NUTRICIONISTA</td><td>92016</td></tr>
+<tr><td>9099</td><td>Dentista</td><td>ODONTÓLOOO</td><td>92019</td></tr>
+<tr><td>9469</td><td>Psicotécnico</td><td></td><td></td></tr>
+<tr><td>9299</td><td>Psicólogo</td><td>PSICÓLOGO</td><td>92020</td></tr>
+<tr><td>9299</td><td>Psicologista</td><td></td><td></td></tr>
+<tr><td>9310</td><td>Químico</td><td>QUÍMICO</td><td>92021</td></tr>
+<tr><td>9479</td><td>Sociólogo</td><td>SOCIÓLOGO</td><td>92022</td></tr>
+<tr><td>1169</td><td>Técnico de Adm.</td><td></td><td></td></tr>
+<tr><td>1160</td><td>Técnico de Adm.</td><td>TÉCNICO DE ADMINISTRAÇÃO</td><td>92023</td></tr>
+<tr><td>1161</td><td>Técnico de Adm.</td><td></td><td></td></tr>
+</table>
 
 GRUPO II - FUNÇÕES DE NÍVEL TÉCNICO CIENTÍFICO, SEM ESPECIALIZAÇÃO
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>TABELA DE CORRESPONDÊNCIA</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CÓDIGO</p>  			<p>ANTERIOR</p> 			</td> 			<td> 			<p>NOMENCLATURA ANTERIOR</p> 			</td> 			<td> 			<p>NOMENCLATURA ATUAL</p> 			</td> 			<td> 			<p>CÓDIGO</p>  			<p>ATUAL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4120</p> 			</td> 			<td> 			<p>Museologista</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1449</p> 			</td> 			<td> 			<p>Administrador de Projetos</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1989</p> 			</td> 			<td> 			<p>Museólogo</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7779</p> 			</td> 			<td> 			<p>Pesquisador de Historia</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7789</p> 			</td> 			<td> 			<p>Pesquisador de Museu</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1969</p> 			</td> 			<td> 			<p>Engenheiro de Segurança</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5723</p> 			</td> 			<td> 			<p>Analista Contábil</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7729</p> 			</td> 			<td> 			<p>Engenheiro de Telecomunicações</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1459</p> 			</td> 			<td> 			<p>Assessor</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9599</p> 			</td> 			<td> 			<p>Engenheiro Eletrônico</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9009</p> 			</td> 			<td> 			<p>Assessor de Educação</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9519</p> 			</td> 			<td> 			<p>Técnico em Planejamento</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9169</p> 			</td> 			<td> 			<p>Engenheiro Mecânico</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9179</p> 			</td> 			<td> 			<p>Engenheiro Metalúrgico</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9209</p> 			</td> 			<td> 			<p>Engenheiro Químico</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9389</p> 			</td> 			<td> 			<p>Assessor Técnico</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4681</p> 			</td> 			<td> 			<p>Téc. em Educação</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9499</p> 			</td> 			<td> 			<p>Assistente Técnico</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6329</p> 			</td> 			<td> 			<p>Auditor</p> 			</td> 			<td> 			<p>TÉCNICO DE NÍVEL SUPERIOR</p> 			</td> 			<td> 			<p>92024</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6210</p> 			</td> 			<td> 			<p>Auditor</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6210</p> 			</td> 			<td> 			<p>Auditor Substituto</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9509</p> 			</td> 			<td> 			<p>Técnico em Empresas</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9409</p> 			</td> 			<td> 			<p>Bioquímico</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1539</p> 			</td> 			<td> 			<p>Coordenador</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8979</p> 			</td> 			<td> 			<p>Geografo</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1999</p> 			</td> 			<td> 			<p>Pedagoga</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7849</p> 			</td> 			<td> 			<p>Téc. em Currículos e Programas</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9529</p> 			</td> 			<td> 			<p>Téc. de Computação Eletrônica</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1599</p> 			</td> 			<td> 			<p>Téc. Nível Superior</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9569</p> 			</td> 			<td> 			<p>Téc. em Desenvolvimento Econom.</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8289</p> 			</td> 			<td> 			<p>Téc. em Edificações</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9489</p> 			</td> 			<td> 			<p>Téc. Especializado</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6439</p> 			</td> 			<td> 			<p>Técnico N.U. A</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6449</p> 			</td> 			<td> 			<p>Técnico N.U. B</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9589</p> 			</td> 			<td> 			<p>Téc. em Processamento de Dados</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9609</p> 			</td> 			<td> 			<p>Téc. em Recursos Humanos</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1409</p> 			</td> 			<td> 			<p>Téc. em Rel. Públicas</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">TABELA DE CORRESPONDÊNCIA</td><td></td></tr>
+<tr><td>CÓDIGO<br>ANTERIOR</td><td>NOMENCLATURA ANTERIOR</td><td>NOMENCLATURA ATUAL</td><td>CÓDIGO<br>ATUAL</td></tr>
+<tr><td>4120</td><td>Museologista</td><td></td><td></td></tr>
+<tr><td>1449</td><td>Administrador de Projetos</td><td></td><td></td></tr>
+<tr><td>1989</td><td>Museólogo</td><td></td><td></td></tr>
+<tr><td>7779</td><td>Pesquisador de Historia</td><td></td><td></td></tr>
+<tr><td>7789</td><td>Pesquisador de Museu</td><td></td><td></td></tr>
+<tr><td>1969</td><td>Engenheiro de Segurança</td><td></td><td></td></tr>
+<tr><td>5723</td><td>Analista Contábil</td><td></td><td></td></tr>
+<tr><td>7729</td><td>Engenheiro de Telecomunicações</td><td></td><td></td></tr>
+<tr><td>1459</td><td>Assessor</td><td></td><td></td></tr>
+<tr><td>9599</td><td>Engenheiro Eletrônico</td><td></td><td></td></tr>
+<tr><td>9009</td><td>Assessor de Educação</td><td></td><td></td></tr>
+<tr><td>9519</td><td>Técnico em Planejamento</td><td></td><td></td></tr>
+<tr><td>9169</td><td>Engenheiro Mecânico</td><td></td><td></td></tr>
+<tr><td>9179</td><td>Engenheiro Metalúrgico</td><td></td><td></td></tr>
+<tr><td>9209</td><td>Engenheiro Químico</td><td></td><td></td></tr>
+<tr><td>9389</td><td>Assessor Técnico</td><td></td><td></td></tr>
+<tr><td>4681</td><td>Téc. em Educação</td><td></td><td></td></tr>
+<tr><td>9499</td><td>Assistente Técnico</td><td></td><td></td></tr>
+<tr><td>6329</td><td>Auditor</td><td>TÉCNICO DE NÍVEL SUPERIOR</td><td>92024</td></tr>
+<tr><td>6210</td><td>Auditor</td><td></td><td></td></tr>
+<tr><td>6210</td><td>Auditor Substituto</td><td></td><td></td></tr>
+<tr><td>9509</td><td>Técnico em Empresas</td><td></td><td></td></tr>
+<tr><td>9409</td><td>Bioquímico</td><td></td><td></td></tr>
+<tr><td>1539</td><td>Coordenador</td><td></td><td></td></tr>
+<tr><td>8979</td><td>Geografo</td><td></td><td></td></tr>
+<tr><td>1999</td><td>Pedagoga</td><td></td><td></td></tr>
+<tr><td>7849</td><td>Téc. em Currículos e Programas</td><td></td><td></td></tr>
+<tr><td>9529</td><td>Téc. de Computação Eletrônica</td><td></td><td></td></tr>
+<tr><td>1599</td><td>Téc. Nível Superior</td><td></td><td></td></tr>
+<tr><td>9569</td><td>Téc. em Desenvolvimento Econom.</td><td></td><td></td></tr>
+<tr><td>8289</td><td>Téc. em Edificações</td><td></td><td></td></tr>
+<tr><td>9489</td><td>Téc. Especializado</td><td></td><td></td></tr>
+<tr><td>6439</td><td>Técnico N.U. A</td><td></td><td></td></tr>
+<tr><td>6449</td><td>Técnico N.U. B</td><td></td><td></td></tr>
+<tr><td>9589</td><td>Téc. em Processamento de Dados</td><td></td><td></td></tr>
+<tr><td>9609</td><td>Téc. em Recursos Humanos</td><td></td><td></td></tr>
+<tr><td>1409</td><td>Téc. em Rel. Públicas</td><td></td><td></td></tr>
+</table>
 
 GRUPO II - FUNÇÕES DE NÍVEL TÉCNICO CIENTÍFICO, SEM ESPECIALIZAÇÃO
 
-<table> 	<tbody> 		<tr> 			<td colspan="4"> 			<p>TABELA DE CORRESPONDÊNCIA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CÓDIGO</p>  			<p>ANTERIOR</p> 			</td> 			<td> 			<p>NOMENCLATURA ANTERIOR</p> 			</td> 			<td> 			<p>NOMENCLATURA ATUAL</p> 			</td> 			<td> 			<p>CÓDIGO</p>  			<p>ATUAL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7889</p> 			</td> 			<td> 			<p>Téc. em Restauração de Museus</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8419</p> 			</td> 			<td> 			<p>Praxiterapeuta</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7419</p> 			</td> 			<td> 			<p>Criminologista</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1879</p> 			</td> 			<td> 			<p>Teatrólogo</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7819</p> 			</td> 			<td> 			<p>Téc. em Anatomia</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7190</p> 			</td> 			<td> 			<p>Perito Criminal</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8579</p> 			</td> 			<td> 			<p>Pesquisador</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4119</p> 			</td> 			<td> 			<p>Educadora de Saúde Publica</p> 			</td> 			<td> 			<p>TÉCNICO DE NÍVEL SUPERIOR</p> 			</td> 			<td> 			<p>92024</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1389</p> 			</td> 			<td> 			<p>Supervisor</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9619</p> 			</td> 			<td> 			<p>Téc. em Desenvolvimento Social</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4160</p> 			</td> 			<td> 			<p>Orientador Educacional</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4169</p> 			</td> 			<td> 			<p>Orientador Educacional</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9349</p> 			</td> 			<td> 			<p>Zootecnista</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7829</p> 			</td> 			<td> 			<p>Téc. em Análise, Documentação e Public.</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7879</p> 			</td> 			<td> 			<p>Téc. em Pesquisa Educacional</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9279</p> 			</td> 			<td> 			<p>Fisioterapeuta</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7979</p> 			</td> 			<td> 			<p>Terapeuta Ocupacional</p> 			</td> 			<td> 			<p>TÉCNICO EM REABILITAÇÃO</p> 			</td> 			<td> 			<p>92025</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9339</p> 			</td> 			<td> 			<p>Veterinário</p> 			</td> 			<td> 			<p>VETERINÁRIO</p> 			</td> 			<td> 			<p>92026</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="4">TABELA DE CORRESPONDÊNCIA</td></tr>
+<tr><td>CÓDIGO<br>ANTERIOR</td><td>NOMENCLATURA ANTERIOR</td><td>NOMENCLATURA ATUAL</td><td>CÓDIGO<br>ATUAL</td></tr>
+<tr><td>7889</td><td>Téc. em Restauração de Museus</td><td></td><td></td></tr>
+<tr><td>8419</td><td>Praxiterapeuta</td><td></td><td></td></tr>
+<tr><td>7419</td><td>Criminologista</td><td></td><td></td></tr>
+<tr><td>1879</td><td>Teatrólogo</td><td></td><td></td></tr>
+<tr><td>7819</td><td>Téc. em Anatomia</td><td></td><td></td></tr>
+<tr><td>7190</td><td>Perito Criminal</td><td></td><td></td></tr>
+<tr><td>8579</td><td>Pesquisador</td><td></td><td></td></tr>
+<tr><td>4119</td><td>Educadora de Saúde Publica</td><td>TÉCNICO DE NÍVEL SUPERIOR</td><td>92024</td></tr>
+<tr><td>1389</td><td>Supervisor</td><td></td><td></td></tr>
+<tr><td>9619</td><td>Téc. em Desenvolvimento Social</td><td></td><td></td></tr>
+<tr><td>4160</td><td>Orientador Educacional</td><td></td><td></td></tr>
+<tr><td>4169</td><td>Orientador Educacional</td><td></td><td></td></tr>
+<tr><td>9349</td><td>Zootecnista</td><td></td><td></td></tr>
+<tr><td>7829</td><td>Téc. em Análise, Documentação e Public.</td><td></td><td></td></tr>
+<tr><td>7879</td><td>Téc. em Pesquisa Educacional</td><td></td><td></td></tr>
+<tr><td>9279</td><td>Fisioterapeuta</td><td></td><td></td></tr>
+<tr><td>7979</td><td>Terapeuta Ocupacional</td><td>TÉCNICO EM REABILITAÇÃO</td><td>92025</td></tr>
+<tr><td>9339</td><td>Veterinário</td><td>VETERINÁRIO</td><td>92026</td></tr>
+</table>
 
 GRUPO III - FUNÇÕES TÉCNICAS DE NÍVEL MÉDIO OU 2º GRAU
 
-<table> 	<tbody> 		<tr> 			<td colspan="4"> 			<p>TABELA DE CORRESPONDÊNCIA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CÓDIGO ANTERIOR</p> 			</td> 			<td> 			<p>NOMENCLATURA ANTERIOR</p> 			</td> 			<td> 			<p>NOMENCLATURA ATUAL</p> 			</td> 			<td> 			<p>CÓDIGO ATUAL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1769</p> 			</td> 			<td> 			<p>Administrador de Maternidade</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1649</p> 			</td> 			<td> 			<p>Administrador de Prédios</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6459</p> 			</td> 			<td> 			<p>Administrador de Sedes</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1049</p> 			</td> 			<td> 			<p>Almoxarife</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1042</p> 			</td> 			<td> 			<p>Almoxarife B</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1569</p> 			</td> 			<td> 			<p>Agente Administrativo</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1199</p> 			</td> 			<td> 			<p>Tesoureiro</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2679</p> 			</td> 			<td> 			<p>Tesoureiro Auxiliar</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1069</p> 			</td> 			<td> 			<p>Assistente de Adm.</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1060</p> 			</td> 			<td> 			<p>Assistente de Adm.</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6469</p> 			</td> 			<td> 			<p>Assistente Administrativo</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9490</p> 			</td> 			<td> 			<p>Assistente Técnico</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8519</p> 			</td> 			<td> 			<p>Entrevistador</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9380</p> 			</td> 			<td> 			<p>Assessor Téc.</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1929</p> 			</td> 			<td> 			<p>Auxiliar Contábil</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8049</p> 			</td> 			<td> 			<p>Auxiliar de Contabilidade</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4089</p> 			</td> 			<td> 			<p>Conservador de Museu</p> 			</td> 			<td> 			<p>AGENTE ADMINISTRATIVO</p> 			</td> 			<td> 			<p>93001</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1101</p> 			</td> 			<td> 			<p>Escriturário A</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1109</p> 			</td> 			<td> 			<p>Escriturário</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8709</p> 			</td> 			<td> 			<p>Guia de Turismo</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1149</p> 			</td> 			<td> 			<p>Oficial Administrativo</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1102</p> 			</td> 			<td> 			<p>Escriturário B</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4279</p> 			</td> 			<td> 			<p>Revisor</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7389</p> 			</td> 			<td> 			<p>Auxiliar de Perícia Técnica</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1379</p> 			</td> 			<td> 			<p>Secretária Executiva</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7439</p> 			</td> 			<td> 			<p>Auxiliar de Perito Criminal</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1369</p> 			</td> 			<td> 			<p>Secretário de Colégio</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4039</p> 			</td> 			<td> 			<p>Arquivista</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2729</p> 			</td> 			<td> 			<p>Secretário de Ginásio</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4019</p> 			</td> 			<td> 			<p>Adjunto de Secretário</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1849</p> 			</td> 			<td> 			<p>Superintendente</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8499</p> 			</td> 			<td> 			<p>Auxiliar Téc.</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7609</p> 			</td> 			<td> 			<p>Fiscal do FUNRESPOL</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1399</p> 			</td> 			<td> 			<p>Taquígrafo</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7479</p> 			</td> 			<td> 			<p>Aplicador de Testes</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7989</p> 			</td> 			<td> 			<p>Orientador Técnico</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1369</p> 			</td> 			<td> 			<p>Secretária</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="4">TABELA DE CORRESPONDÊNCIA</td></tr>
+<tr><td>CÓDIGO ANTERIOR</td><td>NOMENCLATURA ANTERIOR</td><td>NOMENCLATURA ATUAL</td><td>CÓDIGO ATUAL</td></tr>
+<tr><td>1769</td><td>Administrador de Maternidade</td><td></td><td></td></tr>
+<tr><td>1649</td><td>Administrador de Prédios</td><td></td><td></td></tr>
+<tr><td>6459</td><td>Administrador de Sedes</td><td></td><td></td></tr>
+<tr><td>1049</td><td>Almoxarife</td><td></td><td></td></tr>
+<tr><td>1042</td><td>Almoxarife B</td><td></td><td></td></tr>
+<tr><td>1569</td><td>Agente Administrativo</td><td></td><td></td></tr>
+<tr><td>1199</td><td>Tesoureiro</td><td></td><td></td></tr>
+<tr><td>2679</td><td>Tesoureiro Auxiliar</td><td></td><td></td></tr>
+<tr><td>1069</td><td>Assistente de Adm.</td><td></td><td></td></tr>
+<tr><td>1060</td><td>Assistente de Adm.</td><td></td><td></td></tr>
+<tr><td>6469</td><td>Assistente Administrativo</td><td></td><td></td></tr>
+<tr><td>9490</td><td>Assistente Técnico</td><td></td><td></td></tr>
+<tr><td>8519</td><td>Entrevistador</td><td></td><td></td></tr>
+<tr><td>9380</td><td>Assessor Téc.</td><td></td><td></td></tr>
+<tr><td>1929</td><td>Auxiliar Contábil</td><td></td><td></td></tr>
+<tr><td>8049</td><td>Auxiliar de Contabilidade</td><td></td><td></td></tr>
+<tr><td>4089</td><td>Conservador de Museu</td><td>AGENTE ADMINISTRATIVO</td><td>93001</td></tr>
+<tr><td>1101</td><td>Escriturário A</td><td></td><td></td></tr>
+<tr><td>1109</td><td>Escriturário</td><td></td><td></td></tr>
+<tr><td>8709</td><td>Guia de Turismo</td><td></td><td></td></tr>
+<tr><td>1149</td><td>Oficial Administrativo</td><td></td><td></td></tr>
+<tr><td>1102</td><td>Escriturário B</td><td></td><td></td></tr>
+<tr><td>4279</td><td>Revisor</td><td></td><td></td></tr>
+<tr><td>7389</td><td>Auxiliar de Perícia Técnica</td><td></td><td></td></tr>
+<tr><td>1379</td><td>Secretária Executiva</td><td></td><td></td></tr>
+<tr><td>7439</td><td>Auxiliar de Perito Criminal</td><td></td><td></td></tr>
+<tr><td>1369</td><td>Secretário de Colégio</td><td></td><td></td></tr>
+<tr><td>4039</td><td>Arquivista</td><td></td><td></td></tr>
+<tr><td>2729</td><td>Secretário de Ginásio</td><td></td><td></td></tr>
+<tr><td>4019</td><td>Adjunto de Secretário</td><td></td><td></td></tr>
+<tr><td>1849</td><td>Superintendente</td><td></td><td></td></tr>
+<tr><td>8499</td><td>Auxiliar Téc.</td><td></td><td></td></tr>
+<tr><td>7609</td><td>Fiscal do FUNRESPOL</td><td></td><td></td></tr>
+<tr><td>1399</td><td>Taquígrafo</td><td></td><td></td></tr>
+<tr><td>7479</td><td>Aplicador de Testes</td><td></td><td></td></tr>
+<tr><td>7989</td><td>Orientador Técnico</td><td></td><td></td></tr>
+<tr><td>1369</td><td>Secretária</td><td></td><td></td></tr>
+</table>
 
 GRUPO III - FUNÇÕES TÉCNICAS DE NÍVEL MÉDIO OU 2º GRAU
 
-<table> 	<tbody> 		<tr> 			<td colspan="4"> 			<p>TABELA DE CORRESPONDÊNCIA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CÓDIGO ANTERIOR</p> 			</td> 			<td> 			<p>NOMENCLATURA ANTERIOR</p> 			</td> 			<td> 			<p>NOMENCLATURA ATUAL</p> 			</td> 			<td> 			<p>CÓDIGO ATUAL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1889</p> 			</td> 			<td> 			<p>Supervisor de Segurança</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1179</p> 			</td> 			<td> 			<p>Técnico em Orçamento</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8079</p> 			</td> 			<td> 			<p>Auxiliar de Estatística</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7739</p> 			</td> 			<td> 			<p>Fiscal de Prédios</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7409</p> 			</td> 			<td> 			<p>Auxiliar de Criminologia</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1050</p> 			</td> 			<td> 			<p>Assistente</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8509</p> 			</td> 			<td> 			<p>Auxiliar Técnico de Pesquisa</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5755</p> 			</td> 			<td> 			<p>Agente Administrativo I</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5754</p> 			</td> 			<td> 			<p>Agente Administrativo II</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5753</p> 			</td> 			<td> 			<p>Agente Administrativo III</p> 			</td> 			<td> 			<p>AGENTE ADMINISTRATIVO</p> 			</td> 			<td> 			<p>93001</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5752</p> 			</td> 			<td> 			<p>Agente Administrativo IV</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5751</p> 			</td> 			<td> 			<p>Agente Administrativo V</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1610</p> 			</td> 			<td> 			<p>Agente Especial</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4031</p> 			</td> 			<td> 			<p>Arquivista A</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4033</p> 			</td> 			<td> 			<p>Arquivista C</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1659</p> 			</td> 			<td> 			<p>Tradutor Interprete</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1021</p> 			</td> 			<td> 			<p>Agente Fiscal</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1419</p> 			</td> 			<td> 			<p>Tradutor de Texto</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4049</p> 			</td> 			<td> 			<p>Arquivologista</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1119</p> 			</td> 			<td> 			<p>Estenodatilógrafo</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8329</p> 			</td> 			<td> 			<p>Técnico Rural</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8749</p> 			</td> 			<td> 			<p>Técnico Agrícola</p> 			</td> 			<td> 			<p>AGENTE DE ATIV. ACRO-PEC.</p> 			</td> 			<td> 			<p>93002</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8019</p> 			</td> 			<td> 			<p>Agente Social</p> 			</td> 			<td> 			<p>AGENTE DE COLOCAÇÃO</p> 			</td> 			<td> 			<p>93003</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8179</p> 			</td> 			<td> 			<p>Repórter Fotográfico</p> 			</td> 			<td rowspan="5"> 			<p>AGENTE DE CINEFOTOGRAFIA E MICROFILMAGEM</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4699</p> 			</td> 			<td> 			<p>Operador de Equipamento Cinematográfico</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4619</p> 			</td> 			<td> 			<p>Cinegrafista</p> 			</td> 			<td rowspan="2"> 			<p>93004</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8169</p> 			</td> 			<td> 			<p>Fotógrafo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4690</p> 			</td> 			<td> 			<p>Operador Cinematográfico</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5419</p> 			</td> 			<td> 			<p>Telepista</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1339</p> 			</td> 			<td> 			<p>Mecanógrafo</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1330</p> 			</td> 			<td> 			<p>Mecanógrafo</p> 			</td> 			<td rowspan="3"> 			<p>AGENTE DE MECANIZAÇÃO DE<br> 			APOIO</p> 			</td> 			<td rowspan="3"> 			<p>93005</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7539</p> 			</td> 			<td> 			<p>Téc. em Manutenção de Maquinas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8819</p> 			</td> 			<td> 			<p>Téc. em Maquinas Contábeis</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1519</p> 			</td> 			<td> 			<p>Téc. em Mecanografia</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7529</p> 			</td> 			<td> 			<p>Operador de Maquinas</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="4">TABELA DE CORRESPONDÊNCIA</td></tr>
+<tr><td>CÓDIGO ANTERIOR</td><td>NOMENCLATURA ANTERIOR</td><td>NOMENCLATURA ATUAL</td><td>CÓDIGO ATUAL</td></tr>
+<tr><td>1889</td><td>Supervisor de Segurança</td><td></td><td></td></tr>
+<tr><td>1179</td><td>Técnico em Orçamento</td><td></td><td></td></tr>
+<tr><td>8079</td><td>Auxiliar de Estatística</td><td></td><td></td></tr>
+<tr><td>7739</td><td>Fiscal de Prédios</td><td></td><td></td></tr>
+<tr><td>7409</td><td>Auxiliar de Criminologia</td><td></td><td></td></tr>
+<tr><td>1050</td><td>Assistente</td><td></td><td></td></tr>
+<tr><td>8509</td><td>Auxiliar Técnico de Pesquisa</td><td></td><td></td></tr>
+<tr><td>5755</td><td>Agente Administrativo I</td><td></td><td></td></tr>
+<tr><td>5754</td><td>Agente Administrativo II</td><td></td><td></td></tr>
+<tr><td>5753</td><td>Agente Administrativo III</td><td>AGENTE ADMINISTRATIVO</td><td>93001</td></tr>
+<tr><td>5752</td><td>Agente Administrativo IV</td><td></td><td></td></tr>
+<tr><td>5751</td><td>Agente Administrativo V</td><td></td><td></td></tr>
+<tr><td>1610</td><td>Agente Especial</td><td></td><td></td></tr>
+<tr><td>4031</td><td>Arquivista A</td><td></td><td></td></tr>
+<tr><td>4033</td><td>Arquivista C</td><td></td><td></td></tr>
+<tr><td>1659</td><td>Tradutor Interprete</td><td></td><td></td></tr>
+<tr><td>1021</td><td>Agente Fiscal</td><td></td><td></td></tr>
+<tr><td>1419</td><td>Tradutor de Texto</td><td></td><td></td></tr>
+<tr><td>4049</td><td>Arquivologista</td><td></td><td></td></tr>
+<tr><td>1119</td><td>Estenodatilógrafo</td><td></td><td></td></tr>
+<tr><td>8329</td><td>Técnico Rural</td><td></td><td></td></tr>
+<tr><td>8749</td><td>Técnico Agrícola</td><td>AGENTE DE ATIV. ACRO-PEC.</td><td>93002</td></tr>
+<tr><td>8019</td><td>Agente Social</td><td>AGENTE DE COLOCAÇÃO</td><td>93003</td></tr>
+<tr><td>8179</td><td>Repórter Fotográfico</td><td rowspan="5">AGENTE DE CINEFOTOGRAFIA E MICROFILMAGEM</td><td></td></tr>
+<tr><td>4699</td><td>Operador de Equipamento Cinematográfico</td><td></td></tr>
+<tr><td>4619</td><td>Cinegrafista</td><td rowspan="2">93004</td></tr>
+<tr><td>8169</td><td>Fotógrafo</td></tr>
+<tr><td>4690</td><td>Operador Cinematográfico</td><td></td></tr>
+<tr><td>5419</td><td>Telepista</td><td></td><td></td></tr>
+<tr><td>1339</td><td>Mecanógrafo</td><td></td><td></td></tr>
+<tr><td>1330</td><td>Mecanógrafo</td><td rowspan="3">AGENTE DE MECANIZAÇÃO DE<br>APOIO</td><td rowspan="3">93005</td></tr>
+<tr><td>7539</td><td>Téc. em Manutenção de Maquinas</td></tr>
+<tr><td>8819</td><td>Téc. em Maquinas Contábeis</td></tr>
+<tr><td>1519</td><td>Téc. em Mecanografia</td><td></td><td></td></tr>
+<tr><td>7529</td><td>Operador de Maquinas</td><td></td><td></td></tr>
+</table>
 
 GRUPO III - FUNÇÕES TÉCNICAS DE NÍVEL MEDIO OU 2º GRAU
 
-<table> 	<tbody> 		<tr> 			<td colspan="4"> 			<p>TABELA DE CORRESPONDÊNCIA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CÓDIGO ANT.</p> 			</td> 			<td> 			<p>NOMENCLATURA ANTERIOR</p> 			</td> 			<td> 			<p>NOMENCLATURA ATUAL</p> 			</td> 			<td> 			<p>CÓDIGO ATUAL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1359</p> 			</td> 			<td> 			<p>Operador de Maquinas IBM</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1349</p> 			</td> 			<td> 			<p>Operador de Processamento de Dados</p> 			</td> 			<td> 			<p>AGENTE BE MECANIZAÇÃO DE APOIO</p> 			</td> 			<td> 			<p>93005</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1509</p> 			</td> 			<td> 			<p>Perfurador de Cartões</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8109</p> 			</td> 			<td> 			<p>Auxiliar de Topógrafo</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8389</p> 			</td> 			<td> 			<p>Seccionista</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8069</p> 			</td> 			<td> 			<p>Auxiliar de Engenheiro</p> 			</td> 			<td rowspan="3"> 			<p>AGENTE DE SERVIÇOS DE ENGENHARIA</p> 			</td> 			<td rowspan="3"> 			<p>93006</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8339</p> 			</td> 			<td> 			<p>Topografo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8999</p> 			</td> 			<td> 			<p>Auxiliar de Geólogo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8669</p> 			</td> 			<td> 			<p>Nivelador</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8349</p> 			</td> 			<td> 			<p>Visitadora de Puericultura</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5039</p> 			</td> 			<td> 			<p>Guarda Sanitário</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8359</p> 			</td> 			<td> 			<p>Visitadora Sanitária</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8259</p> 			</td> 			<td> 			<p>Pratico de Farmácia</p> 			</td> 			<td> 			<p>AGENTE DE SERVIÇOS DE SAÚDE</p> 			</td> 			<td> 			<p>93007</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1789</p> 			</td> 			<td> 			<p>Aux. Téc. de Nutrição e Dietética</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8509</p> 			</td> 			<td> 			<p>Aux. Téc. de Nutrição e Dietética</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9449</p> 			</td> 			<td> 			<p>Fitopatologista</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7859</p> 			</td> 			<td> 			<p>Téc. em Eletricidade Básica</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4589</p> 			</td> 			<td> 			<p>Eletrotécnico</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8929</p> 			</td> 			<td> 			<p>Radiotelegrafista</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3041</p> 			</td> 			<td> 			<p>Radiotelegrafista A</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3029</p> 			</td> 			<td> 			<p>Radiotécnico</p> 			</td> 			<td rowspan="3"> 			<p>AGENTE DE TELECOMUNICAÇÕES B<br> 			ELETRICIDADE</p> 			</td> 			<td rowspan="3"> 			<p>93008</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3042</p> 			</td> 			<td> 			<p>Radiotelegrafista B</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8609</p> 			</td> 			<td> 			<p>Técnico em TV</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8859</p> 			</td> 			<td> 			<p>Radio Operador</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7769</p> 			</td> 			<td> 			<p>Operador de VHF</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8569</p> 			</td> 			<td> 			<p>Eletrotécnico Mecanógrafo</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7689</p> 			</td> 			<td> 			<p>Auxiliar de Medico</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8059</p> 			</td> 			<td> 			<p>Auxiliar de Enfermagem</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9439</p> 			</td> 			<td> 			<p>Encarregado de Serviço Médico</p> 			</td> 			<td rowspan="2"> 			<p>AUXILIAR DE ENFERMAGEM</p> 			</td> 			<td rowspan="2"> 			<p>93009</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8039</p> 			</td> 			<td> 			<p>Atendente de Enfermagem</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8839</p> 			</td> 			<td> 			<p>Auxiliar de Enfermeiro</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8789</p> 			</td> 			<td> 			<p>Auxiliar Téc. de Enfermagem</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="4">TABELA DE CORRESPONDÊNCIA</td></tr>
+<tr><td>CÓDIGO ANT.</td><td>NOMENCLATURA ANTERIOR</td><td>NOMENCLATURA ATUAL</td><td>CÓDIGO ATUAL</td></tr>
+<tr><td>1359</td><td>Operador de Maquinas IBM</td><td></td><td></td></tr>
+<tr><td>1349</td><td>Operador de Processamento de Dados</td><td>AGENTE BE MECANIZAÇÃO DE APOIO</td><td>93005</td></tr>
+<tr><td>1509</td><td>Perfurador de Cartões</td><td></td><td></td></tr>
+<tr><td>8109</td><td>Auxiliar de Topógrafo</td><td></td><td></td></tr>
+<tr><td>8389</td><td>Seccionista</td><td></td><td></td></tr>
+<tr><td>8069</td><td>Auxiliar de Engenheiro</td><td rowspan="3">AGENTE DE SERVIÇOS DE ENGENHARIA</td><td rowspan="3">93006</td></tr>
+<tr><td>8339</td><td>Topografo</td></tr>
+<tr><td>8999</td><td>Auxiliar de Geólogo</td></tr>
+<tr><td>8669</td><td>Nivelador</td><td></td><td></td></tr>
+<tr><td>8349</td><td>Visitadora de Puericultura</td><td></td><td></td></tr>
+<tr><td>5039</td><td>Guarda Sanitário</td><td></td><td></td></tr>
+<tr><td>8359</td><td>Visitadora Sanitária</td><td></td><td></td></tr>
+<tr><td>8259</td><td>Pratico de Farmácia</td><td>AGENTE DE SERVIÇOS DE SAÚDE</td><td>93007</td></tr>
+<tr><td>1789</td><td>Aux. Téc. de Nutrição e Dietética</td><td></td><td></td></tr>
+<tr><td>8509</td><td>Aux. Téc. de Nutrição e Dietética</td><td></td><td></td></tr>
+<tr><td>9449</td><td>Fitopatologista</td><td></td><td></td></tr>
+<tr><td>7859</td><td>Téc. em Eletricidade Básica</td><td></td><td></td></tr>
+<tr><td>4589</td><td>Eletrotécnico</td><td></td><td></td></tr>
+<tr><td>8929</td><td>Radiotelegrafista</td><td></td><td></td></tr>
+<tr><td>3041</td><td>Radiotelegrafista A</td><td></td><td></td></tr>
+<tr><td>3029</td><td>Radiotécnico</td><td rowspan="3">AGENTE DE TELECOMUNICAÇÕES B<br>ELETRICIDADE</td><td rowspan="3">93008</td></tr>
+<tr><td>3042</td><td>Radiotelegrafista B</td></tr>
+<tr><td>8609</td><td>Técnico em TV</td></tr>
+<tr><td>8859</td><td>Radio Operador</td><td></td><td></td></tr>
+<tr><td>7769</td><td>Operador de VHF</td><td></td><td></td></tr>
+<tr><td>8569</td><td>Eletrotécnico Mecanógrafo</td><td></td><td></td></tr>
+<tr><td>7689</td><td>Auxiliar de Medico</td><td></td><td></td></tr>
+<tr><td>8059</td><td>Auxiliar de Enfermagem</td><td></td><td></td></tr>
+<tr><td>9439</td><td>Encarregado de Serviço Médico</td><td rowspan="2">AUXILIAR DE ENFERMAGEM</td><td rowspan="2">93009</td></tr>
+<tr><td>8039</td><td>Atendente de Enfermagem</td></tr>
+<tr><td>8839</td><td>Auxiliar de Enfermeiro</td><td></td><td></td></tr>
+<tr><td>8789</td><td>Auxiliar Téc. de Enfermagem</td><td></td><td></td></tr>
+</table>
 
 GRUPO III - FUNÇÕES TÉCNICAS DE NÍVEL MÉDIO OU 2º GRAU
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>CÓDIGO ANTERIOR</p> 			</td> 			<td> 			<p>NOMENCLATURA ANTERIOR</p> 			</td> 			<td> 			<p>NOMENCLATURA ATUAL</p> 			</td> 			<td> 			<p>CÓDIGO</p>  			<p>ATUAL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>S139</p> 			</td> 			<td> 			<p>Desenhista Auxiliar</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6129</p> 			</td> 			<td> 			<p>Desenhista</p> 			</td> 			<td> 			<p>DESENHISTA TÉCNICO</p> 			</td> 			<td> 			<p>93010</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8121</p> 			</td> 			<td> 			<p>Desenhista A</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8279</p> 			</td> 			<td> 			<p>Técnico em Contabilidade</p> 			</td> 			<td rowspan="2"> 			<p>TÉCNICO EM CONTABILIDADE</p> 			</td> 			<td rowspan="2"> 			<p>93011</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8270</p> 			</td> 			<td> 			<p>Técnico em Contabilidade</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8290</p> 			</td> 			<td> 			<p>Técnico em Estatística</p> 			</td> 			<td rowspan="2"> 			<p>TÉCNICO EM ESTATÍSTICA</p> 			</td> 			<td rowspan="2"> 			<p>93012</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8299</p> 			</td> 			<td> 			<p>Técnico em Estatística</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8081</p> 			</td> 			<td> 			<p>Auxiliar de Laboratório</p> 			</td> 			<td rowspan="6"> 			<p>TÉCNICO EM LABORATÓRIO</p> 			</td> 			<td rowspan="6"> 			<p>93013</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8089</p> 			</td> 			<td> 			<p>Auxiliar de Laboratório</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9249</p> 			</td> 			<td> 			<p>Laboratorista</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9240</p> 			</td> 			<td> 			<p>Laboratorista</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8309</p> 			</td> 			<td> 			<p>Técnico em Laboratório</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7759</p> 			</td> 			<td> 			<p>Operador de Analise Instrumental</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7999</p> 			</td> 			<td> 			<p>Coordenador de Psicoteste</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4639</p> 			</td> 			<td> 			<p>Inspetor</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7969</p> 			</td> 			<td> 			<p>Coordenador de Treinamento</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7639</p> 			</td> 			<td> 			<p>Analista de Informações</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>---</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8599</p> 			</td> 			<td> 			<p>Técnico em Mineração</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7559</p> 			</td> 			<td> 			<p>Analista Pesquisador</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8159</p> 			</td> 			<td> 			<p>Eletromecânico</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7869</p> 			</td> 			<td> 			<p>Técnico Gráfico</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1559</p> 			</td> 			<td> 			<p>Técnico de Nível Médio</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7322</p> 			</td> 			<td> 			<p>Escrivão de Policia B</p> 			</td> 			<td> 			<p>TÉCNICO DE NÍVEL MÉDIO</p> 			</td> 			<td> 			<p>93014</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1519</p> 			</td> 			<td> 			<p>Técnico em Mecanografia</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1279</p> 			</td> 			<td> 			<p>Assistente de Relações Públicas</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7061</p> 			</td> 			<td> 			<p>Escrivão de Polícia</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9399</p> 			</td> 			<td> 			<p>Analista de Sistema</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4379</p> 			</td> 			<td> 			<p>Publicitário</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7679</p> 			</td> 			<td> 			<p>Auxiliar Técnico de Transporte</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8589</p> 			</td> 			<td> 			<p>Técnico em Frigorífico</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8879</p> 			</td> 			<td> 			<p>Pesquisador Criminológico</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8919</p> 			</td> 			<td> 			<p>Téc. em Impermeabilização e Isolamento</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td>CÓDIGO ANTERIOR</td><td>NOMENCLATURA ANTERIOR</td><td>NOMENCLATURA ATUAL</td><td>CÓDIGO<br>ATUAL</td></tr>
+<tr><td>S139</td><td>Desenhista Auxiliar</td><td></td><td></td></tr>
+<tr><td>6129</td><td>Desenhista</td><td>DESENHISTA TÉCNICO</td><td>93010</td></tr>
+<tr><td>8121</td><td>Desenhista A</td><td></td><td></td></tr>
+<tr><td>8279</td><td>Técnico em Contabilidade</td><td rowspan="2">TÉCNICO EM CONTABILIDADE</td><td rowspan="2">93011</td></tr>
+<tr><td>8270</td><td>Técnico em Contabilidade</td></tr>
+<tr><td>8290</td><td>Técnico em Estatística</td><td rowspan="2">TÉCNICO EM ESTATÍSTICA</td><td rowspan="2">93012</td></tr>
+<tr><td>8299</td><td>Técnico em Estatística</td></tr>
+<tr><td>8081</td><td>Auxiliar de Laboratório</td><td rowspan="6">TÉCNICO EM LABORATÓRIO</td><td rowspan="6">93013</td></tr>
+<tr><td>8089</td><td>Auxiliar de Laboratório</td></tr>
+<tr><td>9249</td><td>Laboratorista</td></tr>
+<tr><td>9240</td><td>Laboratorista</td></tr>
+<tr><td>8309</td><td>Técnico em Laboratório</td></tr>
+<tr><td>7759</td><td>Operador de Analise Instrumental</td></tr>
+<tr><td>7999</td><td>Coordenador de Psicoteste</td><td></td><td></td></tr>
+<tr><td>4639</td><td>Inspetor</td><td></td><td></td></tr>
+<tr><td>7969</td><td>Coordenador de Treinamento</td><td></td><td></td></tr>
+<tr><td>7639</td><td>Analista de Informações</td><td></td><td>---</td></tr>
+<tr><td>8599</td><td>Técnico em Mineração</td><td></td><td></td></tr>
+<tr><td>7559</td><td>Analista Pesquisador</td><td></td><td></td></tr>
+<tr><td>8159</td><td>Eletromecânico</td><td></td><td></td></tr>
+<tr><td>7869</td><td>Técnico Gráfico</td><td></td><td></td></tr>
+<tr><td>1559</td><td>Técnico de Nível Médio</td><td></td><td></td></tr>
+<tr><td>7322</td><td>Escrivão de Policia B</td><td>TÉCNICO DE NÍVEL MÉDIO</td><td>93014</td></tr>
+<tr><td>1519</td><td>Técnico em Mecanografia</td><td></td><td></td></tr>
+<tr><td>1279</td><td>Assistente de Relações Públicas</td><td></td><td></td></tr>
+<tr><td>7061</td><td>Escrivão de Polícia</td><td></td><td></td></tr>
+<tr><td>9399</td><td>Analista de Sistema</td><td></td><td></td></tr>
+<tr><td>4379</td><td>Publicitário</td><td></td><td></td></tr>
+<tr><td>7679</td><td>Auxiliar Técnico de Transporte</td><td></td><td></td></tr>
+<tr><td>8589</td><td>Técnico em Frigorífico</td><td></td><td></td></tr>
+<tr><td>8879</td><td>Pesquisador Criminológico</td><td></td><td></td></tr>
+<tr><td>8919</td><td>Téc. em Impermeabilização e Isolamento</td><td></td><td></td></tr>
+</table>
 
 GRUPO III - FUNÇÕES TÉCNICAS DE NÍVEL MÉDIO OU 2º GRAU
 
-<table> 	<tbody> 		<tr> 			<td colspan="4"> 			<p>TABELA DE CORRESPONDÊNCIA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CÓDIGO ANTERIOR</p> 			</td> 			<td> 			<p>NOMENCLATURA ANTERIOR</p> 			</td> 			<td> 			<p>NOMENCLATURA ATUAL</p> 			</td> 			<td> 			<p>CÓDIGO</p>  			<p>ATUAL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8889</p> 			</td> 			<td> 			<p>Pesquisador de Trânsito</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3119</p> 			</td> 			<td> 			<p>Comandante de Aeronave</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3129</p> 			</td> 			<td> 			<p>Co-piloto</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2599</p> 			</td> 			<td> 			<p>Técnico de Ilustração</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1219</p> 			</td> 			<td> 			<p>Agente de Segurança</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1329</p> 			</td> 			<td> 			<p>Inspetor de Segurança</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1499</p> 			</td> 			<td> 			<p>Inspetor de Trabalho</p> 			</td> 			<td> 			<p>TÉCNICO DE NÍVEL MÉDIO</p> 			</td> 			<td> 			<p>93014</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1949</p> 			</td> 			<td> 			<p>Artista Plástico</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4679</p> 			</td> 			<td> 			<p>Professor de Artes Industriais</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7209</p> 			</td> 			<td> 			<p>Perito Criminal Auxiliar</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8111</p> 			</td> 			<td> 			<p>Datilocopista A</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4649</p> 			</td> 			<td> 			<p>Téc. de Ensino em Correspondência</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7321</p> 			</td> 			<td> 			<p>Escrivão de Polícia A</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1469</p> 			</td> 			<td> 			<p>Assistente de Cooperativa</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1229</p> 			</td> 			<td> 			<p>Assistente de Coordenador</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8679</p> 			</td> 			<td> 			<p>Operador de Raios X</p> 			</td> 			<td rowspan="2"> 			<p>TÉCNICO EM RADIOLOGIA</p> 			</td> 			<td rowspan="2"> 			<p>93015</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8211</p> 			</td> 			<td> 			<p>Operador de Raios X</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>TEC. EM RECURSOS MINERAIS</p> 			</td> 			<td> 			<p>93016</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="4">TABELA DE CORRESPONDÊNCIA</td></tr>
+<tr><td>CÓDIGO ANTERIOR</td><td>NOMENCLATURA ANTERIOR</td><td>NOMENCLATURA ATUAL</td><td>CÓDIGO<br>ATUAL</td></tr>
+<tr><td>8889</td><td>Pesquisador de Trânsito</td><td></td><td></td></tr>
+<tr><td>3119</td><td>Comandante de Aeronave</td><td></td><td></td></tr>
+<tr><td>3129</td><td>Co-piloto</td><td></td><td></td></tr>
+<tr><td>2599</td><td>Técnico de Ilustração</td><td></td><td></td></tr>
+<tr><td>1219</td><td>Agente de Segurança</td><td></td><td></td></tr>
+<tr><td>1329</td><td>Inspetor de Segurança</td><td></td><td></td></tr>
+<tr><td>1499</td><td>Inspetor de Trabalho</td><td>TÉCNICO DE NÍVEL MÉDIO</td><td>93014</td></tr>
+<tr><td>1949</td><td>Artista Plástico</td><td></td><td></td></tr>
+<tr><td>4679</td><td>Professor de Artes Industriais</td><td></td><td></td></tr>
+<tr><td>7209</td><td>Perito Criminal Auxiliar</td><td></td><td></td></tr>
+<tr><td>8111</td><td>Datilocopista A</td><td></td><td></td></tr>
+<tr><td>4649</td><td>Téc. de Ensino em Correspondência</td><td></td><td></td></tr>
+<tr><td>7321</td><td>Escrivão de Polícia A</td><td></td><td></td></tr>
+<tr><td>1469</td><td>Assistente de Cooperativa</td><td></td><td></td></tr>
+<tr><td>1229</td><td>Assistente de Coordenador</td><td></td><td></td></tr>
+<tr><td>8679</td><td>Operador de Raios X</td><td rowspan="2">TÉCNICO EM RADIOLOGIA</td><td rowspan="2">93015</td></tr>
+<tr><td>8211</td><td>Operador de Raios X</td></tr>
+<tr><td></td><td>-</td><td>TEC. EM RECURSOS MINERAIS</td><td>93016</td></tr>
+</table>
 
 GRUPO IV - FUNÇÕES BE NÍVEL GINASIAL OU 1º GRAU (8a. SÉRIE)
 
-<table> 	<tbody> 		<tr> 			<td colspan="4"> 			<p>TABELA DE CORRESPONDÊNCIA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CÓDIGO ANIERIOR</p> 			</td> 			<td> 			<p>NOMENCLATURA ANTERIOR</p> 			</td> 			<td> 			<p>NOMENCLATURA ATUAL</p> 			</td> 			<td> 			<p>CÓDIGO ATUAL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7659</p> 			</td> 			<td> 			<p>Auxiliar Fiscalização do Funrespol</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1059</p> 			</td> 			<td> 			<p>Armazenista</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1579</p> 			</td> 			<td> 			<p>Agente Administrativo Auxiliar</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8989</p> 			</td> 			<td> 			<p>Agente Auxiliar</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1611</p> 			</td> 			<td> 			<p>Agente Administrativo Auxiliar</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1819</p> 			</td> 			<td> 			<p>Auxiliar Administrativo</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1919</p> 			</td> 			<td> 			<p>Auxiliar Administrativo</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6419</p> 			</td> 			<td> 			<p>Auxiliar Administrativo</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1239</p> 			</td> 			<td> 			<p>Auxiliar de Administração</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7469</p> 			</td> 			<td> 			<p>Auxiliar de Aplicador de Testes</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8469</p> 			</td> 			<td> 			<p>Auxiliar de Psicotécnico</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4629</p> 			</td> 			<td> 			<p>Auxiliar de Disciplina</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1639</p> 			</td> 			<td> 			<p>Auxiliar de Escritório</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1529</p> 			</td> 			<td> 			<p>Auxiliar de Almoxarife</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1249</p> 			</td> 			<td> 			<p>Auxiliar de Expediente</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1289</p> 			</td> 			<td> 			<p>Auxiliar de Secretaria</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6409</p> 			</td> 			<td> 			<p>Auxiliar de Serviços</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1679</p> 			</td> 			<td> 			<p>Recepcionista</p> 			</td> 			<td> 			<p>AGENTE ADMINISTRATIVO AUXILIAR</p> 			</td> 			<td> 			<p>94001</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8439</p> 			</td> 			<td> 			<p>Atendente</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8020</p> 			</td> 			<td> 			<p>Atendente de Consultório</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8029</p> 			</td> 			<td> 			<p>Atendente de Consultório</p> 			</td> 			<td> 			<p>'</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4319</p> 			</td> 			<td> 			<p>Auxiliar de Arquivo</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4059</p> 			</td> 			<td> 			<p>Auxiliar de Biblioteca</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4349</p> 			</td> 			<td> 			<p>Auxiliar de Bibliotecária</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4749</p> 			</td> 			<td> 			<p>Conferente Final</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2739</p> 			</td> 			<td> 			<p>Protocolista</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1090</p> 			</td> 			<td> 			<p>Escrevente Datilógrafo</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1099</p> 			</td> 			<td> 			<p>Escrevente Datilógrafo</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1979</p> 			</td> 			<td> 			<p>Escriturário Datilógrafo</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9429</p> 			</td> 			<td> 			<p>Documentalista</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4680</p> 			</td> 			<td> 			<p>Censor</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1739</p> 			</td> 			<td> 			<p>Guia de Museu</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7569</p> 			</td> 			<td> 			<p>Auxiliar de Analista Pesquisador</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1759</p> 			</td> 			<td> 			<p>Auxiliar de Tesoureiro</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3279</p> 			</td> 			<td> 			<p>Estagiário</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>AGENTE DE PRESÍDIO</p> 			</td> 			<td> 			<p>94002</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="4">TABELA DE CORRESPONDÊNCIA</td></tr>
+<tr><td>CÓDIGO ANIERIOR</td><td>NOMENCLATURA ANTERIOR</td><td>NOMENCLATURA ATUAL</td><td>CÓDIGO ATUAL</td></tr>
+<tr><td>7659</td><td>Auxiliar Fiscalização do Funrespol</td><td></td><td></td></tr>
+<tr><td>1059</td><td>Armazenista</td><td></td><td></td></tr>
+<tr><td>1579</td><td>Agente Administrativo Auxiliar</td><td></td><td></td></tr>
+<tr><td>8989</td><td>Agente Auxiliar</td><td></td><td></td></tr>
+<tr><td>1611</td><td>Agente Administrativo Auxiliar</td><td></td><td></td></tr>
+<tr><td>1819</td><td>Auxiliar Administrativo</td><td></td><td></td></tr>
+<tr><td>1919</td><td>Auxiliar Administrativo</td><td></td><td></td></tr>
+<tr><td>6419</td><td>Auxiliar Administrativo</td><td></td><td></td></tr>
+<tr><td>1239</td><td>Auxiliar de Administração</td><td></td><td></td></tr>
+<tr><td>7469</td><td>Auxiliar de Aplicador de Testes</td><td></td><td></td></tr>
+<tr><td>8469</td><td>Auxiliar de Psicotécnico</td><td></td><td></td></tr>
+<tr><td>4629</td><td>Auxiliar de Disciplina</td><td></td><td></td></tr>
+<tr><td>1639</td><td>Auxiliar de Escritório</td><td></td><td></td></tr>
+<tr><td>1529</td><td>Auxiliar de Almoxarife</td><td></td><td></td></tr>
+<tr><td>1249</td><td>Auxiliar de Expediente</td><td></td><td></td></tr>
+<tr><td>1289</td><td>Auxiliar de Secretaria</td><td></td><td></td></tr>
+<tr><td>6409</td><td>Auxiliar de Serviços</td><td>-</td><td></td></tr>
+<tr><td>1679</td><td>Recepcionista</td><td>AGENTE ADMINISTRATIVO AUXILIAR</td><td>94001</td></tr>
+<tr><td>8439</td><td>Atendente</td><td></td><td></td></tr>
+<tr><td>8020</td><td>Atendente de Consultório</td><td></td><td></td></tr>
+<tr><td>8029</td><td>Atendente de Consultório</td><td>'</td><td></td></tr>
+<tr><td>4319</td><td>Auxiliar de Arquivo</td><td></td><td></td></tr>
+<tr><td>4059</td><td>Auxiliar de Biblioteca</td><td></td><td></td></tr>
+<tr><td>4349</td><td>Auxiliar de Bibliotecária</td><td></td><td></td></tr>
+<tr><td>4749</td><td>Conferente Final</td><td></td><td></td></tr>
+<tr><td>2739</td><td>Protocolista</td><td></td><td></td></tr>
+<tr><td>1090</td><td>Escrevente Datilógrafo</td><td></td><td></td></tr>
+<tr><td>1099</td><td>Escrevente Datilógrafo</td><td></td><td></td></tr>
+<tr><td>1979</td><td>Escriturário Datilógrafo</td><td></td><td></td></tr>
+<tr><td>9429</td><td>Documentalista</td><td></td><td></td></tr>
+<tr><td>4680</td><td>Censor</td><td></td><td></td></tr>
+<tr><td>1739</td><td>Guia de Museu</td><td></td><td></td></tr>
+<tr><td>7569</td><td>Auxiliar de Analista Pesquisador</td><td></td><td></td></tr>
+<tr><td>1759</td><td>Auxiliar de Tesoureiro</td><td></td><td></td></tr>
+<tr><td>3279</td><td>Estagiário</td><td></td><td></td></tr>
+<tr><td></td><td>-</td><td>AGENTE DE PRESÍDIO</td><td>94002</td></tr>
+</table>
 
 GRUPO IV - FUNÇÕES DE NÍVEL GINASIAL OU 1º GRAU (8ª. SÍRIE)
 
-<table> 	<tbody> 		<tr> 			<td colspan="4"> 			<p>TABELA DE CORRESPONDÊNCIA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CÓDIGO ANTERIOR</p> 			</td> 			<td> 			<p>NOMENCLATURA ANTERIOR</p> 			</td> 			<td> 			<p>NOMENCLATURA ATUAL</p> 			</td> 			<td> 			<p>CÓDIGO</p>  			<p>ATUAL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4749</p> 			</td> 			<td> 			<p>Agente de Serviços Diversos</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1479</p> 			</td> 			<td> 			<p>Auxiliar de Mecanógrafo</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8479</p> 			</td> 			<td> 			<p>Auxiliar de Radiografia</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8459</p> 			</td> 			<td> 			<p>Auxiliar de Pesquisa</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8759</p> 			</td> 			<td> 			<p>Auxiliar de Desenhista</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4339</p> 			</td> 			<td> 			<p>Auxiliar de Microfilmagem</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8559</p> 			</td> 			<td> 			<p>Auxiliar de Radiologia</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4329</p> 			</td> 			<td> 			<p>Balizeiro</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8489</p> 			</td> 			<td> 			<p>Auxiliar de Serviço Social</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7579</p> 			</td> 			<td> 			<p>Auxiliar de Téc. de Telecomunicação</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1749</p> 			</td> 			<td> 			<p>Classificador de Minérios</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2499</p> 			</td> 			<td> 			<p>Auxiliar de Analise</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7699</p> 			</td> 			<td> 			<p>Conservador de Biotério</p> 			</td> 			<td> 			<p>AGENTE DE SERVIÇOS DIVERSOS</p> 			</td> 			<td> 			<p>94003</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7549</p> 			</td> 			<td> 			<p>Encarregado de Posto de gasolina</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8529</p> 			</td> 			<td> 			<p>Especialista em TV</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>-</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1259</p> 			</td> 			<td> 			<p>Auxiliar de Inspeção</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>-</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8009</p> 			</td> 			<td> 			<p>Auxiliar de Saneamento</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1699</p> 			</td> 			<td> 			<p>Auxiliar de Nutrição</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1709</p> 			</td> 			<td> 			<p>Auxiliar de Alimentação</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>-</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1689</p> 			</td> 			<td> 			<p>Operador Auxiliar</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7489</p> 			</td> 			<td> 			<p>Perimetrista</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3139</p> 			</td> 			<td> 			<p>Marinheiro Regional</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7159</p> 			</td> 			<td> 			<p>Fiscal de Emplacamento</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4729</p> 			</td> 			<td> 			<p>Monitor de Transito</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8699</p> 			</td> 			<td> 			<p>Apontador</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2399</p> 			</td> 			<td> 			<p>Pautador</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2299</p> 			</td> 			<td> 			<p>Linotipista</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2339</p> 			</td> 			<td> 			<p>Mecânico de Linotipo</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2439</p> 			</td> 			<td> 			<p>Prelista Emendador</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2159</p> 			</td> 			<td> 			<p>Dourador</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2569</p> 			</td> 			<td> 			<p>Impressor</p> 			</td> 			<td> 			<p>ARTÍFICE DE ARTES GRÁFICAS</p> 			</td> 			<td> 			<p>94004</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2289</p> 			</td> 			<td> 			<p>Impressor de Rotativa</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2279</p> 			</td> 			<td> 			<p>Impressor Especializado</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2389</p> 			</td> 			<td> 			<p>Paginador</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2479</p> 			</td> 			<td> 			<p>Tipografo</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>\</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2211</p> 			</td> 			<td> 			<p>Estereotipista A</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="4">TABELA DE CORRESPONDÊNCIA</td></tr>
+<tr><td>CÓDIGO ANTERIOR</td><td>NOMENCLATURA ANTERIOR</td><td>NOMENCLATURA ATUAL</td><td>CÓDIGO<br>ATUAL</td></tr>
+<tr><td>4749</td><td>Agente de Serviços Diversos</td><td></td><td></td></tr>
+<tr><td>1479</td><td>Auxiliar de Mecanógrafo</td><td></td><td></td></tr>
+<tr><td>8479</td><td>Auxiliar de Radiografia</td><td></td><td></td></tr>
+<tr><td>8459</td><td>Auxiliar de Pesquisa</td><td></td><td></td></tr>
+<tr><td>8759</td><td>Auxiliar de Desenhista</td><td></td><td></td></tr>
+<tr><td>4339</td><td>Auxiliar de Microfilmagem</td><td></td><td></td></tr>
+<tr><td>8559</td><td>Auxiliar de Radiologia</td><td></td><td></td></tr>
+<tr><td>4329</td><td>Balizeiro</td><td></td><td></td></tr>
+<tr><td>8489</td><td>Auxiliar de Serviço Social</td><td></td><td></td></tr>
+<tr><td>7579</td><td>Auxiliar de Téc. de Telecomunicação</td><td></td><td></td></tr>
+<tr><td>1749</td><td>Classificador de Minérios</td><td></td><td></td></tr>
+<tr><td>2499</td><td>Auxiliar de Analise</td><td></td><td></td></tr>
+<tr><td>7699</td><td>Conservador de Biotério</td><td>AGENTE DE SERVIÇOS DIVERSOS</td><td>94003</td></tr>
+<tr><td>7549</td><td>Encarregado de Posto de gasolina</td><td></td><td></td></tr>
+<tr><td>8529</td><td>Especialista em TV</td><td></td><td>-</td></tr>
+<tr><td>1259</td><td>Auxiliar de Inspeção</td><td></td><td>-</td></tr>
+<tr><td>8009</td><td>Auxiliar de Saneamento</td><td></td><td></td></tr>
+<tr><td>1699</td><td>Auxiliar de Nutrição</td><td></td><td></td></tr>
+<tr><td>1709</td><td>Auxiliar de Alimentação</td><td></td><td>-</td></tr>
+<tr><td>1689</td><td>Operador Auxiliar</td><td></td><td></td></tr>
+<tr><td>7489</td><td>Perimetrista</td><td></td><td></td></tr>
+<tr><td>3139</td><td>Marinheiro Regional</td><td></td><td></td></tr>
+<tr><td>7159</td><td>Fiscal de Emplacamento</td><td></td><td></td></tr>
+<tr><td>4729</td><td>Monitor de Transito</td><td></td><td></td></tr>
+<tr><td>8699</td><td>Apontador</td><td></td><td></td></tr>
+<tr><td>2399</td><td>Pautador</td><td></td><td></td></tr>
+<tr><td>2299</td><td>Linotipista</td><td></td><td></td></tr>
+<tr><td>2339</td><td>Mecânico de Linotipo</td><td></td><td></td></tr>
+<tr><td>2439</td><td>Prelista Emendador</td><td></td><td></td></tr>
+<tr><td>2159</td><td>Dourador</td><td></td><td></td></tr>
+<tr><td>2569</td><td>Impressor</td><td>ARTÍFICE DE ARTES GRÁFICAS</td><td>94004</td></tr>
+<tr><td>2289</td><td>Impressor de Rotativa</td><td></td><td></td></tr>
+<tr><td>2279</td><td>Impressor Especializado</td><td></td><td></td></tr>
+<tr><td>2389</td><td>Paginador</td><td></td><td></td></tr>
+<tr><td>2479</td><td>Tipografo</td><td></td><td>\</td></tr>
+<tr><td>2211</td><td>Estereotipista A</td><td></td><td></td></tr>
+</table>
 
 GRUPO IV - FUNÇÕES DE NÍVEL GINASIAL OU 1º GRAU
 
-<table> 	<tbody> 		<tr> 			<td colspan="4"> 			<p>TABELA DE CORRESPONDÊNCIA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CÓDIGO ANTERIOR</p> 			</td> 			<td> 			<p>NOMENCLATURA ANTERIOR</p> 			</td> 			<td> 			<p>NOMENCLATURA ATUAL</p> 			</td> 			<td> 			<p>CÓDIGO ATUAL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2599</p> 			</td> 			<td> 			<p>Iluminador</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2169</p> 			</td> 			<td> 			<p>Eletricista</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7709</p> 			</td> 			<td> 			<p>Eletricista de Autos</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7719</p> 			</td> 			<td> 			<p>Eletricista Oficial</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3059</p> 			</td> 			<td> 			<p>Telefonista</p> 			</td> 			<td rowspan="2"> 			<p>ARTÍFICE DE ELETRICIDADE E COMUNICAÇÃO</p> 			</td> 			<td rowspan="2"> 			<p>94005</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8649</p> 			</td> 			<td> 			<p>Operador de Som</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7629</p> 			</td> 			<td> 			<p>Operador de Telex</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8429</p> 			</td> 			<td> 			<p>Assistente de Eletrificação</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>-</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3050</p> 			</td> 			<td> 			<p>Telefonista</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1489</p> 			</td> 			<td> 			<p>Fiscal da Argamassa</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2109</p> 			</td> 			<td> 			<p>Chapista</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2199</p> 			</td> 			<td> 			<p>Encanador</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2419</p> 			</td> 			<td> 			<p>Pintor</p> 			</td> 			<td rowspan="2"> 			<p>ARTÍFICE DE ESTRUTURA DE OBRAS E METALURGIA</p> 			</td> 			<td rowspan="2"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7799</p> 			</td> 			<td> 			<p>Pintor de Autos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2409</p> 			</td> 			<td> 			<p>Pedreiro</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2609</p> 			</td> 			<td> 			<p>Ferreiro</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2313</p> 			</td> 			<td> 			<p>Mecânico C</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2319</p> 			</td> 			<td> 			<p>Mecânico</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2312</p> 			</td> 			<td> 			<p>Mecânico B</p> 			</td> 			<td> 			<p>ARTÍFICE E DE MECÍNICA</p> 			</td> 			<td> 			<p>94007</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6429</p> 			</td> 			<td> 			<p>Revisor Mecânico</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1081</p> 			</td> 			<td> 			<p>Datilógrafo A</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1589</p> 			</td> 			<td> 			<p>Datilógrafo Mecanógrafo</p> 			</td> 			<td> 			<p>DATILÓGRAFO</p> 			</td> 			<td> 			<p>94008</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1089</p> 			</td> 			<td> 			<p>Datilógrafo</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1429</p> 			</td> 			<td> 			<p>Datilógrafo Bilíngue</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4229</p> 			</td> 			<td> 			<p>Professor de Ofício</p> 			</td> 			<td> 			<p>INSTRUTOR DE OFÍCIO</p> 			</td> 			<td> 			<p>94009</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8549</p> 			</td> 			<td> 			<p>Fiscal de Obras</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1300</p> 			</td> 			<td> 			<p>Fiscal</p> 			</td> 			<td> 			<p>MESTRE DE ARTÍFICE</p> 			</td> 			<td> 			<p>94010</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1309</p> 			</td> 			<td> 			<p>Fiscal</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8689</p> 			</td> 			<td> 			<p>Mestre de Obras</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="4">TABELA DE CORRESPONDÊNCIA</td></tr>
+<tr><td>CÓDIGO ANTERIOR</td><td>NOMENCLATURA ANTERIOR</td><td>NOMENCLATURA ATUAL</td><td>CÓDIGO ATUAL</td></tr>
+<tr><td>2599</td><td>Iluminador</td><td></td><td></td></tr>
+<tr><td>2169</td><td>Eletricista</td><td></td><td></td></tr>
+<tr><td>7709</td><td>Eletricista de Autos</td><td></td><td></td></tr>
+<tr><td>7719</td><td>Eletricista Oficial</td><td></td><td></td></tr>
+<tr><td>3059</td><td>Telefonista</td><td rowspan="2">ARTÍFICE DE ELETRICIDADE E COMUNICAÇÃO</td><td rowspan="2">94005</td></tr>
+<tr><td>8649</td><td>Operador de Som</td></tr>
+<tr><td>7629</td><td>Operador de Telex</td><td></td><td></td></tr>
+<tr><td>8429</td><td>Assistente de Eletrificação</td><td></td><td>-</td></tr>
+<tr><td>3050</td><td>Telefonista</td><td></td><td></td></tr>
+<tr><td>1489</td><td>Fiscal da Argamassa</td><td></td><td></td></tr>
+<tr><td>2109</td><td>Chapista</td><td></td><td></td></tr>
+<tr><td>2199</td><td>Encanador</td><td></td><td></td></tr>
+<tr><td>2419</td><td>Pintor</td><td rowspan="2">ARTÍFICE DE ESTRUTURA DE OBRAS E METALURGIA</td><td rowspan="2"></td></tr>
+<tr><td>7799</td><td>Pintor de Autos</td></tr>
+<tr><td>2409</td><td>Pedreiro</td><td></td><td></td></tr>
+<tr><td>2609</td><td>Ferreiro</td><td></td><td></td></tr>
+<tr><td>2313</td><td>Mecânico C</td><td></td><td></td></tr>
+<tr><td>2319</td><td>Mecânico</td><td></td><td></td></tr>
+<tr><td>2312</td><td>Mecânico B</td><td>ARTÍFICE E DE MECÍNICA</td><td>94007</td></tr>
+<tr><td>6429</td><td>Revisor Mecânico</td><td></td><td></td></tr>
+<tr><td>1081</td><td>Datilógrafo A</td><td></td><td></td></tr>
+<tr><td>1589</td><td>Datilógrafo Mecanógrafo</td><td>DATILÓGRAFO</td><td>94008</td></tr>
+<tr><td>1089</td><td>Datilógrafo</td><td></td><td></td></tr>
+<tr><td>1429</td><td>Datilógrafo Bilíngue</td><td></td><td></td></tr>
+<tr><td>4229</td><td>Professor de Ofício</td><td>INSTRUTOR DE OFÍCIO</td><td>94009</td></tr>
+<tr><td>8549</td><td>Fiscal de Obras</td><td></td><td></td></tr>
+<tr><td>1300</td><td>Fiscal</td><td>MESTRE DE ARTÍFICE</td><td>94010</td></tr>
+<tr><td>1309</td><td>Fiscal</td><td></td><td></td></tr>
+<tr><td>8689</td><td>Mestre de Obras</td><td></td><td></td></tr>
+</table>
 
 GRUPO IV - FUNÇÕES DE NÍVEL GINASIAL OU 1º GRAU (8ª SÉRIE)
 
-<table> 	<tbody> 		<tr> 			<td colspan="4"> 			<p>TABELA DE CORRESPONDÍNCIA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CÓDIGO ANTERIOR</p> 			</td> 			<td> 			<p>NOMENCLATURA ANTERIOR</p> 			</td> 			<td> 			<p>NOMENCLATURA ATUAL</p> 			</td> 			<td> 			<p>CÓDIGO ATUAL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3014</p> 			</td> 			<td> 			<p>Motorista</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3019</p> 			</td> 			<td> 			<p>Motorista</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3013</p> 			</td> 			<td> 			<p>Motorista C</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7749</p> 			</td> 			<td> 			<p>Motorista de Rabecão</p> 			</td> 			<td> 			<p>MOTORISTA OFICIAL</p> 			</td> 			<td> 			<p>94011</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3011</p> 			</td> 			<td> 			<p>Motorista A</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3012</p> 			</td> 			<td> 			<p>Motorista B</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7519</p> 			</td> 			<td> 			<p>Motorista de Maquinas Pesadas</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3069</p> 			</td> 			<td> 			<p>Tratorista</p> 			</td> 			<td> 			<p>OPERADOR DE EQUIPAMENTOS</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="4">TABELA DE CORRESPONDÍNCIA</td></tr>
+<tr><td>CÓDIGO ANTERIOR</td><td>NOMENCLATURA ANTERIOR</td><td>NOMENCLATURA ATUAL</td><td>CÓDIGO ATUAL</td></tr>
+<tr><td>3014</td><td>Motorista</td><td></td><td></td></tr>
+<tr><td>3019</td><td>Motorista</td><td></td><td></td></tr>
+<tr><td>3013</td><td>Motorista C</td><td></td><td></td></tr>
+<tr><td>7749</td><td>Motorista de Rabecão</td><td>MOTORISTA OFICIAL</td><td>94011</td></tr>
+<tr><td>3011</td><td>Motorista A</td><td></td><td></td></tr>
+<tr><td>3012</td><td>Motorista B</td><td></td><td></td></tr>
+<tr><td>7519</td><td>Motorista de Maquinas Pesadas</td><td></td><td>.</td></tr>
+<tr><td>3069</td><td>Tratorista</td><td>OPERADOR DE EQUIPAMENTOS</td><td></td></tr>
+</table>
 
 GRUPO V - FUNÇÕES DE NÍVEL ELEMENTAR OU 1º GRAU (4a. SÍRIE)
 
-<table> 	<tbody> 		<tr> 			<td> 			<p> </p> 			</td> 			<td colspan="2"> 			<p>TABELA UE CORRESPONDÍNCIA</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CÓDIGO ANTERIOR</p> 			</td> 			<td> 			<p>NOMENCLATURA ANTERIOR</p> 			</td> 			<td> 			<p>NOMENCLATURA ATUAL</p> 			</td> 			<td> 			<p>CÓDIGO ATUAL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4069</p> 			</td> 			<td> 			<p>Auxiliar de Portaria</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8829</p> 			</td> 			<td> 			<p>Agente Auxiliar de Portaria</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>-</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5289</p> 			</td> 			<td> 			<p>Guarda</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>-</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8809</p> 			</td> 			<td> 			<p>Agente de Portaria</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1729</p> 			</td> 			<td> 			<p>Bilheteiro,</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5069</p> 			</td> 			<td> 			<p>Porteiro</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5061</p> 			</td> 			<td> 			<p>Porteiro A</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5079</p> 			</td> 			<td> 			<p>Servente</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5070</p> 			</td> 			<td> 			<p>Servente</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5089</p> 			</td> 			<td> 			<p>Serviçal</p> 			</td> 			<td> 			<p>AGENTE DE PORTARIA</p> 			</td> 			<td> 			<p>95001</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5071</p> 			</td> 			<td> 			<p>Servente</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5119</p> 			</td> 			<td> 			<p>Zelador</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5019</p> 			</td> 			<td> 			<p>Ascensorista</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5099</p> 			</td> 			<td> 			<p>Trabalhador</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5109</p> 			</td> 			<td> 			<p>Vigia</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>-</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7899</p> 			</td> 			<td> 			<p>Vigilante</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5339</p> 			</td> 			<td> 			<p>Estafeta</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5059</p> 			</td> 			<td> 			<p>Mensageiro</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5050</p> 			</td> 			<td> 			<p>Mensageiro</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2709</p> 			</td> 			<td> 			<p>Contínuo</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2099</p> 			</td> 			<td> 			<p>Carpinteiro</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2309</p> 			</td> 			<td> 			<p>Marceneiro</p> 			</td> 			<td rowspan="2"> 			<p>ART. DE CARPINTARIA E MARCENARIA</p> 			</td> 			<td rowspan="2"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7809</p> 			</td> 			<td> 			<p>Polidor</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2139</p> 			</td> 			<td> 			<p>Costureiro</p> 			</td> 			<td rowspan="2"> 			<p>ART. m CONFECÇÃO DÉ ROUPAS E CALÇADOS</p> 			</td> 			<td rowspan="2"> 			<p>95003</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2449</p> 			</td> 			<td> 			<p>Sapateiro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7669</p> 			</td> 			<td> 			<p>Auxiliar de Refeitório</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2009</p> 			</td> 			<td> 			<p>Copeiro</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2539</p> 			</td> 			<td> 			<p>Doceira</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2149</p> 			</td> 			<td> 			<p>Cozinheiro</p> 			</td> 			<td rowspan="2"> 			<p>ART. DE COPA, CÂMARA E COZINHA</p> 			</td> 			<td rowspan="2"> 			<p>95004</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2239</p> 			</td> 			<td> 			<p>Garçon</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2069</p> 			</td> 			<td> 			<p>Auxiliar de Cozinheiro</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2141</p> 			</td> 			<td> 			<p>Cozinheiro A</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2629</p> 			</td> 			<td> 			<p>Mestre Padeiro</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td></td><td colspan="2">TABELA UE CORRESPONDÍNCIA</td><td></td></tr>
+<tr><td>CÓDIGO ANTERIOR</td><td>NOMENCLATURA ANTERIOR</td><td>NOMENCLATURA ATUAL</td><td>CÓDIGO ATUAL</td></tr>
+<tr><td>4069</td><td>Auxiliar de Portaria</td><td></td><td></td></tr>
+<tr><td>8829</td><td>Agente Auxiliar de Portaria</td><td></td><td>-</td></tr>
+<tr><td>5289</td><td>Guarda</td><td></td><td>-</td></tr>
+<tr><td>8809</td><td>Agente de Portaria</td><td></td><td></td></tr>
+<tr><td>1729</td><td>Bilheteiro,</td><td></td><td></td></tr>
+<tr><td>5069</td><td>Porteiro</td><td></td><td></td></tr>
+<tr><td>5061</td><td>Porteiro A</td><td></td><td></td></tr>
+<tr><td>5079</td><td>Servente</td><td></td><td></td></tr>
+<tr><td>5070</td><td>Servente</td><td></td><td></td></tr>
+<tr><td>5089</td><td>Serviçal</td><td>AGENTE DE PORTARIA</td><td>95001</td></tr>
+<tr><td>5071</td><td>Servente</td><td></td><td></td></tr>
+<tr><td>5119</td><td>Zelador</td><td></td><td></td></tr>
+<tr><td>5019</td><td>Ascensorista</td><td></td><td></td></tr>
+<tr><td>5099</td><td>Trabalhador</td><td></td><td></td></tr>
+<tr><td>5109</td><td>Vigia</td><td></td><td>-</td></tr>
+<tr><td>7899</td><td>Vigilante</td><td></td><td></td></tr>
+<tr><td>5339</td><td>Estafeta</td><td></td><td></td></tr>
+<tr><td>5059</td><td>Mensageiro</td><td></td><td></td></tr>
+<tr><td>5050</td><td>Mensageiro</td><td></td><td></td></tr>
+<tr><td>2709</td><td>Contínuo</td><td></td><td></td></tr>
+<tr><td>2099</td><td>Carpinteiro</td><td></td><td></td></tr>
+<tr><td>2309</td><td>Marceneiro</td><td rowspan="2">ART. DE CARPINTARIA E MARCENARIA</td><td rowspan="2"></td></tr>
+<tr><td>7809</td><td>Polidor</td></tr>
+<tr><td>2139</td><td>Costureiro</td><td rowspan="2">ART. m CONFECÇÃO DÉ ROUPAS E CALÇADOS</td><td rowspan="2">95003</td></tr>
+<tr><td>2449</td><td>Sapateiro</td></tr>
+<tr><td>7669</td><td>Auxiliar de Refeitório</td><td></td><td></td></tr>
+<tr><td>2009</td><td>Copeiro</td><td></td><td></td></tr>
+<tr><td>2539</td><td>Doceira</td><td></td><td></td></tr>
+<tr><td>2149</td><td>Cozinheiro</td><td rowspan="2">ART. DE COPA, CÂMARA E COZINHA</td><td rowspan="2">95004</td></tr>
+<tr><td>2239</td><td>Garçon</td></tr>
+<tr><td>2069</td><td>Auxiliar de Cozinheiro</td><td></td><td></td></tr>
+<tr><td>2141</td><td>Cozinheiro A</td><td></td><td></td></tr>
+<tr><td>2629</td><td>Mestre Padeiro</td><td></td><td></td></tr>
+</table>
 
 GRUPO V - FUNÇÕES DE NÍVEL ELEMENTAR OU 1º CRAU (4a. SÉRIE)
 
-<table> 	<tbody> 		<tr> 			<td colspan="4"> 			<p>TABELA PE CORRESPONDÊNCIA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CÓDIGO ANTERIOR</p> 			</td> 			<td> 			<p>NOMENCLATURA ANTERIOR</p> 			</td> 			<td> 			<p>NOMENCLATURA ATUAL</p> 			</td> 			<td> 			<p>CÓDIGO ATUM.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2529</p> 			</td> 			<td> 			<p>Barbeiro</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5139</p> 			</td> 			<td> 			<p>Arrumadeira</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5269</p> 			</td> 			<td> 			<p>Masseiro</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5279</p> 			</td> 			<td> 			<p>Padeiro</p> 			</td> 			<td> 			<p>ARTÍFICE DE COPA, CAMARA E</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5149</p> 			</td> 			<td> 			<p>Lavadeira</p> 			</td> 			<td> 			<p>COZINHA</p> 			</td> 			<td> 			<p>95004</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5449</p> 			</td> 			<td> 			<p>Passadeira</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1269</p> 			</td> 			<td> 			<p>Auxiliar de Mordomia</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2049</p> 			</td> 			<td> 			<p>Auxiliar de Artes Gráficas</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5009</p> 			</td> 			<td> 			<p>Palmilhador</p> 			</td> 			<td> 			<p>ART. AUX. DE ARTES GRÁFICAS</p> 			</td> 			<td> 			<p>95005</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8869</p> 			</td> 			<td> 			<p>Taxador de Mensagens</p> 			</td> 			<td> 			<p>ART. AUX. DE ELETRICIDADE E COMUNICAÇÃO</p> 			</td> 			<td> 			<p>95006</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2589</p> 			</td> 			<td> 			<p>Garageiro</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2559</p> 			</td> 			<td> 			<p>Capoteiro</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5489</p> 			</td> 			<td> 			<p>Lubrificador</p> 			</td> 			<td> 			<p>ART. AUXILIAR DE MECÂNICA</p> 			</td> 			<td> 			<p>95007</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2749</p> 			</td> 			<td> 			<p>Mecânico Auxiliar</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2519</p> 			</td> 			<td> 			<p>Auxiliar de Mecânico</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6409</p> 			</td> 			<td> 			<p>Auxiliar de Serviços</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5779</p> 			</td> 			<td> 			<p>Auxiliar de Serviços Diversos</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9419</p> 			</td> 			<td> 			<p>Ceramista</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4739</p> 			</td> 			<td> 			<p>Auxiliar de Monitor de Transito</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2919</p> 			</td> 			<td> 			<p>Cabo de Turma</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7619</p> 			</td> 			<td> 			<p>Servente de Necropsia</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1319</p> 			</td> 			<td> 			<p>Fiscal de Feiras</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4739</p> 			</td> 			<td> 			<p>Auxiliar de Monitor de Transito</p> 			</td> 			<td> 			<p>AUXILIAR DE SERVIÇOS DIVERSOS</p> 			</td> 			<td> 			<p>95008</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1899</p> 			</td> 			<td> 			<p>Recreadora</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5229</p> 			</td> 			<td> 			<p>Aguadeiro</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5469</p> 			</td> 			<td> 			<p>Acondicionador</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2509</p> 			</td> 			<td> 			<p>Artífice</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2689</p> 			</td> 			<td> 			<p>Artífice Auxiliar</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5359</p> 			</td> 			<td> 			<p>Carregador</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8091</p> 			</td> 			<td> 			<p>Auxiliar de Necropsia A</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2050</p> 			</td> 			<td> 			<p>Auxiliar de Artífice</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5319</p> 			</td> 			<td> 			<p>Gari</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="4">TABELA PE CORRESPONDÊNCIA</td></tr>
+<tr><td>CÓDIGO ANTERIOR</td><td>NOMENCLATURA ANTERIOR</td><td>NOMENCLATURA ATUAL</td><td>CÓDIGO ATUM.</td></tr>
+<tr><td>2529</td><td>Barbeiro</td><td></td><td></td></tr>
+<tr><td>5139</td><td>Arrumadeira</td><td></td><td></td></tr>
+<tr><td>5269</td><td>Masseiro</td><td></td><td></td></tr>
+<tr><td>5279</td><td>Padeiro</td><td>ARTÍFICE DE COPA, CAMARA E</td><td></td></tr>
+<tr><td>5149</td><td>Lavadeira</td><td>COZINHA</td><td>95004</td></tr>
+<tr><td>5449</td><td>Passadeira</td><td></td><td></td></tr>
+<tr><td>1269</td><td>Auxiliar de Mordomia</td><td></td><td></td></tr>
+<tr><td>2049</td><td>Auxiliar de Artes Gráficas</td><td></td><td></td></tr>
+<tr><td>5009</td><td>Palmilhador</td><td>ART. AUX. DE ARTES GRÁFICAS</td><td>95005</td></tr>
+<tr><td>8869</td><td>Taxador de Mensagens</td><td>ART. AUX. DE ELETRICIDADE E COMUNICAÇÃO</td><td>95006</td></tr>
+<tr><td>2589</td><td>Garageiro</td><td></td><td></td></tr>
+<tr><td>2559</td><td>Capoteiro</td><td></td><td></td></tr>
+<tr><td>5489</td><td>Lubrificador</td><td>ART. AUXILIAR DE MECÂNICA</td><td>95007</td></tr>
+<tr><td>2749</td><td>Mecânico Auxiliar</td><td></td><td></td></tr>
+<tr><td>2519</td><td>Auxiliar de Mecânico</td><td></td><td></td></tr>
+<tr><td>6409</td><td>Auxiliar de Serviços</td><td></td><td></td></tr>
+<tr><td>5779</td><td>Auxiliar de Serviços Diversos</td><td></td><td></td></tr>
+<tr><td>9419</td><td>Ceramista</td><td></td><td></td></tr>
+<tr><td>4739</td><td>Auxiliar de Monitor de Transito</td><td></td><td></td></tr>
+<tr><td>2919</td><td>Cabo de Turma</td><td></td><td></td></tr>
+<tr><td>7619</td><td>Servente de Necropsia</td><td></td><td></td></tr>
+<tr><td>1319</td><td>Fiscal de Feiras</td><td></td><td></td></tr>
+<tr><td>4739</td><td>Auxiliar de Monitor de Transito</td><td>AUXILIAR DE SERVIÇOS DIVERSOS</td><td>95008</td></tr>
+<tr><td>1899</td><td>Recreadora</td><td></td><td></td></tr>
+<tr><td>5229</td><td>Aguadeiro</td><td></td><td></td></tr>
+<tr><td>5469</td><td>Acondicionador</td><td></td><td></td></tr>
+<tr><td>2509</td><td>Artífice</td><td></td><td></td></tr>
+<tr><td>2689</td><td>Artífice Auxiliar</td><td></td><td></td></tr>
+<tr><td>5359</td><td>Carregador</td><td></td><td></td></tr>
+<tr><td>8091</td><td>Auxiliar de Necropsia A</td><td></td><td></td></tr>
+<tr><td>2050</td><td>Auxiliar de Artífice</td><td></td><td></td></tr>
+<tr><td>5319</td><td>Gari</td><td></td><td></td></tr>
+</table>
 
 GRUPO V - FUNÇÕES DE NÍVEL ELEMENTAR OU 1º CRAU (4a. SÉRIE)
 
-<table> 	<tbody> 		<tr> 			<td colspan="4"> 			<p>TABELA BE CORRESPONDÊNCIA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CÓDIGO ANTERIOR</p> 			</td> 			<td> 			<p>NOMENCLATURA ANTERIOR</p> 			</td> 			<td> 			<p>NOMECLATURA ATUAL</p> 			</td> 			<td> 			<p>CÓDIGO ATUAL.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5049</p> 			</td> 			<td> 			<p>Jardineiro</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2059</p> 			</td> 			<td> 			<p>Auxiliar de Artífice</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5199</p> 			</td> 			<td> 			<p>Tratador de Grana</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8092</p> 			</td> 			<td> 			<p>Auxiliar de Necropsia B</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5479</p> 			</td> 			<td> 			<p>Lavador de Veículos</p> 			</td> 			<td> 			<p>AUXILIAR DE SERVIÇOS DIVERSOS</p> 			</td> 			<td> 			<p>95008</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7689</p> 			</td> 			<td> 			<p>Auxiliar de Velório</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5129</p> 			</td> 			<td> 			<p>Coveiro</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5459</p> 			</td> 			<td> 			<p>Borracheiro</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5159</p> 			</td> 			<td> 			<p>Operário</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7649</p> 			</td> 			<td> 			<p>Auxiliar de Carceragem</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7251</p> 			</td> 			<td> 			<p>Carcereiro</p> 			</td> 			<td> 			<p>AGENTE DE PRESIDIO AUXILIAR</p> 			</td> 			<td> 			<p>95009</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7252</p> 			</td> 			<td> 			<p>Carcereiro</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5179</p> 			</td> 			<td> 			<p>Trabalhador Rural</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5169</p> 			</td> 			<td> 			<p>Trabalhador de Campo</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5189</p> 			</td> 			<td> 			<p>Tratador de Animais</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5209</p> 			</td> 			<td> 			<p>Vaqueiro</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8629</p> 			</td> 			<td> 			<p>Ajudante de Campo</p> 			</td> 			<td> 			<p>ARTÍFICE DO CAMPO</p> 			</td> 			<td> 			<p>95010</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5269</p> 			</td> 			<td> 			<p>Enxertador</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8229</p> 			</td> 			<td> 			<p>Operário Rural</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5239</p> 			</td> 			<td> 			<p>Viveirista</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5029</p> 			</td> 			<td> 			<p>Capataz</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="4">TABELA BE CORRESPONDÊNCIA</td></tr>
+<tr><td>CÓDIGO ANTERIOR</td><td>NOMENCLATURA ANTERIOR</td><td>NOMECLATURA ATUAL</td><td>CÓDIGO ATUAL.</td></tr>
+<tr><td>5049</td><td>Jardineiro</td><td></td><td></td></tr>
+<tr><td>2059</td><td>Auxiliar de Artífice</td><td></td><td></td></tr>
+<tr><td>5199</td><td>Tratador de Grana</td><td></td><td></td></tr>
+<tr><td>8092</td><td>Auxiliar de Necropsia B</td><td></td><td></td></tr>
+<tr><td>5479</td><td>Lavador de Veículos</td><td>AUXILIAR DE SERVIÇOS DIVERSOS</td><td>95008</td></tr>
+<tr><td>7689</td><td>Auxiliar de Velório</td><td></td><td></td></tr>
+<tr><td>5129</td><td>Coveiro</td><td></td><td></td></tr>
+<tr><td>5459</td><td>Borracheiro</td><td></td><td></td></tr>
+<tr><td>5159</td><td>Operário</td><td></td><td></td></tr>
+<tr><td>7649</td><td>Auxiliar de Carceragem</td><td></td><td></td></tr>
+<tr><td>7251</td><td>Carcereiro</td><td>AGENTE DE PRESIDIO AUXILIAR</td><td>95009</td></tr>
+<tr><td>7252</td><td>Carcereiro</td><td></td><td></td></tr>
+<tr><td>5179</td><td>Trabalhador Rural</td><td></td><td></td></tr>
+<tr><td>5169</td><td>Trabalhador de Campo</td><td></td><td></td></tr>
+<tr><td>5189</td><td>Tratador de Animais</td><td></td><td></td></tr>
+<tr><td>5209</td><td>Vaqueiro</td><td></td><td></td></tr>
+<tr><td>8629</td><td>Ajudante de Campo</td><td>ARTÍFICE DO CAMPO</td><td>95010</td></tr>
+<tr><td>5269</td><td>Enxertador</td><td></td><td></td></tr>
+<tr><td>8229</td><td>Operário Rural</td><td></td><td></td></tr>
+<tr><td>5239</td><td>Viveirista</td><td></td><td></td></tr>
+<tr><td>5029</td><td>Capataz</td><td></td><td></td></tr>
+</table>

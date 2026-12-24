@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas SIRGAS<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: Ipiaú – Bahia<br> 			LOCALIDADE: Rua Pará, s/n, Bairro Pau D’Arco</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>419.310,4496</p> 			</td> 			<td> 			<p>8.438.842,3557</p> 			</td> 			<td> 			<p>307°11'32''</p> 			</td> 			<td> 			<p>2,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>419.308,8557</p> 			</td> 			<td> 			<p>8.438.843,5652</p> 			</td> 			<td> 			<p>200°16'36''</p> 			</td> 			<td> 			<p>23,17</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>419.300,8267</p> 			</td> 			<td> 			<p>8.438.821,8329</p> 			</td> 			<td> 			<p>127°14'13''</p> 			</td> 			<td> 			<p>2,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>419.302,4196</p> 			</td> 			<td> 			<p>8.438.820,6222</p> 			</td> 			<td> 			<p>20°16'41''</p> 			</td> 			<td> 			<p>23,17</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 44,35m²<br> 			Perímetro: 50,34m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas SIRGAS<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Ipiaú – Bahia<br>LOCALIDADE: Rua Pará, s/n, Bairro Pau D’Arco</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>419.310,4496</td><td>8.438.842,3557</td><td>307°11'32''</td><td>2,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>419.308,8557</td><td>8.438.843,5652</td><td>200°16'36''</td><td>23,17</td></tr>
+<tr><td>V3</td><td>V4</td><td>419.300,8267</td><td>8.438.821,8329</td><td>127°14'13''</td><td>2,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>419.302,4196</td><td>8.438.820,6222</td><td>20°16'41''</td><td>23,17</td></tr>
+<tr><td colspan="6">Área: 44,35m²<br>Perímetro: 50,34m</td></tr>
+</table>

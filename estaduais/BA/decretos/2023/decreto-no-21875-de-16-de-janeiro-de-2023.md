@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br> 			IMÓVEL:  POÇO (CAPTAÇÃO)<br> 			MUNICÍPIO: JAGUARARI<br> 			LOCALIDADE: JUACEMA                          UF: Bahia<br> 			DATUM: Sirgas 2000<br> 			MERIDIANO CENTRAL: 39ºWGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação (1)</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8869573,18</p> 			</td> 			<td> 			<p>363836,74</p> 			</td> 			<td> 			<p>90º00'00"</p> 			</td> 			<td> 			<p>4,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8869573,18</p> 			</td> 			<td> 			<p>363840,74</p> 			</td> 			<td> 			<p>180º00'00"</p> 			</td> 			<td> 			<p>4,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8869569,18</p> 			</td> 			<td> 			<p>363840,74</p> 			</td> 			<td> 			<p>270º00'00"</p> 			</td> 			<td> 			<p>4,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8869569,18</p> 			</td> 			<td> 			<p>363836,74</p> 			</td> 			<td> 			<p>360º00'00"</p> 			</td> 			<td> 			<p>4,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 16,00m<br> 			Área Total:16,00m² - 0,0016ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: POÇO (CAPTAÇÃO)<br>MUNICÍPIO: JAGUARARI<br>LOCALIDADE: JUACEMA UF: Bahia<br>DATUM: Sirgas 2000<br>MERIDIANO CENTRAL: 39ºWGr</td></tr>
+<tr><td>Estação (1)</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8869573,18</td><td>363836,74</td><td>90º00'00"</td><td>4,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8869573,18</td><td>363840,74</td><td>180º00'00"</td><td>4,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8869569,18</td><td>363840,74</td><td>270º00'00"</td><td>4,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8869569,18</td><td>363836,74</td><td>360º00'00"</td><td>4,00</td></tr>
+<tr><td colspan="6">Perímetro: 16,00m<br>Área Total:16,00m² - 0,0016ha</td></tr>
+</table>

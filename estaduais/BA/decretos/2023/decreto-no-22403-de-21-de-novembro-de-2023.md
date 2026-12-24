@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área Azimute Coordenadas UTM<br> 			IMÓVEL: Reservatório Apoiado de Distribuição - RAD 50m³<br> 			MUNICÍPIO: Araci - Bahia<br> 			LOCALIDADE: Fazenda Roça Grande - Nossa Esperança</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>498.764,175</p> 			</td> 			<td> 			<p>8.747.092,253</p> 			</td> 			<td> 			<p>288°15'36"</p> 			</td> 			<td> 			<p>9,94</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>498.754,734</p> 			</td> 			<td> 			<p>8.747.095,368</p> 			</td> 			<td> 			<p>21°08'07"</p> 			</td> 			<td> 			<p>14,25</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>498.759,872</p> 			</td> 			<td> 			<p>8.747.108,659</p> 			</td> 			<td> 			<p>109°07'20"</p> 			</td> 			<td> 			<p>9,94</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>498.769,263</p> 			</td> 			<td> 			<p>8.747.105,403</p> 			</td> 			<td> 			<p>201°09'09"</p> 			</td> 			<td> 			<p>14,10</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 140,77m²<br> 			Perímetro: 48,23m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área Azimute Coordenadas UTM<br>IMÓVEL: Reservatório Apoiado de Distribuição - RAD 50m³<br>MUNICÍPIO: Araci - Bahia<br>LOCALIDADE: Fazenda Roça Grande - Nossa Esperança</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>498.764,175</td><td>8.747.092,253</td><td>288°15'36"</td><td>9,94</td></tr>
+<tr><td>V2</td><td>V3</td><td>498.754,734</td><td>8.747.095,368</td><td>21°08'07"</td><td>14,25</td></tr>
+<tr><td>V3</td><td>V4</td><td>498.759,872</td><td>8.747.108,659</td><td>109°07'20"</td><td>9,94</td></tr>
+<tr><td>V4</td><td>V1</td><td>498.769,263</td><td>8.747.105,403</td><td>201°09'09"</td><td>14,10</td></tr>
+<tr><td colspan="6">Área: 140,77m²<br>Perímetro: 48,23m</td></tr>
+</table>

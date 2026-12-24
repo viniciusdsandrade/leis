@@ -22,7 +22,17 @@ D E C R E T A
 
 **Art. 1º** - Fica aprovado para o exercício de 1995, na conformidade dos quadros anexos que integram este Decreto, os Planos de Aplicação de Recursos dos Fundos seguintes:
 
-<table>  <tr>   <td>   <p>ANEXO</p>   </td>   <td>   <p>DISCRIMINAÇÃO</p>   </td>   <td>   <p>TOTAL  (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>I</p>   </td>   <td>   <p>FUNDO DE ASSISTÊNCIA EDUCACIONAL  FAED</p>   </td>   <td>   <p>365.735,82</p>   </td>  </tr>  <tr>   <td>   <p>II</p>   </td>   <td>   <p>FUNDO DE RECURSOS PARA O MEIO AMBIENTE - FERFA</p>   </td>   <td>   <p>1.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>III</p>   </td>   <td>   <p>FUNDO ESPECIAL DE EQUIPAMENTOS DA REGIÃO METROPOLITANA   DE SALVADOR - FEREM</p>   </td>   <td>   <p>                36.335.804,00</p>   </td>  </tr>  <tr>   <td>   <p>IV</p>   </td>   <td>   <p>FUNDO ESPECIAL DE REEQUIPAMENTO POLICIAL - FUNRESPOL</p>   </td>   <td>   <p>               1.668.688,00</p>   </td>  </tr>  <tr>   <td>   <p>V</p>   </td>   <td>   <p>FUNDO DE DESENVOLVIMENTO SOCIAL E ECONÔMICO  FUNDESE</p>   </td>   <td>   <p>               7.183.107,13</p>   </td>  </tr>  <tr>   <td>   <p>VI</p>   </td>   <td>   <p>FUNDO DE PROMOÇÃO AO DESENVOLVIMENTO INDUSTRIAL -   PROIND</p>   </td>   <td>   <p>            24.362.539,29</p>   </td>  </tr>  <tr>   <td>   <p>VII</p>   </td>   <td>   <p>FUNDO DE DEFESA DA ECONOMIA BAIANA - FUNDECON</p>   </td>   <td>   <p>259.426,27</p>   </td>  </tr>  <tr>   <td>   <p>VIII</p>   </td>   <td>   <p>FUNDO DE PROMOÇÃO DO DESENVOLVIMENTO DA MICROEMPRESA NO   ESTADO DA BAHIA - FUNDOMICRO</p>   </td>   <td>   <p>                      4.242.699,54</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>75.418.000,05</p>   </td>  </tr> </table>
+| ANEXO | DISCRIMINAÇÃO | TOTAL (R$1,00) |
+| --- | --- | --- |
+| I | FUNDO DE ASSISTÊNCIA EDUCACIONAL FAED | 365.735,82 |
+| II | FUNDO DE RECURSOS PARA O MEIO AMBIENTE - FERFA | 1.000.000,00 |
+| III | FUNDO ESPECIAL DE EQUIPAMENTOS DA REGIÃO METROPOLITANA DE SALVADOR - FEREM | 36.335.804,00 |
+| IV | FUNDO ESPECIAL DE REEQUIPAMENTO POLICIAL - FUNRESPOL | 1.668.688,00 |
+| V | FUNDO DE DESENVOLVIMENTO SOCIAL E ECONÔMICO FUNDESE | 7.183.107,13 |
+| VI | FUNDO DE PROMOÇÃO AO DESENVOLVIMENTO INDUSTRIAL - PROIND | 24.362.539,29 |
+| VII | FUNDO DE DEFESA DA ECONOMIA BAIANA - FUNDECON | 259.426,27 |
+| VIII | FUNDO DE PROMOÇÃO DO DESENVOLVIMENTO DA MICROEMPRESA NO ESTADO DA BAHIA - FUNDOMICRO | 4.242.699,54 |
+|  | TOTAL | 75.418.000,05 |
 
 **Art. 2º** - Este Decreto vigora de 01 de janeiro a 31 de dezembro do corrente ano.
 

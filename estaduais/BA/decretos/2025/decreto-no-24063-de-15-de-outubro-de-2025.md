@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Booster<br> 			MUNICÍPIO: Santaluz – Bahia<br> 			LOCALIDADE: Travessa Beira Linha</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>457.044,80</p> 			</td> 			<td> 			<p>8.757.721,78</p> 			</td> 			<td> 			<p>108°29'43"</p> 			</td> 			<td> 			<p>20,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>457.064,71</p> 			</td> 			<td> 			<p>8.757.715,12</p> 			</td> 			<td> 			<p>198°28'16"</p> 			</td> 			<td> 			<p>14,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>457.059,96</p> 			</td> 			<td> 			<p>8.757.700,90</p> 			</td> 			<td> 			<p>288°34'35"</p> 			</td> 			<td> 			<p>21,75</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>457.039,34</p> 			</td> 			<td> 			<p>8.757.707,83</p> 			</td> 			<td> 			<p>21°22'31"</p> 			</td> 			<td> 			<p>14,98</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 320,12m²<br> 			Perímetro: 72,71m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Booster<br>MUNICÍPIO: Santaluz – Bahia<br>LOCALIDADE: Travessa Beira Linha</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>457.044,80</td><td>8.757.721,78</td><td>108°29'43"</td><td>20,99</td></tr>
+<tr><td>V2</td><td>V3</td><td>457.064,71</td><td>8.757.715,12</td><td>198°28'16"</td><td>14,99</td></tr>
+<tr><td>V3</td><td>V4</td><td>457.059,96</td><td>8.757.700,90</td><td>288°34'35"</td><td>21,75</td></tr>
+<tr><td>V4</td><td>V1</td><td>457.039,34</td><td>8.757.707,83</td><td>21°22'31"</td><td>14,98</td></tr>
+<tr><td colspan="6">Área: 320,12m²<br>Perímetro: 72,71m</td></tr>
+</table>

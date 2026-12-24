@@ -58,4 +58,27 @@ Paulo Ganem Souto
 
 Secretário da Indústria, Comércio e Turismo
 
-<table>  <tr>   <td colspan="3">   <p>/#DEC_2_216_ANEXO#/ANEXO ÚNICO</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>ÁREA DE PROTEÇÃO AMBIENTAL - APA MARIMBUS/IRAQUARA</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>LINHAS DEMARCATÓRIAS DE LIMITES/PONTO DA POLIGONAL/   COORDENADAS UTM</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>COORDENADAS UTM</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>E</p>   </td>  </tr>  <tr>   <td>   <p>0</p>   </td>   <td>   <p>8.600.000</p>   </td>   <td>   <p>253.000</p>   </td>  </tr>  <tr>   <td>   <p>1</p>   </td>   <td>   <p>8.608.000</p>   </td>   <td>   <p>248.000</p>   </td>  </tr>  <tr>   <td>   <p>2</p>   </td>   <td>   <p>8.611.000</p>   </td>   <td>   <p>256.000</p>   </td>  </tr>  <tr>   <td>   <p>3</p>   </td>   <td>   <p>8.614.000</p>   </td>   <td>   <p>255.000</p>   </td>  </tr>  <tr>   <td>   <p>4</p>   </td>   <td>   <p>8.613.000</p>   </td>   <td>   <p>249.000</p>   </td>  </tr>  <tr>   <td>   <p>5</p>   </td>   <td>   <p>8.625.000</p>   </td>   <td>   <p>249.000</p>   </td>  </tr>  <tr>   <td>   <p>6</p>   </td>   <td>   <p>8.627.000</p>   </td>   <td>   <p>243.000</p>   </td>  </tr>  <tr>   <td>   <p>7</p>   </td>   <td>   <p>8.638.000</p>   </td>   <td>   <p>242.000</p>   </td>  </tr>  <tr>   <td>   <p>8</p>   </td>   <td>   <p>8.644.000</p>   </td>   <td>   <p>236.000</p>   </td>  </tr>  <tr>   <td>   <p>9</p>   </td>   <td>   <p>8.644.000</p>   </td>   <td>   <p>227.000</p>   </td>  </tr>  <tr>   <td>   <p>10</p>   </td>   <td>   <p>8.642.000</p>   </td>   <td>   <p>227.000</p>   </td>  </tr>  <tr>   <td>   <p>11</p>   </td>   <td>   <p>8.652.000</p>   </td>   <td>   <p>208.000</p>   </td>  </tr>  <tr>   <td>   <p>12</p>   </td>   <td>   <p>8.652.000</p>   </td>   <td>   <p>202.000</p>   </td>  </tr>  <tr>   <td>   <p>13</p>   </td>   <td>   <p>8.628.000</p>   </td>   <td>   <p>202.000</p>   </td>  </tr>  <tr>   <td>   <p>14</p>   </td>   <td>   <p>8.620.000</p>   </td>   <td>   <p>208.000</p>   </td>  </tr>  <tr>   <td>   <p>15</p>   </td>   <td>   <p>8.622.000</p>   </td>   <td>   <p>230.000</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Obs.: daí segue o limite do Parque Nacional da Chapada   Diamantina em direção leste até o ponto inicial</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="3">/#DEC_2_216_ANEXO#/ANEXO ÚNICO</td></tr>
+<tr><td colspan="3">ÁREA DE PROTEÇÃO AMBIENTAL - APA MARIMBUS/IRAQUARA</td></tr>
+<tr><td colspan="3">LINHAS DEMARCATÓRIAS DE LIMITES/PONTO DA POLIGONAL/ COORDENADAS UTM</td></tr>
+<tr><td colspan="3">COORDENADAS UTM</td></tr>
+<tr><td>PONTOS</td><td>N</td><td>E</td></tr>
+<tr><td>0</td><td>8.600.000</td><td>253.000</td></tr>
+<tr><td>1</td><td>8.608.000</td><td>248.000</td></tr>
+<tr><td>2</td><td>8.611.000</td><td>256.000</td></tr>
+<tr><td>3</td><td>8.614.000</td><td>255.000</td></tr>
+<tr><td>4</td><td>8.613.000</td><td>249.000</td></tr>
+<tr><td>5</td><td>8.625.000</td><td>249.000</td></tr>
+<tr><td>6</td><td>8.627.000</td><td>243.000</td></tr>
+<tr><td>7</td><td>8.638.000</td><td>242.000</td></tr>
+<tr><td>8</td><td>8.644.000</td><td>236.000</td></tr>
+<tr><td>9</td><td>8.644.000</td><td>227.000</td></tr>
+<tr><td>10</td><td>8.642.000</td><td>227.000</td></tr>
+<tr><td>11</td><td>8.652.000</td><td>208.000</td></tr>
+<tr><td>12</td><td>8.652.000</td><td>202.000</td></tr>
+<tr><td>13</td><td>8.628.000</td><td>202.000</td></tr>
+<tr><td>14</td><td>8.620.000</td><td>208.000</td></tr>
+<tr><td>15</td><td>8.622.000</td><td>230.000</td></tr>
+<tr><td colspan="3">Obs.: daí segue o limite do Parque Nacional da Chapada Diamantina em direção leste até o ponto inicial</td></tr>
+</table>

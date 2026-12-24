@@ -43,4 +43,19 @@ Edelvino da Silva Góes Filho
 
 Secretário da Administração
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO ÚNICO<br> 			PROJETO: SAC Candeias<br> 			MUNICÍPIO: Candeias - Bahia<br> 			LOCALIDADE: Avenida Antônio Paterson, s/n, Nova Candeias</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PONTO</p> 			</td> 			<td> 			<p>X</p> 			</td> 			<td> 			<p>Y</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V-20</p> 			</td> 			<td> 			<p>550.109,3399</p> 			</td> 			<td> 			<p>8.599.538,9403</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V-6</p> 			</td> 			<td> 			<p>550.124,2198</p> 			</td> 			<td> 			<p>8.599.527,9813</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V-7</p> 			</td> 			<td> 			<p>550.094,2710</p> 			</td> 			<td> 			<p>8.599.487,3174</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V-8</p> 			</td> 			<td> 			<p>550.088,7074</p> 			</td> 			<td> 			<p>8.599.491,4150</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V-24</p> 			</td> 			<td> 			<p>550.100,5192</p> 			</td> 			<td> 			<p>8.599.507,4527</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V-23</p> 			</td> 			<td> 			<p>550.096,7906</p> 			</td> 			<td> 			<p>8.599.510,1987</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V-10</p> 			</td> 			<td> 			<p>550.090,2079</p> 			</td> 			<td> 			<p>8.599.506,2271</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V-11</p> 			</td> 			<td> 			<p>550.093,3085</p> 			</td> 			<td> 			<p>8.599.522,6919</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V-22</p> 			</td> 			<td> 			<p>550.099,0589</p> 			</td> 			<td> 			<p>8.599.521,2108</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V-21</p> 			</td> 			<td> 			<p>550.100,1062</p> 			</td> 			<td> 			<p>8.599.526,4029</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V-20</p> 			</td> 			<td> 			<p>550.109,3399</p> 			</td> 			<td> 			<p>8.599.538,9403</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Área: 731,98m²<br> 			Perímetro: 151,69m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>PROJETO: SAC Candeias<br>MUNICÍPIO: Candeias - Bahia<br>LOCALIDADE: Avenida Antônio Paterson, s/n, Nova Candeias</td></tr>
+<tr><td>PONTO</td><td>X</td><td>Y</td></tr>
+<tr><td>V-20</td><td>550.109,3399</td><td>8.599.538,9403</td></tr>
+<tr><td>V-6</td><td>550.124,2198</td><td>8.599.527,9813</td></tr>
+<tr><td>V-7</td><td>550.094,2710</td><td>8.599.487,3174</td></tr>
+<tr><td>V-8</td><td>550.088,7074</td><td>8.599.491,4150</td></tr>
+<tr><td>V-24</td><td>550.100,5192</td><td>8.599.507,4527</td></tr>
+<tr><td>V-23</td><td>550.096,7906</td><td>8.599.510,1987</td></tr>
+<tr><td>V-10</td><td>550.090,2079</td><td>8.599.506,2271</td></tr>
+<tr><td>V-11</td><td>550.093,3085</td><td>8.599.522,6919</td></tr>
+<tr><td>V-22</td><td>550.099,0589</td><td>8.599.521,2108</td></tr>
+<tr><td>V-21</td><td>550.100,1062</td><td>8.599.526,4029</td></tr>
+<tr><td>V-20</td><td>550.109,3399</td><td>8.599.538,9403</td></tr>
+<tr><td colspan="3">Área: 731,98m²<br>Perímetro: 151,69m</td></tr>
+</table>

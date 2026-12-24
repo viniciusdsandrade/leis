@@ -22,17 +22,31 @@ DECRETA
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Fundação Cultural do Estado da Bahia - FCEBA, o crédito suplementar no valor de CR$4.850.000,00 (quatro milhões, oitocentos e cinquenta mil cruzeiros reais), a ser consignado ao seguinte projeto e atividade:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE</p>   <p>DESPESA</p>   </td>   <td>   <p>VALOR</p>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td rowspan="2">   <p>11.71</p>   </td>   <td>   <p>08482473.075</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>2.850.000,00</p>   </td>  </tr>  <tr>   <td>   <p>15844924.002</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>2.000.000,00</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>TOTAL</p>   </td>   <td>   <p>4.850.000,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>ENTIDADE</td><td>PROJETO/<br>ATIVIDADE</td><td>GRUPO DE<br>DESPESA</td><td>VALOR<br>(CR$)</td></tr>
+<tr><td rowspan="2">11.71</td><td>08482473.075</td><td>3.4.00.00</td><td>2.850.000,00</td></tr>
+<tr><td>15844924.002</td><td>3.4.00.00</td><td>2.000.000,00</td></tr>
+<tr><td colspan="3">TOTAL</td><td>4.850.000,00</td></tr>
+</table>
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA </p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE </p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR</p>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td rowspan="4">   <p>11.71</p>   </td>   <td rowspan="3">   <p>08482473.075</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>62</p>   </td>   <td>   <p>350.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>61</p>   </td>   <td>   <p>200.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>61</p>   </td>   <td>   <p>2.300.000,00</p>   </td>  </tr>  <tr>   <td>   <p>15844924.002</p>   </td>   <td>   <p>3.4.90.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.000.000,00</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>TOTAL</p>   </td>   <td>   <p>4.850.000,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>ENTIDADE</td><td>PROJETO/<br>ATIVIDADE</td><td>NATUREZA<br>DA DESPESA</td><td>FONTE DE<br>RECURSOS</td><td>VALOR<br>(CR$)</td></tr>
+<tr><td rowspan="4">11.71</td><td rowspan="3">08482473.075</td><td>3.4.90.39</td><td>62</td><td>350.000,00</td></tr>
+<tr><td>3.4.90.33</td><td>61</td><td>200.000,00</td></tr>
+<tr><td>3.4.90.39</td><td>61</td><td>2.300.000,00</td></tr>
+<tr><td>15844924.002</td><td>3.4.90.41</td><td>00</td><td>2.000.000,00</td></tr>
+<tr><td colspan="4">TOTAL</td><td>4.850.000,00</td></tr>
+</table>
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta das seguintes fontes de recursos;
 
 a) anulação da dotação consignada no Orçamento analítico vigente da Entidade, à seguinte atividade:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA </p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE </p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR</p>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td>   <p>11.71</p>   </td>   <td>   <p>08482474.011</p>   </td>   <td>   <p>3.4.90.34</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.000.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/<br>ATIVIDADE | NATUREZA<br>DA DESPESA | FONTE DE<br>RECURSOS | VALOR<br>(CR$) |
+| --- | --- | --- | --- | --- |
+| 11.71 | 08482474.011 | 3.4.90.34 | 00 | 2.000.000,00 |
 
 b) superávit financeiro a Entidade no valor de CR$2.850.000,00 (dois milhões, oitocentos e cinquenta mil cruzeiros reais) apurado no exercício financeiro de 1992, conforme demonstrado no processo nº 33.415 - SEPLANTEC.
 

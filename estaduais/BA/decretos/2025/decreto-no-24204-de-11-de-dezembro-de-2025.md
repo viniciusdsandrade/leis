@@ -42,4 +42,11 @@ Secretário da Casa Civil
 Roberta Silva de Carvalho Santana  
 Secretária da Saúde
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Imóvel: Policlínica Regional<br> 			Município: Ibotirama                                                                    UF: Bahia<br> 			Endereço: BA-160, 525-517<br> 			Área Total: 17.963,24m²<br> 			LIMITES E CONFRONTAÇÕES</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PONTOS </p> 			</td> 			<td> 			<p>S/LATITUDE</p> 			</td> 			<td> 			<p>W(LONGITUDE)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>-12.174144488899973</p> 			</td> 			<td> 			<p>-43.20609872762086</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>-12.173851563749658</p> 			</td> 			<td> 			<p>-43.205203528510104</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>-12.175334244168681</p> 			</td> 			<td> 			<p>-43.20472222845499</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>-12.17564199924538</p> 			</td> 			<td> 			<p>-43.2056363936486</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br>Imóvel: Policlínica Regional<br>Município: Ibotirama UF: Bahia<br>Endereço: BA-160, 525-517<br>Área Total: 17.963,24m²<br>LIMITES E CONFRONTAÇÕES</td></tr>
+<tr><td>PONTOS</td><td>S/LATITUDE</td><td>W(LONGITUDE)</td></tr>
+<tr><td>P1</td><td>-12.174144488899973</td><td>-43.20609872762086</td></tr>
+<tr><td>P2</td><td>-12.173851563749658</td><td>-43.205203528510104</td></tr>
+<tr><td>P3</td><td>-12.175334244168681</td><td>-43.20472222845499</td></tr>
+<tr><td>P4</td><td>-12.17564199924538</td><td>-43.2056363936486</td></tr>
+</table>

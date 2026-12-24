@@ -42,10 +42,42 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO I </strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA<br> MUNICÍPIO: FILADÉLFIA<br> LOCALIDADE: PEDRA DA IGREJA<br> DATUM: WGS-84<br> MERIDIANO CENTRAL: 39°00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8804977,66</p> </td> <td> <p>385602,84</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8804977,66</p> </td> <td> <p>385609,84</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8804970,66</p> </td> <td> <p>385609,84</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8804970,66</p> </td> <td> <p>385602,84</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28,00m<br> Área total = 49,00m² - 0,00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO I</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA<br>MUNICÍPIO: FILADÉLFIA<br>LOCALIDADE: PEDRA DA IGREJA<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39°00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8804977,66</td><td>385602,84</td><td>90°00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8804977,66</td><td>385609,84</td><td>180°00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8804970,66</td><td>385609,84</td><td>270°00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8804970,66</td><td>385602,84</td><td>360°00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 28,00m<br>Área total = 49,00m² - 0,00490ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO II</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO E UNIDADE DE DESSALINIZAÇÃO<br> MUNICÍPIO: FILADÉLFIA<br> LOCALIDADE: PEDRA DA IGREJA<br> DATUM: WGS-84<br> MERIDIANO CENTRAL: 39°00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8805890,37</p> </td> <td> <p>385696,31</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>14,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8805890,37</p> </td> <td> <p>385710,31</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8805883,37</p> </td> <td> <p>385710,31</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>14,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8805883,37</p> </td> <td> <p>385696,31</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 42,00m<br> Área total = 98,00m² - 0,00980ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO II</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO E UNIDADE DE DESSALINIZAÇÃO<br>MUNICÍPIO: FILADÉLFIA<br>LOCALIDADE: PEDRA DA IGREJA<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39°00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8805890,37</td><td>385696,31</td><td>90°00'00"</td><td>14,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8805890,37</td><td>385710,31</td><td>180°00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8805883,37</td><td>385710,31</td><td>270°00'00"</td><td>14,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8805883,37</td><td>385696,31</td><td>360°00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 42,00m<br>Área total = 98,00m² - 0,00980ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO III </strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA<br> MUNICÍPIO: FILADÉLFIA<br> LOCALIDADE: PERIQUITO<br> DATUM: WGS-84<br> MERIDIANO CENTRAL: 39°00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8822424,62</p> </td> <td> <p>368320,44</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8822424,62</p> </td> <td> <p>368327,44</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8822417,62</p> </td> <td> <p>368327,44</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8822417,62</p> </td> <td> <p>368320,44</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28,00m<br> Área total = 49,00m² - 0,00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO III</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA<br>MUNICÍPIO: FILADÉLFIA<br>LOCALIDADE: PERIQUITO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39°00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8822424,62</td><td>368320,44</td><td>90°00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8822424,62</td><td>368327,44</td><td>180°00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8822417,62</td><td>368327,44</td><td>270°00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8822417,62</td><td>368320,44</td><td>360°00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 28,00m<br>Área total = 49,00m² - 0,00490ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO IV</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO E UNIDADE DE DESSALINIZAÇÃO<br> MUNICÍPIO: FILADÉLFIA<br> LOCALIDADE: PERIQUITO<br> DATUM: WGS-84<br> MERIDIANO CENTRAL: 39°00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8822381,43</p> </td> <td> <p>368277,46</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>14,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8822381,43</p> </td> <td> <p>368291,46</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8822374,43</p> </td> <td> <p>368291,46</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>14,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8822374,43</p> </td> <td> <p>368277,46</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 42,00m<br> Área total = 98,00m² - 0,00980ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO IV</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO E UNIDADE DE DESSALINIZAÇÃO<br>MUNICÍPIO: FILADÉLFIA<br>LOCALIDADE: PERIQUITO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39°00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8822381,43</td><td>368277,46</td><td>90°00'00"</td><td>14,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8822381,43</td><td>368291,46</td><td>180°00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8822374,43</td><td>368291,46</td><td>270°00'00"</td><td>14,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8822374,43</td><td>368277,46</td><td>360°00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 42,00m<br>Área total = 98,00m² - 0,00980ha</td></tr>
+</table>

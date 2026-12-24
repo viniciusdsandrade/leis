@@ -42,16 +42,72 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO I</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> <p>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA E POÇO DE SUCÇÃO</p> <p>MUNICÍPIO: MACURURÉ</p> <p>LOCALIDADE: SANTA CRUZ</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>9005703,62</p> </td> <td> <p>506343,63</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>14,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>9005703,62</p> </td> <td> <p>506357,63</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>9005696,62</p> </td> <td> <p>506357,63</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>14,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>9005696,62</p> </td> <td> <p>506343,63</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 42,00m</p> <p>Área total = 98,00m² - 0.00980ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO I<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA E POÇO DE SUCÇÃO<br>MUNICÍPIO: MACURURÉ<br>LOCALIDADE: SANTA CRUZ<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>9005703,62</td><td>506343,63</td><td>90º00'00"</td><td>14,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>9005703,62</td><td>506357,63</td><td>180º00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>9005696,62</td><td>506357,63</td><td>270º00'00"</td><td>14,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>9005696,62</td><td>506343,63</td><td>360º00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 42,00m<br>Área total = 98,00m² - 0.00980ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO II</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> <p>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO</p> <p>MUNICÍPIO: MACURURÉ                          </p> <p>LOCALIDADE: SANTA CRUZ</p> <p>DATUM: WGS-84                                           </p> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>9003400,38</p> </td> <td> <p>506346,77</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>9003400,38</p> </td> <td> <p>506353,77</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>9003393,38</p> </td> <td> <p>506353,77</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>9003393,38</p> </td> <td> <p>506346,77</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28,00m</p> <p>Área total = 49,00m² - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO II<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO<br>MUNICÍPIO: MACURURÉ<br>LOCALIDADE: SANTA CRUZ<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>9003400,38</td><td>506346,77</td><td>90º00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>9003400,38</td><td>506353,77</td><td>180º00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>9003393,38</td><td>506353,77</td><td>270º00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>9003393,38</td><td>506346,77</td><td>360º00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 28,00m<br>Área total = 49,00m² - 0.00490ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO III</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> <p>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO</p> <p>MUNICÍPIO: MACURURÉ</p> <p>LOCALIDADE: LOGADOURO</p> <p>DATUM: WGS-84                                           </p> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>9000566,22</p> </td> <td> <p>501171,63</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>9000566,22</p> </td> <td> <p>501178,63</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>9000559,22</p> </td> <td> <p>501178,63</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>9000559,22</p> </td> <td> <p>501171,63</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28,00m</p> <p>Área total = 49,00m² - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO III<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO<br>MUNICÍPIO: MACURURÉ<br>LOCALIDADE: LOGADOURO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>9000566,22</td><td>501171,63</td><td>90º00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>9000566,22</td><td>501178,63</td><td>180º00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>9000559,22</td><td>501178,63</td><td>270º00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>9000559,22</td><td>501171,63</td><td>360º00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 28,00m<br>Área total = 49,00m² - 0.00490ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO IV</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> <p>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO</p> <p>MUNICÍPIO: MACURURÉ</p> <p>LOCALIDADE: ENCRUZILHADA</p> <p>DATUM: WGS-84                                           </p> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>9003833,78</p> </td> <td> <p>498857,75</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>9003833,78</p> </td> <td> <p>498864,75</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>9003826,78</p> </td> <td> <p>498864,75</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>9003826,78</p> </td> <td> <p>498857,75</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28,00m</p> <p>Área total = 49,00m² - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO IV<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO<br>MUNICÍPIO: MACURURÉ<br>LOCALIDADE: ENCRUZILHADA<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>9003833,78</td><td>498857,75</td><td>90º00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>9003833,78</td><td>498864,75</td><td>180º00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>9003826,78</td><td>498864,75</td><td>270º00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>9003826,78</td><td>498857,75</td><td>360º00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 28,00m<br>Área total = 49,00m² - 0.00490ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO V</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> <p>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO</p> <p>MUNICÍPIO: MACURURÉ                          </p> <p>LOCALIDADE: FORTALEZA</p> <p>DATUM: WGS-84                                           </p> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>9002046,42</p> </td> <td> <p>501629,92</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>9002046,42</p> </td> <td> <p>501636,92</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>9002039,42</p> </td> <td> <p>501636,92</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>9002039,42</p> </td> <td> <p>501629,92</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28,00m</p> <p>Área total = 49,00m² - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO V<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO<br>MUNICÍPIO: MACURURÉ<br>LOCALIDADE: FORTALEZA<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>9002046,42</td><td>501629,92</td><td>90º00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>9002046,42</td><td>501636,92</td><td>180º00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>9002039,42</td><td>501636,92</td><td>270º00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>9002039,42</td><td>501629,92</td><td>360º00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 28,00m<br>Área total = 49,00m² - 0.00490ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO VI</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> <p>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO</p> <p>MUNICÍPIO: MACURURÉ                          </p> <p>LOCALIDADE: SANTO ANTÔNIO</p> <p>DATUM: WGS-84                                           </p> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>9002559,22</p> </td> <td> <p>503821,84</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>9002559,22</p> </td> <td> <p>503828,84</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>9002552,22</p> </td> <td> <p>503828,84</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>9002552,22</p> </td> <td> <p>503821,84</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28,00m</p> <p>Área total = 49,00m² - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO VI<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO<br>MUNICÍPIO: MACURURÉ<br>LOCALIDADE: SANTO ANTÔNIO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>9002559,22</td><td>503821,84</td><td>90º00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>9002559,22</td><td>503828,84</td><td>180º00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>9002552,22</td><td>503828,84</td><td>270º00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>9002552,22</td><td>503821,84</td><td>360º00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 28,00m<br>Área total = 49,00m² - 0.00490ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO VII</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> <p>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO</p> <p>MUNICÍPIO: MACURURÉ                          </p> <p>LOCALIDADE: FAZENDA CARAÍBAS</p> <p>DATUM: WGS-84                                           </p> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>9002559,22</p> </td> <td> <p>503821,84</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>9002559,22</p> </td> <td> <p>503828,84</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>9002552,22</p> </td> <td> <p>503828,84</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>9002552,22</p> </td> <td> <p>503821,84</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28,00m</p> <p>Área total = 49,00m² - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO VII<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO<br>MUNICÍPIO: MACURURÉ<br>LOCALIDADE: FAZENDA CARAÍBAS<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>9002559,22</td><td>503821,84</td><td>90º00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>9002559,22</td><td>503828,84</td><td>180º00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>9002552,22</td><td>503828,84</td><td>270º00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>9002552,22</td><td>503821,84</td><td>360º00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 28,00m<br>Área total = 49,00m² - 0.00490ha</td></tr>
+</table>

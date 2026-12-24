@@ -70,4 +70,8 @@ Recursos Próprios do Tesouro Estadual
 
 Valor em R$ 1,00
 
-<table> <tbody> <tr> <td> <p>SECRETARIAS E ÓRGÃOS</p> </td> <td> <p>Limites da Despesa de Custeio Administrativo</p> </td> </tr> <tr> <td> <p>Secretaria da Segurança Pública</p> </td> <td> <p>95.711.539,00</p> </td> </tr> <tr> <td> <p>Secretaria da Agricultura, Irrigação e Reforma Agrária</p> </td> <td> <p>14.948.000,00</p> </td> </tr> <tr> <td> <p>Procuradoria Geral do Estado</p> </td> <td> <p>2.078.600,00</p> </td> </tr> </tbody> </table>
+| SECRETARIAS E ÓRGÃOS | Limites da Despesa de Custeio Administrativo |
+| --- | --- |
+| Secretaria da Segurança Pública | 95.711.539,00 |
+| Secretaria da Agricultura, Irrigação e Reforma Agrária | 14.948.000,00 |
+| Procuradoria Geral do Estado | 2.078.600,00 |

@@ -17,7 +17,9 @@ PORTARIA Nº 00698680 DE 02 DE OUTUBRO DE 2023
 
 **O(A) SECRETÁRIO(A) DE ESTADO do(a) CASA CIVIL - CASA CIVIL**, no uso de suas atribuições legais e tendo em vista o disposto no(a) Art 6º do Decreto n° 19.862 de 24 de julho de 2020, resolve retornar à(ao) SAEB - SECRETARIA DA ADMINISTRAÇÃO EST DA BAHIA o(s) servidor(es) abaixo relacionado(s), colocado(s) à disposição do(a) CASA CIVIL, a partir de 28 de Setembro de 2023.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Matrícula </p> 			</td> 			<td> 			<p>Nome </p> 			</td> 			<td> 			<p>Cargo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>09382393</p> 			</td> 			<td> 			<p>CRISTIANO MARIO CORDEIRO NETO</p> 			</td> 			<td> 			<p>Esp política públic gestão governamental</p> 			</td> 		</tr> 	</tbody> </table>
+| Matrícula | Nome | Cargo |
+| --- | --- | --- |
+| 09382393 | CRISTIANO MARIO CORDEIRO NETO | Esp política públic gestão governamental |
 
 AFONSO BANDEIRA FLORENCE
 

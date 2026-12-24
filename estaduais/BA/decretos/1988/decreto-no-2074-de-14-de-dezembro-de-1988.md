@@ -24,7 +24,22 @@ D E C R E T A
 
 "Art. 1º - Fica declarada de utilidade pública e interesse social, para fins de desapropriação, a área de terreno com 69.308,00m2 (sessenta e novemil trezentos e oito metros quadrados), situada no Parque Metropolitano de Pituaçu, descrita e caracterizada pela poligonal resultante da ligação das coordenadas cartesianas, referenciadas ao Sistema SICAR/R.M.S./CONDER, apresentadas a seguir:
 
-<table> <tbody> <tr> <td> <p>                              PONTO</p> </td> <td colspan="2"> <p>COORDENADAS</p> </td> </tr> <tr> <td>  </td> <td> <p>N</p> </td> <td> <p>E</p> </td> </tr> <tr> <td> <p>P.00</p> </td> <td> <p>8.566.255</p> </td> <td> <p>562.015</p> </td> </tr> <tr> <td> <p>P.01</p> </td> <td> <p>8.566.255</p> </td> <td> <p>562.075</p> </td> </tr> <tr> <td> <p>P.02</p> </td> <td> <p>8.566.360</p> </td> <td> <p>562.020</p> </td> </tr> <tr> <td> <p>P.03</p> </td> <td> <p>8.566.490</p> </td> <td> <p>562.015</p> </td> </tr> <tr> <td> <p>P.04</p> </td> <td> <p>8.566.615</p> </td> <td> <p>561.940</p> </td> </tr> <tr> <td> <p>P.05</p> </td> <td> <p>8.566.695</p> </td> <td> <p>561.915</p> </td> </tr> <tr> <td> <p>P.06</p> </td> <td> <p>8.566.870</p> </td> <td> <p>561.955</p> </td> </tr> <tr> <td> <p>P.07</p> </td> <td> <p>8.566.960</p> </td> <td> <p>561.990</p> </td> </tr> <tr> <td> <p>P.08</p> </td> <td> <p>8.567.220</p> </td> <td> <p>562.165</p> </td> </tr> <tr> <td> <p>P.09</p> </td> <td> <p>8.567.230</p> </td> <td> <p>562.140</p> </td> </tr> <tr> <td> <p>P.10</p> </td> <td> <p>8.567.350</p> </td> <td> <p>562.200</p> </td> </tr> <tr> <td> <p>P.11</p> </td> <td> <p>8.567.360</p> </td> <td> <p>562.190</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>PONTO</td><td colspan="2">COORDENADAS</td></tr>
+<tr><td></td><td>N</td><td>E</td></tr>
+<tr><td>P.00</td><td>8.566.255</td><td>562.015</td></tr>
+<tr><td>P.01</td><td>8.566.255</td><td>562.075</td></tr>
+<tr><td>P.02</td><td>8.566.360</td><td>562.020</td></tr>
+<tr><td>P.03</td><td>8.566.490</td><td>562.015</td></tr>
+<tr><td>P.04</td><td>8.566.615</td><td>561.940</td></tr>
+<tr><td>P.05</td><td>8.566.695</td><td>561.915</td></tr>
+<tr><td>P.06</td><td>8.566.870</td><td>561.955</td></tr>
+<tr><td>P.07</td><td>8.566.960</td><td>561.990</td></tr>
+<tr><td>P.08</td><td>8.567.220</td><td>562.165</td></tr>
+<tr><td>P.09</td><td>8.567.230</td><td>562.140</td></tr>
+<tr><td>P.10</td><td>8.567.350</td><td>562.200</td></tr>
+<tr><td>P.11</td><td>8.567.360</td><td>562.190</td></tr>
+</table>
 
 Do ponto P.11, segue, então, pelo Rio das Pedras, Extravasor da Represa Pituaçu, até encontrar o ponto P.00, fechando a poligonal".
 

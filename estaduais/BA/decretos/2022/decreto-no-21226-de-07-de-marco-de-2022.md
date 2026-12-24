@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br> 			SISTEMA INTEGRADO DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: ESTAÇÃO DE BOMBEAMENTO DE ÁGUA TRATADA - EBAT10<br> 			Município: BOQUIRA<br> 			Localidade: SEDE MUNICIPAL          UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 45ºWGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação (1)</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8581476,12</p> 			</td> 			<td> 			<p>747113,60</p> 			</td> 			<td> 			<p>161º37'04"</p> 			</td> 			<td> 			<p>24,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8581453,34</p> 			</td> 			<td> 			<p>747121,17</p> 			</td> 			<td> 			<p>251º36'37"</p> 			</td> 			<td> 			<p>24,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8581445,77</p> 			</td> 			<td> 			<p>747098,40</p> 			</td> 			<td> 			<p>341º37'04"</p> 			</td> 			<td> 			<p>24,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8581468,55</p> 			</td> 			<td> 			<p>747090,83</p> 			</td> 			<td> 			<p>71º36'37"</p> 			</td> 			<td> 			<p>24,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 96,00m<br> 			Área Total: 576,00m² - 0,0576ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>SISTEMA INTEGRADO DE ABASTECIMENTO DE ÁGUA<br>Imóvel: ESTAÇÃO DE BOMBEAMENTO DE ÁGUA TRATADA - EBAT10<br>Município: BOQUIRA<br>Localidade: SEDE MUNICIPAL UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 45ºWGr</td></tr>
+<tr><td>Estação (1)</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8581476,12</td><td>747113,60</td><td>161º37'04"</td><td>24,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8581453,34</td><td>747121,17</td><td>251º36'37"</td><td>24,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8581445,77</td><td>747098,40</td><td>341º37'04"</td><td>24,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8581468,55</td><td>747090,83</td><td>71º36'37"</td><td>24,00</td></tr>
+<tr><td colspan="6">Perímetro: 96,00m<br>Área Total: 576,00m² - 0,0576ha</td></tr>
+</table>

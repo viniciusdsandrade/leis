@@ -21,7 +21,21 @@ R E S O L V E
 
 **Art. 1º** - Aplicar às empresas abaixo listadas, a sanção de multa, de acordo com o inciso VII do art. 155 da Lei Federal nº 14.133, de 01 de abril de 2021, combinado com o § 1º do art. 48 da Lei nº 14.634, de 28 de novembro de 2023, ou art. 192 da Lei nº 9.433, de 01 de março de 2005, conforme respectivos processos:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p><strong>Empresa</strong></p> 			</td> 			<td> 			<p><strong>CNPJ</strong></p> 			</td> 			<td> 			<p><strong>Nº do Processo</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>VTA Machado de Arruda Ltda.</p> 			</td> 			<td> 			<p>16.667.433/0001-35</p> 			</td> 			<td> 			<p>014.1509.2025.0004244-93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Netlife Comércio e Serviços de Informática Ltda.</p> 			</td> 			<td> 			<p>14.010.218/0001-31</p> 			</td> 			<td> 			<p>014.1509.2025.0003769-10</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>LR Materiais Ltda.</p> 			</td> 			<td> 			<p>57.163.558/0001-05</p> 			</td> 			<td> 			<p>014.1509.2025.0003770-45</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Leonardo Souza Lima</p> 			</td> 			<td> 			<p>51.911.965/0001-77</p> 			</td> 			<td> 			<p>014.1509.2025.0003803-48</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vincita Comércio de Implementos Agrícola Ltda.</p> 			</td> 			<td> 			<p>49.461.961/0001-92</p> 			</td> 			<td> 			<p>014.1509.2025.0003466-71</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>VTA Machado de Arruda Ltda.</p> 			</td> 			<td> 			<p>16.667.433.0001-35</p> 			</td> 			<td> 			<p>014.1509.2025.0005095-61</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4U Digital Comércio e Serviços Ltda.</p> 			</td> 			<td> 			<p>21.982.891/0002-80</p> 			</td> 			<td> 			<p>014.1509.2025.0002561-75</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>LR Materiais Ltda.</p> 			</td> 			<td> 			<p>57.163.558/0001-05</p> 			</td> 			<td> 			<p>014.1509.2025.0003818-24</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4U Digital Comercio e Serviços Ltda.</p> 			</td> 			<td> 			<p>21.982.891/0002-80</p> 			</td> 			<td> 			<p>014.1509.2025.0003801-86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estilo Malú Comércio e Serviços Ltda.</p> 			</td> 			<td> 			<p>53.202.411/0001-26</p> 			</td> 			<td> 			<p>014.1509.2025.0004252-01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AGM Tecnologia Manutenção e Reparação de Máquinas Ltda.</p> 			</td> 			<td> 			<p>13.619.829/0001-19</p> 			</td> 			<td> 			<p>014.1509.2025.0004181-75</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>VS Comercial Ltda.</p> 			</td> 			<td> 			<p>54.611.289/0001-04</p> 			</td> 			<td> 			<p>014.1509.2025.0004016-12</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>54.397.167 Carlos Francisco Leal Moreira</p> 			</td> 			<td> 			<p>54.397.167/0001-67</p> 			</td> 			<td> 			<p>014.1509.2025.0003823-91</p> 			</td> 		</tr> 	</tbody> </table>
+| **Empresa** | **CNPJ** | **Nº do Processo** |
+| --- | --- | --- |
+| VTA Machado de Arruda Ltda. | 16.667.433/0001-35 | 014.1509.2025.0004244-93 |
+| Netlife Comércio e Serviços de Informática Ltda. | 14.010.218/0001-31 | 014.1509.2025.0003769-10 |
+| LR Materiais Ltda. | 57.163.558/0001-05 | 014.1509.2025.0003770-45 |
+| Leonardo Souza Lima | 51.911.965/0001-77 | 014.1509.2025.0003803-48 |
+| Vincita Comércio de Implementos Agrícola Ltda. | 49.461.961/0001-92 | 014.1509.2025.0003466-71 |
+| VTA Machado de Arruda Ltda. | 16.667.433.0001-35 | 014.1509.2025.0005095-61 |
+| 4U Digital Comércio e Serviços Ltda. | 21.982.891/0002-80 | 014.1509.2025.0002561-75 |
+| LR Materiais Ltda. | 57.163.558/0001-05 | 014.1509.2025.0003818-24 |
+| 4U Digital Comercio e Serviços Ltda. | 21.982.891/0002-80 | 014.1509.2025.0003801-86 |
+| Estilo Malú Comércio e Serviços Ltda. | 53.202.411/0001-26 | 014.1509.2025.0004252-01 |
+| AGM Tecnologia Manutenção e Reparação de Máquinas Ltda. | 13.619.829/0001-19 | 014.1509.2025.0004181-75 |
+| VS Comercial Ltda. | 54.611.289/0001-04 | 014.1509.2025.0004016-12 |
+| 54.397.167 Carlos Francisco Leal Moreira | 54.397.167/0001-67 | 014.1509.2025.0003823-91 |
 
 **Art. 2º** - Esta Portaria entra em vigor na data de sua publicação.
 

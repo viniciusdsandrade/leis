@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO </strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Expansão da área da Estação de Tratamento de Esgoto<br> 			MUNICÍPIO: Itaberaba<br> 			LOCALIDADE: Fazenda Águas de Lindoi, Zona Rural</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8.612.921,8817 </p> 			</td> 			<td> 			<p>363.134,9711 </p> 			</td> 			<td> 			<p>265°18'18"</p> 			</td> 			<td> 			<p>96,29</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8.612.914,0000 </p> 			</td> 			<td> 			<p>363.039,0000 </p> 			</td> 			<td> 			<p>355°18'18"</p> 			</td> 			<td> 			<p>207,70</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8.613.121,0000 </p> 			</td> 			<td> 			<p>363.022,0000 </p> 			</td> 			<td> 			<p>85°18'18"</p> 			</td> 			<td> 			<p>96,29</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8.613.128,8817</p> 			</td> 			<td> 			<p>363.117,9711</p> 			</td> 			<td> 			<p>175°18'18"</p> 			</td> 			<td> 			<p>207,70</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área total = 20.000,00m² <br> 			Perímetro = 607,98m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Expansão da área da Estação de Tratamento de Esgoto<br>MUNICÍPIO: Itaberaba<br>LOCALIDADE: Fazenda Águas de Lindoi, Zona Rural</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.612.921,8817</td><td>363.134,9711</td><td>265°18'18"</td><td>96,29</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.612.914,0000</td><td>363.039,0000</td><td>355°18'18"</td><td>207,70</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.613.121,0000</td><td>363.022,0000</td><td>85°18'18"</td><td>96,29</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.613.128,8817</td><td>363.117,9711</td><td>175°18'18"</td><td>207,70</td></tr>
+<tr><td colspan="6">Área total = 20.000,00m²<br>Perímetro = 607,98m</td></tr>
+</table>

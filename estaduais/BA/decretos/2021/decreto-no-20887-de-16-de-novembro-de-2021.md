@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Adutora de Água Tratada<br> 			MUNICÍPIO: São Gonçalo dos Campos - Bahia<br> 			LOCALIDADE: Fazenda Serra, Estrada Perto do Pinheiro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>498.802,0739</p> 			</td> 			<td> 			<p>8.620.730,0812</p> 			</td> 			<td> 			<p>100º30'07"</p> 			</td> 			<td> 			<p>3,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>498.805,0236</p> 			</td> 			<td> 			<p>8.620.729,5344</p> 			</td> 			<td> 			<p>190º50'11"</p> 			</td> 			<td> 			<p>14,52</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>498.802,2940</p> 			</td> 			<td> 			<p>8.620.715,2746</p> 			</td> 			<td> 			<p>280º30'07"</p> 			</td> 			<td> 			<p>3,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>498.799,3443</p> 			</td> 			<td> 			<p>8.620.715,8214</p> 			</td> 			<td> 			<p>10º50'11"</p> 			</td> 			<td> 			<p>14,52</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 43,55m²<br> 			Perímetro: 35,04m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Adutora de Água Tratada<br>MUNICÍPIO: São Gonçalo dos Campos - Bahia<br>LOCALIDADE: Fazenda Serra, Estrada Perto do Pinheiro</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>498.802,0739</td><td>8.620.730,0812</td><td>100º30'07"</td><td>3,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>498.805,0236</td><td>8.620.729,5344</td><td>190º50'11"</td><td>14,52</td></tr>
+<tr><td>V3</td><td>V4</td><td>498.802,2940</td><td>8.620.715,2746</td><td>280º30'07"</td><td>3,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>498.799,3443</td><td>8.620.715,8214</td><td>10º50'11"</td><td>14,52</td></tr>
+<tr><td colspan="6">Área: 43,55m²<br>Perímetro: 35,04m</td></tr>
+</table>

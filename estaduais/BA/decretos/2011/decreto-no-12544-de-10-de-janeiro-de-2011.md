@@ -144,4 +144,37 @@ ANEXO ÚNICO
 
 UNIDADES PARTICIPANTES DO PROGRAMA DE RACIONALIZAÇÃODO CONSUMO DE ÁGUA E ENERGIA
 
-<table>  <tr>   <td>   <p>UNIDADES PARTICIPANTES </p>   </td>   <td>   <p>ENDEREÇO</p>   </td>  </tr>  <tr>   <td>   <p>Agência Estadual de Regulação de Serviços Públicos de   Energia, Transportes e Comunicações da Bahia - AGERBA</p>   </td>   <td>   <p>4ª Avenida, nº 435 - CAB, CEP:41.745-002 </p>   </td>  </tr>  <tr>   <td>   <p><strong>Superintendência   de Estudos Econômicos e Sociais da Bahia - </strong>SEI</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>Secretaria de Infra-Estrutura - SEINFRA</p>   </td>   <td>   <p>4ª Avenida, nº 440 - CAB, CEP:41.745-000</p>   </td>  </tr>  <tr>   <td>   <p>Dep. de Infra-Estrutura de Transportes da Bahia - DERBA</p>   </td>   <td>   <p>4ª Avenida, nº 445 - CAB, CEP:41.745-002</p>   </td>  </tr>  <tr>   <td>   <p>Instituto do Meio Ambiente - IMA</p>   </td>   <td>   <p>Rua Rio S. Francisco, nº 1 - Monte Serrat,   CEP:40.425-060</p>   </td>  </tr>  <tr>   <td>   <p>Departamento de Apoio Logístico - DAL/PM</p>   </td>   <td>   <p>5ª Avenida, nº 350, nº 590 - CAB, CEP: 41.745-000</p>   </td>  </tr>  <tr>   <td>   <p>Secretaria do Planejamento - SEPLAN</p>   </td>   <td>   <p>2ª Avenida, nº 250, Conjunto SEPLAN - CAB, CAR/SEPROMI   - CEP:41.745-000</p>   <p>SEPLAN/SEDIR, CEP: 41.745-003 </p>   </td>  </tr>  <tr>   <td>   <p>Companhia de Desenvolvimento e Ação Regional - CAR</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>Unidade da Secretaria da Fazenda - SEFAZ</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>Secretaria de Promoção da Igualdade - SEPROMI</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>Secretaria de Desenvolvimento e Integração Regional -   SEDIR</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>Secretaria do Trabalho, Emprego, Renda e Esporte -   SETRE</p>   </td>   <td>   <p>2ª Avenida, nº 200 - CAB, CEP: 41.745-003</p>   </td>  </tr>  <tr>   <td>   <p>Secretaria da Administração - SAEB</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>Secretaria da Agricultura, Irrigação e Reforma Agrária   - SEAGRI</p>   </td>   <td>   <p>4ª Avenida, nº 405 - CAB, CEP:41745-002/ SJCDH</p>   </td>  </tr>  <tr>   <td>   <p>Secretaria da Saúde - SESAB</p>   </td>   <td>   <p>4ª Avenida, nº 400 - CAB, SESAB, CEP: 41.745-900 </p>   <p>SJCDH - CEP:41745-002</p>   </td>  </tr>  <tr>   <td>   <p>Secretaria da Justiça, Cidadania e Direitos Humanos -   SJCDH</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>Colégio Bolívar Santana</p>   </td>   <td>   <p>3ª Avenida, nº 350 - CAB, CEP:41.745-005</p>   </td>  </tr>  <tr>   <td>   <p>Secretaria da Indústria, Comércio e Mineração - SICM</p>   </td>   <td>   <p>4ª Avenida, nº 415 - CAB, CEP:41.745-002</p>   </td>  </tr>  <tr>   <td>   <p>Secretaria da Fazenda - SEFAZ</p>   </td>   <td>   <p>2ª Avenida, nº 260 - CAB, CEP:41.745-003</p>   </td>  </tr>  <tr>   <td>   <p>Secretaria da Segurança Pública - SSP</p>   </td>   <td>   <p>4ª Avenida, nº 430 - CAB, CEP:41.745-002</p>   </td>  </tr>  <tr>   <td>   <p>Gabinete do Governador - GABGOV</p>   </td>   <td>   <p>3ª Avenida, nº390, Plataforma 4 - CAB, SEMA/ Unidade   SEFAZ/GABGOV/VICEGOV /SEDES/CMG, CEP: 41.745-005, </p>   <p>Casa Civil, CEP: 41.745-000, </p>   <p>SUCAB, CEP: 41.476-900</p>   </td>  </tr>  <tr>   <td>   <p>Casa Civil</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>Gabinete do Vice-Governador - VICEGOV</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>Secretaria de Desenvolvimento Social e Combate à   Pobreza - SEDES</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>Superintendência de Construções Administrativas da   Bahia - SUCAB</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>Unidade da Secretaria da Fazenda - SEFAZ</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>Casa Militar do Governador - CMG</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>Secretaria do Meio Ambiente - SEMA</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>Secretaria da Educação - SEC</p>   </td>   <td>   <p>6ª Avenida, nº 600 - CAB, CEP: 41.745-000</p>   </td>  </tr>  <tr>   <td>   <p>Instituto de Radiodifusão Educativa da Bahia - IRDEB</p>   </td>   <td>   <p>Rua Pedro Gama, nº 413-E, Alto do Sobradinho,  Federação, CEP:40.231-000</p>   </td>  </tr>  <tr>   <td>   <p>Instituto de Gestão das Águas e Clima - INGÁ</p>   </td>   <td>   <p>Av. ACM, nº 357, Itaigara, CEP: 41.820-000</p>   </td>  </tr>  <tr>   <td>   <p>Palácio de Ondina</p>   </td>   <td>   <p>Ladeira Jardim Zoológico, s/nº, Alto de Ondina, CEP:   40.170-720</p>   </td>  </tr> </table>
+| UNIDADES PARTICIPANTES | ENDEREÇO |
+| --- | --- |
+| Agência Estadual de Regulação de Serviços Públicos de Energia, Transportes e Comunicações da Bahia - AGERBA | 4ª Avenida, nº 435 - CAB, CEP:41.745-002 |
+| **Superintendência de Estudos Econômicos e Sociais da Bahia -** SEI |  |
+| Secretaria de Infra-Estrutura - SEINFRA | 4ª Avenida, nº 440 - CAB, CEP:41.745-000 |
+| Dep. de Infra-Estrutura de Transportes da Bahia - DERBA | 4ª Avenida, nº 445 - CAB, CEP:41.745-002 |
+| Instituto do Meio Ambiente - IMA | Rua Rio S. Francisco, nº 1 - Monte Serrat, CEP:40.425-060 |
+| Departamento de Apoio Logístico - DAL/PM | 5ª Avenida, nº 350, nº 590 - CAB, CEP: 41.745-000 |
+| Secretaria do Planejamento - SEPLAN | 2ª Avenida, nº 250, Conjunto SEPLAN - CAB, CAR/SEPROMI - CEP:41.745-000<br>SEPLAN/SEDIR, CEP: 41.745-003 |
+| Companhia de Desenvolvimento e Ação Regional - CAR |  |
+| Unidade da Secretaria da Fazenda - SEFAZ |  |
+| Secretaria de Promoção da Igualdade - SEPROMI |  |
+| Secretaria de Desenvolvimento e Integração Regional - SEDIR |  |
+| Secretaria do Trabalho, Emprego, Renda e Esporte - SETRE | 2ª Avenida, nº 200 - CAB, CEP: 41.745-003 |
+| Secretaria da Administração - SAEB |  |
+| Secretaria da Agricultura, Irrigação e Reforma Agrária - SEAGRI | 4ª Avenida, nº 405 - CAB, CEP:41745-002/ SJCDH |
+| Secretaria da Saúde - SESAB | 4ª Avenida, nº 400 - CAB, SESAB, CEP: 41.745-900<br>SJCDH - CEP:41745-002 |
+| Secretaria da Justiça, Cidadania e Direitos Humanos - SJCDH |  |
+| Colégio Bolívar Santana | 3ª Avenida, nº 350 - CAB, CEP:41.745-005 |
+| Secretaria da Indústria, Comércio e Mineração - SICM | 4ª Avenida, nº 415 - CAB, CEP:41.745-002 |
+| Secretaria da Fazenda - SEFAZ | 2ª Avenida, nº 260 - CAB, CEP:41.745-003 |
+| Secretaria da Segurança Pública - SSP | 4ª Avenida, nº 430 - CAB, CEP:41.745-002 |
+| Gabinete do Governador - GABGOV | 3ª Avenida, nº390, Plataforma 4 - CAB, SEMA/ Unidade SEFAZ/GABGOV/VICEGOV /SEDES/CMG, CEP: 41.745-005,<br>Casa Civil, CEP: 41.745-000,<br>SUCAB, CEP: 41.476-900 |
+| Casa Civil |  |
+| Gabinete do Vice-Governador - VICEGOV |  |
+| Secretaria de Desenvolvimento Social e Combate à Pobreza - SEDES |  |
+| Superintendência de Construções Administrativas da Bahia - SUCAB |  |
+| Unidade da Secretaria da Fazenda - SEFAZ |  |
+| Casa Militar do Governador - CMG |  |
+| Secretaria do Meio Ambiente - SEMA |  |
+| Secretaria da Educação - SEC | 6ª Avenida, nº 600 - CAB, CEP: 41.745-000 |
+| Instituto de Radiodifusão Educativa da Bahia - IRDEB | Rua Pedro Gama, nº 413-E, Alto do Sobradinho, Federação, CEP:40.231-000 |
+| Instituto de Gestão das Águas e Clima - INGÁ | Av. ACM, nº 357, Itaigara, CEP: 41.820-000 |
+| Palácio de Ondina | Ladeira Jardim Zoológico, s/nº, Alto de Ondina, CEP: 40.170-720 |

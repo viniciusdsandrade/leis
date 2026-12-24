@@ -23,7 +23,11 @@ convocar o candidato adiante relacionado, integrante do cadastro reserva, confor
 
 O não comparecimento do candidato no período acima determinado implicará a eliminação do mesmo no Processo Seletivo Simplificado.
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>Código - 001 - Auxiliar Administrativo/Motorista - AMPLA CONCORRÊNCIA</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Classificação</strong></p> 			</td> 			<td> 			<p>Inscrição</p> 			</td> 			<td> 			<p>Nome</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9º</p> 			</td> 			<td> 			<p>597803</p> 			</td> 			<td> 			<p>Manuel Messias Paixão</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>Código - 001 - Auxiliar Administrativo/Motorista - AMPLA CONCORRÊNCIA</strong></td></tr>
+<tr><td><strong>Classificação</strong></td><td>Inscrição</td><td>Nome</td></tr>
+<tr><td>9º</td><td>597803</td><td>Manuel Messias Paixão</td></tr>
+</table>
 
 GABINETE DO SECRETÁRIO, em 11 de agosto de 2020.
 

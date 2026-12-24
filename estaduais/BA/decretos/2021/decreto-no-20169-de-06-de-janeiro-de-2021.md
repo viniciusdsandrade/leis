@@ -38,4 +38,12 @@ Jerônimo Rodrigues Souza
 
 Secretário da Educação do Estado da Bahia
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 535,00m²<br> 			LOCALIDADE: Avenida Pedro Nolasco de Pinho, nº 104, Centro<br> 			MUNICÍPIO: Irará</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte (m)</p> 			</td> 			<td> 			<p>Coord.Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.669.138,77</p> 			</td> 			<td> 			<p>525.346,08</p> 			</td> 			<td> 			<p>90°44'52''</p> 			</td> 			<td> 			<p>38,38</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.669.123,35</p> 			</td> 			<td> 			<p>525.341,78</p> 			</td> 			<td> 			<p>195°35'02''</p> 			</td> 			<td> 			<p>16,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.669.123,95</p> 			</td> 			<td> 			<p>525.308,65</p> 			</td> 			<td> 			<p>271°02'77''</p> 			</td> 			<td> 			<p>33,13</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.669.139,25</p> 			</td> 			<td> 			<p>525.309,70</p> 			</td> 			<td> 			<p>183°54'39''</p> 			</td> 			<td> 			<p>15,34</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 100,87m<br> 			Área total: 535,00m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 535,00m²<br>LOCALIDADE: Avenida Pedro Nolasco de Pinho, nº 104, Centro<br>MUNICÍPIO: Irará</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte (m)</td><td>Coord.Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>1</td><td>8.669.138,77</td><td>525.346,08</td><td>90°44'52''</td><td>38,38</td></tr>
+<tr><td>2</td><td>8.669.123,35</td><td>525.341,78</td><td>195°35'02''</td><td>16,01</td></tr>
+<tr><td>3</td><td>8.669.123,95</td><td>525.308,65</td><td>271°02'77''</td><td>33,13</td></tr>
+<tr><td>4</td><td>8.669.139,25</td><td>525.309,70</td><td>183°54'39''</td><td>15,34</td></tr>
+<tr><td colspan="5">Perímetro: 100,87m<br>Área total: 535,00m²</td></tr>
+</table>

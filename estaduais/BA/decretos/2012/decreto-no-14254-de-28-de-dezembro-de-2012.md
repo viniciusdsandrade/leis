@@ -122,7 +122,14 @@ II - R$0,158 por litro quando as unidades produtoras estiverem localizadas nas d
 
 "VII - o item 37 do Anexo 1:
 
-<table> <tbody> <tr><th> 37</th><th> Refrigerantes e extratos concentrados destinados ao preparo em máquinas ("pré-mix" e "post-mix") - 2202; 2106.90.1</th></tr> <tr> <td> quando</td> <td> Garrafa = ou &gt; 600 ml</td> <td> Prot. ICMS 11/91 ? Todos</td> <td> 140% indústria e 40% distribuidor</td> <td> </td> <td> 35%</td> </tr> <tr> <td> </td> <td> </td> <td> Prot. ICMS 10/92 - AC, AL, AM, AP, BA, CE, MA, PA, PB, PE, PI, RN, RR, SE e TO</td> <td> 140%</td> <td> </td> <td> </td> </tr> <tr> <td> 37.2</td> <td> Pré-mix ou post-mix</td> <td> Prot. ICMS 11/91 ? Todos</td> <td> 140% indústria e 100% distribuidor</td> <td> </td> <td> </td> </tr> <tr> <td> </td> <td> </td> <td> Prot. ICMS 10/92 - AC, AL, AM, AP, BA, CE, MA, PA, PB, PE, PI, RN, RR, SE e TO</td> <td> 140%</td> <td> </td> <td> </td> </tr> <tr> <td> 37.3</td> <td> Demais embalagens</td> <td> Prot. ICMS 11/91 ? Todos</td> <td> 140% indústria e 70% distribuidor</td> <td> </td> <td> </td> </tr> <tr> <td> </td> <td> </td> <td> Prot. ICMS 10/92 - AC, AL, AM, AP, BA, CE, MA, PA, PB, PE, PI, RN, RR, SE e TO</td> <td> 140%</td> <td> </td> <td> </td> </tr> </tbody> </table>
+| 37 | Refrigerantes e extratos concentrados destinados ao preparo em máquinas ("pré-mix" e "post-mix") - 2202; 2106.90.1 |  |  |  |
+| --- | --- | --- | --- | --- |
+| quando | Garrafa = ou &gt; 600 ml | Prot. ICMS 11/91 ? Todos | 140% indústria e 40% distribuidor | 35% |
+|  |  | Prot. ICMS 10/92 - AC, AL, AM, AP, BA, CE, MA, PA, PB, PE, PI, RN, RR, SE e TO | 140% |  |
+| 37.2 | Pré-mix ou post-mix | Prot. ICMS 11/91 ? Todos | 140% indústria e 100% distribuidor |  |
+|  |  | Prot. ICMS 10/92 - AC, AL, AM, AP, BA, CE, MA, PA, PB, PE, PI, RN, RR, SE e TO | 140% |  |
+| 37.3 | Demais embalagens | Prot. ICMS 11/91 ? Todos | 140% indústria e 70% distribuidor |  |
+|  |  | Prot. ICMS 10/92 - AC, AL, AM, AP, BA, CE, MA, PA, PB, PE, PI, RN, RR, SE e TO | 140% |  |
 
 **Art. 11** - Revogam-se as disposições em contrário, em especial:
 

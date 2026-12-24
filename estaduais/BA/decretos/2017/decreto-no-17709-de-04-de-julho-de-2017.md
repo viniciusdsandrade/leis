@@ -42,6 +42,22 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO I<br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA<br> MUNICÍPIO: PONTO NOVO<br> LOCALIDADE: VÁRZEA DO POÇO<br> DATUM: WGS-84<br> MERIDIANO CENTRAL: 39°00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8792687,02</p> </td> <td> <p>383829,90</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8792687,02</p> </td> <td> <p>383836,90</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8792680,02</p> </td> <td> <p>383836,90</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8792680,02</p> </td> <td> <p>383829,90</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28,00m<br> Área total = 49,00m² - 0,00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO I<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA<br>MUNICÍPIO: PONTO NOVO<br>LOCALIDADE: VÁRZEA DO POÇO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39°00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8792687,02</td><td>383829,90</td><td>90°00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8792687,02</td><td>383836,90</td><td>180°00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8792680,02</td><td>383836,90</td><td>270°00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8792680,02</td><td>383829,90</td><td>360°00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 28,00m<br>Área total = 49,00m² - 0,00490ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO II<br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO<br> MUNICÍPIO: PONTO NOVO<br> LOCALIDADE: VÁRZEA DO POÇO<br> DATUM: WGS-84<br> MERIDIANO CENTRAL: 39°00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8792714,12</p> </td> <td> <p>383678,05</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8792714,12</p> </td> <td> <p>383685,05</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8792707,12</p> </td> <td> <p>383685,05</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8792707,12</p> </td> <td> <p>383678,05</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28,00m<br> Área total = 49,00m² - 0,00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO II<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO<br>MUNICÍPIO: PONTO NOVO<br>LOCALIDADE: VÁRZEA DO POÇO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39°00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8792714,12</td><td>383678,05</td><td>90°00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8792714,12</td><td>383685,05</td><td>180°00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8792707,12</td><td>383685,05</td><td>270°00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8792707,12</td><td>383678,05</td><td>360°00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 28,00m<br>Área total = 49,00m² - 0,00490ha</td></tr>
+</table>

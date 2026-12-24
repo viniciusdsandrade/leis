@@ -17,7 +17,9 @@ PORTARIA Nº 01069858 DE 08 DE JUNHO DE 2026
 
 **O(A) SECRETÁRIO(A) DE ESTADO EM EXERCÍCIO do(a) CASA CIVIL - CASA CIVIL**, no uso de suas atribuições legais, resolve nomear o(s) listado(s) abaixo para o cargo em comissão:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>Cargo</p> 			</td> 			<td> 			<p>Símbolo</p> 			</td> 			<td> 			<p>Lotação</p> 			</td> 			<td> 			<p>Data início</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RENATA SANTOS SILVA</p> 			</td> 			<td> 			<p>Assistente IV</p> 			</td> 			<td> 			<p>DAI-5</p> 			</td> 			<td> 			<p>SERV DE ADM DE PALACIOS</p> 			</td> 			<td> 			<p>01 de Junho de 2026</p> 			</td> 		</tr> 	</tbody> </table>
+| Nome | Cargo | Símbolo | Lotação | Data início |
+| --- | --- | --- | --- | --- |
+| RENATA SANTOS SILVA | Assistente IV | DAI-5 | SERV DE ADM DE PALACIOS | 01 de Junho de 2026 |
 
 CARLOS PALMA DE MELLO
 

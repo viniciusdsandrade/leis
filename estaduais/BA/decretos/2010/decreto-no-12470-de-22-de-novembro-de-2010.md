@@ -32,7 +32,11 @@ II - o inciso III do caput do art. 512-B:
 
 III - a coluna "MVA" do item 16 do Anexo 88, produzindo efeitos a partir de 01/01/2011:
 
-<table> <tbody> <tr> <td colspan="2"> <p>MVA (%)</p> </td> </tr> <tr> <td> <p>AQUISIÇÕES NA INDÚSTRIA</p> </td> <td> <p>AQUISIÇÕES NO ATACADO</p> </td> </tr> <tr> <td> <p>39%</p> </td> <td> <p>39%</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="2">MVA (%)</td></tr>
+<tr><td>AQUISIÇÕES NA INDÚSTRIA</td><td>AQUISIÇÕES NO ATACADO</td></tr>
+<tr><td>39%</td><td>39%</td></tr>
+</table>
 
 **Art. 2º** - Ficam acrescentados ao Regulamento do ICMS, aprovado pelo Decreto nº 6.284, de 14 de março de 1997, os seguintes dispositivos:
 
@@ -68,11 +72,18 @@ IV - o § 1º-A ao art. 512-B:
 
 V - o item 28 ao Anexo 86, produzindo efeitos a partir de 01/01/2011 (Prots. ICMS 104/09 e 26/10):
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td> <p>ACORDO</p> </td> <td> <p>ESTADOS SIGNATÁRIOS</p> </td> <td> <p>BASE DE CÁLCULO</p> </td> <td> <p>M.V.A. (atacado/indústria)</p> </td> </tr> <tr> <td> <p>28</p> </td> <td> <p>Materiais de construção, acabamento, bricolagem ou adorno (exceto os itens 39 a 43 do anexo único do Prot. ICMS 104/09)</p> </td> <td> <p>Protocolo ICMS 104/09</p> </td> <td> <p>BA e SP</p> </td> <td> <p>Cláusula terceira</p> </td> <td> <p>De acordo com a Cláusula terceira e o Anexo Único</p> </td> </tr> <tr> <td> </td> <td> </td> <td> <p>Protocolo ICMS 26/10</p> </td> <td> <p>BA e MG</p> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+| ITEM | MERCADORIA | ACORDO | ESTADOS SIGNATÁRIOS | BASE DE CÁLCULO | M.V.A. (atacado/indústria) |
+| --- | --- | --- | --- | --- | --- |
+| 28 | Materiais de construção, acabamento, bricolagem ou adorno (exceto os itens 39 a 43 do anexo único do Prot. ICMS 104/09) | Protocolo ICMS 104/09 | BA e SP | Cláusula terceira | De acordo com a Cláusula terceira e o Anexo Único |
+|  |  | Protocolo ICMS 26/10 | BA e MG |  |  |
 
 VI - o item 43 ao Anexo 88, produzindo efeitos a partir de 01/01/2011:
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td colspan="2"> <p>MVA</p> </td> </tr> <tr> <td> </td> <td> </td> <td> <p>AQUISIÇÕES NA INDÚSTRIA</p> </td> <td> <p>AQUISIÇÕES NO ATACADO</p> </td> </tr> <tr> <td> <p>43</p> </td> <td> <p>Materiais de construção, acabamento, bricolagem ou adorno listados nos itens 1 a 38 e 44 a 91 do anexo único do Protocolo ICMS 104/2009.</p> </td> <td colspan="2"> <p>As constantes no Anexo único do Protocolo ICMS 104/2009</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>ITEM</td><td>MERCADORIA</td><td colspan="2">MVA</td></tr>
+<tr><td></td><td></td><td>AQUISIÇÕES NA INDÚSTRIA</td><td>AQUISIÇÕES NO ATACADO</td></tr>
+<tr><td>43</td><td>Materiais de construção, acabamento, bricolagem ou adorno listados nos itens 1 a 38 e 44 a 91 do anexo único do Protocolo ICMS 104/2009.</td><td colspan="2">As constantes no Anexo único do Protocolo ICMS 104/2009</td></tr>
+</table>
 
 **Art. 3º** - Os contribuintes atacadistas, revendedores e varejistas, deverão, a fim de ajustar seus estoques de materiais de construção, acabamento, bricolagem ou adorno, incluídos na substituição tributária por meio deste Decreto, adotar as seguintes providências:
 

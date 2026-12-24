@@ -44,24 +44,90 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="7">   <p>Cálculo Analítico de Área,   Azimute, Lados, Coordenadas Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>IMÓVEL:                RED_20m3 - RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO 20m3</p>   <p>MUNICÍPIO:          EUCLIDES   DA CUNHA</p>   <p>LOCALIDADE:      ALECRIM</p>   <p>DATUM:                  SAD-69</p>   <p>MERID. CENTRAL:          39º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td colspan="2">   <p>Coord. Este (m)</p>   </td>   <td>   <p>Azimute </p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8839093,00</p>   </td>   <td colspan="2">   <p>493912,23</p>   </td>   <td>   <p>90º00'00"</p>   </td>   <td>   <p>30,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8839063,00</p>   </td>   <td colspan="2">   <p>493912,23</p>   </td>   <td>   <p>180º00'00"</p>   </td>   <td>   <p>30,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8839063,00</p>   </td>   <td colspan="2">   <p>493882,23</p>   </td>   <td>   <p>270º00'00"</p>   </td>   <td>   <p>30,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8839093,00</p>   </td>   <td colspan="2">   <p>493882,23</p>   </td>   <td>   <p>360º00'00"</p>   </td>   <td>   <p>30,00</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>Perímetro:            120,00m</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área Total:           900,00m²</p>   </td>   <td colspan="3">   <p>0,090000Ha</p>   </td>  </tr>  <tr>                       </tr>   </table>
+<table>
+<tr><td colspan="7">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="7">IMÓVEL: RED_20m3 - RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO 20m3<br>MUNICÍPIO: EUCLIDES DA CUNHA<br>LOCALIDADE: ALECRIM<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td colspan="2">Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8839093,00</td><td colspan="2">493912,23</td><td>90º00'00"</td><td>30,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8839063,00</td><td colspan="2">493912,23</td><td>180º00'00"</td><td>30,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8839063,00</td><td colspan="2">493882,23</td><td>270º00'00"</td><td>30,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8839093,00</td><td colspan="2">493882,23</td><td>360º00'00"</td><td>30,00</td></tr>
+<tr><td colspan="7">Perímetro: 120,00m</td></tr>
+<tr><td colspan="4">Área Total: 900,00m²</td><td colspan="3">0,090000Ha</td></tr>
+<tr></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="7">   <p>Cálculo Analítico de Área,   Azimute, Lados, Coordenadas Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>IMÓVEL:                CR -   CENTRO DE RESERVAÇÃO 2000m3</p>   <p>MUNICÍPIO:          EUCLIDES   DA CUNHA</p>   <p>LOCALIDADE:      FAZENDA   PONTA DA SERRA</p>   <p>DATUM:                  SAD-69</p>   <p>MERID. CENTRAL:          39º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td colspan="2">   <p>Coord. Este (m)</p>   </td>   <td>   <p>Azimute </p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8838321,76</p>   </td>   <td colspan="2">   <p>496858,72</p>   </td>   <td>   <p>90º00'00"</p>   </td>   <td>   <p>30,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8838271,76</p>   </td>   <td colspan="2">   <p>496858,72</p>   </td>   <td>   <p>180º00'00"</p>   </td>   <td>   <p>30,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8838271,76</p>   </td>   <td colspan="2">   <p>496808,72</p>   </td>   <td>   <p>270º00'00"</p>   </td>   <td>   <p>30,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8838321,76</p>   </td>   <td colspan="2">   <p>496808,72</p>   </td>   <td>   <p>360º00'00"</p>   </td>   <td>   <p>30,00</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>Perímetro:            200,00m</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área Total:           2.500,00m²</p>   </td>   <td colspan="3">   <p>0,250000Ha</p>   </td>  </tr>  <tr>                       </tr>   </table>
+<table>
+<tr><td colspan="7">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="7">IMÓVEL: CR - CENTRO DE RESERVAÇÃO 2000m3<br>MUNICÍPIO: EUCLIDES DA CUNHA<br>LOCALIDADE: FAZENDA PONTA DA SERRA<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td colspan="2">Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8838321,76</td><td colspan="2">496858,72</td><td>90º00'00"</td><td>30,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8838271,76</td><td colspan="2">496858,72</td><td>180º00'00"</td><td>30,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8838271,76</td><td colspan="2">496808,72</td><td>270º00'00"</td><td>30,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8838321,76</td><td colspan="2">496808,72</td><td>360º00'00"</td><td>30,00</td></tr>
+<tr><td colspan="7">Perímetro: 200,00m</td></tr>
+<tr><td colspan="4">Área Total: 2.500,00m²</td><td colspan="3">0,250000Ha</td></tr>
+<tr></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="7">   <p>Cálculo Analítico de Área,   Azimute, Lados, Coordenadas Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>IMÓVEL:                RED_20m3 - RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO 20m3</p>   <p>MUNICÍPIO:          EUCLIDES   DA CUNHA</p>   <p>LOCALIDADE:      QUEIMADA   RASO</p>   <p>DATUM:                  SAD-69</p>   <p>MERID. CENTRAL:          39º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td colspan="2">   <p>Coord. Este (m)</p>   </td>   <td>   <p>Azimute </p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8830434,47</p>   </td>   <td colspan="2">   <p>500953,25</p>   </td>   <td>   <p>90º00'00"</p>   </td>   <td>   <p>30,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8830404,47</p>   </td>   <td colspan="2">   <p>500953,25</p>   </td>   <td>   <p>180º00'00"</p>   </td>   <td>   <p>30,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8830404,47</p>   </td>   <td colspan="2">   <p>500923,25</p>   </td>   <td>   <p>270º00'00"</p>   </td>   <td>   <p>30,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8830434,47</p>   </td>   <td colspan="2">   <p>500923,25</p>   </td>   <td>   <p>360º00'00"</p>   </td>   <td>   <p>30,00</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>Perímetro:            120,00m</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área Total:           900,00m²</p>   </td>   <td colspan="3">   <p>0,090000Ha</p>   </td>  </tr>  <tr>                       </tr>   </table>
+<table>
+<tr><td colspan="7">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="7">IMÓVEL: RED_20m3 - RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO 20m3<br>MUNICÍPIO: EUCLIDES DA CUNHA<br>LOCALIDADE: QUEIMADA RASO<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td colspan="2">Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8830434,47</td><td colspan="2">500953,25</td><td>90º00'00"</td><td>30,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8830404,47</td><td colspan="2">500953,25</td><td>180º00'00"</td><td>30,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8830404,47</td><td colspan="2">500923,25</td><td>270º00'00"</td><td>30,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8830434,47</td><td colspan="2">500923,25</td><td>360º00'00"</td><td>30,00</td></tr>
+<tr><td colspan="7">Perímetro: 120,00m</td></tr>
+<tr><td colspan="4">Área Total: 900,00m²</td><td colspan="3">0,090000Ha</td></tr>
+<tr></tr>
+</table>
 
 ## ANEXO IV
 
-<table>  <tr>   <td colspan="7">   <p>Cálculo Analítico de Área,   Azimute, Lados, Coordenadas Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>IMÓVEL:                RED_20m3 - RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO 20m3</p>   <p>MUNICÍPIO:          EUCLIDES   DA CUNHA</p>   <p>LOCALIDADE:      CURIRICI</p>   <p>DATUM:                  SAD-69</p>   <p>MERID. CENTRAL:          39º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td colspan="2">   <p>Coord. Este (m)</p>   </td>   <td>   <p>Azimute </p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8838396,55</p>   </td>   <td colspan="2">   <p>505062,54</p>   </td>   <td>   <p>90º00'00"</p>   </td>   <td>   <p>30,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8838366,55</p>   </td>   <td colspan="2">   <p>505062,54</p>   </td>   <td>   <p>180º00'00"</p>   </td>   <td>   <p>30,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8838366,55</p>   </td>   <td colspan="2">   <p>505032,54</p>   </td>   <td>   <p>270º00'00"</p>   </td>   <td>   <p>30,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8838396,55</p>   </td>   <td colspan="2">   <p>505032,54</p>   </td>   <td>   <p>360º00'00"</p>   </td>   <td>   <p>30,00</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>Perímetro:            120,00m</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área Total:           900,00m²</p>   </td>   <td colspan="3">   <p>0,090000Ha</p>   </td>  </tr>  <tr>                       </tr>   </table>
+<table>
+<tr><td colspan="7">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="7">IMÓVEL: RED_20m3 - RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO 20m3<br>MUNICÍPIO: EUCLIDES DA CUNHA<br>LOCALIDADE: CURIRICI<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td colspan="2">Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8838396,55</td><td colspan="2">505062,54</td><td>90º00'00"</td><td>30,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8838366,55</td><td colspan="2">505062,54</td><td>180º00'00"</td><td>30,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8838366,55</td><td colspan="2">505032,54</td><td>270º00'00"</td><td>30,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8838396,55</td><td colspan="2">505032,54</td><td>360º00'00"</td><td>30,00</td></tr>
+<tr><td colspan="7">Perímetro: 120,00m</td></tr>
+<tr><td colspan="4">Área Total: 900,00m²</td><td colspan="3">0,090000Ha</td></tr>
+<tr></tr>
+</table>
 
 ## ANEXO V
 
-<table>  <tr>   <td colspan="7">   <p>Cálculo Analítico de Área,   Azimute, Lados, Coordenadas Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>IMÓVEL:                BOOSTER</p>   <p>MUNICÍPIO:          EUCLIDES   DA CUNHA</p>   <p>LOCALIDADE:      CURIRICI</p>   <p>DATUM:                  SAD-69</p>   <p>MERID. CENTRAL:          39º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td colspan="2">   <p>Coord. Este (m)</p>   </td>   <td>   <p>Azimute </p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8838665,88</p>   </td>   <td colspan="2">   <p>504652,36</p>   </td>   <td>   <p>90º00'00"</p>   </td>   <td>   <p>30,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8838615,88</p>   </td>   <td colspan="2">   <p>504652,36</p>   </td>   <td>   <p>180º00'00"</p>   </td>   <td>   <p>30,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8838615,88</p>   </td>   <td colspan="2">   <p>504602,36</p>   </td>   <td>   <p>270º00'00"</p>   </td>   <td>   <p>30,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8838665,88</p>   </td>   <td colspan="2">   <p>504602,36</p>   </td>   <td>   <p>360º00'00"</p>   </td>   <td>   <p>30,00</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>Perímetro:            200,00m</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área Total:           2.500,00m²</p>   </td>   <td colspan="3">   <p>0,250000Ha</p>   </td>  </tr>  <tr>                       </tr>   </table>
+<table>
+<tr><td colspan="7">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="7">IMÓVEL: BOOSTER<br>MUNICÍPIO: EUCLIDES DA CUNHA<br>LOCALIDADE: CURIRICI<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td colspan="2">Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8838665,88</td><td colspan="2">504652,36</td><td>90º00'00"</td><td>30,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8838615,88</td><td colspan="2">504652,36</td><td>180º00'00"</td><td>30,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8838615,88</td><td colspan="2">504602,36</td><td>270º00'00"</td><td>30,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8838665,88</td><td colspan="2">504602,36</td><td>360º00'00"</td><td>30,00</td></tr>
+<tr><td colspan="7">Perímetro: 200,00m</td></tr>
+<tr><td colspan="4">Área Total: 2.500,00m²</td><td colspan="3">0,250000Ha</td></tr>
+<tr></tr>
+</table>
 
 ## ANEXO VI
 
-<table>  <tr>   <td colspan="7">   <p>Cálculo Analítico de Área,   Azimute, Lados, Coordenadas Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>IMÓVEL:                RED_20m3 - RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO</p>   <p>MUNICÍPIO:          EUCLIDES   DA CUNHA</p>   <p>LOCALIDADE:      LAGOA   FUNDA</p>   <p>DATUM:                  SAD-69</p>   <p>MERID. CENTRAL:          39º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td colspan="2">   <p>Coord. Este (m)</p>   </td>   <td>   <p>Azimute </p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8832449,70</p>   </td>   <td colspan="2">   <p>503906,55</p>   </td>   <td>   <p>90º00'00"</p>   </td>   <td>   <p>30,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8832419,70</p>   </td>   <td colspan="2">   <p>503906,55</p>   </td>   <td>   <p>180º00'00"</p>   </td>   <td>   <p>30,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8832419,70</p>   </td>   <td colspan="2">   <p>503876,55</p>   </td>   <td>   <p>270º00'00"</p>   </td>   <td>   <p>30,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8832449,70</p>   </td>   <td colspan="2">   <p>503876,55</p>   </td>   <td>   <p>360º00'00"</p>   </td>   <td>   <p>30,00</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>Perímetro:            120,00m</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área Total:           900,00m²</p>   </td>   <td colspan="3">   <p>0,090000Ha</p>   </td>  </tr>  <tr>                       </tr>   </table>
+<table>
+<tr><td colspan="7">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="7">IMÓVEL: RED_20m3 - RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO<br>MUNICÍPIO: EUCLIDES DA CUNHA<br>LOCALIDADE: LAGOA FUNDA<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td colspan="2">Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8832449,70</td><td colspan="2">503906,55</td><td>90º00'00"</td><td>30,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8832419,70</td><td colspan="2">503906,55</td><td>180º00'00"</td><td>30,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8832419,70</td><td colspan="2">503876,55</td><td>270º00'00"</td><td>30,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8832449,70</td><td colspan="2">503876,55</td><td>360º00'00"</td><td>30,00</td></tr>
+<tr><td colspan="7">Perímetro: 120,00m</td></tr>
+<tr><td colspan="4">Área Total: 900,00m²</td><td colspan="3">0,090000Ha</td></tr>
+<tr></tr>
+</table>

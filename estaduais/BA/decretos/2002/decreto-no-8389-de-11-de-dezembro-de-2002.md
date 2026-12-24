@@ -28,7 +28,12 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de Situação de Emergência a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Campo Formoso</p>   </td>   <td>   <p>050, de 02 de dezembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Canápolis</p>   </td>   <td>   <p>030, de 05 de dezembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Ichu</p>   </td>   <td>   <p>105, de 25 de outubro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Várzea da Roça</p>   </td>   <td>   <p>295, de 05 de dezembro de 2002</p>   </td>  </tr> </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Campo Formoso | 050, de 02 de dezembro de 2002 |
+| Canápolis | 030, de 05 de dezembro de 2002 |
+| Ichu | 105, de 25 de outubro de 2002 |
+| Várzea da Roça | 295, de 05 de dezembro de 2002 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Tanque de Amortecimento Unidirecional - TAU 02<br> 			MUNICÍPIO: Jacobina – Bahia<br> 			LOCALIDADE: Fazenda Várzea do Mato, Distrito de Itapeipú</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>347.550,03</p> 			</td> 			<td> 			<p>8.742.234,22</p> 			</td> 			<td> 			<p>90°30'54"</p> 			</td> 			<td> 			<p>20,02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>347.570,05</p> 			</td> 			<td> 			<p>8.742.234,04</p> 			</td> 			<td> 			<p>180°03'24"</p> 			</td> 			<td> 			<p>20,24</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>347.570,03</p> 			</td> 			<td> 			<p>8.742.213,80</p> 			</td> 			<td> 			<p>70°11'56"</p> 			</td> 			<td> 			<p>20,15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>347.549,88</p> 			</td> 			<td> 			<p>8.742.213,87</p> 			</td> 			<td> 			<p>00°25'20"</p> 			</td> 			<td> 			<p>20,35</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 407,64m²<br> 			Perímetro: 80,76m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Tanque de Amortecimento Unidirecional - TAU 02<br>MUNICÍPIO: Jacobina – Bahia<br>LOCALIDADE: Fazenda Várzea do Mato, Distrito de Itapeipú</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>347.550,03</td><td>8.742.234,22</td><td>90°30'54"</td><td>20,02</td></tr>
+<tr><td>V2</td><td>V3</td><td>347.570,05</td><td>8.742.234,04</td><td>180°03'24"</td><td>20,24</td></tr>
+<tr><td>V3</td><td>V4</td><td>347.570,03</td><td>8.742.213,80</td><td>70°11'56"</td><td>20,15</td></tr>
+<tr><td>V4</td><td>V1</td><td>347.549,88</td><td>8.742.213,87</td><td>00°25'20"</td><td>20,35</td></tr>
+<tr><td colspan="6">Área: 407,64m²<br>Perímetro: 80,76m</td></tr>
+</table>

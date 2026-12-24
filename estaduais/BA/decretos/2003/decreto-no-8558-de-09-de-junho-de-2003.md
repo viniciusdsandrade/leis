@@ -28,7 +28,10 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de "Situação de Emergência" a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO Nos</p>   </td>  </tr>  <tr>   <td>   <p>Antônio Cardoso </p>   </td>   <td>   <p>259, de 26 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Lagoa Real </p>   </td>   <td>   <p>05, de 28 de maio de 2003</p>   </td>  </tr>   </table>
+| MUNICÍPIO | DECRETO Nos |
+| --- | --- |
+| Antônio Cardoso | 259, de 26 de maio de 2003 |
+| Lagoa Real | 05, de 28 de maio de 2003 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

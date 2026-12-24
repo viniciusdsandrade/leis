@@ -49,4 +49,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 19.766,53m²<br> 			LOCALIDADE: BA-131, KM 83,064, s/n<br> 			MUNICÍPIO: Caém - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte</p>  			<p>(m)</p> 			</td> 			<td> 			<p>Coord. Leste(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8773284,45</p> 			</td> 			<td> 			<p>344230,03</p> 			</td> 			<td> 			<p>113º04'9,25''</p> 			</td> 			<td> 			<p>257,07</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8773183,72</p> 			</td> 			<td> 			<p>344466,54</p> 			</td> 			<td> 			<p>203º08'16,37''</p> 			</td> 			<td> 			<p>76,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8773113,07</p> 			</td> 			<td> 			<p>344436,35</p> 			</td> 			<td> 			<p>293º01'45,62''</p> 			</td> 			<td> 			<p>256,93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8773213,58</p> 			</td> 			<td> 			<p>344199,90</p> 			</td> 			<td> 			<p>23º01'57,04''</p> 			</td> 			<td> 			<p>77,01</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 667,82m<br> 			Área total: 19.766,53m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 19.766,53m²<br>LOCALIDADE: BA-131, KM 83,064, s/n<br>MUNICÍPIO: Caém - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte<br>(m)</td><td>Coord. Leste(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8773284,45</td><td>344230,03</td><td>113º04'9,25''</td><td>257,07</td></tr>
+<tr><td>P-02</td><td>8773183,72</td><td>344466,54</td><td>203º08'16,37''</td><td>76,83</td></tr>
+<tr><td>P-03</td><td>8773113,07</td><td>344436,35</td><td>293º01'45,62''</td><td>256,93</td></tr>
+<tr><td>P-04</td><td>8773213,58</td><td>344199,90</td><td>23º01'57,04''</td><td>77,01</td></tr>
+<tr><td colspan="5">Perímetro: 667,82m<br>Área total: 19.766,53m²</td></tr>
+</table>

@@ -47,4 +47,13 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 14.070,27m²<br> 			LOCALIDADE: Rua Conselheiro Aureliano Oliveira<br> 			MUNICÍPIO: Mutuípe - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8537017,81</p> 			</td> 			<td> 			<p>445360,72</p> 			</td> 			<td> 			<p>142º47'55,58'' </p> 			</td> 			<td> 			<p>104,79</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8536934,34</p> 			</td> 			<td> 			<p>445424,08</p> 			</td> 			<td> 			<p>44º04'19,17''</p> 			</td> 			<td> 			<p>212,62</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8537087,10</p> 			</td> 			<td> 			<p>445571,97</p> 			</td> 			<td> 			<p>309º13'27,15''</p> 			</td> 			<td> 			<p>49,47</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8537118,38</p> 			</td> 			<td> 			<p>445533,65</p> 			</td> 			<td> 			<p>222º05'57,28''</p> 			</td> 			<td> 			<p>51,70</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8537080,02</p> 			</td> 			<td> 			<p>445498,99</p> 			</td> 			<td> 			<p>245º46'34,38''</p> 			</td> 			<td> 			<p>151,62</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 570,21m<br> 			Área Total: 14.070,27m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 14.070,27m²<br>LOCALIDADE: Rua Conselheiro Aureliano Oliveira<br>MUNICÍPIO: Mutuípe - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8537017,81</td><td>445360,72</td><td>142º47'55,58''</td><td>104,79</td></tr>
+<tr><td>P-02</td><td>8536934,34</td><td>445424,08</td><td>44º04'19,17''</td><td>212,62</td></tr>
+<tr><td>P-03</td><td>8537087,10</td><td>445571,97</td><td>309º13'27,15''</td><td>49,47</td></tr>
+<tr><td>P-04</td><td>8537118,38</td><td>445533,65</td><td>222º05'57,28''</td><td>51,70</td></tr>
+<tr><td>P-05</td><td>8537080,02</td><td>445498,99</td><td>245º46'34,38''</td><td>151,62</td></tr>
+<tr><td colspan="5">Perímetro: 570,21m<br>Área Total: 14.070,27m²</td></tr>
+</table>

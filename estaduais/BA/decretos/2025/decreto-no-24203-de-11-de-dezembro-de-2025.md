@@ -42,4 +42,12 @@ Secretário da Casa Civil
 Jusmari Terezinha de Souza Oliveira  
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong></p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p><strong>TABELA DE COORDENADAS</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>PONTOS</strong></p> 			</td> 			<td> 			<p><strong>NORTE (M)</strong></p> 			</td> 			<td> 			<p><strong>ESTE (M)</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.577.364,9317</p> 			</td> 			<td> 			<p>556.662,2274</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.577.339,3323</p> 			</td> 			<td> 			<p>556.663,9953</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.577.339,7708</p> 			</td> 			<td> 			<p>556.624,0110</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.577.363,0801</p> 			</td> 			<td> 			<p>556.621,2808</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong></td></tr>
+<tr><td colspan="3"><strong>TABELA DE COORDENADAS</strong></td></tr>
+<tr><td><strong>PONTOS</strong></td><td><strong>NORTE (M)</strong></td><td><strong>ESTE (M)</strong></td></tr>
+<tr><td>1</td><td>8.577.364,9317</td><td>556.662,2274</td></tr>
+<tr><td>2</td><td>8.577.339,3323</td><td>556.663,9953</td></tr>
+<tr><td>3</td><td>8.577.339,7708</td><td>556.624,0110</td></tr>
+<tr><td>4</td><td>8.577.363,0801</td><td>556.621,2808</td></tr>
+</table>

@@ -46,4 +46,28 @@ Secretário da Administração
 
 ANEXO ÚNICO
 
-<table> <tbody> <tr> <td> <p>UNIDADE ESCOLAR ESTADUAL</p> </td> <td> <p>PORTE</p> </td> </tr> <tr> <td> <p>Colégio Estadual Irmã Dulce</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Colégio Estadual Agostinho Fróes da Mota</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Centro de Educação Tecnológica de Camaçari</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Colégios Modelo Luís Eduardo Magalhães</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Centro de Educação Especial da Bahia -CEEBA</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Centro Estadual de Educação Magalhães Neto- CEA</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Instituto Pestallozzi da Bahia</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Escola Especial da Penitenciária Lemos Brito</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Escola Estadual Estácio de Lima</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Colégio Estadual Thales de Azevedo</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Colégio Estadual Hamilton de Jesus Lopes</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Colégio Estadual Landulfo Alves</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Centro Educacional Carneiro Ribeiro - Escola Parque</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Escola Estadual Wilson Lins</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Centros de Apoio Pedagógico para Deficientes Visuais - CAP</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Colégio Estadual Satélite</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Escola Estadual Zilma Gomes Parente de Barros</p> </td> <td> <p>Grande</p> </td> </tr> <tr> <td> <p>Escola Estadual Marco Antonio Veronese</p> </td> <td> <p>Grande</p> </td> </tr> <tr> <td> <p>Escola Estadual Erwin Mongeroth</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Centro de Educação pela Arte - Hora da Criança</p> </td> <td> <p>Grande</p> </td> </tr> <tr> <td> <p>Escolas Agrotécnicas com mais de 250 alunos</p> </td> <td> <p>Grande</p> </td> </tr> <tr> <td> <p>Escolas Agrotécnicas com até 250 alunos</p> </td> <td> <p>Médio</p> </td> </tr> <tr> <td> <p>Instituto dos Cegos da Bahia</p> </td> <td> <p>Médio</p> </td> </tr> </tbody> </table>
+| UNIDADE ESCOLAR ESTADUAL | PORTE |
+| --- | --- |
+| Colégio Estadual Irmã Dulce | Especial |
+| Colégio Estadual Agostinho Fróes da Mota | Especial |
+| Centro de Educação Tecnológica de Camaçari | Especial |
+| Colégios Modelo Luís Eduardo Magalhães | Especial |
+| Centro de Educação Especial da Bahia -CEEBA | Especial |
+| Centro Estadual de Educação Magalhães Neto- CEA | Especial |
+| Instituto Pestallozzi da Bahia | Especial |
+| Escola Especial da Penitenciária Lemos Brito | Especial |
+| Escola Estadual Estácio de Lima | Especial |
+| Colégio Estadual Thales de Azevedo | Especial |
+| Colégio Estadual Hamilton de Jesus Lopes | Especial |
+| Colégio Estadual Landulfo Alves | Especial |
+| Centro Educacional Carneiro Ribeiro - Escola Parque | Especial |
+| Escola Estadual Wilson Lins | Especial |
+| Centros de Apoio Pedagógico para Deficientes Visuais - CAP | Especial |
+| Colégio Estadual Satélite | Especial |
+| Escola Estadual Zilma Gomes Parente de Barros | Grande |
+| Escola Estadual Marco Antonio Veronese | Grande |
+| Escola Estadual Erwin Mongeroth | Especial |
+| Centro de Educação pela Arte - Hora da Criança | Grande |
+| Escolas Agrotécnicas com mais de 250 alunos | Grande |
+| Escolas Agrotécnicas com até 250 alunos | Médio |
+| Instituto dos Cegos da Bahia | Médio |

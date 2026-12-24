@@ -22,15 +22,29 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Assembléia Legislativa, o crédito suplementar no valor de CR$147.000.000,00 (cento e quarenta e sete milhões de cruzeiros reais), a ser consignado à atividade a seguir mencionada:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   </td>   <td>   <p>PROJETO</p>   </td>   <td>   <p>GRUPO DE</p>   </td>   <td>   <p>VALOR</p>   </td>  </tr>  <tr>   <td>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>ATIVIDADE</p>   </td>   <td>   <p>DESPESA</p>   </td>   <td>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td>   <p>01.01</p>   </td>   <td>   <p>01010212.003</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>147.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE | PROJETO | GRUPO DE | VALOR |
+| --- | --- | --- | --- |
+| ORÇAMENTÁRIA | ATIVIDADE | DESPESA | (CR$) |
+| 01.01 | 01010212.003 | 3.4.00.00 | 147.000.000,00 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Legislativo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   </td>   <td>   <p>PROJETO</p>   </td>   <td>   <p>GRUPO DE</p>   </td>   <td>   <p>FONTE DE</p>   </td>   <td>   <p>VALOR</p>   </td>  </tr>  <tr>   <td>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>ATIVIDADE</p>   </td>   <td>   <p>DESPESA</p>   </td>   <td>   <p>RECURSOS</p>   </td>   <td>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td>   <p>01.01</p>   </td>   <td>   <p>01010212.003</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>30.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>25.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>92.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>147.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE | PROJETO | GRUPO DE | FONTE DE | VALOR |
+| --- | --- | --- | --- | --- |
+| ORÇAMENTÁRIA | ATIVIDADE | DESPESA | RECURSOS | (CR$) |
+| 01.01 | 01010212.003 | 3.4.90.30 | 00 | 30.000.000,00 |
+|  |  | 3.4.90.33 | 00 | 25.000.000,00 |
+|  |  | 3.4.90.39 | 00 | 92.000.000,00 |
+|  |  |  | TOTAL | 147.000.000,00 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Legislativo ao projeto e atividade a seguir mencionados:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   </td>   <td>   <p>PROJETO</p>   </td>   <td>   <p>NAT. DA</p>   </td>   <td>   <p>FONTE DE</p>   </td>   <td>   <p>VALOR</p>   </td>  </tr>  <tr>   <td>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>ATIVIDADE</p>   </td>   <td>   <p>DESPESA</p>   </td>   <td>   <p>RECURSOS</p>   </td>   <td>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td>   <p>01.01</p>   </td>   <td>   <p>01010212.014</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>127.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>01010251.014</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>20.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>147.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE | PROJETO | NAT. DA | FONTE DE | VALOR |
+| --- | --- | --- | --- | --- |
+| ORÇAMENTÁRIA | ATIVIDADE | DESPESA | RECURSOS | (CR$) |
+| 01.01 | 01010212.014 | 3.4.90.39 | 00 | 127.000.000,00 |
+|  | 01010251.014 | 3.4.90.39 | 00 | 20.000.000,00 |
+|  |  |  | TOTAL | 147.000.000,00 |
 
 Art. 3º- Este Decreto entra em vigor na data da sua publicação.
 

@@ -42,4 +42,13 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto da Bacia A - EEB-A<br> 			MUNICÍPIO: Ilhéus - Bahia.<br> 			LOCALIDADE: Avenida Sapetinga, Bairro Pontal.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>496.012,0261</p> 			</td> 			<td> 			<p>8.362.293,5642</p> 			</td> 			<td> 			<p>63[º]12'59"</p> 			</td> 			<td> 			<p>    47,29 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>496.054,2437</p> 			</td> 			<td> 			<p>8.362.314,8747</p> 			</td> 			<td> 			<p>340[º]41'39"</p> 			</td> 			<td> 			<p>    26,25 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>496.045,5640</p> 			</td> 			<td> 			<p>8.362.339,6518</p> 			</td> 			<td> 			<p>245[º]59'1"</p> 			</td> 			<td> 			<p>    42,95 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>496.006,3347</p> 			</td> 			<td> 			<p>8.362.322,1745</p> 			</td> 			<td> 			<p>175[º]39'35"</p> 			</td> 			<td> 			<p>    20,03 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>496.007,8508</p> 			</td> 			<td> 			<p>8.362.302,1984</p> 			</td> 			<td> 			<p>154[º]11'34"</p> 			</td> 			<td> 			<p>      9,59 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 1.261,57m²,<br> 			Perímetro: 146,12m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto da Bacia A - EEB-A<br>MUNICÍPIO: Ilhéus - Bahia.<br>LOCALIDADE: Avenida Sapetinga, Bairro Pontal.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>496.012,0261</td><td>8.362.293,5642</td><td>63[º]12'59"</td><td>47,29</td></tr>
+<tr><td>V2</td><td>V3</td><td>496.054,2437</td><td>8.362.314,8747</td><td>340[º]41'39"</td><td>26,25</td></tr>
+<tr><td>V3</td><td>V4</td><td>496.045,5640</td><td>8.362.339,6518</td><td>245[º]59'1"</td><td>42,95</td></tr>
+<tr><td>V4</td><td>V5</td><td>496.006,3347</td><td>8.362.322,1745</td><td>175[º]39'35"</td><td>20,03</td></tr>
+<tr><td>V5</td><td>V1</td><td>496.007,8508</td><td>8.362.302,1984</td><td>154[º]11'34"</td><td>9,59</td></tr>
+<tr><td colspan="6">Área: 1.261,57m²,<br>Perímetro: 146,12m</td></tr>
+</table>

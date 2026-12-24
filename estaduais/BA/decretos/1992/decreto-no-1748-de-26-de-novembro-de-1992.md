@@ -22,7 +22,13 @@ DECRETA
 
 **Art. 1º** - Ficam alterados na Secretaria da Indústria, Comércio e Turismo, na forma abaixo indicada, os custos da seguinte atividade:
 
-<table>  <tr>   <td>   <p>UNID.</p>   <p>ORÇ.</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>GRUPO/NAT.</p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR DO</p>   <p>ACRÉSC.</p>   </td>   <td>   <p>VALOR DA</p>   <p>REDUÇÃO</p>   </td>  </tr>  <tr>   <td rowspan="3">   <p>15.02</p>   </td>   <td rowspan="3">   <p>11633542.502</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>61.000.000,00</p>   </td>   <td>   <p>61.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>61.000.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.35</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>61.000.000,00</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>TOTAL</p>   </td>   <td>   <p>61.000.000,00</p>   </td>   <td>   <p>61.000.000,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>UNID.<br>ORÇ.</td><td>PROJETO/<br>ATIVIDADE</td><td>GRUPO/NAT.<br>DA DESPESA</td><td>FONTE DE<br>RECURSOS</td><td>VALOR DO<br>ACRÉSC.</td><td>VALOR DA<br>REDUÇÃO</td></tr>
+<tr><td rowspan="3">15.02</td><td rowspan="3">11633542.502</td><td>3.4.00.00</td><td>00</td><td>61.000.000,00</td><td>61.000.000,00</td></tr>
+<tr><td>3.4.90.39</td><td>00</td><td>61.000.000,00</td><td></td></tr>
+<tr><td>3.4.90.35</td><td>00</td><td></td><td>61.000.000,00</td></tr>
+<tr><td colspan="4">TOTAL</td><td>61.000.000,00</td><td>61.000.000,00</td></tr>
+</table>
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação.
 

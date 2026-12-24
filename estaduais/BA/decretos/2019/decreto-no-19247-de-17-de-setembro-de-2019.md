@@ -50,4 +50,15 @@ Fábio Vila-Boas Pinto
 
 Secretário da Saúde
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Pontos</p> 			</td> 			<td> 			<p>X</p> 			</td> 			<td> 			<p>Y</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>556.234,2888</p> 			</td> 			<td> 			<p>8.567.108,0434</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>556.233,7185</p> 			</td> 			<td> 			<p>8.567.098,6989</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>556.250,2236</p> 			</td> 			<td> 			<p>8.567.107,6272</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>556.249,7527</p> 			</td> 			<td> 			<p>8.567.098,0852</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>REFERENCIADAS EM SIRGAS 2000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Área:</p> 			</td> 			<td> 			<p>151,21m²</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Perímetro:</p> 			</td> 			<td> 			<p>50,90m</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong></td></tr>
+<tr><td>Pontos</td><td>X</td><td>Y</td></tr>
+<tr><td>P1</td><td>556.234,2888</td><td>8.567.108,0434</td></tr>
+<tr><td>P2</td><td>556.233,7185</td><td>8.567.098,6989</td></tr>
+<tr><td>P3</td><td>556.250,2236</td><td>8.567.107,6272</td></tr>
+<tr><td>P4</td><td>556.249,7527</td><td>8.567.098,0852</td></tr>
+<tr><td colspan="3">REFERENCIADAS EM SIRGAS 2000</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>Área:</td><td>151,21m²</td><td></td></tr>
+<tr><td>Perímetro:</td><td>50,90m</td><td></td></tr>
+</table>

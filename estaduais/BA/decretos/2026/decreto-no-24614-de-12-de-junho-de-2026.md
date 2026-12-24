@@ -43,6 +43,32 @@ Joaquim Belarmino Cardoso Neto
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO I<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			Objeto: Execução de Obras de Contenção e Estabilização de Encostas<br> 			Localidade: Rua Nova do Retiro<br> 			Município: Pojuca - Bahia<br> 			Área: 4.879,46m²<br> 			Perímetro: 316,61m</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>DUP Pojuca - Área 1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vertice</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>574.940,79</p> 			</td> 			<td> 			<p>8.628.250,04</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>574.964,80</p> 			</td> 			<td> 			<p>8.628.284,04</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>575.058,88</p> 			</td> 			<td> 			<p>8.628.210,48</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>575.029,15</p> 			</td> 			<td> 			<p>8.628.179,83</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS 2000, fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO I<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>Objeto: Execução de Obras de Contenção e Estabilização de Encostas<br>Localidade: Rua Nova do Retiro<br>Município: Pojuca - Bahia<br>Área: 4.879,46m²<br>Perímetro: 316,61m</td></tr>
+<tr><td colspan="3">DUP Pojuca - Área 1</td></tr>
+<tr><td>Vertice</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>574.940,79</td><td>8.628.250,04</td></tr>
+<tr><td>2</td><td>574.964,80</td><td>8.628.284,04</td></tr>
+<tr><td>3</td><td>575.058,88</td><td>8.628.210,48</td></tr>
+<tr><td>4</td><td>575.029,15</td><td>8.628.179,83</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS 2000, fuso 24</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO II<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			Objeto: Execução de Obras de Contenção e Estabilização de Encostas<br> 			Localidade: Rua Alfredo Assis Rêgo<br> 			Município: Pojuca - Bahia<br> 			Área: 7.336,65m²<br> 			Perímetro: 401,23m</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>DUP Pojuca - Área 2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>575.120,73</p> 			</td> 			<td> 			<p>8.628.049,54</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>575.121,78</p> 			</td> 			<td> 			<p>8.628.045,73</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>575.096,02</p> 			</td> 			<td> 			<p>8.628.036,74</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>575.023,22</p> 			</td> 			<td> 			<p>8.628.170,20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>575.059,36</p> 			</td> 			<td> 			<p>8.628.201,40</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>575.071,93</p> 			</td> 			<td> 			<p>8.628.186,85</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>575.084,55</p> 			</td> 			<td> 			<p>8.628.169,31</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>575.095,44</p> 			</td> 			<td> 			<p>8.628.155,56</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>575.108,06</p> 			</td> 			<td> 			<p>8.628.133,89</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>575.108,61</p> 			</td> 			<td> 			<p>8.628.109,66</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>575.107,55</p> 			</td> 			<td> 			<p>8.628.086,27</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>575.114,40</p> 			</td> 			<td> 			<p>8.628.071,15</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS 2000, fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO II<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>Objeto: Execução de Obras de Contenção e Estabilização de Encostas<br>Localidade: Rua Alfredo Assis Rêgo<br>Município: Pojuca - Bahia<br>Área: 7.336,65m²<br>Perímetro: 401,23m</td></tr>
+<tr><td colspan="3">DUP Pojuca - Área 2</td></tr>
+<tr><td>Vértice</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>575.120,73</td><td>8.628.049,54</td></tr>
+<tr><td>2</td><td>575.121,78</td><td>8.628.045,73</td></tr>
+<tr><td>3</td><td>575.096,02</td><td>8.628.036,74</td></tr>
+<tr><td>4</td><td>575.023,22</td><td>8.628.170,20</td></tr>
+<tr><td>5</td><td>575.059,36</td><td>8.628.201,40</td></tr>
+<tr><td>6</td><td>575.071,93</td><td>8.628.186,85</td></tr>
+<tr><td>7</td><td>575.084,55</td><td>8.628.169,31</td></tr>
+<tr><td>8</td><td>575.095,44</td><td>8.628.155,56</td></tr>
+<tr><td>9</td><td>575.108,06</td><td>8.628.133,89</td></tr>
+<tr><td>10</td><td>575.108,61</td><td>8.628.109,66</td></tr>
+<tr><td>11</td><td>575.107,55</td><td>8.628.086,27</td></tr>
+<tr><td>12</td><td>575.114,40</td><td>8.628.071,15</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS 2000, fuso 24</td></tr>
+</table>

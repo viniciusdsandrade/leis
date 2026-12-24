@@ -28,7 +28,12 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de "Situação de Emergência" a seguir indicados:
 
-<table>  <tr>   <td>   <p><strong>MUNICÍPIO</strong></p>   </td>   <td>   <p><strong>DECRETO N</strong><strong>os</strong></p>   </td>  </tr>  <tr>   <td>   <p>Brejões</p>   </td>   <td>   <p>005, de 15 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Caculé</p>   </td>   <td>   <p>534, de 01 de julho de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Guanambi</p>   </td>   <td>   <p>229, de 03 de julho de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Rio do Antônio</p>   </td>   <td>   <p>001, de 16 de junho de 2003</p>   </td>  </tr>   </table>
+| **MUNICÍPIO** | **DECRETO Nos** |
+| --- | --- |
+| Brejões | 005, de 15 de maio de 2003 |
+| Caculé | 534, de 01 de julho de 2003 |
+| Guanambi | 229, de 03 de julho de 2003 |
+| Rio do Antônio | 001, de 16 de junho de 2003 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

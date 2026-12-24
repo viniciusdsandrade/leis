@@ -47,4 +47,12 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 15.000,00m²<br> 			LOCALIDADE: Estrada do Felipe Velho, s/n<br> 			MUNICÍPIO: Itatim - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord. Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord. Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p>Distância<br> 			(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8593559,1344</p> 			</td> 			<td> 			<p>424736,2070</p> 			</td> 			<td> 			<p>91°19'24,38''</p> 			</td> 			<td> 			<p>121,90</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8593556,3190</p> 			</td> 			<td> 			<p>424858,0727</p> 			</td> 			<td> 			<p>0°39'9,34''</p> 			</td> 			<td> 			<p>105,80</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8593662,1095</p> 			</td> 			<td> 			<p>424859,2777</p> 			</td> 			<td> 			<p>270°58'11,40''</p> 			</td> 			<td> 			<p>162,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8593664,8656</p> 			</td> 			<td> 			<p>424696,4687</p> 			</td> 			<td> 			<p>159°24'5,89''</p> 			</td> 			<td> 			<p>112,95</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 503,48m<br> 			Área Total: 15.000,00m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 15.000,00m²<br>LOCALIDADE: Estrada do Felipe Velho, s/n<br>MUNICÍPIO: Itatim - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord. Norte (m)</strong></td><td><strong>Coord. Leste (m)</strong></td><td><strong>Azimute</strong></td><td>Distância<br>(m)</td></tr>
+<tr><td>P-01</td><td>8593559,1344</td><td>424736,2070</td><td>91°19'24,38''</td><td>121,90</td></tr>
+<tr><td>P-02</td><td>8593556,3190</td><td>424858,0727</td><td>0°39'9,34''</td><td>105,80</td></tr>
+<tr><td>P-03</td><td>8593662,1095</td><td>424859,2777</td><td>270°58'11,40''</td><td>162,83</td></tr>
+<tr><td>P-04</td><td>8593664,8656</td><td>424696,4687</td><td>159°24'5,89''</td><td>112,95</td></tr>
+<tr><td colspan="5">Perímetro: 503,48m<br>Área Total: 15.000,00m²</td></tr>
+</table>

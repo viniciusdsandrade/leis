@@ -28,7 +28,17 @@ De acordo com planta de referência nº JTD.1906-H, vimos que a referida área e
 
 N = 8.721.611,58 e E 1 530.193.06, que está localizado na margem direita da estrada da Serrinha - Nova Soure, a 130,00m ao Sul do início do acesso aos poços QE-8,6,1 até. Oeste ponto, segue-se com os seguintes Azimutes Verdadeiros a distâncias Horizontais abaixo relacionados:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>DE</p> 			</td> 			<td> 			<p>PARA</p> 			</td> 			<td> 			<p>AZ1MUTES VERDAODEIROS</p> 			</td> 			<td> 			<p>DISTÂNCIAS HORIZONTAIS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>02</p> 			</td> 			<td> 			<p>0°00'</p> 			</td> 			<td> 			<p>1.400,00 m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>02</p> 			</td> 			<td> 			<p>03</p> 			</td> 			<td> 			<p>90°00'</p> 			</td> 			<td> 			<p>2.000,00 m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>03</p> 			</td> 			<td> 			<p>04</p> 			</td> 			<td> 			<p>0°00'</p> 			</td> 			<td> 			<p>3000,00 m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>04</p> 			</td> 			<td> 			<p>05</p> 			</td> 			<td> 			<p>90°00'</p> 			</td> 			<td> 			<p>4.000,00 m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>05</p> 			</td> 			<td> 			<p>06</p> 			</td> 			<td> 			<p>180°00'</p> 			</td> 			<td> 			<p>4.000,00 m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>06</p> 			</td> 			<td> 			<p>07</p> 			</td> 			<td> 			<p>270°00'</p> 			</td> 			<td> 			<p>3.000,00 m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>07</p> 			</td> 			<td> 			<p>08</p> 			</td> 			<td> 			<p>180°00'</p> 			</td> 			<td> 			<p>2.000,00 m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>08</p> 			</td> 			<td> 			<p>09</p> 			</td> 			<td> 			<p>270°00'</p> 			</td> 			<td> 			<p>3.000,00 m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>09</p> 			</td> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>0°00'</p> 			</td> 			<td> 			<p>1.600,00 m</p> 			</td> 		</tr> 	</tbody> </table>
+| DE | PARA | AZ1MUTES VERDAODEIROS | DISTÂNCIAS HORIZONTAIS |
+| --- | --- | --- | --- |
+| 01 | 02 | 0°00' | 1.400,00 m |
+| 02 | 03 | 90°00' | 2.000,00 m |
+| 03 | 04 | 0°00' | 3000,00 m |
+| 04 | 05 | 90°00' | 4.000,00 m |
+| 05 | 06 | 180°00' | 4.000,00 m |
+| 06 | 07 | 270°00' | 3.000,00 m |
+| 07 | 08 | 180°00' | 2.000,00 m |
+| 08 | 09 | 270°00' | 3.000,00 m |
+| 09 | 01 | 0°00' | 1.600,00 m |
 
 Fechado o polígono, calculou-se a sua área de 24.000.000,00 m² correspondentes a 2.400,00 hectares."
 

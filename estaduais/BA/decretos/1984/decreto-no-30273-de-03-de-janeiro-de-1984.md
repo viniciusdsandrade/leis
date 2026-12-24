@@ -316,4 +316,27 @@ ANEXO ÚNICO
 
 QUADRO DE FUNÇÕES GRATIFICADAS DO DEPARTAMENTO DAS MUNICIPALIDADES
 
-<table> <tbody> <tr> <td> <p>D E N O M I N A ç Ã O</p> </td> <td> <p>SÍMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td> <p>I - GABINETE DO DIRETOR GERAL</p> </td> <td> <p></p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Secretário-Assistente</p> </td> <td> <p>1 – F</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>II - ASSESSORIA TÉCNICA</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>Secretário-Assistente</p> </td> <td> <p>1 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>III - SERVIÇO DE ADMINISTRAÇÃO</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>Chefe de Seção de Pessoal</p> </td> <td> <p>2 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe de Seção de Material e Patrimônio</p> </td> <td> <p>1 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Comunicação e Informações</p> </td> <td> <p>1 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Transportes</p> </td> <td> <p>1 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Secretário-Assistente</p> </td> <td> <p>1 - F</p> </td> <td> <p>01</p>  <p></p> </td> </tr> <tr> <td> <p>IV - INSPETORIA SETORIAL DE FINANÇAS</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>Chefe da Seção de Controle Orçamentário e Financeiro</p> </td> <td> <p>2 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Contabilidade</p> </td> <td> <p>2 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Comprovação e Arquivo</p> </td> <td> <p>2 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Administração</p> </td> <td> <p>2 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Secretário-Assistente</p> </td> <td> <p>1 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>V - COORDENAÇÃO DE INFORMAÇÕES MUNICIPAIS</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>Secretário-Assistente</p> </td> <td> <p>1 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>VI - COORDENAÇÃO DE APOIO ÀS ESTÂNCIAS</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>Secretário-Assistente</p> </td> <td> <p>1 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>VII - COORDENAÇÃO DE PROJETOS E OBRAS</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>Secretário-Assistente</p> </td> <td> <p>1 - F</p> </td> <td> <p>01</p> </td> </tr> </tbody> </table>
+| D E N O M I N A ç Ã O | SÍMBOLO | QUANTIDADE |
+| --- | --- | --- |
+| I - GABINETE DO DIRETOR GERAL |  | 02 |
+| Secretário-Assistente | 1 – F | 02 |
+| II - ASSESSORIA TÉCNICA |  |  |
+| Secretário-Assistente | 1 - F | 01 |
+| III - SERVIÇO DE ADMINISTRAÇÃO |  |  |
+| Chefe de Seção de Pessoal | 2 - F | 01 |
+| Chefe de Seção de Material e Patrimônio | 1 - F | 01 |
+| Chefe da Seção de Comunicação e Informações | 1 - F | 01 |
+| Chefe da Seção de Transportes | 1 - F | 01 |
+| Secretário-Assistente | 1 - F | 01 |
+| IV - INSPETORIA SETORIAL DE FINANÇAS |  |  |
+| Chefe da Seção de Controle Orçamentário e Financeiro | 2 - F | 01 |
+| Chefe da Seção de Contabilidade | 2 - F | 01 |
+| Chefe da Seção de Comprovação e Arquivo | 2 - F | 01 |
+| Chefe da Seção de Administração | 2 - F | 01 |
+| Secretário-Assistente | 1 - F | 01 |
+| V - COORDENAÇÃO DE INFORMAÇÕES MUNICIPAIS |  |  |
+| Secretário-Assistente | 1 - F | 01 |
+| VI - COORDENAÇÃO DE APOIO ÀS ESTÂNCIAS |  |  |
+| Secretário-Assistente | 1 - F | 01 |
+| VII - COORDENAÇÃO DE PROJETOS E OBRAS |  |  |
+| Secretário-Assistente | 1 - F | 01 |

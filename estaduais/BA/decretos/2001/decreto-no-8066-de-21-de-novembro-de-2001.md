@@ -404,11 +404,15 @@ I-o Anexo 85 ? Guia Nacional de Recolhimento de Tributos Estaduais (GNRE), produ
 
 a) modificando a especificação da receita:
 
-<table> <tbody> <tr> <td> <p>CÓDIGO NBM/S</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr> <tr> <td> <p><strong>10004-8</strong></p> </td> <td> <p><strong>ICMS Substituição Tributária por Apuração</strong></p> </td> </tr> </tbody> </table>
+| CÓDIGO NBM/S | DESCRIÇÃO |
+| --- | --- |
+| **10004-8** | **ICMS Substituição Tributária por Apuração** |
 
 b) acrescentando o código e descrição da seguinte receita:
 
-<table> <tbody> <tr> <td> <p> CÓDIGO NBM/S</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr> <tr> <td> <p><strong>10009-9</strong></p> </td> <td> <p><strong>ICMS Substituição Tributária por Operação</strong></p> </td> </tr> </tbody> </table>
+| CÓDIGO NBM/S | DESCRIÇÃO |
+| --- | --- |
+| **10009-9** | **ICMS Substituição Tributária por Operação** |
 
 II-o Anexo 86-SUBSTITUIÇÃO TRIBUTÁRIA MERCADORIAS CONVÊNIOS E PROTOCOLOS, nos itens 17 e 18:
 

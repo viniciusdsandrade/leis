@@ -40,4 +40,16 @@ Francisco de Souza Andrade Netto
 
 Secretário da Segurança Pública
 
-<table>  <tr>   <td>   <p>/#DEC_2_225_Anexo_I#/ANEXO I   ÁREA DE ATUAÇÃO DA 15ª CIRETRAN'S E DAS REGIÕES DE TRÂNSITO - RETRAN'S, QUE   AS INTEGRAM</p>   </td>  </tr>  <tr>   <td>   <p>15ª Circunscrição Regional de Trânsito - 15ª CIRETRAN   SEDE: Cidade de Irecê</p>   </td>  </tr>  <tr>   <td>   <p>1ª Região de Trânsito - RETRAN 01/15   SEDE: Cidade de Irecê   MUNICÍPIOS DE: Lapão                                    São   Gabriel                                                                                                                                                                                Uibaí                                    Ibititá                                      Ibipeba                                    Barra   do Mendes                                      Presidente Dutra</p>   </td>  </tr>  <tr>   <td>   <p>2ª Região de Trânsito - RETRAN 02/15   SEDE: Cidade de Xique-Xique   MUNICÍPIOS DE: Barra                                    Buritirama                                      Gentio do Ouro                                      Muquém do São Francisco                                      Itaguaçu da Bahia</p>   </td>  </tr>  <tr>   <td>   <p>3ª Região de Trânsito - RETRAN 03/15   SEDE: Cidade de Central   MUNICÍPIO DE:  Jussara </p>   </td>  </tr>  <tr>   <td>   <p>4ª Região de Trânsito - RETRAN 04/15   SEDE: Cidade de João Dourado   MUNICÍPIO DE:  América Dourado</p>   </td>  </tr>  <tr>   <td>   <p>5ª Região de Trânsito - RETRAN 05/15   SEDE: Cidade de Canarana   MUNICÍPIOS DE:  Barro Alto                                       Mulungú do Morro</p>   </td>  </tr> </table>
+/#DEC\_2\_225\_Anexo\_I#/ANEXO I ÁREA DE ATUAÇÃO DA 15ª CIRETRAN'S E DAS REGIÕES DE TRÂNSITO - RETRAN'S, QUE AS INTEGRAM
+
+15ª Circunscrição Regional de Trânsito - 15ª CIRETRAN SEDE: Cidade de Irecê
+
+1ª Região de Trânsito - RETRAN 01/15 SEDE: Cidade de Irecê MUNICÍPIOS DE: Lapão São Gabriel Uibaí Ibititá Ibipeba Barra do Mendes Presidente Dutra
+
+2ª Região de Trânsito - RETRAN 02/15 SEDE: Cidade de Xique-Xique MUNICÍPIOS DE: Barra Buritirama Gentio do Ouro Muquém do São Francisco Itaguaçu da Bahia
+
+3ª Região de Trânsito - RETRAN 03/15 SEDE: Cidade de Central MUNICÍPIO DE: Jussara
+
+4ª Região de Trânsito - RETRAN 04/15 SEDE: Cidade de João Dourado MUNICÍPIO DE: América Dourado
+
+5ª Região de Trânsito - RETRAN 05/15 SEDE: Cidade de Canarana MUNICÍPIOS DE: Barro Alto Mulungú do Morro

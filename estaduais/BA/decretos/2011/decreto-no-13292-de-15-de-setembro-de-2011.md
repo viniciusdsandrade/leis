@@ -44,4 +44,13 @@ Secretário do Meio Ambiente
 
 ANEXO ÚNICO
 
-<table>  <tr>   <td colspan="5">   <p>IMÓVEL: ADUTORA</p>   <p>MUNICÍPIO: SÃO DESIDÉRIO</p>   <p>LOCALIDADE: BELEZA DE CIMA</p>   <p>DATUM: SAD-69</p>   <p>MERID. CENTRAL: 45º EGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Coord. Este (m)     </p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>     Azimute       </p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>510803,51</p>   </td>   <td>   <p>8628239,50             </p>   </td>   <td>   <p>0º25'20"            </p>   </td>   <td>   <p>4,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>512.363,51          </p>   </td>   <td>   <p>8628216,50</p>   </td>   <td>   <p>90º50'41"</p>   </td>   <td>   <p>1.560,17</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>512363,49           </p>   </td>   <td>   <p>8628212,50</p>   </td>   <td>   <p>180º25'20"            </p>   </td>   <td>   <p>4,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>510803,49           </p>   </td>   <td>   <p>8628235,50         </p>   </td>   <td>   <p>180º25'20"            </p>   </td>   <td>   <p>1.560,17</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td colspan="4">   <p>3.128,34m</p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>6.240,68m²</p>   </td>   <td colspan="3">   <p>0,624068ha</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">IMÓVEL: ADUTORA<br>MUNICÍPIO: SÃO DESIDÉRIO<br>LOCALIDADE: BELEZA DE CIMA<br>DATUM: SAD-69<br>MERID. CENTRAL: 45º EGr</td></tr>
+<tr><td>Estação</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>510803,51</td><td>8628239,50</td><td>0º25'20"</td><td>4,00</td></tr>
+<tr><td>M02</td><td>512.363,51</td><td>8628216,50</td><td>90º50'41"</td><td>1.560,17</td></tr>
+<tr><td>M03</td><td>512363,49</td><td>8628212,50</td><td>180º25'20"</td><td>4,00</td></tr>
+<tr><td>M04</td><td>510803,49</td><td>8628235,50</td><td>180º25'20"</td><td>1.560,17</td></tr>
+<tr><td>Perímetro:</td><td colspan="4">3.128,34m</td></tr>
+<tr><td>Área Total:</td><td>6.240,68m²</td><td colspan="3">0,624068ha</td></tr>
+</table>

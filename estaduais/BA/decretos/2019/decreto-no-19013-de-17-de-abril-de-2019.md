@@ -42,6 +42,24 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO I</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: Rede Coletora de Esgoto<br> MUNICÍPIO: Mata de São João - Bahia<br> LOCALIDADE: Localidade de Vargem, Distrito de Açu da Torre</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1 </p> </td> <td> <p>V2 </p> </td> <td> <p>8.611.674,1443</p> </td> <td> <p>606.965,6053</p> </td> <td> <p>105°38'12,62"</p> </td> <td> <p>20,00</p> </td> </tr> <tr> <td> <p>V2 </p> </td> <td> <p>V3 </p> </td> <td> <p>8.611.668,7526</p> </td> <td> <p>606.984,8648</p> </td> <td> <p>195°44'50,39"</p> </td> <td> <p>1,00</p> </td> </tr> <tr> <td> <p>V3 </p> </td> <td> <p>V4 </p> </td> <td> <p>8.611.667,7897</p> </td> <td> <p>606.984,5952</p> </td> <td> <p>285°37'05,08"</p> </td> <td> <p>20,00</p> </td> </tr> <tr> <td> <p>V4 </p> </td> <td> <p>V1 </p> </td> <td> <p>8.611.673,1814</p> </td> <td> <p>606.965,3357</p> </td> <td> <p>15°38'29,70"</p> </td> <td> <p>1,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 20,00m²<br> Perímetro: 42,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO I</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Mata de São João - Bahia<br>LOCALIDADE: Localidade de Vargem, Distrito de Açu da Torre</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.611.674,1443</td><td>606.965,6053</td><td>105°38'12,62"</td><td>20,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.611.668,7526</td><td>606.984,8648</td><td>195°44'50,39"</td><td>1,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.611.667,7897</td><td>606.984,5952</td><td>285°37'05,08"</td><td>20,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.611.673,1814</td><td>606.965,3357</td><td>15°38'29,70"</td><td>1,00</td></tr>
+<tr><td colspan="6">Área Total: 20,00m²<br>Perímetro: 42,00m</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO II</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: Rede Coletora de Esgoto<br> MUNICÍPIO: Mata de São João - Bahia<br> LOCALIDADE: Localidade de Vargem, Distrito de Açu da Torre</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1 </p> </td> <td> <p>V2 </p> </td> <td> <p>607.114,7184</p> </td> <td> <p>8.611.620,5322</p> </td> <td> <p>118°43'12,51"</p> </td> <td> <p>8,30</p> </td> </tr> <tr> <td> <p>V2 </p> </td> <td> <p>V3 </p> </td> <td> <p>607.121,9940</p> </td> <td> <p>8.611.616,5456</p> </td> <td> <p>180°00'00,00"</p> </td> <td> <p>12,30</p> </td> </tr> <tr> <td> <p>V3 </p> </td> <td> <p>V4 </p> </td> <td> <p>607.121,9940</p> </td> <td> <p>8.611.604,2494</p> </td> <td> <p>270°00'00,00"</p> </td> <td> <p>1,00</p> </td> </tr> <tr> <td> <p>V4 </p> </td> <td> <p>V5</p> </td> <td> <p>607.120,9940</p> </td> <td> <p>8.611.604,2494</p> </td> <td> <p>360°00'00,00"</p> </td> <td> <p>11,70</p> </td> </tr> <tr> <td> <p>V5</p> </td> <td> <p>V6</p> </td> <td> <p>607.120,9940</p> </td> <td> <p>8.611.615,9532</p> </td> <td> <p>298°43'13,82"</p> </td> <td> <p>7,70</p> </td> </tr> <tr> <td> <p>V6</p> </td> <td> <p>V1</p> </td> <td> <p>607.114,2379</p> </td> <td> <p>8.611.619,6552</p> </td> <td> <p>28°43'04,50"</p> </td> <td> <p>1,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 20,00m²<br> Perímetro: 42,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO II</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Mata de São João - Bahia<br>LOCALIDADE: Localidade de Vargem, Distrito de Açu da Torre</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>607.114,7184</td><td>8.611.620,5322</td><td>118°43'12,51"</td><td>8,30</td></tr>
+<tr><td>V2</td><td>V3</td><td>607.121,9940</td><td>8.611.616,5456</td><td>180°00'00,00"</td><td>12,30</td></tr>
+<tr><td>V3</td><td>V4</td><td>607.121,9940</td><td>8.611.604,2494</td><td>270°00'00,00"</td><td>1,00</td></tr>
+<tr><td>V4</td><td>V5</td><td>607.120,9940</td><td>8.611.604,2494</td><td>360°00'00,00"</td><td>11,70</td></tr>
+<tr><td>V5</td><td>V6</td><td>607.120,9940</td><td>8.611.615,9532</td><td>298°43'13,82"</td><td>7,70</td></tr>
+<tr><td>V6</td><td>V1</td><td>607.114,2379</td><td>8.611.619,6552</td><td>28°43'04,50"</td><td>1,00</td></tr>
+<tr><td colspan="6">Área Total: 20,00m²<br>Perímetro: 42,00m</td></tr>
+</table>

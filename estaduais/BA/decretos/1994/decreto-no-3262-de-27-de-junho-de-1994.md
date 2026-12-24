@@ -22,11 +22,18 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Fundação Cultural do Estado da Bahia - FCEBA, o crédito suplementar no valor de CR$40.000.000,00 (quarenta milhões de cruzeiros reais), a ser consignado à seguinte atividade:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/       ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR                  (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>11.71</p>   </td>   <td>   <p>08482474.336</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>40.000.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (CR$) |
+| --- | --- | --- | --- |
+| 11.71 | 08482474.336 | 3.4.00.00 | 40.000.000,00 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR           (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>11.71</p>   </td>   <td>   <p>08482474.336</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>5.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>10.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>25.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>40.000.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (CR$) |
+| --- | --- | --- | --- | --- |
+| 11.71 | 08482474.336 | 3.4.90.30 | 40 | 5.000.000,00 |
+|  |  | 3.4.90.36 | 40 | 10.000.000,00 |
+|  |  | 3.4.90.39 | 40 | 25.000.000,00 |
+|  |  |  | TOTAL | 40.000.000,00 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta do excesso de arrecadação da Entidade, no corrente exercício, conforme consta do processo nº 15415/94 - SEPLANTEC.
 

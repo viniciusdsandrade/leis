@@ -44,4 +44,11 @@ Secretário do Meio Ambiente
 
 ANEXO ÚNICO
 
-<table>  <tr>   <td colspan="5">   <p>CANÁPOLIS/ VACA MORTA III</p>   <p>ÁREA 49,00m²</p>   <p>POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>582425,5</p>   </td>   <td>   <p>8559910,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>582418,5</p>   </td>   <td>   <p>8559910,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>582418,5</p>   </td>   <td>   <p>8559903,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>582425,5</p>   </td>   <td>   <p>8559903,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">CANÁPOLIS/ VACA MORTA III<br>ÁREA 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>582425,5</td><td>8559910,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>582418,5</td><td>8559910,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>582418,5</td><td>8559903,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>582425,5</td><td>8559903,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

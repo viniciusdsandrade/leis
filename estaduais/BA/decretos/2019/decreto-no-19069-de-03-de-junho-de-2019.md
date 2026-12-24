@@ -42,8 +42,32 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO I </strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: POÇO<br> MUNICÍPIO: SEABRA<br> LOCALIDADE: RIACHO DAS PALMEIRAS<br> DATUM: WGS-84<br> MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância(m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8633588,92</p> </td> <td> <p>187694,67</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8633588,92</p> </td> <td> <p>187701,67</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8633581,92</p> </td> <td> <p>187701,67</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8633581,92</p> </td> <td> <p>187694,67</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área total = 49,00m² - 0,00490ha<br> Perímetro = 28,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO I</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: POÇO<br>MUNICÍPIO: SEABRA<br>LOCALIDADE: RIACHO DAS PALMEIRAS<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8633588,92</td><td>187694,67</td><td>90°00'00"</td><td>7,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8633588,92</td><td>187701,67</td><td>180°00'00"</td><td>7,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8633581,92</td><td>187701,67</td><td>270°00'00"</td><td>7,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8633581,92</td><td>187694,67</td><td>360°00'00"</td><td>7,00</td></tr>
+<tr><td colspan="6">Área total = 49,00m² - 0,00490ha<br>Perímetro = 28,00m</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO II </strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: CAIXA DE QUEBRA PRESSÃO<br> MUNICÍPIO: SEABRA<br> LOCALIDADE: RIACHO DAS PALMEIRAS<br> DATUM: WGS-84<br> MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância(m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8632563,53</p> </td> <td> <p>188443,55</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8632563,53</p> </td> <td> <p>188450,55</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8632556,53</p> </td> <td> <p>188450,55</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8632556,53</p> </td> <td> <p>188443,55</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área total = 49,00m² - 0,00490ha<br> Perímetro = 28,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO II</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: CAIXA DE QUEBRA PRESSÃO<br>MUNICÍPIO: SEABRA<br>LOCALIDADE: RIACHO DAS PALMEIRAS<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8632563,53</td><td>188443,55</td><td>90°00'00"</td><td>7,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8632563,53</td><td>188450,55</td><td>180°00'00"</td><td>7,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8632556,53</td><td>188450,55</td><td>270°00'00"</td><td>7,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8632556,53</td><td>188443,55</td><td>360°00'00"</td><td>7,00</td></tr>
+<tr><td colspan="6">Área total = 49,00m² - 0,00490ha<br>Perímetro = 28,00m</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO III</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: RESERVATÓRIO<br> MUNICÍPIO: SEABRA<br> LOCALIDADE: RIACHO DAS PALMEIRAS<br> DATUM: WGS-84<br> MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância(m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8632425,4</p> </td> <td> <p>188902,79</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8632425,4</p> </td> <td> <p>188912,79</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8632415,4</p> </td> <td> <p>188912,79</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8632415,4</p> </td> <td> <p>188902,79</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área total = 100,00m² - 0,0100ha<br> Perímetro = 40,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO III</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO<br>MUNICÍPIO: SEABRA<br>LOCALIDADE: RIACHO DAS PALMEIRAS<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8632425,4</td><td>188902,79</td><td>90°00'00"</td><td>10,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8632425,4</td><td>188912,79</td><td>180°00'00"</td><td>10,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8632415,4</td><td>188912,79</td><td>270°00'00"</td><td>10,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8632415,4</td><td>188902,79</td><td>360°00'00"</td><td>10,00</td></tr>
+<tr><td colspan="6">Área total = 100,00m² - 0,0100ha<br>Perímetro = 40,00m</td></tr>
+</table>

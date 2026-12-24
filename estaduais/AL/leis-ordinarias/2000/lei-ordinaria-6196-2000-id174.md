@@ -967,6 +967,14 @@ Publicada no DOE de 27/09/2000.
 
 **ANEXO ÚNICO À LEI N.º 6.196, DE 26 DE SETEMBRO DE 2000.**
 
-<table>   <tbody>     <tr>       <td>         <p><strong>GRADE DE GRATIFICAÇÃO</strong>                                                                                          <strong>EDUCAÇÃO ESPECIAL – DOCÊNCIA</strong></p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p><strong>JORNADA DE TRABALHO</strong></p>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p><strong>20 HORAS</strong> </p>         <p><br></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>         <p><strong>40 HORAS</strong></p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>80,00</p>         <p><br></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>         <p>160,00</p>       </td>     </tr>   </tbody> </table>
+| **GRADE DE GRATIFICAÇÃO EDUCAÇÃO ESPECIAL – DOCÊNCIA** |  |
+| --- | --- |
+| **JORNADA DE TRABALHO** |  |
+| **20 HORAS** | **40 HORAS** |
+| 80,00 | 160,00 |
 
-<table>   <tbody>     <tr>       <td>         <p><strong>GRADE DE GRATIFICAÇÃO</strong>                                                                                          <strong>EDUCAÇÃO ESPECIAL – SUPORTE PEDAGÓGICO</strong></p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p><strong>JORNADA DE TRABALHO</strong></p>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p><strong>20 HORAS</strong> </p>         <p><br></p>       </td>       <td>         <p><br></p>         <p><strong>40 HORAS</strong> </p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>60,00</p>         <p><br></p>       </td>       <td>         <p>120,00</p>       </td>     </tr>   </tbody> </table>
+| **GRADE DE GRATIFICAÇÃO EDUCAÇÃO ESPECIAL – SUPORTE PEDAGÓGICO** |  |
+| --- | --- |
+| **JORNADA DE TRABALHO** |  |
+| **20 HORAS** | **40 HORAS** |
+| 60,00 | 120,00 |

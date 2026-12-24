@@ -43,4 +43,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			IMÓVEL: Barragem do Rio Gavião<br> 			MUNICÍPIO: Mortugaba - Bahia<br> 			LOCALIDADE: Fazenda Gamelas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>772.293,087</p> 			</td> 			<td> 			<p>8.345.285,594</p> 			</td> 			<td> 			<p>301°42'07"</p> 			</td> 			<td> 			<p>13,99 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>772.281,184</p> 			</td> 			<td> 			<p>8.345.292,946</p> 			</td> 			<td> 			<p>25°21'10"</p> 			</td> 			<td> 			<p>8,27 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>772.284,723</p> 			</td> 			<td> 			<p>8.345.300,415</p> 			</td> 			<td> 			<p>120°29'55"</p> 			</td> 			<td> 			<p>14,13 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>772.296,901</p> 			</td> 			<td> 			<p>8.345.293,242</p> 			</td> 			<td> 			<p>206°30'18"</p> 			</td> 			<td> 			<p>8,55 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 117,71m²<br> 			Perímetro: 44,94m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>IMÓVEL: Barragem do Rio Gavião<br>MUNICÍPIO: Mortugaba - Bahia<br>LOCALIDADE: Fazenda Gamelas</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>C1</td><td>C2</td><td>772.293,087</td><td>8.345.285,594</td><td>301°42'07"</td><td>13,99</td></tr>
+<tr><td>C2</td><td>C3</td><td>772.281,184</td><td>8.345.292,946</td><td>25°21'10"</td><td>8,27</td></tr>
+<tr><td>C3</td><td>C4</td><td>772.284,723</td><td>8.345.300,415</td><td>120°29'55"</td><td>14,13</td></tr>
+<tr><td>C4</td><td>C1</td><td>772.296,901</td><td>8.345.293,242</td><td>206°30'18"</td><td>8,55</td></tr>
+<tr><td colspan="6">Área: 117,71m²<br>Perímetro: 44,94m</td></tr>
+</table>

@@ -28,7 +28,22 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos a seguir enumerados, dos Prefeitos Municipais, que declararam Situação de Emergência nos respectivos municípios:
 
-<table>  <tr>   <td>   <p>Biritinga</p>   </td>   <td>   <p>Dec. nº </p>   </td>   <td>   <p>106/95</p>   </td>   <td>   <p>Marcionílio Souza</p>   </td>   <td>   <p>Dec. nº </p>   </td>   <td>   <p>19/95</p>   </td>  </tr>  <tr>   <td>   <p>Caculé</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>80/95</p>   </td>   <td>   <p>Mortugaba</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>013/95</p>   </td>  </tr>  <tr>   <td>   <p>Candeal</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>010/95</p>   </td>   <td>   <p>Mulungu do Morro</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>36/95</p>   </td>  </tr>  <tr>   <td>   <p>Cândido Sales</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>36/95</p>   </td>   <td>   <p>Piripá</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>002/95</p>   </td>  </tr>  <tr>   <td>   <p>Canudos</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>006/95</p>   </td>   <td>   <p>Piritiba</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>934/95</p>   </td>  </tr>  <tr>   <td>   <p>Casa Nova</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>11/95</p>   </td>   <td>   <p>Planaltino</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>006/95</p>   </td>  </tr>  <tr>   <td>   <p>Conceição do Coité</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>97/95</p>   </td>   <td>   <p>Presidente Jânio Quadros</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>02/95</p>   </td>  </tr>  <tr>   <td>   <p>Condeúba</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>1773/95</p>   </td>   <td>   <p>Quixabeira</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>15/95</p>   </td>  </tr>  <tr>   <td>   <p>Curaçá</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>058/95</p>   </td>   <td>   <p>São Domingos</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>018/95</p>   </td>  </tr>  <tr>   <td>   <p>Euclides da Cunha</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>06/95</p>   </td>   <td>   <p>Santa Luz</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>33/95</p>   </td>  </tr>  <tr>   <td>   <p>Feira da Mata</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>11/95</p>   </td>   <td>   <p>Sebastião Laranjeiras</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>028/95</p>   </td>  </tr>  <tr>   <td>   <p>Itiruçu</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>05/95</p>   </td>   <td>   <p>Tremedal</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>049/95</p>   </td>  </tr>  <tr>   <td>   <p>Itiúba</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>28/95</p>   </td>   <td>   <p>Uibaí</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>197/95</p>   </td>  </tr>  <tr>   <td>   <p>Macururé</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>08/95</p>   </td>   <td>   <p>Valente</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>048/95</p>   </td>  </tr>  <tr>   <td>   <p>Mansidão</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>09/95</p>   </td>   <td>   <p>Xique-Xique</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>020/95</p>   </td>  </tr> </table>
+| Biritinga | Dec. nº | 106/95 | Marcionílio Souza | Dec. nº | 19/95 |
+| --- | --- | --- | --- | --- | --- |
+| Caculé | Dec. nº | 80/95 | Mortugaba | Dec. nº | 013/95 |
+| Candeal | Dec. nº | 010/95 | Mulungu do Morro | Dec. nº | 36/95 |
+| Cândido Sales | Dec. nº | 36/95 | Piripá | Dec. nº | 002/95 |
+| Canudos | Dec. nº | 006/95 | Piritiba | Dec. nº | 934/95 |
+| Casa Nova | Dec. nº | 11/95 | Planaltino | Dec. nº | 006/95 |
+| Conceição do Coité | Dec. nº | 97/95 | Presidente Jânio Quadros | Dec. nº | 02/95 |
+| Condeúba | Dec. nº | 1773/95 | Quixabeira | Dec. nº | 15/95 |
+| Curaçá | Dec. nº | 058/95 | São Domingos | Dec. nº | 018/95 |
+| Euclides da Cunha | Dec. nº | 06/95 | Santa Luz | Dec. nº | 33/95 |
+| Feira da Mata | Dec. nº | 11/95 | Sebastião Laranjeiras | Dec. nº | 028/95 |
+| Itiruçu | Dec. nº | 05/95 | Tremedal | Dec. nº | 049/95 |
+| Itiúba | Dec. nº | 28/95 | Uibaí | Dec. nº | 197/95 |
+| Macururé | Dec. nº | 08/95 | Valente | Dec. nº | 048/95 |
+| Mansidão | Dec. nº | 09/95 | Xique-Xique | Dec. nº | 020/95 |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação, revogadas as disposições em contrário.
 

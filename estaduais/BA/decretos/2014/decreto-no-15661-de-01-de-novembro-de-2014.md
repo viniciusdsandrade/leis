@@ -79,7 +79,8 @@ V - a alínea "a" do inciso IV do art. 264:
 
 VI - a linha 1 do quadro do inciso XIII do caput do art. 266:
 
-<table> <tbody> <tr> <td> <p>3215</p> </td> <td> <p>Tintas utilizadas como refil para cartuchos de imprimir em impressoras jato de tinta.</p> </td> </tr> </tbody> </table>
+| 3215 | Tintas utilizadas como refil para cartuchos de imprimir em impressoras jato de tinta. |
+| --- | --- |
 
 VII - o inciso LI do caput do art. 268:
 
@@ -149,7 +150,10 @@ XVI - o § 1º do art. 448:
 
 XVII - os itens 3, 6, 31, 34 e 35 do Anexo 1:
 
-<table> <tbody> <tr> <td> <p>"31</p> </td> <td> <p>Produtos cerâmicos em cuja fabricação seja utilizada argila ou barro cozido (tijolos; tijoleiras e tapa-vigas; blocos, inclusive blocos para lajes pré-moldadas; telhas; elementos de chaminés e condutores de fumaça; tubos, calhas, algerozes e manilhas) - 6904.1; 6904.9; 6905.1; 6905.9 e 6906</p> </td> <td> <p>Não há</p> </td> <td> <p>Não há</p> </td> <td> <p>60,77% (Alíq. 4%)</p>  <p>55,75% (Alíq. 7%)</p>  <p>47,37% (Alíq. 12%)</p> </td> <td> <p>39%";</p> </td> </tr> <tr> <td> <p>"34</p> </td> <td> <p>Produtos comestíveis resultantes de gado bovino, bufalino, suíno, ovino e caprino em estado natural, refrigerados, congelados , defumados, secos salgados ou temperados, exceto charque e jerked beef- 0201; 0202; 0203; 0204, 0206;0209 e 0210</p> </td> <td> <p>Não há</p> </td> <td> <p>Não há</p> </td> <td> <p>27,23% (Aliq. 4%)</p>  <p>23,25% (Alíq. 7%)</p>  <p>16,63% (Alíq. 12%)</p> </td> <td> <p>10%</p> </td> </tr> <tr> <td> <p>35</p> </td> <td> <p>Produtos comestíveis resultantes do abate de aves - 0207 e 0210</p> </td> <td> <p>Não há</p> </td> <td> <p>Não há</p> </td> <td> <p>21,45% (Aliq. 4%)</p>  <p>17,65% (Alíq. 7%)</p>  <p>11,33% (Alíq. 12%)</p> </td> <td> <p>5%".</p> </td> </tr> </tbody> </table>
+| "31 | Produtos cerâmicos em cuja fabricação seja utilizada argila ou barro cozido (tijolos; tijoleiras e tapa-vigas; blocos, inclusive blocos para lajes pré-moldadas; telhas; elementos de chaminés e condutores de fumaça; tubos, calhas, algerozes e manilhas) - 6904.1; 6904.9; 6905.1; 6905.9 e 6906 | Não há | Não há | 60,77% (Alíq. 4%)<br>55,75% (Alíq. 7%)<br>47,37% (Alíq. 12%) | 39%"; |
+| --- | --- | --- | --- | --- | --- |
+| "34 | Produtos comestíveis resultantes de gado bovino, bufalino, suíno, ovino e caprino em estado natural, refrigerados, congelados , defumados, secos salgados ou temperados, exceto charque e jerked beef- 0201; 0202; 0203; 0204, 0206;0209 e 0210 | Não há | Não há | 27,23% (Aliq. 4%)<br>23,25% (Alíq. 7%)<br>16,63% (Alíq. 12%) | 10% |
+| 35 | Produtos comestíveis resultantes do abate de aves - 0207 e 0210 | Não há | Não há | 21,45% (Aliq. 4%)<br>17,65% (Alíq. 7%)<br>11,33% (Alíq. 12%) | 5%". |
 
 **Art. 2º** - Ficam acrescentados ao Regulamento do ICMS, publicado pelo Decreto nº 13.780, de 16 de março de 2012, os seguintes dispositivos:
 
@@ -201,7 +205,8 @@ DO REGIME ESPECIAL NAS REMESSAS DE IMPLANTES E PRÓTESE PARA HOSPITAIS OU CLÍNI
 
 XI - o item 35-A ao anexo 1, produzindo efeitos de 01/01/2015:
 
-<table> <tbody> <tr> <td> <p>"35-A  </p> </td> <td> <p>Enchidos (embutidos), tipo chouriço, salame, salsicha, mortadela, presunto, tender, linguiça e produtos semelhantes, de carne, miudezas ou sangue - NCM 1601 e 1602</p> </td> <td> <p>Não tem</p> </td> <td> <p>Não tem</p> </td> <td> <p>59,61% (alíq. 4%)</p>  <p>54,63% (alíq. 7%)</p>  <p>46,31% (alíq. 12%)</p> </td> <td> <p>38%".</p> </td> </tr> </tbody> </table>
+| "35-A | Enchidos (embutidos), tipo chouriço, salame, salsicha, mortadela, presunto, tender, linguiça e produtos semelhantes, de carne, miudezas ou sangue - NCM 1601 e 1602 | Não tem | Não tem | 59,61% (alíq. 4%)<br>54,63% (alíq. 7%)<br>46,31% (alíq. 12%) | 38%". |
+| --- | --- | --- | --- | --- | --- |
 
 **Art. 3º** - Os dispositivos do Decreto nº 6.734, de 09 de setembro de 1997, a seguir indicados, passam a vigorar com as seguintes redações:
 
@@ -329,11 +334,17 @@ ONDE SE LÊ:
 
 I - em seu art. 1º, inciso XVII, onde se lê:
 
-<table> <tbody> <tr> <td> <p>"31</p> </td> <td> <p>Produtos cerâmicos em cuja fabricação seja utilizada argila ou barro cozido (tijolos; tijoleiras e tapa-vigas; blocos, inclusive blocos para lajes pré-moldadas; telhas; elementos de chaminés e condutores de fumaça; tubos, calhas, algerozes e manilhas) - 6904.1; 6904.9; 6905.1; 6905.9 e 6906</p> </td> <td> <p>Não tem</p> </td> <td> <p>Não tem</p> </td> <td> <p>55,75% (alíquota 7%)</p>  <p>47,37% (alíquota 12%)</p> </td> <td> <p>39%";</p> </td> </tr> <tr> <td> <p>"34</p> </td> <td> <p>Produtos comestíveis resultantes de gado bovino, bufalino, suíno, ovino e caprino em estado natural, refrigerados, congelados , defumados, secos salgados ou temperados, exceto charque e jerked beef- 0201; 0202; 0203; 0204, 0206;0209 e 0210</p> </td> <td> <p>Não tem</p> </td> <td> <p>Não tem</p> </td> <td> <p>23% (Alíq. 7%) 16% (Alíq. 12%)</p> </td> <td> <p>10%</p> </td> </tr> <tr> <td> <p>35</p> </td> <td> <p>Produtos comestíveis resultantes do abate de aves ? 0207</p> </td> <td> <p>Não tem</p> </td> <td> <p>Não tem</p> </td> <td> <p>17% (Alíq. 7%)</p>  <p>11% (Alíq. 12%)</p> </td> <td> <p>5%".</p> </td> </tr> </tbody> </table>
+| "31 | Produtos cerâmicos em cuja fabricação seja utilizada argila ou barro cozido (tijolos; tijoleiras e tapa-vigas; blocos, inclusive blocos para lajes pré-moldadas; telhas; elementos de chaminés e condutores de fumaça; tubos, calhas, algerozes e manilhas) - 6904.1; 6904.9; 6905.1; 6905.9 e 6906 | Não tem | Não tem | 55,75% (alíquota 7%)<br>47,37% (alíquota 12%) | 39%"; |
+| --- | --- | --- | --- | --- | --- |
+| "34 | Produtos comestíveis resultantes de gado bovino, bufalino, suíno, ovino e caprino em estado natural, refrigerados, congelados , defumados, secos salgados ou temperados, exceto charque e jerked beef- 0201; 0202; 0203; 0204, 0206;0209 e 0210 | Não tem | Não tem | 23% (Alíq. 7%) 16% (Alíq. 12%) | 10% |
+| 35 | Produtos comestíveis resultantes do abate de aves ? 0207 | Não tem | Não tem | 17% (Alíq. 7%)<br>11% (Alíq. 12%) | 5%". |
 
 LEIA-SE:
 
-<table> <tbody> <tr> <td> <p>"31</p> </td> <td> <p>Produtos cerâmicos em cuja fabricação seja utilizada argila ou barro cozido (tijolos; tijoleiras e tapa-vigas; blocos, inclusive blocos para lajes pré-moldadas; telhas; elementos de chaminés e condutores de fumaça; tubos, calhas, algerozes e manilhas) - 6904.1; 6904.9; 6905.1; 6905.9 e 6906</p> </td> <td> <p>Não há</p> </td> <td> <p>Não há</p> </td> <td> <p>60,77% (Alíq. 4%)</p>  <p>55,75% (Alíq. 7%)</p>  <p>47,37% (Alíq. 12%)</p> </td> <td> <p>39%";</p> </td> </tr> <tr> <td> <p>"34</p> </td> <td> <p>Produtos comestíveis resultantes de gado bovino, bufalino, suíno, ovino e caprino em estado natural, refrigerados, congelados , defumados, secos salgados ou temperados, exceto charque e jerked beef- 0201; 0202; 0203; 0204, 0206;0209 e 0210</p> </td> <td> <p>Não há</p> </td> <td> <p>Não há</p> </td> <td> <p>27,23% (Aliq. 4%)</p>  <p>23,25% (Alíq. 7%)</p>  <p>16,63% (Alíq. 12%)</p> </td> <td> <p>10%</p> </td> </tr> <tr> <td> <p>35</p> </td> <td> <p>Produtos comestíveis resultantes do abate de aves - 0207 e 0210</p> </td> <td> <p>Não há</p> </td> <td> <p>Não há</p> </td> <td> <p>21,45% (Aliq. 4%)</p>  <p>17,65% (Alíq. 7%)</p>  <p>11,33% (Alíq. 12%)</p> </td> <td> <p>5%".</p> </td> </tr> </tbody> </table>
+| "31 | Produtos cerâmicos em cuja fabricação seja utilizada argila ou barro cozido (tijolos; tijoleiras e tapa-vigas; blocos, inclusive blocos para lajes pré-moldadas; telhas; elementos de chaminés e condutores de fumaça; tubos, calhas, algerozes e manilhas) - 6904.1; 6904.9; 6905.1; 6905.9 e 6906 | Não há | Não há | 60,77% (Alíq. 4%)<br>55,75% (Alíq. 7%)<br>47,37% (Alíq. 12%) | 39%"; |
+| --- | --- | --- | --- | --- | --- |
+| "34 | Produtos comestíveis resultantes de gado bovino, bufalino, suíno, ovino e caprino em estado natural, refrigerados, congelados , defumados, secos salgados ou temperados, exceto charque e jerked beef- 0201; 0202; 0203; 0204, 0206;0209 e 0210 | Não há | Não há | 27,23% (Aliq. 4%)<br>23,25% (Alíq. 7%)<br>16,63% (Alíq. 12%) | 10% |
+| 35 | Produtos comestíveis resultantes do abate de aves - 0207 e 0210 | Não há | Não há | 21,45% (Aliq. 4%)<br>17,65% (Alíq. 7%)<br>11,33% (Alíq. 12%) | 5%". |
 
 II - em seu art. 3º, inciso II, onde se lê "§ 3º Nas remessas internas para industrialização dos produtos de que trata este Regulamento aplicar-se-ão as normas do § 1º e do inciso I do caput do art. 280 do Regulamento do ICMS, aprovado pelo Decreto nº 6.284/97.", leia-se: "§ 3º Nas remessas internas para industrialização dos produtos de que trata este Regulamento aplicar-se-ão as normas do § 1º e do inciso I do caput do art. 280 do Regulamento do ICMS, publicado pelo Decreto nº 13.780/12.";
 

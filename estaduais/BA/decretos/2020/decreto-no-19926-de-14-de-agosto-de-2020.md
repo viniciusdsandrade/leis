@@ -42,4 +42,16 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO ÚNICO<br> Cálculo Analítico de Área. Azimute. Coordenadas SIRGAS<br> IMÓVEL: Reservatório RZB-II, Área 04<br> MUNICÍPIO: Candeias<br> LOCALIDADE: Rodovia BA-523, Km 01, Lote B, Urbis I</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Leste (m)</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V23</p> </td> <td> <p>V24</p> </td> <td> <p>550.819,0070</p> </td> <td> <p>8.600.253,2320</p> </td> <td> <p>311°54'50"</p> </td> <td> <p>    19,72 </p> </td> </tr> <tr> <td> <p>V24</p> </td> <td> <p>V25</p> </td> <td> <p>550.804,3360</p> </td> <td> <p>8.600.266,4020</p> </td> <td> <p>318°35'28"</p> </td> <td> <p>      9,30 </p> </td> </tr> <tr> <td> <p>V25</p> </td> <td> <p>V26</p> </td> <td> <p>550.798,1830</p> </td> <td> <p>8.600.273,3790</p> </td> <td> <p>306°16'36"</p> </td> <td> <p>      9,46 </p> </td> </tr> <tr> <td> <p>V26</p> </td> <td> <p>V27</p> </td> <td> <p>550.790,5530</p> </td> <td> <p>8.600.278,9790</p> </td> <td> <p>306°11'02"</p> </td> <td> <p>      8,27 </p> </td> </tr> <tr> <td> <p>V27</p> </td> <td> <p>V28</p> </td> <td> <p>550.783,8800</p> </td> <td> <p>8.600.283,8600</p> </td> <td> <p>21°56'28"</p> </td> <td> <p>    29,27 </p> </td> </tr> <tr> <td> <p>V28</p> </td> <td> <p>V29</p> </td> <td> <p>550.794,8160</p> </td> <td> <p>8.600.311,0080</p> </td> <td> <p>28°22'58"</p> </td> <td> <p>    28,27 </p> </td> </tr> <tr> <td> <p>V29</p> </td> <td> <p>V30</p> </td> <td> <p>550.808,2530</p> </td> <td> <p>8.600.335,8770</p> </td> <td> <p>127°31'49"</p> </td> <td> <p>    45,62 </p> </td> </tr> <tr> <td> <p>V30</p> </td> <td> <p>V23</p> </td> <td> <p>550.844,4340</p> </td> <td> <p>8.600.308,0840</p> </td> <td> <p>204°52'13"</p> </td> <td> <p>    60,46 </p> </td> </tr> <tr> <td colspan="6"> <p>Área: 2.654,55m²<br> Perímetro: 210,37m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas SIRGAS<br>IMÓVEL: Reservatório RZB-II, Área 04<br>MUNICÍPIO: Candeias<br>LOCALIDADE: Rodovia BA-523, Km 01, Lote B, Urbis I</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V23</td><td>V24</td><td>550.819,0070</td><td>8.600.253,2320</td><td>311°54'50"</td><td>19,72</td></tr>
+<tr><td>V24</td><td>V25</td><td>550.804,3360</td><td>8.600.266,4020</td><td>318°35'28"</td><td>9,30</td></tr>
+<tr><td>V25</td><td>V26</td><td>550.798,1830</td><td>8.600.273,3790</td><td>306°16'36"</td><td>9,46</td></tr>
+<tr><td>V26</td><td>V27</td><td>550.790,5530</td><td>8.600.278,9790</td><td>306°11'02"</td><td>8,27</td></tr>
+<tr><td>V27</td><td>V28</td><td>550.783,8800</td><td>8.600.283,8600</td><td>21°56'28"</td><td>29,27</td></tr>
+<tr><td>V28</td><td>V29</td><td>550.794,8160</td><td>8.600.311,0080</td><td>28°22'58"</td><td>28,27</td></tr>
+<tr><td>V29</td><td>V30</td><td>550.808,2530</td><td>8.600.335,8770</td><td>127°31'49"</td><td>45,62</td></tr>
+<tr><td>V30</td><td>V23</td><td>550.844,4340</td><td>8.600.308,0840</td><td>204°52'13"</td><td>60,46</td></tr>
+<tr><td colspan="6">Área: 2.654,55m²<br>Perímetro: 210,37m</td></tr>
+</table>

@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas SIRGAS<br> 			IMÓVEL: Rede Coletora de Esgoto 04 - Trecho 01 - Bacia A<br> 			MUNICÍPIO: Tucano - Bahia<br> 			LOCALIDADE: Fazenda Itapicuru, Caldas do Jorro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>523.800,8240</p> 			</td> 			<td> 			<p>8.779.829,0026</p> 			</td> 			<td> 			<p>295°46'06''</p> 			</td> 			<td> 			<p>6,04</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>523.795,3867</p> 			</td> 			<td> 			<p>8.779.831,6274</p> 			</td> 			<td> 			<p>19°21'59"</p> 			</td> 			<td> 			<p>58,89</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>523.814,9144</p> 			</td> 			<td> 			<p>8.779.887,1832</p> 			</td> 			<td> 			<p>118°47'02"</p> 			</td> 			<td> 			<p>6,08</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>523.820,2449</p> 			</td> 			<td> 			<p>8.779.884,2547</p> 			</td> 			<td> 			<p>199°21'59"</p> 			</td> 			<td> 			<p>58,57</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 352,36m²<br> 			Perímetro: 129,58m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas SIRGAS<br>IMÓVEL: Rede Coletora de Esgoto 04 - Trecho 01 - Bacia A<br>MUNICÍPIO: Tucano - Bahia<br>LOCALIDADE: Fazenda Itapicuru, Caldas do Jorro</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>523.800,8240</td><td>8.779.829,0026</td><td>295°46'06''</td><td>6,04</td></tr>
+<tr><td>V2</td><td>V3</td><td>523.795,3867</td><td>8.779.831,6274</td><td>19°21'59"</td><td>58,89</td></tr>
+<tr><td>V3</td><td>V4</td><td>523.814,9144</td><td>8.779.887,1832</td><td>118°47'02"</td><td>6,08</td></tr>
+<tr><td>V4</td><td>V1</td><td>523.820,2449</td><td>8.779.884,2547</td><td>199°21'59"</td><td>58,57</td></tr>
+<tr><td colspan="6">Área: 352,36m²<br>Perímetro: 129,58m</td></tr>
+</table>

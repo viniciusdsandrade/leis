@@ -43,4 +43,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Acesso ao Poço 8<br> 			MUNICÍPIO: Cipó - Bahia<br> 			LOCALIDADE: Fazenda Pitomba - BA 404, entrada BR 110/BA 084, Km 38,13</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>550.610,713</p> 			</td> 			<td> 			<p>8.772.011,440</p> 			</td> 			<td> 			<p>136º40'06"</p> 			</td> 			<td> 			<p>72,86 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>550.660,713</p> 			</td> 			<td> 			<p>8.771.958,440</p> 			</td> 			<td> 			<p>273º14'52"</p> 			</td> 			<td> 			<p>10,43 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>550.650,298</p> 			</td> 			<td> 			<p>8.771.959,031</p> 			</td> 			<td> 			<p>316º07'25"</p> 			</td> 			<td> 			<p>65,77 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>550.604,713</p> 			</td> 			<td> 			<p>8.772.006,440</p> 			</td> 			<td> 			<p>50º11'40"</p> 			</td> 			<td> 			<p>7,81 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 517,41m²<br> 			Perímetro: 156,87m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Acesso ao Poço 8<br>MUNICÍPIO: Cipó - Bahia<br>LOCALIDADE: Fazenda Pitomba - BA 404, entrada BR 110/BA 084, Km 38,13</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>550.610,713</td><td>8.772.011,440</td><td>136º40'06"</td><td>72,86</td></tr>
+<tr><td>V2</td><td>V3</td><td>550.660,713</td><td>8.771.958,440</td><td>273º14'52"</td><td>10,43</td></tr>
+<tr><td>V3</td><td>V4</td><td>550.650,298</td><td>8.771.959,031</td><td>316º07'25"</td><td>65,77</td></tr>
+<tr><td>V4</td><td>V1</td><td>550.604,713</td><td>8.772.006,440</td><td>50º11'40"</td><td>7,81</td></tr>
+<tr><td colspan="6">Área: 517,41m²<br>Perímetro: 156,87m</td></tr>
+</table>

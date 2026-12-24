@@ -49,4 +49,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 259,00m²<br> 			LOCALIDADE: Rua 21 de Janeiro, Centro, s/n<br> 			MUNICÍPIO: Santa Inês - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte(m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M-0001</p> 			</td> 			<td> 			<p>8.530.571,7430</p> 			</td> 			<td> 			<p>411.645,9833</p> 			</td> 			<td> 			<p>165º25'18''</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M-0002</p> 			</td> 			<td> 			<p>8.530.564,9684</p> 			</td> 			<td> 			<p>411.647,7452</p> 			</td> 			<td> 			<p>254º57'27''</p> 			</td> 			<td> 			<p>37,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M-0003</p> 			</td> 			<td> 			<p>8.530.555,3654</p> 			</td> 			<td> 			<p>411.612,0119</p> 			</td> 			<td> 			<p>345º25'20''</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M-0004</p> 			</td> 			<td> 			<p>8.530.562,1400</p> 			</td> 			<td> 			<p>411.610,2500</p> 			</td> 			<td> 			<p>74º57'27''</p> 			</td> 			<td> 			<p>37,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 88,00m<br> 			Área total: 259,00m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 259,00m²<br>LOCALIDADE: Rua 21 de Janeiro, Centro, s/n<br>MUNICÍPIO: Santa Inês - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte(m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M-0001</td><td>8.530.571,7430</td><td>411.645,9833</td><td>165º25'18''</td><td>7,00</td></tr>
+<tr><td>M-0002</td><td>8.530.564,9684</td><td>411.647,7452</td><td>254º57'27''</td><td>37,00</td></tr>
+<tr><td>M-0003</td><td>8.530.555,3654</td><td>411.612,0119</td><td>345º25'20''</td><td>7,00</td></tr>
+<tr><td>M-0004</td><td>8.530.562,1400</td><td>411.610,2500</td><td>74º57'27''</td><td>37,00</td></tr>
+<tr><td colspan="5">Perímetro: 88,00m<br>Área total: 259,00m²</td></tr>
+</table>

@@ -42,4 +42,12 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="5"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: Acesso ao Reservatório de Distribuição - RAD<br> MUNICÍPIO: Ibicuí - Bahia<br> LOCALIDADE: Povoado de Água Doce</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>P3 – P6 </p> </td> <td> <p>8.365839,1317</p> </td> <td> <p>409951,0944</p> </td> <td> <p>71°39'55"</p> </td> <td> <p>50,00</p> </td> </tr> <tr> <td> <p>P6 – P7</p> </td> <td> <p>8.365834,3855</p> </td> <td> <p>409952,6672</p> </td> <td> <p>161°39'55"</p> </td> <td> <p>5,00</p> </td> </tr> <tr> <td> <p>P7 – P4 </p> </td> <td> <p>8.365818,6571</p> </td> <td> <p>409905,2055</p> </td> <td> <p>251°39'55"</p> </td> <td> <p>50,00</p> </td> </tr> <tr> <td> <p>P4 – P3</p> </td> <td> <p>8.365823,4033</p> </td> <td> <p>409903,6326</p> </td> <td> <p>341°39'55"</p> </td> <td> <p>5,00</p> </td> </tr> <tr> <td colspan="5"> <p>Área Total: 250,00m²<br> Perímetro: 110,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Acesso ao Reservatório de Distribuição - RAD<br>MUNICÍPIO: Ibicuí - Bahia<br>LOCALIDADE: Povoado de Água Doce</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>P3 – P6</td><td>8.365839,1317</td><td>409951,0944</td><td>71°39'55"</td><td>50,00</td></tr>
+<tr><td>P6 – P7</td><td>8.365834,3855</td><td>409952,6672</td><td>161°39'55"</td><td>5,00</td></tr>
+<tr><td>P7 – P4</td><td>8.365818,6571</td><td>409905,2055</td><td>251°39'55"</td><td>50,00</td></tr>
+<tr><td>P4 – P3</td><td>8.365823,4033</td><td>409903,6326</td><td>341°39'55"</td><td>5,00</td></tr>
+<tr><td colspan="5">Área Total: 250,00m²<br>Perímetro: 110,00m</td></tr>
+</table>

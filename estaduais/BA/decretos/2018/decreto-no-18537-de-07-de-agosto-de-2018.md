@@ -42,4 +42,12 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Ângulos Interno. Coordenadas UTM<br> IMÓVEL: Acesso à área de captação da Adutora de Água Bruta<br> MUNICÍPIO: Santo Amaro - Bahia<br> LOCALIDADE: Fazenda Santa Isabel, Pitanga</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Ângulo</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.614.855,408</p> </td> <td> <p>524.319,857</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>93,99</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.614.943,826</p> </td> <td> <p>524.287,965</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>6,29</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.614.946,026</p> </td> <td> <p>524.293,861</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>94,08</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.614.857,421</p> </td> <td> <p>524.325,510</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>6,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área: 564,28m²<br> Perímetro: 200,36m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Ângulos Interno. Coordenadas UTM<br>IMÓVEL: Acesso à área de captação da Adutora de Água Bruta<br>MUNICÍPIO: Santo Amaro - Bahia<br>LOCALIDADE: Fazenda Santa Isabel, Pitanga</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Ângulo</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.614.855,408</td><td>524.319,857</td><td>90°00'00"</td><td>93,99</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.614.943,826</td><td>524.287,965</td><td>90°00'00"</td><td>6,29</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.614.946,026</td><td>524.293,861</td><td>90°00'00"</td><td>94,08</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.614.857,421</td><td>524.325,510</td><td>90°00'00"</td><td>6,00</td></tr>
+<tr><td colspan="6">Área: 564,28m²<br>Perímetro: 200,36m</td></tr>
+</table>

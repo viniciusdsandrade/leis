@@ -43,8 +43,204 @@ Joaquim Belarmino Cardoso Neto
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO I<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			Objeto: Obras de Drenagem Urbana do Programa de Aceleração do Crescimento - Novo PAC<br> 			Localidade: Centro<br> 			Município: Itororó - Bahia<br> 			Área: 11.437,26m²<br> 			Perímetro: 535,04m</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>DUP Itororó - Área 01 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>384.917,04</p> 			</td> 			<td> 			<p>8.328.259,11</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>384.924,80</p> 			</td> 			<td> 			<p>8.328.258,10</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>384.931,86</p> 			</td> 			<td> 			<p>8.328.254,74</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>384.937,54</p> 			</td> 			<td> 			<p>8.328.249,37</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>384.941,29</p> 			</td> 			<td> 			<p>8.328.242,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>384.942,72</p> 			</td> 			<td> 			<p>8.328.234,81</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>384.941,71</p> 			</td> 			<td> 			<p>8.328.227,05</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>384.925,74</p> 			</td> 			<td> 			<p>8.328.172,84</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>384.911,45</p> 			</td> 			<td> 			<p>8.328.132,13</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>384.897,20</p> 			</td> 			<td> 			<p>8.328.094,90</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>384.890,65</p> 			</td> 			<td> 			<p>8.328.073,78</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>384.891,77</p> 			</td> 			<td> 			<p>8.328.072,59</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>384.895,08</p> 			</td> 			<td> 			<p>8.328.065,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>384.896,05</p> 			</td> 			<td> 			<p>8.328.057,74</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>384.894,56</p> 			</td> 			<td> 			<p>8.328.050,06</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>384.890,78</p> 			</td> 			<td> 			<p>8.328.043,21</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>384.885,07</p> 			</td> 			<td> 			<p>8.328.037,87</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18</p> 			</td> 			<td> 			<p>384.877,98</p> 			</td> 			<td> 			<p>8.328.034,56</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>19</p> 			</td> 			<td> 			<p>384.872,33</p> 			</td> 			<td> 			<p>8.328.031,91</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>20</p> 			</td> 			<td> 			<p>384.864,56</p> 			</td> 			<td> 			<p>8.328.030,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>21</p> 			</td> 			<td> 			<p>384.856,88</p> 			</td> 			<td> 			<p>8.328.032,43</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>22</p> 			</td> 			<td> 			<p>384.850,04</p> 			</td> 			<td> 			<p>8.328.036,22</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>23</p> 			</td> 			<td> 			<p>384.844,70</p> 			</td> 			<td> 			<p>8.328.041,93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>24</p> 			</td> 			<td> 			<p>384.841,38</p> 			</td> 			<td> 			<p>8.328.049,02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>25</p> 			</td> 			<td> 			<p>384.840,42</p> 			</td> 			<td> 			<p>8.328.056,78</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>26</p> 			</td> 			<td> 			<p>384.840,56</p> 			</td> 			<td> 			<p>8.328.057,49</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>27</p> 			</td> 			<td> 			<p>384.840,23</p> 			</td> 			<td> 			<p>8.328.058,19</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>28</p> 			</td> 			<td> 			<p>384.839,03</p> 			</td> 			<td> 			<p>8.328.076,11</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>29</p> 			</td> 			<td> 			<p>384.849,68</p> 			</td> 			<td> 			<p>8.328.110,48</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>30</p> 			</td> 			<td> 			<p>384.850,22</p> 			</td> 			<td> 			<p>8.328.112,02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>31</p> 			</td> 			<td> 			<p>384.864,40</p> 			</td> 			<td> 			<p>8.328.149,06</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>32</p> 			</td> 			<td> 			<p>384.877,97</p> 			</td> 			<td> 			<p>8.328.187,59</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>33</p> 			</td> 			<td> 			<p>384.893,75</p> 			</td> 			<td> 			<p>8.328.241,18</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>34</p> 			</td> 			<td> 			<p>384.897,11</p> 			</td> 			<td> 			<p>8.328.248,25</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>35</p> 			</td> 			<td> 			<p>384.902,48</p> 			</td> 			<td> 			<p>8.328.253,93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>36</p> 			</td> 			<td> 			<p>384.909,35</p> 			</td> 			<td> 			<p>8.328.257,67</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS 2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO I<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>Objeto: Obras de Drenagem Urbana do Programa de Aceleração do Crescimento - Novo PAC<br>Localidade: Centro<br>Município: Itororó - Bahia<br>Área: 11.437,26m²<br>Perímetro: 535,04m</td></tr>
+<tr><td colspan="3">DUP Itororó - Área 01</td></tr>
+<tr><td>Vértice</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>384.917,04</td><td>8.328.259,11</td></tr>
+<tr><td>2</td><td>384.924,80</td><td>8.328.258,10</td></tr>
+<tr><td>3</td><td>384.931,86</td><td>8.328.254,74</td></tr>
+<tr><td>4</td><td>384.937,54</td><td>8.328.249,37</td></tr>
+<tr><td>5</td><td>384.941,29</td><td>8.328.242,50</td></tr>
+<tr><td>6</td><td>384.942,72</td><td>8.328.234,81</td></tr>
+<tr><td>7</td><td>384.941,71</td><td>8.328.227,05</td></tr>
+<tr><td>8</td><td>384.925,74</td><td>8.328.172,84</td></tr>
+<tr><td>9</td><td>384.911,45</td><td>8.328.132,13</td></tr>
+<tr><td>10</td><td>384.897,20</td><td>8.328.094,90</td></tr>
+<tr><td>11</td><td>384.890,65</td><td>8.328.073,78</td></tr>
+<tr><td>12</td><td>384.891,77</td><td>8.328.072,59</td></tr>
+<tr><td>13</td><td>384.895,08</td><td>8.328.065,50</td></tr>
+<tr><td>14</td><td>384.896,05</td><td>8.328.057,74</td></tr>
+<tr><td>15</td><td>384.894,56</td><td>8.328.050,06</td></tr>
+<tr><td>16</td><td>384.890,78</td><td>8.328.043,21</td></tr>
+<tr><td>17</td><td>384.885,07</td><td>8.328.037,87</td></tr>
+<tr><td>18</td><td>384.877,98</td><td>8.328.034,56</td></tr>
+<tr><td>19</td><td>384.872,33</td><td>8.328.031,91</td></tr>
+<tr><td>20</td><td>384.864,56</td><td>8.328.030,95</td></tr>
+<tr><td>21</td><td>384.856,88</td><td>8.328.032,43</td></tr>
+<tr><td>22</td><td>384.850,04</td><td>8.328.036,22</td></tr>
+<tr><td>23</td><td>384.844,70</td><td>8.328.041,93</td></tr>
+<tr><td>24</td><td>384.841,38</td><td>8.328.049,02</td></tr>
+<tr><td>25</td><td>384.840,42</td><td>8.328.056,78</td></tr>
+<tr><td>26</td><td>384.840,56</td><td>8.328.057,49</td></tr>
+<tr><td>27</td><td>384.840,23</td><td>8.328.058,19</td></tr>
+<tr><td>28</td><td>384.839,03</td><td>8.328.076,11</td></tr>
+<tr><td>29</td><td>384.849,68</td><td>8.328.110,48</td></tr>
+<tr><td>30</td><td>384.850,22</td><td>8.328.112,02</td></tr>
+<tr><td>31</td><td>384.864,40</td><td>8.328.149,06</td></tr>
+<tr><td>32</td><td>384.877,97</td><td>8.328.187,59</td></tr>
+<tr><td>33</td><td>384.893,75</td><td>8.328.241,18</td></tr>
+<tr><td>34</td><td>384.897,11</td><td>8.328.248,25</td></tr>
+<tr><td>35</td><td>384.902,48</td><td>8.328.253,93</td></tr>
+<tr><td>36</td><td>384.909,35</td><td>8.328.257,67</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS 2000, Fuso 24</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO II<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			Objeto: Obras de Drenagem Urbana do Programa de Aceleração do Crescimento - Novo PAC<br> 			Localidade: Centro<br> 			Município: Itororó - Bahia<br> 			Área: 24.332,01m²<br> 			Perímetro: 1.051,41m</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>DUP Itororó - Área 02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>385.036,90</p> 			</td> 			<td> 			<p>8.328.456,57</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>385.044,64</p> 			</td> 			<td> 			<p>8.328.455,43</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>385.051,65</p> 			</td> 			<td> 			<p>8.328.451,96</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>385.057,25</p> 			</td> 			<td> 			<p>8.328.446,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>385.060,88</p> 			</td> 			<td> 			<p>8.328.439,57</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>385.062,20</p> 			</td> 			<td> 			<p>8.328.431,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>385.061,06</p> 			</td> 			<td> 			<p>8.328.424,12</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>385.045,25</p> 			</td> 			<td> 			<p>8.328.373,43</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>385.032,09</p> 			</td> 			<td> 			<p>8.328.329,66</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>385.028,85</p> 			</td> 			<td> 			<p>8.328.292,55</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>385.025,48</p> 			</td> 			<td> 			<p>8.328.246,63</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>385.031,54</p> 			</td> 			<td> 			<p>8.328.196,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>385.031,66</p> 			</td> 			<td> 			<p>8.328.195,72</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>385.034,52</p> 			</td> 			<td> 			<p>8.328.156,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>385.036,74</p> 			</td> 			<td> 			<p>8.328.130,32</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>385.040,18</p> 			</td> 			<td> 			<p>8.328.095,23</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>385.040,29</p> 			</td> 			<td> 			<p>8.328.093,28</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18</p> 			</td> 			<td> 			<p>385.041,09</p> 			</td> 			<td> 			<p>8.328.052,68</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>19</p> 			</td> 			<td> 			<p>385.045,92</p> 			</td> 			<td> 			<p>8.328.016,63</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>20</p> 			</td> 			<td> 			<p>385.049,51</p> 			</td> 			<td> 			<p>8.328.013,81</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>21</p> 			</td> 			<td> 			<p>385.053,86</p> 			</td> 			<td> 			<p>8.328.007,31</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>22</p> 			</td> 			<td> 			<p>385.055,99</p> 			</td> 			<td> 			<p>8.327.999,78</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>23</p> 			</td> 			<td> 			<p>385.055,69</p> 			</td> 			<td> 			<p>8.327.991,97</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>24</p> 			</td> 			<td> 			<p>385.052,99</p> 			</td> 			<td> 			<p>8.327.984,62</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>25</p> 			</td> 			<td> 			<p>385.048,16</p> 			</td> 			<td> 			<p>8.327.978,48</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>26</p> 			</td> 			<td> 			<p>385.041,92</p> 			</td> 			<td> 			<p>8.327.974,30</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>27</p> 			</td> 			<td> 			<p>385.036,47</p> 			</td> 			<td> 			<p>8.327.970,65</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>28</p> 			</td> 			<td> 			<p>385.028,94</p> 			</td> 			<td> 			<p>8.327.968,52</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>29</p> 			</td> 			<td> 			<p>385.021,13</p> 			</td> 			<td> 			<p>8.327.968,82</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>30</p> 			</td> 			<td> 			<p>385.013,79</p> 			</td> 			<td> 			<p>8.327.971,52</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>31</p> 			</td> 			<td> 			<p>385.007,64</p> 			</td> 			<td> 			<p>8.327.976,35</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>32</p> 			</td> 			<td> 			<p>385.003,29</p> 			</td> 			<td> 			<p>8.327.982,85</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>33</p> 			</td> 			<td> 			<p>385.001,16</p> 			</td> 			<td> 			<p>8.327.990,38</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>34</p> 			</td> 			<td> 			<p>385.001,21</p> 			</td> 			<td> 			<p>8.327.991,81</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>35</p> 			</td> 			<td> 			<p>385.000,82</p> 			</td> 			<td> 			<p>8.327.992,45</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>36</p> 			</td> 			<td> 			<p>384.997,42</p> 			</td> 			<td> 			<p>8.328.002,08</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>37</p> 			</td> 			<td> 			<p>384.991,34</p> 			</td> 			<td> 			<p>8.328.047,45</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>38</p> 			</td> 			<td> 			<p>384.991,12</p> 			</td> 			<td> 			<p>8.328.050,28</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>39</p> 			</td> 			<td> 			<p>384.990,32</p> 			</td> 			<td> 			<p>8.328.091,33</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>40</p> 			</td> 			<td> 			<p>384.986,96</p> 			</td> 			<td> 			<p>8.328.125,58</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>41</p> 			</td> 			<td> 			<p>384.986,94</p> 			</td> 			<td> 			<p>8.328.125,87</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>42</p> 			</td> 			<td> 			<p>384.984,69</p> 			</td> 			<td> 			<p>8.328.151,87</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>43</p> 			</td> 			<td> 			<p>384.981,83</p> 			</td> 			<td> 			<p>8.328.191,51</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>44</p> 			</td> 			<td> 			<p>384.975,55</p> 			</td> 			<td> 			<p>8.328.243,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>45</p> 			</td> 			<td> 			<p>384.975,43</p> 			</td> 			<td> 			<p>8.328.247,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>46</p> 			</td> 			<td> 			<p>384.979,02</p> 			</td> 			<td> 			<p>8.328.296,73</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>47</p> 			</td> 			<td> 			<p>384.982,51</p> 			</td> 			<td> 			<p>8.328.336,58</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>48</p> 			</td> 			<td> 			<p>384.983,47</p> 			</td> 			<td> 			<p>8.328.341,59</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>49</p> 			</td> 			<td> 			<p>384.997,48</p> 			</td> 			<td> 			<p>8.328.388,20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>50</p> 			</td> 			<td> 			<p>385.013,33</p> 			</td> 			<td> 			<p>8.328.439,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>51</p> 			</td> 			<td> 			<p>385.016,80</p> 			</td> 			<td> 			<p>8.328.446,02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>52</p> 			</td> 			<td> 			<p>385.022,27</p> 			</td> 			<td> 			<p>8.328.451,62</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>53</p> 			</td> 			<td> 			<p>385.029,19</p> 			</td> 			<td> 			<p>8.328.455,25</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS 2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO II<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>Objeto: Obras de Drenagem Urbana do Programa de Aceleração do Crescimento - Novo PAC<br>Localidade: Centro<br>Município: Itororó - Bahia<br>Área: 24.332,01m²<br>Perímetro: 1.051,41m</td></tr>
+<tr><td colspan="3">DUP Itororó - Área 02</td></tr>
+<tr><td>Vértice</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>385.036,90</td><td>8.328.456,57</td></tr>
+<tr><td>2</td><td>385.044,64</td><td>8.328.455,43</td></tr>
+<tr><td>3</td><td>385.051,65</td><td>8.328.451,96</td></tr>
+<tr><td>4</td><td>385.057,25</td><td>8.328.446,50</td></tr>
+<tr><td>5</td><td>385.060,88</td><td>8.328.439,57</td></tr>
+<tr><td>6</td><td>385.062,20</td><td>8.328.431,86</td></tr>
+<tr><td>7</td><td>385.061,06</td><td>8.328.424,12</td></tr>
+<tr><td>8</td><td>385.045,25</td><td>8.328.373,43</td></tr>
+<tr><td>9</td><td>385.032,09</td><td>8.328.329,66</td></tr>
+<tr><td>10</td><td>385.028,85</td><td>8.328.292,55</td></tr>
+<tr><td>11</td><td>385.025,48</td><td>8.328.246,63</td></tr>
+<tr><td>12</td><td>385.031,54</td><td>8.328.196,95</td></tr>
+<tr><td>13</td><td>385.031,66</td><td>8.328.195,72</td></tr>
+<tr><td>14</td><td>385.034,52</td><td>8.328.156,00</td></tr>
+<tr><td>15</td><td>385.036,74</td><td>8.328.130,32</td></tr>
+<tr><td>16</td><td>385.040,18</td><td>8.328.095,23</td></tr>
+<tr><td>17</td><td>385.040,29</td><td>8.328.093,28</td></tr>
+<tr><td>18</td><td>385.041,09</td><td>8.328.052,68</td></tr>
+<tr><td>19</td><td>385.045,92</td><td>8.328.016,63</td></tr>
+<tr><td>20</td><td>385.049,51</td><td>8.328.013,81</td></tr>
+<tr><td>21</td><td>385.053,86</td><td>8.328.007,31</td></tr>
+<tr><td>22</td><td>385.055,99</td><td>8.327.999,78</td></tr>
+<tr><td>23</td><td>385.055,69</td><td>8.327.991,97</td></tr>
+<tr><td>24</td><td>385.052,99</td><td>8.327.984,62</td></tr>
+<tr><td>25</td><td>385.048,16</td><td>8.327.978,48</td></tr>
+<tr><td>26</td><td>385.041,92</td><td>8.327.974,30</td></tr>
+<tr><td>27</td><td>385.036,47</td><td>8.327.970,65</td></tr>
+<tr><td>28</td><td>385.028,94</td><td>8.327.968,52</td></tr>
+<tr><td>29</td><td>385.021,13</td><td>8.327.968,82</td></tr>
+<tr><td>30</td><td>385.013,79</td><td>8.327.971,52</td></tr>
+<tr><td>31</td><td>385.007,64</td><td>8.327.976,35</td></tr>
+<tr><td>32</td><td>385.003,29</td><td>8.327.982,85</td></tr>
+<tr><td>33</td><td>385.001,16</td><td>8.327.990,38</td></tr>
+<tr><td>34</td><td>385.001,21</td><td>8.327.991,81</td></tr>
+<tr><td>35</td><td>385.000,82</td><td>8.327.992,45</td></tr>
+<tr><td>36</td><td>384.997,42</td><td>8.328.002,08</td></tr>
+<tr><td>37</td><td>384.991,34</td><td>8.328.047,45</td></tr>
+<tr><td>38</td><td>384.991,12</td><td>8.328.050,28</td></tr>
+<tr><td>39</td><td>384.990,32</td><td>8.328.091,33</td></tr>
+<tr><td>40</td><td>384.986,96</td><td>8.328.125,58</td></tr>
+<tr><td>41</td><td>384.986,94</td><td>8.328.125,87</td></tr>
+<tr><td>42</td><td>384.984,69</td><td>8.328.151,87</td></tr>
+<tr><td>43</td><td>384.981,83</td><td>8.328.191,51</td></tr>
+<tr><td>44</td><td>384.975,55</td><td>8.328.243,00</td></tr>
+<tr><td>45</td><td>384.975,43</td><td>8.328.247,86</td></tr>
+<tr><td>46</td><td>384.979,02</td><td>8.328.296,73</td></tr>
+<tr><td>47</td><td>384.982,51</td><td>8.328.336,58</td></tr>
+<tr><td>48</td><td>384.983,47</td><td>8.328.341,59</td></tr>
+<tr><td>49</td><td>384.997,48</td><td>8.328.388,20</td></tr>
+<tr><td>50</td><td>385.013,33</td><td>8.328.439,01</td></tr>
+<tr><td>51</td><td>385.016,80</td><td>8.328.446,02</td></tr>
+<tr><td>52</td><td>385.022,27</td><td>8.328.451,62</td></tr>
+<tr><td>53</td><td>385.029,19</td><td>8.328.455,25</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS 2000, Fuso 24</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO III<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			Objeto: Obras de Drenagem Urbana do Programa de Aceleração do Crescimento - Novo PAC<br> 			Localidade: Centro<br> 			Município: Itororó - Bahia<br> 			Área: 51.736,44m²<br> 			Perímetro: 2.130,06m</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>DUP Itororó - Área 03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>385.167,20</p> 			</td> 			<td> 			<p>8.328.490,85</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>385.174,93</p> 			</td> 			<td> 			<p>8.328.489,64</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>385.181,90</p> 			</td> 			<td> 			<p>8.328.486,10</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>385.187,44</p> 			</td> 			<td> 			<p>8.328.480,57</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>385.191,00</p> 			</td> 			<td> 			<p>8.328.473,61</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>385.192,24</p> 			</td> 			<td> 			<p>8.328.465,89</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>385.191,03</p> 			</td> 			<td> 			<p>8.328.458,16</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>385.181,19</p> 			</td> 			<td> 			<p>8.328.427,73</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>385.170,92</p> 			</td> 			<td> 			<p>8.328.395,07</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>385.160,70</p> 			</td> 			<td> 			<p>8.328.366,52</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>385.153,10</p> 			</td> 			<td> 			<p>8.328.339,36</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>385.140,83</p> 			</td> 			<td> 			<p>8.328.297,71</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>385.126,83</p> 			</td> 			<td> 			<p>8.328.251,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>385.125,95</p> 			</td> 			<td> 			<p>8.328.216,04</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>385.124,45</p> 			</td> 			<td> 			<p>8.328.175,30</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>385.122,38</p> 			</td> 			<td> 			<p>8.328.134,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>385.119,30</p> 			</td> 			<td> 			<p>8.328.078,88</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18</p> 			</td> 			<td> 			<p>385.143,07</p> 			</td> 			<td> 			<p>8.328.069,70</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>19</p> 			</td> 			<td> 			<p>385.176,64</p> 			</td> 			<td> 			<p>8.328.057,09</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>20</p> 			</td> 			<td> 			<p>385.182,39</p> 			</td> 			<td> 			<p>8.328.074,58</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>21</p> 			</td> 			<td> 			<p>385.207,64</p> 			</td> 			<td> 			<p>8.328.152,23</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>22</p> 			</td> 			<td> 			<p>385.231,08</p> 			</td> 			<td> 			<p>8.328.230,65</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>23</p> 			</td> 			<td> 			<p>385.231,74</p> 			</td> 			<td> 			<p>8.328.232,57</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>24</p> 			</td> 			<td> 			<p>385.239,06</p> 			</td> 			<td> 			<p>8.328.251,33</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>25</p> 			</td> 			<td> 			<p>385.244,76</p> 			</td> 			<td> 			<p>8.328.270,16</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>26</p> 			</td> 			<td> 			<p>385.252,81</p> 			</td> 			<td> 			<p>8.328.293,91</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>27</p> 			</td> 			<td> 			<p>385.259,55</p> 			</td> 			<td> 			<p>8.328.312,94</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>28</p> 			</td> 			<td> 			<p>385.277,94</p> 			</td> 			<td> 			<p>8.328.368,46</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>29</p> 			</td> 			<td> 			<p>385.296,24</p> 			</td> 			<td> 			<p>8.328.428,72</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>30</p> 			</td> 			<td> 			<p>385.299,66</p> 			</td> 			<td> 			<p>8.328.435,76</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>31</p> 			</td> 			<td> 			<p>385.305,08</p> 			</td> 			<td> 			<p>8.328.441,39</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>32</p> 			</td> 			<td> 			<p>385.311,98</p> 			</td> 			<td> 			<p>8.328.445,08</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>33</p> 			</td> 			<td> 			<p>385.319,68</p> 			</td> 			<td> 			<p>8.328.446,45</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>34</p> 			</td> 			<td> 			<p>385.327,43</p> 			</td> 			<td> 			<p>8.328.445,37</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>35</p> 			</td> 			<td> 			<p>385.334,47</p> 			</td> 			<td> 			<p>8.328.441,96</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>36</p> 			</td> 			<td> 			<p>385.340,10</p> 			</td> 			<td> 			<p>8.328.436,53</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>37</p> 			</td> 			<td> 			<p>385.343,79</p> 			</td> 			<td> 			<p>8.328.429,63</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>38</p> 			</td> 			<td> 			<p>385.345,16</p> 			</td> 			<td> 			<p>8.328.421,93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>39</p> 			</td> 			<td> 			<p>385.344,08</p> 			</td> 			<td> 			<p>8.328.414,19</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>40</p> 			</td> 			<td> 			<p>385.325,69</p> 			</td> 			<td> 			<p>8.328.353,63</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>41</p> 			</td> 			<td> 			<p>385.306,93</p> 			</td> 			<td> 			<p>8.328.296,98</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>42</p> 			</td> 			<td> 			<p>385.301,59</p> 			</td> 			<td> 			<p>8.328.281,88</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>43</p> 			</td> 			<td> 			<p>385.323,98</p> 			</td> 			<td> 			<p>8.328.275,36</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>44</p> 			</td> 			<td> 			<p>385.331,06</p> 			</td> 			<td> 			<p>8.328.272,03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>45</p> 			</td> 			<td> 			<p>385.336,76</p> 			</td> 			<td> 			<p>8.328.266,67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>46</p> 			</td> 			<td> 			<p>385.340,52</p> 			</td> 			<td> 			<p>8.328.259,81</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>47</p> 			</td> 			<td> 			<p>385.341,98</p> 			</td> 			<td> 			<p>8.328.252,13</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>48</p> 			</td> 			<td> 			<p>385.340,99</p> 			</td> 			<td> 			<p>8.328.244,37</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>49</p> 			</td> 			<td> 			<p>385.337,66</p> 			</td> 			<td> 			<p>8.328.237,29</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>50</p> 			</td> 			<td> 			<p>385.332,30</p> 			</td> 			<td> 			<p>8.328.231,59</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>51</p> 			</td> 			<td> 			<p>385.325,44</p> 			</td> 			<td> 			<p>8.328.227,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>52</p> 			</td> 			<td> 			<p>385.317,76</p> 			</td> 			<td> 			<p>8.328.226,37</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>53</p> 			</td> 			<td> 			<p>385.310,00</p> 			</td> 			<td> 			<p>8.328.227,36</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>54</p> 			</td> 			<td> 			<p>385.286,08</p> 			</td> 			<td> 			<p>8.328.234,32</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>55</p> 			</td> 			<td> 			<p>385.278,69</p> 			</td> 			<td> 			<p>8.328.215,35</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>56</p> 			</td> 			<td> 			<p>385.255,46</p> 			</td> 			<td> 			<p>8.328.137,62</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>57</p> 			</td> 			<td> 			<p>385.229,92</p> 			</td> 			<td> 			<p>8.328.059,08</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>58</p> 			</td> 			<td> 			<p>385.216,58</p> 			</td> 			<td> 			<p>8.328.018,46</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>59</p> 			</td> 			<td> 			<p>385.215,38</p> 			</td> 			<td> 			<p>8.328.012,10</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>60</p> 			</td> 			<td> 			<p>385.216,84</p> 			</td> 			<td> 			<p>8.328.007,65</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>61</p> 			</td> 			<td> 			<p>385.216,87</p> 			</td> 			<td> 			<p>8.327.999,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>62</p> 			</td> 			<td> 			<p>385.214,48</p> 			</td> 			<td> 			<p>8.327.992,38</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>63</p> 			</td> 			<td> 			<p>385.209,90</p> 			</td> 			<td> 			<p>8.327.986,04</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>64</p> 			</td> 			<td> 			<p>385.203,59</p> 			</td> 			<td> 			<p>8.327.981,42</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>65</p> 			</td> 			<td> 			<p>385.196,16</p> 			</td> 			<td> 			<p>8.327.978,97</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>66</p> 			</td> 			<td> 			<p>385.190,23</p> 			</td> 			<td> 			<p>8.327.977,02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>67</p> 			</td> 			<td> 			<p>385.182,41</p> 			</td> 			<td> 			<p>8.327.977,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>68</p> 			</td> 			<td> 			<p>385.174,96</p> 			</td> 			<td> 			<p>8.327.979,39</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>69</p> 			</td> 			<td> 			<p>385.168,62</p> 			</td> 			<td> 			<p>8.327.983,97</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>70</p> 			</td> 			<td> 			<p>385.164,00</p> 			</td> 			<td> 			<p>8.327.990,28</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>71</p> 			</td> 			<td> 			<p>385.161,55</p> 			</td> 			<td> 			<p>8.327.997,71</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>72</p> 			</td> 			<td> 			<p>385.161,53</p> 			</td> 			<td> 			<p>8.328.005,53</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>73</p> 			</td> 			<td> 			<p>385.162,62</p> 			</td> 			<td> 			<p>8.328.008,94</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>74</p> 			</td> 			<td> 			<p>385.125,38</p> 			</td> 			<td> 			<p>8.328.022,93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>75</p> 			</td> 			<td> 			<p>385.084,76</p> 			</td> 			<td> 			<p>8.328.038,62</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>76</p> 			</td> 			<td> 			<p>385.068,77</p> 			</td> 			<td> 			<p>8.328.062,68</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>77</p> 			</td> 			<td> 			<p>385.069,30</p> 			</td> 			<td> 			<p>8.328.080,29</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>78</p> 			</td> 			<td> 			<p>385.072,45</p> 			</td> 			<td> 			<p>8.328.137,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>79</p> 			</td> 			<td> 			<p>385.074,49</p> 			</td> 			<td> 			<p>8.328.177,32</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>80</p> 			</td> 			<td> 			<p>385.075,97</p> 			</td> 			<td> 			<p>8.328.217,44</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>81</p> 			</td> 			<td> 			<p>385.076,93</p> 			</td> 			<td> 			<p>8.328.255,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>82</p> 			</td> 			<td> 			<p>385.077,98</p> 			</td> 			<td> 			<p>8.328.262,14</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>83</p> 			</td> 			<td> 			<p>385.092,88</p> 			</td> 			<td> 			<p>8.328.311,90</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>84</p> 			</td> 			<td> 			<p>385.105,00</p> 			</td> 			<td> 			<p>8.328.353,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>85</p> 			</td> 			<td> 			<p>385.112,79</p> 			</td> 			<td> 			<p>8.328.380,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>86</p> 			</td> 			<td> 			<p>385.113,34</p> 			</td> 			<td> 			<p>8.328.382,57</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>87</p> 			</td> 			<td> 			<p>385.123,37</p> 			</td> 			<td> 			<p>8.328.410,54</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>88</p> 			</td> 			<td> 			<p>385.133,53</p> 			</td> 			<td> 			<p>8.328.442,82</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>89</p> 			</td> 			<td> 			<p>385.143,45</p> 			</td> 			<td> 			<p>8.328.473,53</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>90</p> 			</td> 			<td> 			<p>385.146,99</p> 			</td> 			<td> 			<p>8.328.480,51</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>91</p> 			</td> 			<td> 			<p>385.152,51</p> 			</td> 			<td> 			<p>8.328.486,05</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>92</p> 			</td> 			<td> 			<p>385.159,48</p> 			</td> 			<td> 			<p>8.328.489,61</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS 2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO III<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>Objeto: Obras de Drenagem Urbana do Programa de Aceleração do Crescimento - Novo PAC<br>Localidade: Centro<br>Município: Itororó - Bahia<br>Área: 51.736,44m²<br>Perímetro: 2.130,06m</td></tr>
+<tr><td colspan="3">DUP Itororó - Área 03</td></tr>
+<tr><td>Vértice</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>385.167,20</td><td>8.328.490,85</td></tr>
+<tr><td>2</td><td>385.174,93</td><td>8.328.489,64</td></tr>
+<tr><td>3</td><td>385.181,90</td><td>8.328.486,10</td></tr>
+<tr><td>4</td><td>385.187,44</td><td>8.328.480,57</td></tr>
+<tr><td>5</td><td>385.191,00</td><td>8.328.473,61</td></tr>
+<tr><td>6</td><td>385.192,24</td><td>8.328.465,89</td></tr>
+<tr><td>7</td><td>385.191,03</td><td>8.328.458,16</td></tr>
+<tr><td>8</td><td>385.181,19</td><td>8.328.427,73</td></tr>
+<tr><td>9</td><td>385.170,92</td><td>8.328.395,07</td></tr>
+<tr><td>10</td><td>385.160,70</td><td>8.328.366,52</td></tr>
+<tr><td>11</td><td>385.153,10</td><td>8.328.339,36</td></tr>
+<tr><td>12</td><td>385.140,83</td><td>8.328.297,71</td></tr>
+<tr><td>13</td><td>385.126,83</td><td>8.328.251,00</td></tr>
+<tr><td>14</td><td>385.125,95</td><td>8.328.216,04</td></tr>
+<tr><td>15</td><td>385.124,45</td><td>8.328.175,30</td></tr>
+<tr><td>16</td><td>385.122,38</td><td>8.328.134,99</td></tr>
+<tr><td>17</td><td>385.119,30</td><td>8.328.078,88</td></tr>
+<tr><td>18</td><td>385.143,07</td><td>8.328.069,70</td></tr>
+<tr><td>19</td><td>385.176,64</td><td>8.328.057,09</td></tr>
+<tr><td>20</td><td>385.182,39</td><td>8.328.074,58</td></tr>
+<tr><td>21</td><td>385.207,64</td><td>8.328.152,23</td></tr>
+<tr><td>22</td><td>385.231,08</td><td>8.328.230,65</td></tr>
+<tr><td>23</td><td>385.231,74</td><td>8.328.232,57</td></tr>
+<tr><td>24</td><td>385.239,06</td><td>8.328.251,33</td></tr>
+<tr><td>25</td><td>385.244,76</td><td>8.328.270,16</td></tr>
+<tr><td>26</td><td>385.252,81</td><td>8.328.293,91</td></tr>
+<tr><td>27</td><td>385.259,55</td><td>8.328.312,94</td></tr>
+<tr><td>28</td><td>385.277,94</td><td>8.328.368,46</td></tr>
+<tr><td>29</td><td>385.296,24</td><td>8.328.428,72</td></tr>
+<tr><td>30</td><td>385.299,66</td><td>8.328.435,76</td></tr>
+<tr><td>31</td><td>385.305,08</td><td>8.328.441,39</td></tr>
+<tr><td>32</td><td>385.311,98</td><td>8.328.445,08</td></tr>
+<tr><td>33</td><td>385.319,68</td><td>8.328.446,45</td></tr>
+<tr><td>34</td><td>385.327,43</td><td>8.328.445,37</td></tr>
+<tr><td>35</td><td>385.334,47</td><td>8.328.441,96</td></tr>
+<tr><td>36</td><td>385.340,10</td><td>8.328.436,53</td></tr>
+<tr><td>37</td><td>385.343,79</td><td>8.328.429,63</td></tr>
+<tr><td>38</td><td>385.345,16</td><td>8.328.421,93</td></tr>
+<tr><td>39</td><td>385.344,08</td><td>8.328.414,19</td></tr>
+<tr><td>40</td><td>385.325,69</td><td>8.328.353,63</td></tr>
+<tr><td>41</td><td>385.306,93</td><td>8.328.296,98</td></tr>
+<tr><td>42</td><td>385.301,59</td><td>8.328.281,88</td></tr>
+<tr><td>43</td><td>385.323,98</td><td>8.328.275,36</td></tr>
+<tr><td>44</td><td>385.331,06</td><td>8.328.272,03</td></tr>
+<tr><td>45</td><td>385.336,76</td><td>8.328.266,67</td></tr>
+<tr><td>46</td><td>385.340,52</td><td>8.328.259,81</td></tr>
+<tr><td>47</td><td>385.341,98</td><td>8.328.252,13</td></tr>
+<tr><td>48</td><td>385.340,99</td><td>8.328.244,37</td></tr>
+<tr><td>49</td><td>385.337,66</td><td>8.328.237,29</td></tr>
+<tr><td>50</td><td>385.332,30</td><td>8.328.231,59</td></tr>
+<tr><td>51</td><td>385.325,44</td><td>8.328.227,83</td></tr>
+<tr><td>52</td><td>385.317,76</td><td>8.328.226,37</td></tr>
+<tr><td>53</td><td>385.310,00</td><td>8.328.227,36</td></tr>
+<tr><td>54</td><td>385.286,08</td><td>8.328.234,32</td></tr>
+<tr><td>55</td><td>385.278,69</td><td>8.328.215,35</td></tr>
+<tr><td>56</td><td>385.255,46</td><td>8.328.137,62</td></tr>
+<tr><td>57</td><td>385.229,92</td><td>8.328.059,08</td></tr>
+<tr><td>58</td><td>385.216,58</td><td>8.328.018,46</td></tr>
+<tr><td>59</td><td>385.215,38</td><td>8.328.012,10</td></tr>
+<tr><td>60</td><td>385.216,84</td><td>8.328.007,65</td></tr>
+<tr><td>61</td><td>385.216,87</td><td>8.327.999,83</td></tr>
+<tr><td>62</td><td>385.214,48</td><td>8.327.992,38</td></tr>
+<tr><td>63</td><td>385.209,90</td><td>8.327.986,04</td></tr>
+<tr><td>64</td><td>385.203,59</td><td>8.327.981,42</td></tr>
+<tr><td>65</td><td>385.196,16</td><td>8.327.978,97</td></tr>
+<tr><td>66</td><td>385.190,23</td><td>8.327.977,02</td></tr>
+<tr><td>67</td><td>385.182,41</td><td>8.327.977,00</td></tr>
+<tr><td>68</td><td>385.174,96</td><td>8.327.979,39</td></tr>
+<tr><td>69</td><td>385.168,62</td><td>8.327.983,97</td></tr>
+<tr><td>70</td><td>385.164,00</td><td>8.327.990,28</td></tr>
+<tr><td>71</td><td>385.161,55</td><td>8.327.997,71</td></tr>
+<tr><td>72</td><td>385.161,53</td><td>8.328.005,53</td></tr>
+<tr><td>73</td><td>385.162,62</td><td>8.328.008,94</td></tr>
+<tr><td>74</td><td>385.125,38</td><td>8.328.022,93</td></tr>
+<tr><td>75</td><td>385.084,76</td><td>8.328.038,62</td></tr>
+<tr><td>76</td><td>385.068,77</td><td>8.328.062,68</td></tr>
+<tr><td>77</td><td>385.069,30</td><td>8.328.080,29</td></tr>
+<tr><td>78</td><td>385.072,45</td><td>8.328.137,60</td></tr>
+<tr><td>79</td><td>385.074,49</td><td>8.328.177,32</td></tr>
+<tr><td>80</td><td>385.075,97</td><td>8.328.217,44</td></tr>
+<tr><td>81</td><td>385.076,93</td><td>8.328.255,60</td></tr>
+<tr><td>82</td><td>385.077,98</td><td>8.328.262,14</td></tr>
+<tr><td>83</td><td>385.092,88</td><td>8.328.311,90</td></tr>
+<tr><td>84</td><td>385.105,00</td><td>8.328.353,00</td></tr>
+<tr><td>85</td><td>385.112,79</td><td>8.328.380,86</td></tr>
+<tr><td>86</td><td>385.113,34</td><td>8.328.382,57</td></tr>
+<tr><td>87</td><td>385.123,37</td><td>8.328.410,54</td></tr>
+<tr><td>88</td><td>385.133,53</td><td>8.328.442,82</td></tr>
+<tr><td>89</td><td>385.143,45</td><td>8.328.473,53</td></tr>
+<tr><td>90</td><td>385.146,99</td><td>8.328.480,51</td></tr>
+<tr><td>91</td><td>385.152,51</td><td>8.328.486,05</td></tr>
+<tr><td>92</td><td>385.159,48</td><td>8.328.489,61</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS 2000, Fuso 24</td></tr>
+</table>

@@ -22,7 +22,14 @@ D E C R E T A
 
 **Art. 1º** - Fica alterado, na conformidade dos quadros em anexo , que integram o presente Decreto, o 4º Plano Trimestral de Aplicação das Secretarias abaixo indicadas:
 
-<table>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>(R$ 1,00)</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>RECURSOS</p>   </td>   <td>   <p>ACUMULADOS </p>   </td>   <td>   <p>DO 4º PTA</p>   </td>  </tr>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA /ÓRGÃO</p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p>10.00</p>   </td>   <td>   <p>AGRICULTURA, IRRIGAÇÃO E REFORMA AGRÁRIA</p>   </td>   <td>   <p>                         4.784.000</p>   </td>   <td>   <p>                           174.000</p>   </td>   <td>   <p>                       4.958.000</p>   </td>  </tr>  <tr>   <td>   <p>14.00</p>   </td>   <td>   <p>GOVERNO</p>   </td>   <td>   <p>3.650.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.650.000</p>   </td>  </tr>  <tr>   <td>   <p>15.00</p>   </td>   <td>   <p>INDÚSTRIA, COMÉRCIO E MINERAÇÃO</p>   </td>   <td>   <p>                       2.950.000</p>   </td>   <td>   <p>                         1.265.904</p>   </td>   <td>   <p>                        4.215.904</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>133.551.106</p>   </td>   <td>   <p>41.987.395</p>   </td>   <td>   <p>175.538.501</p>   </td>  </tr> </table>
+|  |  |  |  | (R$ 1,00) |
+| --- | --- | --- | --- | --- |
+|  |  | RECURSOS | ACUMULADOS | DO 4º PTA |
+| CÓDIGO | SECRETARIA /ÓRGÃO | ORDINÁRIOS | VINCULADOS | TOTAL |
+| 10.00 | AGRICULTURA, IRRIGAÇÃO E REFORMA AGRÁRIA | 4.784.000 | 174.000 | 4.958.000 |
+| 14.00 | GOVERNO | 3.650.000 |  | 3.650.000 |
+| 15.00 | INDÚSTRIA, COMÉRCIO E MINERAÇÃO | 2.950.000 | 1.265.904 | 4.215.904 |
+|  | ACUMULADO DO ESTADO | 133.551.106 | 41.987.395 | 175.538.501 |
 
 **Art. 2º** - Os demais projetos e atividades constantes do Plano Trimestral de Aplicação, continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 

@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Reservatório Apoiado de Distribuição 150m³ e Estação Elevatória de Água Tratada 04<br> 			MUNICÍPIO: Seabra – Bahia<br> 			LOCALIDADE: Estrada da Lagoa da Boa Vista</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>200.467,82</p> 			</td> 			<td> 			<p>8.627.909,05</p> 			</td> 			<td> 			<p>168°13'59"</p> 			</td> 			<td> 			<p>32,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>200.474,54</p> 			</td> 			<td> 			<p>8.627.876,79</p> 			</td> 			<td> 			<p>258°05'19"</p> 			</td> 			<td> 			<p>40,16</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>200.435,24</p> 			</td> 			<td> 			<p>8.627.868,50</p> 			</td> 			<td> 			<p>344°14'54"</p> 			</td> 			<td> 			<p>33,30</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>200.426,20</p> 			</td> 			<td> 			<p>8.627.900,55</p> 			</td> 			<td> 			<p>  78°27'26"</p> 			</td> 			<td> 			<p>42,48</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 1.367,14m²<br> 			Perímetro: 148,89m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Reservatório Apoiado de Distribuição 150m³ e Estação Elevatória de Água Tratada 04<br>MUNICÍPIO: Seabra – Bahia<br>LOCALIDADE: Estrada da Lagoa da Boa Vista</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>200.467,82</td><td>8.627.909,05</td><td>168°13'59"</td><td>32,95</td></tr>
+<tr><td>V2</td><td>V3</td><td>200.474,54</td><td>8.627.876,79</td><td>258°05'19"</td><td>40,16</td></tr>
+<tr><td>V3</td><td>V4</td><td>200.435,24</td><td>8.627.868,50</td><td>344°14'54"</td><td>33,30</td></tr>
+<tr><td>V4</td><td>V1</td><td>200.426,20</td><td>8.627.900,55</td><td>78°27'26"</td><td>42,48</td></tr>
+<tr><td colspan="6">Área: 1.367,14m²<br>Perímetro: 148,89m</td></tr>
+</table>

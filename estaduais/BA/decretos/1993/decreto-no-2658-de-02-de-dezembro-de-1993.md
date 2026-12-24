@@ -22,7 +22,11 @@ DECRETA
 
 **Art. 1º** - Ficam alterados na Secretaria da Educação e Cultura, na forma abaixo indicada, os custos dos seguintes projetos:
 
-<table>  <tr>   <td>   <p>UNID.</p>   <p>ORÇ.</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA </p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR DO</p>   <p>ACRÉSC.</p>   <p>CR$</p>   </td>   <td>   <p>VALOR DA </p>   <p>REDUÇÃO</p>   <p>CR$</p>   </td>  </tr>  <tr>   <td>   <p>11.02</p>   <p></p>   </td>   <td>   <p>08411901.254</p>   <p></p>   <p></p>   <p></p>   <p>08421871.255</p>   </td>   <td>   <p>3.4.90.30</p>   <p>3.4.90.33</p>   <p>3.4.90.36</p>   <p>3.4.90.39</p>   <p>3.4.90.39</p>   <p>3.4.90.30</p>   </td>   <td>   <p>31</p>   <p>31</p>   <p>31</p>   <p>31</p>   <p>00</p>   <p>00</p>   </td>   <td>   <p>5.639.000,00</p>   <p></p>   <p></p>   <p></p>   <p>13.000.000,00</p>   <p></p>   </td>   <td>   <p></p>   <p>2.885.000,00</p>   <p>1.821.000,00</p>   <p>933.000,00</p>   <p></p>   <p>13.000.000,00</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>TOTAL</p>   </td>   <td>   <p>18.639.000,00</p>   </td>   <td>   <p>18.639.000,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>UNID.<br>ORÇ.</td><td>PROJETO/<br>ATIVIDADE</td><td>NATUREZA<br>DA DESPESA</td><td>FONTE DE<br>RECURSOS</td><td>VALOR DO<br>ACRÉSC.<br>CR$</td><td>VALOR DA<br>REDUÇÃO<br>CR$</td></tr>
+<tr><td>11.02</td><td>08411901.254<br>08421871.255</td><td>3.4.90.30<br>3.4.90.33<br>3.4.90.36<br>3.4.90.39<br>3.4.90.39<br>3.4.90.30</td><td>31<br>31<br>31<br>31<br>00<br>00</td><td>5.639.000,00<br>13.000.000,00</td><td>2.885.000,00<br>1.821.000,00<br>933.000,00<br>13.000.000,00</td></tr>
+<tr><td colspan="4">TOTAL</td><td>18.639.000,00</td><td>18.639.000,00</td></tr>
+</table>
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação.
 

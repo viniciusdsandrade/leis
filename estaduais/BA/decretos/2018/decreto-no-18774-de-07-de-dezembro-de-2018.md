@@ -42,10 +42,42 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO I<br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA 01<br> MUNICÍPIO: ITAPICURU<br> LOCALIDADE: RETIRO<br> DATUM: WGS-84<br> MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8746781,33</p> </td> <td> <p>598355,24</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8746781,33</p> </td> <td> <p>598362,24</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8746774,33</p> </td> <td> <p>598362,24</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8746774,33</p> </td> <td> <p>598355,24</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Área total = 49,00m² - 0,00490ha<br> Perímetro = 28,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO I<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA 01<br>MUNICÍPIO: ITAPICURU<br>LOCALIDADE: RETIRO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8746781,33</td><td>598355,24</td><td>90°00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8746781,33</td><td>598362,24</td><td>180°00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8746774,33</td><td>598362,24</td><td>270°00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8746774,33</td><td>598355,24</td><td>360°00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Área total = 49,00m² - 0,00490ha<br>Perímetro = 28,00m</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO II<br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA 02<br> MUNICÍPIO: ITAPICURU<br> LOCALIDADE: RETIRO<br> DATUM: WGS-84<br> MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8748130,62</p> </td> <td> <p>605792,94</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8748130,62</p> </td> <td> <p>605799,94</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8748123,62</p> </td> <td> <p>605799,94</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8748123,62</p> </td> <td> <p>605792,94</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Área total = 49,00m² - 0,00490ha<br> Perímetro = 28,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO II<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA 02<br>MUNICÍPIO: ITAPICURU<br>LOCALIDADE: RETIRO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8748130,62</td><td>605792,94</td><td>90°00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8748130,62</td><td>605799,94</td><td>180°00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8748123,62</td><td>605799,94</td><td>270°00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8748123,62</td><td>605792,94</td><td>360°00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Área total = 49,00m² - 0,00490ha<br>Perímetro = 28,00m</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO III<br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO 01<br> MUNICÍPIO: ITAPICURU<br> LOCALIDADE: RETIRO<br> DATUM: WGS-84<br> MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8747033,18</p> </td> <td> <p>604152,33</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8747033,18</p> </td> <td> <p>604159,33</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8747026,18</p> </td> <td> <p>604159,33</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8747026,18</p> </td> <td> <p>604152,33</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Área total = 49,00m² - 0,00490ha<br> Perímetro = 28,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO III<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO 01<br>MUNICÍPIO: ITAPICURU<br>LOCALIDADE: RETIRO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8747033,18</td><td>604152,33</td><td>90°00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8747033,18</td><td>604159,33</td><td>180°00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8747026,18</td><td>604159,33</td><td>270°00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8747026,18</td><td>604152,33</td><td>360°00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Área total = 49,00m² - 0,00490ha<br>Perímetro = 28,00m</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO IV<br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO 02<br> MUNICÍPIO: ITAPICURU<br> LOCALIDADE: RETIRO<br> DATUM: WGS-84<br> MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8749015,06</p> </td> <td> <p>606802,59</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8749015,06</p> </td> <td> <p>606809,59</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8749008,06</p> </td> <td> <p>606809,59</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8749008,06</p> </td> <td> <p>606802,59</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Área total = 49,00m² - 0,00490ha<br> Perímetro = 28,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO IV<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO 02<br>MUNICÍPIO: ITAPICURU<br>LOCALIDADE: RETIRO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8749015,06</td><td>606802,59</td><td>90°00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8749015,06</td><td>606809,59</td><td>180°00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8749008,06</td><td>606809,59</td><td>270°00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8749008,06</td><td>606802,59</td><td>360°00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Área total = 49,00m² - 0,00490ha<br>Perímetro = 28,00m</td></tr>
+</table>

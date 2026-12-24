@@ -93,4 +93,28 @@ Secretário da Segurança Pública
 
 ANEXO ÚNICO
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>Angical</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>Baianópolis</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>Barra</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>Barreiras</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>Brejolândia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>Brotas de Macaúbas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>Buritirama</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>Catolândia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>Cotegipe</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>Cristópolis</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>Formosa do Rio Preto</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>Ibotirama</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>Ipupiara</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>Luís Eduardo Magalhães</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>Mansidão</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>Morpará</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>Muquém do São Francisco</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18</p> 			</td> 			<td> 			<p>Oliveira dos Brejinhos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>19</p> 			</td> 			<td> 			<p>Paratinga</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>20</p> 			</td> 			<td> 			<p>Riachão das Neves</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>21</p> 			</td> 			<td> 			<p>Santa Rita de Cássia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>22</p> 			</td> 			<td> 			<p>São Desidério</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>23</p> 			</td> 			<td> 			<p>Tabocas do Brejo Velho</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>24</p> 			</td> 			<td> 			<p>Wanderley</p> 			</td> 		</tr> 	</tbody> </table>
+| 1 | Angical |
+| --- | --- |
+| 2 | Baianópolis |
+| 3 | Barra |
+| 4 | Barreiras |
+| 5 | Brejolândia |
+| 6 | Brotas de Macaúbas |
+| 7 | Buritirama |
+| 8 | Catolândia |
+| 9 | Cotegipe |
+| 10 | Cristópolis |
+| 11 | Formosa do Rio Preto |
+| 12 | Ibotirama |
+| 13 | Ipupiara |
+| 14 | Luís Eduardo Magalhães |
+| 15 | Mansidão |
+| 16 | Morpará |
+| 17 | Muquém do São Francisco |
+| 18 | Oliveira dos Brejinhos |
+| 19 | Paratinga |
+| 20 | Riachão das Neves |
+| 21 | Santa Rita de Cássia |
+| 22 | São Desidério |
+| 23 | Tabocas do Brejo Velho |
+| 24 | Wanderley |

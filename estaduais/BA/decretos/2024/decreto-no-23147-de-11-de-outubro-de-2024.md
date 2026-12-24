@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto AT2<br> 			MUNICÍPIO: Mata de São João – Bahia<br> 			LOCALIDADE: Rua Beira Rio, s/n, Açu da Torre</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute(m)</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>6007.969,462</p> 			</td> 			<td> 			<p>8.613.447,811</p> 			</td> 			<td> 			<p>55º33’20”</p> 			</td> 			<td> 			<p>18,39</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>607.984,627</p> 			</td> 			<td> 			<p>8.613.488,212</p> 			</td> 			<td> 			<p>331º17’28”</p> 			</td> 			<td> 			<p>22,13</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>607.973,998</p> 			</td> 			<td> 			<p>8.613.507,619</p> 			</td> 			<td> 			<p>224º09’59”</p> 			</td> 			<td> 			<p>22,12</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>607.958,589</p> 			</td> 			<td> 			<p>8.613.491,755</p> 			</td> 			<td> 			<p>142º03’15”</p> 			</td> 			<td> 			<p>17,68</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 396,11m²<br> 			Perímetro: 80,31m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto AT2<br>MUNICÍPIO: Mata de São João – Bahia<br>LOCALIDADE: Rua Beira Rio, s/n, Açu da Torre</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute(m)</td><td>Distância(m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>6007.969,462</td><td>8.613.447,811</td><td>55º33’20”</td><td>18,39</td></tr>
+<tr><td>V2</td><td>V3</td><td>607.984,627</td><td>8.613.488,212</td><td>331º17’28”</td><td>22,13</td></tr>
+<tr><td>V3</td><td>V4</td><td>607.973,998</td><td>8.613.507,619</td><td>224º09’59”</td><td>22,12</td></tr>
+<tr><td>V4</td><td>V1</td><td>607.958,589</td><td>8.613.491,755</td><td>142º03’15”</td><td>17,68</td></tr>
+<tr><td colspan="6">Área: 396,11m²<br>Perímetro: 80,31m</td></tr>
+</table>

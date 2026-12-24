@@ -47,4 +47,14 @@ Ananda Teixeira Costa Lage
 
 Secretária de Desenvolvimento Urbano em exercício
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 3.905,3261m²<br> 			LOCALIDADE: Rua Honório Borges, nº 323<br> 			MUNICÍPIO: Entre Rios - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord.Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord.Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p>Distância<br> 			(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8.679.381,821</p> 			</td> 			<td> 			<p>599.300,318</p> 			</td> 			<td> 			<p>86°59'01"</p> 			</td> 			<td> 			<p>58,78</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8.679.384,914</p> 			</td> 			<td> 			<p>599.359,013</p> 			</td> 			<td> 			<p>169°01'52"</p> 			</td> 			<td> 			<p>59,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8.679.326,993</p> 			</td> 			<td> 			<p>599.370,239</p> 			</td> 			<td> 			<p>258°52'20"</p> 			</td> 			<td> 			<p>29,56</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8.679.321,287</p> 			</td> 			<td> 			<p>599.341,230</p> 			</td> 			<td> 			<p>261°36'56"</p> 			</td> 			<td> 			<p> 4,75</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8.679.320,595</p> 			</td> 			<td> 			<p>599.336,535</p> 			</td> 			<td> 			<p>263°00'49"</p> 			</td> 			<td> 			<p>31,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8.679.316,724</p> 			</td> 			<td> 			<p>599.304,946</p> 			</td> 			<td> 			<p>355°56'00"</p> 			</td> 			<td> 			<p>65,26</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 249,17m<br> 			Área Total: 3.905,3261m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 3.905,3261m²<br>LOCALIDADE: Rua Honório Borges, nº 323<br>MUNICÍPIO: Entre Rios - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord.Norte (m)</strong></td><td><strong>Coord.Leste (m)</strong></td><td><strong>Azimute</strong></td><td>Distância<br>(m)</td></tr>
+<tr><td>P-01</td><td>8.679.381,821</td><td>599.300,318</td><td>86°59'01"</td><td>58,78</td></tr>
+<tr><td>P-02</td><td>8.679.384,914</td><td>599.359,013</td><td>169°01'52"</td><td>59,00</td></tr>
+<tr><td>P-03</td><td>8.679.326,993</td><td>599.370,239</td><td>258°52'20"</td><td>29,56</td></tr>
+<tr><td>P-04</td><td>8.679.321,287</td><td>599.341,230</td><td>261°36'56"</td><td>4,75</td></tr>
+<tr><td>P-05</td><td>8.679.320,595</td><td>599.336,535</td><td>263°00'49"</td><td>31,83</td></tr>
+<tr><td>P-06</td><td>8.679.316,724</td><td>599.304,946</td><td>355°56'00"</td><td>65,26</td></tr>
+<tr><td colspan="5">Perímetro: 249,17m<br>Área Total: 3.905,3261m²</td></tr>
+</table>

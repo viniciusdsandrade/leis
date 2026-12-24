@@ -42,16 +42,79 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO I</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: LOCAÇÃO DA ELEVATÓRIA_POÇO</p> <p>MUNICÍPIO: BARRA DO CHOÇA</p> <p>LOCALIDADE: GAVIÃOZINHO</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8358282,67</p> </td> <td> <p>341350,92</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8358282,67</p> </td> <td> <p>341357,92</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8358275,67</p> </td> <td> <p>341357,92</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8358275,67</p> </td> <td> <p>341350,92</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28.00m</p> <p>Área total = 49.00m² - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO I<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: LOCAÇÃO DA ELEVATÓRIA_POÇO<br>MUNICÍPIO: BARRA DO CHOÇA<br>LOCALIDADE: GAVIÃOZINHO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8358282,67</td><td>341350,92</td><td>90º00'00"</td><td>7.00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8358282,67</td><td>341357,92</td><td>180º00'00"</td><td>7.00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8358275,67</td><td>341357,92</td><td>270º00'00"</td><td>7.00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8358275,67</td><td>341350,92</td><td>360º00'00"</td><td>7.00m</td></tr>
+<tr><td colspan="6">Perímetro = 28.00m<br>Área total = 49.00m² - 0.00490ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO II</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: LOCAÇÃO DA ELEVATÓRIA_01</p> <p>MUNICÍPIO: BARRA DO CHOÇA</p> <p>LOCALIDADE: GAVIÃOZINHO</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8358167,08</p> </td> <td> <p>342466,7</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8358167,08</p> </td> <td> <p>342473,7</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8358160,08</p> </td> <td> <p>342473,7</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8358160,08</p> </td> <td> <p>342466,7</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28.00m</p> <p>Área total = 49.00m² - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO II<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: LOCAÇÃO DA ELEVATÓRIA_01<br>MUNICÍPIO: BARRA DO CHOÇA<br>LOCALIDADE: GAVIÃOZINHO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8358167,08</td><td>342466,7</td><td>90º00'00"</td><td>7.00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8358167,08</td><td>342473,7</td><td>180º00'00"</td><td>7.00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8358160,08</td><td>342473,7</td><td>270º00'00"</td><td>7.00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8358160,08</td><td>342466,7</td><td>360º00'00"</td><td>7.00m</td></tr>
+<tr><td colspan="6">Perímetro = 28.00m<br>Área total = 49.00m² - 0.00490ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO III</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: LOCAÇÃO DA ELEVATÓRIA_02</p> <p>MUNICÍPIO: BARRA DO CHOÇA</p> <p>LOCALIDADE: GAVIÃOZINHO</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8358165,99</p> </td> <td> <p>340906,26</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8358165,99</p> </td> <td> <p>340913,26</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8358158,99</p> </td> <td> <p>340913,26</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8358158,99</p> </td> <td> <p>340906,26</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28.00m</p> <p>Área total = 49.00m² - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO III<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: LOCAÇÃO DA ELEVATÓRIA_02<br>MUNICÍPIO: BARRA DO CHOÇA<br>LOCALIDADE: GAVIÃOZINHO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8358165,99</td><td>340906,26</td><td>90º00'00"</td><td>7.00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8358165,99</td><td>340913,26</td><td>180º00'00"</td><td>7.00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8358158,99</td><td>340913,26</td><td>270º00'00"</td><td>7.00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8358158,99</td><td>340906,26</td><td>360º00'00"</td><td>7.00m</td></tr>
+<tr><td colspan="6">Perímetro = 28.00m<br>Área total = 49.00m² - 0.00490ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO IV</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: LOCAÇÃO DO RESERVATÓRIO_01</p> <p>MUNICÍPIO: BARRA DO CHOÇA</p> <p>LOCALIDADE: GAVIÃOZINHO</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8358346,34</p> </td> <td> <p>343565,76</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8358346,34</p> </td> <td> <p>343572,76</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8358339,34</p> </td> <td> <p>343572,76</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8358339,34</p> </td> <td> <p>343565,76</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28.00m</p> <p>Área total = 49.00m² - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO IV<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: LOCAÇÃO DO RESERVATÓRIO_01<br>MUNICÍPIO: BARRA DO CHOÇA<br>LOCALIDADE: GAVIÃOZINHO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8358346,34</td><td>343565,76</td><td>90º00'00"</td><td>7.00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8358346,34</td><td>343572,76</td><td>180º00'00"</td><td>7.00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8358339,34</td><td>343572,76</td><td>270º00'00"</td><td>7.00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8358339,34</td><td>343565,76</td><td>360º00'00"</td><td>7.00m</td></tr>
+<tr><td colspan="6">Perímetro = 28.00m<br>Área total = 49.00m² - 0.00490ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO V</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: LOCAÇÃO DO RESERVATÓRIO_02</p> <p>MUNICÍPIO: BARRA DO CHOÇA</p> <p>LOCALIDADE: GAVIÃOZINHO</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8358381,71</p> </td> <td> <p>339610,39</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8358381,71</p> </td> <td> <p>339617,39</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8358374,71</p> </td> <td> <p>339617,39</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8358374,71</p> </td> <td> <p>339610,39</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28.00m</p> <p>Área total = 49.00m² - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO V<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: LOCAÇÃO DO RESERVATÓRIO_02<br>MUNICÍPIO: BARRA DO CHOÇA<br>LOCALIDADE: GAVIÃOZINHO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8358381,71</td><td>339610,39</td><td>90º00'00"</td><td>7.00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8358381,71</td><td>339617,39</td><td>180º00'00"</td><td>7.00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8358374,71</td><td>339617,39</td><td>270º00'00"</td><td>7.00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8358374,71</td><td>339610,39</td><td>360º00'00"</td><td>7.00m</td></tr>
+<tr><td colspan="6">Perímetro = 28.00m<br>Área total = 49.00m² - 0.00490ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO VI</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: LOCAÇÃO DA CAIXA DE QUEBRA PRESSÃO_01</p> <p>MUNICÍPIO: BARRA DO CHOÇA</p> <p>LOCALIDADE: GAVIÃOZINHO</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8358076,18</p> </td> <td> <p>340808,32</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8358076,18</p> </td> <td> <p>340815,32</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8358069,18</p> </td> <td> <p>340815,32</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8358069,18</p> </td> <td> <p>340808,32</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28.00m</p> <p>Área total = 49.00m² - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO VI<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: LOCAÇÃO DA CAIXA DE QUEBRA PRESSÃO_01<br>MUNICÍPIO: BARRA DO CHOÇA<br>LOCALIDADE: GAVIÃOZINHO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8358076,18</td><td>340808,32</td><td>90º00'00"</td><td>7.00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8358076,18</td><td>340815,32</td><td>180º00'00"</td><td>7.00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8358069,18</td><td>340815,32</td><td>270º00'00"</td><td>7.00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8358069,18</td><td>340808,32</td><td>360º00'00"</td><td>7.00m</td></tr>
+<tr><td colspan="6">Perímetro = 28.00m<br>Área total = 49.00m² - 0.00490ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO VII</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: LOCAÇÃO DA CAIXA DE QUEBRA PRESSÃO_02</p> <p>MUNICÍPIO: BARRA DO CHOÇA</p> <p>LOCALIDADE: GAVIÃOZINHO</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8358202</p> </td> <td> <p>341246,76</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8358202</p> </td> <td> <p>341253,76</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8358195</p> </td> <td> <p>341253,76</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8358195</p> </td> <td> <p>341246,76</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28.00m</p> <p>Área total = 49.00m² - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO VII<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: LOCAÇÃO DA CAIXA DE QUEBRA PRESSÃO_02<br>MUNICÍPIO: BARRA DO CHOÇA<br>LOCALIDADE: GAVIÃOZINHO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8358202</td><td>341246,76</td><td>90º00'00"</td><td>7.00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8358202</td><td>341253,76</td><td>180º00'00"</td><td>7.00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8358195</td><td>341253,76</td><td>270º00'00"</td><td>7.00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8358195</td><td>341246,76</td><td>360º00'00"</td><td>7.00m</td></tr>
+<tr><td colspan="6">Perímetro = 28.00m<br>Área total = 49.00m² - 0.00490ha</td></tr>
+</table>

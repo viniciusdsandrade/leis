@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Água Tratada 1<br> 			MUNICÍPIO: Jequié – Bahia<br> 			LOCALIDADE: Fazendas Umbuzeiro e Boa Vista</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>384.612,2346</p> 			</td> 			<td> 			<p>8.471.684,6156</p> 			</td> 			<td> 			<p>184°36'21"</p> 			</td> 			<td> 			<p>12,79</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>384.611,2078</p> 			</td> 			<td> 			<p>8.471.671,8694</p> 			</td> 			<td> 			<p>274°37'21"</p> 			</td> 			<td> 			<p>15,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>384.595,7584</p> 			</td> 			<td> 			<p>8.471.673,1185</p> 			</td> 			<td> 			<p>4°37'26"</p> 			</td> 			<td> 			<p>12,79</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>384.596,7893</p> 			</td> 			<td> 			<p>8.471.685,8647</p> 			</td> 			<td> 			<p>94°37'25"</p> 			</td> 			<td> 			<p>15,50</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 198,18m²<br> 			Perímetro: 56,57m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Água Tratada 1<br>MUNICÍPIO: Jequié – Bahia<br>LOCALIDADE: Fazendas Umbuzeiro e Boa Vista</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>384.612,2346</td><td>8.471.684,6156</td><td>184°36'21"</td><td>12,79</td></tr>
+<tr><td>V2</td><td>V3</td><td>384.611,2078</td><td>8.471.671,8694</td><td>274°37'21"</td><td>15,50</td></tr>
+<tr><td>V3</td><td>V4</td><td>384.595,7584</td><td>8.471.673,1185</td><td>4°37'26"</td><td>12,79</td></tr>
+<tr><td>V4</td><td>V1</td><td>384.596,7893</td><td>8.471.685,8647</td><td>94°37'25"</td><td>15,50</td></tr>
+<tr><td colspan="6">Área: 198,18m²<br>Perímetro: 56,57m</td></tr>
+</table>

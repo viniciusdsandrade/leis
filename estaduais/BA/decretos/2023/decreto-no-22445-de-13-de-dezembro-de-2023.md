@@ -43,4 +43,17 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Município: Cachoeira - Bahia<br> 			Poligonal: Bairro Pitanga<br> 			Área: 2.049,89m²<br> 			Perímetro: 365,81m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E(m)</p> 			</td> 			<td> 			<p>N(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>504.340,47</p> 			</td> 			<td> 			<p>8.607.320,40</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>504.335,55</p> 			</td> 			<td> 			<p>8.607.313,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>504.286,99</p> 			</td> 			<td> 			<p>8.607.287,56</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>504.253,05</p> 			</td> 			<td> 			<p>8.607.186,13</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>504.240,81</p> 			</td> 			<td> 			<p>8.607.186,28</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>504.245,83</p> 			</td> 			<td> 			<p>8.607.205,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>504.251,29</p> 			</td> 			<td> 			<p>8.607.225,42</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>504.264,98</p> 			</td> 			<td> 			<p>8.607.276,54</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>504.280,34</p> 			</td> 			<td> 			<p>8.607.296,29</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24.</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br>Município: Cachoeira - Bahia<br>Poligonal: Bairro Pitanga<br>Área: 2.049,89m²<br>Perímetro: 365,81m</td></tr>
+<tr><td>Vértice</td><td>E(m)</td><td>N(m)</td></tr>
+<tr><td>1</td><td>504.340,47</td><td>8.607.320,40</td></tr>
+<tr><td>2</td><td>504.335,55</td><td>8.607.313,99</td></tr>
+<tr><td>3</td><td>504.286,99</td><td>8.607.287,56</td></tr>
+<tr><td>4</td><td>504.253,05</td><td>8.607.186,13</td></tr>
+<tr><td>5</td><td>504.240,81</td><td>8.607.186,28</td></tr>
+<tr><td>6</td><td>504.245,83</td><td>8.607.205,00</td></tr>
+<tr><td>7</td><td>504.251,29</td><td>8.607.225,42</td></tr>
+<tr><td>8</td><td>504.264,98</td><td>8.607.276,54</td></tr>
+<tr><td>9</td><td>504.280,34</td><td>8.607.296,29</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24.</td></tr>
+</table>

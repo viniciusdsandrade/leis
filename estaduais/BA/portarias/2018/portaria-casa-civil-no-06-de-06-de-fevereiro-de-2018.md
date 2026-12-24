@@ -21,7 +21,12 @@ R E S O L V E
 
 alterar as Portarias nos 22 de 08 de abril de 2015 e 11 de 06 de junho de 2016, designando os servidores respectivamente indicados, para substituir os titulares dos cargos da Diretoria Geral, abaixo relacionados, em suas ausências e impedimentos eventuais.
 
-<table> <tbody> <tr> <td colspan="2"> <p><strong>TITULAR</strong></p> </td> <td colspan="2"> <p><strong>SUBSTITUTO</strong></p> </td> </tr> <tr> <td> <p><strong>Nome</strong></p> </td> <td> <p><strong>Cargo</strong></p> </td> <td> <p><strong>Nome</strong></p> </td> <td> <p><strong>Cargo</strong></p> </td> </tr> <tr> <td> <p>ROBERTO MORELLI</p> </td> <td> <p>Coordenador de Transportes</p> </td> <td> <p>ALEXSANDRO OLIVEIRA DA SILVA</p> </td> <td> <p>Assessor Técnico</p> </td> </tr> <tr> <td> <p>ADRIANO BATISTA SILVA</p> </td> <td> <p>Diretor de Finanças</p> </td> <td> <p>DULCINÉA OLIVEIRA SOUZA LINO</p> </td> <td> <p>Analista Técnico</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="2"><strong>TITULAR</strong></td><td colspan="2"><strong>SUBSTITUTO</strong></td></tr>
+<tr><td><strong>Nome</strong></td><td><strong>Cargo</strong></td><td><strong>Nome</strong></td><td><strong>Cargo</strong></td></tr>
+<tr><td>ROBERTO MORELLI</td><td>Coordenador de Transportes</td><td>ALEXSANDRO OLIVEIRA DA SILVA</td><td>Assessor Técnico</td></tr>
+<tr><td>ADRIANO BATISTA SILVA</td><td>Diretor de Finanças</td><td>DULCINÉA OLIVEIRA SOUZA LINO</td><td>Analista Técnico</td></tr>
+</table>
 
 GABINETE DO SECRETÁRIO, em 06 de fevereiro de 2018.
 

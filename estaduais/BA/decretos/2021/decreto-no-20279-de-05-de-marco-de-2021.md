@@ -66,4 +66,23 @@ Ricardo César Mandarino Barretto
 
 Secretário da Segurança Pública
 
-<table> 	<tbody> 		<tr> 			<td colspan="2"> 			<p><strong>ANEXO ÚNICO (Anexo único de acordo com o Decreto nº </strong><strong>20.287</strong><strong> de 07 de março de 2021.)</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>Araci </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>Barrocas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>Biritinga</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>Conceição do Coité </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>Euclides da Cunha </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>Lamarão</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>Monte Santo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>Nordestina</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>Queimadas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>Quijingue</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>Retirolândia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>Santaluz</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>São Domingos </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>Serrinha</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>Teofilândia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>Tucano </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>Valente</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="2"><strong>ANEXO ÚNICO (Anexo único de acordo com o Decreto nº 20.287 de 07 de março de 2021.)</strong></td></tr>
+<tr><td>1</td><td>Araci</td></tr>
+<tr><td>2</td><td>Barrocas</td></tr>
+<tr><td>3</td><td>Biritinga</td></tr>
+<tr><td>4</td><td>Conceição do Coité</td></tr>
+<tr><td>5</td><td>Euclides da Cunha</td></tr>
+<tr><td>6</td><td>Lamarão</td></tr>
+<tr><td>7</td><td>Monte Santo</td></tr>
+<tr><td>8</td><td>Nordestina</td></tr>
+<tr><td>9</td><td>Queimadas</td></tr>
+<tr><td>10</td><td>Quijingue</td></tr>
+<tr><td>11</td><td>Retirolândia</td></tr>
+<tr><td>12</td><td>Santaluz</td></tr>
+<tr><td>13</td><td>São Domingos</td></tr>
+<tr><td>14</td><td>Serrinha</td></tr>
+<tr><td>15</td><td>Teofilândia</td></tr>
+<tr><td>16</td><td>Tucano</td></tr>
+<tr><td>17</td><td>Valente</td></tr>
+</table>

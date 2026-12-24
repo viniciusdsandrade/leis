@@ -44,12 +44,39 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="6">   <p>IMÓVEL:           ÁREA DA CAPTAÇÃO</p>   <p>MUNICÍPIO:     ÉRICO CARDOSO</p>   <p>LOCALIDADE: PARAMIRIM DAS CRIOULAS</p>   <p>DATUM:             SAD-69</p>   <p>MERID. CENTRAL:                                        45º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8507013,81</p>   </td>   <td>   <p>821032,50</p>   </td>   <td>   <p>134º31'28"</p>   </td>   <td>   <p>5,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8507003,11</p>   </td>   <td>   <p>821021,98</p>   </td>   <td>   <p>224º31'28"</p>   </td>   <td>   <p>15,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8507006,62</p>   </td>   <td>   <p>821018,42</p>   </td>   <td>   <p>314º31'28"</p>   </td>   <td>   <p>5,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8507017,31</p>   </td>   <td>   <p>821028,93</p>   </td>   <td>   <p>44º31'28"</p>   </td>   <td>   <p>15,00</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro:           40,00m</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área Total:         75,00m²</p>   </td>   <td colspan="3">   <p>0,007500Ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">IMÓVEL: ÁREA DA CAPTAÇÃO<br>MUNICÍPIO: ÉRICO CARDOSO<br>LOCALIDADE: PARAMIRIM DAS CRIOULAS<br>DATUM: SAD-69<br>MERID. CENTRAL: 45º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8507013,81</td><td>821032,50</td><td>134º31'28"</td><td>5,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8507003,11</td><td>821021,98</td><td>224º31'28"</td><td>15,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8507006,62</td><td>821018,42</td><td>314º31'28"</td><td>5,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8507017,31</td><td>821028,93</td><td>44º31'28"</td><td>15,00</td></tr>
+<tr><td colspan="6">Perímetro: 40,00m</td></tr>
+<tr><td colspan="3">Área Total: 75,00m²</td><td colspan="3">0,007500Ha</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="6">   <p>IMÓVEL:           ESTAÇÃO ELEVATÓRIA E RESERVAÇÃO</p>   <p>MUNICÍPIO:     ÉRICO CARDOSO</p>   <p>LOCALIDADE: PARAMIRIM DAS CRIOULAS</p>   <p>DATUM:             SAD-69</p>   <p>MERID. CENTRAL:                                        45º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8507734,36</p>   </td>   <td>   <p>820553,65</p>   </td>   <td>   <p>119º06'45"</p>   </td>   <td>   <p>10,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8507725,63</p>   </td>   <td>   <p>820548,78</p>   </td>   <td>   <p>209º06'44"</p>   </td>   <td>   <p>10,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8507730,49</p>   </td>   <td>   <p>820540,05</p>   </td>   <td>   <p>299º06'45"</p>   </td>   <td>   <p>10,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8507739,23</p>   </td>   <td>   <p>820544,91</p>   </td>   <td>   <p>29º06'44"</p>   </td>   <td>   <p>10,00</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro:           40,00m</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área Total:         100,00m²</p>   </td>   <td colspan="3">   <p>0,010000Ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">IMÓVEL: ESTAÇÃO ELEVATÓRIA E RESERVAÇÃO<br>MUNICÍPIO: ÉRICO CARDOSO<br>LOCALIDADE: PARAMIRIM DAS CRIOULAS<br>DATUM: SAD-69<br>MERID. CENTRAL: 45º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8507734,36</td><td>820553,65</td><td>119º06'45"</td><td>10,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8507725,63</td><td>820548,78</td><td>209º06'44"</td><td>10,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8507730,49</td><td>820540,05</td><td>299º06'45"</td><td>10,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8507739,23</td><td>820544,91</td><td>29º06'44"</td><td>10,00</td></tr>
+<tr><td colspan="6">Perímetro: 40,00m</td></tr>
+<tr><td colspan="3">Área Total: 100,00m²</td><td colspan="3">0,010000Ha</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="6">   <p>IMÓVEL:           ÁREA DO BOOSTER</p>   <p>MUNICÍPIO:     ÉRICO CARDOSO</p>   <p>LOCALIDADE: PARAMIRIM DAS CRIOULAS</p>   <p>DATUM:             SAD-69</p>   <p>MERID. CENTRAL:                                        45º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8507739,62</p>   </td>   <td>   <p>820542,58</p>   </td>   <td>   <p>130º34'40"</p>   </td>   <td>   <p>7,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8507730,50</p>   </td>   <td>   <p>820534,78</p>   </td>   <td>   <p>220º34'40"</p>   </td>   <td>   <p>12,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8507735,05</p>   </td>   <td>   <p>820529,46</p>   </td>   <td>   <p>310º34'40"</p>   </td>   <td>   <p>7,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8507744,17</p>   </td>   <td>   <p>820537,26</p>   </td>   <td>   <p>40º34'40"</p>   </td>   <td>   <p>12,00</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro:           38,00m</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área Total:         84,00m²</p>   </td>   <td colspan="3">   <p>0,008400Ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">IMÓVEL: ÁREA DO BOOSTER<br>MUNICÍPIO: ÉRICO CARDOSO<br>LOCALIDADE: PARAMIRIM DAS CRIOULAS<br>DATUM: SAD-69<br>MERID. CENTRAL: 45º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8507739,62</td><td>820542,58</td><td>130º34'40"</td><td>7,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8507730,50</td><td>820534,78</td><td>220º34'40"</td><td>12,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8507735,05</td><td>820529,46</td><td>310º34'40"</td><td>7,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8507744,17</td><td>820537,26</td><td>40º34'40"</td><td>12,00</td></tr>
+<tr><td colspan="6">Perímetro: 38,00m</td></tr>
+<tr><td colspan="3">Área Total: 84,00m²</td><td colspan="3">0,008400Ha</td></tr>
+</table>

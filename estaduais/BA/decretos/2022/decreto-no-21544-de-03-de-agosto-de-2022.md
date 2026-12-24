@@ -43,4 +43,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas SIRGAS<br> 			IMÓVEL: Estação de Tratamento de Água<br> 			MUNICÍPIO: Ruy Barbosa - BA<br> 			LOCALIDADE: Fazenda Massaranduba, BA 046, Distrito de Tapiraípe </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>304.302,3417</p> 			</td> 			<td> 			<p>8.647.736,8537</p> 			</td> 			<td> 			<p>298º39'10"</p> 			</td> 			<td> 			<p>70,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>304.240,9137</p> 			</td> 			<td> 			<p>8.647.770,4186</p> 			</td> 			<td> 			<p>40º51'45"</p> 			</td> 			<td> 			<p>50,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>304.273,6261</p> 			</td> 			<td> 			<p>8.647.808,2326</p> 			</td> 			<td> 			<p>118º39'10"</p> 			</td> 			<td> 			<p>70,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>304.335,0541</p> 			</td> 			<td> 			<p>8.647.774,6678</p> 			</td> 			<td> 			<p>220º51'45"</p> 			</td> 			<td> 			<p>50,00 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 3.420,83m²<br> 			Perímetro: 240,00m </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas SIRGAS<br>IMÓVEL: Estação de Tratamento de Água<br>MUNICÍPIO: Ruy Barbosa - BA<br>LOCALIDADE: Fazenda Massaranduba, BA 046, Distrito de Tapiraípe</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>304.302,3417</td><td>8.647.736,8537</td><td>298º39'10"</td><td>70,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>304.240,9137</td><td>8.647.770,4186</td><td>40º51'45"</td><td>50,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>304.273,6261</td><td>8.647.808,2326</td><td>118º39'10"</td><td>70,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>304.335,0541</td><td>8.647.774,6678</td><td>220º51'45"</td><td>50,00</td></tr>
+<tr><td colspan="6">Área: 3.420,83m²<br>Perímetro: 240,00m</td></tr>
+</table>

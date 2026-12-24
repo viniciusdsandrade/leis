@@ -23,7 +23,8 @@ R E S O L V E
 
 **Art. 2º** - Os custos com os serviços estão previstos na seguinte dotação orçamentária:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Unidade Orçamentária:<br> 			3.14.801</p> 			</td> 			<td> 			<p>Fonte:<br> 			0.131/0.128/0.100</p> 			</td> 			<td> 			<p>Atividade: 08.182.314.2461</p> 			</td> 			<td> 			<p>Elemento de Despesa:<br> 			3.3.90.36/3.3.90.39</p> 			</td> 		</tr> 	</tbody> </table>
+| Unidade Orçamentária:<br>3.14.801 | Fonte:<br>0.131/0.128/0.100 | Atividade: 08.182.314.2461 | Elemento de Despesa:<br>3.3.90.36/3.3.90.39 |
+| --- | --- | --- | --- |
 
 **Art. 3º** - Esta Portaria entra em vigor na data de sua publicação.
 

@@ -42,4 +42,13 @@ Jerônimo Rodrigues Souza
 
 Secretário da Educação
 
-<table> 	<tbody> 		<tr> 			<td colspan="5">  			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 1.150,00m²<br> 			LOCALIDADE: Rua Pedro Maia Matos, nº 93, Centro<br> 			MUNICÍPIO: Nova Fátima</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte(m)</p> 			</td> 			<td> 			<p>Coord.Este(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.716.406,18</p> 			</td> 			<td> 			<p>431.188,25</p> 			</td> 			<td> 			<p>142[º]17'29"</p> 			</td> 			<td> 			<p>38,47</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.716.375,75</p> 			</td> 			<td> 			<p>431.211,78</p> 			</td> 			<td> 			<p>182[º]08'31"</p> 			</td> 			<td> 			<p>5,31</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.716.356,38</p> 			</td> 			<td> 			<p>431.211,58</p> 			</td> 			<td> 			<p>231[º]58'06"</p> 			</td> 			<td> 			<p>22,82</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.716.356,38</p> 			</td> 			<td> 			<p>431.193,61</p> 			</td> 			<td> 			<p>323[º]25'37"</p> 			</td> 			<td> 			<p>43,72</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>8.716.391,50</p> 			</td> 			<td> 			<p>431.167,56</p> 			</td> 			<td> 			<p>54[º]38'46"</p> 			</td> 			<td> 			<p>25,37</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro:135,70m<br> 			Área total: 1.150,00m² </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 1.150,00m²<br>LOCALIDADE: Rua Pedro Maia Matos, nº 93, Centro<br>MUNICÍPIO: Nova Fátima</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte(m)</td><td>Coord.Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>1</td><td>8.716.406,18</td><td>431.188,25</td><td>142[º]17'29"</td><td>38,47</td></tr>
+<tr><td>2</td><td>8.716.375,75</td><td>431.211,78</td><td>182[º]08'31"</td><td>5,31</td></tr>
+<tr><td>3</td><td>8.716.356,38</td><td>431.211,58</td><td>231[º]58'06"</td><td>22,82</td></tr>
+<tr><td>4</td><td>8.716.356,38</td><td>431.193,61</td><td>323[º]25'37"</td><td>43,72</td></tr>
+<tr><td>5</td><td>8.716.391,50</td><td>431.167,56</td><td>54[º]38'46"</td><td>25,37</td></tr>
+<tr><td colspan="5">Perímetro:135,70m<br>Área total: 1.150,00m²</td></tr>
+</table>

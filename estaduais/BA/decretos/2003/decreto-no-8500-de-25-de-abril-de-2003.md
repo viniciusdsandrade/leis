@@ -30,7 +30,12 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos que prorrogaram os prazos de "Situação de Emergência" nos municípios a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Antas</p>   </td>   <td>   <p>002, de 14 de abril de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Buritirama</p>   </td>   <td>   <p>002-a, de 23 de janeiro de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Conceição do Coité</p>   </td>   <td>   <p>222-A, de 27 de março de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Euclides da Cunha</p>   </td>   <td>   <p>439, de 10 de março de 2003</p>   </td>  </tr>   </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Antas | 002, de 14 de abril de 2003 |
+| Buritirama | 002-a, de 23 de janeiro de 2003 |
+| Conceição do Coité | 222-A, de 27 de março de 2003 |
+| Euclides da Cunha | 439, de 10 de março de 2003 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

@@ -48,4 +48,15 @@ ANEXO ÚNICO
 
 ## ANEXO I
 
-<table> <tbody> <tr> <td colspan="6"> <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p> <p>IMÓVEL: CR - Centro de Reservação  2000m³</p> <p>MUNICÍPIO: Monte Santo</p> <p>LOCALIDADE:    Sede Municipal</p> <p>DATUM: Sirgas 2000</p> <p>MERID. CENTRAL: 39º W</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância(m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8.847.108,33</p> </td> <td> <p>463.431,56</p> </td> <td> <p>90º55'18"</p> </td> <td> <p>59,68</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8.847.060,16</p> </td> <td> <p>463.429,03</p> </td> <td> <p>183º00'24"</p> </td> <td> <p>48,24</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8.847.058,59</p> </td> <td> <p>463.503,52</p> </td> <td> <p>91º12'27"</p> </td> <td> <p>74,51</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M05</p> </td> <td> <p>8.847.043,56</p> </td> <td> <p>463.499,37</p> </td> <td> <p>195º26'08"</p> </td> <td> <p>15,59</p> </td> </tr> <tr> <td> <p>M05</p> </td> <td> <p>M06</p> </td> <td> <p>8.847.048,87</p> </td> <td> <p>463.369,01</p> </td> <td> <p>272º19'57"</p> </td> <td> <p>130,47</p> </td> </tr> <tr> <td> <p>M06</p> </td> <td> <p>M01</p> </td> <td> <p>8.847.109,29</p> </td> <td> <p>463.371,89</p> </td> <td> <p>2º43'44"</p> </td> <td> <p>60,49</p> </td> </tr> <tr> <td colspan="2"> <p>Perímetro: 388,97m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Área Total: 4.693,60m²    0,469360Ha</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: CR - Centro de Reservação 2000m³<br>MUNICÍPIO: Monte Santo<br>LOCALIDADE: Sede Municipal<br>DATUM: Sirgas 2000<br>MERID. CENTRAL: 39º W</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8.847.108,33</td><td>463.431,56</td><td>90º55'18"</td><td>59,68</td></tr>
+<tr><td>M02</td><td>M03</td><td>8.847.060,16</td><td>463.429,03</td><td>183º00'24"</td><td>48,24</td></tr>
+<tr><td>M03</td><td>M04</td><td>8.847.058,59</td><td>463.503,52</td><td>91º12'27"</td><td>74,51</td></tr>
+<tr><td>M04</td><td>M05</td><td>8.847.043,56</td><td>463.499,37</td><td>195º26'08"</td><td>15,59</td></tr>
+<tr><td>M05</td><td>M06</td><td>8.847.048,87</td><td>463.369,01</td><td>272º19'57"</td><td>130,47</td></tr>
+<tr><td>M06</td><td>M01</td><td>8.847.109,29</td><td>463.371,89</td><td>2º43'44"</td><td>60,49</td></tr>
+<tr><td colspan="2">Perímetro: 388,97m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Área Total: 4.693,60m² 0,469360Ha</td><td></td><td></td><td></td></tr>
+</table>

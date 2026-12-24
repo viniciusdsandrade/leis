@@ -48,7 +48,12 @@ Secretário do Meio Ambiente
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>484785,5</p>   </td>   <td>   <p>8398516,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>484778,5</p>   </td>   <td>   <p>8398516,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>484778,5</p>   </td>   <td>   <p>8398509,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>484785,5</p>   </td>   <td>   <p>8398509,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 484785,5 | 8398516,5 | 7,00m | 90º |
+| M 02 | 484778,5 | 8398516,5 | 7,00m | 180º |
+| M 03 | 484778,5 | 8398509,5 | 7,00m | 270º |
+| M 04 | 484785,5 | 8398509,5 | 7,00m | 360º |
 
 ## ANEXO II — URUÇUCA / CACHOEIRINHA
 
@@ -56,13 +61,23 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>479147,5</p>   </td>   <td>   <p>8393345,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>479140,5</p>   </td>   <td>   <p>8393345,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>479140,5</p>   </td>   <td>   <p>8393338,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>479147,5</p>   </td>   <td>   <p>8393338,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 479147,5 | 8393345,5 | 7,00m | 90º |
+| M 02 | 479140,5 | 8393345,5 | 7,00m | 180º |
+| M 03 | 479140,5 | 8393338,5 | 7,00m | 270º |
+| M 04 | 479147,5 | 8393338,5 | 7,00m | 360º |
 
 ## ANEXO III — URUÇUCA / CORISCO
 
 ÁREA 49,00m²
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>475086,5</p>   </td>   <td>   <p>8396278,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>475079,5</p>   </td>   <td>   <p>8396278,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>475079,5</p>   </td>   <td>   <p>8396271,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>475086,5</p>   </td>   <td>   <p>8396271,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 475086,5 | 8396278,5 | 7,00m | 90º |
+| M 02 | 475079,5 | 8396278,5 | 7,00m | 180º |
+| M 03 | 475079,5 | 8396271,5 | 7,00m | 270º |
+| M 04 | 475086,5 | 8396271,5 | 7,00m | 360º |
 
 ## ANEXO IV — URUÇUCA / FAZ. BOA VISTA
 
@@ -70,7 +85,12 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>478062,5</p>   </td>   <td>   <p>8394471,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>478055,5</p>   </td>   <td>   <p>8394471,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>478055,5</p>   </td>   <td>   <p>8394464,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>478062,5</p>   </td>   <td>   <p>8394464,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 478062,5 | 8394471,5 | 7,00m | 90º |
+| M 02 | 478055,5 | 8394471,5 | 7,00m | 180º |
+| M 03 | 478055,5 | 8394464,5 | 7,00m | 270º |
+| M 04 | 478062,5 | 8394464,5 | 7,00m | 360º |
 
 ## ANEXO V — URUÇUCA / GAVIÃO
 
@@ -78,4 +98,9 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>494913,5</p>   </td>   <td>   <p>8405304,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>494906,5</p>   </td>   <td>   <p>8405304,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>494906,5</p>   </td>   <td>   <p>8405297,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>494913,5</p>   </td>   <td>   <p>8405297,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 494913,5 | 8405304,5 | 7,00m | 90º |
+| M 02 | 494906,5 | 8405304,5 | 7,00m | 180º |
+| M 03 | 494906,5 | 8405297,5 | 7,00m | 270º |
+| M 04 | 494913,5 | 8405297,5 | 7,00m | 360º |

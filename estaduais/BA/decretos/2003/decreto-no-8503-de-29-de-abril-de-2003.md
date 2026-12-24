@@ -172,4 +172,46 @@ ANEXO ÚNICO
 
 QUADRO DE CARGOS EM COMISSÃO DA SECRETARIA DA FAZENDA
 
-<table> <tbody> <tr> <td> <p>UNIDADE</p> </td> <td> <p>SÍMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td colspan="3"> <p>1.        GABINETE DO SECRETÁRIO</p> </td> </tr> <tr> <td> <p>Chefe de Gabinete</p> </td> <td> <p>DAS-2A</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Assessor Especial</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>Coordenador I</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>06</p> </td> </tr> <tr> <td> <p>Coordenador Técnico</p> </td> <td> <p>DAS-2D</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Assessor Técnico</p> </td> <td> <p>DAS-3</p> </td> <td> <p>06</p> </td> </tr> <tr> <td> <p>Assessor de Comunicação Social I</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador II</p> </td> <td> <p>DAS-3</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Secretário de Gabinete</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Assessor Administrativo</p> </td> <td> <p>DAI-4</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Oficial de Gabinete</p> </td> <td> <p>DAI-5</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Secretário Administrativo I</p> </td> <td> <p>DAI-5</p> </td> <td> <p>05</p> </td> </tr> <tr> <td colspan="3"> <p>3.       AUDITORIA GERAL DO ESTADO</p> </td> </tr> <tr> <td> <p>Auditor Geral</p> </td> <td> <p>DAS-2A</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador I</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Secretário Administrativo I</p> </td> <td> <p>DAI-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>5.         DIRETORIA GERAL</p> </td> </tr> <tr> <td> <p>Diretor Geral</p> </td> <td> <p>DAS-2B</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>Coordenador II</p> </td> <td> <p>DAS-3</p> </td> <td> <p>13</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td> <p>DAI-4</p> </td> <td> <p>06</p> </td> </tr> <tr> <td> <p>Assistente Orçamentário</p> </td> <td> <p>DAI-4</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td> <p>05</p> </td> </tr> <tr> <td> <p>Secretário Administrativo I</p> </td> <td> <p>DAI-5</p> </td> <td> <p>06</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td> <p>28</p> </td> </tr> <tr> <td colspan="3"> <p>7.         SUPERINTENDÊNCIA DE ADMINISTRAÇÃO TRIBUTÁRIA</p> </td> </tr> <tr> <td> <p>Superintendente</p> </td> <td> <p>DAS-2A</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-2B</p> </td> <td> <p>06</p> </td> </tr> <tr> <td> <p>Inspetor</p> </td> <td> <p>DAS-2D</p> </td> <td> <p>36</p> </td> </tr> <tr> <td> <p>Gerente</p> </td> <td> <p>DAS-3</p> </td> <td> <p>13</p> </td> </tr> <tr> <td> <p>Coordenador II</p> </td> <td> <p>DAS-3</p> </td> <td> <p>36</p> </td> </tr> <tr> <td> <p>Assessor Administrativo</p> </td> <td> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td> <p>59</p> </td> </tr> <tr> <td> <p>Secretário Administrativo I</p> </td> <td> <p>DAI-5</p> </td> <td> <p>06</p> </td> </tr> <tr> <td colspan="3"> <p>9.       CORREGEDORIA DA FAZENDA</p> </td> </tr> <tr> <td> <p>Corregedor</p> </td> <td> <p>DAS-2B</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador I</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Secretário Administrativo I</p> </td> <td> <p>DAI-5</p> </td> <td> <p>01</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>UNIDADE</td><td>SÍMBOLO</td><td>QUANTIDADE</td></tr>
+<tr><td colspan="3">1. GABINETE DO SECRETÁRIO</td></tr>
+<tr><td>Chefe de Gabinete</td><td>DAS-2A</td><td>01</td></tr>
+<tr><td>Assessor Especial</td><td>DAS-2C</td><td>03</td></tr>
+<tr><td>Coordenador I</td><td>DAS-2C</td><td>06</td></tr>
+<tr><td>Coordenador Técnico</td><td>DAS-2D</td><td>01</td></tr>
+<tr><td>Assessor Técnico</td><td>DAS-3</td><td>06</td></tr>
+<tr><td>Assessor de Comunicação Social I</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Coordenador II</td><td>DAS-3</td><td>02</td></tr>
+<tr><td>Secretário de Gabinete</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Assessor Administrativo</td><td>DAI-4</td><td>02</td></tr>
+<tr><td>Coordenador III</td><td>DAI-4</td><td>01</td></tr>
+<tr><td>Oficial de Gabinete</td><td>DAI-5</td><td>02</td></tr>
+<tr><td>Secretário Administrativo I</td><td>DAI-5</td><td>05</td></tr>
+<tr><td colspan="3">3. AUDITORIA GERAL DO ESTADO</td></tr>
+<tr><td>Auditor Geral</td><td>DAS-2A</td><td>01</td></tr>
+<tr><td>Coordenador I</td><td>DAS-2C</td><td>02</td></tr>
+<tr><td>Coordenador III</td><td>DAI-4</td><td>01</td></tr>
+<tr><td>Secretário Administrativo I</td><td>DAI-5</td><td>01</td></tr>
+<tr><td colspan="3">5. DIRETORIA GERAL</td></tr>
+<tr><td>Diretor Geral</td><td>DAS-2B</td><td>01</td></tr>
+<tr><td>Diretor</td><td>DAS-2C</td><td>03</td></tr>
+<tr><td>Coordenador II</td><td>DAS-3</td><td>13</td></tr>
+<tr><td>Coordenador III</td><td>DAI-4</td><td>06</td></tr>
+<tr><td>Assistente Orçamentário</td><td>DAI-4</td><td>02</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td>05</td></tr>
+<tr><td>Secretário Administrativo I</td><td>DAI-5</td><td>06</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td>28</td></tr>
+<tr><td colspan="3">7. SUPERINTENDÊNCIA DE ADMINISTRAÇÃO TRIBUTÁRIA</td></tr>
+<tr><td>Superintendente</td><td>DAS-2A</td><td>01</td></tr>
+<tr><td>Diretor</td><td>DAS-2B</td><td>06</td></tr>
+<tr><td>Inspetor</td><td>DAS-2D</td><td>36</td></tr>
+<tr><td>Gerente</td><td>DAS-3</td><td>13</td></tr>
+<tr><td>Coordenador II</td><td>DAS-3</td><td>36</td></tr>
+<tr><td>Assessor Administrativo</td><td>DAI-4</td><td>01</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td>59</td></tr>
+<tr><td>Secretário Administrativo I</td><td>DAI-5</td><td>06</td></tr>
+<tr><td colspan="3">9. CORREGEDORIA DA FAZENDA</td></tr>
+<tr><td>Corregedor</td><td>DAS-2B</td><td>01</td></tr>
+<tr><td>Coordenador I</td><td>DAS-2C</td><td>02</td></tr>
+<tr><td>Secretário Administrativo I</td><td>DAI-5</td><td>01</td></tr>
+</table>

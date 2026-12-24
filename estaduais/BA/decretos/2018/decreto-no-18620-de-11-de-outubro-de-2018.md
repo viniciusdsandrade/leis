@@ -50,7 +50,14 @@ MUNICÍPIO: Tapiramutá - Bahia
 
 LOCALIDADE: Fazenda Mato Verde.
 
-<table> <tbody> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimutes</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.696.712,2967</p> </td> <td> <p>298.972,8692 </p> </td> <td> <p>151°16'4''</p> </td> <td> <p>125,02</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.696.602,6574</p> </td> <td> <p>299.032,9503</p> </td> <td> <p>123°33'39''</p> </td> <td> <p>244,11</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.696.467,7056</p> </td> <td> <p>299.236,3699</p> </td> <td> <p>215°38'42''</p> </td> <td> <p>3,01</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V5</p> </td> <td> <p>8.696.465,2597</p> </td> <td> <p>299.234,6159</p> </td> <td> <p>303°34'4''</p> </td> <td> <p>244,67</p> </td> </tr> <tr> <td> <p>V5</p> </td> <td> <p>V6</p> </td> <td> <p>8.696.600,5798</p> </td> <td> <p>299.030,7726</p> </td> <td> <p>331°14'29''</p> </td> <td> <p>126,1594</p> </td> </tr> <tr> <td> <p>V6</p> </td> <td> <p>V1</p> </td> <td> <p>8.696.711,1782</p> </td> <td> <p>298.970,0750</p> </td> <td> <p>68°11'03''</p> </td> <td> <p>3,0098</p> </td> </tr> </tbody> </table>
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimutes | Dist. (m) |
+| --- | --- | --- | --- | --- | --- |
+| V1 | V2 | 8.696.712,2967 | 298.972,8692 | 151°16'4'' | 125,02 |
+| V2 | V3 | 8.696.602,6574 | 299.032,9503 | 123°33'39'' | 244,11 |
+| V3 | V4 | 8.696.467,7056 | 299.236,3699 | 215°38'42'' | 3,01 |
+| V4 | V5 | 8.696.465,2597 | 299.234,6159 | 303°34'4'' | 244,67 |
+| V5 | V6 | 8.696.600,5798 | 299.030,7726 | 331°14'29'' | 126,1594 |
+| V6 | V1 | 8.696.711,1782 | 298.970,0750 | 68°11'03'' | 3,0098 |
 
 Área: 1096,48m²
 
@@ -64,7 +71,12 @@ MUNICÍPIO: Tapiramutá - Bahia
 
 LOCALIDADE: Fazenda Mato Verde.
 
-<table> <tbody> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimutes</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.697.278,5946</p> </td> <td> <p>298.627,7085</p> </td> <td> <p>149°43'11''</p> </td> <td> <p>281,78</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.697.035,2544</p> </td> <td> <p>298.769,7930</p> </td> <td> <p>231°55'39''</p> </td> <td> <p>3,01</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.697.033,4009</p> </td> <td> <p>298.767,4268</p> </td> <td> <p>329°43'11''</p> </td> <td> <p>281,78</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.697.276,7412</p> </td> <td> <p>298.625,3423</p> </td> <td> <p>51°55'45''</p> </td> <td> <p>3,01</p> </td> </tr> </tbody> </table>
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimutes | Dist. (m) |
+| --- | --- | --- | --- | --- | --- |
+| V1 | V2 | 8.697.278,5946 | 298.627,7085 | 149°43'11'' | 281,78 |
+| V2 | V3 | 8.697.035,2544 | 298.769,7930 | 231°55'39'' | 3,01 |
+| V3 | V4 | 8.697.033,4009 | 298.767,4268 | 329°43'11'' | 281,78 |
+| V4 | V1 | 8.697.276,7412 | 298.625,3423 | 51°55'45'' | 3,01 |
 
 Área: 839,14m²
 

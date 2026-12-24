@@ -40,4 +40,16 @@ Francisco de Souza Andrade Netto
 
 Secretário da Segurança Pública
 
-<table>  <tr>   <td>   <p>/#DEC_2_910_Anexo_I#/ANEXO I   ÁREA DE ATUAÇÃO DA 3ª CIRETRAN E DAS REGIÕES DE TRÂNSITO - RETRAN'S, QUE AS   INTEGRAM</p>   </td>  </tr>  <tr>   <td>   <p>3ª Circunscrição Regional de Trânsito - 3ª CIRETRAN   SEDE: Cidade de Feira de Santana</p>   </td>  </tr>  <tr>   <td>   <p>1ª Região de Trânsito - RETRAN 01/03   SEDE: Cidade de Feira de Santana   MUNICÍPIOS DE: Anguera                                      Antonio Cardoso                                    Santo   Estevão                                    São   Gonçalo dos Campos</p>   </td>  </tr>  <tr>   <td>   <p>2ª Região de Trânsito - RETRAN 02/03   SEDE: Cidade de Tanquinho   MUNICÍPIOS DE: Candeal                                    Santa   Bárbara</p>   </td>  </tr>  <tr>   <td>   <p>3ª Região de Trânsito - RETRAN 03/03   SEDE: Cidade de Amélia Rodrigues   MUNICÍPIO DE: Conceição do Jacuípe</p>   </td>  </tr>  <tr>   <td>   <p>4ª Região de Trânsito - RETRAN 04/03   SEDE: Cidade de Irará   MUNICÍPIOS DE: Ouriçangas                                      Pedrão                                    Água   Fria                                      Santanópolis</p>   </td>  </tr>  <tr>   <td>   <p>5ª Região de Trânsito - RETRAN 05/03   SEDE: Cidade de Coração de Maria</p>   </td>  </tr> </table>
+/#DEC\_2\_910\_Anexo\_I#/ANEXO I ÁREA DE ATUAÇÃO DA 3ª CIRETRAN E DAS REGIÕES DE TRÂNSITO - RETRAN'S, QUE AS INTEGRAM
+
+3ª Circunscrição Regional de Trânsito - 3ª CIRETRAN SEDE: Cidade de Feira de Santana
+
+1ª Região de Trânsito - RETRAN 01/03 SEDE: Cidade de Feira de Santana MUNICÍPIOS DE: Anguera Antonio Cardoso Santo Estevão São Gonçalo dos Campos
+
+2ª Região de Trânsito - RETRAN 02/03 SEDE: Cidade de Tanquinho MUNICÍPIOS DE: Candeal Santa Bárbara
+
+3ª Região de Trânsito - RETRAN 03/03 SEDE: Cidade de Amélia Rodrigues MUNICÍPIO DE: Conceição do Jacuípe
+
+4ª Região de Trânsito - RETRAN 04/03 SEDE: Cidade de Irará MUNICÍPIOS DE: Ouriçangas Pedrão Água Fria Santanópolis
+
+5ª Região de Trânsito - RETRAN 05/03 SEDE: Cidade de Coração de Maria

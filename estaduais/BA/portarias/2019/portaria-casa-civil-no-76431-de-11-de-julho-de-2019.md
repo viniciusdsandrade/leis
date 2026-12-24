@@ -17,7 +17,9 @@ PORTARIA Nº 00076431 DE 11 DE JULHO DE 2019
 
 **O(A) Secretário de Estado do(a) CASA CIVIL - CASA CIVIL**, no uso das suas atribuições, resolve exonerar, a pedido, com base no(a) art. 44, I, e art. 47, da Lei nº 6.677, de 26 de setembro de 1994:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Matrícula</p> 			</td> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>Cargo</p> 			</td> 			<td> 			<p>Símbolo</p> 			</td> 			<td> 			<p>Unidade Organizacional</p> 			</td> 			<td> 			<p>Data Início</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> 92011163</p> 			</td> 			<td> 			<p> MARGARETT DE JESUS SANTOS</p> 			</td> 			<td> 			<p>Assistente IV</p> 			</td> 			<td> 			<p>DAI-5</p> 			</td> 			<td> 			<p> SERV DE ADM DE PALACIOS</p> 			</td> 			<td> 			<p> 11.07.2019</p> 			</td> 		</tr> 	</tbody> </table>
+| Matrícula | Nome | Cargo | Símbolo | Unidade Organizacional | Data Início |
+| --- | --- | --- | --- | --- | --- |
+| 92011163 | MARGARETT DE JESUS SANTOS | Assistente IV | DAI-5 | SERV DE ADM DE PALACIOS | 11.07.2019 |
 
 BRUNO DAUSTER MAGALHAES E SILVA
 

@@ -42,4 +42,14 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> 			IMÓVEL: Poço 2<br> 			MUNICÍPIO: Sátiro Dias - Bahia<br> 			LOCALIDADE: Povoado de Mimoso</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8.711.739,719</p> 			</td> 			<td> 			<p>555.257,589</p> 			</td> 			<td> 			<p>97°49'04"</p> 			</td> 			<td> 			<p>25,775</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8.711.736,213</p> 			</td> 			<td> 			<p>555.283,124</p> 			</td> 			<td> 			<p>167°11'16"</p> 			</td> 			<td> 			<p>6,778</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8.711.729,604</p> 			</td> 			<td> 			<p>555.284,627</p> 			</td> 			<td> 			<p>234°19'33"</p> 			</td> 			<td> 			<p>20,797</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>8.711.717,476</p> 			</td> 			<td> 			<p>555.267,733</p> 			</td> 			<td> 			<p>330°05'13"</p> 			</td> 			<td> 			<p>15,338</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>8.711.730,771</p> 			</td> 			<td> 			<p>555.260,084</p> 			</td> 			<td> 			<p>298°14'48"</p> 			</td> 			<td> 			<p> 6,400</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8.711.733,800</p> 			</td> 			<td> 			<p>555.254,446</p> 			</td> 			<td> 			<p>27°58'06"</p> 			</td> 			<td> 			<p> 6,702</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área Total: 370,23m²<br> 			Perímetro: 81,79m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Poço 2<br>MUNICÍPIO: Sátiro Dias - Bahia<br>LOCALIDADE: Povoado de Mimoso</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.711.739,719</td><td>555.257,589</td><td>97°49'04"</td><td>25,775</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.711.736,213</td><td>555.283,124</td><td>167°11'16"</td><td>6,778</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.711.729,604</td><td>555.284,627</td><td>234°19'33"</td><td>20,797</td></tr>
+<tr><td>V4</td><td>V5</td><td>8.711.717,476</td><td>555.267,733</td><td>330°05'13"</td><td>15,338</td></tr>
+<tr><td>V5</td><td>V6</td><td>8.711.730,771</td><td>555.260,084</td><td>298°14'48"</td><td>6,400</td></tr>
+<tr><td>V6</td><td>V1</td><td>8.711.733,800</td><td>555.254,446</td><td>27°58'06"</td><td>6,702</td></tr>
+<tr><td colspan="6">Área Total: 370,23m²<br>Perímetro: 81,79m</td></tr>
+</table>

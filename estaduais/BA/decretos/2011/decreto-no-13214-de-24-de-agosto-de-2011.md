@@ -52,4 +52,12 @@ Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM
 
 Poço-01/Campo do Brito
 
-<table> <tbody> <tr> <td> <p>Estação (CÓDIGO)</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância (m)</p> </td> <td> <p>Fator Escala</p> </td> <td> <p>Latitude</p> </td> <td> <p>Longitude</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>2</p> </td> <td> <p>8.831.543,350</p> </td> <td> <p>542.617,290</p> </td> <td> <p>132º54'28</p> </td> <td> <p>49,97</p> </td> <td> <p>0,99962245</p> </td> <td> <p>10º34'11,71519 S</p> </td> <td> <p>38º36'37,60717 W</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>3</p> </td> <td> <p>8.831.506,690</p> </td> <td> <p>542.583,370</p> </td> <td> <p>222º46'37</p> </td> <td> <p>49,95</p> </td> <td> <p>0,99962245</p> </td> <td> <p>10º34'12,91016 S</p> </td> <td> <p>38º36'38,72184 W</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>4</p> </td> <td> <p>8.831.540,660</p> </td> <td> <p>542.546,700</p> </td> <td> <p>312º48'40</p> </td> <td> <p>49,99</p> </td> <td> <p>0,99962242</p> </td> <td> <p>10º34'11,80564 S</p> </td> <td> <p>38º36'39,92990 W</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>1</p> </td> <td> <p>8.831.577,370</p> </td> <td> <p>542.580,690</p> </td> <td> <p>42º47'48</p> </td> <td> <p>50,03</p> </td> <td> <p>0,99962242</p> </td> <td> <p>10º34'10,60904 S</p> </td> <td> <p>38º36'38,81293 W</p> </td> </tr> <tr> <td> <p>Perímetro:</p> </td> <td> <p>199,93</p> </td> <td colspan="7"> </td> </tr> <tr> <td> <p>Área Total:</p> </td> <td> <p>2.498,26 m2</p> </td> <td> <p>0,249826 Ha</p> </td> <td colspan="6"> </td> </tr> </tbody> </table>
+<table>
+<tr><td>Estação (CÓDIGO)</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td><td>Fator Escala</td><td>Latitude</td><td>Longitude</td></tr>
+<tr><td>1</td><td>2</td><td>8.831.543,350</td><td>542.617,290</td><td>132º54'28</td><td>49,97</td><td>0,99962245</td><td>10º34'11,71519 S</td><td>38º36'37,60717 W</td></tr>
+<tr><td>2</td><td>3</td><td>8.831.506,690</td><td>542.583,370</td><td>222º46'37</td><td>49,95</td><td>0,99962245</td><td>10º34'12,91016 S</td><td>38º36'38,72184 W</td></tr>
+<tr><td>3</td><td>4</td><td>8.831.540,660</td><td>542.546,700</td><td>312º48'40</td><td>49,99</td><td>0,99962242</td><td>10º34'11,80564 S</td><td>38º36'39,92990 W</td></tr>
+<tr><td>4</td><td>1</td><td>8.831.577,370</td><td>542.580,690</td><td>42º47'48</td><td>50,03</td><td>0,99962242</td><td>10º34'10,60904 S</td><td>38º36'38,81293 W</td></tr>
+<tr><td>Perímetro:</td><td>199,93</td><td colspan="7"></td></tr>
+<tr><td>Área Total:</td><td>2.498,26 m2</td><td>0,249826 Ha</td><td colspan="6"></td></tr>
+</table>

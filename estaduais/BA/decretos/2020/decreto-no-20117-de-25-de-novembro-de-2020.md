@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Abrigo para Booster<br> 			MUNICÍPIO: São Miguel das Matas - Bahia<br> 			LOCALIDADE: Sítio Ivonete, Zona Rural de São Miguel das Matas, s/n </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>453.673,1931</p> 			</td> 			<td> 			<p>8.560.993,9746</p> 			</td> 			<td> 			<p>0°00'04"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>453.673,1932</p> 			</td> 			<td> 			<p>8.560.998,9747</p> 			</td> 			<td> 			<p>270°00'04"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>453.668,1933</p> 			</td> 			<td> 			<p>8.560.998,9748</p> 			</td> 			<td> 			<p>179°59'56"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>453.668,1934</p> 			</td> 			<td> 			<p>8.560.993,9749</p> 			</td> 			<td> 			<p>90°00'12"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 25,00m²<br> 			Perímetro: 20,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Abrigo para Booster<br>MUNICÍPIO: São Miguel das Matas - Bahia<br>LOCALIDADE: Sítio Ivonete, Zona Rural de São Miguel das Matas, s/n</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>453.673,1931</td><td>8.560.993,9746</td><td>0°00'04"</td><td>5,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>453.673,1932</td><td>8.560.998,9747</td><td>270°00'04"</td><td>5,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>453.668,1933</td><td>8.560.998,9748</td><td>179°59'56"</td><td>5,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>453.668,1934</td><td>8.560.993,9749</td><td>90°00'12"</td><td>5,00</td></tr>
+<tr><td colspan="6">Área: 25,00m²<br>Perímetro: 20,00m</td></tr>
+</table>

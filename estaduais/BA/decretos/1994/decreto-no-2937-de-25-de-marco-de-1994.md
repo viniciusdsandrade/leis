@@ -22,15 +22,27 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Secretaria do Planejamento, Ciência e Tecnologia, o crédito suplementar no valor de CR$1.810.000.000,00 (hum bilhão, oitocentos e dez milhões de cruzeiros reais), a ser consignado ao projeto a seguir mencionado:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/    ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE    DESPESA</p>   </td>   <td>   <p>VALOR                    (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>17.02</p>   </td>   <td>   <p>07401835.545</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>1.810.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (CR$) |
+| --- | --- | --- | --- |
+| 17.02 | 07401835.545 | 3.4.00.00 | 1.810.000.000,00 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR                    (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>17.02</p>   </td>   <td>   <p>07401835.545</p>   </td>   <td>   <p>3.4.14.44</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.810.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (CR$) |
+| --- | --- | --- | --- | --- |
+| 17.02 | 07401835.545 | 3.4.14.44 | 00 | 1.810.000.000,00 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo aos projetos a seguir mencionados:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR                    (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>17.02</p>   </td>   <td>   <p>07401835.555</p>   </td>   <td>   <p>3.4.14.44</p>   </td>   <td>   <p>01</p>   </td>   <td>   <p>1.250.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>22.01</p>   </td>   <td>   <p>03090311.950</p>   </td>   <td>   <p>4.5.90.99</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>45.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>03401831.953</p>   </td>   <td>   <p>4.5.90.99</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>27.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>07401831.954</p>   </td>   <td>   <p>4.5.90.99</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>183.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>07401831.956</p>   </td>   <td>   <p>4.5.90.99</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>163.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>07401831.957</p>   </td>   <td>   <p>4.5.90.99</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>142.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p></p>   </td>   <td>   <p>1.810.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (CR$) |
+| --- | --- | --- | --- | --- |
+| 17.02 | 07401835.555 | 3.4.14.44 | 01 | 1.250.000.000,00 |
+| 22.01 | 03090311.950 | 4.5.90.99 | 00 | 45.000.000,00 |
+|  | 03401831.953 | 4.5.90.99 | 00 | 27.000.000,00 |
+|  | 07401831.954 | 4.5.90.99 | 00 | 183.000.000,00 |
+|  | 07401831.956 | 4.5.90.99 | 00 | 163.000.000,00 |
+|  | 07401831.957 | 4.5.90.99 | 00 | 142.000.000,00 |
+|  |  | TOTAL |  | 1.810.000.000,00 |
 
 **Art. 3º** - Este Decreto entra em vigor na data da sua publicação.
 

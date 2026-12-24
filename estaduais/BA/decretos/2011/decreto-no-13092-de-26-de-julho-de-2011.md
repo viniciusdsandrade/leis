@@ -50,4 +50,9 @@ MUNICÍPIO-BOTUPORÃ / LOCALIDADE - LAGOA DA COVA
 
 Poço
 
-<table> <tbody> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>773515,5</p> </td> <td> <p>8531927,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>773508,5</p> </td> <td> <p>8531927,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>773508,5</p> </td> <td> <p>8531920,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>773515,5</p> </td> <td> <p>8531920,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 773515,5 | 8531927,5 | 7,00m | 90º |
+| M 02 | 773508,5 | 8531927,5 | 7,00m | 180º |
+| M 03 | 773508,5 | 8531920,5 | 7,00m | 270º |
+| M 04 | 773515,5 | 8531920,5 | 7,00m | 360º |

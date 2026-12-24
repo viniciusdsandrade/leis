@@ -28,7 +28,20 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos que prorrogaram os prazos de "Situação de Emergência" nos municípios respectivamente indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Aracatu</p>   </td>   <td>   <p>323, de 11 de janeiro de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Barrocas</p>   </td>   <td>   <p>001, de 02 de janeiro de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Boninal</p>   </td>   <td>   <p>888, 23 de dezembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Caém</p>   </td>   <td>   <p>082, de 17 de janeiro de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Guajeru</p>   </td>   <td>   <p>001, de 10 de janeiro de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Manoel Vitorino</p>   </td>   <td>   <p>37, de 03 de janeiro de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Planaltino</p>   </td>   <td>   <p>s/n, de 02 de março de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Poções</p>   </td>   <td>   <p>841, de 16 de janeiro de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Rio do Pires</p>   </td>   <td>   <p>003-A, de 01 de fevereiro de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Santa Brígida</p>   </td>   <td>   <p>029, de 12 de março de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Serra Preta</p>   </td>   <td>   <p>005, de 15 de janeiro de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Tremedal</p>   </td>   <td>   <p>01, de 31 de janeiro de 2003</p>   </td>  </tr>   </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Aracatu | 323, de 11 de janeiro de 2003 |
+| Barrocas | 001, de 02 de janeiro de 2003 |
+| Boninal | 888, 23 de dezembro de 2002 |
+| Caém | 082, de 17 de janeiro de 2003 |
+| Guajeru | 001, de 10 de janeiro de 2003 |
+| Manoel Vitorino | 37, de 03 de janeiro de 2003 |
+| Planaltino | s/n, de 02 de março de 2003 |
+| Poções | 841, de 16 de janeiro de 2003 |
+| Rio do Pires | 003-A, de 01 de fevereiro de 2003 |
+| Santa Brígida | 029, de 12 de março de 2003 |
+| Serra Preta | 005, de 15 de janeiro de 2003 |
+| Tremedal | 01, de 31 de janeiro de 2003 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

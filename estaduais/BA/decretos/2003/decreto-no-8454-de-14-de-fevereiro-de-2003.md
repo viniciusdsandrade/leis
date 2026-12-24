@@ -22,7 +22,10 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de Situação de Emergência a seguir indicados:
 
-<table> <tbody> <tr> <td> <p>MUNICÍPIO</p> </td> <td> <p>DECRETO</p> </td> </tr> <tr> <td> <p>Boa Nova</p> </td> <td> <p>028, de 01 de novembro de 2002</p> </td> </tr> <tr> <td> <p>Tapiramutá</p> </td> <td> <p>036, de 18 de novembro de 2002</p> </td> </tr> </tbody> </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Boa Nova | 028, de 01 de novembro de 2002 |
+| Tapiramutá | 036, de 18 de novembro de 2002 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

@@ -54,7 +54,14 @@ DATUM: WGS-84
 
 MERIDIANO CENTRAL: 39º00"
 
-<table> <tbody> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8598117,67</p> </td> <td> <p>566875,87</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8598117,67</p> </td> <td> <p>566882,87</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8598110,67</p> </td> <td> <p>566882,87</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8598110,67</p> </td> <td> <p>566875,87</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Área total = 49,00m² - 0,00490ha<br> Perímetro = 28,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8598117,67</td><td>566875,87</td><td>90°00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8598117,67</td><td>566882,87</td><td>180°00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8598110,67</td><td>566882,87</td><td>270°00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8598110,67</td><td>566875,87</td><td>360°00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Área total = 49,00m² - 0,00490ha<br>Perímetro = 28,00m</td></tr>
+</table>
 
 ## ANEXO II — Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM
 
@@ -68,4 +75,11 @@ DATUM: WGS-84
 
 MERIDIANO CENTRAL: 39º00"
 
-<table> <tbody> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8598315,25</p> </td> <td> <p>566450,75</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>14,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8598315,25</p> </td> <td> <p>566464,75</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8598308,25</p> </td> <td> <p>566464,75</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>14,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8598308,25</p> </td> <td> <p>566450,75</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Área total = 98,00m² - 0,00980ha<br> Perímetro = 42,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8598315,25</td><td>566450,75</td><td>90°00'00"</td><td>14,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8598315,25</td><td>566464,75</td><td>180°00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8598308,25</td><td>566464,75</td><td>270°00'00"</td><td>14,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8598308,25</td><td>566450,75</td><td>360°00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Área total = 98,00m² - 0,00980ha<br>Perímetro = 42,00m</td></tr>
+</table>

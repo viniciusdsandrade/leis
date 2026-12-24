@@ -226,7 +226,8 @@ XXXI - o caput e o § 1º do art. 824-O:
 
 XXXII - o item 10 do Anexo 86, produzindo efeitos retroativos a 1º de janeiro de 2004:
 
-<table> <tbody> <tr> <td> <p>10"10"""10</p> </td> <td> <p>VACINAS, VACINAS,SOROS E MEDICAMENTOS DE USO NÃO VETERINÁRIO, ABSORVENTES HIGIÊNICOS, FRALDAS, MAMADEIRAS, BICOS, GAZE, ALGODÃO, ATADURA, ESPARADRAPO, PRESERVATIVOS, SERINGAS, ESCOVAS, PASTAS DENTIFRÍCIAS, PROVITAMINAS, VITAMINAS, CONTRACEPTIVOS, AGULHAS PARA SERINGAS E DEMAIS PRODUTOS ESPECIFICADOS NO ITEM 13 NO INCISO II DO ART. 353</p> <p>Ver Ver nota 4.    </p> </td> <td> <p>Convênio Convênio ICMS</p> <p>ICMS 76/94</p> </td> <td> <p>TODOS, EXCETO:</p> <p>SP (ATO COTEPE Nº 15/97),</p> <p>CE (Despacho COTEPE nº 14/99);</p> <p>GO (Despacho COTEPE nº 10/00);</p> <p>DF (Despacho COTEPE nº 29/00);</p> <p>AM (ATO COTEPE nº 100/99);</p> <p>PR (Despacho COTEPE nº 19/03;</p> <p>RO (Despacho COTEPE nº 20/03)</p> </td> <td> <p>Ver a cláusula segunda do Convênio ICMS 76/94 e inciso I do § 2º do art. 61 do RICMS</p> </td> </tr> </tbody> </table>
+| 10"10"""10 | VACINAS, VACINAS,SOROS E MEDICAMENTOS DE USO NÃO VETERINÁRIO, ABSORVENTES HIGIÊNICOS, FRALDAS, MAMADEIRAS, BICOS, GAZE, ALGODÃO, ATADURA, ESPARADRAPO, PRESERVATIVOS, SERINGAS, ESCOVAS, PASTAS DENTIFRÍCIAS, PROVITAMINAS, VITAMINAS, CONTRACEPTIVOS, AGULHAS PARA SERINGAS E DEMAIS PRODUTOS ESPECIFICADOS NO ITEM 13 NO INCISO II DO ART. 353<br>Ver Ver nota 4. | Convênio Convênio ICMS<br>ICMS 76/94 | TODOS, EXCETO:<br>SP (ATO COTEPE Nº 15/97),<br>CE (Despacho COTEPE nº 14/99);<br>GO (Despacho COTEPE nº 10/00);<br>DF (Despacho COTEPE nº 29/00);<br>AM (ATO COTEPE nº 100/99);<br>PR (Despacho COTEPE nº 19/03;<br>RO (Despacho COTEPE nº 20/03) | Ver a cláusula segunda do Convênio ICMS 76/94 e inciso I do § 2º do art. 61 do RICMS |
+| --- | --- | --- | --- | --- |
 
 **Art. 2º** - Ficam acrescentados ao Regulamento do ICMS, aprovado pelo Decreto nº 6.284, de 14 de março de 1997 , os seguintes dispositivos:
 
@@ -378,7 +379,8 @@ XXV - o art. 824-V:
 
 XXVI - o item 35 ao Anexo 88:
 
-<table> <tbody> <tr> <td> <p>35</p> </td> <td> <p>Álcool</p> </td> <td> <p>Os percentuais previstos no Anexo I do Convênio ICMS 03/99</p> </td> </tr> </tbody> </table>
+| 35 | Álcool | Os percentuais previstos no Anexo I do Convênio ICMS 03/99 |
+| --- | --- | --- |
 
 **Art. 3º** - No inciso I do art. 2º do Decreto nº 8.868, de 05 de janeiro de 2004, que introduziu a Alteração nº 50 ao Regulamento do ICMS, aprovado pelo Decreto nº 6.284, de 14 de março de 1997, onde se lê XX, leia-se: XXII e onde consta a expressão calculando-se a redução em 32% (trinta e dois por cento), leia-se: calculando-se a redução em 37% (trinta e sete por cento).
 

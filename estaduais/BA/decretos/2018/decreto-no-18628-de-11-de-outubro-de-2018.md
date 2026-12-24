@@ -42,10 +42,42 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO I</strong> Cálculo Analítico de Área. Azimute.Coordenadas Geográficas e UTM IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO E FUSTE DUPLO MUNICÍPIO: CARAVELAS LOCALIDADE: VOLTA MIÚDA DATUM: WGS-84 MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8036966,67</p> </td> <td> <p>430971,11</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>14,00</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8036966,67</p> </td> <td> <p>430985,11</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8036959,67</p> </td> <td> <p>430985,11</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>14,00</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8036959,67</p> </td> <td> <p>430971,11</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área total = 98,00m² - 0,00980ha Perímetro = 42,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO I</strong> Cálculo Analítico de Área. Azimute.Coordenadas Geográficas e UTM IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO E FUSTE DUPLO MUNICÍPIO: CARAVELAS LOCALIDADE: VOLTA MIÚDA DATUM: WGS-84 MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8036966,67</td><td>430971,11</td><td>90°00'00"</td><td>14,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8036966,67</td><td>430985,11</td><td>180°00'00"</td><td>7,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8036959,67</td><td>430985,11</td><td>270°00'00"</td><td>14,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8036959,67</td><td>430971,11</td><td>360°00'00"</td><td>7,00</td></tr>
+<tr><td colspan="6">Área total = 98,00m² - 0,00980ha Perímetro = 42,00m</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO II</strong> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA MUNICÍPIO: CARAVELAS LOCALIDADE: VOLTA MIÚDA DATUM: WGS-84 MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8037941,77</p> </td> <td> <p>449704,43</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8037941,77</p> </td> <td> <p>449711,43</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8037934,77</p> </td> <td> <p>449711,43</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8037934,77</p> </td> <td> <p>449704,43</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área total = 49,00m² - 0,00490ha Perímetro = 28,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO II</strong> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA MUNICÍPIO: CARAVELAS LOCALIDADE: VOLTA MIÚDA DATUM: WGS-84 MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8037941,77</td><td>449704,43</td><td>90°00'00"</td><td>7,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8037941,77</td><td>449711,43</td><td>180°00'00"</td><td>7,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8037934,77</td><td>449711,43</td><td>270°00'00"</td><td>7,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8037934,77</td><td>449704,43</td><td>360°00'00"</td><td>7,00</td></tr>
+<tr><td colspan="6">Área total = 49,00m² - 0,00490ha Perímetro = 28,00m</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO III</strong> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA MUNICÍPIO: CARAVELAS LOCALIDADE: KM60 DATUM: WGS-84 MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8039226,39</p> </td> <td> <p>437711,57</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8039226,39</p> </td> <td> <p>437718,57</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8039219,39</p> </td> <td> <p>437718,57</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8039219,39</p> </td> <td> <p>437711,57</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área total = 49,00m² - 0,00490ha Perímetro = 28,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO III</strong> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA MUNICÍPIO: CARAVELAS LOCALIDADE: KM60 DATUM: WGS-84 MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8039226,39</td><td>437711,57</td><td>90°00'00"</td><td>7,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8039226,39</td><td>437718,57</td><td>180°00'00"</td><td>7,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8039219,39</td><td>437718,57</td><td>270°00'00"</td><td>7,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8039219,39</td><td>437711,57</td><td>360°00'00"</td><td>7,00</td></tr>
+<tr><td colspan="6">Área total = 49,00m² - 0,00490ha Perímetro = 28,00m</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO IV</strong> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO MUNICÍPIO: CARAVELAS LOCALIDADE: KM60 DATUM: WGS-84 MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8038895,01</p> </td> <td> <p>434979,31</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8038895,01</p> </td> <td> <p>434986,31</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8038888,01</p> </td> <td> <p>434986,31</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8038888,01</p> </td> <td> <p>434979,31</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área total = 49,00m² - 0,00490ha Perímetro = 28,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO IV</strong> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO MUNICÍPIO: CARAVELAS LOCALIDADE: KM60 DATUM: WGS-84 MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8038895,01</td><td>434979,31</td><td>90°00'00"</td><td>7,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8038895,01</td><td>434986,31</td><td>180°00'00"</td><td>7,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8038888,01</td><td>434986,31</td><td>270°00'00"</td><td>7,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8038888,01</td><td>434979,31</td><td>360°00'00"</td><td>7,00</td></tr>
+<tr><td colspan="6">Área total = 49,00m² - 0,00490ha Perímetro = 28,00m</td></tr>
+</table>

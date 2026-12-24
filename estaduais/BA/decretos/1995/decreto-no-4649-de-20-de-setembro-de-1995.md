@@ -22,7 +22,15 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados, na conformidade dos quadros em anexo que integram o presente Decreto, o 3º Plano Trimestral de Aplicação das Secretarias abaixo indicadas:
 
-<table>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>(R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA/ÓRGÃO</p>   </td>   <td colspan="3">   <p>RECURSOS ACUMULADOS DO 3º PTA</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p>10.00</p>   </td>   <td>   <p>AGRICULTURA, IRRIGAÇÃO E REFORMA AGRÁRIA</p>   </td>   <td>   <p>                 5.205.620</p>   </td>   <td>   <p>                       143.000</p>   </td>   <td>   <p>               5.348.620</p>   </td>  </tr>  <tr>   <td>   <p>17.00</p>   </td>   <td>   <p>PLANEJAMENTO, CIÊNCIA E TECNOLOGIA</p>   </td>   <td>   <p>                9.009.200</p>   </td>   <td>   <p>                   7.631.155</p>   </td>   <td>   <p>               16.640.355</p>   </td>  </tr>  <tr>   <td>   <p>21.00</p>   </td>   <td>   <p>TRABALHO E AÇÃO SOCIAL</p>   </td>   <td>   <p>6.674.070</p>   </td>   <td>   <p>234.504</p>   </td>   <td>   <p>6.908.574</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>140.115.638</p>   </td>   <td>   <p>84.104.310</p>   </td>   <td>   <p>224.219.948</p>   </td>  </tr> </table>
+<table>
+<tr><td></td><td></td><td></td><td></td><td>(R$1,00)</td></tr>
+<tr><td>CÓDIGO</td><td>SECRETARIA/ÓRGÃO</td><td colspan="3">RECURSOS ACUMULADOS DO 3º PTA</td></tr>
+<tr><td></td><td></td><td>ORDINÁRIOS</td><td>VINCULADOS</td><td>TOTAL</td></tr>
+<tr><td>10.00</td><td>AGRICULTURA, IRRIGAÇÃO E REFORMA AGRÁRIA</td><td>5.205.620</td><td>143.000</td><td>5.348.620</td></tr>
+<tr><td>17.00</td><td>PLANEJAMENTO, CIÊNCIA E TECNOLOGIA</td><td>9.009.200</td><td>7.631.155</td><td>16.640.355</td></tr>
+<tr><td>21.00</td><td>TRABALHO E AÇÃO SOCIAL</td><td>6.674.070</td><td>234.504</td><td>6.908.574</td></tr>
+<tr><td></td><td>ACUMULADO DO ESTADO</td><td>140.115.638</td><td>84.104.310</td><td>224.219.948</td></tr>
+</table>
 
 **Art. 2º** - Os demais projetos e atividades constantes do Plano Trimestral de Aplicação, continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 

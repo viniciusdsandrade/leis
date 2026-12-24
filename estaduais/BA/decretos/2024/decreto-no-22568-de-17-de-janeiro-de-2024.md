@@ -47,4 +47,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 5.091,21m²<br> 			LOCALIDADE: Rua Bernadete Queiroz Nere, s/n<br> 			MUNICÍPIO:  Valença - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte (m)</p> 			</td> 			<td> 			<p>Coord.Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8521281,38</p> 			</td> 			<td> 			<p>492680,94</p> 			</td> 			<td> 			<p>178[º]08'27''</p> 			</td> 			<td> 			<p>59,80</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8521221,61</p> 			</td> 			<td> 			<p>492682,88</p> 			</td> 			<td> 			<p>267[º]45'13''</p> 			</td> 			<td> 			<p>88,78</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8521218,13</p> 			</td> 			<td> 			<p>492594,17</p> 			</td> 			<td> 			<p>357[º]59'34''</p> 			</td> 			<td> 			<p>54,81</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8521272,91</p> 			</td> 			<td> 			<p>492592,25</p> 			</td> 			<td> 			<p>84[º]32'41''</p> 			</td> 			<td> 			<p>89,09</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 292,47m<br> 			Área Total: 5.091,21 m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 5.091,21m²<br>LOCALIDADE: Rua Bernadete Queiroz Nere, s/n<br>MUNICÍPIO: Valença - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte (m)</td><td>Coord.Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8521281,38</td><td>492680,94</td><td>178[º]08'27''</td><td>59,80</td></tr>
+<tr><td>P-02</td><td>8521221,61</td><td>492682,88</td><td>267[º]45'13''</td><td>88,78</td></tr>
+<tr><td>P-03</td><td>8521218,13</td><td>492594,17</td><td>357[º]59'34''</td><td>54,81</td></tr>
+<tr><td>P-04</td><td>8521272,91</td><td>492592,25</td><td>84[º]32'41''</td><td>89,09</td></tr>
+<tr><td colspan="5">Perímetro: 292,47m<br>Área Total: 5.091,21 m²</td></tr>
+</table>

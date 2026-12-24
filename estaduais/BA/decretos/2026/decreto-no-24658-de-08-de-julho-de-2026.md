@@ -43,6 +43,27 @@ Joaquim Belarmino Cardoso Neto
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO I<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			Objeto: Obras de Contenção e Estabilização de Encostas<br> 			Município: Salvador - Bahia<br> 			Localidade: Avenida General San Martin, Bairro de Fazenda Grande do Retiro<br> 			Área: 1.796,95m²<br> 			Perímetro: 160,69m</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>DUP PDE 100 Complementar - Área 1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>VERTICE</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.569.475,22</p> 			</td> 			<td> 			<p>555.654,10</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.569.472,07</p> 			</td> 			<td> 			<p>555.670,11</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.569.456,38</p> 			</td> 			<td> 			<p>555.688,70</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.569.442,34</p> 			</td> 			<td> 			<p>555.691,09</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>8.569.422,20</p> 			</td> 			<td> 			<p>555.662,79</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>8.569.451,52</p> 			</td> 			<td> 			<p>555.635,23</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>8.569.470,07</p> 			</td> 			<td> 			<p>555.646,67</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS 2000, fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO I<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>Objeto: Obras de Contenção e Estabilização de Encostas<br>Município: Salvador - Bahia<br>Localidade: Avenida General San Martin, Bairro de Fazenda Grande do Retiro<br>Área: 1.796,95m²<br>Perímetro: 160,69m</td></tr>
+<tr><td colspan="3">DUP PDE 100 Complementar - Área 1</td></tr>
+<tr><td>VERTICE</td><td>N (m)</td><td>E (m)</td></tr>
+<tr><td>1</td><td>8.569.475,22</td><td>555.654,10</td></tr>
+<tr><td>2</td><td>8.569.472,07</td><td>555.670,11</td></tr>
+<tr><td>3</td><td>8.569.456,38</td><td>555.688,70</td></tr>
+<tr><td>4</td><td>8.569.442,34</td><td>555.691,09</td></tr>
+<tr><td>5</td><td>8.569.422,20</td><td>555.662,79</td></tr>
+<tr><td>6</td><td>8.569.451,52</td><td>555.635,23</td></tr>
+<tr><td>7</td><td>8.569.470,07</td><td>555.646,67</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS 2000, fuso 24</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO II<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			Objeto: Obras de Contenção e Estabilização de Encostas<br> 			Município: Salvador - Bahia<br> 			Localidade: Avenida General San Martin, Bairro de Fazenda Grande do Retiro<br> 			Área: 1.775,79m²<br> 			Perímetro: 169,02m</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>DUP PDE 100 Complementar - Área 2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>VERTICE</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.569.295,15</p> 			</td> 			<td> 			<p>555.791,21</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.569.281,79</p> 			</td> 			<td> 			<p>555.833,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.569.240,56</p> 			</td> 			<td> 			<p>555.819,79</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.569.253,79</p> 			</td> 			<td> 			<p>555.783,59</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS 2000, fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO II<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>Objeto: Obras de Contenção e Estabilização de Encostas<br>Município: Salvador - Bahia<br>Localidade: Avenida General San Martin, Bairro de Fazenda Grande do Retiro<br>Área: 1.775,79m²<br>Perímetro: 169,02m</td></tr>
+<tr><td colspan="3">DUP PDE 100 Complementar - Área 2</td></tr>
+<tr><td>VERTICE</td><td>N (m)</td><td>E (m)</td></tr>
+<tr><td>1</td><td>8.569.295,15</td><td>555.791,21</td></tr>
+<tr><td>2</td><td>8.569.281,79</td><td>555.833,99</td></tr>
+<tr><td>3</td><td>8.569.240,56</td><td>555.819,79</td></tr>
+<tr><td>4</td><td>8.569.253,79</td><td>555.783,59</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS 2000, fuso 24</td></tr>
+</table>

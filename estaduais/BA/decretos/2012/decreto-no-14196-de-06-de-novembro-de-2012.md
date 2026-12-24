@@ -44,28 +44,102 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="6">   <p>Cálculo Analítico de Área,   Azimute, Lados, Coordenadas Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL:            RESERVATÓRIO   ELEVADO DE DISTRIBUIÇÃO-10m³</p>   <p>MUNICÍPIO:       ANDARAÍ</p>   <p>LOCALIDADE:             TABOCAS II</p>   <p>DATUM:              SAD-69</p>   <p>MERID. CENTRAL:                                         39º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>MARCO</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8593413,99</p>   </td>   <td>   <p>269132,50</p>   </td>   <td>   <p>178º37'18"</p>   </td>   <td>   <p>12,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8593413,82</p>   </td>   <td>   <p>269114,12</p>   </td>   <td>   <p>269º27'07"</p>   </td>   <td>   <p>18,38</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8593425,82</p>   </td>   <td>   <p>269113,83</p>   </td>   <td>   <p>358º37'05"</p>   </td>   <td>   <p>12,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M05</p>   </td>   <td>   <p>8593425,95</p>   </td>   <td>   <p>269121,83</p>   </td>   <td>   <p>89º02'30"</p>   </td>   <td>   <p>8,00</p>   </td>  </tr>  <tr>   <td>   <p>M05</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8593425,99</p>   </td>   <td>   <p>269132,21</p>   </td>   <td>   <p>89º47'21"</p>   </td>   <td>   <p>10,38</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro:            60,77</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área Total:           221,12m²</p>   </td>   <td colspan="3">   <p>0,022112Ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO-10m³<br>MUNICÍPIO: ANDARAÍ<br>LOCALIDADE: TABOCAS II<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>MARCO</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8593413,99</td><td>269132,50</td><td>178º37'18"</td><td>12,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8593413,82</td><td>269114,12</td><td>269º27'07"</td><td>18,38</td></tr>
+<tr><td>M03</td><td>M04</td><td>8593425,82</td><td>269113,83</td><td>358º37'05"</td><td>12,00</td></tr>
+<tr><td>M04</td><td>M05</td><td>8593425,95</td><td>269121,83</td><td>89º02'30"</td><td>8,00</td></tr>
+<tr><td>M05</td><td>M01</td><td>8593425,99</td><td>269132,21</td><td>89º47'21"</td><td>10,38</td></tr>
+<tr><td colspan="6">Perímetro: 60,77</td></tr>
+<tr><td colspan="3">Área Total: 221,12m²</td><td colspan="3">0,022112Ha</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="6">   <p>Cálculo Analítico de Área,   Azimute, Lados, Coordenadas Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL:            RESERVATÓRIO   ELEVADO DE DISTRIBUIÇÃO-30m³</p>   <p>MUNICÍPIO:       ANDARAÍ</p>   <p>LOCALIDADE:             MURIÇOCA</p>   <p>DATUM:              SAD-69</p>   <p>MERID. CENTRAL:                                         39º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>MARCO</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8588712,75</p>   </td>   <td>   <p>269585,13</p>   </td>   <td>   <p>172º36'57"</p>   </td>   <td>   <p>17,91</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8588710,17</p>   </td>   <td>   <p>269565,29</p>   </td>   <td>   <p>262º35'56"</p>   </td>   <td>   <p>20,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8588727,92</p>   </td>   <td>   <p>269562,99</p>   </td>   <td>   <p>352º35'44"</p>   </td>   <td>   <p>17,90</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8588730,51</p>   </td>   <td>   <p>269582,83</p>   </td>   <td>   <p>82º34'02"</p>   </td>   <td>   <p>20,01</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro:            75,82</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área Total:           358,17m²</p>   </td>   <td colspan="3">   <p>0,035817Ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO-30m³<br>MUNICÍPIO: ANDARAÍ<br>LOCALIDADE: MURIÇOCA<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>MARCO</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8588712,75</td><td>269585,13</td><td>172º36'57"</td><td>17,91</td></tr>
+<tr><td>M02</td><td>M03</td><td>8588710,17</td><td>269565,29</td><td>262º35'56"</td><td>20,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8588727,92</td><td>269562,99</td><td>352º35'44"</td><td>17,90</td></tr>
+<tr><td>M04</td><td>M01</td><td>8588730,51</td><td>269582,83</td><td>82º34'02"</td><td>20,01</td></tr>
+<tr><td colspan="6">Perímetro: 75,82</td></tr>
+<tr><td colspan="3">Área Total: 358,17m²</td><td colspan="3">0,035817Ha</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="6">   <p>Cálculo Analítico de Área,   Azimute, Lados, Coordenadas Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL:            ESTAÇÃO   ELEVATÓRIA DE ÁGUA TRATADA 1 E 2</p>   <p>MUNICÍPIO:       ANDARAÍ</p>   <p>LOCALIDADE:             FAZENDA MORENO</p>   <p>DATUM:              SAD-69</p>   <p>MERID. CENTRAL:                                         39º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>MARCO</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8586644,28</p>   </td>   <td>   <p>266701,72</p>   </td>   <td>   <p>90º22'40"</p>   </td>   <td>   <p>39,38</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8586600,00</p>   </td>   <td>   <p>266701,63</p>   </td>   <td>   <p>180º06'46"</p>   </td>   <td>   <p>44,28</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8586600,00</p>   </td>   <td>   <p>266693,28</p>   </td>   <td>   <p>270º00'00"</p>   </td>   <td>   <p>8,35</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M05</p>   </td>   <td>   <p>8586600,00</p>   </td>   <td>   <p>266662,34</p>   </td>   <td>   <p>270º00'00"</p>   </td>   <td>   <p>30,94</p>   </td>  </tr>  <tr>   <td>   <p>M05</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8586644,54</p>   </td>   <td>   <p>266662,33</p>   </td>   <td>   <p>359º59'35"</p>   </td>   <td>   <p>44,54</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro:            167,49</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área Total:           1.746,77m²</p>   </td>   <td colspan="3">   <p>0,174677Ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA TRATADA 1 E 2<br>MUNICÍPIO: ANDARAÍ<br>LOCALIDADE: FAZENDA MORENO<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>MARCO</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8586644,28</td><td>266701,72</td><td>90º22'40"</td><td>39,38</td></tr>
+<tr><td>M02</td><td>M03</td><td>8586600,00</td><td>266701,63</td><td>180º06'46"</td><td>44,28</td></tr>
+<tr><td>M03</td><td>M04</td><td>8586600,00</td><td>266693,28</td><td>270º00'00"</td><td>8,35</td></tr>
+<tr><td>M04</td><td>M05</td><td>8586600,00</td><td>266662,34</td><td>270º00'00"</td><td>30,94</td></tr>
+<tr><td>M05</td><td>M01</td><td>8586644,54</td><td>266662,33</td><td>359º59'35"</td><td>44,54</td></tr>
+<tr><td colspan="6">Perímetro: 167,49</td></tr>
+<tr><td colspan="3">Área Total: 1.746,77m²</td><td colspan="3">0,174677Ha</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>  <tr>   <td colspan="6">   <p>Cálculo Analítico de Área,   Azimute, Lados, Coordenadas Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL:            RESERVATÓRIO   ELEVADO DE DISTRIBUIÇÃO-20m³</p>   <p>MUNICÍPIO:       ANDARAÍ</p>   <p>LOCALIDADE:             CALHAUZINHO</p>   <p>DATUM:              SAD-69</p>   <p>MERID. CENTRAL:                                         39º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>MARCO</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8588712,75</p>   </td>   <td>   <p>269585,13</p>   </td>   <td>   <p>172º36'25"</p>   </td>   <td>   <p>17,90</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8588710,17</p>   </td>   <td>   <p>269565,29</p>   </td>   <td>   <p>262º35'56"</p>   </td>   <td>   <p>20,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8588727,92</p>   </td>   <td>   <p>269562,99</p>   </td>   <td>   <p>352º35'56"</p>   </td>   <td>   <p>17,90</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M05</p>   </td>   <td>   <p>8588728,59</p>   </td>   <td>   <p>269567,69</p>   </td>   <td>   <p>81º54'08"</p>   </td>   <td>   <p>4,75</p>   </td>  </tr>  <tr>   <td>   <p>M05</p>   </td>   <td>   <p>M06</p>   </td>   <td>   <p>8588729,12</p>   </td>   <td>   <p>269571,86</p>   </td>   <td>   <p>82º46'48"</p>   </td>   <td>   <p>4,20</p>   </td>  </tr>  <tr>   <td>   <p>M06</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8588730,50</p>   </td>   <td>   <p>269582,83</p>   </td>   <td>   <p>82º49'51"</p>   </td>   <td>   <p>11,06</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro:            75,90</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área Total:           358,62m²</p>   </td>   <td colspan="3">   <p>0,035862Ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO-20m³<br>MUNICÍPIO: ANDARAÍ<br>LOCALIDADE: CALHAUZINHO<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>MARCO</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8588712,75</td><td>269585,13</td><td>172º36'25"</td><td>17,90</td></tr>
+<tr><td>M02</td><td>M03</td><td>8588710,17</td><td>269565,29</td><td>262º35'56"</td><td>20,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8588727,92</td><td>269562,99</td><td>352º35'56"</td><td>17,90</td></tr>
+<tr><td>M04</td><td>M05</td><td>8588728,59</td><td>269567,69</td><td>81º54'08"</td><td>4,75</td></tr>
+<tr><td>M05</td><td>M06</td><td>8588729,12</td><td>269571,86</td><td>82º46'48"</td><td>4,20</td></tr>
+<tr><td>M06</td><td>M01</td><td>8588730,50</td><td>269582,83</td><td>82º49'51"</td><td>11,06</td></tr>
+<tr><td colspan="6">Perímetro: 75,90</td></tr>
+<tr><td colspan="3">Área Total: 358,62m²</td><td colspan="3">0,035862Ha</td></tr>
+</table>
 
 ## ANEXO V
 
-<table>  <tr>   <td colspan="6">   <p>Cálculo Analítico de Área,   Azimute, Lados, Coordenadas Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL:            CAIXA DE   QUEBRA PRESSÃO 2 </p>   <p>MUNICÍPIO:       ANDARAÍ</p>   <p>LOCALIDADE:             MURIÇOCA</p>   <p>DATUM:              SAD-69</p>   <p>MERID. CENTRAL:                                         39º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>MARCO</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8588863,14</p>   </td>   <td>   <p>270306,60</p>   </td>   <td>   <p>170º35'50"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8588862,16</p>   </td>   <td>   <p>270300,68</p>   </td>   <td>   <p>260º35'50"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8588868,08</p>   </td>   <td>   <p>270299,70</p>   </td>   <td>   <p>350º35'50"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8588869,06</p>   </td>   <td>   <p>270305,62</p>   </td>   <td>   <p>80º35'50"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro:            24,00</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área Total:           36,00m²</p>   </td>   <td colspan="3">   <p>0,003600Ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: CAIXA DE QUEBRA PRESSÃO 2<br>MUNICÍPIO: ANDARAÍ<br>LOCALIDADE: MURIÇOCA<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>MARCO</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8588863,14</td><td>270306,60</td><td>170º35'50"</td><td>6,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8588862,16</td><td>270300,68</td><td>260º35'50"</td><td>6,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8588868,08</td><td>270299,70</td><td>350º35'50"</td><td>6,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8588869,06</td><td>270305,62</td><td>80º35'50"</td><td>6,00</td></tr>
+<tr><td colspan="6">Perímetro: 24,00</td></tr>
+<tr><td colspan="3">Área Total: 36,00m²</td><td colspan="3">0,003600Ha</td></tr>
+</table>
 
 ## ANEXO VI
 
-<table>  <tr>   <td colspan="6">   <p>Cálculo Analítico de Área,   Azimute, Lados, Coordenadas Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL:            CAIXA DE   QUEBRA PRESSÃO 2 </p>   <p>MUNICÍPIO:       ANDARAÍ</p>   <p>LOCALIDADE:             SETORES 10 E 11</p>   <p>DATUM:              SAD-69</p>   <p>MERID. CENTRAL:                                         39º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>MARCO</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8592198,14</p>   </td>   <td>   <p>266547,30</p>   </td>   <td>   <p>97º14'59"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8592192,19</p>   </td>   <td>   <p>266546,54</p>   </td>   <td>   <p>187º14'59"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8592192,95</p>   </td>   <td>   <p>266540,59</p>   </td>   <td>   <p>277º14'59"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8592198,90</p>   </td>   <td>   <p>266541,35</p>   </td>   <td>   <p>7º14'59"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro:            24,00</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área Total:           36,00m²</p>   </td>   <td colspan="3">   <p>0,003600Ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: CAIXA DE QUEBRA PRESSÃO 2<br>MUNICÍPIO: ANDARAÍ<br>LOCALIDADE: SETORES 10 E 11<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>MARCO</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8592198,14</td><td>266547,30</td><td>97º14'59"</td><td>6,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8592192,19</td><td>266546,54</td><td>187º14'59"</td><td>6,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8592192,95</td><td>266540,59</td><td>277º14'59"</td><td>6,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8592198,90</td><td>266541,35</td><td>7º14'59"</td><td>6,00</td></tr>
+<tr><td colspan="6">Perímetro: 24,00</td></tr>
+<tr><td colspan="3">Área Total: 36,00m²</td><td colspan="3">0,003600Ha</td></tr>
+</table>
 
 ## ANEXO VII
 
-<table>  <tr>   <td colspan="6">   <p>Cálculo Analítico de Área,   Azimute, Lados, Coordenadas Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL:            CAIXA DE   QUEBRA PRESSÃO 2 </p>   <p>MUNICÍPIO:       ANDARAÍ</p>   <p>LOCALIDADE:             TABOCAS I</p>   <p>DATUM:              SAD-69</p>   <p>MERID. CENTRAL:                                         39º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>MARCO</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8594144,39</p>   </td>   <td>   <p>269740,88</p>   </td>   <td>   <p>90º00'00"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8594138,39</p>   </td>   <td>   <p>269740,88</p>   </td>   <td>   <p>180º00'00"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8594138,39</p>   </td>   <td>   <p>269734,88</p>   </td>   <td>   <p>270º00'00"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8594144,39</p>   </td>   <td>   <p>269734,88</p>   </td>   <td>   <p>0º00'00"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro:            24,00</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área Total:           36,00m²</p>   </td>   <td colspan="3">   <p>0,003600Ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: CAIXA DE QUEBRA PRESSÃO 2<br>MUNICÍPIO: ANDARAÍ<br>LOCALIDADE: TABOCAS I<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>MARCO</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8594144,39</td><td>269740,88</td><td>90º00'00"</td><td>6,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8594138,39</td><td>269740,88</td><td>180º00'00"</td><td>6,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8594138,39</td><td>269734,88</td><td>270º00'00"</td><td>6,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8594144,39</td><td>269734,88</td><td>0º00'00"</td><td>6,00</td></tr>
+<tr><td colspan="6">Perímetro: 24,00</td></tr>
+<tr><td colspan="3">Área Total: 36,00m²</td><td colspan="3">0,003600Ha</td></tr>
+</table>

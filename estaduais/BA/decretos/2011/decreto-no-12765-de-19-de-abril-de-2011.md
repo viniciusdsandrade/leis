@@ -44,32 +44,88 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="5">   <p>Porto Seguro - Sapirara   Área 49,00m²   Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>482254,5</p>   </td>   <td>   <p>8165525,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>482247,5</p>   </td>   <td>   <p>8165525,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>482247,5</p>   </td>   <td>   <p>8165518,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>482254,5</p>   </td>   <td>   <p>8165518,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Porto Seguro - Sapirara Área 49,00m² Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>482254,5</td><td>8165525,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>482247,5</td><td>8165525,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>482247,5</td><td>8165518,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>482254,5</td><td>8165518,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="5">   <p>Porto Seguro - Sapirara   Área 49,00m²   Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>482254,5</p>   </td>   <td>   <p>8165525,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>482247,5</p>   </td>   <td>   <p>8165525,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>482247,5</p>   </td>   <td>   <p>8165518,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>482254,5</p>   </td>   <td>   <p>8165518,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Porto Seguro - Sapirara Área 49,00m² Reservatório</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>482254,5</td><td>8165525,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>482247,5</td><td>8165525,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>482247,5</td><td>8165518,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>482254,5</td><td>8165518,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="5">   <p>Porto Seguro - Vale Verde   Área 49,00m²   Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>476809,5</p>   </td>   <td>   <p>8183330,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>476802,5</p>   </td>   <td>   <p>8183330,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>476802,5</p>   </td>   <td>   <p>8183323,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>476809,5</p>   </td>   <td>   <p>8183323,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Porto Seguro - Vale Verde Área 49,00m² Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>476809,5</td><td>8183330,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>476802,5</td><td>8183330,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>476802,5</td><td>8183323,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>476809,5</td><td>8183323,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>  <tr>   <td colspan="5">   <p>Porto Seguro - Vale Verde   Área 49,00m²   Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>476807,5</p>   </td>   <td>   <p>8183327,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>476800,5</p>   </td>   <td>   <p>8183327,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>476800,5</p>   </td>   <td>   <p>8183320,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>476807,5</p>   </td>   <td>   <p>8183320,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Porto Seguro - Vale Verde Área 49,00m² Reservatório</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>476807,5</td><td>8183327,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>476800,5</td><td>8183327,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>476800,5</td><td>8183320,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>476807,5</td><td>8183320,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO V
 
-<table>  <tr>   <td colspan="5">   <p>Porto Seguro - Roça do Povo   Área 49,00m²   Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>492194,5</p>   </td>   <td>   <p>8186153,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>492187,5</p>   </td>   <td>   <p>8186153,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>492187,5</p>   </td>   <td>   <p>8186146,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>492194,5</p>   </td>   <td>   <p>8186146,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Porto Seguro - Roça do Povo Área 49,00m² Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>492194,5</td><td>8186153,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>492187,5</td><td>8186153,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>492187,5</td><td>8186146,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>492194,5</td><td>8186146,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO VI
 
-<table>  <tr>   <td colspan="5">   <p>Porto Seguro - Roça do Povo   Área 49,00m²   Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>492197,5</p>   </td>   <td>   <p>8186156,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>492190,5</p>   </td>   <td>   <p>8186156,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>492190,5</p>   </td>   <td>   <p>8186149,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>492197,5</p>   </td>   <td>   <p>8186149,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Porto Seguro - Roça do Povo Área 49,00m² Reservatório</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>492197,5</td><td>8186156,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>492190,5</td><td>8186156,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>492190,5</td><td>8186149,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>492197,5</td><td>8186149,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO VII
 
-<table>  <tr>   <td colspan="5">   <p>Porto Seguro - Rio dos Mangues   Área 49,00m²   Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>489047,5</p>   </td>   <td>   <p>8186167,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>489040,5</p>   </td>   <td>   <p>8186167,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>489040,5</p>   </td>   <td>   <p>8186160,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>489047,5</p>   </td>   <td>   <p>8186160,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Porto Seguro - Rio dos Mangues Área 49,00m² Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>489047,5</td><td>8186167,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>489040,5</td><td>8186167,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>489040,5</td><td>8186160,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>489047,5</td><td>8186160,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO VIII
 
-<table>  <tr>   <td colspan="5">   <p>Porto Seguro - Rio dos Mangues   Área 49,00m²   Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>490969,5</p>   </td>   <td>   <p>8185808,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>490962,5</p>   </td>   <td>   <p>8185808,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>490962,5</p>   </td>   <td>   <p>8185801,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>490969,5</p>   </td>   <td>   <p>8185801,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Porto Seguro - Rio dos Mangues Área 49,00m² Reservatório</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>490969,5</td><td>8185808,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>490962,5</td><td>8185808,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>490962,5</td><td>8185801,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>490969,5</td><td>8185801,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

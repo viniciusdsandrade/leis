@@ -50,4 +50,9 @@ MUNICÍPIO-CAFARNAUM / LOCALIDADE -CAFARNAUNZINHO DE CIMA
 
 Poço
 
-<table> <tbody> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>232076,5</p> </td> <td> <p>8706888,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>232069,5</p> </td> <td> <p>8706888,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>232069,5</p> </td> <td> <p>8706881,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>232076,5</p> </td> <td> <p>8706881,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 232076,5 | 8706888,5 | 7,00m | 90º |
+| M 02 | 232069,5 | 8706888,5 | 7,00m | 180º |
+| M 03 | 232069,5 | 8706881,5 | 7,00m | 270º |
+| M 04 | 232076,5 | 8706881,5 | 7,00m | 360º |

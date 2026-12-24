@@ -524,7 +524,34 @@ Atribuições Específicas dos Titulares de Cargos de Direção e Função de Ch
 
 **Artigo 10**º - Fica acrescido no Anexo 01 do Regimento da Secretaria da Educação e Cultura as Funções Gratificadas abaixo discriminadas; além das constantes referente ao antigo Serviço de Administração Geral.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>QUANTIDADE</p> 			</td> 			<td> 			<p>DISCRIMINAÇÃO</p> 			</td> 			<td> 			<p>SÍMBOLO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>CHEFE DA SEÇÃO DE CADASTRO</p> 			</td> 			<td> 			<p>7-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>CHEFE DA SEÇÃO DE DIREITOS E DEVERES</p> 			</td> 			<td> 			<p>7-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>CHEFE DA SEÇÃO DE PROVIMENTO E VACÂNCIA MOVIMENTAÇÃO</p> 			</td> 			<td> 			<p>7-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>CHEFE DA SEÇÃO DE AVALIAÇÃO E PROMOÇÃO</p> 			</td> 			<td> 			<p>7-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>CHEFE DA SEÇÃO DE INSTRUÇÃO E CERTIDÃO</p> 			</td> 			<td> 			<p>7-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>CHEFE DA SEÇÃO DE PAGAMENTO DA CAPITAL I</p> 			</td> 			<td> 			<p>7-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>CHEFE DA SEÇÃO DE PAGAMENTO DA CAPITAL II</p> 			</td> 			<td> 			<p>7-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>CHEFE DA SEÇÃO DE PAGAMENTO DO INTERIOR I</p> 			</td> 			<td> 			<p>7-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>CHEFE DA SEÇÃO DE PAGAMENTO DO INTERIOR II.</p> 			</td> 			<td> 			<p>7-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>CHEFE DA SEÇÃO DE APOSENTADOS</p> 			</td> 			<td> 			<p>7-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>CHEFE DA SEÇÃO DE CONSIGNAÇÃO E BENEFÍCIO</p> 			</td> 			<td> 			<p>7-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>CHEFE DO CENTRO DE MICROFILMAGEM</p> 			</td> 			<td> 			<p>8-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>CHEFE DO CENTRO DE DIGITAÇÃO</p> 			</td> 			<td> 			<p>8-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>CHEFE DA SEÇÃO DE ARQUIVO</p> 			</td> 			<td> 			<p>7-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>CHEFE DA SEÇÃO DE BEPROGRAFIA</p> 			</td> 			<td> 			<p>7-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>CHEFE DA SEÇÃO DE COMUNICAÇÃO E INFORMAÇÃO</p> 			</td> 			<td> 			<p>7-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>CHEFE DA SEÇÃO DE SEDES E PORTARIAS</p> 			</td> 			<td> 			<p>7-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>CHEFE DA SEÇÃO DE TRANSPORTE</p> 			</td> 			<td> 			<p>7-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>CHEFE DA SEÇÃO DE DOCUMENTAÇÃO E PUBLICAÇÃO DE ATOS</p> 			</td> 			<td> 			<p>7-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>CHEFE DA SEÇÃO DE COMPRAS</p> 			</td> 			<td> 			<p>7-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>CHEFE DA SEÇÃO DE ARMAZENAMENTO E CONTROLE DE ESTOQUES</p> 			</td> 			<td> 			<p>7-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>CHEFE DA SEÇÃO DE CONTROLE PATRIMONIAL</p> 			</td> 			<td> 			<p>7-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>CHEFE DA SUB-SEÇÃO DE MICRO FILMAGEM</p> 			</td> 			<td> 			<p>6-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>CHEFE DA SUB-SEÇÃO DE PREPARAÇÃO</p> 			</td> 			<td> 			<p>6-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>CHEFE DA SUB-SEÇÃO DE INSPEÇÃO E ENJAQUETAMENTO</p> 			</td> 			<td> 			<p>6-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>CHEFE DA SUB-SEÇÃO DE LAB0RATÓRIO</p> 			</td> 			<td> 			<p>6-F</p> 			</td> 		</tr> 	</tbody> </table>
+| QUANTIDADE | DISCRIMINAÇÃO | SÍMBOLO |
+| --- | --- | --- |
+| 01 | CHEFE DA SEÇÃO DE CADASTRO | 7-F |
+| 01 | CHEFE DA SEÇÃO DE DIREITOS E DEVERES | 7-F |
+| 01 | CHEFE DA SEÇÃO DE PROVIMENTO E VACÂNCIA MOVIMENTAÇÃO | 7-F |
+| 01 | CHEFE DA SEÇÃO DE AVALIAÇÃO E PROMOÇÃO | 7-F |
+| 01 | CHEFE DA SEÇÃO DE INSTRUÇÃO E CERTIDÃO | 7-F |
+| 01 | CHEFE DA SEÇÃO DE PAGAMENTO DA CAPITAL I | 7-F |
+| 01 | CHEFE DA SEÇÃO DE PAGAMENTO DA CAPITAL II | 7-F |
+| 01 | CHEFE DA SEÇÃO DE PAGAMENTO DO INTERIOR I | 7-F |
+| 01 | CHEFE DA SEÇÃO DE PAGAMENTO DO INTERIOR II. | 7-F |
+| 01 | CHEFE DA SEÇÃO DE APOSENTADOS | 7-F |
+| 01 | CHEFE DA SEÇÃO DE CONSIGNAÇÃO E BENEFÍCIO | 7-F |
+| 01 | CHEFE DO CENTRO DE MICROFILMAGEM | 8-F |
+| 01 | CHEFE DO CENTRO DE DIGITAÇÃO | 8-F |
+| 01 | CHEFE DA SEÇÃO DE ARQUIVO | 7-F |
+| 01 | CHEFE DA SEÇÃO DE BEPROGRAFIA | 7-F |
+| 01 | CHEFE DA SEÇÃO DE COMUNICAÇÃO E INFORMAÇÃO | 7-F |
+| 01 | CHEFE DA SEÇÃO DE SEDES E PORTARIAS | 7-F |
+| 01 | CHEFE DA SEÇÃO DE TRANSPORTE | 7-F |
+| 01 | CHEFE DA SEÇÃO DE DOCUMENTAÇÃO E PUBLICAÇÃO DE ATOS | 7-F |
+| 01 | CHEFE DA SEÇÃO DE COMPRAS | 7-F |
+| 01 | CHEFE DA SEÇÃO DE ARMAZENAMENTO E CONTROLE DE ESTOQUES | 7-F |
+| 01 | CHEFE DA SEÇÃO DE CONTROLE PATRIMONIAL | 7-F |
+| 01 | CHEFE DA SUB-SEÇÃO DE MICRO FILMAGEM | 6-F |
+| 01 | CHEFE DA SUB-SEÇÃO DE PREPARAÇÃO | 6-F |
+| 01 | CHEFE DA SUB-SEÇÃO DE INSPEÇÃO E ENJAQUETAMENTO | 6-F |
+| 01 | CHEFE DA SUB-SEÇÃO DE LAB0RATÓRIO | 6-F |
 
 **Artigo 11**º - Ficam extintas, nesta data, todas as funções gratificadas que existiam no Serviço de Administração Geral, (Anexo II) Decreto nº 20.802 de 31 de julho de 1968, publicado no Diário Oficial de 01 de agosto de 1968.
 
@@ -540,7 +567,41 @@ ERALDO TINÔCO
 
 ## ANEXO II — FUNÇÕES GRATIFICADAS DO SERVIÇO DE ADMINISTRAÇÃO GERAL
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>DISCRIMINAÇÃO</p> 			</td> 			<td> 			<p>SÍMBOLO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SEÇÃO DE PESSOAL</p> 			</td> 			<td> 			<p>4F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SUB-SEÇÃO DE CADASTRO</p> 			</td> 			<td> 			<p>2F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Setor de Consignações</p> 			</td> 			<td> 			<p>1F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Setor de Anotações (Cadastro)</p> 			</td> 			<td> 			<p>1F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Setor de Tempo de Serviço</p> 			</td> 			<td> 			<p>1F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Setor de Instrução de Processos</p> 			</td> 			<td> 			<p>1F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Setor de Prontuários</p> 			</td> 			<td> 			<p>1F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SUB-SEÇÃO DE MOVIMENTAÇÃO DE PESSOAL</p> 			</td> 			<td> 			<p>2F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Setor de Promoção e Afastamento</p> 			</td> 			<td> 			<p>1F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Setor de Direitos e Deveres</p> 			</td> 			<td> 			<p>1F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Setor de Provimento e Vacância</p> 			</td> 			<td> 			<p>IF</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SUB-SEÇÃO DE PAGAMENTO</p> 			</td> 			<td> 			<p>2F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Setor de Pagamento de Escolas Primarias</p> 			</td> 			<td> 			<p>IF</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Setor de Pagamento da Capital</p> 			</td> 			<td> 			<p>IF</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Setor de Pagamento do Interior</p> 			</td> 			<td> 			<p>IF</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Setor de Pagamento dos Aposentados</p> 			</td> 			<td> 			<p>IF</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SEÇÃO DE SELEÇÃO E COLOCAÇÃO</p> 			</td> 			<td> 			<p>3F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SEÇÃO DE TREINAMENTO</p> 			</td> 			<td> 			<p>3F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SEÇÃO DE MATERIAL</p> 			</td> 			<td> 			<p>3F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SUB-SEÇÃO DE MATERIAL DE CONSUMO</p> 			</td> 			<td> 			<p>IF</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SUB-SEÇÃO DE MATERIAL PERMANENTE</p> 			</td> 			<td> 			<p>IF</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SBÇÃO DE PATRIMÔNIO</p> 			</td> 			<td> 			<p>3F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SUB-SEÇÃO DE PATRIMÔNIO DA CAPITAL</p> 			</td> 			<td> 			<p>IF</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SUB-SEÇÃO DE PATRIMÔNIO DO INTERIOR</p> 			</td> 			<td> 			<p>IF</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SEÇÃO DE COMUNICAÇÃO E INFORMAÇÕES</p> 			</td> 			<td> 			<p>3F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SUB-SEÇÃO DE COMUNICAÇÃO E ESTATÍSTICA</p> 			</td> 			<td> 			<p>IF</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SUB-SEÇÃO DE ARQUIVO</p> 			</td> 			<td> 			<p>IF</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SUB-SEÇÃO DE DOCUMENTAÇÃO</p> 			</td> 			<td> 			<p>IF</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SUB-SEÇÃO DE INFORMAÇÕES</p> 			</td> 			<td> 			<p>IF</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SUB-SEÇÃO DE MECANOCRAFIA E DUPLICAÇÃO</p> 			</td> 			<td> 			<p>1F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SUB-SEÇÃO DE PUBLICAÇÃO DE ATOS</p> 			</td> 			<td> 			<p>1F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SEÇÃO DE SEDES E PORTARIAS</p> 			</td> 			<td> 			<p>3F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SEÇÃO DE TRANSPORTES</p> 			</td> 			<td> 			<p>3F</p> 			</td> 		</tr> 	</tbody> </table>
+| DISCRIMINAÇÃO | SÍMBOLO |
+| --- | --- |
+| SEÇÃO DE PESSOAL | 4F |
+| SUB-SEÇÃO DE CADASTRO | 2F |
+| Setor de Consignações | 1F |
+| Setor de Anotações (Cadastro) | 1F |
+| Setor de Tempo de Serviço | 1F |
+| Setor de Instrução de Processos | 1F |
+| Setor de Prontuários | 1F |
+| SUB-SEÇÃO DE MOVIMENTAÇÃO DE PESSOAL | 2F |
+| Setor de Promoção e Afastamento | 1F |
+| Setor de Direitos e Deveres | 1F |
+| Setor de Provimento e Vacância | IF |
+| SUB-SEÇÃO DE PAGAMENTO | 2F |
+| Setor de Pagamento de Escolas Primarias | IF |
+| Setor de Pagamento da Capital | IF |
+| Setor de Pagamento do Interior | IF |
+| Setor de Pagamento dos Aposentados | IF |
+| SEÇÃO DE SELEÇÃO E COLOCAÇÃO | 3F |
+| SEÇÃO DE TREINAMENTO | 3F |
+| SEÇÃO DE MATERIAL | 3F |
+| SUB-SEÇÃO DE MATERIAL DE CONSUMO | IF |
+| SUB-SEÇÃO DE MATERIAL PERMANENTE | IF |
+| SBÇÃO DE PATRIMÔNIO | 3F |
+| SUB-SEÇÃO DE PATRIMÔNIO DA CAPITAL | IF |
+| SUB-SEÇÃO DE PATRIMÔNIO DO INTERIOR | IF |
+| SEÇÃO DE COMUNICAÇÃO E INFORMAÇÕES | 3F |
+| SUB-SEÇÃO DE COMUNICAÇÃO E ESTATÍSTICA | IF |
+| SUB-SEÇÃO DE ARQUIVO | IF |
+| SUB-SEÇÃO DE DOCUMENTAÇÃO | IF |
+| SUB-SEÇÃO DE INFORMAÇÕES | IF |
+| SUB-SEÇÃO DE MECANOCRAFIA E DUPLICAÇÃO | 1F |
+| SUB-SEÇÃO DE PUBLICAÇÃO DE ATOS | 1F |
+| SEÇÃO DE SEDES E PORTARIAS | 3F |
+| SEÇÃO DE TRANSPORTES | 3F |
 
 ANTONIO CARLOS MAGALHÃES
 

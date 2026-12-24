@@ -42,4 +42,14 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table>  <tr>   <td colspan="7">   <p>ANEXO ÚNICO</p>   <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas   Geográficas e UTM</p>   <p>IMÓVEL:           RAD 10m3 - RESERVATÓRIO APOIADO DE   DISTRIBUIÇÃO DE 10m3</p>   <p>MUNICÍPIO:     CHORROCHÓ</p>   <p>LOCALIDADE: CARAÍBAS</p>   <p>DATUM:             WGS84</p>   <p>MERID. CENTRAL:                                        39º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td colspan="2">   <p>Coord. Este (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8965150,78</p>   </td>   <td colspan="2">   <p>490668,44</p>   </td>   <td>   <p>175º46'12"</p>   </td>   <td>   <p>15,60</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8965149,63</p>   </td>   <td colspan="2">   <p>490652,79</p>   </td>   <td>   <p>265º46'12"</p>   </td>   <td>   <p>15,70</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8965165,18</p>   </td>   <td colspan="2">   <p>490651,64</p>   </td>   <td>   <p>355º46'12"</p>   </td>   <td>   <p>15,60</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8965166,34</p>   </td>   <td colspan="2">   <p>490667,29</p>   </td>   <td>   <p>85º46'12"</p>   </td>   <td>   <p>15,70</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>Perímetro:           62,59</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área Total:         244,88 m²</p>   </td>   <td colspan="3">   <p>0,024488 Ha</p>   </td>  </tr>  <tr>                       </tr>   </table>
+<table>
+<tr><td colspan="7">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: RAD 10m3 - RESERVATÓRIO APOIADO DE DISTRIBUIÇÃO DE 10m3<br>MUNICÍPIO: CHORROCHÓ<br>LOCALIDADE: CARAÍBAS<br>DATUM: WGS84<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td colspan="2">Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8965150,78</td><td colspan="2">490668,44</td><td>175º46'12"</td><td>15,60</td></tr>
+<tr><td>M02</td><td>M03</td><td>8965149,63</td><td colspan="2">490652,79</td><td>265º46'12"</td><td>15,70</td></tr>
+<tr><td>M03</td><td>M04</td><td>8965165,18</td><td colspan="2">490651,64</td><td>355º46'12"</td><td>15,60</td></tr>
+<tr><td>M04</td><td>M01</td><td>8965166,34</td><td colspan="2">490667,29</td><td>85º46'12"</td><td>15,70</td></tr>
+<tr><td colspan="7">Perímetro: 62,59</td></tr>
+<tr><td colspan="4">Área Total: 244,88 m²</td><td colspan="3">0,024488 Ha</td></tr>
+<tr></tr>
+</table>

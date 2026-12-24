@@ -43,4 +43,13 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Município: Salvador - Bahia<br> 			Local: Rua Ypiranga, Bairro Vila Canária<br> 			Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Vértice da Poligonal </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.572.444,595</p> 			</td> 			<td> 			<p>560.856,490</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.572.443,752</p> 			</td> 			<td> 			<p>560.882,258</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.572.431,549</p> 			</td> 			<td> 			<p>560.880,482</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.572.432,882</p> 			</td> 			<td> 			<p>560.856,383</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Área: 299,18m²<br> 			Perímetro: 73,96m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br>Município: Salvador - Bahia<br>Local: Rua Ypiranga, Bairro Vila Canária<br>Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+<tr><td colspan="3">Vértice da Poligonal</td></tr>
+<tr><td>Vértice</td><td>N (m)</td><td>E (m)</td></tr>
+<tr><td>1</td><td>8.572.444,595</td><td>560.856,490</td></tr>
+<tr><td>2</td><td>8.572.443,752</td><td>560.882,258</td></tr>
+<tr><td>3</td><td>8.572.431,549</td><td>560.880,482</td></tr>
+<tr><td>4</td><td>8.572.432,882</td><td>560.856,383</td></tr>
+<tr><td colspan="3">Área: 299,18m²<br>Perímetro: 73,96m</td></tr>
+</table>

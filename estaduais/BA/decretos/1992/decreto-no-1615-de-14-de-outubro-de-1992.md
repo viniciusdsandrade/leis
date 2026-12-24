@@ -22,7 +22,13 @@ DECRETA
 
 **Art. 1º** - Ficam alterados na Secretaria de Governo, na forma abaixo indicada, os custos da seguinte atividade:
 
-<table>  <tr>   <td>   <p>UNID.</p>   <p>ORÇ</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>GRUPO/NAT.</p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR DO</p>   <p>ACRÉSC.</p>   </td>   <td>   <p>VALOR DA</p>   <p>REDUÇÃO</p>   </td>  </tr>  <tr>   <td rowspan="3">   <p>14.02</p>   </td>   <td rowspan="3">   <p>03070212.004</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>70.000.000,00</p>   </td>   <td>   <p>70.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.1.90.14</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>70.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.1.90.16</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>70.000.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td colspan="4">   <p>TOTAL</p>   </td>   <td>   <p>70.000.000,00</p>   </td>   <td>   <p>70.000.000,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>UNID.<br>ORÇ</td><td>PROJETO/<br>ATIVIDADE</td><td>GRUPO/NAT.<br>DA DESPESA</td><td>FONTE DE<br>RECURSOS</td><td>VALOR DO<br>ACRÉSC.</td><td>VALOR DA<br>REDUÇÃO</td></tr>
+<tr><td rowspan="3">14.02</td><td rowspan="3">03070212.004</td><td>3.1.00.00</td><td>00</td><td>70.000.000,00</td><td>70.000.000,00</td></tr>
+<tr><td>3.1.90.14</td><td>00</td><td></td><td>70.000.000,00</td></tr>
+<tr><td>3.1.90.16</td><td>00</td><td>70.000.000,00</td><td></td></tr>
+<tr><td colspan="4">TOTAL</td><td>70.000.000,00</td><td>70.000.000,00</td></tr>
+</table>
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação, retroagindo seus efeitos a 13 de outubro do corrente ano.
 

@@ -43,4 +43,12 @@ Fábio Rodamilans Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento em exercício
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Adutora de Água Tratada - Área 02<br> 			MUNICÍPIO: Conceição da Feira - Bahia<br> 			LOCALIDADE: Fazenda Preguiça, São Miguel e Pé de Serra, Zona Rural</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>497.986,0527</p> 			</td> 			<td> 			<p>8.620.116,9381</p> 			</td> 			<td> 			<p>127°47'57"</p> 			</td> 			<td> 			<p>73,26 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>498.043,9438</p> 			</td> 			<td> 			<p>8.620.072,0344</p> 			</td> 			<td> 			<p>219°51'11"</p> 			</td> 			<td> 			<p>3,01 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>498.042,0178</p> 			</td> 			<td> 			<p>8.620.069,7271</p> 			</td> 			<td> 			<p>307°46'30"</p> 			</td> 			<td> 			<p>73,17 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>497.984,1832</p> 			</td> 			<td> 			<p>8.620.114,5476</p> 			</td> 			<td> 			<p>38°01'38"</p> 			</td> 			<td> 			<p>3,03 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 221,05m²<br> 			Perímetro: 152,47m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Adutora de Água Tratada - Área 02<br>MUNICÍPIO: Conceição da Feira - Bahia<br>LOCALIDADE: Fazenda Preguiça, São Miguel e Pé de Serra, Zona Rural</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>497.986,0527</td><td>8.620.116,9381</td><td>127°47'57"</td><td>73,26</td></tr>
+<tr><td>V2</td><td>V3</td><td>498.043,9438</td><td>8.620.072,0344</td><td>219°51'11"</td><td>3,01</td></tr>
+<tr><td>V3</td><td>V4</td><td>498.042,0178</td><td>8.620.069,7271</td><td>307°46'30"</td><td>73,17</td></tr>
+<tr><td>V4</td><td>V1</td><td>497.984,1832</td><td>8.620.114,5476</td><td>38°01'38"</td><td>3,03</td></tr>
+<tr><td colspan="6">Área: 221,05m²<br>Perímetro: 152,47m</td></tr>
+</table>

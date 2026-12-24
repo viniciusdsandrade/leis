@@ -22,15 +22,27 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, no Orçamento Fiscal, na Secretaria da Agricultura, Irrigação e Reforma Agrária, o crédito suplementar no valor de R$105.000,00 (cento e cinco mil reais), a ser consignado às atividades a seguir mencionadas:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR              (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>10.02</p>   </td>   <td>   <p>04150882.288</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>35.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>04150896.136</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>70.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>105.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 10.02 | 04150882.288 | 3.4.00.00 | 35.000 |
+|  | 04150896.136 | 3.1.00.00 | 70.000 |
+|  |  | TOTAL | 105.000 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>10.02</p>   </td>   <td>   <p>04150882.288</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>35.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>04150896.136</p>   </td>   <td>   <p>3.1.13.44</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>70.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>105.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 10.02 | 04150882.288 | 3.4.90.39 | 00 | 35.000 |
+|  | 04150896.136 | 3.1.13.44 | 00 | 70.000 |
+|  |  |  | TOTAL | 105.000 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo, ao projeto e atividade a seguir mencionados:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>10.02</p>   </td>   <td>   <p>04171032.304</p>   </td>   <td>   <p>4.6.90.61</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>30.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>04160961.216</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>70.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>105.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 10.02 | 04171032.304 | 4.6.90.61 | 00 | 30.000 |
+|  | 04160961.216 | 3.4.90.39 | 00 | 70.000 |
+|  |  |  | TOTAL | 105.000 |
 
 **Art. 3º** - Este Decreto entra em vigor na data da sua publicação.
 
@@ -64,15 +76,27 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Secretaria da Agricultura, Irrigação e Reforma Agrária, o crédito suplementar no valor de R$105.000,00 (cento e cinco mil reais), a ser consignado às atividades a seguir mencionadas:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR              (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>10.02</p>   </td>   <td>   <p>04150882.288</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>35.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>04150896.136</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>70.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>105.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 10.02 | 04150882.288 | 3.4.00.00 | 35.000 |
+|  | 04150896.136 | 3.1.00.00 | 70.000 |
+|  |  | TOTAL | 105.000 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>10.02</p>   </td>   <td>   <p>04150882.288</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>35.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>04150896.136</p>   </td>   <td>   <p>3.1.13.44</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>70.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>105.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 10.02 | 04150882.288 | 3.4.90.39 | 00 | 35.000 |
+|  | 04150896.136 | 3.1.13.44 | 00 | 70.000 |
+|  |  |  | TOTAL | 105.000 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo, ao projeto e atividade a seguir mencionados:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>10.02</p>   </td>   <td>   <p>04171032.304</p>   </td>   <td>   <p>4.6.90.61</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>35.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>04160961.216</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>70.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>105.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 10.02 | 04171032.304 | 4.6.90.61 | 00 | 35.000 |
+|  | 04160961.216 | 3.4.90.39 | 00 | 70.000 |
+|  |  |  | TOTAL | 105.000 |
 
 **Art. 3º** - Este Decreto entra em vigor na data da sua publicação.
 

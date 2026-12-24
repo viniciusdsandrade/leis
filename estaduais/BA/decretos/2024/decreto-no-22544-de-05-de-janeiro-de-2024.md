@@ -43,4 +43,13 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Coletor Tronco - Bacia B/C - Trecho 02<br> 			MUNICÍPIO: Ruy Barbosa - Bahia<br> 			LOCALIDADE: Rua Largo Dois de Julho, s/n, Bairro Centro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>337.124,1538</p> 			</td> 			<td> 			<p>8.641.315,9274</p> 			</td> 			<td> 			<p>118[º]13'25"</p> 			</td> 			<td> 			<p>3,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>337.126,8034</p> 			</td> 			<td> 			<p>8.641.314,5053</p> 			</td> 			<td> 			<p>202[º]56'21"</p> 			</td> 			<td> 			<p>19,81</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>337.119,0838</p> 			</td> 			<td> 			<p>8.641.296,2653</p> 			</td> 			<td> 			<p>294[º]12'59"</p> 			</td> 			<td> 			<p>3,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>337.116,3450</p> 			</td> 			<td> 			<p>8.641.297,4971</p> 			</td> 			<td> 			<p>21[º]37'39"</p> 			</td> 			<td> 			<p>9,87</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>337.119,9824</p> 			</td> 			<td> 			<p>8.641.306,6713</p> 			</td> 			<td> 			<p>24[º]15'34"</p> 			</td> 			<td> 			<p>10,15</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 62,00m²<br> 			Perímetro: 45,84m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Coletor Tronco - Bacia B/C - Trecho 02<br>MUNICÍPIO: Ruy Barbosa - Bahia<br>LOCALIDADE: Rua Largo Dois de Julho, s/n, Bairro Centro</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>337.124,1538</td><td>8.641.315,9274</td><td>118[º]13'25"</td><td>3,01</td></tr>
+<tr><td>V2</td><td>V3</td><td>337.126,8034</td><td>8.641.314,5053</td><td>202[º]56'21"</td><td>19,81</td></tr>
+<tr><td>V3</td><td>V4</td><td>337.119,0838</td><td>8.641.296,2653</td><td>294[º]12'59"</td><td>3,00</td></tr>
+<tr><td>V4</td><td>V5</td><td>337.116,3450</td><td>8.641.297,4971</td><td>21[º]37'39"</td><td>9,87</td></tr>
+<tr><td>V5</td><td>V1</td><td>337.119,9824</td><td>8.641.306,6713</td><td>24[º]15'34"</td><td>10,15</td></tr>
+<tr><td colspan="6">Área: 62,00m²<br>Perímetro: 45,84m</td></tr>
+</table>

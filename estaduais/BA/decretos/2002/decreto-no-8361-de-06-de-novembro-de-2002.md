@@ -28,7 +28,12 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de Situação de Emergência a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Araci</p>   </td>   <td>   <p>409, de 24 de outubro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Senhor do Bonfim</p>   </td>   <td>   <p>188, de 05 de outubro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Serrinha</p>   </td>   <td>   <p>53, de 29 de outubro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Tucano</p>   </td>   <td>   <p>457, de 06 de setembro de 2002</p>   </td>  </tr> </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Araci | 409, de 24 de outubro de 2002 |
+| Senhor do Bonfim | 188, de 05 de outubro de 2002 |
+| Serrinha | 53, de 29 de outubro de 2002 |
+| Tucano | 457, de 06 de setembro de 2002 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

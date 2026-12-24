@@ -28,4 +28,22 @@ GABINETE DO GOVERNADOR, em 13 de agosto de 1990.
 
 NILO COELHO
 
-<table> <tbody> <tr> <td colspan="2"> <p>ANEXO ÚNICO</p> </td> </tr> <tr> <td> <p>POSTO GRADUAÇÃO</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Coronel</p> </td> <td> <p>205,00</p> </td> </tr> <tr> <td> <p>Tenente-Coronel</p> </td> <td> <p>205,00</p> </td> </tr> <tr> <td> <p>Major</p> </td> <td> <p>205,00</p> </td> </tr> <tr> <td> <p>Capitão</p> </td> <td> <p>205,00</p> </td> </tr> <tr> <td> <p>Primeiro-Tenente</p> </td> <td> <p>188,00</p> </td> </tr> <tr> <td> <p>Segundo-Tenente</p> </td> <td> <p>188,00</p> </td> </tr> <tr> <td> <p>Aspirante-a-Oficial</p> </td> <td> <p>127,00</p> </td> </tr> <tr> <td> <p>Subtenente</p> </td> <td> <p>177,00</p> </td> </tr> <tr> <td> <p>Primeiro-Sargento</p> </td> <td> <p>160,00</p> </td> </tr> <tr> <td> <p>Segundo-Sargento</p> </td> <td> <p>160,00</p> </td> </tr> <tr> <td> <p>Terceiro-Sargento</p> </td> <td> <p>160,00</p> </td> </tr> <tr> <td> <p>Cabo</p> </td> <td> <p>140,00</p> </td> </tr> <tr> <td> <p>Soldado 1ª Classe</p> </td> <td> <p>140,00</p> </td> </tr> <tr> <td> <p>Soldado 2ª Classe</p> </td> <td> <p>140,00</p> </td> </tr> <tr> <td> <p>Recruta</p> </td> <td> <p>0,00</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="2">ANEXO ÚNICO</td></tr>
+<tr><td>POSTO GRADUAÇÃO</td><td></td></tr>
+<tr><td>Coronel</td><td>205,00</td></tr>
+<tr><td>Tenente-Coronel</td><td>205,00</td></tr>
+<tr><td>Major</td><td>205,00</td></tr>
+<tr><td>Capitão</td><td>205,00</td></tr>
+<tr><td>Primeiro-Tenente</td><td>188,00</td></tr>
+<tr><td>Segundo-Tenente</td><td>188,00</td></tr>
+<tr><td>Aspirante-a-Oficial</td><td>127,00</td></tr>
+<tr><td>Subtenente</td><td>177,00</td></tr>
+<tr><td>Primeiro-Sargento</td><td>160,00</td></tr>
+<tr><td>Segundo-Sargento</td><td>160,00</td></tr>
+<tr><td>Terceiro-Sargento</td><td>160,00</td></tr>
+<tr><td>Cabo</td><td>140,00</td></tr>
+<tr><td>Soldado 1ª Classe</td><td>140,00</td></tr>
+<tr><td>Soldado 2ª Classe</td><td>140,00</td></tr>
+<tr><td>Recruta</td><td>0,00</td></tr>
+</table>

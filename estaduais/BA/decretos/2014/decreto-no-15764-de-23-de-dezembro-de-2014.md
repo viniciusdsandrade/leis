@@ -42,4 +42,21 @@ Manuel Ribeiro Filho
 
 Secretário de Desenvolvimento Urbano
 
-<table> <tbody> <tr> <td colspan="3"> <p>ANEXO ÚNICO</p> <p>IMÓVEL Nº 283</p> </td> </tr> <tr> <td> <p><strong>Pontos</strong></p> </td> <td> <p><strong>COORD - X</strong></p> </td> <td> <p><strong>COORD - Y</strong></p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>554141,03</p> </td> <td> <p>8567973,46</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>554156,71</p> </td> <td> <p>8568017,71</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>554159,88</p> </td> <td> <p>8568016,59</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>554158,70</p> </td> <td> <p>8568013,27</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>554159,05</p> </td> <td> <p>8568013,14</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>554155,74</p> </td> <td> <p>8568002,95</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>554157,81</p> </td> <td> <p>8568002,22</p> </td> </tr> <tr> <td> <p>8</p> </td> <td> <p>554156,16</p> </td> <td> <p>8567996,84</p> </td> </tr> <tr> <td> <p>9</p> </td> <td> <p>554158,35</p> </td> <td> <p>8567996,06</p> </td> </tr> <tr> <td> <p>10</p> </td> <td> <p>554157,25</p> </td> <td> <p>8567992,95</p> </td> </tr> <tr> <td> <p>11</p> </td> <td> <p>554164,97</p> </td> <td> <p>8567991,47</p> </td> </tr> <tr> <td> <p>12</p> </td> <td> <p>554157,15</p> </td> <td> <p>8567968,37</p> </td> </tr> <tr> <td> <p>13</p> </td> <td> <p>554151,45</p> </td> <td> <p>8567970,28</p> </td> </tr> <tr> <td> <p>14</p> </td> <td> <p>554141,03</p> </td> <td> <p>8567973,46</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>IMÓVEL Nº 283</td></tr>
+<tr><td><strong>Pontos</strong></td><td><strong>COORD - X</strong></td><td><strong>COORD - Y</strong></td></tr>
+<tr><td>1</td><td>554141,03</td><td>8567973,46</td></tr>
+<tr><td>2</td><td>554156,71</td><td>8568017,71</td></tr>
+<tr><td>3</td><td>554159,88</td><td>8568016,59</td></tr>
+<tr><td>4</td><td>554158,70</td><td>8568013,27</td></tr>
+<tr><td>5</td><td>554159,05</td><td>8568013,14</td></tr>
+<tr><td>6</td><td>554155,74</td><td>8568002,95</td></tr>
+<tr><td>7</td><td>554157,81</td><td>8568002,22</td></tr>
+<tr><td>8</td><td>554156,16</td><td>8567996,84</td></tr>
+<tr><td>9</td><td>554158,35</td><td>8567996,06</td></tr>
+<tr><td>10</td><td>554157,25</td><td>8567992,95</td></tr>
+<tr><td>11</td><td>554164,97</td><td>8567991,47</td></tr>
+<tr><td>12</td><td>554157,15</td><td>8567968,37</td></tr>
+<tr><td>13</td><td>554151,45</td><td>8567970,28</td></tr>
+<tr><td>14</td><td>554141,03</td><td>8567973,46</td></tr>
+</table>

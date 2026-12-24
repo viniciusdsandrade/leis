@@ -42,6 +42,61 @@ Otto Alencar
 
 Secretário de Infra-Estrutura
 
-<table>  <tr>   <td colspan="4">   <p>ANEXO I</p>   <p>RODOVIA: BA 148</p>   <p>TRECHO: ABAÍRA - JUSSIAPE</p>   <p>EXTENSÃO: 39,00 KM</p>   <p>Datum: WGS84</p>   </td>  </tr>  <tr>   <td>   <p><strong>Estaca</strong></p>   </td>   <td>   <p><strong>Descrição</strong></p>   </td>   <td>   <p><strong>Norte</strong></p>   </td>   <td>   <p><strong>Este</strong></p>   </td>  </tr>  <tr>   <td>   <p>0</p>   </td>   <td>   <p>P1</p>   </td>   <td>   <p>8.505.001,00</p>   </td>   <td>   <p>219.257,00</p>   </td>  </tr>  <tr>   <td>   <p>71</p>   </td>   <td>   <p>P2</p>   </td>   <td>   <p>8.505.366,00</p>   </td>   <td>   <p>218.303,00</p>   </td>  </tr>  <tr>   <td>   <p>250</p>   </td>   <td>   <p>P3</p>   </td>   <td>   <p>8.508.770,00</p>   </td>   <td>   <p>218.222,00</p>   </td>  </tr>  <tr>   <td>   <p>428</p>   </td>   <td>   <p>P4</p>   </td>   <td>   <p>8.512.187,00</p>   </td>   <td>   <p>217.273,00</p>   </td>  </tr>  <tr>   <td>   <p>678</p>   </td>   <td>   <p>P5</p>   </td>   <td>   <p>8.515.803,00</p>   </td>   <td>   <p>214.484,00</p>   </td>  </tr>  <tr>   <td>   <p>928</p>   </td>   <td>   <p>P6</p>   </td>   <td>   <p>8.518.108,00</p>   </td>   <td>   <p>217.179,00</p>   </td>  </tr>  <tr>   <td>   <p>1178</p>   </td>   <td>   <p>P7</p>   </td>   <td>   <p>8.523.073,00</p>   </td>   <td>   <p>216.878,00</p>   </td>  </tr>  <tr>   <td>   <p>1428</p>   </td>   <td>   <p>P8</p>   </td>   <td>   <p>8.527.764,00</p>   </td>   <td>   <p>217.589,00</p>   </td>  </tr>  <tr>   <td>   <p>1678</p>   </td>   <td>   <p>P9</p>   </td>   <td>   <p>8.529.931,00</p>   </td>   <td>   <p>215.368,00</p>   </td>  </tr>  <tr>   <td>   <p>1928</p>   </td>   <td>   <p>P10</p>   </td>   <td>   <p>8.533.189,00</p>   </td>   <td>   <p>212.120,00</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="4">ANEXO I<br>RODOVIA: BA 148<br>TRECHO: ABAÍRA - JUSSIAPE<br>EXTENSÃO: 39,00 KM<br>Datum: WGS84</td></tr>
+<tr><td><strong>Estaca</strong></td><td><strong>Descrição</strong></td><td><strong>Norte</strong></td><td><strong>Este</strong></td></tr>
+<tr><td>0</td><td>P1</td><td>8.505.001,00</td><td>219.257,00</td></tr>
+<tr><td>71</td><td>P2</td><td>8.505.366,00</td><td>218.303,00</td></tr>
+<tr><td>250</td><td>P3</td><td>8.508.770,00</td><td>218.222,00</td></tr>
+<tr><td>428</td><td>P4</td><td>8.512.187,00</td><td>217.273,00</td></tr>
+<tr><td>678</td><td>P5</td><td>8.515.803,00</td><td>214.484,00</td></tr>
+<tr><td>928</td><td>P6</td><td>8.518.108,00</td><td>217.179,00</td></tr>
+<tr><td>1178</td><td>P7</td><td>8.523.073,00</td><td>216.878,00</td></tr>
+<tr><td>1428</td><td>P8</td><td>8.527.764,00</td><td>217.589,00</td></tr>
+<tr><td>1678</td><td>P9</td><td>8.529.931,00</td><td>215.368,00</td></tr>
+<tr><td>1928</td><td>P10</td><td>8.533.189,00</td><td>212.120,00</td></tr>
+</table>
 
-<table>  <tr>   <td colspan="3">   <p><strong>ANEXO II</strong> </p>   <p>RODOVIA: BA 046</p>   <p>TRECHO: ITABERABA - RUY BARBOSA.</p>   <p>EXTENSÃO: 35,00 KM.</p>   </td>  </tr>  <tr>   <td>   <p><strong>KM</strong></p>   </td>   <td>   <p><strong>NORTE</strong></p>   </td>   <td>   <p><strong>ESTE</strong></p>   </td>  </tr>  <tr>   <td>   <p>0</p>   </td>   <td>   <p>8641851</p>   </td>   <td>   <p>338443</p>   </td>  </tr>  <tr>   <td>   <p>1</p>   </td>   <td>   <p>8641699</p>   </td>   <td>   <p>339455</p>   </td>  </tr>  <tr>   <td>   <p>2</p>   </td>   <td>   <p>8641146</p>   </td>   <td>   <p>340192</p>   </td>  </tr>  <tr>   <td>   <p>3</p>   </td>   <td>   <p>8640503</p>   </td>   <td>   <p>340873</p>   </td>  </tr>  <tr>   <td>   <p>4</p>   </td>   <td>   <p>8639943</p>   </td>   <td>   <p>341508</p>   </td>  </tr>  <tr>   <td>   <p>5</p>   </td>   <td>   <p>8639687</p>   </td>   <td>   <p>342383</p>   </td>  </tr>  <tr>   <td>   <p>6</p>   </td>   <td>   <p>8639056</p>   </td>   <td>   <p>342990</p>   </td>  </tr>  <tr>   <td>   <p>7</p>   </td>   <td>   <p>8638191</p>   </td>   <td>   <p>343462</p>   </td>  </tr>  <tr>   <td>   <p>8</p>   </td>   <td>   <p>8637316</p>   </td>   <td>   <p>344068</p>   </td>  </tr>  <tr>   <td>   <p>9</p>   </td>   <td>   <p>8636743</p>   </td>   <td>   <p>344613</p>   </td>  </tr>  <tr>   <td>   <p>10</p>   </td>   <td>   <p>8636006</p>   </td>   <td>   <p>345104</p>   </td>  </tr>  <tr>   <td>   <p>11</p>   </td>   <td>   <p>8635297</p>   </td>   <td>   <p>345777</p>   </td>  </tr>  <tr>   <td>   <p>12</p>   </td>   <td>   <p>8634364</p>   </td>   <td>   <p>346118</p>   </td>  </tr>  <tr>   <td>   <p>13</p>   </td>   <td>   <p>8633392</p>   </td>   <td>   <p>346409</p>   </td>  </tr>  <tr>   <td>   <p>14</p>   </td>   <td>   <p>8632651</p>   </td>   <td>   <p>346646</p>   </td>  </tr>  <tr>   <td>   <p>15</p>   </td>   <td>   <p>8631872</p>   </td>   <td>   <p>346827</p>   </td>  </tr>  <tr>   <td>   <p>16</p>   </td>   <td>   <p>8630863</p>   </td>   <td>   <p>346603</p>   </td>  </tr>  <tr>   <td>   <p>17</p>   </td>   <td>   <p>8629964</p>   </td>   <td>   <p>346713</p>   </td>  </tr>  <tr>   <td>   <p>18</p>   </td>   <td>   <p>8629082</p>   </td>   <td>   <p>347053</p>   </td>  </tr>  <tr>   <td>   <p>19</p>   </td>   <td>   <p>8628559</p>   </td>   <td>   <p>347813</p>   </td>  </tr>  <tr>   <td>   <p>20</p>   </td>   <td>   <p>8628329</p>   </td>   <td>   <p>348514</p>   </td>  </tr>  <tr>   <td>   <p>21</p>   </td>   <td>   <p>8627849</p>   </td>   <td>   <p>359310</p>   </td>  </tr>  <tr>   <td>   <p>22</p>   </td>   <td>   <p>8627282</p>   </td>   <td>   <p>350076</p>   </td>  </tr>  <tr>   <td>   <p>23</p>   </td>   <td>   <p>8627319</p>   </td>   <td>   <p>350924</p>   </td>  </tr>  <tr>   <td>   <p>24</p>   </td>   <td>   <p>8626735</p>   </td>   <td>   <p>351753</p>   </td>  </tr>  <tr>   <td>   <p>25</p>   </td>   <td>   <p>8625994</p>   </td>   <td>   <p>352371</p>   </td>  </tr>  <tr>   <td>   <p>26</p>   </td>   <td>   <p>8625763</p>   </td>   <td>   <p>353324</p>   </td>  </tr>  <tr>   <td>   <p>27</p>   </td>   <td>   <p>8625746</p>   </td>   <td>   <p>354274</p>   </td>  </tr>  <tr>   <td>   <p>28</p>   </td>   <td>   <p>8625159</p>   </td>   <td>   <p>354974</p>   </td>  </tr>  <tr>   <td>   <p>29</p>   </td>   <td>   <p>8624281</p>   </td>   <td>   <p>355372</p>   </td>  </tr>  <tr>   <td>   <p>30</p>   </td>   <td>   <p>8623446</p>   </td>   <td>   <p>355669</p>   </td>  </tr>  <tr>   <td>   <p>31</p>   </td>   <td>   <p>8623091</p>   </td>   <td>   <p>355847</p>   </td>  </tr>  <tr>   <td>   <p>32</p>   </td>   <td>   <p>8622181</p>   </td>   <td>   <p>356215</p>   </td>  </tr>  <tr>   <td>   <p>33</p>   </td>   <td>   <p>8621567</p>   </td>   <td>   <p>357013</p>   </td>  </tr>  <tr>   <td>   <p>34</p>   </td>   <td>   <p>8620667</p>   </td>   <td>   <p>357363</p>   </td>  </tr>  <tr>   <td>   <p>35</p>   </td>   <td>   <p>8619708</p>   </td>   <td>   <p>357308</p>   </td>  </tr>  <tr>   <td>   <p>36</p>   </td>   <td>   <p>8618758</p>   </td>   <td>   <p>357192</p>   </td>  </tr>  <tr>   <td>   <p>37</p>   </td>   <td>   <p>8617821</p>   </td>   <td>   <p>357542</p>   </td>  </tr>  <tr>   <td>   <p>38</p>   </td>   <td>   <p>8616895</p>   </td>   <td>   <p>357886</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO II</strong><br>RODOVIA: BA 046<br>TRECHO: ITABERABA - RUY BARBOSA.<br>EXTENSÃO: 35,00 KM.</td></tr>
+<tr><td><strong>KM</strong></td><td><strong>NORTE</strong></td><td><strong>ESTE</strong></td></tr>
+<tr><td>0</td><td>8641851</td><td>338443</td></tr>
+<tr><td>1</td><td>8641699</td><td>339455</td></tr>
+<tr><td>2</td><td>8641146</td><td>340192</td></tr>
+<tr><td>3</td><td>8640503</td><td>340873</td></tr>
+<tr><td>4</td><td>8639943</td><td>341508</td></tr>
+<tr><td>5</td><td>8639687</td><td>342383</td></tr>
+<tr><td>6</td><td>8639056</td><td>342990</td></tr>
+<tr><td>7</td><td>8638191</td><td>343462</td></tr>
+<tr><td>8</td><td>8637316</td><td>344068</td></tr>
+<tr><td>9</td><td>8636743</td><td>344613</td></tr>
+<tr><td>10</td><td>8636006</td><td>345104</td></tr>
+<tr><td>11</td><td>8635297</td><td>345777</td></tr>
+<tr><td>12</td><td>8634364</td><td>346118</td></tr>
+<tr><td>13</td><td>8633392</td><td>346409</td></tr>
+<tr><td>14</td><td>8632651</td><td>346646</td></tr>
+<tr><td>15</td><td>8631872</td><td>346827</td></tr>
+<tr><td>16</td><td>8630863</td><td>346603</td></tr>
+<tr><td>17</td><td>8629964</td><td>346713</td></tr>
+<tr><td>18</td><td>8629082</td><td>347053</td></tr>
+<tr><td>19</td><td>8628559</td><td>347813</td></tr>
+<tr><td>20</td><td>8628329</td><td>348514</td></tr>
+<tr><td>21</td><td>8627849</td><td>359310</td></tr>
+<tr><td>22</td><td>8627282</td><td>350076</td></tr>
+<tr><td>23</td><td>8627319</td><td>350924</td></tr>
+<tr><td>24</td><td>8626735</td><td>351753</td></tr>
+<tr><td>25</td><td>8625994</td><td>352371</td></tr>
+<tr><td>26</td><td>8625763</td><td>353324</td></tr>
+<tr><td>27</td><td>8625746</td><td>354274</td></tr>
+<tr><td>28</td><td>8625159</td><td>354974</td></tr>
+<tr><td>29</td><td>8624281</td><td>355372</td></tr>
+<tr><td>30</td><td>8623446</td><td>355669</td></tr>
+<tr><td>31</td><td>8623091</td><td>355847</td></tr>
+<tr><td>32</td><td>8622181</td><td>356215</td></tr>
+<tr><td>33</td><td>8621567</td><td>357013</td></tr>
+<tr><td>34</td><td>8620667</td><td>357363</td></tr>
+<tr><td>35</td><td>8619708</td><td>357308</td></tr>
+<tr><td>36</td><td>8618758</td><td>357192</td></tr>
+<tr><td>37</td><td>8617821</td><td>357542</td></tr>
+<tr><td>38</td><td>8616895</td><td>357886</td></tr>
+</table>

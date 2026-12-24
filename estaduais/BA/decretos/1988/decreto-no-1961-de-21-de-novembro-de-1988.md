@@ -36,4 +36,35 @@ ANEXO ÚNICO
 
 QUADRO DE CARGOS DE PROVIMENTO TEMPORÁRIO DA PROCURADORIA GERAL DO ESTADO - PCE
 
-<table> <tbody> <tr> <td> <p>DENOMINAÇÃO</p> </td> <td> <p>SÍMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td> <p>Chefe de Gabinete</p> </td> <td> <p>NH-2B</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Assessor Especial</p> </td> <td> <p>ND-2D</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Chefe de Procuradoria</p> </td> <td> <p>NH-2D</p> </td> <td> <p>05</p> </td> </tr> <tr> <td> <p>Assessor Chefe</p> </td> <td> <p>NH-2D</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>NH-2D</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Inspetor Setorial</p> </td> <td> <p>NH-2D</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Assessor Técnico</p> </td> <td> <p>NH-3</p> </td> <td> <p>05</p> </td> </tr> <tr> <td> <p>Gerente</p> </td> <td> <p>NH-3</p> </td> <td> <p>05</p> </td> </tr> <tr> <td> <p>Oficial de Gabinete</p> </td> <td> <p>NH-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>I - GABINETE DO PROCURADOR</p> </td> </tr> <tr> <td> <p>Secretário Administrativo I</p> </td> <td> <p>NH-5</p> </td> <td> <p>02</p> </td> </tr> <tr> <td colspan="3"> <p>II - ASSESSORIA DE PLANEJAMENTO</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>NH-6</p> </td> <td> <p>02</p> </td> </tr> <tr> <td colspan="3"> <p>III - SERVIÇO DE ADMINISTRAÇÃO - SA</p> </td> </tr> <tr> <td> <p>Subgerente de Pessoal</p> </td> <td> <p>NH-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Subgerente de Material</p> </td> <td> <p>NH-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Subgerente de Patrimônio</p> </td> <td> <p>NH-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Subgerente de Protocolo e Arquivo</p> </td> <td> <p>NH-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe de Setor I</p> </td> <td> <p>NH-6</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>NH-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>IV - INSPETORIA SETORIAL DE FINANÇAS</p> </td> </tr> <tr> <td> <p>Chefe de Seção de Contabilidade</p> </td> <td> <p>NH-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>NH-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>V - SERVIÇO DE DOCUMENTAÇÃO E DIVULGAÇÃO-SDD</p> </td> </tr> <tr> <td> <p>Chefe de Seção</p> </td> <td> <p>NH-5</p> </td> <td> <p>03</p> </td> </tr> <tr> <td colspan="3"> <p>VI - PROCURADORIAS ESPECIALIZADAS</p> </td> </tr> <tr> <td> <p>Chefe de Seção (Dec. nº 31-580/85, art.23 III)</p> </td> <td> <p>NH-5</p> </td> <td> <p>05</p> </td> </tr> <tr> <td colspan="3"> <p>VII - REPRESENTAÇÕES DA PROCURADORIA JUNTO ÀS SECRETARIAS DE ESTADO</p> </td> </tr> <tr> <td> <p>Chefe de Seção (Dec. nº 31-580/85, art.2º, VI a) e b)</p> </td> <td> <p>NH-5</p> </td> <td> <p>18</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>DENOMINAÇÃO</td><td>SÍMBOLO</td><td>QUANTIDADE</td></tr>
+<tr><td>Chefe de Gabinete</td><td>NH-2B</td><td>01</td></tr>
+<tr><td>Assessor Especial</td><td>ND-2D</td><td>02</td></tr>
+<tr><td>Chefe de Procuradoria</td><td>NH-2D</td><td>05</td></tr>
+<tr><td>Assessor Chefe</td><td>NH-2D</td><td>01</td></tr>
+<tr><td>Diretor</td><td>NH-2D</td><td>02</td></tr>
+<tr><td>Inspetor Setorial</td><td>NH-2D</td><td>01</td></tr>
+<tr><td>Assessor Técnico</td><td>NH-3</td><td>05</td></tr>
+<tr><td>Gerente</td><td>NH-3</td><td>05</td></tr>
+<tr><td>Oficial de Gabinete</td><td>NH-5</td><td>01</td></tr>
+<tr><td colspan="3">I - GABINETE DO PROCURADOR</td></tr>
+<tr><td>Secretário Administrativo I</td><td>NH-5</td><td>02</td></tr>
+<tr><td colspan="3">II - ASSESSORIA DE PLANEJAMENTO</td></tr>
+<tr><td>Secretário Administrativo II</td><td>NH-6</td><td>02</td></tr>
+<tr><td colspan="3">III - SERVIÇO DE ADMINISTRAÇÃO - SA</td></tr>
+<tr><td>Subgerente de Pessoal</td><td>NH-4</td><td>01</td></tr>
+<tr><td>Subgerente de Material</td><td>NH-4</td><td>01</td></tr>
+<tr><td>Subgerente de Patrimônio</td><td>NH-4</td><td>01</td></tr>
+<tr><td>Subgerente de Protocolo e Arquivo</td><td>NH-4</td><td>01</td></tr>
+<tr><td>Chefe de Setor I</td><td>NH-6</td><td>03</td></tr>
+<tr><td>Secretário Administrativo II</td><td>NH-6</td><td>01</td></tr>
+<tr><td colspan="3">IV - INSPETORIA SETORIAL DE FINANÇAS</td></tr>
+<tr><td>Chefe de Seção de Contabilidade</td><td>NH-5</td><td>01</td></tr>
+<tr><td>Secretário Administrativo II</td><td>NH-6</td><td>01</td></tr>
+<tr><td colspan="3">V - SERVIÇO DE DOCUMENTAÇÃO E DIVULGAÇÃO-SDD</td></tr>
+<tr><td>Chefe de Seção</td><td>NH-5</td><td>03</td></tr>
+<tr><td colspan="3">VI - PROCURADORIAS ESPECIALIZADAS</td></tr>
+<tr><td>Chefe de Seção (Dec. nº 31-580/85, art.23 III)</td><td>NH-5</td><td>05</td></tr>
+<tr><td colspan="3">VII - REPRESENTAÇÕES DA PROCURADORIA JUNTO ÀS SECRETARIAS DE ESTADO</td></tr>
+<tr><td>Chefe de Seção (Dec. nº 31-580/85, art.2º, VI a) e b)</td><td>NH-5</td><td>18</td></tr>
+</table>

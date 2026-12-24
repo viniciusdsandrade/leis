@@ -49,8 +49,32 @@ Ananda Teixeira Costa Lage
 
 Secretária de Desenvolvimento Urbano em exercício
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO I</strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 5.451,63m²<br> 			LOCALIDADE: Rua Isabel Gonçalves, Bairro Oliveira<br> 			MUNICÍPIO: Urandi - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte(m)</p> 			</td> 			<td> 			<p>Coord. Leste(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8.366.522,00</p> 			</td> 			<td> 			<p>751.460,00</p> 			</td> 			<td> 			<p>109º34'30.30899''</p> 			</td> 			<td> 			<p>52,20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8.366.504,00</p> 			</td> 			<td> 			<p>751.509,00</p> 			</td> 			<td> 			<p>197º22'16.73789''</p> 			</td> 			<td> 			<p>103,58</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8.366.405,472</p> 			</td> 			<td> 			<p>751.477,049</p> 			</td> 			<td> 			<p>106º53'20.00939''</p> 			</td> 			<td> 			<p>51,933</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8.366.421,075</p> 			</td> 			<td> 			<p>751.427,516</p> 			</td> 			<td> 			<p>17º14'45.1969''</p> 			</td> 			<td> 			<p>106,02</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 313,73m<br> 			Área Total: 5.451,63m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO I</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 5.451,63m²<br>LOCALIDADE: Rua Isabel Gonçalves, Bairro Oliveira<br>MUNICÍPIO: Urandi - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte(m)</td><td>Coord. Leste(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8.366.522,00</td><td>751.460,00</td><td>109º34'30.30899''</td><td>52,20</td></tr>
+<tr><td>P-02</td><td>8.366.504,00</td><td>751.509,00</td><td>197º22'16.73789''</td><td>103,58</td></tr>
+<tr><td>P-03</td><td>8.366.405,472</td><td>751.477,049</td><td>106º53'20.00939''</td><td>51,933</td></tr>
+<tr><td>P-04</td><td>8.366.421,075</td><td>751.427,516</td><td>17º14'45.1969''</td><td>106,02</td></tr>
+<tr><td colspan="5">Perímetro: 313,73m<br>Área Total: 5.451,63m²</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO II</strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 928,52m²<br> 			LOCALIDADE: Rua Miguel Pereira<br> 			MUNICÍPIO: Urandi - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte(m)</p> 			</td> 			<td> 			<p>Coord. Leste(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8366629,99</p> 			</td> 			<td> 			<p>751438,56</p> 			</td> 			<td> 			<p>108º08'23,61''</p> 			</td> 			<td> 			<p>46,67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8366615,46</p> 			</td> 			<td> 			<p>751482,91</p> 			</td> 			<td> 			<p>197º27'23,61''</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8366596,38</p> 			</td> 			<td> 			<p>751476,91</p> 			</td> 			<td> 			<p>288º08'7,66''</p> 			</td> 			<td> 			<p>46,58</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8366610,88</p> 			</td> 			<td> 			<p>751432,64</p> 			</td> 			<td> 			<p>17º12'43,99''</p> 			</td> 			<td> 			<p>20,01</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 133,25m<br> 			Área Total: 928,52m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO II</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 928,52m²<br>LOCALIDADE: Rua Miguel Pereira<br>MUNICÍPIO: Urandi - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte(m)</td><td>Coord. Leste(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8366629,99</td><td>751438,56</td><td>108º08'23,61''</td><td>46,67</td></tr>
+<tr><td>P-02</td><td>8366615,46</td><td>751482,91</td><td>197º27'23,61''</td><td>20,00</td></tr>
+<tr><td>P-03</td><td>8366596,38</td><td>751476,91</td><td>288º08'7,66''</td><td>46,58</td></tr>
+<tr><td>P-04</td><td>8366610,88</td><td>751432,64</td><td>17º12'43,99''</td><td>20,01</td></tr>
+<tr><td colspan="5">Perímetro: 133,25m<br>Área Total: 928,52m²</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO III</strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 2.702,51m²<br> 			LOCALIDADE: Rua Miguel Pereira<br> 			MUNICÍPIO: Urandi - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte(m)</p> 			</td> 			<td> 			<p>Coord. Leste(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8366601,30</p> 			</td> 			<td> 			<p>751429,79</p> 			</td> 			<td> 			<p>108[º]06'38,24''</p> 			</td> 			<td> 			<p>45,81</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8366587,06</p> 			</td> 			<td> 			<p>751473,33</p> 			</td> 			<td> 			<p>198[º]44'2,65''</p> 			</td> 			<td> 			<p>59,97</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8366530,27</p> 			</td> 			<td> 			<p>751454,07</p> 			</td> 			<td> 			<p>288[º]03'16,53''</p> 			</td> 			<td> 			<p>44,30</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8366544,00</p> 			</td> 			<td> 			<p>751411,95</p> 			</td> 			<td> 			<p>17[º]17'37,15''</p> 			</td> 			<td> 			<p>60,01</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 210,06m<br> 			Área Total: 2.702,51m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO III</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 2.702,51m²<br>LOCALIDADE: Rua Miguel Pereira<br>MUNICÍPIO: Urandi - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte(m)</td><td>Coord. Leste(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8366601,30</td><td>751429,79</td><td>108[º]06'38,24''</td><td>45,81</td></tr>
+<tr><td>P-02</td><td>8366587,06</td><td>751473,33</td><td>198[º]44'2,65''</td><td>59,97</td></tr>
+<tr><td>P-03</td><td>8366530,27</td><td>751454,07</td><td>288[º]03'16,53''</td><td>44,30</td></tr>
+<tr><td>P-04</td><td>8366544,00</td><td>751411,95</td><td>17[º]17'37,15''</td><td>60,01</td></tr>
+<tr><td colspan="5">Perímetro: 210,06m<br>Área Total: 2.702,51m²</td></tr>
+</table>

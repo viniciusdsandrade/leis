@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto 02 - EEE-02<br> 			MUNICÍPIO: Brumado - Bahia<br> 			LOCALIDADE: Avenida Umburanas, Praça 15 de Novembro, antiga Fazenda "Para-raio” -Prazeres, Centro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>212.842,0212</p> 			</td> 			<td> 			<p>8.428.799,2829</p> 			</td> 			<td> 			<p>104°47'48''</p> 			</td> 			<td> 			<p>101,21</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>212.939,8720</p> 			</td> 			<td> 			<p>8.428.773,4355</p> 			</td> 			<td> 			<p>209°48'43''</p> 			</td> 			<td> 			<p>39,80</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>212.920,0853</p> 			</td> 			<td> 			<p>8.428.738,9026</p> 			</td> 			<td> 			<p>284°12'00"</p> 			</td> 			<td> 			<p>97,53</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>212.825,5345</p> 			</td> 			<td> 			<p>8.428.762,8275</p> 			</td> 			<td> 			<p>24°20'04"</p> 			</td> 			<td> 			<p>40,01</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 3.865,92m²<br> 			Perímetro: 278,55m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto 02 - EEE-02<br>MUNICÍPIO: Brumado - Bahia<br>LOCALIDADE: Avenida Umburanas, Praça 15 de Novembro, antiga Fazenda "Para-raio” -Prazeres, Centro</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>212.842,0212</td><td>8.428.799,2829</td><td>104°47'48''</td><td>101,21</td></tr>
+<tr><td>V2</td><td>V3</td><td>212.939,8720</td><td>8.428.773,4355</td><td>209°48'43''</td><td>39,80</td></tr>
+<tr><td>V3</td><td>V4</td><td>212.920,0853</td><td>8.428.738,9026</td><td>284°12'00"</td><td>97,53</td></tr>
+<tr><td>V4</td><td>V1</td><td>212.825,5345</td><td>8.428.762,8275</td><td>24°20'04"</td><td>40,01</td></tr>
+<tr><td colspan="6">Área: 3.865,92m²<br>Perímetro: 278,55m</td></tr>
+</table>

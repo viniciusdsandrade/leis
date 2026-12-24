@@ -47,4 +47,12 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 14.424,73m²<br> 			LOCALIDADE: Rua Ulisses Oliveira, s/n<br> 			MUNICÍPIO: Anagé - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8383580,8149</p> 			</td> 			<td> 			<p>271069,6287</p> 			</td> 			<td> 			<p>173°40'50,10''</p> 			</td> 			<td> 			<p>155,72</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8383426,0418</p> 			</td> 			<td> 			<p>271086,7689</p> 			</td> 			<td> 			<p>273°04'26,59''</p> 			</td> 			<td> 			<p>94,34</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8383431,1007</p> 			</td> 			<td> 			<p>270992,5690</p> 			</td> 			<td> 			<p>350°49'33,73''</p> 			</td> 			<td> 			<p>143,65</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8383572,9102</p> 			</td> 			<td> 			<p>270969,6670</p> 			</td> 			<td> 			<p>85°28'43,01''</p> 			</td> 			<td> 			<p>100,27</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 493,98m<br> 			Área Total: 14.424,73m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 14.424,73m²<br>LOCALIDADE: Rua Ulisses Oliveira, s/n<br>MUNICÍPIO: Anagé - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8383580,8149</td><td>271069,6287</td><td>173°40'50,10''</td><td>155,72</td></tr>
+<tr><td>P-02</td><td>8383426,0418</td><td>271086,7689</td><td>273°04'26,59''</td><td>94,34</td></tr>
+<tr><td>P-03</td><td>8383431,1007</td><td>270992,5690</td><td>350°49'33,73''</td><td>143,65</td></tr>
+<tr><td>P-04</td><td>8383572,9102</td><td>270969,6670</td><td>85°28'43,01''</td><td>100,27</td></tr>
+<tr><td colspan="5">Perímetro: 493,98m<br>Área Total: 14.424,73m²</td></tr>
+</table>

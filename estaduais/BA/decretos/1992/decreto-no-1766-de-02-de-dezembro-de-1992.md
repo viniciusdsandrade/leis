@@ -22,7 +22,14 @@ DECRETA
 
 **Art. 1º** - Ficam alterados na Secretaria da Segurança Pública, na forma abaixo indicada, os custos da seguinte atividade:
 
-<table>  <tr>   <td>   <p>UNID.</p>   <p>ORÇ.</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>GRUPO/NAT</p>   <p> DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td colspan="2">   <p>VALOR DO</p>   <p>ACRÉSC.</p>   </td>   <td colspan="2">   <p>VALOR DA</p>   <p>REDUÇÃO</p>   </td>     </tr>  <tr>   <td rowspan="3">   <p>20.02</p>   </td>   <td rowspan="3">   <p>06090432.009</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>00</p>   </td>   <td colspan="2">   <p>8.000.000,00</p>   </td>   <td colspan="2">   <p>8.000.000,00</p>   </td>     </tr>  <tr>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td colspan="2">   <p>8.000.000,00</p>   </td>   <td colspan="2">   <p></p>   </td>     </tr>  <tr>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td colspan="2">   <p></p>   </td>   <td colspan="2">   <p>8.000.000,00</p>   </td>     </tr>  <tr>   <td colspan="5">   <p>TOTAL</p>   </td>   <td colspan="2">   <p>8.000.000,00</p>   </td>   <td colspan="2">   <p>8.000.000,00</p>   </td>  </tr>   <tr>                   </tr>  </table>
+<table>
+<tr><td>UNID.<br>ORÇ.</td><td>PROJETO/<br>ATIVIDADE</td><td>GRUPO/NAT<br>DA DESPESA</td><td>FONTE DE<br>RECURSOS</td><td colspan="2">VALOR DO<br>ACRÉSC.</td><td colspan="2">VALOR DA<br>REDUÇÃO</td></tr>
+<tr><td rowspan="3">20.02</td><td rowspan="3">06090432.009</td><td>3.4.00.00</td><td>00</td><td colspan="2">8.000.000,00</td><td colspan="2">8.000.000,00</td></tr>
+<tr><td>3.4.90.36</td><td>00</td><td colspan="2">8.000.000,00</td><td colspan="2"></td></tr>
+<tr><td>3.4.90.30</td><td>00</td><td colspan="2"></td><td colspan="2">8.000.000,00</td></tr>
+<tr><td colspan="5">TOTAL</td><td colspan="2">8.000.000,00</td><td colspan="2">8.000.000,00</td></tr>
+<tr></tr>
+</table>
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação.
 

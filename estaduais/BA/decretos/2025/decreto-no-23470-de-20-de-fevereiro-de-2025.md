@@ -43,4 +43,21 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong></p> 			</td> 		</tr> 		<tr> 			<td rowspan="2"> 			<p><strong>PONTO</strong></p> 			</td> 			<td colspan="2"> 			<p><strong>COORDENADAS</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>E (m)</strong></p> 			</td> 			<td> 			<p><strong>N (m)</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>554.990,876</p> 			</td> 			<td> 			<p>8.569.702,202</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>555.012,929</p> 			</td> 			<td> 			<p>8.569.692,015</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>554.996,924</p> 			</td> 			<td> 			<p>8.569.645,290</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>554.971,101</p> 			</td> 			<td> 			<p>8.569.608,994</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>555.004,506</p> 			</td> 			<td> 			<p>8.569.589,589</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>554.974,026</p> 			</td> 			<td> 			<p>8.569.538,665</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-07</p> 			</td> 			<td> 			<p>554.933,158</p> 			</td> 			<td> 			<p>8.569.483,510</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-08</p> 			</td> 			<td> 			<p>554.916,090</p> 			</td> 			<td> 			<p>8.569.476,832</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-09</p> 			</td> 			<td> 			<p>554.907,092</p> 			</td> 			<td> 			<p>8.569.486,221</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-10</p> 			</td> 			<td> 			<p>554.922,033</p> 			</td> 			<td> 			<p>8.569.544,044</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-11</p> 			</td> 			<td> 			<p>554.951,066</p> 			</td> 			<td> 			<p>8.569.620,951</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>554.990,876</p> 			</td> 			<td> 			<p>8.569.702,202</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Área Total: 8.831,75m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong></td></tr>
+<tr><td rowspan="2"><strong>PONTO</strong></td><td colspan="2"><strong>COORDENADAS</strong></td></tr>
+<tr><td><strong>E (m)</strong></td><td><strong>N (m)</strong></td></tr>
+<tr><td>P-01</td><td>554.990,876</td><td>8.569.702,202</td></tr>
+<tr><td>P-02</td><td>555.012,929</td><td>8.569.692,015</td></tr>
+<tr><td>P-03</td><td>554.996,924</td><td>8.569.645,290</td></tr>
+<tr><td>P-04</td><td>554.971,101</td><td>8.569.608,994</td></tr>
+<tr><td>P-05</td><td>555.004,506</td><td>8.569.589,589</td></tr>
+<tr><td>P-06</td><td>554.974,026</td><td>8.569.538,665</td></tr>
+<tr><td>P-07</td><td>554.933,158</td><td>8.569.483,510</td></tr>
+<tr><td>P-08</td><td>554.916,090</td><td>8.569.476,832</td></tr>
+<tr><td>P-09</td><td>554.907,092</td><td>8.569.486,221</td></tr>
+<tr><td>P-10</td><td>554.922,033</td><td>8.569.544,044</td></tr>
+<tr><td>P-11</td><td>554.951,066</td><td>8.569.620,951</td></tr>
+<tr><td>P-01</td><td>554.990,876</td><td>8.569.702,202</td></tr>
+<tr><td colspan="3">Área Total: 8.831,75m²</td></tr>
+</table>

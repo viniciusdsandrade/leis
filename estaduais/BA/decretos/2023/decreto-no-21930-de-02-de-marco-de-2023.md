@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Tanque Unidirecional Simplificado - TUS 01<br> 			MUNICÍPIO: Caraíbas - Bahia<br> 			LOCALIDADE: Fazenda Lagoa Seca</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>260.090,8891 </p> 			</td> 			<td> 			<p>8.380.123,3494 </p> 			</td> 			<td> 			<p>192°56'35"</p> 			</td> 			<td> 			<p>6,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>260.089,5452 </p> 			</td> 			<td> 			<p>8.380.117,5018 </p> 			</td> 			<td> 			<p>283°13'40"</p> 			</td> 			<td> 			<p>13,82</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>260.076,0932 </p> 			</td> 			<td> 			<p>8.380.120,6638 </p> 			</td> 			<td> 			<p>11°06'41"</p> 			</td> 			<td> 			<p>6,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>260.077,2490 </p> 			</td> 			<td> 			<p>8.380.126,5487 </p> 			</td> 			<td> 			<p>103°12'01"</p> 			</td> 			<td> 			<p>14,01</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 83,44m²<br> 			Perímetro: 39,83m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Tanque Unidirecional Simplificado - TUS 01<br>MUNICÍPIO: Caraíbas - Bahia<br>LOCALIDADE: Fazenda Lagoa Seca</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>260.090,8891</td><td>8.380.123,3494</td><td>192°56'35"</td><td>6,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>260.089,5452</td><td>8.380.117,5018</td><td>283°13'40"</td><td>13,82</td></tr>
+<tr><td>V3</td><td>V4</td><td>260.076,0932</td><td>8.380.120,6638</td><td>11°06'41"</td><td>6,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>260.077,2490</td><td>8.380.126,5487</td><td>103°12'01"</td><td>14,01</td></tr>
+<tr><td colspan="6">Área: 83,44m²<br>Perímetro: 39,83m</td></tr>
+</table>

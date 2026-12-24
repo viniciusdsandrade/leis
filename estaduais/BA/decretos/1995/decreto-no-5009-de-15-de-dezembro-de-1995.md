@@ -22,15 +22,31 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto ao Orçamento Fiscal, na Secretaria da Segurança Pública, o crédito suplementar no valor de R$156.000,00 (cento e cinquenta e seis mil reais), a ser consignado ao projeto e atividade a seguir mencionados:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR               (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>20.02</p>   </td>   <td>   <p>06301777.431</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>10.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06300218.315</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>146.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>156.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 20.02 | 06301777.431 | 4.5.00.00 | 10.000 |
+|  | 06300218.315 | 4.5.00.00 | 146.000 |
+|  |  | TOTAL | 156.000 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>20.02</p>   </td>   <td>   <p>06301777.431</p>   </td>   <td>   <p>4.5.90.99</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>10.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06300218.315</p>   </td>   <td>   <p>4.5.90.99</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>146.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>156.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 20.02 | 06301777.431 | 4.5.90.99 | 00 | 10.000 |
+|  | 06300218.315 | 4.5.90.99 | 00 | 146.000 |
+|  |  |  | TOTAL | 156.000 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo aos projetos e atividades a seguir mencionados:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>20.02</p>   </td>   <td>   <p>06301777.429</p>   </td>   <td>   <p>4.5.90.99</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>30.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06301778.312</p>   </td>   <td>   <p>4.5.90.99</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>88.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06300247.428</p>   </td>   <td>   <p>4.5.90.99</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>29.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06301778.310</p>   </td>   <td>   <p>4.5.90.99</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06301788.311</p>   </td>   <td>   <p>4.5.90.99</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06301778.314</p>   </td>   <td>   <p>4.5.90.99</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>156.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 20.02 | 06301777.429 | 4.5.90.99 | 00 | 30.000 |
+|  | 06301778.312 | 4.5.90.99 | 00 | 88.000 |
+|  | 06300247.428 | 4.5.90.99 | 00 | 29.000 |
+|  | 06301778.310 | 4.5.90.99 | 00 | 3.000 |
+|  | 06301788.311 | 4.5.90.99 | 00 | 3.000 |
+|  | 06301778.314 | 4.5.90.99 | 00 | 3.000 |
+|  |  |  | TOTAL | 156.000 |
 
 **Art. 3º** - Este Decreto entra em vigor na data da sua publicação.
 

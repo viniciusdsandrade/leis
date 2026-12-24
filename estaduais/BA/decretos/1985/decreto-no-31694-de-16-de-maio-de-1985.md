@@ -36,8 +36,22 @@ ANEXO ÚNICO
 
 A. PROFESSORES
 
-<table> <tbody> <tr> <td> <p>C A T E G O R I A</p> </td> <td> <p>VALOR</p>  <p>HORA / AULA</p> </td> </tr> <tr> <td> <p>1. REGENTE AUXILIAR (NORMALISTA)</p> </td> <td> <p>4.240,300</p> </td> </tr> <tr> <td> <p>2. PROFESSOR DE 1º GRAU (NÍVEL 1)</p> </td> <td> <p>4.956,788</p> </td> </tr> <tr> <td> <p>3. PROFESSOR NÃO LICENCIADO DE 1º GRAU</p> </td> <td> <p>5.616,188</p> </td> </tr> <tr> <td> <p>4. PROFESSOR NÃO LICENCIADO DE 2º GRAU</p> </td> <td> <p>7.327,266</p> </td> </tr> <tr> <td> <p>5. PROFESSOR COM LICENCIATURA CURTA</p> </td> <td> <p>6.349,422</p> </td> </tr> <tr> <td> <p>6. PROFESSOR COM LICENCIATURA PLENA</p> </td> <td> <p>9.221,777</p> </td> </tr> </tbody> </table>
+| C A T E G O R I A | VALOR<br>HORA / AULA |
+| --- | --- |
+| 1. REGENTE AUXILIAR (NORMALISTA) | 4.240,300 |
+| 2. PROFESSOR DE 1º GRAU (NÍVEL 1) | 4.956,788 |
+| 3. PROFESSOR NÃO LICENCIADO DE 1º GRAU | 5.616,188 |
+| 4. PROFESSOR NÃO LICENCIADO DE 2º GRAU | 7.327,266 |
+| 5. PROFESSOR COM LICENCIATURA CURTA | 6.349,422 |
+| 6. PROFESSOR COM LICENCIATURA PLENA | 9.221,777 |
 
 B. ESPECIALISTAS
 
-<table> <tbody> <tr> <td> <p>C A T E G O R I A</p> </td> <td> <p>SALÁRIO MENSAL</p> </td> </tr> <tr> <td> <p>1. SUPERVISOR E ORIENTADOR EDUCACIONAL COM LICENCIATURA PLENA</p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>A) REGIME DE 40 HORAS SEMANAIS</p> </td> <td> <p>1.659.920</p> </td> </tr> <tr> <td> <p>B) REGIME DE 20 HORAS</p> </td> <td> <p>829.960</p> </td> </tr> <tr> <td> <p>2. SUPERVISOR E ORIENTADOR EDUCACIONAL COM LICENCIATURA CURTA</p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>A) REGIME DE 40 HORAS SEMANAIS</p> </td> <td> <p>1.142.896</p> </td> </tr> <tr> <td> <p>B) REGIME DE 20 HORAS SEMANAIS</p> </td> <td> <p>571.448</p> </td> </tr> </tbody> </table>
+| C A T E G O R I A | SALÁRIO MENSAL |
+| --- | --- |
+| 1. SUPERVISOR E ORIENTADOR EDUCACIONAL COM LICENCIATURA PLENA |  |
+| A) REGIME DE 40 HORAS SEMANAIS | 1.659.920 |
+| B) REGIME DE 20 HORAS | 829.960 |
+| 2. SUPERVISOR E ORIENTADOR EDUCACIONAL COM LICENCIATURA CURTA |  |
+| A) REGIME DE 40 HORAS SEMANAIS | 1.142.896 |
+| B) REGIME DE 20 HORAS SEMANAIS | 571.448 |

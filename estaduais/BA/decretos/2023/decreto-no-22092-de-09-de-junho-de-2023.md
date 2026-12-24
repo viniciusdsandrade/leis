@@ -47,4 +47,15 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 7.500,00m²<br> 			LOCALIDADE: BA 126, Km 69, s/n<br> 			MUNICÍPIO: Itamaraju - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8134633,34</p> 			</td> 			<td> 			<p>403554,81</p> 			</td> 			<td> 			<p>137[º]38'37,20"</p> 			</td> 			<td> 			<p>66,69</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8134584,06</p> 			</td> 			<td> 			<p>403599,74</p> 			</td> 			<td> 			<p>226[º]01'53,66"</p> 			</td> 			<td> 			<p>92,30</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8134519,98</p> 			</td> 			<td> 			<p>403533,31</p> 			</td> 			<td> 			<p>303[º]47'50,75"</p> 			</td> 			<td> 			<p>13,32</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8134527,39</p> 			</td> 			<td> 			<p>403522,24</p> 			</td> 			<td> 			<p>227[º]47'39,25"</p> 			</td> 			<td> 			<p>19,29</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8134514,43</p> 			</td> 			<td> 			<p>403507,95</p> 			</td> 			<td> 			<p>320[º]33'55,60"</p> 			</td> 			<td> 			<p>48,05</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8134551,54</p> 			</td> 			<td> 			<p>403477,43</p> 			</td> 			<td> 			<p>10[º]45'45,13"</p> 			</td> 			<td> 			<p>16,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-07</p> 			</td> 			<td> 			<p>8134567,27</p> 			</td> 			<td> 			<p>403480,42</p> 			</td> 			<td> 			<p>48[º]23'23,62"</p> 			</td> 			<td> 			<p>99,49</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 355,16m<br> 			Área Total: 7.500,00m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 7.500,00m²<br>LOCALIDADE: BA 126, Km 69, s/n<br>MUNICÍPIO: Itamaraju - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8134633,34</td><td>403554,81</td><td>137[º]38'37,20"</td><td>66,69</td></tr>
+<tr><td>P-02</td><td>8134584,06</td><td>403599,74</td><td>226[º]01'53,66"</td><td>92,30</td></tr>
+<tr><td>P-03</td><td>8134519,98</td><td>403533,31</td><td>303[º]47'50,75"</td><td>13,32</td></tr>
+<tr><td>P-04</td><td>8134527,39</td><td>403522,24</td><td>227[º]47'39,25"</td><td>19,29</td></tr>
+<tr><td>P-05</td><td>8134514,43</td><td>403507,95</td><td>320[º]33'55,60"</td><td>48,05</td></tr>
+<tr><td>P-06</td><td>8134551,54</td><td>403477,43</td><td>10[º]45'45,13"</td><td>16,01</td></tr>
+<tr><td>P-07</td><td>8134567,27</td><td>403480,42</td><td>48[º]23'23,62"</td><td>99,49</td></tr>
+<tr><td colspan="5">Perímetro: 355,16m<br>Área Total: 7.500,00m²</td></tr>
+</table>

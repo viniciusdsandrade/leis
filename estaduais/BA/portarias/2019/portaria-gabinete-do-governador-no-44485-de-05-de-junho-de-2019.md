@@ -17,4 +17,6 @@ PORTARIA Nº 00044485 DE 05 DE JUNHO DE 2019
 
 O(A) Chefe de Gabinete do Governador do(a) GABINETE DO GOVERNADOR - GAB GOV no uso de suas atribuições, resolve Tornar sem efeito, a partir da data de sua publicação, o(a) LICENÇA MATERNIDADE/ADOÇÃO n° 00025436 de 15 de Fevereiro de 2019, publicado(a) no Diário Oficial do Estado, do(a) servidor(a) FERNANDA PIRES LEITE REGIS, matrícula 01596382.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>CICERO DE CARVALHO MONTEIRO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>GABINETE DO GOVERNADOR</p> 			</td> 		</tr> 	</tbody> </table>
+CICERO DE CARVALHO MONTEIRO
+
+GABINETE DO GOVERNADOR

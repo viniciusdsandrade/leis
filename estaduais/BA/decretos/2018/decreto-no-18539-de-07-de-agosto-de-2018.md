@@ -42,4 +42,12 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO ÚNICO<br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Poço Reserva Duas Serras<br> MUNICÍPIO: Antas - BA<br> LOCALIDADE: Povoado Duas Serras, s/n</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.846.297,2005</p> </td> <td> <p>569.093,6212</p> </td> <td> <p>77°05'28"</p> </td> <td> <p>17,95</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.846.301,2115</p> </td> <td> <p>569.111,1219</p> </td> <td> <p>172°08'20"</p> </td> <td> <p>16,00</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.846.285,3619</p> </td> <td> <p>569.113,3102</p> </td> <td> <p>265°15'14"</p> </td> <td> <p>18,81</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V5</p> </td> <td> <p>8.846.281,2554</p> </td> <td> <p>569.094,9455</p> </td> <td> <p>355°15'08"</p> </td> <td> <p>16,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área: 292,21m²<br> Perímetro: 68,77m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Poço Reserva Duas Serras<br>MUNICÍPIO: Antas - BA<br>LOCALIDADE: Povoado Duas Serras, s/n</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.846.297,2005</td><td>569.093,6212</td><td>77°05'28"</td><td>17,95</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.846.301,2115</td><td>569.111,1219</td><td>172°08'20"</td><td>16,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.846.285,3619</td><td>569.113,3102</td><td>265°15'14"</td><td>18,81</td></tr>
+<tr><td>V4</td><td>V5</td><td>8.846.281,2554</td><td>569.094,9455</td><td>355°15'08"</td><td>16,00</td></tr>
+<tr><td colspan="6">Área: 292,21m²<br>Perímetro: 68,77m</td></tr>
+</table>

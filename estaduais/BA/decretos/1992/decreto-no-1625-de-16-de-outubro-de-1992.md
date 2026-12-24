@@ -28,7 +28,10 @@ DECRETA
 
 **Art. 1º** - Ficam homologados os Decretos a seguir enumerados, dos Prefeitos Municipais indicados, que declararam a Situação de Emergência nos respectivos municípios:
 
-<table>  <tr>   <td>   <p>Bom Jesus da Lapa</p>   </td>   <td>   <p>Dec. s/n</p>   </td>   <td>   <p></p>   </td>   <td>   <p>Uibaí</p>   </td>   <td>   <p>Dec. nº 173/92</p>   </td>  </tr>  <tr>   <td>   <p>Campo Formoso</p>   </td>   <td>   <p>Dec. nº 320/92</p>   </td>   <td>   <p></p>   </td>   <td>   <p>Várzea Nova</p>   </td>   <td>   <p>Dec. s/n</p>   </td>  </tr>  <tr>   <td>   <p>Sobradinho</p>   </td>   <td>   <p>Dec. nº 138/92</p>   </td>   <td>   <p></p>   </td>   <td>   <p>Uauá</p>   </td>   <td>   <p>Dec. nº 128/92</p>   </td>  </tr> </table>
+| Bom Jesus da Lapa | Dec. s/n | Uibaí | Dec. nº 173/92 |
+| --- | --- | --- | --- |
+| Campo Formoso | Dec. nº 320/92 | Várzea Nova | Dec. s/n |
+| Sobradinho | Dec. nº 138/92 | Uauá | Dec. nº 128/92 |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação, revogadas as disposições em contrário.
 

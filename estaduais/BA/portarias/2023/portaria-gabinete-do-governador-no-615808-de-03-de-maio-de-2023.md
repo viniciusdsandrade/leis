@@ -19,7 +19,11 @@ PORTARIA Nº 00615808 DE 03 DE MAIO DE 2023
 
 : ADICIONAL TEMPO DE SERVIÇO
 
-<table> 	<tbody> 		<tr> 			<td colspan="2"> 			<p>Matrícula   </p> 			</td> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>Cargo</p> 			</td> 			<td> 			<p>Órgão</p> 			</td> 			<td> 			<p>Poder/Esfera</p> 			</td> 			<td> 			<p>Data Início</p> 			</td> 			<td> 			<p>Data Fim</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p> 92082569 </p> 			</td> 			<td> 			<p>NELSON COSTA DA SILVA</p> 			</td> 			<td> 			<p> Assistente I/Quadro Especial</p> 			</td> 			<td> 			<p>ASSEMBLEIA </p> 			</td> 			<td> 			<p>Legislativo/<br> 			Estado</p> 			</td> 			<td> 			<p> 01.02.2011 </p> 			</td> 			<td> 			<p>05.03.2015</p> 			</td> 		</tr> 		<tr> 			 			 			 			 			 			 			 			 			 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="2">Matrícula</td><td>Nome</td><td>Cargo</td><td>Órgão</td><td>Poder/Esfera</td><td>Data Início</td><td>Data Fim</td></tr>
+<tr><td colspan="2">92082569</td><td>NELSON COSTA DA SILVA</td><td>Assistente I/Quadro Especial</td><td>ASSEMBLEIA</td><td>Legislativo/<br>Estado</td><td>01.02.2011</td><td>05.03.2015</td></tr>
+<tr></tr>
+</table>
 
 ADOLPHO HENRIQUE ALMEIDA LOYOLA
 

@@ -43,4 +43,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Reservatório Elevado de Distribuição - RED<br> 			MUNICÍPIO: Planaltino - Bahia<br> 			LOCALIDADE: Avenida Antônio Carlos Magalhães </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>349.706,8260</p> 			</td> 			<td> 			<p>8.533.333,6800</p> 			</td> 			<td> 			<p>166°29'17"</p> 			</td> 			<td> 			<p>      9,10 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>349.708,9529</p> 			</td> 			<td> 			<p>8.533.324,8289</p> 			</td> 			<td> 			<p>247°32'42"</p> 			</td> 			<td> 			<p>    11,62 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>349.698,2145</p> 			</td> 			<td> 			<p>8.533.320,3908</p> 			</td> 			<td> 			<p>337°42'21"</p> 			</td> 			<td> 			<p>      9,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>349.694,8002</p> 			</td> 			<td> 			<p>8.533.328,7181</p> 			</td> 			<td> 			<p>67°34'43"</p> 			</td> 			<td> 			<p>    13,01 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 110,78m²<br> 			Perímetro: 42,73m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Reservatório Elevado de Distribuição - RED<br>MUNICÍPIO: Planaltino - Bahia<br>LOCALIDADE: Avenida Antônio Carlos Magalhães</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>349.706,8260</td><td>8.533.333,6800</td><td>166°29'17"</td><td>9,10</td></tr>
+<tr><td>V2</td><td>V3</td><td>349.708,9529</td><td>8.533.324,8289</td><td>247°32'42"</td><td>11,62</td></tr>
+<tr><td>V3</td><td>V4</td><td>349.698,2145</td><td>8.533.320,3908</td><td>337°42'21"</td><td>9,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>349.694,8002</td><td>8.533.328,7181</td><td>67°34'43"</td><td>13,01</td></tr>
+<tr><td colspan="6">Área: 110,78m²<br>Perímetro: 42,73m</td></tr>
+</table>

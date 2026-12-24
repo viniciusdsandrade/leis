@@ -28,7 +28,11 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de "Situação de Emergência" a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO Nos</p>   </td>  </tr>  <tr>   <td>   <p>Adustina </p>   </td>   <td>   <p>012, de 26 de março de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Antas </p>   </td>   <td>   <p>002, de 14 de abril de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Jacaraci </p>   </td>   <td>   <p>139, de 06 de maio de 2003</p>   </td>  </tr>   </table>
+| MUNICÍPIO | DECRETO Nos |
+| --- | --- |
+| Adustina | 012, de 26 de março de 2003 |
+| Antas | 002, de 14 de abril de 2003 |
+| Jacaraci | 139, de 06 de maio de 2003 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

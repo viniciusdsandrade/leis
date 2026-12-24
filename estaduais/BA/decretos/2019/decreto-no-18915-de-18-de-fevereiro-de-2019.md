@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO </strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: Acesso ao Poço 06<br> MUNICÍPIO: Ibitiara – Bahia<br> LOCALIDADE: Povoado de Boqueirão</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Leste (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.612.905,2966</p> </td> <td> <p>802.893,2290</p> </td> <td> <p>186°10'14"</p> </td> <td> <p>5,15</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.612.900,1742</p> </td> <td> <p>802.892,6752</p> </td> <td> <p>262°12'36"</p> </td> <td> <p>448,82</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.612.839,3396</p> </td> <td> <p>802.447,9921</p> </td> <td> <p>352°13'41"</p> </td> <td> <p>5,00</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.612.844,2937</p> </td> <td> <p>802.447,3159</p> </td> <td> <p>82°12'36"</p> </td> <td> <p>450,07</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 2.247,00m²<br> Perímetro: 909,04m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Acesso ao Poço 06<br>MUNICÍPIO: Ibitiara – Bahia<br>LOCALIDADE: Povoado de Boqueirão</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.612.905,2966</td><td>802.893,2290</td><td>186°10'14"</td><td>5,15</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.612.900,1742</td><td>802.892,6752</td><td>262°12'36"</td><td>448,82</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.612.839,3396</td><td>802.447,9921</td><td>352°13'41"</td><td>5,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.612.844,2937</td><td>802.447,3159</td><td>82°12'36"</td><td>450,07</td></tr>
+<tr><td colspan="6">Área Total: 2.247,00m²<br>Perímetro: 909,04m</td></tr>
+</table>

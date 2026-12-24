@@ -28,7 +28,10 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de Situação de Emergência a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Paramirim</p>   </td>   <td>   <p>027, de 19 de dezembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Várzea do Poço</p>   </td>   <td>   <p>038, de 29 de novembro de 2002</p>   </td>  </tr>   </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Paramirim | 027, de 19 de dezembro de 2002 |
+| Várzea do Poço | 038, de 29 de novembro de 2002 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

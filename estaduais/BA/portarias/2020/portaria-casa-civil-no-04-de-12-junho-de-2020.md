@@ -21,7 +21,14 @@ R E S O L V E
 
 **Art. 1º** - Designar os servidores abaixo para exercerem as funções de Gestores e Fiscais dos Contratos, sendo responsáveis pelo acompanhamento, fiscalização e demais incumbências pertinentes à execução:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Nº do Contrato</p> 			</td> 			<td> 			<p>Objeto</p> 			</td> 			<td> 			<p>Empresa</p> 			</td> 			<td> 			<p>Gestor</p> 			</td> 			<td> 			<p>Fiscal</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>SETOR RESPONSÁVEL PELA GESTÃO CONTRATUAL: CSG</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18/2017</p> 			</td> 			<td> 			<p>PS de Conservação e Limpeza por metro quadrado</p> 			</td> 			<td> 			<p>Costa Cavalcante Construções e Serviços Eireli</p> 			</td> 			<td> 			<p>Silvia Carla M. Barreto<br> 			Mat: 14.647.561-8</p> 			</td> 			<td> 			<p>Neidejane Bispo dos Santos<br> 			Mat: 92030384</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12/2019</p> 			</td> 			<td> 			<p>Prestação de Serviços de Copa e Cozinha</p> 			</td> 			<td> 			<p>Nautillus Construções e Comércio Ltda</p> 			</td> 			<td> 			<p>Silvia Carla M. Barreto<br> 			Mat: 14.647.561-8</p> 			</td> 			<td> 			<p>Neidejane Bispo dos Santos<br> 			Mat: 92030384</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>07/2019</p> 			</td> 			<td> 			<p>Fornecimento de Flores</p> 			</td> 			<td> 			<p>Floricultura Paraíso Ltda ME</p> 			</td> 			<td> 			<p>Silvia Carla M. Barreto<br> 			Mat: 14.647.561-8</p> 			</td> 			<td> 			<p>Neidejane Bispo dos Santos<br> 			Mat: 92030384</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16/2019</p> 			</td> 			<td> 			<p>Conservação e Limpeza por posto de serviço</p> 			</td> 			<td> 			<p>GLM Manutenção e Conservação</p> 			</td> 			<td> 			<p>Silvia Carla M. Barreto<br> 			Mat: 14.647.561-8</p> 			</td> 			<td> 			<p>Neidejane Bispo dos Santos<br> 			Mat: 92030384</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td>Nº do Contrato</td><td>Objeto</td><td>Empresa</td><td>Gestor</td><td>Fiscal</td></tr>
+<tr><td colspan="5">SETOR RESPONSÁVEL PELA GESTÃO CONTRATUAL: CSG</td></tr>
+<tr><td>18/2017</td><td>PS de Conservação e Limpeza por metro quadrado</td><td>Costa Cavalcante Construções e Serviços Eireli</td><td>Silvia Carla M. Barreto<br>Mat: 14.647.561-8</td><td>Neidejane Bispo dos Santos<br>Mat: 92030384</td></tr>
+<tr><td>12/2019</td><td>Prestação de Serviços de Copa e Cozinha</td><td>Nautillus Construções e Comércio Ltda</td><td>Silvia Carla M. Barreto<br>Mat: 14.647.561-8</td><td>Neidejane Bispo dos Santos<br>Mat: 92030384</td></tr>
+<tr><td>07/2019</td><td>Fornecimento de Flores</td><td>Floricultura Paraíso Ltda ME</td><td>Silvia Carla M. Barreto<br>Mat: 14.647.561-8</td><td>Neidejane Bispo dos Santos<br>Mat: 92030384</td></tr>
+<tr><td>16/2019</td><td>Conservação e Limpeza por posto de serviço</td><td>GLM Manutenção e Conservação</td><td>Silvia Carla M. Barreto<br>Mat: 14.647.561-8</td><td>Neidejane Bispo dos Santos<br>Mat: 92030384</td></tr>
+</table>
 
 **Art. 2º** - Esta Instrução entrará em vigor a partir da data de sua publicação, revogando-se, no que couber, as disposições constantes na Portaria nº 24, de 26 de setembro de 2019.
 

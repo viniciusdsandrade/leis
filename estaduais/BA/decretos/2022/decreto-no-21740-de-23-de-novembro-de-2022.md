@@ -47,4 +47,14 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 697,44m²<br> 			LOCALIDADE: Travessa do Jenipapeiro, s/n<br> 			MUNICÍPIO: Salvador - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte(m)</p> 			</td> 			<td> 			<p>Coord. Leste(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8573852,18</p> 			</td> 			<td> 			<p>555973,73</p> 			</td> 			<td> 			<p>139º26'22,29''</p> 			</td> 			<td> 			<p>13,70</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8573841,77</p> 			</td> 			<td> 			<p>555982,64</p> 			</td> 			<td> 			<p>221º44'2,52''</p> 			</td> 			<td> 			<p>51,14</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8573803,61</p> 			</td> 			<td> 			<p>555948,60</p> 			</td> 			<td> 			<p>318º52'56,35''</p> 			</td> 			<td> 			<p>12,64</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8573813,13</p> 			</td> 			<td> 			<p>555940,29</p> 			</td> 			<td> 			<p>42º55'16,21''</p> 			</td> 			<td> 			<p>17,74</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8573826,12</p> 			</td> 			<td> 			<p>555952,37</p> 			</td> 			<td> 			<p>314º34'16,90''</p> 			</td> 			<td> 			<p>2,84</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8573828,11</p> 			</td> 			<td> 			<p>555950,35</p> 			</td> 			<td> 			<p>44º10'0,79''</p> 			</td> 			<td> 			<p>33,56</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 131,60m<br> 			Área total: 697,44m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 697,44m²<br>LOCALIDADE: Travessa do Jenipapeiro, s/n<br>MUNICÍPIO: Salvador - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte(m)</td><td>Coord. Leste(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8573852,18</td><td>555973,73</td><td>139º26'22,29''</td><td>13,70</td></tr>
+<tr><td>P-02</td><td>8573841,77</td><td>555982,64</td><td>221º44'2,52''</td><td>51,14</td></tr>
+<tr><td>P-03</td><td>8573803,61</td><td>555948,60</td><td>318º52'56,35''</td><td>12,64</td></tr>
+<tr><td>P-04</td><td>8573813,13</td><td>555940,29</td><td>42º55'16,21''</td><td>17,74</td></tr>
+<tr><td>P-05</td><td>8573826,12</td><td>555952,37</td><td>314º34'16,90''</td><td>2,84</td></tr>
+<tr><td>P-06</td><td>8573828,11</td><td>555950,35</td><td>44º10'0,79''</td><td>33,56</td></tr>
+<tr><td colspan="5">Perímetro: 131,60m<br>Área total: 697,44m²</td></tr>
+</table>

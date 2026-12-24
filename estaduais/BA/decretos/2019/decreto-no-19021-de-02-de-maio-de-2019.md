@@ -42,10 +42,42 @@ Wilson Alves de Brito Filho
 
 Secretário de Infraestrutura Hídrica e Saneamento em exercício
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO I </strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA<br> MUNICÍPIO: CAMPO FORMOSO<br> LOCALIDADE:  BORGES<br> DATUM: WGS-84<br> MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8884425,48</p> </td> <td> <p>288626,28</p> </td> <td> <p>  90°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8884425,48</p> </td> <td> <p>288633,28</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8884418,48</p> </td> <td> <p>288633,28</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8884418,48</p> </td> <td> <p>288626,28</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28,00m<br> Área total = 49,00m² - 0,00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO I</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA<br>MUNICÍPIO: CAMPO FORMOSO<br>LOCALIDADE: BORGES<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8884425,48</td><td>288626,28</td><td>90°00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8884425,48</td><td>288633,28</td><td>180°00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8884418,48</td><td>288633,28</td><td>270°00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8884418,48</td><td>288626,28</td><td>360°00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 28,00m<br>Área total = 49,00m² - 0,00490ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO II </strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: RESERVATÓRIO<br> MUNICÍPIO: CAMPO FORMOSO<br> LOCALIDADE: BORGES<br> DATUM: WGS-84<br> MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8882171,62</p> </td> <td> <p>287356,8</p> </td> <td> <p>  90°00'00"</p> </td> <td> <p>15,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8882171,62</p> </td> <td> <p>287371,8</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8882164,62</p> </td> <td> <p>287371,8</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>15,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8882164,62</p> </td> <td> <p>287356,8</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 44,00m<br> Área total = 105,00m² - 0,0150ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO II</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO<br>MUNICÍPIO: CAMPO FORMOSO<br>LOCALIDADE: BORGES<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8882171,62</td><td>287356,8</td><td>90°00'00"</td><td>15,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8882171,62</td><td>287371,8</td><td>180°00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8882164,62</td><td>287371,8</td><td>270°00'00"</td><td>15,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8882164,62</td><td>287356,8</td><td>360°00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 44,00m<br>Área total = 105,00m² - 0,0150ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO III </strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA<br> MUNICÍPIO: CAMPO FORMOSO<br> LOCALIDADE:  QUEIXO DANTAS<br> DATUM: WGS-84<br> MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8886056,4</p> </td> <td> <p>288476,57</p> </td> <td> <p>  90°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8886056,4</p> </td> <td> <p>288483,57</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8886049,4</p> </td> <td> <p>288483,57</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8886049,4</p> </td> <td> <p>288476,57</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28,00m<br> Área total = 49,00m² - 0,00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO III</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA<br>MUNICÍPIO: CAMPO FORMOSO<br>LOCALIDADE: QUEIXO DANTAS<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8886056,4</td><td>288476,57</td><td>90°00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8886056,4</td><td>288483,57</td><td>180°00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8886049,4</td><td>288483,57</td><td>270°00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8886049,4</td><td>288476,57</td><td>360°00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 28,00m<br>Área total = 49,00m² - 0,00490ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO IV<br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: RESERVATÓRIO<br> MUNICÍPIO: CAMPO FORMOSO<br> LOCALIDADE: QUEIXO DANTAS<br> DATUM: WGS-84<br> MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8886534,92</p> </td> <td> <p>288790,58</p> </td> <td> <p>  90°00'00"</p> </td> <td> <p>25,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8886534,92</p> </td> <td> <p>288815,58</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>20,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8886514,92</p> </td> <td> <p>288815,58</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>25,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8886514,92</p> </td> <td> <p>288790,58</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>20,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 90,00m<br> Área total = 500,00m² - 0,050ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO IV<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO<br>MUNICÍPIO: CAMPO FORMOSO<br>LOCALIDADE: QUEIXO DANTAS<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8886534,92</td><td>288790,58</td><td>90°00'00"</td><td>25,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8886534,92</td><td>288815,58</td><td>180°00'00"</td><td>20,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8886514,92</td><td>288815,58</td><td>270°00'00"</td><td>25,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8886514,92</td><td>288790,58</td><td>360°00'00"</td><td>20,00m</td></tr>
+<tr><td colspan="6">Perímetro = 90,00m<br>Área total = 500,00m² - 0,050ha</td></tr>
+</table>

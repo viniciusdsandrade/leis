@@ -38,13 +38,41 @@ III - inciso I do art. 9º
 
 "I - POR TAREFA
 
-<table> <tbody> <tr> <td> <p>ESPECIFICAÇÃO</p> </td> <td>  </td> <td> <p>LIMITE DE PONTOS</p> </td> <td> <p>OBSERVAÇÃO</p> </td> </tr> <tr> <td> <p>1. Pela emissão de documento de arrecadação sobre o valor econômico apurado BASE DE CALCULO/UPF-BA</p> </td> <td>  </td> <td>  </td> <td>  </td> </tr> <tr> <td> <p>a) Pelo serviço no recolhimento espontâneo do imposto</p> </td> <td>  </td> <td> <p>0,1</p> </td> <td>  </td> </tr> <tr> <td> <p>b) Pelo vinculo à equipe no recolhimento do imposto reclamado</p> </td> <td>  </td> <td> <p>0,3</p> </td> <td>  </td> </tr> <tr> <td> <p>2. Pela execução de tarefas: coleta de Notas Fiscais, retenção de documento de arrecadação, emissão de Nota Fiscal avulsa, emissão e recolhimento de Passe Fiscal e retenção de veículos procurados por descumprimento de obrigação relativa ao Passe Fiscal que resulte em recolhimento do imposto.</p> </td> <td>  </td> <td>  </td> <td> <p>É vedada a contagem cumulativa de pontos pela execução das tarefas descritas nos itens "2" e "3".</p> </td> </tr> <tr> <td> <p>- Em Posto Fixo de Fiscalização, até</p> </td> <td>  </td> <td> <p>400</p> </td> <td>  </td> </tr> <tr> <td> <p>- Em Unidade Móvel de Fiscalização, até</p> </td> <td>  </td> <td> <p>300</p> </td> <td>  </td> </tr> <tr> <td> <p>3. Pela coleta de dados em estabelecimentos comercial, industriai ou de produtor agropecuário, referente à comercialização, industrialização ou produção de mercadorias</p> </td> <td>  </td> <td> <p>320</p> </td> <td>  </td> </tr> </tbody> </table>
+| ESPECIFICAÇÃO | LIMITE DE PONTOS | OBSERVAÇÃO |
+| --- | --- | --- |
+| 1. Pela emissão de documento de arrecadação sobre o valor econômico apurado BASE DE CALCULO/UPF-BA |  |  |
+| a) Pelo serviço no recolhimento espontâneo do imposto | 0,1 |  |
+| b) Pelo vinculo à equipe no recolhimento do imposto reclamado | 0,3 |  |
+| 2. Pela execução de tarefas: coleta de Notas Fiscais, retenção de documento de arrecadação, emissão de Nota Fiscal avulsa, emissão e recolhimento de Passe Fiscal e retenção de veículos procurados por descumprimento de obrigação relativa ao Passe Fiscal que resulte em recolhimento do imposto. |  | É vedada a contagem cumulativa de pontos pela execução das tarefas descritas nos itens "2" e "3". |
+| - Em Posto Fixo de Fiscalização, até | 400 |  |
+| - Em Unidade Móvel de Fiscalização, até | 300 |  |
+| 3. Pela coleta de dados em estabelecimentos comercial, industriai ou de produtor agropecuário, referente à comercialização, industrialização ou produção de mercadorias | 320 |  |
 
 IV - Parágrafo único do art. 11
 
 "Parágrafo único - A quantidade de funcionários, por unidade, no exercício da função de que trata este artigo, não poderá ultrapassar aos seguintes limites:
 
-<table> <tbody> <tr> <td> <p>- GABINETE DO SECRETARIO </p> </td> <td> <p>15</p> </td> </tr> <tr> <td> <p>- ASSESSORIA DE PLANEJAMENTO</p> </td> <td> <p>05</p> </td> </tr> <tr> <td> <p>- DEPARTAMENTO DE INFORMÁTICA</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>- DEPARTAMENTO DO TESOURO</p> </td> <td> <p>05</p> </td> </tr> <tr> <td> <p>- DEPARTAMENTO DE INSPEÇÃO, CONTROLE E ORIENTAÇÃO..</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>- SUPERINTENDÊNCIA DE ADMINISTRAÇÃO </p> </td> <td> <p>08</p> </td> </tr> <tr> <td> <p>- COORDENAÇÃO DE PROGRAMAÇÃO FINANCEIRA </p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>- DEPARTAMENTO DE ADMINISTRAÇÃO TRIBUTARIA:</p> </td> <td>  </td> </tr> <tr> <td> <p>. Gabinete e Divisões..</p> </td> <td> <p>15</p> </td> </tr> <tr> <td> <p>. Delegacia Regional da Fazenda em Simões Filho </p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>. Delegacia Regional da Fazenda em Salvador</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>. Delegacia Regional da Fazenda em Ilhéus</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>. Delegacia Regional da Fazenda em Vitória da Conquista</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>. Delegacia Regional da Fazenda em Feira de Santana</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>. Delegacia Regional da Fazenda em Jequié </p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>. Delegacia da Fiscalização de Mercadorias em Trânsito:</p> </td> <td>  </td> </tr> <tr> <td> <p>- Assistência Técnica</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>- Supervisão Geral - Área Metropolitana</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>- Supervisão Gera! - Interior</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>- Supervisão Geral de Programas Especiais</p> </td> <td> <p>01"</p> </td> </tr> </tbody> </table>
+| - GABINETE DO SECRETARIO | 15 |
+| --- | --- |
+| - ASSESSORIA DE PLANEJAMENTO | 05 |
+| - DEPARTAMENTO DE INFORMÁTICA | 03 |
+| - DEPARTAMENTO DO TESOURO | 05 |
+| - DEPARTAMENTO DE INSPEÇÃO, CONTROLE E ORIENTAÇÃO.. | 02 |
+| - SUPERINTENDÊNCIA DE ADMINISTRAÇÃO | 08 |
+| - COORDENAÇÃO DE PROGRAMAÇÃO FINANCEIRA | 02 |
+| - DEPARTAMENTO DE ADMINISTRAÇÃO TRIBUTARIA: |  |
+| . Gabinete e Divisões.. | 15 |
+| . Delegacia Regional da Fazenda em Simões Filho | 02 |
+| . Delegacia Regional da Fazenda em Salvador | 03 |
+| . Delegacia Regional da Fazenda em Ilhéus | 01 |
+| . Delegacia Regional da Fazenda em Vitória da Conquista | 01 |
+| . Delegacia Regional da Fazenda em Feira de Santana | 01 |
+| . Delegacia Regional da Fazenda em Jequié | 01 |
+| . Delegacia da Fiscalização de Mercadorias em Trânsito: |  |
+| - Assistência Técnica | 03 |
+| - Supervisão Geral - Área Metropolitana | 01 |
+| - Supervisão Gera! - Interior | 01 |
+| - Supervisão Geral de Programas Especiais | 01" |
 
 V -Inciso III do art. 15
 
@@ -86,7 +114,11 @@ ESTÍMULO REGIONALIDADE
 
 (De que trata o art. 89 da Lei nº 4.455, de 15/05/85)
 
-<table> <tbody> <tr> <td> <p>REGIOES FISCAIS</p> </td> <td> <p>PERCENTUAIS</p> </td> </tr> <tr> <td> <p>EUNÁPOLIS, TEIXEIRA DE FREITAS, GUANAMBI, BOM JESUS DA LAPA, PAULO AFONSO, BRUMADO, BARREIRAS, SEABRA, ITAMARAJU, JUAZEIRO, SANTA MARIA DA VITÓRIA e demais municípios integrantes das respectivas circunscrições. (Conforme Portaria nº 303, de 08 de maio de 1986)</p> </td> <td> <p>20%</p> </td> </tr> <tr> <td> <p>ITABERABA, SENHOR DO BONFIM, CIPÓ, IRECÊ, JACOBINA, SERRINHA, CAMACA e demais municípios integrantes das respectivas circunscrições. (Conforme Portaria nº 303, de 08 de maio de 1986)</p> </td> <td> <p>15%</p> </td> </tr> <tr> <td> <p>VITÓRIA DA CONQUISTA, JEQUIÉ, IPÍAÚ, ITAPETINGA, ITABUNA, ILHÉUS, VALENÇA, SANTO ANTONIO DE JESUS, FEIRA DE SANTANA, SANTO AMARO, ALAGOINHAS, CRUZ DAS ALMAS e demais municípios integrantes das respectivas circunscrições. (Conforme Portaria nº 303, de 08 de maio de 1986)</p> </td> <td> <p>10%</p> </td> </tr> </tbody> </table>
+| REGIOES FISCAIS | PERCENTUAIS |
+| --- | --- |
+| EUNÁPOLIS, TEIXEIRA DE FREITAS, GUANAMBI, BOM JESUS DA LAPA, PAULO AFONSO, BRUMADO, BARREIRAS, SEABRA, ITAMARAJU, JUAZEIRO, SANTA MARIA DA VITÓRIA e demais municípios integrantes das respectivas circunscrições. (Conforme Portaria nº 303, de 08 de maio de 1986) | 20% |
+| ITABERABA, SENHOR DO BONFIM, CIPÓ, IRECÊ, JACOBINA, SERRINHA, CAMACA e demais municípios integrantes das respectivas circunscrições. (Conforme Portaria nº 303, de 08 de maio de 1986) | 15% |
+| VITÓRIA DA CONQUISTA, JEQUIÉ, IPÍAÚ, ITAPETINGA, ITABUNA, ILHÉUS, VALENÇA, SANTO ANTONIO DE JESUS, FEIRA DE SANTANA, SANTO AMARO, ALAGOINHAS, CRUZ DAS ALMAS e demais municípios integrantes das respectivas circunscrições. (Conforme Portaria nº 303, de 08 de maio de 1986) | 10% |
 
 ANEXO ÚNICO
 
@@ -96,7 +128,11 @@ ESTÍMULO REGIONALIDAOE
 
 (De que trata o art. 8º da Lei nº 4.455, de 15/05/85)
 
-<table> <tbody> <tr> <td> <p>REGIÕES FISCAIS</p> </td> <td> <p>PERCENTUAIS</p> </td> </tr> <tr> <td> <p>EUNÁPOLIS, TEIXEIRA DE FREITAS, GUANAMBI, BOM JESUS DA LAPA, PAULO AFONSO, BRUMADO, BARREIRAS, SEABRA, ITAMARAJU, JUAZEIRO, SANTA MARIA DA VITÓRIA e demais municípios integrantes das respectivas circunscrições. (Conforme Portaria nº 304, de 09 de maio de 1986).</p> </td> <td> <p>20%</p> </td> </tr> <tr> <td> <p>ITABERABA, SENHOR DO BONFIM, CIPÓ, IRECÊ, JACOBINA, SERRINHA, CAMAC&amp; e demais municípios integrantes das respectivas circunscrições. (Conforme Portaria ns 304, de 09 de maio de 1986)</p> </td> <td> <p>15%</p> </td> </tr> <tr> <td> <p>VITÓRIA DA CONQUISTA, JEQUIÉ, IPIAÚ, ITAPETINGA, ITABUNA, ILHÉUS, VALENÇA, SANTO ANTONIO DE JESUS, FEIRA DE SANTANA, SANTO AMARO, ALAGOINHAS, CRUZ DAS ALMAS e demais municípios integrantes das respectivas circunscrições. (Conforme Portaria nº 304, de 09 de maio de 1986)</p> </td> <td> <p>10%</p> </td> </tr> </tbody> </table>
+| REGIÕES FISCAIS | PERCENTUAIS |
+| --- | --- |
+| EUNÁPOLIS, TEIXEIRA DE FREITAS, GUANAMBI, BOM JESUS DA LAPA, PAULO AFONSO, BRUMADO, BARREIRAS, SEABRA, ITAMARAJU, JUAZEIRO, SANTA MARIA DA VITÓRIA e demais municípios integrantes das respectivas circunscrições. (Conforme Portaria nº 304, de 09 de maio de 1986). | 20% |
+| ITABERABA, SENHOR DO BONFIM, CIPÓ, IRECÊ, JACOBINA, SERRINHA, CAMAC&amp; e demais municípios integrantes das respectivas circunscrições. (Conforme Portaria ns 304, de 09 de maio de 1986) | 15% |
+| VITÓRIA DA CONQUISTA, JEQUIÉ, IPIAÚ, ITAPETINGA, ITABUNA, ILHÉUS, VALENÇA, SANTO ANTONIO DE JESUS, FEIRA DE SANTANA, SANTO AMARO, ALAGOINHAS, CRUZ DAS ALMAS e demais municípios integrantes das respectivas circunscrições. (Conforme Portaria nº 304, de 09 de maio de 1986) | 10% |
 
 (\*) Republicado por haver saído com incorreção.
 

@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Poço 13<br> 			MUNICÍPIO: Camaçari - Bahia<br> 			LOCALIDADE: Rua Santana, Quadra BN, lote 2912, Loteamento Parque Real Serra Verde</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>577.607,75</p> 			</td> 			<td> 			<p>8.590.995,56</p> 			</td> 			<td> 			<p>155°29'43"</p> 			</td> 			<td> 			<p>25,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>577.618,12</p> 			</td> 			<td> 			<p>8.590.972,81</p> 			</td> 			<td> 			<p>241°43'04"</p> 			</td> 			<td> 			<p>39,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>577.582,90</p> 			</td> 			<td> 			<p>8.590.953,86</p> 			</td> 			<td> 			<p>335°29'09"</p> 			</td> 			<td> 			<p>24,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>577.572,53</p> 			</td> 			<td> 			<p>8.590.976,60</p> 			</td> 			<td> 			<p>61°42'18"</p> 			</td> 			<td> 			<p>40,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 999,87m²<br> 			Perímetro: 129,98m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Poço 13<br>MUNICÍPIO: Camaçari - Bahia<br>LOCALIDADE: Rua Santana, Quadra BN, lote 2912, Loteamento Parque Real Serra Verde</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>577.607,75</td><td>8.590.995,56</td><td>155°29'43"</td><td>25,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>577.618,12</td><td>8.590.972,81</td><td>241°43'04"</td><td>39,99</td></tr>
+<tr><td>V3</td><td>V4</td><td>577.582,90</td><td>8.590.953,86</td><td>335°29'09"</td><td>24,99</td></tr>
+<tr><td>V4</td><td>V1</td><td>577.572,53</td><td>8.590.976,60</td><td>61°42'18"</td><td>40,00</td></tr>
+<tr><td colspan="6">Área: 999,87m²<br>Perímetro: 129,98m</td></tr>
+</table>

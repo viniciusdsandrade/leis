@@ -22,27 +22,39 @@ DECRETA
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Secretaria da Administração, o crédito suplementar no valor de CR$4.500.000,00 (quatro milhões e quinhentos mil cruzeiros reais), a ser consignado à seguinte atividade:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   <p>ORÇAMENTÁRIA</p>   <p></p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   <p></p>   </td>   <td>   <p>GRUPO DE</p>   <p>DESPESA</p>   </td>   <td>   <p>VALOR</p>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td>   <p>09.02</p>   </td>   <td>   <p>03070216.060</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>4.500.000,00</p>   </td>  </tr> </table>
+| UNIDADE<br>ORÇAMENTÁRIA | PROJETO/<br>ATIVIDADE | GRUPO DE<br>DESPESA | VALOR<br>(CR$) |
+| --- | --- | --- | --- |
+| 09.02 | 03070216.060 | 3.4.00.00 | 4.500.000,00 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NAT. DA</p>   <p>DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR </p>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td>   <p>09.02</p>   </td>   <td>   <p>03070216.060</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>4.500.000,00</p>   </td>  </tr> </table>
+| UNIDADE<br>ORÇAMENTÁRIA | PROJETO/<br>ATIVIDADE | NAT. DA<br>DESPESA | FONTE DE<br>RECURSOS | VALOR<br>(CR$) |
+| --- | --- | --- | --- | --- |
+| 09.02 | 03070216.060 | 3.4.11.41 | 00 | 4.500.000,00 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo, à seguinte atividade:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA DA</p>   <p>DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR </p>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td>   <p>09.02</p>   </td>   <td>   <p>03070216.060</p>   </td>   <td>   <p>3.1.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>4.500.000,00</p>   </td>  </tr> </table>
+| UNIDADE<br>ORÇAMENTÁRIA | PROJETO/<br>ATIVIDADE | NATUREZA DA<br>DESPESA | FONTE DE<br>RECURSOS | VALOR<br>(CR$) |
+| --- | --- | --- | --- | --- |
+| 09.02 | 03070216.060 | 3.1.11.41 | 00 | 4.500.000,00 |
 
 **Art. 3º** - Em decorrência do disposto no artigo 1º, fica aberto ao Orçamento Fiscal vigente da Escola de Serviço Público - FUNDESP, o credito suplementar que será consignado à seguinte atividade:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   <p></p>   </td>   <td>   <p>GRUPO DE</p>   <p>DESPESA</p>   </td>   <td>   <p>VALOR</p>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td>   <p>09.70</p>   </td>   <td>   <p>03070214.005</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>4.500.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/<br>ATIVIDADE | GRUPO DE<br>DESPESA | VALOR<br>(CR$) |
+| --- | --- | --- | --- |
+| 09.70 | 03070214.005 | 3.4.00.00 | 4.500.000,00 |
 
 **§ 1º** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA DA</p>   <p>DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR </p>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td>   <p>09.70</p>   </td>   <td>   <p>03070214.005</p>   </td>   <td>   <p>3.4.90.92</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>4.500.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/<br>ATIVIDADE | NATUREZA DA<br>DESPESA | FONTE DE<br>RECURSOS | VALOR<br>(CR$) |
+| --- | --- | --- | --- | --- |
+| 09.70 | 03070214.005 | 3.4.90.92 | 00 | 4.500.000,00 |
 
 **§ 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo, à seguinte atividade:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA DA</p>   <p>DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR </p>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td>   <p>09.70</p>   </td>   <td>   <p>03070214.005</p>   </td>   <td>   <p>3.1.90.92</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>4.500.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/<br>ATIVIDADE | NATUREZA DA<br>DESPESA | FONTE DE<br>RECURSOS | VALOR<br>(CR$) |
+| --- | --- | --- | --- | --- |
+| 09.70 | 03070214.005 | 3.1.90.92 | 00 | 4.500.000,00 |
 
 **Art. 4º** - Este Decreto entra em vigor na data da sua publicação.
 

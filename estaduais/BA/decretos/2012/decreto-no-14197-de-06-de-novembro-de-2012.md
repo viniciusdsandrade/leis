@@ -44,32 +44,114 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="6">   <p>Cálculo Analítico de Área,   Azimute, Lados, Coordenadas Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL:                RESERVATÓRIO   APOIADO DE DISTRIBUIÇÃO-5m³</p>   <p>MUNICÍPIO:          NOVA   REDENÇÃO</p>   <p>LOCALIDADE:              ESPÍRITO SANTO</p>   <p>DATUM:                  SAD-69</p>   <p>MERID. CENTRAL:                                         39º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>MARCO</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8585016,97</p>   </td>   <td>   <p>276180,69</p>   </td>   <td>   <p>119º04'22"</p>   </td>   <td>   <p>20,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8585008,23</p>   </td>   <td>   <p>276175,83</p>   </td>   <td>   <p>209º04'22"</p>   </td>   <td>   <p>10,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8585017,95</p>   </td>   <td>   <p>276158,35</p>   </td>   <td>   <p>99º04'22"</p>   </td>   <td>   <p>20,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8585026,69</p>   </td>   <td>   <p>276163,21</p>   </td>   <td>   <p>29º04'22"</p>   </td>   <td>   <p>10,00</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro:            60,00</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área Total:           200,00m²</p>   </td>   <td colspan="3">   <p>0,020000Ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: RESERVATÓRIO APOIADO DE DISTRIBUIÇÃO-5m³<br>MUNICÍPIO: NOVA REDENÇÃO<br>LOCALIDADE: ESPÍRITO SANTO<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>MARCO</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8585016,97</td><td>276180,69</td><td>119º04'22"</td><td>20,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8585008,23</td><td>276175,83</td><td>209º04'22"</td><td>10,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8585017,95</td><td>276158,35</td><td>99º04'22"</td><td>20,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8585026,69</td><td>276163,21</td><td>29º04'22"</td><td>10,00</td></tr>
+<tr><td colspan="6">Perímetro: 60,00</td></tr>
+<tr><td colspan="3">Área Total: 200,00m²</td><td colspan="3">0,020000Ha</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="6">   <p>Cálculo Analítico de Área,   Azimute, Lados, Coordenadas Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL:                RESERVATÓRIO   ELEVADO DE DISTRIBUIÇÃO-20m³</p>   <p>MUNICÍPIO:          NOVA   REDENÇÃO</p>   <p>LOCALIDADE:              PERUCAS</p>   <p>DATUM:                  SAD-69</p>   <p>MERID. CENTRAL:                                         39º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>MARCO</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8587240,21</p>   </td>   <td>   <p>265935,52</p>   </td>   <td>   <p>138º56'39"</p>   </td>   <td>   <p>21,18</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8587232,53</p>   </td>   <td>   <p>265926,70</p>   </td>   <td>   <p>228º56'41"</p>   </td>   <td>   <p>11,69</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8587248,50</p>   </td>   <td>   <p>265912,79</p>   </td>   <td>   <p>318º56'39"</p>   </td>   <td>   <p>21,69</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8587256,18</p>   </td>   <td>   <p>265921,61</p>   </td>   <td>   <p>48º56'39"</p>   </td>   <td>   <p>11,69</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro:            65,75</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área Total:           247,65m²</p>   </td>   <td colspan="3">   <p>0,024765Ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO-20m³<br>MUNICÍPIO: NOVA REDENÇÃO<br>LOCALIDADE: PERUCAS<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>MARCO</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8587240,21</td><td>265935,52</td><td>138º56'39"</td><td>21,18</td></tr>
+<tr><td>M02</td><td>M03</td><td>8587232,53</td><td>265926,70</td><td>228º56'41"</td><td>11,69</td></tr>
+<tr><td>M03</td><td>M04</td><td>8587248,50</td><td>265912,79</td><td>318º56'39"</td><td>21,69</td></tr>
+<tr><td>M04</td><td>M01</td><td>8587256,18</td><td>265921,61</td><td>48º56'39"</td><td>11,69</td></tr>
+<tr><td colspan="6">Perímetro: 65,75</td></tr>
+<tr><td colspan="3">Área Total: 247,65m²</td><td colspan="3">0,024765Ha</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="6">   <p>Cálculo Analítico de Área,   Azimute, Lados, Coordenadas Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL:                RESERVATÓRIO   APOIADO DE DISTRIBUIÇÃO-10m³</p>   <p>MUNICÍPIO:          NOVA   REDENÇÃO</p>   <p>LOCALIDADE:              AMAZONAS</p>   <p>DATUM:                  SAD-69</p>   <p>MERID. CENTRAL:                                         39º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>MARCO</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8578368,40</p>   </td>   <td>   <p>279982,57</p>   </td>   <td>   <p>105º13'43"</p>   </td>   <td>   <p>7,53</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8578349,42</p>   </td>   <td>   <p>279977,39</p>   </td>   <td>   <p>195º14'25"</p>   </td>   <td>   <p>19,67</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8578351,36</p>   </td>   <td>   <p>279970,24</p>   </td>   <td>   <p>285º13'10"</p>   </td>   <td>   <p>7,41</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M05</p>   </td>   <td>   <p>8578354,21</p>   </td>   <td>   <p>279971,02</p>   </td>   <td>   <p>15º13'43"</p>   </td>   <td>   <p>2,95</p>   </td>  </tr>  <tr>   <td>   <p>M05</p>   </td>   <td>   <p>M06</p>   </td>   <td>   <p>8578358,80</p>   </td>   <td>   <p>279972,15</p>   </td>   <td>   <p>13º48'46"</p>   </td>   <td>   <p>4,73</p>   </td>  </tr>  <tr>   <td>   <p>M06</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8578370,38</p>   </td>   <td>   <p>279975,30</p>   </td>   <td>   <p>15º13'43"</p>   </td>   <td>   <p>12,00</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro:            54,29</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área Total:           147,54m²</p>   </td>   <td colspan="3">   <p>0,014754Ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: RESERVATÓRIO APOIADO DE DISTRIBUIÇÃO-10m³<br>MUNICÍPIO: NOVA REDENÇÃO<br>LOCALIDADE: AMAZONAS<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>MARCO</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8578368,40</td><td>279982,57</td><td>105º13'43"</td><td>7,53</td></tr>
+<tr><td>M02</td><td>M03</td><td>8578349,42</td><td>279977,39</td><td>195º14'25"</td><td>19,67</td></tr>
+<tr><td>M03</td><td>M04</td><td>8578351,36</td><td>279970,24</td><td>285º13'10"</td><td>7,41</td></tr>
+<tr><td>M04</td><td>M05</td><td>8578354,21</td><td>279971,02</td><td>15º13'43"</td><td>2,95</td></tr>
+<tr><td>M05</td><td>M06</td><td>8578358,80</td><td>279972,15</td><td>13º48'46"</td><td>4,73</td></tr>
+<tr><td>M06</td><td>M01</td><td>8578370,38</td><td>279975,30</td><td>15º13'43"</td><td>12,00</td></tr>
+<tr><td colspan="6">Perímetro: 54,29</td></tr>
+<tr><td colspan="3">Área Total: 147,54m²</td><td colspan="3">0,014754Ha</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>  <tr>   <td colspan="6">   <p>Cálculo Analítico de Área,   Azimute, Lados, Coordenadas Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL:            ESTAÇÃO   ELEVATÓRIA DE ÁGUA TRATADA-03</p>   <p>MUNICÍPIO:            NOVA   REDENÇÃO             </p>   <p>LOCALIDADE:          QUEIMADAS</p>   <p>DATUM:                       SAD-69</p>   <p>MERID. CENTRAL:                                         39º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>MARCO</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8587104,42</p>   </td>   <td>   <p>268285,72</p>   </td>   <td>   <p>160º31'50"</p>   </td>   <td>   <p>10,95</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8587098,62</p>   </td>   <td>   <p>268267,98</p>   </td>   <td>   <p>251º53'21"</p>   </td>   <td>   <p>18,66</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8587108,91</p>   </td>   <td>   <p>268264,19</p>   </td>   <td>   <p>339º48'49"</p>   </td>   <td>   <p>10,96</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8587114,75</p>   </td>   <td>   <p>268282,06</p>   </td>   <td>   <p>71º53'21"</p>   </td>   <td>   <p>18,80</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro:            59,38</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área Total:           205,13m²</p>   </td>   <td colspan="3">   <p>0,020513Ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA TRATADA-03<br>MUNICÍPIO: NOVA REDENÇÃO<br>LOCALIDADE: QUEIMADAS<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>MARCO</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8587104,42</td><td>268285,72</td><td>160º31'50"</td><td>10,95</td></tr>
+<tr><td>M02</td><td>M03</td><td>8587098,62</td><td>268267,98</td><td>251º53'21"</td><td>18,66</td></tr>
+<tr><td>M03</td><td>M04</td><td>8587108,91</td><td>268264,19</td><td>339º48'49"</td><td>10,96</td></tr>
+<tr><td>M04</td><td>M01</td><td>8587114,75</td><td>268282,06</td><td>71º53'21"</td><td>18,80</td></tr>
+<tr><td colspan="6">Perímetro: 59,38</td></tr>
+<tr><td colspan="3">Área Total: 205,13m²</td><td colspan="3">0,020513Ha</td></tr>
+</table>
 
 ## ANEXO V
 
-<table>  <tr>   <td colspan="6">   <p>Cálculo Analítico de Área,   Azimute, Lados, Coordenadas Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL:            ESTAÇÃO   ELEVATÓRIA DE ÁGUA TRATADA I-50m³</p>   <p>MUNICÍPIO:            NOVA   REDENÇÃO             </p>   <p>LOCALIDADE:          QUEIMADAS</p>   <p>DATUM:                       SAD-69</p>   <p>MERID. CENTRAL:                                         39º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>MARCO</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8586770,93</p>   </td>   <td>   <p>270049,33</p>   </td>   <td>   <p>99º36'49"</p>   </td>   <td>   <p>23,81</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8586738,38</p>   </td>   <td>   <p>270043,81</p>   </td>   <td>   <p>189º37'47"</p>   </td>   <td>   <p>33,02</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8586742,35</p>   </td>   <td>   <p>270020,34</p>   </td>   <td>   <p>279º36'45"</p>   </td>   <td>   <p>23,80</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8586774,91</p>   </td>   <td>   <p>270025,86</p>   </td>   <td>   <p>9º36'45"</p>   </td>   <td>   <p>33,02</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro:            113,64</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área Total:           785,96m²</p>   </td>   <td colspan="3">   <p>0,078596Ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA TRATADA I-50m³<br>MUNICÍPIO: NOVA REDENÇÃO<br>LOCALIDADE: QUEIMADAS<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>MARCO</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8586770,93</td><td>270049,33</td><td>99º36'49"</td><td>23,81</td></tr>
+<tr><td>M02</td><td>M03</td><td>8586738,38</td><td>270043,81</td><td>189º37'47"</td><td>33,02</td></tr>
+<tr><td>M03</td><td>M04</td><td>8586742,35</td><td>270020,34</td><td>279º36'45"</td><td>23,80</td></tr>
+<tr><td>M04</td><td>M01</td><td>8586774,91</td><td>270025,86</td><td>9º36'45"</td><td>33,02</td></tr>
+<tr><td colspan="6">Perímetro: 113,64</td></tr>
+<tr><td colspan="3">Área Total: 785,96m²</td><td colspan="3">0,078596Ha</td></tr>
+</table>
 
 ## ANEXO VI
 
-<table>  <tr>   <td colspan="6">   <p>Cálculo Analítico de Área,   Azimute, Lados, Coordenadas Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL:            RESERVATÓRIO   ELEVADO DE DISTRIBUIÇÃO -10m³</p>   <p>MUNICÍPIO:            NOVA   REDENÇÃO             </p>   <p>LOCALIDADE:        SETORES   10 E 11</p>   <p>DATUM:                       SAD-69</p>   <p>MERID. CENTRAL:                                         39º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>MARCO</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8592055,04</p>   </td>   <td>   <p>266830,46</p>   </td>   <td>   <p>90º00'00"</p>   </td>   <td>   <p>11,69</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8592038,03</p>   </td>   <td>   <p>266830,46</p>   </td>   <td>   <p>180º00'00"</p>   </td>   <td>   <p>17,01</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8592038,03</p>   </td>   <td>   <p>266818,77</p>   </td>   <td>   <p>270º00'00"</p>   </td>   <td>   <p>11,69</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8592055,04</p>   </td>   <td>   <p>266818,77</p>   </td>   <td>   <p>0º00'00"</p>   </td>   <td>   <p>17,01</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro:            57,41</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área Total:           198,91m²</p>   </td>   <td colspan="3">   <p>0,019891Ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO -10m³<br>MUNICÍPIO: NOVA REDENÇÃO<br>LOCALIDADE: SETORES 10 E 11<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>MARCO</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8592055,04</td><td>266830,46</td><td>90º00'00"</td><td>11,69</td></tr>
+<tr><td>M02</td><td>M03</td><td>8592038,03</td><td>266830,46</td><td>180º00'00"</td><td>17,01</td></tr>
+<tr><td>M03</td><td>M04</td><td>8592038,03</td><td>266818,77</td><td>270º00'00"</td><td>11,69</td></tr>
+<tr><td>M04</td><td>M01</td><td>8592055,04</td><td>266818,77</td><td>0º00'00"</td><td>17,01</td></tr>
+<tr><td colspan="6">Perímetro: 57,41</td></tr>
+<tr><td colspan="3">Área Total: 198,91m²</td><td colspan="3">0,019891Ha</td></tr>
+</table>
 
 ## ANEXO VII
 
-<table>  <tr>   <td colspan="6">   <p>Cálculo Analítico de Área,   Azimute, Lados, Coordenadas Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL:            RESERVATÓRIO   ELEVADO DE DISTRIBUIÇÃO -10m³</p>   <p>MUNICÍPIO:            NOVA   REDENÇÃO             </p>   <p>LOCALIDADE:        CAMPO   FORMOSO</p>   <p>DATUM:                       SAD-69</p>   <p>MERID. CENTRAL:                                         39º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>MARCO</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8584517,02</p>   </td>   <td>   <p>278830,66</p>   </td>   <td>   <p>124º43'12"</p>   </td>   <td>   <p>11,69</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8584507,41</p>   </td>   <td>   <p>278824,00</p>   </td>   <td>   <p>214º43'13"</p>   </td>   <td>   <p>11,69</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8584519,47</p>   </td>   <td>   <p>278806,59</p>   </td>   <td>   <p>304º43'12"</p>   </td>   <td>   <p>21,18</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8584529,08</p>   </td>   <td>   <p>278813,25</p>   </td>   <td>   <p>34º43'23"</p>   </td>   <td>   <p>11,69</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro:            65,75</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área Total:           247,65m²</p>   </td>   <td colspan="3">   <p>0,024765Ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO -10m³<br>MUNICÍPIO: NOVA REDENÇÃO<br>LOCALIDADE: CAMPO FORMOSO<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>MARCO</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8584517,02</td><td>278830,66</td><td>124º43'12"</td><td>11,69</td></tr>
+<tr><td>M02</td><td>M03</td><td>8584507,41</td><td>278824,00</td><td>214º43'13"</td><td>11,69</td></tr>
+<tr><td>M03</td><td>M04</td><td>8584519,47</td><td>278806,59</td><td>304º43'12"</td><td>21,18</td></tr>
+<tr><td>M04</td><td>M01</td><td>8584529,08</td><td>278813,25</td><td>34º43'23"</td><td>11,69</td></tr>
+<tr><td colspan="6">Perímetro: 65,75</td></tr>
+<tr><td colspan="3">Área Total: 247,65m²</td><td colspan="3">0,024765Ha</td></tr>
+</table>
 
 ## ANEXO VIII
 
-<table>  <tr>   <td colspan="6">   <p>Cálculo Analítico de Área,   Azimute, Lados, Coordenadas Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL:                CAIXA   DE QUEBRA PRESSÃO 1</p>   <p>MUNICÍPIO:          NOVA   REDENÇÃO</p>   <p>LOCALIDADE:              FAVELA</p>   <p>DATUM:                  SAD-69</p>   <p>MERID. CENTRAL:                                         39º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>MARCO</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8583122,36</p>   </td>   <td>   <p>280938,62</p>   </td>   <td>   <p>99º35'26"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8583116,45</p>   </td>   <td>   <p>280937,62</p>   </td>   <td>   <p>189º35'26"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8583117,45</p>   </td>   <td>   <p>280931,70</p>   </td>   <td>   <p>279º35'26"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8583123,36</p>   </td>   <td>   <p>280932,70</p>   </td>   <td>   <p>9º35'26"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro:            24,00</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área Total:           36,00m²</p>   </td>   <td colspan="3">   <p>0,003600Ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: CAIXA DE QUEBRA PRESSÃO 1<br>MUNICÍPIO: NOVA REDENÇÃO<br>LOCALIDADE: FAVELA<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>MARCO</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8583122,36</td><td>280938,62</td><td>99º35'26"</td><td>6,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8583116,45</td><td>280937,62</td><td>189º35'26"</td><td>6,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8583117,45</td><td>280931,70</td><td>279º35'26"</td><td>6,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8583123,36</td><td>280932,70</td><td>9º35'26"</td><td>6,00</td></tr>
+<tr><td colspan="6">Perímetro: 24,00</td></tr>
+<tr><td colspan="3">Área Total: 36,00m²</td><td colspan="3">0,003600Ha</td></tr>
+</table>

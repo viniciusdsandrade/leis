@@ -47,6 +47,24 @@ Eures Ribeiro Pereira
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO I<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			LOCALIDADE: Avenida Tenório Batista Lima<br> 			MUNICÍPIO: Inhambupe - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.696.148,57</p> 			</td> 			<td> 			<p>570.476,96</p> 			</td> 			<td> 			<p>359º21'24"</p> 			</td> 			<td> 			<p>33,40</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.696.181,96</p> 			</td> 			<td> 			<p>570.476,58</p> 			</td> 			<td> 			<p>86º47'51"</p> 			</td> 			<td> 			<p>21,15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.696.183,15</p> 			</td> 			<td> 			<p>570.497,70</p> 			</td> 			<td> 			<p>179º47'07"</p> 			</td> 			<td> 			<p>31,09</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.696.152,06</p> 			</td> 			<td> 			<p>570.497,82</p> 			</td> 			<td> 			<p>260º30'04"</p> 			</td> 			<td> 			<p>21,15</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 106,78m<br> 			Área Total: 677,25m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO I<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>LOCALIDADE: Avenida Tenório Batista Lima<br>MUNICÍPIO: Inhambupe - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>1</td><td>8.696.148,57</td><td>570.476,96</td><td>359º21'24"</td><td>33,40</td></tr>
+<tr><td>2</td><td>8.696.181,96</td><td>570.476,58</td><td>86º47'51"</td><td>21,15</td></tr>
+<tr><td>3</td><td>8.696.183,15</td><td>570.497,70</td><td>179º47'07"</td><td>31,09</td></tr>
+<tr><td>4</td><td>8.696.152,06</td><td>570.497,82</td><td>260º30'04"</td><td>21,15</td></tr>
+<tr><td colspan="5">Perímetro: 106,78m<br>Área Total: 677,25m²</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO II</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			LOCALIDADE: Avenida Tenório Batista Lima<br> 			MUNICÍPIO: Inhambupe - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.696.147,74</p> 			</td> 			<td> 			<p>570.476,97</p> 			</td> 			<td> 			<p>0º07'19"</p> 			</td> 			<td> 			<p>0,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.696.148,57</p> 			</td> 			<td> 			<p>570.476,97</p> 			</td> 			<td> 			<p>80º30'04"</p> 			</td> 			<td> 			<p>21,13</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.696.152,06</p> 			</td> 			<td> 			<p>570.497,82</p> 			</td> 			<td> 			<p>359º47'07"</p> 			</td> 			<td> 			<p>2,35</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.696.154,41</p> 			</td> 			<td> 			<p>570.497,81</p> 			</td> 			<td> 			<p>87º45'28"</p> 			</td> 			<td> 			<p>49,67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>8.696.156,36</p> 			</td> 			<td> 			<p>570.547,44</p> 			</td> 			<td> 			<p>171º57'03"</p> 			</td> 			<td> 			<p>8,85</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>8.696.147,60</p> 			</td> 			<td> 			<p>570.548,68</p> 			</td> 			<td> 			<p>270º07'03"</p> 			</td> 			<td> 			<p>71,71</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 154,54m<br> 			Área Total: 443,42m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO II</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>LOCALIDADE: Avenida Tenório Batista Lima<br>MUNICÍPIO: Inhambupe - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>1</td><td>8.696.147,74</td><td>570.476,97</td><td>0º07'19"</td><td>0,83</td></tr>
+<tr><td>2</td><td>8.696.148,57</td><td>570.476,97</td><td>80º30'04"</td><td>21,13</td></tr>
+<tr><td>3</td><td>8.696.152,06</td><td>570.497,82</td><td>359º47'07"</td><td>2,35</td></tr>
+<tr><td>4</td><td>8.696.154,41</td><td>570.497,81</td><td>87º45'28"</td><td>49,67</td></tr>
+<tr><td>5</td><td>8.696.156,36</td><td>570.547,44</td><td>171º57'03"</td><td>8,85</td></tr>
+<tr><td>6</td><td>8.696.147,60</td><td>570.548,68</td><td>270º07'03"</td><td>71,71</td></tr>
+<tr><td colspan="5">Perímetro: 154,54m<br>Área Total: 443,42m²</td></tr>
+</table>

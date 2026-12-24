@@ -47,4 +47,14 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 15.006,00m²<br> 			LOCALIDADE: Rua Ulisses Guimarães, s/n<br> 			MUNICÍPIO: Jandaíra - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>Coord.Norte(m)</p> 			</td> 			<td> 			<p>Coord.Leste(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>632184,00</p> 			</td> 			<td> 			<p>8721323,00</p> 			</td> 			<td> 			<p>158º55'51,69"</p> 			</td> 			<td> 			<p>130,74</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>632231,00</p> 			</td> 			<td> 			<p>8721201,00</p> 			</td> 			<td> 			<p>245º41'43,62"</p> 			</td> 			<td> 			<p>34,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>632200,00</p> 			</td> 			<td> 			<p>8721187,00</p> 			</td> 			<td> 			<p>155º33'21,76"</p> 			</td> 			<td> 			<p>24,17</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>632210,00</p> 			</td> 			<td> 			<p>8721165,00</p> 			</td> 			<td> 			<p>247º31'14,04"</p> 			</td> 			<td> 			<p>62,77</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>632152,00</p> 			</td> 			<td> 			<p>8721141,00</p> 			</td> 			<td> 			<p>333º46'5,02"</p> 			</td> 			<td> 			<p>153,84</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>632084,00</p> 			</td> 			<td> 			<p>8721279,00</p> 			</td> 			<td> 			<p>66º15'1,82"</p> 			</td> 			<td> 			<p>109,25</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 514,79m<br> 			Área Total: 15.006,00m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 15.006,00m²<br>LOCALIDADE: Rua Ulisses Guimarães, s/n<br>MUNICÍPIO: Jandaíra - Bahia</td></tr>
+<tr><td>Vértice</td><td>Coord.Norte(m)</td><td>Coord.Leste(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>632184,00</td><td>8721323,00</td><td>158º55'51,69"</td><td>130,74</td></tr>
+<tr><td>P-02</td><td>632231,00</td><td>8721201,00</td><td>245º41'43,62"</td><td>34,01</td></tr>
+<tr><td>P-03</td><td>632200,00</td><td>8721187,00</td><td>155º33'21,76"</td><td>24,17</td></tr>
+<tr><td>P-04</td><td>632210,00</td><td>8721165,00</td><td>247º31'14,04"</td><td>62,77</td></tr>
+<tr><td>P-05</td><td>632152,00</td><td>8721141,00</td><td>333º46'5,02"</td><td>153,84</td></tr>
+<tr><td>P-06</td><td>632084,00</td><td>8721279,00</td><td>66º15'1,82"</td><td>109,25</td></tr>
+<tr><td colspan="5">Perímetro: 514,79m<br>Área Total: 15.006,00m²</td></tr>
+</table>

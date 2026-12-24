@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação de Tratamento de Água<br> 			MUNICÍPIO: Ibicoara - Bahia<br> 			LOCALIDADE: Praça José Novais Pina, s/n</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>252.754,45</p> 			</td> 			<td> 			<p>8.516.692,24</p> 			</td> 			<td> 			<p>125º35'34''</p> 			</td> 			<td> 			<p>26,65</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>252.776,12</p> 			</td> 			<td> 			<p>8.516.676,73</p> 			</td> 			<td> 			<p>216º32'23''</p> 			</td> 			<td> 			<p>12,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>252.768,68</p> 			</td> 			<td> 			<p>8.516.666,69</p> 			</td> 			<td> 			<p>310º28'22''</p> 			</td> 			<td> 			<p>25,62</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>252.749,19</p> 			</td> 			<td> 			<p>8.516.683,32</p> 			</td> 			<td> 			<p>30º31'38''</p> 			</td> 			<td> 			<p>10,36</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 297,14m²<br> 			Perímetro: 75,12m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação de Tratamento de Água<br>MUNICÍPIO: Ibicoara - Bahia<br>LOCALIDADE: Praça José Novais Pina, s/n</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>252.754,45</td><td>8.516.692,24</td><td>125º35'34''</td><td>26,65</td></tr>
+<tr><td>V2</td><td>V3</td><td>252.776,12</td><td>8.516.676,73</td><td>216º32'23''</td><td>12,50</td></tr>
+<tr><td>V3</td><td>V4</td><td>252.768,68</td><td>8.516.666,69</td><td>310º28'22''</td><td>25,62</td></tr>
+<tr><td>V4</td><td>V1</td><td>252.749,19</td><td>8.516.683,32</td><td>30º31'38''</td><td>10,36</td></tr>
+<tr><td colspan="6">Área: 297,14m²<br>Perímetro: 75,12m</td></tr>
+</table>

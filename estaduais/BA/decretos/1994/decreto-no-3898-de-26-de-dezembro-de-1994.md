@@ -22,15 +22,27 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto , ao Orçamento da Seguridade , na Secretaria do Trabalho e Ação Social , o crédito suplementar no valor de R$ 73.000,00 (setenta e três mil reais) , a ser consignado ao seguinte projeto e atividade:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR              (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>21.02</p>   </td>   <td>   <p>15814871.827</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>19.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08482472.912</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>44.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>10.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>73.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 21.02 | 15814871.827 | 3.4.00.00 | 19.000 |
+|  | 08482472.912 | 4.5.00.00 | 44.000 |
+|  |  | 3.4.00.00 | 10.000 |
+|  |  | TOTAL | 73.000 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>21.02</p>   </td>   <td>   <p>15814871.827</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>19.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.40.42</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>44.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08482472.912</p>   </td>   <td>   <p>3.4.50.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>10.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL </p>   </td>   <td>   <p></p>   </td>   <td>   <p>73.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 21.02 | 15814871.827 | 3.4.90.39 | 00 | 19.000 |
+|  |  | 4.5.40.42 | 00 | 44.000 |
+|  | 08482472.912 | 3.4.50.41 | 00 | 10.000 |
+|  |  | TOTAL |  | 73.000 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo à seguinte atividade:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>21.02</p>   </td>   <td>   <p>08411852.929</p>   </td>   <td>   <p>3.4.50.43</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>73.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 21.02 | 08411852.929 | 3.4.50.43 | 00 | 73.000 |
 
 **Art. 3º** - Este Decreto entra em vigor na data da sua publicação.
 

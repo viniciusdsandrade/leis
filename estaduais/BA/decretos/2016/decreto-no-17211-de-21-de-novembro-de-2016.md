@@ -42,4 +42,12 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="7"> <p>ANEXO ÚNICO</p> <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas UTM</p> <p>IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO - RED 20m³</p> <p>MUNICÍPIO: ANGICAL</p> <p>LOCALIDADE:    RIACHÃO</p> <p>DATUM: WGS84</p> <p>  MERID. CENTRAL: 45º WGr</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8663369.70</p> </td> <td> <p> 566499.05</p> </td> <td> <p> 112º46'11"</p> </td> <td> <p>10.00m</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8663365.83</p> </td> <td> <p> 566508.27</p> </td> <td> <p>202º43'01"</p> </td> <td> <p>10.00m</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8663356.61</p> </td> <td> <p>566504.41</p> </td> <td> <p>292º41'41"</p> </td> <td> <p>10.00m</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8663360.47</p> </td> <td> <p>566495.18</p> </td> <td> <p> 22º44'51"</p> </td> <td> <p>10.00m</p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="7"> <p>Perímetro:  40,00m</p> <p>Área Total: 100,00m²        0,0100ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas UTM<br>IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO - RED 20m³<br>MUNICÍPIO: ANGICAL<br>LOCALIDADE: RIACHÃO<br>DATUM: WGS84<br>MERID. CENTRAL: 45º WGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td><td></td></tr>
+<tr><td>V1</td><td>V2</td><td>8663369.70</td><td>566499.05</td><td>112º46'11"</td><td>10.00m</td><td></td></tr>
+<tr><td>V2</td><td>V3</td><td>8663365.83</td><td>566508.27</td><td>202º43'01"</td><td>10.00m</td><td></td></tr>
+<tr><td>V3</td><td>V4</td><td>8663356.61</td><td>566504.41</td><td>292º41'41"</td><td>10.00m</td><td></td></tr>
+<tr><td>V4</td><td>V1</td><td>8663360.47</td><td>566495.18</td><td>22º44'51"</td><td>10.00m</td><td></td></tr>
+<tr><td colspan="7">Perímetro: 40,00m<br>Área Total: 100,00m² 0,0100ha</td></tr>
+</table>

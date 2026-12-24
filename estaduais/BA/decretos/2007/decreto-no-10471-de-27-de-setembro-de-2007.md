@@ -138,7 +138,11 @@ LIMITES MÁXIMOS DE CUSTEIO MENSAL,
 
 POR NÍVEL HIERÁRQUICO, DO SERVIÇO DE TELEFONIA MÓVEL - SMP
 
-<table> <tbody> <tr> <td> <p>GRUPO</p> </td> <td> <p>VALOR MENSAL</p> </td> </tr> <tr> <td> <p>I Ouvidor Geral do Estado, Comandante Geral da PM, Secretário Particular do Governador, Delegado Chefe da PC, Diretor do DPT e Diretor do Cerimonial.</p> </td> <td> <p>R$ 450,00</p> </td> </tr> <tr> <td> <p>II Assessor Chefe da Assessoria Especial do Governador, Subsecretário, Chefes de Gabinete das Secretarias de Estado, da Casa Militar do Governador e da Vice-Governadoria, Procurador Geral Adjunto e Dirigentes Máximos de Autarquias, Fundações, Empresas Públicas e Sociedades de Economia Mista e seus Substitutos Legais e Assessores de Comunicação Social das Secretarias de Estado.</p> </td> <td> <p>R$ 250,00</p> </td> </tr> <tr> <td> <p>III Cargos/funções não previstos no Decreto e autorizados pelos Secretários de Estado.</p> </td> <td> <p>R$ 150,00</p> </td> </tr> </tbody> </table>
+| GRUPO | VALOR MENSAL |
+| --- | --- |
+| I Ouvidor Geral do Estado, Comandante Geral da PM, Secretário Particular do Governador, Delegado Chefe da PC, Diretor do DPT e Diretor do Cerimonial. | R$ 450,00 |
+| II Assessor Chefe da Assessoria Especial do Governador, Subsecretário, Chefes de Gabinete das Secretarias de Estado, da Casa Militar do Governador e da Vice-Governadoria, Procurador Geral Adjunto e Dirigentes Máximos de Autarquias, Fundações, Empresas Públicas e Sociedades de Economia Mista e seus Substitutos Legais e Assessores de Comunicação Social das Secretarias de Estado. | R$ 250,00 |
+| III Cargos/funções não previstos no Decreto e autorizados pelos Secretários de Estado. | R$ 150,00 |
 
 ## ANEXO II — TERMO DE AUTORIZAÇÃO E RESPONSABILIDADE
 
@@ -152,6 +156,19 @@ Concordo, também, que o excedente do limite de gasto imposto ao meu cargo, conf
 
 O Estado da Bahia poderá, sob qualquer circunstância e em qualquer momento, solicitar informações de seu usuário, tendo o mesmo obrigação de responder todos os questionamentos formulados pela SAEB, no prazo determinado.
 
-<table> <tbody> <tr> <td colspan="2"> <p>DADOS DO EQUIPAMENTO</p> </td> </tr> <tr> <td> <p>Aparelho Marca/Modelo/Série:</p> </td> <td> </td> </tr> <tr> <td> <p>Carregador de Bateria:</p> </td> <td> </td> </tr> <tr> <td> <p>Nº do SIM CARD:</p> </td> <td> </td> </tr> <tr> <td> <p>UNIDADE GESTORA:</p> </td> <td> </td> </tr> <tr> <td> <p>CNPJ:</p> </td> <td> </td> </tr> <tr> <td> <p>GESTOR DO ÓRGÃO OU ENTIDADE:</p> </td> <td> </td> </tr> <tr> <td> <p>ASSINATURA</p> </td> <td> </td> </tr> <tr> <td> <p>GESTOR DO CONTRATO: (nome/matrícula)</p> </td> <td> </td> </tr> <tr> <td> <p>ASSINATURA:</p> </td> <td> </td> </tr> <tr> <td> <p>RECEBIDO POR: (nome/matrícula)</p> </td> <td> </td> </tr> <tr> <td> <p>DEVOLVIDO AO GOVERNO DO ESTADO EM:</p> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="2">DADOS DO EQUIPAMENTO</td></tr>
+<tr><td>Aparelho Marca/Modelo/Série:</td><td></td></tr>
+<tr><td>Carregador de Bateria:</td><td></td></tr>
+<tr><td>Nº do SIM CARD:</td><td></td></tr>
+<tr><td>UNIDADE GESTORA:</td><td></td></tr>
+<tr><td>CNPJ:</td><td></td></tr>
+<tr><td>GESTOR DO ÓRGÃO OU ENTIDADE:</td><td></td></tr>
+<tr><td>ASSINATURA</td><td></td></tr>
+<tr><td>GESTOR DO CONTRATO: (nome/matrícula)</td><td></td></tr>
+<tr><td>ASSINATURA:</td><td></td></tr>
+<tr><td>RECEBIDO POR: (nome/matrícula)</td><td></td></tr>
+<tr><td>DEVOLVIDO AO GOVERNO DO ESTADO EM:</td><td></td></tr>
+</table>
 
 Por ser verdade, firmo a presente declaração em .......- ...................- .......

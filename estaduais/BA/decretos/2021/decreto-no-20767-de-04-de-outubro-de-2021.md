@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA <br> 			Imóvel: POÇO (CAPTAÇÃO)<br> 			Município: MIGUEL CALMON<br> 			Localidade: LAGOA GRANDE                         UF: Bahia<br> 			Datum: Sirgas 2000                     <br> 			Meridiano Central: 39ºWGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação (1)</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8721781,66</p> 			</td> 			<td> 			<p>320211,63</p> 			</td> 			<td> 			<p>126°04'10"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8721778,71</p> 			</td> 			<td> 			<p>320215,68</p> 			</td> 			<td> 			<p>216°08'13"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8721774,67</p> 			</td> 			<td> 			<p>320212,73</p> 			</td> 			<td> 			<p>306°02'39"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8721777,61</p> 			</td> 			<td> 			<p>320208,69</p> 			</td> 			<td> 			<p>35°58'37"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 20,00m<br> 			Área Total: 25,00m2 - 0,0025ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: POÇO (CAPTAÇÃO)<br>Município: MIGUEL CALMON<br>Localidade: LAGOA GRANDE UF: Bahia<br>Datum: Sirgas 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação (1)</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8721781,66</td><td>320211,63</td><td>126°04'10"</td><td>5,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8721778,71</td><td>320215,68</td><td>216°08'13"</td><td>5,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8721774,67</td><td>320212,73</td><td>306°02'39"</td><td>5,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8721777,61</td><td>320208,69</td><td>35°58'37"</td><td>5,00</td></tr>
+<tr><td colspan="6">Perímetro: 20,00m<br>Área Total: 25,00m2 - 0,0025ha</td></tr>
+</table>

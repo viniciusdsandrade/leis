@@ -40,4 +40,16 @@ Francisco de Souza Andrade Netto
 
 Secretário da Segurança Pública
 
-<table>  <tr>   <td>   <p>/#DEC_2_341_Anexo_I#/ANEXO I   ÁREA DE ATUAÇÃO DA 5ª CIRETRAN E DAS REGIÕES DE TRÂNSITO - RETRAN'S, QUE AS   INTEGRAM</p>   </td>  </tr>  <tr>   <td>   <p>5ª Circunscrição Regional de Trânsito - 5ª CIRETRAN   SEDE: Cidade de Itabuna</p>   </td>  </tr>  <tr>   <td>   <p>1ª Região de Trânsito - RETRAN 01/05   SEDE: Cidade de Itabuna   MUNICÍPIOS DE: Buerarema                                    Itapé                                      Jussarí                                    São   José da Vitória</p>   </td>  </tr>  <tr>   <td>   <p>2ª Região de Trânsito - RETRAN 02/05   SEDE: Cidade de Ibicaraí   MUNICÍPIOS DE: Floresta Azul                                    Santa Cruz da Vitória</p>   </td>  </tr>  <tr>   <td>   <p>3ª Região de Trânsito - RETRAN 03/05   SEDE: Cidade de Coaraci   MUNICÍPIO DE:  Almadina</p>   </td>  </tr>  <tr>   <td>   <p>4ª Região de Trânsito - RETRAN 04/05   SEDE: Cidade de Ubaitaba   MUNICÍPIO DE:  Aurelino Leal</p>   </td>  </tr>  <tr>   <td>   <p>5ª Região de Trânsito - RETRAN 05/05   SEDE: Cidade de Itajuípe   MUNICÍPIO DE: Itapitanga                                 Lomanto   Júnior (Barro Preto)</p>   </td>  </tr> </table>
+/#DEC\_2\_341\_Anexo\_I#/ANEXO I ÁREA DE ATUAÇÃO DA 5ª CIRETRAN E DAS REGIÕES DE TRÂNSITO - RETRAN'S, QUE AS INTEGRAM
+
+5ª Circunscrição Regional de Trânsito - 5ª CIRETRAN SEDE: Cidade de Itabuna
+
+1ª Região de Trânsito - RETRAN 01/05 SEDE: Cidade de Itabuna MUNICÍPIOS DE: Buerarema Itapé Jussarí São José da Vitória
+
+2ª Região de Trânsito - RETRAN 02/05 SEDE: Cidade de Ibicaraí MUNICÍPIOS DE: Floresta Azul Santa Cruz da Vitória
+
+3ª Região de Trânsito - RETRAN 03/05 SEDE: Cidade de Coaraci MUNICÍPIO DE: Almadina
+
+4ª Região de Trânsito - RETRAN 04/05 SEDE: Cidade de Ubaitaba MUNICÍPIO DE: Aurelino Leal
+
+5ª Região de Trânsito - RETRAN 05/05 SEDE: Cidade de Itajuípe MUNICÍPIO DE: Itapitanga Lomanto Júnior (Barro Preto)

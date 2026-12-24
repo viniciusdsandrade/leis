@@ -42,8 +42,52 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="9"> <p>ANEXO I - Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="9"> <p>IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO 1</p> </td> </tr> <tr> <td colspan="9"> <p>MUNICÍPIO: LICÍNIO DE ALMEIDA</p> </td> </tr> <tr> <td colspan="9"> <p>LOCALIDADE: TAUAPE</p> </td> </tr> <tr> <td colspan="9"> <p>DATUM: SIRGAS2000</p> </td> </tr> <tr> <td colspan="9"> <p>MERID. CENTRAL: 45º EGr</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte</p>  <p>(m)</p> </td> <td> <p>Coord. Este</p>  <p>(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p>  <p>(m)</p> </td> <td> <p>Fator Escala</p>  <p>(m)</p> </td> <td> <p>Latitude</p> </td> <td> <p>Longitude</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8387085,90</p> </td> <td> <p>776137,48</p> </td> <td> <p>91º23'34"</p> </td> <td> <p>4,72</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8387082,31</p> </td> <td> <p>776137,43</p> </td> <td> <p>180º49'55"</p> </td> <td> <p>3,59</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8387082,77</p> </td> <td> <p>776132,93</p> </td> <td> <p>275º50'08"</p> </td> <td> <p>4,52</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8387086,02</p> </td> <td> <p>776132,77</p> </td> <td> <p>357º02'41"</p> </td> <td> <p>3,25</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Perímetro:</p> </td> <td> <p>16,07</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Área Total:</p> </td> <td> <p>15,72 m2</p> </td> <td> <p>0,001572 Ha</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="9">ANEXO I - Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="9">IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO 1</td></tr>
+<tr><td colspan="9">MUNICÍPIO: LICÍNIO DE ALMEIDA</td></tr>
+<tr><td colspan="9">LOCALIDADE: TAUAPE</td></tr>
+<tr><td colspan="9">DATUM: SIRGAS2000</td></tr>
+<tr><td colspan="9">MERID. CENTRAL: 45º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte<br>(m)</td><td>Coord. Este<br>(m)</td><td>Azimute</td><td>Distância<br>(m)</td><td>Fator Escala<br>(m)</td><td>Latitude</td><td>Longitude</td></tr>
+<tr><td>M01</td><td>M02</td><td>8387085,90</td><td>776137,48</td><td>91º23'34"</td><td>4,72</td><td></td><td></td><td></td></tr>
+<tr><td>M02</td><td>M03</td><td>8387082,31</td><td>776137,43</td><td>180º49'55"</td><td>3,59</td><td></td><td></td><td></td></tr>
+<tr><td>M03</td><td>M04</td><td>8387082,77</td><td>776132,93</td><td>275º50'08"</td><td>4,52</td><td></td><td></td><td></td></tr>
+<tr><td>M04</td><td>M01</td><td>8387086,02</td><td>776132,77</td><td>357º02'41"</td><td>3,25</td><td></td><td></td><td></td></tr>
+<tr><td>Perímetro:</td><td>16,07</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Área Total:</td><td>15,72 m2</td><td>0,001572 Ha</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="7"> <p>ANEXO II - Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="7"> <p>IMÓVEL:  FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO 2</p> </td> </tr> <tr> <td colspan="7"> <p>MUNICÍPIO: LICÍNIO DE ALMEIDA</p> </td> </tr> <tr> <td colspan="7"> <p>LOCALIDADE: JUREMA</p> </td> </tr> <tr> <td colspan="7"> <p>DATUM: SIRGAS2000</p> </td> </tr> <tr> <td colspan="7"> <p>MERID. CENTRAL: 45º EGr</p> </td> </tr> <tr> <td colspan="7"> <p> </p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte</p>  <p>(m)</p> </td> <td> <p>Coord. Este</p>  <p>(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância(m)</p> </td> <td>  </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8398542,79</p> </td> <td> <p>774260,92</p> </td> <td> <p>134º56'31"</p> </td> <td> <p>3,16</p> </td> <td>  </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8398539,55</p> </td> <td> <p>774257,54</p> </td> <td> <p>226º10'10"</p> </td> <td> <p>4,69</p> </td> <td>  </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8398541,63</p> </td> <td> <p>774255,34</p> </td> <td> <p>313º33'31"</p> </td> <td> <p>3,03</p> </td> <td>  </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8398545,03</p> </td> <td> <p>774258,68</p> </td> <td> <p>44º31'28"</p> </td> <td> <p>4,76</p> </td> <td>  </td> </tr> <tr> <td> <p>Perímetro:</p> </td> <td> <p>15,64</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td>  </td> </tr> <tr> <td> <p>Área Total:</p> </td> <td> <p>14,63 m2</p> </td> <td> <p>0,001463 Ha</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td>  </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7">ANEXO II - Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="7">IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO 2</td></tr>
+<tr><td colspan="7">MUNICÍPIO: LICÍNIO DE ALMEIDA</td></tr>
+<tr><td colspan="7">LOCALIDADE: JUREMA</td></tr>
+<tr><td colspan="7">DATUM: SIRGAS2000</td></tr>
+<tr><td colspan="7">MERID. CENTRAL: 45º EGr</td></tr>
+<tr><td colspan="7"></td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte<br>(m)</td><td>Coord. Este<br>(m)</td><td>Azimute</td><td>Distância(m)</td><td></td></tr>
+<tr><td>M01</td><td>M02</td><td>8398542,79</td><td>774260,92</td><td>134º56'31"</td><td>3,16</td><td></td></tr>
+<tr><td>M02</td><td>M03</td><td>8398539,55</td><td>774257,54</td><td>226º10'10"</td><td>4,69</td><td></td></tr>
+<tr><td>M03</td><td>M04</td><td>8398541,63</td><td>774255,34</td><td>313º33'31"</td><td>3,03</td><td></td></tr>
+<tr><td>M04</td><td>M01</td><td>8398545,03</td><td>774258,68</td><td>44º31'28"</td><td>4,76</td><td></td></tr>
+<tr><td>Perímetro:</td><td>15,64</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Área Total:</td><td>14,63 m2</td><td>0,001463 Ha</td><td></td><td></td><td></td><td></td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="7"> <p>ANEXO III - Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="7"> <p>IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO 3</p> </td> </tr> <tr> <td colspan="7"> <p>MUNICÍPIO:LICÍNIO DE ALMEIDA</p> </td> </tr> <tr> <td colspan="7"> <p>LOCALIDADE: JUREMA</p> </td> </tr> <tr> <td colspan="7"> <p>DATUM: SIRGAS2000</p> </td> </tr> <tr> <td colspan="7"> <p>MERID. CENTRAL: 45º EGr</p> </td> </tr> <tr> <td colspan="7"> <p> </p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte</p>  <p>(m)</p> </td> <td> <p>Coord. Este</p>  <p>(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p>  <p>(m)</p> </td> <td>  </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8398670,86</p> </td> <td> <p>774401,28</p> </td> <td> <p>175º53'01"</p> </td> <td> <p>3,79</p> </td> <td>  </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8398670,76</p> </td> <td> <p>774399,20</p> </td> <td> <p>267º23'05"</p> </td> <td> <p>2,08</p> </td> <td>  </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8398674,43</p> </td> <td> <p>774398,75</p> </td> <td> <p>352º59'15"</p> </td> <td> <p>3,69</p> </td> <td>  </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8398674,64</p> </td> <td> <p>774401,01</p> </td> <td> <p>84º32'10"</p> </td> <td> <p>2,27</p> </td> <td>  </td> </tr> <tr> <td> <p>Perímetro:</p> </td> <td> <p>11,83</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td>  </td> </tr> <tr> <td> <p>Área Total:</p> </td> <td> <p>8,13 m2</p> </td> <td> <p>0,000813 Ha</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td>  </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7">ANEXO III - Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="7">IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO 3</td></tr>
+<tr><td colspan="7">MUNICÍPIO:LICÍNIO DE ALMEIDA</td></tr>
+<tr><td colspan="7">LOCALIDADE: JUREMA</td></tr>
+<tr><td colspan="7">DATUM: SIRGAS2000</td></tr>
+<tr><td colspan="7">MERID. CENTRAL: 45º EGr</td></tr>
+<tr><td colspan="7"></td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte<br>(m)</td><td>Coord. Este<br>(m)</td><td>Azimute</td><td>Distância<br>(m)</td><td></td></tr>
+<tr><td>M01</td><td>M02</td><td>8398670,86</td><td>774401,28</td><td>175º53'01"</td><td>3,79</td><td></td></tr>
+<tr><td>M02</td><td>M03</td><td>8398670,76</td><td>774399,20</td><td>267º23'05"</td><td>2,08</td><td></td></tr>
+<tr><td>M03</td><td>M04</td><td>8398674,43</td><td>774398,75</td><td>352º59'15"</td><td>3,69</td><td></td></tr>
+<tr><td>M04</td><td>M01</td><td>8398674,64</td><td>774401,01</td><td>84º32'10"</td><td>2,27</td><td></td></tr>
+<tr><td>Perímetro:</td><td>11,83</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Área Total:</td><td>8,13 m2</td><td>0,000813 Ha</td><td></td><td></td><td></td><td></td></tr>
+</table>

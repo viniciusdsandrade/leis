@@ -43,4 +43,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br> 			IMÓVEL:  ESTAÇÃO ELEVATÓRIA<br> 			MUNICÍPIO: IBICOARA<br> 			LOCALIDADE: CASCAVEL                                                                       UF: Bahia<br> 			DATUM: Sirgas 2000<br> 			MERIDIANO CENTRAL: 39[º]WGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação (1)</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8529324,83</p> 			</td> 			<td> 			<p>239195,50</p> 			</td> 			<td> 			<p>113º22'23"</p> 			</td> 			<td> 			<p>22,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8529316,10</p> 			</td> 			<td> 			<p>239215,70</p> 			</td> 			<td> 			<p>203º22'23"</p> 			</td> 			<td> 			<p>22,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8529295,90</p> 			</td> 			<td> 			<p>239206,97</p> 			</td> 			<td> 			<p>293º23'00"</p> 			</td> 			<td> 			<p>22,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8529304,63</p> 			</td> 			<td> 			<p>239186.78</p> 			</td> 			<td> 			<p>23º20'57"</p> 			</td> 			<td> 			<p>22,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 88,00m<br> 			Área Total: 484, 00m² - 0,0484ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: ESTAÇÃO ELEVATÓRIA<br>MUNICÍPIO: IBICOARA<br>LOCALIDADE: CASCAVEL UF: Bahia<br>DATUM: Sirgas 2000<br>MERIDIANO CENTRAL: 39[º]WGr</td></tr>
+<tr><td>Estação (1)</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8529324,83</td><td>239195,50</td><td>113º22'23"</td><td>22,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8529316,10</td><td>239215,70</td><td>203º22'23"</td><td>22,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8529295,90</td><td>239206,97</td><td>293º23'00"</td><td>22,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8529304,63</td><td>239186.78</td><td>23º20'57"</td><td>22,00</td></tr>
+<tr><td colspan="6">Perímetro: 88,00m<br>Área Total: 484, 00m² - 0,0484ha</td></tr>
+</table>

@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Poço 20 - Lamarão do Passé<br> 			MUNICÍPIO: Dias D'Ávila - Bahia<br> 			LOCALIDADE: Rua das Pedrinhas, Leandrinho 2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>566.680,4599</p> 			</td> 			<td> 			<p>8.606.018,5316</p> 			</td> 			<td> 			<p>114º46'15"</p> 			</td> 			<td> 			<p>20,19 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>566.698,7889</p> 			</td> 			<td> 			<p>8.606.010,0737</p> 			</td> 			<td> 			<p>212º33'39"</p> 			</td> 			<td> 			<p>54,47 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>566.669,4755</p> 			</td> 			<td> 			<p>8.605.964,1687</p> 			</td> 			<td> 			<p>302º33'39"</p> 			</td> 			<td> 			<p>20,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>566.652,6191</p> 			</td> 			<td> 			<p>8.605.974,9326</p> 			</td> 			<td> 			<p>  32º33'39"</p> 			</td> 			<td> 			<p>51,73 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 1.061,96m²<br> 			Perímetro: 146,38m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Poço 20 - Lamarão do Passé<br>MUNICÍPIO: Dias D'Ávila - Bahia<br>LOCALIDADE: Rua das Pedrinhas, Leandrinho 2</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>566.680,4599</td><td>8.606.018,5316</td><td>114º46'15"</td><td>20,19</td></tr>
+<tr><td>V2</td><td>V3</td><td>566.698,7889</td><td>8.606.010,0737</td><td>212º33'39"</td><td>54,47</td></tr>
+<tr><td>V3</td><td>V4</td><td>566.669,4755</td><td>8.605.964,1687</td><td>302º33'39"</td><td>20,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>566.652,6191</td><td>8.605.974,9326</td><td>32º33'39"</td><td>51,73</td></tr>
+<tr><td colspan="6">Área: 1.061,96m²<br>Perímetro: 146,38m</td></tr>
+</table>

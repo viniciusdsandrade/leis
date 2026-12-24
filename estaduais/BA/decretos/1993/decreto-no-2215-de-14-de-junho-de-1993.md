@@ -56,4 +56,14 @@ Paulo Ganem Souto
 
 Secretário da Indústria, Comércio e Turismo
 
-<table>  <tr>   <td colspan="3">   <p>/#DEC_2_215_ANEXO#/ANEXO ÚNICO</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>ÁREA DE PROTEÇÃO AMBIENTAL - APA CARAÍVA/TRANCOSO</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>LINHAS DEMARCATÓRIAS DE LIMITES/PONTOS DA POLIGONAL/   COORDENADAS UTM</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>COORDENADAS UTM</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>E</p>   </td>  </tr>  <tr>   <td>   <p>0</p>   </td>   <td>   <p>8.166.000</p>   </td>   <td>   <p>484.000</p>   </td>  </tr>  <tr>   <td>   <p>1</p>   </td>   <td>   <p>8.166.000</p>   </td>   <td>   <p>494.000</p>   </td>  </tr>  <tr>   <td>   <p>2</p>   </td>   <td>   <p>8.137.000</p>   </td>   <td>   <p>487.000</p>   </td>  </tr>  <tr>   <td>   <p>3</p>   </td>   <td>   <p>8.137.000</p>   </td>   <td>   <p>475.000</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="3">/#DEC_2_215_ANEXO#/ANEXO ÚNICO</td></tr>
+<tr><td colspan="3">ÁREA DE PROTEÇÃO AMBIENTAL - APA CARAÍVA/TRANCOSO</td></tr>
+<tr><td colspan="3">LINHAS DEMARCATÓRIAS DE LIMITES/PONTOS DA POLIGONAL/ COORDENADAS UTM</td></tr>
+<tr><td colspan="3">COORDENADAS UTM</td></tr>
+<tr><td>PONTOS</td><td>N</td><td>E</td></tr>
+<tr><td>0</td><td>8.166.000</td><td>484.000</td></tr>
+<tr><td>1</td><td>8.166.000</td><td>494.000</td></tr>
+<tr><td>2</td><td>8.137.000</td><td>487.000</td></tr>
+<tr><td>3</td><td>8.137.000</td><td>475.000</td></tr>
+</table>

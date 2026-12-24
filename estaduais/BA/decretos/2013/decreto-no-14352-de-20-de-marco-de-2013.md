@@ -42,4 +42,17 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table>  <tr>  <th> ANEXO I </th>   </tr>  <tr>  <td> Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM IMÓVEL: FAIXA DE ADUTORA MUNICÍPIO:CORIBE LOCALIDADE:RANCHINHO DATUM:WGS84 MERID. CENTRAL:45º EGr </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte (m) </td>   <td> Coord. Este (m) </td>   <td> Azimute </td>   <td> Distância (m) </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8485601,27 </td>   <td> 544095,70 </td>   <td> 165º55'40" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8485591,17 </td>   <td> 544055,42 </td>   <td> 255º55'40" </td>   <td> 41,53 </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8485579,32 </td>   <td> 543997,06 </td>   <td> 258º31'03" </td>   <td> 59,54 </td>   </tr>  <tr>  <td> M04 </td>   <td> M05 </td>   <td> 8485567,47 </td>   <td> 543938,71 </td>   <td> 258º31'03" </td>   <td> 59,54 </td>   </tr>  <tr>  <td> M05 </td>   <td> M06 </td>   <td> 8485572,37 </td>   <td> 543937,72 </td>   <td> 348º31'03" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> M06 </td>   <td> M07 </td>   <td> 8485584,21 </td>   <td> 543996,01 </td>   <td> 78º31'03" </td>   <td> 59,49 </td>   </tr>  <tr>  <td> M07 </td>   <td> M08 </td>   <td> 8485596,05 </td>   <td> 544054,31 </td>   <td> 78º31'03" </td>   <td> 59,49 </td>   </tr>  <tr>  <td> M08 </td>   <td> M01 </td>   <td> 8485606,12 </td>   <td> 544094,48 </td>   <td> 75º55'40" </td>   <td> 41,41 </td>   </tr>  <tr>  <td> Perímetro:331,01 </td>   </tr>  <tr>  <td> Área Total:802,52m² </td>   <td> 0,080252Ha </td>   </tr>  </table>
+| ANEXO I |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM IMÓVEL: FAIXA DE ADUTORA MUNICÍPIO:CORIBE LOCALIDADE:RANCHINHO DATUM:WGS84 MERID. CENTRAL:45º EGr |  |  |  |  |  |
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância (m) |
+| M01 | M02 | 8485601,27 | 544095,70 | 165º55'40" | 5,00 |
+| M02 | M03 | 8485591,17 | 544055,42 | 255º55'40" | 41,53 |
+| M03 | M04 | 8485579,32 | 543997,06 | 258º31'03" | 59,54 |
+| M04 | M05 | 8485567,47 | 543938,71 | 258º31'03" | 59,54 |
+| M05 | M06 | 8485572,37 | 543937,72 | 348º31'03" | 5,00 |
+| M06 | M07 | 8485584,21 | 543996,01 | 78º31'03" | 59,49 |
+| M07 | M08 | 8485596,05 | 544054,31 | 78º31'03" | 59,49 |
+| M08 | M01 | 8485606,12 | 544094,48 | 75º55'40" | 41,41 |
+| Perímetro:331,01 |  |  |  |  |  |
+| Área Total:802,52m² | 0,080252Ha |  |  |  |  |

@@ -42,4 +42,22 @@ Carlos Mello
 
 Secretário da Casa Civil em exercício
 
-<table> 	<tbody> 		<tr> 			<td> 			<p><strong>ANEXO ÚNICO</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Almadina</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Coaraci</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ibicaraí</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ibicuí</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Irecê</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Itabuna</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>João Dourado</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Juazeiro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Lapão</p> 			</td> 		</tr> 	</tbody> </table>
+**ANEXO ÚNICO**
+
+Almadina
+
+Coaraci
+
+Ibicaraí
+
+Ibicuí
+
+Irecê
+
+Itabuna
+
+João Dourado
+
+Juazeiro
+
+Lapão

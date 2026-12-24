@@ -56,32 +56,90 @@ TABELA DE NÍVEIS SAIARIAIS DO PESSOAL CONTRATADO
 
 VIGÊNCIA: 01.11.85
 
-<table> <tbody> <tr> <td colspan="2"> <p>GRUPOS DE ESCOLARIDADE<br> NÍVEIS SALARIAIS</p> </td> <td> <p>I</p> </td> <td colspan="2"> <p>II</p> </td> <td> <p>III</p> </td> <td> <p>IV</p> </td> <td> <p>V</p> </td> <td> <p>VI</p> </td> <td> <p>VII</p> </td> </tr> <tr> <td colspan="2"> <p>GRUPO V - Funções de Nível Elementar<br> 1º Grau – 4ª Série</p> </td> <td> <p>600.000</p> </td> <td colspan="2"> <p>601.500</p> </td> <td> <p>603.365</p> </td> <td> <p>605.236</p> </td> <td> <p>607.113</p> </td> <td> <p>608.996</p> </td> <td> <p>610.884</p> </td> </tr> <tr> <td colspan="2"> <p>GRUPO IV - Funções de Nível Ginasial<br> 1º Grau – 8ª Série</p> </td> <td> <p>612.717</p> </td> <td colspan="2"> <p>614.556</p> </td> <td> <p>616.400</p> </td> <td> <p>618.250</p> </td> <td> <p>641.868</p> </td> <td> <p>665.489</p> </td> <td> <p>689.114</p> </td> </tr> <tr> <td colspan="2"> <p>GRUPO III - Funções Técnicas de Nível Médio – 2º Grau</p> </td> <td> <p>690.630</p> </td> <td colspan="2"> <p>729.857</p> </td> <td> <p>782.519</p> </td> <td> <p>874.947</p> </td> <td> <p>967.359</p> </td> <td> <p>1.059.750</p> </td> <td> <p>1.152.158</p> </td> </tr> <tr> <td colspan="2"> <p>GRUPO II - Funções de Nível Técnico Científico, sem especialização.</p> </td> <td> <p>1.381.934</p> </td> <td colspan="2"> <p>1.573.249</p> </td> <td> <p>1.764.564</p> </td> <td> <p>1.955.872</p> </td> <td> <p>2.147.187</p> </td> <td> <p>2.338.492</p> </td> <td> <p>2.529.817</p> </td> </tr> <tr> <td colspan="2"> <p>GRUPO I - Funções de Nível Técnico Científico, com especialização</p> </td> <td> <p>2.606.660</p> </td> <td colspan="2"> <p>2.696.309</p> </td> <td> <p>2.785.959</p> </td> <td> <p>2.875.611</p> </td> <td> <p>2.991.797</p> </td> <td> <p>3.081.446</p> </td> <td> <p>3.144.570</p> </td> </tr> <tr> <td> <p>DENOMINAÇÃO</p> </td> <td colspan="3"> <p>FUNÇÕES</p> </td> <td> <p>NÍVEL</p> </td> <td> <p>SALÁRIO</p> </td> <td colspan="4">  </td> </tr> <tr> <td> <p>Atividades de Nível Superior</p> </td> <td colspan="3"> <p>Sanitarista</p> </td> <td> <p>1</p> </td> <td> <p>5.250.000</p> </td> <td colspan="4">  </td> </tr> <tr> <td> <p></p> </td> <td colspan="3"> <p></p> </td> <td> <p>2</p> </td> <td> <p>6.125.000</p> </td> <td colspan="4">  </td> </tr> <tr> <td> <p></p> </td> <td colspan="3"> <p></p> </td> <td> <p>3</p> </td> <td> <p>7.000.000</p> </td> <td colspan="4">  </td> </tr> <tr> <td> <p></p> </td> <td colspan="3"> <p>Médico</p> </td> <td> <p>1</p> </td> <td> <p>3.000.000</p> </td> <td colspan="4">  </td> </tr> <tr> <td> <p></p> </td> <td colspan="3"> <p></p> </td> <td> <p>2</p> </td> <td> <p>3.500.000</p> </td> <td colspan="4">  </td> </tr> <tr> <td> <p></p> </td> <td colspan="3"> <p></p> </td> <td> <p>3</p> </td> <td> <p>4.000.000</p> </td> <td colspan="4">  </td> </tr> <tr> <td> <p></p> </td> <td colspan="3"> <p>Assistente Social, Enfermeiro, Farmacêutico, Nutricionista, Odontólogo, Psicólogo, Técnico em Reabilitação e Veterinário</p> </td> <td> <p>1</p> </td> <td> <p>3.000.000</p> </td> <td colspan="4">  </td> </tr> <tr> <td> <p></p> </td> <td colspan="3"> <p></p> </td> <td> <p>2</p> </td> <td> <p>3.500.000</p> </td> <td colspan="4">  </td> </tr> <tr> <td> <p></p> </td> <td colspan="3"> <p></p> </td> <td> <p>3</p> </td> <td> <p>4.000.000</p> </td> <td colspan="4">  </td> </tr> <tr> <td> <p>Atividades de Nível Médio</p> </td> <td colspan="3"> <p>Agente de Serviços de Saúde, Auxiliar de Enfermagem, Técnico em Laboratório e Técnico em Radiologia</p> </td> <td> <p>1</p> </td> <td> <p>1.200.000</p> </td> <td colspan="4">  </td> </tr> <tr> <td> <p></p> </td> <td colspan="3"> <p></p> </td> <td> <p>2</p> </td> <td> <p>1.500.000</p> </td> <td colspan="4">  </td> </tr> <tr> <td> <p></p> </td> <td colspan="3"> <p></p> </td> <td> <p>3</p> </td> <td> <p>1.800.000</p> </td> <td colspan="4">  </td> </tr>  <tr>           </tr>  </tbody> </table>
+<table>
+<tr><td colspan="2">GRUPOS DE ESCOLARIDADE<br>NÍVEIS SALARIAIS</td><td>I</td><td colspan="2">II</td><td>III</td><td>IV</td><td>V</td><td>VI</td><td>VII</td></tr>
+<tr><td colspan="2">GRUPO V - Funções de Nível Elementar<br>1º Grau – 4ª Série</td><td>600.000</td><td colspan="2">601.500</td><td>603.365</td><td>605.236</td><td>607.113</td><td>608.996</td><td>610.884</td></tr>
+<tr><td colspan="2">GRUPO IV - Funções de Nível Ginasial<br>1º Grau – 8ª Série</td><td>612.717</td><td colspan="2">614.556</td><td>616.400</td><td>618.250</td><td>641.868</td><td>665.489</td><td>689.114</td></tr>
+<tr><td colspan="2">GRUPO III - Funções Técnicas de Nível Médio – 2º Grau</td><td>690.630</td><td colspan="2">729.857</td><td>782.519</td><td>874.947</td><td>967.359</td><td>1.059.750</td><td>1.152.158</td></tr>
+<tr><td colspan="2">GRUPO II - Funções de Nível Técnico Científico, sem especialização.</td><td>1.381.934</td><td colspan="2">1.573.249</td><td>1.764.564</td><td>1.955.872</td><td>2.147.187</td><td>2.338.492</td><td>2.529.817</td></tr>
+<tr><td colspan="2">GRUPO I - Funções de Nível Técnico Científico, com especialização</td><td>2.606.660</td><td colspan="2">2.696.309</td><td>2.785.959</td><td>2.875.611</td><td>2.991.797</td><td>3.081.446</td><td>3.144.570</td></tr>
+<tr><td>DENOMINAÇÃO</td><td colspan="3">FUNÇÕES</td><td>NÍVEL</td><td>SALÁRIO</td><td colspan="4"></td></tr>
+<tr><td>Atividades de Nível Superior</td><td colspan="3">Sanitarista</td><td>1</td><td>5.250.000</td><td colspan="4"></td></tr>
+<tr><td></td><td colspan="3"></td><td>2</td><td>6.125.000</td><td colspan="4"></td></tr>
+<tr><td></td><td colspan="3"></td><td>3</td><td>7.000.000</td><td colspan="4"></td></tr>
+<tr><td></td><td colspan="3">Médico</td><td>1</td><td>3.000.000</td><td colspan="4"></td></tr>
+<tr><td></td><td colspan="3"></td><td>2</td><td>3.500.000</td><td colspan="4"></td></tr>
+<tr><td></td><td colspan="3"></td><td>3</td><td>4.000.000</td><td colspan="4"></td></tr>
+<tr><td></td><td colspan="3">Assistente Social, Enfermeiro, Farmacêutico, Nutricionista, Odontólogo, Psicólogo, Técnico em Reabilitação e Veterinário</td><td>1</td><td>3.000.000</td><td colspan="4"></td></tr>
+<tr><td></td><td colspan="3"></td><td>2</td><td>3.500.000</td><td colspan="4"></td></tr>
+<tr><td></td><td colspan="3"></td><td>3</td><td>4.000.000</td><td colspan="4"></td></tr>
+<tr><td>Atividades de Nível Médio</td><td colspan="3">Agente de Serviços de Saúde, Auxiliar de Enfermagem, Técnico em Laboratório e Técnico em Radiologia</td><td>1</td><td>1.200.000</td><td colspan="4"></td></tr>
+<tr><td></td><td colspan="3"></td><td>2</td><td>1.500.000</td><td colspan="4"></td></tr>
+<tr><td></td><td colspan="3"></td><td>3</td><td>1.800.000</td><td colspan="4"></td></tr>
+<tr></tr>
+</table>
 
 ## ANEXO I — A- PROFESSORES
 
-<table> <tbody> <tr> <td> <p>CATEGORIA</p> </td> <td> <p>VALOR<br> HORA/AULA</p> </td> </tr> <tr> <td> <p>1. REGENTE AUXILIAR (NORMALISTA)</p> </td> <td> <p>7.632, 533</p> </td> </tr> <tr> <td> <p>2. PROFESSOR DE 1º GRAU (NÍVEL 1)</p> </td> <td> <p>8.922, 222</p> </td> </tr> <tr> <td> <p>3. PROFESSOR NÃO LICENCIADO DE 1º GRAU</p> </td> <td> <p>10.109, 144</p> </td> </tr> <tr> <td> <p>4. PROFESSOR NÃO LICENCIADO DE 2º GRAU</p> </td> <td> <p>13.189, 088</p> </td> </tr> <tr> <td> <p>5. PROFESSOR COM LICENCIATURA CURTA</p> </td> <td> <p>11.428, 966</p> </td> </tr> <tr> <td> <p>6. PROFESSOR COM LICENCIATURA PLENA</p> </td> <td> <p>16.599, 200</p> </td> </tr> </tbody> </table>
+| CATEGORIA | VALOR<br>HORA/AULA |
+| --- | --- |
+| 1. REGENTE AUXILIAR (NORMALISTA) | 7.632, 533 |
+| 2. PROFESSOR DE 1º GRAU (NÍVEL 1) | 8.922, 222 |
+| 3. PROFESSOR NÃO LICENCIADO DE 1º GRAU | 10.109, 144 |
+| 4. PROFESSOR NÃO LICENCIADO DE 2º GRAU | 13.189, 088 |
+| 5. PROFESSOR COM LICENCIATURA CURTA | 11.428, 966 |
+| 6. PROFESSOR COM LICENCIATURA PLENA | 16.599, 200 |
 
 B. ESPECIALISTAS
 
-<table> <tbody> <tr> <td> <p>CATEGORIA</p> </td> <td> <p>SALÁRIO MENSAL</p> </td> </tr> <tr> <td> <p>1. SUPERVISOR E ORIENTADOR EDUCACIONAL COM LICENCIATURA PLENA</p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>a) REGIME DE 40 HORAS SEMANAIS</p> </td> <td> <p>2.987.856</p> </td> </tr> <tr> <td> <p>b) REGIME DE 20 HORAS</p> </td> <td> <p>1.493.928</p> </td> </tr> <tr> <td> <p>2. SUPERVISOR E ORIENTADOR EDUCACIONAL COM LICENCIATURA CURTA</p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>a) REGIME DE 40 HORAS SEMANAIS</p> </td> <td> <p>2.057.214</p> </td> </tr> <tr> <td> <p>b) REGIME DE 20 HORAS SEMANAIS</p> </td> <td> <p>1.028.607</p> </td> </tr> </tbody> </table>
+| CATEGORIA | SALÁRIO MENSAL |
+| --- | --- |
+| 1. SUPERVISOR E ORIENTADOR EDUCACIONAL COM LICENCIATURA PLENA |  |
+| a) REGIME DE 40 HORAS SEMANAIS | 2.987.856 |
+| b) REGIME DE 20 HORAS | 1.493.928 |
+| 2. SUPERVISOR E ORIENTADOR EDUCACIONAL COM LICENCIATURA CURTA |  |
+| a) REGIME DE 40 HORAS SEMANAIS | 2.057.214 |
+| b) REGIME DE 20 HORAS SEMANAIS | 1.028.607 |
 
 ## ANEXO II — TABELA DE NÍVEIS SALARIAIS DO PESSOAL CONTRATADO
 
 VIGÊNCIA: 01.01.86
 
-<table> <tbody> <tr> <td> <p>GRUPO DE ESCOLARIDADE<br> NÍVEIS SALARIAIS</p> </td> <td> <p>I</p> </td> <td> <p>II</p> </td> <td> <p>III</p> </td> <td> <p>IV</p> </td> <td> <p>V</p> </td> <td> <p>VI</p> </td> <td> <p>VII</p> </td> </tr> <tr> <td> <p>GRUPO V - Funções de Nível Elementar<br> 1º GRAU – 4ª Série</p> </td> <td> <p>600.000</p> </td> <td> <p>601.500</p> </td> <td> <p>603.365</p> </td> <td> <p>605.236</p> </td> <td> <p>607.113</p> </td> <td> <p>608.996</p> </td> <td> <p>610.884</p> </td> </tr> <tr> <td> <p>GRUPO IV - Funções de Nível Ginasiais (NAU - 83 Série</p> </td> <td> <p>612.717</p> </td> <td> <p>614.556</p> </td> <td> <p>616.400</p> </td> <td> <p>618.250</p> </td> <td> <p>641.868</p> </td> <td> <p>665.489</p> </td> <td> <p>689.114</p> </td> </tr> <tr> <td> <p>GRUPO III - Funções Técnicas de Nível Médio - 2º GRAU</p> </td> <td> <p>1.050.000</p> </td> <td> <p>1.200.000</p> </td> <td> <p>1.350.000</p> </td> <td> <p>1.500.000</p> </td> <td> <p>1.650.000</p> </td> <td> <p>1.800.000</p> </td> <td> <p>1.950.000</p> </td> </tr> <tr> <td> <p>II - Funções de Nível Técnico Científico, sem especialização</p> </td> <td> <p>5.100.000</p> </td> <td> <p>5.300.000</p> </td> <td> <p>5.500.000</p> </td> <td> <p>5.700.000</p> </td> <td> <p>5.900.000</p> </td> <td> <p>6.100.000</p> </td> <td> <p>6.300.000</p> </td> </tr> <tr> <td> <p>I - Funções de Nível Técnico Científico, com especialização</p> </td> <td> <p>6.600.000</p> </td> <td> <p>6.900.000</p> </td> <td> <p>7.200.000</p> </td> <td> <p>7.500.000</p> </td> <td> <p>7.800.000</p> </td> <td> <p>8.100.000</p> </td> <td> <p>8.400.000</p> </td> </tr> </tbody> </table>
+| GRUPO DE ESCOLARIDADE<br>NÍVEIS SALARIAIS | I | II | III | IV | V | VI | VII |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| GRUPO V - Funções de Nível Elementar<br>1º GRAU – 4ª Série | 600.000 | 601.500 | 603.365 | 605.236 | 607.113 | 608.996 | 610.884 |
+| GRUPO IV - Funções de Nível Ginasiais (NAU - 83 Série | 612.717 | 614.556 | 616.400 | 618.250 | 641.868 | 665.489 | 689.114 |
+| GRUPO III - Funções Técnicas de Nível Médio - 2º GRAU | 1.050.000 | 1.200.000 | 1.350.000 | 1.500.000 | 1.650.000 | 1.800.000 | 1.950.000 |
+| II - Funções de Nível Técnico Científico, sem especialização | 5.100.000 | 5.300.000 | 5.500.000 | 5.700.000 | 5.900.000 | 6.100.000 | 6.300.000 |
+| I - Funções de Nível Técnico Científico, com especialização | 6.600.000 | 6.900.000 | 7.200.000 | 7.500.000 | 7.800.000 | 8.100.000 | 8.400.000 |
 
 GRUPO ESPECIAL DE NÍVEL SUPERIOR
 
 VIGÊNCIA: 01.01.86
 
-<table> <tbody> <tr> <td> <p>GRUPO</p> </td> <td> <p>FUNÇÕES</p> </td> <td> <p>I</p> </td> <td> <p>II</p> </td> <td> <p>III</p> </td> <td> <p>IV</p> </td> <td> <p>V</p> </td> <td> <p>VI</p> </td> <td> <p>VII</p> </td> </tr> <tr> <td> <p>II</p> </td> <td> <p>Engenheiro, Químico, Arquiteto, Agrônomo e Veterinário</p> </td> <td> <p>5.100.000</p> </td> <td> <p>5.300.000</p> </td> <td> <p>5.500.000</p> </td> <td> <p>5.700.000</p> </td> <td> <p>5.900.000</p> </td> <td> <p>6.100.000</p> </td> <td> <p>6.300.000</p> </td> </tr> <tr> <td> <p>I</p> </td> <td> <p>Engenheiro, Químico, Arquiteto, Agrônomo e Veterinário</p> </td> <td> <p>6.600.000</p> </td> <td> <p>6.900.000</p> </td> <td> <p>7.200.000</p> </td> <td> <p>7.500.000</p> </td> <td> <p>7.800.000</p> </td> <td> <p>8.100.000</p> </td> <td> <p>8.400.000</p> </td> </tr> </tbody> </table>
+| GRUPO | FUNÇÕES | I | II | III | IV | V | VI | VII |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| II | Engenheiro, Químico, Arquiteto, Agrônomo e Veterinário | 5.100.000 | 5.300.000 | 5.500.000 | 5.700.000 | 5.900.000 | 6.100.000 | 6.300.000 |
+| I | Engenheiro, Químico, Arquiteto, Agrônomo e Veterinário | 6.600.000 | 6.900.000 | 7.200.000 | 7.500.000 | 7.800.000 | 8.100.000 | 8.400.000 |
 
 ## ANEXO II — A. PROFESSORES
 
-<table> <tbody> <tr> <td> <p>CATEGORIA</p> </td> <td> <p>VALOR<br> HORA / AULA</p> </td> </tr> <tr> <td> <p>1. REGENTE AUXILIAR (NORMALISTA)</p> </td> <td> <p>8.552, 677</p> </td> </tr> <tr> <td> <p>2. PROFESSOR DE 1º GRAU (NÍVEL I)</p> </td> <td> <p>10.000, 000</p> </td> </tr> <tr> <td> <p>3. PROFESSOR NÃO LICENCIADO DE 1º GRAU</p> </td> <td> <p>11.330, 000</p> </td> </tr> <tr> <td> <p>4. PROFESSOR NÃO LICENCIADO DE 2º GRAU</p> </td> <td> <p>14.782, 400</p> </td> </tr> <tr> <td> <p>5. PROFESSOR COM LICENCIATURA CURTA</p> </td> <td> <p>12.809, 700</p> </td> </tr> <tr> <td> <p>6. PROFESSOR COM LICENCIATURA PLENA</p> </td> <td> <p>18.605, 133</p> </td> </tr> </tbody> </table>
+| CATEGORIA | VALOR<br>HORA / AULA |
+| --- | --- |
+| 1. REGENTE AUXILIAR (NORMALISTA) | 8.552, 677 |
+| 2. PROFESSOR DE 1º GRAU (NÍVEL I) | 10.000, 000 |
+| 3. PROFESSOR NÃO LICENCIADO DE 1º GRAU | 11.330, 000 |
+| 4. PROFESSOR NÃO LICENCIADO DE 2º GRAU | 14.782, 400 |
+| 5. PROFESSOR COM LICENCIATURA CURTA | 12.809, 700 |
+| 6. PROFESSOR COM LICENCIATURA PLENA | 18.605, 133 |
 
 B. ESPECIALISTAS
 
-<table> <tbody> <tr> <td> <p>CATEGORIA</p> </td> <td> <p>SALÁRIO MENSAL</p> </td> </tr> <tr> <td> <p>1. SUPERVISOR E ORIENTADOR EDUCACIONAL COM LICENCIATURA PLENA</p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>A) REGIME DE 40 HORAS SEMANAIS</p> </td> <td> <p>3.348.924</p> </td> </tr> <tr> <td> <p>B) REGIME DE 20 HORAS</p> </td> <td> <p>1.674.462</p> </td> </tr> <tr> <td> <p>2. SUPERVISOR E ORIENTADOR EDUCACIONAL COM LICENCIATURA CURTA</p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>A) REGIME DE 40 HORAS SEMANAIS</p> </td> <td> <p>2.305.746</p> </td> </tr> <tr> <td> <p>B) REGIME DE 20 HORAS SEMANAIS</p> </td> <td> <p>1.152.873</p> </td> </tr> </tbody> </table>
+| CATEGORIA | SALÁRIO MENSAL |
+| --- | --- |
+| 1. SUPERVISOR E ORIENTADOR EDUCACIONAL COM LICENCIATURA PLENA |  |
+| A) REGIME DE 40 HORAS SEMANAIS | 3.348.924 |
+| B) REGIME DE 20 HORAS | 1.674.462 |
+| 2. SUPERVISOR E ORIENTADOR EDUCACIONAL COM LICENCIATURA CURTA |  |
+| A) REGIME DE 40 HORAS SEMANAIS | 2.305.746 |
+| B) REGIME DE 20 HORAS SEMANAIS | 1.152.873 |

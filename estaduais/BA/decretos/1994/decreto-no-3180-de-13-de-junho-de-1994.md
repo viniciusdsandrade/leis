@@ -22,15 +22,29 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, no Tribunal de Justiça o crédito suplementar no valor de CR$115.500.000,00 (cento e quinze milhões e quinhentos mil cruzeiros reais), a ser consignado às atividades a seguir mencionadas:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   </td>   <td>   <p>PROJETO/</p>   </td>   <td>   <p>GRUPO DE</p>   </td>   <td>   <p>VALOR</p>   </td>  </tr>  <tr>   <td>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>ATIVIDADE</p>   </td>   <td>   <p>DESPESA</p>   </td>   <td>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td>   <p>04.01</p>   </td>   <td>   <p>02070212.003</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>112.500.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02040212.006</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>3.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>115.500.000,00</p>   </td>  </tr> </table>
+| UNIDADE | PROJETO/ | GRUPO DE | VALOR |
+| --- | --- | --- | --- |
+| ORÇAMENTÁRIA | ATIVIDADE | DESPESA | (CR$) |
+| 04.01 | 02070212.003 | 3.4.00.00 | 112.500.000,00 |
+|  | 02040212.006 | 3.4.00.00 | 3.000.000,00 |
+|  |  | TOTAL | 115.500.000,00 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Judiciário da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   </td>   <td>   <p>PROJETO/</p>   </td>   <td>   <p>NAT. DA</p>   </td>   <td>   <p>FONTE DE</p>   </td>   <td>   <p>VALOR</p>   </td>  </tr>  <tr>   <td>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>ATIVIDADE</p>   </td>   <td>   <p>DESPESA</p>   </td>   <td>   <p>RECURSOS</p>   </td>   <td>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td>   <p>04.01</p>   </td>   <td>   <p>02070212.003</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>20.500.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>92.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02040212.006</p>   </td>   <td>   <p>3.4.90.92</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>115.500.000,00</p>   </td>  </tr> </table>
+| UNIDADE | PROJETO/ | NAT. DA | FONTE DE | VALOR |
+| --- | --- | --- | --- | --- |
+| ORÇAMENTÁRIA | ATIVIDADE | DESPESA | RECURSOS | (CR$) |
+| 04.01 | 02070212.003 | 3.4.90.30 | 00 | 20.500.000,00 |
+|  |  | 3.4.90.39 | 00 | 92.000.000,00 |
+|  | 02040212.006 | 3.4.90.92 | 00 | 3.000.000,00 |
+|  |  |  | TOTAL | 115.500.000,00 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Judiciário à atividade a seguir mencionada:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   </td>   <td>   <p>PROJETO/</p>   </td>   <td>   <p>NAT. DA</p>   </td>   <td>   <p>FONTE DE</p>   </td>   <td>   <p>VALOR</p>   </td>  </tr>  <tr>   <td>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>ATIVIDADE</p>   </td>   <td>   <p>DESPESA</p>   </td>   <td>   <p>RECURSOS</p>   </td>   <td>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td>   <p>04.01</p>   </td>   <td>   <p>02070216.029</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>115.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE | PROJETO/ | NAT. DA | FONTE DE | VALOR |
+| --- | --- | --- | --- | --- |
+| ORÇAMENTÁRIA | ATIVIDADE | DESPESA | RECURSOS | (CR$) |
+| 04.01 | 02070216.029 | 3.4.11.41 | 00 | 115.000.000,00 |
 
 **Art. 3º** - Este Decreto entra em vigor na data da sua publicação, retroagindo seus efeitos a 13 de junho do ano em curso.
 

@@ -148,7 +148,11 @@ LXX - até 31.12.2022, nas entradas decorrentes de importação do exterior de m
 
 **Art. 2º** - Os itens do Anexo 1 do Decreto nº 13.780, de 16 de março de 2012, que regulamenta o ICMS, passam a vigorar com as seguintes alterações (Conv. ICMS 120/20):
 
-<table> 	<tbody> 		<tr> 			<td colspan="7"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong><em>"</em></strong>3.14</p> 			</td> 			<td> 			<p>03.015.00</p> 			</td> 			<td> 			<p>2106.90</p>  			<p>2202.99</p> 			</td> 			<td> 			<p>Bebidas hidroeletrolíticas em embalagem com capacidade inferior a 600ml</p> 			</td> 			<td> 			<p>Prot. ICMS 11/91 - Todos</p> 			</td> 			<td> 			<p>156,80% (Aliq. 4%) 148,78% (Aliq. 7%) 135,40% (Alíq. 12%)</p> 			</td> 			<td> 			<p>114%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3.15</p> 			</td> 			<td> 			<p>03.016.00</p> 			</td> 			<td> 			<p>2106.90</p>  			<p>2202.99</p> 			</td> 			<td> 			<p>Bebidas hidroeletrolíticas em embalagem com capacidade igual ou superior a 600ml</p> 			</td> 			<td> 			<p>Prot. ICMS 11/91 - Todos</p> 			</td> 			<td> 			<p>156,80% (Aliq. 4%) 148,78% (Aliq. 7%) 135,40% (Alíq. 12%)</p> 			</td> 			<td> 			<p>114%”</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="7"></td></tr>
+<tr><td><strong><em>"</em></strong>3.14</td><td>03.015.00</td><td>2106.90<br>2202.99</td><td>Bebidas hidroeletrolíticas em embalagem com capacidade inferior a 600ml</td><td>Prot. ICMS 11/91 - Todos</td><td>156,80% (Aliq. 4%) 148,78% (Aliq. 7%) 135,40% (Alíq. 12%)</td><td>114%</td></tr>
+<tr><td>3.15</td><td>03.016.00</td><td>2106.90<br>2202.99</td><td>Bebidas hidroeletrolíticas em embalagem com capacidade igual ou superior a 600ml</td><td>Prot. ICMS 11/91 - Todos</td><td>156,80% (Aliq. 4%) 148,78% (Aliq. 7%) 135,40% (Alíq. 12%)</td><td>114%”</td></tr>
+</table>
 
 **Art. 3º** - O Decreto nº 6.734, de 09 de setembro de 1997, passa a vigorar com as seguintes alterações:
 

@@ -22,15 +22,42 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Assembléia Legislativa, o crédito suplementar no valor de R$1.248.500,00 (hum milhão, duzentos e quarenta e oito mil e quinhentos reais), a ser consignado ao projeto e atividades a seguir mencionados:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR            (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>01.01</p>   </td>   <td>   <p>01010212.003</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>654.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>01010212.004</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>63.500</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>01010212.014</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>360.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>01010241.012</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>127.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15824952.005</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>44.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>1.248.500</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 01.01 | 01010212.003 | 3.4.00.00 | 654.000 |
+|  | 01010212.004 | 3.1.00.00 | 63.500 |
+|  | 01010212.014 | 3.4.00.00 | 360.000 |
+|  | 01010241.012 | 4.5.00.00 | 127.000 |
+|  | 15824952.005 | 3.1.00.00 | 44.000 |
+|  |  | TOTAL | 1.248.500 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Legislativo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>01.01</p>   </td>   <td>   <p>01010212.003</p>   </td>   <td>   <p>3.4.90.32</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.35</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>646.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>01010212.004</p>   </td>   <td>   <p>3.1.90.11</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>63.500</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>01010212.014</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>360.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>01010241.012</p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>127.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15824952.005</p>   </td>   <td>   <p>3.1.90.01</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>44.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>1.248.500</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 01.01 | 01010212.003 | 3.4.90.32 | 00 | 3.000 |
+|  |  | 3.4.90.35 | 00 | 5.000 |
+|  |  | 3.4.90.39 | 00 | 646.000 |
+|  | 01010212.004 | 3.1.90.11 | 00 | 63.500 |
+|  | 01010212.014 | 3.4.90.39 | 00 | 360.000 |
+|  | 01010241.012 | 4.5.90.52 | 00 | 127.000 |
+|  | 15824952.005 | 3.1.90.01 | 00 | 44.000 |
+|  |  |  | TOTAL | 1.248.500 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Legislativo ao projeto e atividades a seguir mencionados:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>01. 01</p>   </td>   <td>   <p>01010012.029</p>   </td>   <td>   <p>3.1.90.11</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.078.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.14</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.16</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>4.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>01010212.006</p>   </td>   <td>   <p>3.1.90.92</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.92</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>6.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.90.92</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.600</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>01010212.007</p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>127.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>01010241.011</p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>17.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15814862.013</p>   </td>   <td>   <p>4.5.50.42</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>4.900</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>1.248.500</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 01. 01 | 01010012.029 | 3.1.90.11 | 00 | 1.078.000 |
+|  |  | 3.1.90.14 | 00 | 5.000 |
+|  |  | 3.1.90.16 | 00 | 4.000 |
+|  | 01010212.006 | 3.1.90.92 | 00 | 5.000 |
+|  |  | 3.4.90.92 | 00 | 6.000 |
+|  |  | 4.5.90.92 | 00 | 1.600 |
+|  | 01010212.007 | 4.5.90.52 | 00 | 127.000 |
+|  | 01010241.011 | 4.5.90.52 | 00 | 17.000 |
+|  | 15814862.013 | 4.5.50.42 | 00 | 4.900 |
+|  |  |  | TOTAL | 1.248.500 |
 
 **Art. 3º** - Este Decreto entra em vigor na data da sua publicação.
 

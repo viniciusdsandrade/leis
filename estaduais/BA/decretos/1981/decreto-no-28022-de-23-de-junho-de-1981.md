@@ -44,4 +44,16 @@ Secretário da Fazenda
 
 ANEXO ÚNICO
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>CATECORIA</p> 			</td> 			<td> 			<p>VALOR</p>  			<p>CR$</p> 			</td> 			<td> 			<p>UNIDADE DE REMUNERAÇÃO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1 - Professor de 1º grau Nível 1</p> 			</td> 			<td> 			<p>13.000,00</p> 			</td> 			<td> 			<p>Salário mensal</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2 - Professor não Licenciado - 1º Grau</p> 			</td> 			<td> 			<p>160,00</p> 			</td> 			<td> 			<p>Hora/Aula</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3 - Professor não Licenciado - 2º Grau</p> 			</td> 			<td> 			<p>224,00</p> 			</td> 			<td> 			<p>Hora/Aula</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4 - Professor com Licenciatura Curta</p> 			</td> 			<td> 			<p>192.00</p> 			</td> 			<td> 			<p>Hora/Aula</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>- Professor com Licenciatura Plena</p> 			</td> 			<td> 			<p>286,00</p> 			</td> 			<td> 			<p>Hora/Aula</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6 - Supervisor e Orientador Educacional com Licenciatura Plena</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>a) Regime de 40 horas semanais</p> 			</td> 			<td> 			<p>51.480,00</p> 			</td> 			<td> 			<p>Salário mensal</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>b) Regime de 20 horas semanais</p> 			</td> 			<td> 			<p>25.740,00</p> 			</td> 			<td> 			<p>Salário mensal</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7 - Supervisor e Orientador Educacional com Licenciatura Curta</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>a) Regime de 40 horas semanais</p> 			</td> 			<td> 			<p>34.560,00</p> 			</td> 			<td> 			<p>Salário mensal</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>b) Regime de 20 horas semanais</p> 			</td> 			<td> 			<p>17.280,00</p> 			</td> 			<td> 			<p>Salário mensal</p> 			</td> 		</tr> 	</tbody> </table>
+| CATECORIA | VALOR<br>CR$ | UNIDADE DE REMUNERAÇÃO |
+| --- | --- | --- |
+| 1 - Professor de 1º grau Nível 1 | 13.000,00 | Salário mensal |
+| 2 - Professor não Licenciado - 1º Grau | 160,00 | Hora/Aula |
+| 3 - Professor não Licenciado - 2º Grau | 224,00 | Hora/Aula |
+| 4 - Professor com Licenciatura Curta | 192.00 | Hora/Aula |
+| - Professor com Licenciatura Plena | 286,00 | Hora/Aula |
+| 6 - Supervisor e Orientador Educacional com Licenciatura Plena |  |  |
+| a) Regime de 40 horas semanais | 51.480,00 | Salário mensal |
+| b) Regime de 20 horas semanais | 25.740,00 | Salário mensal |
+| 7 - Supervisor e Orientador Educacional com Licenciatura Curta |  |  |
+| a) Regime de 40 horas semanais | 34.560,00 | Salário mensal |
+| b) Regime de 20 horas semanais | 17.280,00 | Salário mensal |

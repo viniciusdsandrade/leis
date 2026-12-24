@@ -22,7 +22,16 @@ D E C R E T A
 
 **Art. 1º** - Fica alterado, na conformidade dos quadros em anexo , que integram o presente Decreto, o 4º Plano Trimestral de Aplicação das Secretarias e órgão abaixo indicados:
 
-<table>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>(R$ 1,00)</p>   </td>  </tr>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA /ÓRGÃO</p>   </td>   <td>   <p>RECURSOS</p>   </td>   <td>   <p>ACUMULADOS</p>   </td>   <td>   <p>DO 4º PTA</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p>06.00</p>   </td>   <td>   <p>PROCURADORIA GERAL DO ESTADO</p>   </td>   <td>   <p>                          136.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>                             136.000</p>   </td>  </tr>  <tr>   <td>   <p>09.00</p>   </td>   <td>   <p>ADMINISTRAÇÃO</p>   </td>   <td>   <p>6.012.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>6.012.000</p>   </td>  </tr>  <tr>   <td>   <p>10.000</p>   </td>   <td>   <p>AGRICULTURA, IRRIGAÇÃO E REFOR-MA AGRÁRIA</p>   </td>   <td>   <p>                       4.823.000</p>   </td>   <td>   <p>                           74.000</p>   </td>   <td>   <p>                           4.897.000</p>   </td>  </tr>  <tr>   <td>   <p>14.00</p>   </td>   <td>   <p>GOVERNO</p>   </td>   <td>   <p>2.800.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>2.800.000</p>   </td>  </tr>  <tr>   <td>   <p>18.00</p>   </td>   <td>   <p>RECURSOS HÍDRICOS, SANEAMENTO E HABITAÇÃO</p>   </td>   <td>   <p>                         21.825.000</p>   </td>   <td>   <p>                         4.170.339</p>   </td>   <td>   <p>                               25.995.339</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>129.971.024</p>   </td>   <td>   <p>39.093.395</p>   </td>   <td>   <p>169.064.419</p>   </td>  </tr> </table>
+|  |  |  |  | (R$ 1,00) |
+| --- | --- | --- | --- | --- |
+| CÓDIGO | SECRETARIA /ÓRGÃO | RECURSOS | ACUMULADOS | DO 4º PTA |
+|  |  | ORDINÁRIOS | VINCULADOS | TOTAL |
+| 06.00 | PROCURADORIA GERAL DO ESTADO | 136.000 |  | 136.000 |
+| 09.00 | ADMINISTRAÇÃO | 6.012.000 |  | 6.012.000 |
+| 10.000 | AGRICULTURA, IRRIGAÇÃO E REFOR-MA AGRÁRIA | 4.823.000 | 74.000 | 4.897.000 |
+| 14.00 | GOVERNO | 2.800.000 |  | 2.800.000 |
+| 18.00 | RECURSOS HÍDRICOS, SANEAMENTO E HABITAÇÃO | 21.825.000 | 4.170.339 | 25.995.339 |
+|  | ACUMULADO DO ESTADO | 129.971.024 | 39.093.395 | 169.064.419 |
 
 **Art. 2º** - Os demais projetos e atividades constantes do Plano Trimestral de Aplicação continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 

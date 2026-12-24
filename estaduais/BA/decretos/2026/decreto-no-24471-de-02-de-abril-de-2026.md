@@ -42,4 +42,19 @@ Secretário da Casa Civil em exercício
 Jusmari Terezinha de Souza Oliveira  
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			Objeto: Execução de Obras de Contenção de Encostas<br> 			Localidade: Rua Jaguaribe, Bairro Cajazeiras VIII - PDE 068 – Complementar<br> 			Município: Salvador – Bahia<br> 			Área:9.324,01m²<br> 			Perímetro: 456,99m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E(m)</p> 			</td> 			<td> 			<p>N(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>562.767,89</p> 			</td> 			<td> 			<p>8.573.513,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>562.749,68</p> 			</td> 			<td> 			<p>8.573.548,69</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>562.781,29</p> 			</td> 			<td> 			<p>8.573.554,70</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>562.829,09</p> 			</td> 			<td> 			<p>8.573.561,70</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>562.863,84</p> 			</td> 			<td> 			<p>8.573.566,62</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>562.875,19</p> 			</td> 			<td> 			<p>8.573.568,30</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>562.913,73</p> 			</td> 			<td> 			<p>8.573.569,20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>562.922,88</p> 			</td> 			<td> 			<p>8.573.499,87</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>562.899,38</p> 			</td> 			<td> 			<p>8.573.473,48</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>562.849,06</p> 			</td> 			<td> 			<p>8.573.514,43</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>562.814,04</p> 			</td> 			<td> 			<p>8.573.513,70</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>Objeto: Execução de Obras de Contenção de Encostas<br>Localidade: Rua Jaguaribe, Bairro Cajazeiras VIII - PDE 068 – Complementar<br>Município: Salvador – Bahia<br>Área:9.324,01m²<br>Perímetro: 456,99m</td></tr>
+<tr><td>Vértice</td><td>E(m)</td><td>N(m)</td></tr>
+<tr><td>1</td><td>562.767,89</td><td>8.573.513,00</td></tr>
+<tr><td>2</td><td>562.749,68</td><td>8.573.548,69</td></tr>
+<tr><td>3</td><td>562.781,29</td><td>8.573.554,70</td></tr>
+<tr><td>4</td><td>562.829,09</td><td>8.573.561,70</td></tr>
+<tr><td>5</td><td>562.863,84</td><td>8.573.566,62</td></tr>
+<tr><td>6</td><td>562.875,19</td><td>8.573.568,30</td></tr>
+<tr><td>7</td><td>562.913,73</td><td>8.573.569,20</td></tr>
+<tr><td>8</td><td>562.922,88</td><td>8.573.499,87</td></tr>
+<tr><td>9</td><td>562.899,38</td><td>8.573.473,48</td></tr>
+<tr><td>10</td><td>562.849,06</td><td>8.573.514,43</td></tr>
+<tr><td>11</td><td>562.814,04</td><td>8.573.513,70</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>

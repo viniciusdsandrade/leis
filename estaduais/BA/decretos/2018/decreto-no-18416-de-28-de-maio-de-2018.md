@@ -42,4 +42,12 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Rede Coletora de Esgoto<br> MUNICÍPIO: Camamu - Bahia<br> LOCALIDADE: Sítio Flor do Mato, Bairro Mutirão</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.459.293,3499</p> </td> <td> <p>487.776,7354</p> </td> <td> <p>  90°52'55,4967"</p> </td> <td> <p>64,96</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.459.292,3499</p> </td> <td> <p>487.841,6854</p> </td> <td> <p>180°52'56,5445"</p> </td> <td> <p>  2,00</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.459.290,3501</p> </td> <td> <p>487.841,6546</p> </td> <td> <p>270°52'56,5445"</p> </td> <td> <p>64,96</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.459.291,3501</p> </td> <td> <p>487.776,7046</p> </td> <td> <p>    0°52'56,5445"</p> </td> <td> <p>  2,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 129,90m²<br> Perímetro: 133,92m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Camamu - Bahia<br>LOCALIDADE: Sítio Flor do Mato, Bairro Mutirão</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.459.293,3499</td><td>487.776,7354</td><td>90°52'55,4967"</td><td>64,96</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.459.292,3499</td><td>487.841,6854</td><td>180°52'56,5445"</td><td>2,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.459.290,3501</td><td>487.841,6546</td><td>270°52'56,5445"</td><td>64,96</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.459.291,3501</td><td>487.776,7046</td><td>0°52'56,5445"</td><td>2,00</td></tr>
+<tr><td colspan="6">Área Total: 129,90m²<br>Perímetro: 133,92m</td></tr>
+</table>

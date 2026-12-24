@@ -90,4 +90,11 @@ ANEXO ÚNICO
 
 VALOR DA DIÁRIA PARA HOSPEDAGEM NO ESTADO
 
-<table>  <tr>   <td>   <p>CLASSE</p>   </td>   <td>   <p>CARGOS/EMPREGOS/FUNÇÕES</p>   </td>   <td>   <p>VALOR (R$)</p>   </td>  </tr>  <tr>   <td>   <p>I</p>   </td>   <td>   <p>Governador e Vice-Governador</p>   </td>   <td>   <p>168,00</p>   </td>  </tr>  <tr>   <td>   <p>II</p>   </td>   <td>   <p>Secretários de Estado   Procurador Geral do Estado   Chefe da Casa Militar do Governador</p>   </td>   <td>   <p>126,00</p>   </td>  </tr>  <tr>   <td>   <p>III</p>   </td>   <td>   <p>Cargos de Provimento Temporário   DAS-1 e DAS-2A   Dirig. Máx. autarquias e fundações</p>   </td>   <td>   <p>95,00</p>   </td>  </tr>  <tr>   <td>   <p>IV</p>   </td>   <td>   <p>Cargos de Provimento Temporário   DAS-2B, DAS-2C, DAS-2D e DAS-3   Funções Comissionadas FC-5 e FC-4   Cons. Conselho Est. Educação/Cultura   Cargos/empregos permanentes de NS</p>   </td>   <td>   <p>74,00</p>   </td>  </tr>  <tr>   <td>   <p>V</p>   </td>   <td>   <p>Cargos de Provimento Temporário DAI-4   Funções Gratificadas FG-3 a FG-1</p>   </td>   <td>   <p>63,00</p>   </td>  </tr>  <tr>   <td>   <p>VI</p>   </td>   <td>   <p>Cargos de Provimento Temporário   DAI-5 a DAI-8   Demais Servidores Públicos</p>   </td>   <td>   <p>53,00</p>   </td>  </tr> </table>
+| CLASSE | CARGOS/EMPREGOS/FUNÇÕES | VALOR (R$) |
+| --- | --- | --- |
+| I | Governador e Vice-Governador | 168,00 |
+| II | Secretários de Estado Procurador Geral do Estado Chefe da Casa Militar do Governador | 126,00 |
+| III | Cargos de Provimento Temporário DAS-1 e DAS-2A Dirig. Máx. autarquias e fundações | 95,00 |
+| IV | Cargos de Provimento Temporário DAS-2B, DAS-2C, DAS-2D e DAS-3 Funções Comissionadas FC-5 e FC-4 Cons. Conselho Est. Educação/Cultura Cargos/empregos permanentes de NS | 74,00 |
+| V | Cargos de Provimento Temporário DAI-4 Funções Gratificadas FG-3 a FG-1 | 63,00 |
+| VI | Cargos de Provimento Temporário DAI-5 a DAI-8 Demais Servidores Públicos | 53,00 |

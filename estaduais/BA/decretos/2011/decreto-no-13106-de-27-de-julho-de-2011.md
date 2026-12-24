@@ -48,7 +48,12 @@ Secretário do Meio Ambiente
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>234533,5</p>   </td>   <td>   <p>8790311,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>234526,5</p>   </td>   <td>   <p>8790311,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>234526,5</p>   </td>   <td>   <p>8790304,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>234533,5</p>   </td>   <td>   <p>8790304,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 234533,5 | 8790311,5 | 7,00m | 90º |
+| M 02 | 234526,5 | 8790311,5 | 7,00m | 180º |
+| M 03 | 234526,5 | 8790304,5 | 7,00m | 270º |
+| M 04 | 234533,5 | 8790304,5 | 7,00m | 360º |
 
 ## ANEXO II — MORRO DO CHAPÉU / BOA VISTA
 
@@ -56,7 +61,12 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>227519,5</p>   </td>   <td>   <p>8687149,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>227512,5</p>   </td>   <td>   <p>8687149,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>227512,5</p>   </td>   <td>   <p>8687142,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>227519,5</p>   </td>   <td>   <p>8687142,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 227519,5 | 8687149,5 | 7,00m | 90º |
+| M 02 | 227512,5 | 8687149,5 | 7,00m | 180º |
+| M 03 | 227512,5 | 8687142,5 | 7,00m | 270º |
+| M 04 | 227519,5 | 8687142,5 | 7,00m | 360º |
 
 ## ANEXO III — MORRO DO CHAPÉU / CAJAZEIRA
 
@@ -64,7 +74,12 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>260564,5</p>   </td>   <td>   <p>8701178,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>260557,5</p>   </td>   <td>   <p>8701178,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>260557,5</p>   </td>   <td>   <p>8701171,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>260564,5</p>   </td>   <td>   <p>8701171,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 260564,5 | 8701178,5 | 7,00m | 90º |
+| M 02 | 260557,5 | 8701178,5 | 7,00m | 180º |
+| M 03 | 260557,5 | 8701171,5 | 7,00m | 270º |
+| M 04 | 260564,5 | 8701171,5 | 7,00m | 360º |
 
 ## ANEXO IV — MORRO DO CHAPÉU / GROTÃO
 
@@ -72,7 +87,12 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>286786,5</p>   </td>   <td>   <p>8715745,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>286779,5</p>   </td>   <td>   <p>8715745,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>286779,5</p>   </td>   <td>   <p>8715738,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>286786,5</p>   </td>   <td>   <p>8715738,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 286786,5 | 8715745,5 | 7,00m | 90º |
+| M 02 | 286779,5 | 8715745,5 | 7,00m | 180º |
+| M 03 | 286779,5 | 8715738,5 | 7,00m | 270º |
+| M 04 | 286786,5 | 8715738,5 | 7,00m | 360º |
 
 ## ANEXO V — MORRO DO CHAPÉU / LAGOA DA SERRA
 
@@ -80,7 +100,12 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>260086,5</p>   </td>   <td>   <p>8693440,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>260079,5</p>   </td>   <td>   <p>8693440,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>260079,5</p>   </td>   <td>   <p>8693433,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>260086,5</p>   </td>   <td>   <p>8693433,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 260086,5 | 8693440,5 | 7,00m | 90º |
+| M 02 | 260079,5 | 8693440,5 | 7,00m | 180º |
+| M 03 | 260079,5 | 8693433,5 | 7,00m | 270º |
+| M 04 | 260086,5 | 8693433,5 | 7,00m | 360º |
 
 ## ANEXO VI — MORRO DO CHAPÉU / PAU A PIQUE
 
@@ -88,4 +113,9 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>296439,5</p>   </td>   <td>   <p>8722294,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>296432,5</p>   </td>   <td>   <p>8722294,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>296432,5</p>   </td>   <td>   <p>8722287,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>296439,5</p>   </td>   <td>   <p>8722287,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 296439,5 | 8722294,5 | 7,00m | 90º |
+| M 02 | 296432,5 | 8722294,5 | 7,00m | 180º |
+| M 03 | 296432,5 | 8722287,5 | 7,00m | 270º |
+| M 04 | 296439,5 | 8722287,5 | 7,00m | 360º |

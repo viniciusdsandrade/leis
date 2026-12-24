@@ -45,4 +45,16 @@ Saneamento em exercício
 
 .
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong></p>  <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p>  <p>IMÓVEL: Rede Coletora de Esgoto - Bateria de Esgoto</p>  <p>MUNICÍPIO: Itamarajú <strong>-</strong> Bahia</p>  <p>LOCALIDADE: Rua 7 de Setembro, nº 800, Centro</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Leste (m)</p> </td> <td> <p>Ângulo Interno</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.116.239,7900</p> </td> <td> <p>443.719,3700</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>1,00</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.116.239,1400</p> </td> <td> <p>443.718,6100</p> </td> <td> <p>319°00'00"</p> </td> <td> <p>5,40</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.116.243,2000</p> </td> <td> <p>443.715,0700</p> </td> <td> <p>12°00'00"</p> </td> <td> <p>2,94</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V5</p> </td> <td> <p>8.116.246,0700</p> </td> <td> <p>443.715,6900</p> </td> <td> <p>278°00'00"</p> </td> <td> <p>13,40</p> </td> </tr> <tr> <td> <p>V5</p> </td> <td> <p>V6</p> </td> <td> <p>8.116.247,8900</p> </td> <td> <p>443.702,4200</p> </td> <td> <p>8°00'00"</p> </td> <td> <p>1,00</p> </td> </tr> <tr> <td> <p>V6</p> </td> <td> <p>V7</p> </td> <td> <p>8.116.248,8800</p> </td> <td> <p>443.702,5500</p> </td> <td> <p>98°00'00"</p> </td> <td> <p>14,48</p> </td> </tr> <tr> <td> <p>V7</p> </td> <td> <p>V8</p> </td> <td> <p>8.116.246,9200</p> </td> <td> <p>443.716,9000</p> </td> <td> <p>192°00'00"</p> </td> <td> <p>3,52</p> </td> </tr> <tr> <td> <p>V8</p> </td> <td> <p>V1</p> </td> <td> <p>8.116.243,4800</p> </td> <td> <p>443.716,1500</p> </td> <td> <p>139°00'00"</p> </td> <td> <p>4,89</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 22,31m²</p>  <p>Perímetro: 46,63m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Rede Coletora de Esgoto - Bateria de Esgoto<br>MUNICÍPIO: Itamarajú <strong>-</strong> Bahia<br>LOCALIDADE: Rua 7 de Setembro, nº 800, Centro</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Ângulo Interno</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.116.239,7900</td><td>443.719,3700</td><td>180°00'00"</td><td>1,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.116.239,1400</td><td>443.718,6100</td><td>319°00'00"</td><td>5,40</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.116.243,2000</td><td>443.715,0700</td><td>12°00'00"</td><td>2,94</td></tr>
+<tr><td>V4</td><td>V5</td><td>8.116.246,0700</td><td>443.715,6900</td><td>278°00'00"</td><td>13,40</td></tr>
+<tr><td>V5</td><td>V6</td><td>8.116.247,8900</td><td>443.702,4200</td><td>8°00'00"</td><td>1,00</td></tr>
+<tr><td>V6</td><td>V7</td><td>8.116.248,8800</td><td>443.702,5500</td><td>98°00'00"</td><td>14,48</td></tr>
+<tr><td>V7</td><td>V8</td><td>8.116.246,9200</td><td>443.716,9000</td><td>192°00'00"</td><td>3,52</td></tr>
+<tr><td>V8</td><td>V1</td><td>8.116.243,4800</td><td>443.716,1500</td><td>139°00'00"</td><td>4,89</td></tr>
+<tr><td colspan="6">Área Total: 22,31m²<br>Perímetro: 46,63m</td></tr>
+</table>

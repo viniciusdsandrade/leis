@@ -30,4 +30,32 @@ ANEXO ÚNICO
 
 FUNÇÕES GRATIFICADAS DA SECRETARIA DA EDUCAÇÃO E CULTURA - SEC
 
-<table> <tbody> <tr> <td> <p>ÓRGÃO</p> </td> <td> <p>DENOMINAÇÃO</p> </td> <td> <p>SÍMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td> <p>GASEC</p> </td> <td> <p>Chefe de Grupo de Trabalho</p> </td> <td> <p>3-F</p> </td> <td> <p>05</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>Secretário-Administrativo</p> </td> <td> <p>2-F</p> </td> <td> <p>06</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>Auxiliar de Gabinete</p> </td> <td> <p>1-F</p> </td> <td> <p>08</p> </td> </tr> <tr> <td> <p>ASPLAN</p> </td> <td> <p>Chefe de Grupo de Trabalho</p> </td> <td> <p>3-F</p> </td> <td> <p>12</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>Secretário-Administrativo</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>Auxiliar de Gabinete</p> </td> <td> <p>1-F</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>ISF</p> </td> <td> <p>Chefe de Seção</p> </td> <td> <p>2-F</p> </td> <td> <p>04</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>Secretário-Administrativo</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>SA</p> </td> <td> <p>Chefe de Seção</p> </td> <td> <p>3-F</p> </td> <td> <p>12</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>Chefe de Seção</p> </td> <td> <p>2-F</p> </td> <td> <p>12</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>Secretário-Administrativo</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>Secretário-Assistente</p> </td> <td> <p>1-F</p> </td> <td> <p>07</p> </td> </tr> <tr> <td> <p>DEPSG</p> </td> <td> <p>Chefe de Seção</p> </td> <td> <p>3-F</p> </td> <td> <p>15</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>Chefe de Seção</p> </td> <td> <p>2-F</p> </td> <td> <p>17</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>Secretário-Administrativo</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>Secretário-Assistente</p> </td> <td> <p>1-F</p> </td> <td> <p>05</p> </td> </tr> <tr> <td> <p>DEFRE</p> </td> <td> <p>Chefe de Seção</p> </td> <td> <p>3-F</p> </td> <td> <p>06</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>Chefe de Seção</p> </td> <td> <p>2-F</p> </td> <td> <p>08</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>Secretário-Administrativo</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>Secretário-Assistente</p> </td> <td> <p>1-F</p> </td> <td> <p>05</p> </td> </tr> <tr> <td> <p>DEC</p> </td> <td> <p>Chefe de Seção</p> </td> <td> <p>3-F</p> </td> <td> <p>05</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>Chefe de Seção</p> </td> <td> <p>2-F</p> </td> <td> <p>07</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>Secretário-Administrativo</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>Secretário-Assistente</p> </td> <td> <p>1-F</p> </td> <td> <p>04</p> </td> </tr> <tr> <td> <p>SUREC's</p> </td> <td> <p>Chefe de Grupo de Trabalho</p> </td> <td> <p>3-F</p> </td> <td> <p>17</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>Secretário-Administrativo</p> </td> <td> <p>2-F</p> </td> <td> <p>30</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>Coordenador Municipal</p> </td> <td> <p>3-F</p> </td> <td> <p>366</p> </td> </tr> </tbody> </table>
+| ÓRGÃO | DENOMINAÇÃO | SÍMBOLO | QUANTIDADE |
+| --- | --- | --- | --- |
+| GASEC | Chefe de Grupo de Trabalho | 3-F | 05 |
+|  | Secretário-Administrativo | 2-F | 06 |
+|  | Auxiliar de Gabinete | 1-F | 08 |
+| ASPLAN | Chefe de Grupo de Trabalho | 3-F | 12 |
+|  | Secretário-Administrativo | 2-F | 01 |
+|  | Auxiliar de Gabinete | 1-F | 03 |
+| ISF | Chefe de Seção | 2-F | 04 |
+|  | Secretário-Administrativo | 2-F | 01 |
+| SA | Chefe de Seção | 3-F | 12 |
+|  | Chefe de Seção | 2-F | 12 |
+|  | Secretário-Administrativo | 2-F | 01 |
+|  | Secretário-Assistente | 1-F | 07 |
+| DEPSG | Chefe de Seção | 3-F | 15 |
+|  | Chefe de Seção | 2-F | 17 |
+|  | Secretário-Administrativo | 2-F | 01 |
+|  | Secretário-Assistente | 1-F | 05 |
+| DEFRE | Chefe de Seção | 3-F | 06 |
+|  | Chefe de Seção | 2-F | 08 |
+|  | Secretário-Administrativo | 2-F | 01 |
+|  | Secretário-Assistente | 1-F | 05 |
+| DEC | Chefe de Seção | 3-F | 05 |
+|  | Chefe de Seção | 2-F | 07 |
+|  | Secretário-Administrativo | 2-F | 01 |
+|  | Secretário-Assistente | 1-F | 04 |
+| SUREC's | Chefe de Grupo de Trabalho | 3-F | 17 |
+|  | Secretário-Administrativo | 2-F | 30 |
+|  | Coordenador Municipal | 3-F | 366 |

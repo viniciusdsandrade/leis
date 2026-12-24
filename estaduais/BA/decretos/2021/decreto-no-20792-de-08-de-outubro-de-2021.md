@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Rede Distribuidora de Água Tratada<br> 			MUNICÍPIO: Feira de Santana - Bahia<br> 			LOCALIDADE: Avenida Pernambuco, nº 85, CIS/324</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>507.602,18</p> 			</td> 			<td> 			<p>8.643.000,04</p> 			</td> 			<td> 			<p>311º38'25"</p> 			</td> 			<td> 			<p>13,88</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>507.591,81</p> 			</td> 			<td> 			<p>8.643.009,26</p> 			</td> 			<td> 			<p>  42º30'37"</p> 			</td> 			<td> 			<p>5,53</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>507.595,55</p> 			</td> 			<td> 			<p>8.643.013,34</p> 			</td> 			<td> 			<p>129]45'14"</p> 			</td> 			<td> 			<p>12,76</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>507.605,36</p> 			</td> 			<td> 			<p>8.643.005,18</p> 			</td> 			<td> 			<p>211º44'39"</p> 			</td> 			<td> 			<p>6,04</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 76,58m²<br> 			Perímetro: 38,22m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Rede Distribuidora de Água Tratada<br>MUNICÍPIO: Feira de Santana - Bahia<br>LOCALIDADE: Avenida Pernambuco, nº 85, CIS/324</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>507.602,18</td><td>8.643.000,04</td><td>311º38'25"</td><td>13,88</td></tr>
+<tr><td>V2</td><td>V3</td><td>507.591,81</td><td>8.643.009,26</td><td>42º30'37"</td><td>5,53</td></tr>
+<tr><td>V3</td><td>V4</td><td>507.595,55</td><td>8.643.013,34</td><td>129]45'14"</td><td>12,76</td></tr>
+<tr><td>V4</td><td>V1</td><td>507.605,36</td><td>8.643.005,18</td><td>211º44'39"</td><td>6,04</td></tr>
+<tr><td colspan="6">Área: 76,58m²<br>Perímetro: 38,22m</td></tr>
+</table>

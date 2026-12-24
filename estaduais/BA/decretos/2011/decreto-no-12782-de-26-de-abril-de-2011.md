@@ -44,16 +44,44 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="5">   <p>ENCRUZILHADA/GUARIBAS</p>   <p>ÁREA - 49,00m²</p>   <p>POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>253233,5</p>   </td>   <td>   <p>8278263,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>253226,5</p>   </td>   <td>   <p>8278263,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>253226,5</p>   </td>   <td>   <p>8278256,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>253233,5</p>   </td>   <td>   <p>8278256,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º00'00</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">ENCRUZILHADA/GUARIBAS<br>ÁREA - 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>253233,5</td><td>8278263,5</td><td>7,00m</td><td>90º00'00</td></tr>
+<tr><td>M 02</td><td>253226,5</td><td>8278263,5</td><td>7,00m</td><td>180º00'00</td></tr>
+<tr><td>M 03</td><td>253226,5</td><td>8278256,5</td><td>7,00m</td><td>270º00'00</td></tr>
+<tr><td>M 04</td><td>253233,5</td><td>8278256,5</td><td>7,00m</td><td>360º00'00</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="5">   <p>ENCRUZILHADA/GUARIBAS</p>   <p>ÁREA - 49,00m²</p>   <p>RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>252798,5</p>   </td>   <td>   <p>8278304,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>252791,5</p>   </td>   <td>   <p>8278304,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>252791,5</p>   </td>   <td>   <p>8278297,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>252798,5</p>   </td>   <td>   <p>8278297,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º00'00</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">ENCRUZILHADA/GUARIBAS<br>ÁREA - 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>252798,5</td><td>8278304,5</td><td>7,00m</td><td>90º00'00</td></tr>
+<tr><td>M 02</td><td>252791,5</td><td>8278304,5</td><td>7,00m</td><td>180º00'00</td></tr>
+<tr><td>M 03</td><td>252791,5</td><td>8278297,5</td><td>7,00m</td><td>270º00'00</td></tr>
+<tr><td>M 04</td><td>252798,5</td><td>8278297,5</td><td>7,00m</td><td>360º00'00</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="5">   <p>ENCRUZILHADA/SOBRADO UM</p>   <p>ÁREA - 49,00m²</p>   <p>RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>285613,5</p>   </td>   <td>   <p>8282921,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>285606,5</p>   </td>   <td>   <p>8282921,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>285606,5</p>   </td>   <td>   <p>8282914,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>285613,5</p>   </td>   <td>   <p>8282914,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º00'00</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">ENCRUZILHADA/SOBRADO UM<br>ÁREA - 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>285613,5</td><td>8282921,5</td><td>7,00m</td><td>90º00'00</td></tr>
+<tr><td>M 02</td><td>285606,5</td><td>8282921,5</td><td>7,00m</td><td>180º00'00</td></tr>
+<tr><td>M 03</td><td>285606,5</td><td>8282914,5</td><td>7,00m</td><td>270º00'00</td></tr>
+<tr><td>M 04</td><td>285613,5</td><td>8282914,5</td><td>7,00m</td><td>360º00'00</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>  <tr>   <td colspan="5">   <p>ENCRUZILHADA/SOBRADO CINCO</p>   <p>ÁREA - 49,00m²</p>   <p>RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>264882,5</p>   </td>   <td>   <p>8282921,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>264875,5</p>   </td>   <td>   <p>8282921,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>264875,5</p>   </td>   <td>   <p>8282914,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>264882,5</p>   </td>   <td>   <p>8282914,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º00'00</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">ENCRUZILHADA/SOBRADO CINCO<br>ÁREA - 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>264882,5</td><td>8282921,5</td><td>7,00m</td><td>90º00'00</td></tr>
+<tr><td>M 02</td><td>264875,5</td><td>8282921,5</td><td>7,00m</td><td>180º00'00</td></tr>
+<tr><td>M 03</td><td>264875,5</td><td>8282914,5</td><td>7,00m</td><td>270º00'00</td></tr>
+<tr><td>M 04</td><td>264882,5</td><td>8282914,5</td><td>7,00m</td><td>360º00'00</td></tr>
+</table>

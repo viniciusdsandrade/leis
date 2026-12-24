@@ -50,4 +50,15 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 13.113,165m²<br> 			LOCALIDADE: Estrada Municipal Almadina x Coaraci, s/n, Km-01, Zona Rural<br> 			MUNICÍPIO: Almadina - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M01</p> 			</td> 			<td> 			<p>8.374.977,863</p> 			</td> 			<td> 			<p>431.708,983</p> 			</td> 			<td> 			<p>129º59'09"</p> 			</td> 			<td> 			<p>0,439</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M02</p> 			</td> 			<td> 			<p>8.374.977,581</p> 			</td> 			<td> 			<p>431.709,319</p> 			</td> 			<td> 			<p>123º54'02"</p> 			</td> 			<td> 			<p>102,973</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M03</p> 			</td> 			<td> 			<p>8.374.920,147</p> 			</td> 			<td> 			<p>431.794,787</p> 			</td> 			<td> 			<p>213º53'05"</p> 			</td> 			<td> 			<p>119,973</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M04</p> 			</td> 			<td> 			<p>8.374.820,550</p> 			</td> 			<td> 			<p>431.727,899</p> 			</td> 			<td> 			<p>303º52'49"</p> 			</td> 			<td> 			<p>103,015</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M05</p> 			</td> 			<td> 			<p>8.374.877,977</p> 			</td> 			<td> 			<p>431.642,376</p> 			</td> 			<td> 			<p>304º26'21"</p> 			</td> 			<td> 			<p>5,116</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M06</p> 			</td> 			<td> 			<p>8.374.880,870</p> 			</td> 			<td> 			<p>431.638,157</p> 			</td> 			<td> 			<p>28º47'50"</p> 			</td> 			<td> 			<p>54,959</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M07</p> 			</td> 			<td> 			<p>8.374.929,032</p> 			</td> 			<td> 			<p>431.664,631</p> 			</td> 			<td> 			<p>42º14'54"</p> 			</td> 			<td> 			<p>65,966</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 452,438m<br> 			Área Total: 13.113,165m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 13.113,165m²<br>LOCALIDADE: Estrada Municipal Almadina x Coaraci, s/n, Km-01, Zona Rural<br>MUNICÍPIO: Almadina - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>8.374.977,863</td><td>431.708,983</td><td>129º59'09"</td><td>0,439</td></tr>
+<tr><td>M02</td><td>8.374.977,581</td><td>431.709,319</td><td>123º54'02"</td><td>102,973</td></tr>
+<tr><td>M03</td><td>8.374.920,147</td><td>431.794,787</td><td>213º53'05"</td><td>119,973</td></tr>
+<tr><td>M04</td><td>8.374.820,550</td><td>431.727,899</td><td>303º52'49"</td><td>103,015</td></tr>
+<tr><td>M05</td><td>8.374.877,977</td><td>431.642,376</td><td>304º26'21"</td><td>5,116</td></tr>
+<tr><td>M06</td><td>8.374.880,870</td><td>431.638,157</td><td>28º47'50"</td><td>54,959</td></tr>
+<tr><td>M07</td><td>8.374.929,032</td><td>431.664,631</td><td>42º14'54"</td><td>65,966</td></tr>
+<tr><td colspan="5">Perímetro: 452,438m<br>Área Total: 13.113,165m²</td></tr>
+</table>

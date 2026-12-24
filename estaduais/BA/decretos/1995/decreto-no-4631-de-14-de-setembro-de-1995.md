@@ -22,15 +22,32 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, no Departamento Estadual de Trânsito -DETRAN, o crédito suplementar no valor de R$550.000,00 (quinhentos e cinquenta mil reais), a ser consignado às seguintes atividades:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR               (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>20.60</p>   </td>   <td>   <p>06910214.019</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>200.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06915734.786</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>200.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06910214.010</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>100.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06411854.788</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>50.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>550.000</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 20.60 | 06910214.019 | 3.4.00.00 | 200.000 |
+|  | 06915734.786 | 3.4.00.00 | 200.000 |
+|  | 06910214.010 | 4.5.00.00 | 100.000 |
+|  | 06411854.788 | 3.4.00.00 | 50.000 |
+|  |  | TOTAL | 550.000 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>20.60</p>   </td>   <td>   <p>06910214.019</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>200.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06915734.786</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>200.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06910214.010</p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>100.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06411854.788</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>50.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>550.000</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 20.60 | 06910214.019 | 3.4.90.30 | 40 | 200.000 |
+|  | 06915734.786 | 3.4.90.39 | 40 | 200.000 |
+|  | 06910214.010 | 4.5.90.52 | 40 | 100.000 |
+|  | 06411854.788 | 3.4.90.39 | 40 | 50.000 |
+|  |  |  | TOTAL | 550.000 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente da Entidade aos seguintes projeto e atividades:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>20.60</p>   </td>   <td>   <p>06915733.959</p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>400.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06910214.012</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>62</p>   </td>   <td>   <p>100.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06915734.785</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>50.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>550.000</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 20.60 | 06915733.959 | 4.5.90.52 | 40 | 400.000 |
+|  | 06910214.012 | 3.4.90.39 | 62 | 100.000 |
+|  | 06915734.785 | 3.4.90.30 | 40 | 50.000 |
+|  |  |  | TOTAL | 550.000 |
 
 **Art. 3º** - Este decreto entra em vigor na data da sua publicação.
 

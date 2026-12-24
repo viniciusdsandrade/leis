@@ -22,27 +22,133 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Secretaria da Educação, o crédito suplementar no valor de R$200.000,00 (duzentos mil reais), a ser consignado ao projeto e atividade a seguir mencionados:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR               (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>11.02</p>   </td>   <td>   <p>08442055.145</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>55.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442056.216</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>145.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>200.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 11.02 | 08442055.145 | 3.4.00.00 | 55.000 |
+|  | 08442056.216 | 3.4.00.00 | 145.000 |
+|  |  | TOTAL | 200.000 |
 
 **Parágrafo único** - Os valores resultantes do crédito suplementar de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>11.02</p>   </td>   <td>   <p>08442055.145</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>55.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442056.216</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>145.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>200.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 11.02 | 08442055.145 | 3.4.11.41 | 00 | 55.000 |
+|  | 08442056.216 | 3.4.11.41 | 00 | 145.000 |
+|  |  |  | TOTAL | 200.000 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo ao seguinte projeto e atividade:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>11.02</p>   </td>   <td>   <p>08442056.228</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>175.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442055.161</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>25.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>200.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 11.02 | 08442056.228 | 3.4.11.41 | 00 | 175.000 |
+|  | 08442055.161 | 3.4.11.41 | 00 | 25.000 |
+|  |  |  | TOTAL | 200.000 |
 
 **Art. 3º** - Em decorrência do disposto no artigo 1º, fica aberto ao Orçamento vigente da Universidade do Estado da Bahia - UNEB, o crédito suplementar que será consignado ao seguinte projeto e atividades:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR               (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>11.61</p>   </td>   <td>   <p>08442053.079</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>55.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.307</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>6.650</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.308</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>20.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.309</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>11.150</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.310</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>8.495</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.311</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>9.960</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.312</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>13.350</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.313</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>6.090</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.314</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>6.010</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.315</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>3.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.316</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>3.600</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.317</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>11.165</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.319</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>5.120</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.321</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>5.500</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.322</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>4.560</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.323</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>4.440</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.325</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>5.960</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.326</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>7.460</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.332</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>12.490</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>200.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 11.61 | 08442053.079 | 3.4.00.00 | 55.000 |
+|  | 08442054.307 | 3.4.00.00 | 6.650 |
+|  | 08442054.308 | 3.4.00.00 | 20.000 |
+|  | 08442054.309 | 3.4.00.00 | 11.150 |
+|  | 08442054.310 | 3.4.00.00 | 8.495 |
+|  | 08442054.311 | 3.4.00.00 | 9.960 |
+|  | 08442054.312 | 3.4.00.00 | 13.350 |
+|  | 08442054.313 | 3.4.00.00 | 6.090 |
+|  | 08442054.314 | 3.4.00.00 | 6.010 |
+|  | 08442054.315 | 3.4.00.00 | 3.000 |
+|  | 08442054.316 | 3.4.00.00 | 3.600 |
+|  | 08442054.317 | 3.4.00.00 | 11.165 |
+|  | 08442054.319 | 3.4.00.00 | 5.120 |
+|  | 08442054.321 | 3.4.00.00 | 5.500 |
+|  | 08442054.322 | 3.4.00.00 | 4.560 |
+|  | 08442054.323 | 3.4.00.00 | 4.440 |
+|  | 08442054.325 | 3.4.00.00 | 5.960 |
+|  | 08442054.326 | 3.4.00.00 | 7.460 |
+|  | 08442054.332 | 3.4.00.00 | 12.490 |
+|  |  | TOTAL | 200.000 |
 
 **§1º** - Os valores resultantes do crédito suplementar de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>11.61</p>   </td>   <td>   <p>08442053.079</p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>10.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>40.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.35</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.307</p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.750</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.500</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>400</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.308</p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>12.100</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.500</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.300</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.100</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.309</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>6.500</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>400</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>4.250</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.310</p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>6.995</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>600</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>300</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>600</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.311</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>600</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>8.260</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>600</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>500</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.312</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.090</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>8.460</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>800</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.313</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.090</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>500</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>500</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.314</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>700</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.490</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.820</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.315</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>500</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.500</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.316</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>400</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.400</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>400</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>400</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.317</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>4.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>4.165</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.300</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>700</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.319</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>400</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>4.320</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>400</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.321</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.500</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.322</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.560</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.323</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.200</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.640</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>600</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.325</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>500</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.060</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>400</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.326</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>400</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>6.660</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>400</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.332</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.900</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>4.590</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>200.000</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 11.61 | 08442053.079 | 3.4.90.33 | 00 | 10.000 |
+|  |  | 3.4.90.36 | 00 | 40.000 |
+|  |  | 3.4.90.35 | 00 | 5.000 |
+|  | 08442054.307 | 3.4.90.33 | 00 | 1.750 |
+|  |  | 3.4.90.30 | 00 | 3.000 |
+|  |  | 3.4.90.39 | 00 | 1.500 |
+|  |  | 3.4.90.36 | 00 | 400 |
+|  | 08442054.308 | 3.4.90.33 | 00 | 12.100 |
+|  |  | 3.4.90.30 | 00 | 3.500 |
+|  |  | 3.4.90.36 | 00 | 2.300 |
+|  |  | 3.4.90.39 | 00 | 2.100 |
+|  | 08442054.309 | 3.4.90.30 | 00 | 6.500 |
+|  |  | 3.4.90.33 | 00 | 400 |
+|  |  | 3.4.90.39 | 00 | 4.250 |
+|  | 08442054.310 | 3.4.90.33 | 00 | 6.995 |
+|  |  | 3.4.90.30 | 00 | 600 |
+|  |  | 3.4.90.36 | 00 | 300 |
+|  |  | 3.4.90.39 | 00 | 600 |
+|  | 08442054.311 | 3.4.90.30 | 00 | 600 |
+|  |  | 3.4.90.33 | 00 | 8.260 |
+|  |  | 3.4.90.36 | 00 | 600 |
+|  |  | 3.4.90.39 | 00 | 500 |
+|  | 08442054.312 | 3.4.90.30 | 00 | 3.090 |
+|  |  | 3.4.90.33 | 00 | 8.460 |
+|  |  | 3.4.90.36 | 00 | 800 |
+|  |  | 3.4.90.39 | 00 | 1.000 |
+|  | 08442054.313 | 3.4.90.30 | 00 | 5.090 |
+|  |  | 3.4.90.36 | 00 | 500 |
+|  |  | 3.4.90.39 | 00 | 500 |
+|  | 08442054.314 | 3.4.90.30 | 00 | 700 |
+|  |  | 3.4.90.33 | 00 | 1.490 |
+|  |  | 3.4.90.36 | 00 | 1.000 |
+|  |  | 3.4.90.39 | 00 | 2.820 |
+|  | 08442054.315 | 3.4.90.30 | 00 | 500 |
+|  |  | 3.4.90.36 | 00 | 1.000 |
+|  |  | 3.4.90.39 | 00 | 1.500 |
+|  | 08442054.316 | 3.4.90.30 | 00 | 400 |
+|  |  | 3.4.90.33 | 00 | 2.400 |
+|  |  | 3.4.90.36 | 00 | 400 |
+|  |  | 3.4.90.39 | 00 | 400 |
+|  | 08442054.317 | 3.4.90.30 | 00 | 4.000 |
+|  |  | 3.4.90.33 | 00 | 4.165 |
+|  |  | 3.4.90.36 | 00 | 2.300 |
+|  |  | 3.4.90.39 | 00 | 700 |
+|  | 08442054.319 | 3.4.90.30 | 00 | 400 |
+|  |  | 3.4.90.33 | 00 | 4.320 |
+|  |  | 3.4.90.39 | 00 | 400 |
+|  | 08442054.321 | 3.4.90.30 | 00 | 1.000 |
+|  |  | 3.4.90.33 | 00 | 1.000 |
+|  |  | 3.4.90.36 | 00 | 1.000 |
+|  |  | 3.4.90.39 | 00 | 2.500 |
+|  | 08442054.322 | 3.4.90.30 | 00 | 1.000 |
+|  |  | 3.4.90.33 | 00 | 3.560 |
+|  | 08442054.323 | 3.4.90.30 | 00 | 1.200 |
+|  |  | 3.4.90.33 | 00 | 2.640 |
+|  |  | 3.4.90.39 | 00 | 600 |
+|  | 08442054.325 | 3.4.90.30 | 00 | 500 |
+|  |  | 3.4.90.33 | 00 | 5.060 |
+|  |  | 3.4.90.39 | 00 | 400 |
+|  | 08442054.326 | 3.4.90.30 | 00 | 400 |
+|  |  | 3.4.90.33 | 00 | 6.660 |
+|  |  | 3.4.90.39 | 00 | 400 |
+|  | 08442054.332 | 3.4.90.30 | 00 | 5.900 |
+|  |  | 3.4.90.33 | 00 | 4.590 |
+|  |  | 3.4.90.36 | 00 | 1.000 |
+|  |  | 3.4.90.39 | 00 | 1.000 |
+|  |  |  | TOTAL | 200.000 |
 
 **§2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente da Entidade ao seguinte projeto e atividade:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>11.61</p>   </td>   <td>   <p>08442053.090</p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>20.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08440214.019</p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>175.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>200.000</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 11.61 | 08442053.090 | 3.4.90.33 | 00 | 20.000 |
+|  |  | 3.4.90.39 | 00 | 5.000 |
+|  | 08440214.019 | 3.4.90.36 | 00 | 175.000 |
+|  |  |  | TOTAL | 200.000 |
 
 **Art. 4º** - Este decreto entra em vigor na data da sua publicação.
 

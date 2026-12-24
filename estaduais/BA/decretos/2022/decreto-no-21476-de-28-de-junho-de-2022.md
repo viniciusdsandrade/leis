@@ -43,4 +43,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Adutora de Água Tratada<br> 			MUNICÍPIO: Jiquiriçá - Bahia<br> 			LOCALIDADE: Fazenda Treze de Maio, BR-420</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>437.748,7905 </p> 			</td> 			<td> 			<p>8.534.737,8969 </p> 			</td> 			<td> 			<p>62º56'48"</p> 			</td> 			<td> 			<p>5,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>437.753,2434 </p> 			</td> 			<td> 			<p>8.534.740,1710 </p> 			</td> 			<td> 			<p>152º56'50"</p> 			</td> 			<td> 			<p>25,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>437.764,6137 </p> 			</td> 			<td> 			<p>8.534.717,9063 </p> 			</td> 			<td> 			<p>242º56'48"</p> 			</td> 			<td> 			<p>5,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>437.760,1608 </p> 			</td> 			<td> 			<p>8.534.715,6322 </p> 			</td> 			<td> 			<p>332º56'50"</p> 			</td> 			<td> 			<p>25,00 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 125,00m²<br> 			Perímetro: 60,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Adutora de Água Tratada<br>MUNICÍPIO: Jiquiriçá - Bahia<br>LOCALIDADE: Fazenda Treze de Maio, BR-420</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>437.748,7905</td><td>8.534.737,8969</td><td>62º56'48"</td><td>5,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>437.753,2434</td><td>8.534.740,1710</td><td>152º56'50"</td><td>25,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>437.764,6137</td><td>8.534.717,9063</td><td>242º56'48"</td><td>5,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>437.760,1608</td><td>8.534.715,6322</td><td>332º56'50"</td><td>25,00</td></tr>
+<tr><td colspan="6">Área: 125,00m²<br>Perímetro: 60,00m</td></tr>
+</table>

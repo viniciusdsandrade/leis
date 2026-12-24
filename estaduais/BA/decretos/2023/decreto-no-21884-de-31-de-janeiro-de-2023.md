@@ -49,4 +49,14 @@ Ananda Teixeira Costa Lage
 
 Secretária de Desenvolvimento Urbano em exercício
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 4.698,05m²<br> 			LOCALIDADE Rua Laudilino Alves de Lima, s/n<br> 			MUNICÍPIO: Maetinga - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte(m)</p> 			</td> 			<td> 			<p>Coord. Leste(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8376963,53</p> 			</td> 			<td> 			<p>231822,25</p> 			</td> 			<td> 			<p>129º10'7,85''</p> 			</td> 			<td> 			<p>75,24</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8376916,01</p> 			</td> 			<td> 			<p>231880,58</p> 			</td> 			<td> 			<p>224º46'19,73''</p> 			</td> 			<td> 			<p>62,23</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8376871,83</p> 			</td> 			<td> 			<p>231836,75</p> 			</td> 			<td> 			<p>253º47'6,15''</p> 			</td> 			<td> 			<p>42,04</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8376860,09</p> 			</td> 			<td> 			<p>231796,38</p> 			</td> 			<td> 			<p>356º55'59,18''</p> 			</td> 			<td> 			<p>25,05</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8376885,10</p> 			</td> 			<td> 			<p>231795,04</p> 			</td> 			<td> 			<p>18º13'10,80''</p> 			</td> 			<td> 			<p>58,91</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8376941,06</p> 			</td> 			<td> 			<p>231813,46</p> 			</td> 			<td> 			<p>21º21'53,47''</p> 			</td> 			<td> 			<p>24,13</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 287,61m<br> 			Área total: 4.698,05m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 4.698,05m²<br>LOCALIDADE Rua Laudilino Alves de Lima, s/n<br>MUNICÍPIO: Maetinga - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte(m)</td><td>Coord. Leste(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8376963,53</td><td>231822,25</td><td>129º10'7,85''</td><td>75,24</td></tr>
+<tr><td>P-02</td><td>8376916,01</td><td>231880,58</td><td>224º46'19,73''</td><td>62,23</td></tr>
+<tr><td>P-03</td><td>8376871,83</td><td>231836,75</td><td>253º47'6,15''</td><td>42,04</td></tr>
+<tr><td>P-04</td><td>8376860,09</td><td>231796,38</td><td>356º55'59,18''</td><td>25,05</td></tr>
+<tr><td>P-05</td><td>8376885,10</td><td>231795,04</td><td>18º13'10,80''</td><td>58,91</td></tr>
+<tr><td>P-06</td><td>8376941,06</td><td>231813,46</td><td>21º21'53,47''</td><td>24,13</td></tr>
+<tr><td colspan="5">Perímetro: 287,61m<br>Área total: 4.698,05m²</td></tr>
+</table>

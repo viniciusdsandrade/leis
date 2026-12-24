@@ -48,7 +48,12 @@ Secretário do Meio Ambiente
 
 Poço
 
-<table> <tbody> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>607463,5</p> </td> <td> <p>8605459,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>607456,5</p> </td> <td> <p>8605459,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>607456,5</p> </td> <td> <p>8605452,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>607463,5</p> </td> <td> <p>8605452,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 607463,5 | 8605459,5 | 7,00m | 90º |
+| M 02 | 607456,5 | 8605459,5 | 7,00m | 180º |
+| M 03 | 607456,5 | 8605452,5 | 7,00m | 270º |
+| M 04 | 607463,5 | 8605452,5 | 7,00m | 360º |
 
 ## ANEXO II — MUNICÍPIO - BREJOLÂNDIA / LOCALIDADE - MELANCIA
 
@@ -56,7 +61,12 @@ Poço
 
 Poço
 
-<table> <tbody> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>618855,5</p> </td> <td> <p>8820360,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>618848,5</p> </td> <td> <p>8820360,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>618848,5</p> </td> <td> <p>8820353,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>618855,5</p> </td> <td> <p>8820353,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 618855,5 | 8820360,5 | 7,00m | 90º |
+| M 02 | 618848,5 | 8820360,5 | 7,00m | 180º |
+| M 03 | 618848,5 | 8820353,5 | 7,00m | 270º |
+| M 04 | 618855,5 | 8820353,5 | 7,00m | 360º |
 
 ## ANEXO III — MUNICÍPIO - BREJOLÂNDIA / LOCALIDADE - VAQUETÁ
 
@@ -64,4 +74,9 @@ Poço
 
 Poço
 
-<table> <tbody> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>615484,5</p> </td> <td> <p>8595990,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>615477,5</p> </td> <td> <p>8595990,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>615477,5</p> </td> <td> <p>8595983,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>615484,5</p> </td> <td> <p>8595983,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 615484,5 | 8595990,5 | 7,00m | 90º |
+| M 02 | 615477,5 | 8595990,5 | 7,00m | 180º |
+| M 03 | 615477,5 | 8595983,5 | 7,00m | 270º |
+| M 04 | 615484,5 | 8595983,5 | 7,00m | 360º |

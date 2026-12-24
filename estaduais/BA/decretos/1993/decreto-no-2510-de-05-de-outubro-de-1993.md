@@ -40,4 +40,18 @@ Francisco de Souza Andrade Netto
 
 Secretário da Segurança Pública
 
-<table>  <tr>   <td>   <p>/#DEC_2_510_Anexo_I#/DEPARTAMENTO ESTADUAL DE TRÂNSITO   ANEXO I   ÁREA DE ATUAÇÃO DA 5ª CIRETRAN E DAS REGIÕES DE TRÂNSITO - RETRAN'S, QUE A   INTEGRAM</p>   </td>  </tr>  <tr>   <td>   <p>5ª Circunscrição Regional de Trânsito - 5ª CIRETRAN   SEDE: Cidade de Itabuna</p>   </td>  </tr>  <tr>   <td>   <p>1ª Região de Trânsito - RETRAN 01/05   SEDE: Cidade de Itabuna   MUNICÍPIO DE: Itapé</p>   </td>  </tr>  <tr>   <td>   <p>2ª Região de Trânsito - RETRAN 02/05   SEDE: Cidade de Ibicaraí   MUNICÍPIOS DE: Floresta Azul                                    Santa   Cruz da Vitória</p>   </td>  </tr>  <tr>   <td>   <p>3ª Região de Trânsito - RETRAN 03/05   SEDE: Cidade de Coaraci   MUNICÍPIO DE: Almadina</p>   </td>  </tr>  <tr>   <td>   <p>4ª Região de Trânsito - RETRAN 04/05   SEDE: Cidade de Ubaitaba   MUNICÍPIO DE: Aurelino Leal</p>   </td>  </tr>  <tr>   <td>   <p>5ª Região de Trânsito - RETRAN 05/05   SEDE: Cidade de Itajuípe   MUNICÍPIOS DE: Itapitanga                                      Lomanto Junior (Barro Preto)</p>   </td>  </tr>  <tr>   <td>   <p>6ª Região de Trânsito - RETRAN 06/05   SEDE: Cidade de Buerarema   MUNICÍPIOS DE: Jussari                                    São   José da Vitória</p>   </td>  </tr> </table>
+/#DEC\_2\_510\_Anexo\_I#/DEPARTAMENTO ESTADUAL DE TRÂNSITO ANEXO I ÁREA DE ATUAÇÃO DA 5ª CIRETRAN E DAS REGIÕES DE TRÂNSITO - RETRAN'S, QUE A INTEGRAM
+
+5ª Circunscrição Regional de Trânsito - 5ª CIRETRAN SEDE: Cidade de Itabuna
+
+1ª Região de Trânsito - RETRAN 01/05 SEDE: Cidade de Itabuna MUNICÍPIO DE: Itapé
+
+2ª Região de Trânsito - RETRAN 02/05 SEDE: Cidade de Ibicaraí MUNICÍPIOS DE: Floresta Azul Santa Cruz da Vitória
+
+3ª Região de Trânsito - RETRAN 03/05 SEDE: Cidade de Coaraci MUNICÍPIO DE: Almadina
+
+4ª Região de Trânsito - RETRAN 04/05 SEDE: Cidade de Ubaitaba MUNICÍPIO DE: Aurelino Leal
+
+5ª Região de Trânsito - RETRAN 05/05 SEDE: Cidade de Itajuípe MUNICÍPIOS DE: Itapitanga Lomanto Junior (Barro Preto)
+
+6ª Região de Trânsito - RETRAN 06/05 SEDE: Cidade de Buerarema MUNICÍPIOS DE: Jussari São José da Vitória

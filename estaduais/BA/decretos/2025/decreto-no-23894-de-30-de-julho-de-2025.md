@@ -43,4 +43,31 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong></p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p><strong>TABELA DE COORDENADAS - ÁREA DESAPROPRIADA 1</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>PONTO </strong></p> 			</td> 			<td> 			<p><strong> Coord. LESTE </strong></p> 			</td> 			<td> 			<p><strong>Coord. NORTE</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>558665,73</p> 			</td> 			<td> 			<p>8571473,36</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>558664,39</p> 			</td> 			<td> 			<p>8571452,75</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>558575,75</p> 			</td> 			<td> 			<p>8571416,27</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>558581,16</p> 			</td> 			<td> 			<p>8571398,76</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>558580,71</p> 			</td> 			<td> 			<p>8571392,7</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>558538,17</p> 			</td> 			<td> 			<p>8571396,16</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>558532,35</p> 			</td> 			<td> 			<p>8571399,14</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>558525,45</p> 			</td> 			<td> 			<p>8571404,59</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>558512,84</p> 			</td> 			<td> 			<p>8571428,65</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>558519,44</p> 			</td> 			<td> 			<p>8571420,82</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>558527,38</p> 			</td> 			<td> 			<p>8571415,81</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>558534,57</p> 			</td> 			<td> 			<p>8571413,5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>558543,38</p> 			</td> 			<td> 			<p>8571412,93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>558552,25</p> 			</td> 			<td> 			<p>8571414,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>558561,47</p> 			</td> 			<td> 			<p>8571419,56</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>558597,75</p> 			</td> 			<td> 			<p>8571443,73</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>558607,64</p> 			</td> 			<td> 			<p>8571450,26</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18</p> 			</td> 			<td> 			<p>558622,35</p> 			</td> 			<td> 			<p>8571458,42</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>19</p> 			</td> 			<td> 			<p>558640,72</p> 			</td> 			<td> 			<p>8571466,35</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>20</p> 			</td> 			<td> 			<p>558658,69</p> 			</td> 			<td> 			<p>8571471,81</p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Perímetro:</strong></p> 			</td> 			<td colspan="2"> 			<p>399,78m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Área Total:</strong></p> 			</td> 			<td colspan="2"> 			<p>3.050,34 m²</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p><strong>SIRGAS 2000</strong></p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong></td></tr>
+<tr><td colspan="3"><strong>TABELA DE COORDENADAS - ÁREA DESAPROPRIADA 1</strong></td></tr>
+<tr><td><strong>PONTO</strong></td><td><strong>Coord. LESTE</strong></td><td><strong>Coord. NORTE</strong></td></tr>
+<tr><td>1</td><td>558665,73</td><td>8571473,36</td></tr>
+<tr><td>2</td><td>558664,39</td><td>8571452,75</td></tr>
+<tr><td>3</td><td>558575,75</td><td>8571416,27</td></tr>
+<tr><td>4</td><td>558581,16</td><td>8571398,76</td></tr>
+<tr><td>5</td><td>558580,71</td><td>8571392,7</td></tr>
+<tr><td>6</td><td>558538,17</td><td>8571396,16</td></tr>
+<tr><td>7</td><td>558532,35</td><td>8571399,14</td></tr>
+<tr><td>8</td><td>558525,45</td><td>8571404,59</td></tr>
+<tr><td>9</td><td>558512,84</td><td>8571428,65</td></tr>
+<tr><td>10</td><td>558519,44</td><td>8571420,82</td></tr>
+<tr><td>11</td><td>558527,38</td><td>8571415,81</td></tr>
+<tr><td>12</td><td>558534,57</td><td>8571413,5</td></tr>
+<tr><td>13</td><td>558543,38</td><td>8571412,93</td></tr>
+<tr><td>14</td><td>558552,25</td><td>8571414,83</td></tr>
+<tr><td>15</td><td>558561,47</td><td>8571419,56</td></tr>
+<tr><td>16</td><td>558597,75</td><td>8571443,73</td></tr>
+<tr><td>17</td><td>558607,64</td><td>8571450,26</td></tr>
+<tr><td>18</td><td>558622,35</td><td>8571458,42</td></tr>
+<tr><td>19</td><td>558640,72</td><td>8571466,35</td></tr>
+<tr><td>20</td><td>558658,69</td><td>8571471,81</td></tr>
+<tr><td><strong>Perímetro:</strong></td><td colspan="2">399,78m</td></tr>
+<tr><td><strong>Área Total:</strong></td><td colspan="2">3.050,34 m²</td></tr>
+<tr><td colspan="3"><strong>SIRGAS 2000</strong></td></tr>
+</table>

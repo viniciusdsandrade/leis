@@ -46,7 +46,16 @@ V - o § 5º do art. 318:
 
 VI - as posições 18.01 a 18.05 do Anexo 07:
 
-<table> <tbody> <tr> <td> <p>POSIÇÃO/SUBPOSIÇÃO/ITEM/SUBITEM</p> </td> <td> <p>RED.B.CALCULO</p> </td> </tr> <tr> <td> <p>"18.01.00.0200</p> </td> <td> <p>0%</p> </td> </tr> <tr> <td> <p>18.02.00</p> </td> <td> <p>0%</p> </td> </tr> <tr> <td> <p>18.03.10.0100</p> </td> <td> <p>14,42%</p> </td> </tr> <tr> <td> <p>18.03.10.9900</p> </td> <td> <p>14,42%</p> </td> </tr> <tr> <td> <p>18.03.20.0200</p> </td> <td> <p>14,42%</p> </td> </tr> <tr> <td> <p>18.03.20.9900</p> </td> <td> <p>14,42%</p> </td> </tr> <tr> <td> <p>18.04.00</p> </td> <td> <p>14,42%</p> </td> </tr> <tr> <td> <p>18.05.00</p> </td> <td> <p>14,42%</p> </td> </tr> </tbody> </table>
+| POSIÇÃO/SUBPOSIÇÃO/ITEM/SUBITEM | RED.B.CALCULO |
+| --- | --- |
+| "18.01.00.0200 | 0% |
+| 18.02.00 | 0% |
+| 18.03.10.0100 | 14,42% |
+| 18.03.10.9900 | 14,42% |
+| 18.03.20.0200 | 14,42% |
+| 18.03.20.9900 | 14,42% |
+| 18.04.00 | 14,42% |
+| 18.05.00 | 14,42% |
 
 VII - o Anexo 69:
 
@@ -54,7 +63,28 @@ VII - o Anexo 69:
 
 MERCADORIAS ENQUADRADAS NO REGIME DE SUBSTITUIÇÃO TRIBUTÁRIA E RESPECTIVOS PERCENTUAIS DE LUCRO, CONFORME PREVISTO NO ART. 76, PARA A HIPOTESE DOS ARTS. 19, II E 54, § 1º, I, DO RICMS-BA
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MARCADORIA/PRODUTO</p> </td> <td colspan="5"> <p>PERCENTUAIS</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td colspan="2"> <p>NA IND.</p> </td> <td colspan="2"> <p>NO ATAC.</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>01</p> </td> <td colspan="2"> <p>Cigarros, cigarrilhas, charutos, fumos e artigos correlatos</p> </td> <td> <p>30</p> </td> <td colspan="3"> <p>15</p> </td> </tr> <tr> <td> <p>02</p> </td> <td colspan="2"> <p>Bebidas alcoólicas, exceto cervejas e chopes</p> </td> <td> <p>60</p> </td> <td colspan="3"> <p>40</p> </td> </tr> <tr> <td> <p>03</p> </td> <td colspan="2"> <p>Cervejas, chopes e refrigerantes:</p> </td> <td> <p> </p> </td> <td colspan="3"> <p> </p> </td> </tr> <tr> <td> <p>03.1</p> </td> <td colspan="2"> <p>em garrafas e outros acondicionamentos iguais ou superiores a 1000 ml, exceto lata</p> </td> <td> <p>140</p> </td> <td colspan="3"> <p>40</p> </td> </tr> <tr> <td> <p>3.2</p> </td> <td colspan="2"> <p>em garrafas e outros acondicionamentos inferiores a 1000 ml, exceto lata</p> </td> <td> <p>140</p> </td> <td colspan="3"> <p>60</p> </td> </tr> <tr> <td> <p>3.3</p> </td> <td colspan="2"> <p>em lata</p> </td> <td> <p>100</p> </td> <td colspan="3"> <p>60</p> </td> </tr> <tr> <td> <p>3.4</p> </td> <td> <p>Chopes e extratos concentrados destinados ao preparo de refrigerantes em máquinas ("pré-mix" e "post-mix"), em qualquer acondicionamento, independente de volume</p> </td> <td colspan="2"> <p>140</p> </td> <td> <p>80</p> </td> <td colspan="2"> <p> </p> </td> </tr> <tr> <td> <p>04</p> </td> <td> <p>Aguar minerais gasosas</p> </td> <td colspan="2"> <p>30</p> </td> <td> <p>15</p> </td> <td colspan="2"> <p> </p> </td> </tr> <tr> <td> <p>05</p> </td> <td> <p>Refrescos, néctares, bebidas alimentares a base de leite ou cacau, e outros semelhantes</p> </td> <td colspan="2"> <p>40</p> </td> <td> <p>20</p> </td> <td colspan="2"> <p> </p> </td> </tr> <tr> <td> <p>06</p> </td> <td> <p>Sucos concentrados de frutas: em líquido, em pasta ou em pó</p> </td> <td colspan="2"> <p>60</p> </td> <td> <p>50</p> </td> <td colspan="2"> <p> </p> </td> </tr> <tr> <td> <p>07</p> </td> <td> <p>Sorvetes, picolés, bombons, gomas, drops, chocolates, pipocas doces e salgadas e outras guloseimas semelhantes</p> </td> <td colspan="2"> <p>40</p> </td> <td> <p>30</p> </td> <td colspan="2"> <p> </p> </td> </tr> <tr> <td> <p>08</p> </td> <td> <p>Charque</p> </td> <td colspan="2"> <p>10</p> </td> <td> <p>10</p> </td> <td colspan="2"> <p> </p> </td> </tr> <tr> <td> <p>09</p> </td> <td> <p>Açúcar</p> </td> <td colspan="2"> <p>20</p> </td> <td> <p>15</p> </td> <td colspan="2"> <p> </p> </td> </tr> <tr> <td> <p>10</p> </td> <td> <p>Café torrado o moído</p> </td> <td colspan="2"> <p>20</p> </td> <td> <p>10</p> </td> <td colspan="2"> <p> </p> </td> </tr> <tr> <td> <p>11</p> </td> <td> <p>Farinha de Trigo</p> </td> <td colspan="2"> <p>120</p> </td> <td> <p>120</p> </td> <td colspan="2"> <p> </p> </td> </tr> <tr> <td> <p>12</p> </td> <td> <p>Cimento</p> </td> <td colspan="2"> <p>20</p> </td> <td> <p>20</p> </td> <td colspan="2"> <p> </p> </td> </tr> <tr> <td> <p>13</p> </td> <td> <p>Blocos, tijolos, telhas e demais produtos cerâmicos (barro cozido) de uso em construção civil</p> </td> <td colspan="2"> <p>40</p> </td> <td> <p>30</p> </td> <td colspan="2"> <p> </p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td>ITEM</td><td>MARCADORIA/PRODUTO</td><td colspan="5">PERCENTUAIS</td></tr>
+<tr><td></td><td></td><td colspan="2">NA IND.</td><td colspan="2">NO ATAC.</td><td></td></tr>
+<tr><td>01</td><td colspan="2">Cigarros, cigarrilhas, charutos, fumos e artigos correlatos</td><td>30</td><td colspan="3">15</td></tr>
+<tr><td>02</td><td colspan="2">Bebidas alcoólicas, exceto cervejas e chopes</td><td>60</td><td colspan="3">40</td></tr>
+<tr><td>03</td><td colspan="2">Cervejas, chopes e refrigerantes:</td><td></td><td colspan="3"></td></tr>
+<tr><td>03.1</td><td colspan="2">em garrafas e outros acondicionamentos iguais ou superiores a 1000 ml, exceto lata</td><td>140</td><td colspan="3">40</td></tr>
+<tr><td>3.2</td><td colspan="2">em garrafas e outros acondicionamentos inferiores a 1000 ml, exceto lata</td><td>140</td><td colspan="3">60</td></tr>
+<tr><td>3.3</td><td colspan="2">em lata</td><td>100</td><td colspan="3">60</td></tr>
+<tr><td>3.4</td><td>Chopes e extratos concentrados destinados ao preparo de refrigerantes em máquinas ("pré-mix" e "post-mix"), em qualquer acondicionamento, independente de volume</td><td colspan="2">140</td><td>80</td><td colspan="2"></td></tr>
+<tr><td>04</td><td>Aguar minerais gasosas</td><td colspan="2">30</td><td>15</td><td colspan="2"></td></tr>
+<tr><td>05</td><td>Refrescos, néctares, bebidas alimentares a base de leite ou cacau, e outros semelhantes</td><td colspan="2">40</td><td>20</td><td colspan="2"></td></tr>
+<tr><td>06</td><td>Sucos concentrados de frutas: em líquido, em pasta ou em pó</td><td colspan="2">60</td><td>50</td><td colspan="2"></td></tr>
+<tr><td>07</td><td>Sorvetes, picolés, bombons, gomas, drops, chocolates, pipocas doces e salgadas e outras guloseimas semelhantes</td><td colspan="2">40</td><td>30</td><td colspan="2"></td></tr>
+<tr><td>08</td><td>Charque</td><td colspan="2">10</td><td>10</td><td colspan="2"></td></tr>
+<tr><td>09</td><td>Açúcar</td><td colspan="2">20</td><td>15</td><td colspan="2"></td></tr>
+<tr><td>10</td><td>Café torrado o moído</td><td colspan="2">20</td><td>10</td><td colspan="2"></td></tr>
+<tr><td>11</td><td>Farinha de Trigo</td><td colspan="2">120</td><td>120</td><td colspan="2"></td></tr>
+<tr><td>12</td><td>Cimento</td><td colspan="2">20</td><td>20</td><td colspan="2"></td></tr>
+<tr><td>13</td><td>Blocos, tijolos, telhas e demais produtos cerâmicos (barro cozido) de uso em construção civil</td><td colspan="2">40</td><td>30</td><td colspan="2"></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 NOTA: Para fins de aplicação do percentual de lucro, equiparam-se a industriais os torrefadores, os moinhos, os frigoríficos, os abatedouros, os produtores agropecuários e os importadores de mercadorias do exterior.
 
@@ -64,7 +94,15 @@ VIII - o Anexo 69-A:
 
 MERCADORIAS SUJEITAS À SUBSTITUIÇÃO TRIBUTÁRIA (ANTECIPAÇÃO DO IMPOSTO) E RESPECTIVOS PERCENTUAIS DE LUCRO, CONFORME PREVISTO NOS ARTS. 19, II E 54, § 1º, INCISO II; PARA AS HIPOTESES DO ART. 70, INCISOS XIX E EEV, DO RICMS-BA
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td> <p>PERCENTUAL</p> </td> </tr> <tr> <td> <p>01</p> </td> <td> <p>Gêneros alimentícios</p> </td> <td> <p>15</p> </td> </tr> <tr> <td> <p>02</p> </td> <td> <p>Confecções, perfumarias, artigos de armarinhos, artefatos de tecidos e mercadorias semelhantes</p> </td> <td> <p>20</p> </td> </tr> <tr> <td> <p>02</p> </td> <td> <p>Tecidos</p> </td> <td> <p>20</p> </td> </tr> <tr> <td> <p>04</p> </td> <td> <p>Ferragens, louças, vidros e materiais elétricos</p> </td> <td> <p>20</p> </td> </tr> <tr> <td> <p>05</p> </td> <td> <p>Eletrodomésticos e Móveis</p> </td> <td> <p>25</p> </td> </tr> <tr> <td> <p>06</p> </td> <td> <p>Jóias, relógios e objetos de arte</p> </td> <td> <p>30</p> </td> </tr> <tr> <td> <p>07</p> </td> <td> <p>Outras Mercadorias</p> </td> <td> <p>20</p> </td> </tr> </tbody> </table>
+| ITEM | MERCADORIA | PERCENTUAL |
+| --- | --- | --- |
+| 01 | Gêneros alimentícios | 15 |
+| 02 | Confecções, perfumarias, artigos de armarinhos, artefatos de tecidos e mercadorias semelhantes | 20 |
+| 02 | Tecidos | 20 |
+| 04 | Ferragens, louças, vidros e materiais elétricos | 20 |
+| 05 | Eletrodomésticos e Móveis | 25 |
+| 06 | Jóias, relógios e objetos de arte | 30 |
+| 07 | Outras Mercadorias | 20 |
 
 **Art. 4º** - Este Decreto entra em vigor na data de sua publicação, retroagindo seus efeitos a 17 de junho de 1989.
 

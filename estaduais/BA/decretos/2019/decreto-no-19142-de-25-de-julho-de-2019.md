@@ -100,7 +100,8 @@ III - caberá à Diretoria de Estudos Econômicos-Tributários e Incentivos Fisc
 
 "..........................................................................................................................................................
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>8.30.0</p> 			</td> 			<td> 			<p>10.030.00</p> 			</td> 			<td> 			<p>6907</p> 			</td> 			<td> 			<p>Ladrilhos e placas de cerâmica, exclusivamente para pavimentação ou revestimento</p> 			</td> 			<td> 			<p>Prot. ICMS 104/09 - BA e SP</p>  			<p>Prot. ICMS 26/10 - AP, BA ES, MG e RJ</p> 			</td> 			<td> 			<p>81,64% (Aliq. 4%)</p>  			<p>75,79% (Aliq. 7%)</p>  			<p>66,34% (Aliq. 12%)</p> 			</td> 			<td> 			<p>55%</p> 			</td> 		</tr> 	</tbody> </table>
+| 8.30.0 | 10.030.00 | 6907 | Ladrilhos e placas de cerâmica, exclusivamente para pavimentação ou revestimento | Prot. ICMS 104/09 - BA e SP<br>Prot. ICMS 26/10 - AP, BA ES, MG e RJ | 81,64% (Aliq. 4%)<br>75,79% (Aliq. 7%)<br>66,34% (Aliq. 12%) | 55% |
+| --- | --- | --- | --- | --- | --- | --- |
 
 .................................................................................................................................................”(NR)
 

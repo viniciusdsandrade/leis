@@ -42,4 +42,13 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong></p> <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p> <p>IMÓVEL: Estação Elevatória de Água Tratada - EEAT 9         </p> <p>MUNICÍPIO: Macaúbas</p> <p>LOCALIDADE: Sede Municipal</p> <p>DATUM: Sirgas 2000</p> <p>MERIDIANO CENTRAL: 45º W</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância(m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8.558.589,00</p> </td> <td> <p>750.792,00</p> </td> <td> <p>141º06'56"</p> </td> <td> <p>39,82</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8.558.583,00</p> </td> <td> <p>750.762,00</p> </td> <td> <p>258º41'24"</p> </td> <td> <p>30,59</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8.558.614,00</p> </td> <td> <p>750.738,00</p> </td> <td> <p>322º15'12"</p> </td> <td> <p>39,20</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8.558.620,00</p> </td> <td> <p>750.767,00</p> </td> <td> <p>78º18'38"</p> </td> <td> <p>29,61</p> </td> </tr> <tr> <td colspan="3"> <p>Perímetro: 139,24m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Área Total: 1.061,50m²  0,106150ha</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: Estação Elevatória de Água Tratada - EEAT 9<br>MUNICÍPIO: Macaúbas<br>LOCALIDADE: Sede Municipal<br>DATUM: Sirgas 2000<br>MERIDIANO CENTRAL: 45º W</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8.558.589,00</td><td>750.792,00</td><td>141º06'56"</td><td>39,82</td></tr>
+<tr><td>M02</td><td>M03</td><td>8.558.583,00</td><td>750.762,00</td><td>258º41'24"</td><td>30,59</td></tr>
+<tr><td>M03</td><td>M04</td><td>8.558.614,00</td><td>750.738,00</td><td>322º15'12"</td><td>39,20</td></tr>
+<tr><td>M04</td><td>M01</td><td>8.558.620,00</td><td>750.767,00</td><td>78º18'38"</td><td>29,61</td></tr>
+<tr><td colspan="3">Perímetro: 139,24m</td><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Área Total: 1.061,50m² 0,106150ha</td><td></td><td></td><td></td></tr>
+</table>

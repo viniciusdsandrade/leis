@@ -43,4 +43,14 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Linha de Recalque<br> 			MUNICÍPIO: Jeremoabo - Bahia<br> 			LOCALIDADE: Chácara Reis, BR-235, Km 77.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>573.835,101</p> 			</td> 			<td> 			<p>8.884.200,347</p> 			</td> 			<td> 			<p>137º37'54"</p> 			</td> 			<td> 			<p>74,71 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>573.885,445</p> 			</td> 			<td> 			<p>8.884.145,152</p> 			</td> 			<td> 			<p>174º27'41"</p> 			</td> 			<td> 			<p>4,67 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>573.885,896</p> 			</td> 			<td> 			<p>8.884.140,501</p> 			</td> 			<td> 			<p>248º31'29"</p> 			</td> 			<td> 			<p>5,20 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>573.881,057</p> 			</td> 			<td> 			<p>8.884.138,598</p> 			</td> 			<td> 			<p>354º27'41"</p> 			</td> 			<td> 			<p>4,42 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>573.880,630</p> 			</td> 			<td> 			<p>8.884.143,000</p> 			</td> 			<td> 			<p>317º38'16"</p> 			</td> 			<td> 			<p>72,11 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>573.832,038</p> 			</td> 			<td> 			<p>8.884.196,285</p> 			</td> 			<td> 			<p>37º00'53"</p> 			</td> 			<td> 			<p>5,09 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 390,08m²<br> 			Perímetro: 166,20m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Linha de Recalque<br>MUNICÍPIO: Jeremoabo - Bahia<br>LOCALIDADE: Chácara Reis, BR-235, Km 77.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>573.835,101</td><td>8.884.200,347</td><td>137º37'54"</td><td>74,71</td></tr>
+<tr><td>V2</td><td>V3</td><td>573.885,445</td><td>8.884.145,152</td><td>174º27'41"</td><td>4,67</td></tr>
+<tr><td>V3</td><td>V4</td><td>573.885,896</td><td>8.884.140,501</td><td>248º31'29"</td><td>5,20</td></tr>
+<tr><td>V4</td><td>V5</td><td>573.881,057</td><td>8.884.138,598</td><td>354º27'41"</td><td>4,42</td></tr>
+<tr><td>V5</td><td>V6</td><td>573.880,630</td><td>8.884.143,000</td><td>317º38'16"</td><td>72,11</td></tr>
+<tr><td>V6</td><td>V1</td><td>573.832,038</td><td>8.884.196,285</td><td>37º00'53"</td><td>5,09</td></tr>
+<tr><td colspan="6">Área: 390,08m²<br>Perímetro: 166,20m</td></tr>
+</table>

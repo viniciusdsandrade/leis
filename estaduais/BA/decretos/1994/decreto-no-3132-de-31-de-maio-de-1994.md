@@ -22,15 +22,27 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Superintendência de Construções Administrativas da Bahia - SUCAB, o crédito suplementar no valor de CR$16.100.000,00 (dezesseis milhões e cem mil cruzeiros reais), a ser consignado às seguintes atividades:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/    ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR                     (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>09.61</p>   </td>   <td>   <p>03070214.005</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>12.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>03070214.019</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>4.100.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>16.100.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (CR$) |
+| --- | --- | --- | --- |
+| 09.61 | 03070214.005 | 3.1.00.00 | 12.000.000,00 |
+|  | 03070214.019 | 3.4.00.00 | 4.100.000,00 |
+|  |  | TOTAL | 16.100.000,00 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ATIVIDADE</p>   </td>   <td>   <p>NATUREZA DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR            (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>09.61</p>   </td>   <td>   <p>03070214.005</p>   </td>   <td>   <p>3.1.90.92</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>12.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>03070214.019</p>   </td>   <td>   <p>3.4.90.38</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>4.100.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>16.100.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ATIVIDADE | NATUREZA DA DESPESA | FONTE DE RECURSOS | VALOR (CR$) |
+| --- | --- | --- | --- | --- |
+| 09.61 | 03070214.005 | 3.1.90.92 | 00 | 12.000.000,00 |
+|  | 03070214.019 | 3.4.90.38 | 00 | 4.100.000,00 |
+|  |  |  | TOTAL | 16.100.000,00 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente da Entidade, às seguintes atividades:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NATUREZA DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR            (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>09.61</p>   </td>   <td>   <p>03070214.001</p>   </td>   <td>   <p>3.1.90.11</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>12.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15844924.002</p>   </td>   <td>   <p>3.4.90.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>4.100.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>16.100.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NATUREZA DA DESPESA | FONTE DE RECURSOS | VALOR (CR$) |
+| --- | --- | --- | --- | --- |
+| 09.61 | 03070214.001 | 3.1.90.11 | 00 | 12.000.000,00 |
+|  | 15844924.002 | 3.4.90.41 | 00 | 4.100.000,00 |
+|  |  |  | TOTAL | 16.100.000,00 |
 
 **Art. 3º** - Este Decreto entra em vigor na data da sua publicação.
 

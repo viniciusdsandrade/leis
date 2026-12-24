@@ -50,4 +50,14 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO (Alterado pelo Art. 2º do Decreto nº </strong><strong>23.112</strong><strong> de 09 de outubro de 2024.)</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 12.924,46m²<br> 			LOCALIDADE: BA-225, Km 101<br> 			MUNICÍPIO: Gentio do Ouro - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte (m)</p> 			</td> 			<td> 			<p>Coord.Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8735468,83</p> 			</td> 			<td> 			<p>771172,44</p> 			</td> 			<td> 			<p>99°50'15''</p> 			</td> 			<td> 			<p>111,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8735449,78</p> 			</td> 			<td> 			<p>771282,30</p> 			</td> 			<td> 			<p>193°00'57''</p> 			</td> 			<td> 			<p>113,58</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8735339,12</p> 			</td> 			<td> 			<p>771256,72</p> 			</td> 			<td> 			<p>283°13'55''</p> 			</td> 			<td> 			<p>118,88</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8735366,33</p> 			</td> 			<td> 			<p>771141,00</p> 			</td> 			<td> 			<p>24°55'59''</p> 			</td> 			<td> 			<p>38,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8735400,79</p> 			</td> 			<td> 			<p>771157,02</p> 			</td> 			<td> 			<p>283°12'44''</p> 			</td> 			<td> 			<p>15,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8735404,22</p> 			</td> 			<td> 			<p>771142,41</p> 			</td> 			<td> 			<p>24°55'43''</p> 			</td> 			<td> 			<p>71,25</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 12.924,46m²<br> 			Perímetro: 468,19m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO (Alterado pelo Art. 2º do Decreto nº 23.112 de 09 de outubro de 2024.)</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 12.924,46m²<br>LOCALIDADE: BA-225, Km 101<br>MUNICÍPIO: Gentio do Ouro - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte (m)</td><td>Coord.Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8735468,83</td><td>771172,44</td><td>99°50'15''</td><td>111,50</td></tr>
+<tr><td>P-02</td><td>8735449,78</td><td>771282,30</td><td>193°00'57''</td><td>113,58</td></tr>
+<tr><td>P-03</td><td>8735339,12</td><td>771256,72</td><td>283°13'55''</td><td>118,88</td></tr>
+<tr><td>P-04</td><td>8735366,33</td><td>771141,00</td><td>24°55'59''</td><td>38,00</td></tr>
+<tr><td>P-05</td><td>8735400,79</td><td>771157,02</td><td>283°12'44''</td><td>15,01</td></tr>
+<tr><td>P-06</td><td>8735404,22</td><td>771142,41</td><td>24°55'43''</td><td>71,25</td></tr>
+<tr><td colspan="5">Área Total: 12.924,46m²<br>Perímetro: 468,19m</td></tr>
+</table>

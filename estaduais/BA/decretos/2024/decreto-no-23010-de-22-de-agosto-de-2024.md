@@ -43,4 +43,14 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Caixa de Passagem - CP 02<br> 			MUNICÍPIO: Jacobina - Bahia<br> 			LOCALIDADE: Povoado de Várzea do Rancho</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>348.457,09</p> 			</td> 			<td> 			<p>8.741.913,63</p> 			</td> 			<td> 			<p>264°05'30"</p> 			</td> 			<td> 			<p>9,52</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>348.447,62</p> 			</td> 			<td> 			<p>8.741.912,65</p> 			</td> 			<td> 			<p>178°45'08"</p> 			</td> 			<td> 			<p>9,64</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>348.447,83</p> 			</td> 			<td> 			<p>8.741.903,01</p> 			</td> 			<td> 			<p>266°04'38"</p> 			</td> 			<td> 			<p>7,02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>348.440,83</p> 			</td> 			<td> 			<p>8.741.902,53</p> 			</td> 			<td> 			<p>358°39'42"</p> 			</td> 			<td> 			<p>10,70</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>348.440,58</p> 			</td> 			<td> 			<p>8.741.913,23</p> 			</td> 			<td> 			<p>88°36'46"</p> 			</td> 			<td> 			<p>7,02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>348.447,60</p> 			</td> 			<td> 			<p>8.741.913,40</p> 			</td> 			<td> 			<p>88°36'42"</p> 			</td> 			<td> 			<p>9,49</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 77,58m²<br> 			Perímetro: 53,39m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Caixa de Passagem - CP 02<br>MUNICÍPIO: Jacobina - Bahia<br>LOCALIDADE: Povoado de Várzea do Rancho</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>348.457,09</td><td>8.741.913,63</td><td>264°05'30"</td><td>9,52</td></tr>
+<tr><td>V2</td><td>V3</td><td>348.447,62</td><td>8.741.912,65</td><td>178°45'08"</td><td>9,64</td></tr>
+<tr><td>V3</td><td>V4</td><td>348.447,83</td><td>8.741.903,01</td><td>266°04'38"</td><td>7,02</td></tr>
+<tr><td>V4</td><td>V5</td><td>348.440,83</td><td>8.741.902,53</td><td>358°39'42"</td><td>10,70</td></tr>
+<tr><td>V5</td><td>V6</td><td>348.440,58</td><td>8.741.913,23</td><td>88°36'46"</td><td>7,02</td></tr>
+<tr><td>V6</td><td>V1</td><td>348.447,60</td><td>8.741.913,40</td><td>88°36'42"</td><td>9,49</td></tr>
+<tr><td colspan="6">Área: 77,58m²<br>Perímetro: 53,39m</td></tr>
+</table>

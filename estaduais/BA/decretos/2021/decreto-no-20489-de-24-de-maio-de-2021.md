@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Poço 18<br> 			MUNICÍPIO: Candeias - Bahia<br> 			LOCALIDADE: Fazenda Caracatinga, Distrito de Menino Jesus </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M09</p> 			</td> 			<td> 			<p>M10</p> 			</td> 			<td> 			<p>559.673,4300 </p> 			</td> 			<td> 			<p>8.594.863,8950 </p> 			</td> 			<td> 			<p>100º42'27,12"</p> 			</td> 			<td> 			<p>20,15 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M10</p> 			</td> 			<td> 			<p>M11</p> 			</td> 			<td> 			<p>559.693,2250 </p> 			</td> 			<td> 			<p>8.594.860,1520 </p> 			</td> 			<td> 			<p>186º51'57,49"</p> 			</td> 			<td> 			<p>20,11 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M11</p> 			</td> 			<td> 			<p>M12</p> 			</td> 			<td> 			<p>559.690,8210 </p> 			</td> 			<td> 			<p>8.594.840,1870 </p> 			</td> 			<td> 			<p>283º06'01,13"</p> 			</td> 			<td> 			<p>20,13 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M12</p> 			</td> 			<td> 			<p>M09</p> 			</td> 			<td> 			<p>559.671,2166 </p> 			</td> 			<td> 			<p>8.594.844,7492 </p> 			</td> 			<td> 			<p>06º35'40,39"</p> 			</td> 			<td> 			<p>19,27 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 394,823m²<br> 			Perímetro: 79,66m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Poço 18<br>MUNICÍPIO: Candeias - Bahia<br>LOCALIDADE: Fazenda Caracatinga, Distrito de Menino Jesus</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>M09</td><td>M10</td><td>559.673,4300</td><td>8.594.863,8950</td><td>100º42'27,12"</td><td>20,15</td></tr>
+<tr><td>M10</td><td>M11</td><td>559.693,2250</td><td>8.594.860,1520</td><td>186º51'57,49"</td><td>20,11</td></tr>
+<tr><td>M11</td><td>M12</td><td>559.690,8210</td><td>8.594.840,1870</td><td>283º06'01,13"</td><td>20,13</td></tr>
+<tr><td>M12</td><td>M09</td><td>559.671,2166</td><td>8.594.844,7492</td><td>06º35'40,39"</td><td>19,27</td></tr>
+<tr><td colspan="6">Área: 394,823m²<br>Perímetro: 79,66m</td></tr>
+</table>

@@ -47,4 +47,15 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 10.592,56m²<br> 			LOCALIDADE: Residencial Nova Abaíra, s/n<br> 			MUNICÍPIO: Abaíra - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord. Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord. Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8534287,01</p> 			</td> 			<td> 			<p>210774,00</p> 			</td> 			<td> 			<p>121°22'52?</p> 			</td> 			<td> 			<p>32,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8534270,34</p> 			</td> 			<td> 			<p>210801,33</p> 			</td> 			<td> 			<p>152°00'0?</p> 			</td> 			<td> 			<p>53,40</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8534223,19</p> 			</td> 			<td> 			<p>210826,40</p> 			</td> 			<td> 			<p>175°21'1?</p> 			</td> 			<td> 			<p>43,05</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8534180,28</p> 			</td> 			<td> 			<p>210829,89</p> 			</td> 			<td> 			<p>254°19'25?</p> 			</td> 			<td> 			<p>96,85</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8534154,11</p> 			</td> 			<td> 			<p>210736,64</p> 			</td> 			<td> 			<p>265°08'48?</p> 			</td> 			<td> 			<p>26,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8534151,91</p> 			</td> 			<td> 			<p>210710,73</p> 			</td> 			<td> 			<p>2°54'18?</p> 			</td> 			<td> 			<p>62,35</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-07</p> 			</td> 			<td> 			<p>8534214,18</p> 			</td> 			<td> 			<p>210713,89</p> 			</td> 			<td> 			<p>39°32'4?</p> 			</td> 			<td> 			<p>94,43</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 408,09m<br> 			Área Total: 10.592,56m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 10.592,56m²<br>LOCALIDADE: Residencial Nova Abaíra, s/n<br>MUNICÍPIO: Abaíra - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord. Norte (m)</strong></td><td><strong>Coord. Leste (m)</strong></td><td><strong>Azimute</strong></td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8534287,01</td><td>210774,00</td><td>121°22'52?</td><td>32,01</td></tr>
+<tr><td>P-02</td><td>8534270,34</td><td>210801,33</td><td>152°00'0?</td><td>53,40</td></tr>
+<tr><td>P-03</td><td>8534223,19</td><td>210826,40</td><td>175°21'1?</td><td>43,05</td></tr>
+<tr><td>P-04</td><td>8534180,28</td><td>210829,89</td><td>254°19'25?</td><td>96,85</td></tr>
+<tr><td>P-05</td><td>8534154,11</td><td>210736,64</td><td>265°08'48?</td><td>26,00</td></tr>
+<tr><td>P-06</td><td>8534151,91</td><td>210710,73</td><td>2°54'18?</td><td>62,35</td></tr>
+<tr><td>P-07</td><td>8534214,18</td><td>210713,89</td><td>39°32'4?</td><td>94,43</td></tr>
+<tr><td colspan="5">Perímetro: 408,09m<br>Área Total: 10.592,56m²</td></tr>
+</table>

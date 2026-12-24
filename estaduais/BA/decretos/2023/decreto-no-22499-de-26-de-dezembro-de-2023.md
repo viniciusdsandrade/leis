@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: ESTAÇÃO DE TRATAMENTO DE ÁGUA<br> 			Município: ITIÚBA<br> 			Localidade: TAQUARI          UF: BAHIA<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39ºWGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação (1)</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8824801,62</p> 			</td> 			<td> 			<p>415954,91</p> 			</td> 			<td> 			<p>169°09'51"</p> 			</td> 			<td> 			<p>50,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8824752,51</p> 			</td> 			<td> 			<p>415964,31</p> 			</td> 			<td> 			<p>259°06'21"</p> 			</td> 			<td> 			<p>30,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8824746,84</p> 			</td> 			<td> 			<p>415934,85</p> 			</td> 			<td> 			<p>349°06'21"</p> 			</td> 			<td> 			<p>50,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8824795,94</p> 			</td> 			<td> 			<p>415925,40</p> 			</td> 			<td> 			<p>79°06'18"</p> 			</td> 			<td> 			<p>30,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 160,00m<br> 			Área Total: 1.500,00m² - 0,1500ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: ESTAÇÃO DE TRATAMENTO DE ÁGUA<br>Município: ITIÚBA<br>Localidade: TAQUARI UF: BAHIA<br>Datum: SIRGAS 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação (1)</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8824801,62</td><td>415954,91</td><td>169°09'51"</td><td>50,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8824752,51</td><td>415964,31</td><td>259°06'21"</td><td>30,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8824746,84</td><td>415934,85</td><td>349°06'21"</td><td>50,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8824795,94</td><td>415925,40</td><td>79°06'18"</td><td>30,00</td></tr>
+<tr><td colspan="6">Perímetro: 160,00m<br>Área Total: 1.500,00m² - 0,1500ha</td></tr>
+</table>

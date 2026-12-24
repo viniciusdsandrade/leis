@@ -47,4 +47,15 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Implantação de Unidade Escolar<br> 			ÁREA: 3.336,58m²<br> 			LOCALIDADE: Rua do Campo, s/n<br> 			MUNICÍPIO: Andaraí - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8584092,28</p> 			</td> 			<td> 			<p>247747,72</p> 			</td> 			<td> 			<p>142º18'10,73"</p> 			</td> 			<td> 			<p>29,65</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8584068,82</p> 			</td> 			<td> 			<p>247765,85</p> 			</td> 			<td> 			<p>244º41'26,90"</p> 			</td> 			<td> 			<p>75,91</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8584036,37</p> 			</td> 			<td> 			<p>247697,23</p> 			</td> 			<td> 			<p>332º31'56,99"</p> 			</td> 			<td> 			<p>26,41</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8584059,80</p> 			</td> 			<td> 			<p>247685,05</p> 			</td> 			<td> 			<p>250º45'50,56"</p> 			</td> 			<td> 			<p>80,98</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8584033,12</p> 			</td> 			<td> 			<p>247608,59</p> 			</td> 			<td> 			<p>331º31'7,65"</p> 			</td> 			<td> 			<p>10,97</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8584042,76</p> 			</td> 			<td> 			<p>247603,36</p> 			</td> 			<td> 			<p>70º13'21,57"</p> 			</td> 			<td> 			<p>67,09</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-07</p> 			</td> 			<td> 			<p>8584065,46</p> 			</td> 			<td> 			<p>247666,49</p> 			</td> 			<td> 			<p>71º43'41,31"</p> 			</td> 			<td> 			<p>85,54</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 376,58m<br> 			Área Total: 3.336,58m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Implantação de Unidade Escolar<br>ÁREA: 3.336,58m²<br>LOCALIDADE: Rua do Campo, s/n<br>MUNICÍPIO: Andaraí - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8584092,28</td><td>247747,72</td><td>142º18'10,73"</td><td>29,65</td></tr>
+<tr><td>P-02</td><td>8584068,82</td><td>247765,85</td><td>244º41'26,90"</td><td>75,91</td></tr>
+<tr><td>P-03</td><td>8584036,37</td><td>247697,23</td><td>332º31'56,99"</td><td>26,41</td></tr>
+<tr><td>P-04</td><td>8584059,80</td><td>247685,05</td><td>250º45'50,56"</td><td>80,98</td></tr>
+<tr><td>P-05</td><td>8584033,12</td><td>247608,59</td><td>331º31'7,65"</td><td>10,97</td></tr>
+<tr><td>P-06</td><td>8584042,76</td><td>247603,36</td><td>70º13'21,57"</td><td>67,09</td></tr>
+<tr><td>P-07</td><td>8584065,46</td><td>247666,49</td><td>71º43'41,31"</td><td>85,54</td></tr>
+<tr><td colspan="5">Perímetro: 376,58m<br>Área Total: 3.336,58m²</td></tr>
+</table>

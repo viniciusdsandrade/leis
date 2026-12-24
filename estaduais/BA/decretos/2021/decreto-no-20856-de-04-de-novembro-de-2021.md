@@ -47,4 +47,12 @@ Ananda Teixeira Costa Lage
 
 Secretária de Desenvolvimento Urbano em exercício
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 20.078,24m²<br> 			LOCALIDADE: Rua Bela Vista, Bairro Centro<br> 			MUNICÍPIO: Barra do Choça - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte (m)</p> 			</td> 			<td> 			<p>Coord.Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M1</p> 			</td> 			<td> 			<p>8.354.915,5053</p> 			</td> 			<td> 			<p>329.720,5508</p> 			</td> 			<td> 			<p>203º56'52"</p> 			</td> 			<td> 			<p>154,685</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M2</p> 			</td> 			<td> 			<p>8.354.774,1361</p> 			</td> 			<td> 			<p>329.657,7638</p> 			</td> 			<td> 			<p>300º51'57"</p> 			</td> 			<td> 			<p>143,603</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M3</p> 			</td> 			<td> 			<p>8.354.847,8085</p> 			</td> 			<td> 			<p>329.534,4989</p> 			</td> 			<td> 			<p>25º21'18"</p> 			</td> 			<td> 			<p>130,120</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M4</p> 			</td> 			<td> 			<p>8.354.965,3945</p> 			</td> 			<td> 			<p>329.590,2200</p> 			</td> 			<td> 			<p>110º56'47"</p> 			</td> 			<td> 			<p>139,553</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 567,96m<br> 			Área Total: 20.078,24m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 20.078,24m²<br>LOCALIDADE: Rua Bela Vista, Bairro Centro<br>MUNICÍPIO: Barra do Choça - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte (m)</td><td>Coord.Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M1</td><td>8.354.915,5053</td><td>329.720,5508</td><td>203º56'52"</td><td>154,685</td></tr>
+<tr><td>M2</td><td>8.354.774,1361</td><td>329.657,7638</td><td>300º51'57"</td><td>143,603</td></tr>
+<tr><td>M3</td><td>8.354.847,8085</td><td>329.534,4989</td><td>25º21'18"</td><td>130,120</td></tr>
+<tr><td>M4</td><td>8.354.965,3945</td><td>329.590,2200</td><td>110º56'47"</td><td>139,553</td></tr>
+<tr><td colspan="5">Perímetro: 567,96m<br>Área Total: 20.078,24m²</td></tr>
+</table>

@@ -17,7 +17,9 @@ PORTARIA Nº 00624721 DE 26 DE ABRIL DE 2023
 
 **O(A) SECRETÁRIO(A) DE ESTADO do(a) CASA CIVIL - CASA CIVIL,** no uso de suas atribuições e tendo em vista o disposto no(a) art. 116 da Lei nº 6.677, de 26 de setembro de 1994, resolve averbar, nos registros funcionais do(s) servidor(es) do Quadro de Pessoal do(a) CASA CIVIL, o tempo de serviço prestado à Administração Pública:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Matrícula</p> 			</td> 			<td> 			<p> Nome</p> 			</td> 			<td> 			<p>Cargo</p> 			</td> 			<td> 			<p>Orgão</p> 			</td> 			<td> 			<p>Poder/Esfera</p> 			</td> 			<td> 			<p> Data início</p> 			</td> 			<td> 			<p>Data fim</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>92092238</p> 			</td> 			<td> 			<p>ANTONIO JOSE SOUZA ASSIS</p> 			</td> 			<td> 			<p>Coordenador Executivo</p> 			</td> 			<td> 			<p>CASA CIVIL</p> 			</td> 			<td> 			<p>Executivo/Estado</p> 			</td> 			<td> 			<p>05.01.2007</p> 			</td> 			<td> 			<p>04.05.2011</p> 			</td> 		</tr> 	</tbody> </table>
+| Matrícula | Nome | Cargo | Orgão | Poder/Esfera | Data início | Data fim |
+| --- | --- | --- | --- | --- | --- | --- |
+| 92092238 | ANTONIO JOSE SOUZA ASSIS | Coordenador Executivo | CASA CIVIL | Executivo/Estado | 05.01.2007 | 04.05.2011 |
 
 Finalidade: PARA FINS DE ADICIONAL TEMPO DE SERVIÇO.
 

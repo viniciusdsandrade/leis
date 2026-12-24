@@ -44,12 +44,33 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="5">   <p>NOVA SOURE/QUEIMADAS E BELA VISTA</p>   <p>ÁREA - 49,00m²</p>   <p>POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>557186,5</p>   </td>   <td>   <p>8740749,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>557179,5</p>   </td>   <td>   <p>8740749,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>557179,5</p>   </td>   <td>   <p>8740742,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>557186,5</p>   </td>   <td>   <p>8740742,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º00'00</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">NOVA SOURE/QUEIMADAS E BELA VISTA<br>ÁREA - 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>557186,5</td><td>8740749,5</td><td>7,00m</td><td>90º00'00</td></tr>
+<tr><td>M 02</td><td>557179,5</td><td>8740749,5</td><td>7,00m</td><td>180º00'00</td></tr>
+<tr><td>M 03</td><td>557179,5</td><td>8740742,5</td><td>7,00m</td><td>270º00'00</td></tr>
+<tr><td>M 04</td><td>557186,5</td><td>8740742,5</td><td>7,00m</td><td>360º00'00</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="5">   <p>NOVA SOURE/QUEIMADAS</p>   <p>ÁREA - 49,00m²</p>   <p>RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>558080,5</p>   </td>   <td>   <p>8740818,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>558073,5</p>   </td>   <td>   <p>8740818,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>558073,5</p>   </td>   <td>   <p>8740811,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>558080,5</p>   </td>   <td>   <p>8740811,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º00'00</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">NOVA SOURE/QUEIMADAS<br>ÁREA - 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>558080,5</td><td>8740818,5</td><td>7,00m</td><td>90º00'00</td></tr>
+<tr><td>M 02</td><td>558073,5</td><td>8740818,5</td><td>7,00m</td><td>180º00'00</td></tr>
+<tr><td>M 03</td><td>558073,5</td><td>8740811,5</td><td>7,00m</td><td>270º00'00</td></tr>
+<tr><td>M 04</td><td>558080,5</td><td>8740811,5</td><td>7,00m</td><td>360º00'00</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="5">   <p>NOVA SOURE/BELA VISTA</p>   <p>ÁREA - 49,00m²</p>   <p>RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>557323,5</p>   </td>   <td>   <p>8741191,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>557316,5</p>   </td>   <td>   <p>8741191,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>557316,5</p>   </td>   <td>   <p>8741184,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>557323,5</p>   </td>   <td>   <p>8741184,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º00'00</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">NOVA SOURE/BELA VISTA<br>ÁREA - 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>557323,5</td><td>8741191,5</td><td>7,00m</td><td>90º00'00</td></tr>
+<tr><td>M 02</td><td>557316,5</td><td>8741191,5</td><td>7,00m</td><td>180º00'00</td></tr>
+<tr><td>M 03</td><td>557316,5</td><td>8741184,5</td><td>7,00m</td><td>270º00'00</td></tr>
+<tr><td>M 04</td><td>557323,5</td><td>8741184,5</td><td>7,00m</td><td>360º00'00</td></tr>
+</table>

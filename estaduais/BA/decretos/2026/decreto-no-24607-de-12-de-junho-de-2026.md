@@ -43,4 +43,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br> 			IMÓVEL: Caixa de Passagem<br> 			MUNICÍPIO: Rio Real - Bahia<br> 			LOCALIDADE: Rua do Candealzinho, s/n</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>617.146,39</p> 			</td> 			<td> 			<p>8.732.115,31</p> 			</td> 			<td> 			<p>119°15'17''</p> 			</td> 			<td> 			<p>10,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>617.155,12</p> 			</td> 			<td> 			<p>8.732.110,42</p> 			</td> 			<td> 			<p>224°47'51"</p> 			</td> 			<td> 			<p>10,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>617.148,07</p> 			</td> 			<td> 			<p>8.732.103,32</p> 			</td> 			<td> 			<p>299°16'58"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>617.139,35</p> 			</td> 			<td> 			<p>8.732.108,21</p> 			</td> 			<td> 			<p>44°45'25"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 96,40m²<br> 			Perímetro: 40,02m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br>IMÓVEL: Caixa de Passagem<br>MUNICÍPIO: Rio Real - Bahia<br>LOCALIDADE: Rua do Candealzinho, s/n</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>617.146,39</td><td>8.732.115,31</td><td>119°15'17''</td><td>10,01</td></tr>
+<tr><td>V2</td><td>V3</td><td>617.155,12</td><td>8.732.110,42</td><td>224°47'51"</td><td>10,01</td></tr>
+<tr><td>V3</td><td>V4</td><td>617.148,07</td><td>8.732.103,32</td><td>299°16'58"</td><td>10,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>617.139,35</td><td>8.732.108,21</td><td>44°45'25"</td><td>10,00</td></tr>
+<tr><td colspan="6">Área: 96,40m²<br>Perímetro: 40,02m</td></tr>
+</table>

@@ -138,4 +138,6 @@ MUNICÍPIOS:
 
 ? São Miguel das Matas
 
-<table>  <tr>   <td>   <p>/#dec_2_964_ANEXO_II#/ANEXO II</p>   </td>  </tr>  <tr>   <td>   <p>RELAÇÃO DAS CIRETRAN'S E RESPECTIVAS SEDES</p>   </td>  </tr> </table>
+/#dec\_2\_964\_ANEXO\_II#/ANEXO II
+
+RELAÇÃO DAS CIRETRAN'S E RESPECTIVAS SEDES

@@ -47,4 +47,17 @@ Joaquim Belarmino Cardoso Neto
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 15.807,30m²<br> 			LOCALIDADE: Rua Sem Denominação, s/n<br> 			MUNICÍPIO: Caturama - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8524910,75</p> 			</td> 			<td> 			<p>793141,17</p> 			</td> 			<td> 			<p>170°50'43''</p> 			</td> 			<td> 			<p>47,77</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8524863,59</p> 			</td> 			<td> 			<p>793148,77</p> 			</td> 			<td> 			<p>170°48'37''</p> 			</td> 			<td> 			<p>10,02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8524853,70</p> 			</td> 			<td> 			<p>793150,37</p> 			</td> 			<td> 			<p>170°50'57''</p> 			</td> 			<td> 			<p>52,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8524802,36</p> 			</td> 			<td> 			<p>793158,64</p> 			</td> 			<td> 			<p>259°38'10''</p> 			</td> 			<td> 			<p>131,13</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8524778,77</p> 			</td> 			<td> 			<p>793029,65</p> 			</td> 			<td> 			<p>330°53'59''</p> 			</td> 			<td> 			<p>53,69</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8524825,68</p> 			</td> 			<td> 			<p>793003,54</p> 			</td> 			<td> 			<p>344°16'21''</p> 			</td> 			<td> 			<p>10,11</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-07</p> 			</td> 			<td> 			<p>8524835,41</p> 			</td> 			<td> 			<p>793000,80</p> 			</td> 			<td> 			<p>1°59'50''</p> 			</td> 			<td> 			<p>32,71</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-08</p> 			</td> 			<td> 			<p>8524868,10</p> 			</td> 			<td> 			<p>793001,94</p> 			</td> 			<td> 			<p>28°19'41''</p> 			</td> 			<td> 			<p>24,13</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-09</p> 			</td> 			<td> 			<p>8524889,34</p> 			</td> 			<td> 			<p>793013,39</p> 			</td> 			<td> 			<p>80°29'18''</p> 			</td> 			<td> 			<p>129,56</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 15.807,30m²<br> 			Perímetro: 491,11m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 15.807,30m²<br>LOCALIDADE: Rua Sem Denominação, s/n<br>MUNICÍPIO: Caturama - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8524910,75</td><td>793141,17</td><td>170°50'43''</td><td>47,77</td></tr>
+<tr><td>P-02</td><td>8524863,59</td><td>793148,77</td><td>170°48'37''</td><td>10,02</td></tr>
+<tr><td>P-03</td><td>8524853,70</td><td>793150,37</td><td>170°50'57''</td><td>52,00</td></tr>
+<tr><td>P-04</td><td>8524802,36</td><td>793158,64</td><td>259°38'10''</td><td>131,13</td></tr>
+<tr><td>P-05</td><td>8524778,77</td><td>793029,65</td><td>330°53'59''</td><td>53,69</td></tr>
+<tr><td>P-06</td><td>8524825,68</td><td>793003,54</td><td>344°16'21''</td><td>10,11</td></tr>
+<tr><td>P-07</td><td>8524835,41</td><td>793000,80</td><td>1°59'50''</td><td>32,71</td></tr>
+<tr><td>P-08</td><td>8524868,10</td><td>793001,94</td><td>28°19'41''</td><td>24,13</td></tr>
+<tr><td>P-09</td><td>8524889,34</td><td>793013,39</td><td>80°29'18''</td><td>129,56</td></tr>
+<tr><td colspan="5">Área Total: 15.807,30m²<br>Perímetro: 491,11m</td></tr>
+</table>

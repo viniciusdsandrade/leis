@@ -22,15 +22,24 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Secretaria da Industria, Comercio e Turismo, o crédito suplementar no valor de CR$ 15.000.000,00 (quinze milhões de cruzeiros reais ), a atividade a seguir mencionada:
 
-<table>  <tr>   <td>   <p>UNIDADEA</p>   </td>   <td>   <p>PROJETO</p>   </td>   <td>   <p>GRUPO DE</p>   </td>   <td>   <p>VALOR DO</p>   </td>  </tr>  <tr>   <td>   <p>ORÇAMENTÁRI</p>   </td>   <td>   <p>ATIVIDADE</p>   </td>   <td>   <p>DESPESA</p>   </td>   <td>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td>   <p>15.02</p>   </td>   <td>   <p>11080212.006</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>15.000.000,00</p>   </td>  </tr> </table>
+| UNIDADEA | PROJETO | GRUPO DE | VALOR DO |
+| --- | --- | --- | --- |
+| ORÇAMENTÁRI | ATIVIDADE | DESPESA | (CR$) |
+| 15.02 | 11080212.006 | 3.4.00.00 | 15.000.000,00 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   </td>   <td>   <p>PROJETO</p>   </td>   <td>   <p>NAT. DA</p>   </td>   <td>   <p>FONTE DE</p>   </td>   <td>   <p>VALOR</p>   </td>  </tr>  <tr>   <td>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>ATIVIDADE</p>   </td>   <td>   <p>DESPESA</p>   </td>   <td>   <p>RECURSOS</p>   </td>   <td>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td>   <p>15.02</p>   </td>   <td>   <p>11080212.006</p>   </td>   <td>   <p>3.4.90.92</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>15.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE | PROJETO | NAT. DA | FONTE DE | VALOR |
+| --- | --- | --- | --- | --- |
+| ORÇAMENTÁRIA | ATIVIDADE | DESPESA | RECURSOS | (CR$) |
+| 15.02 | 11080212.006 | 3.4.90.92 | 00 | 15.000.000,00 |
 
 Art. 2º- As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo a atividade a seguir mencionada:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   </td>   <td>   <p>PROJETO</p>   </td>   <td>   <p>NAT. DA</p>   </td>   <td>   <p>FONTE DE</p>   </td>   <td>   <p>VALOR</p>   </td>  </tr>  <tr>   <td>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>ATIVIDADE</p>   </td>   <td>   <p>DESPESA</p>   </td>   <td>   <p>RECURSOS</p>   </td>   <td>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td>   <p>15.02</p>   </td>   <td>   <p>11070212.003</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>15.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE | PROJETO | NAT. DA | FONTE DE | VALOR |
+| --- | --- | --- | --- | --- |
+| ORÇAMENTÁRIA | ATIVIDADE | DESPESA | RECURSOS | (CR$) |
+| 15.02 | 11070212.003 | 3.4.90.39 | 00 | 15.000.000,00 |
 
 Art. 3º- Este decreto entra em vigor na data da sua publicação.
 

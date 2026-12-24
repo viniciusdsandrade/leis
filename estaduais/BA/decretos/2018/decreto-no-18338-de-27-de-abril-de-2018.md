@@ -45,4 +45,14 @@ Saneamento em exercício
 
 .
 
-<table> <tbody> <tr> <td colspan="5"> <p><strong>ANEXO ÚNICO</strong></p>  <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p>  <p>IMÓVEL: Adutora de Água Bruta</p>  <p>MUNICÍPIO: Potiraguá <strong>-</strong> Bahia</p>  <p>LOCALIDADE: Fazenda Bela Vista, Distrito de Itaimbé</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>P-37 – P-36</p> </td> <td> <p>8.259.075,9010</p> </td> <td> <p>442.672,0130</p> </td> <td> <p>142°30'08"</p> </td> <td> <p>4,05</p> </td> </tr> <tr> <td> <p>P-36 – P-42</p> </td> <td> <p>8.259.052,4378</p> </td> <td> <p>442.629,2219</p> </td> <td> <p>241°15'47"</p> </td> <td> <p>48,80</p> </td> </tr> <tr> <td> <p>P-42 – P-43</p> </td> <td> <p>8.258.941,0531</p> </td> <td> <p>442.501,8198</p> </td> <td> <p>228°50'15"</p> </td> <td> <p>169,23</p> </td> </tr> <tr> <td> <p>P-43 – P-45</p> </td> <td> <p>8.258.946,1091</p> </td> <td> <p>442.501,4942</p> </td> <td> <p>356°18'54"</p> </td> <td> <p>5,07</p> </td> </tr> <tr> <td> <p>P-45 – P-46</p> </td> <td> <p>8.259.055,7358</p> </td> <td> <p>442.626,9169</p> </td> <td> <p>48°50'41"</p> </td> <td> <p>166,58</p> </td> </tr> <tr> <td> <p>P-46 – P-37</p> </td> <td> <p>8.259.079,1120</p> </td> <td> <p>442.669,5493</p> </td> <td> <p>61°15'47"</p> </td> <td> <p>48,62</p> </td> </tr> <tr> <td colspan="5"> <p>Área Total: 868,22m²</p>  <p>Perímetro: 442,34m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Adutora de Água Bruta<br>MUNICÍPIO: Potiraguá <strong>-</strong> Bahia<br>LOCALIDADE: Fazenda Bela Vista, Distrito de Itaimbé</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>P-37 – P-36</td><td>8.259.075,9010</td><td>442.672,0130</td><td>142°30'08"</td><td>4,05</td></tr>
+<tr><td>P-36 – P-42</td><td>8.259.052,4378</td><td>442.629,2219</td><td>241°15'47"</td><td>48,80</td></tr>
+<tr><td>P-42 – P-43</td><td>8.258.941,0531</td><td>442.501,8198</td><td>228°50'15"</td><td>169,23</td></tr>
+<tr><td>P-43 – P-45</td><td>8.258.946,1091</td><td>442.501,4942</td><td>356°18'54"</td><td>5,07</td></tr>
+<tr><td>P-45 – P-46</td><td>8.259.055,7358</td><td>442.626,9169</td><td>48°50'41"</td><td>166,58</td></tr>
+<tr><td>P-46 – P-37</td><td>8.259.079,1120</td><td>442.669,5493</td><td>61°15'47"</td><td>48,62</td></tr>
+<tr><td colspan="5">Área Total: 868,22m²<br>Perímetro: 442,34m</td></tr>
+</table>

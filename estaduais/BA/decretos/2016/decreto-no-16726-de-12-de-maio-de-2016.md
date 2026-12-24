@@ -44,4 +44,19 @@ Marcus Benício Foltz Cavalcanti
 
 Secretário de Infraestrutura
 
-<table> <tbody> <tr> <td colspan="3"> <p>ANEXO ÚNICO</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td colspan="2"> <p>COORDENADAS UTM (ÁREA 572.076,5741m²)</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p>NORTE</p> </td> <td> <p>LESTE</p> </td> </tr> <tr> <td> <p>V7</p> </td> <td> <p>8663795.6540</p> </td> <td> <p>497715.0500</p> </td> </tr> <tr> <td> <p>V6B</p> </td> <td> <p>8663128.3609</p> </td> <td> <p>496487.5566</p> </td> </tr> <tr> <td> <p>V6A</p> </td> <td> <p>8663473.3229</p> </td> <td> <p>496268.2005</p> </td> </tr> <tr> <td> <p>V6</p> </td> <td> <p>8664150.4030</p> </td> <td> <p>497525.5820</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td colspan="2"> <p>COORDENADAS UTM (ÁREA 62.221,8242m²)</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p>NORTE</p> </td> <td> <p>LESTE</p> </td> </tr> <tr> <td> <p>V3D</p> </td> <td> <p>8665356.2765</p> </td> <td> <p>499764.9669</p> </td> </tr> <tr> <td> <p>V3C</p> </td> <td> <p>8665458.1573</p> </td> <td> <p>499954.1661</p> </td> </tr> <tr> <td> <p>V3B</p> </td> <td> <p>8665113.9006</p> </td> <td> <p>500139.9801</p> </td> </tr> <tr> <td> <p>V3A</p> </td> <td> <p>8665029.9269</p> </td> <td> <p>499985.5094</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>8665215.1720</p> </td> <td> <p>499947.8110</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO</td></tr>
+<tr><td>PONTOS</td><td colspan="2">COORDENADAS UTM (ÁREA 572.076,5741m²)</td></tr>
+<tr><td></td><td>NORTE</td><td>LESTE</td></tr>
+<tr><td>V7</td><td>8663795.6540</td><td>497715.0500</td></tr>
+<tr><td>V6B</td><td>8663128.3609</td><td>496487.5566</td></tr>
+<tr><td>V6A</td><td>8663473.3229</td><td>496268.2005</td></tr>
+<tr><td>V6</td><td>8664150.4030</td><td>497525.5820</td></tr>
+<tr><td>PONTOS</td><td colspan="2">COORDENADAS UTM (ÁREA 62.221,8242m²)</td></tr>
+<tr><td></td><td>NORTE</td><td>LESTE</td></tr>
+<tr><td>V3D</td><td>8665356.2765</td><td>499764.9669</td></tr>
+<tr><td>V3C</td><td>8665458.1573</td><td>499954.1661</td></tr>
+<tr><td>V3B</td><td>8665113.9006</td><td>500139.9801</td></tr>
+<tr><td>V3A</td><td>8665029.9269</td><td>499985.5094</td></tr>
+<tr><td>V4</td><td>8665215.1720</td><td>499947.8110</td></tr>
+</table>

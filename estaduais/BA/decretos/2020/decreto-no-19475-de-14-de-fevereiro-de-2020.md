@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: Rio do Antônio - Bahia<br> 			LOCALIDADE: Rua Alto do Ipê, Bairro Lagoa do Barro. </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>815.175,46</p> 			</td> 			<td> 			<p>8.405.347,75</p> 			</td> 			<td> 			<p>179°30'48''</p> 			</td> 			<td> 			<p>4,71</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>815.175,50</p> 			</td> 			<td> 			<p>8.405.343,04</p> 			</td> 			<td> 			<p>100°14'21''</p> 			</td> 			<td> 			<p>10,91</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>815.186,24</p> 			</td> 			<td> 			<p>8.405.341,10</p> 			</td> 			<td> 			<p>5°49'35''</p> 			</td> 			<td> 			<p>0,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>815.186,34</p> 			</td> 			<td> 			<p>8.405.342,08</p> 			</td> 			<td> 			<p>297°31'33''</p> 			</td> 			<td> 			<p>12,27</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 30,87m²<br> 			Perímetro: 28,88m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Rio do Antônio - Bahia<br>LOCALIDADE: Rua Alto do Ipê, Bairro Lagoa do Barro.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>815.175,46</td><td>8.405.347,75</td><td>179°30'48''</td><td>4,71</td></tr>
+<tr><td>V2</td><td>V3</td><td>815.175,50</td><td>8.405.343,04</td><td>100°14'21''</td><td>10,91</td></tr>
+<tr><td>V3</td><td>V4</td><td>815.186,24</td><td>8.405.341,10</td><td>5°49'35''</td><td>0,99</td></tr>
+<tr><td>V4</td><td>V1</td><td>815.186,34</td><td>8.405.342,08</td><td>297°31'33''</td><td>12,27</td></tr>
+<tr><td colspan="6">Área: 30,87m²<br>Perímetro: 28,88m</td></tr>
+</table>

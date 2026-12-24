@@ -43,4 +43,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Reservatório Apoiado de Distribuição<br> 			MUNICÍPIO: Coração de Maria - Bahia<br> 			LOCALIDADE: Fazenda Rua da Mangueira, Distrito de Retiro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>521.370,052</p> 			</td> 			<td> 			<p>8.659.984,158</p> 			</td> 			<td> 			<p>286°03'14"</p> 			</td> 			<td> 			<p>24,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>521.346,988</p> 			</td> 			<td> 			<p>8.659.990,795</p> 			</td> 			<td> 			<p>16°03'16"</p> 			</td> 			<td> 			<p>29,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>521.355,008</p> 			</td> 			<td> 			<p>8.660.018,664</p> 			</td> 			<td> 			<p>106°03'14"</p> 			</td> 			<td> 			<p>24,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>521.378,072</p> 			</td> 			<td> 			<p>8.660.012,027</p> 			</td> 			<td> 			<p>196°03'16"</p> 			</td> 			<td> 			<p>29,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 696,00m²<br> 			Perímetro: 106,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Reservatório Apoiado de Distribuição<br>MUNICÍPIO: Coração de Maria - Bahia<br>LOCALIDADE: Fazenda Rua da Mangueira, Distrito de Retiro</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>521.370,052</td><td>8.659.984,158</td><td>286°03'14"</td><td>24,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>521.346,988</td><td>8.659.990,795</td><td>16°03'16"</td><td>29,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>521.355,008</td><td>8.660.018,664</td><td>106°03'14"</td><td>24,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>521.378,072</td><td>8.660.012,027</td><td>196°03'16"</td><td>29,00</td></tr>
+<tr><td colspan="6">Área: 696,00m²<br>Perímetro: 106,00m</td></tr>
+</table>

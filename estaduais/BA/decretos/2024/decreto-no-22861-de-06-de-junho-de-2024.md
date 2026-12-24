@@ -52,4 +52,14 @@ Secretária de Desenvolvimento Urbano
 
 **ANEXO ÚNICO**
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 16.417,76m²<br> 			LOCALIDADE: Rodovia BR-324, Km 53<br> 			MUNICÍPIO: Riachão do Jacuípe – Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 			<td> 			<p>Ponto</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8693881,19</p> 			</td> 			<td> 			<p>458879,87</p> 			</td> 			<td> 			<p>132°37'25''</p> 			</td> 			<td> 			<p>124,32</p> 			</td> 			<td> 			<p>P-01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8693797,00</p> 			</td> 			<td> 			<p>458971,35</p> 			</td> 			<td> 			<p>208°38'41''</p> 			</td> 			<td> 			<p>52,26</p> 			</td> 			<td> 			<p>P-02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8693751,14</p> 			</td> 			<td> 			<p>458946,30</p> 			</td> 			<td> 			<p>208°39'14''</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 			<td> 			<p>P-03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8693733,59</p> 			</td> 			<td> 			<p>458936,71</p> 			</td> 			<td> 			<p>208°38'46''</p> 			</td> 			<td> 			<p>50,00</p> 			</td> 			<td> 			<p>P-04</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8693689,71</p> 			</td> 			<td> 			<p>458912,74</p> 			</td> 			<td> 			<p>299°21'29''</p> 			</td> 			<td> 			<p>119,96</p> 			</td> 			<td> 			<p>P-05</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8693748,52</p> 			</td> 			<td> 			<p>458808,19</p> 			</td> 			<td> 			<p>28°22'55''</p> 			</td> 			<td> 			<p>150,80</p> 			</td> 			<td> 			<p>P-06</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 517,33m<br> 			Área Total: 16.417,76m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 16.417,76m²<br>LOCALIDADE: Rodovia BR-324, Km 53<br>MUNICÍPIO: Riachão do Jacuípe – Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância(m)</td><td>Ponto</td></tr>
+<tr><td>P-01</td><td>8693881,19</td><td>458879,87</td><td>132°37'25''</td><td>124,32</td><td>P-01</td></tr>
+<tr><td>P-02</td><td>8693797,00</td><td>458971,35</td><td>208°38'41''</td><td>52,26</td><td>P-02</td></tr>
+<tr><td>P-03</td><td>8693751,14</td><td>458946,30</td><td>208°39'14''</td><td>20,00</td><td>P-03</td></tr>
+<tr><td>P-04</td><td>8693733,59</td><td>458936,71</td><td>208°38'46''</td><td>50,00</td><td>P-04</td></tr>
+<tr><td>P-05</td><td>8693689,71</td><td>458912,74</td><td>299°21'29''</td><td>119,96</td><td>P-05</td></tr>
+<tr><td>P-06</td><td>8693748,52</td><td>458808,19</td><td>28°22'55''</td><td>150,80</td><td>P-06</td></tr>
+<tr><td colspan="6">Perímetro: 517,33m<br>Área Total: 16.417,76m²</td></tr>
+</table>

@@ -44,4 +44,14 @@ Secretário do Meio Ambiente
 
 ANEXO ÚNICO
 
-<table>  <tr>   <td colspan="6">   <p>Cálculo Analítico de Área,   Azimute, Lados, Coordenadas Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL:                RESERVATÓRIO   APOIADO DE DISTRIBUIÇÃO PULMÃO II-50m³</p>   <p>MUNICÍPIO:          BOA   VISTA DO TUPIM</p>   <p>DATUM:                  SAD-69</p>   <p>MERID. CENTRAL:          39º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>Marco</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8582404,97</p>   </td>   <td>   <p>282883,21</p>   </td>   <td>   <p>178º38'17"</p>   </td>   <td>   <p>12,01</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8582404,43</p>   </td>   <td>   <p>282861,11</p>   </td>   <td>   <p>268º37'18"</p>   </td>   <td>   <p>22,11</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8582416,43</p>   </td>   <td>   <p>282860,83</p>   </td>   <td>   <p>358º38'28"</p>   </td>   <td>   <p>12,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8582416,97</p>   </td>   <td>   <p>282882,93</p>   </td>   <td>   <p>88º35'31"</p>   </td>   <td>   <p>22,11</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro:             68,22</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área Total:           265,39m²</p>   </td>   <td colspan="3">   <p>0,026539Ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: RESERVATÓRIO APOIADO DE DISTRIBUIÇÃO PULMÃO II-50m³<br>MUNICÍPIO: BOA VISTA DO TUPIM<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Marco</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8582404,97</td><td>282883,21</td><td>178º38'17"</td><td>12,01</td></tr>
+<tr><td>M02</td><td>M03</td><td>8582404,43</td><td>282861,11</td><td>268º37'18"</td><td>22,11</td></tr>
+<tr><td>M03</td><td>M04</td><td>8582416,43</td><td>282860,83</td><td>358º38'28"</td><td>12,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8582416,97</td><td>282882,93</td><td>88º35'31"</td><td>22,11</td></tr>
+<tr><td colspan="6">Perímetro: 68,22</td></tr>
+<tr><td colspan="3">Área Total: 265,39m²</td><td colspan="3">0,026539Ha</td></tr>
+</table>

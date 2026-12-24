@@ -22,15 +22,21 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto no Orçamento Fiscal, do Departamento de Estradas de Rodagem da Bahia - DERBA, o crédito especial no valor de CR$13.571.000,00 (treze milhões, quinhentos e setenta e um mil cruzeiros reais), a ser consignado ao projeto 15774573.135 - Atendimento Emergencial em Áreas Atingidas pela Seca, que com este se cria, da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE    DESPESA</p>   </td>   <td>   <p>VALOR                      (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>12.60</p>   </td>   <td>   <p>15774573.135</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>13.571.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (CR$) |
+| --- | --- | --- | --- |
+| 12.60 | 15774573.135 | 3.4.00.00 | 13.571.000,00 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NATUREZA   DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR              (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>12.60</p>   </td>   <td>   <p>15774573.135</p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>62</p>   </td>   <td>   <p>13.571.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NATUREZA DA DESPESA | FONTE DE RECURSOS | VALOR (CR$) |
+| --- | --- | --- | --- | --- |
+| 12.60 | 15774573.135 | 3.4.90.36 | 62 | 13.571.000,00 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito especial correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo ao seguinte projeto:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NATUREZA      DA   DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR               (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>12.60</p>   </td>   <td>   <p>16623473.182</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>62</p>   </td>   <td>   <p>13.571.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NATUREZA DA DESPESA | FONTE DE RECURSOS | VALOR (CR$) |
+| --- | --- | --- | --- | --- |
+| 12.60 | 16623473.182 | 3.4.90.30 | 62 | 13.571.000,00 |
 
 **Art. 3º** - Este Decreto entra em vigor na data da sua publicação.
 

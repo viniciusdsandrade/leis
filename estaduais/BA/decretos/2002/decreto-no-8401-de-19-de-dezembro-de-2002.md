@@ -28,7 +28,26 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de Situação de Emergência a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>América Dourada</p>   </td>   <td>   <p>078, de 06 de dezembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Cafarnaum</p>   </td>   <td>   <p>094, de 06 de dezembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Castro Alves</p>   </td>   <td>   <p>014, de 28 de novembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Ibititá</p>   </td>   <td>   <p>008, de 09 de dezembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Irará</p>   </td>   <td>   <p>1704, de 14 de novembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Irecê</p>   </td>   <td>   <p>084, de 09 de dezembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Itaguaçu da Bahia</p>   </td>   <td>   <p>4, de 06 de dezembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Itiruçu</p>   </td>   <td>   <p>22, de 08 de novembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>João Dourado</p>   </td>   <td>   <p>600, de 06 de dezembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Jussara</p>   </td>   <td>   <p>156, de 06 de dezembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Lafaiete Coutinho</p>   </td>   <td>   <p>167, de 22 de novembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Lajedo do Tabocal</p>   </td>   <td>   <p>017, de 22 de novembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Lapão</p>   </td>   <td>   <p>0018, de 06 de dezembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Mulungu do Morro</p>   </td>   <td>   <p>022, de 09 de dezembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Palmas de Monte Alto</p>   </td>   <td>   <p>32, de 29 de novembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Pindaí</p>   </td>   <td>   <p>015, de 04 de dezembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Santa Inês</p>   </td>   <td>   <p>042, de 25 de novembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>São Gabriel</p>   </td>   <td>   <p>573, de 06 de dezembro de 2002</p>   </td>  </tr> </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| América Dourada | 078, de 06 de dezembro de 2002 |
+| Cafarnaum | 094, de 06 de dezembro de 2002 |
+| Castro Alves | 014, de 28 de novembro de 2002 |
+| Ibititá | 008, de 09 de dezembro de 2002 |
+| Irará | 1704, de 14 de novembro de 2002 |
+| Irecê | 084, de 09 de dezembro de 2002 |
+| Itaguaçu da Bahia | 4, de 06 de dezembro de 2002 |
+| Itiruçu | 22, de 08 de novembro de 2002 |
+| João Dourado | 600, de 06 de dezembro de 2002 |
+| Jussara | 156, de 06 de dezembro de 2002 |
+| Lafaiete Coutinho | 167, de 22 de novembro de 2002 |
+| Lajedo do Tabocal | 017, de 22 de novembro de 2002 |
+| Lapão | 0018, de 06 de dezembro de 2002 |
+| Mulungu do Morro | 022, de 09 de dezembro de 2002 |
+| Palmas de Monte Alto | 32, de 29 de novembro de 2002 |
+| Pindaí | 015, de 04 de dezembro de 2002 |
+| Santa Inês | 042, de 25 de novembro de 2002 |
+| São Gabriel | 573, de 06 de dezembro de 2002 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

@@ -44,4 +44,11 @@ Cícero de Carvalho Monteiro
 
 Secretário de Desenvolvimento Urbano
 
-<table>  <tr>   <td colspan="3">   <p>Poligonal   Área de 391,158m²</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>Coordenada Norte (Y)</p>   </td>   <td>   <p>Coordenada Leste (X)</p>   </td>  </tr>  <tr>   <td>   <p>01</p>   </td>   <td>   <p>8575965,721</p>   </td>   <td>   <p>574482,198</p>   </td>  </tr>  <tr>   <td>   <p>02</p>   </td>   <td>   <p>8575958,818</p>   </td>   <td>   <p>574474,802</p>   </td>  </tr>  <tr>   <td>   <p>03</p>   </td>   <td>   <p>8575986,904</p>   </td>   <td>   <p>574447,270</p>   </td>  </tr>  <tr>   <td>   <p>04</p>   </td>   <td>   <p>8575993,435</p>   </td>   <td>   <p>574454,656</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="3">Poligonal Área de 391,158m²</td></tr>
+<tr><td>PONTOS</td><td>Coordenada Norte (Y)</td><td>Coordenada Leste (X)</td></tr>
+<tr><td>01</td><td>8575965,721</td><td>574482,198</td></tr>
+<tr><td>02</td><td>8575958,818</td><td>574474,802</td></tr>
+<tr><td>03</td><td>8575986,904</td><td>574447,270</td></tr>
+<tr><td>04</td><td>8575993,435</td><td>574454,656</td></tr>
+</table>

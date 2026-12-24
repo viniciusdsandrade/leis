@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Emissário Final<br> 			MUNICÍPIO: Irecê - Bahia<br> 			LOCALIDADE: Bairro São Francisco de Assis, Zona Rural.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V11</p> 			</td> 			<td> 			<p>V12</p> 			</td> 			<td> 			<p>185.328,740</p> 			</td> 			<td> 			<p>8.751.310,750</p> 			</td> 			<td> 			<p>32°41'37"</p> 			</td> 			<td> 			<p>288,37 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V12</p> 			</td> 			<td> 			<p>V13</p> 			</td> 			<td> 			<p>185.484,500</p> 			</td> 			<td> 			<p>8.751.553,430</p> 			</td> 			<td> 			<p>122°40'24"</p> 			</td> 			<td> 			<p>10,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V13</p> 			</td> 			<td> 			<p>V14</p> 			</td> 			<td> 			<p>185.492,920</p> 			</td> 			<td> 			<p>8.751.548,030</p> 			</td> 			<td> 			<p>212°41'42"</p> 			</td> 			<td> 			<p>289,23 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V14</p> 			</td> 			<td> 			<p>V11</p> 			</td> 			<td> 			<p>185.336,690</p> 			</td> 			<td> 			<p>8.751.304,630</p> 			</td> 			<td> 			<p>307°35'22"</p> 			</td> 			<td> 			<p>10,03 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 2.887,81m²<br> 			Perímetro: 597,63m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Emissário Final<br>MUNICÍPIO: Irecê - Bahia<br>LOCALIDADE: Bairro São Francisco de Assis, Zona Rural.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V11</td><td>V12</td><td>185.328,740</td><td>8.751.310,750</td><td>32°41'37"</td><td>288,37</td></tr>
+<tr><td>V12</td><td>V13</td><td>185.484,500</td><td>8.751.553,430</td><td>122°40'24"</td><td>10,00</td></tr>
+<tr><td>V13</td><td>V14</td><td>185.492,920</td><td>8.751.548,030</td><td>212°41'42"</td><td>289,23</td></tr>
+<tr><td>V14</td><td>V11</td><td>185.336,690</td><td>8.751.304,630</td><td>307°35'22"</td><td>10,03</td></tr>
+<tr><td colspan="6">Área: 2.887,81m²<br>Perímetro: 597,63m</td></tr>
+</table>

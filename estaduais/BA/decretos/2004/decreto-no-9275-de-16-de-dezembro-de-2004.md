@@ -104,4 +104,20 @@ Recursos Próprios do Tesouro Estadual
 
 Valor em R$ 1,00
 
-<table> <tbody> <tr> <td> <p>SECRETARIAS E ÓRGÃOS</p> </td> <td> <p>Limites da Despesa de Custeio Administrativo</p> </td> </tr> <tr> <td> <p>Secretaria da Administração</p> </td> <td> <p>25.953.600,00</p> </td> </tr> <tr> <td> <p>Secretaria da Agricultura, Irrigação e Reforma Agrária</p> </td> <td> <p>14.848.000,00</p> </td> </tr> <tr> <td> <p>Secretaria de Combate a Pobreza e às Desigualdades Sociais</p> </td> <td> <p>3.913.600,00</p> </td> </tr> <tr> <td> <p>Secretaria da Cultura e Turismo</p> </td> <td> <p>30.983.550,00</p> </td> </tr> <tr> <td> <p>Secretaria de Desenvolvimento Urbano</p> </td> <td> <p>20.535.500,00</p> </td> </tr> <tr> <td> <p>Secretaria da Fazenda</p> </td> <td> <p>54.912.000,00</p> </td> </tr> <tr> <td> <p>Secretaria de Governo</p> </td> <td> <p>10.050.000,00</p> </td> </tr> <tr> <td> <p>Secretaria da Indústria, Comércio e Mineração</p> </td> <td> <p>7.900.600,00</p> </td> </tr> <tr> <td> <p>Secretaria de Infra-Estrutura</p> </td> <td> <p>7.342.400,00</p> </td> </tr> <tr> <td> <p>Secretaria da Justiça e Direitos Humanos</p> </td> <td> <p>29.922.600,00</p> </td> </tr> <tr> <td> <p>Secretaria de Meio Ambiente e Recursos Hídricos</p> </td> <td> <p>13.135.400,00</p> </td> </tr> <tr> <td> <p>Secretaria do Planejamento</p> </td> <td> <p>6.701.950,00</p> </td> </tr> <tr> <td> <p>Secretaria da Segurança Pública</p> </td> <td> <p>95.029.900,00</p> </td> </tr> <tr> <td> <p>Secretaria do Trabalho e Ação Social</p> </td> <td> <p>28.432.243,00</p> </td> </tr> <tr> <td> <p>Casa Militar</p> </td> <td> <p>                             21.668.000,00</p> </td> </tr> </tbody> </table>
+| SECRETARIAS E ÓRGÃOS | Limites da Despesa de Custeio Administrativo |
+| --- | --- |
+| Secretaria da Administração | 25.953.600,00 |
+| Secretaria da Agricultura, Irrigação e Reforma Agrária | 14.848.000,00 |
+| Secretaria de Combate a Pobreza e às Desigualdades Sociais | 3.913.600,00 |
+| Secretaria da Cultura e Turismo | 30.983.550,00 |
+| Secretaria de Desenvolvimento Urbano | 20.535.500,00 |
+| Secretaria da Fazenda | 54.912.000,00 |
+| Secretaria de Governo | 10.050.000,00 |
+| Secretaria da Indústria, Comércio e Mineração | 7.900.600,00 |
+| Secretaria de Infra-Estrutura | 7.342.400,00 |
+| Secretaria da Justiça e Direitos Humanos | 29.922.600,00 |
+| Secretaria de Meio Ambiente e Recursos Hídricos | 13.135.400,00 |
+| Secretaria do Planejamento | 6.701.950,00 |
+| Secretaria da Segurança Pública | 95.029.900,00 |
+| Secretaria do Trabalho e Ação Social | 28.432.243,00 |
+| Casa Militar | 21.668.000,00 |

@@ -43,7 +43,18 @@ R E S O L V E
 
 SALA DAS SESSÕES, 09 de fevereiro de 1982.
 
-<table> <tbody> <tr> <td> <p>IAPSEB<br> ASPLAN</p> </td> <td colspan="3"> <p>QUADRO DE PESSOAL PROPOSTO</p> </td> <td> <p>ANEXO ÚNICO</p> </td> </tr> <tr> <td colspan="5">  </td> </tr> <tr> <td colspan="2"> <p>NOMENCLATURA</p> </td> <td> <p>REFERÊNCIA SÍMBOLO CLASSE</p> </td> <td> <p>QUANTIDADE</p> </td> <td> <p>VALOR MENSAL</p> </td> </tr> <tr> <td colspan="2"> <p>Chefe de Sub-Agência Regional</p> </td> <td> <p>IAP-F1</p> </td> <td> <p>01</p> </td> <td> <p>73.184</p> </td> </tr> <tr> <td colspan="2"> <p>Chefe de Setor-Medico-Hospitalar-Odontológico</p> </td> <td> <p>IAP-F1</p> </td> <td> <p>01</p> </td> <td> <p>73.184</p> </td> </tr> <tr> <td colspan="2"> <p>Chefe de Setor de Apoio Assistencial</p> </td> <td> <p>IAP-F2</p> </td> <td> <p>01</p> </td> <td> <p>57.086</p> </td> </tr> <tr> <td colspan="2"> <p>Agente Administrativo</p> </td> <td> <p>A-IV</p> </td> <td> <p>01</p> </td> <td> <p>19.800</p> </td> </tr> <tr> <td colspan="2"> <p>Agente de Portaria</p> </td> <td> <p>A-1</p> </td> <td> <p>01</p> </td> <td> <p>10.200</p> </td> </tr> <tr> <td colspan="2"> <p>T O T A L</p> </td> <td>  </td> <td>  </td> <td> <p>233.454</p> </td> </tr>  <tr>      </tr>  </tbody> </table>
+<table>
+<tr><td>IAPSEB<br>ASPLAN</td><td colspan="3">QUADRO DE PESSOAL PROPOSTO</td><td>ANEXO ÚNICO</td></tr>
+<tr><td colspan="5"></td></tr>
+<tr><td colspan="2">NOMENCLATURA</td><td>REFERÊNCIA SÍMBOLO CLASSE</td><td>QUANTIDADE</td><td>VALOR MENSAL</td></tr>
+<tr><td colspan="2">Chefe de Sub-Agência Regional</td><td>IAP-F1</td><td>01</td><td>73.184</td></tr>
+<tr><td colspan="2">Chefe de Setor-Medico-Hospitalar-Odontológico</td><td>IAP-F1</td><td>01</td><td>73.184</td></tr>
+<tr><td colspan="2">Chefe de Setor de Apoio Assistencial</td><td>IAP-F2</td><td>01</td><td>57.086</td></tr>
+<tr><td colspan="2">Agente Administrativo</td><td>A-IV</td><td>01</td><td>19.800</td></tr>
+<tr><td colspan="2">Agente de Portaria</td><td>A-1</td><td>01</td><td>10.200</td></tr>
+<tr><td colspan="2">T O T A L</td><td></td><td></td><td>233.454</td></tr>
+<tr></tr>
+</table>
 
 R E S O L U Ç Ã O nº 03/82
 

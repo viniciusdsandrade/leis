@@ -56,7 +56,30 @@ PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 03 de agosto de 1983.
 
 Relação das CIRETRAN'S e respectivas sedes
 
-<table> <tbody> <tr> <td> <p>1ª</p> </td> <td> <p>CIRETRAN</p> </td> <td> <p>-</p> </td> <td> <p>SANTO AMARO</p> </td> </tr> <tr> <td> <p>2ª</p> </td> <td> <p>CIRETRAN</p> </td> <td> <p>-</p> </td> <td> <p>ALAGOINHAS</p> </td> </tr> <tr> <td> <p>3ª</p> </td> <td> <p>CIRETRAN</p> </td> <td> <p>-</p> </td> <td> <p>FEIRA DE SANTANA</p> </td> </tr> <tr> <td> <p>4ª</p> </td> <td> <p>CIRETRAN</p> </td> <td> <p>-</p> </td> <td> <p>VITORIA DA CONQUISTA</p> </td> </tr> <tr> <td> <p>5ª</p> </td> <td> <p>CIRETRAN</p> </td> <td> <p>-</p> </td> <td> <p>ITABUNA</p> </td> </tr> <tr> <td> <p>6ª</p> </td> <td> <p>CIRETRAN</p> </td> <td> <p>-</p> </td> <td> <p>PAULO AFONSO</p> </td> </tr> <tr> <td> <p>7ª</p> </td> <td> <p>CIRETRAN</p> </td> <td> <p>-</p> </td> <td> <p>JEQUIÉ</p> </td> </tr> <tr> <td> <p>8ª</p> </td> <td> <p>CIRETRAN</p> </td> <td> <p>-</p> </td> <td> <p>JUAZEIRO</p> </td> </tr> <tr> <td> <p>9ª</p> </td> <td> <p>CIRETRAN</p> </td> <td> <p>-</p> </td> <td> <p>ITABERABA</p> </td> </tr> <tr> <td> <p>10ª</p> </td> <td> <p>CIRETRAN</p> </td> <td> <p>-</p> </td> <td> <p>BARREIRAS</p> </td> </tr> <tr> <td> <p>11ª</p> </td> <td> <p>CIRETRAN</p> </td> <td> <p>-</p> </td> <td> <p>SANTO ANTONIO DE JESUS</p> </td> </tr> <tr> <td> <p>12ª</p> </td> <td> <p>CIRETRAN</p> </td> <td> <p>-</p> </td> <td> <p>ITAMARAJO</p> </td> </tr> <tr> <td> <p>13ª</p> </td> <td> <p>CIRETRAN</p> </td> <td> <p>-</p> </td> <td> <p>ILHÉUS</p> </td> </tr> <tr> <td> <p>14ª</p> </td> <td> <p>CIRETRAN</p> </td> <td> <p>-</p> </td> <td> <p>EUCLIDES DA CUNHA</p> </td> </tr> <tr> <td> <p>15ª</p> </td> <td> <p>CIRETRAN</p> </td> <td> <p>-</p> </td> <td> <p>IRECÊ</p> </td> </tr> <tr> <td> <p>16ª</p> </td> <td> <p>CIRETRAN</p> </td> <td> <p>-</p> </td> <td> <p>GUANAMBÍ</p> </td> </tr> <tr> <td> <p>17ª</p> </td> <td> <p>CIRETRAN</p> </td> <td> <p>-</p> </td> <td> <p>SANTA MARIA DA VITORIA</p> </td> </tr> <tr> <td> <p>18ª</p> </td> <td> <p>CIRETRAN</p> </td> <td> <p>-</p> </td> <td> <p>BRUMADO</p> </td> </tr> <tr> <td> <p>19ª</p> </td> <td> <p>CIRETRAN</p> </td> <td> <p>-</p> </td> <td> <p>ITAPETINGA</p> </td> </tr> <tr> <td> <p>20ª</p> </td> <td> <p>CIRETRAN</p> </td> <td> <p>-</p> </td> <td> <p>JACOBINA</p> </td> </tr> <tr> <td> <p>21ª</p> </td> <td> <p>CIRETRAN</p> </td> <td> <p>-</p> </td> <td> <p>IPIRÁ</p> </td> </tr> <tr> <td> <p>22ª</p> </td> <td> <p>CIRETRAN</p> </td> <td> <p>-</p> </td> <td> <p>EUNÁPOLIS</p> </td> </tr> <tr> <td> <p>23ª</p> </td> <td> <p>CIRETRAN</p> </td> <td> <p>-</p> </td> <td> <p>VALENÇA</p> </td> </tr> </tbody> </table>
+| 1ª | CIRETRAN | - | SANTO AMARO |
+| --- | --- | --- | --- |
+| 2ª | CIRETRAN | - | ALAGOINHAS |
+| 3ª | CIRETRAN | - | FEIRA DE SANTANA |
+| 4ª | CIRETRAN | - | VITORIA DA CONQUISTA |
+| 5ª | CIRETRAN | - | ITABUNA |
+| 6ª | CIRETRAN | - | PAULO AFONSO |
+| 7ª | CIRETRAN | - | JEQUIÉ |
+| 8ª | CIRETRAN | - | JUAZEIRO |
+| 9ª | CIRETRAN | - | ITABERABA |
+| 10ª | CIRETRAN | - | BARREIRAS |
+| 11ª | CIRETRAN | - | SANTO ANTONIO DE JESUS |
+| 12ª | CIRETRAN | - | ITAMARAJO |
+| 13ª | CIRETRAN | - | ILHÉUS |
+| 14ª | CIRETRAN | - | EUCLIDES DA CUNHA |
+| 15ª | CIRETRAN | - | IRECÊ |
+| 16ª | CIRETRAN | - | GUANAMBÍ |
+| 17ª | CIRETRAN | - | SANTA MARIA DA VITORIA |
+| 18ª | CIRETRAN | - | BRUMADO |
+| 19ª | CIRETRAN | - | ITAPETINGA |
+| 20ª | CIRETRAN | - | JACOBINA |
+| 21ª | CIRETRAN | - | IPIRÁ |
+| 22ª | CIRETRAN | - | EUNÁPOLIS |
+| 23ª | CIRETRAN | - | VALENÇA |
 
 ## ANEXO II — Área de atuação das CIRETRAN's e território integrante das respectivas REGIÕES DE TRANSITO - RETRAN's
 

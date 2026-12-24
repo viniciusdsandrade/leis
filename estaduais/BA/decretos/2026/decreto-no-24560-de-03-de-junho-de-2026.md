@@ -47,4 +47,12 @@ Joaquim Belarmino Cardoso Neto
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 9.034,23m²<br> 			LOCALIDADE: Rodovia - BA 210, s/n, Distrito de Salitre<br> 			MUNICÍPIO: Juazeiro - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8942236,32</p> 			</td> 			<td> 			<p>319736,87</p> 			</td> 			<td> 			<p>108°51'50''</p> 			</td> 			<td> 			<p>88,27</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8942207,78</p> 			</td> 			<td> 			<p>319820,40</p> 			</td> 			<td> 			<p>198°36'14''</p> 			</td> 			<td> 			<p>100,74</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8942112,30</p> 			</td> 			<td> 			<p>319788,26</p> 			</td> 			<td> 			<p>286°56'26''</p> 			</td> 			<td> 			<p>88,51</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8942138,09</p> 			</td> 			<td> 			<p>319703,59</p> 			</td> 			<td> 			<p>18°42'58''</p> 			</td> 			<td> 			<p>103,71</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 9.034,23m²<br> 			Perímetro: 381,24m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 9.034,23m²<br>LOCALIDADE: Rodovia - BA 210, s/n, Distrito de Salitre<br>MUNICÍPIO: Juazeiro - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8942236,32</td><td>319736,87</td><td>108°51'50''</td><td>88,27</td></tr>
+<tr><td>P-02</td><td>8942207,78</td><td>319820,40</td><td>198°36'14''</td><td>100,74</td></tr>
+<tr><td>P-03</td><td>8942112,30</td><td>319788,26</td><td>286°56'26''</td><td>88,51</td></tr>
+<tr><td>P-04</td><td>8942138,09</td><td>319703,59</td><td>18°42'58''</td><td>103,71</td></tr>
+<tr><td colspan="5">Área Total: 9.034,23m²<br>Perímetro: 381,24m</td></tr>
+</table>

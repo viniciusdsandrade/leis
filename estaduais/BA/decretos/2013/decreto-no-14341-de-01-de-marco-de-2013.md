@@ -22,7 +22,18 @@ D E C R E T A
 
 **Art. 1º** - A coluna "MVA nas aquisições de UF não signatária de acordo interestadual (conforme a Alíq. interestadual aplicada no estado de origem)" dos itens 2.1 a 2.5, 3, 33.1 e 33.2, 34 e 35 do Anexo Único do Regulamento do ICMS, publicado pelo Decreto nº 13.780, de 16 de março de 2012, passa a vigorar com a seguinte redação:
 
-<table> <tbody> <tr> <th> "Item</th> <th> MVA nas aquisições de UF não signatária de acordo interestadual (conforme a Alíq. interestadual aplicada no estado de origem)"</th> </tr> <tr> <td> 2.1</td> <td> 147,52% (Aliq. 4%) 139,78% (Aliq. 7%) 126,89% (Alíq.12%)</td> </tr> <tr> <td> 2.2</td> <td> 131,33% (Aliq. 4%) 124,10% (Aliq. 7%) 112,05% (Aliq. 12%)</td> </tr> <tr> <td> 2.3</td> <td> 126,70% (Aliq. 4%) 119,61% (Aliq. 7%) 107,81% (Aliq. 12%)</td> </tr> <tr> <td> 2.4</td> <td> 260,87% (Aliq. 4%) 249,59% (Aliq. 7%) 230,80% (Aliq. 12%)</td> </tr> <tr> <td> 2.5</td> <td> 147,52% (Aliq. 4%) 139,78% (Aliq. 7%) 126,89% (Alíq.12%)"</td> </tr> <tr> <td> "3</td> <td> 52,32% (Aliq. 4%) 47,56% (Aliq. 7%) 39,62% (Alíq.12%)"</td> </tr> <tr> <td> "33.1</td> <td> Massas, macarrão instantâneo e pães: 38,80% (Aliq. 4%) 34,46% (Alíq. 7%) 27,23% (Alíq.12%) demais produtos: 50,36% (Aliq. 4%) 45,66% (Alíq. 7%) 37,83% (Alíq.12%)</td> </tr> <tr> <td> 33.2</td> <td> 50,36% (Aliq. 4%) 45,66% (Alíq. 7%) 37,83% (Alíq.12%)"</td> </tr> <tr> <td> "34</td> <td> 27,23% (Aliq. 4%) 23,25% (Alíq. 7%) 16,63% (Alíq.12%)</td> </tr> <tr> <td> 35</td> <td> 21,45% (Aliq. 4%) 17,65% (Alíq. 7%) 11,33% (Alíq. 12%)"</td> </tr> </tbody> </table>
+| "Item | MVA nas aquisições de UF não signatária de acordo interestadual (conforme a Alíq. interestadual aplicada no estado de origem)" |
+| --- | --- |
+| 2.1 | 147,52% (Aliq. 4%) 139,78% (Aliq. 7%) 126,89% (Alíq.12%) |
+| 2.2 | 131,33% (Aliq. 4%) 124,10% (Aliq. 7%) 112,05% (Aliq. 12%) |
+| 2.3 | 126,70% (Aliq. 4%) 119,61% (Aliq. 7%) 107,81% (Aliq. 12%) |
+| 2.4 | 260,87% (Aliq. 4%) 249,59% (Aliq. 7%) 230,80% (Aliq. 12%) |
+| 2.5 | 147,52% (Aliq. 4%) 139,78% (Aliq. 7%) 126,89% (Alíq.12%)" |
+| "3 | 52,32% (Aliq. 4%) 47,56% (Aliq. 7%) 39,62% (Alíq.12%)" |
+| "33.1 | Massas, macarrão instantâneo e pães: 38,80% (Aliq. 4%) 34,46% (Alíq. 7%) 27,23% (Alíq.12%) demais produtos: 50,36% (Aliq. 4%) 45,66% (Alíq. 7%) 37,83% (Alíq.12%) |
+| 33.2 | 50,36% (Aliq. 4%) 45,66% (Alíq. 7%) 37,83% (Alíq.12%)" |
+| "34 | 27,23% (Aliq. 4%) 23,25% (Alíq. 7%) 16,63% (Alíq.12%) |
+| 35 | 21,45% (Aliq. 4%) 17,65% (Alíq. 7%) 11,33% (Alíq. 12%)" |
 
 **Art. 2º** - Ficam acrescentados ao Regulamento do ICMS, publicado pelo Decreto nº 13.780, de 16 de março de 2012, os seguintes dispositivos:
 
@@ -104,11 +115,24 @@ b) remessa à representação da Procuradoria Geral do Estado para emissão de p
 
 **Art. 8º** - Os itens "2.2" e "2.6" da coluna "Mercadoria" do Anexo Único do Decreto nº 14.213, de 22 de novembro de 2012, passam a vigorar com as seguintes redações:
 
-<table> <tbody> <tr> <th> ITEM</th> <th> MERCADORIA</th> </tr> <tr> <td> 2.2</td> <td> Peixe, inclusive alevino, e de produtos comestíveis resultantes do seu processamento, em estado natural, ainda que resfriados ou congelados, bem como defumados ou temperados, destinados à alimentação humana.</td> </tr> <tr> <td> 2.6</td> <td> Açúcar e álcool.</td> </tr> </tbody> </table>
+| ITEM | MERCADORIA |
+| --- | --- |
+| 2.2 | Peixe, inclusive alevino, e de produtos comestíveis resultantes do seu processamento, em estado natural, ainda que resfriados ou congelados, bem como defumados ou temperados, destinados à alimentação humana. |
+| 2.6 | Açúcar e álcool. |
 
 **Art. 9º** - Ficam acrescentados os itens "2.7" a "2.14" e o item "4.5" ao Anexo Único do Decreto nº 14.213, de 22 de novembro de 2012, com as seguintes redações:
 
-<table> <tbody> <tr> <th> ITEM</th> <th> MERCADORIA</th> <th> BENEFÍCIO</th> <th> CRÉDITO ADMITIDO</th> </tr> <tr> <td> 2.7</td> <td> Fios, tecidos, vestuário ou outros artefatos têxteis de algodão</td> <td> Crédito presumido de 41,66% do imposto incidente - Art. 75, inciso VII, RICMS/MG</td> <td> 4,08% sobre a base de cálculo</td> </tr> <tr> <td> 2.8</td> <td> Produtos eletroeletrônicos</td> <td> Crédito presumido de 100% do imposto devido - Art. 75, inciso X, RICMS/MG</td> <td> 0% sobre a base de cálculo</td> </tr> <tr> <td> 2.9</td> <td> Polpas, concentrados, doces, conservas e geléias de frutas ou de polpa, e extrato de tomate; sucos, néctares e bebidas não gaseificadas preparadas a partir de concentrados de frutas; suco ou molho de tomate, inclusive ketchup</td> <td> Crédito presumido de 70% do imposto incidente - Art. 75, inciso XII, RICMS/MG</td> <td> 2,1% sobre a base de calculo</td> </tr> <tr> <td> 2.10</td> <td> Discos fonográficos, outros suportes com sons e/ou imagens gravados</td> <td> Crédito presumido de 50% do imposto incidente - Art. 75, inciso XIII, RICMS/MG</td> <td> 3,5% sobre a base de cálculo</td> </tr> <tr> <td> 2.11</td> <td> Leite pasteurizado tipo "A", "B" ou "C" ou leite UHT (UAT)</td> <td> Carga tributária de 1% - Art. 75, inciso XVI, RICMS/MG</td> <td> 1% sobre a base de cálculo</td> </tr> <tr> <td> 2.12</td> <td> Embalagem de papel e de papelão ondulado, papel destinado à fabricação de embalagem de papel e de papelão ondulado e papelão ondulado</td> <td> Carga tributária de 3,5% - Art. 75, inciso XIX, RICMS/MG</td> <td> 3,5% sobre a base de cálculo</td> </tr> <tr> <td> 2.13</td> <td> Farinha de trigo</td> <td> Crédito presumido de 100% do imposto incidente - Art. 75, inciso XXVI, RICMS/MG</td> <td> 0% sobre a base de cálculo</td> </tr> <tr> <td> 2.14</td> <td> Macarrão não cozido</td> <td> Crédito presumido de 100% do imposto incidente - Art. 75, inciso XXVII, RICMS/MG</td> <td> 0% sobre a base de cálculo</td> </tr> <tr> <td> 4.5</td> <td> Aves ou produtos resultantes do seu abate, e com suínos</td> <td> Crédito presumido de 12% sobre o valor da operação - Art. 107, XXXIV, RICMS/ES</td> <td> 0% sobre a base de cálculo"</td> </tr> </tbody> </table>
+| ITEM | MERCADORIA | BENEFÍCIO | CRÉDITO ADMITIDO |
+| --- | --- | --- | --- |
+| 2.7 | Fios, tecidos, vestuário ou outros artefatos têxteis de algodão | Crédito presumido de 41,66% do imposto incidente - Art. 75, inciso VII, RICMS/MG | 4,08% sobre a base de cálculo |
+| 2.8 | Produtos eletroeletrônicos | Crédito presumido de 100% do imposto devido - Art. 75, inciso X, RICMS/MG | 0% sobre a base de cálculo |
+| 2.9 | Polpas, concentrados, doces, conservas e geléias de frutas ou de polpa, e extrato de tomate; sucos, néctares e bebidas não gaseificadas preparadas a partir de concentrados de frutas; suco ou molho de tomate, inclusive ketchup | Crédito presumido de 70% do imposto incidente - Art. 75, inciso XII, RICMS/MG | 2,1% sobre a base de calculo |
+| 2.10 | Discos fonográficos, outros suportes com sons e/ou imagens gravados | Crédito presumido de 50% do imposto incidente - Art. 75, inciso XIII, RICMS/MG | 3,5% sobre a base de cálculo |
+| 2.11 | Leite pasteurizado tipo "A", "B" ou "C" ou leite UHT (UAT) | Carga tributária de 1% - Art. 75, inciso XVI, RICMS/MG | 1% sobre a base de cálculo |
+| 2.12 | Embalagem de papel e de papelão ondulado, papel destinado à fabricação de embalagem de papel e de papelão ondulado e papelão ondulado | Carga tributária de 3,5% - Art. 75, inciso XIX, RICMS/MG | 3,5% sobre a base de cálculo |
+| 2.13 | Farinha de trigo | Crédito presumido de 100% do imposto incidente - Art. 75, inciso XXVI, RICMS/MG | 0% sobre a base de cálculo |
+| 2.14 | Macarrão não cozido | Crédito presumido de 100% do imposto incidente - Art. 75, inciso XXVII, RICMS/MG | 0% sobre a base de cálculo |
+| 4.5 | Aves ou produtos resultantes do seu abate, e com suínos | Crédito presumido de 12% sobre o valor da operação - Art. 107, XXXIV, RICMS/ES | 0% sobre a base de cálculo" |
 
 **Art. 10** - O caput do art. 3º do Decreto nº 14.087, de 10 de agosto de 2012, passa a vigorar com a seguinte redação:
 

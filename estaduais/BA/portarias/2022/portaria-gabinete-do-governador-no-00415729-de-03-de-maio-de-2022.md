@@ -17,7 +17,9 @@ PORTARIA Nº 00415729 DE 03 DE MAIO DE 2022
 
 **O(A)Chefe de Gabinete do Governador do(a)GABINETE DO GOVERNADOR-GAB GOV**, no uso de suas atribuições e tendo em vista o disposto no(a) art. 116 da Lei nº 6.677, de 26 de setembro de 1994,resolveaverbar, nos registros funcionais do(s) servidor(es) do Quadro de Pessoal do(a) GAB GOV, o tempo de serviço prestado à Administração Pública:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Matrícula</p> 			</td> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>Cargo</p> 			</td> 			<td> 			<p>Órgão</p> 			</td> 			<td> 			<p>Poder/Esfera</p> 			</td> 			<td> 			<p>Data Início</p> 			</td> 			<td> 			<p>Data Fim</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>92065184</p> 			</td> 			<td> 			<p>MARIANA OLIVEIRA FARIAS</p> 			</td> 			<td> 			<p>Coordenador I</p> 			</td> 			<td> 			<p>EBAL</p> 			</td> 			<td> 			<p>Executivo/Estado</p> 			</td> 			<td> 			<p>01.06.2009</p> 			</td> 			<td> 			<p>29.02.2016</p> 			</td> 		</tr> 	</tbody> </table>
+| Matrícula | Nome | Cargo | Órgão | Poder/Esfera | Data Início | Data Fim |
+| --- | --- | --- | --- | --- | --- | --- |
+| 92065184 | MARIANA OLIVEIRA FARIAS | Coordenador I | EBAL | Executivo/Estado | 01.06.2009 | 29.02.2016 |
 
 Finalidade:
 

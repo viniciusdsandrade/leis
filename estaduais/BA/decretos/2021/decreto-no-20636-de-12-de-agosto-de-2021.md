@@ -43,4 +43,52 @@ Nelson Vicente Portela Pellegrino
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong><br> 			ENCOSTA TRAVESSA RODOVIA A - RUA ÁPIO PATROCÍNIO, BAIRRO BOA VISTA DE SÃO CAETANO</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Poligonal<strong> da Encosta Travessa Rodovia A - Rua Ápio Patrocínio - Área de 1.737,1m²</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E<strong> (m)</strong></p> 			</td> 			<td> 			<p>N<strong> (m)</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>556.891,7479</p> 			</td> 			<td> 			<p>8.570.773,5507</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>556.896,0643</p> 			</td> 			<td> 			<p>8.570.774,1250</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>556.897,6663</p> 			</td> 			<td> 			<p>8.570.763,7088</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>556.903,3653</p> 			</td> 			<td> 			<p>8.570.764,4783</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>556.904,4950</p> 			</td> 			<td> 			<p>8.570.757,0669</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>556.911,7112</p> 			</td> 			<td> 			<p>8.570.758,1661</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>556.910,3742</p> 			</td> 			<td> 			<p>8.570.765,7083</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>556.910,2787</p> 			</td> 			<td> 			<p>8.570.765,7005</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>556.910,2666</p> 			</td> 			<td> 			<p>8.570.765,7677</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>556.909,6009</p> 			</td> 			<td> 			<p>8.570.765,6450</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>556.909,3163</p> 			</td> 			<td> 			<p>8.570.767,6780</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>556.909,8766</p> 			</td> 			<td> 			<p>8.570.767,6818</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>556.909,0129</p> 			</td> 			<td> 			<p>8.570.777,3068</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>556.913,9932</p> 			</td> 			<td> 			<p>8.570.778,1896</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>556.918,6141</p> 			</td> 			<td> 			<p>8.570.779,0120</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>556.918,8583</p> 			</td> 			<td> 			<p>8.570.779,1517</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>556.918,8447</p> 			</td> 			<td> 			<p>8.570.779,2456</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18</p> 			</td> 			<td> 			<p>556.926,1860</p> 			</td> 			<td> 			<p>8.570.780,4381</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>19</p> 			</td> 			<td> 			<p>556.929,9508</p> 			</td> 			<td> 			<p>8.570.780,7365</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>20</p> 			</td> 			<td> 			<p>556.931,9721</p> 			</td> 			<td> 			<p>8.570.780,8774</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>21</p> 			</td> 			<td> 			<p>556.938,2706</p> 			</td> 			<td> 			<p>8.570.780,8190</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>22</p> 			</td> 			<td> 			<p>556.936,1721</p> 			</td> 			<td> 			<p>8.570.769,5420</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>23</p> 			</td> 			<td> 			<p>556.942,2594</p> 			</td> 			<td> 			<p>8.570.769,0159</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>24</p> 			</td> 			<td> 			<p>556.942,3348</p> 			</td> 			<td> 			<p>8.570.769,6510</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>25</p> 			</td> 			<td> 			<p>556.946,5490</p> 			</td> 			<td> 			<p>8.570.768,4347</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>26</p> 			</td> 			<td> 			<p>556.946,8727</p> 			</td> 			<td> 			<p>8.570.769,5906</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>27</p> 			</td> 			<td> 			<p>556.956,4602</p> 			</td> 			<td> 			<p>8.570.766,8572</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>28</p> 			</td> 			<td> 			<p>556.952,0447</p> 			</td> 			<td> 			<p>8.570.755,4515</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>29</p> 			</td> 			<td> 			<p>556.952,0630</p> 			</td> 			<td> 			<p>8.570.755,1189</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>30</p> 			</td> 			<td> 			<p>556.951,9911</p> 			</td> 			<td> 			<p>8.570.754,7946</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>31</p> 			</td> 			<td> 			<p>556.946,0826</p> 			</td> 			<td> 			<p>8.570.743,2882</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>32</p> 			</td> 			<td> 			<p>556.937,5773</p> 			</td> 			<td> 			<p>8.570.746,4110</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>33</p> 			</td> 			<td> 			<p>556.937,7971</p> 			</td> 			<td> 			<p>8.570.747,1028</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>34</p> 			</td> 			<td> 			<p>556.932,0410</p> 			</td> 			<td> 			<p>8.570.748,4194</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>35</p> 			</td> 			<td> 			<p>556.931,8300</p> 			</td> 			<td> 			<p>8.570.747,5324</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>36</p> 			</td> 			<td> 			<p>556.927,6950</p> 			</td> 			<td> 			<p>8.570.746,6792</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>37</p> 			</td> 			<td> 			<p>556.921,5306</p> 			</td> 			<td> 			<p>8.570.745,4072</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>38</p> 			</td> 			<td> 			<p>556.915,8822</p> 			</td> 			<td> 			<p>8.570.743,3596</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>39</p> 			</td> 			<td> 			<p>556.894,4457</p> 			</td> 			<td> 			<p>8.570.735,2618</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>40</p> 			</td> 			<td> 			<p>556.894,1748</p> 			</td> 			<td> 			<p>8.570.735,9791</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>41</p> 			</td> 			<td> 			<p>556.893,6933</p> 			</td> 			<td> 			<p>8.570.740,3861</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>42</p> 			</td> 			<td> 			<p>556.892,3019</p> 			</td> 			<td> 			<p>8.570.753,1191</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>43</p> 			</td> 			<td> 			<p>556.893,3261</p> 			</td> 			<td> 			<p>8.570.760,9826</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p><strong>Referenciado ao SIRGAS 2000, Fuso 24</strong></p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br>ENCOSTA TRAVESSA RODOVIA A - RUA ÁPIO PATROCÍNIO, BAIRRO BOA VISTA DE SÃO CAETANO</td></tr>
+<tr><td colspan="3">Poligonal <strong>da Encosta Travessa Rodovia A - Rua Ápio Patrocínio - Área de 1.737,1m²</strong></td></tr>
+<tr><td>Vértice</td><td>E <strong>(m)</strong></td><td>N <strong>(m)</strong></td></tr>
+<tr><td>1</td><td>556.891,7479</td><td>8.570.773,5507</td></tr>
+<tr><td>2</td><td>556.896,0643</td><td>8.570.774,1250</td></tr>
+<tr><td>3</td><td>556.897,6663</td><td>8.570.763,7088</td></tr>
+<tr><td>4</td><td>556.903,3653</td><td>8.570.764,4783</td></tr>
+<tr><td>5</td><td>556.904,4950</td><td>8.570.757,0669</td></tr>
+<tr><td>6</td><td>556.911,7112</td><td>8.570.758,1661</td></tr>
+<tr><td>7</td><td>556.910,3742</td><td>8.570.765,7083</td></tr>
+<tr><td>8</td><td>556.910,2787</td><td>8.570.765,7005</td></tr>
+<tr><td>9</td><td>556.910,2666</td><td>8.570.765,7677</td></tr>
+<tr><td>10</td><td>556.909,6009</td><td>8.570.765,6450</td></tr>
+<tr><td>11</td><td>556.909,3163</td><td>8.570.767,6780</td></tr>
+<tr><td>12</td><td>556.909,8766</td><td>8.570.767,6818</td></tr>
+<tr><td>13</td><td>556.909,0129</td><td>8.570.777,3068</td></tr>
+<tr><td>14</td><td>556.913,9932</td><td>8.570.778,1896</td></tr>
+<tr><td>15</td><td>556.918,6141</td><td>8.570.779,0120</td></tr>
+<tr><td>16</td><td>556.918,8583</td><td>8.570.779,1517</td></tr>
+<tr><td>17</td><td>556.918,8447</td><td>8.570.779,2456</td></tr>
+<tr><td>18</td><td>556.926,1860</td><td>8.570.780,4381</td></tr>
+<tr><td>19</td><td>556.929,9508</td><td>8.570.780,7365</td></tr>
+<tr><td>20</td><td>556.931,9721</td><td>8.570.780,8774</td></tr>
+<tr><td>21</td><td>556.938,2706</td><td>8.570.780,8190</td></tr>
+<tr><td>22</td><td>556.936,1721</td><td>8.570.769,5420</td></tr>
+<tr><td>23</td><td>556.942,2594</td><td>8.570.769,0159</td></tr>
+<tr><td>24</td><td>556.942,3348</td><td>8.570.769,6510</td></tr>
+<tr><td>25</td><td>556.946,5490</td><td>8.570.768,4347</td></tr>
+<tr><td>26</td><td>556.946,8727</td><td>8.570.769,5906</td></tr>
+<tr><td>27</td><td>556.956,4602</td><td>8.570.766,8572</td></tr>
+<tr><td>28</td><td>556.952,0447</td><td>8.570.755,4515</td></tr>
+<tr><td>29</td><td>556.952,0630</td><td>8.570.755,1189</td></tr>
+<tr><td>30</td><td>556.951,9911</td><td>8.570.754,7946</td></tr>
+<tr><td>31</td><td>556.946,0826</td><td>8.570.743,2882</td></tr>
+<tr><td>32</td><td>556.937,5773</td><td>8.570.746,4110</td></tr>
+<tr><td>33</td><td>556.937,7971</td><td>8.570.747,1028</td></tr>
+<tr><td>34</td><td>556.932,0410</td><td>8.570.748,4194</td></tr>
+<tr><td>35</td><td>556.931,8300</td><td>8.570.747,5324</td></tr>
+<tr><td>36</td><td>556.927,6950</td><td>8.570.746,6792</td></tr>
+<tr><td>37</td><td>556.921,5306</td><td>8.570.745,4072</td></tr>
+<tr><td>38</td><td>556.915,8822</td><td>8.570.743,3596</td></tr>
+<tr><td>39</td><td>556.894,4457</td><td>8.570.735,2618</td></tr>
+<tr><td>40</td><td>556.894,1748</td><td>8.570.735,9791</td></tr>
+<tr><td>41</td><td>556.893,6933</td><td>8.570.740,3861</td></tr>
+<tr><td>42</td><td>556.892,3019</td><td>8.570.753,1191</td></tr>
+<tr><td>43</td><td>556.893,3261</td><td>8.570.760,9826</td></tr>
+<tr><td colspan="3"><strong>Referenciado ao SIRGAS 2000, Fuso 24</strong></td></tr>
+</table>

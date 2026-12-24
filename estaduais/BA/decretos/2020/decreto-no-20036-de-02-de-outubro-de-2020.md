@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas SIRGAS<br> 			IMÓVEL: Adutora de Água Tratada - AAT-45<br> 			MUNICÍPIO: Vitória da Conquista - Bahia<br> 			LOCALIDADE: Área desmembrada do Sítio Vista Alegre, Localidade de Choça</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>      307.946,1911 </p> 			</td> 			<td> 			<p>  8.358.331,0937</p> 			</td> 			<td> 			<p>62°55'41"</p> 			</td> 			<td> 			<p>      3,01 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>      307.948,8692 </p> 			</td> 			<td> 			<p>  8.358.332,4625 </p> 			</td> 			<td> 			<p>328°50'20"</p> 			</td> 			<td> 			<p>    93,59 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>      307.900,4436 </p> 			</td> 			<td> 			<p>  8.358.412,5451 </p> 			</td> 			<td> 			<p>241°26'41"</p> 			</td> 			<td> 			<p>      3,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>      307.897,8058 </p> 			</td> 			<td> 			<p>  8.358.411,1096 </p> 			</td> 			<td> 			<p>148°50'20"</p> 			</td> 			<td> 			<p>    93,51 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 280,64m²<br> 			Perímetro: 193,10m </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas SIRGAS<br>IMÓVEL: Adutora de Água Tratada - AAT-45<br>MUNICÍPIO: Vitória da Conquista - Bahia<br>LOCALIDADE: Área desmembrada do Sítio Vista Alegre, Localidade de Choça</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>307.946,1911</td><td>8.358.331,0937</td><td>62°55'41"</td><td>3,01</td></tr>
+<tr><td>V2</td><td>V3</td><td>307.948,8692</td><td>8.358.332,4625</td><td>328°50'20"</td><td>93,59</td></tr>
+<tr><td>V3</td><td>V4</td><td>307.900,4436</td><td>8.358.412,5451</td><td>241°26'41"</td><td>3,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>307.897,8058</td><td>8.358.411,1096</td><td>148°50'20"</td><td>93,51</td></tr>
+<tr><td colspan="6">Área: 280,64m²<br>Perímetro: 193,10m</td></tr>
+</table>

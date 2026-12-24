@@ -48,7 +48,12 @@ Secretário do Meio Ambiente
 
 POÇO
 
-<table> <tbody> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>712377,5</p> </td> <td> <p>8648527,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>712370,5</p> </td> <td> <p>8648527,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>712370,5</p> </td> <td> <p>8648520,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>712377,5</p> </td> <td> <p>8648520,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 712377,5 | 8648527,5 | 7,00m | 90º |
+| M 02 | 712370,5 | 8648527,5 | 7,00m | 180º |
+| M 03 | 712370,5 | 8648520,5 | 7,00m | 270º |
+| M 04 | 712377,5 | 8648520,5 | 7,00m | 360º |
 
 ## ANEXO II — IBOTIRAMA - MOURÃO
 
@@ -56,7 +61,12 @@ POÇO
 
 POÇO
 
-<table> <tbody> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>695777,5</p> </td> <td> <p>8643442,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>695770,5</p> </td> <td> <p>8643442,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>695770,5</p> </td> <td> <p>8643435,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>695777,5</p> </td> <td> <p>8643435,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 695777,5 | 8643442,5 | 7,00m | 90º |
+| M 02 | 695770,5 | 8643442,5 | 7,00m | 180º |
+| M 03 | 695770,5 | 8643435,5 | 7,00m | 270º |
+| M 04 | 695777,5 | 8643435,5 | 7,00m | 360º |
 
 ## ANEXO III — IBOTIRAMA - SALITRE
 
@@ -64,7 +74,12 @@ POÇO
 
 POÇO
 
-<table> <tbody> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>701353,5</p> </td> <td> <p>8650927,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>701346,5</p> </td> <td> <p>8650927,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>701346,5</p> </td> <td> <p>8650920,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>701353,5</p> </td> <td> <p>8650920,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 701353,5 | 8650927,5 | 7,00m | 90º |
+| M 02 | 701346,5 | 8650927,5 | 7,00m | 180º |
+| M 03 | 701346,5 | 8650920,5 | 7,00m | 270º |
+| M 04 | 701353,5 | 8650920,5 | 7,00m | 360º |
 
 ## ANEXO IV — IBOTIRAMA - TIXINHA
 
@@ -72,4 +87,9 @@ POÇO
 
 POÇO
 
-<table> <tbody> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>689348,5</p> </td> <td> <p>8662721,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>689341,5</p> </td> <td> <p>8662721,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>689341,5</p> </td> <td> <p>8662714,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>689348,5</p> </td> <td> <p>8662714,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 689348,5 | 8662721,5 | 7,00m | 90º |
+| M 02 | 689341,5 | 8662721,5 | 7,00m | 180º |
+| M 03 | 689341,5 | 8662714,5 | 7,00m | 270º |
+| M 04 | 689348,5 | 8662714,5 | 7,00m | 360º |

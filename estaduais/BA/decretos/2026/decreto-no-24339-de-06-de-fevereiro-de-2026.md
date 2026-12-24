@@ -159,4 +159,13 @@ Secretário da Administração
 
 **ANEXO ÚNICO QUADRO DE CARGOS EM COMISSÃO DA UCS - SEGURANÇA PÚBLICA**
 
-<table> 	<tbody> 		<tr> 			<td> 			<p><strong>SUBUNIDADE</strong></p> 			</td> 			<td> 			<p><strong>CARGO</strong></p> 			</td> 			<td> 			<p><strong>SÍMBOLO</strong></p> 			</td> 			<td> 			<p><strong>QUANTIDADE</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Diretor</p> 			</td> 			<td> 			<p>DAS-2B</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Coordenação-Geral</p> 			</td> 			<td> 			<p>Coordenador I</p> 			</td> 			<td> 			<p>DAS-2C</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Coordenação de Educação Corporativa e Ensino a Distância</p> 			</td> 			<td> 			<p>Coordenador I</p> 			</td> 			<td> 			<p>DAS-2C</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Coordenação de Desenvolvimento Tecnológico Educacional e Plataforma EaD</p> 			</td> 			<td> 			<p>Coordenador II</p> 			</td> 			<td> 			<p>DAS-3</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Coordenação de Suporte Técnico-Pedagógico e Gestão Acadêmica</p> 			</td> 			<td> 			<p>Coordenador III</p> 			</td> 			<td> 			<p>DAI-4</p> 			</td> 			<td> 			<p>02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Coordenação de Desenvolvimento Institucional</p> 			</td> 			<td> 			<p>Coordenador II</p> 			</td> 			<td> 			<p>DAS-3</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Coordenação de Apoio Administrativo</p> 			</td> 			<td> 			<p>Coordenador III</p> 			</td> 			<td> 			<p>DAI-4</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Coordenação de Comunicação e Relacionamento</p> 			</td> 			<td> 			<p>Coordenador III</p> 			</td> 			<td> 			<p>DAI-4</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 	</tbody> </table>
+| **SUBUNIDADE** | **CARGO** | **SÍMBOLO** | **QUANTIDADE** |
+| --- | --- | --- | --- |
+|  | Diretor | DAS-2B | 01 |
+| Coordenação-Geral | Coordenador I | DAS-2C | 01 |
+| Coordenação de Educação Corporativa e Ensino a Distância | Coordenador I | DAS-2C | 01 |
+| Coordenação de Desenvolvimento Tecnológico Educacional e Plataforma EaD | Coordenador II | DAS-3 | 01 |
+| Coordenação de Suporte Técnico-Pedagógico e Gestão Acadêmica | Coordenador III | DAI-4 | 02 |
+| Coordenação de Desenvolvimento Institucional | Coordenador II | DAS-3 | 01 |
+| Coordenação de Apoio Administrativo | Coordenador III | DAI-4 | 01 |
+| Coordenação de Comunicação e Relacionamento | Coordenador III | DAI-4 | 01 |

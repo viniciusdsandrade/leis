@@ -44,4 +44,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br><strong> 			ANEXO II</strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			Imóvel: RESERVATÓRIO APOIADO DE DISTRIBUIÇÃO - RAD-600m³<br> 			Município: IBICOARA     <br> 			Localidade: CASCAVEL                                         UF: Bahia<br> 			Datum: Sirgas 2000<br> 			Meridiano Central: 39ºWGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação (1)</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute (m)</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8530568,58</p> 			</td> 			<td> 			<p>242447,96</p> 			</td> 			<td> 			<p>107°14'39"</p> 			</td> 			<td> 			<p>28,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8530560,28</p> 			</td> 			<td> 			<p>242474,70</p> 			</td> 			<td> 			<p>197°25'35"</p> 			</td> 			<td> 			<p>19,40</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8530541,77</p> 			</td> 			<td> 			<p>242468,89</p> 			</td> 			<td> 			<p>287°14'17"</p> 			</td> 			<td> 			<p>28,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8530550,07</p> 			</td> 			<td> 			<p>242442,14</p> 			</td> 			<td> 			<p>17°27'16"</p> 			</td> 			<td> 			<p>19,40</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 94,80m<br> 			Área Total: 543,20m2 - 0,0543ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br><strong>ANEXO II</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>Imóvel: RESERVATÓRIO APOIADO DE DISTRIBUIÇÃO - RAD-600m³<br>Município: IBICOARA<br>Localidade: CASCAVEL UF: Bahia<br>Datum: Sirgas 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação (1)</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute (m)</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8530568,58</td><td>242447,96</td><td>107°14'39"</td><td>28,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8530560,28</td><td>242474,70</td><td>197°25'35"</td><td>19,40</td></tr>
+<tr><td>V3</td><td>V4</td><td>8530541,77</td><td>242468,89</td><td>287°14'17"</td><td>28,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8530550,07</td><td>242442,14</td><td>17°27'16"</td><td>19,40</td></tr>
+<tr><td colspan="6">Perímetro: 94,80m<br>Área Total: 543,20m2 - 0,0543ha</td></tr>
+</table>

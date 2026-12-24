@@ -44,16 +44,44 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="6">   <p>Morro do Chapéu - Barrocão </p>   <p>Área 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>223528,5</p>   </td>   <td>   <p>8747744,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>223521,5</p>   </td>   <td>   <p>8747744,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>223521,5</p>   </td>   <td>   <p>8747737,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>223528,5</p>   </td>   <td>   <p>8747737,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Morro do Chapéu - Barrocão<br>Área 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>223528,5</td><td>8747744,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>223521,5</td><td>8747744,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>223521,5</td><td>8747737,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>223528,5</td><td>8747737,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="6">   <p>Morro do Chapéu - Barrocão </p>   <p>Área 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>255926,5</p>   </td>   <td>   <p>8748285,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>255919,5</p>   </td>   <td>   <p>8748285,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>255919,5</p>   </td>   <td>   <p>8748278,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>255926,5</p>   </td>   <td>   <p>8748278,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Morro do Chapéu - Barrocão<br>Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>255926,5</td><td>8748285,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>255919,5</td><td>8748285,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>255919,5</td><td>8748278,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>255926,5</td><td>8748278,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="6">   <p>Morro do Chapéu - Meios</p>   <p>Área 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>372920,5</p>   </td>   <td>   <p>8727154,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>379213,5</p>   </td>   <td>   <p>8727154,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>379213,5</p>   </td>   <td>   <p>8727147,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>372920,5</p>   </td>   <td>   <p>8727147,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Morro do Chapéu - Meios<br>Área 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>372920,5</td><td>8727154,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>379213,5</td><td>8727154,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>379213,5</td><td>8727147,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>372920,5</td><td>8727147,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>  <tr>   <td colspan="6">   <p>Morro do Chapéu - Meios</p>   <p>Área 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>263824,5</p>   </td>   <td>   <p>8726552,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>263817,5</p>   </td>   <td>   <p>8726552,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>263817,5</p>   </td>   <td>   <p>8726545,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>263824,5</p>   </td>   <td>   <p>8726545,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Morro do Chapéu - Meios<br>Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>263824,5</td><td>8726552,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>263817,5</td><td>8726552,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>263817,5</td><td>8726545,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>263824,5</td><td>8726545,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

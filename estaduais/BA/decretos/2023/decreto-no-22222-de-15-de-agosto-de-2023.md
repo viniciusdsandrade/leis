@@ -41,4 +41,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br><strong> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM </strong><br> 			ANEXO I - POÇO (CAPTAÇÃO)<br> 			Projeto: SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Município: ARACATU<br> 			Localidade: LERO                                                        UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39ºWGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação (1)</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8401442.05</p> 			</td> 			<td> 			<p>259220.39</p> 			</td> 			<td> 			<p>90°00'00"</p> 			</td> 			<td> 			<p>8.05</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8401442.05</p> 			</td> 			<td> 			<p>259228.44</p> 			</td> 			<td> 			<p>180°00'00"</p> 			</td> 			<td> 			<p>8.05</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8401434.00</p> 			</td> 			<td> 			<p>259228.44</p> 			</td> 			<td> 			<p>270°00'00"</p> 			</td> 			<td> 			<p>8.05</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8401434.00</p> 			</td> 			<td> 			<p>259220.39</p> 			</td> 			<td> 			<p>360°00'00"</p> 			</td> 			<td> 			<p>8.05</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 32,20m<br> 			Área Total: 65,00m² - 0,0065ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br><strong>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM</strong><br>ANEXO I - POÇO (CAPTAÇÃO)<br>Projeto: SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Município: ARACATU<br>Localidade: LERO UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação (1)</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8401442.05</td><td>259220.39</td><td>90°00'00"</td><td>8.05</td></tr>
+<tr><td>V2</td><td>V3</td><td>8401442.05</td><td>259228.44</td><td>180°00'00"</td><td>8.05</td></tr>
+<tr><td>V3</td><td>V4</td><td>8401434.00</td><td>259228.44</td><td>270°00'00"</td><td>8.05</td></tr>
+<tr><td>V4</td><td>V1</td><td>8401434.00</td><td>259220.39</td><td>360°00'00"</td><td>8.05</td></tr>
+<tr><td colspan="6">Perímetro: 32,20m<br>Área Total: 65,00m² - 0,0065ha</td></tr>
+</table>

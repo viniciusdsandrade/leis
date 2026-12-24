@@ -42,10 +42,46 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="7"> <p><strong>ANEXO I</strong></p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="7"> <p>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA</p> <p>MUNICÍPIO: TANQUE NOVO</p> <p>LOCALIDADE: QUINCAS/BOIADA</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 45º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8507534,69</p> </td> <td> <p>770679,76</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7.00 m</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8507534,69</p> </td> <td> <p>770686,76</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7.00 m</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8507527,69</p> </td> <td> <p>770686,76</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7.00 m</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8507527,69</p> </td> <td> <p>770679,76</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7.00 m</p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="7"> <p>Perímetro = 28.00m</p> <p>Área total = 49.00m²    - 0.00490 ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7"><strong>ANEXO I</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="7">IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA<br>MUNICÍPIO: TANQUE NOVO<br>LOCALIDADE: QUINCAS/BOIADA<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 45º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td><td></td></tr>
+<tr><td>M01</td><td>M02</td><td>8507534,69</td><td>770679,76</td><td>90º00'00"</td><td>7.00 m</td><td></td></tr>
+<tr><td>M02</td><td>M03</td><td>8507534,69</td><td>770686,76</td><td>180º00'00"</td><td>7.00 m</td><td></td></tr>
+<tr><td>M03</td><td>M04</td><td>8507527,69</td><td>770686,76</td><td>270º00'00"</td><td>7.00 m</td><td></td></tr>
+<tr><td>M04</td><td>M01</td><td>8507527,69</td><td>770679,76</td><td>360º00'00"</td><td>7.00 m</td><td></td></tr>
+<tr><td colspan="7">Perímetro = 28.00m<br>Área total = 49.00m² - 0.00490 ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="7"> <p><strong>ANEXO II</strong></p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="7"> <p>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO</p> <p>MUNICÍPIO: TANQUE NOVO</p> <p>LOCALIDADE: QUINCAS/BOIADA</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 45º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8507805,79</p> </td> <td> <p>770637,48</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7.00 m</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8507805,79</p> </td> <td> <p>770644,48</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7.00 m</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8507798,79</p> </td> <td> <p>770644,48</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7.00 m</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8507798,79</p> </td> <td> <p>770637,48</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7.00 m</p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="7"> <p>Perímetro = 28.00m</p> <p>Área total = 49.00m²    - 0.00490 ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7"><strong>ANEXO II</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="7">IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO<br>MUNICÍPIO: TANQUE NOVO<br>LOCALIDADE: QUINCAS/BOIADA<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 45º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td><td></td></tr>
+<tr><td>M01</td><td>M02</td><td>8507805,79</td><td>770637,48</td><td>90º00'00"</td><td>7.00 m</td><td></td></tr>
+<tr><td>M02</td><td>M03</td><td>8507805,79</td><td>770644,48</td><td>180º00'00"</td><td>7.00 m</td><td></td></tr>
+<tr><td>M03</td><td>M04</td><td>8507798,79</td><td>770644,48</td><td>270º00'00"</td><td>7.00 m</td><td></td></tr>
+<tr><td>M04</td><td>M01</td><td>8507798,79</td><td>770637,48</td><td>360º00'00"</td><td>7.00 m</td><td></td></tr>
+<tr><td colspan="7">Perímetro = 28.00m<br>Área total = 49.00m² - 0.00490 ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="7"> <p><strong>ANEXO III</strong></p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="7"> <p>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA</p> <p>MUNICÍPIO: TANQUE NOVO</p> <p>LOCALIDADE: BARAUNAS</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 45º00"</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p>M02</p> </td> <td> <p>8505870,84</p> </td> <td> <p>764001,07</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7.00 m</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8505870,84</p> </td> <td> <p>764008,07</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7.00 m</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8505863,84</p> </td> <td> <p>764008,07</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7.00 m</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8505863,84</p> </td> <td> <p>764001,07</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7.00 m</p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="7"> <p>Perímetro = 28.00m</p> <p>Área total = 49.00m²    - 0.00490 ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7"><strong>ANEXO III</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="7">IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA<br>MUNICÍPIO: TANQUE NOVO<br>LOCALIDADE: BARAUNAS<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 45º00"</td></tr>
+<tr><td></td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td><td></td></tr>
+<tr><td></td><td>M02</td><td>8505870,84</td><td>764001,07</td><td>90º00'00"</td><td>7.00 m</td><td></td></tr>
+<tr><td>M02</td><td>M03</td><td>8505870,84</td><td>764008,07</td><td>180º00'00"</td><td>7.00 m</td><td></td></tr>
+<tr><td>M03</td><td>M04</td><td>8505863,84</td><td>764008,07</td><td>270º00'00"</td><td>7.00 m</td><td></td></tr>
+<tr><td>M04</td><td>M01</td><td>8505863,84</td><td>764001,07</td><td>360º00'00"</td><td>7.00 m</td><td></td></tr>
+<tr><td colspan="7">Perímetro = 28.00m<br>Área total = 49.00m² - 0.00490 ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="7"> <p><strong>ANEXO IV</strong></p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="7"> <p>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO</p> <p>MUNICÍPIO: TANQUE NOVO</p> <p>LOCALIDADE: BARAUNAS</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 45º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8498442,57</p> </td> <td> <p>765491,36</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7.00 m</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8498442,57</p> </td> <td> <p>765498,36</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7.00 m</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8498435,57</p> </td> <td> <p>765498,36</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7.00 m</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8498435,57</p> </td> <td> <p>765491,36</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7.00 m</p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="7"> <p>Perímetro = 28.00m </p> <p>Área total = 49.00m²    - 0.00490 ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7"><strong>ANEXO IV</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="7">IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO<br>MUNICÍPIO: TANQUE NOVO<br>LOCALIDADE: BARAUNAS<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 45º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td><td></td></tr>
+<tr><td>M01</td><td>M02</td><td>8498442,57</td><td>765491,36</td><td>90º00'00"</td><td>7.00 m</td><td></td></tr>
+<tr><td>M02</td><td>M03</td><td>8498442,57</td><td>765498,36</td><td>180º00'00"</td><td>7.00 m</td><td></td></tr>
+<tr><td>M03</td><td>M04</td><td>8498435,57</td><td>765498,36</td><td>270º00'00"</td><td>7.00 m</td><td></td></tr>
+<tr><td>M04</td><td>M01</td><td>8498435,57</td><td>765491,36</td><td>360º00'00"</td><td>7.00 m</td><td></td></tr>
+<tr><td colspan="7">Perímetro = 28.00m<br>Área total = 49.00m² - 0.00490 ha</td></tr>
+</table>

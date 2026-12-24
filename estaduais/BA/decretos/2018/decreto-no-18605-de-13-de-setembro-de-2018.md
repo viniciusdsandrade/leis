@@ -42,4 +42,12 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Rede de esgoto<br> MUNICÍPIO: Mata de São João - Bahia<br> LOCALIDADE: Açu da Torre</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1 </p> </td> <td> <p>V2 </p> </td> <td> <p>8.611.896,947</p> </td> <td> <p>606.890,918</p> </td> <td> <p>98°4'35,84"</p> </td> <td> <p>1,00</p> </td> </tr> <tr> <td> <p>V2 </p> </td> <td> <p>V3 </p> </td> <td> <p>8.611.896,807</p> </td> <td> <p>606.891,908</p> </td> <td> <p>188°4'30,53"</p> </td> <td> <p>50,00</p> </td> </tr> <tr> <td> <p>V3 </p> </td> <td> <p>V4 </p> </td> <td> <p>8.611.847,302</p> </td> <td> <p>606.884,884</p> </td> <td> <p>278°4'38,74"</p> </td> <td> <p>1,00</p> </td> </tr> <tr> <td> <p>V4 </p> </td> <td> <p>V1 </p> </td> <td> <p>8.611.847,443</p> </td> <td> <p>606.883,894</p> </td> <td> <p>8°4'30,12"</p> </td> <td> <p>50,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 50,00m²<br> Perímetro: 102,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Rede de esgoto<br>MUNICÍPIO: Mata de São João - Bahia<br>LOCALIDADE: Açu da Torre</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.611.896,947</td><td>606.890,918</td><td>98°4'35,84"</td><td>1,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.611.896,807</td><td>606.891,908</td><td>188°4'30,53"</td><td>50,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.611.847,302</td><td>606.884,884</td><td>278°4'38,74"</td><td>1,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.611.847,443</td><td>606.883,894</td><td>8°4'30,12"</td><td>50,00</td></tr>
+<tr><td colspan="6">Área Total: 50,00m²<br>Perímetro: 102,00m</td></tr>
+</table>

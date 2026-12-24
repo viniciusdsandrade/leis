@@ -43,6 +43,22 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO I</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Poço 08<br> 			MUNICÍPIO: Dias D’Ávila - Bahia<br> 			LOCALIDADE: Sítio Santo Antônio, São Bento de Monte Gordo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>588.865,012</p> 			</td> 			<td> 			<p>8.605.577,200</p> 			</td> 			<td> 			<p>261°10'07</p> 			</td> 			<td> 			<p>16,13</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>588.849,076</p> 			</td> 			<td> 			<p>8.605.574,724</p> 			</td> 			<td> 			<p>353°38'25"</p> 			</td> 			<td> 			<p>23,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>588.846,462</p> 			</td> 			<td> 			<p>8.605.598,177</p> 			</td> 			<td> 			<p>90°26'11"</p> 			</td> 			<td> 			<p>21,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>588.867,473</p> 			</td> 			<td> 			<p>8.605.598,017</p> 			</td> 			<td> 			<p>186°44'32"</p> 			</td> 			<td> 			<p>20,96</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 409,00m²<br> 			Perímetro: 81,70m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO I</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Poço 08<br>MUNICÍPIO: Dias D’Ávila - Bahia<br>LOCALIDADE: Sítio Santo Antônio, São Bento de Monte Gordo</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>588.865,012</td><td>8.605.577,200</td><td>261°10'07</td><td>16,13</td></tr>
+<tr><td>V2</td><td>V3</td><td>588.849,076</td><td>8.605.574,724</td><td>353°38'25"</td><td>23,60</td></tr>
+<tr><td>V3</td><td>V4</td><td>588.846,462</td><td>8.605.598,177</td><td>90°26'11"</td><td>21,01</td></tr>
+<tr><td>V4</td><td>V1</td><td>588.867,473</td><td>8.605.598,017</td><td>186°44'32"</td><td>20,96</td></tr>
+<tr><td colspan="6">Área: 409,00m²<br>Perímetro: 81,70m</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO II</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Poço 09<br> 			MUNICÍPIO: Dias D’Ávila - Bahia<br> 			LOCALIDADE: Sítio Santo Antônio, São Bento de Monte Gordo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>       589.045,541 </p> 			</td> 			<td> 			<p>     8.606.725,093 </p> 			</td> 			<td> 			<p>256°54'39"</p> 			</td> 			<td> 			<p>23,02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>       589.023,116 </p> 			</td> 			<td> 			<p>     8.606.719,879 </p> 			</td> 			<td> 			<p>347°14'43"</p> 			</td> 			<td> 			<p>23,73</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>       589.017,877 </p> 			</td> 			<td> 			<p>     8.606.743,023 </p> 			</td> 			<td> 			<p>109°14'18"</p> 			</td> 			<td> 			<p>23,03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>       589.039,617 </p> 			</td> 			<td> 			<p>     8.606.735,436 </p> 			</td> 			<td> 			<p>150°11'52"</p> 			</td> 			<td> 			<p>11,92</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 363,12m²<br> 			Perímetro: 81,70m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO II</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Poço 09<br>MUNICÍPIO: Dias D’Ávila - Bahia<br>LOCALIDADE: Sítio Santo Antônio, São Bento de Monte Gordo</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>589.045,541</td><td>8.606.725,093</td><td>256°54'39"</td><td>23,02</td></tr>
+<tr><td>V2</td><td>V3</td><td>589.023,116</td><td>8.606.719,879</td><td>347°14'43"</td><td>23,73</td></tr>
+<tr><td>V3</td><td>V4</td><td>589.017,877</td><td>8.606.743,023</td><td>109°14'18"</td><td>23,03</td></tr>
+<tr><td>V4</td><td>V1</td><td>589.039,617</td><td>8.606.735,436</td><td>150°11'52"</td><td>11,92</td></tr>
+<tr><td colspan="6">Área: 363,12m²<br>Perímetro: 81,70m</td></tr>
+</table>

@@ -28,7 +28,12 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos que prorrogaram os prazos de "Situação de Emergência" nos municípios a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Araci</p>   </td>   <td>   <p>464A, de 24 de fevereiro de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Quijingue</p>   </td>   <td>   <p>14, de 24 de dezembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>São Gabriel</p>   </td>   <td>   <p>584, de 26 de março de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Tucano</p>   </td>   <td>   <p>464, de 07 de janeiro de 2003</p>   </td>  </tr>   </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Araci | 464A, de 24 de fevereiro de 2003 |
+| Quijingue | 14, de 24 de dezembro de 2002 |
+| São Gabriel | 584, de 26 de março de 2003 |
+| Tucano | 464, de 07 de janeiro de 2003 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

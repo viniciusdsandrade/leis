@@ -39,4 +39,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE-E4<br> 			MUNICÍPIO: Serrinha – Bahia<br> 			LOCALIDADE: Zona Rural, Estrada Vicinal de Acesso ao Alto da Bandeira</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute(m)</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8.706.095,7311</p> 			</td> 			<td> 			<p>497.498,9319</p> 			</td> 			<td> 			<p>51°44'51"</p> 			</td> 			<td> 			<p>25,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8.706.111,2093</p> 			</td> 			<td> 			<p>497.518,5641</p> 			</td> 			<td> 			<p>141°44'50"</p> 			</td> 			<td> 			<p>40,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8.706.079,7979</p> 			</td> 			<td> 			<p>497.543,3293</p> 			</td> 			<td> 			<p>231°44'50"</p> 			</td> 			<td> 			<p>25,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8.706.064,3196</p> 			</td> 			<td> 			<p>497.523,6971</p> 			</td> 			<td> 			<p>321°44'50"</p> 			</td> 			<td> 			<p>40,00 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 1.000,00m²<br> 			Perímetro: 130,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto - EEE-E4<br>MUNICÍPIO: Serrinha – Bahia<br>LOCALIDADE: Zona Rural, Estrada Vicinal de Acesso ao Alto da Bandeira</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute(m)</td><td>Distância(m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.706.095,7311</td><td>497.498,9319</td><td>51°44'51"</td><td>25,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.706.111,2093</td><td>497.518,5641</td><td>141°44'50"</td><td>40,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.706.079,7979</td><td>497.543,3293</td><td>231°44'50"</td><td>25,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.706.064,3196</td><td>497.523,6971</td><td>321°44'50"</td><td>40,00</td></tr>
+<tr><td colspan="6">Área: 1.000,00m²<br>Perímetro: 130,00m</td></tr>
+</table>

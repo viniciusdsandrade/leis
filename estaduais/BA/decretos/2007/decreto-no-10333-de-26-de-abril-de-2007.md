@@ -122,7 +122,12 @@ VI - a Nota Fiscal de Serviços de Transporte modelo 7, só poderá englobar mai
 
 XIX - os itens 07, 19 e 21 do Anexo 86, com efeitos a partir de 01 de maio de 2007 (Prots. ICMS 08/07 e 09/07 e Conv. ICMS 30/07):
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td> <p>ACORDO</p> </td> <td> <p>ESTADOS SIGNATÁRIOS</p> </td> <td> <p>BASE DE CÁLCULO</p> </td> <td> <p>M.V.A. (atacado/industria)</p> </td> </tr> <tr> <td> <p> </p> <p>07</p> </td> <td> <p>Combustíveis e Lubrificantes Derivados ou não de Petróleo, Inclusive Biodiesel</p> <p>(Ver Nota 4 p/Álcool)</p> </td> <td> <p> </p> <p>Convênios ICMS 03/99 e 08/07</p> </td> <td> <p> </p> <p>TODOS</p> </td> <td colspan="2"> <p> </p> <p>Ver o art. 512-B do RICMS (ver nota 3 para GLP)</p> </td> </tr> <tr> <td> <p>19</p> </td> <td> <p>SORVETE - NCM 2105.00;</p> <p>PREPARADOS PARA FABRICAÇÃO DE SORVETE EM MÁQUINA NCM 2106.90</p> </td> <td> <p>Protocolo ICMS 20/05 (adesão da BA: Protocolo ICMS 08/07)</p> </td> <td> <p>AL, AM, ES, MG, MS, PA, PE, PI, PR, RN, RJ, RS, RO, SC, SP, TO e DF</p> </td> <td> <p>Ver Nota 2 (na falta de tabela de preços: ver Nota 1)</p> </td> <td> <p>Na falta da tabela de preços:</p> <p>Sorvetes: 70%</p> <p>Preparados para fabricação de sorvete em máquina: 328 %</p> </td> </tr> <tr> <td> <p>21</p> </td> <td> <p>Aparelhos de telefonia celular</p> <p>Smart Cards e SimCard</p> </td> <td> <p>Convênio ICMS 135/06</p> </td> <td> <p>AC, AL, BA, CE, ES, GO, MA, MT, MS, MG, PA, PB, PI, RJ, RN, RO, SE, TO e DF</p> </td> <td> <p>Ver Nota 2 (na falta de tabela de preços: ver Nota 1)</p> </td> <td> <p>Ver art. 61, inciso XIII</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>ITEM</td><td>MERCADORIA</td><td>ACORDO</td><td>ESTADOS SIGNATÁRIOS</td><td>BASE DE CÁLCULO</td><td>M.V.A. (atacado/industria)</td></tr>
+<tr><td>07</td><td>Combustíveis e Lubrificantes Derivados ou não de Petróleo, Inclusive Biodiesel<br>(Ver Nota 4 p/Álcool)</td><td>Convênios ICMS 03/99 e 08/07</td><td>TODOS</td><td colspan="2">Ver o art. 512-B do RICMS (ver nota 3 para GLP)</td></tr>
+<tr><td>19</td><td>SORVETE - NCM 2105.00;<br>PREPARADOS PARA FABRICAÇÃO DE SORVETE EM MÁQUINA NCM 2106.90</td><td>Protocolo ICMS 20/05 (adesão da BA: Protocolo ICMS 08/07)</td><td>AL, AM, ES, MG, MS, PA, PE, PI, PR, RN, RJ, RS, RO, SC, SP, TO e DF</td><td>Ver Nota 2 (na falta de tabela de preços: ver Nota 1)</td><td>Na falta da tabela de preços:<br>Sorvetes: 70%<br>Preparados para fabricação de sorvete em máquina: 328 %</td></tr>
+<tr><td>21</td><td>Aparelhos de telefonia celular<br>Smart Cards e SimCard</td><td>Convênio ICMS 135/06</td><td>AC, AL, BA, CE, ES, GO, MA, MT, MS, MG, PA, PB, PI, RJ, RN, RO, SE, TO e DF</td><td>Ver Nota 2 (na falta de tabela de preços: ver Nota 1)</td><td>Ver art. 61, inciso XIII</td></tr>
+</table>
 
 XX - a nota 2 do Anexo 86, com efeitos a partir de 01 de maio de 2007 (Prot. ICMS 08/07):
 
@@ -130,7 +135,11 @@ Nota 2: Cálculo: (Preço máximo ou único de venda a varejo fixado por órgão
 
 XXI - o item 8 do Anexo 88, com efeitos a partir de 01 de maio de 2007 (Prots. ICMS 08/07 e 09/07):
 
-<table> <tbody> <tr> <td> <p> </p> <p>ITEM</p> </td> <td> <p> </p> <p>MERCADORIA</p> </td> <td colspan="2"> <p>MVA (%)</p> </td> </tr> <tr> <td> </td> <td> </td> <td> <p>AQUISIÇÕES NA INDÚSTRIA</p> </td> <td> <p>AQUISIÇÕES NO ATACADO</p> </td> </tr> <tr> <td> <p>8</p> </td> <td> <p>Sorvetes, picolés, preparados para fabricação de sorvete em máquina, gomas de mascar, bombons, balas, confeitos, caramelos, pastilhas, dropes, pirulitos, ovos-de-páscoa e chocolates, desde que industrializados</p> </td> <td> <p>40</p> </td> <td> <p>30</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>ITEM</td><td>MERCADORIA</td><td colspan="2">MVA (%)</td></tr>
+<tr><td></td><td></td><td>AQUISIÇÕES NA INDÚSTRIA</td><td>AQUISIÇÕES NO ATACADO</td></tr>
+<tr><td>8</td><td>Sorvetes, picolés, preparados para fabricação de sorvete em máquina, gomas de mascar, bombons, balas, confeitos, caramelos, pastilhas, dropes, pirulitos, ovos-de-páscoa e chocolates, desde que industrializados</td><td>40</td><td>30</td></tr>
+</table>
 
 **Art. 2º** - Ficam acrescentados ao Regulamento do ICMS, aprovado pelo Decreto nº 6.284 , de 14 de março de 1997, os seguintes dispositivos:
 
@@ -140,7 +149,9 @@ XI - até 31/12/12 as operações internas, interestaduais e a importação de m
 
 XII - até 31/12/08, na saída do reagente abaixo indicado destinada a órgão ou entidade da administração pública direta, suas autarquias e fundações, desde que seja concedido e indicado no respectivo documento fiscal, desconto no preço da mercadoria, referente ao valor do imposto dispensado (Conv. ICMS 23/07):
 
-<table> <tbody> <tr> <td> <p>Descrição</p> </td> <td> <p>NCM/SH</p> </td> </tr> <tr> <td> <p>Reagente para diagnóstico da Doença de Chagas pela técnica de enzimaimunoesai (ELISA) em microplacas utilizando uma mistura de Antigenos Recombinantes e Antígenos lisados purificados, para detecção simultânea qualitativa e semi-quantitativa de anticorpos IgG e IgM anti <em>Trypanosoma cruzi</em> em soro ou plasma humano</p> </td> <td> <p>3002.10.29</p> </td> </tr> </tbody> </table>
+| Descrição | NCM/SH |
+| --- | --- |
+| Reagente para diagnóstico da Doença de Chagas pela técnica de enzimaimunoesai (ELISA) em microplacas utilizando uma mistura de Antigenos Recombinantes e Antígenos lisados purificados, para detecção simultânea qualitativa e semi-quantitativa de anticorpos IgG e IgM anti *Trypanosoma cruzi* em soro ou plasma humano | 3002.10.29 |
 
 II - o § 4º ao art. 17 (Conv. ICMS 09/07):
 

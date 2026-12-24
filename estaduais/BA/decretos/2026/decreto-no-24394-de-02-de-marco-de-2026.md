@@ -43,4 +43,15 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br> 			OBJETO: Obras de Contenção e Estabilização de Encostas do Programa de Aceleração do Crescimento - Novo PAC<br> 			MUNICÍPIO: Salvador - Bahia<br> 			ÁREA: 3.371,20m²<br> 			PERÍMETRO: 232,25m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>558.608,44</p> 			</td> 			<td> 			<p>8.578.298,63</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>558.681,15</p> 			</td> 			<td> 			<p>8.578.281,97</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>558.677,07</p> 			</td> 			<td> 			<p>8.578.265,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>558.643,25</p> 			</td> 			<td> 			<p>8.578.244,56</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>558.625,40</p> 			</td> 			<td> 			<p>8.578.240,43</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>558.614,61</p> 			</td> 			<td> 			<p>8.578.240,76</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>558.590,16</p> 			</td> 			<td> 			<p>8.578.275,21</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br>OBJETO: Obras de Contenção e Estabilização de Encostas do Programa de Aceleração do Crescimento - Novo PAC<br>MUNICÍPIO: Salvador - Bahia<br>ÁREA: 3.371,20m²<br>PERÍMETRO: 232,25m</td></tr>
+<tr><td>Vértice</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>558.608,44</td><td>8.578.298,63</td></tr>
+<tr><td>2</td><td>558.681,15</td><td>8.578.281,97</td></tr>
+<tr><td>3</td><td>558.677,07</td><td>8.578.265,86</td></tr>
+<tr><td>4</td><td>558.643,25</td><td>8.578.244,56</td></tr>
+<tr><td>5</td><td>558.625,40</td><td>8.578.240,43</td></tr>
+<tr><td>6</td><td>558.614,61</td><td>8.578.240,76</td></tr>
+<tr><td>7</td><td>558.590,16</td><td>8.578.275,21</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>

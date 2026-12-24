@@ -40,4 +40,16 @@ Francisco de Souza Andrade Netto
 
 Secretário da Segurança Pública
 
-<table>  <tr>   <td>   <p>/#DEC_2_511_Anexo_I#/DEPARTAMENTO ESTADUAL DE TRÂNSITO   ANEXO I   ÁREA DE ATUAÇÃO DA 28ª CIRETRAN E DAS REGIÕES DE TRÂNSITO - RETRAN'S, QUE A   INTEGRAM</p>   </td>  </tr>  <tr>   <td>   <p>28ª Circunscrição Regional de Trânsito - 28ª CIRETRAN   SEDE: Cidade de Camaçari</p>   </td>  </tr>  <tr>   <td>   <p>1ª Região de Trânsito - RETRAN 01/28   SEDE: Cidade de Camaçari</p>   </td>  </tr>  <tr>   <td>   <p>2ª Região de Trânsito - RETRAN 02/28   SEDE: Cidade de Dias D'Ávila</p>   </td>  </tr>  <tr>   <td>   <p>3ª Região de Trânsito - RETRAN 03/28   SEDE: Cidade de Mata de São João   MUNICÍPIO DE: Itanagra</p>   </td>  </tr>  <tr>   <td>   <p>4ª Região de Trânsito - RETRAN 04/28   SEDE: Cidade de Pojuca</p>   </td>  </tr>  <tr>   <td>   <p>5ª Região de Trânsito - RETRAN 05/28   SEDE: Cidade de Catu</p>   </td>  </tr> </table>
+/#DEC\_2\_511\_Anexo\_I#/DEPARTAMENTO ESTADUAL DE TRÂNSITO ANEXO I ÁREA DE ATUAÇÃO DA 28ª CIRETRAN E DAS REGIÕES DE TRÂNSITO - RETRAN'S, QUE A INTEGRAM
+
+28ª Circunscrição Regional de Trânsito - 28ª CIRETRAN SEDE: Cidade de Camaçari
+
+1ª Região de Trânsito - RETRAN 01/28 SEDE: Cidade de Camaçari
+
+2ª Região de Trânsito - RETRAN 02/28 SEDE: Cidade de Dias D'Ávila
+
+3ª Região de Trânsito - RETRAN 03/28 SEDE: Cidade de Mata de São João MUNICÍPIO DE: Itanagra
+
+4ª Região de Trânsito - RETRAN 04/28 SEDE: Cidade de Pojuca
+
+5ª Região de Trânsito - RETRAN 05/28 SEDE: Cidade de Catu

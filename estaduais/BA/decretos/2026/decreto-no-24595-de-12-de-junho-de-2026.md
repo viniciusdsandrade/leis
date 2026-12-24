@@ -43,6 +43,24 @@ Joaquim Belarmino Cardoso Neto
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO I<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			DUP: PDE 399 - Trecho 01<br> 			Objeto: Obras de contenção e estabilização de encostas do Novo PAC<br> 			Localidade: Avenida Pedro Ivo versus 2º Trv Pedro Ivo, Bairro Caixa D’Água<br> 			Município: Salvador - Bahia<br> 			Área: 3.237,98m²<br> 			Perímetro: 230,24m</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>PDE 399 - Trecho 01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>555.180,76</p> 			</td> 			<td> 			<p>8.567.256,23</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>555.234,61</p> 			</td> 			<td> 			<p>8.567.240,74</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>555.227,80</p> 			</td> 			<td> 			<p>8.567.183,19</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>555.179,63</p> 			</td> 			<td> 			<p>8.567.188,45</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS 2000, fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO I<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>DUP: PDE 399 - Trecho 01<br>Objeto: Obras de contenção e estabilização de encostas do Novo PAC<br>Localidade: Avenida Pedro Ivo versus 2º Trv Pedro Ivo, Bairro Caixa D’Água<br>Município: Salvador - Bahia<br>Área: 3.237,98m²<br>Perímetro: 230,24m</td></tr>
+<tr><td colspan="3">PDE 399 - Trecho 01</td></tr>
+<tr><td>Vértice</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>555.180,76</td><td>8.567.256,23</td></tr>
+<tr><td>2</td><td>555.234,61</td><td>8.567.240,74</td></tr>
+<tr><td>3</td><td>555.227,80</td><td>8.567.183,19</td></tr>
+<tr><td>4</td><td>555.179,63</td><td>8.567.188,45</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS 2000, fuso 24</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO II<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			DUP: PDE 399 - Trecho 02<br> 			Obras de contenção e estabilização de encostas do Novo PAC<br> 			Localidade: Avenida Teles, Bairro Caixa D’Água<br> 			Município: Salvador - Bahia<br> 			Área: 2.605,15m²<br> 			Perímetro: 340,61m</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>PDE 399 - Trecho 02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>555.115,83</p> 			</td> 			<td> 			<p>8.567.399,36</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>555.174,47</p> 			</td> 			<td> 			<p>8.567.379,97</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>555.157,51</p> 			</td> 			<td> 			<p>8.567.336,12</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>555.101,44</p> 			</td> 			<td> 			<p>8.567.365,77</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS 2000, fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO II<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>DUP: PDE 399 - Trecho 02<br>Obras de contenção e estabilização de encostas do Novo PAC<br>Localidade: Avenida Teles, Bairro Caixa D’Água<br>Município: Salvador - Bahia<br>Área: 2.605,15m²<br>Perímetro: 340,61m</td></tr>
+<tr><td colspan="3">PDE 399 - Trecho 02</td></tr>
+<tr><td>Vértice</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>555.115,83</td><td>8.567.399,36</td></tr>
+<tr><td>2</td><td>555.174,47</td><td>8.567.379,97</td></tr>
+<tr><td>3</td><td>555.157,51</td><td>8.567.336,12</td></tr>
+<tr><td>4</td><td>555.101,44</td><td>8.567.365,77</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS 2000, fuso 24</td></tr>
+</table>

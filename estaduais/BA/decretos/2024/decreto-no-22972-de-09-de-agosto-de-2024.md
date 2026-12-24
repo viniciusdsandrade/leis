@@ -47,4 +47,15 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			BJETO: Construção de Unidade Escolar<br> 			ÁREA: 12.063,36m²<br> 			LOCALIDADE: Estrada da Matinha, s/n, Distrito de Matinha<br> 			MUNICÍPIO: Feira de Santana - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte (m)</p> 			</td> 			<td> 			<p>Coord.Leste(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8657312,98</p> 			</td> 			<td> 			<p>508678,55</p> 			</td> 			<td> 			<p>99°31'21''</p> 			</td> 			<td> 			<p>43,82</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8657305,73</p> 			</td> 			<td> 			<p>508721,77</p> 			</td> 			<td> 			<p>189°00'17''</p> 			</td> 			<td> 			<p>198,70</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8657109,48</p> 			</td> 			<td> 			<p>508690,67</p> 			</td> 			<td> 			<p>264°17'9''</p> 			</td> 			<td> 			<p>32,14</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8657106,28</p> 			</td> 			<td> 			<p>508658,69</p> 			</td> 			<td> 			<p>275°38'36''</p> 			</td> 			<td> 			<p>7,63</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8657107,03</p> 			</td> 			<td> 			<p>508651,10</p> 			</td> 			<td> 			<p>282°01'40''</p> 			</td> 			<td> 			<p>36,47</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8657114,63</p> 			</td> 			<td> 			<p>508615,43</p> 			</td> 			<td> 			<p>18°18'60''</p> 			</td> 			<td> 			<p>110,16</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-07</p> 			</td> 			<td> 			<p>8657219,21</p> 			</td> 			<td> 			<p>508650,05</p> 			</td> 			<td> 			<p>16°54'21''</p> 			</td> 			<td> 			<p>98,01</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 526,93m<br> 			Área Total: 12.063,36m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>BJETO: Construção de Unidade Escolar<br>ÁREA: 12.063,36m²<br>LOCALIDADE: Estrada da Matinha, s/n, Distrito de Matinha<br>MUNICÍPIO: Feira de Santana - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte (m)</td><td>Coord.Leste(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8657312,98</td><td>508678,55</td><td>99°31'21''</td><td>43,82</td></tr>
+<tr><td>P-02</td><td>8657305,73</td><td>508721,77</td><td>189°00'17''</td><td>198,70</td></tr>
+<tr><td>P-03</td><td>8657109,48</td><td>508690,67</td><td>264°17'9''</td><td>32,14</td></tr>
+<tr><td>P-04</td><td>8657106,28</td><td>508658,69</td><td>275°38'36''</td><td>7,63</td></tr>
+<tr><td>P-05</td><td>8657107,03</td><td>508651,10</td><td>282°01'40''</td><td>36,47</td></tr>
+<tr><td>P-06</td><td>8657114,63</td><td>508615,43</td><td>18°18'60''</td><td>110,16</td></tr>
+<tr><td>P-07</td><td>8657219,21</td><td>508650,05</td><td>16°54'21''</td><td>98,01</td></tr>
+<tr><td colspan="5">Perímetro: 526,93m<br>Área Total: 12.063,36m²</td></tr>
+</table>

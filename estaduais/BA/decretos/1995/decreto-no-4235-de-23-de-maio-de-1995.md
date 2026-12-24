@@ -22,7 +22,16 @@ D E C R E T A
 
 **Art. 1º** - Fica alterado, na conformidade dos quadros em anexo , que integram o presente Decreto, o 2º Plano Trimestral de Aplicação das Secretarias e órgãos abaixo indicados:
 
-<table>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td colspan="3">   <p>(R$ 1,00)</p>   </td>  </tr>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA/ÓRGÃO</p>   </td>   <td colspan="3">   <p>RECURSOS ACUMULADOS DO 2º PTA</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p>05.00</p>   </td>   <td>   <p>CASA MILITAR DO GOVERNADOR</p>   </td>   <td>   <p>                    390.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>                  390.000</p>   </td>  </tr>  <tr>   <td>   <p>18.00</p>   </td>   <td>   <p>RECURSOS HÍDRICOS, SANEAMENTO E HABITAÇÃO</p>   </td>   <td>   <p>                16.428.000</p>   </td>   <td>   <p>                   3.415.000</p>   </td>   <td>   <p>               19.843.000</p>   </td>  </tr>  <tr>   <td>   <p>19.00</p>   </td>   <td>   <p>SAÚDE</p>   </td>   <td>   <p>12.282.818</p>   </td>   <td>   <p>49.051.966</p>   </td>   <td>   <p>61.334.784</p>   </td>  </tr>  <tr>   <td>   <p>21.00</p>   </td>   <td>   <p>TRABALHO E AÇÃO SOCIAL</p>   </td>   <td>   <p>                   4.976.000</p>   </td>   <td>   <p>                     250.000</p>   </td>   <td>   <p>              5.226.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>                111.877.300</p>   </td>   <td>   <p>                 95.262.867</p>   </td>   <td>   <p>                207.140.167</p>   </td>  </tr> </table>
+<table>
+<tr><td></td><td></td><td colspan="3">(R$ 1,00)</td></tr>
+<tr><td>CÓDIGO</td><td>SECRETARIA/ÓRGÃO</td><td colspan="3">RECURSOS ACUMULADOS DO 2º PTA</td></tr>
+<tr><td></td><td></td><td>ORDINÁRIOS</td><td>VINCULADOS</td><td>TOTAL</td></tr>
+<tr><td>05.00</td><td>CASA MILITAR DO GOVERNADOR</td><td>390.000</td><td></td><td>390.000</td></tr>
+<tr><td>18.00</td><td>RECURSOS HÍDRICOS, SANEAMENTO E HABITAÇÃO</td><td>16.428.000</td><td>3.415.000</td><td>19.843.000</td></tr>
+<tr><td>19.00</td><td>SAÚDE</td><td>12.282.818</td><td>49.051.966</td><td>61.334.784</td></tr>
+<tr><td>21.00</td><td>TRABALHO E AÇÃO SOCIAL</td><td>4.976.000</td><td>250.000</td><td>5.226.000</td></tr>
+<tr><td></td><td>ACUMULADO DO ESTADO</td><td>111.877.300</td><td>95.262.867</td><td>207.140.167</td></tr>
+</table>
 
 **Art. 2º** - Os demais projetos e atividades constantes do Plano Trimestral de Aplicação, continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 

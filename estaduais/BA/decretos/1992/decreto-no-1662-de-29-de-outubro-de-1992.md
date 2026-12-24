@@ -22,23 +22,41 @@ DECRETA
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Secretaria do Planejamento, Ciência e Tecnologia, o crédito suplementar no valor de Cr$2.593.000.000,00 (dois bilhões, quinhentos e noventa e três milhões de cruzeiros), a ser consignado à seguinte atividade:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE</p>   <p>DESPESA</p>   </td>   <td>   <p>VALOR</p>   <p>(Cr$)</p>   </td>  </tr>  <tr>   <td>   <p>17.02</p>   </td>   <td>   <p>03100556.550</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>2.593.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE<br>ORÇAMENTÁRIA | PROJETO/<br>ATIVIDADE | GRUPO DE<br>DESPESA | VALOR<br>(Cr$) |
+| --- | --- | --- | --- |
+| 17.02 | 03100556.550 | 3.4.00.00 | 2.593.000.000,00 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA</p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR</p>   <p>(Cr$)</p>   </td>  </tr>  <tr>   <td>   <p>17.02</p>   </td>   <td>   <p>03100556.550</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.593.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE<br>ORÇAMENTÁRIA | PROJETO/<br>ATIVIDADE | NATUREZA<br>DA DESPESA | FONTE DE<br>RECURSOS | VALOR<br>(Cr$) |
+| --- | --- | --- | --- | --- |
+| 17.02 | 03100556.550 | 3.4.11.41 | 00 | 2.593.000.000,00 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo, ao seguinte projeto:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA </p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR</p>   <p>(Cr$)</p>   </td>  </tr>  <tr>   <td>   <p>22.01</p>   </td>   <td>   <p>03090311.950</p>   </td>   <td>   <p>4.5.90.99</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.593.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE<br>ORÇAMENTÁRIA | PROJETO/<br>ATIVIDADE | NATUREZA<br>DA DESPESA | FONTE DE<br>RECURSOS | VALOR<br>(Cr$) |
+| --- | --- | --- | --- | --- |
+| 22.01 | 03090311.950 | 4.5.90.99 | 00 | 2.593.000.000,00 |
 
 **Art. 3º** - Em decorrência do disposto no artigo 1º, fica aberto ao orçamento vigente do Centro de Pesquisas e Desenvolvimento - CEPED, o crédito suplementar que será consignado às seguintes atividades:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE</p>   <p>DESPESA</p>   </td>   <td>   <p>VALOR</p>   <p>(Cr$)</p>   </td>  </tr>  <tr>   <td rowspan="3">   <p>17.71</p>   </td>   <td>   <p>03100214.007</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>93.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>03100214.008</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>300.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>03100214.009</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>2.200.000.000,00</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>TOTAL</p>   </td>   <td>   <p>2.593.000.000,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>ENTIDADE</td><td>PROJETO/<br>ATIVIDADE</td><td>GRUPO DE<br>DESPESA</td><td>VALOR<br>(Cr$)</td></tr>
+<tr><td rowspan="3">17.71</td><td>03100214.007</td><td>3.4.00.00</td><td>93.000.000,00</td></tr>
+<tr><td>03100214.008</td><td>3.4.00.00</td><td>300.000.000,00</td></tr>
+<tr><td>03100214.009</td><td>3.4.00.00</td><td>2.200.000.000,00</td></tr>
+<tr><td colspan="3">TOTAL</td><td>2.593.000.000,00</td></tr>
+</table>
 
 **§ 1º** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA</p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR</p>   <p>(Cr$)</p>   </td>  </tr>  <tr>   <td rowspan="3">   <p>17.71</p>   </td>   <td>   <p>03100214.007</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>93.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>03100214.008</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>300.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>03100214.009</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.200.000.000,00</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>TOTAL</p>   </td>   <td>   <p>2.593.000.000,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>ENTIDADE</td><td>PROJETO/<br>ATIVIDADE</td><td>NATUREZA<br>DA DESPESA</td><td>FONTE DE<br>RECURSOS</td><td>VALOR<br>(Cr$)</td></tr>
+<tr><td rowspan="3">17.71</td><td>03100214.007</td><td>3.4.90.30</td><td>00</td><td>93.000.000,00</td></tr>
+<tr><td>03100214.008</td><td>3.4.90.39</td><td>00</td><td>300.000.000,00</td></tr>
+<tr><td>03100214.009</td><td>3.4.90.39</td><td>00</td><td>2.200.000.000,00</td></tr>
+<tr><td colspan="4">TOTAL</td><td>2.593.000.000,00</td></tr>
+</table>
 
 **§ 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta do excesso de arrecadação da Entidade, no corrente exercício, conforme consta no Processo nº 27.751/92 - SEPLANTEC.
 

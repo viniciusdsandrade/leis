@@ -22,11 +22,22 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Universidade Estadual de Santa Cruz - UESC, o crédito suplementar no valor de R$44.023,21 (quarenta e quatro mil vinte e três reais e vinte e hum centavos), a ser consignado aos seguintes projeto e atividades:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR              (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>11.73</p>   </td>   <td>   <p>08440214.019</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>4.048,21</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442053.078</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>39.975,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>44.023,21</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 11.73 | 08440214.019 | 3.4.00.00 | 4.048,21 |
+|  | 08442053.078 | 3.4.00.00 | 39.975,00 |
+|  |  | TOTAL | 44.023,21 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>11.73</p>   </td>   <td>   <p>08440214.019</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>61</p>   </td>   <td>   <p>4.048,21</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442053.078</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>61</p>   </td>   <td>   <p>9.951,80</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>61</p>   </td>   <td>   <p>7.176.60</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>61</p>   </td>   <td>   <p>15.861,20</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>61</p>   </td>   <td>   <p>6.985,40</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>44.023,21</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 11.73 | 08440214.019 | 3.4.90.30 | 61 | 4.048,21 |
+|  | 08442053.078 | 3.4.90.30 | 61 | 9.951,80 |
+|  |  | 3.4.90.33 | 61 | 7.176.60 |
+|  |  | 3.4.90.36 | 61 | 15.861,20 |
+|  |  | 3.4.90.39 | 61 | 6.985,40 |
+|  |  |  | TOTAL | 44.023,21 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta do excesso de arrecadação da Entidade, no corrente exercício conforme consta do processo 2.800/95 - SEPLANTEC.
 

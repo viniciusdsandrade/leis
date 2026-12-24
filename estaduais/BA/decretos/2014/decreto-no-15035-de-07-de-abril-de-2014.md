@@ -46,4 +46,21 @@ Secretário de Desenvolvimento Urbano
 
 ANEXO ÚNICO
 
-<table> <tbody> <tr> <td colspan="3"> <p>Poligonal de utilidade Pública </p> <p>Área VI</p> </td> </tr> <tr> <td> <p>Pontos</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>552730,9705</p> </td> <td> <p>8565572,7285</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>552717,0703</p> </td> <td> <p>8565545,2931</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>552699,0807</p> </td> <td> <p>8565554,4519</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>552674,9601</p> </td> <td> <p>8565571,3731</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>552687,6761</p> </td> <td> <p>8565591,5261</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>552713,7469</p> </td> <td> <p>8565630,3915</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>552738,1231</p> </td> <td> <p>8565660,0931</p> </td> </tr> <tr> <td> <p>8</p> </td> <td> <p>552765,4949</p> </td> <td> <p>8565682,8829</p> </td> </tr> <tr> <td> <p>9</p> </td> <td> <p>552772,0713</p> </td> <td> <p>8565675,5935</p> </td> </tr> <tr> <td> <p>10</p> </td> <td> <p>552780,3913</p> </td> <td> <p>8565667,8705</p> </td> </tr> <tr> <td> <p>11</p> </td> <td> <p>552794,3387</p> </td> <td> <p>8565658,2643</p> </td> </tr> <tr> <td> <p>12</p> </td> <td> <p>552779,3895</p> </td> <td> <p>8565638,6379</p> </td> </tr> <tr> <td> <p>13</p> </td> <td> <p>552764,0999</p> </td> <td> <p>8565617,7577</p> </td> </tr> <tr> <td colspan="3"> <p>Área da Poligonal: 6.475,20m²</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3">Poligonal de utilidade Pública<br>Área VI</td></tr>
+<tr><td>Pontos</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>552730,9705</td><td>8565572,7285</td></tr>
+<tr><td>2</td><td>552717,0703</td><td>8565545,2931</td></tr>
+<tr><td>3</td><td>552699,0807</td><td>8565554,4519</td></tr>
+<tr><td>4</td><td>552674,9601</td><td>8565571,3731</td></tr>
+<tr><td>5</td><td>552687,6761</td><td>8565591,5261</td></tr>
+<tr><td>6</td><td>552713,7469</td><td>8565630,3915</td></tr>
+<tr><td>7</td><td>552738,1231</td><td>8565660,0931</td></tr>
+<tr><td>8</td><td>552765,4949</td><td>8565682,8829</td></tr>
+<tr><td>9</td><td>552772,0713</td><td>8565675,5935</td></tr>
+<tr><td>10</td><td>552780,3913</td><td>8565667,8705</td></tr>
+<tr><td>11</td><td>552794,3387</td><td>8565658,2643</td></tr>
+<tr><td>12</td><td>552779,3895</td><td>8565638,6379</td></tr>
+<tr><td>13</td><td>552764,0999</td><td>8565617,7577</td></tr>
+<tr><td colspan="3">Área da Poligonal: 6.475,20m²</td></tr>
+</table>

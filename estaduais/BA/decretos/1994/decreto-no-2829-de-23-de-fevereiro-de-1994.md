@@ -804,23 +804,41 @@ a) aos que não apresentarem livros, documentos fiscais ou comprovantes das oper
 
 LXIX - as posições a seguir especificadas do Anexo 7, surtindo efeitos a partir de 01/01/94 (Convs. ICMS 8/93 e 124/93):
 
-<table>  <tr>   <td>   <p>POSIÇÃO E SUBPOSIÇÃO</p>   </td>   <td>   <p>ITEM E SUBITEM</p>   </td>   <td>   <p>DISCRIMINAÇÃO DAS MERCADORIAS</p>   </td>   <td>   <p>RED. B. CALC. (%)</p>   </td>  </tr>  <tr>   <td>   <p>2401</p>   </td>   <td>   <p></p>   </td>   <td>   <p>FUMO (TABACO) NÃO MANUFATURADO; DESPERDÍCIOS DE FUMO   (TABACO):</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>a) até 30/04/95</p>   </td>   <td>   <p>53,83</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>b) dessa data em diante</p>   </td>   <td>   <p>35,00</p>   </td>  </tr>  <tr>   <td>   <p>2403</p>   </td>   <td>   <p></p>   </td>   <td>   <p>OUTROS PRODUTOS DE FUMO (TABACO) E SEUS SUCEDÂNEOS,   MANUFA-TURADOS; FUMO (TABACO) HOMOGENEIZADO OU RECONSTITUÍDO; EXTRATOS E   MOLHOS, DE FUMO (TABACO):</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>a) até 30/04/95</p>   </td>   <td>   <p>53,83</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>b) dessa data em diante</p>   </td>   <td>   <p>35,00</p>   </td>  </tr> </table>
+| POSIÇÃO E SUBPOSIÇÃO | ITEM E SUBITEM | DISCRIMINAÇÃO DAS MERCADORIAS | RED. B. CALC. (%) |
+| --- | --- | --- | --- |
+| 2401 |  | FUMO (TABACO) NÃO MANUFATURADO; DESPERDÍCIOS DE FUMO (TABACO): |  |
+|  |  | a) até 30/04/95 | 53,83 |
+|  |  | b) dessa data em diante | 35,00 |
+| 2403 |  | OUTROS PRODUTOS DE FUMO (TABACO) E SEUS SUCEDÂNEOS, MANUFA-TURADOS; FUMO (TABACO) HOMOGENEIZADO OU RECONSTITUÍDO; EXTRATOS E MOLHOS, DE FUMO (TABACO): |  |
+|  |  | a) até 30/04/95 | 53,83 |
+|  |  | b) dessa data em diante | 35,00 |
 
 LXX - a posição e subposição a seguir especificadas do Anexo 7, surtindo efeitos a partir de 01/01/94 (Convs. ICMS 41/93 e 120/93):
 
-<table>  <tr>   <td>   <p>POSIÇÃO E SUBPOSIÇÃO</p>   </td>   <td>   <p>ITEM E SUBITEM</p>   </td>   <td>   <p>DISCRIMINAÇÃO DAS MERCADORIAS</p>   </td>   <td>   <p>RED. B. CALC. (%)</p>   </td>  </tr>  <tr>   <td>   <p>2818.10</p>   </td>   <td>   <p>9900</p>   </td>   <td>   <p>Outros corindos artificiais</p>   </td>   <td>   <p>100</p>   </td>  </tr> </table>
+| POSIÇÃO E SUBPOSIÇÃO | ITEM E SUBITEM | DISCRIMINAÇÃO DAS MERCADORIAS | RED. B. CALC. (%) |
+| --- | --- | --- | --- |
+| 2818.10 | 9900 | Outros corindos artificiais | 100 |
 
 LXXI - a posição e subposição a seguir especificadas do Anexo 7, surtindo efeitos a partir de 01/01/94 (Convs. ICMS 40/93 e 124/93):
 
-<table>  <tr>   <td>   <p>POSIÇÃO E SUBPOSIÇÃO</p>   </td>   <td>   <p>ITEM E SUBITEM</p>   </td>   <td>   <p>DISCRIMINAÇÃO DAS MERCADORIAS</p>   </td>   <td>   <p>RED. B. CALC. (%)</p>   </td>  </tr>  <tr>   <td>   <p>2818.20</p>   </td>   <td>   <p>0000</p>   </td>   <td>   <p>ÓXIDO DE ALUMÍNIO</p>   </td>   <td>   <p>(até 30/04/95) 75</p>   </td>  </tr> </table>
+| POSIÇÃO E SUBPOSIÇÃO | ITEM E SUBITEM | DISCRIMINAÇÃO DAS MERCADORIAS | RED. B. CALC. (%) |
+| --- | --- | --- | --- |
+| 2818.20 | 0000 | ÓXIDO DE ALUMÍNIO | (até 30/04/95) 75 |
 
 LXXII - a posição e subposição a seguir especificadas do Anexo 7, surtindo efeitos a partir de 01/01/94 (Conv. ICMS 140/93):
 
-<table>  <tr>   <td>   <p>POSIÇÃO E SUBPOSIÇÃO</p>   </td>   <td>   <p>ITEM E SUBITEM</p>   </td>   <td>   <p>DISCRIMINAÇÃO DAS MERCADORIAS</p>   </td>   <td>   <p>RED. B. .CALC. (%)</p>   </td>  </tr>  <tr>   <td>   <p>7205.29</p>   </td>   <td>   <p></p>   </td>   <td>   <p>Outros (exceto fibras de aço)</p>   </td>   <td>   <p>83</p>   </td>  </tr> </table>
+| POSIÇÃO E SUBPOSIÇÃO | ITEM E SUBITEM | DISCRIMINAÇÃO DAS MERCADORIAS | RED. B. .CALC. (%) |
+| --- | --- | --- | --- |
+| 7205.29 |  | Outros (exceto fibras de aço) | 83 |
 
 LXXIII - as posições a seguir especificadas do Anexo 7, surtindo efeitos a partir de 01/01/94 (Convs. ICMS 6/93 e 124/93):
 
-<table>  <tr>   <td>   <p>POSIÇÃO E SUBPOSIÇÃO</p>   </td>   <td>   <p>ITEM E SUBITEM</p>   </td>   <td>   <p>DISCRIMINAÇÃO DAS MERCADORIAS</p>   </td>   <td>   <p>RED.B.  CALC.   (%)</p>   </td>  </tr>  <tr>   <td>   <p>7601</p>   </td>   <td>   <p></p>   </td>   <td>   <p>ALUMÍNIO EM FORMAS BRUTAS    a) até 30/04/95                                            b) dessa data em   diante</p>   </td>   <td>   <p>                          75                      60</p>   </td>  </tr>  <tr>   <td>   <p>7602</p>   </td>   <td>   <p></p>   </td>   <td>   <p>DESPERDÍCIOS E RESÍDUOS                a) até 30/04/95                                            b) dessa data em   diante</p>   </td>   <td>   <p>                         75                      60</p>   </td>  </tr>  <tr>   <td>   <p>7603</p>   </td>   <td>   <p></p>   </td>   <td>   <p>PóS E ESCAMAS, DE ALUMíNIO           a) até 30/04/95                                            b) dessa data em   diante</p>   </td>   <td>   <p>                          75                    60</p>   </td>  </tr>  <tr>   <td>   <p>7604</p>   </td>   <td>   <p></p>   </td>   <td>   <p>BARRAS E PERFIS, DE ALUMíNIO       a) até 30/04/95                                            b) dessa data em   diante</p>   </td>   <td>   <p>                          75                     60</p>   </td>  </tr> </table>
+| POSIÇÃO E SUBPOSIÇÃO | ITEM E SUBITEM | DISCRIMINAÇÃO DAS MERCADORIAS | RED.B. CALC. (%) |
+| --- | --- | --- | --- |
+| 7601 |  | ALUMÍNIO EM FORMAS BRUTAS a) até 30/04/95 b) dessa data em diante | 75 60 |
+| 7602 |  | DESPERDÍCIOS E RESÍDUOS a) até 30/04/95 b) dessa data em diante | 75 60 |
+| 7603 |  | PóS E ESCAMAS, DE ALUMíNIO a) até 30/04/95 b) dessa data em diante | 75 60 |
+| 7604 |  | BARRAS E PERFIS, DE ALUMíNIO a) até 30/04/95 b) dessa data em diante | 75 60 |
 
 **Art. 2º** - Ficam acrescentados ao Regulamento do ICMS aprovado pelo Decreto nº 2.460/89 os dispositivos a seguir especificados:
 

@@ -17,7 +17,9 @@ PORTARIA Nº 00377216 DE 31 DE JANEIRO DE 2022
 
 **O(A) SECRETÁRIO(A) DE ESTADO do(a) CASA CIVIL - CASA CIVIL**, no uso das suas atribuições, resolve exonerar, a pedido, com base no(a) art. 44, I, e art. 47, da Lei nº 6.677, de 26 de setembro de 1994, o(s) servidor(es) abaixo relacionado(s):
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Matrícula </p> 			</td> 			<td> 			<p>Nome </p> 			</td> 			<td> 			<p>Cargo</p> 			</td> 			<td> 			<p>Símbolo</p> 			</td> 			<td> 			<p>Unidade</p> 			</td> 			<td> 			<p>Data Início</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>92047154</p> 			</td> 			<td> 			<p>CLEIDYANNE DOS SANTOS COUTO</p> 			</td> 			<td> 			<p>Assistente IV</p> 			</td> 			<td> 			<p>DAI-5</p> 			</td> 			<td> 			<p> DIRETORIA GERAL</p> 			</td> 			<td> 			<p>15.01.2022</p> 			</td> 		</tr> 	</tbody> </table>
+| Matrícula | Nome | Cargo | Símbolo | Unidade | Data Início |
+| --- | --- | --- | --- | --- | --- |
+| 92047154 | CLEIDYANNE DOS SANTOS COUTO | Assistente IV | DAI-5 | DIRETORIA GERAL | 15.01.2022 |
 
 CARLOS MELLO
 

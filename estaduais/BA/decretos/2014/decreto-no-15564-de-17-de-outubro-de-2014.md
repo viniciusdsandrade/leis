@@ -122,4 +122,95 @@ Edelvino da Silva Góes Filho
 
 Secretário da Administração
 
-<table> <tbody> <tr> <td colspan="3"> <p>ANEXO ÚNICO<br> QUADRO DE CARGOS EM COMISSÃO DA SECRETARIA DE DESENVOLVIMENTO SOCIAL E COMBATE À POBREZA - SEDES</p> </td> </tr> <tr> <td> <p>UNIDADE</p> </td> <td> <p>SÍMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td colspan="3"> <p>1. GABINETE DO SECRETÁRIO</p> </td> </tr> <tr> <td> <p>Chefe de Gabinete</p> </td> <td> <p>DAS-2A</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Assessor Especial</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>Coordenador Técnico</p> </td> <td> <p>DAS-2D</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Assessor Técnico</p> </td> <td> <p>DAS-3</p> </td> <td> <p>05</p> </td> </tr> <tr> <td> <p>Coordenador II</p> </td> <td> <p>DAS-3</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Assessor de Comunicação Social I</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Secretário de Gabinete</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td> <p>DAI-4</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Oficial de Gabinete</p> </td> <td> <p>DAI-5</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Secretário Administrativo I</p> </td> <td> <p>DAI-5</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>2. DIRETORIA GERAL</p> </td> </tr> <tr> <td> <p>Diretor Geral</p> </td> <td> <p>DAS-2B</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador I</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>Coordenador Técnico</p> </td> <td> <p>DAS-2D</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>Coordenador II</p> </td> <td> <p>DAS-3</p> </td> <td> <p>11</p> </td> </tr> <tr> <td> <p>Assessor Técnico</p> </td> <td> <p>DAS-3</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td> <p>DAI-4</p> </td> <td> <p>08</p> </td> </tr> <tr> <td> <p>Assistente Orçamentário</p> </td> <td> <p>DAI-4</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Assistente de Execução Orçamentária</p> </td> <td> <p>DAI-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Secretário Administrativo I</p> </td> <td> <p>DAI-5</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>3. SUPERINTENDÊNCIA DE ASSISTÊNCIA SOCIAL</p> </td> </tr> <tr> <td> <p>Superintendente</p> </td> <td> <p>DAS-2A</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador I</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Coordenador Técnico</p> </td> <td> <p>DAS-2D</p> </td> <td> <p>06</p> </td> </tr> <tr> <td> <p>Coordenador II</p> </td> <td> <p>DAS-3</p> </td> <td> <p>17</p> </td> </tr> <tr> <td> <p>Assessor Técnico</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td> <p>DAI-4</p> </td> <td> <p>41</p> </td> </tr> <tr> <td> <p>Assessor Administrativo</p> </td> <td> <p>DAI-4</p> </td> <td> <p>12</p> </td> </tr> <tr> <td> <p>Secretário Administrativo I</p> </td> <td> <p>DAI-5</p> </td> <td> <p>02</p> </td> </tr> <tr> <td colspan="3"> <p>4. SUPERINTENDÊNCIA DE INCLUSÃO E ASSISTÊNCIA ALIMENTAR</p> </td> </tr> <tr> <td> <p>Superintendente</p> </td> <td> <p>DAS-2A</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador I</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>Coordenador Técnico</p> </td> <td> <p>DAS-2D</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador II</p> </td> <td> <p>DAS-3</p> </td> <td> <p>14</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td> <p>DAI-4</p> </td> <td> <p>11</p> </td> </tr> <tr> <td> <p>Secretário Administrativo I</p> </td> <td> <p>DAI-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>5. COORDENAÇÃO DE GESTÃO DA INFORMAÇÃO E ACOMPANHAMENTO DE PROGRAMAS</p> </td> </tr> <tr> <td> <p>Coordenador Executivo</p> </td> <td> <p>DAS-2B</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador Técnico</p> </td> <td> <p>DAS-2D</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td> <p>DAI-4</p> </td> <td> <p>04</p> </td> </tr> <tr> <td> <p>Secretário Administrativo I</p> </td> <td> <p>DAI-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>6. COORDENAÇÃO DE AÇÕES INTERSETORIAIS</p> </td> </tr> <tr> <td> <p>Coordenador I</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador II</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td> <p>DAI-4</p> </td> <td> <p>34</p> </td> </tr> <tr> <td> <p>Assessor Administrativo</p> </td> <td> <p>DAI-4</p> </td> <td> <p>05</p> </td> </tr> <tr> <td> <p>Secretário Administrativo I</p> </td> <td> <p>DAI-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>7. SUPERINTENDÊNCIA DE PROTEÇÃO E DEFESA CIVIL - SUDEC</p> </td> </tr> <tr> <td> <p>Superintendente</p> </td> <td> <p>DAS-2A</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador I</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador II</p> </td> <td> <p>DAS-3</p> </td> <td> <p>08</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td> <p>DAI-4</p> </td> <td> <p>05</p> </td> </tr> <tr> <td> <p>Assessor Administrativo</p> </td> <td> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td> <p>09</p> </td> </tr> <tr> <td> <p>Secretário Administrativo I</p> </td> <td> <p>DAI-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>8. FUNDO ESTADUAL DE ASSISTÊNCIA SOCIAL</p> </td> </tr> <tr> <td> <p>Coordenador I</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador II</p> </td> <td> <p>DAS-3</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Assessor Administrativo</p> </td> <td> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Assistente Orçamentário</p> </td> <td> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Secretário Administrativo I</p> </td> <td> <p>DAI-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>9. FUNDO ESTADUAL DE ATENDIMENTO À CRIANÇA E AO ADOLESCENTE</p> </td> </tr> <tr> <td> <p>Coordenador I</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador II</p> </td> <td> <p>DAS-3</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Assessor Administrativo</p> </td> <td> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Assistente Orçamentário</p> </td> <td> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Secretário Administrativo I</p> </td> <td> <p>DAI-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>10. COMISSÃO INTERINSTITUCIONAL DE DEFESA CIVIL</p> </td> </tr> <tr> <td> <p>Coordenador II</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Assessor Administrativo</p> </td> <td> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>11. CONSELHO ESTADUAL DOS DIREITOS DA CRIANÇA E DO ADOLESCENTE</p> </td> </tr> <tr> <td> <p>Assistente de Conselho I</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Assessor Administrativo</p> </td> <td> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>12. CONSELHO ESTADUAL DE ASSISTÊNCIA SOCIAL</p> </td> </tr> <tr> <td> <p>Assistente de Conselho I</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Assessor Administrativo</p> </td> <td> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>13. CONSELHO DE SEGURANÇA ALIMENTAR E NUTRICIONAL DO ESTADO DA BAHIA</p> </td> </tr> <tr> <td> <p>Assistente de Conselho I</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td> <p>01</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>QUADRO DE CARGOS EM COMISSÃO DA SECRETARIA DE DESENVOLVIMENTO SOCIAL E COMBATE À POBREZA - SEDES</td></tr>
+<tr><td>UNIDADE</td><td>SÍMBOLO</td><td>QUANTIDADE</td></tr>
+<tr><td colspan="3">1. GABINETE DO SECRETÁRIO</td></tr>
+<tr><td>Chefe de Gabinete</td><td>DAS-2A</td><td>01</td></tr>
+<tr><td>Assessor Especial</td><td>DAS-2C</td><td>03</td></tr>
+<tr><td>Coordenador Técnico</td><td>DAS-2D</td><td>02</td></tr>
+<tr><td>Assessor Técnico</td><td>DAS-3</td><td>05</td></tr>
+<tr><td>Coordenador II</td><td>DAS-3</td><td>02</td></tr>
+<tr><td>Assessor de Comunicação Social I</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Secretário de Gabinete</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Coordenador III</td><td>DAI-4</td><td>02</td></tr>
+<tr><td>Oficial de Gabinete</td><td>DAI-5</td><td>02</td></tr>
+<tr><td>Secretário Administrativo I</td><td>DAI-5</td><td>03</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td>01</td></tr>
+<tr><td colspan="3">2. DIRETORIA GERAL</td></tr>
+<tr><td>Diretor Geral</td><td>DAS-2B</td><td>01</td></tr>
+<tr><td>Diretor</td><td>DAS-2C</td><td>01</td></tr>
+<tr><td>Coordenador I</td><td>DAS-2C</td><td>03</td></tr>
+<tr><td>Coordenador Técnico</td><td>DAS-2D</td><td>03</td></tr>
+<tr><td>Coordenador II</td><td>DAS-3</td><td>11</td></tr>
+<tr><td>Assessor Técnico</td><td>DAS-3</td><td>02</td></tr>
+<tr><td>Coordenador III</td><td>DAI-4</td><td>08</td></tr>
+<tr><td>Assistente Orçamentário</td><td>DAI-4</td><td>02</td></tr>
+<tr><td>Assistente de Execução Orçamentária</td><td>DAI-5</td><td>01</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td>02</td></tr>
+<tr><td>Secretário Administrativo I</td><td>DAI-5</td><td>03</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td>01</td></tr>
+<tr><td colspan="3">3. SUPERINTENDÊNCIA DE ASSISTÊNCIA SOCIAL</td></tr>
+<tr><td>Superintendente</td><td>DAS-2A</td><td>01</td></tr>
+<tr><td>Coordenador I</td><td>DAS-2C</td><td>02</td></tr>
+<tr><td>Coordenador Técnico</td><td>DAS-2D</td><td>06</td></tr>
+<tr><td>Coordenador II</td><td>DAS-3</td><td>17</td></tr>
+<tr><td>Assessor Técnico</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Coordenador III</td><td>DAI-4</td><td>41</td></tr>
+<tr><td>Assessor Administrativo</td><td>DAI-4</td><td>12</td></tr>
+<tr><td>Secretário Administrativo I</td><td>DAI-5</td><td>02</td></tr>
+<tr><td colspan="3">4. SUPERINTENDÊNCIA DE INCLUSÃO E ASSISTÊNCIA ALIMENTAR</td></tr>
+<tr><td>Superintendente</td><td>DAS-2A</td><td>01</td></tr>
+<tr><td>Coordenador I</td><td>DAS-2C</td><td>03</td></tr>
+<tr><td>Coordenador Técnico</td><td>DAS-2D</td><td>01</td></tr>
+<tr><td>Coordenador II</td><td>DAS-3</td><td>14</td></tr>
+<tr><td>Coordenador III</td><td>DAI-4</td><td>11</td></tr>
+<tr><td>Secretário Administrativo I</td><td>DAI-5</td><td>01</td></tr>
+<tr><td colspan="3">5. COORDENAÇÃO DE GESTÃO DA INFORMAÇÃO E ACOMPANHAMENTO DE PROGRAMAS</td></tr>
+<tr><td>Coordenador Executivo</td><td>DAS-2B</td><td>01</td></tr>
+<tr><td>Coordenador Técnico</td><td>DAS-2D</td><td>01</td></tr>
+<tr><td>Coordenador III</td><td>DAI-4</td><td>04</td></tr>
+<tr><td>Secretário Administrativo I</td><td>DAI-5</td><td>01</td></tr>
+<tr><td colspan="3">6. COORDENAÇÃO DE AÇÕES INTERSETORIAIS</td></tr>
+<tr><td>Coordenador I</td><td>DAS-2C</td><td>01</td></tr>
+<tr><td>Coordenador II</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Coordenador III</td><td>DAI-4</td><td>34</td></tr>
+<tr><td>Assessor Administrativo</td><td>DAI-4</td><td>05</td></tr>
+<tr><td>Secretário Administrativo I</td><td>DAI-5</td><td>01</td></tr>
+<tr><td colspan="3">7. SUPERINTENDÊNCIA DE PROTEÇÃO E DEFESA CIVIL - SUDEC</td></tr>
+<tr><td>Superintendente</td><td>DAS-2A</td><td>01</td></tr>
+<tr><td>Coordenador I</td><td>DAS-2C</td><td>01</td></tr>
+<tr><td>Coordenador II</td><td>DAS-3</td><td>08</td></tr>
+<tr><td>Coordenador III</td><td>DAI-4</td><td>05</td></tr>
+<tr><td>Assessor Administrativo</td><td>DAI-4</td><td>01</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td>09</td></tr>
+<tr><td>Secretário Administrativo I</td><td>DAI-5</td><td>01</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td>01</td></tr>
+<tr><td colspan="3">8. FUNDO ESTADUAL DE ASSISTÊNCIA SOCIAL</td></tr>
+<tr><td>Coordenador I</td><td>DAS-2C</td><td>01</td></tr>
+<tr><td>Coordenador II</td><td>DAS-3</td><td>02</td></tr>
+<tr><td>Assessor Administrativo</td><td>DAI-4</td><td>01</td></tr>
+<tr><td>Assistente Orçamentário</td><td>DAI-4</td><td>01</td></tr>
+<tr><td>Secretário Administrativo I</td><td>DAI-5</td><td>01</td></tr>
+<tr><td colspan="3">9. FUNDO ESTADUAL DE ATENDIMENTO À CRIANÇA E AO ADOLESCENTE</td></tr>
+<tr><td>Coordenador I</td><td>DAS-2C</td><td>01</td></tr>
+<tr><td>Coordenador II</td><td>DAS-3</td><td>02</td></tr>
+<tr><td>Assessor Administrativo</td><td>DAI-4</td><td>01</td></tr>
+<tr><td>Assistente Orçamentário</td><td>DAI-4</td><td>01</td></tr>
+<tr><td>Secretário Administrativo I</td><td>DAI-5</td><td>01</td></tr>
+<tr><td colspan="3">10. COMISSÃO INTERINSTITUCIONAL DE DEFESA CIVIL</td></tr>
+<tr><td>Coordenador II</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Assessor Administrativo</td><td>DAI-4</td><td>01</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td>01</td></tr>
+<tr><td colspan="3">11. CONSELHO ESTADUAL DOS DIREITOS DA CRIANÇA E DO ADOLESCENTE</td></tr>
+<tr><td>Assistente de Conselho I</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Assessor Administrativo</td><td>DAI-4</td><td>01</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td>01</td></tr>
+<tr><td colspan="3">12. CONSELHO ESTADUAL DE ASSISTÊNCIA SOCIAL</td></tr>
+<tr><td>Assistente de Conselho I</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Assessor Administrativo</td><td>DAI-4</td><td>01</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td>01</td></tr>
+<tr><td colspan="3">13. CONSELHO DE SEGURANÇA ALIMENTAR E NUTRICIONAL DO ESTADO DA BAHIA</td></tr>
+<tr><td>Assistente de Conselho I</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td>01</td></tr>
+</table>

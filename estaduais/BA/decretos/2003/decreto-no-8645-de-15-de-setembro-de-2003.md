@@ -38,7 +38,11 @@ IV -o inciso II do art. 512-B:
 
 II - na falta do preço a que se refere o inciso anterior, nas operações realizadas por produtor nacional de combustíveis, o montante formado pelo preço estabelecido por autoridade competente para o substituto, ou, em caso de inexistência deste, o valor da operação acrescido dos valores correspondentes a frete, seguro, tributos, contribuições e outros encargos transferíveis ou cobrados do destinatário, adicionados, em ambos os casos, do valor resultante da aplicação das seguintes margens de valor agregado, ressalvado o disposto no § 1º:
 
-<table>  <tr>   <td colspan="2">   <p>Gasolina Automotiva</p>   </td>   <td colspan="2">   <p>Óleo Diesel</p>   </td>   <td colspan="2">   <p>GLP</p>   </td>   <td colspan="2">   <p>Óleo Combustível</p>   </td>   <td>   <p>Gás Natural Veicular</p>   </td>  </tr>  <tr>   <td>   <p>Internas</p>   </td>   <td>   <p>Interestaduais</p>   </td>   <td>   <p>Internas</p>   </td>   <td>   <p>Interestaduais</p>   </td>   <td>   <p>Internas</p>   </td>   <td>   <p>Interestaduais</p>   </td>   <td>   <p>Internas</p>   </td>   <td>   <p>Interestaduais</p>   </td>   <td>   <p>Internas</p>   </td>  </tr>  <tr>   <td>   <p>65,23%</p>   </td>   <td>   <p>126,34%</p>   </td>   <td>   <p>11,70%</p>   </td>   <td>   <p>41,39%</p>   </td>   <td>   <p>98,32%</p>   </td>   <td>   <p>138,97%</p>   </td>   <td>   <p>31,46%</p>   </td>   <td>   <p>58,38%</p>   </td>   <td>   <p>203,53%</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="2">Gasolina Automotiva</td><td colspan="2">Óleo Diesel</td><td colspan="2">GLP</td><td colspan="2">Óleo Combustível</td><td>Gás Natural Veicular</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td></tr>
+<tr><td>65,23%</td><td>126,34%</td><td>11,70%</td><td>41,39%</td><td>98,32%</td><td>138,97%</td><td>31,46%</td><td>58,38%</td><td>203,53%</td></tr>
+</table>
 
 ;
 

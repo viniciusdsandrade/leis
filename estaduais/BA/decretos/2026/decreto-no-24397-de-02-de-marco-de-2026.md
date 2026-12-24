@@ -45,4 +45,14 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 8.399,43m²<br> 			LOCALIDADE: 1ª Travessa Nossa Senhora das Graça, s/n<br> 			MUNICÍPIO: Maragogipe - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8588170,07</p> 			</td> 			<td> 			<p>509209,18</p> 			</td> 			<td> 			<p>106°21'53''</p> 			</td> 			<td> 			<p>158,62</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8588125,38</p> 			</td> 			<td> 			<p>509361,37</p> 			</td> 			<td> 			<p>208°32'7''</p> 			</td> 			<td> 			<p>73,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8588060,81</p> 			</td> 			<td> 			<p>509326,26</p> 			</td> 			<td> 			<p>301°21'13''</p> 			</td> 			<td> 			<p>24,70</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8588073,66</p> 			</td> 			<td> 			<p>509305,17</p> 			</td> 			<td> 			<p>301°22'6''</p> 			</td> 			<td> 			<p>70,93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8588110,58</p> 			</td> 			<td> 			<p>509244,61</p> 			</td> 			<td> 			<p>295°31'46''</p> 			</td> 			<td> 			<p>60,12</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8588136,49</p> 			</td> 			<td> 			<p>509190,36</p> 			</td> 			<td> 			<p>29°16'7''</p> 			</td> 			<td> 			<p>38,49</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área: 8.399,43m²</p>  			<p>Perímetro: 426,35m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 8.399,43m²<br>LOCALIDADE: 1ª Travessa Nossa Senhora das Graça, s/n<br>MUNICÍPIO: Maragogipe - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8588170,07</td><td>509209,18</td><td>106°21'53''</td><td>158,62</td></tr>
+<tr><td>P-02</td><td>8588125,38</td><td>509361,37</td><td>208°32'7''</td><td>73,50</td></tr>
+<tr><td>P-03</td><td>8588060,81</td><td>509326,26</td><td>301°21'13''</td><td>24,70</td></tr>
+<tr><td>P-04</td><td>8588073,66</td><td>509305,17</td><td>301°22'6''</td><td>70,93</td></tr>
+<tr><td>P-05</td><td>8588110,58</td><td>509244,61</td><td>295°31'46''</td><td>60,12</td></tr>
+<tr><td>P-06</td><td>8588136,49</td><td>509190,36</td><td>29°16'7''</td><td>38,49</td></tr>
+<tr><td colspan="5">Área: 8.399,43m²<br>Perímetro: 426,35m</td></tr>
+</table>

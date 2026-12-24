@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Torre de Transmissão para Automação da 2ª Etapa do SIAA de Paramirim<br> 			MUNICÍPIO: Botuporã - Bahia<br> 			LOCALIDADE: Fazenda Morro do Meio, Rodovia Botuporã a Caturama</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>780.984,548</p> 			</td> 			<td> 			<p>8.521.076,348</p> 			</td> 			<td> 			<p>311[º]40'02"</p> 			</td> 			<td> 			<p>16,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>780.972,596</p> 			</td> 			<td> 			<p>8.521.086,984</p> 			</td> 			<td> 			<p>27[º]36'10"</p> 			</td> 			<td> 			<p>16,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>780.983,233</p> 			</td> 			<td> 			<p>8.521.098,937</p> 			</td> 			<td> 			<p>131[º]40'02"</p> 			</td> 			<td> 			<p>16,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>780.995,185</p> 			</td> 			<td> 			<p>8.521.088,300</p> 			</td> 			<td> 			<p>221[º]40'02"</p> 			</td> 			<td> 			<p>16,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 256,00m²<br> 			Perímetro: 64,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Torre de Transmissão para Automação da 2ª Etapa do SIAA de Paramirim<br>MUNICÍPIO: Botuporã - Bahia<br>LOCALIDADE: Fazenda Morro do Meio, Rodovia Botuporã a Caturama</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>C1</td><td>C2</td><td>780.984,548</td><td>8.521.076,348</td><td>311[º]40'02"</td><td>16,00</td></tr>
+<tr><td>C2</td><td>C3</td><td>780.972,596</td><td>8.521.086,984</td><td>27[º]36'10"</td><td>16,00</td></tr>
+<tr><td>C3</td><td>C4</td><td>780.983,233</td><td>8.521.098,937</td><td>131[º]40'02"</td><td>16,00</td></tr>
+<tr><td>C4</td><td>C1</td><td>780.995,185</td><td>8.521.088,300</td><td>221[º]40'02"</td><td>16,00</td></tr>
+<tr><td colspan="6">Área: 256,00m²<br>Perímetro: 64,00m</td></tr>
+</table>

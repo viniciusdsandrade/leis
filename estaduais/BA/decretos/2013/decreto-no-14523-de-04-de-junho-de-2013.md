@@ -44,16 +44,48 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>  <th> IMÓVEL :LOCAÇÃO DA ELEVATÓRIA MUNICÍPIO : PRESIDENTE JÂNIO QUADROS LOCALIDADE : ROÇADO DATUM : WGS-84 MERIDIANO CENTRAL : 39º00" </th>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8371652,5 </td>   <td> 190402,5 </td>   <td> 90º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8371652,5 </td>   <td> 190409,5 </td>   <td> 180º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8371645,5 </td>   <td> 190409,5 </td>   <td> 270º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8371645,5 </td>   <td> 190402,5 </td>   <td> 360º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> Perímetro = 28.00m </td>   </tr>  <tr>  <td> Área total  = 49.00m²    - 0.00490ha </td>   </tr>  </table>
+| IMÓVEL :LOCAÇÃO DA ELEVATÓRIA MUNICÍPIO : PRESIDENTE JÂNIO QUADROS LOCALIDADE : ROÇADO DATUM : WGS-84 MERIDIANO CENTRAL : 39º00" |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8371652,5 | 190402,5 | 90º 00' 00" | 7.00m |
+| M02 | M03 | 8371652,5 | 190409,5 | 180º 00' 00" | 7.00m |
+| M03 | M04 | 8371645,5 | 190409,5 | 270º 00' 00" | 7.00m |
+| M04 | M01 | 8371645,5 | 190402,5 | 360º 00' 00" | 7.00m |
+| Perímetro = 28.00m |  |  |  |  |  |
+| Área total = 49.00m² - 0.00490ha |  |  |  |  |  |
 
 ## ANEXO II
 
-<table>  <tr>  <th> IMÓVEL :LOCAÇÃO DO RESERVATÓRIO MUNICÍPIO : PRESIDENTE JÂNIO QUADROS LOCALIDADE : ROÇADO DATUM : WGS-84 MERIDIANO CENTRAL : 39º00" </th>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8370867,5 </td>   <td> 189367,5 </td>   <td> 90º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8370867,5 </td>   <td> 189374,5 </td>   <td> 180º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8370860,5 </td>   <td> 189374,5 </td>   <td> 270º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8370860,5 </td>   <td> 189367,5 </td>   <td> 360º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> Perímetro = 28.00m </td>   </tr>  <tr>  <td> Área total  = 49.00m²    - 0.00490ha </td>   </tr>  </table>
+| IMÓVEL :LOCAÇÃO DO RESERVATÓRIO MUNICÍPIO : PRESIDENTE JÂNIO QUADROS LOCALIDADE : ROÇADO DATUM : WGS-84 MERIDIANO CENTRAL : 39º00" |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8370867,5 | 189367,5 | 90º 00' 00" | 7.00m |
+| M02 | M03 | 8370867,5 | 189374,5 | 180º 00' 00" | 7.00m |
+| M03 | M04 | 8370860,5 | 189374,5 | 270º 00' 00" | 7.00m |
+| M04 | M01 | 8370860,5 | 189367,5 | 360º 00' 00" | 7.00m |
+| Perímetro = 28.00m |  |  |  |  |  |
+| Área total = 49.00m² - 0.00490ha |  |  |  |  |  |
 
 ## ANEXO III
 
-<table>  <tr>  <th> IMÓVEL :LOCAÇÃO DA ELEVATÓRIA MUNICÍPIO : PRESIDENTE JÂNIO QUADROS LOCALIDADE : TERRA VERMELHA DATUM : WGS-84 MERIDIANO CENTRAL : 39º00" </th>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8395838,5 </td>   <td> 202254,5 </td>   <td> 90º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8395838,5 </td>   <td> 202261,5 </td>   <td> 180º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8395831,5 </td>   <td> 202261,5 </td>   <td> 270º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8395831,5 </td>   <td> 202254,5 </td>   <td> 360º 00' 00" </td>   <td> 7.0m </td>   </tr>  <tr>  <td> Perímetro = 28.00m </td>   </tr>  <tr>  <td> Área total  = 49.00m²    - 0.00490ha </td>   </tr>  </table>
+| IMÓVEL :LOCAÇÃO DA ELEVATÓRIA MUNICÍPIO : PRESIDENTE JÂNIO QUADROS LOCALIDADE : TERRA VERMELHA DATUM : WGS-84 MERIDIANO CENTRAL : 39º00" |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8395838,5 | 202254,5 | 90º 00' 00" | 7.00m |
+| M02 | M03 | 8395838,5 | 202261,5 | 180º 00' 00" | 7.00m |
+| M03 | M04 | 8395831,5 | 202261,5 | 270º 00' 00" | 7.00m |
+| M04 | M01 | 8395831,5 | 202254,5 | 360º 00' 00" | 7.0m |
+| Perímetro = 28.00m |  |  |  |  |  |
+| Área total = 49.00m² - 0.00490ha |  |  |  |  |  |
 
 ## ANEXO IV
 
-<table>  <tr>  <th> IMÓVEL :LOCAÇÃO DO RESERVATÓRIO MUNICÍPIO : PRESIDENTE JÂNIO QUADROS LOCALIDADE : TERRA VERMELHA DATUM : WGS-84 MERIDIANO CENTRAL : 39º00" </th>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8395303,5 </td>   <td> 202482,5 </td>   <td> 90º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8395303,5 </td>   <td> 202489,5 </td>   <td> 180º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8395296,5 </td>   <td> 202489,5 </td>   <td> 270º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8395296,5 </td>   <td> 202482,5 </td>   <td> 360º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> Perímetro = 28.00m </td>   </tr>  <tr>  <td> Área total  = 49.00m²    - 0.00490ha </td>   </tr>  </table>
+| IMÓVEL :LOCAÇÃO DO RESERVATÓRIO MUNICÍPIO : PRESIDENTE JÂNIO QUADROS LOCALIDADE : TERRA VERMELHA DATUM : WGS-84 MERIDIANO CENTRAL : 39º00" |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8395303,5 | 202482,5 | 90º 00' 00" | 7.00m |
+| M02 | M03 | 8395303,5 | 202489,5 | 180º 00' 00" | 7.00m |
+| M03 | M04 | 8395296,5 | 202489,5 | 270º 00' 00" | 7.00m |
+| M04 | M01 | 8395296,5 | 202482,5 | 360º 00' 00" | 7.00m |
+| Perímetro = 28.00m |  |  |  |  |  |
+| Área total = 49.00m² - 0.00490ha |  |  |  |  |  |

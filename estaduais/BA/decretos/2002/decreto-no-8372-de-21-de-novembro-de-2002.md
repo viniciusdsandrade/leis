@@ -44,4 +44,16 @@ Kátia Maria Alves Santos
 
 Secretária da Segurança Pública
 
-<table> <tbody> <tr> <td> <p>ANEXO ÚNICO COMPOSIÇÃO DA 3ª CIRETRAN / FEIRA DE SANTANA</p> </td> </tr> <tr> <td> <p>1ª RETRAN MUNICÍPIOS:  Feira de Santana Sede                            Anguera                            São Gonçalo dos Campos</p> </td> </tr> <tr> <td> <p>2ª RETRAN MUNICÍPIOS: Tanquinho Sede                            Candeal                            Santa Bárbara</p> </td> </tr> <tr> <td> <p>3ª RETRAN MUNICÍPIOS: Amélia Rodrigues Sede                           Conceição do Jacuípe</p> </td> </tr> <tr> <td> <p>4ª RETRAN MUNICÍPIOS: Irará Sede                           Ouriçangas                           Pedrão                          Água Fria                          Santanópolis</p> </td> </tr> <tr> <td> <p>5ª RETRAN MUNICÍPIO:  Coração de Maria Sede</p> </td> </tr> <tr> <td> <p>6ª RETRAN MUNICÍPIOS: Santo Estevão Sede                            Antônio Cardoso</p> </td> </tr> </tbody> </table>
+ANEXO ÚNICO COMPOSIÇÃO DA 3ª CIRETRAN / FEIRA DE SANTANA
+
+1ª RETRAN MUNICÍPIOS: Feira de Santana Sede Anguera São Gonçalo dos Campos
+
+2ª RETRAN MUNICÍPIOS: Tanquinho Sede Candeal Santa Bárbara
+
+3ª RETRAN MUNICÍPIOS: Amélia Rodrigues Sede Conceição do Jacuípe
+
+4ª RETRAN MUNICÍPIOS: Irará Sede Ouriçangas Pedrão Água Fria Santanópolis
+
+5ª RETRAN MUNICÍPIO: Coração de Maria Sede
+
+6ª RETRAN MUNICÍPIOS: Santo Estevão Sede Antônio Cardoso

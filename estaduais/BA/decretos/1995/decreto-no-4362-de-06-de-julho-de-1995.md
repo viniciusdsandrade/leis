@@ -22,13 +22,40 @@ D E C R E T A
 
 **Art. 1º** - Fica alterado, na conformidade do quadro em anexo , que integra o presente Decreto, o 2º Plano Trimestral de Aplicação da Secretaria abaixo indicada:
 
-<table>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td colspan="3">   <p>(R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA/ÓRGÃO</p>   </td>   <td colspan="3">   <p>RECURSOS ACUMULADOS DO 2º PTA</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p>21.00</p>   </td>   <td>   <p>TRABALHO E AÇÃO SOCIAL</p>   </td>   <td>   <p>5.976.000</p>   </td>   <td>   <p>250.000</p>   </td>   <td>   <p>6.226.000</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>135.845.717</p>   </td>   <td>   <p>96.716.914</p>   </td>   <td>   <p>232.562.631</p>   </td>  </tr> </table>
+<table>
+<tr><td></td><td></td><td colspan="3">(R$1,00)</td></tr>
+<tr><td>CÓDIGO</td><td>SECRETARIA/ÓRGÃO</td><td colspan="3">RECURSOS ACUMULADOS DO 2º PTA</td></tr>
+<tr><td></td><td></td><td>ORDINÁRIOS</td><td>VINCULADOS</td><td>TOTAL</td></tr>
+<tr><td>21.00</td><td>TRABALHO E AÇÃO SOCIAL</td><td>5.976.000</td><td>250.000</td><td>6.226.000</td></tr>
+<tr><td colspan="2">ACUMULADO DO ESTADO</td><td>135.845.717</td><td>96.716.914</td><td>232.562.631</td></tr>
+</table>
 
 **Art. 2º** - Os demais projetos e atividades constantes do Plano Trimestral de Aplicação, continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 
 **Art. 3º** - Fica consolidado, na forma abaixo indicada, o 1º Plano Trimestral de Aplicação das Secretarias de Estado e órgãos, aprovados pelo Decreto nº 4.132 de 10/04/95.
 
-<table>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA/ÓRGÃO</p>   </td>   <td>   <p>RECURSOS</p>   </td>   <td>   <p>RECURSOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>ORDINÁ  RIOS</p>   </td>   <td>   <p>VINCULA DOS</p>   </td>   <td>   <p>(R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>05.00</p>   </td>   <td>   <p>CASA MILITAR DO GOVERNADOR</p>   </td>   <td>   <p>405.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>405.000</p>   </td>  </tr>  <tr>   <td>   <p>06.00</p>   </td>   <td>   <p>PROCURADORIA GERAL DO ESTADO</p>   </td>   <td>   <p>                 202.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>                  202.000</p>   </td>  </tr>  <tr>   <td>   <p>07.00</p>   </td>   <td>   <p>GABINETE DO VICE-GOVERNADOR</p>   </td>   <td>   <p>87.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>87.000</p>   </td>  </tr>  <tr>   <td>   <p>08.00</p>   </td>   <td>   <p>MINISTÉRIO PÚBLICO</p>   </td>   <td>   <p>550.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>550.000</p>   </td>  </tr>  <tr>   <td>   <p>09.00</p>   </td>   <td>   <p>ADMINISTRAÇÃO</p>   </td>   <td>   <p>5.987.110</p>   </td>   <td>   <p></p>   </td>   <td>   <p>5.987.110</p>   </td>  </tr>  <tr>   <td>   <p>10.00</p>   </td>   <td>   <p>AGRICULTURA, IRRIGAÇÃO E REFORMA AGRÁRIA</p>   </td>   <td>   <p>               5.108.822              </p>   </td>   <td>   <p>                 320.401</p>   </td>   <td>   <p>             5.429.223</p>   </td>  </tr>  <tr>   <td>   <p>11.00</p>   </td>   <td>   <p>EDUCAÇÃO</p>   </td>   <td>   <p>21.257.168</p>   </td>   <td>   <p>28.974.047</p>   </td>   <td>   <p>50.231.215</p>   </td>  </tr>  <tr>   <td>   <p>12.00</p>   </td>   <td>   <p>ENERGIA, TRANSPORTES E COMUNICAÇÕES</p>   </td>   <td>   <p>               14.780.838</p>   </td>   <td>   <p>                12.163.000</p>   </td>   <td>   <p>               26.943.838</p>   </td>  </tr>  <tr>   <td>   <p>13.00</p>   </td>   <td>   <p>FAZENDA</p>   </td>   <td>   <p>11.972.686</p>   </td>   <td>   <p></p>   </td>   <td>   <p>11.972.686</p>   </td>  </tr>  <tr>   <td>   <p>14.00</p>   </td>   <td>   <p>GOVERNO</p>   </td>   <td>   <p>2.348.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>2.348.000</p>   </td>  </tr>  <tr>   <td>   <p>15.00</p>   </td>   <td>   <p>INDÚSTRIA, COMÉRCIO E MINERAÇÃO</p>   </td>   <td>   <p>               2.786.070</p>   </td>   <td>   <p>               2.484.500</p>   </td>   <td>   <p>                  5.270.570</p>   </td>  </tr>  <tr>   <td>   <p>16.00</p>   </td>   <td>   <p>JUSTIÇA E DIREITOS HUMANOS</p>   </td>   <td>   <p>4.104.500</p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.104.500</p>   </td>  </tr>  <tr>   <td>   <p>17.00</p>   </td>   <td>   <p>PLANEJAMENTO, CIÊNCIA E TECNOLOGIA</p>   </td>   <td>   <p>                7.747.700</p>   </td>   <td>   <p></p>   </td>   <td>   <p>              7.747.700</p>   </td>  </tr>  <tr>   <td>   <p>18.00</p>   </td>   <td>   <p>RECURSOS HÍDRICOS, SANEAMENTO E HABITAÇÃO</p>   </td>   <td>   <p>               21.001.400</p>   </td>   <td>   <p>               3.415.000</p>   </td>   <td>   <p>                24.416.400</p>   </td>  </tr>  <tr>   <td>   <p>19.00</p>   </td>   <td>   <p>SAÚDE</p>   </td>   <td>   <p>15.270.243</p>   </td>   <td>   <p>49.051.966</p>   </td>   <td>   <p>64.322.209</p>   </td>  </tr>  <tr>   <td>   <p>20.00</p>   </td>   <td>   <p>SEGURANÇA PÚBLICA</p>   </td>   <td>   <p>8.969.000</p>   </td>   <td>   <p>48.000</p>   </td>   <td>   <p>9.017.000</p>   </td>  </tr>  <tr>   <td>   <p>21.00</p>   </td>   <td>   <p>TRABALHO E AÇÃO SOCIAL</p>   </td>   <td>   <p>5.976.000</p>   </td>   <td>   <p>250.000</p>   </td>   <td>   <p>6.226.000</p>   </td>  </tr>  <tr>   <td>   <p>23.00</p>   </td>   <td>   <p>CULTURA E TURISMO</p>   </td>   <td>   <p>7.292.180</p>   </td>   <td>   <p></p>   </td>   <td>   <p>7.292.180</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>135.845.717</p>   </td>   <td>   <p>96.706.914</p>   </td>   <td>   <p>232.552.631</p>   </td>  </tr> </table>
+| CÓDIGO | SECRETARIA/ÓRGÃO | RECURSOS | RECURSOS | TOTAL |
+| --- | --- | --- | --- | --- |
+|  |  | ORDINÁ RIOS | VINCULA DOS | (R$1,00) |
+| 05.00 | CASA MILITAR DO GOVERNADOR | 405.000 |  | 405.000 |
+| 06.00 | PROCURADORIA GERAL DO ESTADO | 202.000 |  | 202.000 |
+| 07.00 | GABINETE DO VICE-GOVERNADOR | 87.000 |  | 87.000 |
+| 08.00 | MINISTÉRIO PÚBLICO | 550.000 |  | 550.000 |
+| 09.00 | ADMINISTRAÇÃO | 5.987.110 |  | 5.987.110 |
+| 10.00 | AGRICULTURA, IRRIGAÇÃO E REFORMA AGRÁRIA | 5.108.822 | 320.401 | 5.429.223 |
+| 11.00 | EDUCAÇÃO | 21.257.168 | 28.974.047 | 50.231.215 |
+| 12.00 | ENERGIA, TRANSPORTES E COMUNICAÇÕES | 14.780.838 | 12.163.000 | 26.943.838 |
+| 13.00 | FAZENDA | 11.972.686 |  | 11.972.686 |
+| 14.00 | GOVERNO | 2.348.000 |  | 2.348.000 |
+| 15.00 | INDÚSTRIA, COMÉRCIO E MINERAÇÃO | 2.786.070 | 2.484.500 | 5.270.570 |
+| 16.00 | JUSTIÇA E DIREITOS HUMANOS | 4.104.500 |  | 4.104.500 |
+| 17.00 | PLANEJAMENTO, CIÊNCIA E TECNOLOGIA | 7.747.700 |  | 7.747.700 |
+| 18.00 | RECURSOS HÍDRICOS, SANEAMENTO E HABITAÇÃO | 21.001.400 | 3.415.000 | 24.416.400 |
+| 19.00 | SAÚDE | 15.270.243 | 49.051.966 | 64.322.209 |
+| 20.00 | SEGURANÇA PÚBLICA | 8.969.000 | 48.000 | 9.017.000 |
+| 21.00 | TRABALHO E AÇÃO SOCIAL | 5.976.000 | 250.000 | 6.226.000 |
+| 23.00 | CULTURA E TURISMO | 7.292.180 |  | 7.292.180 |
+|  | TOTAL | 135.845.717 | 96.706.914 | 232.552.631 |
 
 **Art. 4º** - Este Decreto entra em vigor na data da sua publicação, retroagindo seus efeitos a 30 de junho do corrente ano.
 

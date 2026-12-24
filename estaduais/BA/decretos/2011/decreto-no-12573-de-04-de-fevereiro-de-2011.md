@@ -44,12 +44,35 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="6">   <p>Barreiras/Bezerros e outras</p>   <p>Área - 142,51m²</p>   <p>Estação Elevatória de Água Tratada 2</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>510.050,8845</p>   </td>   <td>   <p>8.648.855,3336</p>   </td>   <td>   <p>13,2984m</p>   </td>   <td>   <p>253º55'28"</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>510.038,1061</p>   </td>   <td>   <p>8.648.851,6512</p>   </td>   <td>   <p>10,7645m</p>   </td>   <td>   <p>344º44'17"</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>510.035,2725</p>   </td>   <td>   <p>8.648.862,0361</p>   </td>   <td>   <p>13,2972m</p>   </td>   <td>   <p>74º33'49"</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>510.048,0900</p>   </td>   <td>   <p>8.648.865,5754</p>   </td>   <td>   <p>10,6162m</p>   </td>   <td>   <p>164º44'17"</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Barreiras/Bezerros e outras<br>Área - 142,51m²<br>Estação Elevatória de Água Tratada 2</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>510.050,8845</td><td>8.648.855,3336</td><td>13,2984m</td><td>253º55'28"</td></tr>
+<tr><td>M 02</td><td></td><td>510.038,1061</td><td>8.648.851,6512</td><td>10,7645m</td><td>344º44'17"</td></tr>
+<tr><td>M 03</td><td></td><td>510.035,2725</td><td>8.648.862,0361</td><td>13,2972m</td><td>74º33'49"</td></tr>
+<tr><td>M 04</td><td></td><td>510.048,0900</td><td>8.648.865,5754</td><td>10,6162m</td><td>164º44'17"</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="6">   <p>Barreiras/Bezerros e outras</p>   <p>Área - 69,726m²</p>   <p>Booster</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>521.847,9865</p>   </td>   <td>   <p>8.650.141,9472</p>   </td>   <td>   <p>1,6503m</p>   </td>   <td>   <p>54º33'40"</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>521.849,3310</p>   </td>   <td>   <p>8.650.142,9041</p>   </td>   <td>   <p>4,5227m</p>   </td>   <td>   <p>144º33'40"</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>521.851,9534</p>   </td>   <td>   <p>8.650.139,2193</p>   </td>   <td>   <p>8,3840m</p>   </td>   <td>   <p>234º33'40"</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>521.845,1227</p>   </td>   <td>   <p>8.650.134,3580</p>   </td>   <td>   <p>9,2464m</p>   </td>   <td>   <p>324º33'40"</p>   </td>  </tr>  <tr>   <td>   <p>M 05</p>   </td>   <td>   <p></p>   </td>   <td>   <p>521.839,7613</p>   </td>   <td>   <p>8.650.141,8913</p>   </td>   <td>   <p>6,7338m</p>   </td>   <td>   <p>54º33'40"</p>   </td>  </tr>  <tr>   <td>   <p>M 06</p>   </td>   <td>   <p></p>   </td>   <td>   <p>521.845,2475</p>   </td>   <td>   <p>8.650.145,7958</p>   </td>   <td>   <p>4,7237m</p>   </td>   <td>   <p>144º33'40"</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Barreiras/Bezerros e outras<br>Área - 69,726m²<br>Booster</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>521.847,9865</td><td>8.650.141,9472</td><td>1,6503m</td><td>54º33'40"</td></tr>
+<tr><td>M 02</td><td></td><td>521.849,3310</td><td>8.650.142,9041</td><td>4,5227m</td><td>144º33'40"</td></tr>
+<tr><td>M 03</td><td></td><td>521.851,9534</td><td>8.650.139,2193</td><td>8,3840m</td><td>234º33'40"</td></tr>
+<tr><td>M 04</td><td></td><td>521.845,1227</td><td>8.650.134,3580</td><td>9,2464m</td><td>324º33'40"</td></tr>
+<tr><td>M 05</td><td></td><td>521.839,7613</td><td>8.650.141,8913</td><td>6,7338m</td><td>54º33'40"</td></tr>
+<tr><td>M 06</td><td></td><td>521.845,2475</td><td>8.650.145,7958</td><td>4,7237m</td><td>144º33'40"</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="6">   <p>Barreiras/Bezerros e outras</p>   <p>Área - 357,113m²</p>   <p>Reservatório Apoiado de 80m³</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>504.847,0792</p>   </td>   <td>   <p>8.649.174,9234</p>   </td>   <td>   <p>21,4275m</p>   </td>   <td>   <p>192º26'16"</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>504.842,4642</p>   </td>   <td>   <p>8.649.153,9987</p>   </td>   <td>   <p>16,6661m</p>   </td>   <td>   <p>282º16'35"</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>504.826,1792</p>   </td>   <td>   <p>8.649.157,5424</p>   </td>   <td>   <p>21,4275m</p>   </td>   <td>   <p>12º26'16"</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>504.830,7942</p>   </td>   <td>   <p>8.649.178,4671</p>   </td>   <td>   <p>16,6661m</p>   </td>   <td>   <p>102º16'35"</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Barreiras/Bezerros e outras<br>Área - 357,113m²<br>Reservatório Apoiado de 80m³</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>504.847,0792</td><td>8.649.174,9234</td><td>21,4275m</td><td>192º26'16"</td></tr>
+<tr><td>M 02</td><td></td><td>504.842,4642</td><td>8.649.153,9987</td><td>16,6661m</td><td>282º16'35"</td></tr>
+<tr><td>M 03</td><td></td><td>504.826,1792</td><td>8.649.157,5424</td><td>21,4275m</td><td>12º26'16"</td></tr>
+<tr><td>M 04</td><td></td><td>504.830,7942</td><td>8.649.178,4671</td><td>16,6661m</td><td>102º16'35"</td></tr>
+</table>

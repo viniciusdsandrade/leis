@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: Rede Coletora de Esgoto<br> MUNICÍPIO: Itamaraju – Bahia<br> LOCALIDADE: Rua Ronaldo Carleto, nº 249, Bairro Tarcísio Carleto.</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Leste (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.119.600,2160</p> </td> <td> <p>441.983,2258</p> </td> <td> <p>17°00'46''</p> </td> <td> <p>9,00</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.119.608,8222</p> </td> <td> <p>441.985,8591</p> </td> <td> <p>287°00'51''</p> </td> <td> <p>1,00</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.119.609,1148</p> </td> <td> <p>441.984,9029</p> </td> <td> <p>197°00'49''</p> </td> <td> <p>9,00</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.119.600,5086</p> </td> <td> <p>441.982,2695</p> </td> <td> <p>107°00'45''</p> </td> <td> <p>1,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 9,00m²<br> Perímetro: 20,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Itamaraju – Bahia<br>LOCALIDADE: Rua Ronaldo Carleto, nº 249, Bairro Tarcísio Carleto.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.119.600,2160</td><td>441.983,2258</td><td>17°00'46''</td><td>9,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.119.608,8222</td><td>441.985,8591</td><td>287°00'51''</td><td>1,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.119.609,1148</td><td>441.984,9029</td><td>197°00'49''</td><td>9,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.119.600,5086</td><td>441.982,2695</td><td>107°00'45''</td><td>1,00</td></tr>
+<tr><td colspan="6">Área Total: 9,00m²<br>Perímetro: 20,00m</td></tr>
+</table>

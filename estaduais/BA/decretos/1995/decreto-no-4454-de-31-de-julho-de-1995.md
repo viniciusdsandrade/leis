@@ -22,7 +22,13 @@ D E C R E T A
 
 **Art. 1º** - Fica alterado, na conformidade do quadro em anexo , que integra o presente Decreto, o 3º Plano Trimestral de Aplicação da Secretaria abaixo indicada:
 
-<table>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td colspan="3">   <p>(R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td colspan="3">   <p>RECURSOS ACUMULADOS DO 3º PTA</p>   </td>  </tr>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA / ÓRGÃO</p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p>11.00</p>   </td>   <td>   <p>EDUCAÇÃO</p>   </td>   <td>   <p>20.207.749</p>   </td>   <td>   <p>21.564.973</p>   </td>   <td>   <p>41.772.722</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>53.843.949</p>   </td>   <td>   <p>29.196.128</p>   </td>   <td>   <p>83.040.077</p>   </td>  </tr> </table>
+<table>
+<tr><td></td><td></td><td colspan="3">(R$1,00)</td></tr>
+<tr><td></td><td></td><td colspan="3">RECURSOS ACUMULADOS DO 3º PTA</td></tr>
+<tr><td>CÓDIGO</td><td>SECRETARIA / ÓRGÃO</td><td>ORDINÁRIOS</td><td>VINCULADOS</td><td>TOTAL</td></tr>
+<tr><td>11.00</td><td>EDUCAÇÃO</td><td>20.207.749</td><td>21.564.973</td><td>41.772.722</td></tr>
+<tr><td colspan="2">ACUMULADO DO ESTADO</td><td>53.843.949</td><td>29.196.128</td><td>83.040.077</td></tr>
+</table>
 
 **Art. 2º** - Os demais projetos e atividades constantes do Plano Trimestral de Aplicação , continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 

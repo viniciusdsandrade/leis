@@ -43,4 +43,12 @@ Fábio Rodamilans Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento em exercício
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas SIRGAS<br> 			IMÓVEL: Adutora de Água Tratada - Área 2<br> 			MUNICÍPIO: Conceição da Feira - Bahia<br> 			LOCALIDADE: Fazenda Roça, Zona Rural</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>499.263,4518</p> 			</td> 			<td> 			<p>8.621.514,0405</p> 			</td> 			<td> 			<p>113°44'46"</p> 			</td> 			<td> 			<p>17,54 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>499.279,5031</p> 			</td> 			<td> 			<p>8.621.506,9791</p> 			</td> 			<td> 			<p>215°30'39"</p> 			</td> 			<td> 			<p>6,13 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>499.275,9432</p> 			</td> 			<td> 			<p>8.621.501,9903</p> 			</td> 			<td> 			<p>293°45'14"</p> 			</td> 			<td> 			<p>16,41 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>499.260,9273</p> 			</td> 			<td> 			<p>8.621.508,5987</p> 			</td> 			<td> 			<p>24°53'13"</p> 			</td> 			<td> 			<p>6,00 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 101,80m²<br> 			Perímetro: 46,06m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas SIRGAS<br>IMÓVEL: Adutora de Água Tratada - Área 2<br>MUNICÍPIO: Conceição da Feira - Bahia<br>LOCALIDADE: Fazenda Roça, Zona Rural</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>499.263,4518</td><td>8.621.514,0405</td><td>113°44'46"</td><td>17,54</td></tr>
+<tr><td>V2</td><td>V3</td><td>499.279,5031</td><td>8.621.506,9791</td><td>215°30'39"</td><td>6,13</td></tr>
+<tr><td>V3</td><td>V4</td><td>499.275,9432</td><td>8.621.501,9903</td><td>293°45'14"</td><td>16,41</td></tr>
+<tr><td>V4</td><td>V1</td><td>499.260,9273</td><td>8.621.508,5987</td><td>24°53'13"</td><td>6,00</td></tr>
+<tr><td colspan="6">Área: 101,80m²<br>Perímetro: 46,06m</td></tr>
+</table>

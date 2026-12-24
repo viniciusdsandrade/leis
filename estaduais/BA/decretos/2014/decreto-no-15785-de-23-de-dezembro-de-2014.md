@@ -42,4 +42,13 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="7"> <p>ANEXO ÚNICO</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas UTM</p> <p>IMÓVEL: ADUTORA/REDE DE DISTRIBUIÇÃO</p> <p>MUNICÍPIO: ANDARAÍ</p> <p>LOCALIDADE: ALAGADIÇO</p> <p>ÁREA: 66,76m²</p> <p>PERÍMETRO: 68.762m</p> </td> </tr> <tr> <td> <p>SEG</p> </td> <td> <p>UTM X1</p> </td> <td> <p>UTM Y1</p> </td> <td> <p>UTM X2</p> </td> <td> <p>UTM Y2</p> </td> <td> <p>Distância</p> </td> <td> <p>Azimute</p> </td> </tr> <tr> <td> <p>01--02</p> </td> <td> <p>284103,01</p> </td> <td> <p>8608937,13</p> </td> <td> <p>284104,99</p> </td> <td> <p>8608951,98</p> </td> <td> <p>14,98</p> </td> <td> <p>735"41'</p> </td> </tr> <tr> <td> <p>02--03</p> </td> <td> <p>284104,99</p> </td> <td> <p>8608951,98</p> </td> <td> <p>284102,01</p> </td> <td> <p>8608969,84</p> </td> <td> <p>18,1</p> </td> <td> <p>35032"16'</p> </td> </tr> <tr> <td> <p>03--04</p> </td> <td> <p>284102,01</p> </td> <td> <p>8608969,84</p> </td> <td> <p>284103,99</p> </td> <td> <p>8608970,16</p> </td> <td> <p>2</p> </td> <td> <p>8032"16'</p> </td> </tr> <tr> <td> <p>04--05</p> </td> <td> <p>284103,99</p> </td> <td> <p>8608970,16</p> </td> <td> <p>284107,01</p> </td> <td> <p>8608952,02</p> </td> <td> <p>18,4</p> </td> <td> <p>17032"16'</p> </td> </tr> <tr> <td> <p>05--06</p> </td> <td> <p>284107,01</p> </td> <td> <p>8608952,02</p> </td> <td> <p>284104,99</p> </td> <td> <p>8608936,87</p> </td> <td> <p>15,28</p> </td> <td> <p>18735"41'</p> </td> </tr> <tr> <td> <p>06--01</p> </td> <td> <p>284104,99</p> </td> <td> <p>8608936,87</p> </td> <td> <p>284103,01</p> </td> <td> <p>8608937,13</p> </td> <td> <p>2</p> </td> <td> <p>27735"41'</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: ADUTORA/REDE DE DISTRIBUIÇÃO<br>MUNICÍPIO: ANDARAÍ<br>LOCALIDADE: ALAGADIÇO<br>ÁREA: 66,76m²<br>PERÍMETRO: 68.762m</td></tr>
+<tr><td>SEG</td><td>UTM X1</td><td>UTM Y1</td><td>UTM X2</td><td>UTM Y2</td><td>Distância</td><td>Azimute</td></tr>
+<tr><td>01--02</td><td>284103,01</td><td>8608937,13</td><td>284104,99</td><td>8608951,98</td><td>14,98</td><td>735"41'</td></tr>
+<tr><td>02--03</td><td>284104,99</td><td>8608951,98</td><td>284102,01</td><td>8608969,84</td><td>18,1</td><td>35032"16'</td></tr>
+<tr><td>03--04</td><td>284102,01</td><td>8608969,84</td><td>284103,99</td><td>8608970,16</td><td>2</td><td>8032"16'</td></tr>
+<tr><td>04--05</td><td>284103,99</td><td>8608970,16</td><td>284107,01</td><td>8608952,02</td><td>18,4</td><td>17032"16'</td></tr>
+<tr><td>05--06</td><td>284107,01</td><td>8608952,02</td><td>284104,99</td><td>8608936,87</td><td>15,28</td><td>18735"41'</td></tr>
+<tr><td>06--01</td><td>284104,99</td><td>8608936,87</td><td>284103,01</td><td>8608937,13</td><td>2</td><td>27735"41'</td></tr>
+</table>

@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas SIRGAS<br> 			IMÓVEL: Estação de Tratamento de Água - ETA<br> 			MUNICÍPIO: Morro do Chapéu - Bahia<br> 			LOCALIDADE: Rancho R&amp;S</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>266.143,3673</p> 			</td> 			<td> 			<p>8.726.844,2385</p> 			</td> 			<td> 			<p>45°28'11"</p> 			</td> 			<td> 			<p>60,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>266.186,1402</p> 			</td> 			<td> 			<p>8.726.886,3156</p> 			</td> 			<td> 			<p>315°28'11"</p> 			</td> 			<td> 			<p>45,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>266.154,5823</p> 			</td> 			<td> 			<p>8.726.918,3952</p> 			</td> 			<td> 			<p>225°28'11"</p> 			</td> 			<td> 			<p>60,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>266.111,8095</p> 			</td> 			<td> 			<p>8.726.876,3181</p> 			</td> 			<td> 			<p>135°28'11"</p> 			</td> 			<td> 			<p>45,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 2.700,00m²<br> 			Perímetro: 210,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas SIRGAS<br>IMÓVEL: Estação de Tratamento de Água - ETA<br>MUNICÍPIO: Morro do Chapéu - Bahia<br>LOCALIDADE: Rancho R&amp;S</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>266.143,3673</td><td>8.726.844,2385</td><td>45°28'11"</td><td>60,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>266.186,1402</td><td>8.726.886,3156</td><td>315°28'11"</td><td>45,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>266.154,5823</td><td>8.726.918,3952</td><td>225°28'11"</td><td>60,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>266.111,8095</td><td>8.726.876,3181</td><td>135°28'11"</td><td>45,00</td></tr>
+<tr><td colspan="6">Área: 2.700,00m²<br>Perímetro: 210,00m</td></tr>
+</table>

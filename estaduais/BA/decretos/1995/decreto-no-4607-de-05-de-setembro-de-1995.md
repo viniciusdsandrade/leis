@@ -22,7 +22,12 @@ D E C R E T A
 
 **Art. 1º** - Fica alterado, na conformidade do quadro em anexo , que integra o presente Decreto, o 3º Plano Trimestral de Aplicação da Secretaria abaixo indicada:
 
-<table>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>(R$ 1,00)</p>   </td>  </tr>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA/ÓRGÃO</p>   </td>   <td>   <p>RECURSOS</p>   </td>   <td>   <p>ACUMULADOS</p>   </td>   <td>   <p>DO 3º PTA</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p>17.00</p>   </td>   <td>   <p>PLANEJAMENTO, CIÊNCIA E  TECNOLOGIA</p>   </td>   <td>   <p>                        8.650.200</p>   </td>   <td>   <p>                          7.631.155</p>   </td>   <td>   <p>                   16.281.355</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>134.249.533</p>   </td>   <td>   <p>84.236.937</p>   </td>   <td>   <p>218.486.470</p>   </td>  </tr> </table>
+|  |  |  |  | (R$ 1,00) |
+| --- | --- | --- | --- | --- |
+| CÓDIGO | SECRETARIA/ÓRGÃO | RECURSOS | ACUMULADOS | DO 3º PTA |
+|  |  | ORDINÁRIOS | VINCULADOS | TOTAL |
+| 17.00 | PLANEJAMENTO, CIÊNCIA E TECNOLOGIA | 8.650.200 | 7.631.155 | 16.281.355 |
+|  | ACUMULADO DO ESTADO | 134.249.533 | 84.236.937 | 218.486.470 |
 
 **Art. 2º** - Os demais projetos e atividades constantes do Plano Trimestral de Aplicação, continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 

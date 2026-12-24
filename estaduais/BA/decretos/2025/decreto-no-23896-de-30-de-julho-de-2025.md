@@ -43,4 +43,20 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong> <br> 			<strong>TABELA DE COORDENADAS - ÁREA DESAPROPRIADA</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PONTO </p> 			</td> 			<td> 			<p>Coord. LESTE </p> 			</td> 			<td> 			<p>Coord. NORTE</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>555.355,079</p> 			</td> 			<td> 			<p>8.573.499,189</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>555.382,926</p> 			</td> 			<td> 			<p>8.573.416,682</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>555.364,050</p> 			</td> 			<td> 			<p>8.573.409,440</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>555.356,729</p> 			</td> 			<td> 			<p>8.573.427,124</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>555.353,646</p> 			</td> 			<td> 			<p>8.573.436,033</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>555.346,314</p> 			</td> 			<td> 			<p>8.573.459,728</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>555.343,315</p> 			</td> 			<td> 			<p>8.573.468,133</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>555.340,254</p> 			</td> 			<td> 			<p>8.573.477,134</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>555.339,047</p> 			</td> 			<td> 			<p>8.573.481,233</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>555.336,020</p> 			</td> 			<td> 			<p>8.573.492,652</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>555.355,079</p> 			</td> 			<td> 			<p>8.573.499,189</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Área Total:1.839,89 m²</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p><strong>SIRGAS 2000</strong></p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br><strong>TABELA DE COORDENADAS - ÁREA DESAPROPRIADA</strong></td></tr>
+<tr><td>PONTO</td><td>Coord. LESTE</td><td>Coord. NORTE</td></tr>
+<tr><td>1</td><td>555.355,079</td><td>8.573.499,189</td></tr>
+<tr><td>2</td><td>555.382,926</td><td>8.573.416,682</td></tr>
+<tr><td>3</td><td>555.364,050</td><td>8.573.409,440</td></tr>
+<tr><td>4</td><td>555.356,729</td><td>8.573.427,124</td></tr>
+<tr><td>5</td><td>555.353,646</td><td>8.573.436,033</td></tr>
+<tr><td>6</td><td>555.346,314</td><td>8.573.459,728</td></tr>
+<tr><td>7</td><td>555.343,315</td><td>8.573.468,133</td></tr>
+<tr><td>8</td><td>555.340,254</td><td>8.573.477,134</td></tr>
+<tr><td>9</td><td>555.339,047</td><td>8.573.481,233</td></tr>
+<tr><td>10</td><td>555.336,020</td><td>8.573.492,652</td></tr>
+<tr><td>1</td><td>555.355,079</td><td>8.573.499,189</td></tr>
+<tr><td colspan="3">Área Total:1.839,89 m²</td></tr>
+<tr><td colspan="3"><strong>SIRGAS 2000</strong></td></tr>
+</table>

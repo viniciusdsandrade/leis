@@ -42,4 +42,13 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM:<br> IMÓVEL: Construção de Poço 23<br> MUNICÍPIO: Rio do Antônio - Bahia<br> LOCALIDADE: Fazenda Barriguda, Estrada de Ibitira via Lagoa Real  - Distrito de Ibitira</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>C1</p> </td> <td> <p>C2</p> </td> <td> <p>8.430.369,501</p> </td> <td> <p>811.470,135</p> </td> <td> <p>66º53'19,5164"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>C2</p> </td> <td> <p>C3</p> </td> <td> <p>8.430.373,426</p> </td> <td> <p>811.479,333</p> </td> <td> <p>336º53'18,7068"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>C3</p> </td> <td> <p>C4</p> </td> <td> <p>8.430.382,623</p> </td> <td> <p>811.475,408</p> </td> <td> <p>246º53'19,5164"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>C4</p> </td> <td> <p>C5</p> </td> <td> <p>8.430.378,698</p> </td> <td> <p>811.466,210</p> </td> <td> <p>156º53'15,6376"</p> </td> <td> <p>6,00</p> </td> </tr> <tr> <td> <p>C5</p> </td> <td> <p>C1</p> </td> <td> <p>8.430.373,180</p> </td> <td> <p>811.468,565</p> </td> <td> <p>156º53'23,3106"</p> </td> <td> <p>4,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área = 100,00m²<br> Perímetro = 40,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM:<br>IMÓVEL: Construção de Poço 23<br>MUNICÍPIO: Rio do Antônio - Bahia<br>LOCALIDADE: Fazenda Barriguda, Estrada de Ibitira via Lagoa Real - Distrito de Ibitira</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>C1</td><td>C2</td><td>8.430.369,501</td><td>811.470,135</td><td>66º53'19,5164"</td><td>10,00</td></tr>
+<tr><td>C2</td><td>C3</td><td>8.430.373,426</td><td>811.479,333</td><td>336º53'18,7068"</td><td>10,00</td></tr>
+<tr><td>C3</td><td>C4</td><td>8.430.382,623</td><td>811.475,408</td><td>246º53'19,5164"</td><td>10,00</td></tr>
+<tr><td>C4</td><td>C5</td><td>8.430.378,698</td><td>811.466,210</td><td>156º53'15,6376"</td><td>6,00</td></tr>
+<tr><td>C5</td><td>C1</td><td>8.430.373,180</td><td>811.468,565</td><td>156º53'23,3106"</td><td>4,00</td></tr>
+<tr><td colspan="6">Área = 100,00m²<br>Perímetro = 40,00m</td></tr>
+</table>

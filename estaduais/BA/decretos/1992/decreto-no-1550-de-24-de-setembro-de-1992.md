@@ -22,7 +22,13 @@ DECRETA
 
 **Art. 1º** - Ficam alterados na Secretaria de Recursos Hídricos, Saneamento e Habitação, na forma abaixo indicada, os custos do seguinte projeto:
 
-<table>  <tr>   <td>   <p>UNID</p>   <p>ORÇ.</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>GRUPO/NAT.</p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR DO</p>   <p>ACRÉSC.</p>   </td>   <td>   <p>VALOR DA</p>   <p>REDUÇÃO</p>   </td>  </tr>  <tr>   <td rowspan="3">   <p>18.02</p>   </td>   <td rowspan="3">   <p>13764475.630</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>7.000.000.000,00</p>   </td>   <td>   <p>7.000.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>4.5.13.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>7.000.000.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>4.5.13.52</p>   </td>   <td>   <p>21</p>   </td>   <td>   <p></p>   </td>   <td>   <p>7.000.000.000,00</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>TOTAL</p>   </td>   <td>   <p>7.000.000.000,00</p>   </td>   <td>   <p>7.000.000.000,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>UNID<br>ORÇ.</td><td>PROJETO/<br>ATIVIDADE</td><td>GRUPO/NAT.<br>DA DESPESA</td><td>FONTE DE<br>RECURSOS</td><td>VALOR DO<br>ACRÉSC.</td><td>VALOR DA<br>REDUÇÃO</td></tr>
+<tr><td rowspan="3">18.02</td><td rowspan="3">13764475.630</td><td>4.5.00.00</td><td></td><td>7.000.000.000,00</td><td>7.000.000.000,00</td></tr>
+<tr><td>4.5.13.52</td><td>00</td><td>7.000.000.000,00</td><td></td></tr>
+<tr><td>4.5.13.52</td><td>21</td><td></td><td>7.000.000.000,00</td></tr>
+<tr><td colspan="4">TOTAL</td><td>7.000.000.000,00</td><td>7.000.000.000,00</td></tr>
+</table>
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação.
 

@@ -208,7 +208,11 @@ g) com alíquota do IPI de 35%, 58,33%;.
 
 XXXII - o item 06 do Anexo 86, produzindo efeitos retroativos a 01/05/03:
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td> <p>ACORDO</p> </td> <td> <p>ESTADOS SIGNATÁRIOS</p> </td> <td> <p>BASE DE CÁLCULO</p> </td> <td> <p>M.V.A.     (atacado /indústria)</p> </td> </tr> <tr> <td> <p>........</p> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> <p>06</p> </td> <td> <p>CIMENTO</p> <p>Ver Nota 4</p> </td> <td> <p>Protocolo. ICM 11/85</p> </td> <td> <p>AC, AL, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO</p> </td> <td> <p>Ver Nota 1</p> </td> <td> <p>20%</p> </td> </tr> <tr> <td> <p>........</p> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+| ITEM | MERCADORIA | ACORDO | ESTADOS SIGNATÁRIOS | BASE DE CÁLCULO | M.V.A. (atacado /indústria) |
+| --- | --- | --- | --- | --- | --- |
+| ........ |  |  |  |  |  |
+| 06 | CIMENTO<br>Ver Nota 4 | Protocolo. ICM 11/85 | AC, AL, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO | Ver Nota 1 | 20% |
+| ........ |  |  |  |  |  |
 
 **Art. 2º** Ficam acrescentados ao Regulamento do ICMS, aprovado pelo Decreto nº 6.284, de 14 de março de 1997 , os seguintes dispositivos:
 
@@ -246,7 +250,8 @@ I o art. 3º-A :
 
 II o item 11 do anexo único :
 
-<table> <tbody> <tr> <td> <p>11</p> </td> <td> <p>5146-2/01</p> </td> <td> <p>Comércio atacadista de cosméticos e produtos de perfumaria</p> </td> </tr> </tbody> </table>
+| 11 | 5146-2/01 | Comércio atacadista de cosméticos e produtos de perfumaria |
+| --- | --- | --- |
 
 **Art. 7º** - Fica acrescido o art. 5º-A ao Decreto nº 6.734, de 09 de setembro de 1997 , com a seguinte redação:
 

@@ -46,4 +46,220 @@ Secretário da Casa Civil
 
 ANEXO ÚNICO
 
-<table>  <tr>   <td>   <p>1.                           Abaré</p>   </td>  </tr>  <tr>   <td>   <p>2.                           América Dourada</p>   </td>  </tr>  <tr>   <td>   <p>3.                           Barra do Mendes</p>   </td>  </tr>  <tr>   <td>   <p>4.                           Barro Alto</p>   </td>  </tr>  <tr>   <td>   <p>5.                           Boa Vista do Tupim</p>   </td>  </tr>  <tr>   <td>   <p>6.                           Bonito</p>   </td>  </tr>  <tr>   <td>   <p>7.                           Boquira</p>   </td>  </tr>  <tr>   <td>   <p>8.                           Botuporã</p>   </td>  </tr>  <tr>   <td>   <p>9.                           Caém</p>   </td>  </tr>  <tr>   <td>   <p>10.                        Cafarnaum</p>   </td>  </tr>  <tr>   <td>   <p>11.                        Canarana</p>   </td>  </tr>  <tr>   <td>   <p>12.                        Caturama</p>   </td>  </tr>  <tr>   <td>   <p>13.                        Central</p>   </td>  </tr>  <tr>   <td>   <p>14.                        Chorrochó</p>   </td>  </tr>  <tr>   <td>   <p>15.                        Coribe</p>   </td>  </tr>  <tr>   <td>   <p>16.                        Érico Cardoso</p>   </td>  </tr>  <tr>   <td>   <p>17.                        Gentio do Ouro</p>   </td>  </tr>  <tr>   <td>   <p>18.                        Iaçu</p>   </td>  </tr>  <tr>   <td>   <p>19.                        Ibipeba</p>   </td>  </tr>  <tr>   <td>   <p>20.                        Ibipitanga</p>   </td>  </tr>  <tr>   <td>   <p>21.                        Ibitiara</p>   </td>  </tr>  <tr>   <td>   <p>22.                        Ibititá</p>   </td>  </tr>  <tr>   <td>   <p>23.                        Ipupiara</p>   </td>  </tr>  <tr>   <td>   <p>24.                        Iramaia</p>   </td>  </tr>  <tr>   <td>   <p>25.                        Irecê</p>   </td>  </tr>  <tr>   <td>   <p>26.                        Itaguacú da Bahia</p>   </td>  </tr>  <tr>   <td>   <p>27.                        João Dourado</p>   </td>  </tr>  <tr>   <td>   <p>28.                        Jussara</p>   </td>  </tr>  <tr>   <td>   <p>29.                        Jussiape</p>   </td>  </tr>  <tr>   <td>   <p>30.                        Lajedinho</p>   </td>  </tr>  <tr>   <td>   <p>31.                        Lapão</p>   </td>  </tr>  <tr>   <td>   <p>32.                        Macajuba</p>   </td>  </tr>  <tr>   <td>   <p>33.                        Macaúbas</p>   </td>  </tr>  <tr>   <td>   <p>34.                        Macururé</p>   </td>  </tr>  <tr>   <td>   <p>35.                        Manoel Vitorino</p>   </td>  </tr>  <tr>   <td>   <p>36.                        Marcionílio Souza</p>   </td>  </tr>  <tr>   <td>   <p>37.                        Mirangaba</p>   </td>  </tr>  <tr>   <td>   <p>38.                        Mulungu do Morro</p>   </td>  </tr>  <tr>   <td>   <p>39.                        Mundo Novo</p>   </td>  </tr>  <tr>   <td>   <p>40.                        Novo Horizonte</p>   </td>  </tr>  <tr>   <td>   <p>41.                        Ourolândia</p>   </td>  </tr>  <tr>   <td>   <p>42.                        Paramirim</p>   </td>  </tr>  <tr>   <td>   <p>43.                        Piatã</p>   </td>  </tr>  <tr>   <td>   <p>44.                        Pintadas</p>   </td>  </tr>  <tr>   <td>   <p>45.                        Piritiba</p>   </td>  </tr>  <tr>   <td>   <p>46.                        Presidente Dutra</p>   </td>  </tr>  <tr>   <td>   <p>47.                        Rio de Contas</p>   </td>  </tr>  <tr>   <td>   <p>48.                        Rio do Pires</p>   </td>  </tr>  <tr>   <td>   <p>49.                        Rui Barbosa</p>   </td>  </tr>  <tr>   <td>   <p>50.                        São Felix do Coribe</p>   </td>  </tr>  <tr>   <td>   <p>51.                        São Gabriel</p>   </td>  </tr>  <tr>   <td>   <p>52.                        Souto Soares</p>   </td>  </tr>  <tr>   <td>   <p>53.                        Tanque Novo</p>   </td>  </tr>  <tr>   <td>   <p>54.                        Uibaí</p>   </td>  </tr>  <tr>   <td>   <p>55.                        Umburanas</p>   </td>  </tr>  <tr>   <td>   <p>56.                        Utinga</p>   </td>  </tr>  <tr>   <td>   <p>57.                        Wagner</p>   </td>  </tr>  <tr>   <td>   <p>58.                        Xique-Xique</p>   </td>  </tr>  <tr>   <td>   <p>59.                        Brumado</p>   </td>  </tr>  <tr>   <td>   <p>60.                        Caculé</p>   </td>  </tr>  <tr>   <td>   <p>61.                        Candiba</p>   </td>  </tr>  <tr>   <td>   <p>62.                        Contendas do Sincorá</p>   </td>  </tr>  <tr>   <td>   <p>63.                        Dom Basílio</p>   </td>  </tr>  <tr>   <td>   <p>64.                        Guanambi</p>   </td>  </tr>  <tr>   <td>   <p>65.                        Ibiassucê</p>   </td>  </tr>  <tr>   <td>   <p>66.                        Ituaçu</p>   </td>  </tr>  <tr>   <td>   <p>67.                        Iuiu</p>   </td>  </tr>  <tr>   <td>   <p>68.                        Lagoa Real</p>   </td>  </tr>  <tr>   <td>   <p>69.                        Livramento de Nossa Senhora</p>   </td>  </tr>  <tr>   <td>   <p>70.                        Malhada de Pedras</p>   </td>  </tr>  <tr>   <td>   <p>71.                        Palmas de Monte Alto</p>   </td>  </tr>  <tr>   <td>   <p>72.                        Pindaí</p>   </td>  </tr>  <tr>   <td>   <p>73.                        Rio do Antônio</p>   </td>  </tr>  <tr>   <td>   <p>74.                        Sebastião Laranjeiras</p>   </td>  </tr>  <tr>   <td>   <p>75.                        Tanhaçu</p>   </td>  </tr>  <tr>   <td>   <p>76.                        Maracás</p>   </td>  </tr>  <tr>   <td>   <p>77.                        Barra</p>   </td>  </tr>  <tr>   <td>   <p>78.                        Bom Jesus da Lapa</p>   </td>  </tr>  <tr>   <td>   <p>79.                        Brotas de Macaúbas</p>   </td>  </tr>  <tr>   <td>   <p>80.                        Carinhanha</p>   </td>  </tr>  <tr>   <td>   <p>81.                        Ibotirama</p>   </td>  </tr>  <tr>   <td>   <p>82.                        Igaporã</p>   </td>  </tr>  <tr>   <td>   <p>83.                        Malhada</p>   </td>  </tr>  <tr>   <td>   <p>84.                        Matina</p>   </td>  </tr>  <tr>   <td>   <p>85.                        Morpará</p>   </td>  </tr>  <tr>   <td>   <p>86.                        Muquém do São Francisco</p>   </td>  </tr>  <tr>   <td>   <p>87.                        Oliveira dos Brejinhos</p>   </td>  </tr>  <tr>   <td>   <p>88.                        Paratinga</p>   </td>  </tr>  <tr>   <td>   <p>89.                        Riacho de Santana</p>   </td>  </tr>  <tr>   <td>   <p>90.                        Serra do Ramalho</p>   </td>  </tr>  <tr>   <td>   <p>91.                        Sítio do Mato</p>   </td>  </tr>  <tr>   <td>   <p>92.                        Anagé</p>   </td>  </tr>  <tr>   <td>   <p>93.                        Aracatu</p>   </td>  </tr>  <tr>   <td>   <p>94.                        Belo Campo</p>   </td>  </tr>  <tr>   <td>   <p>95.                        Bom Jesus da Serra</p>   </td>  </tr>  <tr>   <td>   <p>96.                        Caetanos</p>   </td>  </tr>  <tr>   <td>   <p>97.                        Caraíbas</p>   </td>  </tr>  <tr>   <td>   <p>98.                        Condeúba</p>   </td>  </tr>  <tr>   <td>   <p>99.                        Cordeiros</p>   </td>  </tr>  <tr>   <td>   <p>100.                       Guajeru</p>   </td>  </tr>  <tr>   <td>   <p>101.                       Jacaraci</p>   </td>  </tr>  <tr>   <td>   <p>102.                       Licínio de Almeida</p>   </td>  </tr>  <tr>   <td>   <p>103.                       Maetinga</p>   </td>  </tr>  <tr>   <td>   <p>104.                       Mirante</p>   </td>  </tr>  <tr>   <td>   <p>105.                       Mortugaba</p>   </td>  </tr>  <tr>   <td>   <p>106.                       Piripá</p>   </td>  </tr>  <tr>   <td>   <p>107.                       Planalto</p>   </td>  </tr>  <tr>   <td>   <p>108.                       Presidente Jânio Quadros</p>   </td>  </tr>  <tr>   <td>   <p>109.                       Tremedal</p>   </td>  </tr>   </table>
+1. Abaré
+
+2. América Dourada
+
+3. Barra do Mendes
+
+4. Barro Alto
+
+5. Boa Vista do Tupim
+
+6. Bonito
+
+7. Boquira
+
+8. Botuporã
+
+9. Caém
+
+10. Cafarnaum
+
+11. Canarana
+
+12. Caturama
+
+13. Central
+
+14. Chorrochó
+
+15. Coribe
+
+16. Érico Cardoso
+
+17. Gentio do Ouro
+
+18. Iaçu
+
+19. Ibipeba
+
+20. Ibipitanga
+
+21. Ibitiara
+
+22. Ibititá
+
+23. Ipupiara
+
+24. Iramaia
+
+25. Irecê
+
+26. Itaguacú da Bahia
+
+27. João Dourado
+
+28. Jussara
+
+29. Jussiape
+
+30. Lajedinho
+
+31. Lapão
+
+32. Macajuba
+
+33. Macaúbas
+
+34. Macururé
+
+35. Manoel Vitorino
+
+36. Marcionílio Souza
+
+37. Mirangaba
+
+38. Mulungu do Morro
+
+39. Mundo Novo
+
+40. Novo Horizonte
+
+41. Ourolândia
+
+42. Paramirim
+
+43. Piatã
+
+44. Pintadas
+
+45. Piritiba
+
+46. Presidente Dutra
+
+47. Rio de Contas
+
+48. Rio do Pires
+
+49. Rui Barbosa
+
+50. São Felix do Coribe
+
+51. São Gabriel
+
+52. Souto Soares
+
+53. Tanque Novo
+
+54. Uibaí
+
+55. Umburanas
+
+56. Utinga
+
+57. Wagner
+
+58. Xique-Xique
+
+59. Brumado
+
+60. Caculé
+
+61. Candiba
+
+62. Contendas do Sincorá
+
+63. Dom Basílio
+
+64. Guanambi
+
+65. Ibiassucê
+
+66. Ituaçu
+
+67. Iuiu
+
+68. Lagoa Real
+
+69. Livramento de Nossa Senhora
+
+70. Malhada de Pedras
+
+71. Palmas de Monte Alto
+
+72. Pindaí
+
+73. Rio do Antônio
+
+74. Sebastião Laranjeiras
+
+75. Tanhaçu
+
+76. Maracás
+
+77. Barra
+
+78. Bom Jesus da Lapa
+
+79. Brotas de Macaúbas
+
+80. Carinhanha
+
+81. Ibotirama
+
+82. Igaporã
+
+83. Malhada
+
+84. Matina
+
+85. Morpará
+
+86. Muquém do São Francisco
+
+87. Oliveira dos Brejinhos
+
+88. Paratinga
+
+89. Riacho de Santana
+
+90. Serra do Ramalho
+
+91. Sítio do Mato
+
+92. Anagé
+
+93. Aracatu
+
+94. Belo Campo
+
+95. Bom Jesus da Serra
+
+96. Caetanos
+
+97. Caraíbas
+
+98. Condeúba
+
+99. Cordeiros
+
+100. Guajeru
+
+101. Jacaraci
+
+102. Licínio de Almeida
+
+103. Maetinga
+
+104. Mirante
+
+105. Mortugaba
+
+106. Piripá
+
+107. Planalto
+
+108. Presidente Jânio Quadros
+
+109. Tremedal

@@ -48,7 +48,12 @@ Secretário do Meio Ambiente
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>260719,5</p>   </td>   <td>   <p>8391572,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>260712,5</p>   </td>   <td>   <p>8391572,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>260712,5</p>   </td>   <td>   <p>8391565,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>260719,5</p>   </td>   <td>   <p>8391565,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 260719,5 | 8391572,5 | 7,00m | 90º |
+| M 02 | 260712,5 | 8391572,5 | 7,00m | 180º |
+| M 03 | 260712,5 | 8391565,5 | 7,00m | 270º |
+| M 04 | 260719,5 | 8391565,5 | 7,00m | 360º |
 
 ## ANEXO II — CARAÍBAS - SANTA MARIA
 
@@ -56,7 +61,12 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>249844,5</p>   </td>   <td>   <p>8377230,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>249837,5</p>   </td>   <td>   <p>8377230,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>249837,5</p>   </td>   <td>   <p>8377223,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>249844,5</p>   </td>   <td>   <p>8377223,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 249844,5 | 8377230,5 | 7,00m | 90º |
+| M 02 | 249837,5 | 8377230,5 | 7,00m | 180º |
+| M 03 | 249837,5 | 8377223,5 | 7,00m | 270º |
+| M 04 | 249844,5 | 8377223,5 | 7,00m | 360º |
 
 ## ANEXO III — CARAÍBAS - LAGOA GRANDE
 
@@ -64,4 +74,9 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>260719,5</p>   </td>   <td>   <p>8391572,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>260712,5</p>   </td>   <td>   <p>8391572,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>260712,5</p>   </td>   <td>   <p>8391565,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>260719,5</p>   </td>   <td>   <p>8391565,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 260719,5 | 8391572,5 | 7,00m | 90º |
+| M 02 | 260712,5 | 8391572,5 | 7,00m | 180º |
+| M 03 | 260712,5 | 8391565,5 | 7,00m | 270º |
+| M 04 | 260719,5 | 8391565,5 | 7,00m | 360º |

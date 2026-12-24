@@ -22,7 +22,18 @@ D E C R E T A
 
 **Art. 1º** - Fica retificado o art. 1º, do Decreto nº 930, de 23 de janeiro de 1992 , qaunto à descrição da área de terra declarada de utilidade pública, para fins de desapropriação, cuja propriedade é objeto de litígio entre a Prefeitura Municipal de Salvador e a DCPM Mercantil e Agrícola Ltda, situada nesta Cidade do Salvador, Estrada do Curralinho, com 13.028,00m (treze mil e vinte e oito metros quadrados), cujos vértices definidores dos limites apresentam-se na forma abaixo:
 
-<table>  <tr>   <td>   <p>VÉRTICE</p>   </td>   <td>   <p>COORDENADA ESTE (x)</p>   </td>   <td>   <p>COORDENADA NORTE (y)</p>   </td>  </tr>  <tr>   <td>   <p>F.0</p>   </td>   <td>   <p>559.334,898</p>   </td>   <td>   <p>8.565.487,898</p>   </td>  </tr>  <tr>   <td>   <p>F.1</p>   </td>   <td>   <p>559.320,953</p>   </td>   <td>   <p>8.565.506,484</p>   </td>  </tr>  <tr>   <td>   <p>F.2</p>   </td>   <td>   <p>559.398,904</p>   </td>   <td>   <p>8.565.552,462</p>   </td>  </tr>  <tr>   <td>   <p>F.3</p>   </td>   <td>   <p>559.544,000</p>   </td>   <td>   <p>8.565.615,000</p>   </td>  </tr>  <tr>   <td>   <p>F.4</p>   </td>   <td>   <p>559.598,720</p>   </td>   <td>   <p>8.565.639,611</p>   </td>  </tr>  <tr>   <td>   <p>F.5</p>   </td>   <td>   <p>559.606,954</p>   </td>   <td>   <p>8.565.568,084</p>   </td>  </tr>  <tr>   <td>   <p>F.6</p>   </td>   <td>   <p>559.548,200</p>   </td>   <td>   <p>8.565.573,465</p>   </td>  </tr>  <tr>   <td>   <p>F.7</p>   </td>   <td>   <p>559.495,677</p>   </td>   <td>   <p>8.565.548,862</p>   </td>  </tr>  <tr>   <td>   <p>F.8</p>   </td>   <td>   <p>559.446,733</p>   </td>   <td>   <p>8.565.519,647</p>   </td>  </tr>  <tr>   <td>   <p>F.9</p>   </td>   <td>   <p>559.389,512</p>   </td>   <td>   <p>8.565.500,000</p>   </td>  </tr> </table>
+| VÉRTICE | COORDENADA ESTE (x) | COORDENADA NORTE (y) |
+| --- | --- | --- |
+| F.0 | 559.334,898 | 8.565.487,898 |
+| F.1 | 559.320,953 | 8.565.506,484 |
+| F.2 | 559.398,904 | 8.565.552,462 |
+| F.3 | 559.544,000 | 8.565.615,000 |
+| F.4 | 559.598,720 | 8.565.639,611 |
+| F.5 | 559.606,954 | 8.565.568,084 |
+| F.6 | 559.548,200 | 8.565.573,465 |
+| F.7 | 559.495,677 | 8.565.548,862 |
+| F.8 | 559.446,733 | 8.565.519,647 |
+| F.9 | 559.389,512 | 8.565.500,000 |
 
 **Art. 2º** - Ficam ratificadas as demais disposições do Decreto referido no artigo anterior.
 

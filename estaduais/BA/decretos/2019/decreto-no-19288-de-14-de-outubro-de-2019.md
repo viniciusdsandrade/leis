@@ -46,4 +46,18 @@ Carlos Mello
 
 Secretário da Casa Civil em exercício
 
-<table> 	<tbody> 		<tr> 			<td> 			<p><strong>ANEXO ÚNICO</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MUNICÍPIOS:</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Camaçari</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Conde</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Entre Rios</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Esplanada</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Jandaíra </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Lauro de Freitas</p> 			</td> 		</tr> 	</tbody> </table>
+**ANEXO ÚNICO**
+
+MUNICÍPIOS:
+
+Camaçari
+
+Conde
+
+Entre Rios
+
+Esplanada
+
+Jandaíra
+
+Lauro de Freitas

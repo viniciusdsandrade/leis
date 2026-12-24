@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br> 			IMÓVEL:  RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO - RED<br> 			MUNICÍPIO: MONTE SANTO<br> 			LOCALIDADE: CONTENDAS<br> 			DATUM: Sirgas 2000<br> 			MERIDIANO CENTRAL: 39ºEGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m) Reduzida</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V01</p> 			</td> 			<td> 			<p>V02</p> 			</td> 			<td> 			<p>8.843.893,47</p> 			</td> 			<td> 			<p>482.285,86</p> 			</td> 			<td> 			<p>98°02'46"</p> 			</td> 			<td> 			<p>31,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V02</p> 			</td> 			<td> 			<p>V03</p> 			</td> 			<td> 			<p>8.843.889,13</p> 			</td> 			<td> 			<p>482.316,56</p> 			</td> 			<td> 			<p>188°02'46"</p> 			</td> 			<td> 			<p>14,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V03</p> 			</td> 			<td> 			<p>V04</p> 			</td> 			<td> 			<p>8.843.874,77</p> 			</td> 			<td> 			<p>482.314,53</p> 			</td> 			<td> 			<p>278°02'46"</p> 			</td> 			<td> 			<p>31,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V04</p> 			</td> 			<td> 			<p>V01</p> 			</td> 			<td> 			<p>8.843.879,11</p> 			</td> 			<td> 			<p>482.283,83</p> 			</td> 			<td> 			<p>8°02'46"</p> 			</td> 			<td> 			<p>14,50</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 91,00m<br> 			Área total: 449,50m² - 0,0449ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO - RED<br>MUNICÍPIO: MONTE SANTO<br>LOCALIDADE: CONTENDAS<br>DATUM: Sirgas 2000<br>MERIDIANO CENTRAL: 39ºEGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m) Reduzida</td></tr>
+<tr><td>V01</td><td>V02</td><td>8.843.893,47</td><td>482.285,86</td><td>98°02'46"</td><td>31,00</td></tr>
+<tr><td>V02</td><td>V03</td><td>8.843.889,13</td><td>482.316,56</td><td>188°02'46"</td><td>14,50</td></tr>
+<tr><td>V03</td><td>V04</td><td>8.843.874,77</td><td>482.314,53</td><td>278°02'46"</td><td>31,00</td></tr>
+<tr><td>V04</td><td>V01</td><td>8.843.879,11</td><td>482.283,83</td><td>8°02'46"</td><td>14,50</td></tr>
+<tr><td colspan="6">Perímetro: 91,00m<br>Área total: 449,50m² - 0,0449ha</td></tr>
+</table>

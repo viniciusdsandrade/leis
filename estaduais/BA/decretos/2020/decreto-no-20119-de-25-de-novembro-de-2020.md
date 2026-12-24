@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Caixa de Quebra Pressão de Varzedo<br> 			MUNICÍPIO: Varzedo - Bahia<br> 			LOCALIDADE: Fazenda Varzedo, Rua Cel. José Augusto, nº 44, Zona Rural </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>456.493,7100</p> 			</td> 			<td> 			<p>8.564.876,7100</p> 			</td> 			<td> 			<p>122°02'55"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>456.497,9480</p> 			</td> 			<td> 			<p>8.564.874,0568</p> 			</td> 			<td> 			<p>212°02'54"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>456.495,2939</p> 			</td> 			<td> 			<p>8.564.869,8173</p> 			</td> 			<td> 			<p>302°06'15"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>456.491,0585</p> 			</td> 			<td> 			<p>8.564.872,4746</p> 			</td> 			<td> 			<p>32°02'52"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 25,00m²<br> 			Perímetro: 20,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Caixa de Quebra Pressão de Varzedo<br>MUNICÍPIO: Varzedo - Bahia<br>LOCALIDADE: Fazenda Varzedo, Rua Cel. José Augusto, nº 44, Zona Rural</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>456.493,7100</td><td>8.564.876,7100</td><td>122°02'55"</td><td>5,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>456.497,9480</td><td>8.564.874,0568</td><td>212°02'54"</td><td>5,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>456.495,2939</td><td>8.564.869,8173</td><td>302°06'15"</td><td>5,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>456.491,0585</td><td>8.564.872,4746</td><td>32°02'52"</td><td>5,00</td></tr>
+<tr><td colspan="6">Área: 25,00m²<br>Perímetro: 20,00m</td></tr>
+</table>

@@ -180,4 +180,150 @@ GABINETE DO GOVERNADOR, em 27 de setembro de 1990.
 
 NILO COELHO
 
-<table> <tbody> <tr> <td> <p>A N E X O  Ú N I C O</p> </td> </tr> <tr> <td> <p>MUNICÍPIO COM ATÉ 30.000 HABITANTES <br> CENSO DEMOGRÁFICO DE 1980</p> </td> </tr> <tr> <td> <p>ABAÍRA</p> </td> </tr> <tr> <td> <p>ABARÉ</p> </td> </tr> <tr> <td> <p>ACAJUTIBA</p> </td> </tr> <tr> <td> <p>ÁGUA FRIA</p> </td> </tr> <tr> <td> <p>ÁGUA QUENTE</p> </td> </tr> <tr> <td> <p>AIQUARA</p> </td> </tr> <tr> <td> <p>ALAMDINA</p> </td> </tr> <tr> <td> <p>AMARGOSA</p> </td> </tr> <tr> <td> <p>AMÉLIA RODRIGUES</p> </td> </tr> <tr> <td> <p>ANDARAÍ</p> </td> </tr> <tr> <td> <p>ANGICAL</p> </td> </tr> <tr> <td> <p>ANGUERA</p> </td> </tr> <tr> <td> <p>ANTAS</p> </td> </tr> <tr> <td> <p>ANTONIO CARDOSO</p> </td> </tr> <tr> <td> <p>ANTONIO GONÇALVES</p> </td> </tr> <tr> <td> <p>APORÁ</p> </td> </tr> <tr> <td> <p>ARACATU</p> </td> </tr> <tr> <td> <p>ARAMARI</p> </td> </tr> <tr> <td> <p>ARATUIPE</p> </td> </tr> <tr> <td> <p>AURELINO LEAL</p> </td> </tr> <tr> <td> <p>BAIANÓPOLIS</p> </td> </tr> <tr> <td> <p>BAIXA GRANDE</p> </td> </tr> <tr> <td> <p>BARRA DA ESTIVA</p> </td> </tr> <tr> <td> <p>BARRA DO CHOÇA</p> </td> </tr> <tr> <td> <p>BARRA DO MENDES</p> </td> </tr> <tr> <td> <p>BARA DO ROCHA</p> </td> </tr> <tr> <td> <p>BARRO PRETO</p> </td> </tr> <tr> <td> <p>BELMONTE</p> </td> </tr> <tr> <td> <p>BELO CAMPO</p> </td> </tr> <tr> <td> <p>BIRITINGA</p> </td> </tr> <tr> <td> <p>BOA NOVA</p> </td> </tr> <tr> <td> <p>BOA VISTA DO TUPIM</p> </td> </tr> <tr> <td> <p>BONINAL</p> </td> </tr> <tr> <td> <p>BOQUIRA</p> </td> </tr> <tr> <td> <p>BOTUPORÃ</p> </td> </tr> <tr> <td> <p>BREJÕES</p> </td> </tr> <tr> <td> <p>BREJOLÂNDIA</p> </td> </tr> <tr> <td> <p>BROTAS DE MACAÚBAS</p> </td> </tr> <tr> <td> <p>BUERAREMA</p> </td> </tr> <tr> <td> <p>CACHOEIRA</p> </td> </tr> <tr> <td> <p>CACULÉ</p> </td> </tr> <tr> <td> <p>CAEM</p> </td> </tr> <tr> <td> <p>CAFARNAUM</p> </td> </tr> <tr> <td> <p>CAIRU</p> </td> </tr> <tr> <td> <p>CALDEIRÃO GRANDE</p> </td> </tr> <tr> <td> <p>CAMPO ALEGRE DE LOURDES</p> </td> </tr> <tr> <td> <p>CANÁPOLIS</p> </td> </tr> <tr> <td> <p>CANARANA</p> </td> </tr> <tr> <td> <p>CANDEAL</p> </td> </tr> <tr> <td> <p>CANDIBA</p> </td> </tr> <tr> <td> <p>CÂNDIDO SALES</p> </td> </tr> <tr> <td> <p>CANSANÇÃO</p> </td> </tr> <tr> <td> <p>CARDEAL DA SILVA</p> </td> </tr> <tr> <td> <p>CARINHANHA</p> </td> </tr> <tr> <td> <p>CATOLÂNDIA</p> </td> </tr> <tr> <td> <p>CENTRAL</p> </td> </tr> <tr> <td> <p>CHORROCHO</p> </td> </tr> <tr> <td> <p>CIPÓ</p> </td> </tr> <tr> <td> <p>COARACI</p> </td> </tr> <tr> <td> <p>COCOS</p> </td> </tr> <tr> <td> <p>CONCEIÇÃO DE FEIRA</p> </td> </tr> <tr> <td> <p>CONCEIÇÃO DO ALMEIDA</p> </td> </tr> <tr> <td> <p>CONCEIÇÃO DO JACUIPE</p> </td> </tr> <tr> <td> <p>CONDE</p> </td> </tr> <tr> <td> <p>CONDEUBA</p> </td> </tr> <tr> <td> <p>CONSTENDAS DO SINCORÁ</p> </td> </tr> <tr> <td> <p>CORAÇÃO DE MARIA</p> </td> </tr> <tr> <td> <p>CORDEIROS</p> </td> </tr> <tr> <td> <p>CORIBE</p> </td> </tr> <tr> <td> <p>CORONEL JOÃO SÁ</p> </td> </tr> <tr> <td> <p>COTEGIPE</p> </td> </tr> </tbody> </table>
+A N E X O Ú N I C O
+
+MUNICÍPIO COM ATÉ 30.000 HABITANTES
+
+CENSO DEMOGRÁFICO DE 1980
+
+ABAÍRA
+
+ABARÉ
+
+ACAJUTIBA
+
+ÁGUA FRIA
+
+ÁGUA QUENTE
+
+AIQUARA
+
+ALAMDINA
+
+AMARGOSA
+
+AMÉLIA RODRIGUES
+
+ANDARAÍ
+
+ANGICAL
+
+ANGUERA
+
+ANTAS
+
+ANTONIO CARDOSO
+
+ANTONIO GONÇALVES
+
+APORÁ
+
+ARACATU
+
+ARAMARI
+
+ARATUIPE
+
+AURELINO LEAL
+
+BAIANÓPOLIS
+
+BAIXA GRANDE
+
+BARRA DA ESTIVA
+
+BARRA DO CHOÇA
+
+BARRA DO MENDES
+
+BARA DO ROCHA
+
+BARRO PRETO
+
+BELMONTE
+
+BELO CAMPO
+
+BIRITINGA
+
+BOA NOVA
+
+BOA VISTA DO TUPIM
+
+BONINAL
+
+BOQUIRA
+
+BOTUPORÃ
+
+BREJÕES
+
+BREJOLÂNDIA
+
+BROTAS DE MACAÚBAS
+
+BUERAREMA
+
+CACHOEIRA
+
+CACULÉ
+
+CAEM
+
+CAFARNAUM
+
+CAIRU
+
+CALDEIRÃO GRANDE
+
+CAMPO ALEGRE DE LOURDES
+
+CANÁPOLIS
+
+CANARANA
+
+CANDEAL
+
+CANDIBA
+
+CÂNDIDO SALES
+
+CANSANÇÃO
+
+CARDEAL DA SILVA
+
+CARINHANHA
+
+CATOLÂNDIA
+
+CENTRAL
+
+CHORROCHO
+
+CIPÓ
+
+COARACI
+
+COCOS
+
+CONCEIÇÃO DE FEIRA
+
+CONCEIÇÃO DO ALMEIDA
+
+CONCEIÇÃO DO JACUIPE
+
+CONDE
+
+CONDEUBA
+
+CONSTENDAS DO SINCORÁ
+
+CORAÇÃO DE MARIA
+
+CORDEIROS
+
+CORIBE
+
+CORONEL JOÃO SÁ
+
+COTEGIPE

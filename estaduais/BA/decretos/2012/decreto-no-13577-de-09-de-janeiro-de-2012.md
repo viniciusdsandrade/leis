@@ -54,7 +54,19 @@ DATUM:SAD-69
 
 MERID. CENTRAL:39º EGr
 
-<table> <tbody> <tr> <td> <p>Marco(m)</p> </td> <td> <p>Vante (m)</p> </td> <td colspan="2"> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td colspan="2"> <p>8967335,73</p> </td> <td> <p>581179,22</p> </td> <td> <p>133º22'37"</p> </td> <td> <p>15,14</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td colspan="2"> <p>8967305,72</p> </td> <td> <p>581210,98</p> </td> <td> <p>133º22'37</p> </td> <td> <p>43,70</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td colspan="2"> <p>8967252,30</p> </td> <td> <p>581268,89</p> </td> <td> <p>132º41'26"</p> </td> <td> <p>78,79</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M05</p> </td> <td colspan="2"> <p>8967230,90</p> </td> <td> <p>581292,10</p> </td> <td> <p>132º39'49"</p> </td> <td> <p>31,57</p> </td> </tr> <tr> <td> <p>M05</p> </td> <td> <p>M06</p> </td> <td colspan="2"> <p>8967222,23</p> </td> <td> <p>581286,49</p> </td> <td> <p>212º57'11"</p> </td> <td> <p>10,33</p> </td> </tr> <tr> <td> <p>M06</p> </td> <td> <p>M07</p> </td> <td colspan="2"> <p>8967324,53</p> </td> <td> <p>581148,12</p> </td> <td> <p>306º28'40"</p> </td> <td> <p>172,08</p> </td> </tr> <tr> <td> <p>M07</p> </td> <td> <p>M01</p> </td> <td colspan="2"> <p>8967346,13</p> </td> <td> <p>581168,21</p> </td> <td> <p>42º55'55"</p> </td> <td> <p>29,49</p> </td> </tr> <tr> <td colspan="7"> <p>Perímetro:           381,10m</p> </td> </tr> <tr> <td colspan="3"> <p>Área Total:         3.342,37m²</p> </td> <td colspan="4"> <p>0,334237Ha</p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td>Marco(m)</td><td>Vante (m)</td><td colspan="2">Coord. Norte (m)</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td colspan="2">8967335,73</td><td>581179,22</td><td>133º22'37"</td><td>15,14</td></tr>
+<tr><td>M02</td><td>M03</td><td colspan="2">8967305,72</td><td>581210,98</td><td>133º22'37</td><td>43,70</td></tr>
+<tr><td>M03</td><td>M04</td><td colspan="2">8967252,30</td><td>581268,89</td><td>132º41'26"</td><td>78,79</td></tr>
+<tr><td>M04</td><td>M05</td><td colspan="2">8967230,90</td><td>581292,10</td><td>132º39'49"</td><td>31,57</td></tr>
+<tr><td>M05</td><td>M06</td><td colspan="2">8967222,23</td><td>581286,49</td><td>212º57'11"</td><td>10,33</td></tr>
+<tr><td>M06</td><td>M07</td><td colspan="2">8967324,53</td><td>581148,12</td><td>306º28'40"</td><td>172,08</td></tr>
+<tr><td>M07</td><td>M01</td><td colspan="2">8967346,13</td><td>581168,21</td><td>42º55'55"</td><td>29,49</td></tr>
+<tr><td colspan="7">Perímetro: 381,10m</td></tr>
+<tr><td colspan="3">Área Total: 3.342,37m²</td><td colspan="4">0,334237Ha</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 ANEXO II (Revogado pelo Decreto nº 16.777 , de 09 de junho de 2016).
 
@@ -70,7 +82,16 @@ DATUM:SAD-69
 
 MERID. CENTRAL:39º EGr
 
-<table> <tbody> <tr> <td> <p>Marco(m)</p> </td> <td> <p>Vante (m)</p> </td> <td colspan="2"> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td colspan="2"> <p>8972328,40</p> </td> <td> <p>579763,43</p> </td> <td> <p>157º25'00"</p> </td> <td> <p>17,10</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td colspan="2"> <p>8972318,97</p> </td> <td> <p>579745,83</p> </td> <td> <p>241º48'53"</p> </td> <td> <p>19,97</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td colspan="2"> <p>8972336,39</p> </td> <td> <p>579738,10</p> </td> <td> <p>336º03'33"</p> </td> <td> <p>19,06</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td colspan="2"> <p>8972344,20</p> </td> <td> <p>579756,86</p> </td> <td> <p>67º25'00"</p> </td> <td> <p>20,32</p> </td> </tr> <tr> <td colspan="7"> <p>Perímetro:   76,45m</p> </td> </tr> <tr> <td colspan="3"> <p>Área Total:         363,52m²</p> </td> <td colspan="4"> <p>0,036352Ha</p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td>Marco(m)</td><td>Vante (m)</td><td colspan="2">Coord. Norte (m)</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td colspan="2">8972328,40</td><td>579763,43</td><td>157º25'00"</td><td>17,10</td></tr>
+<tr><td>M02</td><td>M03</td><td colspan="2">8972318,97</td><td>579745,83</td><td>241º48'53"</td><td>19,97</td></tr>
+<tr><td>M03</td><td>M04</td><td colspan="2">8972336,39</td><td>579738,10</td><td>336º03'33"</td><td>19,06</td></tr>
+<tr><td>M04</td><td>M01</td><td colspan="2">8972344,20</td><td>579756,86</td><td>67º25'00"</td><td>20,32</td></tr>
+<tr><td colspan="7">Perímetro: 76,45m</td></tr>
+<tr><td colspan="3">Área Total: 363,52m²</td><td colspan="4">0,036352Ha</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 ## ANEXO III — Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM
 
@@ -84,7 +105,16 @@ DATUM:SAD-69
 
 MERID. CENTRAL:39º EGr
 
-<table> <tbody> <tr> <td> <p>Marco(m)</p> </td> <td> <p>Vante (m)</p> </td> <td colspan="2"> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td colspan="2"> <p>8977440,79</p> </td> <td> <p>577501,57</p> </td> <td> <p>100º11'59"</p> </td> <td> <p>17,21</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td colspan="2"> <p>8977417,19</p> </td> <td> <p>577496,97</p> </td> <td> <p>191º01'54"</p> </td> <td> <p>24,05</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td colspan="2"> <p>8977420,45</p> </td> <td> <p>577480,12</p> </td> <td> <p>280º56'25"</p> </td> <td> <p>17,17</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td colspan="2"> <p>8977443,84</p> </td> <td> <p>577484,64</p> </td> <td> <p>10º56'25"</p> </td> <td> <p>23,83</p> </td> </tr> <tr> <td colspan="7"> <p>Perímetro:   82,25m</p> </td> </tr> <tr> <td colspan="3"> <p>Área Total:         411,38m²</p> </td> <td colspan="4"> <p>0,041138Ha</p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td>Marco(m)</td><td>Vante (m)</td><td colspan="2">Coord. Norte (m)</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td colspan="2">8977440,79</td><td>577501,57</td><td>100º11'59"</td><td>17,21</td></tr>
+<tr><td>M02</td><td>M03</td><td colspan="2">8977417,19</td><td>577496,97</td><td>191º01'54"</td><td>24,05</td></tr>
+<tr><td>M03</td><td>M04</td><td colspan="2">8977420,45</td><td>577480,12</td><td>280º56'25"</td><td>17,17</td></tr>
+<tr><td>M04</td><td>M01</td><td colspan="2">8977443,84</td><td>577484,64</td><td>10º56'25"</td><td>23,83</td></tr>
+<tr><td colspan="7">Perímetro: 82,25m</td></tr>
+<tr><td colspan="3">Área Total: 411,38m²</td><td colspan="4">0,041138Ha</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 ## ANEXO IV — Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM
 
@@ -98,7 +128,16 @@ DATUM:SAD-69
 
 MERID. CENTRAL:39º EGr
 
-<table> <tbody> <tr> <td> <p>Marco(m)</p> </td> <td> <p>Vante (m)</p> </td> <td colspan="2"> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td colspan="2"> <p>8974656,36</p> </td> <td> <p>578774,92</p> </td> <td> <p>141º33'20"</p> </td> <td> <p>17,34</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td colspan="2"> <p>8974641,07</p> </td> <td> <p>578759,10</p> </td> <td> <p>225º58'18"</p> </td> <td> <p>22,01</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td colspan="2"> <p>8974658,51</p> </td> <td> <p>578748,98</p> </td> <td> <p>329º52'42"</p> </td> <td> <p>20,16</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td colspan="2"> <p>8974669,94</p> </td> <td> <p>578764,14</p> </td> <td> <p>52º58'04"</p> </td> <td> <p>18,99</p> </td> </tr> <tr> <td colspan="7"> <p>Perímetro:   78,50m</p> </td> </tr> <tr> <td colspan="3"> <p>Área Total:         379,99m²</p> </td> <td colspan="4"> <p>0,037999Ha</p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td>Marco(m)</td><td>Vante (m)</td><td colspan="2">Coord. Norte (m)</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td colspan="2">8974656,36</td><td>578774,92</td><td>141º33'20"</td><td>17,34</td></tr>
+<tr><td>M02</td><td>M03</td><td colspan="2">8974641,07</td><td>578759,10</td><td>225º58'18"</td><td>22,01</td></tr>
+<tr><td>M03</td><td>M04</td><td colspan="2">8974658,51</td><td>578748,98</td><td>329º52'42"</td><td>20,16</td></tr>
+<tr><td>M04</td><td>M01</td><td colspan="2">8974669,94</td><td>578764,14</td><td>52º58'04"</td><td>18,99</td></tr>
+<tr><td colspan="7">Perímetro: 78,50m</td></tr>
+<tr><td colspan="3">Área Total: 379,99m²</td><td colspan="4">0,037999Ha</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 ## ANEXO V — Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM
 
@@ -112,7 +151,18 @@ DATUM:SAD-69
 
 MERID. CENTRAL:39º EGr
 
-<table> <tbody> <tr> <td> <p>Marco(m)</p> </td> <td> <p>Vante (m)</p> </td> <td colspan="2"> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td colspan="2"> <p>8973705,92</p> </td> <td> <p>579404,08</p> </td> <td> <p>153º44'10"</p> </td> <td> <p>19,45</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td colspan="2"> <p>8973698,94</p> </td> <td> <p>579386,00</p> </td> <td> <p>248º53'35"</p> </td> <td> <p>19,38</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td colspan="2"> <p>8973716,39</p> </td> <td> <p>579380,46</p> </td> <td> <p>342º22'21"</p> </td> <td> <p>18,31</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M05</p> </td> <td colspan="2"> <p>8973719,69</p> </td> <td> <p>579384,98</p> </td> <td> <p>53º50'29"</p> </td> <td> <p>5,60</p> </td> </tr> <tr> <td> <p>M05</p> </td> <td> <p>M06</p> </td> <td colspan="2"> <p>8973722,27</p> </td> <td> <p>579388,25</p> </td> <td> <p>51º49'36"</p> </td> <td> <p>4,16</p> </td> </tr> <tr> <td> <p>M06</p> </td> <td> <p>M01</p> </td> <td colspan="2"> <p>8973723,36</p> </td> <td> <p>579395,47</p> </td> <td> <p>81º22'37"</p> </td> <td> <p>7,31</p> </td> </tr> <tr> <td colspan="7"> <p>Perímetro:           74,21m</p> </td> </tr> <tr> <td colspan="3"> <p>Área Total:         354,60m²</p> </td> <td colspan="4"> <p>0,35460Ha</p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td>Marco(m)</td><td>Vante (m)</td><td colspan="2">Coord. Norte (m)</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td colspan="2">8973705,92</td><td>579404,08</td><td>153º44'10"</td><td>19,45</td></tr>
+<tr><td>M02</td><td>M03</td><td colspan="2">8973698,94</td><td>579386,00</td><td>248º53'35"</td><td>19,38</td></tr>
+<tr><td>M03</td><td>M04</td><td colspan="2">8973716,39</td><td>579380,46</td><td>342º22'21"</td><td>18,31</td></tr>
+<tr><td>M04</td><td>M05</td><td colspan="2">8973719,69</td><td>579384,98</td><td>53º50'29"</td><td>5,60</td></tr>
+<tr><td>M05</td><td>M06</td><td colspan="2">8973722,27</td><td>579388,25</td><td>51º49'36"</td><td>4,16</td></tr>
+<tr><td>M06</td><td>M01</td><td colspan="2">8973723,36</td><td>579395,47</td><td>81º22'37"</td><td>7,31</td></tr>
+<tr><td colspan="7">Perímetro: 74,21m</td></tr>
+<tr><td colspan="3">Área Total: 354,60m²</td><td colspan="4">0,35460Ha</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 ## ANEXO VI — Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM
 
@@ -126,7 +176,16 @@ DATUM:SAD-69
 
 MERID. CENTRAL:39º EGr
 
-<table> <tbody> <tr> <td> <p>Marco(m)</p> </td> <td> <p>Vante (m)</p> </td> <td colspan="2"> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td colspan="2"> <p>8970050,06</p> </td> <td> <p>581015,61</p> </td> <td> <p>169º18'20"</p> </td> <td> <p>20,42</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td colspan="2"> <p>8970041,42</p> </td> <td> <p>580983,24</p> </td> <td> <p>255º03'55"</p> </td> <td> <p>33,51</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td colspan="2"> <p>8970064,73</p> </td> <td> <p>580977,02</p> </td> <td> <p>345º03'55"</p> </td> <td> <p>24,12</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td colspan="2"> <p>8970070,12</p> </td> <td> <p>581011,82</p> </td> <td> <p>81º11'07"</p> </td> <td> <p>35,22</p> </td> </tr> <tr> <td colspan="7"> <p>Perímetro:   113,27m</p> </td> </tr> <tr> <td colspan="3"> <p>Área Total:         763,55m²</p> </td> <td colspan="4"> <p>0,076355Ha</p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td>Marco(m)</td><td>Vante (m)</td><td colspan="2">Coord. Norte (m)</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td colspan="2">8970050,06</td><td>581015,61</td><td>169º18'20"</td><td>20,42</td></tr>
+<tr><td>M02</td><td>M03</td><td colspan="2">8970041,42</td><td>580983,24</td><td>255º03'55"</td><td>33,51</td></tr>
+<tr><td>M03</td><td>M04</td><td colspan="2">8970064,73</td><td>580977,02</td><td>345º03'55"</td><td>24,12</td></tr>
+<tr><td>M04</td><td>M01</td><td colspan="2">8970070,12</td><td>581011,82</td><td>81º11'07"</td><td>35,22</td></tr>
+<tr><td colspan="7">Perímetro: 113,27m</td></tr>
+<tr><td colspan="3">Área Total: 763,55m²</td><td colspan="4">0,076355Ha</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 ## ANEXO VII — Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM
 
@@ -140,4 +199,13 @@ DATUM:SAD-69
 
 MERID. CENTRAL:39º EGr
 
-<table> <tbody> <tr> <td> <p>Marco(m)</p> </td> <td> <p>Vante (m)</p> </td> <td colspan="2"> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td colspan="2"> <p>8969036,08</p> </td> <td> <p>581643,35</p> </td> <td> <p>113º28'13"</p> </td> <td> <p>17,47</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td colspan="2"> <p>8969015,76</p> </td> <td> <p>581633,72</p> </td> <td> <p>205º21'28"</p> </td> <td> <p>22,48</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td colspan="2"> <p>8969022,72</p> </td> <td> <p>581618,50</p> </td> <td> <p>294º34'01"</p> </td> <td> <p>19,73</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td colspan="2"> <p>8969043,04</p> </td> <td> <p>581627,32</p> </td> <td> <p>23º28'13"</p> </td> <td> <p>22,15</p> </td> </tr> <tr> <td colspan="7"> <p>Perímetro:   78,84m</p> </td> </tr> <tr> <td colspan="3"> <p>Área Total:         381,61m²</p> </td> <td colspan="4"> <p>0,038161Ha</p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td>Marco(m)</td><td>Vante (m)</td><td colspan="2">Coord. Norte (m)</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td colspan="2">8969036,08</td><td>581643,35</td><td>113º28'13"</td><td>17,47</td></tr>
+<tr><td>M02</td><td>M03</td><td colspan="2">8969015,76</td><td>581633,72</td><td>205º21'28"</td><td>22,48</td></tr>
+<tr><td>M03</td><td>M04</td><td colspan="2">8969022,72</td><td>581618,50</td><td>294º34'01"</td><td>19,73</td></tr>
+<tr><td>M04</td><td>M01</td><td colspan="2">8969043,04</td><td>581627,32</td><td>23º28'13"</td><td>22,15</td></tr>
+<tr><td colspan="7">Perímetro: 78,84m</td></tr>
+<tr><td colspan="3">Área Total: 381,61m²</td><td colspan="4">0,038161Ha</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>

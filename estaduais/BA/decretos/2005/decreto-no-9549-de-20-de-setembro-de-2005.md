@@ -50,8 +50,15 @@ Poligonal da área destinada à implantação da sub-adutora do Sistema Integrad
 
 ÁREA
 
-<table> <tbody> <tr> <td> <p>LARGURA</p> </td> <td> <p>EXTENSÃO</p> </td> <td> <p>ÁREA</p> </td> </tr> <tr> <td> <p>5,00m</p> </td> <td> <p>1.400,00m</p> </td> <td> <p>7.000,00m²</p> </td> </tr> </tbody> </table>
+| LARGURA | EXTENSÃO | ÁREA |
+| --- | --- | --- |
+| 5,00m | 1.400,00m | 7.000,00m² |
 
 COORDENADAS GEOGRáFICAS
 
-<table> <tbody> <tr> <td> <p>PONTOS</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> <p>P-01</p> </td> <td> <p>0366835</p> </td> <td> <p>8409118</p> </td> </tr> <tr> <td> <p>P-02</p> </td> <td> <p>0366821</p> </td> <td> <p>8409080</p> </td> </tr> <tr> <td> <p>P-03</p> </td> <td> <p>0367096</p> </td> <td> <p>8410409</p> </td> </tr> <tr> <td> <p>P-04</p> </td> <td> <p>0367115</p> </td> <td> <p>8410419</p> </td> </tr> </tbody> </table>
+| PONTOS | X | Y |
+| --- | --- | --- |
+| P-01 | 0366835 | 8409118 |
+| P-02 | 0366821 | 8409080 |
+| P-03 | 0367096 | 8410409 |
+| P-04 | 0367115 | 8410419 |

@@ -36,4 +36,22 @@ Fernando Daltro
 
 A N E X O II
 
-<table> <tbody> <tr> <td> <p>Omissis</p> </td> </tr> <tr> <td> <p>3ª Circunscrição Regional de Trânsito - 3º CIRETRAN</p> </td> </tr> <tr> <td> <p>Sede: Feira de Santana</p> </td> </tr> <tr> <td> <p>Omissis</p> </td> </tr> <tr> <td> <p>4ª Região de Trânsito - RETRAN 03/04</p> </td> </tr> <tr> <td> <p>Sede: Queimadas</p> </td> </tr> <tr> <td> <p>Municípios: Cansanção</p> </td> </tr> <tr> <td> <p>Nordestina</p> </td> </tr> <tr> <td> <p>Omissis</p> </td> </tr> <tr> <td> <p>10ª Região de Trânsito - RETRAN 03/10</p> </td> </tr> </tbody> </table>
+Omissis
+
+3ª Circunscrição Regional de Trânsito - 3º CIRETRAN
+
+Sede: Feira de Santana
+
+Omissis
+
+4ª Região de Trânsito - RETRAN 03/04
+
+Sede: Queimadas
+
+Municípios: Cansanção
+
+Nordestina
+
+Omissis
+
+10ª Região de Trânsito - RETRAN 03/10

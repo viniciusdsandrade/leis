@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Acesso ao Reservatório Apoiado de Distribuição.<br> 			MUNICÍPIO: Ubaitaba - BA.<br> 			LOCALIDADE: Distrito de Oricó </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>460.475,4359</p> 			</td> 			<td> 			<p>8.421.622,2032</p> 			</td> 			<td> 			<p>95°38'29"</p> 			</td> 			<td> 			<p>3,04</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>460.478,4577</p> 			</td> 			<td> 			<p>8.421.621,9047</p> 			</td> 			<td> 			<p>176°44'25"</p> 			</td> 			<td> 			<p>16,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>460.479,4165</p> 			</td> 			<td> 			<p>8.421.605,0708</p> 			</td> 			<td> 			<p>276°18'24"</p> 			</td> 			<td> 			<p>3,04</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>460.476,3926</p> 			</td> 			<td> 			<p>8.421.605,4050</p> 			</td> 			<td> 			<p>356°44'25"</p> 			</td> 			<td> 			<p>16,83</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área:  50,53m²<br> 			Perímetro:  39,77m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Acesso ao Reservatório Apoiado de Distribuição.<br>MUNICÍPIO: Ubaitaba - BA.<br>LOCALIDADE: Distrito de Oricó</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>460.475,4359</td><td>8.421.622,2032</td><td>95°38'29"</td><td>3,04</td></tr>
+<tr><td>V2</td><td>V3</td><td>460.478,4577</td><td>8.421.621,9047</td><td>176°44'25"</td><td>16,86</td></tr>
+<tr><td>V3</td><td>V4</td><td>460.479,4165</td><td>8.421.605,0708</td><td>276°18'24"</td><td>3,04</td></tr>
+<tr><td>V4</td><td>V1</td><td>460.476,3926</td><td>8.421.605,4050</td><td>356°44'25"</td><td>16,83</td></tr>
+<tr><td colspan="6">Área: 50,53m²<br>Perímetro: 39,77m</td></tr>
+</table>

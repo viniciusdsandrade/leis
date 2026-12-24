@@ -21,7 +21,11 @@ R E S O L V E
 
 convocar o candidato adiante relacionado, integrante do cadastro reserva, conforme previsto no item 4, Edital nº 01/2019, do Processo Seletivo Simplificado para contratação de motoristas sob Regime Especial de Direito Administrativo, a comparecer à Coordenação de Recursos Humanos - CRH da Casa Civil , localizada no 1º andar da Plataforma IV (prédio da Governadoria), situada à 3º Avenida, nº 390, Centro Administrativo da Bahia, no período de 07 a 09 de junho de 2021, das 8:30 às 12:00 e das 13:30 às 18:00 horas, para recebimento da relação de documentos que deverão ser apresentados para formalização da contratação, em substituição a Márcio Rogério Silva, matrícula nº 92.028.131, tendo em vista a rescisão do respectivo contrato assinado com o Estado da Bahia, através da Casa Civil. O não comparecimento do candidato no período acima determinado implicará a eliminação do mesmo no Processo Seletivo Simplificado.
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>Código - 001 - Auxiliar Administrativo/Motorista - AMPLA CONCORRÊNCIA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Classificação</p> 			</td> 			<td> 			<p>Inscrição</p> 			</td> 			<td> 			<p>Nome</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10º</p> 			</td> 			<td> 			<p>597661</p> 			</td> 			<td> 			<p>Manoel Candido de Oliveira Neto</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">Código - 001 - Auxiliar Administrativo/Motorista - AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>Classificação</td><td>Inscrição</td><td>Nome</td></tr>
+<tr><td>10º</td><td>597661</td><td>Manoel Candido de Oliveira Neto</td></tr>
+</table>
 
 GABINETE DO SECRETÁRIO, em 04 de junho de 2021.
 

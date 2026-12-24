@@ -234,7 +234,9 @@ IX - o Capítulo LXI ao Título III, compreendendo o art. 682-Q (Conv. ICMS 24/1
 
 X - o item 30 ao Anexo 86 (Prot. ICMS 21/11), produzindo efeitos a partir de 01/05/11:
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td> <p>ACORDO</p> </td> <td> <p>ESTADOS SIGNATÁRIOS</p> </td> <td> <p>BASE DE CÁLCULO</p> </td> <td> <p>M.V.A. (atacado/indústria)</p> </td> </tr> <tr> <td> <p>  30</p> </td> <td> <p>Mercadoria ou bem adquirido por consumidor final via internet, telemarketing ou showroom.</p> </td> <td> <p>Protocolo ICMS 21/11</p> </td> <td> <p>AC, AL, AM,  BA, CE, ES, GO, MA, MT, PA, PB, PE, PI, RN, RO, RR, SE e DF.</p> </td> <td> <p>Cláusula terceira</p> </td> <td> <p>Cláusula terceira</p> </td> </tr> </tbody> </table>
+| ITEM | MERCADORIA | ACORDO | ESTADOS SIGNATÁRIOS | BASE DE CÁLCULO | M.V.A. (atacado/indústria) |
+| --- | --- | --- | --- | --- | --- |
+| 30 | Mercadoria ou bem adquirido por consumidor final via internet, telemarketing ou showroom. | Protocolo ICMS 21/11 | AC, AL, AM, BA, CE, ES, GO, MA, MT, PA, PB, PE, PI, RN, RO, RR, SE e DF. | Cláusula terceira | Cláusula terceira |
 
 **Art. 3º** - Ficam acrescentados ao Decreto nº 6.734 , de 09 de setembro de 1997, os seguintes dispositivos:
 

@@ -21,7 +21,9 @@ R E S O L V E
 
 retornar à(ao) SAEB - SECRETARIA DA ADMINISTRAÇÃO EST DA BAHIA o(s) servidor(es) abaixo relacionado(s), colocado(s) à disposição do(a) CASA CIVIL, a partir de 17 de Abril de 2025.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p><strong>Matrícula</strong></p> 			</td> 			<td> 			<p><strong>Nome</strong></p> 			</td> 			<td> 			<p><strong>Cargo</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>09380018</p> 			</td> 			<td> 			<p><strong>LARA SOUSA MATOS</strong></p> 			</td> 			<td> 			<p>Esp política públic gestão governamental</p> 			</td> 		</tr> 	</tbody> </table>
+| **Matrícula** | **Nome** | **Cargo** |
+| --- | --- | --- |
+| 09380018 | **LARA SOUSA MATOS** | Esp política públic gestão governamental |
 
 AFONSO BANDEIRA FLORENCE
 

@@ -28,7 +28,16 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos a seguir enumerados, dos Prefeitos Municipais, que declaram a Situação de Emergência nos respectivos municípios:
 
-<table>  <tr>   <td>   <p>Abaíra</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>078/95</p>   </td>   <td>   <p>Mirangaba</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>016/95</p>   </td>  </tr>  <tr>   <td>   <p>Boa Vista do Tupim</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>114/95</p>   </td>   <td>   <p>Nova Redenção</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>025/95</p>   </td>  </tr>  <tr>   <td>   <p>Ibotirama</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>15/95</p>   </td>   <td>   <p>Palmas de Monte Alto</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>301/95</p>   </td>  </tr>  <tr>   <td>   <p>Igaporã</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>102/95</p>   </td>   <td>   <p>Ribeira do Amparo</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>010/95</p>   </td>  </tr>  <tr>   <td>   <p>Iramaia</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>20/95</p>   </td>   <td>   <p>São Félix do Coribe</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>021/95</p>   </td>  </tr>  <tr>   <td>   <p>Iraquara</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>538/95</p>   </td>   <td>   <p>Saúde</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>019/95</p>   </td>  </tr>  <tr>   <td>   <p>Itaetê</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>027/95</p>   </td>   <td>   <p>Urandi</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>011/95</p>   </td>  </tr>  <tr>   <td>   <p>Jaguarari</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>022/95</p>   </td>   <td>   <p>Utinga</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>007/95</p>   </td>  </tr>  <tr>   <td>   <p>Juazeiro</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>076/95</p>   </td>   <td>   <p>Várzea do Poço</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>020/95</p>   </td>  </tr> </table>
+| Abaíra | Dec. nº | 078/95 | Mirangaba | Dec. nº | 016/95 |
+| --- | --- | --- | --- | --- | --- |
+| Boa Vista do Tupim | Dec. nº | 114/95 | Nova Redenção | Dec. nº | 025/95 |
+| Ibotirama | Dec. nº | 15/95 | Palmas de Monte Alto | Dec. nº | 301/95 |
+| Igaporã | Dec. nº | 102/95 | Ribeira do Amparo | Dec. nº | 010/95 |
+| Iramaia | Dec. nº | 20/95 | São Félix do Coribe | Dec. nº | 021/95 |
+| Iraquara | Dec. nº | 538/95 | Saúde | Dec. nº | 019/95 |
+| Itaetê | Dec. nº | 027/95 | Urandi | Dec. nº | 011/95 |
+| Jaguarari | Dec. nº | 022/95 | Utinga | Dec. nº | 007/95 |
+| Juazeiro | Dec. nº | 076/95 | Várzea do Poço | Dec. nº | 020/95 |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação, revogadas as disposições em contrário.
 

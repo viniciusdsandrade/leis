@@ -44,8 +44,32 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>  <th> IMÓVEL:LOCAÇÃO DA ELEVATÓRIA </th>   </tr>  <tr>  <td> MUNICÍPIO: BONITO </td>   </tr>  <tr>  <td> LOCALIDADE: SONHÉM </td>   </tr>  <tr>  <td> DATUM: WGS-84 </td>   </tr>  <tr>  <td> MERIDIANO CENTRAL: 39º00" </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8680120,5 </td>   <td> 252548,5 </td>   <td> 90º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8680120,5 </td>   <td> 252555,5 </td>   <td> 180º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8680113,5 </td>   <td> 252555,5 </td>   <td> 270º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8680113,5 </td>   <td> 252548,5 </td>   <td> 360º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> Perímetro =28.00m </td>   </tr>  <tr>  <td> Área total= 49.00m²    - 0.00490 ha </td>   </tr>  </table>
+| IMÓVEL:LOCAÇÃO DA ELEVATÓRIA |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| MUNICÍPIO: BONITO |  |  |  |  |  |
+| LOCALIDADE: SONHÉM |  |  |  |  |  |
+| DATUM: WGS-84 |  |  |  |  |  |
+| MERIDIANO CENTRAL: 39º00" |  |  |  |  |  |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8680120,5 | 252548,5 | 90º 00' 00'' | 7.00 m |
+| M02 | M03 | 8680120,5 | 252555,5 | 180º 00' 00'' | 7.00 m |
+| M03 | M04 | 8680113,5 | 252555,5 | 270º 00' 00'' | 7.00 m |
+| M04 | M01 | 8680113,5 | 252548,5 | 360º 00' 00'' | 7.00 m |
+| Perímetro =28.00m |  |  |  |  |  |
+| Área total= 49.00m² - 0.00490 ha |  |  |  |  |  |
 
 ## ANEXO II
 
-<table>  <tr>  <th> IMÓVEL:LOCAÇÃO DOS RESERVATÓRIO E FILTRO </th>   </tr>  <tr>  <td> MUNICÍPIO: BONITO </td>   </tr>  <tr>  <td> LOCALIDADE :  SONHÉM </td>   </tr>  <tr>  <td> DATUM: WGS-84 </td>   </tr>  <tr>  <td> MERIDIANO CENTRAL: 39º00" </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8673562,5 </td>   <td> 260395 </td>   <td> 90º 00' 00'' </td>   <td> 14.00 m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8673562,5 </td>   <td> 260409 </td>   <td> 180º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8673555,5 </td>   <td> 260409 </td>   <td> 270º 00' 00'' </td>   <td> 14.00 m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8673555,5 </td>   <td> 260395 </td>   <td> 360º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> Perímetro =42.00m </td>   </tr>  <tr>  <td> Área total= 98.00m²    - 0.00980 ha </td>   </tr>  </table>
+| IMÓVEL:LOCAÇÃO DOS RESERVATÓRIO E FILTRO |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| MUNICÍPIO: BONITO |  |  |  |  |  |
+| LOCALIDADE : SONHÉM |  |  |  |  |  |
+| DATUM: WGS-84 |  |  |  |  |  |
+| MERIDIANO CENTRAL: 39º00" |  |  |  |  |  |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8673562,5 | 260395 | 90º 00' 00'' | 14.00 m |
+| M02 | M03 | 8673562,5 | 260409 | 180º 00' 00'' | 7.00 m |
+| M03 | M04 | 8673555,5 | 260409 | 270º 00' 00'' | 14.00 m |
+| M04 | M01 | 8673555,5 | 260395 | 360º 00' 00'' | 7.00 m |
+| Perímetro =42.00m |  |  |  |  |  |
+| Área total= 98.00m² - 0.00980 ha |  |  |  |  |  |

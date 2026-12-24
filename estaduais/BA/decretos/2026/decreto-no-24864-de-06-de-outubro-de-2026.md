@@ -43,4 +43,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE B<br> 			MUNICÍPIO: Amargosa - Bahia<br> 			LOCALIDADE: Estrada Ladeira da Urbis II, Alto da Bela Vista</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>435.064,5060</p> 			</td> 			<td> 			<p>8.561.156,3510</p> 			</td> 			<td> 			<p>  36°42'19"</p> 			</td> 			<td> 			<p>13,72</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>435.072,7090</p> 			</td> 			<td> 			<p>8.561.167,3540</p> 			</td> 			<td> 			<p>142°34'48"</p> 			</td> 			<td> 			<p>31,45</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>435.091,8200</p> 			</td> 			<td> 			<p>8.561.142,3760</p> 			</td> 			<td> 			<p>232°34'41"</p> 			</td> 			<td> 			<p>13,20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>435.081,3360</p> 			</td> 			<td> 			<p>8.561.134,3540</p> 			</td> 			<td> 			<p>322°34'49"</p> 			</td> 			<td> 			<p>27,70</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 390,40m²<br> 			Perímetro: 86,07m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br>IMÓVEL: Estação Elevatória de Esgoto - EEE B<br>MUNICÍPIO: Amargosa - Bahia<br>LOCALIDADE: Estrada Ladeira da Urbis II, Alto da Bela Vista</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>435.064,5060</td><td>8.561.156,3510</td><td>36°42'19"</td><td>13,72</td></tr>
+<tr><td>V2</td><td>V3</td><td>435.072,7090</td><td>8.561.167,3540</td><td>142°34'48"</td><td>31,45</td></tr>
+<tr><td>V3</td><td>V4</td><td>435.091,8200</td><td>8.561.142,3760</td><td>232°34'41"</td><td>13,20</td></tr>
+<tr><td>V4</td><td>V1</td><td>435.081,3360</td><td>8.561.134,3540</td><td>322°34'49"</td><td>27,70</td></tr>
+<tr><td colspan="6">Área: 390,40m²<br>Perímetro: 86,07m</td></tr>
+</table>

@@ -22,29 +22,56 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento da Seguridade, na Secretaria do Trabalho e Ação Social, o crédito suplementar no valor de R$314.000,00 (trezentos e catorze mil reais), a ser consignado aos seguintes projetos:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR                    (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>21.02</p>   </td>   <td>   <p>15814835.917</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>4.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15814835.919</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>310.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>314.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (CR$) |
+| --- | --- | --- | --- |
+| 21.02 | 15814835.917 | 3.4.00.00 | 4.000 |
+|  | 15814835.919 | 3.4.00.00 | 310.000 |
+|  |  | TOTAL | 314.000 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>21.02</p>   </td>   <td>   <p>15814835.917</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>4.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15814835.919</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>110.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>21</p>   </td>   <td>   <p>200.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p></p>   </td>   <td>   <p>314.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 21.02 | 15814835.917 | 3.4.11.41 | 00 | 4.000 |
+|  | 15814835.919 | 3.4.11.41 | 00 | 110.000 |
+|  |  | 3.4.11.41 | 21 | 200.000 |
+|  |  | TOTAL |  | 314.000 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo, aos seguintes projetos:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR        (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>21.02</p>   </td>   <td>   <p>15814835.917</p>   </td>   <td>   <p>4.5.11.42</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>4.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08462245.915</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>110.000</p>   </td>  </tr>  <tr>   <td>   <p>18.02</p>   </td>   <td>   <p>13764485.626</p>   </td>   <td>   <p>4.5.14.42</p>   </td>   <td>   <p>21</p>   </td>   <td>   <p>200.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p></p>   </td>   <td>   <p>314.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 21.02 | 15814835.917 | 4.5.11.42 | 00 | 4.000 |
+|  | 08462245.915 | 3.4.11.41 | 00 | 110.000 |
+| 18.02 | 13764485.626 | 4.5.14.42 | 21 | 200.000 |
+|  |  | TOTAL |  | 314.000 |
 
 **Art. 3º** - Em decorrência do disposto no artigo 1º, fica aberto ao Orçamento vigente na Fundação da Criança e do Adolescente - FUNDAC, o crédito suplementar que será consignado aos seguintes projetos:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR                 (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>21.70</p>   </td>   <td>   <p>15814833.988</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>4.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15814833.969</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>310.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>314.000</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (CR$) |
+| --- | --- | --- | --- |
+| 21.70 | 15814833.988 | 3.4.00.00 | 4.000 |
+|  | 15814833.969 | 3.4.00.00 | 310.000 |
+|  |  | TOTAL | 314.000 |
 
 Parágrafo 1º - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>21.70</p>   </td>   <td>   <p>15814833.988</p>   </td>   <td>   <p>3.4.50.43</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>4.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15814833.969</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>110.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>21</p>   </td>   <td>   <p>200.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p></p>   </td>   <td>   <p>314.000</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 21.70 | 15814833.988 | 3.4.50.43 | 00 | 4.000 |
+|  | 15814833.969 | 3.4.90.39 | 00 | 110.000 |
+|  |  | 3.4.90.39 | 21 | 200.000 |
+|  |  | TOTAL |  | 314.000 |
 
 Parágrafo 2º - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta das seguintes fontes de recursos:
 
 a) anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo, aos seguintes projetos:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>21.70</p>   </td>   <td>   <p>15814833.988</p>   </td>   <td>   <p>4.5.50.42</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>4.000</p>   </td>  </tr>  <tr>   <td>   <p>21.60</p>   </td>   <td>   <p>08462243.966</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>110.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p></p>   </td>   <td>   <p>114.000</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 21.70 | 15814833.988 | 4.5.50.42 | 00 | 4.000 |
+| 21.60 | 08462243.966 | 3.4.90.39 | 00 | 110.000 |
+|  |  | TOTAL |  | 114.000 |
 
 b) parcela do excesso de arrecadação da Entidade no corrente exercício no valor de R$200.000,00 conforme demonstrado no processo nº 24.120/94.
 

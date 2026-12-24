@@ -44,4 +44,15 @@ Secretário do Meio Ambiente
 
 ANEXO ÚNICO
 
-<table>  <tr>   <td colspan="7">   <p>Cálculo Analítico de Área,   Azimute, Lados, Coordenadas Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>IMÓVEL:                RESERVATÓRIO   APOIADO DE DISTRIBUIÇÃO 200m3 E CASA E   CLORAÇÃO</p>   <p>MUNICÍPIO:          PARIPIRANGA</p>   <p>LOCAIDADE:        MULUNGU   DA LAGOA PRETA</p>   <p>DATUM:                  SAD-69</p>   <p>MERID. CENTRAL:          39º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td colspan="2">   <p>Coord. Este (m)</p>   </td>   <td>   <p>Azimute </p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8821152,99</p>   </td>   <td colspan="2">   <p>623353,08</p>   </td>   <td>   <p>90º00'00"</p>   </td>   <td>   <p>30,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8821122,99</p>   </td>   <td colspan="2">   <p>623353,08</p>   </td>   <td>   <p>180º00'00"</p>   </td>   <td>   <p>30,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8821122,99</p>   </td>   <td colspan="2">   <p>623323,08</p>   </td>   <td>   <p>270º00'00"</p>   </td>   <td>   <p>30,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8821152,99</p>   </td>   <td colspan="2">   <p>623323,08</p>   </td>   <td>   <p>360º00'00"</p>   </td>   <td>   <p>30,00</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>Perímetro:            120,00m</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área Total:           900,00m²</p>   </td>   <td colspan="3">   <p>0,090000Ha</p>   </td>  </tr>  <tr>                       </tr>   </table>
+<table>
+<tr><td colspan="7">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="7">IMÓVEL: RESERVATÓRIO APOIADO DE DISTRIBUIÇÃO 200m3 E CASA E CLORAÇÃO<br>MUNICÍPIO: PARIPIRANGA<br>LOCAIDADE: MULUNGU DA LAGOA PRETA<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td colspan="2">Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8821152,99</td><td colspan="2">623353,08</td><td>90º00'00"</td><td>30,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8821122,99</td><td colspan="2">623353,08</td><td>180º00'00"</td><td>30,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8821122,99</td><td colspan="2">623323,08</td><td>270º00'00"</td><td>30,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8821152,99</td><td colspan="2">623323,08</td><td>360º00'00"</td><td>30,00</td></tr>
+<tr><td colspan="7">Perímetro: 120,00m</td></tr>
+<tr><td colspan="4">Área Total: 900,00m²</td><td colspan="3">0,090000Ha</td></tr>
+<tr></tr>
+</table>

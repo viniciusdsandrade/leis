@@ -44,8 +44,22 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="6">   <p>Pres. Tancredo Neves/Corte de Pedra</p>   <p>Área - 400,00m²</p>   <p>Reservatório Elevado de 150m³</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>451.031,9855</p>   </td>   <td>   <p>8.506.485,7474</p>   </td>   <td>   <p>20,00m</p>   </td>   <td>   <p>180º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>451.031,9855</p>   </td>   <td>   <p>8.506.465,7474</p>   </td>   <td>   <p>20,00m</p>   </td>   <td>   <p>270º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>451.011,9855</p>   </td>   <td>   <p>8.506.465,7474</p>   </td>   <td>   <p>20,00m</p>   </td>   <td>   <p>0º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>451.011,9855</p>   </td>   <td>   <p>8.506.485,7474</p>   </td>   <td>   <p>20,00m</p>   </td>   <td>   <p>90º00'00</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Pres. Tancredo Neves/Corte de Pedra<br>Área - 400,00m²<br>Reservatório Elevado de 150m³</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>451.031,9855</td><td>8.506.485,7474</td><td>20,00m</td><td>180º00'00</td></tr>
+<tr><td>M 02</td><td></td><td>451.031,9855</td><td>8.506.465,7474</td><td>20,00m</td><td>270º00'00</td></tr>
+<tr><td>M 03</td><td></td><td>451.011,9855</td><td>8.506.465,7474</td><td>20,00m</td><td>0º00'00</td></tr>
+<tr><td>M 04</td><td></td><td>451.011,9855</td><td>8.506.485,7474</td><td>20,00m</td><td>90º00'00</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="6">   <p>Pres. Tancredo Neves/Corte de Pedra</p>   <p>Área - 494,703m²</p>   <p>Reservatório Elevado de 50m³</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>450.915,5345</p>   </td>   <td>   <p>8.506.377,7030</p>   </td>   <td>   <p>20,0000m</p>   </td>   <td>   <p>196º55'22</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>450.909,7129</p>   </td>   <td>   <p>8.506.358,5691</p>   </td>   <td>   <p>24,4703m</p>   </td>   <td>   <p>286º55'22</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>450.886,3022</p>   </td>   <td>   <p>8.506.365,6920</p>   </td>   <td>   <p>20,0070m</p>   </td>   <td>   <p>15º24'21</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>450.891,6171</p>   </td>   <td>   <p>8.506.384,9801</p>   </td>   <td>   <p>25,0000m</p>   </td>   <td>   <p>106º55'22</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Pres. Tancredo Neves/Corte de Pedra<br>Área - 494,703m²<br>Reservatório Elevado de 50m³</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>450.915,5345</td><td>8.506.377,7030</td><td>20,0000m</td><td>196º55'22</td></tr>
+<tr><td>M 02</td><td></td><td>450.909,7129</td><td>8.506.358,5691</td><td>24,4703m</td><td>286º55'22</td></tr>
+<tr><td>M 03</td><td></td><td>450.886,3022</td><td>8.506.365,6920</td><td>20,0070m</td><td>15º24'21</td></tr>
+<tr><td>M 04</td><td></td><td>450.891,6171</td><td>8.506.384,9801</td><td>25,0000m</td><td>106º55'22</td></tr>
+</table>

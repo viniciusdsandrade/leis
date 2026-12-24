@@ -22,15 +22,21 @@ DECRETA
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, no Centro de Estatística e Informações - CEI, o crédito suplementar no valor de CR$ 1.500.00,00 (hum milhão e quinhentos mil cruzeiros reais), a ser consignado à seguinte atividade:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE</p>   <p>DESPESA</p>   </td>   <td>   <p>VALOR</p>   <p>(R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>17.60</p>   </td>   <td>   <p>15824924.003</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>1.500.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/<br>ATIVIDADE | GRUPO DE<br>DESPESA | VALOR<br>(R$1,00) |
+| --- | --- | --- | --- |
+| 17.60 | 15824924.003 | 3.4.00.00 | 1.500.000,00 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA </p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE </p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR</p>   <p>(R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>17.60</p>   </td>   <td>   <p>15824924.003</p>   </td>   <td>   <p>3.4.90.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.500.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/<br>ATIVIDADE | NATUREZA<br>DA DESPESA | FONTE DE<br>RECURSOS | VALOR<br>(R$1,00) |
+| --- | --- | --- | --- | --- |
+| 17.60 | 15824924.003 | 3.4.90.41 | 00 | 1.500.000,00 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente da Entidade à seguinte atividade:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA </p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE </p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR</p>   <p>(R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>17.60</p>   </td>   <td>   <p>03090214.019</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.500.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/<br>ATIVIDADE | NATUREZA<br>DA DESPESA | FONTE DE<br>RECURSOS | VALOR<br>(R$1,00) |
+| --- | --- | --- | --- | --- |
+| 17.60 | 03090214.019 | 3.4.90.39 | 00 | 1.500.000,00 |
 
 **Art. 3º** - Este Decreto entra em vigor na data da sua publicação.
 

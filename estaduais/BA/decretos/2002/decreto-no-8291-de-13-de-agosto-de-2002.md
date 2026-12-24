@@ -24,11 +24,18 @@ Art 1º - Os quantitativos de servidores que poderão ser beneficiados com a con
 
 I - Cargos de Nível Superior
 
-<table>  <tr>   <td>   <p>NÍVEIS</p>   </td>   <td>   <p>ATIVIDADES</p>   </td>   <td>   <p>QUANTIDADE</p>   </td>  </tr>  <tr>   <td>   <p>1</p>   </td>   <td>   <p>Controle</p>   </td>   <td>   <p>25</p>   </td>  </tr>  <tr>   <td>   <p>2</p>   </td>   <td>   <p>Análise</p>   </td>   <td>   <p>17</p>   </td>  </tr>  <tr>   <td>   <p>3</p>   </td>   <td>   <p>Supervisão</p>   </td>   <td>   <p>15</p>   </td>  </tr> </table>
+| NÍVEIS | ATIVIDADES | QUANTIDADE |
+| --- | --- | --- |
+| 1 | Controle | 25 |
+| 2 | Análise | 17 |
+| 3 | Supervisão | 15 |
 
 II - Cargos de Nível Médio
 
-<table>  <tr>   <td>   <p>NÍVEIS</p>   </td>   <td>   <p>ATIVIDADES</p>   </td>   <td>   <p>QUANTIDADE</p>   </td>  </tr>  <tr>   <td>   <p>1</p>   </td>   <td>   <p>Verificação</p>   </td>   <td>   <p>14</p>   </td>  </tr>  <tr>   <td>   <p>2</p>   </td>   <td>   <p>Inspeção</p>   </td>   <td>   <p>  13</p>   </td>  </tr> </table>
+| NÍVEIS | ATIVIDADES | QUANTIDADE |
+| --- | --- | --- |
+| 1 | Verificação | 14 |
+| 2 | Inspeção | 13 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

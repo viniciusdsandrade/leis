@@ -43,4 +43,13 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Tanque de Alimentação Unidirecional - TAU 1<br> 			MUNICÍPIO: Maragogipe - Bahia<br> 			LOCALIDADE: Sítio Lagoa  </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>507.148,524</p> 			</td> 			<td> 			<p>8.585.411,982</p> 			</td> 			<td> 			<p>57°20'43"</p> 			</td> 			<td> 			<p>12,51</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>507.159,055</p> 			</td> 			<td> 			<p>8.585.418,731</p> 			</td> 			<td> 			<p>58°11'43"</p> 			</td> 			<td> 			<p>6,24</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>507.164,357</p> 			</td> 			<td> 			<p>8.585.422,019</p> 			</td> 			<td> 			<p>155°42'07"</p> 			</td> 			<td> 			<p>15,15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>507.170,591</p> 			</td> 			<td> 			<p>8.585.408,211</p> 			</td> 			<td> 			<p>237°37'35"</p> 			</td> 			<td> 			<p>17,36</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>507.155,928</p> 			</td> 			<td> 			<p>8.585.398,915</p> 			</td> 			<td> 			<p>330°27'48"</p> 			</td> 			<td> 			<p>15,02</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 271,39m²<br> 			Perímetro: 66,28m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Tanque de Alimentação Unidirecional - TAU 1<br>MUNICÍPIO: Maragogipe - Bahia<br>LOCALIDADE: Sítio Lagoa</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>507.148,524</td><td>8.585.411,982</td><td>57°20'43"</td><td>12,51</td></tr>
+<tr><td>V2</td><td>V3</td><td>507.159,055</td><td>8.585.418,731</td><td>58°11'43"</td><td>6,24</td></tr>
+<tr><td>V3</td><td>V4</td><td>507.164,357</td><td>8.585.422,019</td><td>155°42'07"</td><td>15,15</td></tr>
+<tr><td>V4</td><td>V5</td><td>507.170,591</td><td>8.585.408,211</td><td>237°37'35"</td><td>17,36</td></tr>
+<tr><td>V5</td><td>V1</td><td>507.155,928</td><td>8.585.398,915</td><td>330°27'48"</td><td>15,02</td></tr>
+<tr><td colspan="6">Área: 271,39m²<br>Perímetro: 66,28m</td></tr>
+</table>

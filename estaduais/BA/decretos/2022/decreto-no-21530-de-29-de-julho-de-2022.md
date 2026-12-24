@@ -48,4 +48,12 @@ Ricardo César Mandarino Barretto
 
 Secretário da Segurança Pública
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Policial<br> 			LOCALIDADE: BA-120, sentido Coité-Retirolândia<br> 			MUNICÍPIO: Conceição do Coité - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8723635,045</p> 			</td> 			<td> 			<p>467487,588</p> 			</td> 			<td> 			<p>319º20'26''</p> 			</td> 			<td> 			<p>38,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8723664,500</p> 			</td> 			<td> 			<p>467462,278</p> 			</td> 			<td> 			<p>28º13'49''</p> 			</td> 			<td> 			<p>62,30</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8723719,390</p> 			</td> 			<td> 			<p>467491,750</p> 			</td> 			<td> 			<p>141º33'49''</p> 			</td> 			<td> 			<p>64,49</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8723668,876</p> 			</td> 			<td> 			<p>467531,844</p> 			</td> 			<td> 			<p>232º36'17''</p> 			</td> 			<td> 			<p>55,71</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 222,23m<br> 			Área total: 2.924,31m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Policial<br>LOCALIDADE: BA-120, sentido Coité-Retirolândia<br>MUNICÍPIO: Conceição do Coité - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>1</td><td>8723635,045</td><td>467487,588</td><td>319º20'26''</td><td>38,83</td></tr>
+<tr><td>2</td><td>8723664,500</td><td>467462,278</td><td>28º13'49''</td><td>62,30</td></tr>
+<tr><td>3</td><td>8723719,390</td><td>467491,750</td><td>141º33'49''</td><td>64,49</td></tr>
+<tr><td>4</td><td>8723668,876</td><td>467531,844</td><td>232º36'17''</td><td>55,71</td></tr>
+<tr><td colspan="5">Perímetro: 222,23m<br>Área total: 2.924,31m²</td></tr>
+</table>

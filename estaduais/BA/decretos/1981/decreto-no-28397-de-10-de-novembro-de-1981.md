@@ -94,7 +94,163 @@ D E C R E T A :
 
 PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 10 de novembro de 1981.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Nº DA CONTA</p> 			</td> 			<td> 			<p>DENOMINAÇÃO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>CONTAS ESPECIAIS DO TESOURO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>730.002-6</p> 			</td> 			<td> 			<p>Pessoal - Devolução</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>730.003-4</p> 			</td> 			<td> 			<p>Restos a Pagar</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>730.005-0</p> 			</td> 			<td> 			<p>Restituição de Valores de Terceiros</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>GABINETE DO GOVERNADOR</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>760.000-3</p> 			</td> 			<td> 			<p>Casa Civil</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>760.001-1</p> 			</td> 			<td> 			<p>Casa Militar</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>GOVBRNADORIA DO ESTADO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>750.000-9</p> 			</td> 			<td> 			<p>Departamento das Municipalidades - DM</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>750.001-7</p> 			</td> 			<td> 			<p>Departamento de Administração Geral - DAG</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>750.002-5</p> 			</td> 			<td> 			<p>Auditoria Geral do Estado - AGE</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>750.003-3</p> 			</td> 			<td> 			<p>Procuradoria Geral do Estado - PGE</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>750.004-1</p> 			</td> 			<td> 			<p>Gabinete do Vice-Governador</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>750.200-1</p> 			</td> 			<td> 			<p>Estância Hidromineral Dias D'Avila</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>MINISTÉRIO PÚBLICO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>762.000-4</p> 			</td> 			<td> 			<p>Procuradoria Geral da Justiça</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>747.999-9</p> 			</td> 			<td> 			<p>SECRETARIA DA AGRICULTURA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>748.000-8</p> 			</td> 			<td> 			<p>Gabinete do Secretário</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>748.001-6</p> 			</td> 			<td> 			<p>Assessor ia de Planejamento - ASPLAN</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>748.002-4</p> 			</td> 			<td> 			<p>Inspetoria Setorial de Finanças - ISF</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>748.003-2</p> 			</td> 			<td> 			<p>Serviço de Administração Geral - SAG</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>748.004-0</p> 			</td> 			<td> 			<p>Serviço de Economia Rural</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>748.005-9</p> 			</td> 			<td> 			<p>Coordenação de Abastecimento</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>748.006-7</p> 			</td> 			<td> 			<p>Parque Zoo-Botânico Getúlio Vargas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>748.007-5</p> 			</td> 			<td> 			<p>Departamento de Produção Agropecuária</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>748.008-3</p> 			</td> 			<td> 			<p>Departamento de Desenvolvimento Agrário</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>748.200-0</p> 			</td> 			<td> 			<p>Instituto Biológico da Bahia - IBB</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Nº DA CONTA</p> 			</td> 			<td> 			<p>DENOMINAÇÃO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>745.999-8</p> 			</td> 			<td> 			<p>SECRETARIA DO SANEAMENTO E RECURSOS HÍDRICOS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>746.000-7</p> 			</td> 			<td> 			<p>Gabinete do Secretário</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>746.001-5</p> 			</td> 			<td> 			<p>Assessoria de Planejamento - ASPLAN</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>746.002-3</p> 			</td> 			<td> 			<p>Inspetoria Setorial de Finanças - ISF</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>746.003-1</p> 			</td> 			<td> 			<p>Serviço de Administração Geral - SAG</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>746.0C5-8</p> 			</td> 			<td> 			<p>Subsecretária de Saneamento Básico</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>743.999-7</p> 			</td> 			<td> 			<p>SECRETARIA DA EDUCAÇÃO E CULTURA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>744-000-6</p> 			</td> 			<td> 			<p>Gabinete do Secretário</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>744.001-4</p> 			</td> 			<td> 			<p>Assessoria de Planejamento - ASPLAN</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>744.002-2</p> 			</td> 			<td> 			<p>Inspetoria Setorial de Finanças - ISF</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>744.003-0</p> 			</td> 			<td> 			<p>Serviço de Administração Geral - SAG</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>744.004-9</p> 			</td> 			<td> 			<p>Departamento de Ensino de Primeiro Grau</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>744.005-7</p> 			</td> 			<td> 			<p>Departamento de Ensino de Segundo Grau</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>744.006-5</p> 			</td> 			<td> 			<p>Departamento de Ensino Superior e Aperfeiçoamento de Pessoal - DESAP</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>744.007-3</p> 			</td> 			<td> 			<p>Departamento de Educação Física</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>744.008-1</p> 			</td> 			<td> 			<p>Conselho Estadual de Educação</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>744.010-3</p> 			</td> 			<td> 			<p>Conselho Estadual de Cultura</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>744.011-1</p> 			</td> 			<td> 			<p>Conselho Regional de Desportos - CRD</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>744.013-8</p> 			</td> 			<td> 			<p>Departamento de Ensino Supletivo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>744.200-9</p> 			</td> 			<td> 			<p>Arquivo do Estado da Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>744.201-7</p> 			</td> 			<td> 			<p>Serviço de Construções e Reparos - SCERPE</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>744.206-8</p> 			</td> 			<td> 			<p>IRDEB</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>744.019-7</p> 			</td> 			<td> 			<p>CESUN</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>741.999-6</p> 			</td> 			<td> 			<p>SECRETARIA DA FAZENDA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>742.000-5</p> 			</td> 			<td> 			<p>Gabinete do Secretário</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>742.001-3</p> 			</td> 			<td> 			<p>Assessoria de Planejamento - ASPLAN</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>742.002-1</p> 			</td> 			<td> 			<p>Inspetoria Setorial de Finanças - ISF</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>742.004-8</p> 			</td> 			<td> 			<p>Serviço de Administração Geral - SAG</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>742.005-6</p> 			</td> 			<td> 			<p>Coordenadoria de Programação Financeira - PROFINAN</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Nº DA CONTA</p> 			</td> 			<td> 			<p>DENOMINAÇÃO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>SECRETARIA DA FAZENDA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>742.006-4</p> 			</td> 			<td> 			<p>Departamento de Processamento de Dados - DEPROD</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>742.007-2</p> 			</td> 			<td> 			<p>Departamento de inspeção, Controle e Orientação - DICO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>742.008-0</p> 			</td> 			<td> 			<p>Procuradoria Fiscal - PROFI</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>742.009-9</p> 			</td> 			<td> 			<p>Departamento de Administração Tributaria - DAT</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>742.010-2</p> 			</td> 			<td> 			<p>Inspetoria Geral de Finanças - IGF</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>742.011-0</p> 			</td> 			<td> 			<p>Departamento do Tesouro - DEPAT</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>742.012-9</p> 			</td> 			<td> 			<p>Conselho de Fazenda Estadual - CONSEF</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>739.999-5</p> 			</td> 			<td> 			<p>SECRETARIA DA INDÚSTRIA E COMÉRCIO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>740.000-4</p> 			</td> 			<td> 			<p>Gabinete do Secretario</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>740.001-2</p> 			</td> 			<td> 			<p>Assessoria de Planejamento - ASPLAN</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>740.002-0</p> 			</td> 			<td> 			<p>Inspetoria Setorial de Finanças - ISF</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>740.003-9</p> 			</td> 			<td> 			<p>Serviço de Administração Geral - SAG</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>740.007-1</p> 			</td> 			<td> 			<p>Departamento de Industria e Comercio - DIC</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>740.009-8</p> 			</td> 			<td> 			<p>Coordenação de Fomento ao Turismo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>740.010-1</p> 			</td> 			<td> 			<p>Conselho de Desenvolvimento Industrial</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>740.012-8</p> 			</td> 			<td> 			<p>Coordenação de Implantação das Obras do COPEC</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>740.013-6</p> 			</td> 			<td> 			<p>Grupo Executivo do Programa do Álcool</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>740.200-7</p> 			</td> 			<td> 			<p>Instituto de Pesos e Medidas - IPEMBA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>740.014-4</p> 			</td> 			<td> 			<p>GEP - Dist. Ind. Interior</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>737.999-4</p> 			</td> 			<td> 			<p>SECRETARIA DA JUSTIÇA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>738.000-3</p> 			</td> 			<td> 			<p>Gabinete do Secretário</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>738.001-1</p> 			</td> 			<td> 			<p>Assessoria de Planejamento - ASPLAN</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>738.003-8</p> 			</td> 			<td> 			<p>Inspetoria Setorial de Finanças - ISF</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>738.004-6</p> 			</td> 			<td> 			<p>Serviço de Administração Geral - SAG</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>738.005-4</p> 			</td> 			<td> 			<p>Serviço de Administração da Justiça - SAJ</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>738.006-2</p> 			</td> 			<td> 			<p>Departamento de Assuntos Penais</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>738.007-0</p> 			</td> 			<td> 			<p>Conselho Penitenciário</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>738.200-6</p> 			</td> 			<td> 			<p>Penitenciária Lemos de Brito</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Nº DA CONTA</p> 			</td> 			<td> 			<p>DENOMINAÇÃO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>735.999-3</p> 			</td> 			<td> 			<p>SECRETARIA DO TRABALHO E BEM ESTAR SOCIAL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>736.000-2</p> 			</td> 			<td> 			<p>Gabinete do Secretário</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>736.001-0</p> 			</td> 			<td> 			<p>Assessoria de Planejamento - ASPLAN</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>736.002-9</p> 			</td> 			<td> 			<p>Inspetoria Setorial de Finanças - ISF</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>736.003-7</p> 			</td> 			<td> 			<p>Serviço de Administração Geral - SAG</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>736.004-5</p> 			</td> 			<td> 			<p>Coordenação de Fomento ao Artesanato</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>736.005-3</p> 			</td> 			<td> 			<p>Coordenação de Assistência Social</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>736.006-1</p> 			</td> 			<td> 			<p>Coordenação de Desenvolvimento Social</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>736.008-8</p> 			</td> 			<td> 			<p>Coordenação de Assistência Judiciária</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>733.999-2</p> 			</td> 			<td> 			<p>SECRETARIA DAS MINAS E ENERGIA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>734.000-1</p> 			</td> 			<td> 			<p>Gabinete do Secretário</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>734.002-8</p> 			</td> 			<td> 			<p>Assessoria de Planejamento - ASPLAN</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>734.003-6</p> 			</td> 			<td> 			<p>Inspetoria Setorial de Finanças - ISF</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>734.004-4</p> 			</td> 			<td> 			<p>Serviço de Administração Geral - SAG</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>734.005-2</p> 			</td> 			<td> 			<p>Coordenação de Produção Mineral</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>734.006-0</p> 			</td> 			<td> 			<p>Coordenação de Energia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>731.999-1</p> 			</td> 			<td> 			<p>SECRETARIA DA SAÚDE</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>732.001-9</p> 			</td> 			<td> 			<p>Gabinete do Secretário</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>732.002-7</p> 			</td> 			<td> 			<p>Assessoria de Planejamento - ASPLAN</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>732.003-5</p> 			</td> 			<td> 			<p>Inspetoria Setorial de Finanças - ISF</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>732.004-3</p> 			</td> 			<td> 			<p>Serviço de Administração Geral - SAG</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>732.005-1</p> 			</td> 			<td> 			<p>Serviço de Fiscalização</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>732.007-8</p> 			</td> 			<td> 			<p>Centro de Estatística e Processamento de Dados – CEPROD</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>732.003-6</p> 			</td> 			<td> 			<p>1a. Diretoria Regional de Saúde</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>751.999-0</p> 			</td> 			<td> 			<p>SECRETARIA DA SEGURANÇA PÚBLICA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>752.001-8</p> 			</td> 			<td> 			<p>Gabinete do Secretário</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>752.002-6</p> 			</td> 			<td> 			<p>Assessoria de Planejamento - ASPLAN</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Nº DA CONTA</p> 			</td> 			<td> 			<p>DENOMINAÇÃO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>SECRETARIA DA SEGURANÇA PÚBLICA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>752.003-4</p> 			</td> 			<td> 			<p>Inspetoria Setorial de Finanças - ISF</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>752.004-2</p> 			</td> 			<td> 			<p>Coordenador ia de Apoio Administrativo - CAD</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>752.005-0</p> 			</td> 			<td> 			<p>Gabinete do Superintendente da Policia Civil</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>752.006-9</p> 			</td> 			<td> 			<p>Corregedoria da Polícia Civil</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>752.007-7</p> 			</td> 			<td> 			<p>Academia de Policia Civil - ACADEPOL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>752.008-5</p> 			</td> 			<td> 			<p>Serviço Médico da Policia Civil - SEMEP</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>752.009-3</p> 			</td> 			<td> 			<p>Centro de Documentação, Estatística e Informática Policial - CEDEIP</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>752.010-7</p> 			</td> 			<td> 			<p>Departamento de Prevenção Criminal</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>752.011-5</p> 			</td> 			<td> 			<p>Departamento de Policia Metropolitana</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>752.012-3</p> 			</td> 			<td> 			<p>Departamento de Policia do Interior - DEPIN</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>752.013-1</p> 			</td> 			<td> 			<p>Departamento de Policia Técnica</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>752.015-8</p> 			</td> 			<td> 			<p>Conselho Estadual de Trânsito - CETRAN</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>752.016-6</p> 			</td> 			<td> 			<p>Coordenação Executivo do Funrespol</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>752.200-2</p> 			</td> 			<td> 			<p>Polícia Militar</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>753.999-1</p> 			</td> 			<td> 			<p>SECRETARIA DOS TRANSPORTES E COMUNICACÕES</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>754.000-0</p> 			</td> 			<td> 			<p>Gabinete do Secretário</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>754.001-9</p> 			</td> 			<td> 			<p>Assessoria de Planejamento - ASPLAN</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>754.002-7</p> 			</td> 			<td> 			<p>Inspetoria Setorial de Finanças - ISF</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>754.003-5</p> 			</td> 			<td> 			<p>Serviço de Administração Geral - SAG</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>754.004-3</p> 			</td> 			<td> 			<p>Coordenação dos Transportes</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>754.005-1</p> 			</td> 			<td> 			<p>Serviço de Portos e Vias Navegáveis - SPVN</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>755.999-2</p> 			</td> 			<td> 			<p>SECRETARIA DO PLANEJAMENTO, CIÊNCIA E TECNOLOGIA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>756.000-1</p> 			</td> 			<td> 			<p>Gabinete do Secretario</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>756.002-8</p> 			</td> 			<td> 			<p>Assessoria de Planejamento - ASPLAN</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>756.003-6</p> 			</td> 			<td> 			<p>Inspetoria Setorial de Finanças - ISF</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>756.004-4</p> 			</td> 			<td> 			<p>Serviço de Administração Geral - SAG</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>756.005-2</p> 			</td> 			<td> 			<p>Coordenação de Ação Regional - CAR</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Nº DA CONTA</p> 			</td> 			<td> 			<p>DENOMINAÇÃO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>SECRETARIA DO PLANEJAMENTO, CIÊNCIA E TECNOLOGIA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>756.006-0</p> 			</td> 			<td> 			<p>Coordenação de Programação Orçamentária - CPO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>756.007-9</p> 			</td> 			<td> 			<p>Coordenação de Ciência e Tecnologia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>756.008-7</p> 			</td> 			<td> 			<p>Conselho Estadual de Proteção Ambiental - CEPRAM</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>757.999-3</p> 			</td> 			<td> 			<p>SECRETARIA EXTRAORDINÁRIA PARA ASSUNTOS DE COMUNICAÇÃO SOCIAL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>758.000-2</p> 			</td> 			<td> 			<p>Gabinete do Secretário</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>758.001-0</p> 			</td> 			<td> 			<p>Assessoria de Jornalismo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>758.002-9</p> 			</td> 			<td> 			<p>Assessoria de Divulgação e Relações Públicas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>758.003-7</p> 			</td> 			<td> 			<p>Inspetoria Setorial de Finanças - ISF</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>763.999-6</p> 			</td> 			<td> 			<p>ENCARGOS GERAIS DO ESTADO</p> 			</td> 		</tr> 	</tbody> </table>
+| Nº DA CONTA | DENOMINAÇÃO |
+| --- | --- |
+|  | CONTAS ESPECIAIS DO TESOURO |
+| 730.002-6 | Pessoal - Devolução |
+| 730.003-4 | Restos a Pagar |
+| 730.005-0 | Restituição de Valores de Terceiros |
+|  | GABINETE DO GOVERNADOR |
+| 760.000-3 | Casa Civil |
+| 760.001-1 | Casa Militar |
+|  | GOVBRNADORIA DO ESTADO |
+| 750.000-9 | Departamento das Municipalidades - DM |
+| 750.001-7 | Departamento de Administração Geral - DAG |
+| 750.002-5 | Auditoria Geral do Estado - AGE |
+| 750.003-3 | Procuradoria Geral do Estado - PGE |
+| 750.004-1 | Gabinete do Vice-Governador |
+| 750.200-1 | Estância Hidromineral Dias D'Avila |
+|  | MINISTÉRIO PÚBLICO |
+| 762.000-4 | Procuradoria Geral da Justiça |
+| 747.999-9 | SECRETARIA DA AGRICULTURA |
+| 748.000-8 | Gabinete do Secretário |
+| 748.001-6 | Assessor ia de Planejamento - ASPLAN |
+| 748.002-4 | Inspetoria Setorial de Finanças - ISF |
+| 748.003-2 | Serviço de Administração Geral - SAG |
+| 748.004-0 | Serviço de Economia Rural |
+| 748.005-9 | Coordenação de Abastecimento |
+| 748.006-7 | Parque Zoo-Botânico Getúlio Vargas |
+| 748.007-5 | Departamento de Produção Agropecuária |
+| 748.008-3 | Departamento de Desenvolvimento Agrário |
+| 748.200-0 | Instituto Biológico da Bahia - IBB |
+| Nº DA CONTA | DENOMINAÇÃO |
+| 745.999-8 | SECRETARIA DO SANEAMENTO E RECURSOS HÍDRICOS |
+| 746.000-7 | Gabinete do Secretário |
+| 746.001-5 | Assessoria de Planejamento - ASPLAN |
+| 746.002-3 | Inspetoria Setorial de Finanças - ISF |
+| 746.003-1 | Serviço de Administração Geral - SAG |
+| 746.0C5-8 | Subsecretária de Saneamento Básico |
+| 743.999-7 | SECRETARIA DA EDUCAÇÃO E CULTURA |
+| 744-000-6 | Gabinete do Secretário |
+| 744.001-4 | Assessoria de Planejamento - ASPLAN |
+| 744.002-2 | Inspetoria Setorial de Finanças - ISF |
+| 744.003-0 | Serviço de Administração Geral - SAG |
+| 744.004-9 | Departamento de Ensino de Primeiro Grau |
+| 744.005-7 | Departamento de Ensino de Segundo Grau |
+| 744.006-5 | Departamento de Ensino Superior e Aperfeiçoamento de Pessoal - DESAP |
+| 744.007-3 | Departamento de Educação Física |
+| 744.008-1 | Conselho Estadual de Educação |
+| 744.010-3 | Conselho Estadual de Cultura |
+| 744.011-1 | Conselho Regional de Desportos - CRD |
+| 744.013-8 | Departamento de Ensino Supletivo |
+| 744.200-9 | Arquivo do Estado da Bahia |
+| 744.201-7 | Serviço de Construções e Reparos - SCERPE |
+| 744.206-8 | IRDEB |
+| 744.019-7 | CESUN |
+| 741.999-6 | SECRETARIA DA FAZENDA |
+| 742.000-5 | Gabinete do Secretário |
+| 742.001-3 | Assessoria de Planejamento - ASPLAN |
+| 742.002-1 | Inspetoria Setorial de Finanças - ISF |
+| 742.004-8 | Serviço de Administração Geral - SAG |
+| 742.005-6 | Coordenadoria de Programação Financeira - PROFINAN |
+| Nº DA CONTA | DENOMINAÇÃO |
+|  | SECRETARIA DA FAZENDA |
+| 742.006-4 | Departamento de Processamento de Dados - DEPROD |
+| 742.007-2 | Departamento de inspeção, Controle e Orientação - DICO |
+| 742.008-0 | Procuradoria Fiscal - PROFI |
+| 742.009-9 | Departamento de Administração Tributaria - DAT |
+| 742.010-2 | Inspetoria Geral de Finanças - IGF |
+| 742.011-0 | Departamento do Tesouro - DEPAT |
+| 742.012-9 | Conselho de Fazenda Estadual - CONSEF |
+| 739.999-5 | SECRETARIA DA INDÚSTRIA E COMÉRCIO |
+| 740.000-4 | Gabinete do Secretario |
+| 740.001-2 | Assessoria de Planejamento - ASPLAN |
+| 740.002-0 | Inspetoria Setorial de Finanças - ISF |
+| 740.003-9 | Serviço de Administração Geral - SAG |
+| 740.007-1 | Departamento de Industria e Comercio - DIC |
+| 740.009-8 | Coordenação de Fomento ao Turismo |
+| 740.010-1 | Conselho de Desenvolvimento Industrial |
+| 740.012-8 | Coordenação de Implantação das Obras do COPEC |
+| 740.013-6 | Grupo Executivo do Programa do Álcool |
+| 740.200-7 | Instituto de Pesos e Medidas - IPEMBA |
+| 740.014-4 | GEP - Dist. Ind. Interior |
+| 737.999-4 | SECRETARIA DA JUSTIÇA |
+| 738.000-3 | Gabinete do Secretário |
+| 738.001-1 | Assessoria de Planejamento - ASPLAN |
+| 738.003-8 | Inspetoria Setorial de Finanças - ISF |
+| 738.004-6 | Serviço de Administração Geral - SAG |
+| 738.005-4 | Serviço de Administração da Justiça - SAJ |
+| 738.006-2 | Departamento de Assuntos Penais |
+| 738.007-0 | Conselho Penitenciário |
+| 738.200-6 | Penitenciária Lemos de Brito |
+| Nº DA CONTA | DENOMINAÇÃO |
+| 735.999-3 | SECRETARIA DO TRABALHO E BEM ESTAR SOCIAL |
+| 736.000-2 | Gabinete do Secretário |
+| 736.001-0 | Assessoria de Planejamento - ASPLAN |
+| 736.002-9 | Inspetoria Setorial de Finanças - ISF |
+| 736.003-7 | Serviço de Administração Geral - SAG |
+| 736.004-5 | Coordenação de Fomento ao Artesanato |
+| 736.005-3 | Coordenação de Assistência Social |
+| 736.006-1 | Coordenação de Desenvolvimento Social |
+| 736.008-8 | Coordenação de Assistência Judiciária |
+| 733.999-2 | SECRETARIA DAS MINAS E ENERGIA |
+| 734.000-1 | Gabinete do Secretário |
+| 734.002-8 | Assessoria de Planejamento - ASPLAN |
+| 734.003-6 | Inspetoria Setorial de Finanças - ISF |
+| 734.004-4 | Serviço de Administração Geral - SAG |
+| 734.005-2 | Coordenação de Produção Mineral |
+| 734.006-0 | Coordenação de Energia |
+| 731.999-1 | SECRETARIA DA SAÚDE |
+| 732.001-9 | Gabinete do Secretário |
+| 732.002-7 | Assessoria de Planejamento - ASPLAN |
+| 732.003-5 | Inspetoria Setorial de Finanças - ISF |
+| 732.004-3 | Serviço de Administração Geral - SAG |
+| 732.005-1 | Serviço de Fiscalização |
+| 732.007-8 | Centro de Estatística e Processamento de Dados – CEPROD |
+| 732.003-6 | 1a. Diretoria Regional de Saúde |
+| 751.999-0 | SECRETARIA DA SEGURANÇA PÚBLICA |
+| 752.001-8 | Gabinete do Secretário |
+| 752.002-6 | Assessoria de Planejamento - ASPLAN |
+| Nº DA CONTA | DENOMINAÇÃO |
+|  | SECRETARIA DA SEGURANÇA PÚBLICA |
+| 752.003-4 | Inspetoria Setorial de Finanças - ISF |
+| 752.004-2 | Coordenador ia de Apoio Administrativo - CAD |
+| 752.005-0 | Gabinete do Superintendente da Policia Civil |
+| 752.006-9 | Corregedoria da Polícia Civil |
+| 752.007-7 | Academia de Policia Civil - ACADEPOL |
+| 752.008-5 | Serviço Médico da Policia Civil - SEMEP |
+| 752.009-3 | Centro de Documentação, Estatística e Informática Policial - CEDEIP |
+| 752.010-7 | Departamento de Prevenção Criminal |
+| 752.011-5 | Departamento de Policia Metropolitana |
+| 752.012-3 | Departamento de Policia do Interior - DEPIN |
+| 752.013-1 | Departamento de Policia Técnica |
+| 752.015-8 | Conselho Estadual de Trânsito - CETRAN |
+| 752.016-6 | Coordenação Executivo do Funrespol |
+| 752.200-2 | Polícia Militar |
+| 753.999-1 | SECRETARIA DOS TRANSPORTES E COMUNICACÕES |
+| 754.000-0 | Gabinete do Secretário |
+| 754.001-9 | Assessoria de Planejamento - ASPLAN |
+| 754.002-7 | Inspetoria Setorial de Finanças - ISF |
+| 754.003-5 | Serviço de Administração Geral - SAG |
+| 754.004-3 | Coordenação dos Transportes |
+| 754.005-1 | Serviço de Portos e Vias Navegáveis - SPVN |
+| 755.999-2 | SECRETARIA DO PLANEJAMENTO, CIÊNCIA E TECNOLOGIA |
+| 756.000-1 | Gabinete do Secretario |
+| 756.002-8 | Assessoria de Planejamento - ASPLAN |
+| 756.003-6 | Inspetoria Setorial de Finanças - ISF |
+| 756.004-4 | Serviço de Administração Geral - SAG |
+| 756.005-2 | Coordenação de Ação Regional - CAR |
+| Nº DA CONTA | DENOMINAÇÃO |
+|  | SECRETARIA DO PLANEJAMENTO, CIÊNCIA E TECNOLOGIA |
+| 756.006-0 | Coordenação de Programação Orçamentária - CPO |
+| 756.007-9 | Coordenação de Ciência e Tecnologia |
+| 756.008-7 | Conselho Estadual de Proteção Ambiental - CEPRAM |
+| 757.999-3 | SECRETARIA EXTRAORDINÁRIA PARA ASSUNTOS DE COMUNICAÇÃO SOCIAL |
+| 758.000-2 | Gabinete do Secretário |
+| 758.001-0 | Assessoria de Jornalismo |
+| 758.002-9 | Assessoria de Divulgação e Relações Públicas |
+| 758.003-7 | Inspetoria Setorial de Finanças - ISF |
+| 763.999-6 | ENCARGOS GERAIS DO ESTADO |
 
 ANTONIO CARLOS MAGALHÃES
 

@@ -22,15 +22,21 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, no Tribunal de Justiça, o crédito especial no valor R$ 40.000,00 (quarenta mil reais), na atividade 15824952.005 - Encargos com Inativos e Pensionistas, que com este se cria da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR               (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>04.03</p>   </td>   <td>   <p>15824952.005</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>40.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 04.03 | 15824952.005 | 3.1.00.00 | 40.000 |
 
 **Parágrafo único** - Os valores resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Judiciário da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>04.03</p>   </td>   <td>   <p>15824952.005</p>   </td>   <td>   <p>3.1.90.01</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>40.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 04.03 | 15824952.005 | 3.1.90.01 | 00 | 40.000 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito especial correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Judiciário à atividade a seguir mencionada:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>04.03</p>   </td>   <td>   <p>02070212.004</p>   </td>   <td>   <p>3.1.90.13</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>40.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 04.03 | 02070212.004 | 3.1.90.13 | 00 | 40.000 |
 
 **Art. 3º** - Este decreto entra em vigor na data da sua publicação.
 

@@ -665,7 +665,15 @@ A RA terá seu valor variando entre 0,25% e 0,4%.
 
 Quadro 01 – Relevância Ambiental
 
-<table> 	<tbody> 		<tr> 			<td rowspan="2"> 			<p>Indicador de Relevância Ambiental</p> 			</td> 			<td colspan="3"> 			<p>Nível de significância do impacto</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Nível 1</p> 			</td> 			<td> 			<p>Nível 2</p> 			</td> 			<td> 			<p>Nível 3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Muito baixa</p> 			</td> 			<td> 			<p>0,25</p> 			</td> 			<td> 			<p>0,27</p> 			</td> 			<td> 			<p>0,30</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Baixa</p> 			</td> 			<td> 			<p>0,27</p> 			</td> 			<td> 			<p>0,30</p> 			</td> 			<td> 			<p>0,32</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Média</p> 			</td> 			<td> 			<p>0,30</p> 			</td> 			<td> 			<p>0,32</p> 			</td> 			<td> 			<p>0,35</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Alta</p> 			</td> 			<td> 			<p>0,32</p> 			</td> 			<td> 			<p>0,35</p> 			</td> 			<td> 			<p>0,37</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Muito Alta</p> 			</td> 			<td> 			<p>0,35</p> 			</td> 			<td> 			<p>0,37</p> 			</td> 			<td> 			<p>0,40</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td rowspan="2">Indicador de Relevância Ambiental</td><td colspan="3">Nível de significância do impacto</td></tr>
+<tr><td>Nível 1</td><td>Nível 2</td><td>Nível 3</td></tr>
+<tr><td>Muito baixa</td><td>0,25</td><td>0,27</td><td>0,30</td></tr>
+<tr><td>Baixa</td><td>0,27</td><td>0,30</td><td>0,32</td></tr>
+<tr><td>Média</td><td>0,30</td><td>0,32</td><td>0,35</td></tr>
+<tr><td>Alta</td><td>0,32</td><td>0,35</td><td>0,37</td></tr>
+<tr><td>Muito Alta</td><td>0,35</td><td>0,37</td><td>0,40</td></tr>
+</table>
 
 1.1.1. Nível de significância do impacto
 
@@ -697,8 +705,126 @@ Quando não houver influência da atividade ou empreendimento em áreas protegid
 
 Quadro 02 - Indicador de Áreas Protegidas
 
-<table> 	<tbody> 		<tr> 			<td rowspan="2"> 			<p>Áreas Protegidas</p> 			</td> 			<td colspan="2"> 			<p>Tipo de Influência do empreendimento</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>DIRETA</p> 			</td> 			<td> 			<p>INDIRETA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação Ecológica; Reserva Biológica; Parque Nacional, Parque Estadual; Monumento Natural; Refúgio de Vida Silvestre; Cavidade Natural Subterrânea de Relevância Máxima.</p> 			</td> 			<td> 			<p>0,10</p> 			</td> 			<td> 			<p>0,05</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Área de Relevante Interesse Ecológico; Áreas de Preservação Permanente; Reserva Particular do Patrimônio Natural;Cavidade Natural Subterrânea de Relevância Alta.</p> 			</td> 			<td> 			<p>0,08</p> 			</td> 			<td> 			<p>0,04</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Reserva de Fauna; Floresta Nacional, Floresta Estadual; Reserva de Desenvolvimento Sustentável;Cavidade Natural Subterrânea de Relevância Média.</p> 			</td> 			<td> 			<p>0,06</p> 			</td> 			<td> 			<p>0,03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Área de Proteção Ambiental; Reserva Extrativista; Cavidade Natural Subterrânea de Relevância Baixa.</p> 			</td> 			<td> 			<p>0,04</p> 			</td> 			<td> 			<p>0,02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Zona de Amortecimento de Unidades de Conservação.</p> 			</td> 			<td> 			<p>0,02</p> 			</td> 			<td> 			<p>0,01</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td rowspan="2">Áreas Protegidas</td><td colspan="2">Tipo de Influência do empreendimento</td></tr>
+<tr><td>DIRETA</td><td>INDIRETA</td></tr>
+<tr><td>Estação Ecológica; Reserva Biológica; Parque Nacional, Parque Estadual; Monumento Natural; Refúgio de Vida Silvestre; Cavidade Natural Subterrânea de Relevância Máxima.</td><td>0,10</td><td>0,05</td></tr>
+<tr><td>Área de Relevante Interesse Ecológico; Áreas de Preservação Permanente; Reserva Particular do Patrimônio Natural;Cavidade Natural Subterrânea de Relevância Alta.</td><td>0,08</td><td>0,04</td></tr>
+<tr><td>Reserva de Fauna; Floresta Nacional, Floresta Estadual; Reserva de Desenvolvimento Sustentável;Cavidade Natural Subterrânea de Relevância Média.</td><td>0,06</td><td>0,03</td></tr>
+<tr><td>Área de Proteção Ambiental; Reserva Extrativista; Cavidade Natural Subterrânea de Relevância Baixa.</td><td>0,04</td><td>0,02</td></tr>
+<tr><td>Zona de Amortecimento de Unidades de Conservação.</td><td>0,02</td><td>0,01</td></tr>
+</table>
 
 Quadro 03 - Nível de significância do impacto das atividades e empreendimentos passíveis de EIA/RIMA segundo o Anexo IV do Decreto Estadual nº 14.024/2012
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>DIVISÃO A: AGRICULTURA E FLORESTAS</p> 			</td> 			<td> 			<p>NÍVEL</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Grupo A2: Criação de Animais</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>A2.2 Criações Confinadas</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Grupo A3: Silvicultura</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>A3.2 Produção de carvão vegetal</p> 			</td> 			<td> 			<p>1</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Grupo A4: Supressão de Vegetação</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>A4.1 Supressão de Vegetação no Bioma Mata Atlântica</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>A4.2 Supressão de Vegetação no Bioma Caatinga</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>A4.3 Supressão de Vegetação no Bioma Cerrado</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>DIVISÃO B: MINERAÇÃO</p> 			</td> 			<td> 			<p>NÍVEL</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Grupo B1: Minerais Metálicos e Não Metálicos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>B1.1 Minerais metálicos</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>B1.2 Minerais Não Metálicos</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Grupo B2: Gemas ou Pedras Preciosas e Semi-Preciosas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>B2.2 Ametista, Diamante, Esmeralda</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Grupo B3: Minerais Utilizados na Construção Civil, Ornamentos e Outros</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>B3.3 Caulim</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>B3.5 Ardósia, Dioritos, Granitos, Mármores, Quartzos, Sienitos, Dentre Outras Utilizadas Para Revestimento</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Grupo B4: Minerais Utilizados na Indústria</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>B4.3 Apatita, Calcário Dolomítico, Calcita, Carnalita, Dolomita, Fosfatos, Minerais de Borato, Potássio, Salgema, Salitre, Silvita e Sódio, Dentre Outros, Para Produção de Fertilizantes e Corretivos Agrícolas , etc.</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>B4.5 Anidrita, Barita, Bentonita, Calcário Conchífero, Calcário Calcitico, Calcita, Diatomita, Gipsita, Magnesita e Talco</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>B4.6 Amianto</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Grupo B5: Combustíveis</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>B5.1 Combustíveis Fósseis Sólidos (Carvão, Linhito, Turfa e Sapropelitos, Dentre Outros)</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>B5.2 Rochas Betuminosas e Pirobetuminosas (Xisto Betuminoso e Xisto Pirobetuminoso)</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Grupo B6: Extração de Petróleo e Gás Natural</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>B6.1 Petróleo Cru e Gás Natural</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>B6. 2 Perfuração de Poços de Petróleo ou Gás Natural</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>DIVISÃO C: INDÚSTRIAS</p> 			</td> 			<td> 			<p>NÍVEL</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Grupo C1: Produtos Alimentícios e Assemelhados</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C1.1 Carne e Derivados</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C1.6 Açúcar e Confeitaria</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C1.7 Óleos e Gorduras Vegetais</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Grupo C5: Papel e Produtos Semelhantes</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C5.1 Fabricação de Celulose</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C5.2 Fabricação de Papel</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Grupo C6: Fabricação de Produtos Químicos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C6.1 Produtos Químicos Inorgânicos</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C6.2 Fabricação de Produtos Químicos Orgânicos</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C6.3 Produtos Farmacêuticos</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C6.4 Fertilizantes e Defensivos Agrícolas</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C6.7 Perfumes, Cosméticos e Preparados Para Higiene Pessoal</p> 			</td> 			<td> 			<p>1</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Grupo C7: Refino do Petróleo, Produção de Biodiesel e Produtos Relacionados</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C7.1 Refino e Re-refino do Petróleo</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C7.4 Biocombustível</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Grupo C8: Materiais de Borracha, de Plástico ou Sintéticos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C8.1 Beneficiamento de Borracha Natural</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C8.2 Fabricação e Recondicionamento de Pneus e Câmaras de Ar</p> 			</td> 			<td> 			<p>1</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Grupo C9: Couro e Produtos de Couro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C9.1 Beneficiamento de Couros e Peles com Uso de Produto Químico</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Grupo C10: Vidro, Pedra, Argila, Gesso, Mármore e Concreto</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C10.2 Fabricação de Cimento</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C10.3 Fabricação de Artefatos de Cimento, Fibroamianto, Fibra de vidro, Pó de Mármore e concreto</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C10.4 Fabricação de Artefatos de Barro e Cerâmica, Refratários, Pisos e Azulejos ou Semelhantes</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C10.8 Fabricação de Cal e Assemelhados</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Grupo C11: Metalurgia de Metais Ferrosos e Não-Ferrosos e Fabricação e Acabamento de Produtos Metálicos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C11.1 Metalurgia e Fundição de Metais Ferrosos</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C11.2 Metalurgia e Fundição de Metais Não Ferrosos</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C11.3 Metalurgia de Metais Preciosos</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C11.4 Fabricação de Soldas e Anodos</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C11.5 Siderurgia</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Grupo C16: Equipamentos de Transporte</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C16.1: Fabricação de Equipamentos de Transporte Marítimo</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Grupo C17: Pólos / Áreas / Distritos Industriais</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C17.1 Áreas Industriais</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>DIVISÃO D: TRANSPORTE</p> 			</td> 			<td> 			<p>NÍVEL</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Grupo D4: Transporte de Substâncias Através de Dutos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>D4.1 Dutos de Petróleo Cru (Oleodutos), de Petróleo Refinado, Gasolina, Derivados de Petróleo, Gases, Produtos Químicos Diversos e Minérios</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>DIVISÃO E: SERVIÇOS</p> 			</td> 			<td> 			<p>NÍVEL</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Grupo E1: Produção, Compressão, Estocagem e Distribuição de Gás Natural e GLP</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E1.1 Estocagem de Gás Natural</p> 			</td> 			<td> 			<p>1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E1.2 Estação De Compressão E Distribuição de Gás Natural</p> 			</td> 			<td> 			<p>1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E1.3 Estação de Custódia (Ponto de Entrega)</p> 			</td> 			<td> 			<p>1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E1.4 Terminais de Regaseificação GNL</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Grupo E2: Geração, Transmissão e Distribuição de Energia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E2.1 Hidrelétricas</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E2.2 Termoelétricas ou Grupos Geradores</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E2.4 Geração de Energia Elétrica por Fonte Eólica</p> 			</td> 			<td> 			<p>1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E2.5 Construção de Linhas de Transmissão de Energia Elétrica</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E2.6 Caldeiras</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Grupo E3: Estocagem e Distribuição de Produtos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E3.2 Terminais de Petróleo e Derivados e de Produtos Químicos Diversos</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Grupo E5: Serviços de esgotamento sanitário coleta, transporte, tratamento e disposição de esgotos domésticos (inclusive interceptores e emissários)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E5.1 Construção ou Ampliação de Sistema de Esgotamento Sanitário (Redes de Coleta, Interceptores, Tratamento e Disposição Final de Esgotos Domésticos)</p> 			</td> 			<td> 			<p>1</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Grupo E6: Serviços de gerenciamento integrado de resíduos sólidos urbanos (coleta, transporte, tratamento e disposição final)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E6.4 Aterros Sanitários</p> 			</td> 			<td> 			<p>1</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Grupo E7: Serviços de coleta, transporte, estocagem, tratamento e disposição de resíduos industriais</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E7.1 Aterro e Estocagem de Resíduos Industriais</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E7.2 Tratamento centralizado de resíduos industriais</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Grupo E8: Serviços de coleta, tratamento e disposição de efluentes líquidos industriais</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E8.1 Estações de Tratamento e Equipamentos Associados</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E8.2 Sistemas e Disposição Oceânica</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>DIVISÃO F: OBRAS CIVIS</p> 			</td> 			<td> 			<p>NÍVEL</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Grupo F1: Infraestrutura de Transporte</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>F1.1 Complexos Viários (Implantação ou Ampliação de estradas, pontes e afins)</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>F1.2 Ferrovias</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>F1.3 Hidrovias</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>F1.4 Portos</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>F1.6 Aeroportos</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Grupo F2: Barragens e Diques</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>F2.1 Barragens e Diques</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Grupo F5: Transposição de Bacias Hidrográficas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>F5.1 Transposição de Bacias Hidrográficas</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>DIVISÃO G: EMPREENDIMENTOS URBANÍSTICOS, TURÍSTICOS E DE LAZER</p> 			</td> 			<td> 			<p>NÍVEL</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Grupo G2: Empreendimentos Urbanísticos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>G2.1 Complexos Turísticos e Empreendimentos Hoteleiros</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>DIVISÃO H: FAUNA SILVESTRE</p> 			</td> 			<td> 			<p>NÍVEL</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Grupo H.2: Abatedouros e frigoríficos de animais silvestres</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>H2.1: Abatedouros e frigoríficos</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td>DIVISÃO A: AGRICULTURA E FLORESTAS</td><td>NÍVEL</td></tr>
+<tr><td colspan="2">Grupo A2: Criação de Animais</td></tr>
+<tr><td>A2.2 Criações Confinadas</td><td>2</td></tr>
+<tr><td colspan="2">Grupo A3: Silvicultura</td></tr>
+<tr><td>A3.2 Produção de carvão vegetal</td><td>1</td></tr>
+<tr><td colspan="2">Grupo A4: Supressão de Vegetação</td></tr>
+<tr><td>A4.1 Supressão de Vegetação no Bioma Mata Atlântica</td><td>3</td></tr>
+<tr><td>A4.2 Supressão de Vegetação no Bioma Caatinga</td><td>3</td></tr>
+<tr><td>A4.3 Supressão de Vegetação no Bioma Cerrado</td><td>3</td></tr>
+<tr><td>DIVISÃO B: MINERAÇÃO</td><td>NÍVEL</td></tr>
+<tr><td colspan="2">Grupo B1: Minerais Metálicos e Não Metálicos</td></tr>
+<tr><td>B1.1 Minerais metálicos</td><td>3</td></tr>
+<tr><td>B1.2 Minerais Não Metálicos</td><td>3</td></tr>
+<tr><td colspan="2">Grupo B2: Gemas ou Pedras Preciosas e Semi-Preciosas</td></tr>
+<tr><td>B2.2 Ametista, Diamante, Esmeralda</td><td>3</td></tr>
+<tr><td colspan="2">Grupo B3: Minerais Utilizados na Construção Civil, Ornamentos e Outros</td></tr>
+<tr><td>B3.3 Caulim</td><td>3</td></tr>
+<tr><td>B3.5 Ardósia, Dioritos, Granitos, Mármores, Quartzos, Sienitos, Dentre Outras Utilizadas Para Revestimento</td><td>3</td></tr>
+<tr><td colspan="2">Grupo B4: Minerais Utilizados na Indústria</td></tr>
+<tr><td>B4.3 Apatita, Calcário Dolomítico, Calcita, Carnalita, Dolomita, Fosfatos, Minerais de Borato, Potássio, Salgema, Salitre, Silvita e Sódio, Dentre Outros, Para Produção de Fertilizantes e Corretivos Agrícolas , etc.</td><td>3</td></tr>
+<tr><td>B4.5 Anidrita, Barita, Bentonita, Calcário Conchífero, Calcário Calcitico, Calcita, Diatomita, Gipsita, Magnesita e Talco</td><td>3</td></tr>
+<tr><td>B4.6 Amianto</td><td>3</td></tr>
+<tr><td colspan="2">Grupo B5: Combustíveis</td></tr>
+<tr><td>B5.1 Combustíveis Fósseis Sólidos (Carvão, Linhito, Turfa e Sapropelitos, Dentre Outros)</td><td>3</td></tr>
+<tr><td>B5.2 Rochas Betuminosas e Pirobetuminosas (Xisto Betuminoso e Xisto Pirobetuminoso)</td><td>3</td></tr>
+<tr><td colspan="2">Grupo B6: Extração de Petróleo e Gás Natural</td></tr>
+<tr><td>B6.1 Petróleo Cru e Gás Natural</td><td>3</td></tr>
+<tr><td>B6. 2 Perfuração de Poços de Petróleo ou Gás Natural</td><td>3</td></tr>
+<tr><td>DIVISÃO C: INDÚSTRIAS</td><td>NÍVEL</td></tr>
+<tr><td colspan="2">Grupo C1: Produtos Alimentícios e Assemelhados</td></tr>
+<tr><td>C1.1 Carne e Derivados</td><td>2</td></tr>
+<tr><td>C1.6 Açúcar e Confeitaria</td><td>3</td></tr>
+<tr><td>C1.7 Óleos e Gorduras Vegetais</td><td>2</td></tr>
+<tr><td colspan="2">Grupo C5: Papel e Produtos Semelhantes</td></tr>
+<tr><td>C5.1 Fabricação de Celulose</td><td>3</td></tr>
+<tr><td>C5.2 Fabricação de Papel</td><td>2</td></tr>
+<tr><td colspan="2">Grupo C6: Fabricação de Produtos Químicos</td></tr>
+<tr><td>C6.1 Produtos Químicos Inorgânicos</td><td>2</td></tr>
+<tr><td>C6.2 Fabricação de Produtos Químicos Orgânicos</td><td>2</td></tr>
+<tr><td>C6.3 Produtos Farmacêuticos</td><td>2</td></tr>
+<tr><td>C6.4 Fertilizantes e Defensivos Agrícolas</td><td>3</td></tr>
+<tr><td>C6.7 Perfumes, Cosméticos e Preparados Para Higiene Pessoal</td><td>1</td></tr>
+<tr><td colspan="2">Grupo C7: Refino do Petróleo, Produção de Biodiesel e Produtos Relacionados</td></tr>
+<tr><td>C7.1 Refino e Re-refino do Petróleo</td><td>3</td></tr>
+<tr><td>C7.4 Biocombustível</td><td>3</td></tr>
+<tr><td colspan="2">Grupo C8: Materiais de Borracha, de Plástico ou Sintéticos</td></tr>
+<tr><td>C8.1 Beneficiamento de Borracha Natural</td><td>2</td></tr>
+<tr><td>C8.2 Fabricação e Recondicionamento de Pneus e Câmaras de Ar</td><td>1</td></tr>
+<tr><td colspan="2">Grupo C9: Couro e Produtos de Couro</td></tr>
+<tr><td>C9.1 Beneficiamento de Couros e Peles com Uso de Produto Químico</td><td>3</td></tr>
+<tr><td colspan="2">Grupo C10: Vidro, Pedra, Argila, Gesso, Mármore e Concreto</td></tr>
+<tr><td>C10.2 Fabricação de Cimento</td><td>3</td></tr>
+<tr><td>C10.3 Fabricação de Artefatos de Cimento, Fibroamianto, Fibra de vidro, Pó de Mármore e concreto</td><td>3</td></tr>
+<tr><td>C10.4 Fabricação de Artefatos de Barro e Cerâmica, Refratários, Pisos e Azulejos ou Semelhantes</td><td>2</td></tr>
+<tr><td>C10.8 Fabricação de Cal e Assemelhados</td><td>2</td></tr>
+<tr><td colspan="2">Grupo C11: Metalurgia de Metais Ferrosos e Não-Ferrosos e Fabricação e Acabamento de Produtos Metálicos</td></tr>
+<tr><td>C11.1 Metalurgia e Fundição de Metais Ferrosos</td><td>3</td></tr>
+<tr><td>C11.2 Metalurgia e Fundição de Metais Não Ferrosos</td><td>3</td></tr>
+<tr><td>C11.3 Metalurgia de Metais Preciosos</td><td>2</td></tr>
+<tr><td>C11.4 Fabricação de Soldas e Anodos</td><td>2</td></tr>
+<tr><td>C11.5 Siderurgia</td><td>3</td></tr>
+<tr><td colspan="2">Grupo C16: Equipamentos de Transporte</td></tr>
+<tr><td>C16.1: Fabricação de Equipamentos de Transporte Marítimo</td><td>2</td></tr>
+<tr><td colspan="2">Grupo C17: Pólos / Áreas / Distritos Industriais</td></tr>
+<tr><td>C17.1 Áreas Industriais</td><td>3</td></tr>
+<tr><td>DIVISÃO D: TRANSPORTE</td><td>NÍVEL</td></tr>
+<tr><td colspan="2">Grupo D4: Transporte de Substâncias Através de Dutos</td></tr>
+<tr><td>D4.1 Dutos de Petróleo Cru (Oleodutos), de Petróleo Refinado, Gasolina, Derivados de Petróleo, Gases, Produtos Químicos Diversos e Minérios</td><td>2</td></tr>
+<tr><td>DIVISÃO E: SERVIÇOS</td><td>NÍVEL</td></tr>
+<tr><td colspan="2">Grupo E1: Produção, Compressão, Estocagem e Distribuição de Gás Natural e GLP</td></tr>
+<tr><td>E1.1 Estocagem de Gás Natural</td><td>1</td></tr>
+<tr><td>E1.2 Estação De Compressão E Distribuição de Gás Natural</td><td>1</td></tr>
+<tr><td>E1.3 Estação de Custódia (Ponto de Entrega)</td><td>1</td></tr>
+<tr><td>E1.4 Terminais de Regaseificação GNL</td><td>2</td></tr>
+<tr><td colspan="2">Grupo E2: Geração, Transmissão e Distribuição de Energia</td></tr>
+<tr><td>E2.1 Hidrelétricas</td><td>3</td></tr>
+<tr><td>E2.2 Termoelétricas ou Grupos Geradores</td><td>3</td></tr>
+<tr><td>E2.4 Geração de Energia Elétrica por Fonte Eólica</td><td>1</td></tr>
+<tr><td>E2.5 Construção de Linhas de Transmissão de Energia Elétrica</td><td>2</td></tr>
+<tr><td>E2.6 Caldeiras</td><td>2</td></tr>
+<tr><td colspan="2">Grupo E3: Estocagem e Distribuição de Produtos</td></tr>
+<tr><td>E3.2 Terminais de Petróleo e Derivados e de Produtos Químicos Diversos</td><td>2</td></tr>
+<tr><td colspan="2">Grupo E5: Serviços de esgotamento sanitário coleta, transporte, tratamento e disposição de esgotos domésticos (inclusive interceptores e emissários)</td></tr>
+<tr><td>E5.1 Construção ou Ampliação de Sistema de Esgotamento Sanitário (Redes de Coleta, Interceptores, Tratamento e Disposição Final de Esgotos Domésticos)</td><td>1</td></tr>
+<tr><td colspan="2">Grupo E6: Serviços de gerenciamento integrado de resíduos sólidos urbanos (coleta, transporte, tratamento e disposição final)</td></tr>
+<tr><td>E6.4 Aterros Sanitários</td><td>1</td></tr>
+<tr><td colspan="2">Grupo E7: Serviços de coleta, transporte, estocagem, tratamento e disposição de resíduos industriais</td></tr>
+<tr><td>E7.1 Aterro e Estocagem de Resíduos Industriais</td><td>2</td></tr>
+<tr><td>E7.2 Tratamento centralizado de resíduos industriais</td><td>2</td></tr>
+<tr><td colspan="2">Grupo E8: Serviços de coleta, tratamento e disposição de efluentes líquidos industriais</td></tr>
+<tr><td>E8.1 Estações de Tratamento e Equipamentos Associados</td><td>2</td></tr>
+<tr><td>E8.2 Sistemas e Disposição Oceânica</td><td>3</td></tr>
+<tr><td>DIVISÃO F: OBRAS CIVIS</td><td>NÍVEL</td></tr>
+<tr><td colspan="2">Grupo F1: Infraestrutura de Transporte</td></tr>
+<tr><td>F1.1 Complexos Viários (Implantação ou Ampliação de estradas, pontes e afins)</td><td>2</td></tr>
+<tr><td>F1.2 Ferrovias</td><td>2</td></tr>
+<tr><td>F1.3 Hidrovias</td><td>3</td></tr>
+<tr><td>F1.4 Portos</td><td>3</td></tr>
+<tr><td>F1.6 Aeroportos</td><td>2</td></tr>
+<tr><td colspan="2">Grupo F2: Barragens e Diques</td></tr>
+<tr><td>F2.1 Barragens e Diques</td><td>3</td></tr>
+<tr><td colspan="2">Grupo F5: Transposição de Bacias Hidrográficas</td></tr>
+<tr><td>F5.1 Transposição de Bacias Hidrográficas</td><td>3</td></tr>
+<tr><td>DIVISÃO G: EMPREENDIMENTOS URBANÍSTICOS, TURÍSTICOS E DE LAZER</td><td>NÍVEL</td></tr>
+<tr><td colspan="2">Grupo G2: Empreendimentos Urbanísticos</td></tr>
+<tr><td>G2.1 Complexos Turísticos e Empreendimentos Hoteleiros</td><td>2</td></tr>
+<tr><td>DIVISÃO H: FAUNA SILVESTRE</td><td>NÍVEL</td></tr>
+<tr><td colspan="2">Grupo H.2: Abatedouros e frigoríficos de animais silvestres</td></tr>
+<tr><td>H2.1: Abatedouros e frigoríficos</td><td>2</td></tr>
+</table>

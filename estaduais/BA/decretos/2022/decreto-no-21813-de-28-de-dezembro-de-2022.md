@@ -43,4 +43,13 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br> 			IMÓVEL:  RESERVATÓRIO APOIADO DE DISTRIBUIÇÃO - RAD 5<br> 			MUNICÍPIO: BRUMADO<br> 			LOCALIDADE: CRISTALANDIA<br> 			DATUM: Sirgas 2000<br> 			 MERIDIANO CENTRAL: 39ºWGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação (1)</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8446481,23</p> 			</td> 			<td> 			<p>229925,82</p> 			</td> 			<td> 			<p>93°36'07"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8446480,79</p> 			</td> 			<td> 			<p>229932,81</p> 			</td> 			<td> 			<p>183°36'25"</p> 			</td> 			<td> 			<p>6,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8446473,81</p> 			</td> 			<td> 			<p>229932,37</p> 			</td> 			<td> 			<p>273°31'31"</p> 			</td> 			<td> 			<p>6,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>8446474,24</p> 			</td> 			<td> 			<p>229925,39</p> 			</td> 			<td> 			<p>1°17'14"</p> 			</td> 			<td> 			<p>4,45</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8446478,69</p> 			</td> 			<td> 			<p>229925,49</p> 			</td> 			<td> 			<p>7°24'09"</p> 			</td> 			<td> 			<p>2,56</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 28,00m<br> 			Área Total: 49,59m² - 0,0050ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO APOIADO DE DISTRIBUIÇÃO - RAD 5<br>MUNICÍPIO: BRUMADO<br>LOCALIDADE: CRISTALANDIA<br>DATUM: Sirgas 2000<br>MERIDIANO CENTRAL: 39ºWGr</td></tr>
+<tr><td>Estação (1)</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8446481,23</td><td>229925,82</td><td>93°36'07"</td><td>7,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8446480,79</td><td>229932,81</td><td>183°36'25"</td><td>6,99</td></tr>
+<tr><td>V3</td><td>V4</td><td>8446473,81</td><td>229932,37</td><td>273°31'31"</td><td>6,99</td></tr>
+<tr><td>V4</td><td>V5</td><td>8446474,24</td><td>229925,39</td><td>1°17'14"</td><td>4,45</td></tr>
+<tr><td>V5</td><td>V1</td><td>8446478,69</td><td>229925,49</td><td>7°24'09"</td><td>2,56</td></tr>
+<tr><td colspan="6">Perímetro: 28,00m<br>Área Total: 49,59m² - 0,0050ha</td></tr>
+</table>

@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área Azimute Coordenadas UTM<br> 			IMÓVEL: Reservatório Apoiado de Distribuição - RAD 100m³<br> 			MUNICÍPIO: Araci - Bahia<br> 			LOCALIDADE: Fazenda Sombra da Tarde, no Setor do Rufino</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>499.681,806</p> 			</td> 			<td> 			<p>8.747.643,812</p> 			</td> 			<td> 			<p>283º13'21"</p> 			</td> 			<td> 			<p>13,03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>499.669,123</p> 			</td> 			<td> 			<p>8.747.646,792</p> 			</td> 			<td> 			<p>4º44'13"</p> 			</td> 			<td> 			<p>13,85</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>499.670,267</p> 			</td> 			<td> 			<p>8.747.660,598</p> 			</td> 			<td> 			<p>103º13'21"</p> 			</td> 			<td> 			<p>13,03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>499.682,950</p> 			</td> 			<td> 			<p>8.747.657,618</p> 			</td> 			<td> 			<p>184º44'13"</p> 			</td> 			<td> 			<p>13,85</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 178,51m²<br> 			Perímetro: 53,76m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área Azimute Coordenadas UTM<br>IMÓVEL: Reservatório Apoiado de Distribuição - RAD 100m³<br>MUNICÍPIO: Araci - Bahia<br>LOCALIDADE: Fazenda Sombra da Tarde, no Setor do Rufino</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>499.681,806</td><td>8.747.643,812</td><td>283º13'21"</td><td>13,03</td></tr>
+<tr><td>V2</td><td>V3</td><td>499.669,123</td><td>8.747.646,792</td><td>4º44'13"</td><td>13,85</td></tr>
+<tr><td>V3</td><td>V4</td><td>499.670,267</td><td>8.747.660,598</td><td>103º13'21"</td><td>13,03</td></tr>
+<tr><td>V4</td><td>V1</td><td>499.682,950</td><td>8.747.657,618</td><td>184º44'13"</td><td>13,85</td></tr>
+<tr><td colspan="6">Área: 178,51m²<br>Perímetro: 53,76m</td></tr>
+</table>

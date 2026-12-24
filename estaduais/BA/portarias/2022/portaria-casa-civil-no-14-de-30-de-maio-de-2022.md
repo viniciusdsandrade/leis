@@ -21,7 +21,10 @@ R E S O L V E
 
 **Art. 1º** - Designar os servidores abaixo para exercerem as funções de Gestores e Fiscais dos Contratos, sendo responsáveis pelo acompanhamento, fiscalização e demais incumbências pertinentes à execução:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Nº do Contrato</p> 			</td> 			<td> 			<p>Objeto</p> 			</td> 			<td> 			<p>Empresa</p> 			</td> 			<td> 			<p>Gestor</p> 			</td> 			<td> 			<p>Fiscal</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10/2018</p> 			</td> 			<td> 			<p>Prestação de serviços de locação de veículos.</p> 			</td> 			<td> 			<p>ALOCAR - Locadora de Veículos, Máquinas e Equipamentos Ltda.</p> 			</td> 			<td> 			<p>Ednei da Silva Factum dos Anjos<br> 			<br> 			Mat: 30.255.302</p> 			</td> 			<td> 			<p>Kaio Cezar Gouveia Lamoia, matrícula nº 89.644.471-1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TERMO ADMINIST RATIVO DE CESSÃO DE USO DE BEM IMÓVEL Nº 017/2016</p> 			</td> 			<td> 			<p>Cessão de uso, a título gratuito, de uma área medindo 26,18m² do primeiro andar e outra com 160,00m² do segundo andar do imóvel denominado Fundação Luis Eduardo Magalhães - FLEM. l</p> 			</td> 			<td> 			<p>Secretaria da Administração do Estado da Bahia</p> 			</td> 			<td> 			<p>Ednei da Silva Factum dos Anjos<br> 			<br> 			Mat: 30.255.302</p> 			</td> 			<td> 			<p>Kaio Cezar Gouveia Lamoia, matrícula nº 89.644.471-1</p> 			</td> 		</tr> 	</tbody> </table>
+| Nº do Contrato | Objeto | Empresa | Gestor | Fiscal |
+| --- | --- | --- | --- | --- |
+| 10/2018 | Prestação de serviços de locação de veículos. | ALOCAR - Locadora de Veículos, Máquinas e Equipamentos Ltda. | Ednei da Silva Factum dos Anjos<br>Mat: 30.255.302 | Kaio Cezar Gouveia Lamoia, matrícula nº 89.644.471-1 |
+| TERMO ADMINIST RATIVO DE CESSÃO DE USO DE BEM IMÓVEL Nº 017/2016 | Cessão de uso, a título gratuito, de uma área medindo 26,18m² do primeiro andar e outra com 160,00m² do segundo andar do imóvel denominado Fundação Luis Eduardo Magalhães - FLEM. l | Secretaria da Administração do Estado da Bahia | Ednei da Silva Factum dos Anjos<br>Mat: 30.255.302 | Kaio Cezar Gouveia Lamoia, matrícula nº 89.644.471-1 |
 
 **Art. 2º** - Esta Portaria entrará em vigor a partir da data de sua divulgação, revogando-se, no que couber, as disposições constantes na Portaria nº 08, de 07 de fevereiro de 2022.
 

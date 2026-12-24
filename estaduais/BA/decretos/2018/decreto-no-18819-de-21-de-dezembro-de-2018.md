@@ -42,4 +42,14 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO </strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Linha de Recalque Final<br> MUNICÍPIO: Baixa Grande - Bahia<br> LOCALIDADE: Rodovia BA 052, s/n</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.676.507,047</p> </td> <td> <p>373.908,476</p> </td> <td> <p>142°51'5''</p> </td> <td> <p>15,499</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.676.494,691</p> </td> <td> <p>373.917,833</p> </td> <td> <p>226°32'56''</p> </td> <td> <p>5,258</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.676.491,075</p> </td> <td> <p>373.914,016</p> </td> <td> <p>318°53'22''</p> </td> <td> <p>5,369</p> </td> </tr> <tr> <td> <p>V4 </p> </td> <td> <p>V5</p> </td> <td> <p>8.676.495,120</p> </td> <td> <p>373.910,486</p> </td> <td> <p>226°57'36''</p> </td> <td> <p>10,967</p> </td> </tr> <tr> <td> <p>V5</p> </td> <td> <p>V6</p> </td> <td> <p>8.676.487,635</p> </td> <td> <p>373.902,471</p> </td> <td> <p>315°02'36''</p> </td> <td> <p>8,428</p> </td> </tr> <tr> <td> <p>V6</p> </td> <td> <p>V1</p> </td> <td> <p>8.676.493,599</p> </td> <td> <p>373.896,516</p> </td> <td> <p>41°38'54''</p> </td> <td> <p>17,997</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 188,51m²<br> Perímetro: 63,52m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Linha de Recalque Final<br>MUNICÍPIO: Baixa Grande - Bahia<br>LOCALIDADE: Rodovia BA 052, s/n</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.676.507,047</td><td>373.908,476</td><td>142°51'5''</td><td>15,499</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.676.494,691</td><td>373.917,833</td><td>226°32'56''</td><td>5,258</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.676.491,075</td><td>373.914,016</td><td>318°53'22''</td><td>5,369</td></tr>
+<tr><td>V4</td><td>V5</td><td>8.676.495,120</td><td>373.910,486</td><td>226°57'36''</td><td>10,967</td></tr>
+<tr><td>V5</td><td>V6</td><td>8.676.487,635</td><td>373.902,471</td><td>315°02'36''</td><td>8,428</td></tr>
+<tr><td>V6</td><td>V1</td><td>8.676.493,599</td><td>373.896,516</td><td>41°38'54''</td><td>17,997</td></tr>
+<tr><td colspan="6">Área Total: 188,51m²<br>Perímetro: 63,52m</td></tr>
+</table>

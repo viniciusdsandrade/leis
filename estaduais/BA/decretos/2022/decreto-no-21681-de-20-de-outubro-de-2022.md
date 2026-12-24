@@ -47,4 +47,16 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 3.455,0575m²<br> 			LOCALIDADE: Estrada para Santo Amaro<br> 			MUNICÍPIO: Saubara - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>Coord.Norte (m)</p> 			</td> 			<td> 			<p>Coord.Leste(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V10</p> 			</td> 			<td> 			<p>8.592.388,4300</p> 			</td> 			<td> 			<p>525.312,9500</p> 			</td> 			<td> 			<p>188º23'07"</p> 			</td> 			<td> 			<p>17,3499</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8.592.371,2656</p> 			</td> 			<td> 			<p>525.310,4199</p> 			</td> 			<td> 			<p>278º05'49"</p> 			</td> 			<td> 			<p>50,6846</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8.592.378,4044</p> 			</td> 			<td> 			<p>525.260,2406</p> 			</td> 			<td> 			<p>188º05'49"</p> 			</td> 			<td> 			<p>47,0501</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8.592.331,8233</p> 			</td> 			<td> 			<p>525.253,6136</p> 			</td> 			<td> 			<p>277º56'11"</p> 			</td> 			<td> 			<p>44,5907</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>8.592.337,9800</p> 			</td> 			<td> 			<p>525.209,4500</p> 			</td> 			<td> 			<p>8º50'16"</p> 			</td> 			<td> 			<p>54,1530</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V7</p> 			</td> 			<td> 			<p>8.592.391,4900</p> 			</td> 			<td> 			<p>525.217,7700</p> 			</td> 			<td> 			<p>98º50'43"</p> 			</td> 			<td> 			<p>25,9486</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>8.592.387,5000</p> 			</td> 			<td> 			<p>525.243,4100</p> 			</td> 			<td> 			<p>8º18'13"</p> 			</td> 			<td> 			<p>10,7325</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V9</p> 			</td> 			<td> 			<p>8.592.398,1200</p> 			</td> 			<td> 			<p>525.244,9600</p> 			</td> 			<td> 			<p>98º06'40"</p> 			</td> 			<td> 			<p>68,6770</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 319,1863m<br> 			Área Total: 3.455,0575m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 3.455,0575m²<br>LOCALIDADE: Estrada para Santo Amaro<br>MUNICÍPIO: Saubara - Bahia</td></tr>
+<tr><td>Vértice</td><td>Coord.Norte (m)</td><td>Coord.Leste(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>V10</td><td>8.592.388,4300</td><td>525.312,9500</td><td>188º23'07"</td><td>17,3499</td></tr>
+<tr><td>V1</td><td>8.592.371,2656</td><td>525.310,4199</td><td>278º05'49"</td><td>50,6846</td></tr>
+<tr><td>V4</td><td>8.592.378,4044</td><td>525.260,2406</td><td>188º05'49"</td><td>47,0501</td></tr>
+<tr><td>V3</td><td>8.592.331,8233</td><td>525.253,6136</td><td>277º56'11"</td><td>44,5907</td></tr>
+<tr><td>V6</td><td>8.592.337,9800</td><td>525.209,4500</td><td>8º50'16"</td><td>54,1530</td></tr>
+<tr><td>V7</td><td>8.592.391,4900</td><td>525.217,7700</td><td>98º50'43"</td><td>25,9486</td></tr>
+<tr><td>V5</td><td>8.592.387,5000</td><td>525.243,4100</td><td>8º18'13"</td><td>10,7325</td></tr>
+<tr><td>V9</td><td>8.592.398,1200</td><td>525.244,9600</td><td>98º06'40"</td><td>68,6770</td></tr>
+<tr><td colspan="5">Perímetro: 319,1863m<br>Área Total: 3.455,0575m²</td></tr>
+</table>

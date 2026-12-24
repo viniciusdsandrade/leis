@@ -50,4 +50,12 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO (</strong>Redação de acordo com o Decreto nº 21.619 de 12 de setembro de 2022.)<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 16.021,01m²<br> 			LOCALIDADE: Rua Paulo Rabêlo Neri, s/n<br> 			MUNICÍPIO: São Félix do Coribe</p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Ponto</strong></p> 			</td> 			<td> 			<p><strong>Coord. Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord. Leste</strong><br><strong> 			(m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p><strong>Distância (m)</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8517359,79</p> 			</td> 			<td> 			<p>589319,52</p> 			</td> 			<td> 			<p>107°33'35,97''</p> 			</td> 			<td> 			<p>147,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8517315,18</p> 			</td> 			<td> 			<p>589460,49</p> 			</td> 			<td> 			<p>154°06'3,52''</p> 			</td> 			<td> 			<p>86,56</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8517237,31</p> 			</td> 			<td> 			<p>589498,30</p> 			</td> 			<td> 			<p>252°07'34,35''</p> 			</td> 			<td> 			<p>132,71</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8517196,58</p> 			</td> 			<td> 			<p>589372,00</p> 			</td> 			<td> 			<p>342°10'29,50''</p> 			</td> 			<td> 			<p>171,44</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 538,57m<br> 			Área Total: 16.021,01m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO (</strong>Redação de acordo com o Decreto nº 21.619 de 12 de setembro de 2022.)<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 16.021,01m²<br>LOCALIDADE: Rua Paulo Rabêlo Neri, s/n<br>MUNICÍPIO: São Félix do Coribe</td></tr>
+<tr><td><strong>Ponto</strong></td><td><strong>Coord. Norte (m)</strong></td><td><strong>Coord. Leste</strong><br><strong>(m)</strong></td><td><strong>Azimute</strong></td><td><strong>Distância (m)</strong></td></tr>
+<tr><td>P-01</td><td>8517359,79</td><td>589319,52</td><td>107°33'35,97''</td><td>147,86</td></tr>
+<tr><td>P-02</td><td>8517315,18</td><td>589460,49</td><td>154°06'3,52''</td><td>86,56</td></tr>
+<tr><td>P-03</td><td>8517237,31</td><td>589498,30</td><td>252°07'34,35''</td><td>132,71</td></tr>
+<tr><td>P-04</td><td>8517196,58</td><td>589372,00</td><td>342°10'29,50''</td><td>171,44</td></tr>
+<tr><td colspan="5">Perímetro: 538,57m<br>Área Total: 16.021,01m²</td></tr>
+</table>

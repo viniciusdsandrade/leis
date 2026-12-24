@@ -44,4 +44,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO </strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Área de Produção 3-C<br> 			MUNICÍPIO: Luís Eduardo Magalhães - Bahia<br> 			LOCALIDADE: Avenida JK, Lote 22, Quadra 70, Loteamento Jardim das Acácias, 1ª Etapa.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>415.924,8009</p> 			</td> 			<td> 			<p>8.664.507,7375</p> 			</td> 			<td> 			<p>262°02'42"</p> 			</td> 			<td> 			<p>15,79</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>415.909,1628</p> 			</td> 			<td> 			<p>8.664.505,5522</p> 			</td> 			<td> 			<p>352°02'43"</p> 			</td> 			<td> 			<p>37,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>415.903,9731</p> 			</td> 			<td> 			<p>8.664.542,6914</p> 			</td> 			<td> 			<p>82°02'43"</p> 			</td> 			<td> 			<p>15,79</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>415.919,6111</p> 			</td> 			<td> 			<p>8.664.544,8766</p> 			</td> 			<td> 			<p>172°02'42"</p> 			</td> 			<td> 			<p>37,50</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 592,13m²<br> 			Perímetro: 106,58m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Área de Produção 3-C<br>MUNICÍPIO: Luís Eduardo Magalhães - Bahia<br>LOCALIDADE: Avenida JK, Lote 22, Quadra 70, Loteamento Jardim das Acácias, 1ª Etapa.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>415.924,8009</td><td>8.664.507,7375</td><td>262°02'42"</td><td>15,79</td></tr>
+<tr><td>V2</td><td>V3</td><td>415.909,1628</td><td>8.664.505,5522</td><td>352°02'43"</td><td>37,50</td></tr>
+<tr><td>V3</td><td>V4</td><td>415.903,9731</td><td>8.664.542,6914</td><td>82°02'43"</td><td>15,79</td></tr>
+<tr><td>V4</td><td>V5</td><td>415.919,6111</td><td>8.664.544,8766</td><td>172°02'42"</td><td>37,50</td></tr>
+<tr><td colspan="6">Área: 592,13m²<br>Perímetro: 106,58m</td></tr>
+</table>

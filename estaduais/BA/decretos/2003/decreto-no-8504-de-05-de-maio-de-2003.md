@@ -28,7 +28,14 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de "Situação de Emergência" a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Glória</p>   </td>   <td>   <p>09, de 16 de abril de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Macururé</p>   </td>   <td>   <p>040, de 16 de abril de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Nova Fátima</p>   </td>   <td>   <p>95, de 16 de abril de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Presidente Jânio Quadros</p>   </td>   <td>   <p>009, de 07 de abril de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Ribeira do Pombal</p>   </td>   <td>   <p>090, de 22 de abril de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Serra do Ramalho</p>   </td>   <td>   <p>003, de 25 de fevereiro de 2003</p>   </td>  </tr>   </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Glória | 09, de 16 de abril de 2003 |
+| Macururé | 040, de 16 de abril de 2003 |
+| Nova Fátima | 95, de 16 de abril de 2003 |
+| Presidente Jânio Quadros | 009, de 07 de abril de 2003 |
+| Ribeira do Pombal | 090, de 22 de abril de 2003 |
+| Serra do Ramalho | 003, de 25 de fevereiro de 2003 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

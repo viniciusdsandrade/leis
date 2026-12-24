@@ -112,4 +112,9 @@ PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 21 de outubro de 1985.
 
 ANEXO ÚNICO
 
-<table> <tbody> <tr> <td> <p>Hipóteses                               Especificações</p> </td> <td> <p>%</p> </td> </tr> <tr> <td> <p>I Pós-graduação - (Mestrado ou Doutorado)</p> </td> <td> <p>30</p> </td> </tr> <tr> <td> <p>II Pós-graduação - (Especialização ou Aperfeiçoamento)</p> </td> <td> <p>20</p> </td> </tr> <tr> <td> <p>III Qualificação específica para diferentes modalidades de oferta regular, especial e supletiva do ensino de 1º e 2º graus</p> </td> <td> <p>20</p> </td> </tr> <tr> <td> <p>IV Aperfeiçoamento, mesmo sob a forma de reciclagem</p> </td> <td> <p>10</p> </td> </tr> </tbody> </table>
+| Hipóteses Especificações | % |
+| --- | --- |
+| I Pós-graduação - (Mestrado ou Doutorado) | 30 |
+| II Pós-graduação - (Especialização ou Aperfeiçoamento) | 20 |
+| III Qualificação específica para diferentes modalidades de oferta regular, especial e supletiva do ensino de 1º e 2º graus | 20 |
+| IV Aperfeiçoamento, mesmo sob a forma de reciclagem | 10 |

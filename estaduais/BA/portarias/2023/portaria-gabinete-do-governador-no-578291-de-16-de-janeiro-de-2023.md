@@ -17,7 +17,9 @@ PORTARIA Nº 578291 DE 16 DE JANEIRO DE 2023
 
 **O(A) Chefe de Gabinete do Governador do(a) GABINETE DO GOVERNADOR - GAB GOV,** no uso de suas atribuições e tendo em vista o disposto no(a) art. 116 da Lei nº 6.677, de 26 de setembro de 1994, **resolve** averbar, nos registros funcionais do(s) servidor(es) do Quadro de Pessoal do(a) GAB GOV, o tempo de serviço prestado à Administração Pública:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Matrícula</p> 			</td> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>Cargo</p> 			</td> 			<td> 			<p>Órgão</p> 			</td> 			<td> 			<p>Poder/Esfera</p> 			</td> 			<td> 			<p>Data Início</p> 			</td> 			<td> 			<p>Data Fim</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>92085444</p> 			</td> 			<td> 			<p><strong> MIRELA LEANDRA DOS SANTOS SOUSA</strong></p> 			</td> 			<td> 			<p> Secretário Administrativo I</p> 			</td> 			<td> 			<p> SERIN</p> 			</td> 			<td> 			<p>Executivo/Estado</p> 			</td> 			<td> 			<p> 26.05.2008</p> 			</td> 			<td> 			<p>01.03.2014</p> 			</td> 		</tr> 	</tbody> </table>
+| Matrícula | Nome | Cargo | Órgão | Poder/Esfera | Data Início | Data Fim |
+| --- | --- | --- | --- | --- | --- | --- |
+| 92085444 | **MIRELA LEANDRA DOS SANTOS SOUSA** | Secretário Administrativo I | SERIN | Executivo/Estado | 26.05.2008 | 01.03.2014 |
 
 ADOLPHO HENRIQUE ALMEIDA LOYOLA  
 GABINETE DO GOVERNADOR

@@ -47,4 +47,12 @@ Ananda Teixeira Costa Lage
 
 Secretária de Desenvolvimento Urbano em exercício
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO </strong><br> 			Cálculo de Área, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 11.585,87m²<br> 			LOCALIDADE: Avenida Ibicoara, s/n, Bairro Renascer, Distrito de Cascavel<br> 			MUNICÍPIO: Ibicoara - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord.Norte</strong><br><strong> 			(m)</strong></p> 			</td> 			<td> 			<p><strong>Coord.Leste</strong><br><strong> 			 (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p><strong>Distância</strong><br><strong> 			(m)</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.529.748,869</p> 			</td> 			<td> 			<p>239.512,964</p> 			</td> 			<td> 			<p>188°42'35"</p> 			</td> 			<td> 			<p>121,66</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.529.628,612</p> 			</td> 			<td> 			<p>239.494,541</p> 			</td> 			<td> 			<p>279°35'34"</p> 			</td> 			<td> 			<p>98,39</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.529.645,008</p> 			</td> 			<td> 			<p> 239.397,529</p> 			</td> 			<td> 			<p>11°38'55"</p> 			</td> 			<td> 			<p>121,66</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.529.764,161</p> 			</td> 			<td> 			<p> 239.422,092</p> 			</td> 			<td> 			<p>99°33'06"</p> 			</td> 			<td> 			<p>92,15</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 433,86m<br> 			Área total: 11.585,87m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 11.585,87m²<br>LOCALIDADE: Avenida Ibicoara, s/n, Bairro Renascer, Distrito de Cascavel<br>MUNICÍPIO: Ibicoara - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord.Norte</strong><br><strong>(m)</strong></td><td><strong>Coord.Leste</strong><br><strong>(m)</strong></td><td><strong>Azimute</strong></td><td><strong>Distância</strong><br><strong>(m)</strong></td></tr>
+<tr><td>1</td><td>8.529.748,869</td><td>239.512,964</td><td>188°42'35"</td><td>121,66</td></tr>
+<tr><td>2</td><td>8.529.628,612</td><td>239.494,541</td><td>279°35'34"</td><td>98,39</td></tr>
+<tr><td>3</td><td>8.529.645,008</td><td>239.397,529</td><td>11°38'55"</td><td>121,66</td></tr>
+<tr><td>4</td><td>8.529.764,161</td><td>239.422,092</td><td>99°33'06"</td><td>92,15</td></tr>
+<tr><td colspan="5">Perímetro: 433,86m<br>Área total: 11.585,87m²</td></tr>
+</table>

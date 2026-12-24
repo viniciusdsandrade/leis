@@ -42,4 +42,14 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO ÚNICO<br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Assentamento de Adutora<br> MUNICÍPIO: Tapiramutá - Bahia<br> LOCALIDADE: Fazenda Pau de Pilão.</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute </p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.697.035,2544</p> </td> <td> <p>298.769,7930</p> </td> <td> <p>135°53'46</p> </td> <td> <p>199,13</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.696.892,2663</p> </td> <td> <p>298.908,3771</p> </td> <td> <p>160°17'06</p> </td> <td> <p>191,18</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.696.712,2967</p> </td> <td> <p>298.972,8692 </p> </td> <td> <p>248°11'03</p> </td> <td> <p>3,01</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V5</p> </td> <td> <p>8.696.711,1782</p> </td> <td> <p>298.970,0750</p> </td> <td> <p>340°18'13</p> </td> <td> <p>190,72</p> </td> </tr> <tr> <td> <p>V5</p> </td> <td> <p>V6</p> </td> <td> <p>8.696.890,7351</p> </td> <td> <p>298.905,7972</p> </td> <td> <p>315°52'32</p> </td> <td> <p>198,7458</p> </td> </tr> <tr> <td> <p>V6</p> </td> <td> <p>V1</p> </td> <td> <p>8.697.033,4009</p> </td> <td> <p>298.767,4268</p> </td> <td> <p>51°55'39</p> </td> <td> <p>3,0057</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 1.155,90m²<br> Perímetro: 785,78m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Assentamento de Adutora<br>MUNICÍPIO: Tapiramutá - Bahia<br>LOCALIDADE: Fazenda Pau de Pilão.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.697.035,2544</td><td>298.769,7930</td><td>135°53'46</td><td>199,13</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.696.892,2663</td><td>298.908,3771</td><td>160°17'06</td><td>191,18</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.696.712,2967</td><td>298.972,8692</td><td>248°11'03</td><td>3,01</td></tr>
+<tr><td>V4</td><td>V5</td><td>8.696.711,1782</td><td>298.970,0750</td><td>340°18'13</td><td>190,72</td></tr>
+<tr><td>V5</td><td>V6</td><td>8.696.890,7351</td><td>298.905,7972</td><td>315°52'32</td><td>198,7458</td></tr>
+<tr><td>V6</td><td>V1</td><td>8.697.033,4009</td><td>298.767,4268</td><td>51°55'39</td><td>3,0057</td></tr>
+<tr><td colspan="6">Área Total: 1.155,90m²<br>Perímetro: 785,78m</td></tr>
+</table>

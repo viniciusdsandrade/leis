@@ -22,11 +22,19 @@ DECRETA
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, no Centro de Estatística e Informações - CEI, o crédito suplementar no valor de CR$9.365.910,00 (nove milhões, trezentos e sessenta e cinco mil, novecentos e dez cruzeiros reais), a ser consignado aos seguintes projeto e atividades:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE</p>   <p>DESPESA</p>   </td>   <td>   <p>VALOR</p>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td>   <p>17.60</p>   </td>   <td>   <p>03090214.001</p>   <p>03090214.010</p>   <p>03090443.632</p>   </td>   <td>   <p>3.1.00.00</p>   <p>4.5.00.00</p>   <p>3.4.00.00</p>   </td>   <td>   <p>819.000,00</p>   <p>2.961.800,00</p>   <p>5.585.110,00</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>TOTAL</p>   </td>   <td>   <p>9.365.910,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>ENTIDADE</td><td>PROJETO/<br>ATIVIDADE</td><td>GRUPO DE<br>DESPESA</td><td>VALOR<br>(CR$)</td></tr>
+<tr><td>17.60</td><td>03090214.001<br>03090214.010<br>03090443.632</td><td>3.1.00.00<br>4.5.00.00<br>3.4.00.00</td><td>819.000,00<br>2.961.800,00<br>5.585.110,00</td></tr>
+<tr><td colspan="3">TOTAL</td><td>9.365.910,00</td></tr>
+</table>
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA</p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR</p>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td>   <p>17.60</p>   </td>   <td>   <p>03090214.001</p>   <p>03090214.010</p>   <p>03090443.632</p>   </td>   <td>   <p>3.1.90.14</p>   <p>4.5.90.52</p>   <p>3.4.90.30</p>   <p>3.4.90.33</p>   <p>3.4.90.35</p>   <p>3.4.90.36</p>   <p>3.4.90.39</p>   </td>   <td>   <p>61</p>   <p>61</p>   <p>61</p>   <p>61</p>   <p>61</p>   <p>61</p>   <p>61</p>   </td>   <td>   <p>819.000,00</p>   <p>2.961.800,00</p>   <p>150.000,00</p>   <p>600.000,00</p>   <p>900.000,00</p>   <p>135.000,00</p>   <p>3.800.110,00</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>TOTAL</p>   </td>   <td>   <p>9.365.910,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>ENTIDADE</td><td>PROJETO/<br>ATIVIDADE</td><td>NATUREZA<br>DA DESPESA</td><td>FONTE DE<br>RECURSOS</td><td>VALOR<br>(CR$)</td></tr>
+<tr><td>17.60</td><td>03090214.001<br>03090214.010<br>03090443.632</td><td>3.1.90.14<br>4.5.90.52<br>3.4.90.30<br>3.4.90.33<br>3.4.90.35<br>3.4.90.36<br>3.4.90.39</td><td>61<br>61<br>61<br>61<br>61<br>61<br>61</td><td>819.000,00<br>2.961.800,00<br>150.000,00<br>600.000,00<br>900.000,00<br>135.000,00<br>3.800.110,00</td></tr>
+<tr><td colspan="4">TOTAL</td><td>9.365.910,00</td></tr>
+</table>
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta do excesso de arrecadação da Entidade, no corrente exercício conforme consta do processo nº 28.950/93 - SEPLANTEC.
 

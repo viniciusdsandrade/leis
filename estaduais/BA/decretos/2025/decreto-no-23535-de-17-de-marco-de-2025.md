@@ -45,4 +45,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 15.910,00m²<br> 			LOCALIDADE: Rodovia BA-275, s/n<br> 			MUNICÍPIO: Itapebi - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8234478,9539</p> 			</td> 			<td> 			<p>442447,4549</p> 			</td> 			<td> 			<p>161°25'14''</p> 			</td> 			<td> 			<p>94,63</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8234389,2540</p> 			</td> 			<td> 			<p>442477,6064</p> 			</td> 			<td> 			<p>245°35'21''</p> 			</td> 			<td> 			<p>169,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8234319,4103</p> 			</td> 			<td> 			<p>442323,7141</p> 			</td> 			<td> 			<p>341°25'14''</p> 			</td> 			<td> 			<p>94,63</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8234409,1100</p> 			</td> 			<td> 			<p>442293,5626</p> 			</td> 			<td> 			<p>  65°35'21''</p> 			</td> 			<td> 			<p>169,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 15.910,00m²<br> 			Perímetro: 527,26m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 15.910,00m²<br>LOCALIDADE: Rodovia BA-275, s/n<br>MUNICÍPIO: Itapebi - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8234478,9539</td><td>442447,4549</td><td>161°25'14''</td><td>94,63</td></tr>
+<tr><td>P-02</td><td>8234389,2540</td><td>442477,6064</td><td>245°35'21''</td><td>169,00</td></tr>
+<tr><td>P-03</td><td>8234319,4103</td><td>442323,7141</td><td>341°25'14''</td><td>94,63</td></tr>
+<tr><td>P-04</td><td>8234409,1100</td><td>442293,5626</td><td>65°35'21''</td><td>169,00</td></tr>
+<tr><td colspan="5">Área Total: 15.910,00m²<br>Perímetro: 527,26m</td></tr>
+</table>

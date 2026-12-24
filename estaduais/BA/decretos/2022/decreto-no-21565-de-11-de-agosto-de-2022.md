@@ -39,4 +39,12 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 3.500,02m²<br> 			LOCALIDADE: Praça Camilo Calazans, s/n<br> 			MUNICÍPIO: Morro do Chapéu - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8722553,5393</p> 			</td> 			<td> 			<p>264728,7919</p> 			</td> 			<td> 			<p>94º48'52,69"</p> 			</td> 			<td> 			<p>69,35</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8722547,7188</p> 			</td> 			<td> 			<p>264797,8947</p> 			</td> 			<td> 			<p>10º24'0,38"</p> 			</td> 			<td> 			<p>48,44</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8722595,3617</p> 			</td> 			<td> 			<p>264806,6389</p> 			</td> 			<td> 			<p>275º28'45,62"</p> 			</td> 			<td> 			<p>74,53</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8722602,4785</p> 			</td> 			<td> 			<p>264732,4477</p> 			</td> 			<td> 			<p>184º16'19,59"</p> 			</td> 			<td> 			<p>49,08</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 241,39m<br> 			Área Total: 3.500,02m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 3.500,02m²<br>LOCALIDADE: Praça Camilo Calazans, s/n<br>MUNICÍPIO: Morro do Chapéu - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8722553,5393</td><td>264728,7919</td><td>94º48'52,69"</td><td>69,35</td></tr>
+<tr><td>P-02</td><td>8722547,7188</td><td>264797,8947</td><td>10º24'0,38"</td><td>48,44</td></tr>
+<tr><td>P-03</td><td>8722595,3617</td><td>264806,6389</td><td>275º28'45,62"</td><td>74,53</td></tr>
+<tr><td>P-04</td><td>8722602,4785</td><td>264732,4477</td><td>184º16'19,59"</td><td>49,08</td></tr>
+<tr><td colspan="5">Perímetro: 241,39m<br>Área Total: 3.500,02m²</td></tr>
+</table>

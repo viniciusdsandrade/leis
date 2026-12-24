@@ -47,4 +47,15 @@ Nelson Vicente Portela Pellegrino
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			LOCALIDADE: Rua Beira Rio da Paz, s/n<br> 			MUNICÍPIO: Salvador - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Estação</strong></p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância<br> 			(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.569.725,47</p> 			</td> 			<td> 			<p>567.207,43</p> 			</td> 			<td> 			<p>126°35'55"</p> 			</td> 			<td> 			<p>18,70</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.569.714,32</p> 			</td> 			<td> 			<p>567.222,44</p> 			</td> 			<td> 			<p>210°17'18"</p> 			</td> 			<td> 			<p>54,85</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.569.666,96</p> 			</td> 			<td> 			<p>567.194,78</p> 			</td> 			<td> 			<p>304°56'41"</p> 			</td> 			<td> 			<p>41,19</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.569.690,56</p> 			</td> 			<td> 			<p>567.161,01</p> 			</td> 			<td> 			<p>33°42'18"</p> 			</td> 			<td> 			<p>12,18</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>8.569.700,69</p> 			</td> 			<td> 			<p>567.167,77</p> 			</td> 			<td> 			<p>44°57'31"</p> 			</td> 			<td> 			<p>3,14</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>8.569.702,91</p> 			</td> 			<td> 			<p>567.169,98</p> 			</td> 			<td> 			<p>54°39'28"</p> 			</td> 			<td> 			<p>5,97</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>8.569.706,36</p> 			</td> 			<td> 			<p>567.174,86</p> 			</td> 			<td> 			<p>59°36'11"</p> 			</td> 			<td> 			<p>37,76</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área: 1.790,20m²<br> 			Perímetro: 173,79m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>LOCALIDADE: Rua Beira Rio da Paz, s/n<br>MUNICÍPIO: Salvador - Bahia</td></tr>
+<tr><td><strong>Estação</strong></td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>1</td><td>8.569.725,47</td><td>567.207,43</td><td>126°35'55"</td><td>18,70</td></tr>
+<tr><td>2</td><td>8.569.714,32</td><td>567.222,44</td><td>210°17'18"</td><td>54,85</td></tr>
+<tr><td>3</td><td>8.569.666,96</td><td>567.194,78</td><td>304°56'41"</td><td>41,19</td></tr>
+<tr><td>4</td><td>8.569.690,56</td><td>567.161,01</td><td>33°42'18"</td><td>12,18</td></tr>
+<tr><td>5</td><td>8.569.700,69</td><td>567.167,77</td><td>44°57'31"</td><td>3,14</td></tr>
+<tr><td>6</td><td>8.569.702,91</td><td>567.169,98</td><td>54°39'28"</td><td>5,97</td></tr>
+<tr><td>7</td><td>8.569.706,36</td><td>567.174,86</td><td>59°36'11"</td><td>37,76</td></tr>
+<tr><td colspan="5">Área: 1.790,20m²<br>Perímetro: 173,79m</td></tr>
+</table>

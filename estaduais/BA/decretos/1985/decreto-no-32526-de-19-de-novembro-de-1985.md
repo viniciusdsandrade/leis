@@ -56,7 +56,13 @@ b) Superintendência de Comercialização de Cacau e Insumos Agrícolas."
 
 QUADRO DE FUNÇÕES COMISSIONADAS DO INSTITUTO DE CACAU DA BAHIA - ICB.
 
-<table> <tbody> <tr> <td> <p>SÍMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td> <p>FC-1</p> </td> <td> <p>07</p> </td> </tr> <tr> <td> <p>FC-2</p> </td> <td> <p>17</p> </td> </tr> <tr> <td> <p>FC-3</p> </td> <td> <p>15</p> </td> </tr> <tr> <td> <p>FC-4</p> </td> <td> <p>07</p> </td> </tr> <tr> <td> <p>FC-5</p> </td> <td> <p>04"</p> </td> </tr> </tbody> </table>
+| SÍMBOLO | QUANTIDADE |
+| --- | --- |
+| FC-1 | 07 |
+| FC-2 | 17 |
+| FC-3 | 15 |
+| FC-4 | 07 |
+| FC-5 | 04" |
 
 **Art**. **2º** - Este Decreto entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

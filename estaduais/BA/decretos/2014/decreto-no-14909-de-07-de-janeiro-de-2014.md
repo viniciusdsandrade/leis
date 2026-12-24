@@ -42,4 +42,22 @@ Otto Alencar
 
 Secretário de Infra-Estrutura
 
-<table>  <tr>   <td colspan="3">   <p>ANEXO ÚNICO</p>   </td>  </tr>  <tr>   <td>   <p>Vértices</p>   </td>   <td colspan="2">   <p>Coordenadas (SAD 69, UTM 24S)</p>   </td>  </tr>  <tr>   <td>   <p> </p>   </td>   <td>   <p>X</p>   </td>   <td>   <p>Y</p>   </td>  </tr>  <tr>   <td>   <p>1</p>   </td>   <td>   <p>476960,30</p>   </td>   <td>   <p>8365202,25</p>   </td>  </tr>  <tr>   <td>   <p>2</p>   </td>   <td>   <p>476930,86</p>   </td>   <td>   <p>8366107,23</p>   </td>  </tr>  <tr>   <td>   <p>3</p>   </td>   <td>   <p>476981,17</p>   </td>   <td>   <p>8366328,83</p>   </td>  </tr>  <tr>   <td>   <p>4</p>   </td>   <td>   <p>481436,53</p>   </td>   <td>   <p>8368145,32</p>   </td>  </tr>  <tr>   <td>   <p>5</p>   </td>   <td>   <p>481707,26</p>   </td>   <td>   <p>8367738,45</p>   </td>  </tr>  <tr>   <td>   <p>6</p>   </td>   <td>   <p>481866,46</p>   </td>   <td>   <p>8366380,81</p>   </td>  </tr>  <tr>   <td>   <p>7</p>   </td>   <td>   <p>480835,29</p>   </td>   <td>   <p>8366081,17</p>   </td>  </tr>  <tr>   <td>   <p>8</p>   </td>   <td>   <p>480589,71</p>   </td>   <td>   <p>8366119,54</p>   </td>  </tr>  <tr>   <td>   <p>9</p>   </td>   <td>   <p>480535,93</p>   </td>   <td>   <p>8365909,48</p>   </td>  </tr>  <tr>   <td>   <p>10</p>   </td>   <td>   <p>478443,63</p>   </td>   <td>   <p>8364645,06</p>   </td>  </tr>  <tr>   <td>   <p>11</p>   </td>   <td>   <p>478219,10</p>   </td>   <td>   <p>8364599,78</p>   </td>  </tr>  <tr>   <td>   <p>12</p>   </td>   <td>   <p>478242,02</p>   </td>   <td>   <p>8364325,70</p>   </td>  </tr>  <tr>   <td>   <p>13</p>   </td>   <td>   <p>477379,35</p>   </td>   <td>   <p>8364358,95</p>   </td>  </tr>  <tr>   <td>   <p>14</p>   </td>   <td>   <p>476723,37</p>   </td>   <td>   <p>8364926,87</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO</td></tr>
+<tr><td>Vértices</td><td colspan="2">Coordenadas (SAD 69, UTM 24S)</td></tr>
+<tr><td></td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>476960,30</td><td>8365202,25</td></tr>
+<tr><td>2</td><td>476930,86</td><td>8366107,23</td></tr>
+<tr><td>3</td><td>476981,17</td><td>8366328,83</td></tr>
+<tr><td>4</td><td>481436,53</td><td>8368145,32</td></tr>
+<tr><td>5</td><td>481707,26</td><td>8367738,45</td></tr>
+<tr><td>6</td><td>481866,46</td><td>8366380,81</td></tr>
+<tr><td>7</td><td>480835,29</td><td>8366081,17</td></tr>
+<tr><td>8</td><td>480589,71</td><td>8366119,54</td></tr>
+<tr><td>9</td><td>480535,93</td><td>8365909,48</td></tr>
+<tr><td>10</td><td>478443,63</td><td>8364645,06</td></tr>
+<tr><td>11</td><td>478219,10</td><td>8364599,78</td></tr>
+<tr><td>12</td><td>478242,02</td><td>8364325,70</td></tr>
+<tr><td>13</td><td>477379,35</td><td>8364358,95</td></tr>
+<tr><td>14</td><td>476723,37</td><td>8364926,87</td></tr>
+</table>

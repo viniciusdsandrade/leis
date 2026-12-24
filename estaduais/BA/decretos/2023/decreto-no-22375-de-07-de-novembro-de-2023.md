@@ -47,4 +47,14 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 18.823,39m²<br> 			LOCALIDADE: Rua Marcalo Scarlate, s/n<br> 			MUNICÍPIO: Nazaré - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord. Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord. Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p>Distância<br> 			(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8559000,53</p> 			</td> 			<td> 			<p>499416,77</p> 			</td> 			<td> 			<p>170°48'6"</p> 			</td> 			<td> 			<p>99,16</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8558902,65</p> 			</td> 			<td> 			<p>499432,62</p> 			</td> 			<td> 			<p>259°04'16"</p> 			</td> 			<td> 			<p>63,98</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8558890,52</p> 			</td> 			<td> 			<p>499369,80</p> 			</td> 			<td> 			<p>241°00'37"</p> 			</td> 			<td> 			<p>90,81</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8558846,51</p> 			</td> 			<td> 			<p>499290,37</p> 			</td> 			<td> 			<p>328°06'39"</p> 			</td> 			<td> 			<p>70,61</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8558906,46</p> 			</td> 			<td> 			<p>499253,07</p> 			</td> 			<td> 			<p>8°50'21"</p> 			</td> 			<td> 			<p>76,79</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8558982,34</p> 			</td> 			<td> 			<p>499264,87</p> 			</td> 			<td> 			<p>83°10'17"</p> 			</td> 			<td> 			<p>152,99</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 554,32m<br> 			Área Total: 18.823,39m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 18.823,39m²<br>LOCALIDADE: Rua Marcalo Scarlate, s/n<br>MUNICÍPIO: Nazaré - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord. Norte (m)</strong></td><td><strong>Coord. Leste (m)</strong></td><td><strong>Azimute</strong></td><td>Distância<br>(m)</td></tr>
+<tr><td>P-01</td><td>8559000,53</td><td>499416,77</td><td>170°48'6"</td><td>99,16</td></tr>
+<tr><td>P-02</td><td>8558902,65</td><td>499432,62</td><td>259°04'16"</td><td>63,98</td></tr>
+<tr><td>P-03</td><td>8558890,52</td><td>499369,80</td><td>241°00'37"</td><td>90,81</td></tr>
+<tr><td>P-04</td><td>8558846,51</td><td>499290,37</td><td>328°06'39"</td><td>70,61</td></tr>
+<tr><td>P-05</td><td>8558906,46</td><td>499253,07</td><td>8°50'21"</td><td>76,79</td></tr>
+<tr><td>P-06</td><td>8558982,34</td><td>499264,87</td><td>83°10'17"</td><td>152,99</td></tr>
+<tr><td colspan="5">Perímetro: 554,32m<br>Área Total: 18.823,39m²</td></tr>
+</table>

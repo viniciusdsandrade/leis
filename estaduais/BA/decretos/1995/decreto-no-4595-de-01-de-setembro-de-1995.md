@@ -22,7 +22,16 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados, na Secretaria da Agricultura, Irrigação e Reforma Agrária, na forma abaixo indicada, os custos dos seguintes projeto e atividades:
 
-<table>  <tr>   <td>   <p>UNI. ORÇ.</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR DO ACRÉSC. R$1,00</p>   </td>   <td>   <p>VALOR DA     REDUÇÃO     R$1,00</p>   </td>  </tr>  <tr>   <td>   <p>10.02</p>   </td>   <td>   <p>04481062.293</p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>9.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>7.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>2.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>04070212.003</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>9.300</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>9.300</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>04140771.211</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.100.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.14.41</p>   </td>   <td>   <p>31</p>   </td>   <td>   <p></p>   </td>   <td>   <p>2.100.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p></p>   </td>   <td>   <p>2.118.300</p>   </td>   <td>   <p>2.118.300</p>   </td>  </tr> </table>
+| UNI. ORÇ. | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR DO ACRÉSC. R$1,00 | VALOR DA REDUÇÃO R$1,00 |
+| --- | --- | --- | --- | --- | --- |
+| 10.02 | 04481062.293 | 3.4.90.36 | 00 | 9.000 |  |
+|  |  | 3.4.90.30 | 00 |  | 7.000 |
+|  |  | 3.4.90.39 | 00 |  | 2.000 |
+|  | 04070212.003 | 3.4.90.30 | 00 | 9.300 |  |
+|  |  | 3.4.90.39 | 00 |  | 9.300 |
+|  | 04140771.211 | 3.4.90.39 | 00 | 2.100.000 |  |
+|  |  | 3.4.14.41 | 31 |  | 2.100.000 |
+|  |  | TOTAL |  | 2.118.300 | 2.118.300 |
 
 **Art. 2º** - Este decreto entra em vigor na data da sua publicação.
 

@@ -43,4 +43,13 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE 02<br> 			MUNICÍPIO: Livramento de Nossa Senhora - Bahia<br> 			LOCALIDADE: Sítio Juazeiro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>191.258,5700</p> 			</td> 			<td> 			<p>8.491.196,4200</p> 			</td> 			<td> 			<p>   58°08'41"</p> 			</td> 			<td> 			<p>37,25</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>191.290,2100</p> 			</td> 			<td> 			<p>8.491.216,0800</p> 			</td> 			<td> 			<p>144°28'46"</p> 			</td> 			<td> 			<p>27,26</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>191.306,0500</p> 			</td> 			<td> 			<p>8.491.193,8900</p> 			</td> 			<td> 			<p>251°56'05"</p> 			</td> 			<td> 			<p>22,54</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>191.284,6200</p> 			</td> 			<td> 			<p>8.491.186,9000</p> 			</td> 			<td> 			<p>278°31'18"</p> 			</td> 			<td> 			<p>  3,10</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>191.281,5500</p> 			</td> 			<td> 			<p>8.491.187,3600</p> 			</td> 			<td> 			<p>291°31'02"</p> 			</td> 			<td> 			<p>24,70</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 708,43m²<br> 			Perímetro: 114,85m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto - EEE 02<br>MUNICÍPIO: Livramento de Nossa Senhora - Bahia<br>LOCALIDADE: Sítio Juazeiro</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>191.258,5700</td><td>8.491.196,4200</td><td>58°08'41"</td><td>37,25</td></tr>
+<tr><td>V2</td><td>V3</td><td>191.290,2100</td><td>8.491.216,0800</td><td>144°28'46"</td><td>27,26</td></tr>
+<tr><td>V3</td><td>V4</td><td>191.306,0500</td><td>8.491.193,8900</td><td>251°56'05"</td><td>22,54</td></tr>
+<tr><td>V4</td><td>V5</td><td>191.284,6200</td><td>8.491.186,9000</td><td>278°31'18"</td><td>3,10</td></tr>
+<tr><td>V5</td><td>V1</td><td>191.281,5500</td><td>8.491.187,3600</td><td>291°31'02"</td><td>24,70</td></tr>
+<tr><td colspan="6">Área: 708,43m²<br>Perímetro: 114,85m</td></tr>
+</table>

@@ -112,7 +112,18 @@ IV- no rótulo e no envoltório, as demais indicações de caráter geral ou esp
 
 III - os seguintes produtos ao inciso VI do caput do art. 17 (Conv. ICMS 18/10):
 
-<table> <tbody> <tr> <td> <p>DESCRIÇÃO DO PRODUTO</p> </td> <td> <p>CLASSIFICAÇÃO NCM/SH</p> </td> </tr> <tr> <td> <p>MEDICAMENTOS</p> </td> <td> </td> </tr> <tr> <td> <p>Isotionato de Pentamidina</p> </td> <td> <p>3004.90.47</p> </td> </tr> <tr> <td> <p>Tetrahydrobiopterin (BH4)</p> </td> <td> <p>3004.90.99</p> </td> </tr> <tr> <td> <p>Miltefosina</p> </td> <td> <p>3004.90.95</p> </td> </tr> <tr> <td> <p>Doxiciclina</p> </td> <td> <p>3004.20.99</p> </td> </tr> <tr> <td> <p>Pentamidina</p> </td> <td> <p>3004.90.47</p> </td> </tr> <tr> <td> <p>Artesunato</p> </td> <td> <p>3004.90.59</p> </td> </tr> <tr> <td> <p>OUTROS</p> </td> <td> </td> </tr> <tr> <td> <p>Armadilhas Luminosas</p> </td> <td> <p>3926.90.40</p> </td> </tr> <tr> <td> <p>Novaluron</p> </td> <td> <p>3808.91.99</p> </td> </tr> </tbody> </table>
+| DESCRIÇÃO DO PRODUTO | CLASSIFICAÇÃO NCM/SH |
+| --- | --- |
+| MEDICAMENTOS |  |
+| Isotionato de Pentamidina | 3004.90.47 |
+| Tetrahydrobiopterin (BH4) | 3004.90.99 |
+| Miltefosina | 3004.90.95 |
+| Doxiciclina | 3004.20.99 |
+| Pentamidina | 3004.90.47 |
+| Artesunato | 3004.90.59 |
+| OUTROS |  |
+| Armadilhas Luminosas | 3926.90.40 |
+| Novaluron | 3808.91.99 |
 
 IV - a alínea "l" ao inciso VII do caput do art. 17, produzindo efeitos a partir de 1º de maio de 2010 (Conv. ICMS 42/10):
 
@@ -144,7 +155,20 @@ IX - o art. 32-G:
 
 "Art. 32-G. São isentas do ICMS as operações internas com os seguintes equipamentos e instrumentos destinados a conversão de veículos automotores para operar com gás natural veicular:
 
-<table> <tbody> <tr> <td colspan="2"> <p>RELAÇÃO DE COMPONENTES GNV</p> </td> </tr> <tr> <td> <p>DESCRIÇÃO DO PRODUTO</p> </td> <td> <p>NCM/SH</p> </td> </tr> <tr> <td> <p>CILINDRO GNV</p> </td> <td> <p>73110000</p> </td> </tr> <tr> <td> <p>REDUTOR DE PRESSÃO</p> </td> <td> <p>84811000</p> </td> </tr> <tr> <td> <p>VALVULA DE CILINDRO</p> </td> <td> <p>84818095</p> </td> </tr> <tr> <td> <p>VALVULA DE ABASTECIMENTO</p> </td> <td> <p>84818095</p> </td> </tr> <tr> <td> <p>INDICADOR DE NÍVEL (MANÔMETRO)</p> </td> <td> <p>90262010</p> </td> </tr> <tr> <td> <p>VARIADOR DE AVANCO</p> </td> <td> <p>90328924</p> </td> </tr> <tr> <td> <p>EMULADOR DE BICO INJETORES</p> </td> <td> <p>90328925</p> </td> </tr> <tr> <td> <p>MÓDULO GERENCIADOR</p> </td> <td> <p>90328929</p> </td> </tr> <tr> <td> <p>CHAVE COMUTADORA MICRO</p> </td> <td> <p>90328929</p> </td> </tr> <tr> <td> <p>VÁLVULA COM MOTOR DE PASSO</p> </td> <td> <p>90328929</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="2">RELAÇÃO DE COMPONENTES GNV</td></tr>
+<tr><td>DESCRIÇÃO DO PRODUTO</td><td>NCM/SH</td></tr>
+<tr><td>CILINDRO GNV</td><td>73110000</td></tr>
+<tr><td>REDUTOR DE PRESSÃO</td><td>84811000</td></tr>
+<tr><td>VALVULA DE CILINDRO</td><td>84818095</td></tr>
+<tr><td>VALVULA DE ABASTECIMENTO</td><td>84818095</td></tr>
+<tr><td>INDICADOR DE NÍVEL (MANÔMETRO)</td><td>90262010</td></tr>
+<tr><td>VARIADOR DE AVANCO</td><td>90328924</td></tr>
+<tr><td>EMULADOR DE BICO INJETORES</td><td>90328925</td></tr>
+<tr><td>MÓDULO GERENCIADOR</td><td>90328929</td></tr>
+<tr><td>CHAVE COMUTADORA MICRO</td><td>90328929</td></tr>
+<tr><td>VÁLVULA COM MOTOR DE PASSO</td><td>90328929</td></tr>
+</table>
 
 X - o art. 32-H (Conv. ICMS 33/10):
 

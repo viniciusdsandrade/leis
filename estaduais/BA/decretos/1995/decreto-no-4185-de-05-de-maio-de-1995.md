@@ -22,27 +22,39 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento da Seguridade na Secretaria da Saúde, o crédito suplementar no valor de R$ 200.000,00 (duzentos mil reais), a ser consignado à atividade a seguir mencionada:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR              (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>19.02</p>   </td>   <td>   <p>13754285.818</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>200.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 19.02 | 13754285.818 | 4.5.00.00 | 200.000 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>19.02</p>   </td>   <td>   <p>13754285.818</p>   </td>   <td>   <p>4.5.12.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>200.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 19.02 | 13754285.818 | 4.5.12.41 | 00 | 200.000 |
 
 Art. 2º- As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo ao seguinte projeto:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>19.02</p>   </td>   <td>   <p>13754285.818</p>   </td>   <td>   <p>3.4.12.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>200.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 19.02 | 13754285.818 | 3.4.12.41 | 00 | 200.000 |
 
 Art. 3º- Em decorrência do disposto no artigo 1º, fica aberto ao Orçamento vigente na Fundo Estadual de Saúde - FESBA, o crédito suplementar que será consignado ao seguinte projeto:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR            (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>19.40</p>   </td>   <td>   <p>13754293.451</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>200.00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 19.40 | 13754293.451 | 4.5.00.00 | 200.00 |
 
 **§ 1º** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento vigente do Fundo Estadual de Saúde - FESBA, da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>19.40</p>   </td>   <td>   <p>13754293.451</p>   </td>   <td>   <p>4.5.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>200.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 19.40 | 13754293.451 | 4.5.11.41 | 00 | 200.000 |
 
 **§ 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Fundo Estadual de Saúde - FESBA, ao seguinte projeto:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>19.40</p>   </td>   <td>   <p>13754293.453</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>200.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 19.40 | 13754293.453 | 3.4.11.41 | 00 | 200.000 |
 
 **Art. 4º** -Este decreto entra em vigor na data da sua publicação.
 

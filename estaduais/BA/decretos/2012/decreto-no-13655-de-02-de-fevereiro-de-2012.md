@@ -42,20 +42,111 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO I</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: CAIXA DE QUEBRA PRESSÃO 1 - TIPO 1 - 5m³</p>   <p>MUNICÍPIO: ITUBERÁ</p>   <p>LOCALIDADE: LAGOA SANTA</p>   <p>DATUM: SAD-69</p>   <p>MERID. CENTRAL: 39º EGr</p>   </td>  </tr>  <tr>   <td>   <p>Marco</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância(m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8486848,59</p>   </td>   <td>   <p>476354,00</p>   </td>   <td>   <p>131º54'44"</p>   </td>   <td>   <p>8,80</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8486844,65</p>   </td>   <td>   <p>476350,46</p>   </td>   <td>   <p>221º54'44"</p>   </td>   <td>   <p>5,30</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8486850,53</p>   </td>   <td>   <p>476343,91</p>   </td>   <td>   <p>311º54'44"</p>   </td>   <td>   <p>8,80</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8486854,47</p>   </td>   <td>   <p>476347,45</p>   </td>   <td>   <p>41º54'44"</p>   </td>   <td>   <p>5,30</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro: 28,20m</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área Total: 46,65 m²</p>   </td>   <td colspan="3">   <p>0,004665 Ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO I</td></tr>
+<tr><td colspan="6">IMÓVEL: CAIXA DE QUEBRA PRESSÃO 1 - TIPO 1 - 5m³<br>MUNICÍPIO: ITUBERÁ<br>LOCALIDADE: LAGOA SANTA<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Marco</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8486848,59</td><td>476354,00</td><td>131º54'44"</td><td>8,80</td></tr>
+<tr><td>M02</td><td>M03</td><td>8486844,65</td><td>476350,46</td><td>221º54'44"</td><td>5,30</td></tr>
+<tr><td>M03</td><td>M04</td><td>8486850,53</td><td>476343,91</td><td>311º54'44"</td><td>8,80</td></tr>
+<tr><td>M04</td><td>M01</td><td>8486854,47</td><td>476347,45</td><td>41º54'44"</td><td>5,30</td></tr>
+<tr><td colspan="6">Perímetro: 28,20m</td></tr>
+<tr><td colspan="3">Área Total: 46,65 m²</td><td colspan="3">0,004665 Ha</td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO II</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: ESTAÇÃO DE TRATAMENTO DE ÁGUA</p>   <p>MUNICÍPIO: ITUBERÁ</p>   <p>LOCALIDADE: LAGOA SANTA</p>   <p>DATUM: SAD-69</p>   <p>MERID. CENTRAL: 39º EGr</p>   </td>  </tr>  <tr>   <td>   <p>Marco</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância(m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8486552,36</p>   </td>   <td>   <p>475942,55</p>   </td>   <td>   <p>133º01'07"</p>   </td>   <td>   <p>23,76</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8486527,26</p>   </td>   <td>   <p>475919,13</p>   </td>   <td>   <p>223º01'07"</p>   </td>   <td>   <p>34,33</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8486543,47</p>   </td>   <td>   <p>475901,76</p>   </td>   <td>   <p>313º01'07"</p>   </td>   <td>   <p>23,76</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8486568,57</p>   </td>   <td>   <p>475925,18</p>   </td>   <td>   <p>43º01'07"</p>   </td>   <td>   <p>34,33</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro: 116,19m</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área Total: 815,76 m²</p>   </td>   <td colspan="3">   <p>0,081576 Ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO II</td></tr>
+<tr><td colspan="6">IMÓVEL: ESTAÇÃO DE TRATAMENTO DE ÁGUA<br>MUNICÍPIO: ITUBERÁ<br>LOCALIDADE: LAGOA SANTA<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Marco</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8486552,36</td><td>475942,55</td><td>133º01'07"</td><td>23,76</td></tr>
+<tr><td>M02</td><td>M03</td><td>8486527,26</td><td>475919,13</td><td>223º01'07"</td><td>34,33</td></tr>
+<tr><td>M03</td><td>M04</td><td>8486543,47</td><td>475901,76</td><td>313º01'07"</td><td>23,76</td></tr>
+<tr><td>M04</td><td>M01</td><td>8486568,57</td><td>475925,18</td><td>43º01'07"</td><td>34,33</td></tr>
+<tr><td colspan="6">Perímetro: 116,19m</td></tr>
+<tr><td colspan="3">Área Total: 815,76 m²</td><td colspan="3">0,081576 Ha</td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO III</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: CAIXA DE QUEBRA PRESSÃO 2 - TIPO 2 - 5m³</p>   <p>MUNICÍPIO: ITUBERÁ</p>   <p>LOCALIDADE: LAGOA SANTA                  </p>   <p>DATUM: SAD-69</p>   <p>MERID. CENTRAL: 39º EGr</p>   </td>  </tr>  <tr>   <td>   <p>Marco</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância(m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8486515,29</p>   </td>   <td>   <p>476485,24</p>   </td>   <td>   <p>97º58'30"</p>   </td>   <td>   <p>5,30</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8486506,57</p>   </td>   <td>   <p>476484,01</p>   </td>   <td>   <p>187º58'30"</p>   </td>   <td>   <p>8,80</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8486507,30</p>   </td>   <td>   <p>476478,77</p>   </td>   <td>   <p>277º58'30"</p>   </td>   <td>   <p>5,30</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8486516,02</p>   </td>   <td>   <p>476479,99</p>   </td>   <td>   <p>7º58'30"</p>   </td>   <td>   <p>8,80</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro: 28,20m</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área Total: 46,65 m²</p>   </td>   <td colspan="3">   <p>0,004665 Ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO III</td></tr>
+<tr><td colspan="6">IMÓVEL: CAIXA DE QUEBRA PRESSÃO 2 - TIPO 2 - 5m³<br>MUNICÍPIO: ITUBERÁ<br>LOCALIDADE: LAGOA SANTA<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Marco</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8486515,29</td><td>476485,24</td><td>97º58'30"</td><td>5,30</td></tr>
+<tr><td>M02</td><td>M03</td><td>8486506,57</td><td>476484,01</td><td>187º58'30"</td><td>8,80</td></tr>
+<tr><td>M03</td><td>M04</td><td>8486507,30</td><td>476478,77</td><td>277º58'30"</td><td>5,30</td></tr>
+<tr><td>M04</td><td>M01</td><td>8486516,02</td><td>476479,99</td><td>7º58'30"</td><td>8,80</td></tr>
+<tr><td colspan="6">Perímetro: 28,20m</td></tr>
+<tr><td colspan="3">Área Total: 46,65 m²</td><td colspan="3">0,004665 Ha</td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO IV</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: CAIXA DE QUEBRA PRESSÃO 3 - TIPO 2 - 5m³</p>   <p>MUNICÍPIO: ITUBERÁ</p>   <p>LOCALIDADE: LAGOA SANTA                  </p>   <p>DATUM: SAD-69</p>   <p>MERID. CENTRAL: 39º EGr</p>   </td>  </tr>  <tr>   <td>   <p>Marco</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância(m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8486339,15</p>   </td>   <td>   <p>477378,58</p>   </td>   <td>   <p>157º42'04"</p>   </td>   <td>   <p>8,80</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8486337,14</p>   </td>   <td>   <p>477373,68</p>   </td>   <td>   <p>247º42'04"</p>   </td>   <td>   <p>5,30</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8486345,29</p>   </td>   <td>   <p>477370,34</p>   </td>   <td>   <p>337º42'04"</p>   </td>   <td>   <p>8,80</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8486347,30</p>   </td>   <td>   <p>477375,24</p>   </td>   <td>   <p>67º42'04"</p>   </td>   <td>   <p>5,30</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro: 28,20m</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área Total: 46,65 m²</p>   </td>   <td colspan="3">   <p>0,004665 Ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO IV</td></tr>
+<tr><td colspan="6">IMÓVEL: CAIXA DE QUEBRA PRESSÃO 3 - TIPO 2 - 5m³<br>MUNICÍPIO: ITUBERÁ<br>LOCALIDADE: LAGOA SANTA<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Marco</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8486339,15</td><td>477378,58</td><td>157º42'04"</td><td>8,80</td></tr>
+<tr><td>M02</td><td>M03</td><td>8486337,14</td><td>477373,68</td><td>247º42'04"</td><td>5,30</td></tr>
+<tr><td>M03</td><td>M04</td><td>8486345,29</td><td>477370,34</td><td>337º42'04"</td><td>8,80</td></tr>
+<tr><td>M04</td><td>M01</td><td>8486347,30</td><td>477375,24</td><td>67º42'04"</td><td>5,30</td></tr>
+<tr><td colspan="6">Perímetro: 28,20m</td></tr>
+<tr><td colspan="3">Área Total: 46,65 m²</td><td colspan="3">0,004665 Ha</td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO V</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: CAIXA DE QUEBRA PRESSÃO 4 - TIPO 2 - 5m³</p>   <p>MUNICÍPIO: ITUBERÁ</p>   <p>LOCALIDADE: LAGOA SANTA                  </p>   <p>DATUM: SAD-69</p>   <p>MERID. CENTRAL: 39º EGr</p>   </td>  </tr>  <tr>   <td>   <p>Marco</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância(m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8486012,15</p>   </td>   <td>   <p>479459,29</p>   </td>   <td>   <p>99º16'56"</p>   </td>   <td>   <p>5,30</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8486003,46</p>   </td>   <td>   <p>479457,87</p>   </td>   <td>   <p>189º16'56"</p>   </td>   <td>   <p>8,80</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8486004,32</p>   </td>   <td>   <p>479452,64</p>   </td>   <td>   <p>279º16'56"</p>   </td>   <td>   <p>5,30</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8486013,00</p>   </td>   <td>   <p>479454,06</p>   </td>   <td>   <p>9º16'56"</p>   </td>   <td>   <p>8,80</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro: 28,20m</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área Total: 46,65 m²</p>   </td>   <td colspan="3">   <p>0,004665 Ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO V</td></tr>
+<tr><td colspan="6">IMÓVEL: CAIXA DE QUEBRA PRESSÃO 4 - TIPO 2 - 5m³<br>MUNICÍPIO: ITUBERÁ<br>LOCALIDADE: LAGOA SANTA<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Marco</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8486012,15</td><td>479459,29</td><td>99º16'56"</td><td>5,30</td></tr>
+<tr><td>M02</td><td>M03</td><td>8486003,46</td><td>479457,87</td><td>189º16'56"</td><td>8,80</td></tr>
+<tr><td>M03</td><td>M04</td><td>8486004,32</td><td>479452,64</td><td>279º16'56"</td><td>5,30</td></tr>
+<tr><td>M04</td><td>M01</td><td>8486013,00</td><td>479454,06</td><td>9º16'56"</td><td>8,80</td></tr>
+<tr><td colspan="6">Perímetro: 28,20m</td></tr>
+<tr><td colspan="3">Área Total: 46,65 m²</td><td colspan="3">0,004665 Ha</td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO VI</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: CAIXA DE QUEBRA PRESSÃO 5 - TIPO 1 - 5m³</p>   <p>MUNICÍPIO: ITUBERÁ</p>   <p>LOCALIDADE: LAGOA SANTA                  </p>   <p>DATUM: SAD-69</p>   <p>MERID. CENTRAL: 39º EGr</p>   </td>  </tr>  <tr>   <td>   <p>Marco</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância(m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8485785,57</p>   </td>   <td>   <p>479862,75</p>   </td>   <td>   <p>138º06'38"</p>   </td>   <td>   <p>5,30</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8485779,69</p>   </td>   <td>   <p>479856,20</p>   </td>   <td>   <p>228º06'38"</p>   </td>   <td>   <p>8,80</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8485783,64</p>   </td>   <td>   <p>479852,66</p>   </td>   <td>   <p>318º06'38"</p>   </td>   <td>   <p>5,30</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8485789,51</p>   </td>   <td>   <p>479859,21</p>   </td>   <td>   <p>48º06'38"</p>   </td>   <td>   <p>8,80</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro: 28,20m</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área Total: 46,65 m²</p>   </td>   <td colspan="3">   <p>0,004665 Ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO VI</td></tr>
+<tr><td colspan="6">IMÓVEL: CAIXA DE QUEBRA PRESSÃO 5 - TIPO 1 - 5m³<br>MUNICÍPIO: ITUBERÁ<br>LOCALIDADE: LAGOA SANTA<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Marco</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8485785,57</td><td>479862,75</td><td>138º06'38"</td><td>5,30</td></tr>
+<tr><td>M02</td><td>M03</td><td>8485779,69</td><td>479856,20</td><td>228º06'38"</td><td>8,80</td></tr>
+<tr><td>M03</td><td>M04</td><td>8485783,64</td><td>479852,66</td><td>318º06'38"</td><td>5,30</td></tr>
+<tr><td>M04</td><td>M01</td><td>8485789,51</td><td>479859,21</td><td>48º06'38"</td><td>8,80</td></tr>
+<tr><td colspan="6">Perímetro: 28,20m</td></tr>
+<tr><td colspan="3">Área Total: 46,65 m²</td><td colspan="3">0,004665 Ha</td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p><strong>ANEXO VII</strong></p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: RESERVATÓRIO   ELEVADO DE DISTRIBUIÇÃO - 15m³</p>   <p>MUNICÍPIO: ITUBERÁ</p>   <p>LOCALIDADE: LAGOA SANTA    </p>   <p>DATUM: SAD-69</p>   <p>MERID. CENTRAL: 39º EGr</p>   </td>  </tr>  <tr>   <td>   <p>Marco</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância(m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8486333,90</p>   </td>   <td>   <p>476121,86</p>   </td>   <td>   <p>94º29'18"</p>   </td>   <td>   <p>7,91</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8486326,03</p>   </td>   <td>   <p>476121,24</p>   </td>   <td>   <p>184º29'18"</p>   </td>   <td>   <p>7,90</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8486326,65</p>   </td>   <td>   <p>476113,36</p>   </td>   <td>   <p>274º29'18"</p>   </td>   <td>   <p>7,91</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8486334,52</p>   </td>   <td>   <p>476113,97</p>   </td>   <td>   <p>4º29'18"</p>   </td>   <td>   <p>7,90</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro: 31,62m</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área Total: 62,48 m²</p>   </td>   <td colspan="3">   <p>0,006248 Ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO VII</strong></td></tr>
+<tr><td colspan="6">IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO - 15m³<br>MUNICÍPIO: ITUBERÁ<br>LOCALIDADE: LAGOA SANTA<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Marco</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8486333,90</td><td>476121,86</td><td>94º29'18"</td><td>7,91</td></tr>
+<tr><td>M02</td><td>M03</td><td>8486326,03</td><td>476121,24</td><td>184º29'18"</td><td>7,90</td></tr>
+<tr><td>M03</td><td>M04</td><td>8486326,65</td><td>476113,36</td><td>274º29'18"</td><td>7,91</td></tr>
+<tr><td>M04</td><td>M01</td><td>8486334,52</td><td>476113,97</td><td>4º29'18"</td><td>7,90</td></tr>
+<tr><td colspan="6">Perímetro: 31,62m</td></tr>
+<tr><td colspan="3">Área Total: 62,48 m²</td><td colspan="3">0,006248 Ha</td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO VIII</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: BOOSTER</p>   <p>MUNICÍPIO: ITUBERÁ</p>   <p>LOCALIDADE: LAGOA SANTA</p>   <p>DATUM: SAD-69</p>   <p>MERID. CENTRAL: 39º EGr</p>   </td>  </tr>  <tr>   <td>   <p>Marco</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância(m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8484956,17</p>   </td>   <td>   <p>478745,83</p>   </td>   <td>   <p>111º51'00"</p>   </td>   <td>   <p>15,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8484948,46</p>   </td>   <td>   <p>478742,74</p>   </td>   <td>   <p>201º51'00"</p>   </td>   <td>   <p>8,30</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8484954,04</p>   </td>   <td>   <p>478728,82</p>   </td>   <td>   <p>291º51'00"</p>   </td>   <td>   <p>15,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8484961,75</p>   </td>   <td>   <p>478731,91</p>   </td>   <td>   <p>21º51'00"</p>   </td>   <td>   <p>8,30</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro: 46,60m</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área Total: 124,50 m²</p>   </td>   <td colspan="3">   <p>0,012450 Ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO VIII</td></tr>
+<tr><td colspan="6">IMÓVEL: BOOSTER<br>MUNICÍPIO: ITUBERÁ<br>LOCALIDADE: LAGOA SANTA<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Marco</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8484956,17</td><td>478745,83</td><td>111º51'00"</td><td>15,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8484948,46</td><td>478742,74</td><td>201º51'00"</td><td>8,30</td></tr>
+<tr><td>M03</td><td>M04</td><td>8484954,04</td><td>478728,82</td><td>291º51'00"</td><td>15,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8484961,75</td><td>478731,91</td><td>21º51'00"</td><td>8,30</td></tr>
+<tr><td colspan="6">Perímetro: 46,60m</td></tr>
+<tr><td colspan="3">Área Total: 124,50 m²</td><td colspan="3">0,012450 Ha</td></tr>
+</table>
 
-<table>  <tr>   <td colspan="7">   <p>ANEXO IX</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO - 20m³</p>   <p>MUNICÍPIO: ITUBERÁ</p>   <p>LOCALIDADE: LAGOA SANTA</p>   <p>DATUM: SAD-69</p>   <p>MERID. CENTRAL: 39º EGr</p>   </td>  </tr>  <tr>   <td>   <p>Marco</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td colspan="2">   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância(m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8485327,74</p>   </td>   <td colspan="2">   <p>479153,75</p>   </td>   <td>   <p>93º22'01"</p>   </td>   <td>   <p>7,91</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8485319,86</p>   </td>   <td colspan="2">   <p>479153,28</p>   </td>   <td>   <p>183º22'01"</p>   </td>   <td>   <p>7,90</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8485320,32</p>   </td>   <td colspan="2">   <p>479145,39</p>   </td>   <td>   <p>273º22'01"</p>   </td>   <td>   <p>7,91</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8485328,21</p>   </td>   <td colspan="2">   <p>479145,85</p>   </td>   <td>   <p>3º22'01"</p>   </td>   <td>   <p>7,90</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>Perímetro: 31,62m</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área Total: 62,48 m²</p>   </td>   <td colspan="3">   <p>0,006248 Ha</p>   </td>  </tr>  <tr>                       </tr>   </table>
+<table>
+<tr><td colspan="7">ANEXO IX</td></tr>
+<tr><td colspan="7">IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO - 20m³<br>MUNICÍPIO: ITUBERÁ<br>LOCALIDADE: LAGOA SANTA<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Marco</td><td>Vante</td><td>Coord. Norte(m)</td><td colspan="2">Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8485327,74</td><td colspan="2">479153,75</td><td>93º22'01"</td><td>7,91</td></tr>
+<tr><td>M02</td><td>M03</td><td>8485319,86</td><td colspan="2">479153,28</td><td>183º22'01"</td><td>7,90</td></tr>
+<tr><td>M03</td><td>M04</td><td>8485320,32</td><td colspan="2">479145,39</td><td>273º22'01"</td><td>7,91</td></tr>
+<tr><td>M04</td><td>M01</td><td>8485328,21</td><td colspan="2">479145,85</td><td>3º22'01"</td><td>7,90</td></tr>
+<tr><td colspan="7">Perímetro: 31,62m</td></tr>
+<tr><td colspan="4">Área Total: 62,48 m²</td><td colspan="3">0,006248 Ha</td></tr>
+<tr></tr>
+</table>

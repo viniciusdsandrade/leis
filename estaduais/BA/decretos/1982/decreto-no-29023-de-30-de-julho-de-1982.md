@@ -60,4 +60,18 @@ R E S O L V E :
 
 SALA DAS SESSÕES, 27 de julho de 1982.
 
-<table> <tbody> <tr> <td colspan="2"> <p>IAPSEB</p>  <p>ASPLAN</p> </td> <td colspan="5"> <p>IMPLANTAÇÃO DE POSTOS MÉDICO DO IAPSEB</p>  <p>QUADRO DE PESSOAL NECESSÁRIO -</p> </td> <td colspan="2"> <p>ANEXO</p> </td> <td>  </td> </tr> <tr> <td colspan="9"> <p></p> </td> <td>  </td> </tr> <tr> <td rowspan="2"> <p>CARGO - FUNÇÃO</p> </td> <td colspan="2" rowspan="2"> <p>CLASSE</p> </td> <td> <p>SÍMBOLO</p>  <p>REFERENCIA</p> </td> <td> <p>QUANTIDADE</p> </td> <td colspan="4"> <p>VALOR MENSAL</p> </td> <td>  </td> </tr> <tr> <td colspan="2"> <p>Unitário</p> </td> <td colspan="2"> <p>Total</p> </td> </tr> <tr> <td> <p>Chefe de Seção</p> </td> <td colspan="2"> <p>-</p> </td> <td> <p>IAP - F2</p> </td> <td> <p>03</p> </td> <td> <p>57.086,25</p> </td> <td colspan="3"> <p>171.259,00</p> </td> <td>  </td> </tr> <tr> <td> <p>Médico</p> </td> <td colspan="2"> <p>-</p> </td> <td> <p>I</p> </td> <td> <p>57</p> </td> <td> <p>41.832,00</p> </td> <td colspan="3"> <p>2.384.424,00</p> </td> <td>  </td> </tr> <tr> <td> <p>Enfermeiro</p> </td> <td colspan="2"> <p>A</p> </td> <td> <p>VII</p> </td> <td> <p>06</p> </td> <td> <p>41.832,00</p> </td> <td colspan="3"> <p>250.992,00</p> </td> <td>  </td> </tr> <tr> <td> <p>Agente Administrativo</p> </td> <td colspan="2"> <p>A</p> </td> <td> <p>IV</p> </td> <td> <p>12</p> </td> <td> <p>19.800,00</p> </td> <td colspan="3"> <p>237.600,00</p> </td> <td>  </td> </tr> <tr> <td> <p>Auxiliar de Saúde</p> </td> <td colspan="2"> <p>A</p> </td> <td> <p>II</p> </td> <td> <p>36</p> </td> <td> <p>11.600,00</p> </td> <td colspan="3"> <p>417,600,00</p> </td> <td>  </td> </tr> <tr> <td> <p>Agente de Portaria</p> </td> <td colspan="2"> <p>A</p> </td> <td> <p>I</p> </td> <td> <p>09</p> </td> <td> <p>10.200,00</p> </td> <td colspan="3"> <p>91.800,00</p> </td> <td>  </td> </tr> <tr> <td> <p></p> </td> <td colspan="2"> <p></p> </td> <td> <p></p> </td> <td> <p></p> </td> <td> <p></p> </td> <td colspan="3"> <p></p> </td> <td>  </td> </tr> <tr> <td> <p>TOTAL GERAL</p> </td> <td colspan="2"> <p>- -</p> </td> <td> <p>-</p> </td> <td> <p>-</p> </td> <td> <p>-</p> </td> <td colspan="3"> <p>3.553.675,00</p> </td> <td>  </td> </tr>  <tr>           </tr>  </tbody> </table>
+<table>
+<tr><td colspan="2">IAPSEB<br>ASPLAN</td><td colspan="5">IMPLANTAÇÃO DE POSTOS MÉDICO DO IAPSEB<br>QUADRO DE PESSOAL NECESSÁRIO -</td><td colspan="2">ANEXO</td><td></td></tr>
+<tr><td colspan="9"></td><td></td></tr>
+<tr><td rowspan="2">CARGO - FUNÇÃO</td><td colspan="2" rowspan="2">CLASSE</td><td>SÍMBOLO<br>REFERENCIA</td><td>QUANTIDADE</td><td colspan="4">VALOR MENSAL</td><td></td></tr>
+<tr><td colspan="2">Unitário</td><td colspan="2">Total</td></tr>
+<tr><td>Chefe de Seção</td><td colspan="2">-</td><td>IAP - F2</td><td>03</td><td>57.086,25</td><td colspan="3">171.259,00</td><td></td></tr>
+<tr><td>Médico</td><td colspan="2">-</td><td>I</td><td>57</td><td>41.832,00</td><td colspan="3">2.384.424,00</td><td></td></tr>
+<tr><td>Enfermeiro</td><td colspan="2">A</td><td>VII</td><td>06</td><td>41.832,00</td><td colspan="3">250.992,00</td><td></td></tr>
+<tr><td>Agente Administrativo</td><td colspan="2">A</td><td>IV</td><td>12</td><td>19.800,00</td><td colspan="3">237.600,00</td><td></td></tr>
+<tr><td>Auxiliar de Saúde</td><td colspan="2">A</td><td>II</td><td>36</td><td>11.600,00</td><td colspan="3">417,600,00</td><td></td></tr>
+<tr><td>Agente de Portaria</td><td colspan="2">A</td><td>I</td><td>09</td><td>10.200,00</td><td colspan="3">91.800,00</td><td></td></tr>
+<tr><td></td><td colspan="2"></td><td></td><td></td><td></td><td colspan="3"></td><td></td></tr>
+<tr><td>TOTAL GERAL</td><td colspan="2">- -</td><td>-</td><td>-</td><td>-</td><td colspan="3">3.553.675,00</td><td></td></tr>
+<tr></tr>
+</table>

@@ -56,7 +56,12 @@ VI - o caput do art. 378:
 
 **Art. 2º** - Passam a ter a seguinte redação os itens abaixo indicados, que integram o Anexo II do Regulamento da Lei nº 10.431 , de 20 de dezembro de 2006, aprovado pelo Decreto nº 11.235 , de 10 de outubro de 2008:
 
-<table> <tbody> <tr> <td> <p>POLUENTE</p> </td> <td> <p>Nº CAS ? Chemical Abstracts Service (**)</p> </td> </tr> <tr> <td> <p>89. Dimetilftalato</p> </td> <td> <p>131113</p> </td> </tr> <tr> <td> <p>112. Fosfogênio (*)</p> </td> <td> <p>75455</p> </td> </tr> <tr> <td> <p>121. Hidrazina (*)</p> </td> <td> <p>302012</p> </td> </tr> <tr> <td> <p>123. Iodeto de metila (Iodometano)</p> </td> <td> <p>74844</p> </td> </tr> </tbody> </table>
+| POLUENTE | Nº CAS ? Chemical Abstracts Service (\*\*) |
+| --- | --- |
+| 89. Dimetilftalato | 131113 |
+| 112. Fosfogênio (\*) | 75455 |
+| 121. Hidrazina (\*) | 302012 |
+| 123. Iodeto de metila (Iodometano) | 74844 |
 
 **Art. 3º** - Fica alterado o título do Anexo III do Regulamento da Lei nº 10.431 , de 20 de dezembro de 2006, aprovado pelo Decreto nº 11.235 , de 10 de outubro de 2008, com a seguinte redação:
 
@@ -66,7 +71,21 @@ TIPOLOGIA E PORTE DOS EMPREENDIMENTOS E ATIVIDADES SUJEITOS A LICENÇA, AUTORIZA
 
 **Art. 4º** - O Anexo VI do Regulamento da Lei nº 10.431 , de 20 de dezembro de 2006, aprovado pelo Decreto nº 11.235 , de 10 de outubro de 2008, passa a ter a seguinte tabela de caracterização das infrações graves:
 
-<table> <tbody> <tr> <td> <p>INFRAÇÃO</p> </td> <td> <p>CARACTERIZAÇÃO</p> </td> </tr> <tr> <td> <p>GRAVE</p> </td> <td> <p>Descumprir obrigações estabelecidas em termo de compromisso firmado com o IMA e em auto de infração referentes a infração classificada como leve.</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>Implantar ou operar empreendimento/atividade sem a devida autorização, TCRA ou licença ambiental.</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>Reserva Legal não averbada.</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>Supressão de vegetação nativa sem a devida autorização.</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>Lançamento de poluentes no ar sem o devido sistema de controle, acarretando desconforto à comunidade.</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>Derrame no solo de produto químico classificado como perigoso, sem atingir corpos hídricos e/ou áreas legalmente protegidas e sem acarretar riscos à saúde, à flora e à fauna.</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>Disposição inadequada de resíduo sólido classificado como perigoso desde que não cause danos a corpos hídricos ou áreas legalmente protegidas e sem acarretar riscos à saúde, à flora e à fauna.</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>Lançamento de efluente líquido fora dos padrões de emissão que acarretem danos ao ecossistema aquático. </p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>Infração que dificulte ou impeça o uso público das águas.</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>Infração relacionada à atividade de médio potencial poluidor, de acordo com o CEAPD.</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>Infração que acarrete processos erosivos.</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>Infração que acarrete assoreamento de corpos hídricos.</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>Realizar queimada em área protegida.</p> </td> </tr> </tbody> </table>
+| INFRAÇÃO | CARACTERIZAÇÃO |
+| --- | --- |
+| GRAVE | Descumprir obrigações estabelecidas em termo de compromisso firmado com o IMA e em auto de infração referentes a infração classificada como leve. |
+|  | Implantar ou operar empreendimento/atividade sem a devida autorização, TCRA ou licença ambiental. |
+|  | Reserva Legal não averbada. |
+|  | Supressão de vegetação nativa sem a devida autorização. |
+|  | Lançamento de poluentes no ar sem o devido sistema de controle, acarretando desconforto à comunidade. |
+|  | Derrame no solo de produto químico classificado como perigoso, sem atingir corpos hídricos e/ou áreas legalmente protegidas e sem acarretar riscos à saúde, à flora e à fauna. |
+|  | Disposição inadequada de resíduo sólido classificado como perigoso desde que não cause danos a corpos hídricos ou áreas legalmente protegidas e sem acarretar riscos à saúde, à flora e à fauna. |
+|  | Lançamento de efluente líquido fora dos padrões de emissão que acarretem danos ao ecossistema aquático. |
+|  | Infração que dificulte ou impeça o uso público das águas. |
+|  | Infração relacionada à atividade de médio potencial poluidor, de acordo com o CEAPD. |
+|  | Infração que acarrete processos erosivos. |
+|  | Infração que acarrete assoreamento de corpos hídricos. |
+|  | Realizar queimada em área protegida. |
 
 **Art. 5º** - O Anexo VIII do Regulamento da Lei nº 10.431 , de 20 de dezembro de 2006, aprovado pelo Decreto nº 11.235 , de 10 de outubro de 2008, passa a ser o constante do Anexo Único deste Decreto.
 
@@ -86,4 +105,24 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td> <p>FAIXAS DE VALOR (R$)</p> </td> <td> <p>ATENUANTES</p> </td> <td> <p>AGRAVANTES</p> </td> </tr> <tr> <td colspan="3"> <p>INFRAÇÃO LEVE</p> </td> </tr> <tr> <td> <p>500,00 a 1.000,00</p> </td> <td> <p>I, II, III, IV e V</p> </td> <td> <p>Nenhum</p> </td> </tr> <tr> <td> <p>1.000,01 a 1.500,00</p> </td> <td> <p>I, II e III</p> </td> <td> <p>I </p> </td> </tr> <tr> <td> <p>1.500,01 a 2.000,00</p> </td> <td> <p>I, II e III</p> </td> <td> <p>II </p> </td> </tr> <tr> <td> <p>2.000,01 a 3.000,00</p> </td> <td> <p>VI e VII</p> </td> <td> <p>III ou IV</p> </td> </tr> <tr> <td> <p>3.000,01 a 5.000,00</p> </td> <td> <p>Nenhum</p> </td> <td> <p>III ou IV</p> </td> </tr> <tr> <td colspan="3"> <p>INFRAÇÃO GRAVE</p> </td> </tr> <tr> <td> <p>500,00 a 10.000,00</p> </td> <td> <p>I, II, III, IV e V</p> </td> <td> <p>Nenhum</p> </td> </tr> <tr> <td> <p>10.000,01 a 50.000,00</p> </td> <td> <p>I, II e III</p> </td> <td> <p>I ou II ou III ou V ou XII</p> </td> </tr> <tr> <td> <p>50.000,01 a 100.000,00</p> </td> <td> <p>I, II e III</p> </td> <td> <p>VI ou VII ou XII</p> </td> </tr> <tr> <td> <p>100.000,01 a 150.000,00</p> </td> <td> <p>VI e VII</p> </td> <td> <p>VIII ou IX ou XII ou XIII</p> </td> </tr> <tr> <td> <p>150.000,01 a 200.000,00</p> </td> <td> <p>Nenhum</p> </td> <td> <p>X ou XI ou XII ou XIII</p> </td> </tr> <tr> <td colspan="3"> <p>INFRAÇÃO GRAVÍSSIMA</p> </td> </tr> <tr> <td> <p>500,00 a 400.000,00</p> </td> <td> <p>I, II, III, IV e V</p> </td> <td> <p>Nenhum</p> </td> </tr> <tr> <td> <p>400.000,01 a 5.000.000,00</p> </td> <td> <p>I, II e III</p> </td> <td> <p>I ou II ou III ou IV ou V ou XII ou XIII</p> </td> </tr> <tr> <td> <p>5.000.000,01 a 10.000.000,00</p> </td> <td> <p>I, II e III</p> </td> <td> <p>VI ou VII ou XII ou XIII</p> </td> </tr> <tr> <td> <p>10.000.000,01 a 25.000.000,00</p> </td> <td> <p>VI e VII</p> </td> <td> <p>VIII ou IX ou XII ou XIII</p> </td> </tr> <tr> <td> <p>25.000.000,01 a 50.000.000,00</p> </td> <td> <p>Nenhum</p> </td> <td> <p>X ou XI ou XII ou XIII ou XIV</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>FAIXAS DE VALOR (R$)</td><td>ATENUANTES</td><td>AGRAVANTES</td></tr>
+<tr><td colspan="3">INFRAÇÃO LEVE</td></tr>
+<tr><td>500,00 a 1.000,00</td><td>I, II, III, IV e V</td><td>Nenhum</td></tr>
+<tr><td>1.000,01 a 1.500,00</td><td>I, II e III</td><td>I</td></tr>
+<tr><td>1.500,01 a 2.000,00</td><td>I, II e III</td><td>II</td></tr>
+<tr><td>2.000,01 a 3.000,00</td><td>VI e VII</td><td>III ou IV</td></tr>
+<tr><td>3.000,01 a 5.000,00</td><td>Nenhum</td><td>III ou IV</td></tr>
+<tr><td colspan="3">INFRAÇÃO GRAVE</td></tr>
+<tr><td>500,00 a 10.000,00</td><td>I, II, III, IV e V</td><td>Nenhum</td></tr>
+<tr><td>10.000,01 a 50.000,00</td><td>I, II e III</td><td>I ou II ou III ou V ou XII</td></tr>
+<tr><td>50.000,01 a 100.000,00</td><td>I, II e III</td><td>VI ou VII ou XII</td></tr>
+<tr><td>100.000,01 a 150.000,00</td><td>VI e VII</td><td>VIII ou IX ou XII ou XIII</td></tr>
+<tr><td>150.000,01 a 200.000,00</td><td>Nenhum</td><td>X ou XI ou XII ou XIII</td></tr>
+<tr><td colspan="3">INFRAÇÃO GRAVÍSSIMA</td></tr>
+<tr><td>500,00 a 400.000,00</td><td>I, II, III, IV e V</td><td>Nenhum</td></tr>
+<tr><td>400.000,01 a 5.000.000,00</td><td>I, II e III</td><td>I ou II ou III ou IV ou V ou XII ou XIII</td></tr>
+<tr><td>5.000.000,01 a 10.000.000,00</td><td>I, II e III</td><td>VI ou VII ou XII ou XIII</td></tr>
+<tr><td>10.000.000,01 a 25.000.000,00</td><td>VI e VII</td><td>VIII ou IX ou XII ou XIII</td></tr>
+<tr><td>25.000.000,01 a 50.000.000,00</td><td>Nenhum</td><td>X ou XI ou XII ou XIII ou XIV</td></tr>
+</table>

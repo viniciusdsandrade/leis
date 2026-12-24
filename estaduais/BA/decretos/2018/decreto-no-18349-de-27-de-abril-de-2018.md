@@ -34,7 +34,8 @@ RUI COSTA
 
 Governador
 
-<table> <tbody> <tr> <td> <p>Bruno Dauster</p>  <p>Secretário da Casa Civil </p> </td> <td> <p>Wilson Alves de Brito Filho</p>  <p>Secretário de Infraestrutura Hídrica e<br> Saneamento em exercício</p> </td> </tr> </tbody> </table>
+| Bruno Dauster<br>Secretário da Casa Civil | Wilson Alves de Brito Filho<br>Secretário de Infraestrutura Hídrica e<br>Saneamento em exercício |
+| --- | --- |
 
 ANEXO ÚNICO
 
@@ -46,7 +47,14 @@ MUNICÍPIO: Potiraguá - Bahia
 
 LOCALIDADE: Fazenda Bela Vista - Distrito de Itaimbé.
 
-<table> <tbody> <tr> <td> <p>Ponto</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>P-47 – P-45</p> </td> <td> <p>8.258.946,1091</p> </td> <td> <p>442.501,4942</p> </td> <td> <p>176°18' 54"</p> </td> <td> <p>41,31</p> </td> </tr> <tr> <td> <p>P-45 – P-43</p> </td> <td> <p>8.258.941,0531</p> </td> <td> <p>442.501,8198</p> </td> <td> <p>176° 18' 54"</p> </td> <td> <p>5,07</p> </td> </tr> <tr> <td> <p>P-43 – P-48</p> </td> <td> <p>8.258.927,4580</p> </td> <td> <p>442.502,6954</p> </td> <td> <p>176° 18' 54"</p> </td> <td> <p>13,62</p> </td> </tr> <tr> <td> <p>P-48 – P-49</p> </td> <td> <p>8.258.925,8512</p> </td> <td> <p>442.477,7471</p> </td> <td> <p>266° 18' 54"</p> </td> <td> <p>25,00</p> </td> </tr> <tr> <td> <p>P-49 – P-50</p> </td> <td> <p>8.258.985,7272</p> </td> <td> <p>442.473,8908</p> </td> <td> <p>356° 18' 54"</p> </td> <td> <p>60,00</p> </td> </tr> <tr> <td> <p>P-50 – P-47</p> </td> <td> <p>8.258.987,3340</p> </td> <td> <p>442.498,8391</p> </td> <td> <p>86° 18' 54"</p> </td> <td> <p>25,00</p> </td> </tr> </tbody> </table>
+| Ponto | Coord. Norte (m) | Coord. Este (m) | Azimute | Dist. (m) |
+| --- | --- | --- | --- | --- |
+| P-47 – P-45 | 8.258.946,1091 | 442.501,4942 | 176°18' 54" | 41,31 |
+| P-45 – P-43 | 8.258.941,0531 | 442.501,8198 | 176° 18' 54" | 5,07 |
+| P-43 – P-48 | 8.258.927,4580 | 442.502,6954 | 176° 18' 54" | 13,62 |
+| P-48 – P-49 | 8.258.925,8512 | 442.477,7471 | 266° 18' 54" | 25,00 |
+| P-49 – P-50 | 8.258.985,7272 | 442.473,8908 | 356° 18' 54" | 60,00 |
+| P-50 – P-47 | 8.258.987,3340 | 442.498,8391 | 86° 18' 54" | 25,00 |
 
 Área Total: 1.500,00m²
 

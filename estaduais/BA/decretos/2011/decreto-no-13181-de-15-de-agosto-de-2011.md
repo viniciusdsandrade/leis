@@ -54,7 +54,15 @@ DATUM: SAD-69
 
 MERID. CENTRAL: 45º EGr
 
-<table>  <tr>   <td>   <p>MARCO</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>574266,75</p>   </td>   <td>   <p>8425301,17</p>   </td>   <td>   <p>171º01'50</p>   </td>   <td>   <p>9,90</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>574268,30</p>   </td>   <td>   <p>8425291,40</p>   </td>   <td>   <p>261º54'14</p>   </td>   <td>   <p>9,82</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>574258,58</p>   </td>   <td>   <p>8425290,01</p>   </td>   <td>   <p>350º40'32</p>   </td>   <td>   <p>9,73</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>574257,00</p>   </td>   <td>   <p>8425299,61</p>   </td>   <td>   <p>80º54'12</p>   </td>   <td>   <p>9,88</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td>   <p>39,32 m</p>   </td>   <td colspan="3">   <p></p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>96,64 m2</p>   </td>   <td>   <p>0,009664 Ha</p>   </td>   <td colspan="2">   <p></p>   </td>  </tr> </table>
+<table>
+<tr><td>MARCO</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>574266,75</td><td>8425301,17</td><td>171º01'50</td><td>9,90</td></tr>
+<tr><td>M02</td><td>574268,30</td><td>8425291,40</td><td>261º54'14</td><td>9,82</td></tr>
+<tr><td>M03</td><td>574258,58</td><td>8425290,01</td><td>350º40'32</td><td>9,73</td></tr>
+<tr><td>M04</td><td>574257,00</td><td>8425299,61</td><td>80º54'12</td><td>9,88</td></tr>
+<tr><td>Perímetro:</td><td>39,32 m</td><td colspan="3"></td></tr>
+<tr><td>Área Total:</td><td>96,64 m2</td><td>0,009664 Ha</td><td colspan="2"></td></tr>
+</table>
 
 ## ANEXO II — Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM
 
@@ -68,4 +76,18 @@ DATUM: SAD-69
 
 MERID. CENTRAL: 45º EGr
 
-<table>  <tr>   <td>   <p>MARCO</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>578053,37</p>   </td>   <td>   <p>8428868,36</p>   </td>   <td>   <p>161º28'25</p>   </td>   <td>   <p>10,59</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>578056,74</p>   </td>   <td>   <p>8428858,32</p>   </td>   <td>   <p>162º26'54</p>   </td>   <td>   <p>29,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>578065,49</p>   </td>   <td>   <p>8428830,66</p>   </td>   <td>   <p>255º27'44</p>   </td>   <td>   <p>25,78</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>578040,53</p>   </td>   <td>   <p>8428824,19</p>   </td>   <td>   <p>343º51'13</p>   </td>   <td>   <p>6,60</p>   </td>  </tr>  <tr>   <td>   <p>M05</p>   </td>   <td>   <p>578038,70</p>   </td>   <td>   <p>8428830,53</p>   </td>   <td>   <p>342º24'25</p>   </td>   <td>   <p>3,74</p>   </td>  </tr>  <tr>   <td>   <p>M06</p>   </td>   <td>   <p>578037,57</p>   </td>   <td>   <p>8428834,10</p>   </td>   <td>   <p>345º07'33</p>   </td>   <td>   <p>4,25</p>   </td>  </tr>  <tr>   <td>   <p>M07</p>   </td>   <td>   <p>578036,48</p>   </td>   <td>   <p>8428838,20</p>   </td>   <td>   <p>344º00'24</p>   </td>   <td>   <p>9,91</p>   </td>  </tr>  <tr>   <td>   <p>M08</p>   </td>   <td>   <p>578033,75</p>   </td>   <td>   <p>8428847,73</p>   </td>   <td>   <p>340º19'07</p>   </td>   <td>   <p>4,47</p>   </td>  </tr>  <tr>   <td>   <p>M09</p>   </td>   <td>   <p>578032,24</p>   </td>   <td>   <p>8428851,94</p>   </td>   <td>   <p>340º19'07</p>   </td>   <td>   <p>14,25</p>   </td>  </tr>  <tr>   <td>   <p>M10</p>   </td>   <td>   <p>578027,44</p>   </td>   <td>   <p>8428865,36</p>   </td>   <td>   <p>83º25'05</p>   </td>   <td>   <p>26,11</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td>   <p>134,70m</p>   </td>   <td colspan="3">   <p></p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>1.051,64m2</p>   </td>   <td>   <p>0,105164ha</p>   </td>   <td colspan="2">   <p></p>   </td>  </tr> </table>
+<table>
+<tr><td>MARCO</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>578053,37</td><td>8428868,36</td><td>161º28'25</td><td>10,59</td></tr>
+<tr><td>M02</td><td>578056,74</td><td>8428858,32</td><td>162º26'54</td><td>29,00</td></tr>
+<tr><td>M03</td><td>578065,49</td><td>8428830,66</td><td>255º27'44</td><td>25,78</td></tr>
+<tr><td>M04</td><td>578040,53</td><td>8428824,19</td><td>343º51'13</td><td>6,60</td></tr>
+<tr><td>M05</td><td>578038,70</td><td>8428830,53</td><td>342º24'25</td><td>3,74</td></tr>
+<tr><td>M06</td><td>578037,57</td><td>8428834,10</td><td>345º07'33</td><td>4,25</td></tr>
+<tr><td>M07</td><td>578036,48</td><td>8428838,20</td><td>344º00'24</td><td>9,91</td></tr>
+<tr><td>M08</td><td>578033,75</td><td>8428847,73</td><td>340º19'07</td><td>4,47</td></tr>
+<tr><td>M09</td><td>578032,24</td><td>8428851,94</td><td>340º19'07</td><td>14,25</td></tr>
+<tr><td>M10</td><td>578027,44</td><td>8428865,36</td><td>83º25'05</td><td>26,11</td></tr>
+<tr><td>Perímetro:</td><td>134,70m</td><td colspan="3"></td></tr>
+<tr><td>Área Total:</td><td>1.051,64m2</td><td>0,105164ha</td><td colspan="2"></td></tr>
+</table>

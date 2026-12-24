@@ -47,4 +47,15 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 3.130,29m²<br> 			LOCALIDADE: Rua do Cascalho, s/n<br> 			MUNICÍPIO: Itanagra - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord.Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord.Leste</strong><br><strong> 			(m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p>Distância<br> 			(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8645389,01</p> 			</td> 			<td> 			<p>604366,08</p> 			</td> 			<td> 			<p>175°16'45,64''</p> 			</td> 			<td> 			<p>90,77</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8645298,55</p> 			</td> 			<td> 			<p>604373,55</p> 			</td> 			<td> 			<p>266°31'7,21''</p> 			</td> 			<td> 			<p>41,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8645296,06</p> 			</td> 			<td> 			<p>604332,62</p> 			</td> 			<td> 			<p>287°55'26,04''</p> 			</td> 			<td> 			<p>15,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8645300,97</p> 			</td> 			<td> 			<p>604317,44</p> 			</td> 			<td> 			<p>2°22'56,42''</p> 			</td> 			<td> 			<p>39,69</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8645340,63</p> 			</td> 			<td> 			<p>604319,09</p> 			</td> 			<td> 			<p>85°29'51,67''</p> 			</td> 			<td> 			<p>36,05</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8645343,46</p> 			</td> 			<td> 			<p>604355,03</p> 			</td> 			<td> 			<p>350°48'36,72''</p> 			</td> 			<td> 			<p>43,20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-07</p> 			</td> 			<td> 			<p>8645386,11</p> 			</td> 			<td> 			<p>604348,13</p> 			</td> 			<td> 			<p>80°49'21,36''</p> 			</td> 			<td> 			<p>18,18</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 284,86m<br> 			Área Total: 3.130,29m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 3.130,29m²<br>LOCALIDADE: Rua do Cascalho, s/n<br>MUNICÍPIO: Itanagra - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord.Norte (m)</strong></td><td><strong>Coord.Leste</strong><br><strong>(m)</strong></td><td><strong>Azimute</strong></td><td>Distância<br>(m)</td></tr>
+<tr><td>P-01</td><td>8645389,01</td><td>604366,08</td><td>175°16'45,64''</td><td>90,77</td></tr>
+<tr><td>P-02</td><td>8645298,55</td><td>604373,55</td><td>266°31'7,21''</td><td>41,01</td></tr>
+<tr><td>P-03</td><td>8645296,06</td><td>604332,62</td><td>287°55'26,04''</td><td>15,95</td></tr>
+<tr><td>P-04</td><td>8645300,97</td><td>604317,44</td><td>2°22'56,42''</td><td>39,69</td></tr>
+<tr><td>P-05</td><td>8645340,63</td><td>604319,09</td><td>85°29'51,67''</td><td>36,05</td></tr>
+<tr><td>P-06</td><td>8645343,46</td><td>604355,03</td><td>350°48'36,72''</td><td>43,20</td></tr>
+<tr><td>P-07</td><td>8645386,11</td><td>604348,13</td><td>80°49'21,36''</td><td>18,18</td></tr>
+<tr><td colspan="5">Perímetro: 284,86m<br>Área Total: 3.130,29m²</td></tr>
+</table>

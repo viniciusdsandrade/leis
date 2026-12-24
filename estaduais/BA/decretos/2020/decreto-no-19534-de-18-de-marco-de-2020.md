@@ -42,4 +42,11 @@ Marcus Benício Foltz Cavalcanti
 
 Secretário de Infraestrutura
 
-<table> 	<tbody> 		<tr> 			<td colspan="4"> 			<p><strong>ANEXO ÚNICO </strong>   <strong>COORDENADAS - UTM      ZONA 24</strong><br><strong> 			Aeroporto de Comandatuba</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>VÉRTICES</p> 			</td> 			<td> 			<p>DISTÂNCIA (m)</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1 </p> 			</td> 			<td> 			<p>250,00</p> 			</td> 			<td> 			<p>500.166,638</p> 			</td> 			<td> 			<p>8.303.766,184</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2 </p> 			</td> 			<td> 			<p>320,96</p> 			</td> 			<td> 			<p>500.192,607</p> 			</td> 			<td> 			<p>8.303.517,536</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3 </p> 			</td> 			<td> 			<p>250,00</p> 			</td> 			<td> 			<p>499.873,380</p> 			</td> 			<td> 			<p>8.303.484,196</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>320,96</p> 			</td> 			<td> 			<p>499.847,411</p> 			</td> 			<td> 			<p>8.303.732,844</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="4"><strong>ANEXO ÚNICO COORDENADAS - UTM ZONA 24</strong><br><strong>Aeroporto de Comandatuba</strong></td></tr>
+<tr><td>VÉRTICES</td><td>DISTÂNCIA (m)</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>P1</td><td>250,00</td><td>500.166,638</td><td>8.303.766,184</td></tr>
+<tr><td>P2</td><td>320,96</td><td>500.192,607</td><td>8.303.517,536</td></tr>
+<tr><td>P3</td><td>250,00</td><td>499.873,380</td><td>8.303.484,196</td></tr>
+<tr><td>P4</td><td>320,96</td><td>499.847,411</td><td>8.303.732,844</td></tr>
+</table>

@@ -43,4 +43,13 @@ Joaquim Belarmino Cardoso Neto
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			Objeto: Obras de Contenção de Encostas do Programa de Aceleração do Crescimento - Novo PAC<br> 			Localidade: Travessa das Pedrinhas, Bairro Luis Anselmo - PDE 194<br> 			Município: Salvador - Bahia<br> 			Área: 4.280,75m²<br> 			Perímetro: 259,52m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E(m)</p> 			</td> 			<td> 			<p>N(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>555.692,96</p> 			</td> 			<td> 			<p>8.565.497,80</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>555.757,75</p> 			</td> 			<td> 			<p>8.565.523,23</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>555.774,56</p> 			</td> 			<td> 			<p>8.565.471,59</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>555.710,94</p> 			</td> 			<td> 			<p>8.565.446,41</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>555.684,58</p> 			</td> 			<td> 			<p>8.565.462,42</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>Objeto: Obras de Contenção de Encostas do Programa de Aceleração do Crescimento - Novo PAC<br>Localidade: Travessa das Pedrinhas, Bairro Luis Anselmo - PDE 194<br>Município: Salvador - Bahia<br>Área: 4.280,75m²<br>Perímetro: 259,52m</td></tr>
+<tr><td>Vértice</td><td>E(m)</td><td>N(m)</td></tr>
+<tr><td>1</td><td>555.692,96</td><td>8.565.497,80</td></tr>
+<tr><td>2</td><td>555.757,75</td><td>8.565.523,23</td></tr>
+<tr><td>3</td><td>555.774,56</td><td>8.565.471,59</td></tr>
+<tr><td>4</td><td>555.710,94</td><td>8.565.446,41</td></tr>
+<tr><td>5</td><td>555.684,58</td><td>8.565.462,42</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>

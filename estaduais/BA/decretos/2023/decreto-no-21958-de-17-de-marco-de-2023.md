@@ -47,4 +47,14 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 12.748,50m²<br> 			LOCALIDADE: Rua Heráclito Bitencourt, s/n<br> 			MUNICÍPIO: Brejões - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord. Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord. Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p>Distância<br> 			(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8551506,00</p> 			</td> 			<td> 			<p>414600,00</p> 			</td> 			<td> 			<p>93°43'53,03''</p> 			</td> 			<td> 			<p>92,20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8551500,00</p> 			</td> 			<td> 			<p>414692,00</p> 			</td> 			<td> 			<p>183°48'50,67''</p> 			</td> 			<td> 			<p>120,27</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8551380,00</p> 			</td> 			<td> 			<p>414684,00</p> 			</td> 			<td> 			<p>267°41'27,37''</p> 			</td> 			<td> 			<p>124,10</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8551375,00</p> 			</td> 			<td> 			<p>414560,00</p> 			</td> 			<td> 			<p>11°53'19,17''</p> 			</td> 			<td> 			<p>38,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8551413,00</p> 			</td> 			<td> 			<p>414568,00</p> 			</td> 			<td> 			<p>87°30'37,61''</p> 			</td> 			<td> 			<p>23,02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8551414,00</p> 			</td> 			<td> 			<p>414591,00</p> 			</td> 			<td> 			<p>5°35'14,08''</p> 			</td> 			<td> 			<p>92,44</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 490,86m<br> 			Área Total: 12.748,50m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 12.748,50m²<br>LOCALIDADE: Rua Heráclito Bitencourt, s/n<br>MUNICÍPIO: Brejões - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord. Norte (m)</strong></td><td><strong>Coord. Leste (m)</strong></td><td><strong>Azimute</strong></td><td>Distância<br>(m)</td></tr>
+<tr><td>P-01</td><td>8551506,00</td><td>414600,00</td><td>93°43'53,03''</td><td>92,20</td></tr>
+<tr><td>P-02</td><td>8551500,00</td><td>414692,00</td><td>183°48'50,67''</td><td>120,27</td></tr>
+<tr><td>P-03</td><td>8551380,00</td><td>414684,00</td><td>267°41'27,37''</td><td>124,10</td></tr>
+<tr><td>P-04</td><td>8551375,00</td><td>414560,00</td><td>11°53'19,17''</td><td>38,83</td></tr>
+<tr><td>P-05</td><td>8551413,00</td><td>414568,00</td><td>87°30'37,61''</td><td>23,02</td></tr>
+<tr><td>P-06</td><td>8551414,00</td><td>414591,00</td><td>5°35'14,08''</td><td>92,44</td></tr>
+<tr><td colspan="5">Perímetro: 490,86m<br>Área Total: 12.748,50m²</td></tr>
+</table>

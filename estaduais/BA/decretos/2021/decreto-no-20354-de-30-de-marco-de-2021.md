@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: Itiúba - Bahia<br> 			LOCALIDADE: Rua Vereador Gilberto Gonçalves, nº 210, Bairro Padre Eduardo Clemente.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>406.007,976</p> 			</td> 			<td> 			<p>8.818.848,599</p> 			</td> 			<td> 			<p>124º53'29"</p> 			</td> 			<td> 			<p>2,45</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>406.009,986</p> 			</td> 			<td> 			<p>8.818.847,197</p> 			</td> 			<td> 			<p>214º53'28"</p> 			</td> 			<td> 			<p>25,10</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>405.995,628</p> 			</td> 			<td> 			<p>8.818.826,609</p> 			</td> 			<td> 			<p>304º53'24"</p> 			</td> 			<td> 			<p>2,45</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>405.993,618</p> 			</td> 			<td> 			<p>8.818.828,011</p> 			</td> 			<td> 			<p> 34º53'29"</p> 			</td> 			<td> 			<p>25,10</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 61,49m²<br> 			Perímetro: 55,10m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Itiúba - Bahia<br>LOCALIDADE: Rua Vereador Gilberto Gonçalves, nº 210, Bairro Padre Eduardo Clemente.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>406.007,976</td><td>8.818.848,599</td><td>124º53'29"</td><td>2,45</td></tr>
+<tr><td>V2</td><td>V3</td><td>406.009,986</td><td>8.818.847,197</td><td>214º53'28"</td><td>25,10</td></tr>
+<tr><td>V3</td><td>V4</td><td>405.995,628</td><td>8.818.826,609</td><td>304º53'24"</td><td>2,45</td></tr>
+<tr><td>V4</td><td>V1</td><td>405.993,618</td><td>8.818.828,011</td><td>34º53'29"</td><td>25,10</td></tr>
+<tr><td colspan="6">Área: 61,49m²<br>Perímetro: 55,10m</td></tr>
+</table>

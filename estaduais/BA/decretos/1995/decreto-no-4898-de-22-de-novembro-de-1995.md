@@ -22,7 +22,33 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos a seguir enumerados, dos Prefeitos Municipais indicados, que declararam Situação de Emergência nos respectivos Municípios:
 
-<table>  <tr>   <td>   <p>ADUSTINA</p>   </td>   <td>   <p>Dec. nº 57/95</p>   </td>   <td>   <p>LAJEDINHO</p>   </td>   <td>   <p>Dec. nº 010/95</p>   </td>  </tr>  <tr>   <td>   <p>ANTONIO GONÇALVES</p>   </td>   <td>   <p>Dec. nº 107/95</p>   </td>   <td>   <p>LAPÃO</p>   </td>   <td>   <p>Dec. nº 05/95</p>   </td>  </tr>  <tr>   <td>   <p>BAIXA GRANDE</p>   </td>   <td>   <p>Dec. nº 124/95</p>   </td>   <td>   <p>LICÍNIO DE ALMEIDA</p>   </td>   <td>   <p>Dec. nº 03/95</p>   </td>  </tr>  <tr>   <td>   <p>BARRA DA ESTIVA</p>   </td>   <td>   <p>Dec. nº 02/95</p>   </td>   <td>   <p>MACAUBAS</p>   </td>   <td>   <p>Dec. nº 791/95</p>   </td>  </tr>  <tr>   <td>   <p>BREJÕES</p>   </td>   <td>   <p>Dec. nº 002/95</p>   </td>   <td>   <p>MACURERÉ</p>   </td>   <td>   <p>Dec. nº 09/95</p>   </td>  </tr>  <tr>   <td>   <p>BREJOLÂNDIA</p>   </td>   <td>   <p>Dec. nº 51/95</p>   </td>   <td>   <p>MALHADA</p>   </td>   <td>   <p>Dec. nº 99/95</p>   </td>  </tr>  <tr>   <td>   <p>BURITIRAMA</p>   </td>   <td>   <p>Dec. nº 07/95</p>   </td>   <td>   <p>MALHADA DE PEDRAS</p>   </td>   <td>   <p>Dec. nº 398/95</p>   </td>  </tr>  <tr>   <td>   <p>CAEM</p>   </td>   <td>   <p>Dec. nº 529/95</p>   </td>   <td>   <p>MIGUEL CALMON</p>   </td>   <td>   <p>Dec. nº 113/95</p>   </td>  </tr>  <tr>   <td>   <p>CAMPO ALEGRE DE LOURDES</p>   </td>   <td>   <p>Dec. nº 047/95</p>   </td>   <td>   <p>MONTE SANTO</p>   </td>   <td>   <p>Dec. nº 09/95</p>   </td>  </tr>  <tr>   <td>   <p>CANSANÇÃO</p>   </td>   <td>   <p>Dec. nº 011/95</p>   </td>   <td>   <p>OUROLÂNDIA</p>   </td>   <td>   <p>Dec. nº 07/95</p>   </td>  </tr>  <tr>   <td>   <p>CAPELA ALTO ALEGRE</p>   </td>   <td>   <p>Dec. nº 25/95</p>   </td>   <td>   <p>PEDRO ALEXANDRE</p>   </td>   <td>   <p>Dec. nº 52/95</p>   </td>  </tr>  <tr>   <td>   <p>CATOLÂNDIA</p>   </td>   <td>   <p>Dec. nº 402/95</p>   </td>   <td>   <p>PINDAÍ</p>   </td>   <td>   <p>Dec. nº 82/95</p>   </td>  </tr>  <tr>   <td>   <p>CENTRAL</p>   </td>   <td>   <p>Dec. nº 07/95</p>   </td>   <td>   <p>PRESIDENTE DUTRA</p>   </td>   <td>   <p>Dec. nº 006/95</p>   </td>  </tr>  <tr>   <td>   <p>CIPÓ</p>   </td>   <td>   <p>Dec. nº 527/95</p>   </td>   <td>   <p>PRESIDENTE JÂNIO QUADROS</p>   </td>   <td>   <p>Dec. nº 003/95</p>   </td>  </tr>  <tr>   <td>   <p>CONTENDAS DO SINCORÁ</p>   </td>   <td>   <p>Dec. nº 031/95</p>   </td>   <td>   <p>QUEIMADAS</p>   </td>   <td>   <p>Dec. nº 19/95</p>   </td>  </tr>  <tr>   <td>   <p>CORDEIROS</p>   </td>   <td>   <p>Dec. nº 02/95</p>   </td>   <td>   <p>RAFAEL JAMBEIRO</p>   </td>   <td>   <p>Dec. nº 005/95</p>   </td>  </tr>  <tr>   <td>   <p>DOM BASÍLIO</p>   </td>   <td>   <p>Dec. nº 11/95</p>   </td>   <td>   <p>RIACHÃO DO JACUÍPE</p>   </td>   <td>   <p>Dec. nº 372/95</p>   </td>  </tr>  <tr>   <td>   <p>ELÍSIO MEDRADO</p>   </td>   <td>   <p>Dec. nº 34/95</p>   </td>   <td>   <p>RIO DE CONTAS</p>   </td>   <td>   <p>Dec. nº 09/95</p>   </td>  </tr>  <tr>   <td>   <p>GENTIO DO OURO</p>   </td>   <td>   <p>Dec. nº 086/95</p>   </td>   <td>   <p>SÃO GABRIEL</p>   </td>   <td>   <p>Dec. nº 04/95</p>   </td>  </tr>  <tr>   <td>   <p>IBITIARA</p>   </td>   <td>   <p>Dec. nº 23/95</p>   </td>   <td>   <p>SEBASTIÃO    LARANJEIRAS</p>   </td>   <td>   <p>Dec. nº 032/95</p>   </td>  </tr>  <tr>   <td>   <p>IBITITÁ</p>   </td>   <td>   <p>Dec. nº 375/95</p>   </td>   <td>   <p>TANHAÇU</p>   </td>   <td>   <p>Dec. nº 004/95</p>   </td>  </tr>  <tr>   <td>   <p>IPIRÁ</p>   </td>   <td>   <p>Dec. nº 245/95</p>   </td>   <td>   <p>TREMEDAL</p>   </td>   <td>   <p>Dec. nº 050/95</p>   </td>  </tr>  <tr>   <td>   <p>IRAJUBA</p>   </td>   <td>   <p>Dec. nº 07/95</p>   </td>   <td>   <p>UAUÁ</p>   </td>   <td>   <p>Dec. nº 189/95</p>   </td>  </tr>  <tr>   <td>   <p>IRECÊ</p>   </td>   <td>   <p>Dec. nº 307/95</p>   </td>   <td>   <p>VÁRZEA DA ROÇA</p>   </td>   <td>   <p>Dec. nº 015/95</p>   </td>  </tr>  <tr>   <td>   <p>JEREMOABO</p>   </td>   <td>   <p>Dec. nº 500/95</p>   </td>   <td>   <p>WAGNER</p>   </td>   <td>   <p>Dec. nº 032/95</p>   </td>  </tr>  <tr>   <td>   <p>LAGOA REAL</p>   </td>   <td>   <p>Dec. nº 16/95</p>   </td>   <td>   <p>CANARANA</p>   </td>   <td>   <p>Dec. nº 016/95</p>   </td>  </tr> </table>
+| ADUSTINA | Dec. nº 57/95 | LAJEDINHO | Dec. nº 010/95 |
+| --- | --- | --- | --- |
+| ANTONIO GONÇALVES | Dec. nº 107/95 | LAPÃO | Dec. nº 05/95 |
+| BAIXA GRANDE | Dec. nº 124/95 | LICÍNIO DE ALMEIDA | Dec. nº 03/95 |
+| BARRA DA ESTIVA | Dec. nº 02/95 | MACAUBAS | Dec. nº 791/95 |
+| BREJÕES | Dec. nº 002/95 | MACURERÉ | Dec. nº 09/95 |
+| BREJOLÂNDIA | Dec. nº 51/95 | MALHADA | Dec. nº 99/95 |
+| BURITIRAMA | Dec. nº 07/95 | MALHADA DE PEDRAS | Dec. nº 398/95 |
+| CAEM | Dec. nº 529/95 | MIGUEL CALMON | Dec. nº 113/95 |
+| CAMPO ALEGRE DE LOURDES | Dec. nº 047/95 | MONTE SANTO | Dec. nº 09/95 |
+| CANSANÇÃO | Dec. nº 011/95 | OUROLÂNDIA | Dec. nº 07/95 |
+| CAPELA ALTO ALEGRE | Dec. nº 25/95 | PEDRO ALEXANDRE | Dec. nº 52/95 |
+| CATOLÂNDIA | Dec. nº 402/95 | PINDAÍ | Dec. nº 82/95 |
+| CENTRAL | Dec. nº 07/95 | PRESIDENTE DUTRA | Dec. nº 006/95 |
+| CIPÓ | Dec. nº 527/95 | PRESIDENTE JÂNIO QUADROS | Dec. nº 003/95 |
+| CONTENDAS DO SINCORÁ | Dec. nº 031/95 | QUEIMADAS | Dec. nº 19/95 |
+| CORDEIROS | Dec. nº 02/95 | RAFAEL JAMBEIRO | Dec. nº 005/95 |
+| DOM BASÍLIO | Dec. nº 11/95 | RIACHÃO DO JACUÍPE | Dec. nº 372/95 |
+| ELÍSIO MEDRADO | Dec. nº 34/95 | RIO DE CONTAS | Dec. nº 09/95 |
+| GENTIO DO OURO | Dec. nº 086/95 | SÃO GABRIEL | Dec. nº 04/95 |
+| IBITIARA | Dec. nº 23/95 | SEBASTIÃO LARANJEIRAS | Dec. nº 032/95 |
+| IBITITÁ | Dec. nº 375/95 | TANHAÇU | Dec. nº 004/95 |
+| IPIRÁ | Dec. nº 245/95 | TREMEDAL | Dec. nº 050/95 |
+| IRAJUBA | Dec. nº 07/95 | UAUÁ | Dec. nº 189/95 |
+| IRECÊ | Dec. nº 307/95 | VÁRZEA DA ROÇA | Dec. nº 015/95 |
+| JEREMOABO | Dec. nº 500/95 | WAGNER | Dec. nº 032/95 |
+| LAGOA REAL | Dec. nº 16/95 | CANARANA | Dec. nº 016/95 |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação, revogadas as disposições em contrário.
 

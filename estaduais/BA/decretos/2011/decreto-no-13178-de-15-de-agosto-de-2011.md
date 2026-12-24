@@ -44,16 +44,45 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>      <td colspan="6">   <p>MACURURÉ - BARRA DO GAMA</p>   <p>ÁREA 49,00m²</p>   <p>POÇO</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>     </tr>  <tr>   <td colspan="2">   <p>M 01</p>   </td>   <td>   <p>404700,5</p>   </td>   <td>   <p>8946435,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>     </tr>  <tr>   <td colspan="2">   <p>M 02</p>   </td>   <td>   <p>404693,5</p>   </td>   <td>   <p>8946435,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>     </tr>  <tr>   <td colspan="2">   <p>M 03</p>   </td>   <td>   <p>404693,5</p>   </td>   <td>   <p>8946428,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>     </tr>  <tr>   <td colspan="2">   <p>M 04</p>   </td>   <td>   <p>404700,5</p>   </td>   <td>   <p>8946428,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>     </tr>   <tr>               </tr>  </table>
+<table>
+<tr><td colspan="6">MACURURÉ - BARRA DO GAMA<br>ÁREA 49,00m²<br>POÇO</td></tr>
+<tr><td colspan="2">PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td colspan="2">M 01</td><td>404700,5</td><td>8946435,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td colspan="2">M 02</td><td>404693,5</td><td>8946435,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td colspan="2">M 03</td><td>404693,5</td><td>8946428,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td colspan="2">M 04</td><td>404700,5</td><td>8946428,5</td><td>7,00m</td><td>360º</td></tr>
+<tr></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="5">   <p>MACURURÉ - CALDEIRÃO GRANDE</p>   <p>ÁREA 49,00m²</p>   <p>POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>508669,5</p>   </td>   <td>   <p>8943212,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>508662,5</p>   </td>   <td>   <p>8943212,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>508662,5</p>   </td>   <td>   <p>8943205,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>508669,5</p>   </td>   <td>   <p>8943205,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">MACURURÉ - CALDEIRÃO GRANDE<br>ÁREA 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>508669,5</td><td>8943212,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>508662,5</td><td>8943212,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>508662,5</td><td>8943205,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>508669,5</td><td>8943205,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="5">   <p>MACURURÉ - MALHADA DA AREIA</p>   <p>ÁREA 49,00m²</p>   <p>POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>509576,5</p>   </td>   <td>   <p>8973155,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>509569,5</p>   </td>   <td>   <p>8973155,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>509569,5</p>   </td>   <td>   <p>8973148,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>509576,5</p>   </td>   <td>   <p>8973148,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">MACURURÉ - MALHADA DA AREIA<br>ÁREA 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>509576,5</td><td>8973155,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>509569,5</td><td>8973155,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>509569,5</td><td>8973148,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>509576,5</td><td>8973148,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>  <tr>   <td colspan="5">   <p>MACURURÉ - TOITICO/TRANQUEIRA</p>   <p>ÁREA 49,00m²</p>   <p>POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>505080,5</p>   </td>   <td>   <p>8975496,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>505073,5</p>   </td>   <td>   <p>8975496,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>505073,5</p>   </td>   <td>   <p>8975489,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>505080,5</p>   </td>   <td>   <p>8975489,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">MACURURÉ - TOITICO/TRANQUEIRA<br>ÁREA 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>505080,5</td><td>8975496,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>505073,5</td><td>8975496,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>505073,5</td><td>8975489,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>505080,5</td><td>8975489,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

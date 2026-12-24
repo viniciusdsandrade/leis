@@ -43,4 +43,15 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Pontos de Coordenadas<br> 			Área: 12.334,3354m²</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Pontos</p> 			</td> 			<td> 			<p>Norte (m) </p> 			</td> 			<td> 			<p>Este (m) </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>97</p> 			</td> 			<td> 			<p>8.579.630,0372 </p> 			</td> 			<td> 			<p>559.004,5805</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>98</p> 			</td> 			<td> 			<p>8.579.621,1400 </p> 			</td> 			<td> 			<p>558.891,3810</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>99</p> 			</td> 			<td> 			<p>8.579.679,4600 </p> 			</td> 			<td> 			<p>558.893,4290</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>100</p> 			</td> 			<td> 			<p>8.579.719,3630 </p> 			</td> 			<td> 			<p>558.908,7840</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>101</p> 			</td> 			<td> 			<p>8.579.765,5268 </p> 			</td> 			<td> 			<p>558.964,0049</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>102</p> 			</td> 			<td> 			<p>8.579.758,6223 </p> 			</td> 			<td> 			<p>558.989,2412</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>103</p> 			</td> 			<td> 			<p>8.579.742,1383 </p> 			</td> 			<td> 			<p>558.981,2749</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>104</p> 			</td> 			<td> 			<p>8.579.671,9518 </p> 			</td> 			<td> 			<p>559.004,3694</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br>Pontos de Coordenadas<br>Área: 12.334,3354m²</td></tr>
+<tr><td>Pontos</td><td>Norte (m)</td><td>Este (m)</td></tr>
+<tr><td>97</td><td>8.579.630,0372</td><td>559.004,5805</td></tr>
+<tr><td>98</td><td>8.579.621,1400</td><td>558.891,3810</td></tr>
+<tr><td>99</td><td>8.579.679,4600</td><td>558.893,4290</td></tr>
+<tr><td>100</td><td>8.579.719,3630</td><td>558.908,7840</td></tr>
+<tr><td>101</td><td>8.579.765,5268</td><td>558.964,0049</td></tr>
+<tr><td>102</td><td>8.579.758,6223</td><td>558.989,2412</td></tr>
+<tr><td>103</td><td>8.579.742,1383</td><td>558.981,2749</td></tr>
+<tr><td>104</td><td>8.579.671,9518</td><td>559.004,3694</td></tr>
+</table>

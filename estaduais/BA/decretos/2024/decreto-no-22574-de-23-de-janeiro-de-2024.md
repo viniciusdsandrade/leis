@@ -47,4 +47,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 1.903,06m²<br> 			LOCALIDADE: Rodovia para Jussiape, s/n<br> 			MUNICÍPIO: Rio de Contas - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8494024,21</p> 			</td> 			<td> 			<p>858532,42</p> 			</td> 			<td> 			<p>159[º]59'34"</p> 			</td> 			<td> 			<p>36,53</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8493989,88</p> 			</td> 			<td> 			<p>858544,92</p> 			</td> 			<td> 			<p>252[º]02'45"</p> 			</td> 			<td> 			<p>53,88</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8493973,27</p> 			</td> 			<td> 			<p>858493,66</p> 			</td> 			<td> 			<p>344[º]19'49"</p> 			</td> 			<td> 			<p>35,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8494007,92</p> 			</td> 			<td> 			<p>858483,94</p> 			</td> 			<td> 			<p>71[º]25'37"</p> 			</td> 			<td> 			<p>51,14</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 177,56m<br> 			Área Total: 1.903,06m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 1.903,06m²<br>LOCALIDADE: Rodovia para Jussiape, s/n<br>MUNICÍPIO: Rio de Contas - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8494024,21</td><td>858532,42</td><td>159[º]59'34"</td><td>36,53</td></tr>
+<tr><td>P-02</td><td>8493989,88</td><td>858544,92</td><td>252[º]02'45"</td><td>53,88</td></tr>
+<tr><td>P-03</td><td>8493973,27</td><td>858493,66</td><td>344[º]19'49"</td><td>35,99</td></tr>
+<tr><td>P-04</td><td>8494007,92</td><td>858483,94</td><td>71[º]25'37"</td><td>51,14</td></tr>
+<tr><td colspan="5">Perímetro: 177,56m<br>Área Total: 1.903,06m²</td></tr>
+</table>

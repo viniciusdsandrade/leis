@@ -51,4 +51,15 @@ Eures Ribeiro Pinheiro
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: Implantação de Unidade Escolar<br> 			ÁREA: 12.266,96m²<br> 			LOCALIDADE: Rua Deputado Paulo Jackson, Bairro Piatã<br> 			MUNICÍPIO: Salvador - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord.Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord.Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.568.805,39</p> 			</td> 			<td> 			<p>567.196,85</p> 			</td> 			<td> 			<p>175°10'03"</p> 			</td> 			<td> 			<p>43,72</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.568.761,82</p> 			</td> 			<td> 			<p>567.200,53</p> 			</td> 			<td> 			<p>177°39'08"</p> 			</td> 			<td> 			<p>25,45</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.568.736,40</p> 			</td> 			<td> 			<p>567.201,58</p> 			</td> 			<td> 			<p>191°02'34"</p> 			</td> 			<td> 			<p>8,53</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.568.728,02</p> 			</td> 			<td> 			<p>567.199,94</p> 			</td> 			<td> 			<p>227°12'11"</p> 			</td> 			<td> 			<p>9,17</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>8.568.721,79</p> 			</td> 			<td> 			<p>567.193,21</p> 			</td> 			<td> 			<p>239°20'48"</p> 			</td> 			<td> 			<p>122,93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>8.568.659,11</p> 			</td> 			<td> 			<p>567.087,45</p> 			</td> 			<td> 			<p>335°41'58"</p> 			</td> 			<td> 			<p>94,93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>8.568.745,63</p> 			</td> 			<td> 			<p>567.048,39</p> 			</td> 			<td> 			<p>68°04'28"</p> 			</td> 			<td> 			<p>160,04</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 464,78m<br> 			Área Total: 12.266,96m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: Implantação de Unidade Escolar<br>ÁREA: 12.266,96m²<br>LOCALIDADE: Rua Deputado Paulo Jackson, Bairro Piatã<br>MUNICÍPIO: Salvador - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord.Norte (m)</strong></td><td><strong>Coord.Leste (m)</strong></td><td><strong>Azimute</strong></td><td>Distância (m)</td></tr>
+<tr><td>1</td><td>8.568.805,39</td><td>567.196,85</td><td>175°10'03"</td><td>43,72</td></tr>
+<tr><td>2</td><td>8.568.761,82</td><td>567.200,53</td><td>177°39'08"</td><td>25,45</td></tr>
+<tr><td>3</td><td>8.568.736,40</td><td>567.201,58</td><td>191°02'34"</td><td>8,53</td></tr>
+<tr><td>4</td><td>8.568.728,02</td><td>567.199,94</td><td>227°12'11"</td><td>9,17</td></tr>
+<tr><td>5</td><td>8.568.721,79</td><td>567.193,21</td><td>239°20'48"</td><td>122,93</td></tr>
+<tr><td>6</td><td>8.568.659,11</td><td>567.087,45</td><td>335°41'58"</td><td>94,93</td></tr>
+<tr><td>7</td><td>8.568.745,63</td><td>567.048,39</td><td>68°04'28"</td><td>160,04</td></tr>
+<tr><td colspan="5">Perímetro: 464,78m<br>Área Total: 12.266,96m²</td></tr>
+</table>

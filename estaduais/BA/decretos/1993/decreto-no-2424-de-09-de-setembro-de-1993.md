@@ -22,7 +22,12 @@ DECRETA
 
 **Art. 1º** - Ficam alterados na Secretaria de Energia, Transportes e Comunicações, na forma abaixo indicada, os custos da seguinte atividade:
 
-<table>  <tr>   <td>   <p>UNID.</p>   <p>ORÇ.</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA</p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR DO</p>   <p>ACRÉSC. (CR$)</p>   </td>   <td>   <p>VALOR DA</p>   <p>REDUÇÃO (CR$)</p>   </td>  </tr>  <tr>   <td rowspan="2">   <p>12.02</p>   </td>   <td rowspan="2">   <p>05221362.389</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.000.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>1.000.000,00</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>TOTAL</p>   </td>   <td>   <p>1.000.000,00</p>   </td>   <td>   <p>1.000.000,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>UNID.<br>ORÇ.</td><td>PROJETO/<br>ATIVIDADE</td><td>NATUREZA<br>DA DESPESA</td><td>FONTE DE<br>RECURSOS</td><td>VALOR DO<br>ACRÉSC. (CR$)</td><td>VALOR DA<br>REDUÇÃO (CR$)</td></tr>
+<tr><td rowspan="2">12.02</td><td rowspan="2">05221362.389</td><td>3.4.90.30</td><td>00</td><td>1.000.000,00</td><td></td></tr>
+<tr><td>3.4.90.39</td><td>00</td><td></td><td>1.000.000,00</td></tr>
+<tr><td colspan="4">TOTAL</td><td>1.000.000,00</td><td>1.000.000,00</td></tr>
+</table>
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação.
 

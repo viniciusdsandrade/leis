@@ -39,4 +39,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE da Gameleira<br> 			MUNICÍPIO: Candeias - Bahia<br> 			LOCALIDADE: Rua Posto Gameleira, Urbis I</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>551.403,7187</p> 			</td> 			<td> 			<p>8.600.419,7660</p> 			</td> 			<td> 			<p>326°01'33"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>551.398,1305</p> 			</td> 			<td> 			<p>8.600.428,0589</p> 			</td> 			<td> 			<p>56°00'03"</p> 			</td> 			<td> 			<p>34,39</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>551.426,6438</p> 			</td> 			<td> 			<p>8.600.447,2854</p> 			</td> 			<td> 			<p>146°01'33"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>551.432,2320</p> 			</td> 			<td> 			<p>8.600.438,9925</p> 			</td> 			<td> 			<p>236°00'03"</p> 			</td> 			<td> 			<p>34,39</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 343,93m²<br> 			Perímetro: 88,78m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto - EEE da Gameleira<br>MUNICÍPIO: Candeias - Bahia<br>LOCALIDADE: Rua Posto Gameleira, Urbis I</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>551.403,7187</td><td>8.600.419,7660</td><td>326°01'33"</td><td>10,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>551.398,1305</td><td>8.600.428,0589</td><td>56°00'03"</td><td>34,39</td></tr>
+<tr><td>V3</td><td>V4</td><td>551.426,6438</td><td>8.600.447,2854</td><td>146°01'33"</td><td>10,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>551.432,2320</td><td>8.600.438,9925</td><td>236°00'03"</td><td>34,39</td></tr>
+<tr><td colspan="6">Área: 343,93m²<br>Perímetro: 88,78m</td></tr>
+</table>

@@ -22,11 +22,27 @@ DECRETA
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, no Instituto Pedro Ribeiro de Administração Judiciária-IPRAJ, o crédito suplementar no valor de R$2.102.538,29(dois milhões, cento e dois mil, quinhentos e trinta e oito reais e vinte e nove centavos), a ser consignado às seguintes atividades:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR               (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>04.60</p>   </td>   <td>   <p>02070214.012</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>10.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02040134.057</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>600.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02070214.019</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>812.538,29</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02070214.058</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>400.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02040134.059</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>280.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>2.102.538,29</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 04.60 | 02070214.012 | 3.4.00.00 | 10.000,00 |
+|  | 02040134.057 | 3.4.00.00 | 600.000,00 |
+|  | 02070214.019 | 3.4.00.00 | 812.538,29 |
+|  | 02070214.058 | 3.4.00.00 | 400.000,00 |
+|  | 02040134.059 | 3.4.00.00 | 280.000,00 |
+|  |  | TOTAL | 2.102.538,29 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>04.60</p>   </td>   <td>   <p>02070214.012</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>10.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02040134.057</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>600.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02070214.019</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>20.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>792.538,29</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02070214.058</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>400.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02040134.059</p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>80.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>200.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>2.102.538,29</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 04.60 | 02070214.012 | 3.4.90.39 | 40 | 10.000,00 |
+|  | 02040134.057 | 3.4.90.39 | 40 | 600.000,00 |
+|  | 02070214.019 | 3.4.90.30 | 40 | 20.000,00 |
+|  |  | 3.4.90.39 | 40 | 792.538,29 |
+|  | 02070214.058 | 3.4.90.39 | 40 | 400.000,00 |
+|  | 02040134.059 | 3.4.90.36 | 40 | 80.000,00 |
+|  |  | 3.4.90.39 | 40 | 200.000,00 |
+|  |  |  | TOTAL | 2.102.538,29 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta do excesso de arrecadação da Entidade, no corrente exercício conforme consta do processo nº 28.680/95-SEPLANTEC.
 

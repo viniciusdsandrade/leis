@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Reservatório Elevado de 20m³<br> 			MUNICÍPIO: Livramento de Nossa Senhora - Bahia<br> 			LOCALIDADE: Sítio Monteiro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação </p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>178.126,276</p> 			</td> 			<td> 			<p>8.480.953,040</p> 			</td> 			<td> 			<p>98°30'35"</p> 			</td> 			<td> 			<p>14,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>178.141,063</p> 			</td> 			<td> 			<p>8.480.950,828</p> 			</td> 			<td> 			<p>187°57'53"</p> 			</td> 			<td> 			<p>14,90</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>178.138,999</p> 			</td> 			<td> 			<p>8.480.936,075</p> 			</td> 			<td> 			<p>278°08'51"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>178.124,150</p> 			</td> 			<td> 			<p>8.480.938,201</p> 			</td> 			<td> 			<p>8°09'09"</p> 			</td> 			<td> 			<p>14,99</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 223,79m²<br> 			Perímetro: 59,84m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Reservatório Elevado de 20m³<br>MUNICÍPIO: Livramento de Nossa Senhora - Bahia<br>LOCALIDADE: Sítio Monteiro</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>C1</td><td>C2</td><td>178.126,276</td><td>8.480.953,040</td><td>98°30'35"</td><td>14,95</td></tr>
+<tr><td>C2</td><td>C3</td><td>178.141,063</td><td>8.480.950,828</td><td>187°57'53"</td><td>14,90</td></tr>
+<tr><td>C3</td><td>C4</td><td>178.138,999</td><td>8.480.936,075</td><td>278°08'51"</td><td>15,00</td></tr>
+<tr><td>C4</td><td>C1</td><td>178.124,150</td><td>8.480.938,201</td><td>8°09'09"</td><td>14,99</td></tr>
+<tr><td colspan="6">Área: 223,79m²<br>Perímetro: 59,84m</td></tr>
+</table>

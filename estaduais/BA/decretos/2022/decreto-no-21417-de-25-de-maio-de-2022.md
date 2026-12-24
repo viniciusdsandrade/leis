@@ -43,4 +43,13 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE-FB1<br> 			UNICÍPIO: Lauro de Freitas - Bahia<br> 			LOCALIDADE: Rua Professor Edvaldo Brito, nº 110, Bairro Ipitanga</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>575.370,2490</p> 			</td> 			<td> 			<p>8.574.241,4230</p> 			</td> 			<td> 			<p>117°11'54"</p> 			</td> 			<td> 			<p>    12,46 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>575.381,3330</p> 			</td> 			<td> 			<p>8.574.235,7270</p> 			</td> 			<td> 			<p>146°51'37"</p> 			</td> 			<td> 			<p>     3,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>575.382,9750</p> 			</td> 			<td> 			<p>8.574.233,2120</p> 			</td> 			<td> 			<p>204°21'51"</p> 			</td> 			<td> 			<p>    13,51 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>575.377,4020</p> 			</td> 			<td> 			<p>8.574.220,9060</p> 			</td> 			<td> 			<p>297°11'50"</p> 			</td> 			<td> 			<p>    15,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>575.364,0620</p> 			</td> 			<td> 			<p>8.574.227,7610</p> 			</td> 			<td> 			<p>24°21'50"</p> 			</td> 			<td> 			<p>    15,00 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 222,78m²<br> 			Perímetro: 58,97m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto - EEE-FB1<br>UNICÍPIO: Lauro de Freitas - Bahia<br>LOCALIDADE: Rua Professor Edvaldo Brito, nº 110, Bairro Ipitanga</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>575.370,2490</td><td>8.574.241,4230</td><td>117°11'54"</td><td>12,46</td></tr>
+<tr><td>V2</td><td>V3</td><td>575.381,3330</td><td>8.574.235,7270</td><td>146°51'37"</td><td>3,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>575.382,9750</td><td>8.574.233,2120</td><td>204°21'51"</td><td>13,51</td></tr>
+<tr><td>V4</td><td>V5</td><td>575.377,4020</td><td>8.574.220,9060</td><td>297°11'50"</td><td>15,00</td></tr>
+<tr><td>V5</td><td>V1</td><td>575.364,0620</td><td>8.574.227,7610</td><td>24°21'50"</td><td>15,00</td></tr>
+<tr><td colspan="6">Área: 222,78m²<br>Perímetro: 58,97m</td></tr>
+</table>

@@ -22,15 +22,21 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento da Seguridade, no Fundo Estadual de Saúde - FESBA, o crédito suplementar no valor de R$3.856.580,00 (três milhões oitocentos e cinqüenta e seis mil, quinhentos e oitenta reais) a ser consignado à seguinte atividade:
 
-<table>  <tr>   <td>   <p>UNIDADE </p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR              (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>19.40</p>   </td>   <td>   <p>13754284.740</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>3.856.580</p>   </td>  </tr> </table>
+| UNIDADE | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 19.40 | 13754284.740 | 3.4.00.00 | 3.856.580 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhadas e apropriados no Orçamento Analítico vigente do Fundo Estadual de Saúde - FESBA, da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE </p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>19.40</p>   </td>   <td>   <p>13754284.740</p>   </td>   <td>   <p>3.4.90.18</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.856.580</p>   </td>  </tr> </table>
+| UNIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 19.40 | 13754284.740 | 3.4.90.18 | 00 | 3.856.580 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Fundo Estadual de Saúde - FESBA, à seguinte atividade:
 
-<table>  <tr>   <td>   <p>UNIDADE </p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>19.40</p>   </td>   <td>   <p>13072174.013</p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.856.580</p>   </td>  </tr> </table>
+| UNIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 19.40 | 13072174.013 | 3.4.90.36 | 00 | 3.856.580 |
 
 **Art. 3º** - Este decreto entra em vigor na data da sua publicação.
 

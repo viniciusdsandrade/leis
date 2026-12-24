@@ -47,4 +47,14 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 15.911,00m²<br> 			LOCALIDADE: Prolongamento da Av. Nivaldo Fernandes, s/n, Bairro Centro<br> 			MUNICÍPIO: Matina - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M-01</p> 			</td> 			<td> 			<p>8.461.615,941</p> 			</td> 			<td> 			<p>733.590,516</p> 			</td> 			<td> 			<p>164º48'21"</p> 			</td> 			<td> 			<p>136,28</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>    M-02</p> 			</td> 			<td> 			<p>8.461.484,426</p> 			</td> 			<td> 			<p>733.626,233</p> 			</td> 			<td> 			<p>254º48'19"</p> 			</td> 			<td> 			<p>155,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M-03</p> 			</td> 			<td> 			<p>8.461.443,800</p> 			</td> 			<td> 			<p>733.476,652</p> 			</td> 			<td> 			<p>344º48'21"</p> 			</td> 			<td> 			<p>79,51</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M-04</p> 			</td> 			<td> 			<p>8.461.520,533</p> 			</td> 			<td> 			<p>733.455,812</p> 			</td> 			<td> 			<p>60º51'27"</p> 			</td> 			<td> 			<p>91,70</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M-05</p> 			</td> 			<td> 			<p>8.461.565,191</p> 			</td> 			<td> 			<p>733.535,907</p> 			</td> 			<td> 			<p>47º05'51"</p> 			</td> 			<td> 			<p>38,62</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M-06</p> 			</td> 			<td> 			<p>8.461.591,480</p> 			</td> 			<td> 			<p>733.564,195</p> 			</td> 			<td> 			<p>47º05'51"</p> 			</td> 			<td> 			<p>35,93</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 537,04m<br> 			Área Total: 15.911,00m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 15.911,00m²<br>LOCALIDADE: Prolongamento da Av. Nivaldo Fernandes, s/n, Bairro Centro<br>MUNICÍPIO: Matina - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M-01</td><td>8.461.615,941</td><td>733.590,516</td><td>164º48'21"</td><td>136,28</td></tr>
+<tr><td>M-02</td><td>8.461.484,426</td><td>733.626,233</td><td>254º48'19"</td><td>155,00</td></tr>
+<tr><td>M-03</td><td>8.461.443,800</td><td>733.476,652</td><td>344º48'21"</td><td>79,51</td></tr>
+<tr><td>M-04</td><td>8.461.520,533</td><td>733.455,812</td><td>60º51'27"</td><td>91,70</td></tr>
+<tr><td>M-05</td><td>8.461.565,191</td><td>733.535,907</td><td>47º05'51"</td><td>38,62</td></tr>
+<tr><td>M-06</td><td>8.461.591,480</td><td>733.564,195</td><td>47º05'51"</td><td>35,93</td></tr>
+<tr><td colspan="5">Perímetro: 537,04m<br>Área Total: 15.911,00m²</td></tr>
+</table>

@@ -42,4 +42,13 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> 			IMÓVEL:  Rede Coletora de Esgoto <br> 			MUNICÍPIO: Ilhéus - Bahia<br> 			LOCALIDADE: Rua da Paz, Bairro Nossa Senhora da Vitória.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8.359.674,4700</p> 			</td> 			<td> 			<p>496.186,9750</p> 			</td> 			<td> 			<p>54°01'39''</p> 			</td> 			<td> 			<p>12,82</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8.359.682,0010</p> 			</td> 			<td> 			<p>496.197,3510</p> 			</td> 			<td> 			<p>121°32'23''</p> 			</td> 			<td> 			<p>2,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8.359.680,9570</p> 			</td> 			<td> 			<p>496.199,0520</p> 			</td> 			<td> 			<p>137°39'45''</p> 			</td> 			<td> 			<p>1,93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>8.359.679,5280</p> 			</td> 			<td> 			<p>496.200,3540</p> 			</td> 			<td> 			<p>241°48'17''</p> 			</td> 			<td> 			<p>15,63</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8.359.672,1450</p> 			</td> 			<td> 			<p>496.186,5820</p> 			</td> 			<td> 			<p>9°35'39''</p> 			</td> 			<td> 			<p>2,36</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 34,74m<br> 			Área:  39,23m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Ilhéus - Bahia<br>LOCALIDADE: Rua da Paz, Bairro Nossa Senhora da Vitória.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.359.674,4700</td><td>496.186,9750</td><td>54°01'39''</td><td>12,82</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.359.682,0010</td><td>496.197,3510</td><td>121°32'23''</td><td>2,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.359.680,9570</td><td>496.199,0520</td><td>137°39'45''</td><td>1,93</td></tr>
+<tr><td>V4</td><td>V5</td><td>8.359.679,5280</td><td>496.200,3540</td><td>241°48'17''</td><td>15,63</td></tr>
+<tr><td>V5</td><td>V1</td><td>8.359.672,1450</td><td>496.186,5820</td><td>9°35'39''</td><td>2,36</td></tr>
+<tr><td colspan="6">Perímetro: 34,74m<br>Área: 39,23m²</td></tr>
+</table>

@@ -43,4 +43,13 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Acesso à Estação Elevatória de Esgoto 01 - EEE 01 - Área 03<br> 			MUNICÍPIO: Gandu – Bahia<br> 			LOCALIDADE: Travessa Paulo Almeida, Bairro Dois de Julho</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>447.852,8888</p> 			</td> 			<td> 			<p>8.481.279,1330</p> 			</td> 			<td> 			<p>153°23'05"</p> 			</td> 			<td> 			<p>7,04</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>447.856,0446</p> 			</td> 			<td> 			<p>8.481.272,8352</p> 			</td> 			<td> 			<p>62°23'32"</p> 			</td> 			<td> 			<p>5,10</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>447.860,5627</p> 			</td> 			<td> 			<p>8.481.275,1980</p> 			</td> 			<td> 			<p>333°35'35"</p> 			</td> 			<td> 			<p>3,84</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>447.858,8543</p> 			</td> 			<td> 			<p>8.481.278,6385</p> 			</td> 			<td> 			<p>334°03'24"</p> 			</td> 			<td> 			<p>3,19</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>447.857,4606</p> 			</td> 			<td> 			<p>8.481.281,5032</p> 			</td> 			<td> 			<p>242°35'46"</p> 			</td> 			<td> 			<p>5,15</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 36,00m²<br> 			Perímetro: 24,32m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Acesso à Estação Elevatória de Esgoto 01 - EEE 01 - Área 03<br>MUNICÍPIO: Gandu – Bahia<br>LOCALIDADE: Travessa Paulo Almeida, Bairro Dois de Julho</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>447.852,8888</td><td>8.481.279,1330</td><td>153°23'05"</td><td>7,04</td></tr>
+<tr><td>V2</td><td>V3</td><td>447.856,0446</td><td>8.481.272,8352</td><td>62°23'32"</td><td>5,10</td></tr>
+<tr><td>V3</td><td>V4</td><td>447.860,5627</td><td>8.481.275,1980</td><td>333°35'35"</td><td>3,84</td></tr>
+<tr><td>V4</td><td>V5</td><td>447.858,8543</td><td>8.481.278,6385</td><td>334°03'24"</td><td>3,19</td></tr>
+<tr><td>V5</td><td>V1</td><td>447.857,4606</td><td>8.481.281,5032</td><td>242°35'46"</td><td>5,15</td></tr>
+<tr><td colspan="6">Área: 36,00m²<br>Perímetro: 24,32m</td></tr>
+</table>

@@ -50,4 +50,12 @@ Secretário da Administração
 
 \_GoBack
 
-<table> <tbody> <tr> <td colspan="2"> <p>ANEXO ÚNICO</p> <p>TABELA DE PRAZOS PARA RECADASTRAMENTO</p> </td> </tr> <tr> <td> <p>INSTITUIÇÃO</p> </td> <td> <p>PRAZO</p> </td> </tr> <tr> <td> <p>Órgãos ou entidades da Administração Pública Federal, Estadual ou Municipal, direta ou indireta</p> </td> <td> <p>Até 30/05/2014</p> </td> </tr> <tr> <td> <p>Cooperativas</p> </td> <td> <p>Até 12/05/2014</p> </td> </tr> <tr> <td> <p>Entidades que administrem planos de assistência à saúde ou assistência odontológica</p> </td> <td> <p>Até 19/05/2014</p> </td> </tr> <tr> <td> <p>Instituições financeiras</p> </td> <td> <p>Até 25/04/2014</p> </td> </tr> <tr> <td> <p>Entidades que administrem seguros pessoais, previdência aberta complementar ou pecúlio</p> </td> <td> <p>Até 19/05/2014</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="2">ANEXO ÚNICO<br>TABELA DE PRAZOS PARA RECADASTRAMENTO</td></tr>
+<tr><td>INSTITUIÇÃO</td><td>PRAZO</td></tr>
+<tr><td>Órgãos ou entidades da Administração Pública Federal, Estadual ou Municipal, direta ou indireta</td><td>Até 30/05/2014</td></tr>
+<tr><td>Cooperativas</td><td>Até 12/05/2014</td></tr>
+<tr><td>Entidades que administrem planos de assistência à saúde ou assistência odontológica</td><td>Até 19/05/2014</td></tr>
+<tr><td>Instituições financeiras</td><td>Até 25/04/2014</td></tr>
+<tr><td>Entidades que administrem seguros pessoais, previdência aberta complementar ou pecúlio</td><td>Até 19/05/2014</td></tr>
+</table>

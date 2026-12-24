@@ -44,24 +44,66 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="6">   <p>Mansidão - Cadoz</p>   <p>Área 49,00m² </p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>600542,5</p>   </td>   <td>   <p>8817919,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>600535,5</p>   </td>   <td>   <p>8817919,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>600535,5</p>   </td>   <td>   <p>8817912,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>600542,5</p>   </td>   <td>   <p>8817912,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Mansidão - Cadoz<br>Área 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>600542,5</td><td>8817919,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>600535,5</td><td>8817919,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>600535,5</td><td>8817912,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>600542,5</td><td>8817912,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="6">   <p>Mansidão - Cadoz</p>   <p>Área 49,00m² </p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>597883,5</p>   </td>   <td>   <p>8816953,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>597876,5</p>   </td>   <td>   <p>8816953,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>597876,5</p>   </td>   <td>   <p>8816946,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>597883,5</p>   </td>   <td>   <p>8816946,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Mansidão - Cadoz<br>Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>597883,5</td><td>8816953,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>597876,5</td><td>8816953,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>597876,5</td><td>8816946,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>597883,5</td><td>8816946,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="6">   <p>Mansidão - Araçás</p>   <p>Área 49,00m² </p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>605426,5</p>   </td>   <td>   <p>8806013,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>605419,5</p>   </td>   <td>   <p>8806013,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>605419,5</p>   </td>   <td>   <p>8806006,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>605426,5</p>   </td>   <td>   <p>8806006,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Mansidão - Araçás<br>Área 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>605426,5</td><td>8806013,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>605419,5</td><td>8806013,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>605419,5</td><td>8806006,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>605426,5</td><td>8806006,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>  <tr>   <td colspan="6">   <p>Mansidão - Araçás</p>   <p>Área 49,00m² </p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>605350,5</p>   </td>   <td>   <p>8805891,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>605343,5</p>   </td>   <td>   <p>8805891,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>605343,5</p>   </td>   <td>   <p>8805884,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>605350,5</p>   </td>   <td>   <p>8805884,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Mansidão - Araçás<br>Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>605350,5</td><td>8805891,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>605343,5</td><td>8805891,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>605343,5</td><td>8805884,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>605350,5</td><td>8805884,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO V
 
-<table>  <tr>   <td colspan="6">   <p>Mansidão - Tapera</p>   <p>Área 49,00m² </p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>604328,5</p>   </td>   <td>   <p>8802748,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>604321,5</p>   </td>   <td>   <p>8802748,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>604321,5</p>   </td>   <td>   <p>8802741,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>604328,5</p>   </td>   <td>   <p>8802741,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Mansidão - Tapera<br>Área 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>604328,5</td><td>8802748,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>604321,5</td><td>8802748,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>604321,5</td><td>8802741,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>604328,5</td><td>8802741,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO VI
 
-<table>  <tr>   <td colspan="6">   <p>Mansidão - Tapera</p>   <p>Área 49,00m² </p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>604328,5</p>   </td>   <td>   <p>8802539,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>604321,5</p>   </td>   <td>   <p>8802539,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>604321,5</p>   </td>   <td>   <p>8802532,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>604328,5</p>   </td>   <td>   <p>8802532,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Mansidão - Tapera<br>Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>604328,5</td><td>8802539,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>604321,5</td><td>8802539,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>604321,5</td><td>8802532,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>604328,5</td><td>8802532,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

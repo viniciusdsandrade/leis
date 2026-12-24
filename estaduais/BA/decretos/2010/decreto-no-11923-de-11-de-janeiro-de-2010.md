@@ -32,7 +32,11 @@ II - o inciso XIII do caput do art. 61, produzindo efeitos a partir de 01/02/201
 
 III - a coluna "MVA" do item 38 do Anexo 88, produzindo efeitos a partir de 01/02/2010 (Conv. ICMS 93/09):
 
-<table> <tbody> <tr> <td colspan="2"> <p>MVA</p> </td> </tr> <tr> <td> <p>AQUISIÇÕES NA INDÚSTRIA</p> </td> <td> <p>AQUISIÇÕES NO ATACADO</p> </td> </tr> <tr> <td colspan="2"> <p>Interna: 9,0% Alíq origem 7%: 22,13% Alíq origem 12%: 15,57%;</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="2">MVA</td></tr>
+<tr><td>AQUISIÇÕES NA INDÚSTRIA</td><td>AQUISIÇÕES NO ATACADO</td></tr>
+<tr><td colspan="2">Interna: 9,0% Alíq origem 7%: 22,13% Alíq origem 12%: 15,57%;</td></tr>
+</table>
 
 IV - a coluna "MVA" do item 39 do Anexo 88, com efeitos a partir de 01/01/2010 (Prot. ICMS 106/09):
 

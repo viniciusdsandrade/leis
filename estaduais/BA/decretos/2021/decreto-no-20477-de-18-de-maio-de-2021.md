@@ -47,4 +47,53 @@ Nelson Vicente Portela Pellegrino
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO </strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 21.377,4755m²<br> 			LOCALIDADE: Bairro Estrada das Barreiras/Cabula<br> 			MUNICÍPIO: Salvador – Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-1</p> 			</td> 			<td> 			<p>8.569.227,57</p> 			</td> 			<td> 			<p>558.442,87</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-2</p> 			</td> 			<td> 			<p>8.569.226,72</p> 			</td> 			<td> 			<p>558.447,39</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-3</p> 			</td> 			<td> 			<p>8.569.224,93</p> 			</td> 			<td> 			<p>558.451,73</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-4</p> 			</td> 			<td> 			<p>8.569.223,91</p> 			</td> 			<td> 			<p>558.453,68</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-5</p> 			</td> 			<td> 			<p>8.569.217,70</p> 			</td> 			<td> 			<p>558.460,70</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-6</p> 			</td> 			<td> 			<p>8.569.211,16</p> 			</td> 			<td> 			<p>558.466,73</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-7</p> 			</td> 			<td> 			<p>8.569.204,26</p> 			</td> 			<td> 			<p>558.472,43</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-8</p> 			</td> 			<td> 			<p>8.569.197,81</p> 			</td> 			<td> 			<p>558.478,14</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-9</p> 			</td> 			<td> 			<p>8.569.189,26</p> 			</td> 			<td> 			<p>558.482,70</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-10</p> 			</td> 			<td> 			<p>8.569.177,78</p> 			</td> 			<td> 			<p>558.485,20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-11</p> 			</td> 			<td> 			<p>8.569.169,91</p> 			</td> 			<td> 			<p>558.486,30</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-12</p> 			</td> 			<td> 			<p>8.569.146,37</p> 			</td> 			<td> 			<p>558.470,02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-13</p> 			</td> 			<td> 			<p>8.569.142,90</p> 			</td> 			<td> 			<p>558.461,57</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-14</p> 			</td> 			<td> 			<p>8.569.131,25</p> 			</td> 			<td> 			<p>558.453,68</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-15</p> 			</td> 			<td> 			<p>8.569.128,38</p> 			</td> 			<td> 			<p>558.449,02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-16</p> 			</td> 			<td> 			<p>8.569.091,75</p> 			</td> 			<td> 			<p>558.438,84</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-17</p> 			</td> 			<td> 			<p>8.569.071,69</p> 			</td> 			<td> 			<p>558.438,93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-18</p> 			</td> 			<td> 			<p>8.569.056,22</p> 			</td> 			<td> 			<p>558.447,28</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-19</p> 			</td> 			<td> 			<p>8.569.050,38</p> 			</td> 			<td> 			<p>558.450,43</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-20</p> 			</td> 			<td> 			<p>8.569.040,42</p> 			</td> 			<td> 			<p>558.431,08</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-21</p> 			</td> 			<td> 			<p>8.569.015,08</p> 			</td> 			<td> 			<p>558.447,78</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-22</p> 			</td> 			<td> 			<p>8.569.013,44</p> 			</td> 			<td> 			<p>558.444,31</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-23</p> 			</td> 			<td> 			<p>8.569.010,94</p> 			</td> 			<td> 			<p>558.440,03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-24</p> 			</td> 			<td> 			<p>8.569.005,46</p> 			</td> 			<td> 			<p>558.431,36</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-25</p> 			</td> 			<td> 			<p>8.568.999,41</p> 			</td> 			<td> 			<p>558.423,14</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-26</p> 			</td> 			<td> 			<p>8.568.996,52</p> 			</td> 			<td> 			<p>558.419,41</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-27</p> 			</td> 			<td> 			<p>8.569.000,50</p> 			</td> 			<td> 			<p>558.415,16</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-28</p> 			</td> 			<td> 			<p>8.569.003,62</p> 			</td> 			<td> 			<p>558.411,91</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-29</p> 			</td> 			<td> 			<p>8.569.008,05</p> 			</td> 			<td> 			<p>558.407,56</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-30</p> 			</td> 			<td> 			<p>8.569.016,56</p> 			</td> 			<td> 			<p>558.398,48</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-31</p> 			</td> 			<td> 			<p>8.569.021,88</p> 			</td> 			<td> 			<p>558.392,93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-32</p> 			</td> 			<td> 			<p>8.569.022,82</p> 			</td> 			<td> 			<p>558.391,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-33</p> 			</td> 			<td> 			<p>8.569.033,84</p> 			</td> 			<td> 			<p>558.380,38</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-34</p> 			</td> 			<td> 			<p>8.569.051,99</p> 			</td> 			<td> 			<p>558.366,81</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-35</p> 			</td> 			<td> 			<p>8.569.147,32</p> 			</td> 			<td> 			<p>558.307,85</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-36</p> 			</td> 			<td> 			<p>8.569.149,72</p> 			</td> 			<td> 			<p>558.308,68</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-37</p> 			</td> 			<td> 			<p>8.569.162,92</p> 			</td> 			<td> 			<p>558.330,32</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-38</p> 			</td> 			<td> 			<p>8.569.194,28</p> 			</td> 			<td> 			<p>558.378,47</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-39</p> 			</td> 			<td> 			<p>8.569.200,90</p> 			</td> 			<td> 			<p>558.388,57</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-40</p> 			</td> 			<td> 			<p>8.569.203,64</p> 			</td> 			<td> 			<p>558.393,08</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-41</p> 			</td> 			<td> 			<p>8.569.204,67</p> 			</td> 			<td> 			<p>558.394,97</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-42</p> 			</td> 			<td> 			<p>8.569.207,09</p> 			</td> 			<td> 			<p>558.399,58</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-43</p> 			</td> 			<td> 			<p>8.569.210,14</p> 			</td> 			<td> 			<p>558.405,46</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-44</p> 			</td> 			<td> 			<p>8.569.213,04</p> 			</td> 			<td> 			<p>558.411,09</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-45</p> 			</td> 			<td> 			<p>8.569.215,77</p> 			</td> 			<td> 			<p>558.416,45</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Área Total: 21.377,4755m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 21.377,4755m²<br>LOCALIDADE: Bairro Estrada das Barreiras/Cabula<br>MUNICÍPIO: Salvador – Bahia</td></tr>
+<tr><td>Vértice</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td></tr>
+<tr><td>P-1</td><td>8.569.227,57</td><td>558.442,87</td></tr>
+<tr><td>P-2</td><td>8.569.226,72</td><td>558.447,39</td></tr>
+<tr><td>P-3</td><td>8.569.224,93</td><td>558.451,73</td></tr>
+<tr><td>P-4</td><td>8.569.223,91</td><td>558.453,68</td></tr>
+<tr><td>P-5</td><td>8.569.217,70</td><td>558.460,70</td></tr>
+<tr><td>P-6</td><td>8.569.211,16</td><td>558.466,73</td></tr>
+<tr><td>P-7</td><td>8.569.204,26</td><td>558.472,43</td></tr>
+<tr><td>P-8</td><td>8.569.197,81</td><td>558.478,14</td></tr>
+<tr><td>P-9</td><td>8.569.189,26</td><td>558.482,70</td></tr>
+<tr><td>P-10</td><td>8.569.177,78</td><td>558.485,20</td></tr>
+<tr><td>P-11</td><td>8.569.169,91</td><td>558.486,30</td></tr>
+<tr><td>P-12</td><td>8.569.146,37</td><td>558.470,02</td></tr>
+<tr><td>P-13</td><td>8.569.142,90</td><td>558.461,57</td></tr>
+<tr><td>P-14</td><td>8.569.131,25</td><td>558.453,68</td></tr>
+<tr><td>P-15</td><td>8.569.128,38</td><td>558.449,02</td></tr>
+<tr><td>P-16</td><td>8.569.091,75</td><td>558.438,84</td></tr>
+<tr><td>P-17</td><td>8.569.071,69</td><td>558.438,93</td></tr>
+<tr><td>P-18</td><td>8.569.056,22</td><td>558.447,28</td></tr>
+<tr><td>P-19</td><td>8.569.050,38</td><td>558.450,43</td></tr>
+<tr><td>P-20</td><td>8.569.040,42</td><td>558.431,08</td></tr>
+<tr><td>P-21</td><td>8.569.015,08</td><td>558.447,78</td></tr>
+<tr><td>P-22</td><td>8.569.013,44</td><td>558.444,31</td></tr>
+<tr><td>P-23</td><td>8.569.010,94</td><td>558.440,03</td></tr>
+<tr><td>P-24</td><td>8.569.005,46</td><td>558.431,36</td></tr>
+<tr><td>P-25</td><td>8.568.999,41</td><td>558.423,14</td></tr>
+<tr><td>P-26</td><td>8.568.996,52</td><td>558.419,41</td></tr>
+<tr><td>P-27</td><td>8.569.000,50</td><td>558.415,16</td></tr>
+<tr><td>P-28</td><td>8.569.003,62</td><td>558.411,91</td></tr>
+<tr><td>P-29</td><td>8.569.008,05</td><td>558.407,56</td></tr>
+<tr><td>P-30</td><td>8.569.016,56</td><td>558.398,48</td></tr>
+<tr><td>P-31</td><td>8.569.021,88</td><td>558.392,93</td></tr>
+<tr><td>P-32</td><td>8.569.022,82</td><td>558.391,95</td></tr>
+<tr><td>P-33</td><td>8.569.033,84</td><td>558.380,38</td></tr>
+<tr><td>P-34</td><td>8.569.051,99</td><td>558.366,81</td></tr>
+<tr><td>P-35</td><td>8.569.147,32</td><td>558.307,85</td></tr>
+<tr><td>P-36</td><td>8.569.149,72</td><td>558.308,68</td></tr>
+<tr><td>P-37</td><td>8.569.162,92</td><td>558.330,32</td></tr>
+<tr><td>P-38</td><td>8.569.194,28</td><td>558.378,47</td></tr>
+<tr><td>P-39</td><td>8.569.200,90</td><td>558.388,57</td></tr>
+<tr><td>P-40</td><td>8.569.203,64</td><td>558.393,08</td></tr>
+<tr><td>P-41</td><td>8.569.204,67</td><td>558.394,97</td></tr>
+<tr><td>P-42</td><td>8.569.207,09</td><td>558.399,58</td></tr>
+<tr><td>P-43</td><td>8.569.210,14</td><td>558.405,46</td></tr>
+<tr><td>P-44</td><td>8.569.213,04</td><td>558.411,09</td></tr>
+<tr><td>P-45</td><td>8.569.215,77</td><td>558.416,45</td></tr>
+<tr><td colspan="3">Área Total: 21.377,4755m²</td></tr>
+</table>

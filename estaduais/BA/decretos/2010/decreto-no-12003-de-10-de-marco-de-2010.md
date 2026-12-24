@@ -118,7 +118,18 @@ ANEXO ÚNICO
 
 TERMO DE COMPROMISSO PARA INGRESSO NO PROGRAMA DE PROTEÇÃO AOS DEFENSORES DOS DIREITOS HUMANOS
 
-<table> <tbody> <tr> <td> <p>Nome:</p> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> <p>Nome do Pai:</p> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> <p>RG:</p> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> <p>CPF:</p> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> <p>Nome da Mãe:</p> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> <p>Idade:                                           </p> </td> <td> <p>Altura:</p> </td> <td> <p>Peso:</p> </td> <td> <p>Tipo Sangüíneo:</p> </td> <td> </td> <td> <p>Fator RH:</p> </td> </tr> <tr> <td> <p>Endereço:</p> </td> <td> </td> <td> </td> <td> </td> <td> <p>       Bairro:</p> </td> <td> </td> </tr> <tr> <td> <p>Cidade:</p> </td> <td> <p>         UF:</p> </td> <td> <p>   Fone:</p> </td> <td> </td> <td> <p>Celular:</p> </td> <td> </td> </tr> <tr> <td> <p>Endereço Profissional:</p> </td> <td> </td> <td> </td> <td> </td> <td> <p>Bairro:</p> </td> <td> </td> </tr> <tr> <td> <p>Cidade:</p> </td> <td> <p>     UF:</p> </td> <td> <p>     Fone:</p> </td> <td> </td> <td> <p>    Celular:</p> </td> <td> </td> </tr> <tr> <td> <p>Nome e telefones de contato para emergência:</p> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+| Nome: |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Nome do Pai: |  |  |  |  |  |
+| RG: |  |  |  |  |  |
+| CPF: |  |  |  |  |  |
+| Nome da Mãe: |  |  |  |  |  |
+| Idade: | Altura: | Peso: | Tipo Sangüíneo: |  | Fator RH: |
+| Endereço: |  |  |  | Bairro: |  |
+| Cidade: | UF: | Fone: |  | Celular: |  |
+| Endereço Profissional: |  |  |  | Bairro: |  |
+| Cidade: | UF: | Fone: |  | Celular: |  |
+| Nome e telefones de contato para emergência: |  |  |  |  |  |
 
 A pessoa acima qualificada, para ingressar no Programa de Proteção de Defensores de Direitos Humanos se compromete a:
 

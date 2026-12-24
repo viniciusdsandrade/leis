@@ -43,4 +43,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br> 			IMÓVEL: Estação Elevatória de Água Tratada 2 - EEAT 2<br> 			MUNICÍPIO: Jequié - Bahia<br> 			LOCALIDADE: Fazenda Santa Luzia, Zona das Queimadas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>384.174,7214</p> 			</td> 			<td> 			<p>8.474.159,3199</p> 			</td> 			<td> 			<p>347°01'51"</p> 			</td> 			<td> 			<p>28,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>384.168,4374</p> 			</td> 			<td> 			<p>8.474.186,6056</p> 			</td> 			<td> 			<p>77°01'49"</p> 			</td> 			<td> 			<p>18,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>384.185,9782</p> 			</td> 			<td> 			<p>8.474.190,6454</p> 			</td> 			<td> 			<p>167°01'51"</p> 			</td> 			<td> 			<p>28,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>384.192,2622</p> 			</td> 			<td> 			<p>8.474.163,3596</p> 			</td> 			<td> 			<p>257°01'51"</p> 			</td> 			<td> 			<p>18,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 504,00m²<br> 			Perímetro: 92,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br>IMÓVEL: Estação Elevatória de Água Tratada 2 - EEAT 2<br>MUNICÍPIO: Jequié - Bahia<br>LOCALIDADE: Fazenda Santa Luzia, Zona das Queimadas</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>384.174,7214</td><td>8.474.159,3199</td><td>347°01'51"</td><td>28,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>384.168,4374</td><td>8.474.186,6056</td><td>77°01'49"</td><td>18,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>384.185,9782</td><td>8.474.190,6454</td><td>167°01'51"</td><td>28,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>384.192,2622</td><td>8.474.163,3596</td><td>257°01'51"</td><td>18,00</td></tr>
+<tr><td colspan="6">Área: 504,00m²<br>Perímetro: 92,00m</td></tr>
+</table>

@@ -43,4 +43,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Poço Vila Camaçari<br> 			MUNICÍPIO: Mata de São João - Bahia<br> 			LOCALIDADE: Fazenda Padre Cícero, Povoado do Capa Bode </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor Leste(m)</p> 			</td> 			<td> 			<p>Coor Norte(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V0</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>587058,19</p> 			</td> 			<td> 			<p>8615081,73</p> 			</td> 			<td> 			<p>328°23'33"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>587047,71</p> 			</td> 			<td> 			<p>8615098,76</p> 			</td> 			<td> 			<p>55°40'28"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>587064,23</p> 			</td> 			<td> 			<p>8615110,04</p> 			</td> 			<td> 			<p>148°22'05"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V0</p> 			</td> 			<td> 			<p>587074,72</p> 			</td> 			<td> 			<p>8615093,01</p> 			</td> 			<td> 			<p>235°41'26"</p> 			</td> 			<td> 			<p>20,01</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 399,69m²<br> 			Perímetro: 80,01m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Poço Vila Camaçari<br>MUNICÍPIO: Mata de São João - Bahia<br>LOCALIDADE: Fazenda Padre Cícero, Povoado do Capa Bode</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor Leste(m)</td><td>Coor Norte(m)</td><td>Azimute</td><td>Dist (m)</td></tr>
+<tr><td>V0</td><td>V1</td><td>587058,19</td><td>8615081,73</td><td>328°23'33"</td><td>20,00</td></tr>
+<tr><td>V1</td><td>V2</td><td>587047,71</td><td>8615098,76</td><td>55°40'28"</td><td>20,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>587064,23</td><td>8615110,04</td><td>148°22'05"</td><td>20,00</td></tr>
+<tr><td>V3</td><td>V0</td><td>587074,72</td><td>8615093,01</td><td>235°41'26"</td><td>20,01</td></tr>
+<tr><td colspan="6">Área: 399,69m²<br>Perímetro: 80,01m</td></tr>
+</table>

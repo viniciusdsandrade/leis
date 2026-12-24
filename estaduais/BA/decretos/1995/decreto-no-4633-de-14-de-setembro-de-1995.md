@@ -22,7 +22,14 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados, na Secretaria da Agricultura, Irrigação e Reforma Agrária, na forma abaixo indicada, os custos das seguintes atividades:
 
-<table>  <tr>   <td>   <p>UNI. ORÇ.</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR DO ACRÉSC. R$1,00</p>   </td>   <td>   <p>VALOR DA     REDUÇÃO     R$1,00</p>   </td>  </tr>  <tr>   <td>   <p>10.02</p>   </td>   <td>   <p>04092172.010</p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.700</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>2.700</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>04150882.292</p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>23.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.92</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>26.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p></p>   </td>   <td>   <p>28.700</p>   </td>   <td>   <p>28.700</p>   </td>  </tr> </table>
+| UNI. ORÇ. | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR DO ACRÉSC. R$1,00 | VALOR DA REDUÇÃO R$1,00 |
+| --- | --- | --- | --- | --- | --- |
+| 10.02 | 04092172.010 | 3.4.90.36 | 00 | 2.700 |  |
+|  |  | 3.4.90.39 | 00 |  | 2.700 |
+|  | 04150882.292 | 3.4.90.36 | 00 | 3.000 |  |
+|  |  | 3.4.90.39 | 00 | 23.000 |  |
+|  |  | 3.4.90.92 | 00 |  | 26.000 |
+|  |  | TOTAL |  | 28.700 | 28.700 |
 
 **Art. 2º** - Este decreto entra em vigor na data da sua publicação.
 

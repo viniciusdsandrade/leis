@@ -42,14 +42,63 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td> <p> </p> </td> <td colspan="8"> <p>ANEXO I</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> <p>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA</p> <p>MUNICÍPIO: MACAÚBAS</p> <p>LOCALIDADE: CURRALINHO DE SÃO SEBASTIÃO</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 45º00"</p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> <td colspan="2"> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8526650,32</p> </td> <td> <p>749771,55</p> </td> <td> <p> 90º00'00"</p> </td> <td> <p>7,00m</p> </td> <td colspan="2"> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8526650,32</p> </td> <td> <p>749778,55</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7,00m</p> </td> <td colspan="2"> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8526643,32</p> </td> <td> <p>749778,55</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7,00m</p> </td> <td colspan="2"> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8526643,32</p> </td> <td> <p>749771,55</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7,00m</p> </td> <td colspan="2"> <p> </p> </td> </tr> <tr> <td colspan="2"> <p> </p> </td> <td colspan="8"> <p>Perímetro = 28,00m</p> <p>Área total = 49,00m²    - 0.00490ha</p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td></td><td colspan="8">ANEXO I<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA<br>MUNICÍPIO: MACAÚBAS<br>LOCALIDADE: CURRALINHO DE SÃO SEBASTIÃO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 45º00"</td><td></td></tr>
+<tr><td colspan="3">Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td><td colspan="2"></td></tr>
+<tr><td colspan="3">M01</td><td>M02</td><td>8526650,32</td><td>749771,55</td><td>90º00'00"</td><td>7,00m</td><td colspan="2"></td></tr>
+<tr><td colspan="3">M02</td><td>M03</td><td>8526650,32</td><td>749778,55</td><td>180º00'00"</td><td>7,00m</td><td colspan="2"></td></tr>
+<tr><td colspan="3">M03</td><td>M04</td><td>8526643,32</td><td>749778,55</td><td>270º00'00"</td><td>7,00m</td><td colspan="2"></td></tr>
+<tr><td colspan="3">M04</td><td>M01</td><td>8526643,32</td><td>749771,55</td><td>360º00'00"</td><td>7,00m</td><td colspan="2"></td></tr>
+<tr><td colspan="2"></td><td colspan="8">Perímetro = 28,00m<br>Área total = 49,00m² - 0.00490ha</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO II</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> <p>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO</p> <p>MUNICÍPIO: MACAÚBAS</p> <p>LOCALIDADE: CURRALINHO DE SÃO SEBASTIÃO</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 45º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8528395,37</p> </td> <td> <p>750242,58</p> </td> <td> <p> 90º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8528395,37</p> </td> <td> <p>750249,58</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8528388,37</p> </td> <td> <p>750249,58</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8528388,37</p> </td> <td> <p>750242,58</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28,00m</p> <p>Área total = 49,00m²    - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO II<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO<br>MUNICÍPIO: MACAÚBAS<br>LOCALIDADE: CURRALINHO DE SÃO SEBASTIÃO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 45º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8528395,37</td><td>750242,58</td><td>90º00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8528395,37</td><td>750249,58</td><td>180º00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8528388,37</td><td>750249,58</td><td>270º00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8528388,37</td><td>750242,58</td><td>360º00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 28,00m<br>Área total = 49,00m² - 0.00490ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO III</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> <p>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA</p> <p>MUNICÍPIO: MACAÚBAS</p> <p>LOCALIDADE: SÃO JOÃO</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 45º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8539841,26</p> </td> <td> <p>765489,03</p> </td> <td> <p> 90º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8539841,26</p> </td> <td> <p>765496,03</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8539834,26</p> </td> <td> <p>765496,03</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8539834,26</p> </td> <td> <p>765489,03</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28,00m</p> <p>Área total = 49,00m²    - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO III<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA<br>MUNICÍPIO: MACAÚBAS<br>LOCALIDADE: SÃO JOÃO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 45º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8539841,26</td><td>765489,03</td><td>90º00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8539841,26</td><td>765496,03</td><td>180º00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8539834,26</td><td>765496,03</td><td>270º00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8539834,26</td><td>765489,03</td><td>360º00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 28,00m<br>Área total = 49,00m² - 0.00490ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO IV</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> <p>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO E UNIDADE DE DESSALINIZAÇÃO</p> <p>MUNICÍPIO: MACAÚBAS</p> <p>LOCALIDADE: SÃO JOÃO</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 45º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8539298,95</p> </td> <td> <p>763395,54</p> </td> <td> <p> 90º00'00"</p> </td> <td> <p>14,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8539298,95</p> </td> <td> <p>763409,54</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8539291,95</p> </td> <td> <p>763409,54</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>14,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8539291,95</p> </td> <td> <p>763395,54</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 42,00m</p> <p>Área total =  98,00m²    - 0.00980ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO IV<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO E UNIDADE DE DESSALINIZAÇÃO<br>MUNICÍPIO: MACAÚBAS<br>LOCALIDADE: SÃO JOÃO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 45º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8539298,95</td><td>763395,54</td><td>90º00'00"</td><td>14,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8539298,95</td><td>763409,54</td><td>180º00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8539291,95</td><td>763409,54</td><td>270º00'00"</td><td>14,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8539291,95</td><td>763395,54</td><td>360º00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 42,00m<br>Área total = 98,00m² - 0.00980ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO V</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> <p>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA</p> <p>MUNICÍPIO: MACAÚBAS</p> <p>LOCALIDADE: SÃO JOSÉ</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 45º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8541317,51</p> </td> <td> <p>739258,24</p> </td> <td> <p> 90º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8541317,51</p> </td> <td> <p>739265,24</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8541310,51</p> </td> <td> <p>739265,24</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8541310,51</p> </td> <td> <p>739258,24</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28,00m</p> <p>Área total = 49,00m²    - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO V<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA<br>MUNICÍPIO: MACAÚBAS<br>LOCALIDADE: SÃO JOSÉ<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 45º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8541317,51</td><td>739258,24</td><td>90º00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8541317,51</td><td>739265,24</td><td>180º00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8541310,51</td><td>739265,24</td><td>270º00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8541310,51</td><td>739258,24</td><td>360º00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 28,00m<br>Área total = 49,00m² - 0.00490ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO VI</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> <p>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO E FILTRO REDUTOR DE FERRO</p> <p>MUNICÍPIO: MACAÚBAS</p> <p>LOCALIDADE: SÃO JOSÉ</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 45º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8541127</p> </td> <td> <p>739243,97</p> </td> <td> <p> 90º00'00"</p> </td> <td> <p>14,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8541127</p> </td> <td> <p>739257,97</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8541120</p> </td> <td> <p>739257,97</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>14,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8541120</p> </td> <td> <p>739243,97</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 42,00m</p> <p>Área total = 98,00m²    - 0.00980ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO VI<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO E FILTRO REDUTOR DE FERRO<br>MUNICÍPIO: MACAÚBAS<br>LOCALIDADE: SÃO JOSÉ<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 45º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8541127</td><td>739243,97</td><td>90º00'00"</td><td>14,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8541127</td><td>739257,97</td><td>180º00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8541120</td><td>739257,97</td><td>270º00'00"</td><td>14,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8541120</td><td>739243,97</td><td>360º00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 42,00m<br>Área total = 98,00m² - 0.00980ha</td></tr>
+</table>

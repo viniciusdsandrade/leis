@@ -17,7 +17,9 @@ PORTARIA Nº 00173401 DE 06 DE MARÇO DE 2020
 
 **O(A) Secretário de Estado do(a) CASA CIVIL - CASA CIVIL**, no uso de suas atribuições e tendo em vista o disposto no(a) art. 40, §19, da Constituição Federal de 1988, resolve conceder Abono Perman Ec 41/2003 ao(s) servidor(es) abaixo relacionado(s) pertencente(s) ao Quadro de Pessoal do(a) CASA CIVIL.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Matrícula</p> 			</td> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>Data Início</p> 			</td> 			<td> 			<p>Valor</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> 21178568</p> 			</td> 			<td> 			<p> REGINALDO ROBERTO MENDES FERREIRA</p> 			</td> 			<td> 			<p> 05.05.2019</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+| Matrícula | Nome | Data Início | Valor |
+| --- | --- | --- | --- |
+| 21178568 | REGINALDO ROBERTO MENDES FERREIRA | 05.05.2019 |  |
 
 BRUNO DAUSTER MAGALHAES E SILVA
 

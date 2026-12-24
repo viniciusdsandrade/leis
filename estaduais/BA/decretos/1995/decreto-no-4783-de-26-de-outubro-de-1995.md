@@ -22,21 +22,34 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento da Seguridade, na Secretaria da Saúde, o crédito suplementar no valor de R$2.493.032,00 (dois milhões, quatrocentos e noventa e três mil e trinta e dois reais), a ser consignado à seguinte atividade:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR               (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>19.02</p>   </td>   <td>   <p>13754286.678</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>2.493.032</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 19.02 | 13754286.678 | 3.4.00.00 | 2.493.032 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>19.02</p>   </td>   <td>   <p>13754286.678</p>   </td>   <td>   <p>3.4.12.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.493.032</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 19.02 | 13754286.678 | 3.4.12.41 | 00 | 2.493.032 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta de recursos oriundos do excesso de arrecadação do Estado, no corrente exercício, conforme demonstrado no Processo nº 28.515/95 - SEPLANTEC.
 
 **Art. 3º** - Em decorrência do disposto no artigo 1º, fica aberto ao Orçamento vigente no Fundo Estadual de Saúde - FESBA, crédito suplementar que será consignado às seguintes atividades:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR               (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>19.40</p>   </td>   <td>   <p>13754284.740</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>2.359.760</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>13754284.741</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>133.272</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>2.493.032</p>   </td>  </tr> </table>
+| UNIDADE | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 19.40 | 13754284.740 | 3.4.00.00 | 2.359.760 |
+|  | 13754284.741 | 3.4.00.00 | 133.272 |
+|  |  | TOTAL | 2.493.032 |
 
 Parágrafo 1º - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Fundo Estadual de Saúde - FESBA da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>19.40</p>   </td>   <td>   <p>13754284.740</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>7.345</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.352.415</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>13754284.741</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>133.272</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>2.493.032</p>   </td>  </tr> </table>
+| UNIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 19.40 | 13754284.740 | 3.4.90.30 | 00 | 7.345 |
+|  |  | 3.4.90.39 | 00 | 2.352.415 |
+|  | 13754284.741 | 3.4.90.39 | 00 | 133.272 |
+|  |  |  | TOTAL | 2.493.032 |
 
 Parágrafo 2º - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta do excesso de arrecadação no Fundo Estadual de Saúde - FESBA, no corrente exercício.
 

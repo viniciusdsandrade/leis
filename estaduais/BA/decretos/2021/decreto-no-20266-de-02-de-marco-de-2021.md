@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Reservatório Apoiado - RAP 01<br> 			MUNICÍPIO: Itaberaba - Bahia<br> 			LOCALIDADE: Fazenda Nova Vista e Flores </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>360.411,4613</p> 			</td> 			<td> 			<p>8.614.536,8451</p> 			</td> 			<td> 			<p>279°30'14"</p> 			</td> 			<td> 			<p>97,09 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>360.315,7077</p> 			</td> 			<td> 			<p>8.614.552,8753</p> 			</td> 			<td> 			<p>08°40'31"</p> 			</td> 			<td> 			<p>100,55 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>360.330,8737</p> 			</td> 			<td> 			<p>8.614.652,2725</p> 			</td> 			<td> 			<p>99°04'03"</p> 			</td> 			<td> 			<p>98,41 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>360.428,0524</p> 			</td> 			<td> 			<p>8.614.636,7637</p> 			</td> 			<td> 			<p>189°25'40"</p> 			</td> 			<td> 			<p>101,29 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 9.864,01m²<br> 			Perímetro: 397,34m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Reservatório Apoiado - RAP 01<br>MUNICÍPIO: Itaberaba - Bahia<br>LOCALIDADE: Fazenda Nova Vista e Flores</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>360.411,4613</td><td>8.614.536,8451</td><td>279°30'14"</td><td>97,09</td></tr>
+<tr><td>V2</td><td>V3</td><td>360.315,7077</td><td>8.614.552,8753</td><td>08°40'31"</td><td>100,55</td></tr>
+<tr><td>V3</td><td>V4</td><td>360.330,8737</td><td>8.614.652,2725</td><td>99°04'03"</td><td>98,41</td></tr>
+<tr><td>V4</td><td>V1</td><td>360.428,0524</td><td>8.614.636,7637</td><td>189°25'40"</td><td>101,29</td></tr>
+<tr><td colspan="6">Área: 9.864,01m²<br>Perímetro: 397,34m</td></tr>
+</table>

@@ -28,7 +28,10 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos a seguir enumerados, dos Prefeitos Municipais, que declararam a Situação de Emergêncianos respectivos municípios:
 
-<table>  <tr>   <td>   <p>CAMPO FORMOSO</p>   </td>   <td>   <p>Dec. nº 34/95</p>   </td>   <td>   <p>MILAGRES</p>   </td>   <td>   <p>Dec. nº 10/95/#PVW#/</p>   </td>  </tr>  <tr>   <td>   <p>CRISÓPOLIS</p>   </td>   <td>   <p>Dec. nº 18/95</p>   </td>   <td>   <p>RODELAS</p>   </td>   <td>   <p>Dec. nº 05/95</p>   </td>  </tr>  <tr>   <td>   <p>LAMARÃO</p>   </td>   <td>   <p>Dec. nº 14/95</p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>  </tr> </table>
+| CAMPO FORMOSO | Dec. nº 34/95 | MILAGRES | Dec. nº 10/95/#PVW#/ |
+| --- | --- | --- | --- |
+| CRISÓPOLIS | Dec. nº 18/95 | RODELAS | Dec. nº 05/95 |
+| LAMARÃO | Dec. nº 14/95 |  |  |
 
 **Art. 2º** - Este decreto entra em vigor na data da sua publicação revogadas as disposições em contrário.
 

@@ -186,7 +186,33 @@ Secretário da Administração
 
 ## ANEXO I — PROVIMENTO EM COMISSÃO
 
-<table> <tbody> <tr> <td> <p>CATEGORIA</p> </td> <td> <p>TURNO DE FUNCIONAMENTO</p> </td> <td> <p>CARGOS</p> </td> <td> <p>QUANTITATIVO</p> </td> </tr> <tr> <td rowspan="6"> <p>  Porte Especial PE Unidades Escolares com mais de 2.500 alunos matriculados.</p> </td> <td> <p>2</p> </td> <td> <p>DIRETOR</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>VICE - DIRETOR</p> </td> <td> <p>1 ou 2*</p> </td> </tr> <tr> <td> <p>SECRETÁRIO ESCOLAR</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>DIRETOR</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>VICE DIRETOR</p> </td> <td> <p>2 ou 3*</p> </td> </tr> <tr> <td> <p>SECRETÁRIO ESCOLAR</p> </td> <td> <p>1</p> </td> </tr> <tr> <td rowspan="6"> <p>Grande Porte GP Unidades Escolares que tenham entre 1.401 e 2.500 alunos matriculados e  as Agrotécnicas com mais de 250 alunos matriculados.</p> </td> <td> <p>2</p> </td> <td> <p>DIRETOR</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>VICE - DIRETOR</p> </td> <td> <p>1 ou 2*</p> </td> </tr> <tr> <td> <p>SECRETÁRIO ESCOLAR</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>DIRETOR</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>VICE DIRETOR</p> </td> <td> <p>2 ou 3*</p> </td> </tr> <tr> <td> <p>SECRETÁRIO ESCOLAR</p> </td> <td> <p>1</p> </td> </tr> <tr> <td rowspan="6"> <p>Médio Porte MP Unidades Escolares que tenham entre 501 e 1.400 alunos matriculados e  as Agrotécnicas com até 250 alunos matriculados.</p> </td> <td> <p>2</p> </td> <td> <p>DIRETOR</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>VICE - DIRETOR</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>SECRETÁRIO ESCOLAR</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>DIRETOR</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>VICE DIRETOR</p> </td> <td> <p>1 ou 2*</p> </td> </tr> <tr> <td> <p>SECRETÁRIO ESCOLAR</p> </td> <td> <p>1</p> </td> </tr> <tr> <td rowspan="6"> <p>Pequeno Porte PP Unidades Escolares que tenham entre 120 e 500 alunos matriculados.</p> </td> <td> <p>2</p> </td> <td> <p>DIRETOR</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>VICE - DIRETOR</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>SECRETÁRIO ESCOLAR</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>DIRETOR</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>VICE DIRETOR</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>SECRETÁRIO ESCOLAR</p> </td> <td> <p>1</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>CATEGORIA</td><td>TURNO DE FUNCIONAMENTO</td><td>CARGOS</td><td>QUANTITATIVO</td></tr>
+<tr><td rowspan="6">Porte Especial PE Unidades Escolares com mais de 2.500 alunos matriculados.</td><td>2</td><td>DIRETOR</td><td>1</td></tr>
+<tr><td>VICE - DIRETOR</td><td>1 ou 2*</td></tr>
+<tr><td>SECRETÁRIO ESCOLAR</td><td>1</td></tr>
+<tr><td>3</td><td>DIRETOR</td><td>1</td></tr>
+<tr><td>VICE DIRETOR</td><td>2 ou 3*</td></tr>
+<tr><td>SECRETÁRIO ESCOLAR</td><td>1</td></tr>
+<tr><td rowspan="6">Grande Porte GP Unidades Escolares que tenham entre 1.401 e 2.500 alunos matriculados e as Agrotécnicas com mais de 250 alunos matriculados.</td><td>2</td><td>DIRETOR</td><td>1</td></tr>
+<tr><td>VICE - DIRETOR</td><td>1 ou 2*</td></tr>
+<tr><td>SECRETÁRIO ESCOLAR</td><td>1</td></tr>
+<tr><td>3</td><td>DIRETOR</td><td>1</td></tr>
+<tr><td>VICE DIRETOR</td><td>2 ou 3*</td></tr>
+<tr><td>SECRETÁRIO ESCOLAR</td><td>1</td></tr>
+<tr><td rowspan="6">Médio Porte MP Unidades Escolares que tenham entre 501 e 1.400 alunos matriculados e as Agrotécnicas com até 250 alunos matriculados.</td><td>2</td><td>DIRETOR</td><td>1</td></tr>
+<tr><td>VICE - DIRETOR</td><td>1</td></tr>
+<tr><td>SECRETÁRIO ESCOLAR</td><td>1</td></tr>
+<tr><td>3</td><td>DIRETOR</td><td>1</td></tr>
+<tr><td>VICE DIRETOR</td><td>1 ou 2*</td></tr>
+<tr><td>SECRETÁRIO ESCOLAR</td><td>1</td></tr>
+<tr><td rowspan="6">Pequeno Porte PP Unidades Escolares que tenham entre 120 e 500 alunos matriculados.</td><td>2</td><td>DIRETOR</td><td>1</td></tr>
+<tr><td>VICE - DIRETOR</td><td>1</td></tr>
+<tr><td>SECRETÁRIO ESCOLAR</td><td>1</td></tr>
+<tr><td>3</td><td>DIRETOR</td><td>1</td></tr>
+<tr><td>VICE DIRETOR</td><td>1</td></tr>
+<tr><td>SECRETÁRIO ESCOLAR</td><td>1</td></tr>
+</table>
 
 \* Na dependência do regime de trabalho do Vice-Diretor.
 
@@ -194,4 +220,31 @@ Secretário da Administração
 
 \- Redação do Anexo II de acordo com o Decreto nº 9.501, de 28 de julho de 2005 . - Redações anteriores: - Decreto nº 9.311, de 18 de janeiro de 2005 - Decreto 9.157, de 10 de agosto de 2004 . - Decreto nº 9.045, de 31 de março de 2004 .
 
-<table> <tbody> <tr> <td> <p>UNIDADE ESCOLAR ESTADUAL</p> </td> <td> <p>PORTE</p> </td> </tr> <tr> <td> <p>Colégio Estadual Irmã Dulce</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Colégio Estadual Agostinho Fróes da Mota</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Colégios Modelo Luís Eduardo Magalhães</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Centro de Educação Especial da Bahia - CEEBA</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Centro Estadual de Educação Magalhães Neto - CEA</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Instituto Pestallozzi da Bahia</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Escola Especial da Penitenciária Lemos Brito</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Escola Estadual Estácio de Lima</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Colégio Estadual Thales de Azevedo</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Colégio Estadual Hamilton de Jesus Lopes</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Colégio Estadual Landulfo Alves</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Centro Educacional Carneiro Ribeiro - Escola Parque</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Escola Estadual Wilson Lins</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Centros de Apoio Pedagógico para Deficientes Visuais CAP</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Colégio Estadual Satélite</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Colégio Estadual Vitor Soares</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Colégios da Polícia Militar - CPM</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Escola Estadual Erwin Mongeroth</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Centro de Educação Profissional - PRACATUM</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Colégio Estadual Paulo VI Feira de Santana</p> </td> <td> <p>Especial</p> </td> </tr> <tr> <td> <p>Escola Estadual Zilma Gomes Parente de Barros</p> </td> <td> <p>Grande</p> </td> </tr> <tr> <td> <p>Escola Estadual Marco Antonio Veronese</p> </td> <td> <p>Grande</p> </td> </tr> <tr> <td> <p>Centro de Educação pela Arte - Hora da Criança</p> </td> <td> <p>Grande</p> </td> </tr> <tr> <td> <p>Escolas Agrotécnicas com mais de 250 alunos</p> </td> <td> <p>Grande</p> </td> </tr> <tr> <td> <p>Escolas Agrotécnicas com até 250 alunos</p> </td> <td> <p>Médio</p> </td> </tr> <tr> <td> <p>Instituto dos Cegos da Bahia</p> </td> <td> <p>Médio</p> </td> </tr> </tbody> </table>
+| UNIDADE ESCOLAR ESTADUAL | PORTE |
+| --- | --- |
+| Colégio Estadual Irmã Dulce | Especial |
+| Colégio Estadual Agostinho Fróes da Mota | Especial |
+| Colégios Modelo Luís Eduardo Magalhães | Especial |
+| Centro de Educação Especial da Bahia - CEEBA | Especial |
+| Centro Estadual de Educação Magalhães Neto - CEA | Especial |
+| Instituto Pestallozzi da Bahia | Especial |
+| Escola Especial da Penitenciária Lemos Brito | Especial |
+| Escola Estadual Estácio de Lima | Especial |
+| Colégio Estadual Thales de Azevedo | Especial |
+| Colégio Estadual Hamilton de Jesus Lopes | Especial |
+| Colégio Estadual Landulfo Alves | Especial |
+| Centro Educacional Carneiro Ribeiro - Escola Parque | Especial |
+| Escola Estadual Wilson Lins | Especial |
+| Centros de Apoio Pedagógico para Deficientes Visuais CAP | Especial |
+| Colégio Estadual Satélite | Especial |
+| Colégio Estadual Vitor Soares | Especial |
+| Colégios da Polícia Militar - CPM | Especial |
+| Escola Estadual Erwin Mongeroth | Especial |
+| Centro de Educação Profissional - PRACATUM | Especial |
+| Colégio Estadual Paulo VI Feira de Santana | Especial |
+| Escola Estadual Zilma Gomes Parente de Barros | Grande |
+| Escola Estadual Marco Antonio Veronese | Grande |
+| Centro de Educação pela Arte - Hora da Criança | Grande |
+| Escolas Agrotécnicas com mais de 250 alunos | Grande |
+| Escolas Agrotécnicas com até 250 alunos | Médio |
+| Instituto dos Cegos da Bahia | Médio |

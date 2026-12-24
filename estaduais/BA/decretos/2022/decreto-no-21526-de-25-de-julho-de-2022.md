@@ -47,4 +47,14 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 10.912,65m²<br> 			LOCALIDADE: Baitoco, s/n, Bairro Recanto das Palmeiras<br> 			MUNICÍPIO: Malhada de Pedras - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord. Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord. Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8407951,84</p> 			</td> 			<td> 			<p>188364,07</p> 			</td> 			<td> 			<p>117°15'48,84"</p> 			</td> 			<td> 			<p>69,33</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8407920,08</p> 			</td> 			<td> 			<p>188425,70</p> 			</td> 			<td> 			<p>206°35'47,73"</p> 			</td> 			<td> 			<p>81,24</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8407847,44</p> 			</td> 			<td> 			<p>188389,33</p> 			</td> 			<td> 			<p>116°04'11,41"</p> 			</td> 			<td> 			<p>95,21</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8407805,60</p> 			</td> 			<td> 			<p>188474,85</p> 			</td> 			<td> 			<p>205°29'35,94"</p> 			</td> 			<td> 			<p>13,15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8407793,73</p> 			</td> 			<td> 			<p>188469,19</p> 			</td> 			<td> 			<p>283°04'16,15"</p> 			</td> 			<td> 			<p>168,33</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8407831,80</p> 			</td> 			<td> 			<p>188305,22</p> 			</td> 			<td> 			<p>26°06'59,59"</p> 			</td> 			<td> 			<p>133,69</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 560,95m<br> 			Área Total: 10.912,65m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 10.912,65m²<br>LOCALIDADE: Baitoco, s/n, Bairro Recanto das Palmeiras<br>MUNICÍPIO: Malhada de Pedras - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord. Norte (m)</strong></td><td><strong>Coord. Leste (m)</strong></td><td><strong>Azimute</strong></td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8407951,84</td><td>188364,07</td><td>117°15'48,84"</td><td>69,33</td></tr>
+<tr><td>P-02</td><td>8407920,08</td><td>188425,70</td><td>206°35'47,73"</td><td>81,24</td></tr>
+<tr><td>P-03</td><td>8407847,44</td><td>188389,33</td><td>116°04'11,41"</td><td>95,21</td></tr>
+<tr><td>P-04</td><td>8407805,60</td><td>188474,85</td><td>205°29'35,94"</td><td>13,15</td></tr>
+<tr><td>P-05</td><td>8407793,73</td><td>188469,19</td><td>283°04'16,15"</td><td>168,33</td></tr>
+<tr><td>P-06</td><td>8407831,80</td><td>188305,22</td><td>26°06'59,59"</td><td>133,69</td></tr>
+<tr><td colspan="5">Perímetro: 560,95m<br>Área Total: 10.912,65m²</td></tr>
+</table>

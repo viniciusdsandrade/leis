@@ -17,7 +17,9 @@ PORTARIA Nº 86701 DE 12 DE AGOSTO DE 2019
 
 **O(A) Secretário de Estado do(a) CASA CIVIL - CASA CIVIL**, no uso das suas atribuições, **resolve** exonerar, a pedido, com base no(a) art. 44, I, e art. 47, da Lei nº 6.677, de 26 de setembro de 1994:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Matrícula</p> 			</td> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>Cargo</p> 			</td> 			<td> 			<p>Símbolo</p> 			</td> 			<td> 			<p>Unidade Organizacional</p> 			</td> 			<td> 			<p>Data Início</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> 14646727</p> 			</td> 			<td> 			<p><strong> KELLY WEST REIS MARINS DE MORAES</strong></p> 			</td> 			<td> 			<p> Assistente IV</p> 			</td> 			<td> 			<p>DAI-5</p> 			</td> 			<td> 			<p> DIRETORIA GERAL</p> 			</td> 			<td> 			<p> 12.08.2019</p> 			</td> 		</tr> 	</tbody> </table>
+| Matrícula | Nome | Cargo | Símbolo | Unidade Organizacional | Data Início |
+| --- | --- | --- | --- | --- | --- |
+| 14646727 | **KELLY WEST REIS MARINS DE MORAES** | Assistente IV | DAI-5 | DIRETORIA GERAL | 12.08.2019 |
 
 BRUNO DAUSTER MAGALHAES E SILVA
 

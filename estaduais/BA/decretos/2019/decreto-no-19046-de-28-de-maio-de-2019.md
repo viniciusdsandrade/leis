@@ -42,4 +42,16 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Rede Coletora de Esgoto<br> MUNICÍPIO: Salvador - Bahia<br> LOCALIDADE: Rua Santa Filomena, nº 269-E, Bairro de São Tomé de Paripe</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.582.210,19 </p> </td> <td> <p>556.272,388</p> </td> <td> <p>70°54'33,6"</p> </td> <td> <p>9,01</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.582.213,14 </p> </td> <td> <p>556.280,907</p> </td> <td> <p>250°54'33,6"</p> </td> <td> <p>22,63</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.582.213,37 </p> </td> <td> <p>556.303,534</p> </td> <td> <p>83°40'31,1"</p> </td> <td> <p>42,31</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V5</p> </td> <td> <p>8.582.218,03</p> </td> <td> <p>556.345,591</p> </td> <td> <p>186°54'38,2"</p> </td> <td> <p>3,00</p> </td> </tr> <tr> <td> <p>V5</p> </td> <td> <p>V6</p> </td> <td> <p>8.582.215,06 </p> </td> <td> <p>556.345,230</p> </td> <td> <p>263°34'49,7"</p> </td> <td> <p>41,88</p> </td> </tr> <tr> <td> <p>V6</p> </td> <td> <p>V7</p> </td> <td> <p>8.582.210,37 </p> </td> <td> <p>556.303,615</p> </td> <td> <p>269°29'6,3"</p> </td> <td> <p>22,32</p> </td> </tr> <tr> <td> <p>V7</p> </td> <td> <p>V8</p> </td> <td> <p>8.582.210,16 </p> </td> <td> <p>556.281,298</p> </td> <td> <p>251°40'51,6"</p> </td> <td> <p>9,46</p> </td> </tr> <tr> <td> <p>V8</p> </td> <td> <p>V1</p> </td> <td> <p>8.582.207,19</p> </td> <td> <p>556.272,318</p> </td> <td> <p>1°20'36,0"</p> </td> <td> <p>3,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área: 218,15m²<br> Perímetro: 153,61m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Salvador - Bahia<br>LOCALIDADE: Rua Santa Filomena, nº 269-E, Bairro de São Tomé de Paripe</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.582.210,19</td><td>556.272,388</td><td>70°54'33,6"</td><td>9,01</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.582.213,14</td><td>556.280,907</td><td>250°54'33,6"</td><td>22,63</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.582.213,37</td><td>556.303,534</td><td>83°40'31,1"</td><td>42,31</td></tr>
+<tr><td>V4</td><td>V5</td><td>8.582.218,03</td><td>556.345,591</td><td>186°54'38,2"</td><td>3,00</td></tr>
+<tr><td>V5</td><td>V6</td><td>8.582.215,06</td><td>556.345,230</td><td>263°34'49,7"</td><td>41,88</td></tr>
+<tr><td>V6</td><td>V7</td><td>8.582.210,37</td><td>556.303,615</td><td>269°29'6,3"</td><td>22,32</td></tr>
+<tr><td>V7</td><td>V8</td><td>8.582.210,16</td><td>556.281,298</td><td>251°40'51,6"</td><td>9,46</td></tr>
+<tr><td>V8</td><td>V1</td><td>8.582.207,19</td><td>556.272,318</td><td>1°20'36,0"</td><td>3,00</td></tr>
+<tr><td colspan="6">Área: 218,15m²<br>Perímetro: 153,61m</td></tr>
+</table>

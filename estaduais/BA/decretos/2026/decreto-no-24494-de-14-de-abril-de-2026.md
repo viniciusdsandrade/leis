@@ -43,6 +43,43 @@ Joaquim Belarmino Cardoso Neto
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO I<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			Objeto: Obras de Contenção e Estabilização de Encostas do Programa de Aceleração do Crescimento - Novo PAC<br> 			Localidade: Rua Pedreira do Calafate, Bairro Fazenda Grande do Retiro - PDE 95 - Trecho 01<br> 			Município: Salvador - Bahia<br> 			Área: 12.691,15m²<br> 			Perímetro: 492,89m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E(m)</p> 			</td> 			<td> 			<p>N(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>556.773,98</p> 			</td> 			<td> 			<p>8.568.902,09</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>556.742,22</p> 			</td> 			<td> 			<p>8.568.823,12</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>556.695,66</p> 			</td> 			<td> 			<p>8.568.831,97</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>556.673,98</p> 			</td> 			<td> 			<p>8.568.839,21</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>556.652,52</p> 			</td> 			<td> 			<p>8.568.855,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>556.627,53</p> 			</td> 			<td> 			<p>8.568.878,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>556.615,88</p> 			</td> 			<td> 			<p>8.568.902,91</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>556.631,00</p> 			</td> 			<td> 			<p>8.568.905,76</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>556.638,30</p> 			</td> 			<td> 			<p>8.568.907,25</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>556.639,23</p> 			</td> 			<td> 			<p>8.568.921,94</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>556.667,80</p> 			</td> 			<td> 			<p>8.568.919,47</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>556.687,45</p> 			</td> 			<td> 			<p>8.568.919,11</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>556.704,56</p> 			</td> 			<td> 			<p>8.568.919,29</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>556.714,65</p> 			</td> 			<td> 			<p>8.568.920,64</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>556.718,82</p> 			</td> 			<td> 			<p>8.568.921,10</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>556.719,40</p> 			</td> 			<td> 			<p>8.568.951,45</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>556.748,18</p> 			</td> 			<td> 			<p>8.568.957,38</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18</p> 			</td> 			<td> 			<p>556.780,45</p> 			</td> 			<td> 			<p>8.568.934,03</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO I<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>Objeto: Obras de Contenção e Estabilização de Encostas do Programa de Aceleração do Crescimento - Novo PAC<br>Localidade: Rua Pedreira do Calafate, Bairro Fazenda Grande do Retiro - PDE 95 - Trecho 01<br>Município: Salvador - Bahia<br>Área: 12.691,15m²<br>Perímetro: 492,89m</td></tr>
+<tr><td>Vértice</td><td>E(m)</td><td>N(m)</td></tr>
+<tr><td>1</td><td>556.773,98</td><td>8.568.902,09</td></tr>
+<tr><td>2</td><td>556.742,22</td><td>8.568.823,12</td></tr>
+<tr><td>3</td><td>556.695,66</td><td>8.568.831,97</td></tr>
+<tr><td>4</td><td>556.673,98</td><td>8.568.839,21</td></tr>
+<tr><td>5</td><td>556.652,52</td><td>8.568.855,00</td></tr>
+<tr><td>6</td><td>556.627,53</td><td>8.568.878,50</td></tr>
+<tr><td>7</td><td>556.615,88</td><td>8.568.902,91</td></tr>
+<tr><td>8</td><td>556.631,00</td><td>8.568.905,76</td></tr>
+<tr><td>9</td><td>556.638,30</td><td>8.568.907,25</td></tr>
+<tr><td>10</td><td>556.639,23</td><td>8.568.921,94</td></tr>
+<tr><td>11</td><td>556.667,80</td><td>8.568.919,47</td></tr>
+<tr><td>12</td><td>556.687,45</td><td>8.568.919,11</td></tr>
+<tr><td>13</td><td>556.704,56</td><td>8.568.919,29</td></tr>
+<tr><td>14</td><td>556.714,65</td><td>8.568.920,64</td></tr>
+<tr><td>15</td><td>556.718,82</td><td>8.568.921,10</td></tr>
+<tr><td>16</td><td>556.719,40</td><td>8.568.951,45</td></tr>
+<tr><td>17</td><td>556.748,18</td><td>8.568.957,38</td></tr>
+<tr><td>18</td><td>556.780,45</td><td>8.568.934,03</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO II<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			Objeto: Obras de Contenção e Estabilização de Encostas do Programa de Aceleração do Crescimento - Novo PAC<br> 			Localidade: Rua Pedreira do Calafate, Bairro Fazenda Grande do Retiro - PDE 95 - Trecho 02<br> 			Município: Salvador - Bahia<br> 			Área: 6.051,21m²<br> 			Perímetro: 340,61m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E(m)</p> 			</td> 			<td> 			<p>N(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>556.611,71</p> 			</td> 			<td> 			<p>8.568.977,97</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>556.652,99</p> 			</td> 			<td> 			<p>8.568.973,31</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>556.682,25</p> 			</td> 			<td> 			<p>8.568.975,61</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>556.695,34</p> 			</td> 			<td> 			<p>8.568.988,87</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>556.725,17</p> 			</td> 			<td> 			<p>8.568.970,90</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>556.717,19</p> 			</td> 			<td> 			<p>8.568.950,85</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>556.716,97</p> 			</td> 			<td> 			<p>8.568.921,56</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>556.680,08</p> 			</td> 			<td> 			<p>8.568.920,40</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>556.639,04</p> 			</td> 			<td> 			<p>8.568.922,28</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>556.607,63</p> 			</td> 			<td> 			<p>8.568.922,36</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>556.612,02</p> 			</td> 			<td> 			<p>8.568.947,99</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO II<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>Objeto: Obras de Contenção e Estabilização de Encostas do Programa de Aceleração do Crescimento - Novo PAC<br>Localidade: Rua Pedreira do Calafate, Bairro Fazenda Grande do Retiro - PDE 95 - Trecho 02<br>Município: Salvador - Bahia<br>Área: 6.051,21m²<br>Perímetro: 340,61m</td></tr>
+<tr><td>Vértice</td><td>E(m)</td><td>N(m)</td></tr>
+<tr><td>1</td><td>556.611,71</td><td>8.568.977,97</td></tr>
+<tr><td>2</td><td>556.652,99</td><td>8.568.973,31</td></tr>
+<tr><td>3</td><td>556.682,25</td><td>8.568.975,61</td></tr>
+<tr><td>4</td><td>556.695,34</td><td>8.568.988,87</td></tr>
+<tr><td>5</td><td>556.725,17</td><td>8.568.970,90</td></tr>
+<tr><td>6</td><td>556.717,19</td><td>8.568.950,85</td></tr>
+<tr><td>7</td><td>556.716,97</td><td>8.568.921,56</td></tr>
+<tr><td>8</td><td>556.680,08</td><td>8.568.920,40</td></tr>
+<tr><td>9</td><td>556.639,04</td><td>8.568.922,28</td></tr>
+<tr><td>10</td><td>556.607,63</td><td>8.568.922,36</td></tr>
+<tr><td>11</td><td>556.612,02</td><td>8.568.947,99</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>

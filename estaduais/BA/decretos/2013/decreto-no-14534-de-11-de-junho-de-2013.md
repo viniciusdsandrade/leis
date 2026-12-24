@@ -42,4 +42,14 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO ÚNICO</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas   Geográficas e UTM</p>   <p>IMÓVEL: RED_20m³ - RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO   20m³</p>   <p>MUNICÍPIO: GLÓRIA</p>   <p>LOCALIDADE: MALEMBÁ</p>   <p>DATUM: SAD-69</p>   <p>MERID. CENTRAL: 39º EGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância(m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8970050,56</p>   </td>   <td>   <p>581001,50</p>   </td>   <td>   <p>165º03'55"</p>   </td>   <td>   <p>20,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8970045,40</p>   </td>   <td>   <p>580982,18</p>   </td>   <td>   <p>255º03'55"</p>   </td>   <td>   <p>20,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8970064,73</p>   </td>   <td>   <p>580977,02</p>   </td>   <td>   <p>345º03'55"</p>   </td>   <td>   <p>20,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8970069,88</p>   </td>   <td>   <p>580996,35</p>   </td>   <td>   <p>75º03'55"</p>   </td>   <td>   <p>20,00</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro:           80,00m</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Área Total:         400,00 m²                             0,040000Ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO</td></tr>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: RED_20m³ - RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO 20m³<br>MUNICÍPIO: GLÓRIA<br>LOCALIDADE: MALEMBÁ<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8970050,56</td><td>581001,50</td><td>165º03'55"</td><td>20,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8970045,40</td><td>580982,18</td><td>255º03'55"</td><td>20,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8970064,73</td><td>580977,02</td><td>345º03'55"</td><td>20,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8970069,88</td><td>580996,35</td><td>75º03'55"</td><td>20,00</td></tr>
+<tr><td colspan="6">Perímetro: 80,00m</td></tr>
+<tr><td colspan="6">Área Total: 400,00 m² 0,040000Ha</td></tr>
+</table>

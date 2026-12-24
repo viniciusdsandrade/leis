@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE-A<br> 			MUNICÍPIO: Serrinha - Bahia<br> 			LOCALIDADE: Fazenda Floresta Nova</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>497.466,1514</p> 			</td> 			<td> 			<p>8.710.083,1405</p> 			</td> 			<td> 			<p>272º56'29"</p> 			</td> 			<td> 			<p>     20,000 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>497.446,1778</p> 			</td> 			<td> 			<p>8.710.084,1668</p> 			</td> 			<td> 			<p>2º56'29"</p> 			</td> 			<td> 			<p>     20,000 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>497.447,2040</p> 			</td> 			<td> 			<p>8.710.104,1405</p> 			</td> 			<td> 			<p>92º56'29"</p> 			</td> 			<td> 			<p>     20,000 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>497.467,1777</p> 			</td> 			<td> 			<p>8.710.103,1142</p> 			</td> 			<td> 			<p>182º56'29"</p> 			</td> 			<td> 			<p>     20,000 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 400,00m²<br> 			Perímetro: 80,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto - EEE-A<br>MUNICÍPIO: Serrinha - Bahia<br>LOCALIDADE: Fazenda Floresta Nova</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>497.466,1514</td><td>8.710.083,1405</td><td>272º56'29"</td><td>20,000</td></tr>
+<tr><td>V2</td><td>V3</td><td>497.446,1778</td><td>8.710.084,1668</td><td>2º56'29"</td><td>20,000</td></tr>
+<tr><td>V3</td><td>V4</td><td>497.447,2040</td><td>8.710.104,1405</td><td>92º56'29"</td><td>20,000</td></tr>
+<tr><td>V4</td><td>V1</td><td>497.467,1777</td><td>8.710.103,1142</td><td>182º56'29"</td><td>20,000</td></tr>
+<tr><td colspan="6">Área: 400,00m²<br>Perímetro: 80,00m</td></tr>
+</table>

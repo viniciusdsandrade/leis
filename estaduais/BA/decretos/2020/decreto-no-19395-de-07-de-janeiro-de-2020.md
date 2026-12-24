@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> 			IMÓVEL: ESTAÇÃO DE TRATAMENTO DE ÁGUA - ETA<br> 			MUNICÍPIO: CAMPO FORMOSO<br> 			LOCALIDADE: SÃO TOMÉ<br> 			DATUM: Sirgas 2000<br> 			MERIDIANO CENTRAL: 39°WGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte(m)</p> 			</td> 			<td> 			<p>Coord. Este(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V01</p> 			</td> 			<td> 			<p>V02</p> 			</td> 			<td> 			<p>8827412,82</p> 			</td> 			<td> 			<p>288913,78</p> 			</td> 			<td> 			<p>111[º]52'38"</p> 			</td> 			<td> 			<p>35,02m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V02</p> 			</td> 			<td> 			<p>V03</p> 			</td> 			<td> 			<p>8827399,77</p> 			</td> 			<td> 			<p>288946,28</p> 			</td> 			<td> 			<p>243[º]56'19"</p> 			</td> 			<td> 			<p>29,50m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V03</p> 			</td> 			<td> 			<p>V04</p> 			</td> 			<td> 			<p>8827386,81</p> 			</td> 			<td> 			<p>288919,78</p> 			</td> 			<td> 			<p>341[º]29'32"</p> 			</td> 			<td> 			<p>09,95m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V04</p> 			</td> 			<td> 			<p>V01</p> 			</td> 			<td> 			<p>8827396,25</p> 			</td> 			<td> 			<p>288916,62</p> 			</td> 			<td> 			<p>350[º]16'28"</p> 			</td> 			<td> 			<p>16,81m</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 91,29m<br> 			Área total: 396,29m² - 0,0396ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: ESTAÇÃO DE TRATAMENTO DE ÁGUA - ETA<br>MUNICÍPIO: CAMPO FORMOSO<br>LOCALIDADE: SÃO TOMÉ<br>DATUM: Sirgas 2000<br>MERIDIANO CENTRAL: 39°WGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>V01</td><td>V02</td><td>8827412,82</td><td>288913,78</td><td>111[º]52'38"</td><td>35,02m</td></tr>
+<tr><td>V02</td><td>V03</td><td>8827399,77</td><td>288946,28</td><td>243[º]56'19"</td><td>29,50m</td></tr>
+<tr><td>V03</td><td>V04</td><td>8827386,81</td><td>288919,78</td><td>341[º]29'32"</td><td>09,95m</td></tr>
+<tr><td>V04</td><td>V01</td><td>8827396,25</td><td>288916,62</td><td>350[º]16'28"</td><td>16,81m</td></tr>
+<tr><td colspan="6">Perímetro: 91,29m<br>Área total: 396,29m² - 0,0396ha</td></tr>
+</table>

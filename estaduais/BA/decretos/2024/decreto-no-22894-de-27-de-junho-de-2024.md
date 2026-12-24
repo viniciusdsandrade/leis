@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: Ipiaú – Bahia<br> 			LOCALIDADE: Av. Waldemar Sampaio, nº 213, Bairro Dois de Dezembro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p> 419.019,7816 </p> 			</td> 			<td> 			<p> 8.438.328,3642 </p> 			</td> 			<td> 			<p>245°12'12''</p> 			</td> 			<td> 			<p>1,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p> 419.018,8738 </p> 			</td> 			<td> 			<p> 8.438.327,9448 </p> 			</td> 			<td> 			<p>335°12'15''</p> 			</td> 			<td> 			<p>17,51</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p> 419.011,5301 </p> 			</td> 			<td> 			<p> 8.438.343,8411 </p> 			</td> 			<td> 			<p>65°12'31''</p> 			</td> 			<td> 			<p>1,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p> 419.012,4379 </p> 			</td> 			<td> 			<p> 8.438.344,2604 </p> 			</td> 			<td> 			<p>155°12'15''</p> 			</td> 			<td> 			<p>17,51</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 17,51m²<br> 			Perímetro: 37,02m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Ipiaú – Bahia<br>LOCALIDADE: Av. Waldemar Sampaio, nº 213, Bairro Dois de Dezembro</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>419.019,7816</td><td>8.438.328,3642</td><td>245°12'12''</td><td>1,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>419.018,8738</td><td>8.438.327,9448</td><td>335°12'15''</td><td>17,51</td></tr>
+<tr><td>V3</td><td>V4</td><td>419.011,5301</td><td>8.438.343,8411</td><td>65°12'31''</td><td>1,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>419.012,4379</td><td>8.438.344,2604</td><td>155°12'15''</td><td>17,51</td></tr>
+<tr><td colspan="6">Área: 17,51m²<br>Perímetro: 37,02m</td></tr>
+</table>

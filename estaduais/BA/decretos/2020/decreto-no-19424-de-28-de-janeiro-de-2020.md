@@ -42,4 +42,13 @@ Jerônimo Rodrigues Souza
 
 Secretário da Educação
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 14.300,00m²<br> 			LOCALIDADE: Avenida São Cristóvão, s/n, no Bairro São Cristóvão<br> 			MUNICÍPIO: Salvador</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte(m)</p> 			</td> 			<td> 			<p>Coord.Este(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Pt0</p> 			</td> 			<td> 			<p>8572047,56</p> 			</td> 			<td> 			<p>570028,81</p> 			</td> 			<td> 			<p>114[º]28'24,21"</p> 			</td> 			<td> 			<p>54,77</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Pt1</p> 			</td> 			<td> 			<p>8572024,87</p> 			</td> 			<td> 			<p>570078,66</p> 			</td> 			<td> 			<p>96[º]03'59,61"</p> 			</td> 			<td> 			<p>150,07</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Pt2</p> 			</td> 			<td> 			<p>8572009,01</p> 			</td> 			<td> 			<p>570227,89</p> 			</td> 			<td> 			<p>184[º]53'0,65"</p> 			</td> 			<td> 			<p>72,24</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Pt3</p> 			</td> 			<td> 			<p>8571937,03</p> 			</td> 			<td> 			<p>570221,74</p> 			</td> 			<td> 			<p>276[º]49'0,99"</p> 			</td> 			<td> 			<p>189,39</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Pt4</p> 			</td> 			<td> 			<p>8571959,51</p> 			</td> 			<td> 			<p>570033,69</p> 			</td> 			<td> 			<p>356[º]49'39,86"</p> 			</td> 			<td> 			<p>88,19</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 600,00m<br> 			Área total:14.300,00m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 14.300,00m²<br>LOCALIDADE: Avenida São Cristóvão, s/n, no Bairro São Cristóvão<br>MUNICÍPIO: Salvador</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte(m)</td><td>Coord.Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>Pt0</td><td>8572047,56</td><td>570028,81</td><td>114[º]28'24,21"</td><td>54,77</td></tr>
+<tr><td>Pt1</td><td>8572024,87</td><td>570078,66</td><td>96[º]03'59,61"</td><td>150,07</td></tr>
+<tr><td>Pt2</td><td>8572009,01</td><td>570227,89</td><td>184[º]53'0,65"</td><td>72,24</td></tr>
+<tr><td>Pt3</td><td>8571937,03</td><td>570221,74</td><td>276[º]49'0,99"</td><td>189,39</td></tr>
+<tr><td>Pt4</td><td>8571959,51</td><td>570033,69</td><td>356[º]49'39,86"</td><td>88,19</td></tr>
+<tr><td colspan="5">Perímetro: 600,00m<br>Área total:14.300,00m²</td></tr>
+</table>

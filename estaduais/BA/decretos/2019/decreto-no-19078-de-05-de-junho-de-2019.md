@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: Mata de São João - Bahia<br> 			LOCALIDADE: Várzea, Distrito Açu da Torre</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1 </p> 			</td> 			<td> 			<p>V2 </p> 			</td> 			<td> 			<p>8.611.674,2631</p> 			</td> 			<td> 			<p>607.033,6943</p> 			</td> 			<td> 			<p>116°56'52,24"</p> 			</td> 			<td> 			<p>52,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2 </p> 			</td> 			<td> 			<p>V3 </p> 			</td> 			<td> 			<p>8.611.650,4712</p> 			</td> 			<td> 			<p>607.080,4938</p> 			</td> 			<td> 			<p>206°56'57,87"</p> 			</td> 			<td> 			<p>1,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3 </p> 			</td> 			<td> 			<p>V4 </p> 			</td> 			<td> 			<p>8.611.649,5798</p> 			</td> 			<td> 			<p>607.080,0406</p> 			</td> 			<td> 			<p>296°56'51,89"</p> 			</td> 			<td> 			<p>52,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4 </p> 			</td> 			<td> 			<p>V1 </p> 			</td> 			<td> 			<p>8.611.673,3716</p> 			</td> 			<td> 			<p>607.033,2411</p> 			</td> 			<td> 			<p>26°56'48,52"</p> 			</td> 			<td> 			<p>1,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área Total: 52,50m²<br> 			Perímetro: 107,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Mata de São João - Bahia<br>LOCALIDADE: Várzea, Distrito Açu da Torre</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.611.674,2631</td><td>607.033,6943</td><td>116°56'52,24"</td><td>52,50</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.611.650,4712</td><td>607.080,4938</td><td>206°56'57,87"</td><td>1,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.611.649,5798</td><td>607.080,0406</td><td>296°56'51,89"</td><td>52,50</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.611.673,3716</td><td>607.033,2411</td><td>26°56'48,52"</td><td>1,00</td></tr>
+<tr><td colspan="6">Área Total: 52,50m²<br>Perímetro: 107,00m</td></tr>
+</table>

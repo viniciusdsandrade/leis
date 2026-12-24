@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Caixa de Quebra Pressão<br> 			MUNICÍPIO: Cabaceiras do Paraguaçu - Bahia<br> 			LOCALIDADE: Sítio Zaretas DES da Fazenda Lagoa</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>479.219,2907</p> 			</td> 			<td> 			<p>8.611.226,5713</p> 			</td> 			<td> 			<p>304°46'09"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>479.213,5405</p> 			</td> 			<td> 			<p>8.611.230,5632</p> 			</td> 			<td> 			<p> 24°02'08"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>479.216,3916</p> 			</td> 			<td> 			<p>8.611.236,9562</p> 			</td> 			<td> 			<p>124°46'09"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>479.222,1418</p> 			</td> 			<td> 			<p>8.611.232,9643</p> 			</td> 			<td> 			<p>204°02'08"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 49,00m²<br> 			Perímetro: 28,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Caixa de Quebra Pressão<br>MUNICÍPIO: Cabaceiras do Paraguaçu - Bahia<br>LOCALIDADE: Sítio Zaretas DES da Fazenda Lagoa</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>479.219,2907</td><td>8.611.226,5713</td><td>304°46'09"</td><td>7,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>479.213,5405</td><td>8.611.230,5632</td><td>24°02'08"</td><td>7,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>479.216,3916</td><td>8.611.236,9562</td><td>124°46'09"</td><td>7,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>479.222,1418</td><td>8.611.232,9643</td><td>204°02'08"</td><td>7,00</td></tr>
+<tr><td colspan="6">Área: 49,00m²<br>Perímetro: 28,00m</td></tr>
+</table>

@@ -34,7 +34,8 @@ PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 27 de abril de 2018.
 
 ***Governador***
 
-<table> <tbody> <tr> <td> <p>Bruno Dauster</p>  <p>Secretário da Casa Civil</p> </td> <td> <p>Wilson Alves de Brito Filho</p>  <p>Secretário de Infraestrutura Hídrica e<br> Saneamento em exercício</p> </td> </tr> </tbody> </table>
+| Bruno Dauster<br>Secretário da Casa Civil | Wilson Alves de Brito Filho<br>Secretário de Infraestrutura Hídrica e<br>Saneamento em exercício |
+| --- | --- |
 
 **ANEXO ÚNICO**
 

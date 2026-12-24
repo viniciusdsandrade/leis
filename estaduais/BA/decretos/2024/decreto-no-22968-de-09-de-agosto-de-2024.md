@@ -47,4 +47,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 15.427,00m²<br> 			LOCALIDADE: Avenida Presidente Dutra, s/n<br> 			MUNICÍPIO: São Gabriel - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte (m)</p> 			</td> 			<td> 			<p>Coord.Leste(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8757125,30</p> 			</td> 			<td> 			<p>185259,50</p> 			</td> 			<td> 			<p>175°44'30''</p> 			</td> 			<td> 			<p>88,21</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8757037,33</p> 			</td> 			<td> 			<p>185266,05</p> 			</td> 			<td> 			<p>253°04'33''</p> 			</td> 			<td> 			<p>146,20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8756994,77</p> 			</td> 			<td> 			<p>185126,18</p> 			</td> 			<td> 			<p>342°15'41''</p> 			</td> 			<td> 			<p>109,56</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8757099,12</p> 			</td> 			<td> 			<p>185092,80</p> 			</td> 			<td> 			<p>81°04'29''</p> 			</td> 			<td> 			<p>168,74</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 512,73m<br> 			Área Total: 15.427,00m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 15.427,00m²<br>LOCALIDADE: Avenida Presidente Dutra, s/n<br>MUNICÍPIO: São Gabriel - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte (m)</td><td>Coord.Leste(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8757125,30</td><td>185259,50</td><td>175°44'30''</td><td>88,21</td></tr>
+<tr><td>P-02</td><td>8757037,33</td><td>185266,05</td><td>253°04'33''</td><td>146,20</td></tr>
+<tr><td>P-03</td><td>8756994,77</td><td>185126,18</td><td>342°15'41''</td><td>109,56</td></tr>
+<tr><td>P-04</td><td>8757099,12</td><td>185092,80</td><td>81°04'29''</td><td>168,74</td></tr>
+<tr><td colspan="5">Perímetro: 512,73m<br>Área Total: 15.427,00m²</td></tr>
+</table>

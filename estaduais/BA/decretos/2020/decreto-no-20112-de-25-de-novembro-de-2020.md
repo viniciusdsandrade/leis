@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Caixa de Quebra Pressão 01<br> 			MUNICÍPIO: São Félix<br> 			LOCALIDADE: Sítio Novo, Cajazeiras</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>503.646,0067</p> 			</td> 			<td> 			<p>8.601.287,2045</p> 			</td> 			<td> 			<p>211°52'13"</p> 			</td> 			<td> 			<p>12,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>503.639,6726</p> 			</td> 			<td> 			<p>8.601.277,0166</p> 			</td> 			<td> 			<p>121°51'13"</p> 			</td> 			<td> 			<p>6,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>503.644,7690</p> 			</td> 			<td> 			<p>8.601.273,8501</p> 			</td> 			<td> 			<p>31°55'54"</p> 			</td> 			<td> 			<p>12,08 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>503.651,1592</p> 			</td> 			<td> 			<p>8.601.284,1037</p> 			</td> 			<td> 			<p>301°02'23"</p> 			</td> 			<td> 			<p>6,01 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 72,31m²<br> 			Perímetro: 36,09m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Caixa de Quebra Pressão 01<br>MUNICÍPIO: São Félix<br>LOCALIDADE: Sítio Novo, Cajazeiras</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>503.646,0067</td><td>8.601.287,2045</td><td>211°52'13"</td><td>12,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>503.639,6726</td><td>8.601.277,0166</td><td>121°51'13"</td><td>6,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>503.644,7690</td><td>8.601.273,8501</td><td>31°55'54"</td><td>12,08</td></tr>
+<tr><td>V4</td><td>V1</td><td>503.651,1592</td><td>8.601.284,1037</td><td>301°02'23"</td><td>6,01</td></tr>
+<tr><td colspan="6">Área: 72,31m²<br>Perímetro: 36,09m</td></tr>
+</table>

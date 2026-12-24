@@ -46,4 +46,15 @@ ANEXO ÚNICO
 
 Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM
 
-<table>  <tr>  <th> IMÓVEL: EEAT_ESTAÇÃO ELEVATÓRIA DE ÁGUA TRATADA PROPRIETÁRIO:OSVALDO FRANCISCO DOS SANTOS MUNICÍPIO:NOVO HORIZONTE LOCALIDADE:SEDE DATUM:WGS84 MERID. CENTRAL:45º EGr </th>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância(m) </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8584265,06 </td>   <td> 813321,47 </td>   <td> 145º58'17" </td>   <td> 50,64 </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8584263,89 </td>   <td> 813318,27 </td>   <td> 249º59'42" </td>   <td> 3,40 </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8584244,50 </td>   <td> 813288,78 </td>   <td> 236º39'48" </td>   <td> 35,30 </td>   </tr>  <tr>  <td> M04 </td>   <td> M05 </td>   <td> 8584238,03 </td>   <td> 813280,29 </td>   <td> 232º43'13" </td>   <td> 10,67 </td>   </tr>  <tr>  <td> M05 </td>   <td> M06 </td>   <td> 8584229,64 </td>   <td> 813260,32 </td>   <td> 247º11'40" </td>   <td> 21,67 </td>   </tr>  <tr>  <td> M06 </td>   <td> M07 </td>   <td> 8584268,74 </td>   <td> 813234,93 </td>   <td> 327º00'17" </td>   <td> 46,62 </td>   </tr>  <tr>  <td> M07 </td>   <td> M01 </td>   <td> 8584307,03 </td>   <td> 813293,13 </td>   <td> 56º39'26" </td>   <td> 69,66 </td>   </tr>  <tr>  <td> Perímetro:237,96m </td>   </tr>  <tr>  <td> Área Total:3.473,58m² </td>   <td> 0,347358Ha </td>   </tr>  </table>
+| IMÓVEL: EEAT\_ESTAÇÃO ELEVATÓRIA DE ÁGUA TRATADA PROPRIETÁRIO:OSVALDO FRANCISCO DOS SANTOS MUNICÍPIO:NOVO HORIZONTE LOCALIDADE:SEDE DATUM:WGS84 MERID. CENTRAL:45º EGr |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância(m) |
+| M01 | M02 | 8584265,06 | 813321,47 | 145º58'17" | 50,64 |
+| M02 | M03 | 8584263,89 | 813318,27 | 249º59'42" | 3,40 |
+| M03 | M04 | 8584244,50 | 813288,78 | 236º39'48" | 35,30 |
+| M04 | M05 | 8584238,03 | 813280,29 | 232º43'13" | 10,67 |
+| M05 | M06 | 8584229,64 | 813260,32 | 247º11'40" | 21,67 |
+| M06 | M07 | 8584268,74 | 813234,93 | 327º00'17" | 46,62 |
+| M07 | M01 | 8584307,03 | 813293,13 | 56º39'26" | 69,66 |
+| Perímetro:237,96m |  |  |  |  |  |
+| Área Total:3.473,58m² | 0,347358Ha |  |  |  |  |

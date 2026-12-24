@@ -39,4 +39,10 @@ Eduardo Mendonça Sodré Martins
 
 Secretário do Meio Ambiente
 
-<table> 	<tbody> 		<tr> 			<td colspan="8"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Grupo E2: Geração, Transmissão, Distribuição e Armazenamento de Energia</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>E2.8</p> 			</td> 			<td> 			<p>Armazenamento de Energia</p> 			</td> 			<td colspan="2"> 			<p>Potência instalada (MW)</p> 			</td> 			<td colspan="2"> 			<p>Pequeno &gt; 10 &lt;=150<br> 			Médio &gt; 150 &lt;= 500<br> 			Grande &gt; 500</p> 			</td> 			<td> 			<p>M</p> 			</td> 		</tr> 		<tr> 			<td colspan="8"> 			<p>Grupo E11: Outros Serviços</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E11.8</p> 			</td> 			<td colspan="3"> 			<p>Armazenamento, Processamento e Transmissão de Dados</p> 			</td> 			<td colspan="2"> 			<p>Área total (ha)</p> 			</td> 			<td> 			<p>Pequeno &gt; 0,5 &lt;=10<br> 			Médio &gt; 10 &lt;= 20<br> 			Grande &gt; 20</p> 			</td> 			<td> 			<p>M</p> 			</td> 		</tr> 		<tr> 			 			 			 			 			 			 			 			 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="8"><strong>ANEXO ÚNICO</strong><br>Grupo E2: Geração, Transmissão, Distribuição e Armazenamento de Energia</td></tr>
+<tr><td colspan="2">E2.8</td><td>Armazenamento de Energia</td><td colspan="2">Potência instalada (MW)</td><td colspan="2">Pequeno &gt; 10 &lt;=150<br>Médio &gt; 150 &lt;= 500<br>Grande &gt; 500</td><td>M</td></tr>
+<tr><td colspan="8">Grupo E11: Outros Serviços</td></tr>
+<tr><td>E11.8</td><td colspan="3">Armazenamento, Processamento e Transmissão de Dados</td><td colspan="2">Área total (ha)</td><td>Pequeno &gt; 0,5 &lt;=10<br>Médio &gt; 10 &lt;= 20<br>Grande &gt; 20</td><td>M</td></tr>
+<tr></tr>
+</table>

@@ -47,4 +47,12 @@ Nelson Vicente Portela Pellegrino
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Distância e Coordenadas UTM<br> 			OBJETO: Implantação de Complexo Poliesportivo e Educacional<br> 			ÁREA: 6.393,146m²<br> 			LOCALIDADE: Travessa Cândido Pereira da Rocha, nº 23, Bairro José Firmino da Silva<br> 			MUNICÍPIO: Ibirataia - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte (m)</p> 			</td> 			<td> 			<p>Coord.Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.444.483,840</p> 			</td> 			<td> 			<p>430.580,561</p> 			</td> 			<td> 			<p>113[º]29'48"</p> 			</td> 			<td> 			<p>68,17</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.444.456,660</p> 			</td> 			<td> 			<p>430.643,080</p> 			</td> 			<td> 			<p>209[º]30'20"</p> 			</td> 			<td> 			<p>96,06</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.444.373,051</p> 			</td> 			<td> 			<p>430.595,766</p> 			</td> 			<td> 			<p>289[º]36'06"</p> 			</td> 			<td> 			<p>63,19</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.444.394,251</p> 			</td> 			<td> 			<p>430.536,235</p> 			</td> 			<td> 			<p>26[º]19'28"</p> 			</td> 			<td> 			<p>99,95</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 327,38m<br> 			Área total: 6.393,146m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Distância e Coordenadas UTM<br>OBJETO: Implantação de Complexo Poliesportivo e Educacional<br>ÁREA: 6.393,146m²<br>LOCALIDADE: Travessa Cândido Pereira da Rocha, nº 23, Bairro José Firmino da Silva<br>MUNICÍPIO: Ibirataia - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte (m)</td><td>Coord.Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>1</td><td>8.444.483,840</td><td>430.580,561</td><td>113[º]29'48"</td><td>68,17</td></tr>
+<tr><td>2</td><td>8.444.456,660</td><td>430.643,080</td><td>209[º]30'20"</td><td>96,06</td></tr>
+<tr><td>3</td><td>8.444.373,051</td><td>430.595,766</td><td>289[º]36'06"</td><td>63,19</td></tr>
+<tr><td>4</td><td>8.444.394,251</td><td>430.536,235</td><td>26[º]19'28"</td><td>99,95</td></tr>
+<tr><td colspan="5">Perímetro: 327,38m<br>Área total: 6.393,146m²</td></tr>
+</table>

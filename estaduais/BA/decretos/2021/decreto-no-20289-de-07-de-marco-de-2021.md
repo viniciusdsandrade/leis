@@ -64,4 +64,26 @@ Ricardo César Mandarino Barretto
 
 Secretário da Segurança Pública
 
-<table> 	<tbody> 		<tr> 			<td colspan="2"> 			<p><strong>ANEXO ÚNICO</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>Andorinha</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>Antônio Gonçalves</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>Campo Alegre de Lourdes</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>Campo Formoso</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>Cansanção</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>Canudos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>Casa Nova</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>Curaçá</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>Filadélfia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>Itiúba</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>Jaguarari</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>Juazeiro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>Pilão Arcado</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>Pindobaçu</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>Ponto Novo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>Remanso</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>Senhor do Bonfim</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>Sento Sé</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18</p> 			</td> 			<td> 			<p>Sobradinho</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>19</p> 			</td> 			<td> 			<p>Uauá</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="2"><strong>ANEXO ÚNICO</strong></td></tr>
+<tr><td>1</td><td>Andorinha</td></tr>
+<tr><td>2</td><td>Antônio Gonçalves</td></tr>
+<tr><td>3</td><td>Campo Alegre de Lourdes</td></tr>
+<tr><td>3</td><td>Campo Formoso</td></tr>
+<tr><td>4</td><td>Cansanção</td></tr>
+<tr><td>5</td><td>Canudos</td></tr>
+<tr><td>6</td><td>Casa Nova</td></tr>
+<tr><td>7</td><td>Curaçá</td></tr>
+<tr><td>8</td><td>Filadélfia</td></tr>
+<tr><td>9</td><td>Itiúba</td></tr>
+<tr><td>10</td><td>Jaguarari</td></tr>
+<tr><td>11</td><td>Juazeiro</td></tr>
+<tr><td>12</td><td>Pilão Arcado</td></tr>
+<tr><td>13</td><td>Pindobaçu</td></tr>
+<tr><td>14</td><td>Ponto Novo</td></tr>
+<tr><td>15</td><td>Remanso</td></tr>
+<tr><td>16</td><td>Senhor do Bonfim</td></tr>
+<tr><td>17</td><td>Sento Sé</td></tr>
+<tr><td>18</td><td>Sobradinho</td></tr>
+<tr><td>19</td><td>Uauá</td></tr>
+</table>

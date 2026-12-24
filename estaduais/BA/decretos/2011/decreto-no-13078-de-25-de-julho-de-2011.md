@@ -48,7 +48,12 @@ Secretário do Meio Ambiente
 
 Poço
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>467724,5</p>   </td>   <td>   <p>9001962,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>467717,5</p>   </td>   <td>   <p>9001962,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>467717,5</p>   </td>   <td>   <p>9001955,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>467724,5</p>   </td>   <td>   <p>9001955,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 467724,5 | 9001962,5 | 7,00m | 90º |
+| M 02 | 467717,5 | 9001962,5 | 7,00m | 180º |
+| M 03 | 467717,5 | 9001955,5 | 7,00m | 270º |
+| M 04 | 467724,5 | 9001955,5 | 7,00m | 360º |
 
 ## ANEXO II — ABARÉ - FORTALEZA DE BAIXO
 
@@ -56,7 +61,12 @@ Poço
 
 Poço
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>467937,5</p>   </td>   <td>   <p>9014121,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>467930,5</p>   </td>   <td>   <p>9014121,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>467930,5</p>   </td>   <td>   <p>9014114,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>467937,5</p>   </td>   <td>   <p>9014114,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 467937,5 | 9014121,5 | 7,00m | 90º |
+| M 02 | 467930,5 | 9014121,5 | 7,00m | 180º |
+| M 03 | 467930,5 | 9014114,5 | 7,00m | 270º |
+| M 04 | 467937,5 | 9014114,5 | 7,00m | 360º |
 
 ## ANEXO III — ABARÉ - LAGOA DE ZÉ ALVES DE ANTONIO DE MARIM
 
@@ -64,7 +74,12 @@ Poço
 
 Poço
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>458578,5</p>   </td>   <td>   <p>8989767,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>458571,5</p>   </td>   <td>   <p>8989767,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>458571,5</p>   </td>   <td>   <p>8989760,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>458578,5</p>   </td>   <td>   <p>8989760,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 458578,5 | 8989767,5 | 7,00m | 90º |
+| M 02 | 458571,5 | 8989767,5 | 7,00m | 180º |
+| M 03 | 458571,5 | 8989760,5 | 7,00m | 270º |
+| M 04 | 458578,5 | 8989760,5 | 7,00m | 360º |
 
 ## ANEXO IV — ABARÉ - POMBAL
 
@@ -72,7 +87,12 @@ Poço
 
 Poço
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>460825,5</p>   </td>   <td>   <p>8991652,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>460818,5</p>   </td>   <td>   <p>8991652,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>460818,5</p>   </td>   <td>   <p>8991645,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>460825,5</p>   </td>   <td>   <p>8991645,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 460825,5 | 8991652,5 | 7,00m | 90º |
+| M 02 | 460818,5 | 8991652,5 | 7,00m | 180º |
+| M 03 | 460818,5 | 8991645,5 | 7,00m | 270º |
+| M 04 | 460825,5 | 8991645,5 | 7,00m | 360º |
 
 ## ANEXO V — ABARÉ - ROÇADO DE ISAC
 
@@ -80,7 +100,12 @@ Poço
 
 Poço
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>476110,5</p>   </td>   <td>   <p>8998826,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>476103,5</p>   </td>   <td>   <p>8998826,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>476103,5</p>   </td>   <td>   <p>8998819,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>476110,5</p>   </td>   <td>   <p>8998819,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 476110,5 | 8998826,5 | 7,00m | 90º |
+| M 02 | 476103,5 | 8998826,5 | 7,00m | 180º |
+| M 03 | 476103,5 | 8998819,5 | 7,00m | 270º |
+| M 04 | 476110,5 | 8998819,5 | 7,00m | 360º |
 
 ## ANEXO VI — ABARÉ - SEVERIANO
 
@@ -88,7 +113,12 @@ Poço
 
 Poço
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>464422,5</p>   </td>   <td>   <p>9014253,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>464415,5</p>   </td>   <td>   <p>9014253,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>464415,5</p>   </td>   <td>   <p>9014246,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>464422,5</p>   </td>   <td>   <p>9014246,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 464422,5 | 9014253,5 | 7,00m | 90º |
+| M 02 | 464415,5 | 9014253,5 | 7,00m | 180º |
+| M 03 | 464415,5 | 9014246,5 | 7,00m | 270º |
+| M 04 | 464422,5 | 9014246,5 | 7,00m | 360º |
 
 ## ANEXO VII — ABARÉ - TARATÁ 3 - RIACHO FECHADO
 
@@ -96,4 +126,9 @@ Poço
 
 Poço
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>465797,5</p>   </td>   <td>   <p>9010771,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>465790,5</p>   </td>   <td>   <p>9010771,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>465790,5</p>   </td>   <td>   <p>9010764,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>465797,5</p>   </td>   <td>   <p>9010764,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 465797,5 | 9010771,5 | 7,00m | 90º |
+| M 02 | 465790,5 | 9010771,5 | 7,00m | 180º |
+| M 03 | 465790,5 | 9010764,5 | 7,00m | 270º |
+| M 04 | 465797,5 | 9010764,5 | 7,00m | 360º |

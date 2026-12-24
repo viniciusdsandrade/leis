@@ -42,42 +42,256 @@ Marcus Benício Foltz Cavalcanti
 
 Secretário de Infraestrutura
 
-<table> <tbody> <tr> <td colspan="2"> <p><strong>ANEXO ÚNICO</strong></p> </td> </tr> <tr> <td colspan="2"> <p>ORIENTAÇÃO</p> </td> </tr> <tr> <td> <p>DATUM</p> </td> <td> <p>SIRGAS2000</p> </td> </tr> <tr> <td> <p>COORDENADAS</p> </td> <td> <p>UTM</p> </td> </tr> <tr> <td> <p>ZONA</p> </td> <td> <p>24</p> </td> </tr> <tr> <td> <p>MERIDIANO CENTRAL</p> </td> <td> <p>39º</p> </td> </tr> <tr> <td> <p>HEMISFÉRIO</p> </td> <td> <p>SUL</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="2"><strong>ANEXO ÚNICO</strong></td></tr>
+<tr><td colspan="2">ORIENTAÇÃO</td></tr>
+<tr><td>DATUM</td><td>SIRGAS2000</td></tr>
+<tr><td>COORDENADAS</td><td>UTM</td></tr>
+<tr><td>ZONA</td><td>24</td></tr>
+<tr><td>MERIDIANO CENTRAL</td><td>39º</td></tr>
+<tr><td>HEMISFÉRIO</td><td>SUL</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="5"> <p><strong>ÁREA 01 - 294,52m²</strong><br><strong> PERÍMETRO - 92,09m</strong></p> </td> </tr> <tr> <td rowspan="2"> <p>VÉRTICES</p> </td> <td colspan="2"> <p>COORDENADAS (UTM)</p> </td> <td colspan="2"> <p>COORDENADAS (GEOGRÁFICAS)</p> </td> </tr> <tr> <td> <p>N (metros)</p> </td> <td> <p>E (metros)</p> </td> <td> <p>Latitude</p> </td> <td> <p>Longitude</p> </td> </tr> <tr> <td> <p>P-1</p> </td> <td> <p>8.362.999,433</p> </td> <td> <p>497.345,624</p> </td> <td> <p>14°48'25,880" S</p> </td> <td> <p>39°1'28,805" W</p> </td> </tr> <tr> <td> <p><strong>P-2</strong></p> </td> <td> <p>8.362.962,057</p> </td> <td> <p>497.350,033</p> </td> <td> <p>14°48'27,097" S</p> </td> <td> <p>39°1'28,658" W</p> </td> </tr> <tr> <td> <p><strong>P-3</strong></p> </td> <td> <p>8.362.959,960</p> </td> <td> <p>497.350,321</p> </td> <td> <p>14°48'27,165" S</p> </td> <td> <p>39°1'28,648" W</p> </td> </tr> <tr> <td> <p><strong>P-4</strong></p> </td> <td> <p>8.362.957,378</p> </td> <td> <p>497.343,173</p> </td> <td> <p>14°48'27,249" S</p> </td> <td> <p>39°1'28,888" W</p> </td> </tr> <tr> <td> <p><strong>P-5</strong></p> </td> <td> <p>8.362.986,684</p> </td> <td> <p>497.337,836</p> </td> <td> <p>14°48'26,295" S</p> </td> <td> <p>39°1'29,066" W</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ÁREA 01 - 294,52m²</strong><br><strong>PERÍMETRO - 92,09m</strong></td></tr>
+<tr><td rowspan="2">VÉRTICES</td><td colspan="2">COORDENADAS (UTM)</td><td colspan="2">COORDENADAS (GEOGRÁFICAS)</td></tr>
+<tr><td>N (metros)</td><td>E (metros)</td><td>Latitude</td><td>Longitude</td></tr>
+<tr><td>P-1</td><td>8.362.999,433</td><td>497.345,624</td><td>14°48'25,880" S</td><td>39°1'28,805" W</td></tr>
+<tr><td><strong>P-2</strong></td><td>8.362.962,057</td><td>497.350,033</td><td>14°48'27,097" S</td><td>39°1'28,658" W</td></tr>
+<tr><td><strong>P-3</strong></td><td>8.362.959,960</td><td>497.350,321</td><td>14°48'27,165" S</td><td>39°1'28,648" W</td></tr>
+<tr><td><strong>P-4</strong></td><td>8.362.957,378</td><td>497.343,173</td><td>14°48'27,249" S</td><td>39°1'28,888" W</td></tr>
+<tr><td><strong>P-5</strong></td><td>8.362.986,684</td><td>497.337,836</td><td>14°48'26,295" S</td><td>39°1'29,066" W</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="5"> <p><strong>ÁREA 02 - 276,14m²</strong><br><strong> PERÍMETRO - 96,89m</strong></p> </td> </tr> <tr> <td rowspan="2"> <p>VÉRTICES</p> </td> <td colspan="2"> <p>COORDENADAS (UTM)</p> </td> <td colspan="2"> <p>COORDENADAS (GEOGRÁFICAS)</p> </td> </tr> <tr> <td> <p>N (metros)</p> </td> <td> <p>E (metros)</p> </td> <td> <p>Latitude</p> </td> <td> <p>Longitude</p> </td> </tr> <tr> <td> <p>P-1</p> </td> <td> <p>8.362.951,098</p> </td> <td> <p>497.351,208</p> </td> <td> <p>14°48'27,454" S</p> </td> <td> <p>39°1'28,619" W</p> </td> </tr> <tr> <td> <p><strong>P-2</strong></p> </td> <td> <p>8.362.909,665</p> </td> <td> <p>497.355,253</p> </td> <td> <p>14°48'28,802" S</p> </td> <td> <p>39°1'28,484" W</p> </td> </tr> <tr> <td> <p><strong>P-3</strong></p> </td> <td> <p>8.362.908,308</p> </td> <td> <p>497.348,637</p> </td> <td> <p>14°48'28,846" S</p> </td> <td> <p>39°1'28,705" W</p> </td> </tr> <tr> <td> <p><strong>P-4</strong></p> </td> <td> <p>8.362.921,327</p> </td> <td> <p>497.347,022</p> </td> <td> <p>14°48'28,423" S</p> </td> <td> <p>39°1'28,759" W</p> </td> </tr> <tr> <td> <p><strong>P-5</strong></p> </td> <td> <p>8.362.929,367</p> </td> <td> <p>497.347,570</p> </td> <td> <p>14°48'28,161" S</p> </td> <td> <p>39°1'28,741" W</p> </td> </tr> <tr> <td> <p><strong>P-6</strong></p> </td> <td> <p>8.362.948,307</p> </td> <td> <p>497.343,712</p> </td> <td> <p>14°48'27,544" S</p> </td> <td> <p>39°1'28,870" W</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ÁREA 02 - 276,14m²</strong><br><strong>PERÍMETRO - 96,89m</strong></td></tr>
+<tr><td rowspan="2">VÉRTICES</td><td colspan="2">COORDENADAS (UTM)</td><td colspan="2">COORDENADAS (GEOGRÁFICAS)</td></tr>
+<tr><td>N (metros)</td><td>E (metros)</td><td>Latitude</td><td>Longitude</td></tr>
+<tr><td>P-1</td><td>8.362.951,098</td><td>497.351,208</td><td>14°48'27,454" S</td><td>39°1'28,619" W</td></tr>
+<tr><td><strong>P-2</strong></td><td>8.362.909,665</td><td>497.355,253</td><td>14°48'28,802" S</td><td>39°1'28,484" W</td></tr>
+<tr><td><strong>P-3</strong></td><td>8.362.908,308</td><td>497.348,637</td><td>14°48'28,846" S</td><td>39°1'28,705" W</td></tr>
+<tr><td><strong>P-4</strong></td><td>8.362.921,327</td><td>497.347,022</td><td>14°48'28,423" S</td><td>39°1'28,759" W</td></tr>
+<tr><td><strong>P-5</strong></td><td>8.362.929,367</td><td>497.347,570</td><td>14°48'28,161" S</td><td>39°1'28,741" W</td></tr>
+<tr><td><strong>P-6</strong></td><td>8.362.948,307</td><td>497.343,712</td><td>14°48'27,544" S</td><td>39°1'28,870" W</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="5"> <p><strong>ÁREA 03 - 155,11m²</strong><br><strong> PERÍMETRO - 64,61m</strong></p> </td> </tr> <tr> <td rowspan="2"> <p>VÉRTICES</p> </td> <td colspan="2"> <p>COORDENADAS (UTM)</p> </td> <td colspan="2"> <p>COORDENADAS (GEOGRÁFICAS)</p> </td> </tr> <tr> <td> <p>N (metros)</p> </td> <td> <p>E (metros)</p> </td> <td> <p>Latitude</p> </td> <td> <p>Longitude</p> </td> </tr> <tr> <td> <p>P-1</p> </td> <td> <p>8.362.903,842</p> </td> <td> <p>497.355,872</p> </td> <td> <p>14°48'28,992" S</p> </td> <td> <p>39°1'28,463" W</p> </td> </tr> <tr> <td> <p><strong>P-2</strong></p> </td> <td> <p>8.362.877,588</p> </td> <td> <p>497.357,422</p> </td> <td> <p>14°48'29,846" S</p> </td> <td> <p>39°1'28,411" W</p> </td> </tr> <tr> <td> <p><strong>P-3</strong></p> </td> <td> <p>8.362.877,161</p> </td> <td> <p>497.352,385</p> </td> <td> <p>14°48'29,860" S</p> </td> <td> <p>39°1'28,580" W</p> </td> </tr> <tr> <td> <p><strong>P-4</strong></p> </td> <td> <p>8.362.899,231</p> </td> <td> <p>497.349,659</p> </td> <td> <p>14°48'29,142" S</p> </td> <td> <p>39°1'28,671" W</p> </td> </tr> <tr> <td> <p><strong>P-5</strong></p> </td> <td> <p>8.362.903,034</p> </td> <td> <p>497.348,794</p> </td> <td> <p>14°48'29,018" S</p> </td> <td> <p>39°1'28,700" W</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ÁREA 03 - 155,11m²</strong><br><strong>PERÍMETRO - 64,61m</strong></td></tr>
+<tr><td rowspan="2">VÉRTICES</td><td colspan="2">COORDENADAS (UTM)</td><td colspan="2">COORDENADAS (GEOGRÁFICAS)</td></tr>
+<tr><td>N (metros)</td><td>E (metros)</td><td>Latitude</td><td>Longitude</td></tr>
+<tr><td>P-1</td><td>8.362.903,842</td><td>497.355,872</td><td>14°48'28,992" S</td><td>39°1'28,463" W</td></tr>
+<tr><td><strong>P-2</strong></td><td>8.362.877,588</td><td>497.357,422</td><td>14°48'29,846" S</td><td>39°1'28,411" W</td></tr>
+<tr><td><strong>P-3</strong></td><td>8.362.877,161</td><td>497.352,385</td><td>14°48'29,860" S</td><td>39°1'28,580" W</td></tr>
+<tr><td><strong>P-4</strong></td><td>8.362.899,231</td><td>497.349,659</td><td>14°48'29,142" S</td><td>39°1'28,671" W</td></tr>
+<tr><td><strong>P-5</strong></td><td>8.362.903,034</td><td>497.348,794</td><td>14°48'29,018" S</td><td>39°1'28,700" W</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="5"> <p><strong>ÁREA 04 - 446,80m²</strong><br><strong> PERÍMETRO - 97,70m</strong></p> </td> </tr> <tr> <td rowspan="2"> <p>VÉRTICES</p> </td> <td colspan="2"> <p>COORDENADAS (UTM)</p> </td> <td colspan="2"> <p>COORDENADAS (GEOGRÁFICAS)</p> </td> </tr> <tr> <td> <p>N (metros)</p> </td> <td> <p>E (metros)</p> </td> <td> <p>Latitude</p> </td> <td> <p>Longitude</p> </td> </tr> <tr> <td> <p>P-1</p> </td> <td> <p>8.362.871,454</p> </td> <td> <p>497.357,906</p> </td> <td> <p>14°48'30,046" S</p> </td> <td> <p>39°1'28,395" W</p> </td> </tr> <tr> <td> <p><strong>P-2</strong></p> </td> <td> <p>8.362.858,723</p> </td> <td> <p>497.359,033</p> </td> <td> <p>14°48'30,460" S</p> </td> <td> <p>39°1'28,357" W</p> </td> </tr> <tr> <td> <p><strong>P-3</strong></p> </td> <td> <p>8.362.855,737</p> </td> <td> <p>497.341,876</p> </td> <td> <p>14°48'30,558" S</p> </td> <td> <p>39°1'28,931" W</p> </td> </tr> <tr> <td> <p><strong>P-4</strong></p> </td> <td> <p>8.362.848,402</p> </td> <td> <p>497.342,591</p> </td> <td> <p>14°48'30,796" S</p> </td> <td> <p>39°1'28,908" W</p> </td> </tr> <tr> <td> <p><strong>P-5</strong></p> </td> <td> <p>8.362.846,836</p> </td> <td> <p>497.332,148</p> </td> <td> <p>14°48'30,847" S</p> </td> <td> <p>39°1'29,257" W</p> </td> </tr> <tr> <td> <p><strong>P-6</strong></p> </td> <td> <p>8.362.864,714</p> </td> <td> <p>497.328,260</p> </td> <td> <p>14°48'30,265" S</p> </td> <td> <p>39°1'29,387" W</p> </td> </tr> <tr> <td> <p><strong>P-7</strong></p> </td> <td> <p>8.362.865,612</p> </td> <td> <p>497.328,105</p> </td> <td> <p>14°48'30,236" S</p> </td> <td> <p>39°1'29,392" W</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ÁREA 04 - 446,80m²</strong><br><strong>PERÍMETRO - 97,70m</strong></td></tr>
+<tr><td rowspan="2">VÉRTICES</td><td colspan="2">COORDENADAS (UTM)</td><td colspan="2">COORDENADAS (GEOGRÁFICAS)</td></tr>
+<tr><td>N (metros)</td><td>E (metros)</td><td>Latitude</td><td>Longitude</td></tr>
+<tr><td>P-1</td><td>8.362.871,454</td><td>497.357,906</td><td>14°48'30,046" S</td><td>39°1'28,395" W</td></tr>
+<tr><td><strong>P-2</strong></td><td>8.362.858,723</td><td>497.359,033</td><td>14°48'30,460" S</td><td>39°1'28,357" W</td></tr>
+<tr><td><strong>P-3</strong></td><td>8.362.855,737</td><td>497.341,876</td><td>14°48'30,558" S</td><td>39°1'28,931" W</td></tr>
+<tr><td><strong>P-4</strong></td><td>8.362.848,402</td><td>497.342,591</td><td>14°48'30,796" S</td><td>39°1'28,908" W</td></tr>
+<tr><td><strong>P-5</strong></td><td>8.362.846,836</td><td>497.332,148</td><td>14°48'30,847" S</td><td>39°1'29,257" W</td></tr>
+<tr><td><strong>P-6</strong></td><td>8.362.864,714</td><td>497.328,260</td><td>14°48'30,265" S</td><td>39°1'29,387" W</td></tr>
+<tr><td><strong>P-7</strong></td><td>8.362.865,612</td><td>497.328,105</td><td>14°48'30,236" S</td><td>39°1'29,392" W</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="5"> <p><strong>ÁREA 05 - 394,97m²</strong><br><strong> PERÍMETRO - 83,39m</strong></p> </td> </tr> <tr> <td rowspan="2"> <p>VÉRTICES</p> </td> <td colspan="2"> <p>COORDENADAS (UTM)</p> </td> <td colspan="2"> <p>COORDENADAS (GEOGRÁFICAS)</p> </td> </tr> <tr> <td> <p>N (metros)</p> </td> <td> <p>E (metros)</p> </td> <td> <p>Latitude</p> </td> <td> <p>Longitude</p> </td> </tr> <tr> <td> <p>P-1</p> </td> <td> <p>8.362.853,817</p> </td> <td> <p>497.359,344</p> </td> <td> <p>14°48'30,620" S</p> </td> <td> <p>39°1'28,347" W</p> </td> </tr> <tr> <td> <p><strong>P-2</strong></p> </td> <td> <p>8.362.826,454</p> </td> <td> <p>497.361,926</p> </td> <td> <p>14°48'31,511" S</p> </td> <td> <p>39°1'28,261" W</p> </td> </tr> <tr> <td> <p><strong>P-3</strong></p> </td> <td> <p>8.362.824,442</p> </td> <td> <p>497.349,248</p> </td> <td> <p>14°48'31,576" S</p> </td> <td> <p>39°1'28,685" W</p> </td> </tr> <tr> <td> <p><strong>P-4</strong></p> </td> <td> <p>8.362.850,394</p> </td> <td> <p>497.343,262</p> </td> <td> <p>14°48'30,731" S</p> </td> <td> <p>39°1'28,885" W</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ÁREA 05 - 394,97m²</strong><br><strong>PERÍMETRO - 83,39m</strong></td></tr>
+<tr><td rowspan="2">VÉRTICES</td><td colspan="2">COORDENADAS (UTM)</td><td colspan="2">COORDENADAS (GEOGRÁFICAS)</td></tr>
+<tr><td>N (metros)</td><td>E (metros)</td><td>Latitude</td><td>Longitude</td></tr>
+<tr><td>P-1</td><td>8.362.853,817</td><td>497.359,344</td><td>14°48'30,620" S</td><td>39°1'28,347" W</td></tr>
+<tr><td><strong>P-2</strong></td><td>8.362.826,454</td><td>497.361,926</td><td>14°48'31,511" S</td><td>39°1'28,261" W</td></tr>
+<tr><td><strong>P-3</strong></td><td>8.362.824,442</td><td>497.349,248</td><td>14°48'31,576" S</td><td>39°1'28,685" W</td></tr>
+<tr><td><strong>P-4</strong></td><td>8.362.850,394</td><td>497.343,262</td><td>14°48'30,731" S</td><td>39°1'28,885" W</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="5"> <p><strong>ÁREA 06 - 433,34m²</strong></p>  <p><strong>PERÍMETRO - 139,44m</strong></p> </td> </tr> <tr> <td rowspan="2"> <p>VÉRTICES</p> </td> <td colspan="2"> <p>COORDENADAS (UTM)</p> </td> <td colspan="2"> <p>COORDENADAS (GEOGRÁFICAS)</p> </td> </tr> <tr> <td> <p>N (metros)</p> </td> <td> <p>E (metros)</p> </td> <td> <p>Latitude</p> </td> <td> <p>Longitude</p> </td> </tr> <tr> <td> <p>P-1</p> </td> <td> <p>8.362.662,342</p> </td> <td> <p>497.366,161</p> </td> <td> <p>14°48'36,852" S</p> </td> <td> <p>39°1'28,120" W</p> </td> </tr> <tr> <td> <p><strong>P-2</strong></p> </td> <td> <p>8.362.645,653</p> </td> <td> <p>497.367,210</p> </td> <td> <p>14°48'37,396" S</p> </td> <td> <p>39°1'28,085" W</p> </td> </tr> <tr> <td> <p><strong>P-3</strong></p> </td> <td> <p>8.362.620,179</p> </td> <td> <p>497.367,999</p> </td> <td> <p>14°48'38,225" S</p> </td> <td> <p>39°1'28,058" W</p> </td> </tr> <tr> <td> <p><strong>P-4</strong></p> </td> <td> <p>8.362.599,771</p> </td> <td> <p>497.368,606</p> </td> <td> <p>14°48'38,889" S</p> </td> <td> <p>39°1'28,038" W</p> </td> </tr> <tr> <td> <p><strong>P-5</strong></p> </td> <td> <p>8.362.599,483</p> </td> <td> <p>497.363,302</p> </td> <td> <p>14°48'38,898" S</p> </td> <td> <p>39°1'28,216" W</p> </td> </tr> <tr> <td> <p><strong>P-6</strong></p> </td> <td> <p>8.362.615,437</p> </td> <td> <p>497.362,207</p> </td> <td> <p>14°48'38,379" S</p> </td> <td> <p>39°1'28,252" W</p> </td> </tr> <tr> <td> <p><strong>P-7</strong></p> </td> <td> <p>8.362.639,431</p> </td> <td> <p>497.360,093</p> </td> <td> <p>14°48'37,598" S</p> </td> <td> <p>39°1'28,323" W</p> </td> </tr> <tr> <td> <p><strong>P-8</strong></p> </td> <td> <p>8.362.661,765</p> </td> <td> <p>497.357,271</p> </td> <td> <p>14°48'36,871" S</p> </td> <td> <p>39°1'28,417" W</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ÁREA 06 - 433,34m²</strong><br><strong>PERÍMETRO - 139,44m</strong></td></tr>
+<tr><td rowspan="2">VÉRTICES</td><td colspan="2">COORDENADAS (UTM)</td><td colspan="2">COORDENADAS (GEOGRÁFICAS)</td></tr>
+<tr><td>N (metros)</td><td>E (metros)</td><td>Latitude</td><td>Longitude</td></tr>
+<tr><td>P-1</td><td>8.362.662,342</td><td>497.366,161</td><td>14°48'36,852" S</td><td>39°1'28,120" W</td></tr>
+<tr><td><strong>P-2</strong></td><td>8.362.645,653</td><td>497.367,210</td><td>14°48'37,396" S</td><td>39°1'28,085" W</td></tr>
+<tr><td><strong>P-3</strong></td><td>8.362.620,179</td><td>497.367,999</td><td>14°48'38,225" S</td><td>39°1'28,058" W</td></tr>
+<tr><td><strong>P-4</strong></td><td>8.362.599,771</td><td>497.368,606</td><td>14°48'38,889" S</td><td>39°1'28,038" W</td></tr>
+<tr><td><strong>P-5</strong></td><td>8.362.599,483</td><td>497.363,302</td><td>14°48'38,898" S</td><td>39°1'28,216" W</td></tr>
+<tr><td><strong>P-6</strong></td><td>8.362.615,437</td><td>497.362,207</td><td>14°48'38,379" S</td><td>39°1'28,252" W</td></tr>
+<tr><td><strong>P-7</strong></td><td>8.362.639,431</td><td>497.360,093</td><td>14°48'37,598" S</td><td>39°1'28,323" W</td></tr>
+<tr><td><strong>P-8</strong></td><td>8.362.661,765</td><td>497.357,271</td><td>14°48'36,871" S</td><td>39°1'28,417" W</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="5"> <p><strong>ÁREA 07 - 209,95m²</strong><br><strong> PERÍMETRO - 58,80m</strong></p> </td> </tr> <tr> <td rowspan="2"> <p>VÉRTICES</p> </td> <td colspan="2"> <p>COORDENADAS (UTM)</p> </td> <td colspan="2"> <p>COORDENADAS (GEOGRÁFICAS)</p> </td> </tr> <tr> <td> <p>N (metros)</p> </td> <td> <p>E (metros)</p> </td> <td> <p>Latitude</p> </td> <td> <p>Longitude</p> </td> </tr> <tr> <td> <p>P-1</p> </td> <td> <p>8.362.572,055</p> </td> <td> <p>497.368,533</p> </td> <td> <p>14°48'39,791" S</p> </td> <td> <p>39°1'28,041" W</p> </td> </tr> <tr> <td> <p><strong>P-2</strong></p> </td> <td> <p>8.362.556,100</p> </td> <td> <p>497.368,050</p> </td> <td> <p>14°48'40,311" S</p> </td> <td> <p>39°1'28,057" W</p> </td> </tr> <tr> <td> <p><strong>P-3</strong></p> </td> <td> <p>8.362.556,192</p> </td> <td> <p>497.365,013</p> </td> <td> <p>14°48'40,308" S</p> </td> <td> <p>39°1'28,158" W</p> </td> </tr> <tr> <td> <p><strong>P-4</strong></p> </td> <td> <p>8.362.554,908</p> </td> <td> <p>497.355,065</p> </td> <td> <p>14°48'40,349" S</p> </td> <td> <p>39°1'28,491" W</p> </td> </tr> <tr> <td> <p><strong>P-5</strong></p> </td> <td> <p>8.362.567,943</p> </td> <td> <p>497.352,555</p> </td> <td> <p>14°48'39,925" S</p> </td> <td> <p>39°1'28,575" W</p> </td> </tr> <tr> <td> <p><strong>P-6</strong></p> </td> <td> <p>8.362.570,194</p> </td> <td> <p>497.361,419</p> </td> <td> <p>14°48'39,852" S</p> </td> <td> <p>39°1'28,279" W</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ÁREA 07 - 209,95m²</strong><br><strong>PERÍMETRO - 58,80m</strong></td></tr>
+<tr><td rowspan="2">VÉRTICES</td><td colspan="2">COORDENADAS (UTM)</td><td colspan="2">COORDENADAS (GEOGRÁFICAS)</td></tr>
+<tr><td>N (metros)</td><td>E (metros)</td><td>Latitude</td><td>Longitude</td></tr>
+<tr><td>P-1</td><td>8.362.572,055</td><td>497.368,533</td><td>14°48'39,791" S</td><td>39°1'28,041" W</td></tr>
+<tr><td><strong>P-2</strong></td><td>8.362.556,100</td><td>497.368,050</td><td>14°48'40,311" S</td><td>39°1'28,057" W</td></tr>
+<tr><td><strong>P-3</strong></td><td>8.362.556,192</td><td>497.365,013</td><td>14°48'40,308" S</td><td>39°1'28,158" W</td></tr>
+<tr><td><strong>P-4</strong></td><td>8.362.554,908</td><td>497.355,065</td><td>14°48'40,349" S</td><td>39°1'28,491" W</td></tr>
+<tr><td><strong>P-5</strong></td><td>8.362.567,943</td><td>497.352,555</td><td>14°48'39,925" S</td><td>39°1'28,575" W</td></tr>
+<tr><td><strong>P-6</strong></td><td>8.362.570,194</td><td>497.361,419</td><td>14°48'39,852" S</td><td>39°1'28,279" W</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="5"> <p><strong>ÁREA 08 - 162,77m²</strong><br><strong> PERÍMETRO - 51,92m</strong></p> </td> </tr> <tr> <td rowspan="2"> <p>VÉRTICES</p> </td> <td colspan="2"> <p>COORDENADAS (UTM)</p> </td> <td colspan="2"> <p>COORDENADAS (GEOGRÁFICAS)</p> </td> </tr> <tr> <td> <p>N (metros)</p> </td> <td> <p>E (metros)</p> </td> <td> <p>Latitude</p> </td> <td> <p>Longitude</p> </td> </tr> <tr> <td> <p>P-1</p> </td> <td> <p>8.362.539,021</p> </td> <td> <p>497.357,033</p> </td> <td> <p>14°48'40,866" S</p> </td> <td> <p>39°1'28,425" W</p> </td> </tr> <tr> <td> <p><strong>P-2</strong></p> </td> <td> <p>8.362.538,735</p> </td> <td> <p>497.363,131</p> </td> <td> <p>14°48'40,876" S</p> </td> <td> <p>39°1'28,221" W</p> </td> </tr> <tr> <td> <p><strong>P-3</strong></p> </td> <td> <p>8.362.538,822</p> </td> <td> <p>497.367,429</p> </td> <td> <p>14°48'40,873" S</p> </td> <td> <p>39°1'28,078" W</p> </td> </tr> <tr> <td> <p><strong>P-4</strong></p> </td> <td> <p>8.362.523,436</p> </td> <td> <p>497.366,802</p> </td> <td> <p>14°48'41,374" S</p> </td> <td> <p>39°1'28,099" W</p> </td> </tr> <tr> <td> <p><strong>P-5</strong></p> </td> <td> <p>8.362.523,994</p> </td> <td> <p>497.361,640</p> </td> <td> <p>14°48'41,356" S</p> </td> <td> <p>39°1'28,271" W</p> </td> </tr> <tr> <td> <p><strong>P-6</strong></p> </td> <td> <p>8.362.524,573</p> </td> <td> <p>497.355,288</p> </td> <td> <p>14°48'41,337" S</p> </td> <td> <p>39°1'28,484" W</p> </td> </tr> <tr> <td> <p><strong>P-7</strong></p> </td> <td> <p>8.362.535,628</p> </td> <td> <p>497.356,662</p> </td> <td> <p>14°48'40,977" S</p> </td> <td> <p>39°1'28,438" W</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ÁREA 08 - 162,77m²</strong><br><strong>PERÍMETRO - 51,92m</strong></td></tr>
+<tr><td rowspan="2">VÉRTICES</td><td colspan="2">COORDENADAS (UTM)</td><td colspan="2">COORDENADAS (GEOGRÁFICAS)</td></tr>
+<tr><td>N (metros)</td><td>E (metros)</td><td>Latitude</td><td>Longitude</td></tr>
+<tr><td>P-1</td><td>8.362.539,021</td><td>497.357,033</td><td>14°48'40,866" S</td><td>39°1'28,425" W</td></tr>
+<tr><td><strong>P-2</strong></td><td>8.362.538,735</td><td>497.363,131</td><td>14°48'40,876" S</td><td>39°1'28,221" W</td></tr>
+<tr><td><strong>P-3</strong></td><td>8.362.538,822</td><td>497.367,429</td><td>14°48'40,873" S</td><td>39°1'28,078" W</td></tr>
+<tr><td><strong>P-4</strong></td><td>8.362.523,436</td><td>497.366,802</td><td>14°48'41,374" S</td><td>39°1'28,099" W</td></tr>
+<tr><td><strong>P-5</strong></td><td>8.362.523,994</td><td>497.361,640</td><td>14°48'41,356" S</td><td>39°1'28,271" W</td></tr>
+<tr><td><strong>P-6</strong></td><td>8.362.524,573</td><td>497.355,288</td><td>14°48'41,337" S</td><td>39°1'28,484" W</td></tr>
+<tr><td><strong>P-7</strong></td><td>8.362.535,628</td><td>497.356,662</td><td>14°48'40,977" S</td><td>39°1'28,438" W</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="5"> <p><strong>ÁREA 09 - 1.177,67m²</strong><br><strong> PERÍMETRO - 190,82m</strong></p> </td> </tr> <tr> <td rowspan="2"> <p>VÉRTICES</p> </td> <td colspan="2"> <p>COORDENADAS (UTM)</p> </td> <td colspan="2"> <p>COORDENADAS (GEOGRÁFICAS)</p> </td> </tr> <tr> <td> <p>N (metros)</p> </td> <td> <p>E (metros)</p> </td> <td> <p>Latitude</p> </td> <td> <p>Longitude</p> </td> </tr> <tr> <td> <p>P-1</p> </td> <td> <p>8.362.482,802</p> </td> <td> <p>497.365,040</p> </td> <td> <p>14°48'42,696" S</p> </td> <td> <p>39°1'28,158" W</p> </td> </tr> <tr> <td> <p><strong>P-2</strong></p> </td> <td> <p>8.362.459,874</p> </td> <td> <p>497.364,046</p> </td> <td> <p>14°48'43,443" S</p> </td> <td> <p>39°1'28,191" W</p> </td> </tr> <tr> <td> <p><strong>P-3</strong></p> </td> <td> <p>8.362.432,913</p> </td> <td> <p>497.362,877</p> </td> <td> <p>14°48'44,320" S</p> </td> <td> <p>39°1'28,230" W</p> </td> </tr> <tr> <td> <p><strong>P-4</strong></p> </td> <td> <p>8.362.409,884</p> </td> <td> <p>497.361,878</p> </td> <td> <p>14°48'45,070" S</p> </td> <td> <p>39°1'28,264" W</p> </td> </tr> <tr> <td> <p><strong>P-5</strong></p> </td> <td> <p>8.362.410,056</p> </td> <td> <p>497.358,343</p> </td> <td> <p>14°48'45,064" S</p> </td> <td> <p>39°1'28,382" W</p> </td> </tr> <tr> <td> <p><strong>P-6</strong></p> </td> <td> <p>8.362.409,153</p> </td> <td> <p>497.344,528</p> </td> <td> <p>14°48'45,093" S</p> </td> <td> <p>39°1'28,844" W</p> </td> </tr> <tr> <td> <p><strong>P-7</strong></p> </td> <td> <p>8.362.458,062</p> </td> <td> <p>497.329,477</p> </td> <td> <p>14°48'43,501" S</p> </td> <td> <p>39°1'29,348" W</p> </td> </tr> <tr> <td> <p><strong>P-8</strong></p> </td> <td> <p>8.362.471,620</p> </td> <td> <p>497.347,363</p> </td> <td> <p>14°48'43,060" S</p> </td> <td> <p>39°1'28,749" W</p> </td> </tr> <tr> <td> <p><strong>P-9</strong></p> </td> <td> <p>8.362.474,443</p> </td> <td> <p>497.346,812</p> </td> <td> <p>14°48'42,968" S</p> </td> <td> <p>39°1'28,768" W</p> </td> </tr> <tr> <td> <p><strong>P-10</strong></p> </td> <td> <p>8.362.479,057</p> </td> <td> <p>497.346,122</p> </td> <td> <p>14°48'42,818" S</p> </td> <td> <p>39°1'28,791" W</p> </td> </tr> <tr> <td> <p><strong>P-11</strong></p> </td> <td> <p>8.362.482,262</p> </td> <td> <p>497.362,123</p> </td> <td> <p>14°48'42,714" S</p> </td> <td> <p>39°1'28,255" W</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ÁREA 09 - 1.177,67m²</strong><br><strong>PERÍMETRO - 190,82m</strong></td></tr>
+<tr><td rowspan="2">VÉRTICES</td><td colspan="2">COORDENADAS (UTM)</td><td colspan="2">COORDENADAS (GEOGRÁFICAS)</td></tr>
+<tr><td>N (metros)</td><td>E (metros)</td><td>Latitude</td><td>Longitude</td></tr>
+<tr><td>P-1</td><td>8.362.482,802</td><td>497.365,040</td><td>14°48'42,696" S</td><td>39°1'28,158" W</td></tr>
+<tr><td><strong>P-2</strong></td><td>8.362.459,874</td><td>497.364,046</td><td>14°48'43,443" S</td><td>39°1'28,191" W</td></tr>
+<tr><td><strong>P-3</strong></td><td>8.362.432,913</td><td>497.362,877</td><td>14°48'44,320" S</td><td>39°1'28,230" W</td></tr>
+<tr><td><strong>P-4</strong></td><td>8.362.409,884</td><td>497.361,878</td><td>14°48'45,070" S</td><td>39°1'28,264" W</td></tr>
+<tr><td><strong>P-5</strong></td><td>8.362.410,056</td><td>497.358,343</td><td>14°48'45,064" S</td><td>39°1'28,382" W</td></tr>
+<tr><td><strong>P-6</strong></td><td>8.362.409,153</td><td>497.344,528</td><td>14°48'45,093" S</td><td>39°1'28,844" W</td></tr>
+<tr><td><strong>P-7</strong></td><td>8.362.458,062</td><td>497.329,477</td><td>14°48'43,501" S</td><td>39°1'29,348" W</td></tr>
+<tr><td><strong>P-8</strong></td><td>8.362.471,620</td><td>497.347,363</td><td>14°48'43,060" S</td><td>39°1'28,749" W</td></tr>
+<tr><td><strong>P-9</strong></td><td>8.362.474,443</td><td>497.346,812</td><td>14°48'42,968" S</td><td>39°1'28,768" W</td></tr>
+<tr><td><strong>P-10</strong></td><td>8.362.479,057</td><td>497.346,122</td><td>14°48'42,818" S</td><td>39°1'28,791" W</td></tr>
+<tr><td><strong>P-11</strong></td><td>8.362.482,262</td><td>497.362,123</td><td>14°48'42,714" S</td><td>39°1'28,255" W</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="5"> <p><strong>ÁREA 10 - 634,36m²</strong></p>  <p><strong>PERÍMETRO - 103,24m</strong></p> </td> </tr> <tr> <td rowspan="2"> <p>VÉRTICES</p> </td> <td colspan="2"> <p>COORDENADAS (UTM)</p> </td> <td colspan="2"> <p>COORDENADAS (GEOGRÁFICAS)</p> </td> </tr> <tr> <td> <p>N (metros)</p> </td> <td> <p>E (metros)</p> </td> <td> <p>Latitude</p> </td> <td> <p>Longitude</p> </td> </tr> <tr> <td> <p>P-1</p> </td> <td> <p>8.362.367,749</p> </td> <td> <p>497.354,222</p> </td> <td> <p>14°48'46,441" S</p> </td> <td> <p>39°1'28,520" W</p> </td> </tr> <tr> <td> <p><strong>P-2</strong></p> </td> <td> <p>8.362.367,510</p> </td> <td> <p>497.360,041</p> </td> <td> <p>14°48'46,449" S</p> </td> <td> <p>39°1'28,325" W</p> </td> </tr> <tr> <td> <p><strong>P-3</strong></p> </td> <td> <p>8.362.352,121</p> </td> <td> <p>497.359,374</p> </td> <td> <p>14°48'46,950" S</p> </td> <td> <p>39°1'28,348" W</p> </td> </tr> <tr> <td> <p><strong>P-4</strong></p> </td> <td> <p>8.362.337,902</p> </td> <td> <p>497.358,757</p> </td> <td> <p>14°48'47,413" S</p> </td> <td> <p>39°1'28,369" W</p> </td> </tr> <tr> <td> <p><strong>P-5</strong></p> </td> <td> <p>8.362.335,340</p> </td> <td> <p>497.358,548</p> </td> <td> <p>14°48'47,496" S</p> </td> <td> <p>39°1'28,376" W</p> </td> </tr> <tr> <td> <p><strong>P-6</strong></p> </td> <td> <p>8.362.336,916</p> </td> <td> <p>497.338,996</p> </td> <td> <p>14°48'47,445" S</p> </td> <td> <p>39°1'29,030" W</p> </td> </tr> <tr> <td> <p><strong>P-7</strong></p> </td> <td> <p>8.362.353,877</p> </td> <td> <p>497.339,371</p> </td> <td> <p>14°48'46,893" S</p> </td> <td> <p>39°1'29,017" W</p> </td> </tr> <tr> <td> <p><strong>P-8</strong></p> </td> <td> <p>8.362.367,665</p> </td> <td> <p>497.339,371</p> </td> <td> <p>14°48'46,444" S</p> </td> <td> <p>39°1'29,017" W</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ÁREA 10 - 634,36m²</strong><br><strong>PERÍMETRO - 103,24m</strong></td></tr>
+<tr><td rowspan="2">VÉRTICES</td><td colspan="2">COORDENADAS (UTM)</td><td colspan="2">COORDENADAS (GEOGRÁFICAS)</td></tr>
+<tr><td>N (metros)</td><td>E (metros)</td><td>Latitude</td><td>Longitude</td></tr>
+<tr><td>P-1</td><td>8.362.367,749</td><td>497.354,222</td><td>14°48'46,441" S</td><td>39°1'28,520" W</td></tr>
+<tr><td><strong>P-2</strong></td><td>8.362.367,510</td><td>497.360,041</td><td>14°48'46,449" S</td><td>39°1'28,325" W</td></tr>
+<tr><td><strong>P-3</strong></td><td>8.362.352,121</td><td>497.359,374</td><td>14°48'46,950" S</td><td>39°1'28,348" W</td></tr>
+<tr><td><strong>P-4</strong></td><td>8.362.337,902</td><td>497.358,757</td><td>14°48'47,413" S</td><td>39°1'28,369" W</td></tr>
+<tr><td><strong>P-5</strong></td><td>8.362.335,340</td><td>497.358,548</td><td>14°48'47,496" S</td><td>39°1'28,376" W</td></tr>
+<tr><td><strong>P-6</strong></td><td>8.362.336,916</td><td>497.338,996</td><td>14°48'47,445" S</td><td>39°1'29,030" W</td></tr>
+<tr><td><strong>P-7</strong></td><td>8.362.353,877</td><td>497.339,371</td><td>14°48'46,893" S</td><td>39°1'29,017" W</td></tr>
+<tr><td><strong>P-8</strong></td><td>8.362.367,665</td><td>497.339,371</td><td>14°48'46,444" S</td><td>39°1'29,017" W</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="5"> <p><strong>ÁREA 11 - 904,98m²</strong><br><strong> PERÍMETRO - 198,20m</strong></p> </td> </tr> <tr> <td rowspan="2"> <p>VÉRTICES</p> </td> <td colspan="2"> <p>COORDENADAS (UTM)</p> </td> <td colspan="2"> <p>COORDENADAS (GEOGRÁFICAS)</p> </td> </tr> <tr> <td> <p>N (metros)</p> </td> <td> <p>E (metros)</p> </td> <td> <p>Latitude</p> </td> <td> <p>Longitude</p> </td> </tr> <tr> <td> <p>P-1</p> </td> <td> <p>8.362.796,502</p> </td> <td> <p>497.233,026</p> </td> <td> <p>14°48'32,485" S</p> </td> <td> <p>39°1'32,573" W</p> </td> </tr> <tr> <td> <p><strong>P-2</strong></p> </td> <td> <p>8.362.783,683</p> </td> <td> <p>497.242,146</p> </td> <td> <p>14°48'32,902" S</p> </td> <td> <p>39°1'32,268" W</p> </td> </tr> <tr> <td> <p><strong>P-3</strong></p> </td> <td> <p>8.362.771,197</p> </td> <td> <p>497.224,597</p> </td> <td> <p>14°48'33,309" S</p> </td> <td> <p>39°1'32,855" W</p> </td> </tr> <tr> <td> <p><strong>P-4</strong></p> </td> <td> <p>8.362.764,941</p> </td> <td> <p>497.228,185</p> </td> <td> <p>14°48'33,512" S</p> </td> <td> <p>39°1'32,735" W</p> </td> </tr> <tr> <td> <p><strong>P-5</strong></p> </td> <td> <p>8.362.751,031</p> </td> <td> <p>497.213,564</p> </td> <td> <p>14°48'33,965" S</p> </td> <td> <p>39°1'33,225" W</p> </td> </tr> <tr> <td> <p><strong>P-6</strong></p> </td> <td> <p>8.362.737,469</p> </td> <td> <p>497.219,941</p> </td> <td> <p>14°48'34,407" S</p> </td> <td> <p>39°1'33,011" W</p> </td> </tr> <tr> <td> <p><strong>P-7</strong></p> </td> <td> <p>8.362.722,171</p> </td> <td> <p>497.202,778</p> </td> <td> <p>14°48'34,904" S</p> </td> <td> <p>39°1'33,586" W</p> </td> </tr> <tr> <td> <p><strong>P-8</strong></p> </td> <td> <p>8.362.736,187</p> </td> <td> <p>497.194,068</p> </td> <td> <p>14°48'34,448" S</p> </td> <td> <p>39°1'33,877" W</p> </td> </tr> <tr> <td> <p><strong>P-9</strong></p> </td> <td> <p>8.362.756,322</p> </td> <td> <p>497.210,364</p> </td> <td> <p>14°48'33,793" S</p> </td> <td> <p>39°1'33,332" W</p> </td> </tr> <tr> <td> <p><strong>P-10</strong></p> </td> <td> <p>8.362.774,304</p> </td> <td> <p>497.222,377</p> </td> <td> <p>14°48'33,208" S</p> </td> <td> <p>39°1'32,930" W</p> </td> </tr> <tr> <td> <p><strong>P-11</strong></p> </td> <td> <p>8.362.777,416</p> </td> <td> <p>497.220,162</p> </td> <td> <p>14°48'33,106" S</p> </td> <td> <p>39°1'33,004" W</p> </td> </tr> <tr> <td> <p><strong>P-12</strong></p> </td> <td> <p>8.362.779,757</p> </td> <td> <p>497.223,452</p> </td> <td> <p>14°48'33,030" S</p> </td> <td> <p>39°1'32,894" W</p> </td> </tr> <tr> <td> <p><strong>P-13</strong></p> </td> <td> <p>8.362.785,856</p> </td> <td> <p>497.220,127</p> </td> <td> <p>14°48'32,832" S</p> </td> <td> <p>39°1'33,005" W</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ÁREA 11 - 904,98m²</strong><br><strong>PERÍMETRO - 198,20m</strong></td></tr>
+<tr><td rowspan="2">VÉRTICES</td><td colspan="2">COORDENADAS (UTM)</td><td colspan="2">COORDENADAS (GEOGRÁFICAS)</td></tr>
+<tr><td>N (metros)</td><td>E (metros)</td><td>Latitude</td><td>Longitude</td></tr>
+<tr><td>P-1</td><td>8.362.796,502</td><td>497.233,026</td><td>14°48'32,485" S</td><td>39°1'32,573" W</td></tr>
+<tr><td><strong>P-2</strong></td><td>8.362.783,683</td><td>497.242,146</td><td>14°48'32,902" S</td><td>39°1'32,268" W</td></tr>
+<tr><td><strong>P-3</strong></td><td>8.362.771,197</td><td>497.224,597</td><td>14°48'33,309" S</td><td>39°1'32,855" W</td></tr>
+<tr><td><strong>P-4</strong></td><td>8.362.764,941</td><td>497.228,185</td><td>14°48'33,512" S</td><td>39°1'32,735" W</td></tr>
+<tr><td><strong>P-5</strong></td><td>8.362.751,031</td><td>497.213,564</td><td>14°48'33,965" S</td><td>39°1'33,225" W</td></tr>
+<tr><td><strong>P-6</strong></td><td>8.362.737,469</td><td>497.219,941</td><td>14°48'34,407" S</td><td>39°1'33,011" W</td></tr>
+<tr><td><strong>P-7</strong></td><td>8.362.722,171</td><td>497.202,778</td><td>14°48'34,904" S</td><td>39°1'33,586" W</td></tr>
+<tr><td><strong>P-8</strong></td><td>8.362.736,187</td><td>497.194,068</td><td>14°48'34,448" S</td><td>39°1'33,877" W</td></tr>
+<tr><td><strong>P-9</strong></td><td>8.362.756,322</td><td>497.210,364</td><td>14°48'33,793" S</td><td>39°1'33,332" W</td></tr>
+<tr><td><strong>P-10</strong></td><td>8.362.774,304</td><td>497.222,377</td><td>14°48'33,208" S</td><td>39°1'32,930" W</td></tr>
+<tr><td><strong>P-11</strong></td><td>8.362.777,416</td><td>497.220,162</td><td>14°48'33,106" S</td><td>39°1'33,004" W</td></tr>
+<tr><td><strong>P-12</strong></td><td>8.362.779,757</td><td>497.223,452</td><td>14°48'33,030" S</td><td>39°1'32,894" W</td></tr>
+<tr><td><strong>P-13</strong></td><td>8.362.785,856</td><td>497.220,127</td><td>14°48'32,832" S</td><td>39°1'33,005" W</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="5"> <p><strong>ÁREA 12 - 94,94m²</strong><br><strong> PERÍMETRO - 40,63m</strong></p> </td> </tr> <tr> <td rowspan="2"> <p>VÉRTICES</p> </td> <td colspan="2"> <p>COORDENADAS (UTM)</p> </td> <td colspan="2"> <p>COORDENADAS (GEOGRÁFICAS)</p> </td> </tr> <tr> <td> <p>N (metros)</p> </td> <td> <p>E (metros)</p> </td> <td> <p>Latitude</p> </td> <td> <p>Longitude</p> </td> </tr> <tr> <td> <p>P-1</p> </td> <td> <p>8.362.874,346</p> </td> <td> <p>497.302,850</p> </td> <td> <p>14°48'29,952" S</p> </td> <td> <p>39°1'30,237" W</p> </td> </tr> <tr> <td> <p><strong>P-2</strong></p> </td> <td> <p>8.362.865,942</p> </td> <td> <p>497.304,493</p> </td> <td> <p>14°48'30,225" S</p> </td> <td> <p>39°1'30,182" W</p> </td> </tr> <tr> <td> <p><strong>P-3</strong></p> </td> <td> <p>8.362.864,811</p> </td> <td> <p>497.297,726</p> </td> <td> <p>14°48'30,262" S</p> </td> <td> <p>39°1'30,408" W</p> </td> </tr> <tr> <td> <p><strong>P-4</strong></p> </td> <td> <p>8.362.868,383</p> </td> <td> <p>497.292,257</p> </td> <td> <p>14°48'30,146" S</p> </td> <td> <p>39°1'30,591" W</p> </td> </tr> <tr> <td> <p><strong>P-5</strong></p> </td> <td> <p>8.362.869,993</p> </td> <td> <p>497.289,793</p> </td> <td> <p>14°48'30,093" S</p> </td> <td> <p>39°1'30,674" W</p> </td> </tr> <tr> <td> <p><strong>P-6</strong></p> </td> <td> <p>8.362.872,090</p> </td> <td> <p>497.289,431</p> </td> <td> <p>14°48'30,025" S</p> </td> <td> <p>39°1'30,686" W</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ÁREA 12 - 94,94m²</strong><br><strong>PERÍMETRO - 40,63m</strong></td></tr>
+<tr><td rowspan="2">VÉRTICES</td><td colspan="2">COORDENADAS (UTM)</td><td colspan="2">COORDENADAS (GEOGRÁFICAS)</td></tr>
+<tr><td>N (metros)</td><td>E (metros)</td><td>Latitude</td><td>Longitude</td></tr>
+<tr><td>P-1</td><td>8.362.874,346</td><td>497.302,850</td><td>14°48'29,952" S</td><td>39°1'30,237" W</td></tr>
+<tr><td><strong>P-2</strong></td><td>8.362.865,942</td><td>497.304,493</td><td>14°48'30,225" S</td><td>39°1'30,182" W</td></tr>
+<tr><td><strong>P-3</strong></td><td>8.362.864,811</td><td>497.297,726</td><td>14°48'30,262" S</td><td>39°1'30,408" W</td></tr>
+<tr><td><strong>P-4</strong></td><td>8.362.868,383</td><td>497.292,257</td><td>14°48'30,146" S</td><td>39°1'30,591" W</td></tr>
+<tr><td><strong>P-5</strong></td><td>8.362.869,993</td><td>497.289,793</td><td>14°48'30,093" S</td><td>39°1'30,674" W</td></tr>
+<tr><td><strong>P-6</strong></td><td>8.362.872,090</td><td>497.289,431</td><td>14°48'30,025" S</td><td>39°1'30,686" W</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="5"> <p><strong>ÁREA 13 - 853,48m²</strong><br><strong> PERÍMETRO - 115,37m</strong></p> </td> </tr> <tr> <td rowspan="2"> <p>VÉRTICES</p> </td> <td colspan="2"> <p>COORDENADAS (UTM)</p> </td> <td colspan="2"> <p>COORDENADAS (GEOGRÁFICAS)</p> </td> </tr> <tr> <td> <p>N (metros)</p> </td> <td> <p>E (metros)</p> </td> <td> <p>Latitude</p> </td> <td> <p>Longitude</p> </td> </tr> <tr> <td> <p>P-1</p> </td> <td> <p>8.362.517,820</p> </td> <td> <p>497.360,164</p> </td> <td> <p>14°48'41,556" S</p> </td> <td> <p>39°1'28,321" W</p> </td> </tr> <tr> <td> <p><strong>P-2</strong></p> </td> <td> <p>8.362.516,944</p> </td> <td> <p>497.365,392</p> </td> <td> <p>14°48'41,585" S</p> </td> <td> <p>39°1'28,146" W</p> </td> </tr> <tr> <td> <p><strong>P-3</strong></p> </td> <td> <p>8.362.515,695</p> </td> <td> <p>497.365,248</p> </td> <td> <p>14°48'41,626" S</p> </td> <td> <p>39°1'28,151" W</p> </td> </tr> <tr> <td> <p><strong>P-4</strong></p> </td> <td> <p>8.362.515,560</p> </td> <td> <p>497.366,461</p> </td> <td> <p>14°48'41,630" S</p> </td> <td> <p>39°1'28,110" W</p> </td> </tr> <tr> <td> <p><strong>P-5</strong></p> </td> <td> <p>8.362.482,802</p> </td> <td> <p>497.365,040</p> </td> <td> <p>14°48'42,696" S</p> </td> <td> <p>39°1'28,158" W</p> </td> </tr> <tr> <td> <p><strong>P-6</strong></p> </td> <td> <p>8.362.479,057</p> </td> <td> <p>497.346,122</p> </td> <td> <p>14°48'42,818" S</p> </td> <td> <p>39°1'28,791" W</p> </td> </tr> <tr> <td> <p><strong>P-7</strong></p> </td> <td> <p>8.362.507,306</p> </td> <td> <p>497.337,335</p> </td> <td> <p>14°48'41,899" S</p> </td> <td> <p>39°1'29,085" W</p> </td> </tr> <tr> <td> <p><strong>P-8</strong></p> </td> <td> <p>8.362.517,164</p> </td> <td> <p>497.351,632</p> </td> <td> <p>14°48'41,578" S</p> </td> <td> <p>39°1'28,606" W</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ÁREA 13 - 853,48m²</strong><br><strong>PERÍMETRO - 115,37m</strong></td></tr>
+<tr><td rowspan="2">VÉRTICES</td><td colspan="2">COORDENADAS (UTM)</td><td colspan="2">COORDENADAS (GEOGRÁFICAS)</td></tr>
+<tr><td>N (metros)</td><td>E (metros)</td><td>Latitude</td><td>Longitude</td></tr>
+<tr><td>P-1</td><td>8.362.517,820</td><td>497.360,164</td><td>14°48'41,556" S</td><td>39°1'28,321" W</td></tr>
+<tr><td><strong>P-2</strong></td><td>8.362.516,944</td><td>497.365,392</td><td>14°48'41,585" S</td><td>39°1'28,146" W</td></tr>
+<tr><td><strong>P-3</strong></td><td>8.362.515,695</td><td>497.365,248</td><td>14°48'41,626" S</td><td>39°1'28,151" W</td></tr>
+<tr><td><strong>P-4</strong></td><td>8.362.515,560</td><td>497.366,461</td><td>14°48'41,630" S</td><td>39°1'28,110" W</td></tr>
+<tr><td><strong>P-5</strong></td><td>8.362.482,802</td><td>497.365,040</td><td>14°48'42,696" S</td><td>39°1'28,158" W</td></tr>
+<tr><td><strong>P-6</strong></td><td>8.362.479,057</td><td>497.346,122</td><td>14°48'42,818" S</td><td>39°1'28,791" W</td></tr>
+<tr><td><strong>P-7</strong></td><td>8.362.507,306</td><td>497.337,335</td><td>14°48'41,899" S</td><td>39°1'29,085" W</td></tr>
+<tr><td><strong>P-8</strong></td><td>8.362.517,164</td><td>497.351,632</td><td>14°48'41,578" S</td><td>39°1'28,606" W</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="5"> <p><strong>ÁREA 14 - 197,49m²</strong><br><strong> PERÍMETRO - 56,77m</strong></p> </td> </tr> <tr> <td rowspan="2"> <p>VÉRTICES</p> </td> <td colspan="2"> <p>COORDENADAS (UTM)</p> </td> <td colspan="2"> <p>COORDENADAS (GEOGRÁFICAS)</p> </td> </tr> <tr> <td> <p>N (metros)</p> </td> <td> <p>E (metros)</p> </td> <td> <p>Latitude</p> </td> <td> <p>Longitude</p> </td> </tr> <tr> <td> <p>P-1</p> </td> <td> <p>8.362.556,192</p> </td> <td> <p>497.365,013</p> </td> <td> <p>14°48'40,308" S</p> </td> <td> <p>39°1'28,158" W</p> </td> </tr> <tr> <td> <p><strong>P-2</strong></p> </td> <td> <p>8.362.556,100</p> </td> <td> <p>497.368,050</p> </td> <td> <p>14°48'40,311" S</p> </td> <td> <p>39°1'28,057" W</p> </td> </tr> <tr> <td> <p><strong>P-3</strong></p> </td> <td> <p>8.362.538,822</p> </td> <td> <p>497.367,429</p> </td> <td> <p>14°48'40,873" S</p> </td> <td> <p>39°1'28,078" W</p> </td> </tr> <tr> <td> <p><strong>P-4</strong></p> </td> <td> <p>8.362.538,735</p> </td> <td> <p>497.363,131</p> </td> <td> <p>14°48'40,876" S</p> </td> <td> <p>39°1'28,221" W</p> </td> </tr> <tr> <td> <p><strong>P-5</strong></p> </td> <td> <p>8.362.539,021</p> </td> <td> <p>497.357,033</p> </td> <td> <p>14°48'40,866" S</p> </td> <td> <p>39°1'28,425" W</p> </td> </tr> <tr> <td> <p><strong>P-6</strong></p> </td> <td> <p>8.362.554,908</p> </td> <td> <p>497.355,065</p> </td> <td> <p>14°48'40,349" S</p> </td> <td> <p>39°1'28,491" W</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ÁREA 14 - 197,49m²</strong><br><strong>PERÍMETRO - 56,77m</strong></td></tr>
+<tr><td rowspan="2">VÉRTICES</td><td colspan="2">COORDENADAS (UTM)</td><td colspan="2">COORDENADAS (GEOGRÁFICAS)</td></tr>
+<tr><td>N (metros)</td><td>E (metros)</td><td>Latitude</td><td>Longitude</td></tr>
+<tr><td>P-1</td><td>8.362.556,192</td><td>497.365,013</td><td>14°48'40,308" S</td><td>39°1'28,158" W</td></tr>
+<tr><td><strong>P-2</strong></td><td>8.362.556,100</td><td>497.368,050</td><td>14°48'40,311" S</td><td>39°1'28,057" W</td></tr>
+<tr><td><strong>P-3</strong></td><td>8.362.538,822</td><td>497.367,429</td><td>14°48'40,873" S</td><td>39°1'28,078" W</td></tr>
+<tr><td><strong>P-4</strong></td><td>8.362.538,735</td><td>497.363,131</td><td>14°48'40,876" S</td><td>39°1'28,221" W</td></tr>
+<tr><td><strong>P-5</strong></td><td>8.362.539,021</td><td>497.357,033</td><td>14°48'40,866" S</td><td>39°1'28,425" W</td></tr>
+<tr><td><strong>P-6</strong></td><td>8.362.554,908</td><td>497.355,065</td><td>14°48'40,349" S</td><td>39°1'28,491" W</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="5"> <p><strong>ÁREA 15 - 51,66m²</strong><br><strong> PERÍMETRO - 30,57m</strong></p> </td> </tr> <tr> <td rowspan="2"> <p>VÉRTICES</p> </td> <td colspan="2"> <p>COORDENADAS (UTM)</p> </td> <td colspan="2"> <p>COORDENADAS (GEOGRÁFICAS)</p> </td> </tr> <tr> <td> <p>N (metros)</p> </td> <td> <p>E (metros)</p> </td> <td> <p>Latitude</p> </td> <td> <p>Longitude</p> </td> </tr> <tr> <td> <p>P-1</p> </td> <td> <p>8.362.599,771</p> </td> <td> <p>497.368,606</p> </td> <td> <p>14°48'38,889" S</p> </td> <td> <p>39°1'28,038" W</p> </td> </tr> <tr> <td> <p><strong>P-2</strong></p> </td> <td> <p>8.362.589,734</p> </td> <td> <p>497.368,603</p> </td> <td> <p>14°48'39,216" S</p> </td> <td> <p>39°1'28,038" W</p> </td> </tr> <tr> <td> <p><strong>P-3</strong></p> </td> <td> <p>8.362.589,116</p> </td> <td> <p>497.363,801</p> </td> <td> <p>14°48'39,236" S</p> </td> <td> <p>39°1'28,199" W</p> </td> </tr> <tr> <td> <p><strong>P-4</strong></p> </td> <td> <p>8.362.599,483</p> </td> <td> <p>497.363,302</p> </td> <td> <p>14°48'38,898" S</p> </td> <td> <p>39°1'28,216" W</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ÁREA 15 - 51,66m²</strong><br><strong>PERÍMETRO - 30,57m</strong></td></tr>
+<tr><td rowspan="2">VÉRTICES</td><td colspan="2">COORDENADAS (UTM)</td><td colspan="2">COORDENADAS (GEOGRÁFICAS)</td></tr>
+<tr><td>N (metros)</td><td>E (metros)</td><td>Latitude</td><td>Longitude</td></tr>
+<tr><td>P-1</td><td>8.362.599,771</td><td>497.368,606</td><td>14°48'38,889" S</td><td>39°1'28,038" W</td></tr>
+<tr><td><strong>P-2</strong></td><td>8.362.589,734</td><td>497.368,603</td><td>14°48'39,216" S</td><td>39°1'28,038" W</td></tr>
+<tr><td><strong>P-3</strong></td><td>8.362.589,116</td><td>497.363,801</td><td>14°48'39,236" S</td><td>39°1'28,199" W</td></tr>
+<tr><td><strong>P-4</strong></td><td>8.362.599,483</td><td>497.363,302</td><td>14°48'38,898" S</td><td>39°1'28,216" W</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="5"> <p><strong>ÁREA 16 - 90,24m²</strong><br><strong> PERÍMETRO - 45,08m</strong></p> </td> </tr> <tr> <td rowspan="2"> <p>VÉRTICES</p> </td> <td colspan="2"> <p>COORDENADAS (UTM)</p> </td> <td colspan="2"> <p>COORDENADAS (GEOGRÁFICAS)</p> </td> </tr> <tr> <td> <p>N (metros)</p> </td> <td> <p>E (metros)</p> </td> <td> <p>Latitude</p> </td> <td> <p>Longitude</p> </td> </tr> <tr> <td> <p>P-1</p> </td> <td> <p>8.362.858,723</p> </td> <td> <p>497.359,033</p> </td> <td> <p>14°48'30,460" S</p> </td> <td> <p>39°1'28,357" W</p> </td> </tr> <tr> <td> <p><strong>P-2</strong></p> </td> <td> <p>8.362.853,817</p> </td> <td> <p>497.359,344</p> </td> <td> <p>14°48'30,620" S</p> </td> <td> <p>39°1'28,347" W</p> </td> </tr> <tr> <td> <p><strong>P-3</strong></p> </td> <td> <p>8.362.850,394</p> </td> <td> <p>497.343,262</p> </td> <td> <p>14°48'30,731" S</p> </td> <td> <p>39°1'28,885" W</p> </td> </tr> <tr> <td> <p><strong>P-4</strong></p> </td> <td> <p>8.362.850,310</p> </td> <td> <p>497.342,405</p> </td> <td> <p>14°48'30,734" S</p> </td> <td> <p>39°1'28,914" W</p> </td> </tr> <tr> <td> <p><strong>P-5</strong></p> </td> <td> <p>8.362.855,737</p> </td> <td> <p>497.341,876</p> </td> <td> <p>14°48'30,558" S</p> </td> <td> <p>39°1'28,931" W</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ÁREA 16 - 90,24m²</strong><br><strong>PERÍMETRO - 45,08m</strong></td></tr>
+<tr><td rowspan="2">VÉRTICES</td><td colspan="2">COORDENADAS (UTM)</td><td colspan="2">COORDENADAS (GEOGRÁFICAS)</td></tr>
+<tr><td>N (metros)</td><td>E (metros)</td><td>Latitude</td><td>Longitude</td></tr>
+<tr><td>P-1</td><td>8.362.858,723</td><td>497.359,033</td><td>14°48'30,460" S</td><td>39°1'28,357" W</td></tr>
+<tr><td><strong>P-2</strong></td><td>8.362.853,817</td><td>497.359,344</td><td>14°48'30,620" S</td><td>39°1'28,347" W</td></tr>
+<tr><td><strong>P-3</strong></td><td>8.362.850,394</td><td>497.343,262</td><td>14°48'30,731" S</td><td>39°1'28,885" W</td></tr>
+<tr><td><strong>P-4</strong></td><td>8.362.850,310</td><td>497.342,405</td><td>14°48'30,734" S</td><td>39°1'28,914" W</td></tr>
+<tr><td><strong>P-5</strong></td><td>8.362.855,737</td><td>497.341,876</td><td>14°48'30,558" S</td><td>39°1'28,931" W</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="5"> <p><strong>ÁREA 17 - 857,13m²</strong><br><strong> PERÍMETRO - 170,18m</strong></p> </td> </tr> <tr> <td rowspan="2"> <p>VÉRTICES</p> </td> <td colspan="2"> <p>COORDENADAS (UTM)</p> </td> <td colspan="2"> <p>COORDENADAS (GEOGRÁFICAS)</p> </td> </tr> <tr> <td> <p>N (metros)</p> </td> <td> <p>E (metros)</p> </td> <td> <p>Latitude</p> </td> <td> <p>Longitude</p> </td> </tr> <tr> <td> <p>P-1</p> </td> <td> <p>8.362.336,916</p> </td> <td> <p>497.338,996</p> </td> <td> <p>14°48'47,445" S</p> </td> <td> <p>39°1'29,030" W</p> </td> </tr> <tr> <td> <p><strong>P-2</strong></p> </td> <td> <p>8.362.335,340</p> </td> <td> <p>497.358,548</p> </td> <td> <p>14°48'47,496" S</p> </td> <td> <p>39°1'28,376" W</p> </td> </tr> <tr> <td> <p><strong>P-3</strong></p> </td> <td> <p>8.362.316,873</p> </td> <td> <p>497.357,039</p> </td> <td> <p>14°48'48,097" S</p> </td> <td> <p>39°1'28,426" W</p> </td> </tr> <tr> <td> <p><strong>P-4</strong></p> </td> <td> <p>8.362.288,064</p> </td> <td> <p>497.345,731</p> </td> <td> <p>14°48'49,035" S</p> </td> <td> <p>39°1'28,805" W</p> </td> </tr> <tr> <td> <p><strong>P-5</strong></p> </td> <td> <p>8.362.262,720</p> </td> <td> <p>497.336,854</p> </td> <td> <p>14°48'49,860" S</p> </td> <td> <p>39°1'29,102" W</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ÁREA 17 - 857,13m²</strong><br><strong>PERÍMETRO - 170,18m</strong></td></tr>
+<tr><td rowspan="2">VÉRTICES</td><td colspan="2">COORDENADAS (UTM)</td><td colspan="2">COORDENADAS (GEOGRÁFICAS)</td></tr>
+<tr><td>N (metros)</td><td>E (metros)</td><td>Latitude</td><td>Longitude</td></tr>
+<tr><td>P-1</td><td>8.362.336,916</td><td>497.338,996</td><td>14°48'47,445" S</td><td>39°1'29,030" W</td></tr>
+<tr><td><strong>P-2</strong></td><td>8.362.335,340</td><td>497.358,548</td><td>14°48'47,496" S</td><td>39°1'28,376" W</td></tr>
+<tr><td><strong>P-3</strong></td><td>8.362.316,873</td><td>497.357,039</td><td>14°48'48,097" S</td><td>39°1'28,426" W</td></tr>
+<tr><td><strong>P-4</strong></td><td>8.362.288,064</td><td>497.345,731</td><td>14°48'49,035" S</td><td>39°1'28,805" W</td></tr>
+<tr><td><strong>P-5</strong></td><td>8.362.262,720</td><td>497.336,854</td><td>14°48'49,860" S</td><td>39°1'29,102" W</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="5"> <p><strong>ÁREA 18 - 369,60m²</strong><br><strong> PERÍMETRO - 101,46m</strong></p> </td> </tr> <tr> <td rowspan="2"> <p>VÉRTICES</p> </td> <td colspan="2"> <p>COORDENADAS (UTM)</p> </td> <td colspan="2"> <p>COORDENADAS (GEOGRÁFICAS)</p> </td> </tr> <tr> <td> <p>N (metros)</p> </td> <td> <p>E (metros)</p> </td> <td> <p>Latitude</p> </td> <td> <p>Longitude</p> </td> </tr> <tr> <td> <p>P-1</p> </td> <td> <p>8.362.410,056</p> </td> <td> <p>497.358,343</p> </td> <td> <p>14°48'45,064" S</p> </td> <td> <p>39°1'28,382" W</p> </td> </tr> <tr> <td> <p><strong>P-2</strong></p> </td> <td> <p>8.362.409,884</p> </td> <td> <p>497.361,878</p> </td> <td> <p>14°48'45,070" S</p> </td> <td> <p>39°1'28,264" W</p> </td> </tr> <tr> <td> <p><strong>P-3</strong></p> </td> <td> <p>8.362.367,510</p> </td> <td> <p>497.360,041</p> </td> <td> <p>14°48'46,449" S</p> </td> <td> <p>39°1'28,325" W</p> </td> </tr> <tr> <td> <p><strong>P-4</strong></p> </td> <td> <p>8.362.367,749</p> </td> <td> <p>497.354,222</p> </td> <td> <p>14°48'46,441" S</p> </td> <td> <p>39°1'28,520" W</p> </td> </tr> <tr> <td> <p><strong>P-5</strong></p> </td> <td> <p>8.362.375,390</p> </td> <td> <p>497.353,138</p> </td> <td> <p>14°48'46,192" S</p> </td> <td> <p>39°1'28,556" W</p> </td> </tr> <tr> <td> <p><strong>P-6</strong></p> </td> <td> <p>8.362.409,552</p> </td> <td> <p>497.350,636</p> </td> <td> <p>14°48'45,080" S</p> </td> <td> <p>39°1'28,640" W</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ÁREA 18 - 369,60m²</strong><br><strong>PERÍMETRO - 101,46m</strong></td></tr>
+<tr><td rowspan="2">VÉRTICES</td><td colspan="2">COORDENADAS (UTM)</td><td colspan="2">COORDENADAS (GEOGRÁFICAS)</td></tr>
+<tr><td>N (metros)</td><td>E (metros)</td><td>Latitude</td><td>Longitude</td></tr>
+<tr><td>P-1</td><td>8.362.410,056</td><td>497.358,343</td><td>14°48'45,064" S</td><td>39°1'28,382" W</td></tr>
+<tr><td><strong>P-2</strong></td><td>8.362.409,884</td><td>497.361,878</td><td>14°48'45,070" S</td><td>39°1'28,264" W</td></tr>
+<tr><td><strong>P-3</strong></td><td>8.362.367,510</td><td>497.360,041</td><td>14°48'46,449" S</td><td>39°1'28,325" W</td></tr>
+<tr><td><strong>P-4</strong></td><td>8.362.367,749</td><td>497.354,222</td><td>14°48'46,441" S</td><td>39°1'28,520" W</td></tr>
+<tr><td><strong>P-5</strong></td><td>8.362.375,390</td><td>497.353,138</td><td>14°48'46,192" S</td><td>39°1'28,556" W</td></tr>
+<tr><td><strong>P-6</strong></td><td>8.362.409,552</td><td>497.350,636</td><td>14°48'45,080" S</td><td>39°1'28,640" W</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="5"> <p><strong>ÁREA 19 - 2.154,80m²</strong><br><strong> PERÍMETRO - 227,34m</strong></p> </td> </tr> <tr> <td rowspan="2"> <p>VÉRTICES</p> </td> <td colspan="2"> <p>COORDENADAS (UTM)</p> </td> <td colspan="2"> <p>COORDENADAS (GEOGRÁFICAS)</p> </td> </tr> <tr> <td> <p>N (metros)</p> </td> <td> <p>E (metros)</p> </td> <td> <p>Latitude</p> </td> <td> <p>Longitude</p> </td> </tr> <tr> <td> <p>P-1</p> </td> <td> <p>8.362.458,062</p> </td> <td> <p>497.329,477</p> </td> <td> <p>14°48'43,501" S</p> </td> <td> <p>39°1'29,348" W</p> </td> </tr> <tr> <td> <p><strong>P-2</strong></p> </td> <td> <p>8.362.409,153</p> </td> <td> <p>497.344,528</p> </td> <td> <p>14°48'45,093" S</p> </td> <td> <p>39°1'28,844" W</p> </td> </tr> <tr> <td> <p><strong>P-3</strong></p> </td> <td> <p>8.362.409,552</p> </td> <td> <p>497.350,636</p> </td> <td> <p>14°48'45,080" S</p> </td> <td> <p>39°1'28,640" W</p> </td> </tr> <tr> <td> <p><strong>P-4</strong></p> </td> <td> <p>8.362.375,390</p> </td> <td> <p>497.353,138</p> </td> <td> <p>14°48'46,192" S</p> </td> <td> <p>39°1'28,556" W</p> </td> </tr> <tr> <td> <p><strong>P-5</strong></p> </td> <td> <p>8.362.367,749</p> </td> <td> <p>497.354,222</p> </td> <td> <p>14°48'46,441" S</p> </td> <td> <p>39°1'28,520" W</p> </td> </tr> <tr> <td> <p><strong>P-6</strong></p> </td> <td> <p>8.362.367,665</p> </td> <td> <p>497.339,371</p> </td> <td> <p>14°48'46,444" S</p> </td> <td> <p>39°1'29,017" W</p> </td> </tr> <tr> <td> <p><strong>P-7</strong></p> </td> <td> <p>8.362.367,125</p> </td> <td> <p>497.336,448</p> </td> <td> <p>14°48'46,461" S</p> </td> <td> <p>39°1'29,115" W</p> </td> </tr> <tr> <td> <p><strong>P-8</strong></p> </td> <td> <p>8.362.400,943</p> </td> <td> <p>497.322,457</p> </td> <td> <p>14°48'45,361" S</p> </td> <td> <p>39°1'29,583" W</p> </td> </tr> <tr> <td> <p><strong>P-9</strong></p> </td> <td> <p>8.362.435,345</p> </td> <td> <p>497.307,336</p> </td> <td> <p>14°48'44,241" S</p> </td> <td> <p>39°1'30,089" W</p> </td> </tr> <tr> <td> <p><strong>P-10</strong></p> </td> <td> <p>8.362.440,177</p> </td> <td> <p>497.304,691</p> </td> <td> <p>14°48'44,083" S</p> </td> <td> <p>39°1'30,177" W</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ÁREA 19 - 2.154,80m²</strong><br><strong>PERÍMETRO - 227,34m</strong></td></tr>
+<tr><td rowspan="2">VÉRTICES</td><td colspan="2">COORDENADAS (UTM)</td><td colspan="2">COORDENADAS (GEOGRÁFICAS)</td></tr>
+<tr><td>N (metros)</td><td>E (metros)</td><td>Latitude</td><td>Longitude</td></tr>
+<tr><td>P-1</td><td>8.362.458,062</td><td>497.329,477</td><td>14°48'43,501" S</td><td>39°1'29,348" W</td></tr>
+<tr><td><strong>P-2</strong></td><td>8.362.409,153</td><td>497.344,528</td><td>14°48'45,093" S</td><td>39°1'28,844" W</td></tr>
+<tr><td><strong>P-3</strong></td><td>8.362.409,552</td><td>497.350,636</td><td>14°48'45,080" S</td><td>39°1'28,640" W</td></tr>
+<tr><td><strong>P-4</strong></td><td>8.362.375,390</td><td>497.353,138</td><td>14°48'46,192" S</td><td>39°1'28,556" W</td></tr>
+<tr><td><strong>P-5</strong></td><td>8.362.367,749</td><td>497.354,222</td><td>14°48'46,441" S</td><td>39°1'28,520" W</td></tr>
+<tr><td><strong>P-6</strong></td><td>8.362.367,665</td><td>497.339,371</td><td>14°48'46,444" S</td><td>39°1'29,017" W</td></tr>
+<tr><td><strong>P-7</strong></td><td>8.362.367,125</td><td>497.336,448</td><td>14°48'46,461" S</td><td>39°1'29,115" W</td></tr>
+<tr><td><strong>P-8</strong></td><td>8.362.400,943</td><td>497.322,457</td><td>14°48'45,361" S</td><td>39°1'29,583" W</td></tr>
+<tr><td><strong>P-9</strong></td><td>8.362.435,345</td><td>497.307,336</td><td>14°48'44,241" S</td><td>39°1'30,089" W</td></tr>
+<tr><td><strong>P-10</strong></td><td>8.362.440,177</td><td>497.304,691</td><td>14°48'44,083" S</td><td>39°1'30,177" W</td></tr>
+</table>

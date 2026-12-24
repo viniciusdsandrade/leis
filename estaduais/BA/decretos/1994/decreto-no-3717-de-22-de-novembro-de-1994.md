@@ -22,15 +22,58 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Secretaria da Segurança Pública, o crédito suplementar no valor de R$293.500,00 (duzentos e noventa e três mil e quinhentos reais), a ser consignado aos projetos e atividades a seguir mencionados:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR              (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>20.02</p>   </td>   <td>   <p>06301741.762</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>8.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06301741.761</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>60.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>60.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06070202.001</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>58.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06070212.003</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>5.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06300212.006</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>12.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06301742.842</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>30.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06301742.843</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>30.500</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06301742.854</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>30.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>293.500</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 20.02 | 06301741.762 | 4.5.00.00 | 8.000 |
+|  | 06301741.761 | 3.4.00.00 | 60.000 |
+|  |  | 4.5.00.00 | 60.000 |
+|  | 06070202.001 | 3.4.00.00 | 58.000 |
+|  | 06070212.003 | 3.4.00.00 | 5.000 |
+|  | 06300212.006 | 3.4.00.00 | 12.000 |
+|  | 06301742.842 | 3.4.00.00 | 30.000 |
+|  | 06301742.843 | 3.4.00.00 | 30.500 |
+|  | 06301742.854 | 3.4.00.00 | 30.000 |
+|  |  | TOTAL | 293.500 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>20.02</p>   </td>   <td>   <p>06301741.762</p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>8.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06301741.761</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>60.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p></p>   </td>   <td>   <p>60.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06070202.001</p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>8.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>50.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06070212.003</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06300212.006</p>   </td>   <td>   <p>3.4.90.92</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>12.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06301742.842</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>30.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06301742.843</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>10.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>500</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>20.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06301742.854</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>30.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p></p>   </td>   <td>   <p>293.500</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 20.02 | 06301741.762 | 4.5.90.52 | 00 | 8.000 |
+|  | 06301741.761 | 3.4.90.39 | 00 | 60.000 |
+|  |  | 4.5.90.52 |  | 60.000 |
+|  | 06070202.001 | 3.4.90.33 | 00 | 8.000 |
+|  |  | 3.4.90.39 | 00 | 50.000 |
+|  | 06070212.003 | 3.4.90.39 | 00 | 5.000 |
+|  | 06300212.006 | 3.4.90.92 | 00 | 12.000 |
+|  | 06301742.842 | 3.4.90.39 | 00 | 30.000 |
+|  | 06301742.843 | 3.4.90.30 | 00 | 10.000 |
+|  |  | 3.4.90.36 | 00 | 500 |
+|  |  | 3.4.90.39 | 00 | 20.000 |
+|  | 06301742.854 | 3.4.90.30 | 00 | 30.000 |
+|  |  | TOTAL |  | 293.500 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo aos projetos e atividades a seguir mencionados:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>20.02</p>   </td>   <td>   <p>06301741.762</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>23.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06301742.841</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>20.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>35.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06301742.844</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>55.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>25.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06301741.763</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>26.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>6.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>23.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06300212.006</p>   </td>   <td>   <p>4.5.90.92</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06301742.849</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>4.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>12.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06221362.829</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>10.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06304282.833</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>23.500</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06070232.012</p>   </td>   <td>   <p>3.4.90.34</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>15.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06301742.832</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>6.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p></p>   </td>   <td>   <p>293.500</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 20.02 | 06301741.762 | 3.4.90.39 | 00 | 23.000 |
+|  | 06301742.841 | 3.4.90.30 | 00 | 20.000 |
+|  |  | 3.4.90.39 | 00 | 35.000 |
+|  | 06301742.844 | 3.4.90.30 | 00 | 55.000 |
+|  |  | 3.4.90.39 | 00 | 25.000 |
+|  | 06301741.763 | 3.4.90.30 | 00 | 26.000 |
+|  |  | 3.4.90.39 | 00 | 6.000 |
+|  |  | 4.5.90.52 | 00 | 23.000 |
+|  | 06300212.006 | 4.5.90.92 | 00 | 5.000 |
+|  | 06301742.849 | 3.4.90.30 | 00 | 4.000 |
+|  |  | 3.4.90.39 | 00 | 12.000 |
+|  | 06221362.829 | 3.4.90.30 | 00 | 5.000 |
+|  |  | 3.4.90.39 | 00 | 10.000 |
+|  | 06304282.833 | 3.4.90.39 | 00 | 23.500 |
+|  | 06070232.012 | 3.4.90.34 | 00 | 15.000 |
+|  | 06301742.832 | 3.4.90.39 | 00 | 6.000 |
+|  |  | TOTAL |  | 293.500 |
 
 **Art. 3º** - Este Decreto entra em vigor na data da sua publicação.
 

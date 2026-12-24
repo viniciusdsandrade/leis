@@ -30,4 +30,7 @@ UNIVERSIDADE DO SUDOESTE
 
 ANEXO ÚNICO
 
-<table> <tbody> <tr> <td> <p>DENOMINAÇÃO</p> </td> <td> <p>QUANTIDADE</p> </td> <td> <p>SÍMBOLO</p> </td> </tr> <tr> <td> <p>Diretor de Unidade</p> </td> <td> <p>06</p> </td> <td> <p>US-DAS-5</p> </td> </tr> <tr> <td> <p>Vice-Diretor de Unidade</p> </td> <td> <p>06</p> </td> <td> <p>US-DAS-4</p> </td> </tr> </tbody> </table>
+| DENOMINAÇÃO | QUANTIDADE | SÍMBOLO |
+| --- | --- | --- |
+| Diretor de Unidade | 06 | US-DAS-5 |
+| Vice-Diretor de Unidade | 06 | US-DAS-4 |

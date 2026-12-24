@@ -43,4 +43,14 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE-08<br> 			MUNICÍPIO: Gandu - Bahia<br> 			LOCALIDADE: Fazenda Bom Jardim</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>448.798,8050</p> 			</td> 			<td> 			<p>8.479.639,8896</p> 			</td> 			<td> 			<p>95º23'09"</p> 			</td> 			<td> 			<p>6,99 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>448.805,7601</p> 			</td> 			<td> 			<p>8.479.639,2339</p> 			</td> 			<td> 			<p>116º23'04"</p> 			</td> 			<td> 			<p>9,38 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>448.814,1628</p> 			</td> 			<td> 			<p>8.479.635,0656</p> 			</td> 			<td> 			<p>131º21'07"</p> 			</td> 			<td> 			<p>3,55 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>448.816,8306</p> 			</td> 			<td> 			<p>8.479.632,7176</p> 			</td> 			<td> 			<p>201º41'47"</p> 			</td> 			<td> 			<p>14,20 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>448.811,5810</p> 			</td> 			<td> 			<p>8.479.619,5236</p> 			</td> 			<td> 			<p>291º41'48"</p> 			</td> 			<td> 			<p>19,40 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>448.793,5554</p> 			</td> 			<td> 			<p>8.479.626,6956</p> 			</td> 			<td> 			<p>21º41'47"</p> 			</td> 			<td> 			<p>14,20 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 298,82m²<br> 			Perímetro: 67,72m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto - EEE-08<br>MUNICÍPIO: Gandu - Bahia<br>LOCALIDADE: Fazenda Bom Jardim</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>448.798,8050</td><td>8.479.639,8896</td><td>95º23'09"</td><td>6,99</td></tr>
+<tr><td>V2</td><td>V3</td><td>448.805,7601</td><td>8.479.639,2339</td><td>116º23'04"</td><td>9,38</td></tr>
+<tr><td>V3</td><td>V4</td><td>448.814,1628</td><td>8.479.635,0656</td><td>131º21'07"</td><td>3,55</td></tr>
+<tr><td>V4</td><td>V5</td><td>448.816,8306</td><td>8.479.632,7176</td><td>201º41'47"</td><td>14,20</td></tr>
+<tr><td>V5</td><td>V6</td><td>448.811,5810</td><td>8.479.619,5236</td><td>291º41'48"</td><td>19,40</td></tr>
+<tr><td>V6</td><td>V1</td><td>448.793,5554</td><td>8.479.626,6956</td><td>21º41'47"</td><td>14,20</td></tr>
+<tr><td colspan="6">Área: 298,82m²<br>Perímetro: 67,72m</td></tr>
+</table>

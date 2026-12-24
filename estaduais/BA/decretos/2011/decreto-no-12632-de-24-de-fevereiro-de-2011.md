@@ -44,16 +44,44 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="6">   <p>Angical - Caeras</p>   <p>Área - 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>534575,5</p>   </td>   <td>   <p>8665767,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>534568,5</p>   </td>   <td>   <p>8665767,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>534568,5</p>   </td>   <td>   <p>8665760,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>534575,5</p>   </td>   <td>   <p>8665760,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Angical - Caeras<br>Área - 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>534575,5</td><td>8665767,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>534568,5</td><td>8665767,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>534568,5</td><td>8665760,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>534575,5</td><td>8665760,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="6">   <p>Angical - Caeras</p>   <p>Área - 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>534324,5</p>   </td>   <td>   <p>8665448,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>534317,5</p>   </td>   <td>   <p>8665448,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>534317,5</p>   </td>   <td>   <p>8665441,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>534324,5</p>   </td>   <td>   <p>8665441,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Angical - Caeras<br>Área - 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>534324,5</td><td>8665448,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>534317,5</td><td>8665448,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>534317,5</td><td>8665441,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>534324,5</td><td>8665441,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="6">   <p>Angical - Poço Escuro</p>   <p>Área - 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>519696,5</p>   </td>   <td>   <p>8675502,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>519689,5</p>   </td>   <td>   <p>8675502,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>519689,5</p>   </td>   <td>   <p>8675495,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>519696,5</p>   </td>   <td>   <p>8675495,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Angical - Poço Escuro<br>Área - 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>519696,5</td><td>8675502,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>519689,5</td><td>8675502,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>519689,5</td><td>8675495,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>519696,5</td><td>8675495,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>  <tr>   <td colspan="6">   <p>Angical - Poço Escuro</p>   <p>Área - 49,00m²</p>   <p>Reservatório </p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>519764,5</p>   </td>   <td>   <p>8682484,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>519757,5</p>   </td>   <td>   <p>8682484,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>519757,5</p>   </td>   <td>   <p>8682477,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>519764,5</p>   </td>   <td>   <p>8682477,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Angical - Poço Escuro<br>Área - 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>519764,5</td><td>8682484,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>519757,5</td><td>8682484,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>519757,5</td><td>8682477,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>519764,5</td><td>8682477,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

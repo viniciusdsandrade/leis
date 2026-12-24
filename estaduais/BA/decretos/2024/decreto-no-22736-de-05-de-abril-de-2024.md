@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Adutora de Água Tratada<br> 			MUNICÍPIO: Ipiaú - Bahia<br> 			LOCALIDADE: Rua da ETA, Bairro Aparecida</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p> 417.653,6403 </p> 			</td> 			<td> 			<p> 8.438.514,6497 </p> 			</td> 			<td> 			<p>295º16'13''</p> 			</td> 			<td> 			<p>3,89</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p> 417.650,1270 </p> 			</td> 			<td> 			<p> 8.438.516,3082 </p> 			</td> 			<td> 			<p>348º10'03''</p> 			</td> 			<td> 			<p>28,07</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p> 417.644,3714 </p> 			</td> 			<td> 			<p> 8.438.543,7807 </p> 			</td> 			<td> 			<p>116º39'42''</p> 			</td> 			<td> 			<p>19,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p> 417.661,3582 </p> 			</td> 			<td> 			<p> 8.438.535,2515 </p> 			</td> 			<td> 			<p>200º32'14''</p> 			</td> 			<td> 			<p>22,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 251,38m²<br> 			Perímetro: 72,96m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Adutora de Água Tratada<br>MUNICÍPIO: Ipiaú - Bahia<br>LOCALIDADE: Rua da ETA, Bairro Aparecida</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>417.653,6403</td><td>8.438.514,6497</td><td>295º16'13''</td><td>3,89</td></tr>
+<tr><td>V2</td><td>V3</td><td>417.650,1270</td><td>8.438.516,3082</td><td>348º10'03''</td><td>28,07</td></tr>
+<tr><td>V3</td><td>V4</td><td>417.644,3714</td><td>8.438.543,7807</td><td>116º39'42''</td><td>19,01</td></tr>
+<tr><td>V4</td><td>V1</td><td>417.661,3582</td><td>8.438.535,2515</td><td>200º32'14''</td><td>22,00</td></tr>
+<tr><td colspan="6">Área: 251,38m²<br>Perímetro: 72,96m</td></tr>
+</table>

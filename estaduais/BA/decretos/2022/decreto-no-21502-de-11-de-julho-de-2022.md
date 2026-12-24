@@ -47,4 +47,12 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 16.467,29m²<br> 			LOCALIDADE: BA-532, s/n<br> 			MUNICÍPIO: Vera Cruz - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8568462,14</p> 			</td> 			<td> 			<p>540646,03</p> 			</td> 			<td> 			<p>285º53'45,93''</p> 			</td> 			<td> 			<p>119,72</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8568494,93</p> 			</td> 			<td> 			<p>540530,89</p> 			</td> 			<td> 			<p>197º38'32,04''</p> 			</td> 			<td> 			<p>144,68</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8568357,05</p> 			</td> 			<td> 			<p>540487,04</p> 			</td> 			<td> 			<p>102º49'56,97''</p> 			</td> 			<td> 			<p>113,37</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8568331,87</p> 			</td> 			<td> 			<p>540597,58</p> 			</td> 			<td> 			<p>20º24'4,20''</p> 			</td> 			<td> 			<p>138,99</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 516,77m<br> 			Área Total: 16.467,29m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 16.467,29m²<br>LOCALIDADE: BA-532, s/n<br>MUNICÍPIO: Vera Cruz - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8568462,14</td><td>540646,03</td><td>285º53'45,93''</td><td>119,72</td></tr>
+<tr><td>P-02</td><td>8568494,93</td><td>540530,89</td><td>197º38'32,04''</td><td>144,68</td></tr>
+<tr><td>P-03</td><td>8568357,05</td><td>540487,04</td><td>102º49'56,97''</td><td>113,37</td></tr>
+<tr><td>P-04</td><td>8568331,87</td><td>540597,58</td><td>20º24'4,20''</td><td>138,99</td></tr>
+<tr><td colspan="5">Perímetro: 516,77m<br>Área Total: 16.467,29m²</td></tr>
+</table>

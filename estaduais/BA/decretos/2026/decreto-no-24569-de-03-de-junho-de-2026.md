@@ -47,4 +47,12 @@ Joaquim Belarmino Cardoso Neto
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 2.535,33m²<br> 			LOCALIDADE: Avenida Benedito de Almeida Morais, s/n - Alto da Aliança<br> 			MUNICÍPIO: Juazeiro - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8955502,24</p> 			</td> 			<td> 			<p>335528,20</p> 			</td> 			<td> 			<p>154°07'56''</p> 			</td> 			<td> 			<p>21,68</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8955482,73</p> 			</td> 			<td> 			<p>335537,66</p> 			</td> 			<td> 			<p>244°09'1''</p> 			</td> 			<td> 			<p>114,26</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8955432,91</p> 			</td> 			<td> 			<p>335434,83</p> 			</td> 			<td> 			<p>334°08'48''</p> 			</td> 			<td> 			<p>22,68</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8955453,32</p> 			</td> 			<td> 			<p>335424,94</p> 			</td> 			<td> 			<p>64°39'2''</p> 			</td> 			<td> 			<p>114,26</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 2.535,33m²<br> 			Perímetro: 272,90m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 2.535,33m²<br>LOCALIDADE: Avenida Benedito de Almeida Morais, s/n - Alto da Aliança<br>MUNICÍPIO: Juazeiro - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8955502,24</td><td>335528,20</td><td>154°07'56''</td><td>21,68</td></tr>
+<tr><td>P-02</td><td>8955482,73</td><td>335537,66</td><td>244°09'1''</td><td>114,26</td></tr>
+<tr><td>P-03</td><td>8955432,91</td><td>335434,83</td><td>334°08'48''</td><td>22,68</td></tr>
+<tr><td>P-04</td><td>8955453,32</td><td>335424,94</td><td>64°39'2''</td><td>114,26</td></tr>
+<tr><td colspan="5">Área Total: 2.535,33m²<br>Perímetro: 272,90m</td></tr>
+</table>

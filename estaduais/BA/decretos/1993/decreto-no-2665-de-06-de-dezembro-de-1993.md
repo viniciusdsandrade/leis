@@ -22,15 +22,27 @@ DECRETA
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, dos Encargos Gerais do Estado/DEPAT/Serviço da Dívida, o crédito suplementar no valor de CR$360.000.000,00 (trezentos e sessenta milhões de cruzeiros reais), a ser consignado às atividades a seguir mencionadas:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE</p>   <p>DESPESA</p>   </td>   <td>   <p>VALOR</p>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td>   <p>22.02</p>   </td>   <td>   <p>13760336.897</p>   <p></p>   <p>10570336.902</p>   </td>   <td>   <p>3.2.00.00</p>   <p>4.7.00.00</p>   <p>3.2.00.00</p>   <p>4.7.00.00</p>   </td>   <td>   <p>60.000.000,00</p>   <p>80.000.000,00</p>   <p>100.000.000,00</p>   <p>120.000.000,00</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>TOTAL</p>   </td>   <td>   <p>360.000.000,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>UNIDADE<br>ORÇAMENTÁRIA</td><td>PROJETO/<br>ATIVIDADE</td><td>GRUPO DE<br>DESPESA</td><td>VALOR<br>(CR$)</td></tr>
+<tr><td>22.02</td><td>13760336.897<br>10570336.902</td><td>3.2.00.00<br>4.7.00.00<br>3.2.00.00<br>4.7.00.00</td><td>60.000.000,00<br>80.000.000,00<br>100.000.000,00<br>120.000.000,00</td></tr>
+<tr><td colspan="3">TOTAL</td><td>360.000.000,00</td></tr>
+</table>
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA</p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR</p>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td>   <p>22.02</p>   </td>   <td>   <p>13760336.897</p>   <p></p>   <p>10570336.902</p>   </td>   <td>   <p>3.2.14.44</p>   <p>4.7.14.42</p>   <p>3.2.14.44</p>   <p>4.7.14.42</p>   </td>   <td>   <p>00</p>   <p>00</p>   <p>00</p>   <p>00</p>   </td>   <td>   <p>60.000.000,00</p>   <p>80.000.000,00</p>   <p>100.000.000,00</p>   <p>120.000.000,00</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>TOTAL</p>   </td>   <td>   <p>360.000.000,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>UNIDADE<br>ORÇAMENTÁRIA</td><td>PROJETO/<br>ATIVIDADE</td><td>NATUREZA<br>DA DESPESA</td><td>FONTE DE<br>RECURSOS</td><td>VALOR<br>(CR$)</td></tr>
+<tr><td>22.02</td><td>13760336.897<br>10570336.902</td><td>3.2.14.44<br>4.7.14.42<br>3.2.14.44<br>4.7.14.42</td><td>00<br>00<br>00<br>00</td><td>60.000.000,00<br>80.000.000,00<br>100.000.000,00<br>120.000.000,00</td></tr>
+<tr><td colspan="4">TOTAL</td><td>360.000.000,00</td></tr>
+</table>
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo às atividades a seguir mencionadas:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA</p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR</p>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td>   <p>22.02</p>   </td>   <td>   <p>11650336.903</p>   <p>11650346.893</p>   <p>13540346.892</p>   <p>13760346.891</p>   </td>   <td>   <p>3.2.14.44</p>   <p>3.3.14.44</p>   <p>3.3.13.44</p>   <p>3.3.13.44</p>   </td>   <td>   <p>00</p>   <p>00</p>   <p>00</p>   <p>00</p>   </td>   <td>   <p>40.000.000,00</p>   <p>70.000.000,00</p>   <p>150.000.000,00</p>   <p>100.000.000,00</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>TOTAL</p>   </td>   <td>   <p>360.000.000,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>UNIDADE<br>ORÇAMENTÁRIA</td><td>PROJETO/<br>ATIVIDADE</td><td>NATUREZA<br>DA DESPESA</td><td>FONTE DE<br>RECURSOS</td><td>VALOR<br>(CR$)</td></tr>
+<tr><td>22.02</td><td>11650336.903<br>11650346.893<br>13540346.892<br>13760346.891</td><td>3.2.14.44<br>3.3.14.44<br>3.3.13.44<br>3.3.13.44</td><td>00<br>00<br>00<br>00</td><td>40.000.000,00<br>70.000.000,00<br>150.000.000,00<br>100.000.000,00</td></tr>
+<tr><td colspan="4">TOTAL</td><td>360.000.000,00</td></tr>
+</table>
 
 **Art. 3º** - Este Decreto entra em vigor na data da sua publicação.
 

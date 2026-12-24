@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br><strong> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM</strong><br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA <br> 			Imóvel: POÇO (CAPTAÇÃO)<br> 			Município: CAMPO FORMOSO<br> 			Localidade: CURRAL VELHO                       UF: Bahia<br> 			Datum: Sirgas 2000                     <br> 			Meridiano Central: 39ºWGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação (1)</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8907870,07</p> 			</td> 			<td> 			<p>321433,25</p> 			</td> 			<td> 			<p>150°56'43"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8907863,95</p> 			</td> 			<td> 			<p>321436,65</p> 			</td> 			<td> 			<p>240°56'43"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8907860,55</p> 			</td> 			<td> 			<p>321430,53</p> 			</td> 			<td> 			<p>30°59'06"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8907866,68</p> 			</td> 			<td> 			<p>321427,13</p> 			</td> 			<td> 			<p>61°01'01"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 28,00m<br> 			Área Total: 49,00m² - 0,0049ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br><strong>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM</strong><br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: POÇO (CAPTAÇÃO)<br>Município: CAMPO FORMOSO<br>Localidade: CURRAL VELHO UF: Bahia<br>Datum: Sirgas 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação (1)</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8907870,07</td><td>321433,25</td><td>150°56'43"</td><td>7,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8907863,95</td><td>321436,65</td><td>240°56'43"</td><td>7,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8907860,55</td><td>321430,53</td><td>30°59'06"</td><td>7,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8907866,68</td><td>321427,13</td><td>61°01'01"</td><td>7,00</td></tr>
+<tr><td colspan="6">Perímetro: 28,00m<br>Área Total: 49,00m² - 0,0049ha</td></tr>
+</table>

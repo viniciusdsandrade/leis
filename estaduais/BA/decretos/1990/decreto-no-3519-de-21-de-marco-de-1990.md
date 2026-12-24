@@ -30,4 +30,20 @@ Afrísio Vieira Lima
 
 ANEXO ÚNICO
 
-<table>  <tr>   <td>   <p>POSTO/GRADUAÇÃO</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>Coronel</p>   </td>   <td>   <p>203,00</p>   </td>  </tr>  <tr>   <td>   <p>Tenente Coronel</p>   </td>   <td>   <p>193,00</p>   </td>  </tr>  <tr>   <td>   <p>Major</p>   </td>   <td>   <p>193,00</p>   </td>  </tr>  <tr>   <td>   <p>Capitão</p>   </td>   <td>   <p>177,00</p>   </td>  </tr>  <tr>   <td>   <p>Primeiro Tenente</p>   </td>   <td>   <p>177,00</p>   </td>  </tr>  <tr>   <td>   <p>Segundo Tenente</p>   </td>   <td>   <p>177,00</p>   </td>  </tr>  <tr>   <td>   <p>Aspirante Oficial</p>   </td>   <td>   <p>127,00</p>   </td>  </tr>  <tr>   <td>   <p>Sub-Tenente</p>   </td>   <td>   <p>177,00</p>   </td>  </tr>  <tr>   <td>   <p>Primeiro Sargento</p>   </td>   <td>   <p>160,00</p>   </td>  </tr>  <tr>   <td>   <p>Segundo Sargento</p>   </td>   <td>   <p>160,00</p>   </td>  </tr>  <tr>   <td>   <p>Terceiro Sargento</p>   </td>   <td>   <p>160,00</p>   </td>  </tr>  <tr>   <td>   <p>Cabo</p>   </td>   <td>   <p>140,00</p>   </td>  </tr>  <tr>   <td>   <p>Soldado 1ª Classe</p>   </td>   <td>   <p>140,00</p>   </td>  </tr>  <tr>   <td>   <p>Soldado 2ª Classe</p>   </td>   <td>   <p>140,00</p>   </td>  </tr>  <tr>   <td>   <p>Recruta</p>   </td>   <td>   <p>0,00</p>   </td>  </tr> </table>
+| POSTO/GRADUAÇÃO |  |
+| --- | --- |
+| Coronel | 203,00 |
+| Tenente Coronel | 193,00 |
+| Major | 193,00 |
+| Capitão | 177,00 |
+| Primeiro Tenente | 177,00 |
+| Segundo Tenente | 177,00 |
+| Aspirante Oficial | 127,00 |
+| Sub-Tenente | 177,00 |
+| Primeiro Sargento | 160,00 |
+| Segundo Sargento | 160,00 |
+| Terceiro Sargento | 160,00 |
+| Cabo | 140,00 |
+| Soldado 1ª Classe | 140,00 |
+| Soldado 2ª Classe | 140,00 |
+| Recruta | 0,00 |

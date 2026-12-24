@@ -28,7 +28,11 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos que prorrogaram os prazos de "Situação de Emergência" nos municípios a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Cabaceiras do Paraguaçu</p>   </td>   <td>   <p>110, de 11 de abril de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Irará</p>   </td>   <td>   <p>1.728, de 14 de março de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Maracás</p>   </td>   <td>   <p>196, de 31 de janeiro de 2003</p>   </td>  </tr>   </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Cabaceiras do Paraguaçu | 110, de 11 de abril de 2003 |
+| Irará | 1.728, de 14 de março de 2003 |
+| Maracás | 196, de 31 de janeiro de 2003 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

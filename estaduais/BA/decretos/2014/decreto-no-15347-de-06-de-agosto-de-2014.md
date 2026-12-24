@@ -42,4 +42,17 @@ Manuel Ribeiro Filho
 
 Secretário de Desenvolvimento Urbano
 
-<table> <tbody> <tr> <td colspan="3"> <p>ANEXO ÚNICO</p> <p>Estação Elevatória de Esgoto - EEE -1</p> <p>Àrea de 235,60m²</p> </td> </tr> <tr> <td> <p>PONTO</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>568996,61</p> </td> <td> <p>8580655,44</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>569000,62</p> </td> <td> <p>8580640,12</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>568997,71</p> </td> <td> <p>8580633,80</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>568992,51</p> </td> <td> <p>8580636,63</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>568986,83</p> </td> <td> <p>8580640,44</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>568983,75</p> </td> <td> <p>8580642,96</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>568981,31</p> </td> <td> <p>8580645,21</p> </td> </tr> <tr> <td> <p>8</p> </td> <td> <p>568980,60</p> </td> <td> <p>8580646,33</p> </td> </tr> <tr> <td> <p>9</p> </td> <td> <p>568980,69</p> </td> <td> <p>8580646,96</p> </td> </tr> <tr> <td> <p>10</p> </td> <td> <p>568981,43</p> </td> <td> <p>8580647,70</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>Estação Elevatória de Esgoto - EEE -1<br>Àrea de 235,60m²</td></tr>
+<tr><td>PONTO</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>568996,61</td><td>8580655,44</td></tr>
+<tr><td>2</td><td>569000,62</td><td>8580640,12</td></tr>
+<tr><td>3</td><td>568997,71</td><td>8580633,80</td></tr>
+<tr><td>4</td><td>568992,51</td><td>8580636,63</td></tr>
+<tr><td>5</td><td>568986,83</td><td>8580640,44</td></tr>
+<tr><td>6</td><td>568983,75</td><td>8580642,96</td></tr>
+<tr><td>7</td><td>568981,31</td><td>8580645,21</td></tr>
+<tr><td>8</td><td>568980,60</td><td>8580646,33</td></tr>
+<tr><td>9</td><td>568980,69</td><td>8580646,96</td></tr>
+<tr><td>10</td><td>568981,43</td><td>8580647,70</td></tr>
+</table>

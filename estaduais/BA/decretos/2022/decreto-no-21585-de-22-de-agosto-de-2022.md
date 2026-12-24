@@ -47,4 +47,12 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 3.256,46m²<br> 			LOCALIDADE: Rua Avelino Sampaio Rocha, nº 03, Bairro Centro<br> 			MUNICÍPIO: Macajuba - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord. Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord. Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>8657941,5885</p> 			</td> 			<td> 			<p>351700,2471</p> 			</td> 			<td> 			<p>95°20'50,41"</p> 			</td> 			<td> 			<p>43,77</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>8657937,5098</p> 			</td> 			<td> 			<p>351743,8227</p> 			</td> 			<td> 			<p>184°53'4,25"</p> 			</td> 			<td> 			<p>69,17</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>8657868,5882</p> 			</td> 			<td> 			<p>351737,9328</p> 			</td> 			<td> 			<p>277°02'27,65"</p> 			</td> 			<td> 			<p>51,39</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>8657874,8872</p> 			</td> 			<td> 			<p>351686,9334</p> 			</td> 			<td> 			<p>11°17'16,78''</p> 			</td> 			<td> 			<p>68,02</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 232,34m<br> 			Área Total: 3.256,46m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 3.256,46m²<br>LOCALIDADE: Rua Avelino Sampaio Rocha, nº 03, Bairro Centro<br>MUNICÍPIO: Macajuba - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord. Norte (m)</strong></td><td><strong>Coord. Leste (m)</strong></td><td><strong>Azimute</strong></td><td>Distância (m)</td></tr>
+<tr><td>P1</td><td>8657941,5885</td><td>351700,2471</td><td>95°20'50,41"</td><td>43,77</td></tr>
+<tr><td>P2</td><td>8657937,5098</td><td>351743,8227</td><td>184°53'4,25"</td><td>69,17</td></tr>
+<tr><td>P3</td><td>8657868,5882</td><td>351737,9328</td><td>277°02'27,65"</td><td>51,39</td></tr>
+<tr><td>P4</td><td>8657874,8872</td><td>351686,9334</td><td>11°17'16,78''</td><td>68,02</td></tr>
+<tr><td colspan="5">Perímetro: 232,34m<br>Área Total: 3.256,46m²</td></tr>
+</table>

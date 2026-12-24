@@ -196,21 +196,86 @@ II - Coordenação da Central de Atendimento e Coordenação de Atendimento em P
 
 XXVIII - o item 19 do Anexo 86 (Protoc. ICMS 39/05):
 
-<table>  <tr>   <td>   <p>ITEM</p>   </td>   <td>   <p>MERCADORIA</p>   </td>   <td>   <p>ACORDO</p>   </td>   <td>   <p>ESTADOS SIGNATÁRIOS</p>   </td>   <td>   <p>BASE DE CÁLCULO</p>   </td>   <td>   <p>M.V.A. (atacado/industria)</p>   </td>  </tr>  <tr>   <td>   <p>19</p>   </td>   <td>   <p>SORVETE</p>   </td>   <td>   <p>Protocolo ICMS 45/91 (adesão da BA: Protocolo ICMS   16/99)</p>   </td>   <td>   <p>AC, AP, BA, ES,    MS, PA,  PE, PI, RN e RS </p>   </td>   <td>   <p>Ver Nota 2 (na falta de tabela de preços: ver Nota 1)</p>   </td>   <td>   <p>Na falta de tabela de preços: 70%</p>   </td>  </tr> </table>
+| ITEM | MERCADORIA | ACORDO | ESTADOS SIGNATÁRIOS | BASE DE CÁLCULO | M.V.A. (atacado/industria) |
+| --- | --- | --- | --- | --- | --- |
+| 19 | SORVETE | Protocolo ICMS 45/91 (adesão da BA: Protocolo ICMS 16/99) | AC, AP, BA, ES, MS, PA, PE, PI, RN e RS | Ver Nota 2 (na falta de tabela de preços: ver Nota 1) | Na falta de tabela de preços: 70% |
 
 XXIX -o item 12.2 do Anexo 88, produzindo efeitos a partir de 1º de fevereiro de 2006 (Protoc. ICMS 50/05):
 
-<table>  <tr>   <td>   <p>ITEM</p>   </td>   <td>   <p>MERCADORIA</p>   </td>   <td colspan="2">   <p>MVA (%)</p>   </td>  </tr>  <tr>   <td colspan="2">   <p></p>   </td>   <td>   <p>AQUISIÇÕES NA INDÚSTRIA</p>   </td>   <td>   <p>AQUISIÇÕES NO ATACADO</p>   </td>  </tr>  <tr>   <td>   <p>12.2</p>   </td>   <td colspan="3">   <p>Produtos preparados à base de farinha de trigo   especificados no subitem 11.4, do inciso II do art. 353, excetuada a 1ª   operação com mercadorias produzidas neste Estado</p>   </td>  </tr>  <tr>   <td>   <p>12.2.1</p>   </td>   <td>   <p>Nas operações com massas alimentícias e pães (ver art.   506-C, § 6º):</p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>Nas operações internas</p>   </td>   <td>   <p>20</p>   </td>   <td>   <p>20</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>Oriunda do exterior ou de Estado não signatário do   Protocolo 50/05</p>   </td>   <td>   <p>35</p>   </td>   <td>   <p>35</p>   </td>  </tr>  <tr>   <td>   <p>12.2.2</p>   </td>   <td>   <p>torradas em fatias ou raladas - NCM 1905.40 (ver art.   506-C, § 6º):</p>   </td>   <td colspan="2">   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>- entradas oriundas de Estados integrantes das regiões   Norte, Nordeste ou Centro-Oeste e do Espírito Santo e saídas internas</p>   </td>   <td>   <p>30</p>   </td>   <td>   <p>30</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>- entradas oriundas de Estados integrantes das regiões   Sul e Sudeste, exceto o Estado do Espírito Santo, e do exterior</p>   </td>   <td>   <p>45</p>   </td>   <td>   <p>45</p>   </td>  </tr>  <tr>   <td>   <p>12.2.3</p>   </td>   <td>   <p>Nas operações com demais produtos</p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>Nas operações internas</p>   </td>   <td>   <p>30</p>   </td>   <td>   <p>30</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>Oriunda do exterior ou de Estado não signatário do   Protocolo 50/05</p>   </td>   <td>   <p>45</p>   </td>   <td>   <p>45</p>   </td>  </tr> </table>
+<table>
+<tr><td>ITEM</td><td>MERCADORIA</td><td colspan="2">MVA (%)</td></tr>
+<tr><td colspan="2"></td><td>AQUISIÇÕES NA INDÚSTRIA</td><td>AQUISIÇÕES NO ATACADO</td></tr>
+<tr><td>12.2</td><td colspan="3">Produtos preparados à base de farinha de trigo especificados no subitem 11.4, do inciso II do art. 353, excetuada a 1ª operação com mercadorias produzidas neste Estado</td></tr>
+<tr><td>12.2.1</td><td>Nas operações com massas alimentícias e pães (ver art. 506-C, § 6º):</td><td></td><td></td></tr>
+<tr><td></td><td>Nas operações internas</td><td>20</td><td>20</td></tr>
+<tr><td></td><td>Oriunda do exterior ou de Estado não signatário do Protocolo 50/05</td><td>35</td><td>35</td></tr>
+<tr><td>12.2.2</td><td>torradas em fatias ou raladas - NCM 1905.40 (ver art. 506-C, § 6º):</td><td colspan="2"></td></tr>
+<tr><td></td><td>- entradas oriundas de Estados integrantes das regiões Norte, Nordeste ou Centro-Oeste e do Espírito Santo e saídas internas</td><td>30</td><td>30</td></tr>
+<tr><td></td><td>- entradas oriundas de Estados integrantes das regiões Sul e Sudeste, exceto o Estado do Espírito Santo, e do exterior</td><td>45</td><td>45</td></tr>
+<tr><td>12.2.3</td><td>Nas operações com demais produtos</td><td></td><td></td></tr>
+<tr><td></td><td>Nas operações internas</td><td>30</td><td>30</td></tr>
+<tr><td></td><td>Oriunda do exterior ou de Estado não signatário do Protocolo 50/05</td><td>45</td><td>45</td></tr>
+</table>
 
 **Art. 2º** - Ficam acrescentados ao Regulamento do ICMS, aprovado pelo Decreto nº 6.284, de 14 de março de 1997 , os seguintes dispositivos:
 
 I - os seguintes produtos ao inciso VI do caput do art. 17:
 
-<table>  <tr>   <td>   <p>DESCRIÇÃO DO PRODUTO</p>   </td>   <td>   <p>CLASSIFICAÇÃO NBM/SH</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>VACINAS</p>   </td>  </tr>  <tr>   <td>   <p>Vacina contra Meningite B </p>   </td>   <td>   <p>3002.20.25</p>   </td>  </tr>  <tr>   <td>   <p>Vacina contra Rotavirus</p>   </td>   <td>   <p>3002.20.29</p>   </td>  </tr>  <tr>   <td>   <p>Vacina Pentavalente</p>   </td>   <td>   <p>3002.20.29</p>   </td>  </tr>  <tr>   <td>   <p>Outras vacinas para medicina humana</p>   </td>   <td>   <p>3002.20.29</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>IMUNOGLOBULINAS</p>   </td>  </tr>  <tr>   <td>   <p>Outras imunoglobulinas</p>   </td>   <td>   <p>3002.10.39</p>   </td>  </tr>  <tr>   <td>   <p>Outras frações do sangue, produtos imunológicos   modificados exceto medicamento</p>   </td>   <td>   <p>3002.10.29</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>SOROS</p>   </td>  </tr>  <tr>   <td>   <p>Outros anti-soros</p>   </td>   <td>   <p>3002.10.19</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>MEDICAMENTOS</p>   </td>  </tr>  <tr>   <td>   <p>Acetato de Medrox Progesterona</p>   </td>   <td>   <p>3004.39.39</p>   </td>  </tr>  <tr>   <td>   <p>Anfotericina B</p>   </td>   <td>   <p>3002.10.39</p>   </td>  </tr>  <tr>   <td>   <p>Anfotericina B Lipossomal</p>   </td>   <td>   <p>3002.10.39</p>   </td>  </tr>  <tr>   <td>   <p>Ciclocerina</p>   </td>   <td>   <p>3004.90.99</p>   </td>  </tr>  <tr>   <td>   <p>Clofazimina</p>   </td>   <td>   <p>3004.90.99</p>   </td>  </tr>  <tr>   <td>   <p>Dietilcarbamazina</p>   </td>   <td>   <p>3004.90.99</p>   </td>  </tr>  <tr>   <td>   <p>Dicloridreto de Quinina</p>   </td>   <td>   <p>3004.90.99</p>   </td>  </tr>  <tr>   <td>   <p>Isotionato de Pentamidina</p>   </td>   <td>   <p>3004.90.19</p>   </td>  </tr>  <tr>   <td>   <p>Outros medicamentos não especificados</p>   </td>   <td>   <p>3004.90.99</p>   </td>  </tr>  <tr>   <td>   <p>Sulfato de Quinina</p>   </td>   <td>   <p>3004.90.99</p>   </td>  </tr>  <tr>   <td>   <p>Zidovudina</p>   </td>   <td>   <p>3004.90.99</p>   </td>  </tr>  <tr>   <td>   <p>Zidovudina (AZT)</p>   </td>   <td>   <p>2934.99.22</p>   </td>  </tr>  <tr>   <td>   <p>Zidovudina (AZT)</p>   </td>   <td>   <p>3004.90.79</p>   </td>  </tr>  <tr>   <td>   <p>Dicloridrato de Quinina</p>   </td>   <td>   <p>3004.90.99</p>   </td>  </tr>  <tr>   <td>   <p>Dicloridrato de Quinina</p>   </td>   <td>   <p>2939.21.00</p>   </td>  </tr>  <tr>   <td>   <p>Artequin</p>   </td>   <td>   <p>3004.90.99</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>INSETICIDAS</p>   </td>  </tr>  <tr>   <td>   <p>A base de Cipermetrina</p>   </td>   <td>   <p>3808.10.23</p>   </td>  </tr>  <tr>   <td>   <p>A base de Cipermetrina</p>   </td>   <td>   <p>3808.10.29</p>   </td>  </tr>  <tr>   <td>   <p>A base de óleo mineral</p>   </td>   <td>   <p>3808.10.27</p>   </td>  </tr>  <tr>   <td>   <p>Alphacipermetrina</p>   </td>   <td>   <p>3808.10.29</p>   </td>  </tr>  <tr>   <td>   <p>Niclosamida</p>   </td>   <td>   <p>3808.10.29</p>   </td>  </tr>  <tr>   <td>   <p>Organofosforado</p>   </td>   <td>   <p>3808.10.29</p>   </td>  </tr>  <tr>   <td>   <p>Piretróides sintéticos </p>   </td>   <td>   <p>3808.10.29</p>   </td>  </tr>  <tr>   <td>   <p>Pirimifos</p>   </td>   <td>   <p> 3808.10.29</p>   </td>  </tr>  <tr>   <td>   <p>Outros inseticidas</p>   </td>   <td>   <p>3808.90.29</p>   </td>  </tr>  <tr>   <td>   <p>Outros inseticidas apresentados de outro modo</p>   </td>   <td>   <p>3808.10.29</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>OUTROS</p>   </td>  </tr>  <tr>   <td>   <p>Kits para diagnóstico (diversos)</p>   </td>   <td>   <p>3006.30.29</p>   </td>  </tr>  <tr>   <td>   <p>Kits Rotavirus</p>   </td>   <td>   <p>3006.30.29</p>   </td>  </tr>  <tr>   <td>   <p>Reagentes de origem microbiana</p>   </td>   <td>   <p>3002.90.10</p>   </td>  </tr>  <tr>   <td>   <p>Armadilhas para mosquito (cone plástico e nylon)</p>   </td>   <td>   <p>3917.33.00</p>   </td>  </tr>  <tr>   <td>   <p>Dispositivo Intra Uterino (DIU)</p>   </td>   <td>   <p>3926.90.90</p>   </td>  </tr>  <tr>   <td>   <p>Outras frações de sangue (medicamento)</p>   </td>   <td>   <p>3002.10.39</p>   </td>  </tr>  <tr>   <td>   <p>Outras frações de sangue (exceto medicamento)  Kits</p>   </td>   <td>   <p>3002.10.29</p>   </td>  </tr> </table>
+<table>
+<tr><td>DESCRIÇÃO DO PRODUTO</td><td>CLASSIFICAÇÃO NBM/SH</td></tr>
+<tr><td colspan="2">VACINAS</td></tr>
+<tr><td>Vacina contra Meningite B</td><td>3002.20.25</td></tr>
+<tr><td>Vacina contra Rotavirus</td><td>3002.20.29</td></tr>
+<tr><td>Vacina Pentavalente</td><td>3002.20.29</td></tr>
+<tr><td>Outras vacinas para medicina humana</td><td>3002.20.29</td></tr>
+<tr><td colspan="2">IMUNOGLOBULINAS</td></tr>
+<tr><td>Outras imunoglobulinas</td><td>3002.10.39</td></tr>
+<tr><td>Outras frações do sangue, produtos imunológicos modificados exceto medicamento</td><td>3002.10.29</td></tr>
+<tr><td colspan="2">SOROS</td></tr>
+<tr><td>Outros anti-soros</td><td>3002.10.19</td></tr>
+<tr><td colspan="2">MEDICAMENTOS</td></tr>
+<tr><td>Acetato de Medrox Progesterona</td><td>3004.39.39</td></tr>
+<tr><td>Anfotericina B</td><td>3002.10.39</td></tr>
+<tr><td>Anfotericina B Lipossomal</td><td>3002.10.39</td></tr>
+<tr><td>Ciclocerina</td><td>3004.90.99</td></tr>
+<tr><td>Clofazimina</td><td>3004.90.99</td></tr>
+<tr><td>Dietilcarbamazina</td><td>3004.90.99</td></tr>
+<tr><td>Dicloridreto de Quinina</td><td>3004.90.99</td></tr>
+<tr><td>Isotionato de Pentamidina</td><td>3004.90.19</td></tr>
+<tr><td>Outros medicamentos não especificados</td><td>3004.90.99</td></tr>
+<tr><td>Sulfato de Quinina</td><td>3004.90.99</td></tr>
+<tr><td>Zidovudina</td><td>3004.90.99</td></tr>
+<tr><td>Zidovudina (AZT)</td><td>2934.99.22</td></tr>
+<tr><td>Zidovudina (AZT)</td><td>3004.90.79</td></tr>
+<tr><td>Dicloridrato de Quinina</td><td>3004.90.99</td></tr>
+<tr><td>Dicloridrato de Quinina</td><td>2939.21.00</td></tr>
+<tr><td>Artequin</td><td>3004.90.99</td></tr>
+<tr><td colspan="2">INSETICIDAS</td></tr>
+<tr><td>A base de Cipermetrina</td><td>3808.10.23</td></tr>
+<tr><td>A base de Cipermetrina</td><td>3808.10.29</td></tr>
+<tr><td>A base de óleo mineral</td><td>3808.10.27</td></tr>
+<tr><td>Alphacipermetrina</td><td>3808.10.29</td></tr>
+<tr><td>Niclosamida</td><td>3808.10.29</td></tr>
+<tr><td>Organofosforado</td><td>3808.10.29</td></tr>
+<tr><td>Piretróides sintéticos</td><td>3808.10.29</td></tr>
+<tr><td>Pirimifos</td><td>3808.10.29</td></tr>
+<tr><td>Outros inseticidas</td><td>3808.90.29</td></tr>
+<tr><td>Outros inseticidas apresentados de outro modo</td><td>3808.10.29</td></tr>
+<tr><td colspan="2">OUTROS</td></tr>
+<tr><td>Kits para diagnóstico (diversos)</td><td>3006.30.29</td></tr>
+<tr><td>Kits Rotavirus</td><td>3006.30.29</td></tr>
+<tr><td>Reagentes de origem microbiana</td><td>3002.90.10</td></tr>
+<tr><td>Armadilhas para mosquito (cone plástico e nylon)</td><td>3917.33.00</td></tr>
+<tr><td>Dispositivo Intra Uterino (DIU)</td><td>3926.90.90</td></tr>
+<tr><td>Outras frações de sangue (medicamento)</td><td>3002.10.39</td></tr>
+<tr><td>Outras frações de sangue (exceto medicamento) Kits</td><td>3002.10.29</td></tr>
+</table>
 
 II - o item 119 ao inciso VIII do caput do art. 17, (Conv. ICMS 137/05):
 
-<table>  <tr>   <td>   <p>Item</p>   </td>   <td>   <p>Fármacos</p>   </td>   <td>   <p>NBM/SH-NCM   Fármacos</p>   </td>   <td>   <p>Medicamentos</p>   </td>   <td>   <p>NBM/SH-NCM   Medicamentos</p>   </td>  </tr>  <tr>   <td>   <p>119</p>   </td>   <td>   <p>Levodopa + Carbidopa + Entacapona</p>   </td>   <td>   <p>2937.39.11/   2928.00.20/   2922.50.99</p>   </td>   <td>   <p>Levodopa 50 mg + Carbidopa 12,5 mg + Entacapona 200 mg   - por comprimido      Levodopa 100 mg + Carbidopa 25 mg + Entacapona 200 mg - por comprimido      Levodopa 150 mg + Carbidopa 37,5 mg + Entacapona 200 mg - por comprimido</p>   </td>   <td>   <p>3003.90.49/   3004.90.39</p>   </td>  </tr> </table>
+| Item | Fármacos | NBM/SH-NCM Fármacos | Medicamentos | NBM/SH-NCM Medicamentos |
+| --- | --- | --- | --- | --- |
+| 119 | Levodopa + Carbidopa + Entacapona | 2937.39.11/ 2928.00.20/ 2922.50.99 | Levodopa 50 mg + Carbidopa 12,5 mg + Entacapona 200 mg - por comprimido Levodopa 100 mg + Carbidopa 25 mg + Entacapona 200 mg - por comprimido Levodopa 150 mg + Carbidopa 37,5 mg + Entacapona 200 mg - por comprimido | 3003.90.49/ 3004.90.39 |
 
 III - o art. 18-A à subseção V da seção II do capítulo V do título I, produzindo efeitos a partir de 09 de janeiro de 2006 (Conv. ICMS 161/05):
 
@@ -324,7 +389,10 @@ XIX - o art. 919-C ao capítulo II do Título VI:
 
 XX -o item 5-B ao Anexo 86, produzindo efeitos a partir de 1º de fevereiro de 2006 (Protoc. ICMS 50/05):
 
-<table>  <tr>   <td>   <p>ITEM</p>   </td>   <td>   <p>MERCADORIA</p>   </td>   <td>   <p>ACORDO</p>   </td>   <td>   <p>ESTADOS SIGNATÁRIOS</p>   </td>   <td>   <p>BASE DE CÁLCULO</p>   </td>   <td>   <p>M.V.A. (atacado/industria)</p>   </td>  </tr>  <tr>   <td>   <p>05-B</p>   </td>   <td>   <p>Massas alimentícias não cozidas, nem recheadas, biscoitos,   bolachas, bolos, wafers, pães, panetones e similares derivados da farinha de   trigo, classificados nas posições 1902.1 e 1905.1 a 1905.3</p>   </td>   <td>   <p>Protocolo ICMS 50/05</p>   </td>   <td>   <p>AL, AP, BA, CE, PB, PE, PI, RN e SE</p>   </td>   <td colspan="2">   <p>a) nas operações com massas alimentícias e pães: 20%   (vinte por cento);   b) nas operações com demais produtos: 30% (trinta por cento).</p>   </td>  </tr> </table>
+<table>
+<tr><td>ITEM</td><td>MERCADORIA</td><td>ACORDO</td><td>ESTADOS SIGNATÁRIOS</td><td>BASE DE CÁLCULO</td><td>M.V.A. (atacado/industria)</td></tr>
+<tr><td>05-B</td><td>Massas alimentícias não cozidas, nem recheadas, biscoitos, bolachas, bolos, wafers, pães, panetones e similares derivados da farinha de trigo, classificados nas posições 1902.1 e 1905.1 a 1905.3</td><td>Protocolo ICMS 50/05</td><td>AL, AP, BA, CE, PB, PE, PI, RN e SE</td><td colspan="2">a) nas operações com massas alimentícias e pães: 20% (vinte por cento); b) nas operações com demais produtos: 30% (trinta por cento).</td></tr>
+</table>
 
 **Art. 3º** - Os dispositivos a seguir indicados do Regulamento do Processo Administrativo Fiscal (RPAF), aprovado pelo Decreto nº 7.629, de 09 de julho de 1999 , passam a vigorar com as seguintes alterações:
 

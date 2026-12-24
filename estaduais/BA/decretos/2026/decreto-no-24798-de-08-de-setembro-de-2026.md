@@ -43,4 +43,57 @@ Joaquim Belarmino Cardoso Neto
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br> 			Objeto: Obras de Macrodenagem<br> 			Município: Vitória da Conquista - Bahia<br> 			Área: 66.562,75m²<br> 			Perímetro: 4.426,35m</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>DUP Vitória da Conquista</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>N(m)</p> 			</td> 			<td> 			<p>E(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.357.126,18</p> 			</td> 			<td> 			<p>303.439,05</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.357.118,15</p> 			</td> 			<td> 			<p>303.470,48</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.357.073,11</p> 			</td> 			<td> 			<p>303.445,61</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.357.040,97</p> 			</td> 			<td> 			<p>303.412,05</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>8.356.994,58</p> 			</td> 			<td> 			<p>303.344,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>8.356.972,54</p> 			</td> 			<td> 			<p>303.312,87</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>8.356.839,74</p> 			</td> 			<td> 			<p>303.105,70</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>8.356.857,19</p> 			</td> 			<td> 			<p>303.056,74</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>8.356.833,92</p> 			</td> 			<td> 			<p>303.048,45</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>8.356.821,78</p> 			</td> 			<td> 			<p>303.009,90</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>8.356.798,46</p> 			</td> 			<td> 			<p>302.965,71</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>8.356.797,27</p> 			</td> 			<td> 			<p>302.950,24</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>8.356.793,24</p> 			</td> 			<td> 			<p>302.942,06</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>8.356.770,86</p> 			</td> 			<td> 			<p>302.928,27</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>8.356.762,52</p> 			</td> 			<td> 			<p>302.888,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>8.356.750,06</p> 			</td> 			<td> 			<p>302.854,27</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>8.356.685,38</p> 			</td> 			<td> 			<p>302.716,79</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18</p> 			</td> 			<td> 			<p>8.356.727,64</p> 			</td> 			<td> 			<p>302.692,19</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>19</p> 			</td> 			<td> 			<p>8.356.381,22</p> 			</td> 			<td> 			<p>302.099,80</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>20</p> 			</td> 			<td> 			<p>8.356.367,75</p> 			</td> 			<td> 			<p>302.064,45</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>21</p> 			</td> 			<td> 			<p>8.356.365,29</p> 			</td> 			<td> 			<p>302.052,33</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>22</p> 			</td> 			<td> 			<p>8.356.356,41</p> 			</td> 			<td> 			<p>302.029,12</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>23</p> 			</td> 			<td> 			<p>8.356.283,91</p> 			</td> 			<td> 			<p>301.900,25</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>24</p> 			</td> 			<td> 			<p>8.356.215,35</p> 			</td> 			<td> 			<p>301.857,10</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>25</p> 			</td> 			<td> 			<p>8.355.987,32</p> 			</td> 			<td> 			<p>301.842,26</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>26</p> 			</td> 			<td> 			<p>8.356.004,32</p> 			</td> 			<td> 			<p>301.813,30</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>27</p> 			</td> 			<td> 			<p>8.356.217,30</p> 			</td> 			<td> 			<p>301.827,17</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>28</p> 			</td> 			<td> 			<p>8.356.310,06</p> 			</td> 			<td> 			<p>301.885,54</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>29</p> 			</td> 			<td> 			<p>8.356.382,55</p> 			</td> 			<td> 			<p>302.014,42</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>30</p> 			</td> 			<td> 			<p>8.356.394,58</p> 			</td> 			<td> 			<p>302.045,81</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>31</p> 			</td> 			<td> 			<p>8.356.397,16</p> 			</td> 			<td> 			<p>302.058,52</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>32</p> 			</td> 			<td> 			<p>8.356.407,11</p> 			</td> 			<td> 			<p>302.084,66</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>33</p> 			</td> 			<td> 			<p>8.356.768,71</p> 			</td> 			<td> 			<p>302.702,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>34</p> 			</td> 			<td> 			<p>8.356.724,23</p> 			</td> 			<td> 			<p>302.728,89</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>35</p> 			</td> 			<td> 			<p>8.356.778,91</p> 			</td> 			<td> 			<p>302.845,12</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>36</p> 			</td> 			<td> 			<p>8.356.791,47</p> 			</td> 			<td> 			<p>302.880,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>37</p> 			</td> 			<td> 			<p>8.356.797,54</p> 			</td> 			<td> 			<p>302.909,47</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>38</p> 			</td> 			<td> 			<p>8.356.816,33</p> 			</td> 			<td> 			<p>302.921,05</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>39</p> 			</td> 			<td> 			<p>8.356.826,74</p> 			</td> 			<td> 			<p>302.942,17</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>40</p> 			</td> 			<td> 			<p>8.356.827,89</p> 			</td> 			<td> 			<p>302.957,21</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>41</p> 			</td> 			<td> 			<p>8.356.849,58</p> 			</td> 			<td> 			<p>302.998,30</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>42</p> 			</td> 			<td> 			<p>8.356.861,04</p> 			</td> 			<td> 			<p>303.015,97</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>43</p> 			</td> 			<td> 			<p>8.356.899,75</p> 			</td> 			<td> 			<p>303.026,96</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>44</p> 			</td> 			<td> 			<p>8.356.872,94</p> 			</td> 			<td> 			<p>303.101,90</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>45</p> 			</td> 			<td> 			<p>8.356.997,80</p> 			</td> 			<td> 			<p>303.296,68</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>46</p> 			</td> 			<td> 			<p>8.357.018,25</p> 			</td> 			<td> 			<p>303.325,56</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>47</p> 			</td> 			<td> 			<p>8.357.070,97</p> 			</td> 			<td> 			<p>303.393,21</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>48</p> 			</td> 			<td> 			<p>8.357.091,04</p> 			</td> 			<td> 			<p>303.412,85</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS 2000, fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br>Objeto: Obras de Macrodenagem<br>Município: Vitória da Conquista - Bahia<br>Área: 66.562,75m²<br>Perímetro: 4.426,35m</td></tr>
+<tr><td colspan="3">DUP Vitória da Conquista</td></tr>
+<tr><td>Vértice</td><td>N(m)</td><td>E(m)</td></tr>
+<tr><td>1</td><td>8.357.126,18</td><td>303.439,05</td></tr>
+<tr><td>2</td><td>8.357.118,15</td><td>303.470,48</td></tr>
+<tr><td>3</td><td>8.357.073,11</td><td>303.445,61</td></tr>
+<tr><td>4</td><td>8.357.040,97</td><td>303.412,05</td></tr>
+<tr><td>5</td><td>8.356.994,58</td><td>303.344,00</td></tr>
+<tr><td>6</td><td>8.356.972,54</td><td>303.312,87</td></tr>
+<tr><td>7</td><td>8.356.839,74</td><td>303.105,70</td></tr>
+<tr><td>8</td><td>8.356.857,19</td><td>303.056,74</td></tr>
+<tr><td>9</td><td>8.356.833,92</td><td>303.048,45</td></tr>
+<tr><td>10</td><td>8.356.821,78</td><td>303.009,90</td></tr>
+<tr><td>11</td><td>8.356.798,46</td><td>302.965,71</td></tr>
+<tr><td>12</td><td>8.356.797,27</td><td>302.950,24</td></tr>
+<tr><td>13</td><td>8.356.793,24</td><td>302.942,06</td></tr>
+<tr><td>14</td><td>8.356.770,86</td><td>302.928,27</td></tr>
+<tr><td>15</td><td>8.356.762,52</td><td>302.888,95</td></tr>
+<tr><td>16</td><td>8.356.750,06</td><td>302.854,27</td></tr>
+<tr><td>17</td><td>8.356.685,38</td><td>302.716,79</td></tr>
+<tr><td>18</td><td>8.356.727,64</td><td>302.692,19</td></tr>
+<tr><td>19</td><td>8.356.381,22</td><td>302.099,80</td></tr>
+<tr><td>20</td><td>8.356.367,75</td><td>302.064,45</td></tr>
+<tr><td>21</td><td>8.356.365,29</td><td>302.052,33</td></tr>
+<tr><td>22</td><td>8.356.356,41</td><td>302.029,12</td></tr>
+<tr><td>23</td><td>8.356.283,91</td><td>301.900,25</td></tr>
+<tr><td>24</td><td>8.356.215,35</td><td>301.857,10</td></tr>
+<tr><td>25</td><td>8.355.987,32</td><td>301.842,26</td></tr>
+<tr><td>26</td><td>8.356.004,32</td><td>301.813,30</td></tr>
+<tr><td>27</td><td>8.356.217,30</td><td>301.827,17</td></tr>
+<tr><td>28</td><td>8.356.310,06</td><td>301.885,54</td></tr>
+<tr><td>29</td><td>8.356.382,55</td><td>302.014,42</td></tr>
+<tr><td>30</td><td>8.356.394,58</td><td>302.045,81</td></tr>
+<tr><td>31</td><td>8.356.397,16</td><td>302.058,52</td></tr>
+<tr><td>32</td><td>8.356.407,11</td><td>302.084,66</td></tr>
+<tr><td>33</td><td>8.356.768,71</td><td>302.702,99</td></tr>
+<tr><td>34</td><td>8.356.724,23</td><td>302.728,89</td></tr>
+<tr><td>35</td><td>8.356.778,91</td><td>302.845,12</td></tr>
+<tr><td>36</td><td>8.356.791,47</td><td>302.880,83</td></tr>
+<tr><td>37</td><td>8.356.797,54</td><td>302.909,47</td></tr>
+<tr><td>38</td><td>8.356.816,33</td><td>302.921,05</td></tr>
+<tr><td>39</td><td>8.356.826,74</td><td>302.942,17</td></tr>
+<tr><td>40</td><td>8.356.827,89</td><td>302.957,21</td></tr>
+<tr><td>41</td><td>8.356.849,58</td><td>302.998,30</td></tr>
+<tr><td>42</td><td>8.356.861,04</td><td>303.015,97</td></tr>
+<tr><td>43</td><td>8.356.899,75</td><td>303.026,96</td></tr>
+<tr><td>44</td><td>8.356.872,94</td><td>303.101,90</td></tr>
+<tr><td>45</td><td>8.356.997,80</td><td>303.296,68</td></tr>
+<tr><td>46</td><td>8.357.018,25</td><td>303.325,56</td></tr>
+<tr><td>47</td><td>8.357.070,97</td><td>303.393,21</td></tr>
+<tr><td>48</td><td>8.357.091,04</td><td>303.412,85</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS 2000, fuso 24</td></tr>
+</table>

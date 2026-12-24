@@ -42,4 +42,12 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: Rede Coletora de Esgoto<br> MUNICÍPIO: Ipirá - Bahia<br> LOCALIDADE: Loteamento Velho Horizonte, Quadra P, Lote 15</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.656.047,33</p> </td> <td> <p>418.717,82</p> </td> <td> <p>21°58'35"</p> </td> <td> <p>3,00</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.656.050,11</p> </td> <td> <p>418.718,95</p> </td> <td> <p>111°46'57"</p> </td> <td> <p>10,63</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.656.046,17</p> </td> <td> <p>418.728,81</p> </td> <td> <p>201°58'35"</p> </td> <td> <p>3,00</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.656.043,38</p> </td> <td> <p>418.727,69</p> </td> <td> <p>291°46'57"</p> </td> <td> <p>10,63</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 31,88m²<br> Perímetro: 27,26m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Ipirá - Bahia<br>LOCALIDADE: Loteamento Velho Horizonte, Quadra P, Lote 15</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.656.047,33</td><td>418.717,82</td><td>21°58'35"</td><td>3,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.656.050,11</td><td>418.718,95</td><td>111°46'57"</td><td>10,63</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.656.046,17</td><td>418.728,81</td><td>201°58'35"</td><td>3,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.656.043,38</td><td>418.727,69</td><td>291°46'57"</td><td>10,63</td></tr>
+<tr><td colspan="6">Área Total: 31,88m²<br>Perímetro: 27,26m</td></tr>
+</table>

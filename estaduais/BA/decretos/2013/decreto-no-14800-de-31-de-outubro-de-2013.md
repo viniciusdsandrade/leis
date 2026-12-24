@@ -54,7 +54,17 @@ Secretário de Administração Penitenciária e Ressocialização
 
 M E M O R I A L D E S C R I T I V O
 
-<table> <tbody> <tr> <td> <p><strong>LOCAL: </strong>Rodovia BR - 101</p> </td> </tr> <tr> <td> <p><strong>ÁREA : </strong>126,6521 ha</p> <p>              1.266.521,04 m²</p> </td> </tr> <tr> <td> <p><strong>PERÍMETRO (m): </strong>5.086,357</p> </td> </tr> <tr> <td> <p><strong>MUNICÍPIO: </strong>Teodoro Sampaio</p> </td> </tr> <tr> <td> <p><strong>ESTADO: </strong>Bahia</p> </td> </tr> </tbody> </table>
+**LOCAL:** Rodovia BR - 101
+
+**ÁREA :** 126,6521 ha
+
+1.266.521,04 m²
+
+**PERÍMETRO (m):** 5.086,357
+
+**MUNICÍPIO:** Teodoro Sampaio
+
+**ESTADO:** Bahia
 
 D E S C R I Ç Ã O D O P E R Í M E T R O
 

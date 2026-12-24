@@ -42,4 +42,17 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO ÚNICO</p> <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: CAPTAÇÃO</p> <p>MUNICÍPIO: JEQUIÉ</p> <p>LOCALIDADE: OURO</p> <p>DATUM: SAD-69</p> <p>MERID. CENTRAL: 39º EGr</p> </td> </tr> <tr> <td> <p>Marco</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte</p> <p>(m)</p> </td> <td> <p>Coord. Este</p> <p>(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> <p>(m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8435123,35</p> </td> <td> <p>383675,68</p> </td> <td> <p>100º13'58"</p> </td> <td> <p>7,30</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8435113,24</p> </td> <td> <p>383673,67</p> </td> <td> <p>191º16'10"</p> </td> <td> <p>10,30</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8435113,04</p> </td> <td> <p>383673,45</p> </td> <td> <p>226º51'01"</p> </td> <td> <p>0,30</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M05</p> </td> <td> <p>8435115,72</p> </td> <td> <p>383670,93</p> </td> <td> <p>316º51'01"</p> </td> <td> <p>3,68</p> </td> </tr> <tr> <td> <p>M05</p> </td> <td> <p>M06</p> </td> <td> <p>8435116,86</p> </td> <td> <p>383667,61</p> </td> <td> <p>288º49'32"</p> </td> <td> <p>3,51</p> </td> </tr> <tr> <td> <p>M06</p> </td> <td> <p>M07</p> </td> <td> <p>8435117,15</p> </td> <td> <p>383667,69</p> </td> <td> <p>15º23'40"</p> </td> <td> <p>0,30</p> </td> </tr> <tr> <td> <p>M07</p> </td> <td> <p>M01</p> </td> <td> <p>8435124,64</p> </td> <td> <p>383668,51</p> </td> <td> <p>6º12'27"</p> </td> <td> <p>7,54</p> </td> </tr> <tr> <td> <p>Perímetro</p> </td> <td colspan="5"> <p>32,93m</p> </td> </tr> <tr> <td> <p>Área Total:</p> </td> <td> <p>60,59m²</p> </td> <td colspan="4"> <p>0,006059Ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: CAPTAÇÃO<br>MUNICÍPIO: JEQUIÉ<br>LOCALIDADE: OURO<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Marco</td><td>Vante</td><td>Coord. Norte<br>(m)</td><td>Coord. Este<br>(m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8435123,35</td><td>383675,68</td><td>100º13'58"</td><td>7,30</td></tr>
+<tr><td>M02</td><td>M03</td><td>8435113,24</td><td>383673,67</td><td>191º16'10"</td><td>10,30</td></tr>
+<tr><td>M03</td><td>M04</td><td>8435113,04</td><td>383673,45</td><td>226º51'01"</td><td>0,30</td></tr>
+<tr><td>M04</td><td>M05</td><td>8435115,72</td><td>383670,93</td><td>316º51'01"</td><td>3,68</td></tr>
+<tr><td>M05</td><td>M06</td><td>8435116,86</td><td>383667,61</td><td>288º49'32"</td><td>3,51</td></tr>
+<tr><td>M06</td><td>M07</td><td>8435117,15</td><td>383667,69</td><td>15º23'40"</td><td>0,30</td></tr>
+<tr><td>M07</td><td>M01</td><td>8435124,64</td><td>383668,51</td><td>6º12'27"</td><td>7,54</td></tr>
+<tr><td>Perímetro</td><td colspan="5">32,93m</td></tr>
+<tr><td>Área Total:</td><td>60,59m²</td><td colspan="4">0,006059Ha</td></tr>
+</table>

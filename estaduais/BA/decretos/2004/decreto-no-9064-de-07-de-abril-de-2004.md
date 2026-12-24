@@ -456,8 +456,62 @@ IV - o Coordenador II, por um servidor que lhe seja diretamente subordinado.
 
 ## ANEXO I — QUADRO DE CARGOS EM COMISSÃO DO INSTITUTO ANÍSIO TEIXEIRA - IAT
 
-<table> <tbody> <tr> <td> <p>UNIDADE</p> </td> <td> <p>SÍMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td colspan="3"> <p>1. DIRETORIA GERAL</p> </td> </tr> <tr> <td> <p>Diretor Geral</p> </td> <td> <p>DAS-2B</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Assessor Técnico</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>2. UNIDADE TÉCNICA DE DESENVOLVIMENTO ORGANIZACIONAL</p> </td> </tr> <tr> <td> <p>Coordenador Técnico</p> </td> <td> <p>DAS-2D</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Assessor Técnico</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p> 3. DIRETORIA DE EDUCAÇÃO À DISTÂNCIA E TECNOLOGIA EDUCACIONAL</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador Técnico</p> </td> <td> <p>DAS-2D</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Coordenador II</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td> <p>DAI-4</p> </td> <td> <p>04</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p> 3.1. NÚCLEOS DE TECNOLOGIA EDUCACIONAL</p> </td> </tr> <tr> <td> <p>Coordenador II</p> </td> <td> <p>DAS-3</p> </td> <td> <p>16</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td> <p>DAI-4</p> </td> <td> <p>32</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td> <p>16</p> </td> </tr> <tr> <td colspan="3"> <p> 4. DIRETORIA DE FORMAÇÃO E EXPERIMENTAÇÃO EDUCACIONAL</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador Técnico</p> </td> <td> <p>DAS-2D</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador II</p> </td> <td> <p>DAS-3</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td> <p>DAI-4</p> </td> <td> <p>04</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p> 5. DIRETORIA ADMINISTRATIVA-FINANCEIRA</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador Técnico</p> </td> <td> <p>DAS-2D</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>Coordenador II</p> </td> <td> <p>DAS-3</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td> <p>DAI-4</p> </td> <td> <p>08</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td> <p>07</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td> <p>02</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>UNIDADE</td><td>SÍMBOLO</td><td>QUANTIDADE</td></tr>
+<tr><td colspan="3">1. DIRETORIA GERAL</td></tr>
+<tr><td>Diretor Geral</td><td>DAS-2B</td><td>01</td></tr>
+<tr><td>Assessor Técnico</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Coordenador III</td><td>DAI-4</td><td>01</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td>01</td></tr>
+<tr><td colspan="3">2. UNIDADE TÉCNICA DE DESENVOLVIMENTO ORGANIZACIONAL</td></tr>
+<tr><td>Coordenador Técnico</td><td>DAS-2D</td><td>01</td></tr>
+<tr><td>Assessor Técnico</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Coordenador III</td><td>DAI-4</td><td>01</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td>01</td></tr>
+<tr><td colspan="3">3. DIRETORIA DE EDUCAÇÃO À DISTÂNCIA E TECNOLOGIA EDUCACIONAL</td></tr>
+<tr><td>Diretor</td><td>DAS-2C</td><td>01</td></tr>
+<tr><td>Coordenador Técnico</td><td>DAS-2D</td><td>02</td></tr>
+<tr><td>Coordenador II</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Coordenador III</td><td>DAI-4</td><td>04</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td>01</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td>01</td></tr>
+<tr><td colspan="3">3.1. NÚCLEOS DE TECNOLOGIA EDUCACIONAL</td></tr>
+<tr><td>Coordenador II</td><td>DAS-3</td><td>16</td></tr>
+<tr><td>Coordenador III</td><td>DAI-4</td><td>32</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td>16</td></tr>
+<tr><td colspan="3">4. DIRETORIA DE FORMAÇÃO E EXPERIMENTAÇÃO EDUCACIONAL</td></tr>
+<tr><td>Diretor</td><td>DAS-2C</td><td>01</td></tr>
+<tr><td>Coordenador Técnico</td><td>DAS-2D</td><td>01</td></tr>
+<tr><td>Coordenador II</td><td>DAS-3</td><td>02</td></tr>
+<tr><td>Coordenador III</td><td>DAI-4</td><td>04</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td>02</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td>01</td></tr>
+<tr><td colspan="3">5. DIRETORIA ADMINISTRATIVA-FINANCEIRA</td></tr>
+<tr><td>Diretor</td><td>DAS-2C</td><td>01</td></tr>
+<tr><td>Coordenador Técnico</td><td>DAS-2D</td><td>03</td></tr>
+<tr><td>Coordenador II</td><td>DAS-3</td><td>02</td></tr>
+<tr><td>Coordenador III</td><td>DAI-4</td><td>08</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td>07</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td>02</td></tr>
+</table>
 
 ## ANEXO II — NÚCLEOS DE TECNOLOGIA EDUCACIONAL
 
-<table> <tbody> <tr> <td> <p>NÚCLEOS DE TECNOLOGIA EDUCACIONAL</p> </td> <td> <p>MUNICÍPIO</p> </td> </tr> <tr> <td> <p>NTE 01</p> </td> <td> <p>Salvador</p> </td> </tr> <tr> <td> <p>NTE 02</p> </td> <td> <p>Salvador</p> </td> </tr> <tr> <td> <p>NTE 03</p> </td> <td> <p>Feira de Santana</p> </td> </tr> <tr> <td> <p>NTE 04</p> </td> <td> <p>Santo Antônio de Jesus</p> </td> </tr> <tr> <td> <p>NTE 05</p> </td> <td> <p>Itabuna</p> </td> </tr> <tr> <td> <p>NTE 06</p> </td> <td> <p>Jequié</p> </td> </tr> <tr> <td> <p>NTE 07</p> </td> <td> <p>Juazeiro</p> </td> </tr> <tr> <td> <p>NTE 08</p> </td> <td> <p>Barreiras</p> </td> </tr> <tr> <td> <p>NTE 09</p> </td> <td> <p>Teixeira de Freitas</p> </td> </tr> <tr> <td> <p>NTE 10</p> </td> <td> <p>Alagoinhas</p> </td> </tr> <tr> <td> <p>NTE 11</p> </td> <td> <p>Paulo Afonso</p> </td> </tr> <tr> <td> <p>NTE 12</p> </td> <td> <p>Guanambi</p> </td> </tr> <tr> <td> <p>NTE 13</p> </td> <td> <p>Itaberaba</p> </td> </tr> <tr> <td> <p>NTE 14</p> </td> <td> <p>Jacobina</p> </td> </tr> <tr> <td> <p>NTE 15</p> </td> <td> <p>Salvador (RMS)</p> </td> </tr> <tr> <td> <p>NTE 16</p> </td> <td> <p>Vitória da Conquista</p> </td> </tr> </tbody> </table>
+| NÚCLEOS DE TECNOLOGIA EDUCACIONAL | MUNICÍPIO |
+| --- | --- |
+| NTE 01 | Salvador |
+| NTE 02 | Salvador |
+| NTE 03 | Feira de Santana |
+| NTE 04 | Santo Antônio de Jesus |
+| NTE 05 | Itabuna |
+| NTE 06 | Jequié |
+| NTE 07 | Juazeiro |
+| NTE 08 | Barreiras |
+| NTE 09 | Teixeira de Freitas |
+| NTE 10 | Alagoinhas |
+| NTE 11 | Paulo Afonso |
+| NTE 12 | Guanambi |
+| NTE 13 | Itaberaba |
+| NTE 14 | Jacobina |
+| NTE 15 | Salvador (RMS) |
+| NTE 16 | Vitória da Conquista |

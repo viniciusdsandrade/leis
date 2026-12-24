@@ -62,4 +62,60 @@ ANEXO ÚNICO
 
 FUNÇÕES COMISSIONADAS DA FUNDAÇÃO CULTURAL DO ESTADO DA BAHIA TEATROS, BIBLIOTECAS, MUSEUS E CENTROS DE CULTURA
 
-<table> <tbody> <tr> <td colspan="2"> <p>DENOMINAÇÃO</p> </td> <td> <p>SÍMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> <td>  </td> </tr> <tr> <td colspan="2"> <p>TEATRO CASTRO ALVES</p> </td> <td>  </td> <td>  </td> <td>  </td> </tr> <tr> <td colspan="2"> <p>Diretor</p> </td> <td> <p>FC - 3</p> </td> <td> <p>01</p> </td> <td>  </td> </tr> <tr> <td colspan="2"> <p>Coordenador Técnico-Administrativo</p> </td> <td> <p>FC - 5</p> </td> <td> <p>01</p> </td> <td>  </td> </tr> <tr> <td colspan="2"> <p>Coordenador Artístico</p> </td> <td> <p>FC - 5</p> </td> <td> <p>01</p> </td> <td>  </td> </tr> <tr> <td colspan="2"> <p>BIBLIOTECA PÚBLICA DO ESTADO DA BAHIA</p> </td> <td>  </td> <td>  </td> <td>  </td> </tr> <tr> <td colspan="2"> <p>Diretor</p> </td> <td> <p>FC - 4</p> </td> <td> <p>01</p> </td> <td>  </td> </tr> <tr> <td colspan="2"> <p>Vice-Diretor</p> </td> <td> <p>FC - 6</p> </td> <td> <p>01</p> </td> <td>  </td> </tr> <tr> <td colspan="2"> <p>BIBLIOTECA INFANTIL MONTEIRO LOBATO</p> </td> <td>  </td> <td>  </td> <td>  </td> </tr> <tr> <td colspan="2"> <p>Diretor</p> </td> <td> <p>FC - 5</p> </td> <td> <p>01</p> </td> <td>  </td> </tr> <tr> <td colspan="2"> <p>BIBLIOTECA JURACY MAGALHÃES JÚNIOR</p> </td> <td>  </td> <td>  </td> <td>  </td> </tr> <tr> <td colspan="2"> <p>Diretor</p> </td> <td> <p>FC - 5</p> </td> <td> <p>01</p> </td> <td>  </td> </tr> <tr> <td colspan="2"> <p>BIBLIOTECA ANÍSIO TEIXEIRA</p> </td> <td>  </td> <td>  </td> <td>  </td> </tr> <tr> <td colspan="2"> <p>Diretor</p> </td> <td> <p>FC - 5</p> </td> <td> <p>01</p> </td> <td>  </td> </tr> <tr> <td colspan="2"> <p>BIBLIOTECAS DE EXTENSÃO</p> </td> <td>  </td> <td>  </td> <td>  </td> </tr> <tr> <td colspan="2"> <p>Diretor</p> </td> <td> <p>FC - 5</p> </td> <td> <p>01</p> </td> <td>  </td> </tr> <tr> <td colspan="2"> <p>BIBLIOTECA DE CULTURA</p> </td> <td>  </td> <td>  </td> <td>  </td> </tr> <tr> <td colspan="2"> <p>Diretor</p> </td> <td> <p>FC - 5</p> </td> <td> <p>01</p> </td> <td>  </td> </tr> <tr> <td colspan="2"> <p>MUSEU DE ARTE DA BAHIA</p> </td> <td>  </td> <td>  </td> <td>  </td> </tr> <tr> <td colspan="2"> <p>Diretor</p> </td> <td> <p>FC - 4</p> </td> <td> <p>01</p> </td> <td>  </td> </tr> <tr> <td colspan="2"> <p>Chefe da Biblioteca José Pereira</p> </td> <td> <p>FC - 7</p> </td> <td> <p>01</p> </td> <td>  </td> </tr> <tr> <td colspan="2"> <p>MUSEU DE ARTE MODERNA DA BAHIA</p> </td> <td>  </td> <td>  </td> <td>  </td> </tr> <tr> <td colspan="2"> <p>Diretor</p> </td> <td> <p>FC - 4</p> </td> <td> <p>01</p> </td> <td>  </td> </tr> <tr> <td colspan="2"> <p>MUSEU DE CIÊNCIA E TECNOLOGIA</p> </td> <td>  </td> <td>  </td> <td>  </td> </tr> <tr> <td colspan="2"> <p>Diretor</p> </td> <td> <p>FC - 4</p> </td> <td> <p>01</p> </td> <td>  </td> </tr> <tr> <td colspan="2"> <p>MUSEU DO RECÔNCAVO WANDERLEY PINHO</p> </td> <td>  </td> <td>  </td> <td>  </td> </tr> <tr> <td colspan="2"> <p>Diretor</p> </td> <td> <p>FC - 4</p> </td> <td> <p>01</p> </td> <td>  </td> </tr> <tr> <td colspan="2"> <p>CENTRO DE CULTURA AMÉLIO AMORIM</p> </td> <td>  </td> <td>  </td> <td>  </td> </tr> <tr> <td colspan="2"> <p>Diretor</p> </td> <td> <p>FC - 4</p> </td> <td> <p>01</p> </td> <td>  </td> </tr> <tr> <td> <p>Coordenador Técnico</p> </td> <td colspan="2"> <p>FC - 6</p> </td> <td colspan="2"> <p>01</p> </td> </tr> <tr> <td colspan="5"> <p>CENTRO DE CULTURA DE ALAGOINHAS</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td colspan="2"> <p>FC - 4</p> </td> <td colspan="2"> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador Técnico</p> </td> <td colspan="2"> <p>FC - 6</p> </td> <td colspan="2"> <p>01</p> </td> </tr> <tr> <td colspan="5"> <p>CENTRO DE CULTURA DE ITABUNA</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td colspan="2"> <p>FC - 4</p> </td> <td colspan="2"> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador Técnico</p> </td> <td colspan="2"> <p>FC - 6</p> </td> <td colspan="2"> <p>01</p> </td> </tr> <tr> <td colspan="5"> <p>CENTRO DE CULTURA DE JUAZEIRO</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td colspan="2"> <p>FC - 4</p> </td> <td colspan="2"> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador Técnico</p> </td> <td colspan="2"> <p>FC - 6</p> </td> <td colspan="2"> <p>01</p> </td> </tr> <tr> <td colspan="5"> <p>CENTRO DE CULTURA DE PORTO SEGURO</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td colspan="2"> <p>FC - 4</p> </td> <td colspan="2"> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador Técnico</p> </td> <td colspan="2"> <p>FC - 6</p> </td> <td colspan="2"> <p>01</p> </td> </tr> <tr> <td colspan="5"> <p>CENTRO DE CULTURA DE VALENÇA</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td colspan="2"> <p>FC - 4</p> </td> <td colspan="2"> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador Técnico</p> </td> <td colspan="2"> <p>FC - 6</p> </td> <td colspan="2"> <p>01</p> </td> </tr> <tr> <td colspan="5"> <p>CENTRO DE CULTURA DE VITÓRIA DA CONQUISTA</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td colspan="2"> <p>FC - 4</p> </td> <td colspan="2"> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador Técnico</p> </td> <td colspan="2"> <p>FC - 6</p> </td> <td colspan="2"> <p>01</p> </td> </tr> <tr> <td> <p>CASA DE CULTURA AFRÂNIO PEIXOTO</p> </td> <td colspan="2">  </td> <td colspan="2">  </td> </tr> <tr> <td> <p>Diretor</p> </td> <td colspan="2"> <p>FC - 6</p> </td> <td colspan="2"> <p>01</p> </td> </tr> <tr> <td colspan="5"> <p>PARQUE HISTÓRICO CASTRO ALVES</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td colspan="2"> <p>FC - 6</p> </td> <td colspan="2"> <p>01</p> </td> </tr> <tr> <td> <p>ESPAÇOS CULTURAIS CONVENIADOS</p> </td> <td colspan="2">  </td> <td colspan="2">  </td> </tr> <tr> <td> <p>Diretor</p> </td> <td colspan="2"> <p>FC - 5</p> </td> <td colspan="2"> <p>02</p> </td> </tr>  <tr>      </tr>  </tbody> </table>
+<table>
+<tr><td colspan="2">DENOMINAÇÃO</td><td>SÍMBOLO</td><td>QUANTIDADE</td><td></td></tr>
+<tr><td colspan="2">TEATRO CASTRO ALVES</td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">Diretor</td><td>FC - 3</td><td>01</td><td></td></tr>
+<tr><td colspan="2">Coordenador Técnico-Administrativo</td><td>FC - 5</td><td>01</td><td></td></tr>
+<tr><td colspan="2">Coordenador Artístico</td><td>FC - 5</td><td>01</td><td></td></tr>
+<tr><td colspan="2">BIBLIOTECA PÚBLICA DO ESTADO DA BAHIA</td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">Diretor</td><td>FC - 4</td><td>01</td><td></td></tr>
+<tr><td colspan="2">Vice-Diretor</td><td>FC - 6</td><td>01</td><td></td></tr>
+<tr><td colspan="2">BIBLIOTECA INFANTIL MONTEIRO LOBATO</td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">Diretor</td><td>FC - 5</td><td>01</td><td></td></tr>
+<tr><td colspan="2">BIBLIOTECA JURACY MAGALHÃES JÚNIOR</td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">Diretor</td><td>FC - 5</td><td>01</td><td></td></tr>
+<tr><td colspan="2">BIBLIOTECA ANÍSIO TEIXEIRA</td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">Diretor</td><td>FC - 5</td><td>01</td><td></td></tr>
+<tr><td colspan="2">BIBLIOTECAS DE EXTENSÃO</td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">Diretor</td><td>FC - 5</td><td>01</td><td></td></tr>
+<tr><td colspan="2">BIBLIOTECA DE CULTURA</td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">Diretor</td><td>FC - 5</td><td>01</td><td></td></tr>
+<tr><td colspan="2">MUSEU DE ARTE DA BAHIA</td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">Diretor</td><td>FC - 4</td><td>01</td><td></td></tr>
+<tr><td colspan="2">Chefe da Biblioteca José Pereira</td><td>FC - 7</td><td>01</td><td></td></tr>
+<tr><td colspan="2">MUSEU DE ARTE MODERNA DA BAHIA</td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">Diretor</td><td>FC - 4</td><td>01</td><td></td></tr>
+<tr><td colspan="2">MUSEU DE CIÊNCIA E TECNOLOGIA</td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">Diretor</td><td>FC - 4</td><td>01</td><td></td></tr>
+<tr><td colspan="2">MUSEU DO RECÔNCAVO WANDERLEY PINHO</td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">Diretor</td><td>FC - 4</td><td>01</td><td></td></tr>
+<tr><td colspan="2">CENTRO DE CULTURA AMÉLIO AMORIM</td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">Diretor</td><td>FC - 4</td><td>01</td><td></td></tr>
+<tr><td>Coordenador Técnico</td><td colspan="2">FC - 6</td><td colspan="2">01</td></tr>
+<tr><td colspan="5">CENTRO DE CULTURA DE ALAGOINHAS</td></tr>
+<tr><td>Diretor</td><td colspan="2">FC - 4</td><td colspan="2">01</td></tr>
+<tr><td>Coordenador Técnico</td><td colspan="2">FC - 6</td><td colspan="2">01</td></tr>
+<tr><td colspan="5">CENTRO DE CULTURA DE ITABUNA</td></tr>
+<tr><td>Diretor</td><td colspan="2">FC - 4</td><td colspan="2">01</td></tr>
+<tr><td>Coordenador Técnico</td><td colspan="2">FC - 6</td><td colspan="2">01</td></tr>
+<tr><td colspan="5">CENTRO DE CULTURA DE JUAZEIRO</td></tr>
+<tr><td>Diretor</td><td colspan="2">FC - 4</td><td colspan="2">01</td></tr>
+<tr><td>Coordenador Técnico</td><td colspan="2">FC - 6</td><td colspan="2">01</td></tr>
+<tr><td colspan="5">CENTRO DE CULTURA DE PORTO SEGURO</td></tr>
+<tr><td>Diretor</td><td colspan="2">FC - 4</td><td colspan="2">01</td></tr>
+<tr><td>Coordenador Técnico</td><td colspan="2">FC - 6</td><td colspan="2">01</td></tr>
+<tr><td colspan="5">CENTRO DE CULTURA DE VALENÇA</td></tr>
+<tr><td>Diretor</td><td colspan="2">FC - 4</td><td colspan="2">01</td></tr>
+<tr><td>Coordenador Técnico</td><td colspan="2">FC - 6</td><td colspan="2">01</td></tr>
+<tr><td colspan="5">CENTRO DE CULTURA DE VITÓRIA DA CONQUISTA</td></tr>
+<tr><td>Diretor</td><td colspan="2">FC - 4</td><td colspan="2">01</td></tr>
+<tr><td>Coordenador Técnico</td><td colspan="2">FC - 6</td><td colspan="2">01</td></tr>
+<tr><td>CASA DE CULTURA AFRÂNIO PEIXOTO</td><td colspan="2"></td><td colspan="2"></td></tr>
+<tr><td>Diretor</td><td colspan="2">FC - 6</td><td colspan="2">01</td></tr>
+<tr><td colspan="5">PARQUE HISTÓRICO CASTRO ALVES</td></tr>
+<tr><td>Diretor</td><td colspan="2">FC - 6</td><td colspan="2">01</td></tr>
+<tr><td>ESPAÇOS CULTURAIS CONVENIADOS</td><td colspan="2"></td><td colspan="2"></td></tr>
+<tr><td>Diretor</td><td colspan="2">FC - 5</td><td colspan="2">02</td></tr>
+<tr></tr>
+</table>

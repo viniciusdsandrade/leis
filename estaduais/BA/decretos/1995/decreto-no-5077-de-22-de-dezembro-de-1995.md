@@ -22,7 +22,11 @@ DECRETA
 
 **Art. 1º** - Ficam alterados, na Secretaria da Saúde, na forma abaixo indicada, os custos do seguinte projeto:
 
-<table>  <tr>   <td>   <p>UNID. ORÇ.</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR DO ACRÉSC. R$1,00</p>   </td>   <td>   <p>VALOR DA     REDUÇÃO     R$1,00</p>   </td>  </tr>  <tr>   <td>   <p>19.02</p>   </td>   <td>   <p>13754285.818</p>   </td>   <td>   <p>4.5.12.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>161.903</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.12.41</p>   </td>   <td>   <p>01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>161.903</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p></p>   </td>   <td>   <p>161.903</p>   </td>   <td>   <p>161.903</p>   </td>  </tr> </table>
+| UNID. ORÇ. | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR DO ACRÉSC. R$1,00 | VALOR DA REDUÇÃO R$1,00 |
+| --- | --- | --- | --- | --- | --- |
+| 19.02 | 13754285.818 | 4.5.12.41 | 00 | 161.903 |  |
+|  |  | 4.5.12.41 | 01 |  | 161.903 |
+|  |  | TOTAL |  | 161.903 | 161.903 |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação, retroagindo seus efeitos a 15 de agosto do corrente ano.
 

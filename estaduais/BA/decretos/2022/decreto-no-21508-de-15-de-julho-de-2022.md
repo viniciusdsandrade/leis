@@ -47,4 +47,12 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 14.378,79m²<br> 			LOCALIDADE: Rua André Baio, s/n<br> 			MUNICÍPIO: Arataca - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord. Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord. Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8313389,52</p> 			</td> 			<td> 			<p>456303,59</p> 			</td> 			<td> 			<p>264°53'55,05''</p> 			</td> 			<td> 			<p>77,49</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8313382,63</p> 			</td> 			<td> 			<p>456226,41</p> 			</td> 			<td> 			<p>170°56'16,92''</p> 			</td> 			<td> 			<p>136,70</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8313247,64</p> 			</td> 			<td> 			<p>456247,94</p> 			</td> 			<td> 			<p>80°46'26,35''</p> 			</td> 			<td> 			<p>138,71</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8313269,88</p> 			</td> 			<td> 			<p>456384,86</p> 			</td> 			<td> 			<p>325°48'43,95''</p> 			</td> 			<td> 			<p>144,63</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 497,55m<br> 			Área Total: 14.378,79m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 14.378,79m²<br>LOCALIDADE: Rua André Baio, s/n<br>MUNICÍPIO: Arataca - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord. Norte (m)</strong></td><td><strong>Coord. Leste (m)</strong></td><td><strong>Azimute</strong></td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8313389,52</td><td>456303,59</td><td>264°53'55,05''</td><td>77,49</td></tr>
+<tr><td>P-02</td><td>8313382,63</td><td>456226,41</td><td>170°56'16,92''</td><td>136,70</td></tr>
+<tr><td>P-03</td><td>8313247,64</td><td>456247,94</td><td>80°46'26,35''</td><td>138,71</td></tr>
+<tr><td>P-04</td><td>8313269,88</td><td>456384,86</td><td>325°48'43,95''</td><td>144,63</td></tr>
+<tr><td colspan="5">Perímetro: 497,55m<br>Área Total: 14.378,79m²</td></tr>
+</table>

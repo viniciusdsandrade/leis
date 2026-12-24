@@ -22,7 +22,18 @@ DECRETA
 
 **Art. 1º** - Ficam alterados na Secretaria da Justiça e Direitos Humanos, na forma abaixo indicada, os custos dos seguintes projetos:
 
-<table>  <tr>   <td>   <p>UNID.</p>   <p>ORÇ.</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>GRUPO/NAT.</p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR DO</p>   <p>ACRÉSC.</p>   </td>   <td>   <p>VALOR DA</p>   <p>REDUÇÃO</p>   </td>  </tr>  <tr>   <td rowspan="8">   <p>16.02</p>   </td>   <td rowspan="5">   <p>02044831.550</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>147.500.000,00</p>   </td>   <td>   <p>147.500.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>34</p>   </td>   <td>   <p>22.802.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>34</p>   </td>   <td>   <p>94.698.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>34</p>   </td>   <td>   <p>30.000.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>31</p>   </td>   <td>   <p></p>   </td>   <td>   <p>147.500.000,00</p>   </td>  </tr>  <tr>   <td rowspan="3">   <p>02040151.538</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>30.000.000,00</p>   </td>   <td>   <p>30.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>34</p>   </td>   <td>   <p>30.000.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>31</p>   </td>   <td>   <p></p>   </td>   <td>   <p>30.000.000,00</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>TOTAL</p>   </td>   <td>   <p>177.500.000,00</p>   </td>   <td>   <p>177.500.000,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>UNID.<br>ORÇ.</td><td>PROJETO/<br>ATIVIDADE</td><td>GRUPO/NAT.<br>DA DESPESA</td><td>FONTE DE<br>RECURSOS</td><td>VALOR DO<br>ACRÉSC.</td><td>VALOR DA<br>REDUÇÃO</td></tr>
+<tr><td rowspan="8">16.02</td><td rowspan="5">02044831.550</td><td>3.4.00.00</td><td></td><td>147.500.000,00</td><td>147.500.000,00</td></tr>
+<tr><td>3.4.90.33</td><td>34</td><td>22.802.000,00</td><td></td></tr>
+<tr><td>3.4.90.36</td><td>34</td><td>94.698.000,00</td><td></td></tr>
+<tr><td>3.4.90.39</td><td>34</td><td>30.000.000,00</td><td></td></tr>
+<tr><td>3.4.90.39</td><td>31</td><td></td><td>147.500.000,00</td></tr>
+<tr><td rowspan="3">02040151.538</td><td>4.5.00.00</td><td></td><td>30.000.000,00</td><td>30.000.000,00</td></tr>
+<tr><td>4.5.90.52</td><td>34</td><td>30.000.000,00</td><td></td></tr>
+<tr><td>4.5.90.52</td><td>31</td><td></td><td>30.000.000,00</td></tr>
+<tr><td colspan="4">TOTAL</td><td>177.500.000,00</td><td>177.500.000,00</td></tr>
+</table>
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação.
 

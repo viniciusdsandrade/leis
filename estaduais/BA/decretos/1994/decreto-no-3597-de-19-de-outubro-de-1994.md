@@ -22,7 +22,16 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados na Secretaria da Administração, na forma abaixo indicada, os custos dos seguintes projetos e atividade:
 
-<table>  <tr>   <td>   <p>UNI. ORÇ.</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR DO ACRÉSC. R$</p>   </td>   <td>   <p>VALOR DA    REDUÇÃO  R$</p>   </td>  </tr>  <tr>   <td>   <p>09.02</p>   </td>   <td>   <p>03070431.159</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.35</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>5.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>03070432.009</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>594</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.35</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>6.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>6.594</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>03090431.155</p>   </td>   <td>   <p>3.4.90.35</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.706</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>2.706</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>14.300</p>   </td>   <td>   <p>14.300</p>   </td>  </tr> </table>
+| UNI. ORÇ. | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR DO ACRÉSC. R$ | VALOR DA REDUÇÃO R$ |
+| --- | --- | --- | --- | --- | --- |
+| 09.02 | 03070431.159 | 3.4.90.30 | 00 | 5.000 |  |
+|  |  | 3.4.90.35 | 00 |  | 5.000 |
+|  | 03070432.009 | 3.4.90.30 | 00 | 594 |  |
+|  |  | 3.4.90.35 | 00 | 6.000 |  |
+|  |  | 3.4.90.36 | 00 |  | 6.594 |
+|  | 03090431.155 | 3.4.90.35 | 00 | 2.706 |  |
+|  |  | 3.4.90.33 | 00 |  | 2.706 |
+|  |  |  | TOTAL | 14.300 | 14.300 |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação, retroagindo seus efeitos a 01 de outubro do corrente ano.
 

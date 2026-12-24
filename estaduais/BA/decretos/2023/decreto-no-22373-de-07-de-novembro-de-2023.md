@@ -47,4 +47,13 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 22.373,32m²<br> 			LOCALIDADE: BA 639, Km 48,491, Distrito de Inhobim<br> 			MUNICÍPIO: Vitória da Conquista - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord. Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord. Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p>Distância<br> 			(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8311243,45</p> 			</td> 			<td> 			<p>289879,11</p> 			</td> 			<td> 			<p>129°05'34"</p> 			</td> 			<td> 			<p>154,79</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8311145,84</p> 			</td> 			<td> 			<p>289999,25</p> 			</td> 			<td> 			<p>134°05'52"</p> 			</td> 			<td> 			<p>81,29</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8311089,27</p> 			</td> 			<td> 			<p>290057,63</p> 			</td> 			<td> 			<p>223°39'56"</p> 			</td> 			<td> 			<p>91,39</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8311023,16</p> 			</td> 			<td> 			<p>289994,53</p> 			</td> 			<td> 			<p>308°27'48"</p> 			</td> 			<td> 			<p>219,64</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8311159,78</p> 			</td> 			<td> 			<p>289822,55</p> 			</td> 			<td> 			<p>34°03'30"</p> 			</td> 			<td> 			<p>100,99</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 648,12m<br> 			Área Total: 22.373,32m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 22.373,32m²<br>LOCALIDADE: BA 639, Km 48,491, Distrito de Inhobim<br>MUNICÍPIO: Vitória da Conquista - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord. Norte (m)</strong></td><td><strong>Coord. Leste (m)</strong></td><td><strong>Azimute</strong></td><td>Distância<br>(m)</td></tr>
+<tr><td>P-01</td><td>8311243,45</td><td>289879,11</td><td>129°05'34"</td><td>154,79</td></tr>
+<tr><td>P-02</td><td>8311145,84</td><td>289999,25</td><td>134°05'52"</td><td>81,29</td></tr>
+<tr><td>P-03</td><td>8311089,27</td><td>290057,63</td><td>223°39'56"</td><td>91,39</td></tr>
+<tr><td>P-04</td><td>8311023,16</td><td>289994,53</td><td>308°27'48"</td><td>219,64</td></tr>
+<tr><td>P-05</td><td>8311159,78</td><td>289822,55</td><td>34°03'30"</td><td>100,99</td></tr>
+<tr><td colspan="5">Perímetro: 648,12m<br>Área Total: 22.373,32m²</td></tr>
+</table>

@@ -114,7 +114,10 @@ XIX -a parte inicial do caput do art. 921:
 
 XX -os itens 3, 4 e 9 do Anexo 86:
 
-<table>  <tr>   <td>   <p>03</p>   </td>   <td>   <p>ÁGUAS MINERAIS E GELO</p>   <p>Ver Nota 4</p>   <p>(Água Mineral)</p>   </td>   <td>   <p>Protocolo ICMS 11/91</p>   <p></p>   </td>   <td>   <p>AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG (exceto   gelo), MS, MT, PA, PB, PE, PI, PR, RJ, RN,RO, RR, RS, SC, SP, TO</p>   </td>   <td>   <p>Ver Nota 1</p>   </td>   <td>   <p>Ver Nota 8</p>   </td>  </tr>  <tr>   <td>   <p>04</p>   </td>   <td>   <p>ÁGUA POTÁVEL</p>   <p>Ver Nota 4</p>   <p></p>   </td>   <td>   <p>Protocolo ICMS 11/91</p>   <p></p>   </td>   <td>   <p>AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG (exceto   gelo), MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SP, TO</p>   </td>   <td>   <p>Ver Nota 1</p>   </td>   <td>   <p>Ver Nota 8</p>   </td>  </tr>  <tr>   <td>   <p>09</p>   </td>   <td>   <p>PNEUMÁTICOS, CÂMARAS DE AR E PROTETORES DE BORRACHA</p>   </td>   <td>   <p>Convênio. ICMS 85/93</p>   </td>   <td>   <p>TODOS</p>   </td>   <td>   <p>Ver Nota 1</p>   </td>   <td>   <p>Pneus de automóvel: 42%;</p>   <p>caminhão: 32%;</p>   <p>moto: 60%;</p>   <p>Protetores, câmaras de ar e   outros tipos de pneus: 45%. Ver Nota 8</p>   </td>  </tr> </table>
+| 03 | ÁGUAS MINERAIS E GELO<br>Ver Nota 4<br>(Água Mineral) | Protocolo ICMS 11/91 | AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG (exceto gelo), MS, MT, PA, PB, PE, PI, PR, RJ, RN,RO, RR, RS, SC, SP, TO | Ver Nota 1 | Ver Nota 8 |
+| --- | --- | --- | --- | --- | --- |
+| 04 | ÁGUA POTÁVEL<br>Ver Nota 4 | Protocolo ICMS 11/91 | AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG (exceto gelo), MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SP, TO | Ver Nota 1 | Ver Nota 8 |
+| 09 | PNEUMÁTICOS, CÂMARAS DE AR E PROTETORES DE BORRACHA | Convênio. ICMS 85/93 | TODOS | Ver Nota 1 | Pneus de automóvel: 42%;<br>caminhão: 32%;<br>moto: 60%;<br>Protetores, câmaras de ar e outros tipos de pneus: 45%. Ver Nota 8 |
 
 XXI -a nota 4 do Anexo 86:
 

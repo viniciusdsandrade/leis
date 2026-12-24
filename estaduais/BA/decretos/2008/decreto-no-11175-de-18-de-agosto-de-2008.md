@@ -147,4 +147,12 @@ Adeum Hilário Sauer
 
 Secretário da Educação
 
-<table> 	<tbody> 		<tr> 			<td colspan="8"> 			<p><strong>ANEXO ÚNICO</strong></p>  			<p><strong>COMPOSIÇÃO DO COLEGIADO ESCOLAR</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Classificação das Unidades Escolares (Porte)</p> 			</td> 			<td colspan="7"> 			<p><strong>SEGMENTOS REPRESENTADOS / QUANTIDADE</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Direção</p> 			</td> 			<td> 			<p>Professores/Coord Pedagógicos</p> 			</td> 			<td> 			<p>Servidores</p> 			</td> 			<td> 			<p>Pais ou responsáveis</p> 			</td> 			<td> 			<p>Estudantes</p> 			</td> 			<td> 			<p>Representante da comunidade local</p> 			</td> 			<td> 			<p>TOTAL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Pequeno porte</p> 			</td> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>06</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Médio porte</p> 			</td> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>02</p> 			</td> 			<td> 			<p>02</p> 			</td> 			<td> 			<p>02</p> 			</td> 			<td> 			<p>02</p> 			</td> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>10</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Grande porte</p> 			</td> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>03</p> 			</td> 			<td> 			<p>03</p> 			</td> 			<td> 			<p>03</p> 			</td> 			<td> 			<p>03</p> 			</td> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>14</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Porte especial</p> 			</td> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>03</p> 			</td> 			<td> 			<p>03</p> 			</td> 			<td> 			<p>03</p> 			</td> 			<td> 			<p>03</p> 			</td> 			<td> 			<p>01</p> 			</td> 			<td> 			<p> 14</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="8"><strong>ANEXO ÚNICO</strong><br><strong>COMPOSIÇÃO DO COLEGIADO ESCOLAR</strong></td></tr>
+<tr><td>Classificação das Unidades Escolares (Porte)</td><td colspan="7"><strong>SEGMENTOS REPRESENTADOS / QUANTIDADE</strong></td></tr>
+<tr><td></td><td>Direção</td><td>Professores/Coord Pedagógicos</td><td>Servidores</td><td>Pais ou responsáveis</td><td>Estudantes</td><td>Representante da comunidade local</td><td>TOTAL</td></tr>
+<tr><td>Pequeno porte</td><td>01</td><td>01</td><td>01</td><td>01</td><td>01</td><td>01</td><td>06</td></tr>
+<tr><td>Médio porte</td><td>01</td><td>02</td><td>02</td><td>02</td><td>02</td><td>01</td><td>10</td></tr>
+<tr><td>Grande porte</td><td>01</td><td>03</td><td>03</td><td>03</td><td>03</td><td>01</td><td>14</td></tr>
+<tr><td>Porte especial</td><td>01</td><td>03</td><td>03</td><td>03</td><td>03</td><td>01</td><td>14</td></tr>
+</table>

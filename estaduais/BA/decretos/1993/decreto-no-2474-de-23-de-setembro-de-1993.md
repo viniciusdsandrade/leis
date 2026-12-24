@@ -22,7 +22,14 @@ DECRETA
 
 **Art. 1º** - Ficam alterados na Secretaria da Indústria, Comércio e Turismo, na forma abaixo indicada, os custos das seguintes atividades:
 
-<table>  <tr>   <td>   <p>UNID.</p>   <p>ORÇ.</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA</p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR</p>   <p>ACRÉSC.</p>   </td>   <td>   <p>VALOR DA</p>   <p>REDUÇÃO</p>   </td>  </tr>  <tr>   <td rowspan="4">   <p>15.02</p>   </td>   <td rowspan="2">   <p>11070202.001</p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>400.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>400.000,00</p>   </td>  </tr>  <tr>   <td rowspan="2">   <p>11070212.004</p>   </td>   <td>   <p>3.1.90.16</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>800.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>3.1.90.14</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>800.000,00</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>TOTAL</p>   </td>   <td>   <p>1.200.000,00</p>   </td>   <td>   <p>1.200.000,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>UNID.<br>ORÇ.</td><td>PROJETO/<br>ATIVIDADE</td><td>NATUREZA<br>DA DESPESA</td><td>FONTE DE<br>RECURSOS</td><td>VALOR<br>ACRÉSC.</td><td>VALOR DA<br>REDUÇÃO</td></tr>
+<tr><td rowspan="4">15.02</td><td rowspan="2">11070202.001</td><td>3.4.90.33</td><td>00</td><td>400.000,00</td><td></td></tr>
+<tr><td>3.4.90.39</td><td>00</td><td></td><td>400.000,00</td></tr>
+<tr><td rowspan="2">11070212.004</td><td>3.1.90.16</td><td>00</td><td>800.000,00</td><td></td></tr>
+<tr><td>3.1.90.14</td><td>00</td><td></td><td>800.000,00</td></tr>
+<tr><td colspan="4">TOTAL</td><td>1.200.000,00</td><td>1.200.000,00</td></tr>
+</table>
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação,retroagindo seus efeitos a 01 de setembro do corrente ano.
 

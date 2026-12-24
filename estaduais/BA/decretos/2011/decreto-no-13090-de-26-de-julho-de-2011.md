@@ -48,7 +48,12 @@ Secretário do Meio Ambiente
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>677404,5</p>   </td>   <td>   <p>8898090,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>677397,5</p>   </td>   <td>   <p>8898090,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>677397,5</p>   </td>   <td>   <p>8898083,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>677404,5</p>   </td>   <td>   <p>8898083,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 677404,5 | 8898090,5 | 7,00m | 90º |
+| M 02 | 677397,5 | 8898090,5 | 7,00m | 180º |
+| M 03 | 677397,5 | 8898083,5 | 7,00m | 270º |
+| M 04 | 677404,5 | 8898083,5 | 7,00m | 360º |
 
 ## ANEXO II — PILÃO ARCADO - LAGOA D'ÁGUA BAIXÃO
 
@@ -56,7 +61,12 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>650791,5</p>   </td>   <td>   <p>8927755,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>650784,5</p>   </td>   <td>   <p>8927755,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>650784,5</p>   </td>   <td>   <p>8927748,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>650791,5</p>   </td>   <td>   <p>8927748,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 650791,5 | 8927755,5 | 7,00m | 90º |
+| M 02 | 650784,5 | 8927755,5 | 7,00m | 180º |
+| M 03 | 650784,5 | 8927748,5 | 7,00m | 270º |
+| M 04 | 650791,5 | 8927748,5 | 7,00m | 360º |
 
 ## ANEXO III — PILÃO ARCADO - LAGOA GRANDE ZUMBI
 
@@ -64,7 +74,12 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>654354,5</p>   </td>   <td>   <p>8927218,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>654347,5</p>   </td>   <td>   <p>8927218,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>654347,5</p>   </td>   <td>   <p>8927211,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>654354,5</p>   </td>   <td>   <p>8927211,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 654354,5 | 8927218,5 | 7,00m | 90º |
+| M 02 | 654347,5 | 8927218,5 | 7,00m | 180º |
+| M 03 | 654347,5 | 8927211,5 | 7,00m | 270º |
+| M 04 | 654354,5 | 8927211,5 | 7,00m | 360º |
 
 ## ANEXO IV — PILÃO ARCADO - REDENÇÃO
 
@@ -72,4 +87,9 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>644447,5</p>   </td>   <td>   <p>8865713,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>644440,5</p>   </td>   <td>   <p>8865713,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>644440,5</p>   </td>   <td>   <p>8865706,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>644447,5</p>   </td>   <td>   <p>8865706,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 644447,5 | 8865713,5 | 7,00m | 90º |
+| M 02 | 644440,5 | 8865713,5 | 7,00m | 180º |
+| M 03 | 644440,5 | 8865706,5 | 7,00m | 270º |
+| M 04 | 644447,5 | 8865706,5 | 7,00m | 360º |

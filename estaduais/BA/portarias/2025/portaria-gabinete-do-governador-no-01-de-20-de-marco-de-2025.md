@@ -21,7 +21,9 @@ R E S O L V E
 
 conceder ao servidor nominado a seguir, a Gratificação Adicional por Tempo de Serviço, com base nos arts. 84 e 85, ambos da Lei nº 6.677, de 26 de setembro de 1994,
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Processo</p> 			</td> 			<td> 			<p>Matrícula</p> 			</td> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>Anuênio</p> 			</td> 			<td> 			<p>Total Grat. Adicional</p> 			</td> 			<td> 			<p>Vigência</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>014.1508.2025.0001060-36</p> 			</td> 			<td> 			<p>14191049</p> 			</td> 			<td> 			<p>MANUEL VASQUEZ GONZALEZ</p> 			</td> 			<td> 			<p>+ 01%</p> 			</td> 			<td> 			<p>38%</p> 			</td> 			<td> 			<p>FEVEREIRO/2025</p> 			</td> 		</tr> 	</tbody> </table>
+| Processo | Matrícula | Nome | Anuênio | Total Grat. Adicional | Vigência |
+| --- | --- | --- | --- | --- | --- |
+| 014.1508.2025.0001060-36 | 14191049 | MANUEL VASQUEZ GONZALEZ | + 01% | 38% | FEVEREIRO/2025 |
 
 GABINETE DO GOVERNADOR, em 20 de março de 2025.
 

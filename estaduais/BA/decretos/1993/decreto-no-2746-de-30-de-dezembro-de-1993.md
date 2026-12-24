@@ -38,4 +38,22 @@ Governador
 
 Francisco de Souza Andrade Netto
 
-<table>  <tr>   <td>   <p>/#DEC_2_746_Anexo_I#/ANEXO I   ÁREA DE ATUAÇÃO DA 9ª CIRETRAN E DAS REGIÕES DE TRÂNSITO - RETRAN'S, QUE AS   INTEGRAM</p>   </td>  </tr>  <tr>   <td>   <p>9ª Circunscrição Regional de Trânsito - 9ª CIRETRAN   SEDE: Cidade de Itaberaba</p>   </td>  </tr>  <tr>   <td>   <p>1ª Região de Trânsito - RETRAN 01/09   SEDE: Cidade de Itaberaba   MUNICÍPIOS DE: Ibiquera                                    Lagedinho                                      Wagner</p>   </td>  </tr>  <tr>   <td>   <p>2ª Região de Trânsito - RETRAN 02/09   SEDE: Cidade de Seabra   MUNICÍPIOS DE: Andaraí                                      Ibitiara                                      Iraquara                                    Lençóis                                      Mucugê                                    Nova   Redenção                                    Novo   Horizonte                                      Palmeiras                                    Souto   Soares</p>   </td>  </tr>  <tr>   <td>   <p>3ª Região de Trânsito - RETRAN 03/09   SEDE: Cidade de Ibotirama   MUNICÍPIOS DE: Brotas de Macaúbas                                      Ipupiara                                      Morpará</p>   </td>  </tr>  <tr>   <td>   <p>4ª Região de Trânsito - RETRAN 04/09   SEDE: Cidade de Itaitê   MUNICÍPIO DE: Marcionílio Souza</p>   </td>  </tr>  <tr>   <td>   <p>5ª Região de Trânsito - RETRAN 05/09   SEDE: Cidade de Rui Barbosa</p>   </td>  </tr>  <tr>   <td>   <p>6ª Região de Trânsito - RETRAN 06/09   SEDE: Cidade de Iaçú</p>   </td>  </tr>  <tr>   <td>   <p>7ª Região de Trânsito - RETRAN 07/09   SEDE: Cidade de Boa Vista do Tupim</p>   </td>  </tr>  <tr>   <td>   <p>8ª Região de Trânsito - RETRAN 08/09   SEDE: Cidade de Piatã   MUNICÍPIO DE: Boninal</p>   </td>  </tr> </table>
+/#DEC\_2\_746\_Anexo\_I#/ANEXO I ÁREA DE ATUAÇÃO DA 9ª CIRETRAN E DAS REGIÕES DE TRÂNSITO - RETRAN'S, QUE AS INTEGRAM
+
+9ª Circunscrição Regional de Trânsito - 9ª CIRETRAN SEDE: Cidade de Itaberaba
+
+1ª Região de Trânsito - RETRAN 01/09 SEDE: Cidade de Itaberaba MUNICÍPIOS DE: Ibiquera Lagedinho Wagner
+
+2ª Região de Trânsito - RETRAN 02/09 SEDE: Cidade de Seabra MUNICÍPIOS DE: Andaraí Ibitiara Iraquara Lençóis Mucugê Nova Redenção Novo Horizonte Palmeiras Souto Soares
+
+3ª Região de Trânsito - RETRAN 03/09 SEDE: Cidade de Ibotirama MUNICÍPIOS DE: Brotas de Macaúbas Ipupiara Morpará
+
+4ª Região de Trânsito - RETRAN 04/09 SEDE: Cidade de Itaitê MUNICÍPIO DE: Marcionílio Souza
+
+5ª Região de Trânsito - RETRAN 05/09 SEDE: Cidade de Rui Barbosa
+
+6ª Região de Trânsito - RETRAN 06/09 SEDE: Cidade de Iaçú
+
+7ª Região de Trânsito - RETRAN 07/09 SEDE: Cidade de Boa Vista do Tupim
+
+8ª Região de Trânsito - RETRAN 08/09 SEDE: Cidade de Piatã MUNICÍPIO DE: Boninal

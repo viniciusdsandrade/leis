@@ -43,4 +43,13 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Adutora de Água Bruta - AAB (E316 a E335)<br> 			MUNICÍPIO: Marcionílio Souza - Bahia<br> 			LOCALIDADE: Fazenda Floresta, Zona Rural</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>333.317,4572</p> 			</td> 			<td> 			<p>8.555.512,9092</p> 			</td> 			<td> 			<p>262°01'53"</p> 			</td> 			<td> 			<p>7,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>333.310,5248</p> 			</td> 			<td> 			<p>8.555.511,9388</p> 			</td> 			<td> 			<p>352°01'54"</p> 			</td> 			<td> 			<p>374,76 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>333.258,5737</p> 			</td> 			<td> 			<p>8.555.883,0773</p> 			</td> 			<td> 			<p>18°55'10"</p> 			</td> 			<td> 			<p>11,61 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>333.262,3387</p> 			</td> 			<td> 			<p>8.555.894,0617</p> 			</td> 			<td> 			<p>6°17'43"</p> 			</td> 			<td> 			<p>7,10 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>333.263,1169</p> 			</td> 			<td> 			<p>8.555.901,1158</p> 			</td> 			<td> 			<p>172°01'54"</p> 			</td> 			<td> 			<p>391,99 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 2.674,60m²<br> 			Perímetro: 792,46m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Adutora de Água Bruta - AAB (E316 a E335)<br>MUNICÍPIO: Marcionílio Souza - Bahia<br>LOCALIDADE: Fazenda Floresta, Zona Rural</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>333.317,4572</td><td>8.555.512,9092</td><td>262°01'53"</td><td>7,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>333.310,5248</td><td>8.555.511,9388</td><td>352°01'54"</td><td>374,76</td></tr>
+<tr><td>V3</td><td>V4</td><td>333.258,5737</td><td>8.555.883,0773</td><td>18°55'10"</td><td>11,61</td></tr>
+<tr><td>V4</td><td>V5</td><td>333.262,3387</td><td>8.555.894,0617</td><td>6°17'43"</td><td>7,10</td></tr>
+<tr><td>V5</td><td>V1</td><td>333.263,1169</td><td>8.555.901,1158</td><td>172°01'54"</td><td>391,99</td></tr>
+<tr><td colspan="6">Área: 2.674,60m²<br>Perímetro: 792,46m</td></tr>
+</table>

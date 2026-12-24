@@ -47,4 +47,14 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 10.176,62m²<br> 			LOCALIDADE:  BA-432, Km 42, s/n<br> 			MUNICÍPIO: Canarana - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte (m)</p> 			</td> 			<td> 			<p>Coord.Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8706105,23</p> 			</td> 			<td> 			<p>198793,86</p> 			</td> 			<td> 			<p>161[º]16’40”</p> 			</td> 			<td> 			<p>106,58</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8706004,29</p> 			</td> 			<td> 			<p>198828,07</p> 			</td> 			<td> 			<p>252[º]16’9”</p> 			</td> 			<td> 			<p>143,36</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8705960,63</p> 			</td> 			<td> 			<p>198691,52</p> 			</td> 			<td> 			<p>340[º]38’9”</p> 			</td> 			<td> 			<p>39,39</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8705997,79</p> 			</td> 			<td> 			<p>198678,46</p> 			</td> 			<td> 			<p>71[º]52’26”</p> 			</td> 			<td> 			<p>74,51</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8706020,97</p> 			</td> 			<td> 			<p>198749,27</p> 			</td> 			<td> 			<p>343[º]10’59”</p> 			</td> 			<td> 			<p>64,39</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8706082,61</p> 			</td> 			<td> 			<p>198730,64</p> 			</td> 			<td> 			<p>70[º]18’46”</p> 			</td> 			<td> 			<p>67,14</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 495,35m<br> 			Área Total: 10.176,62m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 10.176,62m²<br>LOCALIDADE: BA-432, Km 42, s/n<br>MUNICÍPIO: Canarana - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte (m)</td><td>Coord.Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8706105,23</td><td>198793,86</td><td>161[º]16’40”</td><td>106,58</td></tr>
+<tr><td>P-02</td><td>8706004,29</td><td>198828,07</td><td>252[º]16’9”</td><td>143,36</td></tr>
+<tr><td>P-03</td><td>8705960,63</td><td>198691,52</td><td>340[º]38’9”</td><td>39,39</td></tr>
+<tr><td>P-04</td><td>8705997,79</td><td>198678,46</td><td>71[º]52’26”</td><td>74,51</td></tr>
+<tr><td>P-05</td><td>8706020,97</td><td>198749,27</td><td>343[º]10’59”</td><td>64,39</td></tr>
+<tr><td>P-06</td><td>8706082,61</td><td>198730,64</td><td>70[º]18’46”</td><td>67,14</td></tr>
+<tr><td colspan="5">Perímetro: 495,35m<br>Área Total: 10.176,62m²</td></tr>
+</table>

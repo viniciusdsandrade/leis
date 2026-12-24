@@ -42,4 +42,16 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: Linha de Recalque<br> MUNICÍPIO: Simões Filho - Bahia<br> LOCALIDADE: Avenida Germínio, s/n, Bairro Dame. </p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V30</p> </td> <td> <p>V29</p> </td> <td> <p>8.587.049,5208 </p> </td> <td> <p>562.992,2163 </p> </td> <td> <p>359°52'110441''</p> </td> <td> <p>5,15</p> </td> </tr> <tr> <td> <p>V29</p> </td> <td> <p>V35</p> </td> <td> <p>8.587.054,6669 </p> </td> <td> <p>562.992,2046 </p> </td> <td> <p>283°33'2699''</p> </td> <td> <p>36,61</p> </td> </tr> <tr> <td> <p>V35</p> </td> <td> <p>V36</p> </td> <td> <p>8.587.063,2487 </p> </td> <td> <p>562.956,6162 </p> </td> <td> <p>292°27'275622''</p> </td> <td> <p>24,22</p> </td> </tr> <tr> <td> <p>V36 </p> </td> <td> <p>V37</p> </td> <td> <p>8.587.072,4998 </p> </td> <td> <p>562.934,2353 </p> </td> <td> <p>241°33'528033''</p> </td> <td> <p>15,06</p> </td> </tr> <tr> <td> <p>V37 </p> </td> <td> <p>V38</p> </td> <td> <p>8.587.065,3284 </p> </td> <td> <p>562.920,9916 </p> </td> <td> <p>113°45'342203''</p> </td> <td> <p>6,33</p> </td> </tr> <tr> <td> <p>V38 </p> </td> <td> <p>V39</p> </td> <td> <p>8.587.062,7788 </p> </td> <td> <p>562.926,7834 </p> </td> <td> <p>61°33' 46062''</p> </td> <td> <p>8,80</p> </td> </tr> <tr> <td> <p>V39</p> </td> <td> <p>V40</p> </td> <td> <p>8.587.066,9703 </p> </td> <td> <p>562.934,5239 </p> </td> <td> <p>112°27'263411''</p> </td> <td> <p>22,23</p> </td> </tr> <tr> <td> <p>V40</p> </td> <td> <p>V30</p> </td> <td> <p>8.587.058,4792 </p> </td> <td> <p>562.955,0660 </p> </td> <td> <p>103°33'267951''</p> </td> <td> <p>38,22</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 362,83m²<br> Perímetro: 156,61m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Linha de Recalque<br>MUNICÍPIO: Simões Filho - Bahia<br>LOCALIDADE: Avenida Germínio, s/n, Bairro Dame.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V30</td><td>V29</td><td>8.587.049,5208</td><td>562.992,2163</td><td>359°52'110441''</td><td>5,15</td></tr>
+<tr><td>V29</td><td>V35</td><td>8.587.054,6669</td><td>562.992,2046</td><td>283°33'2699''</td><td>36,61</td></tr>
+<tr><td>V35</td><td>V36</td><td>8.587.063,2487</td><td>562.956,6162</td><td>292°27'275622''</td><td>24,22</td></tr>
+<tr><td>V36</td><td>V37</td><td>8.587.072,4998</td><td>562.934,2353</td><td>241°33'528033''</td><td>15,06</td></tr>
+<tr><td>V37</td><td>V38</td><td>8.587.065,3284</td><td>562.920,9916</td><td>113°45'342203''</td><td>6,33</td></tr>
+<tr><td>V38</td><td>V39</td><td>8.587.062,7788</td><td>562.926,7834</td><td>61°33' 46062''</td><td>8,80</td></tr>
+<tr><td>V39</td><td>V40</td><td>8.587.066,9703</td><td>562.934,5239</td><td>112°27'263411''</td><td>22,23</td></tr>
+<tr><td>V40</td><td>V30</td><td>8.587.058,4792</td><td>562.955,0660</td><td>103°33'267951''</td><td>38,22</td></tr>
+<tr><td colspan="6">Área Total: 362,83m²<br>Perímetro: 156,61m</td></tr>
+</table>

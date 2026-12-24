@@ -124,7 +124,7 @@
     },
     {
       "path": "estaduais/AC/leis-ordinarias/1994/lei-ordinaria-1132-1994-id606.md",
-      "sha256_md": "38dab9438b0780772f505bc0cf7cc1823a3140f3b5936bbb3e3ce17a7148a15d",
+      "sha256_md": "335d68d8b66e6b2ed458ad19fa280ad8457f29c57cbd5df121866d6771606190",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O .doc da fonte traz os organogramas dos anexos em formas e caixas de texto: o arquivo traz as palavras das caixas, no fim, sem a hierarquia e as ligações do desenho.",
       "evidencia": {
@@ -484,7 +484,7 @@
     },
     {
       "path": "estaduais/AC/leis-ordinarias/2019/l-3588-2019-legis2565.md",
-      "sha256_md": "90b779cf5497386e27e2788ed70f6e33c79ccea9fd719487bb44345a189874bc",
+      "sha256_md": "25aebd74f66eaf6a8b001755877bc406251f1b0c20e71813c1355339367406ea",
       "estado": "pagina_em_imagem_sem_transcricao",
       "motivo": "O PDF do anexo tem página só em imagem, que a transcrição não traz: Anexo Volume I.pdf (imagens nas páginas 1, 20, 21, 209); Anexo Volume II.pdf (imagens nas páginas 1, 261); Anexo Volume III.pdf (imagens nas páginas 1, 203, 259).",
       "evidencia": {
@@ -511,7 +511,7 @@
     },
     {
       "path": "estaduais/AC/leis-ordinarias/2021/l-3715-2021-legis4314.md",
-      "sha256_md": "31b81786c1936aff3b873f07b9b7236d89e27c13e44fb86cfa0221635e6cf94c",
+      "sha256_md": "1c0631178a065fb8aa76a2ffe265c0dddce1a0d8934f5550539994e98e6268e5",
       "estado": "pagina_em_imagem_sem_transcricao",
       "motivo": "O PDF do anexo tem página só em imagem, que a transcrição não traz: Lei nº 3.715 - Volume 1.pdf (imagens nas páginas 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 e outras); Lei nº 3.715 - Volume 2.pdf (imagens nas páginas 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 e outras); Lei nº 3.715 - Volume 3.pdf (imagens nas páginas 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 e outras).",
       "evidencia": {

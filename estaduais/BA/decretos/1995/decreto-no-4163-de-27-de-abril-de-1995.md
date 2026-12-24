@@ -22,7 +22,17 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados na Casa Militar do Governador, na forma abaixo indicada, os custos da seguinte atividade:
 
-<table>  <tr>   <td>   <p>UNI. ORÇ.</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR DO ACRÉSC. R$1,00</p>   </td>   <td>   <p>VALOR DA    REDUÇÃO  R$1,00</p>   </td>  </tr>  <tr>   <td>   <p>05.01</p>   </td>   <td>   <p>06070212.004</p>   </td>   <td>   <p>3.1.90.09</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>10.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.11</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>150.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.12</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>390.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.13</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>40.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.14</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>20.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.15</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>30.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.17</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>590.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.92</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>50.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p></p>   </td>   <td>   <p>640.000</p>   </td>   <td>   <p>640.000</p>   </td>  </tr> </table>
+| UNI. ORÇ. | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR DO ACRÉSC. R$1,00 | VALOR DA REDUÇÃO R$1,00 |
+| --- | --- | --- | --- | --- | --- |
+| 05.01 | 06070212.004 | 3.1.90.09 | 00 | 10.000 |  |
+|  |  | 3.1.90.11 | 00 | 150.000 |  |
+|  |  | 3.1.90.12 | 00 | 390.000 |  |
+|  |  | 3.1.90.13 | 00 | 40.000 |  |
+|  |  | 3.1.90.14 | 00 | 20.000 |  |
+|  |  | 3.1.90.15 | 00 | 30.000 |  |
+|  |  | 3.1.90.17 | 00 |  | 590.000 |
+|  |  | 3.1.90.92 | 00 |  | 50.000 |
+|  |  | TOTAL |  | 640.000 | 640.000 |
 
 **Art. 2º** - Este decreto entra em vigor na data da sua publicação.
 

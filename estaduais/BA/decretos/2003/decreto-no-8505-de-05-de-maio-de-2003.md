@@ -28,7 +28,13 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de "Situação de Emergência" a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Boa Nova</p>   </td>   <td>   <p>010, de 05 de março de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Candeal</p>   </td>   <td>   <p>20, de 11 de fevereiro de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Ituaçu</p>   </td>   <td>   <p>011, de 22 de abril de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Santanópolis</p>   </td>   <td>   <p>067, de 19 de fevereiro de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Tapiramutá</p>   </td>   <td>   <p>059, de 17 de abril de 2003</p>   </td>  </tr>   </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Boa Nova | 010, de 05 de março de 2003 |
+| Candeal | 20, de 11 de fevereiro de 2003 |
+| Ituaçu | 011, de 22 de abril de 2003 |
+| Santanópolis | 067, de 19 de fevereiro de 2003 |
+| Tapiramutá | 059, de 17 de abril de 2003 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

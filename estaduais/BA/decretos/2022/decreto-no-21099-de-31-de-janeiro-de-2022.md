@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM.<br> 			IMÓVEL: Booster Santa Rita<br> 			MUNICÍPIO: Ipiaú - Bahia<br> 			LOCALIDADE: Rua Waldomiro Barreto, Bairro Euclides Neto</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>420.609,9914</p> 			</td> 			<td> 			<p>8.438.180,9513</p> 			</td> 			<td> 			<p>48º18'37"</p> 			</td> 			<td> 			<p>10,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>420.617,4590</p> 			</td> 			<td> 			<p>8.438.187,6023</p> 			</td> 			<td> 			<p>138º14'27"</p> 			</td> 			<td> 			<p>4,30 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>420.620,3228</p> 			</td> 			<td> 			<p>8.438.184,3947</p> 			</td> 			<td> 			<p>228º18'35"</p> 			</td> 			<td> 			<p>10,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>420.612,8553</p> 			</td> 			<td> 			<p>8.438.177,7437</p> 			</td> 			<td> 			<p>318º14'24"</p> 			</td> 			<td> 			<p>4,30 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 43,00m²<br> 			Perímetro: 28,60m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM.<br>IMÓVEL: Booster Santa Rita<br>MUNICÍPIO: Ipiaú - Bahia<br>LOCALIDADE: Rua Waldomiro Barreto, Bairro Euclides Neto</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>420.609,9914</td><td>8.438.180,9513</td><td>48º18'37"</td><td>10,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>420.617,4590</td><td>8.438.187,6023</td><td>138º14'27"</td><td>4,30</td></tr>
+<tr><td>V3</td><td>V4</td><td>420.620,3228</td><td>8.438.184,3947</td><td>228º18'35"</td><td>10,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>420.612,8553</td><td>8.438.177,7437</td><td>318º14'24"</td><td>4,30</td></tr>
+<tr><td colspan="6">Área: 43,00m²<br>Perímetro: 28,60m</td></tr>
+</table>

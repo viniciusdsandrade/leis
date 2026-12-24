@@ -43,4 +43,13 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Contenção e Estabilização de Encostas<br> 			ÁREA: 2.267,53m²<br> 			PERÍMETRO: 198,38m<br> 			LOCALIDADE: Av. Dom João VI, no bairro de Brotas, onde se encontram as instalações do Colégio Nossa Senhora da Conceição - Ginásio na região inferior do colégio<br> 			MUNICÍPIO: Salvador - Bahia.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>554.738,12 </p> 			</td> 			<td> 			<p>8.564.361,65 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>554.749,38 </p> 			</td> 			<td> 			<p>8.564.342,96 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>554.757,07 </p> 			</td> 			<td> 			<p>8.564.330,22 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>554.727,43 </p> 			</td> 			<td> 			<p>8.564.312,16 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>554.705,25 </p> 			</td> 			<td> 			<p>8.564.298,06 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>554.683,55 </p> 			</td> 			<td> 			<p>8.564.326,49 </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Contenção e Estabilização de Encostas<br>ÁREA: 2.267,53m²<br>PERÍMETRO: 198,38m<br>LOCALIDADE: Av. Dom João VI, no bairro de Brotas, onde se encontram as instalações do Colégio Nossa Senhora da Conceição - Ginásio na região inferior do colégio<br>MUNICÍPIO: Salvador - Bahia.</td></tr>
+<tr><td>Ponto</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>554.738,12</td><td>8.564.361,65</td></tr>
+<tr><td>2</td><td>554.749,38</td><td>8.564.342,96</td></tr>
+<tr><td>3</td><td>554.757,07</td><td>8.564.330,22</td></tr>
+<tr><td>4</td><td>554.727,43</td><td>8.564.312,16</td></tr>
+<tr><td>5</td><td>554.705,25</td><td>8.564.298,06</td></tr>
+<tr><td>6</td><td>554.683,55</td><td>8.564.326,49</td></tr>
+</table>

@@ -42,4 +42,12 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Adutora de Água Bruta<br> MUNICÍPIO: Dias D’ávila<br> LOCALIDADE: Via de Ligação, Loteamento São José, Parque Petrópolis</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.604.255,0720</p> </td> <td> <p>576.163,5420</p> </td> <td> <p>99°51'23''</p> </td> <td> <p>  6,09</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.604.249,1280</p> </td> <td> <p>576.163,2170</p> </td> <td> <p>80°08'37''</p> </td> <td> <p>106,50</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.604.289,6400</p> </td> <td> <p>576.064,7270</p> </td> <td> <p>84°43'45''</p> </td> <td> <p>   6,03</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.604.294,9780</p> </td> <td> <p>576.067,5210</p> </td> <td> <p>95°16'15''</p> </td> <td> <p>104,91</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total = 634,234m²<br> Perímetro = 223,44m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Adutora de Água Bruta<br>MUNICÍPIO: Dias D’ávila<br>LOCALIDADE: Via de Ligação, Loteamento São José, Parque Petrópolis</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.604.255,0720</td><td>576.163,5420</td><td>99°51'23''</td><td>6,09</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.604.249,1280</td><td>576.163,2170</td><td>80°08'37''</td><td>106,50</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.604.289,6400</td><td>576.064,7270</td><td>84°43'45''</td><td>6,03</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.604.294,9780</td><td>576.067,5210</td><td>95°16'15''</td><td>104,91</td></tr>
+<tr><td colspan="6">Área Total = 634,234m²<br>Perímetro = 223,44m</td></tr>
+</table>

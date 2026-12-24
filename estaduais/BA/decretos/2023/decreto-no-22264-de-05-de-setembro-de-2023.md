@@ -49,4 +49,13 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM.<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 12.060,39m²<br> 			LOCALIDADE: Rodovia BA-030, s/n, Distrito de Sussuarana<br> 			MUNICÍPIO: Tanhaçu - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte<br> 			(m)</p> 			</td> 			<td> 			<p>Coord. Leste<br> 			(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância<br> 			(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M01</p> 			</td> 			<td> 			<p>8.433.194,498</p> 			</td> 			<td> 			<p>261.661,701</p> 			</td> 			<td> 			<p>103°01'59,54''</p> 			</td> 			<td> 			<p>106,54</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M02</p> 			</td> 			<td> 			<p>8.433.170,471</p> 			</td> 			<td> 			<p>261.765,498</p> 			</td> 			<td> 			<p>191°57'04,05''</p> 			</td> 			<td> 			<p>60,49</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M03</p> 			</td> 			<td> 			<p>8.433.111,288</p> 			</td> 			<td> 			<p>261.752,971</p> 			</td> 			<td> 			<p>191°57'04,05''</p> 			</td> 			<td> 			<p>51,96</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M04</p> 			</td> 			<td> 			<p>8.433.060,449</p> 			</td> 			<td> 			<p>261.742,210</p> 			</td> 			<td> 			<p>282°51'40,79''</p> 			</td> 			<td> 			<p>107,67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M05</p> 			</td> 			<td> 			<p>8.433.084,416</p> 			</td> 			<td> 			<p>261.637,242</p> 			</td> 			<td> 			<p>12°31'37,39''</p> 			</td> 			<td> 			<p>112,77</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p> Perímetro: 439,44m<br> 			Área total: 12.060,39m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM.<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 12.060,39m²<br>LOCALIDADE: Rodovia BA-030, s/n, Distrito de Sussuarana<br>MUNICÍPIO: Tanhaçu - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte<br>(m)</td><td>Coord. Leste<br>(m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>M01</td><td>8.433.194,498</td><td>261.661,701</td><td>103°01'59,54''</td><td>106,54</td></tr>
+<tr><td>M02</td><td>8.433.170,471</td><td>261.765,498</td><td>191°57'04,05''</td><td>60,49</td></tr>
+<tr><td>M03</td><td>8.433.111,288</td><td>261.752,971</td><td>191°57'04,05''</td><td>51,96</td></tr>
+<tr><td>M04</td><td>8.433.060,449</td><td>261.742,210</td><td>282°51'40,79''</td><td>107,67</td></tr>
+<tr><td>M05</td><td>8.433.084,416</td><td>261.637,242</td><td>12°31'37,39''</td><td>112,77</td></tr>
+<tr><td colspan="5">Perímetro: 439,44m<br>Área total: 12.060,39m²</td></tr>
+</table>

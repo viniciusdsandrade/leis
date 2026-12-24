@@ -22,7 +22,20 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados, na Secretaria da Educação e Cultura, na forma abaixo indicada, os custos dos seguintes projetos e atividades:
 
-<table>  <tr>   <td>   <p>UNID.</p>   </td>   <td>   <p>PROJETO</p>   </td>   <td>   <p>NAT. DA</p>   </td>   <td>   <p>FONTE DE</p>   </td>   <td>   <p>VALOR DO</p>   </td>   <td>   <p>VALOR DA</p>   </td>  </tr>  <tr>   <td>   <p>ORÇ.</p>   </td>   <td>   <p>ATIVIDADE</p>   </td>   <td>   <p>DESPESA</p>   </td>   <td>   <p>RECURSOS</p>   </td>   <td>   <p>ACRÉSC CR$.</p>   </td>   <td>   <p>REDUÇÃO CR$</p>   </td>  </tr>  <tr>   <td>   <p>11.02</p>   </td>   <td>   <p>08421882.350</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>08</p>   </td>   <td>   <p>221.610.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>08</p>   </td>   <td>   <p></p>   </td>   <td>   <p>221.610.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08421882.341</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>08</p>   </td>   <td>   <p>1.890.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>08</p>   </td>   <td>   <p></p>   </td>   <td>   <p>1.890.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08411901.254</p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>08</p>   </td>   <td>   <p>6.400.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>08</p>   </td>   <td>   <p></p>   </td>   <td>   <p>6.400.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08421871.255</p>   </td>   <td>   <p>3.4.90.35</p>   </td>   <td>   <p>08</p>   </td>   <td>   <p>4.300.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>08</p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.300.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08070212.348</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.600.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.600.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>237.800.000,00</p>   </td>   <td>   <p>237.800.000,00</p>   </td>  </tr> </table>
+| UNID. | PROJETO | NAT. DA | FONTE DE | VALOR DO | VALOR DA |
+| --- | --- | --- | --- | --- | --- |
+| ORÇ. | ATIVIDADE | DESPESA | RECURSOS | ACRÉSC CR$. | REDUÇÃO CR$ |
+| 11.02 | 08421882.350 | 3.4.90.39 | 08 | 221.610.000,00 |  |
+|  |  | 3.4.90.30 | 08 |  | 221.610.000,00 |
+|  | 08421882.341 | 3.4.90.39 | 08 | 1.890.000,00 |  |
+|  |  | 3.4.90.33 | 08 |  | 1.890.000,00 |
+|  | 08411901.254 | 3.4.90.33 | 08 | 6.400.000,00 |  |
+|  |  | 3.4.90.30 | 08 |  | 6.400.000,00 |
+|  | 08421871.255 | 3.4.90.35 | 08 | 4.300.000,00 |  |
+|  |  | 3.4.90.30 | 08 |  | 4.300.000,00 |
+|  | 08070212.348 | 3.4.90.39 | 00 | 3.600.000,00 |  |
+|  |  | 3.4.90.30 | 00 |  | 3.600.000,00 |
+|  |  |  | TOTAL | 237.800.000,00 | 237.800.000,00 |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação.
 

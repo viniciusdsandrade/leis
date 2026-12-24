@@ -22,7 +22,14 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados na Secretaria da Administração, na forma abaixo indicada, os custos das seguintes atividades:
 
-<table>  <tr>   <td>   <p>UNI. ORÇ.</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR DO ACRÉSC. R$</p>   </td>   <td>   <p>VALOR DA    REDUÇÃO  R$</p>   </td>  </tr>  <tr>   <td>   <p>09.02</p>   </td>   <td>   <p>03070212.003</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>8.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>8.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>03072172.010</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>300</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.35</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>1.300</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>9.300</p>   </td>   <td>   <p>9.300</p>   </td>  </tr> </table>
+| UNI. ORÇ. | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR DO ACRÉSC. R$ | VALOR DA REDUÇÃO R$ |
+| --- | --- | --- | --- | --- | --- |
+| 09.02 | 03070212.003 | 3.4.90.30 | 00 | 8.000 |  |
+|  |  | 3.4.90.33 | 00 |  | 8.000 |
+|  | 03072172.010 | 3.4.90.30 | 00 | 300 |  |
+|  |  | 3.4.90.39 | 00 | 1.000 |  |
+|  |  | 3.4.90.35 | 00 |  | 1.300 |
+|  |  |  | TOTAL | 9.300 | 9.300 |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação, retroagindo seus efeitos a 01 de outubro do corrente ano.
 

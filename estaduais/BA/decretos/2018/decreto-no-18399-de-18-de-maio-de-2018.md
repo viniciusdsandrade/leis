@@ -42,8 +42,32 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO I</strong><br> Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> Projeto: Sistema Integrado de Abastecimento de Água - BOOSTER - 1<br> Município: Rio de Contas  <br> Localidade: Casa de Telha                                     UF: Bahia<br> Datum: Sirgas 2000<br> Meridiano Central: 39°WGr</p> </td> </tr> <tr> <td> <p>Estação<br> (1)</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte<br> (m)</p> </td> <td> <p>Coord. Este<br> (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância<br> (m)</p> </td> </tr> <tr> <td> <p>M1</p> </td> <td> <p>M2</p> </td> <td> <p>8503575,35</p> </td> <td> <p>200173,63</p> </td> <td> <p>149°44'37"</p> </td> <td> <p>5,00</p> </td> </tr> <tr> <td> <p>M2</p> </td> <td> <p>M3</p> </td> <td> <p>8503571,03</p> </td> <td> <p>200176,15</p> </td> <td> <p>239°39'55"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>M3</p> </td> <td> <p>M4</p> </td> <td> <p>8503565,98</p> </td> <td> <p>200167,52</p> </td> <td> <p>329°44'37"</p> </td> <td> <p>5,00</p> </td> </tr> <tr> <td> <p>M4</p> </td> <td> <p>M1</p> </td> <td> <p>8503570,30</p> </td> <td> <p>200165,00</p> </td> <td> <p>59°39'55"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro: 30,00m<br> Área Total: 50,00m²   0,0050ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO I</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>Projeto: Sistema Integrado de Abastecimento de Água - BOOSTER - 1<br>Município: Rio de Contas<br>Localidade: Casa de Telha UF: Bahia<br>Datum: Sirgas 2000<br>Meridiano Central: 39°WGr</td></tr>
+<tr><td>Estação<br>(1)</td><td>Vante</td><td>Coord. Norte<br>(m)</td><td>Coord. Este<br>(m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>M1</td><td>M2</td><td>8503575,35</td><td>200173,63</td><td>149°44'37"</td><td>5,00</td></tr>
+<tr><td>M2</td><td>M3</td><td>8503571,03</td><td>200176,15</td><td>239°39'55"</td><td>10,00</td></tr>
+<tr><td>M3</td><td>M4</td><td>8503565,98</td><td>200167,52</td><td>329°44'37"</td><td>5,00</td></tr>
+<tr><td>M4</td><td>M1</td><td>8503570,30</td><td>200165,00</td><td>59°39'55"</td><td>10,00</td></tr>
+<tr><td colspan="6">Perímetro: 30,00m<br>Área Total: 50,00m² 0,0050ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO II</strong><br> Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> Projeto: Sistema Integrado de Abastecimento de Água - BOOSTER - 2<br> Município: Rio de Contas  <br> Localidade: Casa de Telha                                     UF: Bahia<br> Datum: Sirgas 2000<br> Meridiano Central: 39°WGr</p> </td> </tr> <tr> <td> <p>Estação<br> (1)</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte<br> (m)</p> </td> <td> <p>Coord. Este<br> (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância<br> (m)</p> </td> </tr> <tr> <td> <p>M1</p> </td> <td> <p>M2</p> </td> <td> <p>8502834,77</p> </td> <td> <p>199084,67</p> </td> <td> <p>91°22'29"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>M2</p> </td> <td> <p>M3</p> </td> <td> <p>8502834,53</p> </td> <td> <p>199094,67</p> </td> <td> <p>181°22'29"</p> </td> <td> <p>5,00</p> </td> </tr> <tr> <td> <p>M3</p> </td> <td> <p>M4</p> </td> <td> <p>8502829,53</p> </td> <td> <p>199094,55</p> </td> <td> <p>271°22'29"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>M4</p> </td> <td> <p>M1</p> </td> <td> <p>8502829,77</p> </td> <td> <p>199084,55</p> </td> <td> <p>01°22'29"</p> </td> <td> <p>5,00</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro: 30,00m<br> Área Total: 50,00m²   0,0050ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO II</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>Projeto: Sistema Integrado de Abastecimento de Água - BOOSTER - 2<br>Município: Rio de Contas<br>Localidade: Casa de Telha UF: Bahia<br>Datum: Sirgas 2000<br>Meridiano Central: 39°WGr</td></tr>
+<tr><td>Estação<br>(1)</td><td>Vante</td><td>Coord. Norte<br>(m)</td><td>Coord. Este<br>(m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>M1</td><td>M2</td><td>8502834,77</td><td>199084,67</td><td>91°22'29"</td><td>10,00</td></tr>
+<tr><td>M2</td><td>M3</td><td>8502834,53</td><td>199094,67</td><td>181°22'29"</td><td>5,00</td></tr>
+<tr><td>M3</td><td>M4</td><td>8502829,53</td><td>199094,55</td><td>271°22'29"</td><td>10,00</td></tr>
+<tr><td>M4</td><td>M1</td><td>8502829,77</td><td>199084,55</td><td>01°22'29"</td><td>5,00</td></tr>
+<tr><td colspan="6">Perímetro: 30,00m<br>Área Total: 50,00m² 0,0050ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO III</strong><br> Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> Projeto: Sistema Integrado de Abastecimento de Água - BOOSTER - 3<br> Município: Rio de Contas  <br> Localidade: Casa de Telha                                     UF: Bahia<br> Datum: Sirgas 2000                                                  <br> Meridiano Central: 39°WGr</p> </td> </tr> <tr> <td> <p>Estação<br> (1)</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte<br> (m)</p> </td> <td> <p>Coord. Este<br> (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância<br> (m)</p> </td> </tr> <tr> <td> <p>M1</p> </td> <td> <p>M2</p> </td> <td> <p>8502760,89</p> </td> <td> <p>198494,25</p> </td> <td> <p>175°24'28"</p> </td> <td> <p>5,00</p> </td> </tr> <tr> <td> <p>M2</p> </td> <td> <p>M3</p> </td> <td> <p>8502755,91</p> </td> <td> <p>198494,65</p> </td> <td> <p>265°21'02"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>M3</p> </td> <td> <p>M4</p> </td> <td> <p>8502755,10</p> </td> <td> <p>198484,69</p> </td> <td> <p>355°17'37"</p> </td> <td> <p>5,00</p> </td> </tr> <tr> <td> <p>M4</p> </td> <td> <p>M1</p> </td> <td> <p>8502760,08</p> </td> <td> <p>198484,28</p> </td> <td> <p>85°21'19"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro: 30,00m<br> Área Total: 50,00m²   0,0050ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO III</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>Projeto: Sistema Integrado de Abastecimento de Água - BOOSTER - 3<br>Município: Rio de Contas<br>Localidade: Casa de Telha UF: Bahia<br>Datum: Sirgas 2000<br>Meridiano Central: 39°WGr</td></tr>
+<tr><td>Estação<br>(1)</td><td>Vante</td><td>Coord. Norte<br>(m)</td><td>Coord. Este<br>(m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>M1</td><td>M2</td><td>8502760,89</td><td>198494,25</td><td>175°24'28"</td><td>5,00</td></tr>
+<tr><td>M2</td><td>M3</td><td>8502755,91</td><td>198494,65</td><td>265°21'02"</td><td>10,00</td></tr>
+<tr><td>M3</td><td>M4</td><td>8502755,10</td><td>198484,69</td><td>355°17'37"</td><td>5,00</td></tr>
+<tr><td>M4</td><td>M1</td><td>8502760,08</td><td>198484,28</td><td>85°21'19"</td><td>10,00</td></tr>
+<tr><td colspan="6">Perímetro: 30,00m<br>Área Total: 50,00m² 0,0050ha</td></tr>
+</table>

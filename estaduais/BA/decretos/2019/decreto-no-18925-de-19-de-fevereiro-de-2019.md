@@ -42,4 +42,16 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO </strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: Rede Coletora de Esgoto<br> MUNICÍPIO: Itamaraju –Bahia<br> LOCALIDADE: Rua Valdemar Fontes Azevedo, nº 353, Bairro de Fátima.</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Leste (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.116.959,0845</p> </td> <td> <p>444.201,3987</p> </td> <td> <p>25°27'08"</p> </td> <td> <p>3,00</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.116.961,7934</p> </td> <td> <p>444.202,6880</p> </td> <td> <p>295°27'08"</p> </td> <td> <p>3,18</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.116.963,1579</p> </td> <td> <p>444.199,8211</p> </td> <td> <p>322°23'01"</p> </td> <td> <p>8,95</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V5</p> </td> <td> <p>8.116.970,2500</p> </td> <td> <p>444.194,3562</p> </td> <td> <p>318°26'01"</p> </td> <td> <p>8,66</p> </td> </tr> <tr> <td> <p>V5</p> </td> <td> <p>V6</p> </td> <td> <p>8.116.976,7329</p> </td> <td> <p>444.188,6072</p> </td> <td> <p>228°25'51"</p> </td> <td> <p>3,00</p> </td> </tr> <tr> <td> <p>V6</p> </td> <td> <p>V7</p> </td> <td> <p>8.116.974,7423</p> </td> <td> <p>444.186,3627</p> </td> <td> <p>138°25'49"</p> </td> <td> <p>8,56</p> </td> </tr> <tr> <td> <p>V7</p> </td> <td> <p>V8</p> </td> <td> <p>8.116.968,3376</p> </td> <td> <p>444.192,0430</p> </td> <td> <p>142°23'11"</p> </td> <td> <p>9,57</p> </td> </tr> <tr> <td> <p>V8</p> </td> <td> <p>V1</p> </td> <td> <p>8.116.960,7578</p> </td> <td> <p>444.197,8831</p> </td> <td> <p>115°27'1"</p> </td> <td> <p>3,89</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 64,22m²<br> Perímetro: 48,82m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Itamaraju –Bahia<br>LOCALIDADE: Rua Valdemar Fontes Azevedo, nº 353, Bairro de Fátima.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.116.959,0845</td><td>444.201,3987</td><td>25°27'08"</td><td>3,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.116.961,7934</td><td>444.202,6880</td><td>295°27'08"</td><td>3,18</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.116.963,1579</td><td>444.199,8211</td><td>322°23'01"</td><td>8,95</td></tr>
+<tr><td>V4</td><td>V5</td><td>8.116.970,2500</td><td>444.194,3562</td><td>318°26'01"</td><td>8,66</td></tr>
+<tr><td>V5</td><td>V6</td><td>8.116.976,7329</td><td>444.188,6072</td><td>228°25'51"</td><td>3,00</td></tr>
+<tr><td>V6</td><td>V7</td><td>8.116.974,7423</td><td>444.186,3627</td><td>138°25'49"</td><td>8,56</td></tr>
+<tr><td>V7</td><td>V8</td><td>8.116.968,3376</td><td>444.192,0430</td><td>142°23'11"</td><td>9,57</td></tr>
+<tr><td>V8</td><td>V1</td><td>8.116.960,7578</td><td>444.197,8831</td><td>115°27'1"</td><td>3,89</td></tr>
+<tr><td colspan="6">Área Total: 64,22m²<br>Perímetro: 48,82m</td></tr>
+</table>

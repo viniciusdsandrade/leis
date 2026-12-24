@@ -47,4 +47,13 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 4.463,61m²<br> 			LOCALIDADE: Rua Francisco Rocha, s/n<br> 			MUNICÍPIO: Pindobaçu - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8813722,37</p> 			</td> 			<td> 			<p>351884,16</p> 			</td> 			<td> 			<p>90º05'40,28"</p> 			</td> 			<td> 			<p>36,37</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8813722,31</p> 			</td> 			<td> 			<p>351920,53</p> 			</td> 			<td> 			<p>180º02'29,19"</p> 			</td> 			<td> 			<p>69,13</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8813653,18</p> 			</td> 			<td> 			<p>351920,48</p> 			</td> 			<td> 			<p>179º28'55,64"</p> 			</td> 			<td> 			<p>54,21</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8813598,97</p> 			</td> 			<td> 			<p>351920,97</p> 			</td> 			<td> 			<p>269º30'33,69"</p> 			</td> 			<td> 			<p>36,20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8813598,66</p> 			</td> 			<td> 			<p>351884,77</p> 			</td> 			<td> 			<p>359º43'2,94"</p> 			</td> 			<td> 			<p>123,71</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 319,62m<br> 			Área Total: 4.463,61m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 4.463,61m²<br>LOCALIDADE: Rua Francisco Rocha, s/n<br>MUNICÍPIO: Pindobaçu - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8813722,37</td><td>351884,16</td><td>90º05'40,28"</td><td>36,37</td></tr>
+<tr><td>P-02</td><td>8813722,31</td><td>351920,53</td><td>180º02'29,19"</td><td>69,13</td></tr>
+<tr><td>P-03</td><td>8813653,18</td><td>351920,48</td><td>179º28'55,64"</td><td>54,21</td></tr>
+<tr><td>P-04</td><td>8813598,97</td><td>351920,97</td><td>269º30'33,69"</td><td>36,20</td></tr>
+<tr><td>P-05</td><td>8813598,66</td><td>351884,77</td><td>359º43'2,94"</td><td>123,71</td></tr>
+<tr><td colspan="5">Perímetro: 319,62m<br>Área Total: 4.463,61m²</td></tr>
+</table>

@@ -88,7 +88,8 @@ b) óleos brutos de petróleo NCM 2709.00.10;;
 
 XIII - o item 07-A do Anexo 86:
 
-<table> <tbody> <tr> <td> <p>07-A</p> </td> <td> <p>AEHC ou álcool para uso  não automotivo, transportado a granel</p> </td> <td> <p>Protocolo ICMS 17/04</p> </td> <td> <p>AL, BA, CE, MA, PB, PE, PI, RJ, RO, RN e SE</p> </td> <td> <p>Ver o art. 515-C</p> </td> </tr> </tbody> </table>
+| 07-A | AEHC ou álcool para uso não automotivo, transportado a granel | Protocolo ICMS 17/04 | AL, BA, CE, MA, PB, PE, PI, RJ, RO, RN e SE | Ver o art. 515-C |
+| --- | --- | --- | --- | --- |
 
 **Art. 2º** - Ficam acrescentados ao Regulamento do ICMS, aprovado pelo Decreto nº 6.284, de 14 de março de 1997 , os seguintes dispositivos:
 

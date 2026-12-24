@@ -101,4 +101,21 @@ Ricardo César Mandarino Barretto
 
 Secretário da Segurança Pública
 
-<table> 	<tbody> 		<tr> 			<td colspan="2"> 			<p>ANEXO ÚNICO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>Adustina</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>Antas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>Banzaê</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>Cícero Dantas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>Cipó</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>Coronel João Sá</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>Fátima</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>Heliópolis</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>Nova Soure</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>Novo Triunfo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>Olindina</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>Paripiranga</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>Ribeira do Amparo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>Ribeira do Pombal</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>Sítio do Quinto</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="2">ANEXO ÚNICO</td></tr>
+<tr><td>1</td><td>Adustina</td></tr>
+<tr><td>2</td><td>Antas</td></tr>
+<tr><td>3</td><td>Banzaê</td></tr>
+<tr><td>4</td><td>Cícero Dantas</td></tr>
+<tr><td>5</td><td>Cipó</td></tr>
+<tr><td>6</td><td>Coronel João Sá</td></tr>
+<tr><td>7</td><td>Fátima</td></tr>
+<tr><td>8</td><td>Heliópolis</td></tr>
+<tr><td>9</td><td>Nova Soure</td></tr>
+<tr><td>10</td><td>Novo Triunfo</td></tr>
+<tr><td>11</td><td>Olindina</td></tr>
+<tr><td>12</td><td>Paripiranga</td></tr>
+<tr><td>13</td><td>Ribeira do Amparo</td></tr>
+<tr><td>14</td><td>Ribeira do Pombal</td></tr>
+<tr><td>15</td><td>Sítio do Quinto</td></tr>
+</table>

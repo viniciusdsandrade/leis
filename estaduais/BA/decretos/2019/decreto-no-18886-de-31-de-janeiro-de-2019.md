@@ -42,6 +42,22 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO I</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: POÇO E CASA DE QUÍMICA<br> MUNICÍPIO: SEABRA<br> LOCALIDADE: LAGOA DO BAIXÃO<br> DATUM: WGS-84<br> MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8602139,77</p> </td> <td> <p>186624,76</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>20,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8602139,77</p> </td> <td> <p>186644,76</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>10,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8602129,77</p> </td> <td> <p>186644,76</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>20,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8602129,77</p> </td> <td> <p>186624,76</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>10,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 60,00m<br> Área total = 200,00m² - 0,02000ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO I</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: POÇO E CASA DE QUÍMICA<br>MUNICÍPIO: SEABRA<br>LOCALIDADE: LAGOA DO BAIXÃO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8602139,77</td><td>186624,76</td><td>90°00'00"</td><td>20,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8602139,77</td><td>186644,76</td><td>180°00'00"</td><td>10,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8602129,77</td><td>186644,76</td><td>270°00'00"</td><td>20,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8602129,77</td><td>186624,76</td><td>360°00'00"</td><td>10,00m</td></tr>
+<tr><td colspan="6">Perímetro = 60,00m<br>Área total = 200,00m² - 0,02000ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO II</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: RESERVATÓRIO APOIADO DUPLO<br> MUNICÍPIO: SEABRA<br> LOCALIDADE: LAGOA DO BAIXÃO<br> DATUM: WGS-84<br> MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8602086,53</p> </td> <td> <p>187098,24</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>10,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8602086,53</p> </td> <td> <p>187108,24</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>10,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8602076,53</p> </td> <td> <p>187108,24</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>10,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8602076,53</p> </td> <td> <p>187098,24</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>10,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 40,00m<br> Área total = 100,00m² - 0,01000ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO II</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO APOIADO DUPLO<br>MUNICÍPIO: SEABRA<br>LOCALIDADE: LAGOA DO BAIXÃO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8602086,53</td><td>187098,24</td><td>90°00'00"</td><td>10,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8602086,53</td><td>187108,24</td><td>180°00'00"</td><td>10,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8602076,53</td><td>187108,24</td><td>270°00'00"</td><td>10,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8602076,53</td><td>187098,24</td><td>360°00'00"</td><td>10,00m</td></tr>
+<tr><td colspan="6">Perímetro = 40,00m<br>Área total = 100,00m² - 0,01000ha</td></tr>
+</table>

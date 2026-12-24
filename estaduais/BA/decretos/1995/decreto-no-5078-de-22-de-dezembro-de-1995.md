@@ -22,7 +22,18 @@ DECRETA
 
 **Art. 1º** - Fica alterado, na conformidade dos quadros em anexo , que integram o presente Decreto, o 4º Plano Trimestral de Aplicação das Secretarias e órgãos abaixo indicados:
 
-<table>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>(R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA/ÓRGÃO</p>   </td>   <td>   <p>RECURSOS</p>   </td>   <td>   <p>ACUMULADOS</p>   </td>   <td>   <p>DO  4º PTA</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p>07.00</p>   </td>   <td>   <p>GABINETE DO VICE</p>   </td>   <td>   <p>92.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>92.000</p>   </td>  </tr>  <tr>   <td>   <p>09.00</p>   </td>   <td>   <p>ADMINISTRAÇÃO</p>   </td>   <td>   <p>7.148.400</p>   </td>   <td>   <p></p>   </td>   <td>   <p>7.148.400</p>   </td>  </tr>  <tr>   <td>   <p>12.00</p>   </td>   <td>   <p>ENERGIA, TRANSPORTES E COMUNICAÇÕES</p>   </td>   <td>   <p>                     17.670.000</p>   </td>   <td>   <p>                       19.033.550</p>   </td>   <td>   <p>                  36.703.550</p>   </td>  </tr>  <tr>   <td>   <p>15.00</p>   </td>   <td>   <p>INDÚSTRIA, COMÉRCIO E MINERAÇÃO</p>   </td>   <td>   <p>                     3.816.000</p>   </td>   <td>   <p>                     1.646.904</p>   </td>   <td>   <p>                5.462.904</p>   </td>  </tr>  <tr>   <td>   <p>18.00</p>   </td>   <td>   <p>RECURSOS HÍDRICOS, SA-NEAMENTO E HABITAÇÃO</p>   </td>   <td>   <p>                    21.825.000</p>   </td>   <td>   <p>                     5.707.239</p>   </td>   <td>   <p>                  27.532.239</p>   </td>  </tr>  <tr>   <td>   <p>20.00</p>   </td>   <td>   <p>SEGURANÇA PÚBLICA</p>   </td>   <td>   <p>7.654.000</p>   </td>   <td>   <p>237.680</p>   </td>   <td>   <p>7.891.680</p>   </td>  </tr>  <tr>   <td>   <p>23.00</p>   </td>   <td>   <p>CULTURA E TURISMO</p>   </td>   <td>   <p>6.935.000</p>   </td>   <td>   <p>2.450.000</p>   </td>   <td>   <p>9.385.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>138.615.920</p>   </td>   <td>   <p>108.711.453</p>   </td>   <td>   <p>247.327.373</p>   </td>  </tr> </table>
+|  |  |  |  | (R$1,00) |
+| --- | --- | --- | --- | --- |
+| CÓDIGO | SECRETARIA/ÓRGÃO | RECURSOS | ACUMULADOS | DO 4º PTA |
+|  |  | ORDINÁRIOS | VINCULADOS | TOTAL |
+| 07.00 | GABINETE DO VICE | 92.000 |  | 92.000 |
+| 09.00 | ADMINISTRAÇÃO | 7.148.400 |  | 7.148.400 |
+| 12.00 | ENERGIA, TRANSPORTES E COMUNICAÇÕES | 17.670.000 | 19.033.550 | 36.703.550 |
+| 15.00 | INDÚSTRIA, COMÉRCIO E MINERAÇÃO | 3.816.000 | 1.646.904 | 5.462.904 |
+| 18.00 | RECURSOS HÍDRICOS, SA-NEAMENTO E HABITAÇÃO | 21.825.000 | 5.707.239 | 27.532.239 |
+| 20.00 | SEGURANÇA PÚBLICA | 7.654.000 | 237.680 | 7.891.680 |
+| 23.00 | CULTURA E TURISMO | 6.935.000 | 2.450.000 | 9.385.000 |
+|  | ACUMULADO DO ESTADO | 138.615.920 | 108.711.453 | 247.327.373 |
 
 **Art. 2º** - Os demais projetos e atividades constantes do Plano Trimestral de Aplicação, continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 

@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Água Tratada - EEAT 01<br> 			MUNICÍPIO: Livramento de Nossa Senhora - Bahia<br> 			LOCALIDADE: Fazenda Nado de Cima, Povoado Nado de Cima</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>185.920,315</p> 			</td> 			<td> 			<p>8.485.354,923</p> 			</td> 			<td> 			<p>49°54'15,7395"</p> 			</td> 			<td> 			<p>      18,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>185.934,085</p> 			</td> 			<td> 			<p>8.485.366,516</p> 			</td> 			<td> 			<p>139°54'15,8871"</p> 			</td> 			<td> 			<p>      15,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>185.943,746</p> 			</td> 			<td> 			<p>8.485.355,041</p> 			</td> 			<td> 			<p>229°54'16,6161"</p> 			</td> 			<td> 			<p>      18,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>185.929,976</p> 			</td> 			<td> 			<p>8.485.343,448</p> 			</td> 			<td> 			<p>319°54'15,0015"</p> 			</td> 			<td> 			<p>      15,00 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 270,00m²<br> 			Perímetro: 66,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Água Tratada - EEAT 01<br>MUNICÍPIO: Livramento de Nossa Senhora - Bahia<br>LOCALIDADE: Fazenda Nado de Cima, Povoado Nado de Cima</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>C1</td><td>C2</td><td>185.920,315</td><td>8.485.354,923</td><td>49°54'15,7395"</td><td>18,00</td></tr>
+<tr><td>C2</td><td>C3</td><td>185.934,085</td><td>8.485.366,516</td><td>139°54'15,8871"</td><td>15,00</td></tr>
+<tr><td>C3</td><td>C4</td><td>185.943,746</td><td>8.485.355,041</td><td>229°54'16,6161"</td><td>18,00</td></tr>
+<tr><td>C4</td><td>C1</td><td>185.929,976</td><td>8.485.343,448</td><td>319°54'15,0015"</td><td>15,00</td></tr>
+<tr><td colspan="6">Área: 270,00m²<br>Perímetro: 66,00m</td></tr>
+</table>

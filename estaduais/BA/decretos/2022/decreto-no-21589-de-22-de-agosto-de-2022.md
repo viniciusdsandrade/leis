@@ -55,4 +55,14 @@ Ricardo César Mandarino Barretto
 
 Secretário da Segurança Pública
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área e Coordenadas UTM<br> 			OBJETO: Implantação de Unidade Escolar, Unidades Habitacionais, Unidade de Segurança, e novo acesso ao Município de Dário Meira<br> 			ÁREA: 127.100,00m²<br> 			LOCALIDADE: Fazenda Maria Bonita<br> 			MUNICÍPIO: Dário Meira - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord. Leste (m)</strong></p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>402421.1829</p> 			</td> 			<td> 			<p>8404778.694</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>402282.2423</p> 			</td> 			<td> 			<p>8404724.701</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>402040.4685</p> 			</td> 			<td> 			<p>8405346.864</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>401750.6453</p> 			</td> 			<td> 			<p>8405234.239</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>401728.9125</p> 			</td> 			<td> 			<p>8405290.164</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>402157.6762</p> 			</td> 			<td> 			<p>8405456.783</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Perímetro: 2,55km<br> 			Área total: 127.100,00m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área e Coordenadas UTM<br>OBJETO: Implantação de Unidade Escolar, Unidades Habitacionais, Unidade de Segurança, e novo acesso ao Município de Dário Meira<br>ÁREA: 127.100,00m²<br>LOCALIDADE: Fazenda Maria Bonita<br>MUNICÍPIO: Dário Meira - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord. Leste (m)</strong></td><td>Coord. Norte (m)</td></tr>
+<tr><td>P-01</td><td>402421.1829</td><td>8404778.694</td></tr>
+<tr><td>P-02</td><td>402282.2423</td><td>8404724.701</td></tr>
+<tr><td>P-03</td><td>402040.4685</td><td>8405346.864</td></tr>
+<tr><td>P-04</td><td>401750.6453</td><td>8405234.239</td></tr>
+<tr><td>P-05</td><td>401728.9125</td><td>8405290.164</td></tr>
+<tr><td>P-06</td><td>402157.6762</td><td>8405456.783</td></tr>
+<tr><td colspan="3">Perímetro: 2,55km<br>Área total: 127.100,00m²</td></tr>
+</table>

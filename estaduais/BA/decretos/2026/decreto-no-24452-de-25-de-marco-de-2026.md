@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Caixa de Quebra de Pressão 2 - CQP-2<br> 			MUNICÍPIO: Queimadas - Bahia<br> 			LOCALIDADE: Fazenda Pau de Ferro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>437.413,07</p> 			</td> 			<td> 			<p>8.793.658,38</p> 			</td> 			<td> 			<p>129°55'22"</p> 			</td> 			<td> 			<p>29,40</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>437.435,62</p> 			</td> 			<td> 			<p>8.793.639,51</p> 			</td> 			<td> 			<p>220°12'47"</p> 			</td> 			<td> 			<p>40,33</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>437.409,58</p> 			</td> 			<td> 			<p>8.793.608,71</p> 			</td> 			<td> 			<p>313°40'54"</p> 			</td> 			<td> 			<p>32,58</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>437.386,02</p> 			</td> 			<td> 			<p>8.793.631,21</p> 			</td> 			<td> 			<p>44°52'23"</p> 			</td> 			<td> 			<p>38,34</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 1.217,33m²<br> 			Perímetro: 140,65m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Caixa de Quebra de Pressão 2 - CQP-2<br>MUNICÍPIO: Queimadas - Bahia<br>LOCALIDADE: Fazenda Pau de Ferro</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>437.413,07</td><td>8.793.658,38</td><td>129°55'22"</td><td>29,40</td></tr>
+<tr><td>V2</td><td>V3</td><td>437.435,62</td><td>8.793.639,51</td><td>220°12'47"</td><td>40,33</td></tr>
+<tr><td>V3</td><td>V4</td><td>437.409,58</td><td>8.793.608,71</td><td>313°40'54"</td><td>32,58</td></tr>
+<tr><td>V4</td><td>V1</td><td>437.386,02</td><td>8.793.631,21</td><td>44°52'23"</td><td>38,34</td></tr>
+<tr><td colspan="6">Área: 1.217,33m²<br>Perímetro: 140,65m</td></tr>
+</table>

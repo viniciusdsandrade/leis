@@ -104,7 +104,8 @@ LIX - até 31/12/2013, nas entradas decorrentes de importação do exterior de m
 
 VII - o item 16.12 ao Anexo 1, produzindo efeitos a partir de 01/05/2013:
 
-<table> <tbody> <tr><th> "16.12</th><th> Lubrificantes derivados de petróleo ? NCM 2710.19.3 e Lubrificantes não derivados de petróleo - 3403;</th><th> Conv. ICMS 110/07 - Todos</th><th> As indicadas no Ato COTEPE 21/08 ou o PMPF, o que for maior</th><th> ----</th><th> As indicadas no Ato COTEPE 21/08 ou o PMPF, o que for maior".</th></tr> </tbody> </table>
+| "16.12 | Lubrificantes derivados de petróleo ? NCM 2710.19.3 e Lubrificantes não derivados de petróleo - 3403; | Conv. ICMS 110/07 - Todos | As indicadas no Ato COTEPE 21/08 ou o PMPF, o que for maior | ---- | As indicadas no Ato COTEPE 21/08 ou o PMPF, o que for maior". |
+| --- | --- | --- | --- | --- | --- |
 
 **Art. 3º** - Ficam acrescentados ao RICMS, publicado pelo Decreto nº 13.780, de 16 de março de 2012, o § 6º ao art. 266, o § 8º ao art. 268, o parágrafo único ao art. 269 e o § 4º ao art. 270, todos com a seguinte redação (Conv. ICMS 123/12):
 

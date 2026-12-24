@@ -49,4 +49,14 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 1.680,00m²<br> 			LOCALIDADE: Rua João Durval, BA-120, s/n, Bairro Santo Antônio<br> 			MUNICÍPIO: Cansanção - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte(m)</p> 			</td> 			<td> 			<p>Coord. Leste(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E4</p> 			</td> 			<td> 			<p>8.820.439,917</p> 			</td> 			<td> 			<p>444.768,070</p> 			</td> 			<td> 			<p>224º01'03"</p> 			</td> 			<td> 			<p>21,92</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E5</p> 			</td> 			<td> 			<p>8.820.424,157</p> 			</td> 			<td> 			<p>444.752,842</p> 			</td> 			<td> 			<p>224º26'27"</p> 			</td> 			<td> 			<p>19,71</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E6</p> 			</td> 			<td> 			<p>8.820.410,087</p> 			</td> 			<td> 			<p>444.739,044</p> 			</td> 			<td> 			<p>320º24'08"</p> 			</td> 			<td> 			<p>10,19</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E7</p> 			</td> 			<td> 			<p>8.820.417,934</p> 			</td> 			<td> 			<p>444.732,551</p> 			</td> 			<td> 			<p>323º37'16"</p> 			</td> 			<td> 			<p>36,19</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E8</p> 			</td> 			<td> 			<p>8.820.447,076</p> 			</td> 			<td> 			<p>444.711,084</p> 			</td> 			<td> 			<p>52º35'06"</p> 			</td> 			<td> 			<p>35,44</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E9</p> 			</td> 			<td> 			<p>8.820.468,606</p> 			</td> 			<td> 			<p>444.739,229</p> 			</td> 			<td> 			<p>134º50'55"</p> 			</td> 			<td> 			<p>40,68</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 164,12m<br> 			Área total: 1.680,00m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 1.680,00m²<br>LOCALIDADE: Rua João Durval, BA-120, s/n, Bairro Santo Antônio<br>MUNICÍPIO: Cansanção - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte(m)</td><td>Coord. Leste(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>E4</td><td>8.820.439,917</td><td>444.768,070</td><td>224º01'03"</td><td>21,92</td></tr>
+<tr><td>E5</td><td>8.820.424,157</td><td>444.752,842</td><td>224º26'27"</td><td>19,71</td></tr>
+<tr><td>E6</td><td>8.820.410,087</td><td>444.739,044</td><td>320º24'08"</td><td>10,19</td></tr>
+<tr><td>E7</td><td>8.820.417,934</td><td>444.732,551</td><td>323º37'16"</td><td>36,19</td></tr>
+<tr><td>E8</td><td>8.820.447,076</td><td>444.711,084</td><td>52º35'06"</td><td>35,44</td></tr>
+<tr><td>E9</td><td>8.820.468,606</td><td>444.739,229</td><td>134º50'55"</td><td>40,68</td></tr>
+<tr><td colspan="5">Perímetro: 164,12m<br>Área total: 1.680,00m²</td></tr>
+</table>

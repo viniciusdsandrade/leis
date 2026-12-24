@@ -44,48 +44,132 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="5">   <p>BARRA DA ESTIVA - BOA VISTA</p>   <p>ÁREA 49,00m²</p>   <p>POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>249169,5</p>   </td>   <td>   <p>8504929,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>249162,5</p>   </td>   <td>   <p>8504929,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>249162,5</p>   </td>   <td>   <p>8504922,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>249169,5</p>   </td>   <td>   <p>8504922,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">BARRA DA ESTIVA - BOA VISTA<br>ÁREA 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>249169,5</td><td>8504929,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>249162,5</td><td>8504929,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>249162,5</td><td>8504922,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>249169,5</td><td>8504922,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="5">   <p>BARRA DA ESTIVA - BOA VISTA</p>   <p>ÁREA 49,00m²</p>   <p>RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>249634,5</p>   </td>   <td>   <p>8504749,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>249627,5</p>   </td>   <td>   <p>8504749,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>249627,5</p>   </td>   <td>   <p>8504742,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>249634,5</p>   </td>   <td>   <p>8504742,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">BARRA DA ESTIVA - BOA VISTA<br>ÁREA 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>249634,5</td><td>8504749,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>249627,5</td><td>8504749,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>249627,5</td><td>8504742,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>249634,5</td><td>8504742,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="5">   <p>BARRA DA ESTIVA - RIACHO FUNDO II</p>   <p>ÁREA 49,00m²</p>   <p>POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>256028,5</p>   </td>   <td>   <p>8503324,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>256021,5</p>   </td>   <td>   <p>8503324,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>256021,5</p>   </td>   <td>   <p>8503317,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>256028,5</p>   </td>   <td>   <p>8503317,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">BARRA DA ESTIVA - RIACHO FUNDO II<br>ÁREA 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>256028,5</td><td>8503324,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>256021,5</td><td>8503324,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>256021,5</td><td>8503317,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>256028,5</td><td>8503317,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>  <tr>   <td colspan="5">   <p>BARRA DA ESTIVA - RIACHO FUNDO II</p>   <p>ÁREA 49,00m²</p>   <p>RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>254846,5</p>   </td>   <td>   <p>8502695,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>254839,5</p>   </td>   <td>   <p>8502695,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>254839,5</p>   </td>   <td>   <p>8502688,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>254846,5</p>   </td>   <td>   <p>8502688,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">BARRA DA ESTIVA - RIACHO FUNDO II<br>ÁREA 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>254846,5</td><td>8502695,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>254839,5</td><td>8502695,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>254839,5</td><td>8502688,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>254846,5</td><td>8502688,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO V
 
-<table>  <tr>   <td colspan="5">   <p>BARRA DA ESTIVA - SÃO DOMINGOS DE BAIXO</p>   <p>ÁREA 49,00m²</p>   <p>POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>246510,5</p>   </td>   <td>   <p>8489829,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>246503,5</p>   </td>   <td>   <p>8489829,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>246503,5</p>   </td>   <td>   <p>8489822,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>246510,5</p>   </td>   <td>   <p>8489822,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">BARRA DA ESTIVA - SÃO DOMINGOS DE BAIXO<br>ÁREA 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>246510,5</td><td>8489829,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>246503,5</td><td>8489829,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>246503,5</td><td>8489822,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>246510,5</td><td>8489822,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO VI
 
-<table>  <tr>   <td colspan="5">   <p>BARRA DA ESTIVA - SÃO DOMINGOS DE BAIXO</p>   <p>ÁREA 49,00m²</p>   <p>RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>246699,5</p>   </td>   <td>   <p>8490200,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>246692,5</p>   </td>   <td>   <p>8490200,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>246692,5</p>   </td>   <td>   <p>8490193,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>246699,5</p>   </td>   <td>   <p>8490193,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">BARRA DA ESTIVA - SÃO DOMINGOS DE BAIXO<br>ÁREA 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>246699,5</td><td>8490200,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>246692,5</td><td>8490200,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>246692,5</td><td>8490193,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>246699,5</td><td>8490193,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO VII
 
-<table>  <tr>   <td colspan="5">   <p>BARRA DA ESTIVA - LAGOA QUEIMADA</p>   <p>ÁREA 49,00m²</p>   <p>POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>280823,5</p>   </td>   <td>   <p>8497445,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>280816,5</p>   </td>   <td>   <p>8497445,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>280816,5</p>   </td>   <td>   <p>8497438,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>280823,5</p>   </td>   <td>   <p>8497438,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">BARRA DA ESTIVA - LAGOA QUEIMADA<br>ÁREA 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>280823,5</td><td>8497445,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>280816,5</td><td>8497445,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>280816,5</td><td>8497438,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>280823,5</td><td>8497438,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO VIII
 
-<table>  <tr>   <td colspan="5">   <p>BARRA DA ESTIVA - LAGOA QUEIMADA</p>   <p>ÁREA 49,00m²</p>   <p>RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>281751,5</p>   </td>   <td>   <p>8496801,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>281744,5</p>   </td>   <td>   <p>8496801,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>281744,5</p>   </td>   <td>   <p>8496794,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>281751,5</p>   </td>   <td>   <p>8496794,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">BARRA DA ESTIVA - LAGOA QUEIMADA<br>ÁREA 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>281751,5</td><td>8496801,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>281744,5</td><td>8496801,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>281744,5</td><td>8496794,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>281751,5</td><td>8496794,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO IX
 
-<table>  <tr>   <td colspan="5">   <p>BARRA DA ESTIVA - LAGEDINHO DE SECADEIRA</p>   <p>ÁREA 49,00m²</p>   <p>POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>254568,5</p>   </td>   <td>   <p>8497349,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>254561,5</p>   </td>   <td>   <p>8497349,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>254561,5</p>   </td>   <td>   <p>8497342,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>254568,5</p>   </td>   <td>   <p>8497342,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">BARRA DA ESTIVA - LAGEDINHO DE SECADEIRA<br>ÁREA 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>254568,5</td><td>8497349,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>254561,5</td><td>8497349,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>254561,5</td><td>8497342,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>254568,5</td><td>8497342,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO X
 
-<table>  <tr>   <td colspan="5">   <p>BARRA DA ESTIVA - LAGEDINHO DE SECADEIRA</p>   <p>ÁREA 49,00m²</p>   <p>RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>253112,5</p>   </td>   <td>   <p>8496084,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>253105,5</p>   </td>   <td>   <p>8496084,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>253105,5</p>   </td>   <td>   <p>8496077,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>253112,5</p>   </td>   <td>   <p>8496077,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">BARRA DA ESTIVA - LAGEDINHO DE SECADEIRA<br>ÁREA 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>253112,5</td><td>8496084,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>253105,5</td><td>8496084,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>253105,5</td><td>8496077,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>253112,5</td><td>8496077,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO XI
 
-<table>  <tr>   <td colspan="5">   <p>BARRA DA ESTIVA - EXTREMA</p>   <p>ÁREA 49,00m²</p>   <p>POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>263592,5</p>   </td>   <td>   <p>8494677,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>263585,5</p>   </td>   <td>   <p>8494677,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>263585,5</p>   </td>   <td>   <p>8494670,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>263592,5</p>   </td>   <td>   <p>8494670,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">BARRA DA ESTIVA - EXTREMA<br>ÁREA 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>263592,5</td><td>8494677,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>263585,5</td><td>8494677,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>263585,5</td><td>8494670,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>263592,5</td><td>8494670,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO XII
 
-<table>  <tr>   <td colspan="5">   <p>BARRA DA ESTIVA - EXTREMA</p>   <p>ÁREA 49,00m²</p>   <p>RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>263259,5</p>   </td>   <td>   <p>8494966,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>263252,5</p>   </td>   <td>   <p>8494966,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>263252,5</p>   </td>   <td>   <p>8494959,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>263259,5</p>   </td>   <td>   <p>8494959,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">BARRA DA ESTIVA - EXTREMA<br>ÁREA 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>263259,5</td><td>8494966,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>263252,5</td><td>8494966,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>263252,5</td><td>8494959,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>263259,5</td><td>8494959,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

@@ -44,16 +44,64 @@ Secretário do Meio Ambiente
 
 ## ANEXO I — Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM
 
-<table>  <tr>  <th> IMÓVEL:RESERVATÓRIO </th>   <th>  </th>   <th>  </th>   <th>  </th>   <th>  </th>   <th>  </th>   </tr>  <tr>  <td> MUNICÍPIO: CAFARNAUM </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> LOCALIDADE: LAGOA DAS PEDRAS </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> DATUM: WGS-84 </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> MERIDIANO CENTRAL:  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 5413998,5 </td>   <td> 321726,5 </td>   <td> 90º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 5413998,5 </td>   <td> 321733,5 </td>   <td> 180º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 5413991,5 </td>   <td> 321733,5 </td>   <td> 270º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 5413991,5 </td>   <td> 321726,5 </td>   <td> 360º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> Perímetro =28.00 </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> Área total  = 49.00m2    - 0.00490 ha </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  </table>
+| IMÓVEL:RESERVATÓRIO |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| MUNICÍPIO: CAFARNAUM |  |  |  |  |  |
+| LOCALIDADE: LAGOA DAS PEDRAS |  |  |  |  |  |
+| DATUM: WGS-84 |  |  |  |  |  |
+| MERIDIANO CENTRAL: |  |  |  |  |  |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 5413998,5 | 321726,5 | 90º 00' 00'' | 7.00 m |
+| M02 | M03 | 5413998,5 | 321733,5 | 180º 00' 00'' | 7.00 m |
+| M03 | M04 | 5413991,5 | 321733,5 | 270º 00' 00'' | 7.00 m |
+| M04 | M01 | 5413991,5 | 321726,5 | 360º 00' 00'' | 7.00 m |
+| Perímetro =28.00 |  |  |  |  |  |
+| Área total = 49.00m2 - 0.00490 ha |  |  |  |  |  |
 
 ## ANEXO II — Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM
 
-<table>  <tr>  <th> IMÓVEL:ELEVATÓRIA </th>   <th>  </th>   <th>  </th>   <th>  </th>   <th>  </th>   <th>  </th>   </tr>  <tr>  <td> MUNICÍPIO: CAFARNAUM </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> LOCALIDADE: LAGOA DAS PEDRAS </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> DATUM: WGS-84 </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> MERIDIANO CENTRAL:  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 5379217,5 </td>   <td> 319209,5 </td>   <td> 90º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 5379217,5 </td>   <td> 319216,5 </td>   <td> 180º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 5379210,5 </td>   <td> 319216,5 </td>   <td> 270º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 5379210,5 </td>   <td> 319209,5 </td>   <td> 360º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> Perímetro =28.00 </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> Área total  = 49.00m2    - 0.00490 ha </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  </table>
+| IMÓVEL:ELEVATÓRIA |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| MUNICÍPIO: CAFARNAUM |  |  |  |  |  |
+| LOCALIDADE: LAGOA DAS PEDRAS |  |  |  |  |  |
+| DATUM: WGS-84 |  |  |  |  |  |
+| MERIDIANO CENTRAL: |  |  |  |  |  |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 5379217,5 | 319209,5 | 90º 00' 00'' | 7.00 m |
+| M02 | M03 | 5379217,5 | 319216,5 | 180º 00' 00'' | 7.00 m |
+| M03 | M04 | 5379210,5 | 319216,5 | 270º 00' 00'' | 7.00 m |
+| M04 | M01 | 5379210,5 | 319209,5 | 360º 00' 00'' | 7.00 m |
+| Perímetro =28.00 |  |  |  |  |  |
+| Área total = 49.00m2 - 0.00490 ha |  |  |  |  |  |
 
 ## ANEXO III — Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM
 
-<table>  <tr>  <th> IMÓVEL:RESERVATÓRIO </th>   <th>  </th>   <th>  </th>   <th>  </th>   <th>  </th>   <th>  </th>   </tr>  <tr>  <td> MUNICÍPIO: CAFARNAUM </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> LOCALIDADE: GRAMA UM </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> DATUM: WGS-84 </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> MERIDIANO CENTRAL:  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 5393360,5 </td>   <td> 265128,5 </td>   <td> 90º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 5393360,5 </td>   <td> 265135,5 </td>   <td> 180º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 5393353,5 </td>   <td> 265135,5 </td>   <td> 270º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 5393353,5 </td>   <td> 265128,5 </td>   <td> 360º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> Perímetro =28.00 </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> Área total  = 49.00m2    - 0.00490 ha </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  </table>
+| IMÓVEL:RESERVATÓRIO |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| MUNICÍPIO: CAFARNAUM |  |  |  |  |  |
+| LOCALIDADE: GRAMA UM |  |  |  |  |  |
+| DATUM: WGS-84 |  |  |  |  |  |
+| MERIDIANO CENTRAL: |  |  |  |  |  |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 5393360,5 | 265128,5 | 90º 00' 00'' | 7.00 m |
+| M02 | M03 | 5393360,5 | 265135,5 | 180º 00' 00'' | 7.00 m |
+| M03 | M04 | 5393353,5 | 265135,5 | 270º 00' 00'' | 7.00 m |
+| M04 | M01 | 5393353,5 | 265128,5 | 360º 00' 00'' | 7.00 m |
+| Perímetro =28.00 |  |  |  |  |  |
+| Área total = 49.00m2 - 0.00490 ha |  |  |  |  |  |
 
 ## ANEXO IV — Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM
 
-<table>  <tr>  <th> IMÓVEL:ELEVATÓRIA </th>   <th>  </th>   <th>  </th>   <th>  </th>   <th>  </th>   <th>  </th>   </tr>  <tr>  <td> MUNICÍPIO: CAFARNAUM </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> LOCALIDADE: GRAMA UM </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> DATUM: WGS-84 </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> MERIDIANO CENTRAL:  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 5393401,5 </td>   <td> 265722,5 </td>   <td> 90º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 5393401,5 </td>   <td> 265729,5 </td>   <td> 180º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 5393394,5 </td>   <td> 265729,5 </td>   <td> 270º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 5393394,5 </td>   <td> 265722,5 </td>   <td> 360º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> Perímetro =28.00 </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> Área total  = 49.00m2    - 0.00490 ha </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  </table>
+| IMÓVEL:ELEVATÓRIA |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| MUNICÍPIO: CAFARNAUM |  |  |  |  |  |
+| LOCALIDADE: GRAMA UM |  |  |  |  |  |
+| DATUM: WGS-84 |  |  |  |  |  |
+| MERIDIANO CENTRAL: |  |  |  |  |  |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 5393401,5 | 265722,5 | 90º 00' 00'' | 7.00 m |
+| M02 | M03 | 5393401,5 | 265729,5 | 180º 00' 00'' | 7.00 m |
+| M03 | M04 | 5393394,5 | 265729,5 | 270º 00' 00'' | 7.00 m |
+| M04 | M01 | 5393394,5 | 265722,5 | 360º 00' 00'' | 7.00 m |
+| Perímetro =28.00 |  |  |  |  |  |
+| Área total = 49.00m2 - 0.00490 ha |  |  |  |  |  |

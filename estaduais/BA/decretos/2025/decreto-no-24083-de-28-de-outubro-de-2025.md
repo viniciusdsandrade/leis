@@ -271,7 +271,16 @@ José Carlos Souto de Castro Filho
 
 Secretário de Administração Penitenciária e Ressocialização
 
-<table> 	<tbody> 		<tr> 			<td colspan="2"> 			<p><strong>ANEXO I</strong><br> 			TERMO DE OPÇÃO DE MIGRAÇÃO E PEDIDO DE BENEFÍCIO ESPECIAL</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>NOME: </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CPF: </p> 			</td> 			<td> 			<p>MATRÍCULA: </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TELEFONE CELULAR: </p> 			</td> 			<td> 			<p>TELEFONE FIXO: </p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>E-MAIL: </p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>UNIDADE DE LOTAÇÃO: </p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>CARGO EFETIVO: </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>DATA DA POSSE: </p> 			</td> 			<td> 			<p>DATA DE EXERCÍCIO: </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="2"><strong>ANEXO I</strong><br>TERMO DE OPÇÃO DE MIGRAÇÃO E PEDIDO DE BENEFÍCIO ESPECIAL</td></tr>
+<tr><td colspan="2">NOME:</td></tr>
+<tr><td>CPF:</td><td>MATRÍCULA:</td></tr>
+<tr><td>TELEFONE CELULAR:</td><td>TELEFONE FIXO:</td></tr>
+<tr><td colspan="2">E-MAIL:</td></tr>
+<tr><td colspan="2">UNIDADE DE LOTAÇÃO:</td></tr>
+<tr><td colspan="2">CARGO EFETIVO:</td></tr>
+<tr><td>DATA DA POSSE:</td><td>DATA DE EXERCÍCIO:</td></tr>
+</table>
 
 **1.** Por meio deste Termo, manifesto a opção pela migração de regime previdenciário de que trata o § 16
 
@@ -299,7 +308,16 @@ Local, data
 
 Nome e assinatura
 
-<table> 	<tbody> 		<tr> 			<td colspan="2"> 			<p><strong>ANEXO II</strong><br> 			TERMO DE DECLARAÇÃO DE MIGRAÇÃO E PEDIDO DE BENEFÍCIO ESPECIAL</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>NOME: </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CPF: </p> 			</td> 			<td> 			<p>MATRÍCULA: </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TELEFONE CELULAR: </p> 			</td> 			<td> 			<p>TELEFONE FIXO: </p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>E-MAIL: </p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>UNIDADE DE LOTAÇÃO: </p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>CARGO EFETIVO: </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>DATA DA POSSE: </p> 			</td> 			<td> 			<p>DATA DE EXERCÍCIO: </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="2"><strong>ANEXO II</strong><br>TERMO DE DECLARAÇÃO DE MIGRAÇÃO E PEDIDO DE BENEFÍCIO ESPECIAL</td></tr>
+<tr><td colspan="2">NOME:</td></tr>
+<tr><td>CPF:</td><td>MATRÍCULA:</td></tr>
+<tr><td>TELEFONE CELULAR:</td><td>TELEFONE FIXO:</td></tr>
+<tr><td colspan="2">E-MAIL:</td></tr>
+<tr><td colspan="2">UNIDADE DE LOTAÇÃO:</td></tr>
+<tr><td colspan="2">CARGO EFETIVO:</td></tr>
+<tr><td>DATA DA POSSE:</td><td>DATA DE EXERCÍCIO:</td></tr>
+</table>
 
 **1.** Por meio deste Termo, declaro que, em data anterior à vigência da Lei nº 14.807, de 26 de dezembro de 2024, manifestei opção pela migração de regime previdenciário de que trata o § 16 do art. 40 da Constituição Federal e o § 4º do art. 1º da Lei nº 13.222, de 12 de janeiro de 2015, e solicito, nos termos do art. 2º-A, da Lei nº 13.222, de 12 de janeiro de 2015, alterada pela Lei nº 4.807, de 26 de dezembro de 2024, a concessão do benefício especial.
 

@@ -17,7 +17,9 @@ PORTARIA Nº 00771100 DE 26 DE ABRIL DE 2024
 
 **O(A) Chefe de Gabinete do Governador do(a) GABINETE DO GOVERNADOR - GAB GOV** no uso de suas atribuições e tendo em vista o disposto no(a) Arts.84 e 85 da Lei Estadual nº 6.677/94, resolve conceder Quinquênio ao(s) servidor(es) abaixo relacionado(s) pertencente(s) ao quadro de pessoal do(a) GAB GOV.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Matrícula</p><p></p> 			</td> 			<td> 			<p>Nome</p><p></p> 			</td> 			<td> 			<p>Data Início</p><p></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01627139</p><p></p> 			</td> 			<td> 			<p>WALLACE MIRANDA BASTOS</p><p></p> 			</td> 			<td> 			<p> 01.04.2024</p><p></p> 			</td> 		</tr> 	</tbody> </table>
+| Matrícula | Nome | Data Início |
+| --- | --- | --- |
+| 01627139 | WALLACE MIRANDA BASTOS | 01.04.2024 |
 
 ADOLPHO HENRIQUE ALMEIDA LOYOLA
 

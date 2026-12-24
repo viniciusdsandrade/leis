@@ -44,8 +44,22 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table> <tbody> <tr> <td colspan="5"> <p>RIACHO DE SANTANA - MALHADA GRANDE/AGRESTINHO ÁREA DE 49,00m²</p> <p>POÇO</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>689246,5</p> </td> <td> <p>8452887,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>689239,5</p> </td> <td> <p>8452887,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>689239,5</p> </td> <td> <p>8452880,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>689246,5</p> </td> <td> <p>8452880,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">RIACHO DE SANTANA - MALHADA GRANDE/AGRESTINHO ÁREA DE 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>689246,5</td><td>8452887,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>689239,5</td><td>8452887,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>689239,5</td><td>8452880,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>689246,5</td><td>8452880,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table> <tbody> <tr> <td colspan="5"> <p>RIACHO DE SANTANA - MALHADA GRANDE/AGRESTINHO ÁREA DE 49,00m²</p> <p>RESERVATÓRIO</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>689144,5</p> </td> <td> <p>8452973,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>689137,5</p> </td> <td> <p>8452973,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>689137,5</p> </td> <td> <p>8452966,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>689144,5</p> </td> <td> <p>8452966,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">RIACHO DE SANTANA - MALHADA GRANDE/AGRESTINHO ÁREA DE 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>689144,5</td><td>8452973,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>689137,5</td><td>8452973,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>689137,5</td><td>8452966,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>689144,5</td><td>8452966,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

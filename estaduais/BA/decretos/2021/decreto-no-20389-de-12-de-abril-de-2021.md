@@ -81,4 +81,31 @@ Ricardo César Mandarino Barretto
 
 Secretário da Segurança Pública
 
-<table> 	<tbody> 		<tr> 			<td colspan="2"> 			<p><strong>ANEXO ÚNICO</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>América Dourada</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>02</p> 			</td> 			<td> 			<p>Barra</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>03</p> 			</td> 			<td> 			<p>Barra do Mendes</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>04</p> 			</td> 			<td> 			<p>Barro Alto</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>05</p> 			</td> 			<td> 			<p>Bonito</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>06</p> 			</td> 			<td> 			<p>Buritirama</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>07</p> 			</td> 			<td> 			<p>Cafarnaum</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>08</p> 			</td> 			<td> 			<p>Canarana</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>09</p> 			</td> 			<td> 			<p>Central</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>Gentio do Ouro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>Ibipeba</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>Ibititá</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>Irecê</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>Itaguaçu da Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>João Dourado</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>Jussara</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>Lapão</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18</p> 			</td> 			<td> 			<p>Morro do Chapéu</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>19</p> 			</td> 			<td> 			<p>Mulungu do Morro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>20</p> 			</td> 			<td> 			<p>Presidente Dutra</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>21</p> 			</td> 			<td> 			<p>São Gabriel</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>22</p> 			</td> 			<td> 			<p>Souto Soares</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>23</p> 			</td> 			<td> 			<p>Tapiramutá</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>24</p> 			</td> 			<td> 			<p>Uibaí</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>25</p> 			</td> 			<td> 			<p>Xique-Xique</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="2"><strong>ANEXO ÚNICO</strong></td></tr>
+<tr><td>01</td><td>América Dourada</td></tr>
+<tr><td>02</td><td>Barra</td></tr>
+<tr><td>03</td><td>Barra do Mendes</td></tr>
+<tr><td>04</td><td>Barro Alto</td></tr>
+<tr><td>05</td><td>Bonito</td></tr>
+<tr><td>06</td><td>Buritirama</td></tr>
+<tr><td>07</td><td>Cafarnaum</td></tr>
+<tr><td>08</td><td>Canarana</td></tr>
+<tr><td>09</td><td>Central</td></tr>
+<tr><td>10</td><td>Gentio do Ouro</td></tr>
+<tr><td>11</td><td>Ibipeba</td></tr>
+<tr><td>12</td><td>Ibititá</td></tr>
+<tr><td>13</td><td>Irecê</td></tr>
+<tr><td>14</td><td>Itaguaçu da Bahia</td></tr>
+<tr><td>15</td><td>João Dourado</td></tr>
+<tr><td>16</td><td>Jussara</td></tr>
+<tr><td>17</td><td>Lapão</td></tr>
+<tr><td>18</td><td>Morro do Chapéu</td></tr>
+<tr><td>19</td><td>Mulungu do Morro</td></tr>
+<tr><td>20</td><td>Presidente Dutra</td></tr>
+<tr><td>21</td><td>São Gabriel</td></tr>
+<tr><td>22</td><td>Souto Soares</td></tr>
+<tr><td>23</td><td>Tapiramutá</td></tr>
+<tr><td>24</td><td>Uibaí</td></tr>
+<tr><td>25</td><td>Xique-Xique</td></tr>
+</table>

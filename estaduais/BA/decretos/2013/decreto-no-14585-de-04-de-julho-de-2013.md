@@ -42,4 +42,19 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table>  <tr>   <td colspan="7">   <p>ANEXO ÚNICO</p>   <p>Cálculo Analítico de Área. Azimute. Coordenadas   Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>IMÓVEL :ETA - ESTAÇÃO DE TRATAMENTO DE ÁGUA</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>MUNICÍPIO :NOVA REDENÇÃO</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>LOCALIDADE : FAZENDA MORENO</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>DATUM : WGS-84</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>MERIDIANO CENTRAL : 39ºEGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td colspan="2">   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td colspan="2">   <p>8586647,70</p>   </td>   <td>   <p>266705,58</p>   </td>   <td>   <p>90º00'00"</p>   </td>   <td>   <p>45,58</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td colspan="2">   <p>8586598,01</p>   </td>   <td>   <p>266705,58</p>   </td>   <td>   <p>180º00'00"</p>   </td>   <td>   <p>49,69</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td colspan="2">   <p>8586598,01</p>   </td>   <td>   <p>266660,00</p>   </td>   <td>   <p>270º00'00"</p>   </td>   <td>   <p>45,58</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td colspan="2">   <p>8586647,70</p>   </td>   <td>   <p>266660,00</p>   </td>   <td>   <p>0º00'00"</p>   </td>   <td>   <p>49,69</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Perímetro = 190.53m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área total = 2.264,68m²    - 0,226468ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>                       </tr>   </table>
+<table>
+<tr><td colspan="7">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="7">IMÓVEL :ETA - ESTAÇÃO DE TRATAMENTO DE ÁGUA</td></tr>
+<tr><td colspan="7">MUNICÍPIO :NOVA REDENÇÃO</td></tr>
+<tr><td colspan="7">LOCALIDADE : FAZENDA MORENO</td></tr>
+<tr><td colspan="7">DATUM : WGS-84</td></tr>
+<tr><td colspan="7">MERIDIANO CENTRAL : 39ºEGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td colspan="2">Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td colspan="2">8586647,70</td><td>266705,58</td><td>90º00'00"</td><td>45,58</td></tr>
+<tr><td>M02</td><td>M03</td><td colspan="2">8586598,01</td><td>266705,58</td><td>180º00'00"</td><td>49,69</td></tr>
+<tr><td>M03</td><td>M04</td><td colspan="2">8586598,01</td><td>266660,00</td><td>270º00'00"</td><td>45,58</td></tr>
+<tr><td>M04</td><td>M01</td><td colspan="2">8586647,70</td><td>266660,00</td><td>0º00'00"</td><td>49,69</td></tr>
+<tr><td colspan="3">Perímetro = 190.53m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 2.264,68m² - 0,226468ha</td><td></td><td></td><td></td></tr>
+<tr></tr>
+</table>

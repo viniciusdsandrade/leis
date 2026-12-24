@@ -47,4 +47,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 9.384,88m²<br> 			LOCALIDADE: Vila Mutirão, s/n, Distrito de Ibó<br> 			MUNICÍPIO: Abaré - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância<br> 			(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>9045607,47</p> 			</td> 			<td> 			<p>472628,23</p> 			</td> 			<td> 			<p>154[º]56'12''</p> 			</td> 			<td> 			<p>94,38</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>9045521,98</p> 			</td> 			<td> 			<p>472668,21</p> 			</td> 			<td> 			<p>246[º]15'52''</p> 			</td> 			<td> 			<p>101,46</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>9045481,14</p> 			</td> 			<td> 			<p>472575,33</p> 			</td> 			<td> 			<p>337[º]08'29''</p> 			</td> 			<td> 			<p>94,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>9045567,77</p> 			</td> 			<td> 			<p>472538,81</p> 			</td> 			<td> 			<p>66[º]03'36''</p> 			</td> 			<td> 			<p>97,84</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 9.384,88m²<br> 			Perímetro: 387,69m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 9.384,88m²<br>LOCALIDADE: Vila Mutirão, s/n, Distrito de Ibó<br>MUNICÍPIO: Abaré - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>P-01</td><td>9045607,47</td><td>472628,23</td><td>154[º]56'12''</td><td>94,38</td></tr>
+<tr><td>P-02</td><td>9045521,98</td><td>472668,21</td><td>246[º]15'52''</td><td>101,46</td></tr>
+<tr><td>P-03</td><td>9045481,14</td><td>472575,33</td><td>337[º]08'29''</td><td>94,01</td></tr>
+<tr><td>P-04</td><td>9045567,77</td><td>472538,81</td><td>66[º]03'36''</td><td>97,84</td></tr>
+<tr><td colspan="5">Área Total: 9.384,88m²<br>Perímetro: 387,69m</td></tr>
+</table>

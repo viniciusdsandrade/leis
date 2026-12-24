@@ -22,7 +22,11 @@ DECRETA
 
 **Art. 1º** - Ficam alterados na Secretaria da Segurança Pública, na forma abaixo indicada, os custos das seguintes atividades:
 
-<table>  <tr>   <td>   <p>UNID.</p>   <p>ORÇ.</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA </p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR DO</p>   <p>ACRÉSC (CR$)</p>   </td>   <td>   <p>VALOR DA</p>   <p>REDUÇÃO</p>   <p> (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>20.02</p>   <p></p>   </td>   <td>   <p>06301742.843</p>   <p></p>   <p>06070212.011</p>   </td>   <td>   <p>3.4.90.30</p>   <p>3.4.90.39</p>   <p>3.4.90.36</p>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   <p>00</p>   <p>00</p>   <p>00</p>   </td>   <td>   <p>3.000.000,00</p>   <p></p>   <p>190.000,00</p>   <p></p>   </td>   <td>   <p></p>   <p>3.000.000,00</p>   <p></p>   <p>190.000,00</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>TOTAL</p>   </td>   <td>   <p>3.190.000,00</p>   </td>   <td>   <p>3.190.000,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>UNID.<br>ORÇ.</td><td>PROJETO/<br>ATIVIDADE</td><td>NATUREZA<br>DA DESPESA</td><td>FONTE DE<br>RECURSOS</td><td>VALOR DO<br>ACRÉSC (CR$)</td><td>VALOR DA<br>REDUÇÃO<br>(CR$)</td></tr>
+<tr><td>20.02</td><td>06301742.843<br>06070212.011</td><td>3.4.90.30<br>3.4.90.39<br>3.4.90.36<br>3.4.90.30</td><td>00<br>00<br>00<br>00</td><td>3.000.000,00<br>190.000,00</td><td>3.000.000,00<br>190.000,00</td></tr>
+<tr><td colspan="4">TOTAL</td><td>3.190.000,00</td><td>3.190.000,00</td></tr>
+</table>
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação.
 

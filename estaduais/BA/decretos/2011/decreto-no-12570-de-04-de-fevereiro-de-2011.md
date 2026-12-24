@@ -44,12 +44,36 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="7">   <p>Taperoá/Jacaré e Jordão</p>   <p>Área - 63,00m²</p>   <p>Reservatório Elevado de Jacaré</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td colspan="2">   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td colspan="2">   <p>488.778,5354</p>   </td>   <td>   <p>8.501.397,2322</p>   </td>   <td>   <p>9,00m</p>   </td>   <td>   <p>223º35'15"</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td colspan="2">   <p>488.772,3302</p>   </td>   <td>   <p>8.501.390,7133</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>313º35'15"</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td colspan="2">   <p>488.767,2600</p>   </td>   <td>   <p>8.501.395,5395</p>   </td>   <td>   <p>9,00m</p>   </td>   <td>   <p>43º35'15"</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td colspan="2">   <p>488.773,4651</p>   </td>   <td>   <p>8.501.402,0584</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>133º35'15"</p>   </td>  </tr>   <tr>               </tr>  </table>
+<table>
+<tr><td colspan="7">Taperoá/Jacaré e Jordão<br>Área - 63,00m²<br>Reservatório Elevado de Jacaré</td></tr>
+<tr><td>PONTOS</td><td colspan="2"></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td colspan="2">488.778,5354</td><td>8.501.397,2322</td><td>9,00m</td><td>223º35'15"</td></tr>
+<tr><td>M 02</td><td></td><td colspan="2">488.772,3302</td><td>8.501.390,7133</td><td>7,00m</td><td>313º35'15"</td></tr>
+<tr><td>M 03</td><td></td><td colspan="2">488.767,2600</td><td>8.501.395,5395</td><td>9,00m</td><td>43º35'15"</td></tr>
+<tr><td>M 04</td><td></td><td colspan="2">488.773,4651</td><td>8.501.402,0584</td><td>7,00m</td><td>133º35'15"</td></tr>
+<tr></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="7">   <p>Taperoá/Jacaré e Jordão</p>   <p>Área - 63,00m²</p>   <p>Reservatório Elevado de Jordão</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td colspan="2">   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td colspan="2">   <p>488.675,9537</p>   </td>   <td>   <p>8.499.419,3815</p>   </td>   <td>   <p>9,00m</p>   </td>   <td>   <p>167º11'57"</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td colspan="2">   <p>488.677,9477</p>   </td>   <td>   <p>8.499.410,6051</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>257º11'57"</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td colspan="2">   <p>488.671,1217</p>   </td>   <td>   <p>8.499.409,0542</p>   </td>   <td>   <p>9,00m</p>   </td>   <td>   <p>347º11'57"</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td colspan="2">   <p>488.669,1276</p>   </td>   <td>   <p>8.499.417,8305</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>77º11'57"</p>   </td>  </tr>   <tr>               </tr>  </table>
+<table>
+<tr><td colspan="7">Taperoá/Jacaré e Jordão<br>Área - 63,00m²<br>Reservatório Elevado de Jordão</td></tr>
+<tr><td>PONTOS</td><td colspan="2"></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td colspan="2">488.675,9537</td><td>8.499.419,3815</td><td>9,00m</td><td>167º11'57"</td></tr>
+<tr><td>M 02</td><td></td><td colspan="2">488.677,9477</td><td>8.499.410,6051</td><td>7,00m</td><td>257º11'57"</td></tr>
+<tr><td>M 03</td><td></td><td colspan="2">488.671,1217</td><td>8.499.409,0542</td><td>9,00m</td><td>347º11'57"</td></tr>
+<tr><td>M 04</td><td></td><td colspan="2">488.669,1276</td><td>8.499.417,8305</td><td>7,00m</td><td>77º11'57"</td></tr>
+<tr></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="7">   <p>Taperoá/Jacaré e Jordão</p>   <p>Área - 313,234m²</p>   <p>Estação Elevatória de Jordão</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td colspan="2">   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td colspan="2">   <p>488.815,9303</p>   </td>   <td>   <p>8.499.982,8905</p>   </td>   <td>   <p>10,1395m</p>   </td>   <td>   <p>259º47'34"</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td colspan="2">   <p>488.805,9513</p>   </td>   <td>   <p>8.499.981,0937</p>   </td>   <td>   <p>30,8926m</p>   </td>   <td>   <p>349º47'34"</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td colspan="2">   <p>488.800,6473</p>   </td>   <td>   <p>8.500.011,3163</p>   </td>   <td>   <p>10,1395m</p>   </td>   <td>   <p>79º47'36"</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td colspan="2">   <p>488.810,4559</p>   </td>   <td>   <p>8.500.013,2941</p>   </td>   <td>   <p>30,8925m</p>   </td>   <td>   <p>169º47'34"</p>   </td>  </tr>   <tr>               </tr>  </table>
+<table>
+<tr><td colspan="7">Taperoá/Jacaré e Jordão<br>Área - 313,234m²<br>Estação Elevatória de Jordão</td></tr>
+<tr><td>PONTOS</td><td colspan="2"></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td colspan="2">488.815,9303</td><td>8.499.982,8905</td><td>10,1395m</td><td>259º47'34"</td></tr>
+<tr><td>M 02</td><td></td><td colspan="2">488.805,9513</td><td>8.499.981,0937</td><td>30,8926m</td><td>349º47'34"</td></tr>
+<tr><td>M 03</td><td></td><td colspan="2">488.800,6473</td><td>8.500.011,3163</td><td>10,1395m</td><td>79º47'36"</td></tr>
+<tr><td>M 04</td><td></td><td colspan="2">488.810,4559</td><td>8.500.013,2941</td><td>30,8925m</td><td>169º47'34"</td></tr>
+<tr></tr>
+</table>

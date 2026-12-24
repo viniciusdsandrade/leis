@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Chaminé de Equilíbrio<br> 			MUNICÍPIO: Ituaçu - Bahia<br> 			LOCALIDADE: Fazenda Boa Vista</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>235.370,0052</p> 			</td> 			<td> 			<p>8.454.042,3684</p> 			</td> 			<td> 			<p>115°36'22"</p> 			</td> 			<td> 			<p>4,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>235.373,6123</p> 			</td> 			<td> 			<p>8.454.040,6397</p> 			</td> 			<td> 			<p>25°36'26"</p> 			</td> 			<td> 			<p>4,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>235.375,3411</p> 			</td> 			<td> 			<p>8.454.044,2468</p> 			</td> 			<td> 			<p>295°36'24"</p> 			</td> 			<td> 			<p>4,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>235.371,7339</p> 			</td> 			<td> 			<p>8.454.045,9756</p> 			</td> 			<td> 			<p>205°36'20"</p> 			</td> 			<td> 			<p>4,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 16,00m²<br> 			Perímetro: 16,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Chaminé de Equilíbrio<br>MUNICÍPIO: Ituaçu - Bahia<br>LOCALIDADE: Fazenda Boa Vista</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>235.370,0052</td><td>8.454.042,3684</td><td>115°36'22"</td><td>4,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>235.373,6123</td><td>8.454.040,6397</td><td>25°36'26"</td><td>4,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>235.375,3411</td><td>8.454.044,2468</td><td>295°36'24"</td><td>4,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>235.371,7339</td><td>8.454.045,9756</td><td>205°36'20"</td><td>4,00</td></tr>
+<tr><td colspan="6">Área: 16,00m²<br>Perímetro: 16,00m</td></tr>
+</table>

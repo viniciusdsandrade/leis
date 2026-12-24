@@ -47,4 +47,13 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 3.166,51m²<br> 			LOCALIDADE: 1ª Travessa Edval Barreto, s/n, Distrito de Acupe<br> 			MUNICÍPIO: Santo Amaro – BA</p><p></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p><p></p> 			</td> 			<td> 			<p>Coord. Norte (m)</p><p></p> 			</td> 			<td> 			<p>Coord. Leste (m)</p><p></p> 			</td> 			<td> 			<p>Azimute</p><p></p> 			</td> 			<td> 			<p>Distância(m)</p><p></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p><p></p> 			</td> 			<td> 			<p>8.600.429,51</p><p></p> 			</td> 			<td> 			<p>527.024,05</p><p></p> 			</td> 			<td> 			<p>123°54'51''</p><p></p> 			</td> 			<td> 			<p>95,69</p><p></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p><p></p> 			</td> 			<td> 			<p>8.600.376,12</p><p></p> 			</td> 			<td> 			<p>527.103,46</p><p></p> 			</td> 			<td> 			<p>188°12'9''</p><p></p> 			</td> 			<td> 			<p>20,12</p><p></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p><p></p> 			</td> 			<td> 			<p>8.600.356,21</p><p></p> 			</td> 			<td> 			<p>527.100,59</p><p></p> 			</td> 			<td> 			<p>283°20'52''</p><p></p> 			</td> 			<td> 			<p>51,07</p><p></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p><p></p> 			</td> 			<td> 			<p> 8.600.368,00</p><p></p> 			</td> 			<td> 			<p>527.050,90</p><p></p> 			</td> 			<td> 			<p>269°25'44''</p><p></p> 			</td> 			<td> 			<p>30,10</p><p></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p><p></p> 			</td> 			<td> 			<p> 8.600.367,70</p><p></p> 			</td> 			<td> 			<p>527.020,80</p><p></p> 			</td> 			<td> 			<p>3°00'36''</p><p></p> 			</td> 			<td> 			<p>61,90</p><p></p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 3.166,51m²<br> 			Perímetro: 258,86m</p><p></p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 3.166,51m²<br>LOCALIDADE: 1ª Travessa Edval Barreto, s/n, Distrito de Acupe<br>MUNICÍPIO: Santo Amaro – BA</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8.600.429,51</td><td>527.024,05</td><td>123°54'51''</td><td>95,69</td></tr>
+<tr><td>P-02</td><td>8.600.376,12</td><td>527.103,46</td><td>188°12'9''</td><td>20,12</td></tr>
+<tr><td>P-03</td><td>8.600.356,21</td><td>527.100,59</td><td>283°20'52''</td><td>51,07</td></tr>
+<tr><td>P-04</td><td>8.600.368,00</td><td>527.050,90</td><td>269°25'44''</td><td>30,10</td></tr>
+<tr><td>P-05</td><td>8.600.367,70</td><td>527.020,80</td><td>3°00'36''</td><td>61,90</td></tr>
+<tr><td colspan="5">Área Total: 3.166,51m²<br>Perímetro: 258,86m</td></tr>
+</table>

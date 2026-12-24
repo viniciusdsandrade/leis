@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Adutora de Água Bruta<br> 			MUNICÍPIO: Santo Amaro - Bahia<br> 			LOCALIDADE: Fazenda Paraíso Urupi, nº 70, Zona Rural</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>524.023,363</p> 			</td> 			<td> 			<p>8.621.954,123</p> 			</td> 			<td> 			<p>102°34'58"</p> 			</td> 			<td> 			<p>         4,15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>524.027,413</p> 			</td> 			<td> 			<p>8.621.953,219</p> 			</td> 			<td> 			<p>12°34'32"</p> 			</td> 			<td> 			<p>       12,64</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>524.030,164</p> 			</td> 			<td> 			<p>8.621.965,551</p> 			</td> 			<td> 			<p>282°34'2"</p> 			</td> 			<td> 			<p>         4,15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>524.026,115</p> 			</td> 			<td> 			<p>8.621.966,454</p> 			</td> 			<td> 			<p>192°34'51"</p> 			</td> 			<td> 			<p>       12,63</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 52,42m²<br> 			Perímetro: 33,56m </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Adutora de Água Bruta<br>MUNICÍPIO: Santo Amaro - Bahia<br>LOCALIDADE: Fazenda Paraíso Urupi, nº 70, Zona Rural</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>524.023,363</td><td>8.621.954,123</td><td>102°34'58"</td><td>4,15</td></tr>
+<tr><td>V2</td><td>V3</td><td>524.027,413</td><td>8.621.953,219</td><td>12°34'32"</td><td>12,64</td></tr>
+<tr><td>V3</td><td>V4</td><td>524.030,164</td><td>8.621.965,551</td><td>282°34'2"</td><td>4,15</td></tr>
+<tr><td>V4</td><td>V1</td><td>524.026,115</td><td>8.621.966,454</td><td>192°34'51"</td><td>12,63</td></tr>
+<tr><td colspan="6">Área: 52,42m²<br>Perímetro: 33,56m</td></tr>
+</table>

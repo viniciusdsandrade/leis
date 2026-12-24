@@ -43,4 +43,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Caixa de Passagem - CP5<br> 			MUNICÍPIO: Itiruçu - Bahia<br> 			LOCALIDADE: Rodovia BA-250 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>370.979,7723</p> 			</td> 			<td> 			<p>8.508.235,8736</p> 			</td> 			<td> 			<p>27°29'60"</p> 			</td> 			<td> 			<p>      6,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>370.982,5428</p> 			</td> 			<td> 			<p>8.508.241,1957</p> 			</td> 			<td> 			<p>297°30'01"</p> 			</td> 			<td> 			<p>      6,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>370.977,2208</p> 			</td> 			<td> 			<p>8.508.243,9662</p> 			</td> 			<td> 			<p>207°30'04"</p> 			</td> 			<td> 			<p>      6,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>370.974,4502</p> 			</td> 			<td> 			<p>8.508.238,6442</p> 			</td> 			<td> 			<p>117°30'03"</p> 			</td> 			<td> 			<p>      6,00 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 36,00m²<br> 			Perímetro: 24,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Caixa de Passagem - CP5<br>MUNICÍPIO: Itiruçu - Bahia<br>LOCALIDADE: Rodovia BA-250</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>370.979,7723</td><td>8.508.235,8736</td><td>27°29'60"</td><td>6,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>370.982,5428</td><td>8.508.241,1957</td><td>297°30'01"</td><td>6,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>370.977,2208</td><td>8.508.243,9662</td><td>207°30'04"</td><td>6,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>370.974,4502</td><td>8.508.238,6442</td><td>117°30'03"</td><td>6,00</td></tr>
+<tr><td colspan="6">Área: 36,00m²<br>Perímetro: 24,00m</td></tr>
+</table>

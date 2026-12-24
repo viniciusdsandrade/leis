@@ -22,15 +22,80 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, no Ministério Público, o crédito suplementar no valor de R$62.608,00 (sessenta e dois mil, seiscentos e oito reais), a ser consignado aos projetos e atividades a seguir mencionados:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR                    (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>08.02</p>   </td>   <td>   <p>02070241.128</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>2.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>2.018</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02070212.014</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>6.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02070212.007</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>10.925</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02042172.203</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>17.300</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02040142.200</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>900</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02040142.204</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>9.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02040142.207</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>2.250</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02090402.002</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>300</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02080322.008</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>200</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02070232.012</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>670</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02070212.205</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>4.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02040142.206</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>3.400</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02040141.129</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>3.645</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>62.608</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 08.02 | 02070241.128 | 3.4.00.00 | 2.000 |
+|  |  | 4.5.00.00 | 2.018 |
+|  | 02070212.014 | 3.4.00.00 | 6.000 |
+|  | 02070212.007 | 4.5.00.00 | 10.925 |
+|  | 02042172.203 | 3.4.00.00 | 17.300 |
+|  | 02040142.200 | 3.4.00.00 | 900 |
+|  | 02040142.204 | 3.4.00.00 | 9.000 |
+|  | 02040142.207 | 3.4.00.00 | 2.250 |
+|  | 02090402.002 | 3.4.00.00 | 300 |
+|  | 02080322.008 | 3.4.00.00 | 200 |
+|  | 02070232.012 | 3.4.00.00 | 670 |
+|  | 02070212.205 | 3.4.00.00 | 4.000 |
+|  | 02040142.206 | 3.4.00.00 | 3.400 |
+|  | 02040141.129 | 4.5.00.00 | 3.645 |
+|  |  | TOTAL | 62.608 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE    ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR       (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>08.02</p>   </td>   <td>   <p>02070241.128</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.018</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02070212.014</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>6.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02070212.007</p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>10.925</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02042172.203</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.200</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.100</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>9.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02040142.200</p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>700</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>200</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02040142.204</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.500</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>500</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>4.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02040142.207</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>600</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.200</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>150</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>300</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02090402.002</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>200</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>100</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02080322.008</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>200</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02070232.012</p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>400</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>270</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02070212.205</p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>400</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.600</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02040142.206</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>600</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.800</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>400</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>600</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02040141.129</p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.645</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>62.608</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 08.02 | 02070241.128 | 3.4.90.30 | 00 | 2.000 |
+|  |  | 4.5.90.52 | 00 | 2.018 |
+|  | 02070212.014 | 3.4.90.39 | 00 | 6.000 |
+|  | 02070212.007 | 4.5.90.52 | 00 | 10.925 |
+|  | 02042172.203 | 3.4.90.30 | 00 | 1.000 |
+|  |  | 3.4.90.33 | 00 | 2.200 |
+|  |  | 3.4.90.36 | 00 | 5.100 |
+|  |  | 3.4.90.39 | 00 | 9.000 |
+|  | 02040142.200 | 3.4.90.33 | 00 | 700 |
+|  |  | 3.4.90.39 | 00 | 200 |
+|  | 02040142.204 | 3.4.90.30 | 00 | 2.000 |
+|  |  | 3.4.90.33 | 00 | 2.500 |
+|  |  | 3.4.90.36 | 00 | 500 |
+|  |  | 3.4.90.39 | 00 | 4.000 |
+|  | 02040142.207 | 3.4.90.30 | 00 | 600 |
+|  |  | 3.4.90.33 | 00 | 1.200 |
+|  |  | 3.4.90.36 | 00 | 150 |
+|  |  | 3.4.90.39 | 00 | 300 |
+|  | 02090402.002 | 3.4.90.30 | 00 | 200 |
+|  |  | 3.4.90.39 | 00 | 100 |
+|  | 02080322.008 | 3.4.90.30 | 00 | 200 |
+|  | 02070232.012 | 3.4.90.36 | 00 | 400 |
+|  |  | 3.4.90.39 | 00 | 270 |
+|  | 02070212.205 | 3.4.90.36 | 00 | 400 |
+|  |  | 3.4.90.39 | 00 | 3.600 |
+|  | 02040142.206 | 3.4.90.30 | 00 | 600 |
+|  |  | 3.4.90.33 | 00 | 1.800 |
+|  |  | 3.4.90.36 | 00 | 400 |
+|  |  | 3.4.90.39 | 00 | 600 |
+|  | 02040141.129 | 4.5.90.52 | 00 | 3.645 |
+|  |  |  | TOTAL | 62.608 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo aos projetos e atividades a seguir mencionados:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR  (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>08.02</p>   </td>   <td>   <p>02070212.011</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>6.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02070255.077</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>45.661</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02040222.198</p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>339</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.211</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>677</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02042172.010</p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>900</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15814862.013</p>   </td>   <td>   <p>3.4.50.43</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>900</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02040141.127</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>73</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>260</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>67</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.850</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02070202.001</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>30</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>20</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>620</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>62.608</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 08.02 | 02070212.011 | 3.4.90.39 | 00 | 6.000 |
+|  | 02070255.077 | 3.4.11.41 | 00 | 45.661 |
+|  | 02040222.198 | 3.4.90.36 | 00 | 339 |
+|  |  | 3.4.90.39 | 00 | 1.211 |
+|  |  | 4.5.90.52 | 00 | 677 |
+|  | 02042172.010 | 3.4.90.33 | 00 | 900 |
+|  | 15814862.013 | 3.4.50.43 | 00 | 900 |
+|  | 02040141.127 | 3.4.90.30 | 00 | 73 |
+|  |  | 3.4.90.33 | 00 | 260 |
+|  |  | 3.4.90.36 | 00 | 67 |
+|  |  | 3.4.90.39 | 00 | 3.000 |
+|  |  | 4.5.90.52 | 00 | 2.850 |
+|  | 02070202.001 | 3.4.90.30 | 00 | 30 |
+|  |  | 3.4.90.36 | 00 | 20 |
+|  |  | 3.4.90.39 | 00 | 620 |
+|  |  |  | TOTAL | 62.608 |
 
 **Art. 3º** - Este Decreto entra em vigor na data da sua publicação.
 

@@ -34,8 +34,27 @@ RUI COSTA
 
 Governador
 
-<table> <tbody> <tr> <td> <p>Bruno Dauster</p>  <p>Secretário da Casa Civil </p> </td> <td> <p>Cássio Ramos Peixoto</p>  <p>Secretário de Infraestrutura Hídrica e Saneamento</p> </td> </tr> </tbody> </table>
+| Bruno Dauster<br>Secretário da Casa Civil | Cássio Ramos Peixoto<br>Secretário de Infraestrutura Hídrica e Saneamento |
+| --- | --- |
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO I </strong></p>  <p></p>  <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p>  <p></p>  <p>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO</p>  <p>MUNICÍPIO: ITAPEBI</p>  <p>LOCALIDADE: AGROVILA UNIÃO</p>  <p>DATUM: WGS-84</p>  <p>MERIDIANO CENTRAL: 39°00"</p>  <p></p> </td> <td colspan="2">  </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td colspan="3"> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8248532,72</p> </td> <td> <p>444861,03</p> </td> <td> <p>90°00'00"</p> </td> <td colspan="3"> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8248532,72</p> </td> <td> <p>444868,03</p> </td> <td> <p>180°00'00"</p> </td> <td colspan="3"> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8248525,72</p> </td> <td> <p>444868,03</p> </td> <td> <p>270°00'00"</p> </td> <td colspan="3"> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8248525,72</p> </td> <td> <p>444861,03</p> </td> <td> <p>360°00'00"</p> </td> <td colspan="3"> <p>7,00m</p> </td> </tr> <tr> <td colspan="7"> <p>Perímetro = 28,00m</p>  <p>Área total = 49,00m² - 0,00490ha</p> </td> <td>  </td> </tr> <tr> <td>  </td> <td>  </td> <td>  </td> <td>  </td> <td>  </td> <td>  </td> <td>  </td> <td>  </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO I</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO<br>MUNICÍPIO: ITAPEBI<br>LOCALIDADE: AGROVILA UNIÃO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39°00"</td><td colspan="2"></td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td colspan="3">Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8248532,72</td><td>444861,03</td><td>90°00'00"</td><td colspan="3">7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8248532,72</td><td>444868,03</td><td>180°00'00"</td><td colspan="3">7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8248525,72</td><td>444868,03</td><td>270°00'00"</td><td colspan="3">7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8248525,72</td><td>444861,03</td><td>360°00'00"</td><td colspan="3">7,00m</td></tr>
+<tr><td colspan="7">Perímetro = 28,00m<br>Área total = 49,00m² - 0,00490ha</td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO II </strong></p>  <p></p>  <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p>  <p></p>  <p>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA</p>  <p>MUNICÍPIO: ITAPEBI</p>  <p>LOCALIDADE: AGROVILA UNIÃO</p>  <p>DATUM: WGS-84</p>  <p>MERIDIANO CENTRAL: 39°00"</p>  <p></p> </td> <td colspan="2">  </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td colspan="3"> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8247964,22</p> </td> <td> <p>444820,76</p> </td> <td> <p>90°00'00"</p> </td> <td colspan="3"> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8247964,22</p> </td> <td> <p>444827,76</p> </td> <td> <p>180°00'00"</p> </td> <td colspan="3"> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8247957,22</p> </td> <td> <p>444827,76</p> </td> <td> <p>270°00'00"</p> </td> <td colspan="3"> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8247957,22</p> </td> <td> <p>444820,76</p> </td> <td> <p>360°00'00"</p> </td> <td colspan="3"> <p>7,00m</p> </td> </tr> <tr> <td colspan="7"> <p>Perímetro = 28,00m</p>  <p>Área total = 49,00m² - 0,00490ha</p> </td> <td>  </td> </tr> <tr> <td>  </td> <td>  </td> <td>  </td> <td>  </td> <td>  </td> <td>  </td> <td>  </td> <td>  </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO II</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA<br>MUNICÍPIO: ITAPEBI<br>LOCALIDADE: AGROVILA UNIÃO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39°00"</td><td colspan="2"></td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td colspan="3">Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8247964,22</td><td>444820,76</td><td>90°00'00"</td><td colspan="3">7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8247964,22</td><td>444827,76</td><td>180°00'00"</td><td colspan="3">7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8247957,22</td><td>444827,76</td><td>270°00'00"</td><td colspan="3">7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8247957,22</td><td>444820,76</td><td>360°00'00"</td><td colspan="3">7,00m</td></tr>
+<tr><td colspan="7">Perímetro = 28,00m<br>Área total = 49,00m² - 0,00490ha</td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>

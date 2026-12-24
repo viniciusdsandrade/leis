@@ -100,6 +100,22 @@ Cícero de Carvalho Monteiro
 
 Secretário de Desenvolvimento Urbano
 
-<table>  <tr>  <th> ANEXO I </th>   </tr>  <tr>  <td> TABELA DE PESOS </td>   </tr>  <tr>  <td> Cargos </td>   <td> Quantidade </td>   <td> Qualidade </td>   <td> Responsabilidade </td>   <td> Assiduidade e Pontualidade </td>   <td> Conhecimento Profissional </td>   <td> Cooperação e Relacionamento </td>   </tr>  <tr>  <td> Em Comissão </td>   <td> 1 </td>   <td> 2 </td>   <td> 2 </td>   <td> 1 </td>   <td> 2 </td>   <td> 2 </td>   </tr>  <tr>  <td> Nível Superior </td>   <td> 1 </td>   <td> 2 </td>   <td> 2 </td>   <td> 1 </td>   <td> 2 </td>   <td> 2 </td>   </tr>  <tr>  <td> Técnico de Nível Médio </td>   <td> 2 </td>   <td> 2 </td>   <td> 1 </td>   <td> 2 </td>   <td> 1 </td>   <td> 2 </td>   </tr>  <tr>  <td> Apoio Administrativo </td>   <td> 2 </td>   <td> 2 </td>   <td> 1 </td>   <td> 2 </td>   <td> 1 </td>   <td> 2 </td>   </tr>  </table>
+| ANEXO I |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| TABELA DE PESOS |  |  |  |  |  |  |
+| Cargos | Quantidade | Qualidade | Responsabilidade | Assiduidade e Pontualidade | Conhecimento Profissional | Cooperação e Relacionamento |
+| Em Comissão | 1 | 2 | 2 | 1 | 2 | 2 |
+| Nível Superior | 1 | 2 | 2 | 1 | 2 | 2 |
+| Técnico de Nível Médio | 2 | 2 | 1 | 2 | 1 | 2 |
+| Apoio Administrativo | 2 | 2 | 1 | 2 | 1 | 2 |
 
-<table>  <tr>  <th> ANEXO II </th>   </tr>  <tr>  <td> TABELA DE FATORES </td>   </tr>  <tr>  <td> FATORES DE AVALIAÇÃO </td>   <td> GRAUS </td>   </tr>  <tr>  <td> 1.Quantidade Resultados    apresentados pelo volume dos trabalhos executados pelo avaliado. </td>   <td> Insuficiente 0 </td>   <td> Mínimo Aceitável 1 </td>   <td> Satisfatório 2 </td>   <td> Bom 3 </td>   <td> Excelente 4 </td>   </tr>  <tr>  <td> 2.Qualidade Frequência      de        erros, apresentação dos trabalhos, organização e   esmero  que caracterizam  os     serviços desenvolvidos pelo avaliado.   </td>   <td> Insuficiente 0 </td>   <td> Mínimo Aceitável 1 </td>   <td> Satisfatório 2 </td>   <td> Bom 3 </td>   <td> Excelente 4 </td>   </tr>  <tr>  <td> 3.Responsabilidade Capacidade de   cumprir espontaneamente e com dedicação os  deveres e obrigações  próprias do cargo. </td>   <td> Insuficiente 0 </td>   <td> Mínimo Aceitável 1 </td>   <td> Satisfatório 2 </td>   <td> Bom 3 </td>   <td> Excelente 4 </td>   </tr>  <tr>  <td> 4.Assiduidade e Pontualidade Cumprimento da jornada de trabalho e   comparecimento com pontualidade. </td>   <td> Insuficiente 0 </td>   <td> Mínimo Aceitável 1 </td>   <td> Satisfatório 2 </td>   <td> Bom 3 </td>   <td> Excelente 4 </td>   </tr>  <tr>  <td> 5.Conhecimento Profissional Conhecimento                    e compreensão dos princípios básicos   dos    trabalhos  da unidade. </td>   <td> Insuficiente 0 </td>   <td> Mínimo Aceitável 1 </td>   <td> Satisfatório 2 </td>   <td> Bom 3 </td>   <td> Excelente 4 </td>   </tr>  <tr>  <td> 6.Cooperação e Relacionamento Disposição      para      prestar auxílio ao grupo na execução de     tarefas   e   contribuição para     manutenção    de   um ambiente       saudável       de trabalho. </td>   <td> Insuficiente 0 </td>   <td> Mínimo Aceitável 1 </td>   <td> Satisfatório 2 </td>   <td> Bom 3 </td>   <td> Excelente 4 </td>   </tr>  </table>
+| ANEXO II |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| TABELA DE FATORES |  |  |  |  |  |
+| FATORES DE AVALIAÇÃO | GRAUS |  |  |  |  |
+| 1.Quantidade Resultados apresentados pelo volume dos trabalhos executados pelo avaliado. | Insuficiente 0 | Mínimo Aceitável 1 | Satisfatório 2 | Bom 3 | Excelente 4 |
+| 2.Qualidade Frequência de erros, apresentação dos trabalhos, organização e esmero que caracterizam os serviços desenvolvidos pelo avaliado. | Insuficiente 0 | Mínimo Aceitável 1 | Satisfatório 2 | Bom 3 | Excelente 4 |
+| 3.Responsabilidade Capacidade de cumprir espontaneamente e com dedicação os deveres e obrigações próprias do cargo. | Insuficiente 0 | Mínimo Aceitável 1 | Satisfatório 2 | Bom 3 | Excelente 4 |
+| 4.Assiduidade e Pontualidade Cumprimento da jornada de trabalho e comparecimento com pontualidade. | Insuficiente 0 | Mínimo Aceitável 1 | Satisfatório 2 | Bom 3 | Excelente 4 |
+| 5.Conhecimento Profissional Conhecimento e compreensão dos princípios básicos dos trabalhos da unidade. | Insuficiente 0 | Mínimo Aceitável 1 | Satisfatório 2 | Bom 3 | Excelente 4 |
+| 6.Cooperação e Relacionamento Disposição para prestar auxílio ao grupo na execução de tarefas e contribuição para manutenção de um ambiente saudável de trabalho. | Insuficiente 0 | Mínimo Aceitável 1 | Satisfatório 2 | Bom 3 | Excelente 4 |

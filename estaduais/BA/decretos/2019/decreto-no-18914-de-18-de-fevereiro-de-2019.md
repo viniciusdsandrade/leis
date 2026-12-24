@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> IMÓVEL: Rede de Distribuição de DN 300mm<br> MUNICÍPIO: Feira de Santana – Bahia<br> LOCALIDADE: Cidade Vargas, nº 57, Quadra E, Bairro SIM</p> </td> </tr> <tr> <td> <p>Vértices</p> </td> <td> <p>Vértices</p> </td> <td> <p>Coord. Norte (N)</p> </td> <td> <p>Coord. Leste (E)</p> </td> <td> <p>Azimute </p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.644.758,47</p> </td> <td> <p>509.630,02</p> </td> <td> <p>281°44'44''</p> </td> <td> <p>3,09</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.644.759,10</p> </td> <td> <p>509.626,99</p> </td> <td> <p>6°28'01''</p> </td> <td> <p>19,98</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.644.778,95</p> </td> <td> <p>509.632,24</p> </td> <td> <p>105°58'15''</p> </td> <td> <p>3,09</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.644.778,10</p> </td> <td> <p>509.632,21</p> </td> <td> <p>186°21'57''</p> </td> <td> <p>19,75</p> </td> </tr> <tr> <td colspan="6"> <p>Área: 60,86m²<br> Perímetro: 45,91m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>IMÓVEL: Rede de Distribuição de DN 300mm<br>MUNICÍPIO: Feira de Santana – Bahia<br>LOCALIDADE: Cidade Vargas, nº 57, Quadra E, Bairro SIM</td></tr>
+<tr><td>Vértices</td><td>Vértices</td><td>Coord. Norte (N)</td><td>Coord. Leste (E)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.644.758,47</td><td>509.630,02</td><td>281°44'44''</td><td>3,09</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.644.759,10</td><td>509.626,99</td><td>6°28'01''</td><td>19,98</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.644.778,95</td><td>509.632,24</td><td>105°58'15''</td><td>3,09</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.644.778,10</td><td>509.632,21</td><td>186°21'57''</td><td>19,75</td></tr>
+<tr><td colspan="6">Área: 60,86m²<br>Perímetro: 45,91m</td></tr>
+</table>

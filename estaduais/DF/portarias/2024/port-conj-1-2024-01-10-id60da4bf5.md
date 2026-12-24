@@ -33,7 +33,9 @@ II – Vigência: data de início: 10/01/2024; término: 31/12/2024.
 
 III – PT: 13.392.6219.2962.0001 – Promoção do Patrimônio Cultural – Secretaria de Cultura – Distrito Federal.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Natureza da Despesa 			</p></td> 			<td> 			<p>Fonte 			</p></td> 			<td> 			<p>Valor 			</p></td> 		</tr> 		<tr> 			<td> 			<p>33.90.39 			</p></td> 			<td> 			<p>100 			</p></td> 			<td> 			<p>R$ 2.807,10 			</p></td> 		</tr> 	</tbody> </table>
+| Natureza da Despesa | Fonte | Valor |
+| --- | --- | --- |
+| 33.90.39 | 100 | R$ 2.807,10 |
 
 **Art. 2º** Esta Portaria Conjunta entra em vigor na data de sua publicação.
 

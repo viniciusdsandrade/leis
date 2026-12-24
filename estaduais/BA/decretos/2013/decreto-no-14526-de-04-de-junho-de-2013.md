@@ -44,8 +44,24 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>  <th> IMÓVEL :LOCAÇÃO DA ELEVATÓRIA MUNICÍPIO : ITUAÇU  LOCALIDADE : SANTA ROSA DATUM : WGS-84 MERIDIANO CENTRAL : 39º00" </th>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8481732,5 </td>   <td> 258071,5 </td>   <td> 90º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8481732,5 </td>   <td> 258078,5 </td>   <td> 180º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8481725,5 </td>   <td> 258078,5 </td>   <td> 270º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8481725,5 </td>   <td> 258071,5 </td>   <td> 360º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> Perímetro = 28.00m </td>   </tr>  <tr>  <td> Área total  = 49.00m²    - 0.00490ha </td>   </tr>  </table>
+| IMÓVEL :LOCAÇÃO DA ELEVATÓRIA MUNICÍPIO : ITUAÇU LOCALIDADE : SANTA ROSA DATUM : WGS-84 MERIDIANO CENTRAL : 39º00" |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8481732,5 | 258071,5 | 90º 00' 00" | 7.00m |
+| M02 | M03 | 8481732,5 | 258078,5 | 180º 00' 00" | 7.00m |
+| M03 | M04 | 8481725,5 | 258078,5 | 270º 00' 00" | 7.00m |
+| M04 | M01 | 8481725,5 | 258071,5 | 360º 00' 00" | 7.00m |
+| Perímetro = 28.00m |  |  |  |  |  |
+| Área total = 49.00m² - 0.00490ha |  |  |  |  |  |
 
 ## ANEXO II
 
-<table>  <tr>  <th> IMÓVEL :LOCAÇÃO DO RESERVATÓRIO MUNICÍPIO : ITUACU LOCALIDADE : SANTA ROSA DATUM : WGS-84 MERIDIANO CENTRAL : 39º00" </th>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8481566,5 </td>   <td> 257038,5 </td>   <td> 90º 00' 00" </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8481566,5 </td>   <td> 257045,5 </td>   <td> 180º 00' 00" </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8481559,5 </td>   <td> 257045,5 </td>   <td> 270º 00' 00" </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8481559,5 </td>   <td> 257038,5 </td>   <td> 360º 00' 00" </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> Perímetro = 28.00m </td>   </tr>  <tr>  <td> Área total  = 49.00m²    - 0.00490ha </td>   </tr>  </table>
+| IMÓVEL :LOCAÇÃO DO RESERVATÓRIO MUNICÍPIO : ITUACU LOCALIDADE : SANTA ROSA DATUM : WGS-84 MERIDIANO CENTRAL : 39º00" |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8481566,5 | 257038,5 | 90º 00' 00" | 7.00 m |
+| M02 | M03 | 8481566,5 | 257045,5 | 180º 00' 00" | 7.00 m |
+| M03 | M04 | 8481559,5 | 257045,5 | 270º 00' 00" | 7.00 m |
+| M04 | M01 | 8481559,5 | 257038,5 | 360º 00' 00" | 7.00 m |
+| Perímetro = 28.00m |  |  |  |  |  |
+| Área total = 49.00m² - 0.00490ha |  |  |  |  |  |

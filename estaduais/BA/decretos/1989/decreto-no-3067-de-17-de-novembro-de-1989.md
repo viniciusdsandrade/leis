@@ -400,7 +400,11 @@ O Pedido/Comunicação de Uso de Sistema Eletrônico de Processamento de Dados s
 
 7.1 - O arquivo deverá ser composto pelos seguintes conjuntos de registros, classificados na ordem abaixo:
 
-<table> <tbody> <tr> <td> <p>TIPOS DE REGISTROS</p> </td> <td> <p>POSIÇÕES DE CLASSIFICAÇÃO</p> </td> <td> <p>A/D</p> </td> <td> <p>DENOMINAÇÃO DOS CAMPOS DE CLASSIFICAÇÃO</p> </td> <td> <p>OBSERVAÇÕES</p> </td> </tr> <tr> <td> <p>10</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>1º registro</p> </td> </tr> <tr> <td> <p>50, 51, 53, 60 e 70</p> </td> <td> <p>5 a 10</p>  <p>3</p>  <p>27 a 35</p>    <p>11 a 24</p>  <p>1 a 2</p> </td> <td> <p>A</p>  <p>A</p>  <p>A</p>    <p>A</p>  <p>A</p> </td> <td> <p>Data</p>  <p>Situação</p>  <p>Série, subsérie e número do documento</p>  <p>CGC</p>  <p>Tipo</p> </td> <td>   <p>Só a Primeira posição</p> </td> </tr> <tr> <td> <p>90</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>último registro</p> </td> </tr> </tbody> </table>
+| TIPOS DE REGISTROS | POSIÇÕES DE CLASSIFICAÇÃO | A/D | DENOMINAÇÃO DOS CAMPOS DE CLASSIFICAÇÃO | OBSERVAÇÕES |
+| --- | --- | --- | --- | --- |
+| 10 |  |  |  | 1º registro |
+| 50, 51, 53, 60 e 70 | 5 a 10<br>3<br>27 a 35<br>11 a 24<br>1 a 2 | A<br>A<br>A<br>A<br>A | Data<br>Situação<br>Série, subsérie e número do documento<br>CGC<br>Tipo | Só a Primeira posição |
+| 90 |  |  |  | último registro |
 
 7.2 - A indicação "A/D" significa "ascendente/descendente".
 
@@ -412,17 +416,67 @@ O Pedido/Comunicação de Uso de Sistema Eletrônico de Processamento de Dados s
 
 MESTRE DO ESTABELECIMENTO
 
-<table> <tbody> <tr> <td> <p>Nº</p> </td> <td> <p>DENOMINAÇÃO DO CAMPO</p> </td> <td> <p>CONTEÚDO</p> </td> <td> <p>POSIÇÃO</p> </td> <td> <p>FORMATO</p> </td> </tr> <tr> <td> <p>01</p> </td> <td> <p>TIPO</p> </td> <td> <p>"10"</p> </td> <td> <p>1/2</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>02</p> </td> <td> <p>"FILLER"</p> </td> <td>  </td> <td> <p>3/4</p> </td> <td> <p>X</p> </td> </tr> <tr> <td> <p>03</p> </td> <td> <p>CGC</p> </td> <td> <p>O CGC do estabelecimento informante</p> </td> <td> <p>5/18</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>04</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>A Inscrição estadual do estabelecimento informante</p> </td> <td> <p>19/36</p> </td> <td> <p>X</p> </td> </tr> <tr> <td> <p>05</p> </td> <td> <p>CÓDIGO DE ATIVIDADE ECONÔMICA ESTADUAL</p> </td> <td> <p>Código referente à atividade desenvolvida pelo estabelecimento informante</p> </td> <td> <p>37/43</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>06</p> </td> <td> <p>"FILLER"</p> </td> <td>  </td> <td> <p>44/44</p> </td> <td> <p>X</p> </td> </tr> <tr> <td> <p>07</p> </td> <td> <p>CONTRIBUINTE</p> </td> <td> <p>"0", se o estabelecimento informante for contribuinte do ICMS; "1" se for contribuinte do ICMS e do IPI</p> </td> <td> <p>45/45</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>08</p> </td> <td> <p>NOME DO ESTABELECIMENTO INFORMANTE</p> </td> <td> <p>Firma ou razão social</p> </td> <td> <p>46/83</p> </td> <td> <p>X</p> </td> </tr> <tr> <td> <p>09</p> </td> <td> <p>MUNICÍPIO</p> </td> <td> <p>Município onde está domiciliado o estabelecimento informante</p> </td> <td> <p>84/112</p> </td> <td> <p>A</p> </td> </tr> <tr> <td> <p>10</p> </td> <td> <p>UNIDADE DA FEDERAÇÃO</p> </td> <td> <p>UF referente ao Município</p> </td> <td> <p>113/114</p> </td> <td> <p>A</p> </td> </tr> <tr> <td> <p>11</p> </td> <td> <p>DATA INICIAL</p> </td> <td> <p>A data do início do período referente às informações prestadas</p> </td> <td> <p>115/120</p> </td> <td> <p>D</p> </td> </tr> <tr> <td> <p>12</p> </td> <td> <p>DATA FINAL</p> </td> <td> <p>A data do fim do período referente às informações prestadas</p> </td> <td> <p>121/126</p> </td> <td> <p>D</p> </td> </tr> </tbody> </table>
+| Nº | DENOMINAÇÃO DO CAMPO | CONTEÚDO | POSIÇÃO | FORMATO |
+| --- | --- | --- | --- | --- |
+| 01 | TIPO | "10" | 1/2 | N |
+| 02 | "FILLER" |  | 3/4 | X |
+| 03 | CGC | O CGC do estabelecimento informante | 5/18 | N |
+| 04 | INSCRIÇÃO ESTADUAL | A Inscrição estadual do estabelecimento informante | 19/36 | X |
+| 05 | CÓDIGO DE ATIVIDADE ECONÔMICA ESTADUAL | Código referente à atividade desenvolvida pelo estabelecimento informante | 37/43 | N |
+| 06 | "FILLER" |  | 44/44 | X |
+| 07 | CONTRIBUINTE | "0", se o estabelecimento informante for contribuinte do ICMS; "1" se for contribuinte do ICMS e do IPI | 45/45 | N |
+| 08 | NOME DO ESTABELECIMENTO INFORMANTE | Firma ou razão social | 46/83 | X |
+| 09 | MUNICÍPIO | Município onde está domiciliado o estabelecimento informante | 84/112 | A |
+| 10 | UNIDADE DA FEDERAÇÃO | UF referente ao Município | 113/114 | A |
+| 11 | DATA INICIAL | A data do início do período referente às informações prestadas | 115/120 | D |
+| 12 | DATA FINAL | A data do fim do período referente às informações prestadas | 121/126 | D |
 
 9 - TABELA DE CÓDIGOS DE SITUAÇÃO PARA REGISTROS TIPOS 50, 51, 53, 60 e 70
 
-<table> <tbody> <tr> <td> <p>CÓDIGOS</p> </td> <td> <p>SITUAÇÃO</p> </td> </tr> <tr> <td colspan="2"> <p>9.1 - ENTRADAS DE MERCADORIAS E UTILIZAÇÃO DE SERVIÇOS DE TRANSPORTE</p> </td> </tr> <tr> <td> <p>10</p> </td> <td> <p>documento fiscal de fornecedor/prestador de serviços vinculado a algum documento fiscal anterior do mesmo fornecedor /prestador de serviços.</p> </td> </tr> <tr> <td> <p>12</p> </td> <td> <p>documento fiscal de fornecedor/prestador de serviços com operação ou prestação abrigada, total ou parcialmente, por substituição tributária.</p> </td> </tr> <tr> <td> <p>13</p> </td> <td> <p>documento fiscal de fornecedor/prestador de serviços não enquadrado nas situações anteriores.</p> </td> </tr> <tr> <td> <p>11</p> </td> <td> <p>Nota Fiscal de Entrada emitida para englobar conhecimentos de transporte.</p> </td> </tr> <tr> <td> <p>14</p> </td> <td> <p>Nota Fiscal de Entrada referente a retorno de mercadoria não entregue ao destinatário.</p> </td> </tr> <tr> <td> <p>15</p> </td> <td> <p>Nota Fiscal de Entrada vinculada a alguma Nota Fiscal de Entrada anterior.</p> </td> </tr> <tr> <td> <p>16</p> </td> <td> <p>Nota Fiscal de Entrada não enquadrada nas situações anteriores.</p> </td> </tr> <tr> <td> <p>17</p> </td> <td> <p>Nota Fiscal de Entrada regularmente cancelada.</p> </td> </tr> <tr> <td> <p>18</p> </td> <td> <p>cancelamento de registro, referente a entrada, ou utilização de serviço de transporte gravado anteriormente no arquivo.</p> </td> </tr> <tr> <td colspan="2"> <p>9.2 - SAÍDAS DE MERCADORIAS E PRESTAÇÕES DE SERVIÇOS DE TRANSPORTE</p> </td> </tr> <tr> <td> <p>20</p> </td> <td> <p>documento fiscal vinculado a algum documento fiscal anterior do próprio emitente.</p> </td> </tr> <tr> <td> <p>22</p> </td> <td> <p>documento fiscal com operação ou prestação abrangida, total ou parcialmente por substituição tributária.</p> </td> </tr> <tr> <td> <p>23</p> </td> <td> <p>documento fiscal não enquadrado nas situações anteriores.</p> </td> </tr> <tr> <td> <p>24</p> </td> <td> <p>documento fiscal regularmente cancelado.</p> </td> </tr> <tr> <td> <p>25</p> </td> <td> <p>cancelamento de registro, referente a saída de mercadoria ou prestação de serviço de transporte, gravado anteriormente no arquivo.</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>CÓDIGOS</td><td>SITUAÇÃO</td></tr>
+<tr><td colspan="2">9.1 - ENTRADAS DE MERCADORIAS E UTILIZAÇÃO DE SERVIÇOS DE TRANSPORTE</td></tr>
+<tr><td>10</td><td>documento fiscal de fornecedor/prestador de serviços vinculado a algum documento fiscal anterior do mesmo fornecedor /prestador de serviços.</td></tr>
+<tr><td>12</td><td>documento fiscal de fornecedor/prestador de serviços com operação ou prestação abrigada, total ou parcialmente, por substituição tributária.</td></tr>
+<tr><td>13</td><td>documento fiscal de fornecedor/prestador de serviços não enquadrado nas situações anteriores.</td></tr>
+<tr><td>11</td><td>Nota Fiscal de Entrada emitida para englobar conhecimentos de transporte.</td></tr>
+<tr><td>14</td><td>Nota Fiscal de Entrada referente a retorno de mercadoria não entregue ao destinatário.</td></tr>
+<tr><td>15</td><td>Nota Fiscal de Entrada vinculada a alguma Nota Fiscal de Entrada anterior.</td></tr>
+<tr><td>16</td><td>Nota Fiscal de Entrada não enquadrada nas situações anteriores.</td></tr>
+<tr><td>17</td><td>Nota Fiscal de Entrada regularmente cancelada.</td></tr>
+<tr><td>18</td><td>cancelamento de registro, referente a entrada, ou utilização de serviço de transporte gravado anteriormente no arquivo.</td></tr>
+<tr><td colspan="2">9.2 - SAÍDAS DE MERCADORIAS E PRESTAÇÕES DE SERVIÇOS DE TRANSPORTE</td></tr>
+<tr><td>20</td><td>documento fiscal vinculado a algum documento fiscal anterior do próprio emitente.</td></tr>
+<tr><td>22</td><td>documento fiscal com operação ou prestação abrangida, total ou parcialmente por substituição tributária.</td></tr>
+<tr><td>23</td><td>documento fiscal não enquadrado nas situações anteriores.</td></tr>
+<tr><td>24</td><td>documento fiscal regularmente cancelado.</td></tr>
+<tr><td>25</td><td>cancelamento de registro, referente a saída de mercadoria ou prestação de serviço de transporte, gravado anteriormente no arquivo.</td></tr>
+</table>
 
 10 - REGISTRO TIPO 50
 
 TOTAL DE NOTA FISCAL E NOTA FISCAL DE ENTRADA QUANTO AO ICMS
 
-<table> <tbody> <tr> <td> <p>Nº</p> </td> <td> <p>DENOMINAÇÃO DO CAMPO</p> </td> <td> <p>CONTEÚDO</p> </td> <td> <p>POSIÇÃO</p> </td> <td> <p>FORMATO</p> </td> </tr> <tr> <td> <p>01</p> </td> <td> <p>TIPO</p> </td> <td> <p>"50"</p> </td> <td> <p>1/2</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>02</p> </td> <td> <p>SITUAÇÃO</p> </td> <td> <p>Conforme tabela de códigos indicada no item 9</p> </td> <td> <p>3/4</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>03</p> </td> <td> <p>DATA EMISSÃO/ RECEBIMENTO</p> </td> <td> <p>A data do lançamento do documento no livro fiscal pertinente</p> </td> <td> <p>5/10</p> </td> <td> <p>D</p> </td> </tr> <tr> <td> <p>04</p> </td> <td> <p>CGC</p> </td> <td> <p>O CGC do emitente do documento no caso de operação de entrada; CGC do destinatário, no caso de operação de saída</p> </td> <td> <p>11/24</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>05</p> </td> <td> <p>UNIDADE DA FEDERAÇÃO</p> </td> <td> <p>UF do emitente do documento, no caso de operação de entrada; UF do destinatário, no caso de operação de saída</p> </td> <td> <p>25/26</p> </td> <td> <p>A</p> </td> </tr> <tr> <td> <p>06</p> </td> <td> <p>SÉRIE</p> </td> <td> <p>Série do documento fiscal</p> </td> <td> <p>27/27</p> </td> <td> <p>A</p> </td> </tr> <tr> <td> <p>07</p> </td> <td> <p>SUBSÉRIE</p> </td> <td> <p>Subsérie do documento fiscal</p> </td> <td> <p>28/29</p> </td> <td> <p>X</p> </td> </tr> <tr> <td> <p>08</p> </td> <td> <p>NÚMERO</p> </td> <td> <p>Número do documento fiscal</p> </td> <td> <p>30/35</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>09</p> </td> <td> <p>CFOP</p> </td> <td> <p>Código Fiscal da Operação e Prestação. Um registro para cada CFOP do documento fiscal</p> </td> <td> <p>36/38</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>10</p> </td> <td> <p>VALOR CONTÁBIL</p> </td> <td> <p>Valor total constante no documento fiscal</p> </td> <td> <p>39/50</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>11</p> </td> <td> <p>BASE DE CÁLCULO ICMS</p> </td> <td> <p>Valor total sobre o qual incide o ICMS</p> </td> <td> <p>51/62</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>12</p> </td> <td> <p>VALOR - ICMS</p> </td> <td> <p>Montante do imposto</p> </td> <td> <p>63/74</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>13</p> </td> <td> <p>ISENTA OU NÃO TRIBUTADA - ICMS</p> </td> <td> <p>Valor amparado por isenção ou não incidência do ICMS</p> </td> <td> <p>75/86</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>14</p> </td> <td> <p>OUTRAS - ICMS</p> </td> <td> <p>Valor da operação que não confira débito ou crédito do ICMS</p> </td> <td> <p>87/98</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>15</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>Inscrição estadual do emitente, se for operação de entrada; inscrição estadual do destinatário, se for operação de saída</p> </td> <td> <p>99/116</p> </td> <td> <p>X</p> </td> </tr> <tr> <td> <p>18</p> </td> <td> <p>ALÍQUOTA DO ICMS</p> </td> <td> <p>Alíquota do ICMS, com um dígito decimal. Um registro para cada alíquota do documento fiscal</p> </td> <td> <p>117/119</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>17</p> </td> <td> <p>"FILLER"</p> </td> <td>  </td> <td> <p>120/121</p> </td> <td> <p>X</p> </td> </tr> <tr> <td> <p>18</p> </td> <td> <p>COD. SIT. TRIB. ESTADUAL</p> </td> <td> <p>Conforme tabelas publicadas pelas unidades da Federação</p> </td> <td> <p>122/126</p> </td> <td> <p>X</p> </td> </tr> </tbody> </table>
+| Nº | DENOMINAÇÃO DO CAMPO | CONTEÚDO | POSIÇÃO | FORMATO |
+| --- | --- | --- | --- | --- |
+| 01 | TIPO | "50" | 1/2 | N |
+| 02 | SITUAÇÃO | Conforme tabela de códigos indicada no item 9 | 3/4 | N |
+| 03 | DATA EMISSÃO/ RECEBIMENTO | A data do lançamento do documento no livro fiscal pertinente | 5/10 | D |
+| 04 | CGC | O CGC do emitente do documento no caso de operação de entrada; CGC do destinatário, no caso de operação de saída | 11/24 | N |
+| 05 | UNIDADE DA FEDERAÇÃO | UF do emitente do documento, no caso de operação de entrada; UF do destinatário, no caso de operação de saída | 25/26 | A |
+| 06 | SÉRIE | Série do documento fiscal | 27/27 | A |
+| 07 | SUBSÉRIE | Subsérie do documento fiscal | 28/29 | X |
+| 08 | NÚMERO | Número do documento fiscal | 30/35 | N |
+| 09 | CFOP | Código Fiscal da Operação e Prestação. Um registro para cada CFOP do documento fiscal | 36/38 | N |
+| 10 | VALOR CONTÁBIL | Valor total constante no documento fiscal | 39/50 | N |
+| 11 | BASE DE CÁLCULO ICMS | Valor total sobre o qual incide o ICMS | 51/62 | N |
+| 12 | VALOR - ICMS | Montante do imposto | 63/74 | N |
+| 13 | ISENTA OU NÃO TRIBUTADA - ICMS | Valor amparado por isenção ou não incidência do ICMS | 75/86 | N |
+| 14 | OUTRAS - ICMS | Valor da operação que não confira débito ou crédito do ICMS | 87/98 | N |
+| 15 | INSCRIÇÃO ESTADUAL | Inscrição estadual do emitente, se for operação de entrada; inscrição estadual do destinatário, se for operação de saída | 99/116 | X |
+| 18 | ALÍQUOTA DO ICMS | Alíquota do ICMS, com um dígito decimal. Um registro para cada alíquota do documento fiscal | 117/119 | N |
+| 17 | "FILLER" |  | 120/121 | X |
+| 18 | COD. SIT. TRIB. ESTADUAL | Conforme tabelas publicadas pelas unidades da Federação | 122/126 | X |
 
 10.1 - OBSERVAÇÕES:
 
@@ -458,7 +512,27 @@ TOTAL DE NOTA FISCAL E NOTA FISCAL DE ENTRADA QUANTO AO ICMS
 
 TOTAL DE NOTA FISCAL E NOTA FISCAL DE ENTRADA QUANTO AO IPI
 
-<table> <tbody> <tr> <td> <p>Nº</p> </td> <td> <p>DENOMINAÇÃO DO CAMPO</p> </td> <td> <p>CONTEÚDO</p> </td> <td> <p>POSIÇÃO</p> </td> <td> <p>FORMATO</p> </td> </tr> <tr> <td> <p>01</p> </td> <td> <p>TIPO</p> </td> <td> <p>"51"</p> </td> <td> <p>1/2</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>02</p> </td> <td> <p>SITUAÇÃO</p> </td> <td> <p>Conforme tabela de códigos indicada no item 9</p> </td> <td> <p>3/4</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>03</p> </td> <td> <p>DATA EMISSÃO/ RECEBIMENTO</p> </td> <td> <p>A data do lançamento do documento no livro flsca1 pertinente</p> </td> <td> <p>5/10</p> </td> <td> <p>D</p> </td> </tr> <tr> <td> <p>04</p> </td> <td> <p>CGC</p> </td> <td> <p>O CGC do emitente do documento no caso de operação de entrada; CGC do destinatário, no caso de operação de saída</p> </td> <td> <p>11/24</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>05</p> </td> <td> <p>UNIDADE DA FEDERAÇÃO</p> </td> <td> <p>UF do emitente do documento, no caso de operação de entrada; UF do destinatário, no caso de operação de saída</p> </td> <td> <p>25/26</p> </td> <td> <p>A</p> </td> </tr> <tr> <td> <p>06</p> </td> <td> <p>SÉRIE</p> </td> <td> <p>Série do documento fiscal</p> </td> <td> <p>27/27</p> </td> <td> <p>A</p> </td> </tr> <tr> <td> <p>07</p> </td> <td> <p>SUBSÉRIE</p> </td> <td> <p>Subsérie do documento fiscal</p> </td> <td> <p>28/29</p> </td> <td> <p>X</p> </td> </tr> <tr> <td> <p>08</p> </td> <td> <p>NÚMERO</p> </td> <td> <p>Número do documento fiscal</p> </td> <td> <p>30/35</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>09</p> </td> <td> <p>CFOP</p> </td> <td> <p>Código Fiscal da Operação e Prestação. Um registro para cada CFOP do documento fiscal</p> </td> <td> <p>36/38</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>10</p> </td> <td> <p>VALOR CONTÁBIL</p> </td> <td> <p>Valor total constante no documento Fiscal</p> </td> <td> <p>39/50</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>11</p> </td> <td> <p>COD. SIT. TRIB. FEDERAL</p> </td> <td> <p>Conforme tabela publicada pela Secretaria da Receita Federal</p> </td> <td> <p>51 /55</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>12</p> </td> <td> <p>COD. SIT. TRIB. FEDERAL</p> </td> <td> <p>Conforme tabela publicada pela Secretaria da Receita Federal</p> </td> <td> <p>56/60</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>13</p> </td> <td> <p>"FILLER"</p> </td> <td>  </td> <td> <p>61/62</p> </td> <td> <p>X</p> </td> </tr> <tr> <td> <p>14</p> </td> <td> <p>VALOR DO IPI</p> </td> <td> <p>Montante do 1P1</p> </td> <td> <p>63/74</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>15</p> </td> <td> <p>ISENTA OU NÃO TRIBUTADA - IPI</p> </td> <td> <p>Valor amparado por isenção ou não incidência do IPI</p> </td> <td> <p>75/86</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>16</p> </td> <td> <p>OUTRAS - IPI</p> </td> <td> <p>Valor da operação que não confira débito ou crédito do IPI</p> </td> <td> <p>87/98</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>17</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>Inscrição estadual do emitente, se for operação de entrada; inscrição estadual do destinatário, se for operação de saída</p> </td> <td> <p>99/116</p> </td> <td> <p>X</p> </td> </tr> <tr> <td> <p>18</p> </td> <td> <p>COD. SIT. TRIB. FEDERAL</p> </td> <td> <p>Conforme tabela publicada pela Secretaria da Receita Federal</p> </td> <td> <p>117/121</p> </td> <td> <p>X</p> </td> </tr> <tr> <td> <p>19</p> </td> <td> <p>COD. SIT. TRIB. FEDERAL</p> </td> <td> <p>Conforme tabela publicada pela Secretaria da Receita Federal</p> </td> <td> <p>122/126</p> </td> <td> <p>X</p> </td> </tr> </tbody> </table>
+| Nº | DENOMINAÇÃO DO CAMPO | CONTEÚDO | POSIÇÃO | FORMATO |
+| --- | --- | --- | --- | --- |
+| 01 | TIPO | "51" | 1/2 | N |
+| 02 | SITUAÇÃO | Conforme tabela de códigos indicada no item 9 | 3/4 | N |
+| 03 | DATA EMISSÃO/ RECEBIMENTO | A data do lançamento do documento no livro flsca1 pertinente | 5/10 | D |
+| 04 | CGC | O CGC do emitente do documento no caso de operação de entrada; CGC do destinatário, no caso de operação de saída | 11/24 | N |
+| 05 | UNIDADE DA FEDERAÇÃO | UF do emitente do documento, no caso de operação de entrada; UF do destinatário, no caso de operação de saída | 25/26 | A |
+| 06 | SÉRIE | Série do documento fiscal | 27/27 | A |
+| 07 | SUBSÉRIE | Subsérie do documento fiscal | 28/29 | X |
+| 08 | NÚMERO | Número do documento fiscal | 30/35 | N |
+| 09 | CFOP | Código Fiscal da Operação e Prestação. Um registro para cada CFOP do documento fiscal | 36/38 | N |
+| 10 | VALOR CONTÁBIL | Valor total constante no documento Fiscal | 39/50 | N |
+| 11 | COD. SIT. TRIB. FEDERAL | Conforme tabela publicada pela Secretaria da Receita Federal | 51 /55 | N |
+| 12 | COD. SIT. TRIB. FEDERAL | Conforme tabela publicada pela Secretaria da Receita Federal | 56/60 | N |
+| 13 | "FILLER" |  | 61/62 | X |
+| 14 | VALOR DO IPI | Montante do 1P1 | 63/74 | N |
+| 15 | ISENTA OU NÃO TRIBUTADA - IPI | Valor amparado por isenção ou não incidência do IPI | 75/86 | N |
+| 16 | OUTRAS - IPI | Valor da operação que não confira débito ou crédito do IPI | 87/98 | N |
+| 17 | INSCRIÇÃO ESTADUAL | Inscrição estadual do emitente, se for operação de entrada; inscrição estadual do destinatário, se for operação de saída | 99/116 | X |
+| 18 | COD. SIT. TRIB. FEDERAL | Conforme tabela publicada pela Secretaria da Receita Federal | 117/121 | X |
+| 19 | COD. SIT. TRIB. FEDERAL | Conforme tabela publicada pela Secretaria da Receita Federal | 122/126 | X |
 
 11.1 - OBSERVAÇÕES:
 
@@ -482,7 +556,23 @@ TOTAL DE NOTA FISCAL E NOTA FISCAL DE ENTRADA QUANTO AO IPI
 
 SUBSTUTUIÇÃO TRIBUTÁRIA
 
-<table> <tbody> <tr> <td> <p>Nº</p> </td> <td> <p>DENOMINAÇÃO DO CAMPO</p> </td> <td> <p>CONTEÚDO</p> </td> <td> <p>POSIÇÃO</p> </td> <td> <p>FORMATO</p> </td> </tr> <tr> <td> <p>01</p> </td> <td> <p>TIPO</p> </td> <td> <p>"53"</p> </td> <td> <p>½</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>02</p> </td> <td> <p>SITUAÇÃO</p> </td> <td> <p>Conforme tabela de códigos indicada no item 9</p> </td> <td> <p>3/4</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>03</p> </td> <td> <p>DATA EMISSÃO</p> </td> <td> <p>A data do lançamento do documento no livro fiscal pertinente</p> </td> <td> <p>5/10</p> </td> <td> <p>D</p> </td> </tr> <tr> <td> <p>04</p> </td> <td> <p>CGC</p> </td> <td> <p>CGC do destinatário</p> </td> <td> <p>11/24</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>05</p> </td> <td> <p>UNIDADE DA FEDERAÇÃO</p> </td> <td> <p>UF do destinatário</p> </td> <td> <p>25/26</p> </td> <td> <p>A</p> </td> </tr> <tr> <td> <p>06</p> </td> <td> <p>SÉRIE</p> </td> <td> <p>Série do documento fiscal</p> </td> <td> <p>27/27</p> </td> <td> <p>A</p> </td> </tr> <tr> <td> <p>07</p> </td> <td> <p>SUBSÉRIE</p> </td> <td> <p>Subsérie do documento fiscal</p> </td> <td> <p>28/29</p> </td> <td> <p>X</p> </td> </tr> <tr> <td> <p>08</p> </td> <td> <p>NÚMERO</p> </td> <td> <p>Número do documento fiscal</p> </td> <td> <p>30/35</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>09</p> </td> <td> <p>CFOP</p> </td> <td> <p>Código Fiscal da Operação e Prestação. Um registro para cada CFOP do documento fiscal</p> </td> <td> <p>36/38</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>10</p> </td> <td> <p>VALOR CONTÁBIL</p> </td> <td> <p>Valor total constante no documento Fiscal</p> </td> <td> <p>39/50</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>11</p> </td> <td> <p>BASE DE CÁLCULO DO ICMS NA SUBSTITUIÇÃO TRIBUTÁRIA</p> </td> <td> <p>Base de cálculo sobre a qual foi retido o ICMS</p> </td> <td> <p>51/61</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>12</p> </td> <td> <p>ICMS RETIDO</p> </td> <td> <p>Valor do ICMS retido pelo contribuinte substituto</p> </td> <td> <p>62/72</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>13</p> </td> <td> <p>"FILLER"</p> </td> <td>  </td> <td> <p>73/98</p> </td> <td> <p>X</p> </td> </tr> <tr> <td> <p>14</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>Inscrição estadual do destinatário</p> </td> <td> <p>99/116</p> </td> <td> <p>X</p> </td> </tr> <tr> <td> <p>15</p> </td> <td> <p>FILLER"</p> </td> <td>  </td> <td> <p>117/126</p> </td> <td> <p>X</p> </td> </tr> </tbody> </table>
+| Nº | DENOMINAÇÃO DO CAMPO | CONTEÚDO | POSIÇÃO | FORMATO |
+| --- | --- | --- | --- | --- |
+| 01 | TIPO | "53" | ½ | N |
+| 02 | SITUAÇÃO | Conforme tabela de códigos indicada no item 9 | 3/4 | N |
+| 03 | DATA EMISSÃO | A data do lançamento do documento no livro fiscal pertinente | 5/10 | D |
+| 04 | CGC | CGC do destinatário | 11/24 | N |
+| 05 | UNIDADE DA FEDERAÇÃO | UF do destinatário | 25/26 | A |
+| 06 | SÉRIE | Série do documento fiscal | 27/27 | A |
+| 07 | SUBSÉRIE | Subsérie do documento fiscal | 28/29 | X |
+| 08 | NÚMERO | Número do documento fiscal | 30/35 | N |
+| 09 | CFOP | Código Fiscal da Operação e Prestação. Um registro para cada CFOP do documento fiscal | 36/38 | N |
+| 10 | VALOR CONTÁBIL | Valor total constante no documento Fiscal | 39/50 | N |
+| 11 | BASE DE CÁLCULO DO ICMS NA SUBSTITUIÇÃO TRIBUTÁRIA | Base de cálculo sobre a qual foi retido o ICMS | 51/61 | N |
+| 12 | ICMS RETIDO | Valor do ICMS retido pelo contribuinte substituto | 62/72 | N |
+| 13 | "FILLER" |  | 73/98 | X |
+| 14 | INSCRIÇÃO ESTADUAL | Inscrição estadual do destinatário | 99/116 | X |
+| 15 | FILLER" |  | 117/126 | X |
 
 12.1 - OBSERVAÇÕES
 
@@ -498,7 +588,19 @@ NOTA FISCAL/CONTA DE ENERGIA ELÉTRICA, e
 
 NOTA FISCAL DE SERVICO DE TELECOMUNICAÇÕES
 
-<table> <tbody> <tr> <td> <p>Nº</p> </td> <td> <p>DENOMINAÇÃO DO CAMPO</p> </td> <td> <p>CONTEÚDO</p> </td> <td> <p>POSIÇÃO</p> </td> <td> <p>FORMATO</p> </td> </tr> <tr> <td> <p>01</p> </td> <td> <p>TIPO</p> </td> <td> <p>"60"</p> </td> <td> <p>1/2</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>02</p> </td> <td> <p>SITUAÇÃO</p> </td> <td> <p>Conforme tabela de códigos indicada no item 9.</p> </td> <td> <p>3/4</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>03</p> </td> <td> <p>DATA EMISSÃO/ RECEBIMENTO</p> </td> <td> <p>Data do lançamento do(s) documento(s) no livro fiscal pertinente</p> </td> <td> <p>5/10</p> </td> <td> <p>D</p> </td> </tr> <tr> <td> <p>04</p> </td> <td> <p>"FILLER"</p> </td> <td>  </td> <td> <p>11/26</p> </td> <td> <p>X</p> </td> </tr> <tr> <td> <p>05</p> </td> <td> <p>SÉRIE-SUBSÉRIE/ Nº MÁQUINA REGISTRADORA/ Nº PDV</p> </td> <td> <p>Série e subsérie da Nota Fiscal de Serviço de Telecomunicações ou da Nota Fiscal de Venda a Consumidor ou número da máquina registradora ou número do terminal ponto de venda - PDV atribuídos pelo estabelecimento</p> </td> <td> <p>27/29</p> </td> <td> <p>X</p> </td> </tr> <tr> <td> <p>06</p> </td> <td> <p>Nº INICIAL DA NOTA/Nº INICIAL DA ORDEM</p> </td> <td> <p>Número do primeiro documento fiscal emitido no dia</p> </td> <td> <p>30/35</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>07</p> </td> <td> <p>"FILLER"</p> </td> <td>  </td> <td> <p>36/38</p> </td> <td> <p>X</p> </td> </tr> <tr> <td> <p>08</p> </td> <td> <p>VALOR</p> </td> <td> <p>Somatório diário, das saídas documentadas por Nota Fiscal de Venda a Consumidor, de mesma série e subsérie ou somatório diário das saídas documentadas por Nota Fiscal Simplificada ou somatório diário das saídas documentadas por Cupom Fiscal relativo a determinada máquina registradora ou somatório diário das saídas documentadas por Cupom Fiscal PDV relativo a determinado equipamento ou somatório diário das operações documentadas por Nota Fiscal/Conta de Energia Elétrica ou somatório diária das prestações documentadas por Nota Fiscal de Serviço de Telecomunicações da mesma série e subsérie</p> </td> <td> <p>39/54</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>09</p> </td> <td> <p>VALOR DO ICMS</p> </td> <td> <p>Valor do ICMS</p> </td> <td> <p>55/68</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>10</p> </td> <td> <p>MODELO DO DOCUMENTO</p> </td> <td> <p>modelo do documento fiscal</p> </td> <td> <p>69/70</p> </td> <td> <p>X</p> </td> </tr> <tr> <td> <p>09</p> </td> <td> <p>"FILLER"</p> </td> <td>  </td> <td> <p>51/126</p> </td> <td> <p>N</p> </td> </tr> </tbody> </table>
+| Nº | DENOMINAÇÃO DO CAMPO | CONTEÚDO | POSIÇÃO | FORMATO |
+| --- | --- | --- | --- | --- |
+| 01 | TIPO | "60" | 1/2 | N |
+| 02 | SITUAÇÃO | Conforme tabela de códigos indicada no item 9. | 3/4 | N |
+| 03 | DATA EMISSÃO/ RECEBIMENTO | Data do lançamento do(s) documento(s) no livro fiscal pertinente | 5/10 | D |
+| 04 | "FILLER" |  | 11/26 | X |
+| 05 | SÉRIE-SUBSÉRIE/ Nº MÁQUINA REGISTRADORA/ Nº PDV | Série e subsérie da Nota Fiscal de Serviço de Telecomunicações ou da Nota Fiscal de Venda a Consumidor ou número da máquina registradora ou número do terminal ponto de venda - PDV atribuídos pelo estabelecimento | 27/29 | X |
+| 06 | Nº INICIAL DA NOTA/Nº INICIAL DA ORDEM | Número do primeiro documento fiscal emitido no dia | 30/35 | N |
+| 07 | "FILLER" |  | 36/38 | X |
+| 08 | VALOR | Somatório diário, das saídas documentadas por Nota Fiscal de Venda a Consumidor, de mesma série e subsérie ou somatório diário das saídas documentadas por Nota Fiscal Simplificada ou somatório diário das saídas documentadas por Cupom Fiscal relativo a determinada máquina registradora ou somatório diário das saídas documentadas por Cupom Fiscal PDV relativo a determinado equipamento ou somatório diário das operações documentadas por Nota Fiscal/Conta de Energia Elétrica ou somatório diária das prestações documentadas por Nota Fiscal de Serviço de Telecomunicações da mesma série e subsérie | 39/54 | N |
+| 09 | VALOR DO ICMS | Valor do ICMS | 55/68 | N |
+| 10 | MODELO DO DOCUMENTO | modelo do documento fiscal | 69/70 | X |
+| 09 | "FILLER" |  | 51/126 | N |
 
 13.1 ? OBSERVAÇÕES
 
@@ -518,7 +620,30 @@ CONHECIMENTO DE TRANSPORTE AQUAVIÁRIO DE CARGAS;
 
 CONHECIMENTO AÉREO
 
-<table> <tbody> <tr> <td> <p>Nº</p> </td> <td> <p>DENOMINAÇÃO DO CAMPO</p> </td> <td> <p>CONTEÚDO</p> </td> <td> <p>POSIÇÃO</p> </td> <td> <p>FORMATO</p> </td> </tr> <tr> <td> <p>01</p> </td> <td> <p>TIPO</p> </td> <td> <p>"70"</p> </td> <td> <p>1/2</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>02</p> </td> <td> <p>SITUAÇÃO</p> </td> <td> <p>Conforme tabela de códigos indicada no item 9</p> </td> <td> <p>3/4</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>03</p> </td> <td> <p>DATA EMISSÃO/ RECEBIMENTO</p> </td> <td> <p>A data do lançamento do documento no livro fiscal pertinente</p> </td> <td> <p>5/10</p> </td> <td> <p>D</p> </td> </tr> <tr> <td> <p>04</p> </td> <td> <p>CGC</p> </td> <td> <p>O CGC do emitente do documento no caso de aquisição de serviço; CGC do destinatário, no caso de emissão do documento</p> </td> <td> <p>11/24</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>05</p> </td> <td> <p>UNIDADE DA FEDERAÇÃO DO EMITENTE/DESTINATÁRIO</p> </td> <td> <p>UF do emitente do documento, no caso de operação de aquisição de serviço; UF do destinatário, no caso de emissão do documento</p> </td> <td> <p>25/26</p> </td> <td> <p>A</p> </td> </tr> <tr> <td> <p>06</p> </td> <td> <p>SÉRIE</p> </td> <td> <p>Série do documento fiscal</p> </td> <td> <p>27/27</p> </td> <td> <p>A</p> </td> </tr> <tr> <td> <p>07</p> </td> <td> <p>SUBSÉRIE</p> </td> <td> <p>Subsérle do documento fiscal</p> </td> <td> <p>28/29</p> </td> <td> <p>X</p> </td> </tr> <tr> <td> <p>08</p> </td> <td> <p>NÚMERO</p> </td> <td> <p>Número do documento fiscal</p> </td> <td> <p>30/35</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>09</p> </td> <td> <p>CFOP</p> </td> <td> <p>Código Fiscal da Prestação e Prestação. Um registro para cada CFOP do documento fiscal</p> </td> <td> <p>36/38</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>10</p> </td> <td> <p>VALOR CONTÁBIL</p> </td> <td> <p>Valor total constante no conhecimento ou Nota Fiscal de Serviço de Transporte</p> </td> <td> <p>39/50</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>11</p> </td> <td> <p>VALOR - ICMS</p> </td> <td> <p>Montante do Imposto</p> </td> <td> <p>51 /62</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>12</p> </td> <td> <p>UNIDADE DA FEDERAÇÃO - REMETENTE</p> </td> <td> <p>UF do remetente da carga</p> </td> <td> <p>63/64</p> </td> <td> <p>A</p> </td> </tr> <tr> <td> <p>13</p> </td> <td> <p>INSCRIÇÃO ESTADUAL - REMETENTE</p> </td> <td> <p>Inscrição estadual do remetente da carga</p> </td> <td> <p>65/82</p> </td> <td> <p>X</p> </td> </tr> <tr> <td> <p>14</p> </td> <td> <p>VALOR DA CARGA</p> </td> <td> <p>Valor da carga</p> </td> <td> <p>83/94</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>15</p> </td> <td> <p>MODELO DO CONHECIMENTO/NOTA</p> </td> <td> <p>Modelo do conhecimento ou da Nota Fiscal de Serviço de Transporte, conforme subi tem 3.3</p> </td> <td> <p>95/96</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>16</p> </td> <td> <p>CIF/FOB</p> </td> <td> <p>Modalidade do frete. Gravar "V se o frete for nCIFn e "2" se "FOB"</p> </td> <td> <p>97/97</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>17</p> </td> <td> <p>"FILLER"</p> </td> <td>  </td> <td> <p>98/98</p> </td> <td> <p>X</p> </td> </tr> <tr> <td> <p>18</p> </td> <td> <p>INSCRIÇÃO ESTADUAL DO EMITENTE/ DESTINATÁRIO</p> </td> <td> <p>Inscrição estadual dó emitente, se for aquisição de serviço; inscrição estadual do destinatário, no caso de emissão do documento</p> </td> <td> <p>99/116</p> </td> <td> <p>X</p> </td> </tr> <tr> <td> <p>19</p> </td> <td> <p>SÉRIE DA NOTA FISCAL DA CARGA</p> </td> <td> <p>Série da Nota Fiscal da carga</p> </td> <td> <p>117/117</p> </td> <td> <p>A</p> </td> </tr> <tr> <td> <p>20</p> </td> <td> <p>SUBSÉRIE DA NOTA FISCAL DA CARGA</p> </td> <td> <p>Subsérie da Nota Fiscal da carga</p> </td> <td> <p>118/119</p> </td> <td> <p>X</p> </td> </tr> <tr> <td> <p>21</p> </td> <td> <p>NUMERO DA NOTA FISCAL DA CARGA</p> </td> <td> <p>Número da Nota Fiscal da carga</p> </td> <td> <p>120/125</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>22</p> </td> <td> <p>"FILLER"</p> </td> <td>  </td> <td> <p>126/126</p> </td> <td> <p>X</p> </td> </tr> </tbody> </table>
+| Nº | DENOMINAÇÃO DO CAMPO | CONTEÚDO | POSIÇÃO | FORMATO |
+| --- | --- | --- | --- | --- |
+| 01 | TIPO | "70" | 1/2 | N |
+| 02 | SITUAÇÃO | Conforme tabela de códigos indicada no item 9 | 3/4 | N |
+| 03 | DATA EMISSÃO/ RECEBIMENTO | A data do lançamento do documento no livro fiscal pertinente | 5/10 | D |
+| 04 | CGC | O CGC do emitente do documento no caso de aquisição de serviço; CGC do destinatário, no caso de emissão do documento | 11/24 | N |
+| 05 | UNIDADE DA FEDERAÇÃO DO EMITENTE/DESTINATÁRIO | UF do emitente do documento, no caso de operação de aquisição de serviço; UF do destinatário, no caso de emissão do documento | 25/26 | A |
+| 06 | SÉRIE | Série do documento fiscal | 27/27 | A |
+| 07 | SUBSÉRIE | Subsérle do documento fiscal | 28/29 | X |
+| 08 | NÚMERO | Número do documento fiscal | 30/35 | N |
+| 09 | CFOP | Código Fiscal da Prestação e Prestação. Um registro para cada CFOP do documento fiscal | 36/38 | N |
+| 10 | VALOR CONTÁBIL | Valor total constante no conhecimento ou Nota Fiscal de Serviço de Transporte | 39/50 | N |
+| 11 | VALOR - ICMS | Montante do Imposto | 51 /62 | N |
+| 12 | UNIDADE DA FEDERAÇÃO - REMETENTE | UF do remetente da carga | 63/64 | A |
+| 13 | INSCRIÇÃO ESTADUAL - REMETENTE | Inscrição estadual do remetente da carga | 65/82 | X |
+| 14 | VALOR DA CARGA | Valor da carga | 83/94 | N |
+| 15 | MODELO DO CONHECIMENTO/NOTA | Modelo do conhecimento ou da Nota Fiscal de Serviço de Transporte, conforme subi tem 3.3 | 95/96 | N |
+| 16 | CIF/FOB | Modalidade do frete. Gravar "V se o frete for nCIFn e "2" se "FOB" | 97/97 | N |
+| 17 | "FILLER" |  | 98/98 | X |
+| 18 | INSCRIÇÃO ESTADUAL DO EMITENTE/ DESTINATÁRIO | Inscrição estadual dó emitente, se for aquisição de serviço; inscrição estadual do destinatário, no caso de emissão do documento | 99/116 | X |
+| 19 | SÉRIE DA NOTA FISCAL DA CARGA | Série da Nota Fiscal da carga | 117/117 | A |
+| 20 | SUBSÉRIE DA NOTA FISCAL DA CARGA | Subsérie da Nota Fiscal da carga | 118/119 | X |
+| 21 | NUMERO DA NOTA FISCAL DA CARGA | Número da Nota Fiscal da carga | 120/125 | N |
+| 22 | "FILLER" |  | 126/126 | X |
 
 14.1 - OBSERVAÇÕES:
 
@@ -548,7 +673,19 @@ CONHECIMENTO AÉREO
 
 TOTALIZAÇÃO DO ARQUIVO
 
-<table> <tbody> <tr> <td> <p>Nº</p> </td> <td> <p>DENOMINAÇÃO DO CAMPO</p> </td> <td> <p>CONTEÚDO</p> </td> <td> <p>POSIÇÃO</p> </td> <td> <p>FORMATO</p> </td> </tr> <tr> <td> <p>01</p> </td> <td> <p>TIPO</p> </td> <td> <p>"90"</p> </td> <td> <p>1/2</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>02</p> </td> <td> <p>SITUAÇÃO</p> </td> <td> <p>"00"</p> </td> <td> <p>3/4</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>03</p> </td> <td> <p>CGC</p> </td> <td> <p>O CGC do estabelecimento informante</p> </td> <td> <p>5/18</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>04</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>Inscrição estadual do estabelecimento informante</p> </td> <td> <p>19/36</p> </td> <td> <p>X</p> </td> </tr> <tr> <td> <p>05</p> </td> <td> <p>TOTAL DE REGISTROS TIPO 50</p> </td> <td> <p>Quantidade dos registros tipo 50 do arquivo</p> </td> <td> <p>37/47</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>06</p> </td> <td> <p>TOTAL DE REGISTROS TIPO 51</p> </td> <td> <p>Quantidade dos registros tipo 51 do arquivo</p> </td> <td> <p>48/58</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>07</p> </td> <td> <p>TOTAL DE REGISTROS TIPO 53</p> </td> <td> <p>Quantidade dos registros tipo 53 do arquivo</p> </td> <td> <p>59/69</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>08</p> </td> <td> <p>TOTAL DE REGISTROS TIPO 60</p> </td> <td> <p>Quantidade dos registros tipo 60 do arquivo</p> </td> <td> <p>70/80</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>09</p> </td> <td> <p>TOTAL DE REGISTROS TIPO 70</p> </td> <td> <p>Quantidade dos registros tipo 70 do arquivo</p> </td> <td> <p>81/91</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>10</p> </td> <td> <p>TOTAL GERAL</p> </td> <td> <p>Quantidade de registros existentes no arquivo</p> </td> <td> <p>92/102</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>11</p> </td> <td> <p>"FILLER"</p> </td> <td>  </td> <td> <p>103/126</p> </td> <td> <p>X</p> </td> </tr> </tbody> </table>
+| Nº | DENOMINAÇÃO DO CAMPO | CONTEÚDO | POSIÇÃO | FORMATO |
+| --- | --- | --- | --- | --- |
+| 01 | TIPO | "90" | 1/2 | N |
+| 02 | SITUAÇÃO | "00" | 3/4 | N |
+| 03 | CGC | O CGC do estabelecimento informante | 5/18 | N |
+| 04 | INSCRIÇÃO ESTADUAL | Inscrição estadual do estabelecimento informante | 19/36 | X |
+| 05 | TOTAL DE REGISTROS TIPO 50 | Quantidade dos registros tipo 50 do arquivo | 37/47 | N |
+| 06 | TOTAL DE REGISTROS TIPO 51 | Quantidade dos registros tipo 51 do arquivo | 48/58 | N |
+| 07 | TOTAL DE REGISTROS TIPO 53 | Quantidade dos registros tipo 53 do arquivo | 59/69 | N |
+| 08 | TOTAL DE REGISTROS TIPO 60 | Quantidade dos registros tipo 60 do arquivo | 70/80 | N |
+| 09 | TOTAL DE REGISTROS TIPO 70 | Quantidade dos registros tipo 70 do arquivo | 81/91 | N |
+| 10 | TOTAL GERAL | Quantidade de registros existentes no arquivo | 92/102 | N |
+| 11 | "FILLER" |  | 103/126 | X |
 
 15.1 OBSERVAÇÕES
 

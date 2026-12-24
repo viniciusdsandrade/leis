@@ -51,4 +51,12 @@ Nelson Vicente Portela Pellegrino
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO </strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: construção de Unidade Escolar<br> 			ÁREA: 13.428,00m²<br> 			LOCALIDADE: Bairro Jardim Araújo<br> 			MUNICÍPIO: Capim Grosso - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Ponto</strong></p> 			</td> 			<td> 			<p><strong>Coord.Norte</strong><br><strong> 			(m)</strong></p> 			</td> 			<td> 			<p><strong>Coord.Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p><strong>Distância</strong><br><strong> 			(m)</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8742410,078</p> 			</td> 			<td> 			<p>389044,222</p> 			</td> 			<td> 			<p>109°05'26"</p> 			</td> 			<td> 			<p>92,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8742397,792</p> 			</td> 			<td> 			<p>389131,730</p> 			</td> 			<td> 			<p>199°18'32"</p> 			</td> 			<td> 			<p>145,31</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8742242,651</p> 			</td> 			<td> 			<p>389083,680</p> 			</td> 			<td> 			<p>288°32'22"</p> 			</td> 			<td> 			<p>92,63</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8742227,104</p> 			</td> 			<td> 			<p>388995,855</p> 			</td> 			<td> 			<p>19°19'06"</p> 			</td> 			<td> 			<p>146,21</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 476,75m<br> 			Área total: 13.428,00m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: construção de Unidade Escolar<br>ÁREA: 13.428,00m²<br>LOCALIDADE: Bairro Jardim Araújo<br>MUNICÍPIO: Capim Grosso - Bahia</td></tr>
+<tr><td><strong>Ponto</strong></td><td><strong>Coord.Norte</strong><br><strong>(m)</strong></td><td><strong>Coord.Leste (m)</strong></td><td><strong>Azimute</strong></td><td><strong>Distância</strong><br><strong>(m)</strong></td></tr>
+<tr><td>1</td><td>8742410,078</td><td>389044,222</td><td>109°05'26"</td><td>92,60</td></tr>
+<tr><td>2</td><td>8742397,792</td><td>389131,730</td><td>199°18'32"</td><td>145,31</td></tr>
+<tr><td>3</td><td>8742242,651</td><td>389083,680</td><td>288°32'22"</td><td>92,63</td></tr>
+<tr><td>4</td><td>8742227,104</td><td>388995,855</td><td>19°19'06"</td><td>146,21</td></tr>
+<tr><td colspan="5">Perímetro: 476,75m<br>Área total: 13.428,00m²</td></tr>
+</table>

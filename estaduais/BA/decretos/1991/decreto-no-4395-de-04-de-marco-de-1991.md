@@ -32,4 +32,19 @@ NILO COELHO
 
 ANEXO ÚNICO
 
-<table> <tbody> <tr> <td> <p>POSTO/GRADUAÇÃO</p> </td> <td> </td> </tr> <tr> <td> <p>Coronel</p> </td> <td> <p>205,00</p> </td> </tr> <tr> <td> <p>Tenente Coronel</p> </td> <td> <p>205,00</p> </td> </tr> <tr> <td> <p>Major</p> </td> <td> <p>205,00</p> </td> </tr> <tr> <td> <p>Capitão</p> </td> <td> <p>205,00</p> </td> </tr> <tr> <td> <p>Primeiro Tenente</p> </td> <td> <p>195,00</p> </td> </tr> <tr> <td> <p>Segundo Tenente</p> </td> <td> <p>195,00</p> </td> </tr> <tr> <td> <p>Aspirante Oficial</p> </td> <td> <p>157,00</p> </td> </tr> <tr> <td> <p>Sub-Tenente</p> </td> <td> <p>195,00</p> </td> </tr> <tr> <td> <p>Primeiro Sargento</p> </td> <td> <p>190,00</p> </td> </tr> <tr> <td> <p>Segundo Sargento</p> </td> <td> <p>190,00</p> </td> </tr> <tr> <td> <p>Terceiro Sargento</p> </td> <td> <p>190,00</p> </td> </tr> <tr> <td> <p>Cabo</p> </td> <td> <p>170,00</p> </td> </tr> <tr> <td> <p>Soldado 1ª Classe</p> </td> <td> <p>160,00</p> </td> </tr> <tr> <td> <p>Soldado 2ª Classe</p> </td> <td> <p>160,00</p> </td> </tr> </tbody> </table>
+| POSTO/GRADUAÇÃO |  |
+| --- | --- |
+| Coronel | 205,00 |
+| Tenente Coronel | 205,00 |
+| Major | 205,00 |
+| Capitão | 205,00 |
+| Primeiro Tenente | 195,00 |
+| Segundo Tenente | 195,00 |
+| Aspirante Oficial | 157,00 |
+| Sub-Tenente | 195,00 |
+| Primeiro Sargento | 190,00 |
+| Segundo Sargento | 190,00 |
+| Terceiro Sargento | 190,00 |
+| Cabo | 170,00 |
+| Soldado 1ª Classe | 160,00 |
+| Soldado 2ª Classe | 160,00 |

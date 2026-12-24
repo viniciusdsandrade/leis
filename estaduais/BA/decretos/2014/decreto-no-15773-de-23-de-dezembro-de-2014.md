@@ -42,8 +42,32 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO I</p> <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p> <p>IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO 20m³ </p> <p>MUNICÍPIO: ARACI</p> <p>LOCALIDADE: BARREIRA</p> <p>DATUM: SIRGAS 2000</p> <p>MERIDIANO CENTRAL: 39ºW</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8776362.097</p> </td> <td> <p>495090.791</p> </td> <td> <p>177º00'08"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8776352.110</p> </td> <td> <p>495091.314</p> </td> <td> <p>267º00'07"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8776351.587</p> </td> <td> <p>495081.328</p> </td> <td> <p>357º00'07"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8776361.573</p> </td> <td> <p>495080.805</p> </td> <td> <p>86º59'46"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 40,00m</p> <p>Área total = 100,00m² - 0,01000ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO I<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO 20m³<br>MUNICÍPIO: ARACI<br>LOCALIDADE: BARREIRA<br>DATUM: SIRGAS 2000<br>MERIDIANO CENTRAL: 39ºW</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8776362.097</td><td>495090.791</td><td>177º00'08"</td><td>10,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8776352.110</td><td>495091.314</td><td>267º00'07"</td><td>10,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8776351.587</td><td>495081.328</td><td>357º00'07"</td><td>10,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8776361.573</td><td>495080.805</td><td>86º59'46"</td><td>10,00</td></tr>
+<tr><td colspan="6">Perímetro = 40,00m<br>Área total = 100,00m² - 0,01000ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO II</p> <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p> <p>IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO 10m³ </p> <p>MUNICÍPIO: ARACI</p> <p>COMARCA: BARREIRO BRANCO</p> <p>DATUM: SIRGAS 2000</p> <p>MERIDIANO CENTRAL: 39ºW</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8753059.225</p> </td> <td> <p>501303.829</p> </td> <td> <p>109º39'48"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8753055.860</p> </td> <td> <p>501313.246</p> </td> <td> <p>199º39'48"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8753046.443</p> </td> <td> <p>501309.881</p> </td> <td> <p>289º39'50"</p> </td> <td> <p>9,97</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8753049.797</p> </td> <td> <p>501300.495</p> </td> <td> <p>19º28'30"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 39,97m</p> <p>Área total = 99,85m² - 0,009985ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO II<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO 10m³<br>MUNICÍPIO: ARACI<br>COMARCA: BARREIRO BRANCO<br>DATUM: SIRGAS 2000<br>MERIDIANO CENTRAL: 39ºW</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8753059.225</td><td>501303.829</td><td>109º39'48"</td><td>10,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8753055.860</td><td>501313.246</td><td>199º39'48"</td><td>10,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8753046.443</td><td>501309.881</td><td>289º39'50"</td><td>9,97</td></tr>
+<tr><td>M04</td><td>M01</td><td>8753049.797</td><td>501300.495</td><td>19º28'30"</td><td>10,00</td></tr>
+<tr><td colspan="6">Perímetro = 39,97m<br>Área total = 99,85m² - 0,009985ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO III</p> <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p> <p>IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO 10m³ </p> <p>MUNICÍPIO: ARACI</p> <p>LOCALIDADE: RESINA</p> <p>DATUM: SIRGAS 2000</p> <p>MERIDIANO CENTRAL: 39º W</p> <p> </p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8752021.717</p> </td> <td> <p>497762.042</p> </td> <td> <p>91º44'11"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8752021.414</p> </td> <td> <p>497772.037</p> </td> <td> <p>181º44'11"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8752011.419</p> </td> <td> <p>497771.734</p> </td> <td> <p>271º44'11"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8752011.722</p> </td> <td> <p>497761.739</p> </td> <td> <p>1º44'11"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 40,00m</p> <p>Área total = 100,00m² - 0,01000ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO III<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO 10m³<br>MUNICÍPIO: ARACI<br>LOCALIDADE: RESINA<br>DATUM: SIRGAS 2000<br>MERIDIANO CENTRAL: 39º W</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8752021.717</td><td>497762.042</td><td>91º44'11"</td><td>10,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8752021.414</td><td>497772.037</td><td>181º44'11"</td><td>10,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8752011.419</td><td>497771.734</td><td>271º44'11"</td><td>10,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8752011.722</td><td>497761.739</td><td>1º44'11"</td><td>10,00</td></tr>
+<tr><td colspan="6">Perímetro = 40,00m<br>Área total = 100,00m² - 0,01000ha</td></tr>
+</table>

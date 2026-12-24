@@ -890,7 +890,11 @@ XXVIII -a alínea "c" ao inciso III do art. 938:
 
 XXIX -o item 34 ao anexo 88:
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td colspan="2"> <p>MVA (%)</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>AQUISIÇÕES NA INDÚSTRIA</p> </td> <td> <p>AQUISIÇÕES NO ATACADO</p> </td> </tr> <tr> <td> <p>34</p> </td> <td> <p>Calçados</p> </td> <td> <p>35</p> </td> <td> <p>35</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>ITEM</td><td>MERCADORIA</td><td colspan="2">MVA (%)</td></tr>
+<tr><td></td><td></td><td>AQUISIÇÕES NA INDÚSTRIA</td><td>AQUISIÇÕES NO ATACADO</td></tr>
+<tr><td>34</td><td>Calçados</td><td>35</td><td>35</td></tr>
+</table>
 
 **Art. 3º** As disposições do Regulamento do Programa de Desenvolvimento Industrial e de Integração Econômica do Estado da Bahia - DESENVOLVE, aprovado pelo Decreto nº 8.205, de 03 de abril de 2002, abaixo indicadas, passam a vigorar com as seguintes alterações:
 

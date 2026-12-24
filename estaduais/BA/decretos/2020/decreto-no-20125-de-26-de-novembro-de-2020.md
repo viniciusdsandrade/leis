@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			IMÓVEL: Estação Elevatória de Esgoto<br> 			MUNICÍPIO: Salvador - Bahia<br> 			LOCALIDADE: Rua Dr. Altino Teixeira, s/n, Porto Seco.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8.572.537,3600</p> 			</td> 			<td> 			<p>558.968,5200</p> 			</td> 			<td> 			<p>154°14'41''</p> 			</td> 			<td> 			<p>10,02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8.572.528,3310</p> 			</td> 			<td> 			<p>558.972,8761</p> 			</td> 			<td> 			<p>236°41'18''</p> 			</td> 			<td> 			<p>18,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8.572.518,4455</p> 			</td> 			<td> 			<p>558.957,8336</p> 			</td> 			<td> 			<p>323°55'44''</p> 			</td> 			<td> 			<p>6,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8.572.523,2952</p> 			</td> 			<td> 			<p>558.954,3009</p> 			</td> 			<td> 			<p>45°18'45''</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 148,76m²<br> 			Perímetro: 54,02m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>IMÓVEL: Estação Elevatória de Esgoto<br>MUNICÍPIO: Salvador - Bahia<br>LOCALIDADE: Rua Dr. Altino Teixeira, s/n, Porto Seco.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.572.537,3600</td><td>558.968,5200</td><td>154°14'41''</td><td>10,02</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.572.528,3310</td><td>558.972,8761</td><td>236°41'18''</td><td>18,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.572.518,4455</td><td>558.957,8336</td><td>323°55'44''</td><td>6,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.572.523,2952</td><td>558.954,3009</td><td>45°18'45''</td><td>20,00</td></tr>
+<tr><td colspan="6">Área: 148,76m²<br>Perímetro: 54,02m</td></tr>
+</table>

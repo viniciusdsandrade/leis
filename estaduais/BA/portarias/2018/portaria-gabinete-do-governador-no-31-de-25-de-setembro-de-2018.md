@@ -17,7 +17,9 @@ PORTARIA Nº 31 DE 25 DE SETEMBRO DE 2018
 
 **O CHEFE DE GABINETE DO GOVERNADOR**, no uso de suas atribuições, e tendo em vista os elementos constantes do Processo Administrativo abaixo relacionado, resolve conceder à servidora integrante do Quadro de Pessoal deste Gabinete do Governador, o direito a Licença-Prêmio, com base no artigo 107 da Lei nº 6.677/94:
 
-<table> <tbody> <tr> <td> <p>   <strong>Processo</strong></p> </td> <td> <p><strong>Matrícula</strong></p> </td> <td> <p>Nome</p> </td> <td> <p>Quinquênio</p> </td> <td> <p>Data Início</p> </td> <td> <p>Data Fim</p> </td> <td> <p>Finalidade</p> </td> </tr> <tr> <td> <p>0100180015102</p> </td> <td> <p>14.143.475-6</p> </td> <td> <p>Aurea Maria da Silva</p> </td> <td> <p>25.08.1996 a 24.08.2001</p> </td> <td> <p>25.09.2018</p> </td> <td> <p>24.10.2018</p> </td> <td> <p>Gozo</p> </td> </tr> </tbody> </table>
+| **Processo** | **Matrícula** | Nome | Quinquênio | Data Início | Data Fim | Finalidade |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0100180015102 | 14.143.475-6 | Aurea Maria da Silva | 25.08.1996 a 24.08.2001 | 25.09.2018 | 24.10.2018 | Gozo |
 
 CÍCERO DE CARVALHO MONTEIRO
 

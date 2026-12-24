@@ -17,7 +17,9 @@ PORTARIA Nº 01112972 DE 14 DE AGOSTO DE 2026
 
 **O(A) Chefe de Gabinete do Governador do(a) GABINETE DO GOVERNADOR - GAB GOV**, no uso de suas atribuições e tendo em vista o disposto no(a) art. 116 da Lei nº 6.677, de 26 de setembro de 1994, resolve averbar, nos registros funcionais do(s) servidor(es) do Quadro de Pessoal do(a) GAB GOV, o tempo de serviço prestado à Administração Pública:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Matrícula</p> 			</td> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>Cargo</p> 			</td> 			<td> 			<p>Órgão</p> 			</td> 			<td> 			<p>Poder/Esfera</p> 			</td> 			<td> 			<p>Data Início</p> 			</td> 			<td> 			<p>Data Fim</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>92190107</p> 			</td> 			<td> 			<p>DANIELA DA SILVA MOTA</p> 			</td> 			<td> 			<p>Coordenador Tecnico</p> 			</td> 			<td> 			<p>SEC</p> 			</td> 			<td> 			<p>Executivo/ Estado</p> 			</td> 			<td> 			<p>25.11.2008</p> 			</td> 			<td> 			<p>22.07.2026</p> 			</td> 		</tr> 	</tbody> </table>
+| Matrícula | Nome | Cargo | Órgão | Poder/Esfera | Data Início | Data Fim |
+| --- | --- | --- | --- | --- | --- | --- |
+| 92190107 | DANIELA DA SILVA MOTA | Coordenador Tecnico | SEC | Executivo/ Estado | 25.11.2008 | 22.07.2026 |
 
 Finalidade: ADICIONAL DE TEMPO DE SERVIÇO
 

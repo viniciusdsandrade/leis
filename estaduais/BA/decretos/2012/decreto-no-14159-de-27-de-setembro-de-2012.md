@@ -49,24 +49,90 @@ Anexo I alterado pelo art.2º do Decreto nº 15.041, de 08 de abril de 2014.
 
 ## ANEXO I
 
-<table> <tbody> <tr> <td colspan="6"> <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p> <p>IMÓVEL: CR - Centro de Reservação  2000m³</p> <p>MUNICÍPIO: Monte Santo</p> <p>LOCALIDADE:    Sede Municipal</p> <p>DATUM: Sirgas 2000</p> <p>MERID. CENTRAL: 39º W</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute              </p> </td> <td> <p>Distância(m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8.847.108,33</p> </td> <td> <p>463.431,56</p> </td> <td> <p>90º55'18"</p> </td> <td> <p>59,68</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8.847.060,16</p> </td> <td> <p>463.429,03</p> </td> <td> <p>183º00'24"</p> </td> <td> <p>48,24</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8.847.058,59</p> </td> <td> <p>463.503,52</p> </td> <td> <p>91º12'27"</p> </td> <td> <p>74,51</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M05</p> </td> <td> <p>8.847.043,56</p> </td> <td> <p>463.499,37</p> </td> <td> <p>195º26'08"</p> </td> <td> <p>15,59</p> </td> </tr> <tr> <td> <p>M05</p> </td> <td> <p>M06</p> </td> <td> <p>8.847.048,87</p> </td> <td> <p>463.369,01</p> </td> <td> <p>272º19'57"</p> </td> <td> <p>130,47</p> </td> </tr> <tr> <td> <p>M06</p> </td> <td> <p>M01</p> </td> <td> <p>8.847.109,29</p> </td> <td> <p>463.371,89</p> </td> <td> <p>2º43'44"</p> </td> <td> <p>60,49</p> </td> </tr> <tr> <td colspan="2"> <p>Perímetro: 388,97m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Área Total: 4.693,60m²       0,469360Ha</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: CR - Centro de Reservação 2000m³<br>MUNICÍPIO: Monte Santo<br>LOCALIDADE: Sede Municipal<br>DATUM: Sirgas 2000<br>MERID. CENTRAL: 39º W</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8.847.108,33</td><td>463.431,56</td><td>90º55'18"</td><td>59,68</td></tr>
+<tr><td>M02</td><td>M03</td><td>8.847.060,16</td><td>463.429,03</td><td>183º00'24"</td><td>48,24</td></tr>
+<tr><td>M03</td><td>M04</td><td>8.847.058,59</td><td>463.503,52</td><td>91º12'27"</td><td>74,51</td></tr>
+<tr><td>M04</td><td>M05</td><td>8.847.043,56</td><td>463.499,37</td><td>195º26'08"</td><td>15,59</td></tr>
+<tr><td>M05</td><td>M06</td><td>8.847.048,87</td><td>463.369,01</td><td>272º19'57"</td><td>130,47</td></tr>
+<tr><td>M06</td><td>M01</td><td>8.847.109,29</td><td>463.371,89</td><td>2º43'44"</td><td>60,49</td></tr>
+<tr><td colspan="2">Perímetro: 388,97m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Área Total: 4.693,60m² 0,469360Ha</td><td></td><td></td><td></td></tr>
+</table>
 
 ## ANEXO II
 
-<table> <tbody> <tr> <td colspan="7"> <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="7"> <p>IMÓVEL: RED_20m3(2x) - RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO 20m3(2X)</p> <p>MUNICÍPIO:         MONTE SANTO</p> <p>LOCALIDADE:    LAGE</p> <p>DATUM:                SAD-69</p> <p>MERID. CENTRAL:        39º EGr</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td colspan="2"> <p>Coord. Este (m)</p> </td> <td> <p>Azimute </p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8842696,32</p> </td> <td colspan="2"> <p>471249,08</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>30,00</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8842666,32</p> </td> <td colspan="2"> <p>471249,08</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>30,00</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8842666,32</p> </td> <td colspan="2"> <p>471219,08</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>30,00</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8842696,32</p> </td> <td colspan="2"> <p>471219,08</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>30,00</p> </td> </tr> <tr> <td colspan="7"> <p>Perímetro:           120,00m</p> </td> </tr> <tr> <td colspan="4"> <p>Área Total:         900,00m²</p> </td> <td colspan="3"> <p>0,090000Ha</p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="7">IMÓVEL: RED_20m3(2x) - RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO 20m3(2X)<br>MUNICÍPIO: MONTE SANTO<br>LOCALIDADE: LAGE<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td colspan="2">Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8842696,32</td><td colspan="2">471249,08</td><td>90º00'00"</td><td>30,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8842666,32</td><td colspan="2">471249,08</td><td>180º00'00"</td><td>30,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8842666,32</td><td colspan="2">471219,08</td><td>270º00'00"</td><td>30,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8842696,32</td><td colspan="2">471219,08</td><td>360º00'00"</td><td>30,00</td></tr>
+<tr><td colspan="7">Perímetro: 120,00m</td></tr>
+<tr><td colspan="4">Área Total: 900,00m²</td><td colspan="3">0,090000Ha</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 ## ANEXO III
 
-<table> <tbody> <tr> <td colspan="7"> <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="7"> <p>IMÓVEL:              BOOSTER</p> <p>MUNICÍPIO:         MONTE SANTO</p> <p>LOCALIDADE:    LAJINHA</p> <p>DATUM:                SAD-69</p> <p>MERID. CENTRAL:        39º EGr</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td colspan="2"> <p>Coord. Este (m)</p> </td> <td> <p>Azimute </p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8843678,55</p> </td> <td colspan="2"> <p>476710,20</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>30,00</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8843648,55</p> </td> <td colspan="2"> <p>476710,20</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>30,00</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8843648,55</p> </td> <td colspan="2"> <p>476680,20</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>30,00</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8843678,55</p> </td> <td colspan="2"> <p>476680,20</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>30,00</p> </td> </tr> <tr> <td colspan="7"> <p>Perímetro:           120,00m</p> </td> </tr> <tr> <td colspan="4"> <p>Área Total:         900,00m²</p> </td> <td colspan="3"> <p>0,090000Ha</p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="7">IMÓVEL: BOOSTER<br>MUNICÍPIO: MONTE SANTO<br>LOCALIDADE: LAJINHA<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td colspan="2">Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8843678,55</td><td colspan="2">476710,20</td><td>90º00'00"</td><td>30,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8843648,55</td><td colspan="2">476710,20</td><td>180º00'00"</td><td>30,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8843648,55</td><td colspan="2">476680,20</td><td>270º00'00"</td><td>30,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8843678,55</td><td colspan="2">476680,20</td><td>360º00'00"</td><td>30,00</td></tr>
+<tr><td colspan="7">Perímetro: 120,00m</td></tr>
+<tr><td colspan="4">Área Total: 900,00m²</td><td colspan="3">0,090000Ha</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 ## ANEXO IV
 
-<table> <tbody> <tr> <td colspan="7"> <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="7"> <p>IMÓVEL: RED_20m3(2X) - RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO 20m3(2X)</p> <p>MUNICÍPIO:         MONTE SANTO</p> <p>LOCALIDADE:    LAJINHA</p> <p>DATUM:                SAD-69</p> <p>MERID. CENTRAL:        39º EGr</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td colspan="2"> <p>Coord. Este (m)</p> </td> <td> <p>Azimute </p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8843390,12</p> </td> <td colspan="2"> <p>474589,61</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>30,00</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8843360,12</p> </td> <td colspan="2"> <p>474589,61</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>30,00</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8843360,12</p> </td> <td colspan="2"> <p>474559,61</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>30,00</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8843390,12</p> </td> <td colspan="2"> <p>474559,61</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>30,00</p> </td> </tr> <tr> <td colspan="7"> <p>Perímetro:           120,00m</p> </td> </tr> <tr> <td colspan="4"> <p>Área Total:         900,00m²</p> </td> <td colspan="3"> <p>0,090000Ha</p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="7">IMÓVEL: RED_20m3(2X) - RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO 20m3(2X)<br>MUNICÍPIO: MONTE SANTO<br>LOCALIDADE: LAJINHA<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td colspan="2">Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8843390,12</td><td colspan="2">474589,61</td><td>90º00'00"</td><td>30,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8843360,12</td><td colspan="2">474589,61</td><td>180º00'00"</td><td>30,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8843360,12</td><td colspan="2">474559,61</td><td>270º00'00"</td><td>30,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8843390,12</td><td colspan="2">474559,61</td><td>360º00'00"</td><td>30,00</td></tr>
+<tr><td colspan="7">Perímetro: 120,00m</td></tr>
+<tr><td colspan="4">Área Total: 900,00m²</td><td colspan="3">0,090000Ha</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 ## ANEXO V
 
-<table> <tbody> <tr> <td colspan="7"> <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="7"> <p>IMÓVEL: RED_20m3 - RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO 20m3</p> <p>MUNICÍPIO:         MONTE SANTO</p> <p>LOCALIDADE:    CONTENDAS</p> <p>DATUM:                SAD-69</p> <p>MERID. CENTRAL:        39º EGr</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td colspan="2"> <p>Coord. Este (m)</p> </td> <td> <p>Azimute </p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8843915,13</p> </td> <td colspan="2"> <p>482392,76</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>30,00</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8843885,13</p> </td> <td colspan="2"> <p>482392,76</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>30,00</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8843885,13</p> </td> <td colspan="2"> <p>482362,76</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>30,00</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8843915,13</p> </td> <td colspan="2"> <p>482362,76</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>30,00</p> </td> </tr> <tr> <td colspan="7"> <p>Perímetro:           120,00m</p> </td> </tr> <tr> <td colspan="4"> <p>Área Total:         900,00m²</p> </td> <td colspan="3"> <p>0,090000Ha</p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="7">IMÓVEL: RED_20m3 - RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO 20m3<br>MUNICÍPIO: MONTE SANTO<br>LOCALIDADE: CONTENDAS<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td colspan="2">Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8843915,13</td><td colspan="2">482392,76</td><td>90º00'00"</td><td>30,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8843885,13</td><td colspan="2">482392,76</td><td>180º00'00"</td><td>30,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8843885,13</td><td colspan="2">482362,76</td><td>270º00'00"</td><td>30,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8843915,13</td><td colspan="2">482362,76</td><td>360º00'00"</td><td>30,00</td></tr>
+<tr><td colspan="7">Perímetro: 120,00m</td></tr>
+<tr><td colspan="4">Área Total: 900,00m²</td><td colspan="3">0,090000Ha</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 ## ANEXO VI
 
-<table> <tbody> <tr> <td colspan="7"> <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="7"> <p>IMÓVEL: RED_20m3 - RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO 20m3</p> <p>MUNICÍPIO:         MONTE SANTO</p> <p>LOCALIDADE:    MANDASSAIA</p> <p>DATUM:                SAD-69</p> <p>MERID. CENTRAL:        39º EGr</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td colspan="2"> <p>Coord. Este (m)</p> </td> <td> <p>Azimute </p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8838695,10</p> </td> <td colspan="2"> <p>477156,24</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>30,00</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8838665,10</p> </td> <td colspan="2"> <p>477156,24</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>30,00</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8838665,10</p> </td> <td colspan="2"> <p>477126,24</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>30,00</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8838695,10</p> </td> <td colspan="2"> <p>477126,24</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>30,00</p> </td> </tr> <tr> <td colspan="7"> <p>Perímetro:           120,00m</p> </td> </tr> <tr> <td colspan="4"> <p>Área Total:         900,00m²</p> </td> <td colspan="3"> <p>0,090000Ha</p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="7">IMÓVEL: RED_20m3 - RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO 20m3<br>MUNICÍPIO: MONTE SANTO<br>LOCALIDADE: MANDASSAIA<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td colspan="2">Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8838695,10</td><td colspan="2">477156,24</td><td>90º00'00"</td><td>30,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8838665,10</td><td colspan="2">477156,24</td><td>180º00'00"</td><td>30,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8838665,10</td><td colspan="2">477126,24</td><td>270º00'00"</td><td>30,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8838695,10</td><td colspan="2">477126,24</td><td>360º00'00"</td><td>30,00</td></tr>
+<tr><td colspan="7">Perímetro: 120,00m</td></tr>
+<tr><td colspan="4">Área Total: 900,00m²</td><td colspan="3">0,090000Ha</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>

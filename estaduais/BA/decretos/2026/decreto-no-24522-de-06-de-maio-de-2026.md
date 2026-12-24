@@ -43,4 +43,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto<br> 			MUNICÍPIO: Caravelas - Bahia<br> 			LOCALIDADE: Condomínio Vila Residencial São José das Caravelas, Quadra C, Lote nº 09, Barra de Caravelas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>480.391,1287</p> 			</td> 			<td> 			<p>8.039.622,6759</p> 			</td> 			<td> 			<p>41°36'13"</p> 			</td> 			<td> 			<p>40,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>480.417,6877</p> 			</td> 			<td> 			<p>8.039.652,5861</p> 			</td> 			<td> 			<p>126°21'11"</p> 			</td> 			<td> 			<p>8,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>480.424,1308</p> 			</td> 			<td> 			<p>8.039.647,8440</p> 			</td> 			<td> 			<p>221°36'14"</p> 			</td> 			<td> 			<p>40,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>480.397,5718</p> 			</td> 			<td> 			<p>8.039.617,9339</p> 			</td> 			<td> 			<p>306°21'09"</p> 			</td> 			<td> 			<p>8,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área Total: 318,66m²<br> 			Perímetro: 96,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto<br>MUNICÍPIO: Caravelas - Bahia<br>LOCALIDADE: Condomínio Vila Residencial São José das Caravelas, Quadra C, Lote nº 09, Barra de Caravelas</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>480.391,1287</td><td>8.039.622,6759</td><td>41°36'13"</td><td>40,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>480.417,6877</td><td>8.039.652,5861</td><td>126°21'11"</td><td>8,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>480.424,1308</td><td>8.039.647,8440</td><td>221°36'14"</td><td>40,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>480.397,5718</td><td>8.039.617,9339</td><td>306°21'09"</td><td>8,00</td></tr>
+<tr><td colspan="6">Área Total: 318,66m²<br>Perímetro: 96,00m</td></tr>
+</table>

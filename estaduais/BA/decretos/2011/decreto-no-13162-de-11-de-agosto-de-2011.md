@@ -44,4 +44,12 @@ Secretário do Meio Ambiente
 
 ANEXO ÚNICO
 
-<table>  <tr>      <td colspan="6">   <p>CAMAÇARI - ESPAÇO ALFA II</p>   <p>ÁREA - 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>     </tr>  <tr>   <td colspan="2">   <p>M 01</p>   </td>   <td>   <p>574945,5</p>   </td>   <td>   <p>8593641,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>     </tr>  <tr>   <td colspan="2">   <p>M 02</p>   </td>   <td>   <p>574938,5</p>   </td>   <td>   <p>8593641,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>     </tr>  <tr>   <td colspan="2">   <p>M 03</p>   </td>   <td>   <p>574938,5</p>   </td>   <td>   <p>8593634,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>     </tr>  <tr>   <td colspan="2">   <p>M 04</p>   </td>   <td>   <p>574945,5</p>   </td>   <td>   <p>8593634,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>     </tr>   <tr>               </tr>  </table>
+<table>
+<tr><td colspan="6">CAMAÇARI - ESPAÇO ALFA II<br>ÁREA - 49,00m²<br>Poço</td></tr>
+<tr><td colspan="2">PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td colspan="2">M 01</td><td>574945,5</td><td>8593641,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td colspan="2">M 02</td><td>574938,5</td><td>8593641,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td colspan="2">M 03</td><td>574938,5</td><td>8593634,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td colspan="2">M 04</td><td>574945,5</td><td>8593634,5</td><td>7,00m</td><td>360º</td></tr>
+<tr></tr>
+</table>

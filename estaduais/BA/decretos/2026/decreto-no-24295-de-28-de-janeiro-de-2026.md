@@ -43,4 +43,17 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br> 			OBJETO: Execução de Obras de Contenção e Estabilização de Encostas.<br> 			LOCALIDADE: Travessa Princesa Isabel, Bairro de Novo Horizonte<br> 			MUNICÍPIO: Salvador - Bahia<br> 			ÁREA: 4.317,25m²<br> 			PERÍMETRO: 279,88m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E(m)</p> 			</td> 			<td> 			<p>N(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>560.818,20</p> 			</td> 			<td> 			<p>8.569.224,09</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>560.810,57</p> 			</td> 			<td> 			<p>8.569.236,65</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>560.794,91</p> 			</td> 			<td> 			<p>8.569.272,52</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>560.820,17</p> 			</td> 			<td> 			<p>8.569.284,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>560.824,00</p> 			</td> 			<td> 			<p>8.569.280,13</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>560.853,50</p> 			</td> 			<td> 			<p>8.569.290,65</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>560.858,85</p> 			</td> 			<td> 			<p>8.569.260,49</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>560.867,82</p> 			</td> 			<td> 			<p>8.569.203,45</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>560.818,52</p> 			</td> 			<td> 			<p>8.569.200,35</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br>OBJETO: Execução de Obras de Contenção e Estabilização de Encostas.<br>LOCALIDADE: Travessa Princesa Isabel, Bairro de Novo Horizonte<br>MUNICÍPIO: Salvador - Bahia<br>ÁREA: 4.317,25m²<br>PERÍMETRO: 279,88m</td></tr>
+<tr><td>Vértice</td><td>E(m)</td><td>N(m)</td></tr>
+<tr><td>1</td><td>560.818,20</td><td>8.569.224,09</td></tr>
+<tr><td>2</td><td>560.810,57</td><td>8.569.236,65</td></tr>
+<tr><td>3</td><td>560.794,91</td><td>8.569.272,52</td></tr>
+<tr><td>4</td><td>560.820,17</td><td>8.569.284,01</td></tr>
+<tr><td>5</td><td>560.824,00</td><td>8.569.280,13</td></tr>
+<tr><td>6</td><td>560.853,50</td><td>8.569.290,65</td></tr>
+<tr><td>7</td><td>560.858,85</td><td>8.569.260,49</td></tr>
+<tr><td>8</td><td>560.867,82</td><td>8.569.203,45</td></tr>
+<tr><td>9</td><td>560.818,52</td><td>8.569.200,35</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>

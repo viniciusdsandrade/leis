@@ -1698,8 +1698,125 @@ Contém dados de quantidade de GIA-ST gravadas. Só deve conter um único regist
 
 **Descrição dos tipos de registros:**
 
-<table> <tbody> <tr> <td colspan="4"> <p><strong>Registro TIPO 00</strong></p> </td> </tr> <tr> <td> <p>Informação</p> </td> <td> <p>Posição</p>  <p>Inicial</p> </td> <td> <p>Quant.</p>  <p>Caracteres</p> </td> <td> <p>Observação</p> </td> </tr> <tr> <td> <p>Tipo do registro</p> </td> <td> <p>1</p> </td> <td> <p>2</p> </td> <td> <p>Informar: 00 (zero e zero)</p> </td> </tr> <tr> <td> <p>Identificação do arquivo</p> </td> <td> <p>3</p> </td> <td> <p>5</p> </td> <td> <p>Informar: GST  </p> </td> </tr> <tr> <td> <p>Informação padrão fixa</p> </td> <td> <p>8</p> </td> <td> <p>1</p> </td> <td> <p>Informar: O (letra O)</p> </td> </tr> <tr> <td> <p>CPF do responsável pela declaração</p> </td> <td> <p>9</p> </td> <td> <p>11</p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>Nome do responsável pela declaração</p> </td> <td> <p>20</p> </td> <td> <p>35</p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>Ano do layout do arquivo</p> </td> <td> <p>55</p> </td> <td> <p>4</p> </td> <td> <p>Informar: 1999</p> </td> </tr> <tr> <td> <p>Cargo que o responsável pela declaração ocupa na empresa</p> </td> <td> <p>59</p> </td> <td> <p>20</p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>Telefone para contato</p> </td> <td> <p>79</p> </td> <td> <p>16</p> </td> <td> <p>Usar o seguinte formato: </p>  <p></p>  <p>·     os Quatro primeiros caracteres para o DDD; </p>  <p></p>  <p>·     os Quatro caracteres seguintes para o prefixo;</p>  <p></p>  <p>·     os Quatro seguintes para o complemento do número do telefone</p>  <p></p>  <p>·     Os quatro últimos para ramal.</p>  <p></p>  <p>Obs: se o DDD ou o prefixo não utilizarem Quatro dígitos, deixar o primeiro deles em branco. Se não houver ramal, deixar espaços em branco</p> </td> </tr> <tr> <td> <p>Fax para contato</p> </td> <td> <p>95</p> </td> <td> <p>16</p> </td> <td> <p>Usar o mesmo formato usado para o telefone</p> </td> </tr> <tr> <td colspan="4"> <p><strong>Registro TIPO 01</strong></p> </td> </tr> <tr> <td> <p>Informação</p> </td> <td> <p>Posição</p>  <p>Inicial</p> </td> <td> <p>Quant.</p>  <p>Caracteres</p> </td> <td> <p>Observação</p> </td> </tr> <tr> <td> <p>Tipo do registro</p> </td> <td> <p>1</p> </td> <td> <p>2</p> </td> <td> <p>Informar: 01 (zero e um)</p> </td> </tr> <tr> <td> <p>Ano de referência das informações</p> </td> <td> <p>3</p> </td> <td> <p>4</p> </td> <td> <p>Informar ano com 4 dígitos (Ex: 1999)</p> </td> </tr> <tr> <td> <p>Mês de referência das informações</p> </td> <td> <p>7</p> </td> <td> <p>2</p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>Inscrição Estadual da empresa</p> </td> <td> <p>9</p> </td> <td> <p>8</p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>Informação se a declaração é uma retificação de outra declaração já prestada</p> </td> <td> <p>17</p> </td> <td> <p>1</p> </td> <td> <p>Informar: S se for uma retificação ou N se não for</p> </td> </tr> <tr> <td> <p>Razão Social da empresa</p> </td> <td> <p>18</p> </td> <td> <p>50</p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>Código de tipo de logradouro</p> </td> <td> <p>68</p> </td> <td> <p>3</p> </td> <td> <p>Informar o código referente ao tipo de logradouro, conforme tabela de Tipos de Logradouros</p> </td> </tr> <tr> <td> <p>Logradouro</p> </td> <td> <p>71</p> </td> <td> <p>37</p> </td> <td> <p>Informar só o nome da Rua, Avenida, Praça, etc. deixando de fora o tipo de logradouro.</p>  <p></p>  <p>Ex: para <em>Avenida XV de Maio</em>, informar apenas <em>XV de Maio</em>, deixando de fora a palavra <em>Avenida</em>.</p> </td> </tr> <tr> <td> <p>Número </p> </td> <td> <p>108</p> </td> <td> <p>5</p> </td> <td> <p>Informar o número da porta da empresa.</p> </td> </tr> <tr> <td colspan="4"> <p><strong>Registro TIPO 02</strong></p> </td> </tr> <tr> <td> <p>Informação</p> </td> <td> <p>Posição</p>  <p>inicial</p> </td> <td> <p>Quant.</p>  <p>Caracteres</p> </td> <td> <p>Observação</p> </td> </tr> <tr> <td> <p>Tipo do registro</p> </td> <td> <p>1</p> </td> <td> <p>2</p> </td> <td> <p>Informar: 02 (zero e dois)</p> </td> </tr> <tr> <td> <p>Ano de referência das informações</p> </td> <td> <p>3</p> </td> <td> <p>4</p> </td> <td> <p>Informar ano com 4 dígitos (Ex: 1999)</p> </td> </tr> <tr> <td> <p>Mês de referência das informações</p> </td> <td> <p>7</p> </td> <td> <p>2</p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>Inscrição Estadual da empresa</p> </td> <td> <p>9</p> </td> <td> <p>8</p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>Complemento do endereço da empresa</p> </td> <td> <p>17</p> </td> <td> <p>28</p> </td> <td> <p>Informar nome de edifício, andar, bloco, etc.</p> </td> </tr> <tr> <td> <p>Bairro do endereço da empresa</p> </td> <td> <p>45</p> </td> <td> <p>16</p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>Informação padrão</p> </td> <td> <p>61</p> </td> <td> <p>05</p> </td> <td> <p>Informar: 00000 (Zeros)</p> </td> </tr> <tr> <td> <p>Município do endereço da empresa</p> </td> <td> <p>66</p> </td> <td> <p>30</p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>Unidade da Federação do endereço da empresa</p> </td> <td> <p>96</p> </td> <td> <p>2</p> </td> <td> <p>Informar sigla da UF</p> </td> </tr> <tr> <td> <p>CEP do endereço da empresa</p> </td> <td> <p>98</p> </td> <td> <p>2</p> </td> <td> <p>Informar CEP da rua do endereço da empresa, com 8 dígitos</p> </td> </tr> <tr> <td colspan="4"> <p><strong>Registro TIPO 03</strong></p> </td> </tr> <tr> <td> <p>Informação</p> </td> <td> <p>Posição</p>  <p>inicial</p> </td> <td> <p>Quant.</p>  <p>Caracteres</p> </td> <td> <p>Observação</p> </td> </tr> <tr> <td> <p>Tipo do registro</p> </td> <td> <p>1</p> </td> <td> <p>2</p> </td> <td> <p>Informar: 03 (zero e três)</p> </td> </tr> <tr> <td> <p>Ano de referência das informações</p> </td> <td> <p>3</p> </td> <td> <p>4</p> </td> <td> <p>Informar ano com 4 dígitos (Ex: 1999)</p> </td> </tr> <tr> <td> <p>Mês de referência das informações</p> </td> <td> <p>7</p> </td> <td> <p>2</p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>Inscrição Estadual da empresa</p> </td> <td> <p>9</p> </td> <td> <p>8</p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>Valor dos produtos</p> </td> <td> <p>17</p> </td> <td> <p>12</p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>Valor do IPI</p> </td> <td> <p>29</p> </td> <td> <p>12</p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>Despesas acessórias</p> </td> <td> <p>41</p> </td> <td> <p>12</p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>Base de cálculo do ICMS próprio</p> </td> <td> <p>53</p> </td> <td> <p>12</p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>ICMS próprio</p> </td> <td> <p>65</p> </td> <td> <p>12</p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>Base de cálculo do ICMS de substituição tributária</p> </td> <td> <p>77</p> </td> <td> <p>12</p> </td> <td> <p></p> </td> </tr> <tr> <td colspan="4"> <p><strong>Registro TIPO 04</strong></p> </td> </tr> <tr> <td> <p>Informação</p> </td> <td> <p>Posição</p>  <p>inicial</p> </td> <td> <p>Quant.</p>  <p>Caracteres</p> </td> <td> <p>Observação</p> </td> </tr> <tr> <td> <p>Tipo do registro</p> </td> <td> <p>1</p> </td> <td> <p>2</p> </td> <td> <p>Informar: 04 (zero e quatro)</p> </td> </tr> <tr> <td> <p>Ano de referência das informações</p> </td> <td> <p>3</p> </td> <td> <p>4</p> </td> <td> <p>Informar ano com 4 dígitos (Ex: 1999)</p> </td> </tr> <tr> <td> <p>Mês de referência das informações</p> </td> <td> <p>7</p> </td> <td> <p>2</p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>Inscrição Estadual da empresa</p> </td> <td> <p>9</p> </td> <td> <p>8</p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>ICMS retido por substituição tributária</p> </td> <td> <p>17</p> </td> <td> <p>12</p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>ICMS de devoluções de mercadorias</p> </td> <td> <p>29</p> </td> <td> <p>12</p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>ICMS de ressarcimentos apropriados</p> </td> <td> <p>41</p> </td> <td> <p>12</p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>ICMS de Substituição tributária a recolher</p> </td> <td> <p>53</p> </td> <td> <p>12</p> </td> <td> <p></p> </td> </tr> <tr> <td colspan="4"> <p><strong>Registro TIPO 99</strong></p> </td> </tr> <tr> <td> <p>Informação</p> </td> <td> <p>Posição</p>  <p>inicial</p> </td> <td> <p>Quant.</p>  <p>Caracteres</p> </td> <td> <p>Observação</p> </td> </tr> <tr> <td> <p>Tipo do registro</p> </td> <td> <p>1</p> </td> <td> <p>2</p> </td> <td> <p>Informar: 99 (nove e nove)</p> </td> </tr> <tr> <td> <p>Quantidade de declarações de empresas informadas no disquete</p> </td> <td> <p>3</p> </td> <td> <p>5</p> </td> <td> <p>Informar a quantidade de registros tipo 01 do disquete</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="4"><strong>Registro TIPO 00</strong></td></tr>
+<tr><td>Informação</td><td>Posição<br>Inicial</td><td>Quant.<br>Caracteres</td><td>Observação</td></tr>
+<tr><td>Tipo do registro</td><td>1</td><td>2</td><td>Informar: 00 (zero e zero)</td></tr>
+<tr><td>Identificação do arquivo</td><td>3</td><td>5</td><td>Informar: GST</td></tr>
+<tr><td>Informação padrão fixa</td><td>8</td><td>1</td><td>Informar: O (letra O)</td></tr>
+<tr><td>CPF do responsável pela declaração</td><td>9</td><td>11</td><td></td></tr>
+<tr><td>Nome do responsável pela declaração</td><td>20</td><td>35</td><td></td></tr>
+<tr><td>Ano do layout do arquivo</td><td>55</td><td>4</td><td>Informar: 1999</td></tr>
+<tr><td>Cargo que o responsável pela declaração ocupa na empresa</td><td>59</td><td>20</td><td></td></tr>
+<tr><td>Telefone para contato</td><td>79</td><td>16</td><td>Usar o seguinte formato:<br>· os Quatro primeiros caracteres para o DDD;<br>· os Quatro caracteres seguintes para o prefixo;<br>· os Quatro seguintes para o complemento do número do telefone<br>· Os quatro últimos para ramal.<br>Obs: se o DDD ou o prefixo não utilizarem Quatro dígitos, deixar o primeiro deles em branco. Se não houver ramal, deixar espaços em branco</td></tr>
+<tr><td>Fax para contato</td><td>95</td><td>16</td><td>Usar o mesmo formato usado para o telefone</td></tr>
+<tr><td colspan="4"><strong>Registro TIPO 01</strong></td></tr>
+<tr><td>Informação</td><td>Posição<br>Inicial</td><td>Quant.<br>Caracteres</td><td>Observação</td></tr>
+<tr><td>Tipo do registro</td><td>1</td><td>2</td><td>Informar: 01 (zero e um)</td></tr>
+<tr><td>Ano de referência das informações</td><td>3</td><td>4</td><td>Informar ano com 4 dígitos (Ex: 1999)</td></tr>
+<tr><td>Mês de referência das informações</td><td>7</td><td>2</td><td></td></tr>
+<tr><td>Inscrição Estadual da empresa</td><td>9</td><td>8</td><td></td></tr>
+<tr><td>Informação se a declaração é uma retificação de outra declaração já prestada</td><td>17</td><td>1</td><td>Informar: S se for uma retificação ou N se não for</td></tr>
+<tr><td>Razão Social da empresa</td><td>18</td><td>50</td><td></td></tr>
+<tr><td>Código de tipo de logradouro</td><td>68</td><td>3</td><td>Informar o código referente ao tipo de logradouro, conforme tabela de Tipos de Logradouros</td></tr>
+<tr><td>Logradouro</td><td>71</td><td>37</td><td>Informar só o nome da Rua, Avenida, Praça, etc. deixando de fora o tipo de logradouro.<br>Ex: para <em>Avenida XV de Maio</em>, informar apenas <em>XV de Maio</em>, deixando de fora a palavra <em>Avenida</em>.</td></tr>
+<tr><td>Número</td><td>108</td><td>5</td><td>Informar o número da porta da empresa.</td></tr>
+<tr><td colspan="4"><strong>Registro TIPO 02</strong></td></tr>
+<tr><td>Informação</td><td>Posição<br>inicial</td><td>Quant.<br>Caracteres</td><td>Observação</td></tr>
+<tr><td>Tipo do registro</td><td>1</td><td>2</td><td>Informar: 02 (zero e dois)</td></tr>
+<tr><td>Ano de referência das informações</td><td>3</td><td>4</td><td>Informar ano com 4 dígitos (Ex: 1999)</td></tr>
+<tr><td>Mês de referência das informações</td><td>7</td><td>2</td><td></td></tr>
+<tr><td>Inscrição Estadual da empresa</td><td>9</td><td>8</td><td></td></tr>
+<tr><td>Complemento do endereço da empresa</td><td>17</td><td>28</td><td>Informar nome de edifício, andar, bloco, etc.</td></tr>
+<tr><td>Bairro do endereço da empresa</td><td>45</td><td>16</td><td></td></tr>
+<tr><td>Informação padrão</td><td>61</td><td>05</td><td>Informar: 00000 (Zeros)</td></tr>
+<tr><td>Município do endereço da empresa</td><td>66</td><td>30</td><td></td></tr>
+<tr><td>Unidade da Federação do endereço da empresa</td><td>96</td><td>2</td><td>Informar sigla da UF</td></tr>
+<tr><td>CEP do endereço da empresa</td><td>98</td><td>2</td><td>Informar CEP da rua do endereço da empresa, com 8 dígitos</td></tr>
+<tr><td colspan="4"><strong>Registro TIPO 03</strong></td></tr>
+<tr><td>Informação</td><td>Posição<br>inicial</td><td>Quant.<br>Caracteres</td><td>Observação</td></tr>
+<tr><td>Tipo do registro</td><td>1</td><td>2</td><td>Informar: 03 (zero e três)</td></tr>
+<tr><td>Ano de referência das informações</td><td>3</td><td>4</td><td>Informar ano com 4 dígitos (Ex: 1999)</td></tr>
+<tr><td>Mês de referência das informações</td><td>7</td><td>2</td><td></td></tr>
+<tr><td>Inscrição Estadual da empresa</td><td>9</td><td>8</td><td></td></tr>
+<tr><td>Valor dos produtos</td><td>17</td><td>12</td><td></td></tr>
+<tr><td>Valor do IPI</td><td>29</td><td>12</td><td></td></tr>
+<tr><td>Despesas acessórias</td><td>41</td><td>12</td><td></td></tr>
+<tr><td>Base de cálculo do ICMS próprio</td><td>53</td><td>12</td><td></td></tr>
+<tr><td>ICMS próprio</td><td>65</td><td>12</td><td></td></tr>
+<tr><td>Base de cálculo do ICMS de substituição tributária</td><td>77</td><td>12</td><td></td></tr>
+<tr><td colspan="4"><strong>Registro TIPO 04</strong></td></tr>
+<tr><td>Informação</td><td>Posição<br>inicial</td><td>Quant.<br>Caracteres</td><td>Observação</td></tr>
+<tr><td>Tipo do registro</td><td>1</td><td>2</td><td>Informar: 04 (zero e quatro)</td></tr>
+<tr><td>Ano de referência das informações</td><td>3</td><td>4</td><td>Informar ano com 4 dígitos (Ex: 1999)</td></tr>
+<tr><td>Mês de referência das informações</td><td>7</td><td>2</td><td></td></tr>
+<tr><td>Inscrição Estadual da empresa</td><td>9</td><td>8</td><td></td></tr>
+<tr><td>ICMS retido por substituição tributária</td><td>17</td><td>12</td><td></td></tr>
+<tr><td>ICMS de devoluções de mercadorias</td><td>29</td><td>12</td><td></td></tr>
+<tr><td>ICMS de ressarcimentos apropriados</td><td>41</td><td>12</td><td></td></tr>
+<tr><td>ICMS de Substituição tributária a recolher</td><td>53</td><td>12</td><td></td></tr>
+<tr><td colspan="4"><strong>Registro TIPO 99</strong></td></tr>
+<tr><td>Informação</td><td>Posição<br>inicial</td><td>Quant.<br>Caracteres</td><td>Observação</td></tr>
+<tr><td>Tipo do registro</td><td>1</td><td>2</td><td>Informar: 99 (nove e nove)</td></tr>
+<tr><td>Quantidade de declarações de empresas informadas no disquete</td><td>3</td><td>5</td><td>Informar a quantidade de registros tipo 01 do disquete</td></tr>
+</table>
 
 **Tabela de Tipos de Logradouros**
 
-<table> <tbody> <tr> <td> <p><strong>Nome</strong></p> </td> <td> <p>Código</p> </td> </tr> <tr> <td> <p>ACAMPAMENTO</p> </td> <td> <p>ACP</p> </td> </tr> <tr> <td> <p>AEROPORTO</p> </td> <td> <p>ERA</p> </td> </tr> <tr> <td> <p>ALAMEDA</p> </td> <td> <p>ALD</p> </td> </tr> <tr> <td> <p>ALTO</p> </td> <td> <p>ALT</p> </td> </tr> <tr> <td> <p>AVENIDA</p> </td> <td> <p>AVE</p> </td> </tr> <tr> <td> <p>BECO</p> </td> <td> <p>BEC</p> </td> </tr> <tr> <td> <p>BOULEVARD</p> </td> <td> <p>BOU</p> </td> </tr> <tr> <td> <p>BAIXA</p> </td> <td> <p>BXA</p> </td> </tr> <tr> <td> <p>CAIS</p> </td> <td> <p>CAI</p> </td> </tr> <tr> <td> <p>CAMINHO</p> </td> <td> <p>CAM</p> </td> </tr> <tr> <td> <p>CANTEIRO</p> </td> <td> <p>CAN</p> </td> </tr> <tr> <td> <p>CENTRO</p> </td> <td> <p>CEN</p> </td> </tr> <tr> <td> <p>CONJUNTO</p> </td> <td> <p>COJ</p> </td> </tr> <tr> <td> <p>CONDOMINIO</p> </td> <td> <p>CON</p> </td> </tr> <tr> <td> <p>CORREDOR</p> </td> <td> <p>COR</p> </td> </tr> <tr> <td> <p>CAMPO</p> </td> <td> <p>CPO</p> </td> </tr> <tr> <td> <p>ENGENHO</p> </td> <td> <p>ENG</p> </td> </tr> <tr> <td> <p>ESCADA</p> </td> <td> <p>ESC</p> </td> </tr> <tr> <td> <p>ESTACAO</p> </td> <td> <p>EST</p> </td> </tr> <tr> <td> <p>ESTRADA</p> </td> <td> <p>ETR</p> </td> </tr> <tr> <td> <p>FAVELA</p> </td> <td> <p>FAV</p> </td> </tr> <tr> <td> <p>FAZENDA</p> </td> <td> <p>FAZ</p> </td> </tr> <tr> <td> <p>FLORESTA</p> </td> <td> <p>FLO</p> </td> </tr> <tr> <td> <p>FORTALEZA</p> </td> <td> <p>FOR</p> </td> </tr> <tr> <td> <p>ILHA</p> </td> <td> <p>ILH</p> </td> </tr> <tr> <td> <p>JARDIM</p> </td> <td> <p>JAR</p> </td> </tr> <tr> <td> <p>LADEIRA</p> </td> <td> <p>LAD</p> </td> </tr> <tr> <td> <p>LAGOA</p> </td> <td> <p>LAG</p> </td> </tr> <tr> <td> <p>LAGO</p> </td> <td> <p>LGO</p> </td> </tr> <tr> <td> <p>LOCALIDADE</p> </td> <td> <p>LOC</p> </td> </tr> <tr> <td> <p>LOTEAMENTO</p> </td> <td> <p>LOT</p> </td> </tr> <tr> <td> <p>LARGO</p> </td> <td> <p>LRG</p> </td> </tr> <tr> <td> <p>LUGAR</p> </td> <td> <p>LUG</p> </td> </tr> <tr> <td> <p>MORRO</p> </td> <td> <p>MOR</p> </td> </tr> <tr> <td> <p>PASSAGEM</p> </td> <td> <p>PAS</p> </td> </tr> <tr> <td> <p>PATIO</p> </td> <td> <p>PAT</p> </td> </tr> <tr> <td> <p>PRACA</p> </td> <td> <p>PCA</p> </td> </tr> <tr> <td> <p>PRAIA</p> </td> <td> <p>PRA</p> </td> </tr> <tr> <td> <p>PARQUE</p> </td> <td> <p>PRQ</p> </td> </tr> <tr> <td> <p>PORTO</p> </td> <td> <p>PRT</p> </td> </tr> <tr> <td> <p>PONTE</p> </td> <td> <p>PTE</p> </td> </tr> <tr> <td> <p>PONTO</p> </td> <td> <p>PTO</p> </td> </tr> <tr> <td> <p>QUINTA</p> </td> <td> <p>QUI</p> </td> </tr> <tr> <td> <p>RODOVIA</p> </td> <td> <p>ROD</p> </td> </tr> <tr> <td> <p>RUA</p> </td> <td> <p>RUA</p> </td> </tr> <tr> <td> <p>SERRA</p> </td> <td> <p>SER</p> </td> </tr> <tr> <td> <p>SITIO</p> </td> <td> <p>SIT</p> </td> </tr> <tr> <td> <p>TERRENO</p> </td> <td> <p>TER</p> </td> </tr> <tr> <td> <p>TRAVESSA</p> </td> <td> <p>TRV</p> </td> </tr> <tr> <td> <p>TUNEL</p> </td> <td> <p>TUN</p> </td> </tr> <tr> <td> <p>TRANSVERSAL</p> </td> <td> <p>TVL</p> </td> </tr> <tr> <td> <p>VIA</p> </td> <td> <p>VIA</p> </td> </tr> <tr> <td> <p>VIELA</p> </td> <td> <p>VIE</p> </td> </tr> <tr> <td> <p>VILA</p> </td> <td> <p>VIL</p> </td> </tr> <tr> <td> <p>VIADUTO</p> </td> <td> <p>VTO</p> </td> </tr> </tbody> </table>
+| **Nome** | Código |
+| --- | --- |
+| ACAMPAMENTO | ACP |
+| AEROPORTO | ERA |
+| ALAMEDA | ALD |
+| ALTO | ALT |
+| AVENIDA | AVE |
+| BECO | BEC |
+| BOULEVARD | BOU |
+| BAIXA | BXA |
+| CAIS | CAI |
+| CAMINHO | CAM |
+| CANTEIRO | CAN |
+| CENTRO | CEN |
+| CONJUNTO | COJ |
+| CONDOMINIO | CON |
+| CORREDOR | COR |
+| CAMPO | CPO |
+| ENGENHO | ENG |
+| ESCADA | ESC |
+| ESTACAO | EST |
+| ESTRADA | ETR |
+| FAVELA | FAV |
+| FAZENDA | FAZ |
+| FLORESTA | FLO |
+| FORTALEZA | FOR |
+| ILHA | ILH |
+| JARDIM | JAR |
+| LADEIRA | LAD |
+| LAGOA | LAG |
+| LAGO | LGO |
+| LOCALIDADE | LOC |
+| LOTEAMENTO | LOT |
+| LARGO | LRG |
+| LUGAR | LUG |
+| MORRO | MOR |
+| PASSAGEM | PAS |
+| PATIO | PAT |
+| PRACA | PCA |
+| PRAIA | PRA |
+| PARQUE | PRQ |
+| PORTO | PRT |
+| PONTE | PTE |
+| PONTO | PTO |
+| QUINTA | QUI |
+| RODOVIA | ROD |
+| RUA | RUA |
+| SERRA | SER |
+| SITIO | SIT |
+| TERRENO | TER |
+| TRAVESSA | TRV |
+| TUNEL | TUN |
+| TRANSVERSAL | TVL |
+| VIA | VIA |
+| VIELA | VIE |
+| VILA | VIL |
+| VIADUTO | VTO |

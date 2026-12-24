@@ -46,4 +46,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO(</strong>Redação de acordo com o Decreto nº 22.133 de 11 de julho de 2023.)<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Reservatório Apoiado de Distribuição - RAD do Algaroba 700m³<br> 			MUNICÍPIO: Jequié - Bahia<br> 			LOCALIDADE: Fazenda Bela Vista, Morro-Sem-Vela</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>384.881,0463</p> 			</td> 			<td> 			<p>8.469.294,5900</p> 			</td> 			<td> 			<p>47º40'03"</p> 			</td> 			<td> 			<p>36,40</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>384.907,9549</p> 			</td> 			<td> 			<p>8.469.319,1029</p> 			</td> 			<td> 			<p>137º40'03"</p> 			</td> 			<td> 			<p>31,40</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>384.929,1007</p> 			</td> 			<td> 			<p>8.469.295,8905</p> 			</td> 			<td> 			<p>227º40'03"</p> 			</td> 			<td> 			<p>36,40</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>384.902,1921</p> 			</td> 			<td> 			<p>8.469.271,3776</p> 			</td> 			<td> 			<p>317º40'03"</p> 			</td> 			<td> 			<p>31,40</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 1.142,96m²<br> 			Perímetro: 135,60m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO(</strong>Redação de acordo com o Decreto nº 22.133 de 11 de julho de 2023.)<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Reservatório Apoiado de Distribuição - RAD do Algaroba 700m³<br>MUNICÍPIO: Jequié - Bahia<br>LOCALIDADE: Fazenda Bela Vista, Morro-Sem-Vela</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>384.881,0463</td><td>8.469.294,5900</td><td>47º40'03"</td><td>36,40</td></tr>
+<tr><td>V2</td><td>V3</td><td>384.907,9549</td><td>8.469.319,1029</td><td>137º40'03"</td><td>31,40</td></tr>
+<tr><td>V3</td><td>V4</td><td>384.929,1007</td><td>8.469.295,8905</td><td>227º40'03"</td><td>36,40</td></tr>
+<tr><td>V4</td><td>V1</td><td>384.902,1921</td><td>8.469.271,3776</td><td>317º40'03"</td><td>31,40</td></tr>
+<tr><td colspan="6">Área: 1.142,96m²<br>Perímetro: 135,60m</td></tr>
+</table>

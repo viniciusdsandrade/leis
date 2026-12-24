@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas SIRGAS<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: Itamaraju - BA<br> 			LOCALIDADE: Rua José Gomes de Almeida, nº 315, Bairro Várzea Alegre</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>441.594,0775</p> 			</td> 			<td> 			<p>8.114.396,7897</p> 			</td> 			<td> 			<p>61[º]56'46''</p> 			</td> 			<td> 			<p>2,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>441.595,8425</p> 			</td> 			<td> 			<p>8.114.397,7303</p> 			</td> 			<td> 			<p>151[º]56'53''</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>441.598,1939</p> 			</td> 			<td> 			<p>8.114.393,3176</p> 			</td> 			<td> 			<p>241[º]56'60''</p> 			</td> 			<td> 			<p>2,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>441.596,4288</p> 			</td> 			<td> 			<p>8.114.392,3771</p> 			</td> 			<td> 			<p>331[º]56'55''</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 10,00m² </p>  			<p>Perímetro: 14,00m </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas SIRGAS<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Itamaraju - BA<br>LOCALIDADE: Rua José Gomes de Almeida, nº 315, Bairro Várzea Alegre</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>441.594,0775</td><td>8.114.396,7897</td><td>61[º]56'46''</td><td>2,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>441.595,8425</td><td>8.114.397,7303</td><td>151[º]56'53''</td><td>5,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>441.598,1939</td><td>8.114.393,3176</td><td>241[º]56'60''</td><td>2,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>441.596,4288</td><td>8.114.392,3771</td><td>331[º]56'55''</td><td>5,00</td></tr>
+<tr><td colspan="6">Área: 10,00m²<br>Perímetro: 14,00m</td></tr>
+</table>

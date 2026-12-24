@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Caixa de Passagem - CP1<br> 			MUNICÍPIO: Maracás - Bahia<br> 			LOCALIDADE: Fazenda Belo Alto</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>341.122,7077</p> 			</td> 			<td> 			<p>8.523.177,5515</p> 			</td> 			<td> 			<p>73º45'38"</p> 			</td> 			<td> 			<p>      6,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>341.128,4683</p> 			</td> 			<td> 			<p>8.523.179,2294</p> 			</td> 			<td> 			<p>163º45'38"</p> 			</td> 			<td> 			<p>      6,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>341.130,1462</p> 			</td> 			<td> 			<p>8.523.173,4688</p> 			</td> 			<td> 			<p>253º45'38"</p> 			</td> 			<td> 			<p>      6,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>341.124,3856</p> 			</td> 			<td> 			<p>8.523.171,7909</p> 			</td> 			<td> 			<p>343º45'38"</p> 			</td> 			<td> 			<p>      6,00 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 36,00m²<br> 			Perímetro: 24,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Caixa de Passagem - CP1<br>MUNICÍPIO: Maracás - Bahia<br>LOCALIDADE: Fazenda Belo Alto</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>341.122,7077</td><td>8.523.177,5515</td><td>73º45'38"</td><td>6,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>341.128,4683</td><td>8.523.179,2294</td><td>163º45'38"</td><td>6,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>341.130,1462</td><td>8.523.173,4688</td><td>253º45'38"</td><td>6,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>341.124,3856</td><td>8.523.171,7909</td><td>343º45'38"</td><td>6,00</td></tr>
+<tr><td colspan="6">Área: 36,00m²<br>Perímetro: 24,00m</td></tr>
+</table>

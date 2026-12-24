@@ -43,4 +43,14 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Este<br> 			(m)</p> 			</td> 			<td> 			<p>Coord. Norte<br> 			(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p> 378.626,25</p> 			</td> 			<td> 			<p> 8.467.283,34 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>378.672,93 </p> 			</td> 			<td> 			<p> 8.467.258,29 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>378.670,66 </p> 			</td> 			<td> 			<p> 8.467.252,12 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>378.649,26 </p> 			</td> 			<td> 			<p> 8.467.262,73 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>378.620,49 </p> 			</td> 			<td> 			<p>8.467.266,98 </p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Perímetro: 129,85m<br> 			Área total: 518,08m² </p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>SIRGAS 2000</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong></td></tr>
+<tr><td>Ponto</td><td>Coord. Este<br>(m)</td><td>Coord. Norte<br>(m)</td></tr>
+<tr><td>1</td><td>378.626,25</td><td>8.467.283,34</td></tr>
+<tr><td>2</td><td>378.672,93</td><td>8.467.258,29</td></tr>
+<tr><td>3</td><td>378.670,66</td><td>8.467.252,12</td></tr>
+<tr><td>4</td><td>378.649,26</td><td>8.467.262,73</td></tr>
+<tr><td>5</td><td>378.620,49</td><td>8.467.266,98</td></tr>
+<tr><td colspan="3">Perímetro: 129,85m<br>Área total: 518,08m²</td></tr>
+<tr><td colspan="3">SIRGAS 2000</td></tr>
+</table>

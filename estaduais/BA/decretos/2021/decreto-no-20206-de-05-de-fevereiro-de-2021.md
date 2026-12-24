@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong></p>  <p>Cálculo Analítico de Área. Azimute. Coordenadas UTM</p>  <p>IMÓVEL: Reservatório Apoiado de Distribuição - RAD 500m³</p>  <p>MUNICÍPIO: Vera Cruz - Bahia</p>  <p>LOCALIDADE: Rua Nilza Coelho, s/n, Outeiro da Faustina - Riachinho</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Leste (m)</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>540.853,4936</p> </td> <td> <p>8.567.736,0102</p> </td> <td> <p>164°28'01"</p> </td> <td> <p>      30,00</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>540.861,5274</p> </td> <td> <p>8.567.707,1059</p> </td> <td> <p>254°28'02"</p> </td> <td> <p>      20,00</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>540.842,2579</p> </td> <td> <p>8.567.701,7501</p> </td> <td> <p>344°28'00"</p> </td> <td> <p>      30,00</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>540.834,2240</p> </td> <td> <p>8.567.730,6544</p> </td> <td> <p>74°28'02"</p> </td> <td> <p>      20,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área: 600,00m²</p>  <p>Perímetro: 100,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Reservatório Apoiado de Distribuição - RAD 500m³<br>MUNICÍPIO: Vera Cruz - Bahia<br>LOCALIDADE: Rua Nilza Coelho, s/n, Outeiro da Faustina - Riachinho</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>540.853,4936</td><td>8.567.736,0102</td><td>164°28'01"</td><td>30,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>540.861,5274</td><td>8.567.707,1059</td><td>254°28'02"</td><td>20,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>540.842,2579</td><td>8.567.701,7501</td><td>344°28'00"</td><td>30,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>540.834,2240</td><td>8.567.730,6544</td><td>74°28'02"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área: 600,00m²<br>Perímetro: 100,00m</td></tr>
+</table>

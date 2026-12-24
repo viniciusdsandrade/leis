@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: POÇO (CAPTAÇÃO)<br> 			Município: MALHADA<br> 			Localidade: RIO DAS RÃS                            UF: BAHIA<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 45[º]WGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação (1)</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8482592,23</p> 			</td> 			<td> 			<p>657338,39</p> 			</td> 			<td> 			<p>176[º]39'06"</p> 			</td> 			<td> 			<p>50,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8482542,32</p> 			</td> 			<td> 			<p>657341,31</p> 			</td> 			<td> 			<p>266[º]40'15"</p> 			</td> 			<td> 			<p>47,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8482539,60</p> 			</td> 			<td> 			<p>657294,55</p> 			</td> 			<td> 			<p>356[º]39'01"</p> 			</td> 			<td> 			<p>50,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8482589,49</p> 			</td> 			<td> 			<p>657291,63</p> 			</td> 			<td> 			<p>86[º]38'47"</p> 			</td> 			<td> 			<p>47,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 194,00m<br> 			Área Total: 2.350,00m2 - 0,2350ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: POÇO (CAPTAÇÃO)<br>Município: MALHADA<br>Localidade: RIO DAS RÃS UF: BAHIA<br>Datum: SIRGAS 2000<br>Meridiano Central: 45[º]WGr</td></tr>
+<tr><td>Estação (1)</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8482592,23</td><td>657338,39</td><td>176[º]39'06"</td><td>50,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8482542,32</td><td>657341,31</td><td>266[º]40'15"</td><td>47,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8482539,60</td><td>657294,55</td><td>356[º]39'01"</td><td>50,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8482589,49</td><td>657291,63</td><td>86[º]38'47"</td><td>47,00</td></tr>
+<tr><td colspan="6">Perímetro: 194,00m<br>Área Total: 2.350,00m2 - 0,2350ha</td></tr>
+</table>

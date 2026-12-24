@@ -22,15 +22,27 @@ DECRETA
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Secretaria de Recursos Hídricos, Saneamento e Habitação, o crédito suplementar no valor de Cr$43.000.000.000,00 (quarenta e três bilhões de cruzeiros), a ser consignado ao projeto a seguir mencionado:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE</p>   <p>DESPESA</p>   </td>   <td>   <p>VALOR</p>   <p>(Cr$)</p>   </td>  </tr>  <tr>   <td>   <p>18.02</p>   </td>   <td>   <p>13764475.630</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>43.000.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE<br>ORÇAMENTÁRIA | PROJETO/<br>ATIVIDADE | GRUPO DE<br>DESPESA | VALOR<br>(Cr$) |
+| --- | --- | --- | --- |
+| 18.02 | 13764475.630 | 4.5.00.00 | 43.000.000.000,00 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA</p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSO</p>   </td>   <td>   <p>VALOR</p>   <p>(Cr$)</p>   </td>  </tr>  <tr>   <td rowspan="2">   <p>18.02</p>   </td>   <td rowspan="2">   <p>13764475.630</p>   </td>   <td>   <p>4.5.13.51</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>34.614.387.000,00</p>   </td>  </tr>  <tr>   <td>   <p>4.5.13.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>8.385.613.000,00</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>TOTAL</p>   </td>   <td>   <p>43.000.000.000,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>UNIDADE<br>ORÇAMENTÁRIA</td><td>PROJETO/<br>ATIVIDADE</td><td>NATUREZA<br>DA DESPESA</td><td>FONTE DE<br>RECURSO</td><td>VALOR<br>(Cr$)</td></tr>
+<tr><td rowspan="2">18.02</td><td rowspan="2">13764475.630</td><td>4.5.13.51</td><td>00</td><td>34.614.387.000,00</td></tr>
+<tr><td>4.5.13.52</td><td>00</td><td>8.385.613.000,00</td></tr>
+<tr><td colspan="4">TOTAL</td><td>43.000.000.000,00</td></tr>
+</table>
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo aos projetos a seguir mencionados:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA</p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR</p>   <p>(Cr$)</p>   </td>  </tr>  <tr>   <td rowspan="2">   <p>18.02</p>   </td>   <td>   <p>13764475.632</p>   </td>   <td>   <p>4.5.14.52</p>   </td>   <td>   <p>21</p>   </td>   <td>   <p>30.000.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>10573165.624</p>   </td>   <td>   <p>4.5.14.51</p>   </td>   <td>   <p>21</p>   </td>   <td>   <p>13.000.000.000,00</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>TOTAL</p>   </td>   <td>   <p>43.000.000.000,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>UNIDADE<br>ORÇAMENTÁRIA</td><td>PROJETO/<br>ATIVIDADE</td><td>NATUREZA<br>DA DESPESA</td><td>FONTE DE<br>RECURSOS</td><td>VALOR<br>(Cr$)</td></tr>
+<tr><td rowspan="2">18.02</td><td>13764475.632</td><td>4.5.14.52</td><td>21</td><td>30.000.000.000,00</td></tr>
+<tr><td>10573165.624</td><td>4.5.14.51</td><td>21</td><td>13.000.000.000,00</td></tr>
+<tr><td colspan="4">TOTAL</td><td>43.000.000.000,00</td></tr>
+</table>
 
 **Art. 3º** - Este Decreto entra em vigor na data da sua publicação.
 

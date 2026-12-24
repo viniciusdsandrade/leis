@@ -22,7 +22,15 @@ DECRETA
 
 **Art. 1º** - Ficam alterados nos Encargos Gerais do Estado / DEPAT - Serviços da Dívida, na forma abaixo indicada, os custos da seguinte atividade:
 
-<table>  <tr>   <td>   <p>UNID.</p>   <p>ORÇ.</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>GRUPO/NAT.</p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR DO</p>   <p>ACRÉSCIMO</p>   </td>   <td>   <p>VALOR DA</p>   <p>REDUÇÃO</p>   </td>  </tr>  <tr>   <td rowspan="5">   <p>22.02</p>   </td>   <td rowspan="5">   <p>03080332.972</p>   </td>   <td>   <p>4.7.00.00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>155.000.000.000,00</p>   </td>   <td>   <p>155.000.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>4.7.90.74</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>15.000.000.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>4.7.90.72</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>15.000.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>4.7.90.74</p>   </td>   <td>   <p>21</p>   </td>   <td>   <p>140.000.000.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>4.7.90.72</p>   </td>   <td>   <p>21</p>   </td>   <td>   <p></p>   </td>   <td>   <p>140.000.000.000,00</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>TOTAL</p>   </td>   <td>   <p>155.000.000.000,00</p>   </td>   <td>   <p>155.000.000.000,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>UNID.<br>ORÇ.</td><td>PROJETO/<br>ATIVIDADE</td><td>GRUPO/NAT.<br>DA DESPESA</td><td>FONTE DE<br>RECURSOS</td><td>VALOR DO<br>ACRÉSCIMO</td><td>VALOR DA<br>REDUÇÃO</td></tr>
+<tr><td rowspan="5">22.02</td><td rowspan="5">03080332.972</td><td>4.7.00.00</td><td></td><td>155.000.000.000,00</td><td>155.000.000.000,00</td></tr>
+<tr><td>4.7.90.74</td><td>00</td><td>15.000.000.000,00</td><td></td></tr>
+<tr><td>4.7.90.72</td><td>00</td><td></td><td>15.000.000.000,00</td></tr>
+<tr><td>4.7.90.74</td><td>21</td><td>140.000.000.000,00</td><td></td></tr>
+<tr><td>4.7.90.72</td><td>21</td><td></td><td>140.000.000.000,00</td></tr>
+<tr><td colspan="4">TOTAL</td><td>155.000.000.000,00</td><td>155.000.000.000,00</td></tr>
+</table>
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação.
 

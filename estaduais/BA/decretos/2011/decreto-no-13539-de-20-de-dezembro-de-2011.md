@@ -42,6 +42,26 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO I</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: RESERVATÓRIO APOIADO DE DISTRIBUIÇÃO E ESTAÇÃO   ELEVATÓRIA II</p>   <p>MUNICÍPIO:  FILADÉLFIA</p>   <p>LOCALIDADE: SÍTIO DO MEIO</p>   <p>DATUM: SAD-69</p>   <p>MERID CENTRAL: 39º EGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord Norte</p>   </td>   <td>   <p>Coord Este</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância <br>   (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8801996,46</p>   </td>   <td>   <p>372005,20</p>   </td>   <td>   <p>155º12'22"</p>   </td>   <td>   <p>12,73</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8801981,89</p>   </td>   <td>   <p>371977,53</p>   </td>   <td>   <p>242º13'49"</p>   </td>   <td>   <p>31,27</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8801995,01</p>   </td>   <td>   <p>371971,69</p>   </td>   <td>   <p>336º00'18"</p>   </td>   <td>   <p>14,36</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8802008,02</p>   </td>   <td>   <p>371999,86</p>   </td>   <td>   <p>65º12'38"</p>   </td>   <td>   <p>31,03</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td>   <p>89,40m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>421,62m²</p>   </td>   <td>   <p>0,042162ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO I</td></tr>
+<tr><td colspan="6">IMÓVEL: RESERVATÓRIO APOIADO DE DISTRIBUIÇÃO E ESTAÇÃO ELEVATÓRIA II<br>MUNICÍPIO: FILADÉLFIA<br>LOCALIDADE: SÍTIO DO MEIO<br>DATUM: SAD-69<br>MERID CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord Norte</td><td>Coord Este</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8801996,46</td><td>372005,20</td><td>155º12'22"</td><td>12,73</td></tr>
+<tr><td>M02</td><td>M03</td><td>8801981,89</td><td>371977,53</td><td>242º13'49"</td><td>31,27</td></tr>
+<tr><td>M03</td><td>M04</td><td>8801995,01</td><td>371971,69</td><td>336º00'18"</td><td>14,36</td></tr>
+<tr><td>M04</td><td>M01</td><td>8802008,02</td><td>371999,86</td><td>65º12'38"</td><td>31,03</td></tr>
+<tr><td>Perímetro:</td><td>89,40m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Área Total:</td><td>421,62m²</td><td>0,042162ha</td><td></td><td></td><td></td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO II</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: RESERVATÓRIO APOIADO DE DISTRIBUIÇÃO 200m³</p>   <p>MUNICÍPIO:     FILADÉLFIA</p>   <p>LOCALIDADE: SÍTIO DO MEIO</p>   <p>DATUM: SAD-69</p>   <p>MERID CENTRAL: 39º EGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord Norte</p>   </td>   <td>   <p>Coord Este</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8802292,07</p>   </td>   <td>   <p>371916,79</p>   </td>   <td>   <p>160º34'33"</p>   </td>   <td>   <p>9,69</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8802287,90</p>   </td>   <td>   <p>371904,99</p>   </td>   <td>   <p>250º34'33"</p>   </td>   <td>   <p>12,51</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8802297,04</p>   </td>   <td>   <p>371901,77</p>   </td>   <td>   <p>340º34'33"</p>   </td>   <td>   <p>9,69</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8802301,21</p>   </td>   <td>   <p>371913,57</p>   </td>   <td>   <p>70º34'33"</p>   </td>   <td>   <p>12,51</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td>   <p>44,41m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>121,28m²</p>   </td>   <td>   <p>0,012128ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO II</td></tr>
+<tr><td colspan="6">IMÓVEL: RESERVATÓRIO APOIADO DE DISTRIBUIÇÃO 200m³<br>MUNICÍPIO: FILADÉLFIA<br>LOCALIDADE: SÍTIO DO MEIO<br>DATUM: SAD-69<br>MERID CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord Norte</td><td>Coord Este</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8802292,07</td><td>371916,79</td><td>160º34'33"</td><td>9,69</td></tr>
+<tr><td>M02</td><td>M03</td><td>8802287,90</td><td>371904,99</td><td>250º34'33"</td><td>12,51</td></tr>
+<tr><td>M03</td><td>M04</td><td>8802297,04</td><td>371901,77</td><td>340º34'33"</td><td>9,69</td></tr>
+<tr><td>M04</td><td>M01</td><td>8802301,21</td><td>371913,57</td><td>70º34'33"</td><td>12,51</td></tr>
+<tr><td>Perímetro:</td><td>44,41m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Área Total:</td><td>121,28m²</td><td>0,012128ha</td><td></td><td></td><td></td></tr>
+</table>

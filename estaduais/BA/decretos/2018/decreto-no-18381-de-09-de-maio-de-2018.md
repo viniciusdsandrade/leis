@@ -42,4 +42,16 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: REDE COLETORA DE ESGOTO<br> MUNICÍPIO: MATA DE SÃO JOÃO<br> LOCALIDADE: FAZENDA RETIRO DE AÇU DA TORRE, AÇU DA TORRE</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.611.720,0300</p> </td> <td> <p>607.272,1820</p> </td> <td> <p>224°44'20,9''</p> </td> <td> <p>17,55</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.611.707,5700</p> </td> <td> <p>607.259,8300</p> </td> <td> <p>208°5'2,4''</p> </td> <td> <p>24,17</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.611.686,2400</p> </td> <td> <p>607.248,4480</p> </td> <td> <p>161°15'18,3''</p> </td> <td> <p>28,54</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V5</p> </td> <td> <p>8.611.659,2200</p> </td> <td> <p>607.257,6170</p> </td> <td> <p>251°15'24,5''</p> </td> <td> <p>1,00</p> </td> </tr> <tr> <td> <p>V5</p> </td> <td> <p>V6</p> </td> <td> <p>8.611.658,9000</p> </td> <td> <p>607.256,6700</p> </td> <td> <p>341°15'26,6''</p> </td> <td> <p>28,54</p> </td> </tr> <tr> <td> <p>V6</p> </td> <td> <p>V7</p> </td> <td> <p>8.611.685,9200</p> </td> <td> <p>607.247,5010</p> </td> <td> <p>27°21'37,7''</p> </td> <td> <p>24,89</p> </td> </tr> <tr> <td> <p>V7</p> </td> <td> <p>V8</p> </td> <td> <p>8.611.708,0300</p> </td> <td> <p>607.258,9430</p> </td> <td> <p>44°36'5,8''</p> </td> <td> <p>17,84</p> </td> </tr> <tr> <td> <p>V8</p> </td> <td> <p>V1</p> </td> <td> <p>8.611.720,7400</p> </td> <td> <p>607.271,4710</p> </td> <td> <p>134°40'5,6''</p> </td> <td> <p>1,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total = 66,56m²<br> Perímetro = 143,54m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: REDE COLETORA DE ESGOTO<br>MUNICÍPIO: MATA DE SÃO JOÃO<br>LOCALIDADE: FAZENDA RETIRO DE AÇU DA TORRE, AÇU DA TORRE</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.611.720,0300</td><td>607.272,1820</td><td>224°44'20,9''</td><td>17,55</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.611.707,5700</td><td>607.259,8300</td><td>208°5'2,4''</td><td>24,17</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.611.686,2400</td><td>607.248,4480</td><td>161°15'18,3''</td><td>28,54</td></tr>
+<tr><td>V4</td><td>V5</td><td>8.611.659,2200</td><td>607.257,6170</td><td>251°15'24,5''</td><td>1,00</td></tr>
+<tr><td>V5</td><td>V6</td><td>8.611.658,9000</td><td>607.256,6700</td><td>341°15'26,6''</td><td>28,54</td></tr>
+<tr><td>V6</td><td>V7</td><td>8.611.685,9200</td><td>607.247,5010</td><td>27°21'37,7''</td><td>24,89</td></tr>
+<tr><td>V7</td><td>V8</td><td>8.611.708,0300</td><td>607.258,9430</td><td>44°36'5,8''</td><td>17,84</td></tr>
+<tr><td>V8</td><td>V1</td><td>8.611.720,7400</td><td>607.271,4710</td><td>134°40'5,6''</td><td>1,00</td></tr>
+<tr><td colspan="6">Área Total = 66,56m²<br>Perímetro = 143,54m</td></tr>
+</table>

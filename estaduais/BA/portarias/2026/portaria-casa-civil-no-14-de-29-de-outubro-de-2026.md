@@ -21,7 +21,10 @@ R E S O L V E
 
 **Art. 1º** - Ficam deferidos os pedidos de conversão em pecúnia dos períodos de licença prêmio das servidoras abaixo indicadas, na forma a seguir descrita:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Nº</p> 			</td> 			<td> 			<p>Processo</p> 			</td> 			<td> 			<p>Matrícula</p> 			</td> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>Período Aquisitivo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>014.15333.2026.0003224-21</p> 			</td> 			<td> 			<p>14.180.124</p> 			</td> 			<td> 			<p>DULCINÉA OLIVEIRA SOUZA LINO</p> 			</td> 			<td> 			<p>2004 a 2009 2009 a 2014</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>02</p> 			</td> 			<td> 			<p>014.15333.2026.0003223-41</p> 			</td> 			<td> 			<p>09.380.007</p> 			</td> 			<td> 			<p>RITA DE CASSIA OLIVEIRA LUCATELLI DÓRIA</p> 			</td> 			<td> 			<p>2002 a 2007 2007 a 2012</p> 			</td> 		</tr> 	</tbody> </table>
+| Nº | Processo | Matrícula | Nome | Período Aquisitivo |
+| --- | --- | --- | --- | --- |
+| 01 | 014.15333.2026.0003224-21 | 14.180.124 | DULCINÉA OLIVEIRA SOUZA LINO | 2004 a 2009 2009 a 2014 |
+| 02 | 014.15333.2026.0003223-41 | 09.380.007 | RITA DE CASSIA OLIVEIRA LUCATELLI DÓRIA | 2002 a 2007 2007 a 2012 |
 
 **Art. 2º** - O deferimento dos pedidos de conversão em pecúnia dos períodos de licença prêmio das servidoras mencionadas no art. 1º desta Portaria será considerado sem efeito caso ocorra qualquer das hipóteses previstas no § 3º do art. 2º da Lei nº 15.167, de 29 de maio de 2026.
 

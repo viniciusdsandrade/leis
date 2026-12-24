@@ -44,20 +44,55 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="6">   <p>Inhambupe/Varginha</p>   <p>Área - 4.408,83m²</p>   <p>Estação de Tratamento de Água</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>V1</p>   </td>   <td>   <p></p>   </td>   <td>   <p>576.092,707</p>   </td>   <td>   <p>8.683.505,898</p>   </td>   <td>   <p>52,00m</p>   </td>   <td>   <p>166º43'06</p>   </td>  </tr>  <tr>   <td>   <p>V2</p>   </td>   <td>   <p></p>   </td>   <td>   <p>576.104,653</p>   </td>   <td>   <p>8.683.455,289</p>   </td>   <td>   <p>85,00m</p>   </td>   <td>   <p>260º47'30</p>   </td>  </tr>  <tr>   <td>   <p>V3</p>   </td>   <td>   <p></p>   </td>   <td>   <p>576.020,748</p>   </td>   <td>   <p>8.683.441,687</p>   </td>   <td>   <p>52,00m</p>   </td>   <td>   <p>346º43'06</p>   </td>  </tr>  <tr>   <td>   <p>V4</p>   </td>   <td>   <p></p>   </td>   <td>   <p>576.008,802</p>   </td>   <td>   <p>8.683.492,296</p>   </td>   <td>   <p>85,00m</p>   </td>   <td>   <p>80º47'30</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Inhambupe/Varginha<br>Área - 4.408,83m²<br>Estação de Tratamento de Água</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>V1</td><td></td><td>576.092,707</td><td>8.683.505,898</td><td>52,00m</td><td>166º43'06</td></tr>
+<tr><td>V2</td><td></td><td>576.104,653</td><td>8.683.455,289</td><td>85,00m</td><td>260º47'30</td></tr>
+<tr><td>V3</td><td></td><td>576.020,748</td><td>8.683.441,687</td><td>52,00m</td><td>346º43'06</td></tr>
+<tr><td>V4</td><td></td><td>576.008,802</td><td>8.683.492,296</td><td>85,00m</td><td>80º47'30</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="6">   <p>Inhambupe/Varginha</p>   <p>Área - 100,00m²</p>   <p>Poço Varginha II</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>V1</p>   </td>   <td>   <p></p>   </td>   <td>   <p>576.132,973</p>   </td>   <td>   <p>8.682.572,578</p>   </td>   <td>   <p>10,00m</p>   </td>   <td>   <p>102º03'38</p>   </td>  </tr>  <tr>   <td>   <p>V2</p>   </td>   <td>   <p></p>   </td>   <td>   <p>576.142,753</p>   </td>   <td>   <p>8.682.570,488</p>   </td>   <td>   <p>10,00m</p>   </td>   <td>   <p>192º03'38</p>   </td>  </tr>  <tr>   <td>   <p>V3</p>   </td>   <td>   <p></p>   </td>   <td>   <p>576.140,663</p>   </td>   <td>   <p>8.682.560,709</p>   </td>   <td>   <p>10,00m</p>   </td>   <td>   <p>282º03'38</p>   </td>  </tr>  <tr>   <td>   <p>V4</p>   </td>   <td>   <p></p>   </td>   <td>   <p>576.130,884</p>   </td>   <td>   <p>8.682.562,799</p>   </td>   <td>   <p>10,00m</p>   </td>   <td>   <p>12º03'38</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Inhambupe/Varginha<br>Área - 100,00m²<br>Poço Varginha II</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>V1</td><td></td><td>576.132,973</td><td>8.682.572,578</td><td>10,00m</td><td>102º03'38</td></tr>
+<tr><td>V2</td><td></td><td>576.142,753</td><td>8.682.570,488</td><td>10,00m</td><td>192º03'38</td></tr>
+<tr><td>V3</td><td></td><td>576.140,663</td><td>8.682.560,709</td><td>10,00m</td><td>282º03'38</td></tr>
+<tr><td>V4</td><td></td><td>576.130,884</td><td>8.682.562,799</td><td>10,00m</td><td>12º03'38</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="6">   <p>Inhambupe/Varginha</p>   <p>Área - 100,00m²</p>   <p>Poço Varginha III</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>V1</p>   </td>   <td>   <p></p>   </td>   <td>   <p>575.653,308</p>   </td>   <td>   <p>8.681.937,823</p>   </td>   <td>   <p>10,00m</p>   </td>   <td>   <p>130º28'41</p>   </td>  </tr>  <tr>   <td>   <p>V2</p>   </td>   <td>   <p></p>   </td>   <td>   <p>575.660,914</p>   </td>   <td>   <p>8.681.931,332</p>   </td>   <td>   <p>10,00m</p>   </td>   <td>   <p>220º28'41</p>   </td>  </tr>  <tr>   <td>   <p>V3</p>   </td>   <td>   <p></p>   </td>   <td>   <p>575.654,423</p>   </td>   <td>   <p>8.681.923,725</p>   </td>   <td>   <p>10,00m</p>   </td>   <td>   <p>310º28'41</p>   </td>  </tr>  <tr>   <td>   <p>V4</p>   </td>   <td>   <p></p>   </td>   <td>   <p>575.646,816</p>   </td>   <td>   <p>8.681.930,217</p>   </td>   <td>   <p>10,00m</p>   </td>   <td>   <p>40º28'41</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Inhambupe/Varginha<br>Área - 100,00m²<br>Poço Varginha III</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>V1</td><td></td><td>575.653,308</td><td>8.681.937,823</td><td>10,00m</td><td>130º28'41</td></tr>
+<tr><td>V2</td><td></td><td>575.660,914</td><td>8.681.931,332</td><td>10,00m</td><td>220º28'41</td></tr>
+<tr><td>V3</td><td></td><td>575.654,423</td><td>8.681.923,725</td><td>10,00m</td><td>310º28'41</td></tr>
+<tr><td>V4</td><td></td><td>575.646,816</td><td>8.681.930,217</td><td>10,00m</td><td>40º28'41</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>  <tr>   <td colspan="6">   <p>Inhambupe/Varginha</p>   <p>Área - 99,64m²</p>   <p>Reservatório 10m³</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>V1</p>   </td>   <td>   <p></p>   </td>   <td>   <p>573.987,141</p>   </td>   <td>   <p>8.682.029,623</p>   </td>   <td>   <p>10,00m</p>   </td>   <td>   <p>178º30'56</p>   </td>  </tr>  <tr>   <td>   <p>V2</p>   </td>   <td>   <p></p>   </td>   <td>   <p>573.987,400</p>   </td>   <td>   <p>8.682.019,626</p>   </td>   <td>   <p>10,00m</p>   </td>   <td>   <p>263º40'25</p>   </td>  </tr>  <tr>   <td>   <p>V3</p>   </td>   <td>   <p></p>   </td>   <td>   <p>573.977,461</p>   </td>   <td>   <p>8.682.018,524</p>   </td>   <td>   <p>10,00m</p>   </td>   <td>   <p>358º30'56</p>   </td>  </tr>  <tr>   <td>   <p>V4</p>   </td>   <td>   <p></p>   </td>   <td>   <p>573.977,202</p>   </td>   <td>   <p>8.682.028,521</p>   </td>   <td>   <p>10,00m</p>   </td>   <td>   <p>83º40'25</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Inhambupe/Varginha<br>Área - 99,64m²<br>Reservatório 10m³</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>V1</td><td></td><td>573.987,141</td><td>8.682.029,623</td><td>10,00m</td><td>178º30'56</td></tr>
+<tr><td>V2</td><td></td><td>573.987,400</td><td>8.682.019,626</td><td>10,00m</td><td>263º40'25</td></tr>
+<tr><td>V3</td><td></td><td>573.977,461</td><td>8.682.018,524</td><td>10,00m</td><td>358º30'56</td></tr>
+<tr><td>V4</td><td></td><td>573.977,202</td><td>8.682.028,521</td><td>10,00m</td><td>83º40'25</td></tr>
+</table>
 
 ## ANEXO V
 
-<table>  <tr>   <td colspan="6">   <p>Inhambupe/Rocinha</p>   <p>Área - 225,62m²</p>   <p>Reservatório 30m³</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>V1</p>   </td>   <td>   <p></p>   </td>   <td>   <p>571.358,562</p>   </td>   <td>   <p>8.686.131,085</p>   </td>   <td>   <p>15,04m</p>   </td>   <td>   <p>145º03'13</p>   </td>  </tr>  <tr>   <td>   <p>V2</p>   </td>   <td>   <p></p>   </td>   <td>   <p>571.367,177</p>   </td>   <td>   <p>8.686.118,756</p>   </td>   <td>   <p>15,04m</p>   </td>   <td>   <p>239º18'02</p>   </td>  </tr>  <tr>   <td>   <p>V3</p>   </td>   <td>   <p></p>   </td>   <td>   <p>571.354,244</p>   </td>   <td>   <p>8.686.111,077</p>   </td>   <td>   <p>15,04m</p>   </td>   <td>   <p>325º03'13</p>   </td>  </tr>  <tr>   <td>   <p>V4</p>   </td>   <td>   <p></p>   </td>   <td>   <p>571.345,628</p>   </td>   <td>   <p>8.686.123,406</p>   </td>   <td>   <p>15,04m</p>   </td>   <td>   <p>59º18'02</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Inhambupe/Rocinha<br>Área - 225,62m²<br>Reservatório 30m³</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>V1</td><td></td><td>571.358,562</td><td>8.686.131,085</td><td>15,04m</td><td>145º03'13</td></tr>
+<tr><td>V2</td><td></td><td>571.367,177</td><td>8.686.118,756</td><td>15,04m</td><td>239º18'02</td></tr>
+<tr><td>V3</td><td></td><td>571.354,244</td><td>8.686.111,077</td><td>15,04m</td><td>325º03'13</td></tr>
+<tr><td>V4</td><td></td><td>571.345,628</td><td>8.686.123,406</td><td>15,04m</td><td>59º18'02</td></tr>
+</table>

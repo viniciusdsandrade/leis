@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Extravasor<br> 			MUNICÍPIO: Santo Amaro - Bahia<br> 			LOCALIDADE: Fazenda Mucuri, Distrito de Rosário</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>529.113,3403</p> 			</td> 			<td> 			<p>8.614.543,1391</p> 			</td> 			<td> 			<p>165°01'35"</p> 			</td> 			<td> 			<p>    65,11 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>529.130,1631</p> 			</td> 			<td> 			<p>8.614.480,2396</p> 			</td> 			<td> 			<p>255°01'33"</p> 			</td> 			<td> 			<p>      1,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>529.129,1970</p> 			</td> 			<td> 			<p>8.614.479,9812</p> 			</td> 			<td> 			<p>345°01'35"</p> 			</td> 			<td> 			<p>    65,11 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>529.112,3743</p> 			</td> 			<td> 			<p>8.614.542,8807</p> 			</td> 			<td> 			<p>75°01'27"</p> 			</td> 			<td> 			<p>      1,00 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 65,11m²<br> 			Perímetro: 132,22m </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Extravasor<br>MUNICÍPIO: Santo Amaro - Bahia<br>LOCALIDADE: Fazenda Mucuri, Distrito de Rosário</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>529.113,3403</td><td>8.614.543,1391</td><td>165°01'35"</td><td>65,11</td></tr>
+<tr><td>V2</td><td>V3</td><td>529.130,1631</td><td>8.614.480,2396</td><td>255°01'33"</td><td>1,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>529.129,1970</td><td>8.614.479,9812</td><td>345°01'35"</td><td>65,11</td></tr>
+<tr><td>V4</td><td>V1</td><td>529.112,3743</td><td>8.614.542,8807</td><td>75°01'27"</td><td>1,00</td></tr>
+<tr><td colspan="6">Área: 65,11m²<br>Perímetro: 132,22m</td></tr>
+</table>

@@ -50,4 +50,18 @@ Poligonal da área a ser desapropriada em Itapetinga BA
 
 referenciada ao Elipsóide de SAD.69 (2ª realização)
 
-<table> <tbody> <tr> <td> <p>VÉRTICES</p> </td> <td colspan="2"> <p>COORDENADAS UTM</p> </td> <td> </td> <td> <p>VÉRTICES</p> </td> <td colspan="2"> <p>COORDENADAS UTM</p> </td> </tr> <tr> <td> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> </td> <td> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>368671,243</p> </td> <td> <p>8313821,379</p> </td> <td> </td> <td> <p>11</p> </td> <td> <p>368440,836</p> </td> <td> <p>8313762,450</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>368648,715</p> </td> <td> <p>8313817,697</p> </td> <td> </td> <td> <p>12</p> </td> <td> <p>368441,720</p> </td> <td> <p>8313767,222</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>368594,126</p> </td> <td> <p>8313808,773</p> </td> <td> </td> <td> <p>13</p> </td> <td> <p>368404,874</p> </td> <td> <p>8313837,025</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>368606,583</p> </td> <td> <p>8313758,054</p> </td> <td> </td> <td> <p>14</p> </td> <td> <p>368371,740</p> </td> <td> <p>8313831,547</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>368581,150</p> </td> <td> <p>8313752,024</p> </td> <td> </td> <td> <p>15</p> </td> <td> <p>368378,279</p> </td> <td> <p>8313849,307</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>368570,812</p> </td> <td> <p>8313795,938</p> </td> <td> </td> <td> <p>16</p> </td> <td> <p>368483,337</p> </td> <td> <p>8313864,681</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>368515,234</p> </td> <td> <p>8313787,279</p> </td> <td> </td> <td> <p>17</p> </td> <td> <p>368476,975</p> </td> <td> <p>8313927,416</p> </td> </tr> <tr> <td> <p>8</p> </td> <td> <p>368525,042</p> </td> <td> <p>8313741,774</p> </td> <td> </td> <td> <p>18</p> </td> <td> <p>368630,101</p> </td> <td> <p>8313948,887</p> </td> </tr> <tr> <td> <p>9</p> </td> <td> <p>368417,863</p> </td> <td> <p>8313722,247</p> </td> <td> </td> <td> <p>19</p> </td> <td> <p>368651,963</p> </td> <td> <p>8313881,130</p> </td> </tr> <tr> <td> <p>10</p> </td> <td> <p>368419,630</p> </td> <td> <p>8313743,011</p> </td> <td> </td> <td colspan="3"> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> <td colspan="3"> <p>ÁREA = 35.379,98 m²</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>VÉRTICES</td><td colspan="2">COORDENADAS UTM</td><td></td><td>VÉRTICES</td><td colspan="2">COORDENADAS UTM</td></tr>
+<tr><td></td><td>E</td><td>N</td><td></td><td></td><td>E</td><td>N</td></tr>
+<tr><td>1</td><td>368671,243</td><td>8313821,379</td><td></td><td>11</td><td>368440,836</td><td>8313762,450</td></tr>
+<tr><td>2</td><td>368648,715</td><td>8313817,697</td><td></td><td>12</td><td>368441,720</td><td>8313767,222</td></tr>
+<tr><td>3</td><td>368594,126</td><td>8313808,773</td><td></td><td>13</td><td>368404,874</td><td>8313837,025</td></tr>
+<tr><td>4</td><td>368606,583</td><td>8313758,054</td><td></td><td>14</td><td>368371,740</td><td>8313831,547</td></tr>
+<tr><td>5</td><td>368581,150</td><td>8313752,024</td><td></td><td>15</td><td>368378,279</td><td>8313849,307</td></tr>
+<tr><td>6</td><td>368570,812</td><td>8313795,938</td><td></td><td>16</td><td>368483,337</td><td>8313864,681</td></tr>
+<tr><td>7</td><td>368515,234</td><td>8313787,279</td><td></td><td>17</td><td>368476,975</td><td>8313927,416</td></tr>
+<tr><td>8</td><td>368525,042</td><td>8313741,774</td><td></td><td>18</td><td>368630,101</td><td>8313948,887</td></tr>
+<tr><td>9</td><td>368417,863</td><td>8313722,247</td><td></td><td>19</td><td>368651,963</td><td>8313881,130</td></tr>
+<tr><td>10</td><td>368419,630</td><td>8313743,011</td><td></td><td colspan="3"></td></tr>
+<tr><td></td><td></td><td></td><td></td><td colspan="3">ÁREA = 35.379,98 m²</td></tr>
+</table>

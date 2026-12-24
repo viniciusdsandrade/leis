@@ -42,6 +42,24 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO I<br>   IMÓVEL: LOCAÇÃO DA ELEVATÓRIA<br>   MUNICÍPIO: HELIÓPOLIS<br>   LOCALIDADE: ARROZAL<br>   DATUM: WGS-84<br>   MERIDIANO CENTRAL: 39º00"</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8813805,5</p>   </td>   <td>   <p>569642,5</p>   </td>   <td>   <p>90º 00' 00''</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8813805,5</p>   </td>   <td>   <p>569649,5</p>   </td>   <td>   <p>180º 00' 00''</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8813798,5</p>   </td>   <td>   <p>569649,5</p>   </td>   <td>   <p>270º 00' 00''</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8813798,5</p>   </td>   <td>   <p>569642,5</p>   </td>   <td>   <p>360º 00' 00''</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro =28.00m</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Área total = 49.00m²- 0.00490 ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO I<br>IMÓVEL: LOCAÇÃO DA ELEVATÓRIA<br>MUNICÍPIO: HELIÓPOLIS<br>LOCALIDADE: ARROZAL<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8813805,5</td><td>569642,5</td><td>90º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8813805,5</td><td>569649,5</td><td>180º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8813798,5</td><td>569649,5</td><td>270º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8813798,5</td><td>569642,5</td><td>360º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td colspan="6">Perímetro =28.00m</td></tr>
+<tr><td colspan="6">Área total = 49.00m²- 0.00490 ha</td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO II<br>   IMÓVEL: LOCAÇÃO DO RESERVATÓRIO<br>   MUNICÍPIO: HELIÓPOLIS<br>   LOCALIDADE: ARROZAL<br>   DATUM: WGS-84<br>   MERIDIANO CENTRAL: 39º00"</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8814141,5</p>   </td>   <td>   <p>570797,5</p>   </td>   <td>   <p>90º 00' 00''</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8814141,5</p>   </td>   <td>   <p>570804,5</p>   </td>   <td>   <p>180º 00' 00''</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8814134,5</p>   </td>   <td>   <p>570804,5</p>   </td>   <td>   <p>270º 00' 00''</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8814134,5</p>   </td>   <td>   <p>570797,5</p>   </td>   <td>   <p>360º 00' 00''</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro =28.00m</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Área total = 49.00m²- 0.00490 ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO II<br>IMÓVEL: LOCAÇÃO DO RESERVATÓRIO<br>MUNICÍPIO: HELIÓPOLIS<br>LOCALIDADE: ARROZAL<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8814141,5</td><td>570797,5</td><td>90º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8814141,5</td><td>570804,5</td><td>180º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8814134,5</td><td>570804,5</td><td>270º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8814134,5</td><td>570797,5</td><td>360º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td colspan="6">Perímetro =28.00m</td></tr>
+<tr><td colspan="6">Área total = 49.00m²- 0.00490 ha</td></tr>
+</table>

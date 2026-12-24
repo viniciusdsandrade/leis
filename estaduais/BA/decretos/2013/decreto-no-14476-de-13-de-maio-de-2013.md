@@ -42,10 +42,46 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO I<br>   IMÓVEL: LOCAÇÃO DA ELEVATÓRIA<br>   MUNICÍPIO: ITAPICURU<br>   LOCALIDADE: BAIXA DO REGO<br>   DATUM: WGS-84<br>   MERIDIANO CENTRAL: 39º00"</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8770519,5</p>   </td>   <td>   <p>573161,5</p>   </td>   <td>   <p>90º 00' 00''</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8770519,5</p>   </td>   <td>   <p>573168,5</p>   </td>   <td>   <p>180º 00' 00''</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8770512,5</p>   </td>   <td>   <p>573168,5</p>   </td>   <td>   <p>270º 00' 00''</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8770512,5</p>   </td>   <td>   <p>573161,5</p>   </td>   <td>   <p>360º 00' 00''</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro = 28.00m</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Área total= 49.00m²    - 0.00490 ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO I<br>IMÓVEL: LOCAÇÃO DA ELEVATÓRIA<br>MUNICÍPIO: ITAPICURU<br>LOCALIDADE: BAIXA DO REGO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8770519,5</td><td>573161,5</td><td>90º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8770519,5</td><td>573168,5</td><td>180º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8770512,5</td><td>573168,5</td><td>270º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8770512,5</td><td>573161,5</td><td>360º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td colspan="6">Perímetro = 28.00m</td></tr>
+<tr><td colspan="6">Área total= 49.00m² - 0.00490 ha</td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO II<br>   IMÓVEL: LOCAÇÃO DO RESERVATÓRIO<br>   MUNICÍPIO: ITAPICURU<br>   LOCALIDADE: BAIXA DO REGO<br>   DATUM: WGS-84<br>   MERIDIANO CENTRAL: 39º00"</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8773160,5</p>   </td>   <td>   <p>573561,5</p>   </td>   <td>   <p>90º 00' 00''</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8773160,5</p>   </td>   <td>   <p>573568,5</p>   </td>   <td>   <p>180º 00' 00''</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8773153,5</p>   </td>   <td>   <p>573568,5</p>   </td>   <td>   <p>270º 00' 00''</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8773153,5</p>   </td>   <td>   <p>573561,5</p>   </td>   <td>   <p>360º 00' 00''</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro = 28.00m</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Área total= 49.00m²    -  0.00490 ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO II<br>IMÓVEL: LOCAÇÃO DO RESERVATÓRIO<br>MUNICÍPIO: ITAPICURU<br>LOCALIDADE: BAIXA DO REGO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8773160,5</td><td>573561,5</td><td>90º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8773160,5</td><td>573568,5</td><td>180º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8773153,5</td><td>573568,5</td><td>270º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8773153,5</td><td>573561,5</td><td>360º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td colspan="6">Perímetro = 28.00m</td></tr>
+<tr><td colspan="6">Área total= 49.00m² - 0.00490 ha</td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO III<br>   IMÓVEL: LOCAÇÃO DA ELEVATÓRIA<br>   MUNICÍPIO: ITAPICURU<br>   LOCALIDADE: VILA SERGIPANA<br>   DATUM: WGS-84<br>   MERIDIANO CENTRAL: 39º00"</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8746799,5</p>   </td>   <td>   <p>598358,5</p>   </td>   <td>   <p>90º 00' 00''</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8746799,5</p>   </td>   <td>   <p>598365,5</p>   </td>   <td>   <p>180º 00' 00''</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8746792,5</p>   </td>   <td>   <p>598365,5</p>   </td>   <td>   <p>270º 00' 00''</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8746792,5</p>   </td>   <td>   <p>598358,5</p>   </td>   <td>   <p>360º 00' 00''</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro = 28.00m</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Área total= 49.00m²    - 0.00490 há</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO III<br>IMÓVEL: LOCAÇÃO DA ELEVATÓRIA<br>MUNICÍPIO: ITAPICURU<br>LOCALIDADE: VILA SERGIPANA<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8746799,5</td><td>598358,5</td><td>90º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8746799,5</td><td>598365,5</td><td>180º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8746792,5</td><td>598365,5</td><td>270º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8746792,5</td><td>598358,5</td><td>360º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td colspan="6">Perímetro = 28.00m</td></tr>
+<tr><td colspan="6">Área total= 49.00m² - 0.00490 há</td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO IV<br>   IMÓVEL: LOCAÇÃO DO RESERVATÓRIO<br>   MUNICÍPIO: ITAPICURU<br>   LOCALIDADE: VILA SERGIPANA<br>   DATUM: WGS-84<br>   MERIDIANO CENTRAL: 39º00"</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8759300,5</p>   </td>   <td>   <p>598851,5</p>   </td>   <td>   <p>90º 00' 00''</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8759300,5</p>   </td>   <td>   <p>598858,5</p>   </td>   <td>   <p>180º 00' 00''</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8759293,5</p>   </td>   <td>   <p>598858,5</p>   </td>   <td>   <p>270º 00' 00''</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8759293,5</p>   </td>   <td>   <p>598851,5</p>   </td>   <td>   <p>360º 00' 00''</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro = 28.00m</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Área total= 49.00m²    - 0.00490 ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO IV<br>IMÓVEL: LOCAÇÃO DO RESERVATÓRIO<br>MUNICÍPIO: ITAPICURU<br>LOCALIDADE: VILA SERGIPANA<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8759300,5</td><td>598851,5</td><td>90º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8759300,5</td><td>598858,5</td><td>180º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8759293,5</td><td>598858,5</td><td>270º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8759293,5</td><td>598851,5</td><td>360º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td colspan="6">Perímetro = 28.00m</td></tr>
+<tr><td colspan="6">Área total= 49.00m² - 0.00490 ha</td></tr>
+</table>

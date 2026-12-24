@@ -17,7 +17,9 @@ PORTARIA Nº 00573738 DE 05 DE JANEIRO DE 2023
 
 **O(A) CHEFE DE GABINETE DO GOVERNADOR DO(A) GABINETE DO GOVERNADOR - GAB GOV,** no uso de suas atribuições e tendo em vista o disposto no(a) art. 116 da Lei nº 6.677, de 26 de setembro de 1994, resolve averbar, nos registros funcionais do(s) servidor(es) do Quadro de Pessoal do(a) GAB GOV, o tempo de serviço prestado à Administração Pública:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p><strong>Matrícula </strong></p> 			</td> 			<td> 			<p><strong>Nome</strong></p> 			</td> 			<td> 			<p><strong>Cargo</strong></p> 			</td> 			<td> 			<p><strong>Símbolo </strong></p> 			</td> 			<td> 			<p><strong>Unidade </strong></p> 			</td> 			<td> 			<p><strong>Data Início</strong></p> 			</td> 			<td> 			<p><strong>Data Fim</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>92083876 </strong></p> 			</td> 			<td> 			<p><strong>JOUSEMARA SILVA MOURA</strong></p> 			</td> 			<td> 			<p><strong>Oficial Gabinete Governador</strong></p> 			</td> 			<td> 			<p><strong>SECOM </strong></p> 			</td> 			<td> 			<p><strong>Executivo/ Estado</strong></p> 			</td> 			<td> 			<p><strong>14.12.2016</strong></p> 			</td> 			<td> 			<p><strong>06.12.2022</strong></p> 			</td> 		</tr> 	</tbody> </table>
+| **Matrícula** | **Nome** | **Cargo** | **Símbolo** | **Unidade** | **Data Início** | **Data Fim** |
+| --- | --- | --- | --- | --- | --- | --- |
+| **92083876** | **JOUSEMARA SILVA MOURA** | **Oficial Gabinete Governador** | **SECOM** | **Executivo/ Estado** | **14.12.2016** | **06.12.2022** |
 
 Finalidade: AVERBAÇÃO DE TEMPO DE SERVIÇO
 

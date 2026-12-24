@@ -184,6 +184,29 @@ h) exercer outras atividades, ainda que não expressamente definidas no Regulame
 
 Sala das Sessões em 01 de junho de 1988
 
-<table> <tbody> <tr> <td colspan="3"> <p>QUADRO DE CARGOS EM COMISSÃO E DE FUNÇÕES GRATIFICADAS DA COORDENAÇÃO DE ASSISTÊNCIA AO INTERIOR DO IAPSEB<br> ANEXO I</p> </td> </tr> <tr> <td> <p>DENOMINAÇÃO</p> </td> <td> <p>SÍMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td> <p>Coordenador de Assistência ao Interior</p> </td> <td> <p>DAS-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor do Serviço de Apoio e Assistência</p> </td> <td> <p>DAS-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Supervisão dos Serviços de Saúde</p> </td> <td> <p>IAP-F1</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe do Setor Médico-Hospitalar-Odontológico</p> </td> <td> <p>IAP-F1</p> </td> <td> <p>14</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Administração de Material</p> </td> <td> <p>IAP-F2</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Comunicação e Expedição</p> </td> <td> <p>IAP-F2</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe de Seção de Administração Interna</p> </td> <td> <p>IAP-F2</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe de Sub-Agência Regional</p> </td> <td> <p>IAP-F2</p> </td> <td> <p>14</p> </td> </tr> <tr> <td> <p>Chefe de Setor de Apoio Assistencial</p> </td> <td> <p>IAP-F2</p> </td> <td> <p>14</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3">QUADRO DE CARGOS EM COMISSÃO E DE FUNÇÕES GRATIFICADAS DA COORDENAÇÃO DE ASSISTÊNCIA AO INTERIOR DO IAPSEB<br>ANEXO I</td></tr>
+<tr><td>DENOMINAÇÃO</td><td>SÍMBOLO</td><td>QUANTIDADE</td></tr>
+<tr><td>Coordenador de Assistência ao Interior</td><td>DAS-5</td><td>01</td></tr>
+<tr><td>Diretor do Serviço de Apoio e Assistência</td><td>DAS-4</td><td>01</td></tr>
+<tr><td>Chefe da Seção de Supervisão dos Serviços de Saúde</td><td>IAP-F1</td><td>01</td></tr>
+<tr><td>Chefe do Setor Médico-Hospitalar-Odontológico</td><td>IAP-F1</td><td>14</td></tr>
+<tr><td>Chefe da Seção de Administração de Material</td><td>IAP-F2</td><td>01</td></tr>
+<tr><td>Chefe da Seção de Comunicação e Expedição</td><td>IAP-F2</td><td>01</td></tr>
+<tr><td>Chefe de Seção de Administração Interna</td><td>IAP-F2</td><td>01</td></tr>
+<tr><td>Chefe de Sub-Agência Regional</td><td>IAP-F2</td><td>14</td></tr>
+<tr><td>Chefe de Setor de Apoio Assistencial</td><td>IAP-F2</td><td>14</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="3"> <p>QUADRO DE CARGOS EM COMISSÃO E DE FUNÇÕES GRATIFICADAS DO CENTRO MÉDICO ODONTOLÓGICO DO IAPSEB<br> ANEXO II</p> </td> </tr> <tr> <td> <p>D E N O M I N A Ç A O</p> </td> <td> <p>SÍMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td> <p>Diretor Superintendente</p> </td> <td> <p>DAS-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor de Serviço</p> </td> <td> <p>DAS-4</p> </td> <td> <p>07</p> </td> </tr> <tr> <td> <p>Chefe de Seção</p> </td> <td> <p>IAP-F1</p> </td> <td> <p>17</p> </td> </tr> <tr> <td> <p>Secretário do Presidente</p> </td> <td> <p>IAP-F1</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Assistente de Direção</p> </td> <td> <p>IAP-F1</p> </td> <td> <p>06</p> </td> </tr> <tr> <td> <p>Chefe de Seção (*)</p> </td> <td> <p>IAP-F2</p> </td> <td> <p>04</p> </td> </tr> <tr> <td> <p>Secretário do Diretor Superintendente</p> </td> <td> <p>IAP-F3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>*SEÇÕES DE: Administração, Estocagem, Encargos Gerais e Segurança e Vigilância.</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3">QUADRO DE CARGOS EM COMISSÃO E DE FUNÇÕES GRATIFICADAS DO CENTRO MÉDICO ODONTOLÓGICO DO IAPSEB<br>ANEXO II</td></tr>
+<tr><td>D E N O M I N A Ç A O</td><td>SÍMBOLO</td><td>QUANTIDADE</td></tr>
+<tr><td>Diretor Superintendente</td><td>DAS-5</td><td>01</td></tr>
+<tr><td>Diretor de Serviço</td><td>DAS-4</td><td>07</td></tr>
+<tr><td>Chefe de Seção</td><td>IAP-F1</td><td>17</td></tr>
+<tr><td>Secretário do Presidente</td><td>IAP-F1</td><td>01</td></tr>
+<tr><td>Assistente de Direção</td><td>IAP-F1</td><td>06</td></tr>
+<tr><td>Chefe de Seção (*)</td><td>IAP-F2</td><td>04</td></tr>
+<tr><td>Secretário do Diretor Superintendente</td><td>IAP-F3</td><td>01</td></tr>
+<tr><td>*SEÇÕES DE: Administração, Estocagem, Encargos Gerais e Segurança e Vigilância.</td><td></td><td></td></tr>
+</table>

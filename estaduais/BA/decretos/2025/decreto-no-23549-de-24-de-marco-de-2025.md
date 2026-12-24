@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE Sítio Pombal II - EEE02<br> 			MUNICÍPIO: Salvador - Bahia<br> 			LOCALIDADE: Avenida Sítio Pombal, Pituaçu</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>564.025,610</p> 			</td> 			<td> 			<p>8.566.655,965</p> 			</td> 			<td> 			<p>10°01'51"</p> 			</td> 			<td> 			<p>28,63</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>564.030,596</p> 			</td> 			<td> 			<p>8.566.684,153</p> 			</td> 			<td> 			<p>97°29'34"</p> 			</td> 			<td> 			<p>8,25</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>564.038,777</p> 			</td> 			<td> 			<p>8.566.683,077</p> 			</td> 			<td> 			<p>189°40'47"</p> 			</td> 			<td> 			<p>30,17</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>564.033,704</p> 			</td> 			<td> 			<p>8.566.653,335</p> 			</td> 			<td> 			<p>288°00'02"</p> 			</td> 			<td> 			<p>8,51</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 245,02m²<br> 			Perímetro: 75,56m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto - EEE Sítio Pombal II - EEE02<br>MUNICÍPIO: Salvador - Bahia<br>LOCALIDADE: Avenida Sítio Pombal, Pituaçu</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>564.025,610</td><td>8.566.655,965</td><td>10°01'51"</td><td>28,63</td></tr>
+<tr><td>V2</td><td>V3</td><td>564.030,596</td><td>8.566.684,153</td><td>97°29'34"</td><td>8,25</td></tr>
+<tr><td>V3</td><td>V4</td><td>564.038,777</td><td>8.566.683,077</td><td>189°40'47"</td><td>30,17</td></tr>
+<tr><td>V4</td><td>V1</td><td>564.033,704</td><td>8.566.653,335</td><td>288°00'02"</td><td>8,51</td></tr>
+<tr><td colspan="6">Área: 245,02m²<br>Perímetro: 75,56m</td></tr>
+</table>

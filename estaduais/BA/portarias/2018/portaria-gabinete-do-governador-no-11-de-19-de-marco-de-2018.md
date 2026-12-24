@@ -17,7 +17,9 @@ PORTARIA Nº 11 DE 19 DE MARÇO DE 2018
 
 O CHEFE DE GABINETE DO GOVERNADOR, no uso de suas atribuições e tendo em vista os elementos constantes do Processo Administrativo abaixo relacionado, resolve conceder ao servidor nominado a seguir, a Gratificação Adicional por Tempo de Serviço, com base nos arts. 84 e 85, da Lei nº 6.677/94.
 
-<table> <tbody> <tr> <td> <p>    <strong>Processo</strong></p> </td> <td> <p><strong>Matrícula</strong></p> </td> <td> <p><strong>Nome</strong></p> </td> <td> <p><strong>Anuênio</strong></p> </td> <td> <p><strong>Total Grat.Adicional</strong></p> </td> <td> <p><strong>Vigência</strong></p> </td> </tr> <tr> <td> <p>0100180006391</p> </td> <td> <p>01.637.134-6</p> </td> <td> <p>JOSÉ CARLOS VALLE DA SILVA</p> </td> <td> <p>07%</p> </td> <td> <p>07%</p> </td> <td> <p>12/03/2018</p> </td> </tr> </tbody> </table>
+| **Processo** | **Matrícula** | **Nome** | **Anuênio** | **Total Grat.Adicional** | **Vigência** |
+| --- | --- | --- | --- | --- | --- |
+| 0100180006391 | 01.637.134-6 | JOSÉ CARLOS VALLE DA SILVA | 07% | 07% | 12/03/2018 |
 
 CÍCERO DE CARVALHO MONTEIRO
 

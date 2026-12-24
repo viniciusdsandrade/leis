@@ -44,16 +44,64 @@ Secretário do Meio Ambiente
 
 ## ANEXO I — Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM
 
-<table>  <tr>  <th> IMÓVEL: LOCAÇÃO DA ELEVATÓRIA </th>   <th>  </th>   <th>  </th>   <th>  </th>   <th>  </th>   </tr>  <tr>  <td> MUNICÍPIO: BONINAL </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> LOCALIDADE: LAGOINHA </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> DATUM: WGS-84 </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> MERIDIANO CENTRAL: 39º00" </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8596872,5 </td>   <td> 180017,5 </td>   <td> 90º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8596872,5 </td>   <td> 180024,5 </td>   <td> 180º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8596865,5 </td>   <td> 180024,5 </td>   <td> 270º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8596865,5 </td>   <td> 180017,5 </td>   <td> 360º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> Perímetro =28.00 </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> Área total  = 49.00m²    - 0.00490 ha </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  </table>
+| IMÓVEL: LOCAÇÃO DA ELEVATÓRIA |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| MUNICÍPIO: BONINAL |  |  |  |  |  |
+| LOCALIDADE: LAGOINHA |  |  |  |  |  |
+| DATUM: WGS-84 |  |  |  |  |  |
+| MERIDIANO CENTRAL: 39º00" |  |  |  |  |  |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8596872,5 | 180017,5 | 90º 00' 00'' | 7.00 m |
+| M02 | M03 | 8596872,5 | 180024,5 | 180º 00' 00'' | 7.00 m |
+| M03 | M04 | 8596865,5 | 180024,5 | 270º 00' 00'' | 7.00 m |
+| M04 | M01 | 8596865,5 | 180017,5 | 360º 00' 00'' | 7.00 m |
+| Perímetro =28.00 |  |  |  |  |  |
+| Área total = 49.00m² - 0.00490 ha |  |  |  |  |  |
 
 ## ANEXO II — Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM
 
-<table>  <tr>  <th> IMÓVEL: LOCAÇÃO DO RESERVATÓRIO </th>   <th>  </th>   <th>  </th>   <th>  </th>   </tr>  <tr>  <td> MUNICÍPIO: BONINAL </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> LOCALIDADE: LAGOINHA </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> DATUM: WGS-84 </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> MERIDIANO CENTRAL: 39º00" </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8596933,5 </td>   <td> 178329,5 </td>   <td> 90º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8596933,5 </td>   <td> 178336,5 </td>   <td> 180º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8596926,5 </td>   <td> 178336,5 </td>   <td> 270º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8596926,5 </td>   <td> 178329,5 </td>   <td> 360º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> Perímetro =28.00 </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> Área total  = 49.00m²    - 0.00490 ha </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  </table>
+| IMÓVEL: LOCAÇÃO DO RESERVATÓRIO |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| MUNICÍPIO: BONINAL |  |  |  |  |  |
+| LOCALIDADE: LAGOINHA |  |  |  |  |  |
+| DATUM: WGS-84 |  |  |  |  |  |
+| MERIDIANO CENTRAL: 39º00" |  |  |  |  |  |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8596933,5 | 178329,5 | 90º 00' 00'' | 7.00 m |
+| M02 | M03 | 8596933,5 | 178336,5 | 180º 00' 00'' | 7.00 m |
+| M03 | M04 | 8596926,5 | 178336,5 | 270º 00' 00'' | 7.00 m |
+| M04 | M01 | 8596926,5 | 178329,5 | 360º 00' 00'' | 7.00 m |
+| Perímetro =28.00 |  |  |  |  |  |
+| Área total = 49.00m² - 0.00490 ha |  |  |  |  |  |
 
 ## ANEXO III — Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM
 
-<table>  <tr>  <th> IMÓVEL: LOCAÇÃO DA ELEVATÓRIA </th>   <th>  </th>   <th>  </th>   <th>  </th>   <th>  </th>   </tr>  <tr>  <td> MUNICÍPIO: BONINAL </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> LOCALIDADE: PASTINHO </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> DATUM: WGS-84 </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> MERIDIANO CENTRAL: 39º00" </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8594191,5 </td>   <td> 195726,5 </td>   <td> 90º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8594191,5 </td>   <td> 195733,5 </td>   <td> 180º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8594184,5 </td>   <td> 195733,5 </td>   <td> 270º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8594184,5 </td>   <td> 195726,5 </td>   <td> 360º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> Perímetro =28.00 </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> Área total  = 49.00m²    - 0.00490 ha </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  </table>
+| IMÓVEL: LOCAÇÃO DA ELEVATÓRIA |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| MUNICÍPIO: BONINAL |  |  |  |  |  |
+| LOCALIDADE: PASTINHO |  |  |  |  |  |
+| DATUM: WGS-84 |  |  |  |  |  |
+| MERIDIANO CENTRAL: 39º00" |  |  |  |  |  |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8594191,5 | 195726,5 | 90º 00' 00'' | 7.00 m |
+| M02 | M03 | 8594191,5 | 195733,5 | 180º 00' 00'' | 7.00 m |
+| M03 | M04 | 8594184,5 | 195733,5 | 270º 00' 00'' | 7.00 m |
+| M04 | M01 | 8594184,5 | 195726,5 | 360º 00' 00'' | 7.00 m |
+| Perímetro =28.00 |  |  |  |  |  |
+| Área total = 49.00m² - 0.00490 ha |  |  |  |  |  |
 
 ## ANEXO IV — Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM
 
-<table>  <tr>  <th> IMÓVEL:LOCAÇÃO DO RESERVATÓRIO </th>   <th>  </th>   <th>  </th>   <th>  </th>   </tr>  <tr>  <td> MUNICÍPIO: BONINAL </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> LOCALIDADE: PASTINHO </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> DATUM: WGS-84 </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> MERIDIANO CENTRAL: 39º00" </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8593769,5 </td>   <td> 195066,5 </td>   <td> 90º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8593769,5 </td>   <td> 195073,5 </td>   <td> 180º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8593762,5 </td>   <td> 195073,5 </td>   <td> 270º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8593762,5 </td>   <td> 195066,5 </td>   <td> 360º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> Perímetro =28.00 </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> Área total  = 49.00m²    - 0.00490 ha </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  </table>
+| IMÓVEL:LOCAÇÃO DO RESERVATÓRIO |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| MUNICÍPIO: BONINAL |  |  |  |  |  |
+| LOCALIDADE: PASTINHO |  |  |  |  |  |
+| DATUM: WGS-84 |  |  |  |  |  |
+| MERIDIANO CENTRAL: 39º00" |  |  |  |  |  |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8593769,5 | 195066,5 | 90º 00' 00'' | 7.00 m |
+| M02 | M03 | 8593769,5 | 195073,5 | 180º 00' 00'' | 7.00 m |
+| M03 | M04 | 8593762,5 | 195073,5 | 270º 00' 00'' | 7.00 m |
+| M04 | M01 | 8593762,5 | 195066,5 | 360º 00' 00'' | 7.00 m |
+| Perímetro =28.00 |  |  |  |  |  |
+| Área total = 49.00m² - 0.00490 ha |  |  |  |  |  |

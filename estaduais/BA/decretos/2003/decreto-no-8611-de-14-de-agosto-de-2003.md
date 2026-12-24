@@ -28,7 +28,7 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de Situação de Emergência a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIOS</p>   </td>   <td>   <p>DECRETOS N<sup>os</sup></p>   </td>  </tr>  <tr>   <td>   <p>Bom Jesus da Serra</p>   </td>   <td>   <p>040, de 01 de julho de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Licínio de Almeida</p>   </td>   <td>   <p>008, de 01 de julho de 2003</p>   </td>  </tr> </table>
+<table> <tr> <td> <p>MUNICÍPIOS</p> </td> <td> <p>DECRETOS N<sup>os</sup></p> </td> </tr> <tr> <td> <p>Bom Jesus da Serra</p> </td> <td> <p>040, de 01 de julho de 2003</p> </td> </tr> <tr> <td> <p>Licínio de Almeida</p> </td> <td> <p>008, de 01 de julho de 2003</p> </td> </tr> </table>
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

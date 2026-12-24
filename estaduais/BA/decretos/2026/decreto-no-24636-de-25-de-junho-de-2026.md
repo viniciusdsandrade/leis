@@ -43,4 +43,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM.<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			IMÓVEL: ESTAÇÃO DE TRATAMENTO DE ÁGUA<br> 			MUNICÍPIO: CAMAMU<br> 			LOCALIDADE: BARCELOS DO SUL               UF: BAHIA<br> 			DATUM: SIRGAS 2000<br> 			MERIDIANO CENTRAL: 39ºWGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação (1)</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8.447.103,25</p> 			</td> 			<td> 			<p>498.571,95</p> 			</td> 			<td> 			<p>147°10'47"</p> 			</td> 			<td> 			<p>30,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8.447.078,04</p> 			</td> 			<td> 			<p>498.588,21</p> 			</td> 			<td> 			<p>232°10'46"</p> 			</td> 			<td> 			<p>30,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8.447.059,64</p> 			</td> 			<td> 			<p>498.564,51</p> 			</td> 			<td> 			<p>327°10'27"</p> 			</td> 			<td> 			<p>30,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8.447.084,88</p> 			</td> 			<td> 			<p>498.548,23</p> 			</td> 			<td> 			<p>52°14'34"</p> 			</td> 			<td> 			<p>30,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 120,00m<br> 			Área Total: 900,00m2 - 0,0900ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM.<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>IMÓVEL: ESTAÇÃO DE TRATAMENTO DE ÁGUA<br>MUNICÍPIO: CAMAMU<br>LOCALIDADE: BARCELOS DO SUL UF: BAHIA<br>DATUM: SIRGAS 2000<br>MERIDIANO CENTRAL: 39ºWGr</td></tr>
+<tr><td>Estação (1)</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.447.103,25</td><td>498.571,95</td><td>147°10'47"</td><td>30,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.447.078,04</td><td>498.588,21</td><td>232°10'46"</td><td>30,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.447.059,64</td><td>498.564,51</td><td>327°10'27"</td><td>30,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.447.084,88</td><td>498.548,23</td><td>52°14'34"</td><td>30,00</td></tr>
+<tr><td colspan="6">Perímetro: 120,00m<br>Área Total: 900,00m2 - 0,0900ha</td></tr>
+</table>

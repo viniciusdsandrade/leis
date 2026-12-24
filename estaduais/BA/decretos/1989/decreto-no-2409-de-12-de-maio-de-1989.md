@@ -24,7 +24,15 @@ D E C R E T A
 
 **Art. 2º** - Para determinação do percentual de reajuste devido na forma do artigo anterior, proceder-se-á o comparativo entre o valor atribuído ao símbolo DAS no qual foi incorporado o cargo em que o aposentado se estabilizou e o Nível Hierárquico que lhe seja correlato na atual estrutura, observadas as correspondências a seguir estabelecidas:
 
-<table> <tbody> <tr> <td> <p>EXTINTAS VINCULAÇÕES</p> </td> <td> <p>DAS</p> </td> <td> <p>NH</p> </td> </tr> <tr> <td> <p>Subsídio de Secretário</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>de Estado e CC-7</p> </td> <td> <p>DAS-6</p> </td> <td> <p>NH-2b</p> </td> </tr> <tr> <td> <p>CC-6</p> </td> <td> <p>DAS-5</p> </td> <td> <p>NH-2d</p> </td> </tr> <tr> <td> <p>CC-5</p> </td> <td> <p>DAS-4</p> </td> <td> <p>NH-3</p> </td> </tr> <tr> <td> <p>CC-4</p> </td> <td> <p>DAS-3</p> </td> <td> <p>NH-4</p> </td> </tr> <tr> <td> <p>CC-3</p> </td> <td> <p>DAS-2</p> </td> <td> <p>NH-5</p> </td> </tr> <tr> <td> <p>CC-2 e CC-1</p> </td> <td> <p>DAS-1</p> </td> <td> <p>NH-6</p> </td> </tr> </tbody> </table>
+| EXTINTAS VINCULAÇÕES | DAS | NH |
+| --- | --- | --- |
+| Subsídio de Secretário |  |  |
+| de Estado e CC-7 | DAS-6 | NH-2b |
+| CC-6 | DAS-5 | NH-2d |
+| CC-5 | DAS-4 | NH-3 |
+| CC-4 | DAS-3 | NH-4 |
+| CC-3 | DAS-2 | NH-5 |
+| CC-2 e CC-1 | DAS-1 | NH-6 |
 
 **Art. 3º** - O parágrafo único do art.23 do Decreto nº 1.468, de 19 de agosto de 1988, passa a vigorar com a seguinte redação:
 

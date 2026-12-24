@@ -22,11 +22,15 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, no Centro de Projetos e Estudos - CPE, o crédito especial no valor de R$1.000.000,00 (hum milhão de reais), a ser consignado ao projeto 15814833.667 - Programa de Apoio a Menores em Circunstâncias Especialmente Difíceis na Cidade de Salvador, que com este se cria, da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE </p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR              (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>17.70</p>   </td>   <td>   <p>15814833.667</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>1.000.000</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 17.70 | 15814833.667 | 3.4.00.00 | 1.000.000 |
 
 **§ 1º** - Os acréscimos resultantes do crédito suplementar de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE </p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>17.70</p>   </td>   <td>   <p>15814833.667</p>   </td>   <td>   <p>3.4.50.43</p>   </td>   <td>   <p>37</p>   </td>   <td>   <p>1.000.000</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 17.70 | 15814833.667 | 3.4.50.43 | 37 | 1.000.000 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito especial correrão por conta do excesso de arrecadação da Entidade, no corrente exercício, conforme consta do Processo 02036/95 - SEPLANTEC.
 

@@ -22,7 +22,11 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados na Secretaria da Agricultura, Irrigação e Reforma Agrária, na forma abaixo indicada, os custos da seguinte atividade:
 
-<table>  <tr>   <td>   <p>UNID.  ORÇ.</p>   </td>   <td>   <p>PROJETO/    ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE    RECURSOS</p>   </td>   <td>   <p>VALOR DO    ACRÉSC.    CR$</p>   </td>   <td>   <p>VALOR DA    REDUÇÃO     CR$</p>   </td>  </tr>  <tr>   <td>   <p>10.02</p>   </td>   <td>   <p>04150882.292</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.632.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>1.632.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>1.632.000,00</p>   </td>   <td>   <p>1.632.000,00</p>   </td>  </tr> </table>
+| UNID. ORÇ. | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR DO ACRÉSC. CR$ | VALOR DA REDUÇÃO CR$ |
+| --- | --- | --- | --- | --- | --- |
+| 10.02 | 04150882.292 | 3.4.90.39 | 00 | 1.632.000,00 |  |
+|  |  | 3.4.90.30 | 00 |  | 1.632.000,00 |
+|  |  |  | TOTAL | 1.632.000,00 | 1.632.000,00 |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação.
 

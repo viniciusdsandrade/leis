@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Reservatório Apoiado de Distribuição - RAD 3<br> 			MUNICÍPIO: Livramento de Nossa Senhora - Bahia</p>  			<p>LOCALIDADE: São Timóteo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>805.729,223</p> 			</td> 			<td> 			<p>8.467.995,062</p> 			</td> 			<td> 			<p>85º17'26"</p> 			</td> 			<td> 			<p>20,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>805.749,155</p> 			</td> 			<td> 			<p>8.467.996,704</p> 			</td> 			<td> 			<p>175º17'27"</p> 			</td> 			<td> 			<p>20,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>805.750,797</p> 			</td> 			<td> 			<p>8.467.976,771</p> 			</td> 			<td> 			<p>265º17'27"</p> 			</td> 			<td> 			<p>20,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>805.730,864</p> 			</td> 			<td> 			<p>8.467.975,129</p> 			</td> 			<td> 			<p>355º17'37"</p> 			</td> 			<td> 			<p>20,00 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 400,00m²<br> 			Perímetro: 80,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Reservatório Apoiado de Distribuição - RAD 3<br>MUNICÍPIO: Livramento de Nossa Senhora - Bahia<br>LOCALIDADE: São Timóteo</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>C1</td><td>C2</td><td>805.729,223</td><td>8.467.995,062</td><td>85º17'26"</td><td>20,00</td></tr>
+<tr><td>C2</td><td>C3</td><td>805.749,155</td><td>8.467.996,704</td><td>175º17'27"</td><td>20,00</td></tr>
+<tr><td>C3</td><td>C4</td><td>805.750,797</td><td>8.467.976,771</td><td>265º17'27"</td><td>20,00</td></tr>
+<tr><td>C4</td><td>C1</td><td>805.730,864</td><td>8.467.975,129</td><td>355º17'37"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área: 400,00m²<br>Perímetro: 80,00m</td></tr>
+</table>

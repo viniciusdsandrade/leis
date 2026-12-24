@@ -42,4 +42,14 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			IMÓVEL: Rede Auxiliar<br> 			MUNICÍPIO: Itaberaba - Bahia<br> 			LOCALIDADE: Rua 2 de Julho, nº 579, Oriente.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação                   </p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>357.970,6350</p> 			</td> 			<td> 			<p>8.613.649,4110</p> 			</td> 			<td> 			<p>3°34'43"</p> 			</td> 			<td> 			<p>1,59 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>357.970,7340</p> 			</td> 			<td> 			<p>8.613.650,9940</p> 			</td> 			<td> 			<p>94°59'11"</p> 			</td> 			<td> 			<p>18,59</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>357.989,2560</p> 			</td> 			<td> 			<p>8.613.649,3780</p> 			</td> 			<td> 			<p>92°40'46"</p> 			</td> 			<td> 			<p>8,56</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>357.997,8030</p> 			</td> 			<td> 			<p>8.613.648,9780</p> 			</td> 			<td> 			<p>182°48'22"</p> 			</td> 			<td> 			<p>1,68</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>357.997,7210</p> 			</td> 			<td> 			<p>8.613.647,3050</p> 			</td> 			<td> 			<p>282°48'03"</p> 			</td> 			<td> 			<p>3,14</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>357.994,6640</p> 			</td> 			<td> 			<p>8.613.648,0000</p> 			</td> 			<td> 			<p>273°21'38"</p> 			</td> 			<td> 			<p>24,07</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 34,87m²<br> 			Perímetro: 57,62m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>IMÓVEL: Rede Auxiliar<br>MUNICÍPIO: Itaberaba - Bahia<br>LOCALIDADE: Rua 2 de Julho, nº 579, Oriente.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>357.970,6350</td><td>8.613.649,4110</td><td>3°34'43"</td><td>1,59</td></tr>
+<tr><td>V2</td><td>V3</td><td>357.970,7340</td><td>8.613.650,9940</td><td>94°59'11"</td><td>18,59</td></tr>
+<tr><td>V3</td><td>V4</td><td>357.989,2560</td><td>8.613.649,3780</td><td>92°40'46"</td><td>8,56</td></tr>
+<tr><td>V4</td><td>V5</td><td>357.997,8030</td><td>8.613.648,9780</td><td>182°48'22"</td><td>1,68</td></tr>
+<tr><td>V5</td><td>V6</td><td>357.997,7210</td><td>8.613.647,3050</td><td>282°48'03"</td><td>3,14</td></tr>
+<tr><td>V6</td><td>V1</td><td>357.994,6640</td><td>8.613.648,0000</td><td>273°21'38"</td><td>24,07</td></tr>
+<tr><td colspan="6">Área: 34,87m²<br>Perímetro: 57,62m</td></tr>
+</table>

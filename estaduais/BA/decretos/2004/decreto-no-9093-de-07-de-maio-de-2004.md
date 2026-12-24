@@ -70,4 +70,33 @@ Secretário da Fazenda
 
 ## ANEXO I — MULTIPLICADORES
 
-<table>  <tr>   <td colspan="4">   <p><strong>TABELA I</strong></p>   </td>   <td><p> </p></td>  </tr>  <tr>   <td colspan="2">   <p><strong>SÍMBOLO OU   FUNÇÃO</strong></p>   </td>   <td colspan="2">   <p><strong>MULTIPLICADOR</strong></p>   </td>   <td><p> </p></td>  </tr>  <tr>   <td colspan="2">   <p>DAS-1</p>   </td>   <td colspan="2">   <p>1,50</p>   </td>   <td><p> </p></td>  </tr>  <tr>   <td colspan="2">   <p>DAS-2A</p>   </td>   <td colspan="2">   <p>1,45</p>   </td>   <td><p> </p></td>  </tr>  <tr>   <td colspan="2">   <p>DAS-2B</p>   </td>   <td colspan="2">   <p>1,40</p>   </td>   <td><p> </p></td>  </tr>  <tr>   <td colspan="2">   <p>DAS-2C</p>   </td>   <td colspan="2">   <p>1,35</p>   </td>   <td><p> </p></td>  </tr>  <tr>   <td colspan="2">   <p>DAS-2D</p>   </td>   <td colspan="2">   <p>1,30</p>   </td>   <td><p> </p></td>  </tr>  <tr>   <td colspan="2">   <p>DAS-3</p>   </td>   <td colspan="2">   <p>1,25</p>   </td>   <td><p> </p></td>  </tr>  <tr>   <td colspan="2">   <p>Supervisores</p>   </td>   <td colspan="2">   <p>1,15</p>   </td>   <td><p> </p></td>  </tr>  <tr>   <td colspan="2">   <p>Servidores   fiscais em atividade na Inspetoria de Fiscalização de Empresas de Grande   Porte ou nas Coordenações de Fiscalização de Empresas de Grande Porte.</p>   </td>   <td colspan="2">   <p>1,05</p>   </td>   <td><p> </p></td>  </tr>  <tr>   <td colspan="5">   <p><strong>TABELA II</strong></p>   </td>  </tr>  <tr>   <td colspan="3">   <p><strong>CRÉDITO   RECUPERADO POR ESFORÇO INDIVIDUAL (R$)</strong></p>   </td>   <td colspan="2">   <p><strong>MULTIPLICADOR</strong></p>   </td>  </tr>  <tr>   <td>   <p><strong>DE</strong></p>   </td>   <td colspan="2">   <p><strong>ATÉ</strong></p>   </td>   <td colspan="2">   <p> </p>   </td>  </tr>  <tr>   <td>   <p>---------</p>   </td>   <td colspan="2">   <p>29.999,99</p>   </td>   <td colspan="2">   <p>1,00</p>   </td>  </tr>  <tr>   <td>   <p>30.000,00</p>   </td>   <td colspan="2">   <p>59.999,99</p>   </td>   <td colspan="2">   <p>1,10</p>   </td>  </tr>  <tr>   <td>   <p>60.000,00</p>   </td>   <td colspan="2">   <p>119.999,99</p>   </td>   <td colspan="2">   <p>1,20</p>   </td>  </tr>  <tr>   <td>   <p>120.000,00</p>   </td>   <td colspan="2">   <p>239.999,99</p>   </td>   <td colspan="2">   <p>1,30</p>   </td>  </tr>  <tr>   <td>   <p>240.000,00</p>   </td>   <td colspan="2">   <p>479.999,99</p>   </td>   <td colspan="2">   <p>1,40</p>   </td>  </tr>  <tr>   <td>   <p>480.000,00</p>   </td>   <td colspan="2">   <p>959.999,99</p>   </td>   <td colspan="2">   <p>1,50</p>   </td>  </tr>  <tr>   <td>   <p>960.000,00</p>   </td>   <td colspan="2">   <p>---------</p>   </td>   <td colspan="2">   <p>1,60</p>   </td>  </tr>  <tr>   <td colspan="5">   <p><strong>TABELA III</strong></p>   </td>  </tr>  <tr>   <td colspan="3">   <p><strong>CRÉDITO   RECUPERADO POR ESFORÇO COLETIVO (R$)</strong></p>   </td>   <td colspan="2">   <p><strong>MULTIPLICADOR</strong></p>   </td>  </tr>  <tr>   <td>   <p>DE</p>   </td>   <td colspan="2">   <p>ATÉ</p>   </td>   <td colspan="2">   <p> </p>   </td>  </tr>  <tr>   <td>   <p>---------</p>   </td>   <td colspan="2">   <p>39.999.999,99</p>   </td>   <td colspan="2">   <p>1,00</p>   </td>  </tr>  <tr>   <td>   <p>40.000.000,00</p>   </td>   <td colspan="2">   <p>54.999.999,99</p>   </td>   <td colspan="2">   <p>1,20</p>   </td>  </tr>  <tr>   <td>   <p>55.000.000,00</p>   </td>   <td colspan="2">   <p>69.999.999,99</p>   </td>   <td colspan="2">   <p>1,40</p>   </td>  </tr>  <tr>   <td>   <p>70.000.000,00</p>   </td>   <td colspan="2">   <p>---------</p>   </td>   <td colspan="2">   <p>1,60</p>   </td>  </tr>  <tr>                 </tr>   </table>
+<table>
+<tr><td colspan="4"><strong>TABELA I</strong></td><td></td></tr>
+<tr><td colspan="2"><strong>SÍMBOLO OU FUNÇÃO</strong></td><td colspan="2"><strong>MULTIPLICADOR</strong></td><td></td></tr>
+<tr><td colspan="2">DAS-1</td><td colspan="2">1,50</td><td></td></tr>
+<tr><td colspan="2">DAS-2A</td><td colspan="2">1,45</td><td></td></tr>
+<tr><td colspan="2">DAS-2B</td><td colspan="2">1,40</td><td></td></tr>
+<tr><td colspan="2">DAS-2C</td><td colspan="2">1,35</td><td></td></tr>
+<tr><td colspan="2">DAS-2D</td><td colspan="2">1,30</td><td></td></tr>
+<tr><td colspan="2">DAS-3</td><td colspan="2">1,25</td><td></td></tr>
+<tr><td colspan="2">Supervisores</td><td colspan="2">1,15</td><td></td></tr>
+<tr><td colspan="2">Servidores fiscais em atividade na Inspetoria de Fiscalização de Empresas de Grande Porte ou nas Coordenações de Fiscalização de Empresas de Grande Porte.</td><td colspan="2">1,05</td><td></td></tr>
+<tr><td colspan="5"><strong>TABELA II</strong></td></tr>
+<tr><td colspan="3"><strong>CRÉDITO RECUPERADO POR ESFORÇO INDIVIDUAL (R$)</strong></td><td colspan="2"><strong>MULTIPLICADOR</strong></td></tr>
+<tr><td><strong>DE</strong></td><td colspan="2"><strong>ATÉ</strong></td><td colspan="2"></td></tr>
+<tr><td>---------</td><td colspan="2">29.999,99</td><td colspan="2">1,00</td></tr>
+<tr><td>30.000,00</td><td colspan="2">59.999,99</td><td colspan="2">1,10</td></tr>
+<tr><td>60.000,00</td><td colspan="2">119.999,99</td><td colspan="2">1,20</td></tr>
+<tr><td>120.000,00</td><td colspan="2">239.999,99</td><td colspan="2">1,30</td></tr>
+<tr><td>240.000,00</td><td colspan="2">479.999,99</td><td colspan="2">1,40</td></tr>
+<tr><td>480.000,00</td><td colspan="2">959.999,99</td><td colspan="2">1,50</td></tr>
+<tr><td>960.000,00</td><td colspan="2">---------</td><td colspan="2">1,60</td></tr>
+<tr><td colspan="5"><strong>TABELA III</strong></td></tr>
+<tr><td colspan="3"><strong>CRÉDITO RECUPERADO POR ESFORÇO COLETIVO (R$)</strong></td><td colspan="2"><strong>MULTIPLICADOR</strong></td></tr>
+<tr><td>DE</td><td colspan="2">ATÉ</td><td colspan="2"></td></tr>
+<tr><td>---------</td><td colspan="2">39.999.999,99</td><td colspan="2">1,00</td></tr>
+<tr><td>40.000.000,00</td><td colspan="2">54.999.999,99</td><td colspan="2">1,20</td></tr>
+<tr><td>55.000.000,00</td><td colspan="2">69.999.999,99</td><td colspan="2">1,40</td></tr>
+<tr><td>70.000.000,00</td><td colspan="2">---------</td><td colspan="2">1,60</td></tr>
+<tr></tr>
+</table>

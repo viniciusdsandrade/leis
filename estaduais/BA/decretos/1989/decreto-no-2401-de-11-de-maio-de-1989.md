@@ -24,7 +24,23 @@ D E C R E T A
 
 QUADRO DE CARGOS DE PROVIMENTO TEMPORÁRIO DE ÓRGÃOS DA ADMINISTRAÇÃO CENTRALIZADA INTEGRATIVOS DA SECRETARIA EXTRAORDINÁRIA PARA ASSUNTOS DE CIÊNCIA, TECNOLOGIA E ENSINO SUPERIOR
 
-<table> <tbody> <tr> <td> <p> </p> </td> <td> <p>NÍVEL</p> </td> <td> <p>QUANT.</p> </td> </tr> <tr> <td colspan="3"> <p>I - DA SECRETARIA DE GOVERNO</p> </td> </tr> <tr> <td> <p>. Coordenador Geral</p> </td> <td> <p>NH-2B</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>. Coordenador</p> </td> <td> <p>NH-2D</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>. Assessor Especial</p> </td> <td> <p>NH-2D</p> </td> <td> <p>04</p> </td> </tr> <tr> <td> <p>. Assessor Técnico</p> </td> <td> <p>NH-3</p> </td> <td> <p>06</p> </td> </tr> <tr> <td> <p>. Assessor Administrativo</p> </td> <td> <p>NH-4</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>. Secretário Administrativo I</p> </td> <td> <p>NH-5</p> </td> <td> <p>04</p> </td> </tr> <tr> <td> <p>. Coordenador de Grupo de Trabalho</p> </td> <td> <p>NH-5</p> </td> <td> <p>08</p> </td> </tr> <tr> <td colspan="3"> <p>II - DA COMISSÃO INTERINSTITUCIONAL DE CIÊNCIA E TECNOLOGIA - COMCITEC</p> </td> </tr> <tr> <td> <p>. Diretor Executivo de Conselho</p> </td> <td> <p>NH-2D</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>. Secretário Administrativo II</p> </td> <td> <p>NH-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>. Coordenador de Grupo de Trabalho</p> </td> <td> <p>NH-5</p> </td> <td> <p>04</p> </td> </tr> <tr> <td colspan="3"> <p>III - DO MUSEU DE CIÊNCIA E TECNOLOGIA</p> </td> </tr> <tr> <td> <p>. Subgerente</p> </td> <td> <p>NH-4</p> </td> <td> <p>01</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td></td><td>NÍVEL</td><td>QUANT.</td></tr>
+<tr><td colspan="3">I - DA SECRETARIA DE GOVERNO</td></tr>
+<tr><td>. Coordenador Geral</td><td>NH-2B</td><td>01</td></tr>
+<tr><td>. Coordenador</td><td>NH-2D</td><td>02</td></tr>
+<tr><td>. Assessor Especial</td><td>NH-2D</td><td>04</td></tr>
+<tr><td>. Assessor Técnico</td><td>NH-3</td><td>06</td></tr>
+<tr><td>. Assessor Administrativo</td><td>NH-4</td><td>02</td></tr>
+<tr><td>. Secretário Administrativo I</td><td>NH-5</td><td>04</td></tr>
+<tr><td>. Coordenador de Grupo de Trabalho</td><td>NH-5</td><td>08</td></tr>
+<tr><td colspan="3">II - DA COMISSÃO INTERINSTITUCIONAL DE CIÊNCIA E TECNOLOGIA - COMCITEC</td></tr>
+<tr><td>. Diretor Executivo de Conselho</td><td>NH-2D</td><td>01</td></tr>
+<tr><td>. Secretário Administrativo II</td><td>NH-6</td><td>01</td></tr>
+<tr><td>. Coordenador de Grupo de Trabalho</td><td>NH-5</td><td>04</td></tr>
+<tr><td colspan="3">III - DO MUSEU DE CIÊNCIA E TECNOLOGIA</td></tr>
+<tr><td>. Subgerente</td><td>NH-4</td><td>01</td></tr>
+</table>
 
 **Art. 2º** - Este Decreto entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

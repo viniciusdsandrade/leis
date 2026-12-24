@@ -22,7 +22,12 @@ DECRETA
 
 **Art. 1º** - Ficam alterados na Secretaria de Recursos Hídricos, Saneamento e Habitação, na forma abaixo indicada, os custos da seguinte atividade:
 
-<table>  <tr>   <td>   <p>UNID.</p>   <p>ORÇ.</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NAT. DA</p>   <p>DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR DO</p>   <p>ACRÉSC.</p>   <p>CR$</p>   </td>   <td>   <p>VALOR DA</p>   <p>REDUÇÃO</p>   <p>CR$</p>   </td>  </tr>  <tr>   <td>   <p>18.02</p>   </td>   <td>   <p>13070212.003</p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.000.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.000.000,00</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>TOTAL</p>   </td>   <td>   <p>3.000.000,00</p>   </td>   <td>   <p>3.000.000,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>UNID.<br>ORÇ.</td><td>PROJETO/<br>ATIVIDADE</td><td>NAT. DA<br>DESPESA</td><td>FONTE DE<br>RECURSOS</td><td>VALOR DO<br>ACRÉSC.<br>CR$</td><td>VALOR DA<br>REDUÇÃO<br>CR$</td></tr>
+<tr><td>18.02</td><td>13070212.003</td><td>3.4.90.33</td><td>00</td><td>3.000.000,00</td><td></td></tr>
+<tr><td></td><td></td><td>3.4.90.39</td><td>00</td><td></td><td>3.000.000,00</td></tr>
+<tr><td colspan="4">TOTAL</td><td>3.000.000,00</td><td>3.000.000,00</td></tr>
+</table>
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação.
 

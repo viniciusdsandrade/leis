@@ -100,8 +100,57 @@ ANTONIO CARLOS DA SILVA BARRETO
 
 SÉRGIO GAUDENZI
 
-<table> <tbody> <tr> <td colspan="3"> <p>ANEXO I<br> GRUPO OCUPACIONAL FISCO POSICIONAMENTO NAS CLASSES</p> </td> </tr> <tr> <td> <p>CATEGORIA FUNCIONAL</p> </td> <td> <p>REQUISITOS</p> </td> <td> <p>DESLOCAMENTO VERTICAL</p> </td> </tr> <tr> <td> <p>NÍVEL MÉDIO</p> </td> <td> <p>. graduação técnica de nível médio ou 2º grau acrescido de curso com carga horária entre 80 a 120 hs.</p> </td> <td> <p>1 CLASSE</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p>ídem, acrescida de curso com carga horária superior a 120 horas.</p> </td> <td> <p>2 CLASSES</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p>graduação de nível superior</p> </td> <td> <p>3 CLASSES</p> </td> </tr> <tr> <td> <p>NÍVEL SUPERIOR</p> </td> <td> <p>. graduação de nível superior acrescida de curso com carga horária entre 90 a 259 horas.</p> </td> <td> <p>1 CLASSE</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p>. duas graduações de nível superior na mesma área ou uma graduação acrescida de curso com carga horária entre 260 a 599 horas.</p> </td> <td> <p>2 CLASSES</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p>. uma graduação de nível superior acrescida de curso a partir de 600 horas e/ou curso de mestrado ou doutorado.</p> </td> <td> <p>3 CLASSES</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO I<br>GRUPO OCUPACIONAL FISCO POSICIONAMENTO NAS CLASSES</td></tr>
+<tr><td>CATEGORIA FUNCIONAL</td><td>REQUISITOS</td><td>DESLOCAMENTO VERTICAL</td></tr>
+<tr><td>NÍVEL MÉDIO</td><td>. graduação técnica de nível médio ou 2º grau acrescido de curso com carga horária entre 80 a 120 hs.</td><td>1 CLASSE</td></tr>
+<tr><td></td><td>ídem, acrescida de curso com carga horária superior a 120 horas.</td><td>2 CLASSES</td></tr>
+<tr><td></td><td>graduação de nível superior</td><td>3 CLASSES</td></tr>
+<tr><td>NÍVEL SUPERIOR</td><td>. graduação de nível superior acrescida de curso com carga horária entre 90 a 259 horas.</td><td>1 CLASSE</td></tr>
+<tr><td></td><td>. duas graduações de nível superior na mesma área ou uma graduação acrescida de curso com carga horária entre 260 a 599 horas.</td><td>2 CLASSES</td></tr>
+<tr><td></td><td>. uma graduação de nível superior acrescida de curso a partir de 600 horas e/ou curso de mestrado ou doutorado.</td><td>3 CLASSES</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="4"> <p>ANEXO II<br> TABELA DE PONTOS</p> </td> </tr> <tr> <td> <p>TEMPO ( em dias )</p> </td> <td> <p>FATOR 1</p> <p>Tempo de Serviço Publico Estadual - GERAL</p> <p>PONDERAÇÃO: 50%</p> </td> <td> <p>FATOR 2</p> <p>Tempo de Serviço Público Estadual - Específico na SEFAZ.</p> <p>PONDERAÇÃO: 30%</p> </td> <td> <p>FATOR 3</p> <p>Tempo de Experiência Profissional fora do Serviço Público Estadual</p> <p>PONDERAÇÃO: 20%</p> </td> </tr> <tr> <td> <p>1 a 730</p> </td> <td> <p>29</p> </td> <td> <p>17</p> </td> <td> <p>11</p> </td> </tr> <tr> <td> <p>731a 1.460</p> </td> <td> <p>58</p> </td> <td> <p>34</p> </td> <td> <p>22</p> </td> </tr> <tr> <td> <p>1.461 a 2.190</p> </td> <td> <p>87</p> </td> <td> <p>51</p> </td> <td> <p>33</p> </td> </tr> <tr> <td> <p>2.191 a 2.920</p> </td> <td> <p>116</p> </td> <td> <p>68</p> </td> <td> <p>44</p> </td> </tr> <tr> <td> <p>2.921 a 3.650</p> </td> <td> <p>145</p> </td> <td> <p>85</p> </td> <td> <p>55</p> </td> </tr> <tr> <td> <p>3.651 a 4.380</p> </td> <td> <p>174</p> </td> <td> <p>102</p> </td> <td> <p>66</p> </td> </tr> <tr> <td> <p>4.381 a 5.110</p> </td> <td> <p>203</p> </td> <td> <p>119</p> </td> <td> <p>77</p> </td> </tr> <tr> <td> <p>5.111 a 5.840</p> </td> <td> <p>232</p> </td> <td> <p>136</p> </td> <td> <p>88</p> </td> </tr> <tr> <td> <p>5.841 a 6.570</p> </td> <td> <p>261</p> </td> <td> <p>153</p> </td> <td> <p>99</p> </td> </tr> <tr> <td> <p>6.571 a 7.300</p> </td> <td> <p>290</p> </td> <td> <p>170</p> </td> <td> <p>110</p> </td> </tr> <tr> <td> <p>7.301 a 8.030</p> </td> <td> <p>319</p> </td> <td> <p>187</p> </td> <td> <p>121</p> </td> </tr> <tr> <td> <p>8.031 a 8.760</p> </td> <td> <p>348</p> </td> <td> <p>204</p> </td> <td> <p>132</p> </td> </tr> <tr> <td> <p>8.761 a 9.490</p> </td> <td> <p>377</p> </td> <td> <p>221</p> </td> <td> <p>143</p> </td> </tr> <tr> <td> <p>9.491 a 10.220</p> </td> <td> <p>406</p> </td> <td> <p>238</p> </td> <td> <p>154</p> </td> </tr> <tr> <td> <p>10.221 a 10.950</p> </td> <td> <p>435</p> </td> <td> <p>255</p> </td> <td> <p>165</p> </td> </tr> <tr> <td> <p>10.951 a 11.680</p> </td> <td> <p>464</p> </td> <td> <p>272</p> </td> <td> <p>176</p> </td> </tr> <tr> <td> <p>11.681 em diante</p> </td> <td> <p>500</p> </td> <td> <p>300</p> </td> <td> <p>200</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="4">ANEXO II<br>TABELA DE PONTOS</td></tr>
+<tr><td>TEMPO ( em dias )</td><td>FATOR 1<br>Tempo de Serviço Publico Estadual - GERAL<br>PONDERAÇÃO: 50%</td><td>FATOR 2<br>Tempo de Serviço Público Estadual - Específico na SEFAZ.<br>PONDERAÇÃO: 30%</td><td>FATOR 3<br>Tempo de Experiência Profissional fora do Serviço Público Estadual<br>PONDERAÇÃO: 20%</td></tr>
+<tr><td>1 a 730</td><td>29</td><td>17</td><td>11</td></tr>
+<tr><td>731a 1.460</td><td>58</td><td>34</td><td>22</td></tr>
+<tr><td>1.461 a 2.190</td><td>87</td><td>51</td><td>33</td></tr>
+<tr><td>2.191 a 2.920</td><td>116</td><td>68</td><td>44</td></tr>
+<tr><td>2.921 a 3.650</td><td>145</td><td>85</td><td>55</td></tr>
+<tr><td>3.651 a 4.380</td><td>174</td><td>102</td><td>66</td></tr>
+<tr><td>4.381 a 5.110</td><td>203</td><td>119</td><td>77</td></tr>
+<tr><td>5.111 a 5.840</td><td>232</td><td>136</td><td>88</td></tr>
+<tr><td>5.841 a 6.570</td><td>261</td><td>153</td><td>99</td></tr>
+<tr><td>6.571 a 7.300</td><td>290</td><td>170</td><td>110</td></tr>
+<tr><td>7.301 a 8.030</td><td>319</td><td>187</td><td>121</td></tr>
+<tr><td>8.031 a 8.760</td><td>348</td><td>204</td><td>132</td></tr>
+<tr><td>8.761 a 9.490</td><td>377</td><td>221</td><td>143</td></tr>
+<tr><td>9.491 a 10.220</td><td>406</td><td>238</td><td>154</td></tr>
+<tr><td>10.221 a 10.950</td><td>435</td><td>255</td><td>165</td></tr>
+<tr><td>10.951 a 11.680</td><td>464</td><td>272</td><td>176</td></tr>
+<tr><td>11.681 em diante</td><td>500</td><td>300</td><td>200</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="2"> <p>A N E X O III<br> TABELA DE CORRELAÇÃO DE PONTOS REFERÊNCIAS SALARIAIS</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>REFERÊNCIA SALARIAL</p> </td> </tr> <tr> <td> <p>Até 58</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>De 59 a 105</p> </td> <td> <p>2</p> </td> </tr> <tr> <td> <p>De 106 a 152</p> </td> <td> <p>3</p> </td> </tr> <tr> <td> <p>De 153 a 196</p> </td> <td> <p>4</p> </td> </tr> <tr> <td> <p>De 197 a 243</p> </td> <td> <p>5</p> </td> </tr> <tr> <td> <p>De 244 a 290</p> </td> <td> <p>6</p> </td> </tr> <tr> <td> <p>De 291 a 337</p> </td> <td> <p>7</p> </td> </tr> <tr> <td> <p>De 338 a 384</p> </td> <td> <p>8</p> </td> </tr> <tr> <td> <p>De 385 a 431</p> </td> <td> <p>9</p> </td> </tr> <tr> <td> <p>De 432 a 478</p> </td> <td> <p>10</p> </td> </tr> <tr> <td> <p>De 479 a 525</p> </td> <td> <p>11</p> </td> </tr> <tr> <td> <p>De 526 a 572</p> </td> <td> <p>12</p> </td> </tr> <tr> <td> <p>De 573 a 619</p> </td> <td> <p>13</p> </td> </tr> <tr> <td> <p>De 620 a 666</p> </td> <td> <p>14</p> </td> </tr> <tr> <td> <p>De 667 a 713</p> </td> <td> <p>15</p> </td> </tr> <tr> <td> <p>De 714 a 760</p> </td> <td> <p>16</p> </td> </tr> <tr> <td> <p>Acima de 761</p> </td> <td> <p>17</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="2">A N E X O III<br>TABELA DE CORRELAÇÃO DE PONTOS REFERÊNCIAS SALARIAIS</td></tr>
+<tr><td>PONTOS</td><td>REFERÊNCIA SALARIAL</td></tr>
+<tr><td>Até 58</td><td>1</td></tr>
+<tr><td>De 59 a 105</td><td>2</td></tr>
+<tr><td>De 106 a 152</td><td>3</td></tr>
+<tr><td>De 153 a 196</td><td>4</td></tr>
+<tr><td>De 197 a 243</td><td>5</td></tr>
+<tr><td>De 244 a 290</td><td>6</td></tr>
+<tr><td>De 291 a 337</td><td>7</td></tr>
+<tr><td>De 338 a 384</td><td>8</td></tr>
+<tr><td>De 385 a 431</td><td>9</td></tr>
+<tr><td>De 432 a 478</td><td>10</td></tr>
+<tr><td>De 479 a 525</td><td>11</td></tr>
+<tr><td>De 526 a 572</td><td>12</td></tr>
+<tr><td>De 573 a 619</td><td>13</td></tr>
+<tr><td>De 620 a 666</td><td>14</td></tr>
+<tr><td>De 667 a 713</td><td>15</td></tr>
+<tr><td>De 714 a 760</td><td>16</td></tr>
+<tr><td>Acima de 761</td><td>17</td></tr>
+</table>

@@ -58,7 +58,43 @@ Durval de Mattos Santos
 
 Secretário da Segurança Pública
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>ANEXO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RELAÇÃO das CIRETRAN's e cidades onde terão sedes</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1a. CIRETRAN - SANTO AMARO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2a. CIRETRAN - ALAGOINHAS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3a. CIRETRAN - FEIRA DE SANTANA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4a. CIRETRAN - VITORIA DA CONQUISTA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5a. CIRETRAN - ITABUHA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6a. CIRETRAN - PAULO AFONSO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7a. CIRETRAN -JEQUIÉ</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Sa. CIRETRAN - JUAZEIRO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9a. CIRETRAN - ITABERABA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10a. CIRETRAN - BARREIRAS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11a. CIRETRAN - SANTO ANTÔNIO DE JESUS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12a. CIRETRAN - ITAMARAJU</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13a. CIRETRAN - ILHÍUS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14a. CIRETRAN - EUCLIDES DA CUNHA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15a. CIRETRAN - IRECÊ</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16a. CIRETRAN - GUANAMBI</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17a. CIRETRAN - SANTA MARIA DA VITÓRIA</p> 			</td> 		</tr> 	</tbody> </table>
+ANEXO
+
+RELAÇÃO das CIRETRAN's e cidades onde terão sedes
+
+1a. CIRETRAN - SANTO AMARO
+
+2a. CIRETRAN - ALAGOINHAS
+
+3a. CIRETRAN - FEIRA DE SANTANA
+
+4a. CIRETRAN - VITORIA DA CONQUISTA
+
+5a. CIRETRAN - ITABUHA
+
+6a. CIRETRAN - PAULO AFONSO
+
+7a. CIRETRAN -JEQUIÉ
+
+Sa. CIRETRAN - JUAZEIRO
+
+9a. CIRETRAN - ITABERABA
+
+10a. CIRETRAN - BARREIRAS
+
+11a. CIRETRAN - SANTO ANTÔNIO DE JESUS
+
+12a. CIRETRAN - ITAMARAJU
+
+13a. CIRETRAN - ILHÍUS
+
+14a. CIRETRAN - EUCLIDES DA CUNHA
+
+15a. CIRETRAN - IRECÊ
+
+16a. CIRETRAN - GUANAMBI
+
+17a. CIRETRAN - SANTA MARIA DA VITÓRIA
 
 ## ANEXO II — AREA de atuação das CIRETRAN's e território integrante das respectivas REGIÕES DE TRANSITO (RETRAN' s)
 
@@ -1088,6 +1124,29 @@ Municípios de: Carinhanha
 
 Malhada
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>A N E X O I I I</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>RELAÇÃO DAS CIRETRAN's JÁ INSTALADAS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Alagoinhas</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Feira de Santana</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Itaberaba</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Itabuna</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Itamaraju</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Jequié</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Juazeiro</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Santo Amaro</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Vitória da Conquista</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>ANEXO IV</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>RELAÇÃO DAS FUNÇÕES GRATIFICADAS CRIADAS CONFORME ARTIGOS 4º, 12 e 20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>Chefe de CIRETRAN</p> 			</td> 			<td> 			<p>6 F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>Chefe de Setor Técnico</p> 			</td> 			<td> 			<p>4 F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>Chefe de Setor de Cadastro</p> 			</td> 			<td> 			<p>4 F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>Chefe de Setor de Habilitação</p> 			</td> 			<td> 			<p>4 F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>Chefe de Setor de Policiamento</p> 			</td> 			<td> 			<p>4 F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>Presidente de Banca Examinadora</p> 			</td> 			<td> 			<p>4 F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>72</p> 			</td> 			<td> 			<p>Chefe de RETRAN</p> 			</td> 			<td> 			<p>4 F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>34</p> 			</td> 			<td> 			<p>Membro de Banca Examinadora</p> 			</td> 			<td> 			<p>2 F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>Secretário-Assistente</p> 			</td> 			<td> 			<p>2 F</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">A N E X O I I I</td></tr>
+<tr><td colspan="3">RELAÇÃO DAS CIRETRAN's JÁ INSTALADAS</td></tr>
+<tr><td></td><td>Alagoinhas</td><td></td></tr>
+<tr><td></td><td>Feira de Santana</td><td></td></tr>
+<tr><td></td><td>Itaberaba</td><td></td></tr>
+<tr><td></td><td>Itabuna</td><td></td></tr>
+<tr><td></td><td>Itamaraju</td><td></td></tr>
+<tr><td></td><td>Jequié</td><td></td></tr>
+<tr><td></td><td>Juazeiro</td><td></td></tr>
+<tr><td></td><td>Santo Amaro</td><td></td></tr>
+<tr><td></td><td>Vitória da Conquista</td><td></td></tr>
+<tr><td></td><td>ANEXO IV</td><td></td></tr>
+<tr><td colspan="3">RELAÇÃO DAS FUNÇÕES GRATIFICADAS CRIADAS CONFORME ARTIGOS 4º, 12 e 20</td></tr>
+<tr><td>17</td><td>Chefe de CIRETRAN</td><td>6 F</td></tr>
+<tr><td>17</td><td>Chefe de Setor Técnico</td><td>4 F</td></tr>
+<tr><td>17</td><td>Chefe de Setor de Cadastro</td><td>4 F</td></tr>
+<tr><td>17</td><td>Chefe de Setor de Habilitação</td><td>4 F</td></tr>
+<tr><td>17</td><td>Chefe de Setor de Policiamento</td><td>4 F</td></tr>
+<tr><td>17</td><td>Presidente de Banca Examinadora</td><td>4 F</td></tr>
+<tr><td>72</td><td>Chefe de RETRAN</td><td>4 F</td></tr>
+<tr><td>34</td><td>Membro de Banca Examinadora</td><td>2 F</td></tr>
+<tr><td>17</td><td>Secretário-Assistente</td><td>2 F</td></tr>
+</table>
 
 PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 12 de JUNHO de 1980.

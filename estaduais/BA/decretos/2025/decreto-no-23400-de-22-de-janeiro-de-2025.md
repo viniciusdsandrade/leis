@@ -43,4 +43,14 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Poço 01<br> 			MUNICÍPIO: Caetanos – Bahia<br> 			LOCALIDADE: Fazenda Bom Jesus, Região da Bela Vista</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute(m)</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>287.209,75</p> 			</td> 			<td> 			<p>8.418.302,63</p> 			</td> 			<td> 			<p>214°18'43"</p> 			</td> 			<td> 			<p>85,10</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>287.161,78</p> 			</td> 			<td> 			<p>8.418.232,34</p> 			</td> 			<td> 			<p>284°48'06"</p> 			</td> 			<td> 			<p>12,53</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>287.149,67</p> 			</td> 			<td> 			<p>8.418.235,54</p> 			</td> 			<td> 			<p>194°45'56"</p> 			</td> 			<td> 			<p>4,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>287.148,65</p> 			</td> 			<td> 			<p>8.418.231,67</p> 			</td> 			<td> 			<p>104°47'48"</p> 			</td> 			<td> 			<p>15,35</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>287.163,49</p> 			</td> 			<td> 			<p>8.418.227,75</p> 			</td> 			<td> 			<p>34°18'49"</p> 			</td> 			<td> 			<p>89,73</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>287.214,07</p> 			</td> 			<td> 			<p>8.418.301,86</p> 			</td> 			<td> 			<p>280°06'23"</p> 			</td> 			<td> 			<p>4,39</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 405,51m²<br> 			Perímetro: 211,09m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Poço 01<br>MUNICÍPIO: Caetanos – Bahia<br>LOCALIDADE: Fazenda Bom Jesus, Região da Bela Vista</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute(m)</td><td>Distância(m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>287.209,75</td><td>8.418.302,63</td><td>214°18'43"</td><td>85,10</td></tr>
+<tr><td>V2</td><td>V3</td><td>287.161,78</td><td>8.418.232,34</td><td>284°48'06"</td><td>12,53</td></tr>
+<tr><td>V3</td><td>V4</td><td>287.149,67</td><td>8.418.235,54</td><td>194°45'56"</td><td>4,00</td></tr>
+<tr><td>V4</td><td>V5</td><td>287.148,65</td><td>8.418.231,67</td><td>104°47'48"</td><td>15,35</td></tr>
+<tr><td>V5</td><td>V6</td><td>287.163,49</td><td>8.418.227,75</td><td>34°18'49"</td><td>89,73</td></tr>
+<tr><td>V6</td><td>V1</td><td>287.214,07</td><td>8.418.301,86</td><td>280°06'23"</td><td>4,39</td></tr>
+<tr><td colspan="6">Área: 405,51m²<br>Perímetro: 211,09m</td></tr>
+</table>

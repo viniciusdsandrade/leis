@@ -43,4 +43,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Tanque Unidirecional Simplificado - TUS 04<br> 			MUNICÍPIO: Tremedal - Bahia<br> 			LOCALIDADE: Fazenda José Alexandre </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>242.148,5856 </p> 			</td> 			<td> 			<p>8.370.061,8582 </p> 			</td> 			<td> 			<p>195º58'54"</p> 			</td> 			<td> 			<p>13,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>242.144,7325 </p> 			</td> 			<td> 			<p>8.370.048,4045 </p> 			</td> 			<td> 			<p>285º59'45"</p> 			</td> 			<td> 			<p>6,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>242.138,9648 </p> 			</td> 			<td> 			<p>8.370.050,0579 </p> 			</td> 			<td> 			<p>15º59'43"</p> 			</td> 			<td> 			<p>13,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>242.142,7757 </p> 			</td> 			<td> 			<p>8.370.063,3522 </p> 			</td> 			<td> 			<p>104º25'16"</p> 			</td> 			<td> 			<p>6,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 83,45m²<br> 			Perímetro: 39,82m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Tanque Unidirecional Simplificado - TUS 04<br>MUNICÍPIO: Tremedal - Bahia<br>LOCALIDADE: Fazenda José Alexandre</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>242.148,5856</td><td>8.370.061,8582</td><td>195º58'54"</td><td>13,99</td></tr>
+<tr><td>V2</td><td>V3</td><td>242.144,7325</td><td>8.370.048,4045</td><td>285º59'45"</td><td>6,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>242.138,9648</td><td>8.370.050,0579</td><td>15º59'43"</td><td>13,83</td></tr>
+<tr><td>V4</td><td>V1</td><td>242.142,7757</td><td>8.370.063,3522</td><td>104º25'16"</td><td>6,00</td></tr>
+<tr><td colspan="6">Área: 83,45m²<br>Perímetro: 39,82m</td></tr>
+</table>

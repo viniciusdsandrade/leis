@@ -42,4 +42,16 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: Rede Coletora de Esgoto<br> MUNICÍPIO: Ipirá - Bahia<br> LOCALIDADE: Fazenda Recreio, nº 59</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.656.381,81</p> </td> <td> <p>419.190,13</p> </td> <td> <p>348°05'54"</p> </td> <td> <p>3,00</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.656.384,75</p> </td> <td> <p>419.189,51</p> </td> <td> <p>78°06'22"</p> </td> <td> <p>88,60</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.656.403,01</p> </td> <td> <p>419.276,21</p> </td> <td> <p>84°13'48"</p> </td> <td> <p>52,86</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V5</p> </td> <td> <p>8.656.408,32</p> </td> <td> <p>419.328,80</p> </td> <td> <p>90°04'24"</p> </td> <td> <p>48,40</p> </td> </tr> <tr> <td> <p>V5</p> </td> <td> <p>V6</p> </td> <td> <p>8.656.408,26</p> </td> <td> <p>419.377,20</p> </td> <td> <p>180°04'57"</p> </td> <td> <p>3,00</p> </td> </tr> <tr> <td> <p>V6</p> </td> <td> <p>V7</p> </td> <td> <p>8.656.405,26</p> </td> <td> <p>419.377,20</p> </td> <td> <p>270°05'31"</p> </td> <td> <p>48,10</p> </td> </tr> <tr> <td> <p>V7</p> </td> <td> <p>V8</p> </td> <td> <p>8.656.405,34</p> </td> <td> <p>419.329,10</p> </td> <td> <p>264°14'11"</p> </td> <td> <p>52,76</p> </td> </tr> <tr> <td> <p>V8</p> </td> <td> <p>V1</p> </td> <td> <p>8.656.400,04</p> </td> <td> <p>419.276,61</p> </td> <td> <p>258°05'52"</p> </td> <td> <p>88,38</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 567,33m²<br>   Perímetro: 385,10m </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Ipirá - Bahia<br>LOCALIDADE: Fazenda Recreio, nº 59</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.656.381,81</td><td>419.190,13</td><td>348°05'54"</td><td>3,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.656.384,75</td><td>419.189,51</td><td>78°06'22"</td><td>88,60</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.656.403,01</td><td>419.276,21</td><td>84°13'48"</td><td>52,86</td></tr>
+<tr><td>V4</td><td>V5</td><td>8.656.408,32</td><td>419.328,80</td><td>90°04'24"</td><td>48,40</td></tr>
+<tr><td>V5</td><td>V6</td><td>8.656.408,26</td><td>419.377,20</td><td>180°04'57"</td><td>3,00</td></tr>
+<tr><td>V6</td><td>V7</td><td>8.656.405,26</td><td>419.377,20</td><td>270°05'31"</td><td>48,10</td></tr>
+<tr><td>V7</td><td>V8</td><td>8.656.405,34</td><td>419.329,10</td><td>264°14'11"</td><td>52,76</td></tr>
+<tr><td>V8</td><td>V1</td><td>8.656.400,04</td><td>419.276,61</td><td>258°05'52"</td><td>88,38</td></tr>
+<tr><td colspan="6">Área Total: 567,33m²<br>Perímetro: 385,10m</td></tr>
+</table>

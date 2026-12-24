@@ -42,4 +42,11 @@ RELAÇÃO DE EMPREGOS DAS EXTINTAS ENTIDADES ENQUADRADOS SOB O REGIME ESTATUTÁR
 
 A N E X O I
 
-<table> <tbody> <tr> <td colspan="6"> <p>SECRETARIA: SETRABES</p> </td> <td colspan="7"> <p>ORGÃO: S U D E S C O</p> </td> </tr> <tr> <td> <p>Nº DE ORDEM</p> </td> <td colspan="2"> <p>NOME DO EMPREGADO</p> </td> <td> <p>EMPREGO ANTERIOR</p> </td> <td> <p>SUMÁRIO DAS ATRIBUIÇÕES DO EMPREGO</p> </td> <td> <p>SALÁRIO BÁSICO ANTERIOR</p> </td> <td colspan="2"> <p>CARGO ESTATUTÁRIO PROPOSTO</p> </td> <td> <p>NÍVEL</p> </td> <td> <p>CLASSE</p> </td> <td> <p>GRUPO OCUPACIONAL</p> </td> <td> <p>VENCIMENTO DO CARGO</p> </td> <td> <p>VANTAGEM PESSOAL</p> </td> </tr> <tr> <td> <p>01</p> </td> <td colspan="2"> <p>GERALDO DE OLIVEIRA GONÇALVES</p> </td> <td> <p>SECRETÁRIO</p> </td> <td> <p>SERV. ADM. EM GERAL</p> </td> <td> <p>17.251,00</p> </td> <td colspan="2"> <p>AG. ADM.</p> </td> <td> <p>4</p> </td> <td> <p>C</p> </td> <td> <p>SERV. ADM.</p> </td> <td> <p>14.000,00</p> </td> <td> <p>3.251,00</p> </td> </tr> <tr> <td colspan="13"> <p>OBSERVAÇÕES:</p> </td> </tr> <tr> <td colspan="2"> <p>EM:</p> </td> <td colspan="5"> <p>ASS. DO SECRETÁRIO</p> </td> <td colspan="6"> <p>ASS: DIRIGENTE DO ÓRGÃO:</p> </td> </tr>  <tr>              </tr>  </tbody> </table>
+<table>
+<tr><td colspan="6">SECRETARIA: SETRABES</td><td colspan="7">ORGÃO: S U D E S C O</td></tr>
+<tr><td>Nº DE ORDEM</td><td colspan="2">NOME DO EMPREGADO</td><td>EMPREGO ANTERIOR</td><td>SUMÁRIO DAS ATRIBUIÇÕES DO EMPREGO</td><td>SALÁRIO BÁSICO ANTERIOR</td><td colspan="2">CARGO ESTATUTÁRIO PROPOSTO</td><td>NÍVEL</td><td>CLASSE</td><td>GRUPO OCUPACIONAL</td><td>VENCIMENTO DO CARGO</td><td>VANTAGEM PESSOAL</td></tr>
+<tr><td>01</td><td colspan="2">GERALDO DE OLIVEIRA GONÇALVES</td><td>SECRETÁRIO</td><td>SERV. ADM. EM GERAL</td><td>17.251,00</td><td colspan="2">AG. ADM.</td><td>4</td><td>C</td><td>SERV. ADM.</td><td>14.000,00</td><td>3.251,00</td></tr>
+<tr><td colspan="13">OBSERVAÇÕES:</td></tr>
+<tr><td colspan="2">EM:</td><td colspan="5">ASS. DO SECRETÁRIO</td><td colspan="6">ASS: DIRIGENTE DO ÓRGÃO:</td></tr>
+<tr></tr>
+</table>

@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Poço II<br> 			MUNICÍPIO: Itanagra - Bahia<br> 			LOCALIDADE: Sítio Nova Luz, Pau D´Arco.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>596.949,3078</p> 			</td> 			<td> 			<p>8.646.740,9543</p> 			</td> 			<td> 			<p>59°41'44"</p> 			</td> 			<td> 			<p>  21,345 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>596.967,7362</p> 			</td> 			<td> 			<p>8.646.751,7249</p> 			</td> 			<td> 			<p>153°03'38"</p> 			</td> 			<td> 			<p>  20,609 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>596.977,0731</p> 			</td> 			<td> 			<p>8.646.733,3524</p> 			</td> 			<td> 			<p>241°47'09"</p> 			</td> 			<td> 			<p>  19,308 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>596.960,0592</p> 			</td> 			<td> 			<p>8.646.724,2242</p> 			</td> 			<td> 			<p>327°16'25"</p> 			</td> 			<td> 			<p>  19,887 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 410,96m²<br> 			Perímetro: 81,15m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Poço II<br>MUNICÍPIO: Itanagra - Bahia<br>LOCALIDADE: Sítio Nova Luz, Pau D´Arco.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>596.949,3078</td><td>8.646.740,9543</td><td>59°41'44"</td><td>21,345</td></tr>
+<tr><td>V2</td><td>V3</td><td>596.967,7362</td><td>8.646.751,7249</td><td>153°03'38"</td><td>20,609</td></tr>
+<tr><td>V3</td><td>V4</td><td>596.977,0731</td><td>8.646.733,3524</td><td>241°47'09"</td><td>19,308</td></tr>
+<tr><td>V4</td><td>V1</td><td>596.960,0592</td><td>8.646.724,2242</td><td>327°16'25"</td><td>19,887</td></tr>
+<tr><td colspan="6">Área: 410,96m²<br>Perímetro: 81,15m</td></tr>
+</table>

@@ -47,4 +47,12 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 15.059,21m²<br> 			LOCALIDADE: Rua Santos Dumont, s/n<br> 			MUNICÍPIO: Riachão das Neves - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p><strong>Coord. Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord. Leste (m)</strong></p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p><strong>Distância (m)</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8701742,3265</p> 			</td> 			<td> 			<p>509036,5482</p> 			</td> 			<td> 			<p>177°49'7,04"</p> 			</td> 			<td> 			<p>116,06</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8701626,3505</p> 			</td> 			<td> 			<p>509040,9658</p> 			</td> 			<td> 			<p>268°21'49,73"</p> 			</td> 			<td> 			<p>131,71</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8701622,5899</p> 			</td> 			<td> 			<p>508909,3134</p> 			</td> 			<td> 			<p>1°21'46,62"</p> 			</td> 			<td> 			<p>119,29</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8701741,8421</p> 			</td> 			<td> 			<p>508912,1507</p> 			</td> 			<td> 			<p>89°46'36,82"</p> 			</td> 			<td> 			<p>124,40</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 491,45m<br> 			Área Total: 15.059,21m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 15.059,21m²<br>LOCALIDADE: Rua Santos Dumont, s/n<br>MUNICÍPIO: Riachão das Neves - Bahia</td></tr>
+<tr><td>Vértice</td><td><strong>Coord. Norte (m)</strong></td><td><strong>Coord. Leste (m)</strong></td><td>Azimute</td><td><strong>Distância (m)</strong></td></tr>
+<tr><td>P-01</td><td>8701742,3265</td><td>509036,5482</td><td>177°49'7,04"</td><td>116,06</td></tr>
+<tr><td>P-02</td><td>8701626,3505</td><td>509040,9658</td><td>268°21'49,73"</td><td>131,71</td></tr>
+<tr><td>P-03</td><td>8701622,5899</td><td>508909,3134</td><td>1°21'46,62"</td><td>119,29</td></tr>
+<tr><td>P-04</td><td>8701741,8421</td><td>508912,1507</td><td>89°46'36,82"</td><td>124,40</td></tr>
+<tr><td colspan="5">Perímetro: 491,45m<br>Área Total: 15.059,21m²</td></tr>
+</table>

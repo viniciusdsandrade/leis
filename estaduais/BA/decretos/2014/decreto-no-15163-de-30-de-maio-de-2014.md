@@ -38,7 +38,9 @@ III - o inciso XC do caput do art. 265, mantida a redação de suas alíneas (Co
 
 IV - as linhas 14 e 15 do quadro do inciso XIII do caput do art. 266:
 
-<table> <tbody> <tr> <td> <p>8517.62.5</p> </td> <td> <p>Aparelhos para transmissão ou recepção de voz, imagem ou outros dados em rede com fio. Distribuidores de conexões para rede (hubs). Moduladores/demoduladores ("modems").</p> </td> </tr> <tr> <td> <p>8517.62.3 </p> </td> <td> <p>Outros aparelhos para comutação.</p> </td> </tr> </tbody> </table>
+| 8517.62.5 | Aparelhos para transmissão ou recepção de voz, imagem ou outros dados em rede com fio. Distribuidores de conexões para rede (hubs). Moduladores/demoduladores ("modems"). |
+| --- | --- |
+| 8517.62.3 | Outros aparelhos para comutação. |
 
 V - o inciso XXI do art. 266:
 
@@ -50,7 +52,13 @@ VI - o inciso V do caput do art. 286:
 
 VII - os subitens 5.1 e 24.65 do Anexo 1:
 
-<table> <tbody> <tr> <td colspan="2"> <p><strong>5</strong></p> </td> <td colspan="9"> <p>Bebidas alcoólicas, exceto cerveja e chopp</p> </td> </tr> <tr> <td colspan="2"> <p><strong>5.1</strong></p> </td> <td colspan="2"> <p>Aguardentes ? </p> <p>2207 e 2208</p> </td> <td colspan="2"> <p>Prot. ICMS 15/06 - L, AP, BA, CE, DF, MA, MT, MS, PA, PB, PE, PI, RN, SE e TO</p> </td> <td colspan="2"> <p>69,70% (Aliq. 4%)</p> <p>64,40% (Alíq. 7%)</p> <p>55,56% (Alíq. 12%)</p> </td> <td colspan="2"> <p>69,70% (Aliq. 4%)</p> <p>64,40% (Alíq. 7%)</p> <p>55,56% (Alíq. 12%)</p> </td> <td> <p>29,04%</p> </td> </tr> <tr> <td colspan="2"> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td colspan="2"> <p>Prot. ICMS 107/09 - A e SP</p> </td> <td colspan="2"> <p>69,70% (Aliq. 4%)</p> <p>64,40% (Alíq. 7%)</p> <p>quando não existir a pauta fiscal</p> </td> <td colspan="2"> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p><strong>24.65</strong></p> </td> <td colspan="2"> <p>Abraçadeiras ? 7326</p> </td> <td colspan="2"> <p>Prot. ICMS 104/09 - A e SP </p> <p>Prot. ICMS 26/10 - P, BA, ES e MG</p> </td> <td colspan="2"> <p>108,19% (Aliq. 4%)</p> <p>101,69% (Alíq. 7%)</p> <p>90,84% (Alíq. 12%)</p> </td> <td colspan="2"> <p>108,19% (Aliq. 4%)</p> <p>101,69% (Alíq. 7%)</p> <p>90,84% (Alíq. 12%)</p> </td> <td colspan="2"> <p>80%</p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="2"><strong>5</strong></td><td colspan="9">Bebidas alcoólicas, exceto cerveja e chopp</td></tr>
+<tr><td colspan="2"><strong>5.1</strong></td><td colspan="2">Aguardentes ?<br>2207 e 2208</td><td colspan="2">Prot. ICMS 15/06 - L, AP, BA, CE, DF, MA, MT, MS, PA, PB, PE, PI, RN, SE e TO</td><td colspan="2">69,70% (Aliq. 4%)<br>64,40% (Alíq. 7%)<br>55,56% (Alíq. 12%)</td><td colspan="2">69,70% (Aliq. 4%)<br>64,40% (Alíq. 7%)<br>55,56% (Alíq. 12%)</td><td>29,04%</td></tr>
+<tr><td colspan="2"></td><td colspan="2"></td><td colspan="2">Prot. ICMS 107/09 - A e SP</td><td colspan="2">69,70% (Aliq. 4%)<br>64,40% (Alíq. 7%)<br>quando não existir a pauta fiscal</td><td colspan="2"></td><td></td></tr>
+<tr><td><strong>24.65</strong></td><td colspan="2">Abraçadeiras ? 7326</td><td colspan="2">Prot. ICMS 104/09 - A e SP<br>Prot. ICMS 26/10 - P, BA, ES e MG</td><td colspan="2">108,19% (Aliq. 4%)<br>101,69% (Alíq. 7%)<br>90,84% (Alíq. 12%)</td><td colspan="2">108,19% (Aliq. 4%)<br>101,69% (Alíq. 7%)<br>90,84% (Alíq. 12%)</td><td colspan="2">80%</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 **Art. 2º** - Ficam acrescentados os seguintes dispositivos ao Regulamento do ICMS, Decreto nº 13.780, de 16 de março de 2012:
 

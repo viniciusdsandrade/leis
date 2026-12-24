@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="5"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Acesso ao Poço<br> MUNICÍPIO: Ruy Barbosa<br> LOCALIDADE: Fazenda Monte Verde, Povoado de Colobró, Distrito de Tapiraípe.</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist (m)</p> </td> </tr> <tr> <td> <p>P-1 - P-2</p> </td> <td> <p>8657374.5201</p> </td> <td> <p>297056.4619</p> </td> <td> <p>200°22'23"</p> </td> <td> <p>5,00</p> </td> </tr> <tr> <td> <p>P-2 - P-3</p> </td> <td> <p>8657369.8329</p> </td> <td> <p>297054.7212</p> </td> <td> <p>290°22'23"</p> </td> <td> <p>123,50</p> </td> </tr> <tr> <td> <p>P-3 - P-4</p> </td> <td> <p>8657412.8257</p> </td> <td> <p>296938.9511</p> </td> <td> <p>  20°22'23"</p> </td> <td> <p>5,00</p> </td> </tr> <tr> <td> <p>P-4 - P-1</p> </td> <td> <p>8657417.5129</p> </td> <td> <p>296940.6917</p> </td> <td> <p>110°22'23"</p> </td> <td> <p>123,50</p> </td> </tr> <tr> <td colspan="5"> <p>Área Total: 617,50m²<br> Perímetro: 257,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Acesso ao Poço<br>MUNICÍPIO: Ruy Barbosa<br>LOCALIDADE: Fazenda Monte Verde, Povoado de Colobró, Distrito de Tapiraípe.</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist (m)</td></tr>
+<tr><td>P-1 - P-2</td><td>8657374.5201</td><td>297056.4619</td><td>200°22'23"</td><td>5,00</td></tr>
+<tr><td>P-2 - P-3</td><td>8657369.8329</td><td>297054.7212</td><td>290°22'23"</td><td>123,50</td></tr>
+<tr><td>P-3 - P-4</td><td>8657412.8257</td><td>296938.9511</td><td>20°22'23"</td><td>5,00</td></tr>
+<tr><td>P-4 - P-1</td><td>8657417.5129</td><td>296940.6917</td><td>110°22'23"</td><td>123,50</td></tr>
+<tr><td colspan="5">Área Total: 617,50m²<br>Perímetro: 257,00m</td></tr>
+</table>

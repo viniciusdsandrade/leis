@@ -42,6 +42,24 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table>  <tr>   <td colspan="6">   <p><strong>ANEXO I</strong></p>   <p>Cálculo Analítico de Área. Azimute. Coordenadas   Geográficas e UTM</p>   <p>IMÓVEL: LOCAÇÃO DA ELEVATÓRIA</p>   <p>MUNICÍPIO: BARRA</p>   <p>LOCALIDADE: PAJEÚ</p>   <p>DATUM: WGS-84</p>   <p>MERIDIANO CENTRAL:</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>5162662,5</p>   </td>   <td>   <p>344231,5</p>   </td>   <td>   <p>90º00'00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>5162662,5</p>   </td>   <td>   <p>344238,5</p>   </td>   <td>   <p>180º00'00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>5162655,5</p>   </td>   <td>   <p>344238,5</p>   </td>   <td>   <p>270º00'00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>5162655,5</p>   </td>   <td>   <p>344231,5</p>   </td>   <td>   <p>360º00'00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>Perímetro = 28.00m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área total = 49.00m²    - 0.00490ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO I</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: LOCAÇÃO DA ELEVATÓRIA<br>MUNICÍPIO: BARRA<br>LOCALIDADE: PAJEÚ<br>DATUM: WGS-84<br>MERIDIANO CENTRAL:</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>5162662,5</td><td>344231,5</td><td>90º00'00"</td><td>7.00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>5162662,5</td><td>344238,5</td><td>180º00'00"</td><td>7.00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>5162655,5</td><td>344238,5</td><td>270º00'00"</td><td>7.00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>5162655,5</td><td>344231,5</td><td>360º00'00"</td><td>7.00m</td></tr>
+<tr><td colspan="2">Perímetro = 28.00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Área total = 49.00m² - 0.00490ha</td><td></td><td></td><td></td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p><strong>ANEXO II</strong></p>   <p>Cálculo Analítico de Área. Azimute. Coordenadas   Geográficas e UTM</p>   <p>IMÓVEL:LOCAÇÃO DO RESERVATÓRIO</p>   <p>MUNICÍPIO: BARRA</p>   <p>LOCALIDADE: PAJEÚ</p>   <p>DATUM: WGS-84</p>   <p>MERIDIANO CENTRAL:</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>5161293,5</p>   </td>   <td>   <p>344709,5</p>   </td>   <td>   <p>90º00'00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>5161293,5</p>   </td>   <td>   <p>344716,5</p>   </td>   <td>   <p>180º00'00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>5161286,5</p>   </td>   <td>   <p>344716,5</p>   </td>   <td>   <p>270º00'00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>5161286,5</p>   </td>   <td>   <p>344709,5</p>   </td>   <td>   <p>360º00'00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>Perímetro = 28.00m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área total = 49.00m²    - 0.00490ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO II</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL:LOCAÇÃO DO RESERVATÓRIO<br>MUNICÍPIO: BARRA<br>LOCALIDADE: PAJEÚ<br>DATUM: WGS-84<br>MERIDIANO CENTRAL:</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>5161293,5</td><td>344709,5</td><td>90º00'00"</td><td>7.00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>5161293,5</td><td>344716,5</td><td>180º00'00"</td><td>7.00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>5161286,5</td><td>344716,5</td><td>270º00'00"</td><td>7.00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>5161286,5</td><td>344709,5</td><td>360º00'00"</td><td>7.00m</td></tr>
+<tr><td colspan="2">Perímetro = 28.00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Área total = 49.00m² - 0.00490ha</td><td></td><td></td><td></td></tr>
+</table>

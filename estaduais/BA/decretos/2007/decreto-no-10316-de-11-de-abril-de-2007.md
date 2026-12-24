@@ -58,7 +58,11 @@ V - o inciso VII do caput do art. 374:
 
 VI - os itens 02 e 21 do Anexo 86:
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td> <p>ACORDO</p> </td> <td> <p>ESTADOS SIGNATÁRIOS</p> </td> <td> <p>BASE DE CÁLCULO</p> </td> <td> <p>M.V.A. (atacado/industria)</p> </td> </tr> <tr> <td> <p>02</p> </td> <td> <p>CERVEJAS, CHOPES E REFRIGERANTES BEBIDAS ENERGÉTICAS E ISOTÔNICAS Ver Nota 4 Ver Nota 10 Ver Nota 15</p> </td> <td> <p>Protocolo ICMS 11/91</p> </td> <td> <p>AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO</p> </td> <td> <p>Ver Nota 1</p> </td> <td> <p>Ver Nota 8</p> </td> </tr> <tr> <td> </td> <td> </td> <td> <p>Protocolo ICMS 10/92</p> </td> <td> <p>AC, AL, AM, AP, BA, CE, MA, PA, PB, PE, PI, RN, RR, SE, TO</p> </td> <td> <p>Ver Nota 1</p> </td> <td> <p>Ver Nota 9</p> </td> </tr> <tr> <td> <p>21</p> </td> <td> <p>Aparelhos de telefonia celular</p> </td> <td> <p>Convênio ICMS 135/06</p> </td> <td> <p>AC, AL, BA, CE, ES, GO, MA, MT, MS, MG, PA, PB, PI, RJ, RN, RO, SE, TO e DF</p> </td> <td> <p>Ver Nota 2 (na falta de tabela de preços: ver Nota 1)</p> </td> <td> <p>Ver art. 61, inciso XIII</p> </td> </tr> </tbody> </table>
+| ITEM | MERCADORIA | ACORDO | ESTADOS SIGNATÁRIOS | BASE DE CÁLCULO | M.V.A. (atacado/industria) |
+| --- | --- | --- | --- | --- | --- |
+| 02 | CERVEJAS, CHOPES E REFRIGERANTES BEBIDAS ENERGÉTICAS E ISOTÔNICAS Ver Nota 4 Ver Nota 10 Ver Nota 15 | Protocolo ICMS 11/91 | AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO | Ver Nota 1 | Ver Nota 8 |
+|  |  | Protocolo ICMS 10/92 | AC, AL, AM, AP, BA, CE, MA, PA, PB, PE, PI, RN, RR, SE, TO | Ver Nota 1 | Ver Nota 9 |
+| 21 | Aparelhos de telefonia celular | Convênio ICMS 135/06 | AC, AL, BA, CE, ES, GO, MA, MT, MS, MG, PA, PB, PI, RJ, RN, RO, SE, TO e DF | Ver Nota 2 (na falta de tabela de preços: ver Nota 1) | Ver art. 61, inciso XIII |
 
 .
 
@@ -80,7 +84,24 @@ APARELHOS E EQUIPAMENTOS DE PROCESSAMENTO DE DADOS DE USO EM INFORMÁTICA E SUPR
 
 (a que se refere o art. 87, V)
 
-<table> <tbody> <tr> <td> <p>Código NCM</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr> <tr> <td> <p>8443</p> </td> <td> <p>Máquinas e aparelhos de impressão por meio de blocos, cilindros e outros elementos de impressão da posição 84.42; outras impressoras, máquinas copiadoras e telecopiadores (fax), mesmo combinados entre si; partes e acessórios..</p> </td> </tr> <tr> <td> <p>8470.50.1</p> </td> <td> <p> Caixas registradoras eletrônicas</p> </td> </tr> <tr> <td> <p>8471</p> </td> <td> <p>Máquinas automáticas para processamento de dados e suas unidades; leitores magnéticos ou ópticos, máquinas para registrar dados em suporte sob forma codificada e máquinas para processamento desses dados, não especificadas nem compreendidas em outras posições.</p> </td> </tr> <tr> <td> <p>8472.90.2</p> </td> <td> <p>Máquinas do tipo das utilizadas em caixas de banco, com dispositivo para autenticar.</p> </td> </tr> <tr> <td> <p>84.73.30</p> </td> <td> <p>Partes e acessórios das máquinas da posição 84.71.</p> </td> </tr> <tr> <td> <p>8473.40</p> </td> <td> <p>Partes e acessórios das máquinas da posição 84.72</p> </td> </tr> <tr> <td> <p>8473.50</p> </td> <td> <p>Partes e acessórios que possam ser utilizados indiferentemente com as máquinas ou aparelhos de duas ou mais das posições 8469 a 8472</p> </td> </tr> <tr> <td> <p>8517.62.4</p> </td> <td> <p>Roteadores digitais, em redes com ou sem fio</p> </td> </tr> <tr> <td> <p>8517.62.54</p> </td> <td> <p>Distribuidores de conexões para redes (hubs)</p> </td> </tr> <tr> <td> <p>8517.62.55</p> </td> <td> <p>Moduladores/demoduladores (modems).</p> </td> </tr> <tr> <td> <p>8523.29</p> </td> <td> <p>Discos magnéticos próprios para unidade de discos rígidos, para gravação de som ou para gravações semelhantes, não gravados; fitas magnéticas para gravação de som ou para gravações semelhantes, não gravadas; fitas magnéticas gravadas, para reprodução de fenômenos diferentes do som ou da imagem.</p> </td> </tr> <tr> <td> <p>8523.40</p> </td> <td> <p>Suportes ópticos</p> </td> </tr> <tr> <td> <p>8528.4</p> </td> <td> <p>Monitores com tubo de raios catódicos.</p> </td> </tr> <tr> <td> <p>8528.5</p> </td> <td> <p> Outros monitores.</p> </td> </tr> <tr> <td> <p>8534.00.00</p> </td> <td> <p>Circuito impressos.</p> </td> </tr> <tr> <td> <p>8542</p> </td> <td> <p>Circuitos integrados e microconjuntos, eletrônicos.</p> </td> </tr> </tbody> </table>
+| Código NCM | DESCRIÇÃO |
+| --- | --- |
+| 8443 | Máquinas e aparelhos de impressão por meio de blocos, cilindros e outros elementos de impressão da posição 84.42; outras impressoras, máquinas copiadoras e telecopiadores (fax), mesmo combinados entre si; partes e acessórios.. |
+| 8470.50.1 | Caixas registradoras eletrônicas |
+| 8471 | Máquinas automáticas para processamento de dados e suas unidades; leitores magnéticos ou ópticos, máquinas para registrar dados em suporte sob forma codificada e máquinas para processamento desses dados, não especificadas nem compreendidas em outras posições. |
+| 8472.90.2 | Máquinas do tipo das utilizadas em caixas de banco, com dispositivo para autenticar. |
+| 84.73.30 | Partes e acessórios das máquinas da posição 84.71. |
+| 8473.40 | Partes e acessórios das máquinas da posição 84.72 |
+| 8473.50 | Partes e acessórios que possam ser utilizados indiferentemente com as máquinas ou aparelhos de duas ou mais das posições 8469 a 8472 |
+| 8517.62.4 | Roteadores digitais, em redes com ou sem fio |
+| 8517.62.54 | Distribuidores de conexões para redes (hubs) |
+| 8517.62.55 | Moduladores/demoduladores (modems). |
+| 8523.29 | Discos magnéticos próprios para unidade de discos rígidos, para gravação de som ou para gravações semelhantes, não gravados; fitas magnéticas para gravação de som ou para gravações semelhantes, não gravadas; fitas magnéticas gravadas, para reprodução de fenômenos diferentes do som ou da imagem. |
+| 8523.40 | Suportes ópticos |
+| 8528.4 | Monitores com tubo de raios catódicos. |
+| 8528.5 | Outros monitores. |
+| 8534.00.00 | Circuito impressos. |
+| 8542 | Circuitos integrados e microconjuntos, eletrônicos. |
 
 **Art. 3º** - Os dispositivos do Decreto nº 7.799 , de 09 de maio de 2000, indicados a seguir, passam a vigorar com as seguintes alterações:
 
@@ -110,7 +131,36 @@ II - os artigos 3º-B, 3º-D, 3º-E e 3º-F:
 
 III - o Anexo Único:
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>CÓDIGO</p> </td> <td> <p>ATIVIDADE ECONÔMICA</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>4631-1/00</p> </td> <td> <p>Comércio atacadista de leite e laticínios</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>4632-0/02</p> </td> <td> <p>Comércio atacadista de farinhas, amidos e féculas</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>4633-8/01</p> </td> <td> <p>Comércio atacadista de frutas, verduras, raízes, tubérculos, hortaliças e legumes frescos</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>4633-8/02</p> </td> <td> <p>Comércio atacadista de aves vivas e ovos</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>4634-6/01</p> </td> <td> <p>Comércio atacadista de carnes bovinas e suínas e derivados</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>4634-6/03</p> </td> <td> <p>Comércio atacadista de pescados e frutos do mar</p> </td> </tr> <tr> <td> <p>6-A</p> </td> <td> <p>4635-4/99</p> </td> <td> <p>Comércio atacadista de bebidas não especificadas anteriormente</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>4637-1/05</p> </td> <td> <p>Comércio atacadista de massas alimentícias</p> </td> </tr> <tr> <td> <p>8</p> </td> <td> <p>4639-7/01</p> </td> <td> <p>Comércio atacadista de produtos alimentícios em geral</p> </td> </tr> <tr> <td> <p>8-A</p> </td> <td> <p>4623-1/09</p> </td> <td> <p>Comércio atacadista de alimentos para animais</p> </td> </tr> <tr> <td> <p>8-B</p> </td> <td> <p>4641-9/01</p> </td> <td> <p>Comércio atacadista de tecidos</p> </td> </tr> <tr> <td> <p>8-C</p> </td> <td> <p>4642-7/01</p> </td> <td> <p>Comércio atacadista de artigos do vestuário e acessórios, exceto profissionais e de segurança</p> </td> </tr> <tr> <td> <p>9</p> </td> <td> <p>4649-4/01</p> </td> <td> <p>Comércio atacadista de equipamentos elétricos de uso pessoal e doméstico</p> </td> </tr> <tr> <td> <p>10</p> </td> <td> <p>4649-4/02</p> </td> <td> <p>Comércio atacadista de aparelhos eletrônicos de uso pessoal e doméstico</p> </td> </tr> <tr> <td> <p>11</p> </td> <td> <p>4646-0/01</p> </td> <td> <p>Comércio atacadista de cosméticos e produtos de perfumaria</p> </td> </tr> <tr> <td> <p>12</p> </td> <td> <p>4646-0/02</p> </td> <td> <p>Comércio atacadista de produtos de higiene pessoal</p> </td> </tr> <tr> <td> <p>12-A</p> </td> <td> <p>4649-4/08</p> </td> <td> <p>Comércio atacadista de produtos de higiene, limpeza e conservação domiciliar</p> </td> </tr> <tr> <td> <p>12-B</p> </td> <td> <p>4649-4/09</p> </td> <td> <p>Comércio atacadista de produtos de higiene, limpeza e conservação domiciliar, com atividade de fracionamento e acondicionamento associada</p> </td> </tr> <tr> <td> <p>12-C</p> </td> <td> <p>4649-4/99</p> </td> <td> <p>Comércio atacadista de outros equipamentos e artigos de uso pessoal e doméstico não especificados anteriormente</p> </td> </tr> <tr> <td> <p>13</p> </td> <td> <p>4647-8/01</p> </td> <td> <p>Comércio atacadista de artigos de escritório e de papelaria</p> </td> </tr> <tr> <td> <p>14</p> </td> <td> <p>4649-4/04</p> </td> <td> <p>Comércio atacadista de móveis e artigos de colchoaria</p> </td> </tr> <tr> <td> <p>14-A</p> </td> <td> <p>4672-9/00</p> </td> <td> <p>Comércio atacadista de ferragens e ferramentas</p> </td> </tr> <tr> <td> <p>14-B</p> </td> <td> <p>4673-7/00</p> </td> <td> <p>Comércio atacadista de material elétrico</p> </td> </tr> <tr> <td> <p>14-C</p> </td> <td> <p>4679-6/99</p> </td> <td> <p>Comércio atacadista de materiais de construção em geral</p> </td> </tr> <tr> <td> <p>15</p> </td> <td> <p>4686-9/02</p> </td> <td> <p>Comércio atacadista de embalagens</p> </td> </tr> <tr> <td> <p>15-A</p> </td> <td> <p>4651-6/01</p> </td> <td> <p>Comércio atacadista de equipamentos de informática</p> </td> </tr> <tr> <td> <p>16</p> </td> <td> <p>4652-4/00</p> </td> <td> <p>Comércio atacadista de componentes eletrônicos e equipamentos de telefonia e comunicação</p> </td> </tr> <tr> <td> <p>17</p> </td> <td> <p>4693-1/00</p> </td> <td> <p>Comércio atacadista de mercadorias em geral, sem predominância de alimentos ou de insumos agropecuários</p> </td> </tr> </tbody> </table>
+| ITEM | CÓDIGO | ATIVIDADE ECONÔMICA |
+| --- | --- | --- |
+| 1 | 4631-1/00 | Comércio atacadista de leite e laticínios |
+| 2 | 4632-0/02 | Comércio atacadista de farinhas, amidos e féculas |
+| 3 | 4633-8/01 | Comércio atacadista de frutas, verduras, raízes, tubérculos, hortaliças e legumes frescos |
+| 4 | 4633-8/02 | Comércio atacadista de aves vivas e ovos |
+| 5 | 4634-6/01 | Comércio atacadista de carnes bovinas e suínas e derivados |
+| 6 | 4634-6/03 | Comércio atacadista de pescados e frutos do mar |
+| 6-A | 4635-4/99 | Comércio atacadista de bebidas não especificadas anteriormente |
+| 7 | 4637-1/05 | Comércio atacadista de massas alimentícias |
+| 8 | 4639-7/01 | Comércio atacadista de produtos alimentícios em geral |
+| 8-A | 4623-1/09 | Comércio atacadista de alimentos para animais |
+| 8-B | 4641-9/01 | Comércio atacadista de tecidos |
+| 8-C | 4642-7/01 | Comércio atacadista de artigos do vestuário e acessórios, exceto profissionais e de segurança |
+| 9 | 4649-4/01 | Comércio atacadista de equipamentos elétricos de uso pessoal e doméstico |
+| 10 | 4649-4/02 | Comércio atacadista de aparelhos eletrônicos de uso pessoal e doméstico |
+| 11 | 4646-0/01 | Comércio atacadista de cosméticos e produtos de perfumaria |
+| 12 | 4646-0/02 | Comércio atacadista de produtos de higiene pessoal |
+| 12-A | 4649-4/08 | Comércio atacadista de produtos de higiene, limpeza e conservação domiciliar |
+| 12-B | 4649-4/09 | Comércio atacadista de produtos de higiene, limpeza e conservação domiciliar, com atividade de fracionamento e acondicionamento associada |
+| 12-C | 4649-4/99 | Comércio atacadista de outros equipamentos e artigos de uso pessoal e doméstico não especificados anteriormente |
+| 13 | 4647-8/01 | Comércio atacadista de artigos de escritório e de papelaria |
+| 14 | 4649-4/04 | Comércio atacadista de móveis e artigos de colchoaria |
+| 14-A | 4672-9/00 | Comércio atacadista de ferragens e ferramentas |
+| 14-B | 4673-7/00 | Comércio atacadista de material elétrico |
+| 14-C | 4679-6/99 | Comércio atacadista de materiais de construção em geral |
+| 15 | 4686-9/02 | Comércio atacadista de embalagens |
+| 15-A | 4651-6/01 | Comércio atacadista de equipamentos de informática |
+| 16 | 4652-4/00 | Comércio atacadista de componentes eletrônicos e equipamentos de telefonia e comunicação |
+| 17 | 4693-1/00 | Comércio atacadista de mercadorias em geral, sem predominância de alimentos ou de insumos agropecuários |
 
 **Art. 4º** - Ficam isentas do ICMS as saídas de veículo automotor novo realizadas até 31 de maio de 2007, nos termos do Conv. ICMS 77/04, de 24 de setembro de 2004, cujos pedidos tenham sido protocolizados até 31 de janeiro de 2007, efeitos retroativos a 1º de fevereiro de 2007 (Conv. ICMS 07/07).
 

@@ -52,7 +52,12 @@ MUNICÍPIO: São Gonçalo dos Campos - Bahia
 
 LOCALIDADE: Fazenda Sítio do Meio - Magalhães
 
-<table> <tbody> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.633.868,3327</p> </td> <td> <p>504.478,1017</p> </td> <td> <p>89[º] 58' 30,26''</p> </td> <td> <p>20,00</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.633.868,3414</p> </td> <td> <p>504.498,0988</p> </td> <td> <p>203[º] 26' 31,21''</p> </td> <td> <p>162,70</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.633.719,0683</p> </td> <td> <p>504.433,3726</p> </td> <td> <p>269[º] 45' 02,73''</p> </td> <td> <p>20,00</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.633.718,9813</p> </td> <td> <p>504.413,3731</p> </td> <td> <p>23[º] 25' 54,53''</p> </td> <td> <p>162,78</p> </td> </tr> </tbody> </table>
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Dist. (m) |
+| --- | --- | --- | --- | --- | --- |
+| V1 | V2 | 8.633.868,3327 | 504.478,1017 | 89[º] 58' 30,26'' | 20,00 |
+| V2 | V3 | 8.633.868,3414 | 504.498,0988 | 203[º] 26' 31,21'' | 162,70 |
+| V3 | V4 | 8.633.719,0683 | 504.433,3726 | 269[º] 45' 02,73'' | 20,00 |
+| V4 | V1 | 8.633.718,9813 | 504.413,3731 | 23[º] 25' 54,53'' | 162,78 |
 
 Área Total = 2.982,88m²
 

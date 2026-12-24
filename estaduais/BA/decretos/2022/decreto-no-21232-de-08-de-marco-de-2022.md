@@ -47,4 +47,12 @@ Eures Ribeiro Pereira
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			LOCALIDADE: BA-411, próximo à Rua Antônio Guimarães, à Rua Antero Cordeiro e ao Hospital João Campos<br> 			MUNICÍPIO: Tanquinho - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord. Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord. Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Pt1</p> 			</td> 			<td> 			<p>8.676.858,45</p> 			</td> 			<td> 			<p>488.518,00</p> 			</td> 			<td> 			<p>108°52'11,74''</p> 			</td> 			<td> 			<p>119,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Pt2</p> 			</td> 			<td> 			<p>8.676.819,64</p> 			</td> 			<td> 			<p>488.631,54</p> 			</td> 			<td> 			<p>199°15'30,74''</p> 			</td> 			<td> 			<p>126,22</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Pt3</p> 			</td> 			<td> 			<p>8.676.700,48</p> 			</td> 			<td> 			<p>488.589,91</p> 			</td> 			<td> 			<p>287°57'22,48''</p> 			</td> 			<td> 			<p>125,13</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Pt4</p> 			</td> 			<td> 			<p>8.676.739,06</p> 			</td> 			<td> 			<p>488.470,87</p> 			</td> 			<td> 			<p>21°32'28,98''</p> 			</td> 			<td> 			<p>128,36</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 499,90m<br> 			Área Total: 15.600,00m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>LOCALIDADE: BA-411, próximo à Rua Antônio Guimarães, à Rua Antero Cordeiro e ao Hospital João Campos<br>MUNICÍPIO: Tanquinho - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord. Norte (m)</strong></td><td><strong>Coord. Leste (m)</strong></td><td><strong>Azimute</strong></td><td>Distância (m)</td></tr>
+<tr><td>Pt1</td><td>8.676.858,45</td><td>488.518,00</td><td>108°52'11,74''</td><td>119,99</td></tr>
+<tr><td>Pt2</td><td>8.676.819,64</td><td>488.631,54</td><td>199°15'30,74''</td><td>126,22</td></tr>
+<tr><td>Pt3</td><td>8.676.700,48</td><td>488.589,91</td><td>287°57'22,48''</td><td>125,13</td></tr>
+<tr><td>Pt4</td><td>8.676.739,06</td><td>488.470,87</td><td>21°32'28,98''</td><td>128,36</td></tr>
+<tr><td colspan="5">Perímetro: 499,90m<br>Área Total: 15.600,00m²</td></tr>
+</table>

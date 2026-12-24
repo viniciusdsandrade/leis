@@ -21,7 +21,11 @@ R E S O L V E
 
 **Art. 1º** - Designar os servidores relacionados para efetuarem o recebimento definitivo dos Contratos celebrados no âmbito da Superintendência de Proteção e Defesa Civil - SUDEC, na forma a seguir:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p><strong>SERVIDOR(A)</strong></p> 			</td> 			<td> 			<p><strong>MATRÍCULA</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Marvesson Gomes dos Santos - Presidente</p> 			</td> 			<td> 			<p>92.128.164</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Lucas Vinicius Ferreira Lima</p> 			</td> 			<td> 			<p>92.064.041</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Kelly West Reis Marins de Moraes</p> 			</td> 			<td> 			<p>14.646.727</p> 			</td> 		</tr> 	</tbody> </table>
+| **SERVIDOR(A)** | **MATRÍCULA** |
+| --- | --- |
+| Marvesson Gomes dos Santos - Presidente | 92.128.164 |
+| Lucas Vinicius Ferreira Lima | 92.064.041 |
+| Kelly West Reis Marins de Moraes | 14.646.727 |
 
 **Art. 2º** - Fica revogada a Portaria nº 14, de 03 de outubro de 2024.
 

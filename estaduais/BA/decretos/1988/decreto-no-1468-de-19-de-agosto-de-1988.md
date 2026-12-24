@@ -116,7 +116,25 @@ II - correlação do total de pontos obtido para cada servidor com os graus de e
 
 III - a tabela de pontos constante do Anexo X da Lei nº 4.794/88 será aplicada da seguinte forma:
 
-<table> <tbody> <tr> <td> <p>TEMPO<br> (em dias)</p> </td> <td> <p>FATOR 1<br> Tempo de Serviço Publico Estadual - Geral<br> <br> <br> PONDERAÇÃO: 50%</p> </td> <td> <p>FATOR 2<br> Tempo de Serviço Público Estadual - Específico<br> <br> PONDERAÇÃO: 30%</p> </td> <td> <p>FATOR 3<br> Tempo de Experiência Profissional fora do Serv. Público Estadual<br> <br> PONDERAÇÃO: 20%</p> </td> </tr> <tr> <td> <p>1 a 730</p> </td> <td> <p>29</p> </td> <td> <p>17</p> </td> <td> <p>11</p> </td> </tr> <tr> <td> <p>731 a 1.460</p> </td> <td> <p>58</p> </td> <td> <p>34</p> </td> <td> <p>22</p> </td> </tr> <tr> <td> <p>1.461 a 2.190</p> </td> <td> <p>87</p> </td> <td> <p>51</p> </td> <td> <p>33</p> </td> </tr> <tr> <td> <p>2.191 a 2.920</p> </td> <td> <p>116</p> </td> <td> <p>68</p> </td> <td> <p>44</p> </td> </tr> <tr> <td> <p>2.921 a 3.650</p> </td> <td> <p>145</p> </td> <td> <p>85</p> </td> <td> <p>55</p> </td> </tr> <tr> <td> <p>3.651 a 4.380</p> </td> <td> <p>174</p> </td> <td> <p>102</p> </td> <td> <p>66</p> </td> </tr> <tr> <td> <p>4.381 a 5.110</p> </td> <td> <p>203</p> </td> <td> <p>119</p> </td> <td> <p>77</p> </td> </tr> <tr> <td> <p>5.111 a 5.840</p> </td> <td> <p>232</p> </td> <td> <p>136</p> </td> <td> <p>88</p> </td> </tr> <tr> <td> <p>5.841 a 6.570</p> </td> <td> <p>261</p> </td> <td> <p>153</p> </td> <td> <p>99</p> </td> </tr> <tr> <td> <p>6.571 a 7.300</p> </td> <td> <p>290</p> </td> <td> <p>170</p> </td> <td> <p>110</p> </td> </tr> <tr> <td> <p>7.301 a 8.030</p> </td> <td> <p>319</p> </td> <td> <p>187</p> </td> <td> <p>121</p> </td> </tr> <tr> <td> <p>8.031 a 8.760</p> </td> <td> <p>348</p> </td> <td> <p>204</p> </td> <td> <p>132</p> </td> </tr> <tr> <td> <p>8.761 a 9.490</p> </td> <td> <p>377</p> </td> <td> <p>221</p> </td> <td> <p>143</p> </td> </tr> <tr> <td> <p>9.491 a 10.220</p> </td> <td> <p>406</p> </td> <td> <p>238</p> </td> <td> <p>154</p> </td> </tr> <tr> <td> <p>10.221 a 10.950</p> </td> <td> <p>435</p> </td> <td> <p>255</p> </td> <td> <p>165</p> </td> </tr> <tr> <td> <p>10.951 a 11.680</p> </td> <td> <p>464</p> </td> <td> <p>272</p> </td> <td> <p>176</p> </td> </tr> <tr> <td> <p>11.681 em diante</p> </td> <td> <p>500</p> </td> <td> <p>300</p> </td> <td> <p>200</p> </td> </tr> </tbody> </table>
+| TEMPO<br>(em dias) | FATOR 1<br>Tempo de Serviço Publico Estadual - Geral<br>PONDERAÇÃO: 50% | FATOR 2<br>Tempo de Serviço Público Estadual - Específico<br>PONDERAÇÃO: 30% | FATOR 3<br>Tempo de Experiência Profissional fora do Serv. Público Estadual<br>PONDERAÇÃO: 20% |
+| --- | --- | --- | --- |
+| 1 a 730 | 29 | 17 | 11 |
+| 731 a 1.460 | 58 | 34 | 22 |
+| 1.461 a 2.190 | 87 | 51 | 33 |
+| 2.191 a 2.920 | 116 | 68 | 44 |
+| 2.921 a 3.650 | 145 | 85 | 55 |
+| 3.651 a 4.380 | 174 | 102 | 66 |
+| 4.381 a 5.110 | 203 | 119 | 77 |
+| 5.111 a 5.840 | 232 | 136 | 88 |
+| 5.841 a 6.570 | 261 | 153 | 99 |
+| 6.571 a 7.300 | 290 | 170 | 110 |
+| 7.301 a 8.030 | 319 | 187 | 121 |
+| 8.031 a 8.760 | 348 | 204 | 132 |
+| 8.761 a 9.490 | 377 | 221 | 143 |
+| 9.491 a 10.220 | 406 | 238 | 154 |
+| 10.221 a 10.950 | 435 | 255 | 165 |
+| 10.951 a 11.680 | 464 | 272 | 176 |
+| 11.681 em diante | 500 | 300 | 200 |
 
 **Art. 13** - O enquadramento dos atuais servidores será processado no seu órgão ou entidade de lotação, à vista dos dados constantes da ficha de atualização cadastral, de acordo com a sistemática de cadastramento adotada (Anexo I).
 

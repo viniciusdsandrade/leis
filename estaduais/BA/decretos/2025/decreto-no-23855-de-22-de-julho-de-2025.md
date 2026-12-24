@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Tanque de Amortecimento Unidirecional - TAU - Área 01<br> 			MUNICÍPIO: Cícero Dantas - Bahia<br> 			LOCALIDADE: Loteamento Sítio do Juazeiro, s/n, bairro Raimundo Miranda Bitencourt</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>566.391,30</p> 			</td> 			<td> 			<p>8.826.978,73</p> 			</td> 			<td> 			<p>  95°49'57''</p> 			</td> 			<td> 			<p>19,19</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>566.410,39</p> 			</td> 			<td> 			<p>8.826.976,78</p> 			</td> 			<td> 			<p>199°07'22''</p> 			</td> 			<td> 			<p>  7,11</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>566.408,06</p> 			</td> 			<td> 			<p>8.826.970,06</p> 			</td> 			<td> 			<p>276°32'28"</p> 			</td> 			<td> 			<p>17,64</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>566.390,53</p> 			</td> 			<td> 			<p>8.826.972,07</p> 			</td> 			<td> 			<p>  06°35'42"</p> 			</td> 			<td> 			<p>  6,70</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área:125,56m²<br> 			Perímetro: 50,64m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Tanque de Amortecimento Unidirecional - TAU - Área 01<br>MUNICÍPIO: Cícero Dantas - Bahia<br>LOCALIDADE: Loteamento Sítio do Juazeiro, s/n, bairro Raimundo Miranda Bitencourt</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>566.391,30</td><td>8.826.978,73</td><td>95°49'57''</td><td>19,19</td></tr>
+<tr><td>V2</td><td>V3</td><td>566.410,39</td><td>8.826.976,78</td><td>199°07'22''</td><td>7,11</td></tr>
+<tr><td>V3</td><td>V4</td><td>566.408,06</td><td>8.826.970,06</td><td>276°32'28"</td><td>17,64</td></tr>
+<tr><td>V4</td><td>V1</td><td>566.390,53</td><td>8.826.972,07</td><td>06°35'42"</td><td>6,70</td></tr>
+<tr><td colspan="6">Área:125,56m²<br>Perímetro: 50,64m</td></tr>
+</table>

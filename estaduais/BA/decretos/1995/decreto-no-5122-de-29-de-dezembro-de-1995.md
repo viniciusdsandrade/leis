@@ -22,7 +22,10 @@ DECRETA
 
 **Art. 1º** - Fica alterado, na Conformidade do quadro anexo que integra este Decreto, o Plano Aplicação de Recursos do Fundo abaixo indicado:
 
-<table> <tbody> <tr> <td> <p>ANEXO</p> </td> <td> <p>DISCRIMINAÇÃO</p> </td> <td> <p>TOTAL      (R$1,00)</p> </td> </tr> <tr> <td> <p>II</p> </td> <td> <p>Fundo de Recursos para o Meio Ambiente - FERFA</p> </td> <td> <p>1.700.000,00</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>TOTAL DO ESTADO</p> </td> <td> <p>98.512.202,62</p> </td> </tr> </tbody> </table>
+| ANEXO | DISCRIMINAÇÃO | TOTAL (R$1,00) |
+| --- | --- | --- |
+| II | Fundo de Recursos para o Meio Ambiente - FERFA | 1.700.000,00 |
+|  | TOTAL DO ESTADO | 98.512.202,62 |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação, retroagindo seus efeitos a 28 de dezembro do ano em curso.
 

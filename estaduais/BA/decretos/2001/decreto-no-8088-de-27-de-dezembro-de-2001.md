@@ -208,7 +208,12 @@ VII - o caput do art. 919:
 
 I -o item 11 do Anexo 88 do Regulamento do ICMS, aprovado pelo Decreto nº 6.284, de 14 de março de 1997:
 
-<table>  <tr>   <td>   <p><strong>"ÍTEM</strong></p>   </td>   <td>   <p><strong>MERCADORIA</strong></p>   </td>   <td colspan="2">   <p><strong>MVA (%)</strong></p>   </td>  </tr>  <tr>   <td>   <p>..............            </p>   </td>   <td>   <p> </p>   </td>   <td>   <p><strong>AQUISIÇÕES NA INDÚSTRIA</strong></p>   </td>   <td>   <p><strong>AQUISIÇÕES NO ATACADO</strong></p>   </td>  </tr>  <tr>   <td>   <p>11</p>   </td>   <td>   <p>Café torrado e   moído</p>   </td>   <td>   <p>Internas: 10%De   Estados do Sul/Sudeste, exceto do Espírito Santo: 25%Dos demais Estados e do   Espírito Santo: 20%</p>   </td>   <td>   <p>Internas: 10%De   Estados do Sul/Sudeste, exceto do Espírito Santo: 25%Dos demais Estados e do   Espírito Santo: 20%</p>   </td>  </tr>  <tr>   <td>   <p>............"</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td><strong>"ÍTEM</strong></td><td><strong>MERCADORIA</strong></td><td colspan="2"><strong>MVA (%)</strong></td></tr>
+<tr><td>..............</td><td></td><td><strong>AQUISIÇÕES NA INDÚSTRIA</strong></td><td><strong>AQUISIÇÕES NO ATACADO</strong></td></tr>
+<tr><td>11</td><td>Café torrado e moído</td><td>Internas: 10%De Estados do Sul/Sudeste, exceto do Espírito Santo: 25%Dos demais Estados e do Espírito Santo: 20%</td><td>Internas: 10%De Estados do Sul/Sudeste, exceto do Espírito Santo: 25%Dos demais Estados e do Espírito Santo: 20%</td></tr>
+<tr><td>............"</td><td></td><td></td><td></td></tr>
+</table>
 
 II -a alínea a do inciso III e o inciso IV do art. 1º do Decreto nº 7.636, de 21 de julho de 1999:
 

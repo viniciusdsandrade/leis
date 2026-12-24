@@ -42,4 +42,22 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table>  <tr>  <th> ANEXO I </th>   </tr>  <tr>  <td> Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO  ?  ÁREA 1 MUNICÍPIO:CRISTÓPOLIS LOCALIDADE:CANTINHO DATUM:WGS84 MERID. CENTRAL:45º EGr </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte (m) </td>   <td> Coord. Este (m) </td>   <td> Azimute </td>   <td> Distância (m) </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8648265,30 </td>   <td> 567616,49 </td>   <td> 100º53'41" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8648255,48 </td>   <td> 567614,60 </td>   <td> 190º53'41" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8648256,42 </td>   <td> 567609,69 </td>   <td> 280º53'41" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8648266,24 </td>   <td> 567611,58 </td>   <td> 10º53'41" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> Perímetro:30,00 </td>   </tr>  <tr>  <td> Área Total:50,00m² </td>   <td> 0,005000Ha </td>   </tr>  <tr>  <td> ANEXO II </td>   </tr>  <tr>  <td> Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM IMÓVEL:   FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO - ÁREA 2  MUNICÍPIO:CRISTÓPOLIS LOCALIDADE:CANTINHO DATUM:WGS84 MERID. CENTRAL:45º EGr </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte (m) </td>   <td> Coord. Este (m) </td>   <td> Azimute </td>   <td> Distância (m) </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8648249,51 </td>   <td> 567613,45 </td>   <td> 100º53'41" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8648239,69 </td>   <td> 567611,56 </td>   <td> 190º53'41" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8648240,63 </td>   <td> 567606,65 </td>   <td> 280º53'41" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8648250,45 </td>   <td> 567608,54 </td>   <td> 10º53'41" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> Perímetro:30,00 </td>   </tr>  <tr>  <td> Área Total:50,00m² </td>   <td> 0,005000Ha </td>   </tr>  </table>
+| ANEXO I |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM IMÓVEL: FAIXA DE ADUTORA\_TRAVESSIA EM CORPO HÍDRICO ? ÁREA 1 MUNICÍPIO:CRISTÓPOLIS LOCALIDADE:CANTINHO DATUM:WGS84 MERID. CENTRAL:45º EGr |  |  |  |  |  |
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância (m) |
+| M01 | M02 | 8648265,30 | 567616,49 | 100º53'41" | 5,00 |
+| M02 | M03 | 8648255,48 | 567614,60 | 190º53'41" | 10,00 |
+| M03 | M04 | 8648256,42 | 567609,69 | 280º53'41" | 5,00 |
+| M04 | M01 | 8648266,24 | 567611,58 | 10º53'41" | 10,00 |
+| Perímetro:30,00 |  |  |  |  |  |
+| Área Total:50,00m² | 0,005000Ha |  |  |  |  |
+| ANEXO II |  |  |  |  |  |
+| Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM IMÓVEL: FAIXA DE ADUTORA\_TRAVESSIA EM CORPO HÍDRICO - ÁREA 2 MUNICÍPIO:CRISTÓPOLIS LOCALIDADE:CANTINHO DATUM:WGS84 MERID. CENTRAL:45º EGr |  |  |  |  |  |
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância (m) |
+| M01 | M02 | 8648249,51 | 567613,45 | 100º53'41" | 5,00 |
+| M02 | M03 | 8648239,69 | 567611,56 | 190º53'41" | 10,00 |
+| M03 | M04 | 8648240,63 | 567606,65 | 280º53'41" | 5,00 |
+| M04 | M01 | 8648250,45 | 567608,54 | 10º53'41" | 10,00 |
+| Perímetro:30,00 |  |  |  |  |  |
+| Área Total:50,00m² | 0,005000Ha |  |  |  |  |

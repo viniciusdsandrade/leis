@@ -46,4 +46,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO (</strong>Redação de acordo com o Decreto nº 21.707 de 04 de novembro de 2022.)<br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Água Tratada - EEAT 2<br> 			MUNICÍPIO: Caraíbas - Bahia<br> 			LOCALIDADE: Fazenda Bela Vista</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>257.215,5200 </p> 			</td> 			<td> 			<p>8.376.290,5600 </p> 			</td> 			<td> 			<p>149°56'04"</p> 			</td> 			<td> 			<p>    35,01 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>257.233,0600 </p> 			</td> 			<td> 			<p>8.376.260,2600 </p> 			</td> 			<td> 			<p>239°56'02"</p> 			</td> 			<td> 			<p>    50,02 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>257.189,7700 </p> 			</td> 			<td> 			<p>8.376.235,2000 </p> 			</td> 			<td> 			<p>329°56'04"</p> 			</td> 			<td> 			<p>    35,01 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>257.172,2300 </p> 			</td> 			<td> 			<p>8.376.265,5000 </p> 			</td> 			<td> 			<p>59°56'02"</p> 			</td> 			<td> 			<p>    50,02 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 1.751,24m²<br> 			Perímetro: 170,06m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO (</strong>Redação de acordo com o Decreto nº 21.707 de 04 de novembro de 2022.)<br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Água Tratada - EEAT 2<br>MUNICÍPIO: Caraíbas - Bahia<br>LOCALIDADE: Fazenda Bela Vista</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>257.215,5200</td><td>8.376.290,5600</td><td>149°56'04"</td><td>35,01</td></tr>
+<tr><td>V2</td><td>V3</td><td>257.233,0600</td><td>8.376.260,2600</td><td>239°56'02"</td><td>50,02</td></tr>
+<tr><td>V3</td><td>V4</td><td>257.189,7700</td><td>8.376.235,2000</td><td>329°56'04"</td><td>35,01</td></tr>
+<tr><td>V4</td><td>V1</td><td>257.172,2300</td><td>8.376.265,5000</td><td>59°56'02"</td><td>50,02</td></tr>
+<tr><td colspan="6">Área: 1.751,24m²<br>Perímetro: 170,06m</td></tr>
+</table>

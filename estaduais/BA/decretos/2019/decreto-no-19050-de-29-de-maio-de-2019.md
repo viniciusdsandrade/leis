@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Rede Coletora de Esgoto<br> MUNICÍPIO: Itamaraju - Bahia<br> LOCALIDADE: Rua Santa Clara, nº 180, Bairro Várzea Alegre</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Leste (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.114.767,2581</p> </td> <td> <p>441.744,1485</p> </td> <td> <p>234°15'11"</p> </td> <td> <p>14,67</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.114.758,6889</p> </td> <td> <p>441.732,2438</p> </td> <td> <p>144°14'53"</p> </td> <td> <p>1,10</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.114.757,7962</p> </td> <td> <p>441.732,8865</p> </td> <td> <p>54°15'1"</p> </td> <td> <p>14,67</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.114.766,3654</p> </td> <td> <p>441.744,7911</p> </td> <td> <p>324°15'08"</p> </td> <td> <p>1,10</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 16,13m<strong>2</strong><br> Perímetro: 31,54m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Itamaraju - Bahia<br>LOCALIDADE: Rua Santa Clara, nº 180, Bairro Várzea Alegre</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.114.767,2581</td><td>441.744,1485</td><td>234°15'11"</td><td>14,67</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.114.758,6889</td><td>441.732,2438</td><td>144°14'53"</td><td>1,10</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.114.757,7962</td><td>441.732,8865</td><td>54°15'1"</td><td>14,67</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.114.766,3654</td><td>441.744,7911</td><td>324°15'08"</td><td>1,10</td></tr>
+<tr><td colspan="6">Área Total: 16,13m<strong>2</strong><br>Perímetro: 31,54m</td></tr>
+</table>

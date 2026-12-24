@@ -45,4 +45,28 @@ Adélia Maria Carvalho de Melo Pinheiro
 
 Secretária da Saúde
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PONTOS</p> 			</td> 			<td> 			<p>X</p> 			</td> 			<td> 			<p>Y</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P01</p> 			</td> 			<td> 			<p>N 8.354.254,26m</p> 			</td> 			<td> 			<p>E 300.774,59m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P02</p> 			</td> 			<td> 			<p>N 8.354.247,58m</p> 			</td> 			<td> 			<p>E 300.785,92m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P03</p> 			</td> 			<td> 			<p>N 8.354.241,43m</p> 			</td> 			<td> 			<p>E 300.796,07m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P04</p> 			</td> 			<td> 			<p>N 8.354.228,56m</p> 			</td> 			<td> 			<p>E 300.788,54m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P05</p> 			</td> 			<td> 			<p>N 8.354.224,15m</p> 			</td> 			<td> 			<p>E 300.785,85m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P06</p> 			</td> 			<td> 			<p>N 8.354.215,70m</p> 			</td> 			<td> 			<p>E 300.780,94m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P07</p> 			</td> 			<td> 			<p>N 8.354.202,92m</p> 			</td> 			<td> 			<p>E 300.802,31m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P08</p> 			</td> 			<td> 			<p>N 8.354.201,26m</p> 			</td> 			<td> 			<p>E 300.801,41m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P09</p> 			</td> 			<td> 			<p>N 8.354.188,22m</p> 			</td> 			<td> 			<p>E 300.793,60m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P10</p> 			</td> 			<td> 			<p>N 8.354.195,14m</p> 			</td> 			<td> 			<p>E 300.781,79m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P11</p> 			</td> 			<td> 			<p>N 8.354.202,77m</p> 			</td> 			<td> 			<p>E 300.768,77m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P12</p> 			</td> 			<td> 			<p>N 8.354.201,22m</p> 			</td> 			<td> 			<p>E 300.767,78m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P13</p> 			</td> 			<td> 			<p>N 8.354.198,69m</p> 			</td> 			<td> 			<p>E 300.766,24m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P14</p> 			</td> 			<td> 			<p>N 8.354.204,28m</p> 			</td> 			<td> 			<p>E 300.756,81m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P15</p> 			</td> 			<td> 			<p>N 8.354.206,80m</p> 			</td> 			<td> 			<p>E 300.758,23m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P16</p> 			</td> 			<td> 			<p>N 8.354.208,55m</p> 			</td> 			<td> 			<p>E 300.759,07m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P17</p> 			</td> 			<td> 			<p>N 8.354.212,18m</p> 			</td> 			<td> 			<p>E 300.752,93m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P18</p> 			</td> 			<td> 			<p>N 8.354.213,61m</p> 			</td> 			<td> 			<p>E 300.753,83m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P19</p> 			</td> 			<td> 			<p>N 8.354.225,51m</p> 			</td> 			<td> 			<p>E 300.760,49m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P20</p> 			</td> 			<td> 			<p>N 8.354.227,12m</p> 			</td> 			<td> 			<p>E 300.758,20m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P21</p> 			</td> 			<td> 			<p>N 8.354.236,95m</p> 			</td> 			<td> 			<p>E 300.764,09m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong></td></tr>
+<tr><td>PONTOS</td><td>X</td><td>Y</td></tr>
+<tr><td>P01</td><td>N 8.354.254,26m</td><td>E 300.774,59m</td></tr>
+<tr><td>P02</td><td>N 8.354.247,58m</td><td>E 300.785,92m</td></tr>
+<tr><td>P03</td><td>N 8.354.241,43m</td><td>E 300.796,07m</td></tr>
+<tr><td>P04</td><td>N 8.354.228,56m</td><td>E 300.788,54m</td></tr>
+<tr><td>P05</td><td>N 8.354.224,15m</td><td>E 300.785,85m</td></tr>
+<tr><td>P06</td><td>N 8.354.215,70m</td><td>E 300.780,94m</td></tr>
+<tr><td>P07</td><td>N 8.354.202,92m</td><td>E 300.802,31m</td></tr>
+<tr><td>P08</td><td>N 8.354.201,26m</td><td>E 300.801,41m</td></tr>
+<tr><td>P09</td><td>N 8.354.188,22m</td><td>E 300.793,60m</td></tr>
+<tr><td>P10</td><td>N 8.354.195,14m</td><td>E 300.781,79m</td></tr>
+<tr><td>P11</td><td>N 8.354.202,77m</td><td>E 300.768,77m</td></tr>
+<tr><td>P12</td><td>N 8.354.201,22m</td><td>E 300.767,78m</td></tr>
+<tr><td>P13</td><td>N 8.354.198,69m</td><td>E 300.766,24m</td></tr>
+<tr><td>P14</td><td>N 8.354.204,28m</td><td>E 300.756,81m</td></tr>
+<tr><td>P15</td><td>N 8.354.206,80m</td><td>E 300.758,23m</td></tr>
+<tr><td>P16</td><td>N 8.354.208,55m</td><td>E 300.759,07m</td></tr>
+<tr><td>P17</td><td>N 8.354.212,18m</td><td>E 300.752,93m</td></tr>
+<tr><td>P18</td><td>N 8.354.213,61m</td><td>E 300.753,83m</td></tr>
+<tr><td>P19</td><td>N 8.354.225,51m</td><td>E 300.760,49m</td></tr>
+<tr><td>P20</td><td>N 8.354.227,12m</td><td>E 300.758,20m</td></tr>
+<tr><td>P21</td><td>N 8.354.236,95m</td><td>E 300.764,09m</td></tr>
+</table>

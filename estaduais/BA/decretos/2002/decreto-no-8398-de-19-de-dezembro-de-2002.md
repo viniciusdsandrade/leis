@@ -56,4 +56,14 @@ Secretário do Planejamento, Ciência e Tecnologia
 
 ANEXO ÚNICO
 
-<table>  <tr>   <td>   <p>DIVISÃO  E:   SERVIÇOS</p>   </td>  </tr>  <tr>   <td>   <p> ...........................................................................................................................</p>   </td>  </tr>  <tr>   <td>   <p>Grupo 34: Geração e Transmissão de Energia Elétrica   acima de 230 KV</p>   </td>  </tr>  <tr>   <td>   <p>34.1 Construção de Hidrelétricas</p>   </td>  </tr>  <tr>   <td>   <p>34.1 Construção de Termoelétricas</p>   </td>  </tr>  <tr>   <td>   <p> 34.2 Construção   de linhas de transmissão de energia elétrica</p>   </td>  </tr> </table>
+DIVISÃO E: SERVIÇOS
+
+...........................................................................................................................
+
+Grupo 34: Geração e Transmissão de Energia Elétrica acima de 230 KV
+
+34.1 Construção de Hidrelétricas
+
+34.1 Construção de Termoelétricas
+
+34.2 Construção de linhas de transmissão de energia elétrica

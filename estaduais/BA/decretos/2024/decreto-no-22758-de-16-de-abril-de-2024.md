@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto – EEE-D<br> 			MUNICÍPIO: Capim Grosso - Bahia<br> 			LOCALIDADE: Fazenda Várzea dos Patos  </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>391.902,80</p> 			</td> 			<td> 			<p>8.740.973,45</p> 			</td> 			<td> 			<p>110[º]06'45"</p> 			</td> 			<td> 			<p>21,93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>391.923,39</p> 			</td> 			<td> 			<p>8.740.965,91</p> 			</td> 			<td> 			<p>187[º]32'07"</p> 			</td> 			<td> 			<p>23,56</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>391.920,30</p> 			</td> 			<td> 			<p>8.740.942,55</p> 			</td> 			<td> 			<p>290[º]06'45"</p> 			</td> 			<td> 			<p>21,93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>391.899,71</p> 			</td> 			<td> 			<p>8.740.950,09</p> 			</td> 			<td> 			<p>07[º]32'07"</p> 			</td> 			<td> 			<p>23,56</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 504,28m²<br> 			Perímetro: 90,98m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto – EEE-D<br>MUNICÍPIO: Capim Grosso - Bahia<br>LOCALIDADE: Fazenda Várzea dos Patos</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>391.902,80</td><td>8.740.973,45</td><td>110[º]06'45"</td><td>21,93</td></tr>
+<tr><td>V2</td><td>V3</td><td>391.923,39</td><td>8.740.965,91</td><td>187[º]32'07"</td><td>23,56</td></tr>
+<tr><td>V3</td><td>V4</td><td>391.920,30</td><td>8.740.942,55</td><td>290[º]06'45"</td><td>21,93</td></tr>
+<tr><td>V4</td><td>V1</td><td>391.899,71</td><td>8.740.950,09</td><td>07[º]32'07"</td><td>23,56</td></tr>
+<tr><td colspan="6">Área: 504,28m²<br>Perímetro: 90,98m</td></tr>
+</table>

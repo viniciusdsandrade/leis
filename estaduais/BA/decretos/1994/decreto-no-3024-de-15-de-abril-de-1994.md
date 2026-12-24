@@ -22,7 +22,17 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados na Secretaria da Agricultura, Irrigação e Reforma Agrária, na forma abaixo indicada, os custos das seguintes atividades:
 
-<table>  <tr>   <td>   <p>UNID.            ORÇ.</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR DO ACRÉSC.       (CR$)</p>   </td>   <td>   <p>VALOR DA REDUÇÃO       (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>10.02</p>   </td>   <td>   <p>04070212.003</p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>11.500.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>11.500.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>04070432.009</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>580.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.35</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>580.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>04090402.002</p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.300.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>1.300.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>04481062.293</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.250.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>5.250.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>18.630.000,00</p>   </td>   <td>   <p>18.630.000,00</p>   </td>  </tr> </table>
+| UNID. ORÇ. | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR DO ACRÉSC. (CR$) | VALOR DA REDUÇÃO (CR$) |
+| --- | --- | --- | --- | --- | --- |
+| 10.02 | 04070212.003 | 3.4.90.36 | 00 | 11.500.000,00 |  |
+|  |  | 3.4.90.30 | 00 |  | 11.500.000,00 |
+|  | 04070432.009 | 3.4.90.39 | 00 | 580.000,00 |  |
+|  |  | 3.4.90.35 | 00 |  | 580.000,00 |
+|  | 04090402.002 | 3.4.90.36 | 00 | 1.300.000,00 |  |
+|  |  | 3.4.90.39 | 00 |  | 1.300.000,00 |
+|  | 04481062.293 | 3.4.90.30 | 00 | 5.250.000,00 |  |
+|  |  | 3.4.90.39 | 00 |  | 5.250.000,00 |
+|  |  |  | TOTAL | 18.630.000,00 | 18.630.000,00 |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação, retroagindo seus efeitos a 01 de outubro do ano em curso.
 
@@ -56,7 +66,17 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados na Secretaria da Agricultura, Irrigação e Reforma Agrária, na forma abaixo indicada, os custos das seguintes atividades:
 
-<table>  <tr>   <td>   <p>UNID. ORÇ.</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR DO ACRÉSC.         (CR$)</p>   </td>   <td>   <p>VALOR DA REDUÇÃO        (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>10.02</p>   </td>   <td>   <p>04070212.003</p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>11.500.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>11.500.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>04070432.009</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>580.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.35</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>580.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>04090402.002</p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.300.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>1.300.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>04481062.293</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.250.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>5.250.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>18.630.000,00</p>   </td>   <td>   <p>18.630.000,00</p>   </td>  </tr> </table>
+| UNID. ORÇ. | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR DO ACRÉSC. (CR$) | VALOR DA REDUÇÃO (CR$) |
+| --- | --- | --- | --- | --- | --- |
+| 10.02 | 04070212.003 | 3.4.90.36 | 00 | 11.500.000,00 |  |
+|  |  | 3.4.90.30 | 00 |  | 11.500.000,00 |
+|  | 04070432.009 | 3.4.90.39 | 00 | 580.000,00 |  |
+|  |  | 3.4.90.35 | 00 |  | 580.000,00 |
+|  | 04090402.002 | 3.4.90.36 | 00 | 1.300.000,00 |  |
+|  |  | 3.4.90.39 | 00 |  | 1.300.000,00 |
+|  | 04481062.293 | 3.4.90.30 | 00 | 5.250.000,00 |  |
+|  |  | 3.4.90.39 | 00 |  | 5.250.000,00 |
+|  |  |  | TOTAL | 18.630.000,00 | 18.630.000,00 |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação, retroagindo seus efeitos a 01 de abril do ano em curso.
 

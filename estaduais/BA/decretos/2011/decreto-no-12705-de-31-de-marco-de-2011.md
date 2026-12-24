@@ -44,4 +44,17 @@ Jorge José Santos Pereira Solla
 
 Secretário da Saúde
 
-<table>  <tr>   <td>   <p></p>   </td>   <td colspan="2">   <p>COORDENADAS     UTM    (FUSO 24S)</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>X</p>   </td>   <td>   <p>Y</p>   </td>  </tr>  <tr>   <td>   <p>1</p>   </td>   <td>   <p>441.260,32</p>   </td>   <td>   <p>8.381.165,91</p>   </td>  </tr>  <tr>   <td>   <p>2</p>   </td>   <td>   <p>441.266,02</p>   </td>   <td>   <p>8.381.184,15</p>   </td>  </tr>  <tr>   <td>   <p>3</p>   </td>   <td>   <p>441.257,70</p>   </td>   <td>   <p>8.381.187,46</p>   </td>  </tr>  <tr>   <td>   <p>4</p>   </td>   <td>   <p>441.210,37</p>   </td>   <td>   <p>8.381.203,76</p>   </td>  </tr>  <tr>   <td>   <p>5</p>   </td>   <td>   <p>441.172,85</p>   </td>   <td>   <p>8.381.214,91</p>   </td>  </tr>  <tr>   <td>   <p>6</p>   </td>   <td>   <p>441.169,11</p>   </td>   <td>   <p>8.381.203,93</p>   </td>  </tr>  <tr>   <td>   <p>7</p>   </td>   <td>   <p>441.141,34</p>   </td>   <td>   <p>8.381.118,85</p>   </td>  </tr>  <tr>   <td>   <p>8</p>   </td>   <td>   <p>441.236,63</p>   </td>   <td>   <p>8.381.089,05</p>   </td>  </tr>  <tr>   <td>   <p>9</p>   </td>   <td>   <p>441.249,49</p>   </td>   <td>   <p>8.381.130,19</p>   </td>  </tr>  <tr>   <td>   <p>10</p>   </td>   <td>   <p>441.260,32</p>   </td>   <td>   <p>8.381.165,91</p>   </td>  </tr> </table>
+<table>
+<tr><td></td><td colspan="2">COORDENADAS UTM (FUSO 24S)</td></tr>
+<tr><td>PONTOS</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>441.260,32</td><td>8.381.165,91</td></tr>
+<tr><td>2</td><td>441.266,02</td><td>8.381.184,15</td></tr>
+<tr><td>3</td><td>441.257,70</td><td>8.381.187,46</td></tr>
+<tr><td>4</td><td>441.210,37</td><td>8.381.203,76</td></tr>
+<tr><td>5</td><td>441.172,85</td><td>8.381.214,91</td></tr>
+<tr><td>6</td><td>441.169,11</td><td>8.381.203,93</td></tr>
+<tr><td>7</td><td>441.141,34</td><td>8.381.118,85</td></tr>
+<tr><td>8</td><td>441.236,63</td><td>8.381.089,05</td></tr>
+<tr><td>9</td><td>441.249,49</td><td>8.381.130,19</td></tr>
+<tr><td>10</td><td>441.260,32</td><td>8.381.165,91</td></tr>
+</table>

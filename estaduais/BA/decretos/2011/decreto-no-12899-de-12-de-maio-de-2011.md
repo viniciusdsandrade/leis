@@ -44,16 +44,44 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table> <tbody> <tr> <td colspan="5"> <p>SANTA RITA DE CÁSSIA - PAU CAÍDO ÁREA DE 49,00m²</p> <p>POÇO</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>561050,5</p> </td> <td> <p>8800144,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>561043,5</p> </td> <td> <p>8800144,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>561043,5</p> </td> <td> <p>8800137,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>561050,5</p> </td> <td> <p>8800137,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">SANTA RITA DE CÁSSIA - PAU CAÍDO ÁREA DE 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>561050,5</td><td>8800144,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>561043,5</td><td>8800144,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>561043,5</td><td>8800137,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>561050,5</td><td>8800137,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table> <tbody> <tr> <td colspan="5"> <p>SANTA RITA DE CÁSSIA - PAU CAÍDO ÁREA DE 49,00m²</p> <p>RESERVATÓRIO</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>579182,5</p> </td> <td> <p>8799967,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>579175,5</p> </td> <td> <p>8799967,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>579175,5</p> </td> <td> <p>8799960,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>579182,5</p> </td> <td> <p>8799960,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">SANTA RITA DE CÁSSIA - PAU CAÍDO ÁREA DE 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>579182,5</td><td>8799967,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>579175,5</td><td>8799967,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>579175,5</td><td>8799960,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>579182,5</td><td>8799960,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO III
 
-<table> <tbody> <tr> <td colspan="5"> <p>SANTA RITA DE CÁSSIA - TANQUE DE BAIXO ÁREA DE 49,00m²</p> <p>POÇO</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>557264,5</p> </td> <td> <p>8814454,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>557257,5</p> </td> <td> <p>8814454,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>557257,5</p> </td> <td> <p>8814447,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>557264,5</p> </td> <td> <p>8814447,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">SANTA RITA DE CÁSSIA - TANQUE DE BAIXO ÁREA DE 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>557264,5</td><td>8814454,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>557257,5</td><td>8814454,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>557257,5</td><td>8814447,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>557264,5</td><td>8814447,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table> <tbody> <tr> <td colspan="5"> <p>SANTA RITA DE CÁSSIA - TANQUE DE BAIXO ÁREA DE 49,00m²</p> <p>RESERVATÓRIO</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>556981,5</p> </td> <td> <p>8814476,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>556974,5</p> </td> <td> <p>8814476,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>556974,5</p> </td> <td> <p>8814469,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>556981,5</p> </td> <td> <p>8814469,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">SANTA RITA DE CÁSSIA - TANQUE DE BAIXO ÁREA DE 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>556981,5</td><td>8814476,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>556974,5</td><td>8814476,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>556974,5</td><td>8814469,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>556981,5</td><td>8814469,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

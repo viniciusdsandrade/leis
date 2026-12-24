@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: RESERVATÓRIO<br> 			Município: ITAETÉ<br> 			Localidade: ASSENTAMENTO BAIXÃO                                    UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39ºWGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute(m)</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8546846,82</p> 			</td> 			<td> 			<p>276763,65</p> 			</td> 			<td> 			<p>90°00'00"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8546846,82</p> 			</td> 			<td> 			<p>276773,65</p> 			</td> 			<td> 			<p>180°00'00"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8546836,82</p> 			</td> 			<td> 			<p>276773,65</p> 			</td> 			<td> 			<p>270°00'00"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8546836,82</p> 			</td> 			<td> 			<p>276763,65</p> 			</td> 			<td> 			<p>360°00'00"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 40,00m<br> 			Área Total: 100,00m2 - 0,0100ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: RESERVATÓRIO<br>Município: ITAETÉ<br>Localidade: ASSENTAMENTO BAIXÃO UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute(m)</td><td>Distância(m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8546846,82</td><td>276763,65</td><td>90°00'00"</td><td>10,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8546846,82</td><td>276773,65</td><td>180°00'00"</td><td>10,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8546836,82</td><td>276773,65</td><td>270°00'00"</td><td>10,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8546836,82</td><td>276763,65</td><td>360°00'00"</td><td>10,00</td></tr>
+<tr><td colspan="6">Perímetro: 40,00m<br>Área Total: 100,00m2 - 0,0100ha</td></tr>
+</table>

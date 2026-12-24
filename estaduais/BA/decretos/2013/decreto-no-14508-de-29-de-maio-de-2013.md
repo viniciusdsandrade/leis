@@ -44,8 +44,32 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>  <th> IMÓVEL :LOCAÇÃO DA ELEVATÓRIA </th>   </tr>  <tr>  <td> MUNICÍPIO : NOVO HORIZONTE </td>   </tr>  <tr>  <td> LOCALIDADE : CANTA GALO </td>   </tr>  <tr>  <td> DATUM : WGS-84 </td>   </tr>  <tr>  <td> MERIDIANO CENTRAL : 45º00" </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8362837,5 </td>   <td> 812108,5 </td>   <td> 90º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8362837,5 </td>   <td> 812115,5 </td>   <td> 180º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8362830,5 </td>   <td> 812115,5 </td>   <td> 270º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8362830,5 </td>   <td> 812108,5 </td>   <td> 360º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> Perímetro =28.00m </td>   </tr>  <tr>  <td> Área total= 49.00m²    - 0.00490 ha </td>   </tr>  </table>
+| IMÓVEL :LOCAÇÃO DA ELEVATÓRIA |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| MUNICÍPIO : NOVO HORIZONTE |  |  |  |  |  |
+| LOCALIDADE : CANTA GALO |  |  |  |  |  |
+| DATUM : WGS-84 |  |  |  |  |  |
+| MERIDIANO CENTRAL : 45º00" |  |  |  |  |  |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8362837,5 | 812108,5 | 90º 00' 00'' | 7.00 m |
+| M02 | M03 | 8362837,5 | 812115,5 | 180º 00' 00'' | 7.00 m |
+| M03 | M04 | 8362830,5 | 812115,5 | 270º 00' 00'' | 7.00 m |
+| M04 | M01 | 8362830,5 | 812108,5 | 360º 00' 00'' | 7.00 m |
+| Perímetro =28.00m |  |  |  |  |  |
+| Área total= 49.00m² - 0.00490 ha |  |  |  |  |  |
 
 ## ANEXO II
 
-<table>  <tr>  <th> IMÓVEL :LOCAÇÃO DO RESERVATÓRIO </th>   </tr>  <tr>  <td> MUNICÍPIO : NOVO HORIZONTE </td>   </tr>  <tr>  <td> LOCALIDADE : CANTA GALO </td>   </tr>  <tr>  <td> DATUM : WGS-84 </td>   </tr>  <tr>  <td> MERIDIANO CENTRAL : 45º00" </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8362673,5 </td>   <td> 811951,5 </td>   <td> 90º00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8362673,5 </td>   <td> 811958,5 </td>   <td> 180º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8362666,5 </td>   <td> 811958,5 </td>   <td> 270º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8362666,5 </td>   <td> 811951,5 </td>   <td> 360º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> Perímetro = 28.00m </td>   </tr>  <tr>  <td> Área total= 49.00m²    - 0.00490 ha </td>   </tr>  </table>
+| IMÓVEL :LOCAÇÃO DO RESERVATÓRIO |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| MUNICÍPIO : NOVO HORIZONTE |  |  |  |  |  |
+| LOCALIDADE : CANTA GALO |  |  |  |  |  |
+| DATUM : WGS-84 |  |  |  |  |  |
+| MERIDIANO CENTRAL : 45º00" |  |  |  |  |  |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8362673,5 | 811951,5 | 90º00' 00'' | 7.00 m |
+| M02 | M03 | 8362673,5 | 811958,5 | 180º 00' 00'' | 7.00 m |
+| M03 | M04 | 8362666,5 | 811958,5 | 270º 00' 00'' | 7.00 m |
+| M04 | M01 | 8362666,5 | 811951,5 | 360º 00' 00'' | 7.00 m |
+| Perímetro = 28.00m |  |  |  |  |  |
+| Área total= 49.00m² - 0.00490 ha |  |  |  |  |  |

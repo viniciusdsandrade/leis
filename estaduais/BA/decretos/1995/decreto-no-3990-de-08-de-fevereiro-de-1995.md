@@ -28,7 +28,37 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos a seguir enumerados , dos Prefeitos Municipais indicados , que declararam a Situação de Emergência nos respectivos Municípios:
 
-<table>  <tr>   <td>   <p>Adustina </p>   </td>   <td>   <p>Dec. 04/95</p>   </td>   <td>   <p>Dom Basílio </p>   </td>   <td>   <p>Dec. 02/95</p>   </td>  </tr>  <tr>   <td>   <p>Aiguara </p>   </td>   <td>   <p>Dec. 1729/95</p>   </td>   <td>   <p>Euclides da Cunha </p>   </td>   <td>   <p>Dec. 001/95</p>   </td>  </tr>  <tr>   <td>   <p>América Dourada </p>   </td>   <td>   <p>Dec. 192/95</p>   </td>   <td>   <p>Firmino Alves </p>   </td>   <td>   <p>Dec. 001/95</p>   </td>  </tr>  <tr>   <td>   <p>Anagé </p>   </td>   <td>   <p>Dec. 02/95</p>   </td>   <td>   <p>Guanambi </p>   </td>   <td>   <p>Dec. 130/95</p>   </td>  </tr>  <tr>   <td>   <p>Barra do Choça </p>   </td>   <td>   <p>Dec. 003/95</p>   </td>   <td>   <p>Ibicoara </p>   </td>   <td>   <p>Dec. 98/95</p>   </td>  </tr>  <tr>   <td>   <p>Barra da Estiva </p>   </td>   <td>   <p>Dec. 001/95</p>   </td>   <td>   <p>Ibipeba </p>   </td>   <td>   <p>Dec. 002/95</p>   </td>  </tr>  <tr>   <td>   <p>Barra do Mendes </p>   </td>   <td>   <p>Dec. 01/95</p>   </td>   <td>   <p>Ibititá</p>   </td>   <td>   <p>Dec. 01/95</p>   </td>  </tr>  <tr>   <td>   <p>Belo Campo </p>   </td>   <td>   <p>Dec. 25/95</p>   </td>   <td>   <p>Irecê </p>   </td>   <td>   <p>Dec. 288/95</p>   </td>  </tr>  <tr>   <td>   <p>Boa Vista do Tupim </p>   </td>   <td>   <p>Dec. 069/95</p>   </td>   <td>   <p>Itaguaçu da Bahia </p>   </td>   <td>   <p>Dec. 01/95</p>   </td>  </tr>  <tr>   <td>   <p>Boquira </p>   </td>   <td>   <p>Dec. 39/95</p>   </td>   <td>   <p>Itiuba </p>   </td>   <td>   <p>Dec. 07/95</p>   </td>  </tr>  <tr>   <td>   <p>Brejolândia </p>   </td>   <td>   <p>Dec. 001/95</p>   </td>   <td>   <p>Jacobina </p>   </td>   <td>   <p>Dec. 011/95</p>   </td>  </tr>  <tr>   <td>   <p>Brumado </p>   </td>   <td>   <p>Dec. 2408/95</p>   </td>   <td>   <p>Jussara </p>   </td>   <td>   <p>Dec. 01/95</p>   </td>  </tr>  <tr>   <td>   <p>Caculé </p>   </td>   <td>   <p>Dec. 73/95</p>   </td>   <td>   <p>Jussiape </p>   </td>   <td>   <p>Dec. 01/95</p>   </td>  </tr>  <tr>   <td>   <p>Caém </p>   </td>   <td>   <p>Dec. 145/95</p>   </td>   <td>   <p>Lapão </p>   </td>   <td>   <p>Dec. 01/95</p>   </td>  </tr>  <tr>   <td>   <p>Caldeirão Grande </p>   </td>   <td>   <p>Dec. 01/95</p>   </td>   <td>   <p>Livramento de N . Senhora</p>   </td>   <td>   <p>Dec. 02/95</p>   </td>  </tr>  <tr>   <td>   <p>Canarana </p>   </td>   <td>   <p>Dec. 01/95</p>   </td>   <td>   <p>Mansidão </p>   </td>   <td>   <p>Dec. 01/95</p>   </td>  </tr>  <tr>   <td>   <p>Candiba </p>   </td>   <td>   <p>Dec. 106/95</p>   </td>   <td>   <p>Mortugaba </p>   </td>   <td>   <p>Dec. 02/95</p>   </td>  </tr>  <tr>   <td>   <p>Cândido Sales </p>   </td>   <td>   <p>Dec. 23/95</p>   </td>   <td>   <p>Paratinga </p>   </td>   <td>   <p>Dec. 596/95</p>   </td>  </tr>  <tr>   <td>   <p>Capim Grosso </p>   </td>   <td>   <p>Dec. 052/95</p>   </td>   <td>   <p>Planalto </p>   </td>   <td>   <p>Dec. 0004/95</p>   </td>  </tr>  <tr>   <td>   <p>Central </p>   </td>   <td>   <p>Dec. 01/95</p>   </td>   <td>   <p>Planaltino </p>   </td>   <td>   <p>Dec. 001/95</p>   </td>  </tr>  <tr>   <td>   <p>Crisópolis </p>   </td>   <td>   <p>Dec. 03/95</p>   </td>   <td>   <p>Poções </p>   </td>   <td>   <p>Dec. 634/95</p>   </td>  </tr>  <tr>   <td>   <p>Presidente Dutra </p>   </td>   <td>   <p>Dec. 002/95</p>   </td>   <td>   <p>Santa Terezinha </p>   </td>   <td>   <p>Dec. 01/95</p>   </td>  </tr>  <tr>   <td>   <p>Queimadas </p>   </td>   <td>   <p>Dec. 011/94</p>   </td>   <td>   <p>Saúde </p>   </td>   <td>   <p>Dec. 002/95</p>   </td>  </tr>  <tr>   <td>   <p>Quixabeira </p>   </td>   <td>   <p>Dec. 002/95</p>   </td>   <td>   <p>Serra Dourada </p>   </td>   <td>   <p>Dec. 14/94</p>   </td>  </tr>  <tr>   <td>   <p>Rio de Antonio </p>   </td>   <td>   <p>Dec. 21/95</p>   </td>   <td>   <p>Serra do Ramalho </p>   </td>   <td>   <p>Dec. 166/95</p>   </td>  </tr>  <tr>   <td>   <p>Rio de Contas </p>   </td>   <td>   <p>Dec. 01/95</p>   </td>   <td>   <p>Tabocas do Brejo Velho</p>   </td>   <td>   <p>Dec. 001/95</p>   </td>  </tr>  <tr>   <td>   <p>Rio do Pires </p>   </td>   <td>   <p>Dec. 03/95</p>   </td>   <td>   <p>Tanhaçú </p>   </td>   <td>   <p>Dec. 001/95</p>   </td>  </tr>  <tr>   <td>   <p>Santana </p>   </td>   <td>   <p>Dec. 003/95</p>   </td>   <td>   <p>Uibaí</p>   </td>   <td>   <p>Dec. 192/95</p>   </td>  </tr>  <tr>   <td>   <p>São Gabriel </p>   </td>   <td>   <p>Dec. 088/95</p>   </td>   <td>   <p>Umburanas </p>   </td>   <td>   <p>Dec. 01/95</p>   </td>  </tr>  <tr>   <td>   <p>Santa Luz </p>   </td>   <td>   <p>Dec. 35/94</p>   </td>   <td>   <p>Vitória da Conquista</p>   </td>   <td>   <p>Dec. 8227/94</p>   </td>  </tr> </table>
+| Adustina | Dec. 04/95 | Dom Basílio | Dec. 02/95 |
+| --- | --- | --- | --- |
+| Aiguara | Dec. 1729/95 | Euclides da Cunha | Dec. 001/95 |
+| América Dourada | Dec. 192/95 | Firmino Alves | Dec. 001/95 |
+| Anagé | Dec. 02/95 | Guanambi | Dec. 130/95 |
+| Barra do Choça | Dec. 003/95 | Ibicoara | Dec. 98/95 |
+| Barra da Estiva | Dec. 001/95 | Ibipeba | Dec. 002/95 |
+| Barra do Mendes | Dec. 01/95 | Ibititá | Dec. 01/95 |
+| Belo Campo | Dec. 25/95 | Irecê | Dec. 288/95 |
+| Boa Vista do Tupim | Dec. 069/95 | Itaguaçu da Bahia | Dec. 01/95 |
+| Boquira | Dec. 39/95 | Itiuba | Dec. 07/95 |
+| Brejolândia | Dec. 001/95 | Jacobina | Dec. 011/95 |
+| Brumado | Dec. 2408/95 | Jussara | Dec. 01/95 |
+| Caculé | Dec. 73/95 | Jussiape | Dec. 01/95 |
+| Caém | Dec. 145/95 | Lapão | Dec. 01/95 |
+| Caldeirão Grande | Dec. 01/95 | Livramento de N . Senhora | Dec. 02/95 |
+| Canarana | Dec. 01/95 | Mansidão | Dec. 01/95 |
+| Candiba | Dec. 106/95 | Mortugaba | Dec. 02/95 |
+| Cândido Sales | Dec. 23/95 | Paratinga | Dec. 596/95 |
+| Capim Grosso | Dec. 052/95 | Planalto | Dec. 0004/95 |
+| Central | Dec. 01/95 | Planaltino | Dec. 001/95 |
+| Crisópolis | Dec. 03/95 | Poções | Dec. 634/95 |
+| Presidente Dutra | Dec. 002/95 | Santa Terezinha | Dec. 01/95 |
+| Queimadas | Dec. 011/94 | Saúde | Dec. 002/95 |
+| Quixabeira | Dec. 002/95 | Serra Dourada | Dec. 14/94 |
+| Rio de Antonio | Dec. 21/95 | Serra do Ramalho | Dec. 166/95 |
+| Rio de Contas | Dec. 01/95 | Tabocas do Brejo Velho | Dec. 001/95 |
+| Rio do Pires | Dec. 03/95 | Tanhaçú | Dec. 001/95 |
+| Santana | Dec. 003/95 | Uibaí | Dec. 192/95 |
+| São Gabriel | Dec. 088/95 | Umburanas | Dec. 01/95 |
+| Santa Luz | Dec. 35/94 | Vitória da Conquista | Dec. 8227/94 |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação, revogadas as disposições em contrário.
 

@@ -22,7 +22,13 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos a seguir enumerados, dos Prefeitos Municipais, que declararam a Situação de Emergência nos respectivos municípios:
 
-<table>  <tr>   <td>   <p>Caraíbas</p>   </td>   <td>   <p>Dec n° 005/95</p>   </td>  </tr>  <tr>   <td>   <p>Brotas de Macaúbas</p>   </td>   <td>   <p>Dec n° 033/95</p>   </td>  </tr>  <tr>   <td>   <p>Irajuba</p>   </td>   <td>   <p>Dec n° 05/95</p>   </td>  </tr>  <tr>   <td>   <p>Ipupiara</p>   </td>   <td>   <p>Dec n°  03/95</p>   </td>  </tr>  <tr>   <td>   <p>Serra Dourada</p>   </td>   <td>   <p>Dec n°  89/95</p>   </td>  </tr>  <tr>   <td>   <p>Tabocas do Brejo Velho</p>   </td>   <td>   <p>Dec. n° 08/95</p>   </td>  </tr> </table>
+| Caraíbas | Dec n° 005/95 |
+| --- | --- |
+| Brotas de Macaúbas | Dec n° 033/95 |
+| Irajuba | Dec n° 05/95 |
+| Ipupiara | Dec n° 03/95 |
+| Serra Dourada | Dec n° 89/95 |
+| Tabocas do Brejo Velho | Dec. n° 08/95 |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação, revogadas as disposições em contrário.
 

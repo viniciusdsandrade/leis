@@ -839,6 +839,52 @@ CARLOS MEIRELLES
 
 ANTONIO CARLOS DA SILVA BARRETO
 
-<table> <tbody> <tr> <td colspan="4"> <p>A N E X O  Ú N I C O<br> QUADRO DE PROVIMENTO TEMPORÁRIO DO DEPARTAMENTO DE ASSUNTOS PENAIS - DAP</p> </td> </tr> <tr> <td> <p>DENOMINAÇÃO</p> </td> <td colspan="2"> <p>SIMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td> <p>DIRETORIA GERAL</p> </td> <td colspan="2"> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Diretor Geral*</p> </td> <td colspan="2"> <p>NH-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Assessor Administrativo*</p> </td> <td colspan="2"> <p>NH-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Secretario Administrativo I</p> </td> <td colspan="2"> <p>NH-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="4"> <p>DIVISÃO BE ESTODOS PEHMS E ASSISTÊNCIA PENITENCIÁRIA</p> </td> </tr> <tr> <td> <p>Gerente*</p> </td> <td colspan="2"> <p>NH-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>_Chefe de Seção</p> </td> <td colspan="2"> <p>NH-5</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>Chefe de Setor I</p> </td> <td colspan="2"> <p>NH-6</p> </td> <td> <p>04</p> </td> </tr> <tr> <td> <p>Secretario Administrativo II</p> </td> <td colspan="2"> <p>NH-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>PRESÍDIO DE SALVADOR</p> </td> <td colspan="2"> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Gerente*</p> </td> <td colspan="2"> <p>NH-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Assessor Administrativo*</p> </td> <td colspan="2"> <p>NH-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe de Seção</p> </td> <td colspan="2"> <p>NH-5</p> </td> <td> <p>05</p> </td> </tr> <tr> <td> <p>Chefe de Setor I</p> </td> <td colspan="2"> <p>NH-6</p> </td> <td> <p>13</p> </td> </tr> <tr> <td> <p>Secretario Administrativo II</p> </td> <td colspan="2"> <p>NH-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>PRESÍDIOS REGIONAIS</p> </td> <td colspan="2"> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Gerente*</p> </td> <td colspan="2"> <p>NH-3</p> </td> <td> <p>04</p> </td> </tr> <tr> <td> <p>Chefe de Seção</p> </td> <td colspan="2"> <p>NH-5</p> </td> <td> <p>20</p> </td> </tr> <tr> <td> <p>Chefe de Setor I</p> </td> <td colspan="2"> <p>NH-6</p> </td> <td> <p>52</p> </td> </tr> <tr> <td> <p>Secretario Administrativo II</p> </td> <td colspan="2"> <p>NH-6</p> </td> <td> <p>04</p> </td> </tr> <tr> <td> <p>MANICÔMIO JUDICIÁRIO</p> </td> <td colspan="2"> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Gerente*</p> </td> <td colspan="2"> <p>NH-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Assessor Administrativo*</p> </td> <td colspan="2"> <p>NH-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe de Seção</p> </td> <td colspan="2"> <p>NH-5</p> </td> <td> <p>04</p> </td> </tr> <tr> <td> <p>Chefe de Setor I</p> </td> <td colspan="2"> <p>NH-6</p> </td> <td> <p>16</p> </td> </tr> <tr> <td> <p>Secretario Administrativo II</p> </td> <td colspan="2"> <p>NH-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="4"> <p>PENITENCIÁRIA FEMININA</p> </td> </tr> <tr> <td colspan="2"> <p>. Gerente*</p> </td> <td> <p>NH-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="2"> <p>. Chefe de Seção</p> </td> <td> <p>NH-5</p> </td> <td> <p>05</p> </td> </tr> <tr> <td colspan="2"> <p>. Chefe de Setor I</p> </td> <td> <p>NH-6</p> </td> <td> <p>13</p> </td> </tr> <tr> <td colspan="2"> <p>. Secretário Administrativo II</p> </td> <td> <p>NH-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="4"> <p>PENITENCIÁRIA LEMOS BRITO</p> </td> </tr> <tr> <td colspan="2"> <p>. Diretor*</p> </td> <td> <p>NH-2D</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="2"> <p>. Assessor Administrativo*</p> </td> <td> <p>NH-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="2"> <p>. Chefe de Seção</p> </td> <td> <p>NH-5</p> </td> <td> <p>08</p> </td> </tr> <tr> <td colspan="2"> <p>. Chefe de Setor I</p> </td> <td> <p>NH-6</p> </td> <td> <p>13</p> </td> </tr> <tr> <td colspan="2"> <p>. Secretário Administrativo II</p> </td> <td> <p>NH-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="4"> <p>CASA DE ALBERGADOS E EGRESSOS</p> </td> </tr> <tr> <td colspan="2"> <p>. Gerente*</p> </td> <td> <p>NH-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="2"> <p>. Chefe de Seção</p> </td> <td> <p>NH-5</p> </td> <td> <p>05</p> </td> </tr> <tr> <td colspan="2"> <p>. Chefe de Setor I</p> </td> <td> <p>NH-6</p> </td> <td> <p>11</p> </td> </tr> <tr> <td colspan="2"> <p>. Secretário Administrativo II</p> </td> <td> <p>NH-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="4">A N E X O Ú N I C O<br>QUADRO DE PROVIMENTO TEMPORÁRIO DO DEPARTAMENTO DE ASSUNTOS PENAIS - DAP</td></tr>
+<tr><td>DENOMINAÇÃO</td><td colspan="2">SIMBOLO</td><td>QUANTIDADE</td></tr>
+<tr><td>DIRETORIA GERAL</td><td colspan="2"></td><td></td></tr>
+<tr><td>Diretor Geral*</td><td colspan="2">NH-2C</td><td>01</td></tr>
+<tr><td>Assessor Administrativo*</td><td colspan="2">NH-4</td><td>01</td></tr>
+<tr><td>Secretario Administrativo I</td><td colspan="2">NH-5</td><td>01</td></tr>
+<tr><td colspan="4">DIVISÃO BE ESTODOS PEHMS E ASSISTÊNCIA PENITENCIÁRIA</td></tr>
+<tr><td>Gerente*</td><td colspan="2">NH-3</td><td>01</td></tr>
+<tr><td>_Chefe de Seção</td><td colspan="2">NH-5</td><td>03</td></tr>
+<tr><td>Chefe de Setor I</td><td colspan="2">NH-6</td><td>04</td></tr>
+<tr><td>Secretario Administrativo II</td><td colspan="2">NH-6</td><td>01</td></tr>
+<tr><td>PRESÍDIO DE SALVADOR</td><td colspan="2"></td><td></td></tr>
+<tr><td>Gerente*</td><td colspan="2">NH-3</td><td>01</td></tr>
+<tr><td>Assessor Administrativo*</td><td colspan="2">NH-4</td><td>01</td></tr>
+<tr><td>Chefe de Seção</td><td colspan="2">NH-5</td><td>05</td></tr>
+<tr><td>Chefe de Setor I</td><td colspan="2">NH-6</td><td>13</td></tr>
+<tr><td>Secretario Administrativo II</td><td colspan="2">NH-6</td><td>01</td></tr>
+<tr><td>PRESÍDIOS REGIONAIS</td><td colspan="2"></td><td></td></tr>
+<tr><td>Gerente*</td><td colspan="2">NH-3</td><td>04</td></tr>
+<tr><td>Chefe de Seção</td><td colspan="2">NH-5</td><td>20</td></tr>
+<tr><td>Chefe de Setor I</td><td colspan="2">NH-6</td><td>52</td></tr>
+<tr><td>Secretario Administrativo II</td><td colspan="2">NH-6</td><td>04</td></tr>
+<tr><td>MANICÔMIO JUDICIÁRIO</td><td colspan="2"></td><td></td></tr>
+<tr><td>Gerente*</td><td colspan="2">NH-3</td><td>01</td></tr>
+<tr><td>Assessor Administrativo*</td><td colspan="2">NH-4</td><td>01</td></tr>
+<tr><td>Chefe de Seção</td><td colspan="2">NH-5</td><td>04</td></tr>
+<tr><td>Chefe de Setor I</td><td colspan="2">NH-6</td><td>16</td></tr>
+<tr><td>Secretario Administrativo II</td><td colspan="2">NH-6</td><td>01</td></tr>
+<tr><td colspan="4">PENITENCIÁRIA FEMININA</td></tr>
+<tr><td colspan="2">. Gerente*</td><td>NH-3</td><td>01</td></tr>
+<tr><td colspan="2">. Chefe de Seção</td><td>NH-5</td><td>05</td></tr>
+<tr><td colspan="2">. Chefe de Setor I</td><td>NH-6</td><td>13</td></tr>
+<tr><td colspan="2">. Secretário Administrativo II</td><td>NH-6</td><td>01</td></tr>
+<tr><td colspan="4">PENITENCIÁRIA LEMOS BRITO</td></tr>
+<tr><td colspan="2">. Diretor*</td><td>NH-2D</td><td>01</td></tr>
+<tr><td colspan="2">. Assessor Administrativo*</td><td>NH-4</td><td>01</td></tr>
+<tr><td colspan="2">. Chefe de Seção</td><td>NH-5</td><td>08</td></tr>
+<tr><td colspan="2">. Chefe de Setor I</td><td>NH-6</td><td>13</td></tr>
+<tr><td colspan="2">. Secretário Administrativo II</td><td>NH-6</td><td>01</td></tr>
+<tr><td colspan="4">CASA DE ALBERGADOS E EGRESSOS</td></tr>
+<tr><td colspan="2">. Gerente*</td><td>NH-3</td><td>01</td></tr>
+<tr><td colspan="2">. Chefe de Seção</td><td>NH-5</td><td>05</td></tr>
+<tr><td colspan="2">. Chefe de Setor I</td><td>NH-6</td><td>11</td></tr>
+<tr><td colspan="2">. Secretário Administrativo II</td><td>NH-6</td><td>01</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+</table>
 
 \* - Cargos do Quadro de Provimentos temporário da Secretária da Justiça e Direitos Humanos.

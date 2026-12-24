@@ -43,4 +43,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Reservatório Elevado de Distribuição - RED 50m³<br> 			MUNICÍPIO: Santo Amaro - Bahia<br> 			LOCALIDADE: Distrito de Oliveira dos Campinhos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>525.536,5494</p> 			</td> 			<td> 			<p>8.623.441,7355</p> 			</td> 			<td> 			<p>335°32'52"</p> 			</td> 			<td> 			<p>    10,84 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>525.532,0620</p> 			</td> 			<td> 			<p>8.623.451,6040</p> 			</td> 			<td> 			<p>66°10'11"</p> 			</td> 			<td> 			<p>    17,45 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>525.548,0251</p> 			</td> 			<td> 			<p>8.623.458,6547</p> 			</td> 			<td> 			<p>154°46'52"</p> 			</td> 			<td> 			<p>    10,79 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>525.552,6231</p> 			</td> 			<td> 			<p>8.623.448,8918</p> 			</td> 			<td> 			<p>246°00'02"</p> 			</td> 			<td> 			<p>    17,59 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 189,50m²<br> 			Perímetro: 56,68m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Reservatório Elevado de Distribuição - RED 50m³<br>MUNICÍPIO: Santo Amaro - Bahia<br>LOCALIDADE: Distrito de Oliveira dos Campinhos</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>525.536,5494</td><td>8.623.441,7355</td><td>335°32'52"</td><td>10,84</td></tr>
+<tr><td>V2</td><td>V3</td><td>525.532,0620</td><td>8.623.451,6040</td><td>66°10'11"</td><td>17,45</td></tr>
+<tr><td>V3</td><td>V4</td><td>525.548,0251</td><td>8.623.458,6547</td><td>154°46'52"</td><td>10,79</td></tr>
+<tr><td>V4</td><td>V1</td><td>525.552,6231</td><td>8.623.448,8918</td><td>246°00'02"</td><td>17,59</td></tr>
+<tr><td colspan="6">Área: 189,50m²<br>Perímetro: 56,68m</td></tr>
+</table>

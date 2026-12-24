@@ -43,4 +43,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Reservatório Apoiado de Distribuição - RAD 1000m³<br> 			MUNICÍPIO: Maetinga - Bahia<br> 			LOCALIDADE: Fazenda Sobradinho</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>235.818,4889 </p> 			</td> 			<td> 			<p>8.374.182,9770 </p> 			</td> 			<td> 			<p>117º38'18"</p> 			</td> 			<td> 			<p>50,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>235.862,7858 </p> 			</td> 			<td> 			<p>8.374.159,7815 </p> 			</td> 			<td> 			<p>207º36'32"</p> 			</td> 			<td> 			<p>30,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>235.848,8820 </p> 			</td> 			<td> 			<p>8.374.133,1961 </p> 			</td> 			<td> 			<p>297º38'07"</p> 			</td> 			<td> 			<p>50,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>235.804,5854 </p> 			</td> 			<td> 			<p>8.374.156,3886 </p> 			</td> 			<td> 			<p>  27º36'21"</p> 			</td> 			<td> 			<p>30,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 1.500,19m²<br> 			Perímetro: 160,01m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Reservatório Apoiado de Distribuição - RAD 1000m³<br>MUNICÍPIO: Maetinga - Bahia<br>LOCALIDADE: Fazenda Sobradinho</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>235.818,4889</td><td>8.374.182,9770</td><td>117º38'18"</td><td>50,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>235.862,7858</td><td>8.374.159,7815</td><td>207º36'32"</td><td>30,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>235.848,8820</td><td>8.374.133,1961</td><td>297º38'07"</td><td>50,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>235.804,5854</td><td>8.374.156,3886</td><td>27º36'21"</td><td>30,00</td></tr>
+<tr><td colspan="6">Área: 1.500,19m²<br>Perímetro: 160,01m</td></tr>
+</table>

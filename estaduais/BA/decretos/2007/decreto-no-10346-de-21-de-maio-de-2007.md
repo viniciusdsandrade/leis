@@ -74,7 +74,11 @@ VIII - o § 5º do art. 582:
 
 IX - o item 38 do Anexo 88, produzindo efeitos a partir de 1º de maio de 2007:
 
-<table>  <tr>   <td>   <p></p>   <p>ITEM</p>   </td>   <td>   <p></p>   <p>MERCADORIA</p>   </td>   <td colspan="2">   <p>MVA (%)</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>AQUISIÇÕES NA INDÚSTRIA</p>   </td>   <td>   <p>AQUISIÇÕES NO ATACADO</p>   </td>  </tr>  <tr>   <td>   <p>38</p>   </td>   <td>   <p>Aparelhos de telefonia celular, Smart Cards e   SimCard especificados no item 35 do inciso II do art. 353</p>   </td>   <td colspan="2">   <p>Ver art. 61, inciso XIII</p>   </td>  </tr> </table>
+<table>
+<tr><td>ITEM</td><td>MERCADORIA</td><td colspan="2">MVA (%)</td></tr>
+<tr><td></td><td></td><td>AQUISIÇÕES NA INDÚSTRIA</td><td>AQUISIÇÕES NO ATACADO</td></tr>
+<tr><td>38</td><td>Aparelhos de telefonia celular, Smart Cards e SimCard especificados no item 35 do inciso II do art. 353</td><td colspan="2">Ver art. 61, inciso XIII</td></tr>
+</table>
 
 **Art. 2º** - Fica acrescentado o inciso XXXIV ao caput do art. 87 do Regulamento do ICMS, aprovado pelo Decreto nº 6.284 , de 14 de março de 1997, com a seguinte redação:
 
@@ -86,7 +90,10 @@ I - nas operações de recebimento do exterior, efetuadas por estabelecimentos i
 
 **Art. 4º** - Ficam acrescentados ao Anexo Único do Decreto nº 7.799 , de 09 de maio de 2000, os seguintes itens:
 
-<table>  <tr>   <td>   <p>ITEM</p>   </td>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>ATIVIDADE ECONÔMICA</p>   </td>  </tr>  <tr>   <td>   <p>5-A</p>   </td>   <td>   <p>4634-6/02</p>   </td>   <td>   <p>Comércio atacadista de aves abatidas e derivados</p>   </td>  </tr>  <tr>   <td>   <p>5-B</p>   </td>   <td>   <p>4634-6/99</p>   </td>   <td>   <p>Comércio atacadista de carnes e derivados de outros   animais</p>   </td>  </tr> </table>
+| ITEM | CÓDIGO | ATIVIDADE ECONÔMICA |
+| --- | --- | --- |
+| 5-A | 4634-6/02 | Comércio atacadista de aves abatidas e derivados |
+| 5-B | 4634-6/99 | Comércio atacadista de carnes e derivados de outros animais |
 
 **Art. 5º** - O inciso II do caput do art. 8º do Regulamento do Imposto sobre a Propriedade de Veículos Automotores - IPVA, aprovado pelo Decreto nº 902 , de 30 de dezembro de 1991, passa a vigorar com a seguinte redação:
 

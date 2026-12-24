@@ -307,9 +307,20 @@ TOTAL GERAL.....................................................................
 
 ## ANEXO II
 
-<table>   <tbody>     <tr>       <td rowspan="2">         <p><br></p>       </td>       <td>         <p>ARRECADAÇÃO PREVISTA</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>Janeiro</p>       </td>       <td>         <p>  Fevereiro</p>       </td>       <td>         <p> Março</p>       </td>       <td>         <p>        Abril</p>       </td>       <td>         <p>            Total</p>       </td>     </tr>     <tr>       <td>         <p>Impostos e Taxas Estaduais</p>       </td>       <td>         <p>272.237,90</p>       </td>       <td>         <p>272.237,90</p>       </td>       <td>         <p>272.237,90</p>       </td>       <td>         <p>272.237,90</p>       </td>       <td>         <p>1.088.951,60</p>       </td>     </tr>     <tr>       <td>         <p>Fundo de Part. dos Estados</p>       </td>       <td>         <p>616.666,66</p>       </td>       <td>         <p>616.666,66</p>       </td>       <td>         <p>616.666,66</p>       </td>       <td>         <p>616.666,66</p>       </td>       <td>         <p>2466666,64</p>       </td>     </tr>     <tr>       <td>         <p>TOTAIS</p>       </td>       <td>         <p>888.904,56</p>       </td>       <td>         <p>888.904,56</p>       </td>       <td>         <p>888.904,56</p>       </td>       <td>         <p>888.904,56</p>       </td>       <td>         <p>3.555.618,24</p>       </td>     </tr>   </tbody> </table>
+<table>
+<tr><td rowspan="2"></td><td>ARRECADAÇÃO PREVISTA</td></tr>
+<tr><td>Janeiro</td><td>Fevereiro</td><td>Março</td><td>Abril</td><td>Total</td></tr>
+<tr><td>Impostos e Taxas Estaduais</td><td>272.237,90</td><td>272.237,90</td><td>272.237,90</td><td>272.237,90</td><td>1.088.951,60</td></tr>
+<tr><td>Fundo de Part. dos Estados</td><td>616.666,66</td><td>616.666,66</td><td>616.666,66</td><td>616.666,66</td><td>2466666,64</td></tr>
+<tr><td>TOTAIS</td><td>888.904,56</td><td>888.904,56</td><td>888.904,56</td><td>888.904,56</td><td>3.555.618,24</td></tr>
+</table>
 
-<table>   <tbody>     <tr>       <td>         <p><strong>RECEITA REALIZADA</strong></p>       </td>       <td>         <p><strong>EXCESSO DO</strong></p>       </td>       <td>         <p><strong>EXCESSO PREVISTO PARA O</strong> </p>       </td>     </tr>     <tr>       <td>         <p>JANEIRO</p>       </td>       <td>         <p>FEVEREIRO</p>       </td>       <td>         <p>MARÇO</p>       </td>       <td>         <p>ABRIL</p>       </td>       <td>         <p>TOTAL</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>205.906,89</p>       </td>       <td>         <p>195.716,03</p>       </td>       <td>         <p>118.199,57</p>       </td>       <td>         <p>132.909,56</p>       </td>       <td>         <p>652.732,50</p>       </td>       <td>         <p>-436.219,55</p>       </td>       <td>         <p>1.308.658,65</p>       </td>     </tr>     <tr>       <td>         <p>984.681,15</p>       </td>       <td>         <p>1.277.062,48</p>       </td>       <td>         <p>1.895.701,79</p>       </td>       <td>         <p>1.600.555,95</p>       </td>       <td>         <p>5.758.001,35</p>       </td>       <td>         <p>3.291.334,71</p>       </td>       <td>         <p>9.874.004,13</p>       </td>     </tr>     <tr>       <td>         <p>1.190.588.84</p>       </td>       <td>         <p>1.472.778,51</p>       </td>       <td>         <p>2.013.901,36</p>       </td>       <td>         <p>1.733.465,49</p>       </td>       <td>         <p>6.410.733,90</p>       </td>       <td>         <p>2.855.115,16</p>       </td>       <td>         <p>8.565.345,48</p>       </td>     </tr>   </tbody> </table>
+| **RECEITA REALIZADA** | **EXCESSO DO** | **EXCESSO PREVISTO PARA O** |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| JANEIRO | FEVEREIRO | MARÇO | ABRIL | TOTAL |  |  |
+| 205.906,89 | 195.716,03 | 118.199,57 | 132.909,56 | 652.732,50 | -436.219,55 | 1.308.658,65 |
+| 984.681,15 | 1.277.062,48 | 1.895.701,79 | 1.600.555,95 | 5.758.001,35 | 3.291.334,71 | 9.874.004,13 |
+| 1.190.588.84 | 1.472.778,51 | 2.013.901,36 | 1.733.465,49 | 6.410.733,90 | 2.855.115,16 | 8.565.345,48 |
 
 ## ANEXO III — PROGRAMA DE INVESTIMENTOS PARA 1968
 

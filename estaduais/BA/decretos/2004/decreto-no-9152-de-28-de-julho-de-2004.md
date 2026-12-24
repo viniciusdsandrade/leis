@@ -176,11 +176,18 @@ Classificam-se neste código as vendas de mercadorias adquiridas ou recebidas de
 
 XXVI - o item 19 do Anexo 86, efeitos a partir de 01 de agosto de 2004:
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td> <p>ACORDO</p> </td> <td> <p>ESTADOS SIGNATÁRIOS</p> </td> <td> <p>BASE DE CÁLCULO</p> </td> <td> <p>M.V.A. (atacado/industria)</p> </td> </tr> <tr> <td> <p>19</p> </td> <td> <p>SORVETE</p> </td> <td> <p>Protocolo ICMS 45/91 (adesão da BA: Protocolo ICMS 16/99)</p> </td> <td> <p>AC, AP, BA, ES, DF, MS, MG, PA, PE, PI, PR, RJ, RN, RO, RS, SC, SP e TO</p> </td> <td> <p>Ver Nota 2 (na falta de tabela de preços: ver Nota 1)</p> </td> <td> <p>Na falta de tabela de preços: 70%</p> </td> </tr> </tbody> </table>
+| ITEM | MERCADORIA | ACORDO | ESTADOS SIGNATÁRIOS | BASE DE CÁLCULO | M.V.A. (atacado/industria) |
+| --- | --- | --- | --- | --- | --- |
+| 19 | SORVETE | Protocolo ICMS 45/91 (adesão da BA: Protocolo ICMS 16/99) | AC, AP, BA, ES, DF, MS, MG, PA, PE, PI, PR, RJ, RN, RO, RS, SC, SP e TO | Ver Nota 2 (na falta de tabela de preços: ver Nota 1) | Na falta de tabela de preços: 70% |
 
 XXVII - os itens 31 e 35 do Anexo 88:
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td colspan="2"> <p>MVA (%)</p> </td> </tr> <tr> <td> </td> <td> </td> <td> <p>AQUISIÇÕES NA INDÚSTRIA</p> </td> <td> <p>AQUISIÇÕES NO ATACADO</p> </td> </tr> <tr> <td> <p>31</p> </td> <td> <p>Peças e acessórios para uso em veículos automotores</p> </td> <td> <p>35</p> </td> <td> <p>35</p> </td> </tr> <tr> <td> <p>35</p> </td> <td> <p>Álcool não destinado ao uso automotivo, transportado a granel.</p> </td> <td colspan="2"> <p>Ver o inciso X do art. 61.</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>ITEM</td><td>MERCADORIA</td><td colspan="2">MVA (%)</td></tr>
+<tr><td></td><td></td><td>AQUISIÇÕES NA INDÚSTRIA</td><td>AQUISIÇÕES NO ATACADO</td></tr>
+<tr><td>31</td><td>Peças e acessórios para uso em veículos automotores</td><td>35</td><td>35</td></tr>
+<tr><td>35</td><td>Álcool não destinado ao uso automotivo, transportado a granel.</td><td colspan="2">Ver o inciso X do art. 61.</td></tr>
+</table>
 
 **Art. 2º** - Ficam acrescentados ao Regulamento do ICMS, aprovado pelo Decreto nº 6.284, de 14 de março de 1997 , os dispositivos a seguir indicados:
 
@@ -434,11 +441,21 @@ b) R$ 460,00 (quatrocentos e sessenta reais) nas demais situações.;
 
 XXIII - os itens 07-A e 20 ao Anexo 86, com efeitos, o item 20, a partir de 01 de outubro de 2004:
 
-<table> <tbody> <tr> <td colspan="2"> <p>ITEM</p> </td> <td colspan="2"> <p>MERCADORIA</p> </td> <td colspan="2"> <p>ACORDO</p> </td> <td colspan="2"> <p>ESTADOS SIGNATÁRIOS</p> </td> <td> <p>BASE DE CÁLCULO</p> </td> <td> <p>M.V.A. (atacado/industria)</p> </td> </tr> <tr> <td> <p>07-A</p> </td> <td colspan="2"> <p>AEHC ou álcool para uso  não automotivo, transportado a granel</p> </td> <td colspan="2"> <p>Protocolo ICMS 17/04</p> </td> <td colspan="2"> <p>AL, BA, CE, MA, PB, PE, PI, RJ, RN e SE</p> </td> <td colspan="3"> <p>Ver o art. 515-C</p> </td> </tr> <tr> <td colspan="2"> <p>20</p> </td> <td colspan="2"> <p>Ração para animais domésticos de estimação (tipo pet)</p> </td> <td colspan="2"> <p>Protocolo 26/04</p> </td> <td colspan="2"> <p> AL, AP, BA, CE, DF, ES, MA, MG, MS, MT, PA, PB, PE, PI, RJ, RN, RO, SE e TO</p> </td> <td> <p>Ver Nota 2 (na falta de tabela de preços: ver Nota 1)</p> </td> <td> <p>Do Sul/Sudeste, exceto do Espírito Santo: 63,59%; Dos Demais Estados e do Espírito Santo: 54,80%;</p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="2">ITEM</td><td colspan="2">MERCADORIA</td><td colspan="2">ACORDO</td><td colspan="2">ESTADOS SIGNATÁRIOS</td><td>BASE DE CÁLCULO</td><td>M.V.A. (atacado/industria)</td></tr>
+<tr><td>07-A</td><td colspan="2">AEHC ou álcool para uso não automotivo, transportado a granel</td><td colspan="2">Protocolo ICMS 17/04</td><td colspan="2">AL, BA, CE, MA, PB, PE, PI, RJ, RN e SE</td><td colspan="3">Ver o art. 515-C</td></tr>
+<tr><td colspan="2">20</td><td colspan="2">Ração para animais domésticos de estimação (tipo pet)</td><td colspan="2">Protocolo 26/04</td><td colspan="2">AL, AP, BA, CE, DF, ES, MA, MG, MS, MT, PA, PB, PE, PI, RJ, RN, RO, SE e TO</td><td>Ver Nota 2 (na falta de tabela de preços: ver Nota 1)</td><td>Do Sul/Sudeste, exceto do Espírito Santo: 63,59%; Dos Demais Estados e do Espírito Santo: 54,80%;</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 XXIV - os itens 36 e 37 ao anexo 88, efeitos, quanto ao item 36, a partir de 01 de outubro de 2004:
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td colspan="2"> <p>MVA (%)</p> </td> </tr> <tr> <td> </td> <td> </td> <td> <p>AQUISIÇÕES NA INDÚSTRIA</p> </td> <td> <p>AQUISIÇÕES NO ATACADO</p> </td> </tr> <tr> <td> <p>36</p> </td> <td> <p>Ração para animais domésticos de estimação (tipo pet)</p> </td> <td colspan="2"> <p>Do Sul/Sudeste, exceto do Espírito Santo: 63,59%; Dos Demais Estados e do Espírito Santo: 54,80%; Internas: 46%;</p> </td> </tr> <tr> <td> <p>37</p> </td> <td> <p>Álcool não destinado ao uso automotivo, acondicionado para venda no varejo</p> </td> <td colspan="2"> <p>Os percentuais previstos no Anexo I do Convênio ICMS 03/99.</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>ITEM</td><td>MERCADORIA</td><td colspan="2">MVA (%)</td></tr>
+<tr><td></td><td></td><td>AQUISIÇÕES NA INDÚSTRIA</td><td>AQUISIÇÕES NO ATACADO</td></tr>
+<tr><td>36</td><td>Ração para animais domésticos de estimação (tipo pet)</td><td colspan="2">Do Sul/Sudeste, exceto do Espírito Santo: 63,59%; Dos Demais Estados e do Espírito Santo: 54,80%; Internas: 46%;</td></tr>
+<tr><td>37</td><td>Álcool não destinado ao uso automotivo, acondicionado para venda no varejo</td><td colspan="2">Os percentuais previstos no Anexo I do Convênio ICMS 03/99.</td></tr>
+</table>
 
 **Art. 3º** - Os contribuintes distribuidores, atacadistas ou revendedores, inclusive varejistas, de ração para animais domésticos de estimação (tipo pet) de que cuida o item 34 do inciso II do art. 353 do Regulamento do ICMS, deverão, a fim de ajustar seus estoques às regras de substituição ou antecipação tributária, adotar as seguintes providências:
 
@@ -568,11 +585,17 @@ IV - às operações de importação e às aquisições internas, desde que prod
 
 **Art. 9º** - Fica revigorado o i tem 11 do Anexo Único do Decreto nº 7.799, de 09 de maio de 2000 , com a seguinte redação, produzindo efeitos a partir de 1º de agosto de 2004:
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>CÓDIGO</p> </td> <td> <p>ATIVIDADE ECONÔMICA</p> </td> </tr> <tr> <td> <p>11</p> </td> <td> <p>5146-2/01</p> </td> <td> <p>Comércio atacadista de cosméticos e produtos de perfumaria.</p> </td> </tr> </tbody> </table>
+| ITEM | CÓDIGO | ATIVIDADE ECONÔMICA |
+| --- | --- | --- |
+| 11 | 5146-2/01 | Comércio atacadista de cosméticos e produtos de perfumaria. |
 
 **Art. 10** - Ficam acrescentados os seguintes itens ao Anexo Único do Decreto nº 7.799, de 09 de maio de 2000 , produzindo efeitos a partir de 1º de agosto de 2004:
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>CÓDIGO</p> </td> <td> <p>ATIVIDADE ECONÔMICA</p> </td> </tr> <tr> <td> <p>12-C</p> </td> <td> <p>5149-7/99</p> </td> <td> <p>Comércio atacadista de outros artigos de uso pessoal e doméstico</p> </td> </tr> <tr> <td> <p>14-A</p> </td> <td> <p>5153-5/03</p> </td> <td> <p>Comércio atacadista de ferragens e ferramentas.</p> </td> </tr> <tr> <td> <p>14-B</p> </td> <td> <p>5153-5/05</p> </td> <td> <p>Comércio atacadista de material elétrico para construção</p> </td> </tr> </tbody> </table>
+| ITEM | CÓDIGO | ATIVIDADE ECONÔMICA |
+| --- | --- | --- |
+| 12-C | 5149-7/99 | Comércio atacadista de outros artigos de uso pessoal e doméstico |
+| 14-A | 5153-5/03 | Comércio atacadista de ferragens e ferramentas. |
+| 14-B | 5153-5/05 | Comércio atacadista de material elétrico para construção |
 
 **Art. 11** - O art. 2º do Decreto nº 7.799, de 09 de maio de 2000 , passa a vigorar com a seguinte redação:
 

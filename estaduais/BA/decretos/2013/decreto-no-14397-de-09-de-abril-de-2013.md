@@ -42,6 +42,26 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table>  <tr>   <td colspan="7">   <p>ANEXO I </p>   <p>Cálculo Analítico de   Área, Azimute, Lados, Coordenadas Geográficas e UTM</p>   <p>IMÓVEL: CENTRO DE   PRODUÇÃO</p>   <p>MUNICÍPIO: EUCLIDES DA   CUNHA</p>   <p>LOCALIDADE: VÁRZEA DO   BURRO II</p>   <p>DATUM: WGS84</p>   <p>MERID. CENTRAL:                                             39º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td colspan="2">   <p>Coord. Este (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8828868,50</p>   </td>   <td colspan="2">   <p>528116,60</p>   </td>   <td>   <p>90º00'00"</p>   </td>   <td>   <p>40,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8828818,50</p>   </td>   <td colspan="2">   <p>528116,60</p>   </td>   <td>   <p>180º00'00"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8828818,50</p>   </td>   <td colspan="2">   <p>528076,60</p>   </td>   <td>   <p>270º00'00"</p>   </td>   <td>   <p>40,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8828868,50</p>   </td>   <td colspan="2">   <p>528076,60</p>   </td>   <td>   <p>0º00'00"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>Perímetro:              180,00</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área Total:             2.000,00m²</p>   </td>   <td colspan="3">   <p>0,200000Ha</p>   </td>  </tr>  <tr>                       </tr>   </table>
+<table>
+<tr><td colspan="7">ANEXO I<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: CENTRO DE PRODUÇÃO<br>MUNICÍPIO: EUCLIDES DA CUNHA<br>LOCALIDADE: VÁRZEA DO BURRO II<br>DATUM: WGS84<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td colspan="2">Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8828868,50</td><td colspan="2">528116,60</td><td>90º00'00"</td><td>40,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8828818,50</td><td colspan="2">528116,60</td><td>180º00'00"</td><td>50,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8828818,50</td><td colspan="2">528076,60</td><td>270º00'00"</td><td>40,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8828868,50</td><td colspan="2">528076,60</td><td>0º00'00"</td><td>50,00</td></tr>
+<tr><td colspan="7">Perímetro: 180,00</td></tr>
+<tr><td colspan="4">Área Total: 2.000,00m²</td><td colspan="3">0,200000Ha</td></tr>
+<tr></tr>
+</table>
 
-<table>  <tr>   <td colspan="7">   <p>ANEXO II </p>   <p>Cálculo Analítico de   Área, Azimute, Lados, Coordenadas Geográficas e UTM</p>   <p>IMÓVEL: RAD_2000m³ -   RESERVARTÓRIO APOIADO DE DISTRIBUIÇÃO_2000m³</p>   <p>MUNICÍPIO: EUCLIDES DA   CUNHA</p>   <p>LOCALIDADE: FAZENDA   TIJOLO</p>   <p>DATUM: WGS84</p>   <p>MERID. CENTRAL:                                             39º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td colspan="2">   <p>Coord. Este (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8827616,40</p>   </td>   <td colspan="2">   <p>519390,20</p>   </td>   <td>   <p>90º00'00"</p>   </td>   <td>   <p>40,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8827576,40</p>   </td>   <td colspan="2">   <p>519390,20</p>   </td>   <td>   <p>180º00'00"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8827576,40</p>   </td>   <td colspan="2">   <p>519350,20</p>   </td>   <td>   <p>270º00'00"</p>   </td>   <td>   <p>40,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8827616,40</p>   </td>   <td colspan="2">   <p>519350,20</p>   </td>   <td>   <p>0º00'00"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>Perímetro:              160,00</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área Total:             1.600,00m²</p>   </td>   <td colspan="3">   <p>0,160000Ha</p>   </td>  </tr>  <tr>                       </tr>   </table>
+<table>
+<tr><td colspan="7">ANEXO II<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: RAD_2000m³ - RESERVARTÓRIO APOIADO DE DISTRIBUIÇÃO_2000m³<br>MUNICÍPIO: EUCLIDES DA CUNHA<br>LOCALIDADE: FAZENDA TIJOLO<br>DATUM: WGS84<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td colspan="2">Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8827616,40</td><td colspan="2">519390,20</td><td>90º00'00"</td><td>40,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8827576,40</td><td colspan="2">519390,20</td><td>180º00'00"</td><td>50,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8827576,40</td><td colspan="2">519350,20</td><td>270º00'00"</td><td>40,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8827616,40</td><td colspan="2">519350,20</td><td>0º00'00"</td><td>50,00</td></tr>
+<tr><td colspan="7">Perímetro: 160,00</td></tr>
+<tr><td colspan="4">Área Total: 1.600,00m²</td><td colspan="3">0,160000Ha</td></tr>
+<tr></tr>
+</table>

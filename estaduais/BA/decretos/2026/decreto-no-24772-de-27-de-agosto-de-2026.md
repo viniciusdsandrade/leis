@@ -43,4 +43,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação de Tratamento de Esgoto - ETE-02<br> 			MUNICÍPIO: Araci - Bahia<br> 			LOCALIDADE: Fazenda Alphaville</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>504.909,573 </p> 			</td> 			<td> 			<p>8.749.266,228 </p> 			</td> 			<td> 			<p>180°00'00"</p> 			</td> 			<td> 			<p>471,61</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>504.909,573 </p> 			</td> 			<td> 			<p>8.748.794,615 </p> 			</td> 			<td> 			<p>262°23'06"</p> 			</td> 			<td> 			<p>242,63</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>504.669,079 </p> 			</td> 			<td> 			<p> 8.748.762,462 </p> 			</td> 			<td> 			<p>21°23'08"</p> 			</td> 			<td> 			<p>541,02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>504.866,357 </p> 			</td> 			<td> 			<p> 8.749.266,228 </p> 			</td> 			<td> 			<p>90°00'00"</p> 			</td> 			<td> 			<p>43,22</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 67.595,42m²<br> 			Perímetro: 1.298,48m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação de Tratamento de Esgoto - ETE-02<br>MUNICÍPIO: Araci - Bahia<br>LOCALIDADE: Fazenda Alphaville</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>504.909,573</td><td>8.749.266,228</td><td>180°00'00"</td><td>471,61</td></tr>
+<tr><td>V2</td><td>V3</td><td>504.909,573</td><td>8.748.794,615</td><td>262°23'06"</td><td>242,63</td></tr>
+<tr><td>V3</td><td>V4</td><td>504.669,079</td><td>8.748.762,462</td><td>21°23'08"</td><td>541,02</td></tr>
+<tr><td>V4</td><td>V1</td><td>504.866,357</td><td>8.749.266,228</td><td>90°00'00"</td><td>43,22</td></tr>
+<tr><td colspan="6">Área: 67.595,42m²<br>Perímetro: 1.298,48m</td></tr>
+</table>

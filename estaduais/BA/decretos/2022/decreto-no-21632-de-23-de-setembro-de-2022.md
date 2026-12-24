@@ -43,4 +43,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Adutora de Água Tratada - Área 02<br> 			MUNICÍPIO: São Gonçalo dos Campos - Bahia<br> 			LOCALIDADE: Fazenda Serra, Estrada Perto do Pinheiro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante </p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>    498.713,9196 </p> 			</td> 			<td> 			<p>    8.620.759,1997 </p> 			</td> 			<td> 			<p>125°52'09"</p> 			</td> 			<td> 			<p>21,76</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>    498.731,5510 </p> 			</td> 			<td> 			<p>    8.620.746,4512 </p> 			</td> 			<td> 			<p>215°52'07"</p> 			</td> 			<td> 			<p>6,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>    498.728,0354 </p> 			</td> 			<td> 			<p>    8.620.741,5890 </p> 			</td> 			<td> 			<p>305°52'09"</p> 			</td> 			<td> 			<p>22,78</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>    498.709,5781 </p> 			</td> 			<td> 			<p>    8.620.754,9347 </p> 			</td> 			<td> 			<p>  45°30'33"</p> 			</td> 			<td> 			<p>6,09</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 133,60m²<br> 			Perímetro: 56,63m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Adutora de Água Tratada - Área 02<br>MUNICÍPIO: São Gonçalo dos Campos - Bahia<br>LOCALIDADE: Fazenda Serra, Estrada Perto do Pinheiro</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>498.713,9196</td><td>8.620.759,1997</td><td>125°52'09"</td><td>21,76</td></tr>
+<tr><td>V2</td><td>V3</td><td>498.731,5510</td><td>8.620.746,4512</td><td>215°52'07"</td><td>6,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>498.728,0354</td><td>8.620.741,5890</td><td>305°52'09"</td><td>22,78</td></tr>
+<tr><td>V4</td><td>V1</td><td>498.709,5781</td><td>8.620.754,9347</td><td>45°30'33"</td><td>6,09</td></tr>
+<tr><td colspan="6">Área: 133,60m²<br>Perímetro: 56,63m</td></tr>
+</table>

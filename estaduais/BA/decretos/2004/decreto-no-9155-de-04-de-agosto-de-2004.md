@@ -60,4 +60,25 @@ Agrupamentos de Projetos do Programa Estadual de Logística de
 
 Transportes do Estado da Bahia PELTBAHIA
 
-<table> <tbody> <tr> <td> <p>Agrupamento</p> </td> <td> <p>Discriminação</p> </td> </tr> <tr> <td> <p>A1</p> </td> <td> <p>Ligação Rodoviária Oeste - RMS</p> </td> </tr> <tr> <td> <p>A2</p> </td> <td> <p>Sistema de Articulação BR-324 / BR-407</p> </td> </tr> <tr> <td> <p>A3</p> </td> <td> <p>Sistema BR-116</p> </td> </tr> <tr> <td> <p>A4</p> </td> <td> <p>Sistema BR-101</p> </td> </tr> <tr> <td> <p>A5</p> </td> <td> <p>Novas Ligações Nordeste / Sudeste</p> </td> </tr> <tr> <td> <p>A6</p> </td> <td> <p>Sistema RMS - Feira de Santana</p> </td> </tr> <tr> <td> <p>A7</p> </td> <td> <p>Rodovias Turísticas e Porto de Campinho</p> </td> </tr> <tr> <td> <p>A8</p> </td> <td> <p>Exportação - Hidrovia do São Francisco</p> </td> </tr> <tr> <td> <p>A9</p> </td> <td> <p>Sistema Montes Claros (MG) - Ilhéus</p> </td> </tr> <tr> <td> <p>A10</p> </td> <td> <p>Ligação Rodo-Ferroviária Oeste - Baía de Aratu</p> </td> </tr> <tr> <td> <p>A11</p> </td> <td> <p>Ligação Ferroviária Camaçari - Paulínia</p> </td> </tr> <tr> <td> <p>A12</p> </td> <td> <p>Ferrovia Leste - Oeste</p> </td> </tr> <tr> <td> <p>A13</p> </td> <td> <p>Contêineres e Carga Geral no Porto de Salvador</p> </td> </tr> <tr> <td> <p>A14</p> </td> <td> <p>Porto de Ilhéus</p> </td> </tr> <tr> <td> <p>A15</p> </td> <td> <p>Porto de Aratu</p> </td> </tr> <tr> <td> <p>A16</p> </td> <td> <p>Novo Aeroporto de Ilhéus</p> </td> </tr> <tr> <td> <p>A17</p> </td> <td> <p>Terminal de Passageiros do Porto de Salvador</p> </td> </tr> <tr> <td> <p>A18</p> </td> <td> <p>Aeroporto Deputado Luís Eduardo Magalhães - Salvador</p> </td> </tr> <tr> <td> <p>A19</p> </td> <td> <p>Novo Aeroporto de Porto Seguro</p> </td> </tr> <tr> <td> <p>A20</p> </td> <td> <p>Integração Regional - Hidrovia do São Francisco</p> </td> </tr> </tbody> </table>
+| Agrupamento | Discriminação |
+| --- | --- |
+| A1 | Ligação Rodoviária Oeste - RMS |
+| A2 | Sistema de Articulação BR-324 / BR-407 |
+| A3 | Sistema BR-116 |
+| A4 | Sistema BR-101 |
+| A5 | Novas Ligações Nordeste / Sudeste |
+| A6 | Sistema RMS - Feira de Santana |
+| A7 | Rodovias Turísticas e Porto de Campinho |
+| A8 | Exportação - Hidrovia do São Francisco |
+| A9 | Sistema Montes Claros (MG) - Ilhéus |
+| A10 | Ligação Rodo-Ferroviária Oeste - Baía de Aratu |
+| A11 | Ligação Ferroviária Camaçari - Paulínia |
+| A12 | Ferrovia Leste - Oeste |
+| A13 | Contêineres e Carga Geral no Porto de Salvador |
+| A14 | Porto de Ilhéus |
+| A15 | Porto de Aratu |
+| A16 | Novo Aeroporto de Ilhéus |
+| A17 | Terminal de Passageiros do Porto de Salvador |
+| A18 | Aeroporto Deputado Luís Eduardo Magalhães - Salvador |
+| A19 | Novo Aeroporto de Porto Seguro |
+| A20 | Integração Regional - Hidrovia do São Francisco |

@@ -44,8 +44,39 @@ Secretário de Turismo
 
 ## ANEXO I
 
-<table> <tbody> <tr> <td colspan="5"> <p>ÁREA 1</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>Coord. Norte</p> </td> <td> <p>Coord. Este</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p>(m)</p> </td> <td> <p>(m)</p> </td> <td> <p> </p> </td> <td> <p>(m)</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>8.573.399,325</p> </td> <td> <p>555.323,072</p> </td> <td> <p>337[º]06'17"</p> </td> <td> <p>12,158</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>8.573.410,525</p> </td> <td> <p>555.318,342</p> </td> <td> <p>340[º]57'00"</p> </td> <td> <p>11,489</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>8.573.421,385</p> </td> <td> <p>555.314,592</p> </td> <td> <p>343[º]00'37"</p> </td> <td> <p>78,611</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>8.573.496,565</p> </td> <td> <p>555.291,622</p> </td> <td> <p>343[º]37'43"</p> </td> <td> <p>106,435</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>8.573.598,685</p> </td> <td> <p>555.261,622</p> </td> <td> <p>254[º]18'57"</p> </td> <td> <p>44,611</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>8.573.586,625</p> </td> <td> <p>555.218,672</p> </td> <td> <p>343[º]00'06"</p> </td> <td> <p>48,436</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>8.573.632,945</p> </td> <td> <p>555.204,512</p> </td> <td> <p>71[º]23'47"</p> </td> <td> <p>18,275</p> </td> </tr> <tr> <td> <p>8</p> </td> <td> <p>8.573.638,775</p> </td> <td> <p>555.221,832</p> </td> <td> <p>342[º]29'33"</p> </td> <td> <p>98,781</p> </td> </tr> <tr> <td> <p>9</p> </td> <td> <p>8.573.732,980</p> </td> <td> <p>555.192,116</p> </td> <td> <p>71[º]55'32"</p> </td> <td> <p>51,813</p> </td> </tr> <tr> <td> <p>10</p> </td> <td> <p>8.573.749,055</p> </td> <td> <p>555.241,372</p> </td> <td> <p>162[º]02'40"</p> </td> <td> <p>85,410</p> </td> </tr> <tr> <td> <p>11</p> </td> <td> <p>8.573.667,805</p> </td> <td> <p>555.267,702</p> </td> <td> <p>163[º]53'57"</p> </td> <td> <p>36,960</p> </td> </tr> <tr> <td> <p>12</p> </td> <td> <p>8.573.632,295</p> </td> <td> <p>555.277,952</p> </td> <td> <p>165[º]02'31"</p> </td> <td> <p>120,607</p> </td> </tr> <tr> <td> <p>13</p> </td> <td> <p>8.573.515,775</p> </td> <td> <p>555.309,082</p> </td> <td> <p>170[º]21'19"</p> </td> <td> <p>115,077</p> </td> </tr> <tr> <td> <p>14</p> </td> <td> <p>8.573.402,325</p> </td> <td> <p>555.328,362</p> </td> <td> <p>240[º]26'32"</p> </td> <td> <p>6,081</p> </td> </tr> <tr> <td> <p>Perímetro:</p> </td> <td> <p>     834,743m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Área total:</p> </td> <td> <p>12.511,312m²</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">ÁREA 1</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td></td><td>(m)</td><td>(m)</td><td></td><td>(m)</td></tr>
+<tr><td>1</td><td>8.573.399,325</td><td>555.323,072</td><td>337[º]06'17"</td><td>12,158</td></tr>
+<tr><td>2</td><td>8.573.410,525</td><td>555.318,342</td><td>340[º]57'00"</td><td>11,489</td></tr>
+<tr><td>3</td><td>8.573.421,385</td><td>555.314,592</td><td>343[º]00'37"</td><td>78,611</td></tr>
+<tr><td>4</td><td>8.573.496,565</td><td>555.291,622</td><td>343[º]37'43"</td><td>106,435</td></tr>
+<tr><td>5</td><td>8.573.598,685</td><td>555.261,622</td><td>254[º]18'57"</td><td>44,611</td></tr>
+<tr><td>6</td><td>8.573.586,625</td><td>555.218,672</td><td>343[º]00'06"</td><td>48,436</td></tr>
+<tr><td>7</td><td>8.573.632,945</td><td>555.204,512</td><td>71[º]23'47"</td><td>18,275</td></tr>
+<tr><td>8</td><td>8.573.638,775</td><td>555.221,832</td><td>342[º]29'33"</td><td>98,781</td></tr>
+<tr><td>9</td><td>8.573.732,980</td><td>555.192,116</td><td>71[º]55'32"</td><td>51,813</td></tr>
+<tr><td>10</td><td>8.573.749,055</td><td>555.241,372</td><td>162[º]02'40"</td><td>85,410</td></tr>
+<tr><td>11</td><td>8.573.667,805</td><td>555.267,702</td><td>163[º]53'57"</td><td>36,960</td></tr>
+<tr><td>12</td><td>8.573.632,295</td><td>555.277,952</td><td>165[º]02'31"</td><td>120,607</td></tr>
+<tr><td>13</td><td>8.573.515,775</td><td>555.309,082</td><td>170[º]21'19"</td><td>115,077</td></tr>
+<tr><td>14</td><td>8.573.402,325</td><td>555.328,362</td><td>240[º]26'32"</td><td>6,081</td></tr>
+<tr><td>Perímetro:</td><td>834,743m</td><td></td><td></td><td></td></tr>
+<tr><td>Área total:</td><td>12.511,312m²</td><td></td><td></td><td></td></tr>
+</table>
 
 ## ANEXO II
 
-<table> <tbody> <tr> <td colspan="5"> <p>                                             ÁREA 2</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>Coord. Norte</p> </td> <td> <p>Coord. Este</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p>(m)</p> </td> <td> <p>(m)</p> </td> <td> <p> </p> </td> <td> <p>(m)</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>8.573.497,158</p> </td> <td> <p>555.336,238</p> </td> <td> <p>342[º]45'59"</p> </td> <td> <p>172,927</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>8.573.662,322</p> </td> <td> <p>555.285,005</p> </td> <td> <p>9[º]15'26"</p> </td> <td> <p>24,801</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>8.573.686,800</p> </td> <td> <p>555.288,995</p> </td> <td> <p>28[º]18'24"</p> </td> <td> <p>14,493</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>8.573.699,560</p> </td> <td> <p>555.295,867</p> </td> <td> <p>161[º]23'46"</p> </td> <td> <p>203,794</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>8.573.506,415</p> </td> <td> <p>555.360,882</p> </td> <td> <p>249[º]24'48"</p> </td> <td> <p>26,325</p> </td> </tr> <tr> <td> <p>Perímetro:</p> </td> <td> <p>   442,340m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Área total:</p> </td> <td> <p>4.590,445m²</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">ÁREA 2</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td></td><td>(m)</td><td>(m)</td><td></td><td>(m)</td></tr>
+<tr><td>1</td><td>8.573.497,158</td><td>555.336,238</td><td>342[º]45'59"</td><td>172,927</td></tr>
+<tr><td>2</td><td>8.573.662,322</td><td>555.285,005</td><td>9[º]15'26"</td><td>24,801</td></tr>
+<tr><td>3</td><td>8.573.686,800</td><td>555.288,995</td><td>28[º]18'24"</td><td>14,493</td></tr>
+<tr><td>4</td><td>8.573.699,560</td><td>555.295,867</td><td>161[º]23'46"</td><td>203,794</td></tr>
+<tr><td>5</td><td>8.573.506,415</td><td>555.360,882</td><td>249[º]24'48"</td><td>26,325</td></tr>
+<tr><td>Perímetro:</td><td>442,340m</td><td></td><td></td><td></td></tr>
+<tr><td>Área total:</td><td>4.590,445m²</td><td></td><td></td><td></td></tr>
+</table>

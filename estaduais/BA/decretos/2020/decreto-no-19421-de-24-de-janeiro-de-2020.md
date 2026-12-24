@@ -44,4 +44,10 @@ Tereza Cristina Paim Xavier Carvalho
 
 Secretária da Saúde em exercício
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong><br> 			DESCRIÇÃO / COORDENADAS área de Interesse 1.736,33m2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>VÉRTICES</p> 			</td> 			<td> 			<p>POINT V </p> 			</td> 			<td> 			<p>POINT Y</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>-12,126063</p> 			</td> 			<td> 			<p>-45.001733</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>02</p> 			</td> 			<td> 			<p>-12,126712</p> 			</td> 			<td> 			<p>-45.001248</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>03</p> 			</td> 			<td> 			<p>-12,126734</p> 			</td> 			<td> 			<p>-45,001643</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br>DESCRIÇÃO / COORDENADAS área de Interesse 1.736,33m2</td></tr>
+<tr><td>VÉRTICES</td><td>POINT V</td><td>POINT Y</td></tr>
+<tr><td>01</td><td>-12,126063</td><td>-45.001733</td></tr>
+<tr><td>02</td><td>-12,126712</td><td>-45.001248</td></tr>
+<tr><td>03</td><td>-12,126734</td><td>-45,001643</td></tr>
+</table>

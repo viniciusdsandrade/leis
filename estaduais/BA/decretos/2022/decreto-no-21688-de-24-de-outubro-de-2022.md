@@ -43,4 +43,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Poço<br> 			MUNICÍPIO: Alcobaça - Bahia<br> 			LOCALIDADE: Fazenda Renascer</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>478.694,9672</p> 			</td> 			<td> 			<p>8.063.568,0764</p> 			</td> 			<td> 			<p>128°09'52"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>478.698,8984</p> 			</td> 			<td> 			<p>8.063.564,9868</p> 			</td> 			<td> 			<p>38°09'55"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>478.701,9881</p> 			</td> 			<td> 			<p>8.063.568,9180</p> 			</td> 			<td> 			<p>308°09'52"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>478.698,0569</p> 			</td> 			<td> 			<p>8.063.572,0076</p> 			</td> 			<td> 			<p>218°09'55"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 25,00m²<br> 			Perímetro: 20,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Poço<br>MUNICÍPIO: Alcobaça - Bahia<br>LOCALIDADE: Fazenda Renascer</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>478.694,9672</td><td>8.063.568,0764</td><td>128°09'52"</td><td>5,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>478.698,8984</td><td>8.063.564,9868</td><td>38°09'55"</td><td>5,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>478.701,9881</td><td>8.063.568,9180</td><td>308°09'52"</td><td>5,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>478.698,0569</td><td>8.063.572,0076</td><td>218°09'55"</td><td>5,00</td></tr>
+<tr><td colspan="6">Área: 25,00m²<br>Perímetro: 20,00m</td></tr>
+</table>

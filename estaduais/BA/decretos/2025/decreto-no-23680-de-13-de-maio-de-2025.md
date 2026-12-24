@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> IMÓVEL: Estação de Tratamento de Água<br> MUNICÍPIO: Maracás – Bahia<br> LOCALIDADE: Fazenda Pedra Amarela, Povoado de Porto Alegre</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Leste (m)</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>324.894,9996</p> </td> <td> <p>8.469.437,0712</p> </td> <td> <p>286°49'35"</p> </td> <td> <p>13,40</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>324.882,1744</p> </td> <td> <p>8.469.440,9498</p> </td> <td> <p>18°45'58"</p> </td> <td> <p>32,02</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>324.892,4746</p> </td> <td> <p>8.469.471,2654</p> </td> <td> <p>110°28'36"</p> </td> <td> <p>13,40</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>324.905,0246</p> </td> <td> <p>8.469.466,5790</p> </td> <td> <p>198°45'53"</p> </td> <td> <p>31,16</p> </td> </tr> <tr> <td colspan="6"> <p>Área: 423,03m²<br> Perímetro: 89,98</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação de Tratamento de Água<br>MUNICÍPIO: Maracás – Bahia<br>LOCALIDADE: Fazenda Pedra Amarela, Povoado de Porto Alegre</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>324.894,9996</td><td>8.469.437,0712</td><td>286°49'35"</td><td>13,40</td></tr>
+<tr><td>V2</td><td>V3</td><td>324.882,1744</td><td>8.469.440,9498</td><td>18°45'58"</td><td>32,02</td></tr>
+<tr><td>V3</td><td>V4</td><td>324.892,4746</td><td>8.469.471,2654</td><td>110°28'36"</td><td>13,40</td></tr>
+<tr><td>V4</td><td>V1</td><td>324.905,0246</td><td>8.469.466,5790</td><td>198°45'53"</td><td>31,16</td></tr>
+<tr><td colspan="6">Área: 423,03m²<br>Perímetro: 89,98</td></tr>
+</table>

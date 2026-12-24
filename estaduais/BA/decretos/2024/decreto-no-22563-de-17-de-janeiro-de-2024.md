@@ -47,4 +47,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 15.134,26m²<br> 			LOCALIDADE: Estrada de Acesso A, s/n, Km 18 da BA-464<br> 			MUNICÍPIO: Baianópolis - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord.Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8640703,72</p> 			</td> 			<td> 			<p>549709,20</p> 			</td> 			<td> 			<p>105[º]56'22''</p> 			</td> 			<td> 			<p>106,26</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8640674,54</p> 			</td> 			<td> 			<p>549811,37</p> 			</td> 			<td> 			<p>182[º]15'36''</p> 			</td> 			<td> 			<p>134,39</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8640540,25</p> 			</td> 			<td> 			<p>549806,07</p> 			</td> 			<td> 			<p>264[º]05'3''</p> 			</td> 			<td> 			<p>94,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8640530,46</p> 			</td> 			<td> 			<p>549711,59</p> 			</td> 			<td> 			<p>359[º]12'35''</p> 			</td> 			<td> 			<p>173,28</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 15.134,26m²<br> 			Perímetro 508,92m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 15.134,26m²<br>LOCALIDADE: Estrada de Acesso A, s/n, Km 18 da BA-464<br>MUNICÍPIO: Baianópolis - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord.Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8640703,72</td><td>549709,20</td><td>105[º]56'22''</td><td>106,26</td></tr>
+<tr><td>P-02</td><td>8640674,54</td><td>549811,37</td><td>182[º]15'36''</td><td>134,39</td></tr>
+<tr><td>P-03</td><td>8640540,25</td><td>549806,07</td><td>264[º]05'3''</td><td>94,99</td></tr>
+<tr><td>P-04</td><td>8640530,46</td><td>549711,59</td><td>359[º]12'35''</td><td>173,28</td></tr>
+<tr><td colspan="5">Área Total: 15.134,26m²<br>Perímetro 508,92m</td></tr>
+</table>

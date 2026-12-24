@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas SIRGAS<br> 			IMÓVEL: Poço 11<br> 			MUNICÍPIO: Maracás - Bahia<br> 			LOCALIDADE: Fazenda Boi Brabo, Povoado Pé de Serra</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>324.167,7083</p> 			</td> 			<td> 			<p>8.504.858,2669</p> 			</td> 			<td> 			<p>143º22'19"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>324.173,6745</p> 			</td> 			<td> 			<p>8.504.850,2416</p> 			</td> 			<td> 			<p>233º22'18"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>324.165,6493</p> 			</td> 			<td> 			<p>8.504.844,2754</p> 			</td> 			<td> 			<p>323º22'19"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>324.159,6831</p> 			</td> 			<td> 			<p>8.504.852,3007</p> 			</td> 			<td> 			<p>53º22'18"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 100,00m²<br> 			Perímetro: 40,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas SIRGAS<br>IMÓVEL: Poço 11<br>MUNICÍPIO: Maracás - Bahia<br>LOCALIDADE: Fazenda Boi Brabo, Povoado Pé de Serra</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>324.167,7083</td><td>8.504.858,2669</td><td>143º22'19"</td><td>10,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>324.173,6745</td><td>8.504.850,2416</td><td>233º22'18"</td><td>10,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>324.165,6493</td><td>8.504.844,2754</td><td>323º22'19"</td><td>10,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>324.159,6831</td><td>8.504.852,3007</td><td>53º22'18"</td><td>10,00</td></tr>
+<tr><td colspan="6">Área: 100,00m²<br>Perímetro: 40,00m</td></tr>
+</table>

@@ -17,7 +17,9 @@ PORTARIA Nº 00387892 DE 03 DE MARÇO DE 2022
 
 **O(A) SECRETÁRIO(A) DE ESTADO do(a) CASA CIVIL - CASA CIVIL**, no uso de suas atribuições e tendo em vista o disposto no(a) art. 119, §1º, da Lei nº 6.677, de 26 de setembro de 1994, c/c Emenda Constitucional nº 20, de 15 de dezembro de 1998, resolve averbar, nos registros funcionais do(s) servidor(es) do Quadro de Pessoal do(a) CASA CIVIL:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Processo </p> 			</td> 			<td> 			<p>Matrícula</p> 			</td> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>Cargo</p> 			</td> 			<td> 			<p>Quinquênio</p> 			</td> 			<td> 			<p>Dias</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>92047451</p> 			</td> 			<td> 			<p>MARILEIDE ALVES DA SILVA</p> 			</td> 			<td> 			<p>Oficial De Gabinete </p> 			</td> 			<td> 			<p>DAI-5 </p> 			</td> 			<td> 			<p>DIRETORIA EXECUTIVA DO FUNCEP </p> 			</td> 			<td> 			<p>16.02.2022</p> 			</td> 		</tr> 	</tbody> </table>
+| Processo | Matrícula | Nome | Cargo | Quinquênio | Dias |
+| --- | --- | --- | --- | --- | --- |
+| 92047451 | MARILEIDE ALVES DA SILVA | Oficial De Gabinete | DAI-5 | DIRETORIA EXECUTIVA DO FUNCEP | 16.02.2022 |
 
 CARLOS MELLO
 

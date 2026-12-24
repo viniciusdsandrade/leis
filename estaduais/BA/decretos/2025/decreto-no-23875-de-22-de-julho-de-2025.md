@@ -43,4 +43,17 @@ Sérgio Luís Lacerda Brito
 
 Secretário de Infraestrutura
 
-<table> 	<tbody> 		<tr> 			<td colspan="6" rowspan="2"> 			<p>ANEXO ÚNICO</p>  			<p>ZONA 24</p>  			<p>COORDENADAS - UTM<br> 			TABELA DE COORDENADAS, AZIMUTES E DISTÂNCIAS - ÁREA I<br> 			ZONA 24S</p> 			</td> 			 		</tr> 		<tr> 			 		</tr> 		<tr> 			<td colspan="6"> 			<p> </p> 			</td> 			 		</tr> 		<tr> 			<td colspan="2"> 			<p>LADOS</p> 			</td> 			<td> 			<p>COORD. ESTE</p> 			</td> 			<td> 			<p>COORD. NORTE</p> 			</td> 			<td> 			<p>DISTÂNCIA</p> 			</td> 			<td> 			<p>AZIMUTE</p> 			</td> 			 		</tr> 		<tr> 			<td> 			<p>VÉRTICE</p> 			</td> 			<td> 			<p>VÉRTICE</p> 			</td> 			<td> 			<p>(m)</p> 			</td> 			<td> 			<p>(m)</p> 			</td> 			<td> 			<p>(m)</p> 			</td> 			<td> 			<p> </p> 			</td> 			 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>483.814,16</p> 			</td> 			<td> 			<p>8.363.011,89</p> 			</td> 			<td> 			<p>379,638</p> 			</td> 			<td> 			<p>  218°46'54,166''</p> 			</td> 			 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>483.576,37</p> 			</td> 			<td> 			<p>8.362.715,95</p> 			</td> 			<td> 			<p>34,472</p> 			</td> 			<td> 			<p>  308°48'21,420''</p> 			</td> 			 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>483.549,51</p> 			</td> 			<td> 			<p>8.362.737,55</p> 			</td> 			<td> 			<p>336,182</p> 			</td> 			<td> 			<p>    38°48'19,832''</p> 			</td> 			 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>483.760,19</p> 			</td> 			<td> 			<p>8.362.999,53</p> 			</td> 			<td> 			<p>30,615</p> 			</td> 			<td> 			<p>    32°01'25,083''</p> 			</td> 			 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>483.776,42</p> 			</td> 			<td> 			<p>8.363.025,49</p> 			</td> 			<td> 			<p>18,359</p> 			</td> 			<td> 			<p>    39°30'19,724''</p> 			</td> 			 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>483.788,10</p> 			</td> 			<td> 			<p>8.363.039,65</p> 			</td> 			<td> 			<p>38,076</p> 			</td> 			<td> 			<p>  136°48'36,781''</p> 			</td> 			 		</tr> 		<tr> 			<td colspan="6"> 			<p>PERÍMETRO: 837,341m<br> 			ÁREA: 13.258,134m²</p> 			</td> 			 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6" rowspan="2">ANEXO ÚNICO<br>ZONA 24<br>COORDENADAS - UTM<br>TABELA DE COORDENADAS, AZIMUTES E DISTÂNCIAS - ÁREA I<br>ZONA 24S</td></tr>
+<tr></tr>
+<tr><td colspan="6"></td></tr>
+<tr><td colspan="2">LADOS</td><td>COORD. ESTE</td><td>COORD. NORTE</td><td>DISTÂNCIA</td><td>AZIMUTE</td></tr>
+<tr><td>VÉRTICE</td><td>VÉRTICE</td><td>(m)</td><td>(m)</td><td>(m)</td><td></td></tr>
+<tr><td>1</td><td>2</td><td>483.814,16</td><td>8.363.011,89</td><td>379,638</td><td>218°46'54,166''</td></tr>
+<tr><td>2</td><td>3</td><td>483.576,37</td><td>8.362.715,95</td><td>34,472</td><td>308°48'21,420''</td></tr>
+<tr><td>3</td><td>4</td><td>483.549,51</td><td>8.362.737,55</td><td>336,182</td><td>38°48'19,832''</td></tr>
+<tr><td>4</td><td>5</td><td>483.760,19</td><td>8.362.999,53</td><td>30,615</td><td>32°01'25,083''</td></tr>
+<tr><td>5</td><td>6</td><td>483.776,42</td><td>8.363.025,49</td><td>18,359</td><td>39°30'19,724''</td></tr>
+<tr><td>6</td><td>1</td><td>483.788,10</td><td>8.363.039,65</td><td>38,076</td><td>136°48'36,781''</td></tr>
+<tr><td colspan="6">PERÍMETRO: 837,341m<br>ÁREA: 13.258,134m²</td></tr>
+</table>

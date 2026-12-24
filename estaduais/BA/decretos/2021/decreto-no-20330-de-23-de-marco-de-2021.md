@@ -60,4 +60,24 @@ Ricardo César Mandarino Barretto
 
 Secretário da Segurança Pública
 
-<table> 	<tbody> 		<tr> 			<td colspan="2"> 			<p>ANEXO ÚNICO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>Barra da Estiva</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>02</p> 			</td> 			<td> 			<p>Boquira</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>03</p> 			</td> 			<td> 			<p>Botuporã</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>04</p> 			</td> 			<td> 			<p>Brumado</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>05</p> 			</td> 			<td> 			<p>Caturama</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>06</p> 			</td> 			<td> 			<p>Contendas do Sincorá</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>07</p> 			</td> 			<td> 			<p>Dom Basílio</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>08</p> 			</td> 			<td> 			<p>Érico Cardoso</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>09</p> 			</td> 			<td> 			<p>Ibicoara</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>Ibipitanga</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>Ituaçu</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>Jussiape</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>Livramento de Nossa Senhora</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>Macaúbas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>Paramirim</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>Rio de Contas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>Rio do Pires</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18</p> 			</td> 			<td> 			<p>Tanhaçu</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="2">ANEXO ÚNICO</td></tr>
+<tr><td>01</td><td>Barra da Estiva</td></tr>
+<tr><td>02</td><td>Boquira</td></tr>
+<tr><td>03</td><td>Botuporã</td></tr>
+<tr><td>04</td><td>Brumado</td></tr>
+<tr><td>05</td><td>Caturama</td></tr>
+<tr><td>06</td><td>Contendas do Sincorá</td></tr>
+<tr><td>07</td><td>Dom Basílio</td></tr>
+<tr><td>08</td><td>Érico Cardoso</td></tr>
+<tr><td>09</td><td>Ibicoara</td></tr>
+<tr><td>10</td><td>Ibipitanga</td></tr>
+<tr><td>11</td><td>Ituaçu</td></tr>
+<tr><td>12</td><td>Jussiape</td></tr>
+<tr><td>13</td><td>Livramento de Nossa Senhora</td></tr>
+<tr><td>14</td><td>Macaúbas</td></tr>
+<tr><td>15</td><td>Paramirim</td></tr>
+<tr><td>16</td><td>Rio de Contas</td></tr>
+<tr><td>17</td><td>Rio do Pires</td></tr>
+<tr><td>18</td><td>Tanhaçu</td></tr>
+</table>

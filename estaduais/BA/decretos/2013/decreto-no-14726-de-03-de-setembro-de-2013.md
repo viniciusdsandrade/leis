@@ -42,6 +42,26 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table>  <tr>   <td colspan="7">   <p>ANEXO I</p>   <p>Cálculo Analítico de Área. Azimute. Coordenadas   Geográficas e UTM</p>   <p>IMÓVEL: LOCAÇÃO DA ELEVATÓRIA</p>   <p>MUNICÍPIO: PILÃO ARCADO</p>   <p>LOCALIDADE: CARAÍBA DE SANTA TEREZA</p>   <p>DATUM: WGS-84</p>   <p>MERIDIANO CENTRAL: 45º00"</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td colspan="2">   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td colspan="2">   <p>8928354,5</p>   </td>   <td>   <p>648755,5</p>   </td>   <td>   <p>90º00'00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td colspan="2">   <p>8928354,5</p>   </td>   <td>   <p>648762,5</p>   </td>   <td>   <p>180º00'00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td colspan="2">   <p>8928347,5</p>   </td>   <td>   <p>648762,5</p>   </td>   <td>   <p>270º00'00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td colspan="2">   <p>8928347,5</p>   </td>   <td>   <p>648755,5</p>   </td>   <td>   <p>360º00'00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Perímetro = 28.00m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área total = 49.00m²    - 0.00490ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>                       </tr>   </table>
+<table>
+<tr><td colspan="7">ANEXO I<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: LOCAÇÃO DA ELEVATÓRIA<br>MUNICÍPIO: PILÃO ARCADO<br>LOCALIDADE: CARAÍBA DE SANTA TEREZA<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 45º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td colspan="2">Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td colspan="2">8928354,5</td><td>648755,5</td><td>90º00'00"</td><td>7.00m</td></tr>
+<tr><td>M02</td><td>M03</td><td colspan="2">8928354,5</td><td>648762,5</td><td>180º00'00"</td><td>7.00m</td></tr>
+<tr><td>M03</td><td>M04</td><td colspan="2">8928347,5</td><td>648762,5</td><td>270º00'00"</td><td>7.00m</td></tr>
+<tr><td>M04</td><td>M01</td><td colspan="2">8928347,5</td><td>648755,5</td><td>360º00'00"</td><td>7.00m</td></tr>
+<tr><td colspan="3">Perímetro = 28.00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 49.00m² - 0.00490ha</td><td></td><td></td><td></td></tr>
+<tr></tr>
+</table>
 
-<table>  <tr>   <td colspan="7">   <p>ANEXO II</p>   <p>Cálculo Analítico de Área. Azimute. Coordenadas   Geográficas e UTM</p>   <p>IMÓVEL: LOCAÇÃO DO RESERVATÓRIO</p>   <p>MUNICÍPIO: PILÃO ARCADO</p>   <p>LOCALIDADE: CARAÍBA DE SANTA TEREZA</p>   <p>DATUM: WGS-84</p>   <p>MERIDIANO CENTRAL: 45º00"</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td colspan="2">   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td colspan="2">   <p>8931034,5</p>   </td>   <td>   <p>646821,5</p>   </td>   <td>   <p>90º00'00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td colspan="2">   <p>8931034,5</p>   </td>   <td>   <p>646828,5</p>   </td>   <td>   <p>180º00'00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td colspan="2">   <p>8931027,5</p>   </td>   <td>   <p>646828,5</p>   </td>   <td>   <p>270º00'00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td colspan="2">   <p>8931027,5</p>   </td>   <td>   <p>646821,5</p>   </td>   <td>   <p>360º00'00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Perímetro = 28.00m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área total = 49.00m²    - 0.00490ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>                       </tr>   </table>
+<table>
+<tr><td colspan="7">ANEXO II<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: LOCAÇÃO DO RESERVATÓRIO<br>MUNICÍPIO: PILÃO ARCADO<br>LOCALIDADE: CARAÍBA DE SANTA TEREZA<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 45º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td colspan="2">Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td colspan="2">8931034,5</td><td>646821,5</td><td>90º00'00"</td><td>7.00m</td></tr>
+<tr><td>M02</td><td>M03</td><td colspan="2">8931034,5</td><td>646828,5</td><td>180º00'00"</td><td>7.00m</td></tr>
+<tr><td>M03</td><td>M04</td><td colspan="2">8931027,5</td><td>646828,5</td><td>270º00'00"</td><td>7.00m</td></tr>
+<tr><td>M04</td><td>M01</td><td colspan="2">8931027,5</td><td>646821,5</td><td>360º00'00"</td><td>7.00m</td></tr>
+<tr><td colspan="3">Perímetro = 28.00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 49.00m² - 0.00490ha</td><td></td><td></td><td></td></tr>
+<tr></tr>
+</table>

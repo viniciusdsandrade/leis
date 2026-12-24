@@ -47,4 +47,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 16.461,64m²<br> 			LOCALIDADE: Rodovia BR 122, s/n<br> 			MUNICÍPIO: Mulungu do Morro - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8677246,49</p> 			</td> 			<td> 			<p>211819,32</p> 			</td> 			<td> 			<p>112°30'6''</p> 			</td> 			<td> 			<p>111,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8677203,69</p> 			</td> 			<td> 			<p>211922,64</p> 			</td> 			<td> 			<p>182°18'22''</p> 			</td> 			<td> 			<p>139,16</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8677064,64</p> 			</td> 			<td> 			<p>211917,04</p> 			</td> 			<td> 			<p>272°52'33''</p> 			</td> 			<td> 			<p>103,64</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8677069,84</p> 			</td> 			<td> 			<p>211813,53</p> 			</td> 			<td> 			<p>1°52'38''</p> 			</td> 			<td> 			<p>176,74</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 16.461,64m²<br> 			Perímetro: 531,39m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 16.461,64m²<br>LOCALIDADE: Rodovia BR 122, s/n<br>MUNICÍPIO: Mulungu do Morro - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8677246,49</td><td>211819,32</td><td>112°30'6''</td><td>111,83</td></tr>
+<tr><td>P-02</td><td>8677203,69</td><td>211922,64</td><td>182°18'22''</td><td>139,16</td></tr>
+<tr><td>P-03</td><td>8677064,64</td><td>211917,04</td><td>272°52'33''</td><td>103,64</td></tr>
+<tr><td>P-04</td><td>8677069,84</td><td>211813,53</td><td>1°52'38''</td><td>176,74</td></tr>
+<tr><td colspan="5">Área Total: 16.461,64m²<br>Perímetro: 531,39m</td></tr>
+</table>

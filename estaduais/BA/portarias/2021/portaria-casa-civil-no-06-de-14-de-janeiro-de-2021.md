@@ -21,7 +21,13 @@ R E S O L V E
 
 **Art. 1** º - Designar os servidores abaixo para exercerem as funções de Gestor e Fiscal dos Contratos, sendo responsáveis pelo acompanhamento, fiscalização e demais incumbências pertinentes à execução:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Nº do Contrato</p> 			</td> 			<td> 			<p>Objeto</p> 			</td> 			<td> 			<p>Empresa</p> 			</td> 			<td> 			<p>Gestor</p> 			</td> 			<td> 			<p>Fiscal</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>SETOR RESPONSÁVEL PELA GESTÃO CONTRATUAL: COORDENAÇÃO DE TRANSPORTES</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>02/2020</p> 			</td> 			<td> 			<p>Locação de veículos</p> 			</td> 			<td> 			<p>LS Rental Fleet Locadora de Veículos Eireli Epp</p> 			</td> 			<td> 			<p>Fredson Moreira de Sousa<br> 			Mat: 92037107</p> 			</td> 			<td> 			<p>Silvia Oliveira Silveira<br> 			Mat: 92037107</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>06/2020</p> 			</td> 			<td> 			<p>Lavagem de veículos</p> 			</td> 			<td> 			<p>Igor Jacob da Silva e Silva</p> 			</td> 			<td> 			<p>Fredson Moreira de Sousa<br> 			Mat: 92037107</p> 			</td> 			<td> 			<p>Silvia Oliveira Silveira<br> 			Mat: 92037107</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>09/2020</p> 			</td> 			<td> 			<p>Manutenção de veículos</p> 			</td> 			<td> 			<p>Mônaco Auto Center Ltda</p> 			</td> 			<td> 			<p>Fredson Moreira de Sousa<br> 			Mat: 92028860</p> 			</td> 			<td> 			<p>Silvia Oliveira Silveira<br> 			Mat: 92037107</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td>Nº do Contrato</td><td>Objeto</td><td>Empresa</td><td>Gestor</td><td>Fiscal</td></tr>
+<tr><td colspan="5">SETOR RESPONSÁVEL PELA GESTÃO CONTRATUAL: COORDENAÇÃO DE TRANSPORTES</td></tr>
+<tr><td>02/2020</td><td>Locação de veículos</td><td>LS Rental Fleet Locadora de Veículos Eireli Epp</td><td>Fredson Moreira de Sousa<br>Mat: 92037107</td><td>Silvia Oliveira Silveira<br>Mat: 92037107</td></tr>
+<tr><td>06/2020</td><td>Lavagem de veículos</td><td>Igor Jacob da Silva e Silva</td><td>Fredson Moreira de Sousa<br>Mat: 92037107</td><td>Silvia Oliveira Silveira<br>Mat: 92037107</td></tr>
+<tr><td>09/2020</td><td>Manutenção de veículos</td><td>Mônaco Auto Center Ltda</td><td>Fredson Moreira de Sousa<br>Mat: 92028860</td><td>Silvia Oliveira Silveira<br>Mat: 92037107</td></tr>
+</table>
 
 **Art. 2º** - Esta Portaria entra em vigor a partir da data de sua publicação, revogando-se, no que couber, as disposições constantes na Portaria nº 11, de 15 de abril de 2019.
 

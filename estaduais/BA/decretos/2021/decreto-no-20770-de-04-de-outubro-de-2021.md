@@ -47,4 +47,13 @@ Ananda Teixeira Costa Lage
 
 Secretária de Desenvolvimento Urbano em exercício
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO </strong><br> 			Cálculo de Área, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 4.170,58m²<br> 			LOCALIDADE: Rua Laurindo da Silva nº 55, Bairro Nossa Senhora de Fátima<br> 			MUNICÍPIO: Santa Rita de Cássia - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord.Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord.Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p><strong>Distância</strong><br><strong> 			(m)</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.783.699,26</p> 			</td> 			<td> 			<p>551.804,42</p> 			</td> 			<td> 			<p>92°29'37"</p> 			</td> 			<td> 			<p>66,76</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.783.696,36</p> 			</td> 			<td> 			<p>551.871,12</p> 			</td> 			<td> 			<p>177°51'47"</p> 			</td> 			<td> 			<p>59,84</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.783.636,56</p> 			</td> 			<td> 			<p>551.873,35</p> 			</td> 			<td> 			<p>270°58'47"</p> 			</td> 			<td> 			<p>69,23</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.783.637,74</p> 			</td> 			<td> 			<p>551.804,13</p> 			</td> 			<td> 			<p>336°07'40"</p> 			</td> 			<td> 			<p>4,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>8.783.641,40</p> 			</td> 			<td> 			<p>551.802,52</p> 			</td> 			<td> 			<p>1°53'13"</p> 			</td> 			<td> 			<p>57,89</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 257,72m<br> 			Área total: 4.170,58m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 4.170,58m²<br>LOCALIDADE: Rua Laurindo da Silva nº 55, Bairro Nossa Senhora de Fátima<br>MUNICÍPIO: Santa Rita de Cássia - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord.Norte (m)</strong></td><td><strong>Coord.Leste (m)</strong></td><td><strong>Azimute</strong></td><td><strong>Distância</strong><br><strong>(m)</strong></td></tr>
+<tr><td>1</td><td>8.783.699,26</td><td>551.804,42</td><td>92°29'37"</td><td>66,76</td></tr>
+<tr><td>2</td><td>8.783.696,36</td><td>551.871,12</td><td>177°51'47"</td><td>59,84</td></tr>
+<tr><td>3</td><td>8.783.636,56</td><td>551.873,35</td><td>270°58'47"</td><td>69,23</td></tr>
+<tr><td>4</td><td>8.783.637,74</td><td>551.804,13</td><td>336°07'40"</td><td>4,00</td></tr>
+<tr><td>5</td><td>8.783.641,40</td><td>551.802,52</td><td>1°53'13"</td><td>57,89</td></tr>
+<tr><td colspan="5">Perímetro: 257,72m<br>Área total: 4.170,58m²</td></tr>
+</table>

@@ -50,4 +50,12 @@ Nelson Vicente Portela Pellegrino
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO (</strong>Redação de acordo com o Decreto nº 20.799 de 15 de outubro de 2021.)<br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 8.740,68m²<br> 			LOCALIDADE: Rua São João, s/n, Bairro Morada Nova<br> 			MUNICÍPIO: Planalto - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord.Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord.Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p><strong>Distância (m)</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.377.627,112</p> 			</td> 			<td> 			<p>339.881,959</p> 			</td> 			<td> 			<p>71°56'05"</p> 			</td> 			<td> 			<p>81,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.377.652,525</p> 			</td> 			<td> 			<p>339.959,869</p> 			</td> 			<td> 			<p>166°51'00"</p> 			</td> 			<td> 			<p>87,13</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.377.567,681</p> 			</td> 			<td> 			<p>339.979,691</p> 			</td> 			<td> 			<p>252°36'08"</p> 			</td> 			<td> 			<p>120,64</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.377.531,608</p> 			</td> 			<td> 			<p>339.864,566</p> 			</td> 			<td> 			<p>10°19'18"</p> 			</td> 			<td> 			<p>97,07</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 386,79m<br> 			Área total: 8.740,68m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO (</strong>Redação de acordo com o Decreto nº 20.799 de 15 de outubro de 2021.)<br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 8.740,68m²<br>LOCALIDADE: Rua São João, s/n, Bairro Morada Nova<br>MUNICÍPIO: Planalto - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord.Norte (m)</strong></td><td><strong>Coord.Leste (m)</strong></td><td><strong>Azimute</strong></td><td><strong>Distância (m)</strong></td></tr>
+<tr><td>1</td><td>8.377.627,112</td><td>339.881,959</td><td>71°56'05"</td><td>81,95</td></tr>
+<tr><td>2</td><td>8.377.652,525</td><td>339.959,869</td><td>166°51'00"</td><td>87,13</td></tr>
+<tr><td>3</td><td>8.377.567,681</td><td>339.979,691</td><td>252°36'08"</td><td>120,64</td></tr>
+<tr><td>4</td><td>8.377.531,608</td><td>339.864,566</td><td>10°19'18"</td><td>97,07</td></tr>
+<tr><td colspan="5">Perímetro: 386,79m<br>Área total: 8.740,68m²</td></tr>
+</table>

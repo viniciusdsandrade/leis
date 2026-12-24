@@ -43,4 +43,25 @@ Ananda Teixeira Costa Lage
 
 Secretária de Desenvolvimento Urbano em exercício
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO ÚNICO<br> 			POLIGONAIS DE DESAPROPRIAÇÃO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td colspan="2"> 			<p>COORDENADA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PONTO</p> 			</td> 			<td> 			<p>NORTE</p> 			</td> 			<td> 			<p>ESTE</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>N= 8571405,32</p> 			</td> 			<td> 			<p>E= 568501,77</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>N= 8571386,87</p> 			</td> 			<td> 			<p>E= 568543,15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>N= 8571378,91</p> 			</td> 			<td> 			<p>E= 568577,91</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>N= 8571373,15</p> 			</td> 			<td> 			<p>E= 568589,78</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>N= 8571365,36</p> 			</td> 			<td> 			<p>E= 568590,12</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P6</p> 			</td> 			<td> 			<p>N= 8571359,29</p> 			</td> 			<td> 			<p>E= 568579,90</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P7</p> 			</td> 			<td> 			<p>N= 8571342,67</p> 			</td> 			<td> 			<p>E= 568487,53</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P8</p> 			</td> 			<td> 			<p>N= 8571239,14</p> 			</td> 			<td> 			<p>E= 568465,50 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P9</p> 			</td> 			<td> 			<p>N= 8571200,78</p> 			</td> 			<td> 			<p>E= 568479,14</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P10</p> 			</td> 			<td> 			<p>N= 8571203,47</p> 			</td> 			<td> 			<p>E= 568430,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P11</p> 			</td> 			<td> 			<p>N= 8571197,70</p> 			</td> 			<td> 			<p>E= 568391,77</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P12</p> 			</td> 			<td> 			<p>N= 8571205,11</p> 			</td> 			<td> 			<p>E= 568381,87</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P13</p> 			</td> 			<td> 			<p>N= 8571196,33</p> 			</td> 			<td> 			<p>E= 568282,30</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P14</p> 			</td> 			<td> 			<p>N= 8571193,85</p> 			</td> 			<td> 			<p>E= 568261,40</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P15</p> 			</td> 			<td> 			<p>N= 8571190,83</p> 			</td> 			<td> 			<p>E= 568240,49</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P16</p> 			</td> 			<td> 			<p>N= 8571197,15</p> 			</td> 			<td> 			<p>E= 568239,94</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Área total: 36.850,82m²</p>  			<p>Perímetro: 1.153,90m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>POLIGONAIS DE DESAPROPRIAÇÃO</td></tr>
+<tr><td></td><td colspan="2">COORDENADA</td></tr>
+<tr><td>PONTO</td><td>NORTE</td><td>ESTE</td></tr>
+<tr><td>P1</td><td>N= 8571405,32</td><td>E= 568501,77</td></tr>
+<tr><td>P2</td><td>N= 8571386,87</td><td>E= 568543,15</td></tr>
+<tr><td>P3</td><td>N= 8571378,91</td><td>E= 568577,91</td></tr>
+<tr><td>P4</td><td>N= 8571373,15</td><td>E= 568589,78</td></tr>
+<tr><td>P5</td><td>N= 8571365,36</td><td>E= 568590,12</td></tr>
+<tr><td>P6</td><td>N= 8571359,29</td><td>E= 568579,90</td></tr>
+<tr><td>P7</td><td>N= 8571342,67</td><td>E= 568487,53</td></tr>
+<tr><td>P8</td><td>N= 8571239,14</td><td>E= 568465,50</td></tr>
+<tr><td>P9</td><td>N= 8571200,78</td><td>E= 568479,14</td></tr>
+<tr><td>P10</td><td>N= 8571203,47</td><td>E= 568430,01</td></tr>
+<tr><td>P11</td><td>N= 8571197,70</td><td>E= 568391,77</td></tr>
+<tr><td>P12</td><td>N= 8571205,11</td><td>E= 568381,87</td></tr>
+<tr><td>P13</td><td>N= 8571196,33</td><td>E= 568282,30</td></tr>
+<tr><td>P14</td><td>N= 8571193,85</td><td>E= 568261,40</td></tr>
+<tr><td>P15</td><td>N= 8571190,83</td><td>E= 568240,49</td></tr>
+<tr><td>P16</td><td>N= 8571197,15</td><td>E= 568239,94</td></tr>
+<tr><td colspan="3">Área total: 36.850,82m²<br>Perímetro: 1.153,90m</td></tr>
+</table>

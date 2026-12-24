@@ -44,8 +44,22 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="5">   <p>Campo Formoso - Bernardo II   Área - 49,00m²   Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>AZIMUTES</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>8862035,5</p>   </td>   <td>   <p>294380,5</p>   </td>   <td>   <p>90º</p>   </td>   <td>   <p>7,00m</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>8862035,5</p>   </td>   <td>   <p>294373,5</p>   </td>   <td>   <p>180º</p>   </td>   <td>   <p>7,00m</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>8862028,5</p>   </td>   <td>   <p>294373,5</p>   </td>   <td>   <p>270º</p>   </td>   <td>   <p>7,00m</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>8862028,5</p>   </td>   <td>   <p>294380,5</p>   </td>   <td>   <p>360º</p>   </td>   <td>   <p>7,00m</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Campo Formoso - Bernardo II Área - 49,00m² Reservatório</td></tr>
+<tr><td>PONTOS</td><td>N</td><td>E</td><td>AZIMUTES</td><td>DISTÂNCIA</td></tr>
+<tr><td>M 01</td><td>8862035,5</td><td>294380,5</td><td>90º</td><td>7,00m</td></tr>
+<tr><td>M 02</td><td>8862035,5</td><td>294373,5</td><td>180º</td><td>7,00m</td></tr>
+<tr><td>M 03</td><td>8862028,5</td><td>294373,5</td><td>270º</td><td>7,00m</td></tr>
+<tr><td>M 04</td><td>8862028,5</td><td>294380,5</td><td>360º</td><td>7,00m</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="5">   <p>Campo Formoso - Bernardo II   Área - 49,00m    Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>AZIMUTES</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>8861810,5</p>   </td>   <td>   <p>294391,5</p>   </td>   <td>   <p>90º</p>   </td>   <td>   <p>7,00m</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>8861810,5</p>   </td>   <td>   <p>294384,5</p>   </td>   <td>   <p>180º</p>   </td>   <td>   <p>7,00m</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>8861803,5</p>   </td>   <td>   <p>294384,5</p>   </td>   <td>   <p>270º</p>   </td>   <td>   <p>7,00m</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>8861803,5</p>   </td>   <td>   <p>294391,5</p>   </td>   <td>   <p>360º</p>   </td>   <td>   <p>7,00m</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Campo Formoso - Bernardo II Área - 49,00m Poço</td></tr>
+<tr><td>PONTOS</td><td>N</td><td>E</td><td>AZIMUTES</td><td>DISTÂNCIA</td></tr>
+<tr><td>M 01</td><td>8861810,5</td><td>294391,5</td><td>90º</td><td>7,00m</td></tr>
+<tr><td>M 02</td><td>8861810,5</td><td>294384,5</td><td>180º</td><td>7,00m</td></tr>
+<tr><td>M 03</td><td>8861803,5</td><td>294384,5</td><td>270º</td><td>7,00m</td></tr>
+<tr><td>M 04</td><td>8861803,5</td><td>294391,5</td><td>360º</td><td>7,00m</td></tr>
+</table>

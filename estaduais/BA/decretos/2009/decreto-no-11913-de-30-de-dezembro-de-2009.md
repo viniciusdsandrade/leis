@@ -60,7 +60,9 @@ VII - o inciso I do caput do art. 372:
 
 VIII - o item 34 do Anexo 88, efeitos de 1º de janeiro de 2010 a 30 de abril de 2010:
 
-<table> <tbody> <tr> <td> <p>Item</p> </td> <td> <p>Mercadoria</p> </td> <td> <p>MVA</p> </td> </tr> <tr> <td> <p>34</p> </td> <td> <p>Calçados</p> </td> <td> <p>Do Sul/Sudeste, exceto do Espírito Santo: 50%; Dos Demais Estados e do Espírito Santo: 43%; Internas: 35 %</p> </td> </tr> </tbody> </table>
+| Item | Mercadoria | MVA |
+| --- | --- | --- |
+| 34 | Calçados | Do Sul/Sudeste, exceto do Espírito Santo: 50%; Dos Demais Estados e do Espírito Santo: 43%; Internas: 35 % |
 
 **Art. 2º** - Ficam acrescentados os dispositivos a seguir indicados do Regulamento do ICMS, aprovado pelo Decreto nº 6.284, de 14 de março de 1997, com as seguintes redações:
 

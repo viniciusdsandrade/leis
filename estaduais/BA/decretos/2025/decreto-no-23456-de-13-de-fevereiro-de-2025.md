@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			IMÓVEL: FAIXA DE SERVIDÃO PARA PASSAGEM DE ADUTORA<br> 			MUNICÍPIO: SEBASTIÃO LARANJEIRAS<br> 			LOCALIDADE: POVOADO FAZENDA BRITO                                    UF: BAHIA<br> 			DATUM: SIRGAS 2000<br> 			MERIDIANO CENTRAL: 45ºWGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute(m)</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8393418,43</p> 			</td> 			<td> 			<p>705803,06</p> 			</td> 			<td> 			<p>185°57'58"</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8393235,28</p> 			</td> 			<td> 			<p>705783,92</p> 			</td> 			<td> 			<p>270°00'00"</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8393235,28</p> 			</td> 			<td> 			<p>705777,91</p> 			</td> 			<td> 			<p>    5°57'31"</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8393417,51</p> 			</td> 			<td> 			<p>705796,93</p> 			</td> 			<td> 			<p>  81°27'53"</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 379,58m<br> 			Área Total: 1.100,00m² - 1,100ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>IMÓVEL: FAIXA DE SERVIDÃO PARA PASSAGEM DE ADUTORA<br>MUNICÍPIO: SEBASTIÃO LARANJEIRAS<br>LOCALIDADE: POVOADO FAZENDA BRITO UF: BAHIA<br>DATUM: SIRGAS 2000<br>MERIDIANO CENTRAL: 45ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute(m)</td><td>Distância(m)</td></tr>
+<tr><td>V1</td><td></td><td>V2</td><td>8393418,43</td><td>705803,06</td><td>185°57'58"</td></tr>
+<tr><td>V2</td><td></td><td>V3</td><td>8393235,28</td><td>705783,92</td><td>270°00'00"</td></tr>
+<tr><td>V3</td><td></td><td>V4</td><td>8393235,28</td><td>705777,91</td><td>5°57'31"</td></tr>
+<tr><td>V4</td><td></td><td>V1</td><td>8393417,51</td><td>705796,93</td><td>81°27'53"</td></tr>
+<tr><td colspan="6">Perímetro: 379,58m<br>Área Total: 1.100,00m² - 1,100ha</td></tr>
+</table>

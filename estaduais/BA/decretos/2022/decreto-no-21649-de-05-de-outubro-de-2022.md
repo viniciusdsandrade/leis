@@ -52,4 +52,12 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 814,74m²<br> 			LOCALIDADE: Rua Olímpio Cardoso Bonfim, s/n<br> 			MUNICÍPIO: Cocos - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord. Norte</strong><br><strong> 			(m)</strong></p> 			</td> 			<td> 			<p><strong>Coord. Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p><strong>Distância</strong><br><strong> 			(m)</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8432317,15</p> 			</td> 			<td> 			<p>549635,57</p> 			</td> 			<td> 			<p>103°50'3,30''</p> 			</td> 			<td> 			<p>27,52</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8432310,57</p> 			</td> 			<td> 			<p>549662,29</p> 			</td> 			<td> 			<p>208°21'52,20''</p> 			</td> 			<td> 			<p>31,05</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8432283,25</p> 			</td> 			<td> 			<p>549647,54</p> 			</td> 			<td> 			<p>285°25'50,02''</p> 			</td> 			<td> 			<p>27,21</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8432290,49</p> 			</td> 			<td> 			<p>549621,31</p> 			</td> 			<td> 			<p>  28°08'29,76''</p> 			</td> 			<td> 			<p>30,23</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p> Perímetro: 106,01m<br> 			 Área total: 814,74m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 814,74m²<br>LOCALIDADE: Rua Olímpio Cardoso Bonfim, s/n<br>MUNICÍPIO: Cocos - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord. Norte</strong><br><strong>(m)</strong></td><td><strong>Coord. Leste (m)</strong></td><td><strong>Azimute</strong></td><td><strong>Distância</strong><br><strong>(m)</strong></td></tr>
+<tr><td>P-01</td><td>8432317,15</td><td>549635,57</td><td>103°50'3,30''</td><td>27,52</td></tr>
+<tr><td>P-02</td><td>8432310,57</td><td>549662,29</td><td>208°21'52,20''</td><td>31,05</td></tr>
+<tr><td>P-03</td><td>8432283,25</td><td>549647,54</td><td>285°25'50,02''</td><td>27,21</td></tr>
+<tr><td>P-04</td><td>8432290,49</td><td>549621,31</td><td>28°08'29,76''</td><td>30,23</td></tr>
+<tr><td colspan="5">Perímetro: 106,01m<br>Área total: 814,74m²</td></tr>
+</table>

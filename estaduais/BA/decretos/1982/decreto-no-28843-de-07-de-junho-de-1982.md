@@ -30,4 +30,19 @@ D E C R E T A
 
 PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 07 de junho de l982.
 
-<table> <tbody> <tr> <td colspan="2"> <p>ANEXO ÚNICO</p> </td> <td>  </td> </tr> <tr> <td> <p>CATEGORIA</p> </td> <td> <p>VALOR</p>  <p>(CR$)</p> </td> <td> <p>UNIDADE DE REMUNERACÃO</p> </td> </tr> <tr> <td> <p>1. Regente Auxiliar (Normalistas)</p> </td> <td> <p>270,00</p> </td> <td> <p>Hora/aula</p> </td> </tr> <tr> <td> <p>2. Professor de 1º Grau - Nível 1</p> </td> <td> <p>313,00</p> </td> <td> <p>Hora/aula</p> </td> </tr> <tr> <td> <p>3. Professor não licenciado de 1º Grau</p> </td> <td> <p>363,00</p> </td> <td> <p>Hora/aula</p> </td> </tr> <tr> <td> <p>4. Professor não licenciado de 2º Grau</p> </td> <td> <p>434,00</p> </td> <td> <p>Hora/aula</p> </td> </tr> <tr> <td> <p>5. Professor com licenciatura curta</p> </td> <td> <p>415,00</p> </td> <td> <p>Hora/aula</p> </td> </tr> <tr> <td> <p>6. professor com licenciatura plena</p> </td> <td> <p>618,00</p> </td> <td> <p>Hora/aula</p> </td> </tr> <tr> <td> <p>7. Supervisor e Ostentador Educacional com licenciatura plena</p> </td> <td>  </td> <td>  </td> </tr> <tr> <td> <p>a) Regime de 40 horas semanais</p> </td> <td> <p>111.198,00</p> </td> <td> <p>Salário mensal</p> </td> </tr> <tr> <td> <p>b) Regime de 20 horas semanais</p> </td> <td> <p>55.599,00</p> </td> <td> <p>Salário mensal</p> </td> </tr> <tr> <td> <p>3. Supervisor e Orientador Educacional com licenciatura curta</p> </td> <td>  </td> <td>  </td> </tr> <tr> <td> <p>a) Regime de 40 horas semanais</p> </td> <td> <p>74.650,00</p> </td> <td> <p>Salário mensal</p> </td> </tr> <tr> <td> <p>b) Regime de 20 horas semanais</p> </td> <td> <p>37.325,00</p> </td> <td> <p>Salário mensal</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="2">ANEXO ÚNICO</td><td></td></tr>
+<tr><td>CATEGORIA</td><td>VALOR<br>(CR$)</td><td>UNIDADE DE REMUNERACÃO</td></tr>
+<tr><td>1. Regente Auxiliar (Normalistas)</td><td>270,00</td><td>Hora/aula</td></tr>
+<tr><td>2. Professor de 1º Grau - Nível 1</td><td>313,00</td><td>Hora/aula</td></tr>
+<tr><td>3. Professor não licenciado de 1º Grau</td><td>363,00</td><td>Hora/aula</td></tr>
+<tr><td>4. Professor não licenciado de 2º Grau</td><td>434,00</td><td>Hora/aula</td></tr>
+<tr><td>5. Professor com licenciatura curta</td><td>415,00</td><td>Hora/aula</td></tr>
+<tr><td>6. professor com licenciatura plena</td><td>618,00</td><td>Hora/aula</td></tr>
+<tr><td>7. Supervisor e Ostentador Educacional com licenciatura plena</td><td></td><td></td></tr>
+<tr><td>a) Regime de 40 horas semanais</td><td>111.198,00</td><td>Salário mensal</td></tr>
+<tr><td>b) Regime de 20 horas semanais</td><td>55.599,00</td><td>Salário mensal</td></tr>
+<tr><td>3. Supervisor e Orientador Educacional com licenciatura curta</td><td></td><td></td></tr>
+<tr><td>a) Regime de 40 horas semanais</td><td>74.650,00</td><td>Salário mensal</td></tr>
+<tr><td>b) Regime de 20 horas semanais</td><td>37.325,00</td><td>Salário mensal</td></tr>
+</table>

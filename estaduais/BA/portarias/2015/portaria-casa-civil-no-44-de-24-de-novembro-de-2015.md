@@ -21,7 +21,11 @@ baixado_em: 2026-11-14
 
 alterar a Portaria nº 17 de 24 de fevereiro de 2015, designando a servidora respectivamente indicada para substituir o titular do cargo da Diretoria Geral, abaixo relacionado, em suas ausências e impedimentos eventuais:
 
-<table> 	<tbody> 		<tr> 			<td colspan="2"> 			<p><strong>TITULAR</strong></p> 			</td> 			<td colspan="2"> 			<p><strong>SUBSTITUTO</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Nome</strong></p> 			</td> 			<td> 			<p><strong>Cargo</strong></p> 			</td> 			<td> 			<p><strong>Nome</strong></p> 			</td> 			<td> 			<p><strong>Cargo</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ÂNGELA MARIA SOARES MENEZES</p> 			</td> 			<td> 			<p>Coordenador do Serviço de Administração de Palácios</p> 			</td> 			<td> 			<p>LARISSA ALBUQUERQUE DE CARVALHO</p> 			</td> 			<td> 			<p>Assistente II</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="2"><strong>TITULAR</strong></td><td colspan="2"><strong>SUBSTITUTO</strong></td></tr>
+<tr><td><strong>Nome</strong></td><td><strong>Cargo</strong></td><td><strong>Nome</strong></td><td><strong>Cargo</strong></td></tr>
+<tr><td>ÂNGELA MARIA SOARES MENEZES</td><td>Coordenador do Serviço de Administração de Palácios</td><td>LARISSA ALBUQUERQUE DE CARVALHO</td><td>Assistente II</td></tr>
+</table>
 
 GABINETE DO SECRETÁRIO, em 24 de novembro de 2015.
 

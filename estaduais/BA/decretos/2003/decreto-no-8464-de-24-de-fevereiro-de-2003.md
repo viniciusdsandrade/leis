@@ -306,4 +306,33 @@ III - durante o exercício financeiro, o Conselho Curador poderá aprovar propos
 
 **Art. 32** Os Cargos em Comissão da FUNCEB são os constantes do Anexo Único que integra este Estatuto.
 
-<table> <tbody> <tr> <td colspan="3"> <p>ANEXO ÚNICO  QUADRO DE CARGOS EM COMISSÃO DA FUNDAÇÃO CULTURAL DO ESTADO DA BAHIA FUNCEB</p> </td> </tr> <tr> <td> <p>DENOMINAÇÃO</p> </td> <td> <p>SÍMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td> <p>Diretor Geral</p> </td> <td> <p>DAS-2A</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-2B</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Assessor Chefe</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe de Gabinete</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>06</p> </td> </tr> <tr> <td> <p>Procurador Chefe</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador Técnico</p> </td> <td> <p>DAS-2D</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Assessor Técnico</p> </td> <td> <p>DAS-3</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>Coordenador II</p> </td> <td> <p>DAS-3</p> </td> <td> <p>05</p> </td> </tr> <tr> <td> <p>Gerente</p> </td> <td> <p>DAS-3</p> </td> <td> <p>05</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAÍ-4</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>Administrador de Espaço Cultural</p> </td> <td> <p>DAÍ-4</p> </td> <td> <p>05</p> </td> </tr> <tr> <td> <p>Assessor Administrativo</p> </td> <td> <p>DAÍ-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Assessor de Comunicação Social II</p> </td> <td> <p>DAÍ-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Assistente III</p> </td> <td> <p>DAÍ-4</p> </td> <td> <p>10</p> </td> </tr> <tr> <td> <p>Coordenador de Centro de Cultura</p> </td> <td> <p>DAÍ-4</p> </td> <td> <p>15</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td> <p>DAÍ-4</p> </td> <td> <p>06</p> </td> </tr> <tr> <td> <p>Subgerente</p> </td> <td> <p>DAÍ-4</p> </td> <td> <p>16</p> </td> </tr> <tr> <td> <p>Assistente Administrativo e Financeiro</p> </td> <td> <p>DAÍ-5</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Assistente de Apoio Técnico</p> </td> <td> <p>DAÍ-5</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>Assistente de Execução Orçamentária</p> </td> <td> <p>DAÍ-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAÍ-5</p> </td> <td> <p>07</p> </td> </tr> <tr> <td> <p>Secretário Administrativo I</p> </td> <td> <p>DAÍ-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Supervisor</p> </td> <td> <p>DAÍ-5</p> </td> <td> <p>21</p> </td> </tr> <tr> <td> <p>Coordenador V</p> </td> <td> <p>DAÍ-6</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAÍ-6</p> </td> <td> <p>20</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO QUADRO DE CARGOS EM COMISSÃO DA FUNDAÇÃO CULTURAL DO ESTADO DA BAHIA FUNCEB</td></tr>
+<tr><td>DENOMINAÇÃO</td><td>SÍMBOLO</td><td>QUANTIDADE</td></tr>
+<tr><td>Diretor Geral</td><td>DAS-2A</td><td>01</td></tr>
+<tr><td>Diretor</td><td>DAS-2B</td><td>01</td></tr>
+<tr><td>Assessor Chefe</td><td>DAS-2C</td><td>01</td></tr>
+<tr><td>Chefe de Gabinete</td><td>DAS-2C</td><td>01</td></tr>
+<tr><td>Diretor</td><td>DAS-2C</td><td>06</td></tr>
+<tr><td>Procurador Chefe</td><td>DAS-2C</td><td>01</td></tr>
+<tr><td>Coordenador Técnico</td><td>DAS-2D</td><td>02</td></tr>
+<tr><td>Assessor Técnico</td><td>DAS-3</td><td>03</td></tr>
+<tr><td>Coordenador II</td><td>DAS-3</td><td>05</td></tr>
+<tr><td>Gerente</td><td>DAS-3</td><td>05</td></tr>
+<tr><td>Diretor</td><td>DAÍ-4</td><td>03</td></tr>
+<tr><td>Administrador de Espaço Cultural</td><td>DAÍ-4</td><td>05</td></tr>
+<tr><td>Assessor Administrativo</td><td>DAÍ-4</td><td>01</td></tr>
+<tr><td>Assessor de Comunicação Social II</td><td>DAÍ-4</td><td>01</td></tr>
+<tr><td>Assistente III</td><td>DAÍ-4</td><td>10</td></tr>
+<tr><td>Coordenador de Centro de Cultura</td><td>DAÍ-4</td><td>15</td></tr>
+<tr><td>Coordenador III</td><td>DAÍ-4</td><td>06</td></tr>
+<tr><td>Subgerente</td><td>DAÍ-4</td><td>16</td></tr>
+<tr><td>Assistente Administrativo e Financeiro</td><td>DAÍ-5</td><td>02</td></tr>
+<tr><td>Assistente de Apoio Técnico</td><td>DAÍ-5</td><td>03</td></tr>
+<tr><td>Assistente de Execução Orçamentária</td><td>DAÍ-5</td><td>01</td></tr>
+<tr><td>Coordenador IV</td><td>DAÍ-5</td><td>07</td></tr>
+<tr><td>Secretário Administrativo I</td><td>DAÍ-5</td><td>01</td></tr>
+<tr><td>Supervisor</td><td>DAÍ-5</td><td>21</td></tr>
+<tr><td>Coordenador V</td><td>DAÍ-6</td><td>02</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAÍ-6</td><td>20</td></tr>
+</table>

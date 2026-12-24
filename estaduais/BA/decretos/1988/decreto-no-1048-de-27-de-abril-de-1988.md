@@ -578,4 +578,33 @@ RAYMUNDO DA SILVA VASCONCELLOS
 
 SÉRGIO GAUDENZI
 
-<table> <tbody> <tr> <td colspan="3"> <p>ANEXO UNICO<br> QUADRO DE FUNÇÕES GRATIFICADAS DO TEATRO CASTRO ALVES - TCA</p> </td> </tr> <tr> <td> <p>DENOMINAÇÃO</p> </td> <td> <p>SÍMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td> <p>I ? DIRETORIA</p> </td> <td>  </td> <td>  </td> </tr> <tr> <td> <p>. Secretário-Administrativo</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>II - ASSESSORIA TÉCNICA</p> </td> <td>  </td> <td>  </td> </tr> <tr> <td> <p>. Assistentes</p> </td> <td> <p>3-F</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>. Coordenador de Grupo de Trabalho</p> </td> <td> <p>3-F</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>. Secretário-Administrativo</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>III - BALÉ TEATRO CASTRO ALVES</p> </td> <td>  </td> <td>  </td> </tr> <tr> <td> <p>. Diretor</p> </td> <td> <p>3-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>. Assistente</p> </td> <td> <p>3-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>. Secretário-Administrativo</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>IV - ORQUESTRA SINFÔNICA DA BAHIA</p> </td> <td>  </td> <td>  </td> </tr> <tr> <td> <p>. Diretor</p> </td> <td> <p>3-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>. Assistente</p> </td> <td> <p>3-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>. Secretário-Administrativo</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>V - COMPANHIA DE TEATRO</p> </td> <td>  </td> <td>  </td> </tr> <tr> <td> <p>. Diretor</p> </td> <td> <p>3-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>. Assistente</p> </td> <td> <p>3-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>. Secretário-Administrativo</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>VI - DIRETORIA ARTÍSTICA</p> </td> <td>  </td> <td>  </td> </tr> <tr> <td> <p>. Chefe de Seção</p> </td> <td> <p>3-F</p> </td> <td> <p>06</p> </td> </tr> <tr> <td> <p>. Chefe de Setor</p> </td> <td> <p>2-F</p> </td> <td> <p>06</p> </td> </tr> <tr> <td> <p>. Secretário-Administrativo</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>VII - DIRETORIA ADMINISTRATIVA-FINANCEIRA</p> </td> <td>  </td> <td>  </td> </tr> <tr> <td> <p>. Chefe de Seção</p> </td> <td> <p>3-F</p> </td> <td> <p>04</p> </td> </tr> <tr> <td> <p>. Chefe de Setor</p> </td> <td> <p>2-F</p> </td> <td> <p>10</p> </td> </tr> <tr> <td> <p>. Secretário-Administrativo</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO UNICO<br>QUADRO DE FUNÇÕES GRATIFICADAS DO TEATRO CASTRO ALVES - TCA</td></tr>
+<tr><td>DENOMINAÇÃO</td><td>SÍMBOLO</td><td>QUANTIDADE</td></tr>
+<tr><td>I ? DIRETORIA</td><td></td><td></td></tr>
+<tr><td>. Secretário-Administrativo</td><td>2-F</td><td>01</td></tr>
+<tr><td>II - ASSESSORIA TÉCNICA</td><td></td><td></td></tr>
+<tr><td>. Assistentes</td><td>3-F</td><td>03</td></tr>
+<tr><td>. Coordenador de Grupo de Trabalho</td><td>3-F</td><td>03</td></tr>
+<tr><td>. Secretário-Administrativo</td><td>2-F</td><td>01</td></tr>
+<tr><td>III - BALÉ TEATRO CASTRO ALVES</td><td></td><td></td></tr>
+<tr><td>. Diretor</td><td>3-F</td><td>01</td></tr>
+<tr><td>. Assistente</td><td>3-F</td><td>01</td></tr>
+<tr><td>. Secretário-Administrativo</td><td>2-F</td><td>01</td></tr>
+<tr><td>IV - ORQUESTRA SINFÔNICA DA BAHIA</td><td></td><td></td></tr>
+<tr><td>. Diretor</td><td>3-F</td><td>01</td></tr>
+<tr><td>. Assistente</td><td>3-F</td><td>01</td></tr>
+<tr><td>. Secretário-Administrativo</td><td>2-F</td><td>01</td></tr>
+<tr><td>V - COMPANHIA DE TEATRO</td><td></td><td></td></tr>
+<tr><td>. Diretor</td><td>3-F</td><td>01</td></tr>
+<tr><td>. Assistente</td><td>3-F</td><td>01</td></tr>
+<tr><td>. Secretário-Administrativo</td><td>2-F</td><td>01</td></tr>
+<tr><td>VI - DIRETORIA ARTÍSTICA</td><td></td><td></td></tr>
+<tr><td>. Chefe de Seção</td><td>3-F</td><td>06</td></tr>
+<tr><td>. Chefe de Setor</td><td>2-F</td><td>06</td></tr>
+<tr><td>. Secretário-Administrativo</td><td>2-F</td><td>01</td></tr>
+<tr><td>VII - DIRETORIA ADMINISTRATIVA-FINANCEIRA</td><td></td><td></td></tr>
+<tr><td>. Chefe de Seção</td><td>3-F</td><td>04</td></tr>
+<tr><td>. Chefe de Setor</td><td>2-F</td><td>10</td></tr>
+<tr><td>. Secretário-Administrativo</td><td>2-F</td><td>01</td></tr>
+</table>

@@ -17,7 +17,9 @@ PORTARIA Nº 00599983 DE 06 DE MARÇO DE 2023
 
 **O(A) Chefe de Gabinete do Governador do(a) GABINETE DO GOVERNADOR - GAB GOV,** no uso de suas atribuições e tendo em vista o disposto no(a) art. 116 da Lei nº 6.677, de 26 de setembro de 1994, **resolve** averbar, nos registros funcionais do(s) servidor(es) do Quadro de Pessoal do(a) GAB GOV, o tempo de serviço prestado à Administração Pública:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Matrícula</p> 			</td> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>Cargo</p> 			</td> 			<td> 			<p>Órgão</p> 			</td> 			<td> 			<p>Poder/Esfera</p> 			</td> 			<td> 			<p>Data Início</p> 			</td> 			<td> 			<p>Data Fim</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> 92087955</p> 			</td> 			<td> 			<p><strong>GUSTAVO STELITANO LIRA GONCALVES</strong></p> 			</td> 			<td> 			<p> Assis Especial/Qd Espec</p> 			</td> 			<td> 			<p> ESTADUAL-BA</p> 			</td> 			<td> 			<p>Executivo/Estado</p> 			</td> 			<td> 			<p> 01.01.2016</p> 			</td> 			<td> 			<p> 04.01.2017</p> 			</td> 		</tr> 	</tbody> </table>
+| Matrícula | Nome | Cargo | Órgão | Poder/Esfera | Data Início | Data Fim |
+| --- | --- | --- | --- | --- | --- | --- |
+| 92087955 | **GUSTAVO STELITANO LIRA GONCALVES** | Assis Especial/Qd Espec | ESTADUAL-BA | Executivo/Estado | 01.01.2016 | 04.01.2017 |
 
 Finalidade:
 

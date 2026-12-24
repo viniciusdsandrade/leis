@@ -44,16 +44,54 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table> <tbody> <tr> <td colspan="5"> <p>MUNICÍPIO:     CARINHANHA</p> <p>LOCALIDADE: ESTREITO</p> <p>LOCAL:              CENTRO DE PRODUÇÃO</p> <p>DATUM:             SAD-69</p> <p>MERID. CENTRAL:                                        39° EGr</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>N</p> </td> <td> <p>E</p> </td> <td> <p>AZIMUTES</p> </td> <td> <p>DISTÂNCIAS</p> </td> </tr> <tr> <td> <p>01</p> </td> <td> <p>8.470.836,999</p> </td> <td> <p>650.376,092</p> </td> <td> <p>114°34'01"</p> </td> <td> <p>37,66m</p> </td> </tr> <tr> <td> <p>02</p> </td> <td> <p>8.470.821,340</p> </td> <td> <p>650.410,346</p> </td> <td> <p>192°46'55"</p> </td> <td> <p>20,68m</p> </td> </tr> <tr> <td> <p>03</p> </td> <td> <p>8.470.801,168</p> </td> <td> <p>650.405,770</p> </td> <td> <p>198°10'33"</p> </td> <td> <p>11,74m</p> </td> </tr> <tr> <td> <p>04</p> </td> <td> <p>8.470.790,016</p> </td> <td> <p>650.402,109</p> </td> <td> <p>205°50'15"</p> </td> <td> <p>50,39m</p> </td> </tr> <tr> <td> <p>05</p> </td> <td> <p>8.470.744,662</p> </td> <td> <p>650.380,147</p> </td> <td> <p>317°06'56"</p> </td> <td> <p>40,45m</p> </td> </tr> <tr> <td> <p>06</p> </td> <td> <p>8.470.774,305</p> </td> <td> <p>650.352,617</p> </td> <td> <p>20°31'39"</p> </td> <td> <p>66,95m</p> </td> </tr> <tr> <td colspan="5"> <p>Perímetro:  227,88m</p> </td> </tr> <tr> <td colspan="5"> <p>Área Total: 2.929,23m²</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">MUNICÍPIO: CARINHANHA<br>LOCALIDADE: ESTREITO<br>LOCAL: CENTRO DE PRODUÇÃO<br>DATUM: SAD-69<br>MERID. CENTRAL: 39° EGr</td></tr>
+<tr><td>PONTOS</td><td>N</td><td>E</td><td>AZIMUTES</td><td>DISTÂNCIAS</td></tr>
+<tr><td>01</td><td>8.470.836,999</td><td>650.376,092</td><td>114°34'01"</td><td>37,66m</td></tr>
+<tr><td>02</td><td>8.470.821,340</td><td>650.410,346</td><td>192°46'55"</td><td>20,68m</td></tr>
+<tr><td>03</td><td>8.470.801,168</td><td>650.405,770</td><td>198°10'33"</td><td>11,74m</td></tr>
+<tr><td>04</td><td>8.470.790,016</td><td>650.402,109</td><td>205°50'15"</td><td>50,39m</td></tr>
+<tr><td>05</td><td>8.470.744,662</td><td>650.380,147</td><td>317°06'56"</td><td>40,45m</td></tr>
+<tr><td>06</td><td>8.470.774,305</td><td>650.352,617</td><td>20°31'39"</td><td>66,95m</td></tr>
+<tr><td colspan="5">Perímetro: 227,88m</td></tr>
+<tr><td colspan="5">Área Total: 2.929,23m²</td></tr>
+</table>
 
 ## ANEXO II
 
-<table> <tbody> <tr> <td colspan="5"> <p>MUNICÍPIO:     CARINHANHA</p> <p>LOCALIDADE: FEIRINHA</p> <p>LOCAL:              CAIXA DE PASSAGEM</p> <p>DATUM:             SAD-69</p> <p>MERID. CENTRAL:                                        39° EGr</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>N</p> </td> <td> <p>E</p> </td> <td> <p>AZIMUTES</p> </td> <td> <p>DISTÂNCIAS</p> </td> </tr> <tr> <td> <p>01</p> </td> <td> <p>8.467.300,422</p> </td> <td> <p>640.861,573</p> </td> <td> <p>101°08'19"</p> </td> <td> <p>30,00m</p> </td> </tr> <tr> <td> <p>02</p> </td> <td> <p>8.467.294,626</p> </td> <td> <p>640.891,008</p> </td> <td> <p>191°08'19"</p> </td> <td> <p>30,00m</p> </td> </tr> <tr> <td> <p>03</p> </td> <td> <p>8.467.265,191</p> </td> <td> <p>640.885,212</p> </td> <td> <p>281°08'19"</p> </td> <td> <p>30,00m</p> </td> </tr> <tr> <td> <p>04</p> </td> <td> <p>8.467.270,987</p> </td> <td> <p>640.855,777</p> </td> <td> <p>11°08'19"</p> </td> <td> <p>30,00m</p> </td> </tr> <tr> <td colspan="5"> <p>Perímetro: 120,00m</p> </td> </tr> <tr> <td colspan="5"> <p>Área Total: 900,00m²</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">MUNICÍPIO: CARINHANHA<br>LOCALIDADE: FEIRINHA<br>LOCAL: CAIXA DE PASSAGEM<br>DATUM: SAD-69<br>MERID. CENTRAL: 39° EGr</td></tr>
+<tr><td>PONTOS</td><td>N</td><td>E</td><td>AZIMUTES</td><td>DISTÂNCIAS</td></tr>
+<tr><td>01</td><td>8.467.300,422</td><td>640.861,573</td><td>101°08'19"</td><td>30,00m</td></tr>
+<tr><td>02</td><td>8.467.294,626</td><td>640.891,008</td><td>191°08'19"</td><td>30,00m</td></tr>
+<tr><td>03</td><td>8.467.265,191</td><td>640.885,212</td><td>281°08'19"</td><td>30,00m</td></tr>
+<tr><td>04</td><td>8.467.270,987</td><td>640.855,777</td><td>11°08'19"</td><td>30,00m</td></tr>
+<tr><td colspan="5">Perímetro: 120,00m</td></tr>
+<tr><td colspan="5">Área Total: 900,00m²</td></tr>
+</table>
 
 ## ANEXO III
 
-<table> <tbody> <tr> <td colspan="5"> <p>MUNICÍPIO:     CARINHANHA</p> <p>LOCALIDADE: FEIRINHA</p> <p>LOCAL:              RED 50m3</p> <p>DATUM:             SAD-69</p> <p>MERID. CENTRAL:                                        39° EGr</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>N</p> </td> <td> <p>E</p> </td> <td> <p>AZIMUTES</p> </td> <td> <p>DISTÂNCIAS</p> </td> </tr> <tr> <td> <p>01</p> </td> <td> <p>8.459.760,380</p> </td> <td> <p>639.394,657</p> </td> <td> <p>103°08'36"</p> </td> <td> <p>8,00m</p> </td> </tr> <tr> <td> <p>02</p> </td> <td> <p>8.459.758,561</p> </td> <td> <p>639.402,448</p> </td> <td> <p>193°08'36"</p> </td> <td> <p>10,00m</p> </td> </tr> <tr> <td> <p>03</p> </td> <td> <p>8.459.748,823</p> </td> <td> <p>639.400,174</p> </td> <td> <p>283°08'36" </p> </td> <td> <p>8,00m</p> </td> </tr> <tr> <td> <p>04</p> </td> <td> <p>8.459.750,642</p> </td> <td> <p>639.392,383</p> </td> <td> <p>13°08'36"</p> </td> <td> <p>10,00m</p> </td> </tr> <tr> <td colspan="5"> <p>Perímetro:  36,00m</p> </td> </tr> <tr> <td colspan="5"> <p>Área Total: 80,00m²</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">MUNICÍPIO: CARINHANHA<br>LOCALIDADE: FEIRINHA<br>LOCAL: RED 50m3<br>DATUM: SAD-69<br>MERID. CENTRAL: 39° EGr</td></tr>
+<tr><td>PONTOS</td><td>N</td><td>E</td><td>AZIMUTES</td><td>DISTÂNCIAS</td></tr>
+<tr><td>01</td><td>8.459.760,380</td><td>639.394,657</td><td>103°08'36"</td><td>8,00m</td></tr>
+<tr><td>02</td><td>8.459.758,561</td><td>639.402,448</td><td>193°08'36"</td><td>10,00m</td></tr>
+<tr><td>03</td><td>8.459.748,823</td><td>639.400,174</td><td>283°08'36"</td><td>8,00m</td></tr>
+<tr><td>04</td><td>8.459.750,642</td><td>639.392,383</td><td>13°08'36"</td><td>10,00m</td></tr>
+<tr><td colspan="5">Perímetro: 36,00m</td></tr>
+<tr><td colspan="5">Área Total: 80,00m²</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table> <tbody> <tr> <td colspan="5"> <p>MUNICÍPIO:     CARINHANHA</p> <p>LOCALIDADE: MARREQUEIRO</p> <p>LOCAL:              RED 50m3</p> <p>DATUM:             SAD-69</p> <p>MERID. CENTRAL:                                        39° EGr</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>N</p> </td> <td> <p>E</p> </td> <td> <p>AZIMUTES</p> </td> <td> <p>DISTÂNCIAS</p> </td> </tr> <tr> <td> <p>01</p> </td> <td> <p>8.471.619,202</p> </td> <td> <p>641.445,587</p> </td> <td> <p>103°08'04"</p> </td> <td> <p>10,00m</p> </td> </tr> <tr> <td> <p>02</p> </td> <td> <p>8.471.616,929</p> </td> <td> <p>641.455,326</p> </td> <td> <p>193°08'04"</p> </td> <td> <p> 7,00m</p> </td> </tr> <tr> <td> <p>03</p> </td> <td> <p>8.471.610,113</p> </td> <td> <p>641.453,735</p> </td> <td> <p>283°08'04"</p> </td> <td> <p>10,00m</p> </td> </tr> <tr> <td> <p>04</p> </td> <td> <p>8.471.612,385</p> </td> <td> <p>641.443,997</p> </td> <td> <p>13°08'04"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="5"> <p>Perímetro:   34,00m</p> </td> </tr> <tr> <td colspan="5"> <p>Área Total: 70,00m²</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">MUNICÍPIO: CARINHANHA<br>LOCALIDADE: MARREQUEIRO<br>LOCAL: RED 50m3<br>DATUM: SAD-69<br>MERID. CENTRAL: 39° EGr</td></tr>
+<tr><td>PONTOS</td><td>N</td><td>E</td><td>AZIMUTES</td><td>DISTÂNCIAS</td></tr>
+<tr><td>01</td><td>8.471.619,202</td><td>641.445,587</td><td>103°08'04"</td><td>10,00m</td></tr>
+<tr><td>02</td><td>8.471.616,929</td><td>641.455,326</td><td>193°08'04"</td><td>7,00m</td></tr>
+<tr><td>03</td><td>8.471.610,113</td><td>641.453,735</td><td>283°08'04"</td><td>10,00m</td></tr>
+<tr><td>04</td><td>8.471.612,385</td><td>641.443,997</td><td>13°08'04"</td><td>7,00m</td></tr>
+<tr><td colspan="5">Perímetro: 34,00m</td></tr>
+<tr><td colspan="5">Área Total: 70,00m²</td></tr>
+</table>

@@ -17,7 +17,9 @@ PORTARIA Nº 09 DE 16 DE MARÇO DE 2018
 
 O CHEFE DE GABINETE DO GOVERNADOR, no uso de suas atribuições e tendo em vista os elementos constantes do Processo Administrativo abaixo relacionado, resolve conceder à servidora nominada a seguir, a Gratificação Adicional por Tempo de Serviço, com base nos arts. 84 e 85, da Lei nº 6.677/94.
 
-<table> <tbody> <tr> <td> <p>     Processo</p> </td> <td> <p>Matrícula</p> </td> <td> <p>Nome</p> </td> <td> <p>Anuênio</p> </td> <td> <p>Total Grat.Adicional</p> </td> <td> <p>Vigência</p> </td> </tr> <tr> <td> <p>0100180006456</p> </td> <td> <p>01.616.354-9</p> </td> <td> <p>DAIANE ALVES DA SILVA</p> </td> <td> <p>07%</p> </td> <td> <p>07%</p> </td> <td> <p>13/03/2018</p> </td> </tr> </tbody> </table>
+| Processo | Matrícula | Nome | Anuênio | Total Grat.Adicional | Vigência |
+| --- | --- | --- | --- | --- | --- |
+| 0100180006456 | 01.616.354-9 | DAIANE ALVES DA SILVA | 07% | 07% | 13/03/2018 |
 
 CÍCERO DE CARVALHO MONTEIRO
 

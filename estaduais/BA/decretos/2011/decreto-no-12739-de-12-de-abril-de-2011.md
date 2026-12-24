@@ -44,8 +44,22 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="6">   <p>SEABRA - AREIA DE BAIXIO DA AGUADA</p>   <p>POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>     </p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>174966,5</p>   </td>   <td>   <p>8640147,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>174959,5</p>   </td>   <td>   <p>8640147,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>174959,5</p>   </td>   <td>   <p>8640140,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>174966,5</p>   </td>   <td>   <p>8640140,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">SEABRA - AREIA DE BAIXIO DA AGUADA<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>174966,5</td><td>8640147,5</td><td>7,00</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>174959,5</td><td>8640147,5</td><td>7,00</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>174959,5</td><td>8640140,5</td><td>7,00</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>174966,5</td><td>8640140,5</td><td>7,00</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="6">   <p>SEABRA - AREIA DE BAIXIO DA AGUADA</p>   <p>RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>175198,5</p>   </td>   <td>   <p>8639879,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>175191,5</p>   </td>   <td>   <p>8639879,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>175191,5</p>   </td>   <td>   <p>8639872,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>175198,5</p>   </td>   <td>   <p>8639872,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">SEABRA - AREIA DE BAIXIO DA AGUADA<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>175198,5</td><td>8639879,5</td><td>7,00</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>175191,5</td><td>8639879,5</td><td>7,00</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>175191,5</td><td>8639872,5</td><td>7,00</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>175198,5</td><td>8639872,5</td><td>7,00</td><td>360º</td></tr>
+</table>

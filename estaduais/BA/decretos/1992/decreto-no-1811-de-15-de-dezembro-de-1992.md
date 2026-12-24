@@ -22,7 +22,17 @@ DECRETA
 
 **Art. 1º** - Ficam alterados na Secretaria da Fazenda, na forma abaixo indicada , os custos da seguinte atividade:
 
-<table>  <tr>   <td>   <p>UNID.</p>   <p>ORÇ.</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>GRUPO/ NAT.</p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td colspan="2">   <p> VALOR DO</p>   <p> ACRÉSC.</p>   </td>   <td colspan="2">   <p> VALOR DA</p>   <p> REDUÇÃO</p>   </td>  </tr>  <tr>   <td rowspan="6">   <p>13.02</p>   </td>   <td rowspan="6">   <p>03070212.003</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>00</p>   </td>   <td colspan="2">   <p>5.000.000.000,00</p>   </td>   <td colspan="2">   <p>5.000.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.38</p>   </td>   <td>   <p>00</p>   </td>   <td colspan="2">   <p>200.000.000,00</p>   </td>   <td colspan="2">   <p></p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td colspan="2">   <p>4.800.000.000,00</p>   </td>   <td colspan="2">   <p></p>   </td>  </tr>  <tr>   <td>   <p>3.4.30.30</p>   </td>   <td>   <p>00</p>   </td>   <td colspan="2">   <p></p>   </td>   <td colspan="2">   <p>2.400.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td colspan="2">   <p></p>   </td>   <td colspan="2">   <p>100.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.37</p>   </td>   <td>   <p>00</p>   </td>   <td colspan="2">   <p></p>   </td>   <td colspan="2">   <p>2.500.000.000,00</p>   </td>  </tr>  <tr>   <td colspan="5">   <p>TOTAL</p>   </td>   <td colspan="2">   <p>5.000.000.000,00</p>   </td>   <td>   <p>5.000.000.000,00</p>   </td>  </tr>   <tr>                 </tr>  </table>
+<table>
+<tr><td>UNID.<br>ORÇ.</td><td>PROJETO/<br>ATIVIDADE</td><td>GRUPO/ NAT.<br>DA DESPESA</td><td>FONTE DE<br>RECURSOS</td><td colspan="2">VALOR DO<br>ACRÉSC.</td><td colspan="2">VALOR DA<br>REDUÇÃO</td></tr>
+<tr><td rowspan="6">13.02</td><td rowspan="6">03070212.003</td><td>3.4.00.00</td><td>00</td><td colspan="2">5.000.000.000,00</td><td colspan="2">5.000.000.000,00</td></tr>
+<tr><td>3.4.90.38</td><td>00</td><td colspan="2">200.000.000,00</td><td colspan="2"></td></tr>
+<tr><td>3.4.90.39</td><td>00</td><td colspan="2">4.800.000.000,00</td><td colspan="2"></td></tr>
+<tr><td>3.4.30.30</td><td>00</td><td colspan="2"></td><td colspan="2">2.400.000.000,00</td></tr>
+<tr><td>3.4.90.33</td><td>00</td><td colspan="2"></td><td colspan="2">100.000.000,00</td></tr>
+<tr><td>3.4.90.37</td><td>00</td><td colspan="2"></td><td colspan="2">2.500.000.000,00</td></tr>
+<tr><td colspan="5">TOTAL</td><td colspan="2">5.000.000.000,00</td><td>5.000.000.000,00</td></tr>
+<tr></tr>
+</table>
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação.
 

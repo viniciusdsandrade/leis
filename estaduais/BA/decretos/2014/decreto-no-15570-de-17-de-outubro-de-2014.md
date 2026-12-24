@@ -42,4 +42,13 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="7"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: ADUTORA/REDE DE DISTRIBUIÇÃO<br> MUNICÍPIO: IRAQUARA<br> LOCALIDADE: CAPIM DE AZEITE<br> ÁREA: 103,43m²<br> PERÍMETRO: 105.431m</p> </td> </tr> <tr> <td> <p>SEG</p> </td> <td> <p>UTM X1</p> </td> <td> <p>UTM Y1</p> </td> <td> <p>UTM X2</p> </td> <td> <p>UTM Y2</p> </td> <td> <p>Distância</p> </td> <td> <p>Azimute</p> </td> </tr> <tr> <td> <p>01--02</p> </td> <td> <p>209947,21</p> </td> <td> <p>8630534,86</p> </td> <td> <p>209969,21</p> </td> <td> <p>8630521,86</p> </td> <td> <p>25,55</p> </td> <td> <p>12034"45'</p> </td> </tr> <tr> <td> <p>02--03</p> </td> <td> <p>209969,21</p> </td> <td> <p>8630521,86</p> </td> <td> <p>209991,9</p> </td> <td> <p>8630508,87</p> </td> <td> <p>26,16</p> </td> <td> <p>11947"45'</p> </td> </tr> <tr> <td> <p>03--04</p> </td> <td> <p>209991,9</p> </td> <td> <p>8630508,87</p> </td> <td> <p>209990,91</p> </td> <td> <p>8630507,13</p> </td> <td> <p>2</p> </td> <td> <p>20947"45'</p> </td> </tr> <tr> <td> <p>04--05</p> </td> <td> <p>209990,91</p> </td> <td> <p>8630507,13</p> </td> <td> <p>209968,2</p> </td> <td> <p>8630520,14</p> </td> <td> <p>26,17</p> </td> <td> <p>29947"45'</p> </td> </tr> <tr> <td> <p>05--06</p> </td> <td> <p>209968,2</p> </td> <td> <p>8630520,14</p> </td> <td> <p>209946,19</p> </td> <td> <p>8630533,14</p> </td> <td> <p>25,56</p> </td> <td> <p>30034"45'</p> </td> </tr> <tr> <td> <p>06--01</p> </td> <td> <p>209946,19</p> </td> <td> <p>8630533,14</p> </td> <td> <p>209947,21</p> </td> <td> <p>8630534,86</p> </td> <td> <p>2</p> </td> <td> <p>3034"45'</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: ADUTORA/REDE DE DISTRIBUIÇÃO<br>MUNICÍPIO: IRAQUARA<br>LOCALIDADE: CAPIM DE AZEITE<br>ÁREA: 103,43m²<br>PERÍMETRO: 105.431m</td></tr>
+<tr><td>SEG</td><td>UTM X1</td><td>UTM Y1</td><td>UTM X2</td><td>UTM Y2</td><td>Distância</td><td>Azimute</td></tr>
+<tr><td>01--02</td><td>209947,21</td><td>8630534,86</td><td>209969,21</td><td>8630521,86</td><td>25,55</td><td>12034"45'</td></tr>
+<tr><td>02--03</td><td>209969,21</td><td>8630521,86</td><td>209991,9</td><td>8630508,87</td><td>26,16</td><td>11947"45'</td></tr>
+<tr><td>03--04</td><td>209991,9</td><td>8630508,87</td><td>209990,91</td><td>8630507,13</td><td>2</td><td>20947"45'</td></tr>
+<tr><td>04--05</td><td>209990,91</td><td>8630507,13</td><td>209968,2</td><td>8630520,14</td><td>26,17</td><td>29947"45'</td></tr>
+<tr><td>05--06</td><td>209968,2</td><td>8630520,14</td><td>209946,19</td><td>8630533,14</td><td>25,56</td><td>30034"45'</td></tr>
+<tr><td>06--01</td><td>209946,19</td><td>8630533,14</td><td>209947,21</td><td>8630534,86</td><td>2</td><td>3034"45'</td></tr>
+</table>

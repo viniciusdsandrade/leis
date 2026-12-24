@@ -43,4 +43,14 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Poço 4 <br> 			MUNICÍPIO: Inhambupe - Bahia<br> 			LOCALIDADE: Riacho da Areia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>569.137,876</p> 			</td> 			<td> 			<p>8.696.382,573</p> 			</td> 			<td> 			<p>176°21'40"</p> 			</td> 			<td> 			<p>18,36</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>569.139,041</p> 			</td> 			<td> 			<p>8.696.364,255</p> 			</td> 			<td> 			<p>176°10'21"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>569.140,376</p> 			</td> 			<td> 			<p>8.696.344,300</p> 			</td> 			<td> 			<p>266°10'06"</p> 			</td> 			<td> 			<p>13,74</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>569.126,670</p> 			</td> 			<td> 			<p>8.696.343,382</p> 			</td> 			<td> 			<p>356°10'12"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>569.125,334</p> 			</td> 			<td> 			<p>8.696.363,338</p> 			</td> 			<td> 			<p>350°11'52"</p> 			</td> 			<td> 			<p>18,19</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>569.122,238</p> 			</td> 			<td> 			<p>8.696.381,258</p> 			</td> 			<td> 			<p>85°11'36"</p> 			</td> 			<td> 			<p>15,69</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 542,97m²<br> 			Perímetro: 105,97m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Poço 4<br>MUNICÍPIO: Inhambupe - Bahia<br>LOCALIDADE: Riacho da Areia</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>569.137,876</td><td>8.696.382,573</td><td>176°21'40"</td><td>18,36</td></tr>
+<tr><td>V2</td><td>V3</td><td>569.139,041</td><td>8.696.364,255</td><td>176°10'21"</td><td>20,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>569.140,376</td><td>8.696.344,300</td><td>266°10'06"</td><td>13,74</td></tr>
+<tr><td>V4</td><td>V5</td><td>569.126,670</td><td>8.696.343,382</td><td>356°10'12"</td><td>20,00</td></tr>
+<tr><td>V5</td><td>V6</td><td>569.125,334</td><td>8.696.363,338</td><td>350°11'52"</td><td>18,19</td></tr>
+<tr><td>V6</td><td>V1</td><td>569.122,238</td><td>8.696.381,258</td><td>85°11'36"</td><td>15,69</td></tr>
+<tr><td colspan="6">Área: 542,97m²<br>Perímetro: 105,97m</td></tr>
+</table>

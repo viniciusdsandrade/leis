@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Poço<br> 			MUNICÍPIO: Caravelas - Bahia.<br> 			LOCALIDADE: Fazenda Teobaldo e Orita, Rancho Alegre</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>418.674,2370</p> 			</td> 			<td> 			<p>8.037.741,7810</p> 			</td> 			<td> 			<p>64º36'31"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>418.678,7540</p> 			</td> 			<td> 			<p>8.037.743,9250</p> 			</td> 			<td> 			<p>154º36'31"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>418.680,8980</p> 			</td> 			<td> 			<p>8.037.739,4080</p> 			</td> 			<td> 			<p>244º36'13"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>418.676,3820</p> 			</td> 			<td> 			<p>8.037.737,2640</p> 			</td> 			<td> 			<p>334º35'54"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 25,00m²<br> 			Perímetro: 20,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Poço<br>MUNICÍPIO: Caravelas - Bahia.<br>LOCALIDADE: Fazenda Teobaldo e Orita, Rancho Alegre</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>418.674,2370</td><td>8.037.741,7810</td><td>64º36'31"</td><td>5,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>418.678,7540</td><td>8.037.743,9250</td><td>154º36'31"</td><td>5,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>418.680,8980</td><td>8.037.739,4080</td><td>244º36'13"</td><td>5,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>418.676,3820</td><td>8.037.737,2640</td><td>334º35'54"</td><td>5,00</td></tr>
+<tr><td colspan="6">Área: 25,00m²<br>Perímetro: 20,00m</td></tr>
+</table>

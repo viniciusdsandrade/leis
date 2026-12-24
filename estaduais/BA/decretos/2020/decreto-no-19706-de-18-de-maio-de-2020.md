@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas SIRGAS<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: Itamaraju<br> 			LOCALIDADE: Rua Rio Grande do Norte, nº 488, Fátima</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>443.996,8747</p> 			</td> 			<td> 			<p>8.117.039,8737</p> 			</td> 			<td> 			<p>288°05'10"</p> 			</td> 			<td> 			<p>      2,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>443.994,9735</p> 			</td> 			<td> 			<p>8.117.040,4946</p> 			</td> 			<td> 			<p>198°05'05"</p> 			</td> 			<td> 			<p>      5,84 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>443.993,1605</p> 			</td> 			<td> 			<p>8.117.034,9427</p> 			</td> 			<td> 			<p>108°05'10"</p> 			</td> 			<td> 			<p>      2,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>443.995,0617</p> 			</td> 			<td> 			<p>8.117.034,3218</p> 			</td> 			<td> 			<p>18°05'05"</p> 			</td> 			<td> 			<p>      5,84 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 11,68m²<br> 			Perímetro: 15,68m </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas SIRGAS<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Itamaraju<br>LOCALIDADE: Rua Rio Grande do Norte, nº 488, Fátima</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>443.996,8747</td><td>8.117.039,8737</td><td>288°05'10"</td><td>2,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>443.994,9735</td><td>8.117.040,4946</td><td>198°05'05"</td><td>5,84</td></tr>
+<tr><td>V3</td><td>V4</td><td>443.993,1605</td><td>8.117.034,9427</td><td>108°05'10"</td><td>2,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>443.995,0617</td><td>8.117.034,3218</td><td>18°05'05"</td><td>5,84</td></tr>
+<tr><td colspan="6">Área: 11,68m²<br>Perímetro: 15,68m</td></tr>
+</table>

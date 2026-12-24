@@ -30,7 +30,15 @@ D E C R E T A
 
 **Art. 3º** - Ficam destinados à Delegacia de Homicídios, do atual quadro de pessoal da Secretaria da Segurança Pública, os seguintes cargos:
 
-<table> <tbody> <tr> <td colspan="3"> <p>DELEGACIA DE HOMICÍDIOS</p> </td> </tr> <tr> <td> <p>Delegado Titular</p> </td> <td> <p>NH-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Delegado Adjunto</p> </td> <td> <p>NH-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe de Cartório I</p> </td> <td> <p>NH-7</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe de Setor II (SVI)</p> </td> <td> <p>NH-7</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe de Setor II (SCP)</p> </td> <td> <p>NH-7</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe de Setor III (SE)</p> </td> <td> <p>NH-8</p> </td> <td> <p>01</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3">DELEGACIA DE HOMICÍDIOS</td></tr>
+<tr><td>Delegado Titular</td><td>NH-3</td><td>01</td></tr>
+<tr><td>Delegado Adjunto</td><td>NH-4</td><td>01</td></tr>
+<tr><td>Chefe de Cartório I</td><td>NH-7</td><td>01</td></tr>
+<tr><td>Chefe de Setor II (SVI)</td><td>NH-7</td><td>01</td></tr>
+<tr><td>Chefe de Setor II (SCP)</td><td>NH-7</td><td>01</td></tr>
+<tr><td>Chefe de Setor III (SE)</td><td>NH-8</td><td>01</td></tr>
+</table>
 
 **Art. 4º** - O Delegado-Chefe da Polícia Civil adotará as providências necessárias à implantação da unidade policial criada neste Decreto.
 

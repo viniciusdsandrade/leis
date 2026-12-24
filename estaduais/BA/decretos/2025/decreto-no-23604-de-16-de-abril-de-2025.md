@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Repetidora 03 do Gaviãozinho<br> 			MUNICÍPIO: Barra do Choça - Bahia<br> 			LOCALIDADE: Fazenda Córrego da Gameleira, Região do Sossego</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>341.326,67</p> 			</td> 			<td> 			<p>8.351.433,38</p> 			</td> 			<td> 			<p>175°08'30"</p> 			</td> 			<td> 			<p>2,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>341.326,84</p> 			</td> 			<td> 			<p>8.351.431,38</p> 			</td> 			<td> 			<p>265°25'34"</p> 			</td> 			<td> 			<p>2,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>341.324,84</p> 			</td> 			<td> 			<p>8.351.431,22</p> 			</td> 			<td> 			<p>355°24'11"</p> 			</td> 			<td> 			<p>2,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>341.324,68</p> 			</td> 			<td> 			<p>8.351.433,21</p> 			</td> 			<td> 			<p>85°07'02"</p> 			</td> 			<td> 			<p>2,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 4,01m²<br> 			Perímetro: 8,02m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Repetidora 03 do Gaviãozinho<br>MUNICÍPIO: Barra do Choça - Bahia<br>LOCALIDADE: Fazenda Córrego da Gameleira, Região do Sossego</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>341.326,67</td><td>8.351.433,38</td><td>175°08'30"</td><td>2,01</td></tr>
+<tr><td>V2</td><td>V3</td><td>341.326,84</td><td>8.351.431,38</td><td>265°25'34"</td><td>2,01</td></tr>
+<tr><td>V3</td><td>V4</td><td>341.324,84</td><td>8.351.431,22</td><td>355°24'11"</td><td>2,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>341.324,68</td><td>8.351.433,21</td><td>85°07'02"</td><td>2,00</td></tr>
+<tr><td colspan="6">Área: 4,01m²<br>Perímetro: 8,02m</td></tr>
+</table>

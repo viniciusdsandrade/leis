@@ -42,4 +42,13 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="7"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: ADUTORA/REDE DE DISTRIBUIÇÃO<br> MUNICÍPIO: MALHADA<br> LOCALIDADE: ILHA DA MALHADA<br> ÁREA: 133,22m²<br> PERÍMETRO: 135.217m</p> </td> </tr> <tr> <td> <p>SEG</p> </td> <td> <p>UTM X1</p> </td> <td> <p>UTM Y1</p> </td> <td> <p>UTM X2</p> </td> <td> <p>UTM Y2</p> </td> <td> <p>Distância</p> </td> <td> <p>Azimute</p> </td> </tr> <tr> <td> <p>01--02</p> </td> <td> <p>634995,92</p> </td> <td> <p>8417099,28</p> </td> <td> <p>635008,07</p> </td> <td> <p>8417140,38</p> </td> <td> <p>42,86</p> </td> <td> <p>1628"29'</p> </td> </tr> <tr> <td> <p>02--03</p> </td> <td> <p>635008,07</p> </td> <td> <p>8417140,38</p> </td> <td> <p>635019,43</p> </td> <td> <p>8417161,47</p> </td> <td> <p>23,96</p> </td> <td> <p>2818"39'</p> </td> </tr> <tr> <td> <p>03--04</p> </td> <td> <p>635019,43</p> </td> <td> <p>8417161,47</p> </td> <td> <p>635021,19</p> </td> <td> <p>8417160,53</p> </td> <td> <p>2</p> </td> <td> <p>11818"39'</p> </td> </tr> <tr> <td> <p>04--05</p> </td> <td> <p>635021,19</p> </td> <td> <p>8417160,53</p> </td> <td> <p>635009,93</p> </td> <td> <p>8417139,62</p> </td> <td> <p>23,75</p> </td> <td> <p>20818"39'</p> </td> </tr> <tr> <td> <p>05--06</p> </td> <td> <p>635009,93</p> </td> <td> <p>8417139,62</p> </td> <td> <p>634997,83</p> </td> <td> <p>8417098,72</p> </td> <td> <p>42,65</p> </td> <td> <p>19628"29'</p> </td> </tr> <tr> <td> <p>06--01</p> </td> <td> <p>634997,83</p> </td> <td> <p>8417098,72</p> </td> <td> <p>634995,92</p> </td> <td> <p>8417099,28</p> </td> <td> <p>2</p> </td> <td> <p>28628"29'</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: ADUTORA/REDE DE DISTRIBUIÇÃO<br>MUNICÍPIO: MALHADA<br>LOCALIDADE: ILHA DA MALHADA<br>ÁREA: 133,22m²<br>PERÍMETRO: 135.217m</td></tr>
+<tr><td>SEG</td><td>UTM X1</td><td>UTM Y1</td><td>UTM X2</td><td>UTM Y2</td><td>Distância</td><td>Azimute</td></tr>
+<tr><td>01--02</td><td>634995,92</td><td>8417099,28</td><td>635008,07</td><td>8417140,38</td><td>42,86</td><td>1628"29'</td></tr>
+<tr><td>02--03</td><td>635008,07</td><td>8417140,38</td><td>635019,43</td><td>8417161,47</td><td>23,96</td><td>2818"39'</td></tr>
+<tr><td>03--04</td><td>635019,43</td><td>8417161,47</td><td>635021,19</td><td>8417160,53</td><td>2</td><td>11818"39'</td></tr>
+<tr><td>04--05</td><td>635021,19</td><td>8417160,53</td><td>635009,93</td><td>8417139,62</td><td>23,75</td><td>20818"39'</td></tr>
+<tr><td>05--06</td><td>635009,93</td><td>8417139,62</td><td>634997,83</td><td>8417098,72</td><td>42,65</td><td>19628"29'</td></tr>
+<tr><td>06--01</td><td>634997,83</td><td>8417098,72</td><td>634995,92</td><td>8417099,28</td><td>2</td><td>28628"29'</td></tr>
+</table>

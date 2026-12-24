@@ -294,7 +294,27 @@ baixado_em: 2026-10-13
 
 **DOS EMOLUMENTOS EM GERAL**
 
-<table>   <tbody>     <tr>       <td>         <p><strong>I.</strong>	<strong>Certidões:</strong></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>a)	uma única folha</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>6,50</p>       </td>     </tr>     <tr>       <td>         <p>b)	por folha excedente, cada uma</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>1,63</p>       </td>     </tr>     <tr>       <td>         <p><strong>II.</strong>	<strong>Desarquivamento de processo findo:</strong></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>a)	até cinco anos</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>13,00</p>       </td>     </tr>     <tr>       <td>         <p>b)	com mais de cinco anos</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>26,00</p>       </td>     </tr>     <tr>       <td>         <p><strong>III.</strong>	<strong>Busca ou verificação para informação:</strong></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>a)	até um ano</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>5,20</p>       </td>     </tr>     <tr>       <td>         <p>b)	de um a cinco anos</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>10,40</p>       </td>     </tr>     <tr>       <td>         <p>c)	de cinco a dez anos</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>15,60</p>       </td>     </tr>     <tr>       <td>         <p>d)	de dez a vinte anos</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>20,80</p>       </td>     </tr>     <tr>       <td>         <p>e)	acima de vinte anos</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>26,00</p>       </td>     </tr>     <tr>       <td>         <p><strong>IV.</strong>    <strong>Certidão sobre antecedentes criminais:</strong></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>a)	uma pessoa e com uma folha</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>6,50</p>       </td>     </tr>     <tr>       <td>         <p>b)	por pessoa que exceder</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>1,63</p>       </td>     </tr>     <tr>       <td>         <p>c)	por folha que exceder</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>1,63</p>       </td>     </tr>     <tr>       <td>         <p><strong>V.</strong>	<strong>Emissão de Relatório</strong>:</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>a)	sem fornecimento de certidão</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>2,60</p>       </td>     </tr>     <tr>       <td>         <p><strong>VI.</strong>	<strong>Diligências:</strong></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>a)	notificação extrajudicial</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>32,50</p>       </td>     </tr>   </tbody> </table>
+| **I. Certidões:** |  |  |
+| --- | --- | --- |
+| a) uma única folha | R$ | 6,50 |
+| b) por folha excedente, cada uma | R$ | 1,63 |
+| **II. Desarquivamento de processo findo:** |  |  |
+| a) até cinco anos | R$ | 13,00 |
+| b) com mais de cinco anos | R$ | 26,00 |
+| **III. Busca ou verificação para informação:** |  |  |
+| a) até um ano | R$ | 5,20 |
+| b) de um a cinco anos | R$ | 10,40 |
+| c) de cinco a dez anos | R$ | 15,60 |
+| d) de dez a vinte anos | R$ | 20,80 |
+| e) acima de vinte anos | R$ | 26,00 |
+| **IV. Certidão sobre antecedentes criminais:** |  |  |
+| a) uma pessoa e com uma folha | R$ | 6,50 |
+| b) por pessoa que exceder | R$ | 1,63 |
+| c) por folha que exceder | R$ | 1,63 |
+| **V. Emissão de Relatório**: |  |  |
+| a) sem fornecimento de certidão | R$ | 2,60 |
+| **VI. Diligências:** |  |  |
+| a) notificação extrajudicial | R$ | 32,50 |
 
 Nota:
 
@@ -306,7 +326,23 @@ a) Os emolumentos previstos no item I são devidos quando não verificada a isen
 
 **DO TABELIONATO DE NOTAS**
 
-<table>   <tbody>     <tr>       <td>         <p><strong>I.</strong>	<strong>Reconhecimento de Firmas:</strong></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>a) por assinatura</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>1,00</p>       </td>     </tr>     <tr>       <td>         <p><strong>II.</strong>      <strong>Autenticação:</strong></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>a) por documento</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>1,00</p>       </td>     </tr>     <tr>       <td>         <p><strong>III. </strong>    <strong>Pública Forma:</strong></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>a)	Pela primeira folha</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>6,50</p>       </td>     </tr>     <tr>       <td>         <p>b)	Por folha que exceder</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>1,63</p>       </td>     </tr>     <tr>       <td>         <p><strong>IV. </strong>    <strong>Procuração Simples ou em Causa Própria:</strong></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>a)	um outorgante, entendendo-se como tal, marido e mulher ou sócio representativo de sociedade civil ou comercial que obrigatoriamente assinam</p>       </td>       <td>         <p><br></p>         <p><br></p>         <p>R$</p>       </td>       <td>         <p><br></p>         <p><br></p>         <p>13,00</p>       </td>     </tr>     <tr>       <td>         <p>b)	por outorgante que exceder</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>3,25</p>       </td>     </tr>     <tr>       <td>         <p><strong>V. Escritura em geral com o respectivo traslado, sobre o valor da transação:</strong></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>a)	até R$ 10.000,00</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p>1,5%</p>       </td>     </tr>     <tr>       <td>         <p>b)	acima de R$ 10.000,00 até R$ 50.000,00</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p>1,2%</p>       </td>     </tr>     <tr>       <td>         <p>c)	acima de R$ 50.000,00</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p>1,0% (até o limite máximo de R$ 3600,00)</p>       </td>     </tr>     <tr>       <td>         <p><strong>VI. Escrituras de Testamento, Convenção de Condomínio, Declaratórias, Emancipação, Revogação de Mandato</strong></p>       </td>       <td>         <p><br></p>         <p>R$</p>       </td>       <td>         <p><br></p>         <p>39,00</p>       </td>     </tr>     <tr>       <td>         <p><strong>VII.</strong>	<strong>Diligência para colher assinatura fora da Serventia nos casos de internação, idosos que não puderem locomover-se</strong> </p>       </td>       <td>         <p><br></p>         <p>R$</p>       </td>       <td>         <p><br></p>         <p>32,50</p>       </td>     </tr>   </tbody> </table>
+| **I. Reconhecimento de Firmas:** |  |  |
+| --- | --- | --- |
+| a) por assinatura | R$ | 1,00 |
+| **II. Autenticação:** |  |  |
+| a) por documento | R$ | 1,00 |
+| **III. Pública Forma:** |  |  |
+| a) Pela primeira folha | R$ | 6,50 |
+| b) Por folha que exceder | R$ | 1,63 |
+| **IV. Procuração Simples ou em Causa Própria:** |  |  |
+| a) um outorgante, entendendo-se como tal, marido e mulher ou sócio representativo de sociedade civil ou comercial que obrigatoriamente assinam | R$ | 13,00 |
+| b) por outorgante que exceder | R$ | 3,25 |
+| **V. Escritura em geral com o respectivo traslado, sobre o valor da transação:** |  |  |
+| a) até R$ 10.000,00 |  | 1,5% |
+| b) acima de R$ 10.000,00 até R$ 50.000,00 |  | 1,2% |
+| c) acima de R$ 50.000,00 |  | 1,0% (até o limite máximo de R$ 3600,00) |
+| **VI. Escrituras de Testamento, Convenção de Condomínio, Declaratórias, Emancipação, Revogação de Mandato** | R$ | 39,00 |
+| **VII. Diligência para colher assinatura fora da Serventia nos casos de internação, idosos que não puderem locomover-se** | R$ | 32,50 |
 
 **TABELA C**
 
@@ -314,7 +350,16 @@ a) Os emolumentos previstos no item I são devidos quando não verificada a isen
 
 **DO REGISTRO CIVIL DE PESSOAS NATURAIS**
 
-<table>   <tbody>     <tr>       <td>         <p><strong>I.</strong>	<strong>Casamento</strong>:</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>a)	habilitação, compreendendo todos os atos do processo e certidão de habilitação</p>       </td>       <td>         <p><br></p>         <p>R$</p>       </td>       <td>         <p><br></p>         <p>26,00</p>       </td>     </tr>     <tr>       <td>         <p>b)	afixação, publicação e arquivamento de edital remetido por oficial de outra jurisdição, inclusive a respectiva certidão </p>       </td>       <td>         <p><br></p>         <p>R$</p>       </td>       <td>         <p><br></p>         <p>6,50</p>       </td>     </tr>     <tr>       <td>         <p>c)	inscrição de casamento religioso</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>13,00</p>       </td>     </tr>     <tr>       <td>         <p><strong>II.</strong>	<strong>Diligência para celebração do casamento fora da sala do oficial do registro ou sede do Fórum</strong></p>       </td>       <td>         <p><br></p>         <p>R$</p>       </td>       <td>         <p><br></p>         <p>130,00</p>       </td>     </tr>     <tr>       <td>         <p><strong>III.</strong>	<strong>2ª via de registro de nascimento, casamento e óbito</strong> </p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>6,50</p>       </td>     </tr>     <tr>       <td>         <p><strong>IV.</strong>	<strong>Registros:</strong></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>a)	de sentença ou termo de tutela ou curatela, bem como o de caução prestada em sua garantia, de sentenças de falências e concordatas, de sentenças de prestação de contas, tutores e curadores</p>       </td>       <td>         <p><br></p>         <p><br></p>         <p>R$</p>       </td>       <td>         <p><br></p>         <p><br></p>         <p>13,00</p>       </td>     </tr>     <tr>       <td>         <p>b)	de ato ou sentença de emancipação, adoção ou reconhecimento de paternidade</p>       </td>       <td>         <p><br></p>         <p>R$</p>       </td>       <td>         <p><br></p>         <p>13,00</p>       </td>     </tr>   </tbody> </table>
+| **I. Casamento**: |  |  |
+| --- | --- | --- |
+| a) habilitação, compreendendo todos os atos do processo e certidão de habilitação | R$ | 26,00 |
+| b) afixação, publicação e arquivamento de edital remetido por oficial de outra jurisdição, inclusive a respectiva certidão | R$ | 6,50 |
+| c) inscrição de casamento religioso | R$ | 13,00 |
+| **II. Diligência para celebração do casamento fora da sala do oficial do registro ou sede do Fórum** | R$ | 130,00 |
+| **III. 2ª via de registro de nascimento, casamento e óbito** | R$ | 6,50 |
+| **IV. Registros:** |  |  |
+| a) de sentença ou termo de tutela ou curatela, bem como o de caução prestada em sua garantia, de sentenças de falências e concordatas, de sentenças de prestação de contas, tutores e curadores | R$ | 13,00 |
+| b) de ato ou sentença de emancipação, adoção ou reconhecimento de paternidade | R$ | 13,00 |
 
 Nota:
 
@@ -326,7 +371,20 @@ a) Os emolumentos previstos no item II não incluem as despesas de condução do
 
 **DO REGISTRO CIVIL DE PESSOAS JURÍDICAS**
 
-<table>   <tbody>     <tr>       <td>         <p><strong>I.</strong>	<strong>Registro de Pessoas Jurídicas de fins científicos, culturais, beneficentes ou religiosos, das associações de utilidade pública e das fundações, inclusive todos os atos de processos e arquivamentos</strong></p>       </td>       <td>         <p><br></p>         <p><br></p>         <p><br></p>         <p>R$</p>       </td>       <td>         <p><br></p>         <p><br></p>         <p><br></p>         <p>13,00</p>       </td>     </tr>     <tr>       <td>         <p><strong>II.</strong>	<strong>Registro de Pessoas Jurídicas de fins econômicos, inclusive todos os atos de processos e arquivamento, sobre o capital declarado:</strong></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>a)	até R$ 3.000,00</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>39,00</p>       </td>     </tr>     <tr>       <td>         <p>b)	acima de R$ 3.000,00 até R$ 6.000,00</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>78,00</p>       </td>     </tr>     <tr>       <td>         <p>c)	acima de R$ 6.000,00 até R$ 9.000,00</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>117,00</p>       </td>     </tr>     <tr>       <td>         <p>d)	acima de R$ 9.000,00 até R$ 12.000,00</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>156,00</p>       </td>     </tr>     <tr>       <td>         <p>e)	acima de R$ 12.000,00 até R$ 15.000,00</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>195,00</p>       </td>     </tr>     <tr>       <td>         <p>f)	acima de R$ 15.000,00 até R$ 18.000,00</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>234,00</p>       </td>     </tr>     <tr>       <td>         <p>g)	acima de R$ 18.000,00</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>273,00</p>       </td>     </tr>     <tr>       <td>         <p><strong>III.</strong>	<strong>Registro de oficinas impressoras de jornais e periódicos:</strong></p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>208,00</p>       </td>     </tr>     <tr>       <td>         <p><strong>IV.</strong>	<strong>Averbação de Pessoa Jurídica:</strong></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>a)	<strong>sem fins econômicos</strong></p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>13,00</p>       </td>     </tr>     <tr>       <td>         <p>b)	<strong>com fins econômicos</strong></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p>50% do item II</p>       </td>     </tr>   </tbody> </table>
+| **I. Registro de Pessoas Jurídicas de fins científicos, culturais, beneficentes ou religiosos, das associações de utilidade pública e das fundações, inclusive todos os atos de processos e arquivamentos** | R$ | 13,00 |
+| --- | --- | --- |
+| **II. Registro de Pessoas Jurídicas de fins econômicos, inclusive todos os atos de processos e arquivamento, sobre o capital declarado:** |  |  |
+| a) até R$ 3.000,00 | R$ | 39,00 |
+| b) acima de R$ 3.000,00 até R$ 6.000,00 | R$ | 78,00 |
+| c) acima de R$ 6.000,00 até R$ 9.000,00 | R$ | 117,00 |
+| d) acima de R$ 9.000,00 até R$ 12.000,00 | R$ | 156,00 |
+| e) acima de R$ 12.000,00 até R$ 15.000,00 | R$ | 195,00 |
+| f) acima de R$ 15.000,00 até R$ 18.000,00 | R$ | 234,00 |
+| g) acima de R$ 18.000,00 | R$ | 273,00 |
+| **III. Registro de oficinas impressoras de jornais e periódicos:** | R$ | 208,00 |
+| **IV. Averbação de Pessoa Jurídica:** |  |  |
+| a) **sem fins econômicos** | R$ | 13,00 |
+| b) **com fins econômicos** |  | 50% do item II |
 
 **TABELA E**
 
@@ -334,7 +392,45 @@ a) Os emolumentos previstos no item II não incluem as despesas de condução do
 
 **DO REGISTRO DE IMÓVEIS**
 
-<table>   <tbody>     <tr>       <td>         <p><strong>I.</strong>	<strong>Registro em geral, com a respectiva certidão</strong>:</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>a)	sem valor e até R$ 3.000,00</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>26,00</p>       </td>     </tr>     <tr>       <td>         <p>b) acima de R$ 3.000,00 até R$ 6.000,00</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>39,00</p>       </td>     </tr>     <tr>       <td>         <p>c)	acima de R$ 6.000,00 até R$ 9.000,00</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>52,00</p>       </td>     </tr>     <tr>       <td>         <p>d)	acima de R$ 9.000,00 até R$ 12.000,00</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>65,00</p>       </td>     </tr>     <tr>       <td>         <p>e)	acima de R$ 12.000,00 até R$ 15.000,00</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>78,00</p>       </td>     </tr>     <tr>       <td>         <p>f)	acima de R$ 15.000,00 até R$ 18.000,00</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>91,00</p>       </td>     </tr>     <tr>       <td>         <p>g)	acima de R$ 21.000,00 até R$ 24.000,00</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>104,00</p>       </td>     </tr>     <tr>       <td>         <p>h)	acima de R$ 27.000,00 até R$ 30.000,00</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>117,00</p>       </td>     </tr>     <tr>       <td>         <p>i)	acima de R$ 30.000,00 até R$ 40.000,00</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>169,00</p>       </td>     </tr>     <tr>       <td>         <p>j)	acima de R$ 40.000,00 até R$ 50.000,00</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>221,00</p>       </td>     </tr>     <tr>       <td>         <p>k)	acima de R$ 50.000,00</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>273,00</p>       </td>     </tr>     <tr>       <td>         <p>l)	 os emolumentos devidos pelos atos relacionados com a primeira aquisição imobiliária para fins residenciais, financiada pelo Sistema Financeiro de Habitação, conforme Lei n. 6.941, de 14 de setembro de 1981, art. 290.  </p>       </td>       <td>         <p><br></p>       </td>       <td>         <p>50% das alíneas “a” a “h”</p>       </td>     </tr>     <tr>       <td>         <p><strong>II.</strong>  <strong>Averbação:</strong></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>a)	cada</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>19,50</p>       </td>     </tr>     <tr>       <td>         <p><strong>III.</strong>	<strong>Averbação de Construção</strong></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>a)	sem valor e até R$ 3.000,00</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>26,00</p>       </td>     </tr>     <tr>       <td>         <p>b) acima de R$ 3.000,00 até R$ 6.000,00</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>39,00</p>       </td>     </tr>     <tr>       <td>         <p>c)	acima de R$ 6.000,00 até R$ 9.000,00</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>52,00</p>       </td>     </tr>     <tr>       <td>         <p>d)	acima de R$ 9.000,00 até R$ 12.000,00</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>65,00</p>       </td>     </tr>     <tr>       <td>         <p>e)	acima de R$ 12.000,00 até R$ 15.000,00</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>78,00</p>       </td>     </tr>     <tr>       <td>         <p>f)	acima de R$ 15.000,00 até R$ 18.000,00</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>91,00</p>       </td>     </tr>     <tr>       <td>         <p>g)	acima de R$ 21.000,00 até R$ 24.000,00</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>104,00</p>       </td>     </tr>     <tr>       <td>         <p>h)	acima de R$ 27.000,00 até R$ 30.000,00</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>117,00</p>       </td>     </tr>     <tr>       <td>         <p>i)	acima de R$ 30.000,00 até R$ 40.000,00</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>169,00</p>       </td>     </tr>     <tr>       <td>         <p>j)	acima de R$ 40.000,00 até R$ 50.000,00</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>221,00</p>       </td>     </tr>     <tr>       <td>         <p>k)	acima de R$ 50.000,00</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>273,00</p>       </td>     </tr>     <tr>       <td>         <p><strong>IV.</strong>	<strong>Loteamento:</strong></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>a)	inscrição de memorial de loteamento urbano</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>455,00+ 3,00</p>         <p>por lote</p>       </td>     </tr>     <tr>       <td>         <p>b)	inscrição de memorial de loteamento rural</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>227,50+ 6,50 </p>         <p>por lote</p>       </td>     </tr>     <tr>       <td>         <p><strong>V.</strong>	<strong>Certidões:</strong></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>a)	certidão de inteiro teor (uma folha)</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>6,50</p>       </td>     </tr>     <tr>       <td>         <p>b)	por folha que exceder</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>1,63</p>       </td>     </tr>     <tr>       <td>         <p>c)	certidão negativa de ônus reais</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>6,50</p>       </td>     </tr>     <tr>       <td>         <p>d)	certidão negativa do imóvel</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>6,50</p>       </td>     </tr>     <tr>       <td>         <p>e)	certidão negativa de penhor</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>6,50</p>       </td>     </tr>     <tr>       <td>         <p>f)	certidão de ações reais reipersecutórias</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>6,50</p>       </td>     </tr>     <tr>       <td>         <p>g)	certidão da cadeia dominial</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>52,00</p>       </td>     </tr>   </tbody> </table>
+| **I. Registro em geral, com a respectiva certidão**: |  |  |
+| --- | --- | --- |
+| a) sem valor e até R$ 3.000,00 | R$ | 26,00 |
+| b) acima de R$ 3.000,00 até R$ 6.000,00 | R$ | 39,00 |
+| c) acima de R$ 6.000,00 até R$ 9.000,00 | R$ | 52,00 |
+| d) acima de R$ 9.000,00 até R$ 12.000,00 | R$ | 65,00 |
+| e) acima de R$ 12.000,00 até R$ 15.000,00 | R$ | 78,00 |
+| f) acima de R$ 15.000,00 até R$ 18.000,00 | R$ | 91,00 |
+| g) acima de R$ 21.000,00 até R$ 24.000,00 | R$ | 104,00 |
+| h) acima de R$ 27.000,00 até R$ 30.000,00 | R$ | 117,00 |
+| i) acima de R$ 30.000,00 até R$ 40.000,00 | R$ | 169,00 |
+| j) acima de R$ 40.000,00 até R$ 50.000,00 | R$ | 221,00 |
+| k) acima de R$ 50.000,00 | R$ | 273,00 |
+| l) os emolumentos devidos pelos atos relacionados com a primeira aquisição imobiliária para fins residenciais, financiada pelo Sistema Financeiro de Habitação, conforme Lei n. 6.941, de 14 de setembro de 1981, art. 290. |  | 50% das alíneas “a” a “h” |
+| **II. Averbação:** |  |  |
+| a) cada | R$ | 19,50 |
+| **III. Averbação de Construção** |  |  |
+| a) sem valor e até R$ 3.000,00 | R$ | 26,00 |
+| b) acima de R$ 3.000,00 até R$ 6.000,00 | R$ | 39,00 |
+| c) acima de R$ 6.000,00 até R$ 9.000,00 | R$ | 52,00 |
+| d) acima de R$ 9.000,00 até R$ 12.000,00 | R$ | 65,00 |
+| e) acima de R$ 12.000,00 até R$ 15.000,00 | R$ | 78,00 |
+| f) acima de R$ 15.000,00 até R$ 18.000,00 | R$ | 91,00 |
+| g) acima de R$ 21.000,00 até R$ 24.000,00 | R$ | 104,00 |
+| h) acima de R$ 27.000,00 até R$ 30.000,00 | R$ | 117,00 |
+| i) acima de R$ 30.000,00 até R$ 40.000,00 | R$ | 169,00 |
+| j) acima de R$ 40.000,00 até R$ 50.000,00 | R$ | 221,00 |
+| k) acima de R$ 50.000,00 | R$ | 273,00 |
+| **IV. Loteamento:** |  |  |
+| a) inscrição de memorial de loteamento urbano | R$ | 455,00+ 3,00<br>por lote |
+| b) inscrição de memorial de loteamento rural | R$ | 227,50+ 6,50<br>por lote |
+| **V. Certidões:** |  |  |
+| a) certidão de inteiro teor (uma folha) | R$ | 6,50 |
+| b) por folha que exceder | R$ | 1,63 |
+| c) certidão negativa de ônus reais | R$ | 6,50 |
+| d) certidão negativa do imóvel | R$ | 6,50 |
+| e) certidão negativa de penhor | R$ | 6,50 |
+| f) certidão de ações reais reipersecutórias | R$ | 6,50 |
+| g) certidão da cadeia dominial | R$ | 52,00 |
 
 **TABELA F**
 
@@ -342,7 +438,20 @@ a) Os emolumentos previstos no item II não incluem as despesas de condução do
 
 **DO REGISTRO DE TÍTULOS E DOCUMENTOS**
 
-<table>   <tbody>     <tr>       <td>         <p><strong>I.</strong>	<strong>Transcrição de títulos e documentos, papéis, compromissos, instrumentos de contrato ou estatutos sem declaração de valor:</strong></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>a)	pela primeira folha</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>13,00</p>       </td>     </tr>     <tr>       <td>         <p>b)	pela subseqüente, por folha</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>3,25</p>       </td>     </tr>     <tr>       <td>         <p><strong>II.</strong>	<strong>Transcrição de títulos e documentos, papéis, compromissos, instrumentos de contrato ou estatutos com declaração de valor:</strong></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>a)	até R$ 600,00</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>13,00</p>       </td>     </tr>     <tr>       <td>         <p>b)	acima de R$ 600,00 até R$ 1.200,00</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>39,00</p>       </td>     </tr>     <tr>       <td>         <p>c)	acima de R$ 1.200,00 até R$ 2.400,00</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>65,00</p>       </td>     </tr>     <tr>       <td>         <p>d)	acima de R$ 2.400,00 até 4.800,00</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>91,00</p>       </td>     </tr>     <tr>       <td>         <p>e)	acima de R$ 4.800,00 até 9.600,00</p>       </td>       <td>         <p>R$ </p>       </td>       <td>         <p>117,00</p>       </td>     </tr>     <tr>       <td>         <p>f)	acima de R$ 9.600,00 até 19.200,00</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>143,00</p>       </td>     </tr>     <tr>       <td>         <p>g)	acima de R$ 19.200,00 até 38.400,00</p>       </td>       <td>         <p>R$ </p>       </td>       <td>         <p>169,00</p>       </td>     </tr>     <tr>       <td>         <p>h)	acima de R$ 38.400,00</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>195,00</p>       </td>     </tr>     <tr>       <td>         <p><strong>III.</strong>	<strong>Averbação</strong></p>       </td>       <td>         <p><strong>R$</strong></p>       </td>       <td>         <p>13,00</p>       </td>     </tr>   </tbody> </table>
+| **I. Transcrição de títulos e documentos, papéis, compromissos, instrumentos de contrato ou estatutos sem declaração de valor:** |  |  |
+| --- | --- | --- |
+| a) pela primeira folha | R$ | 13,00 |
+| b) pela subseqüente, por folha | R$ | 3,25 |
+| **II. Transcrição de títulos e documentos, papéis, compromissos, instrumentos de contrato ou estatutos com declaração de valor:** |  |  |
+| a) até R$ 600,00 | R$ | 13,00 |
+| b) acima de R$ 600,00 até R$ 1.200,00 | R$ | 39,00 |
+| c) acima de R$ 1.200,00 até R$ 2.400,00 | R$ | 65,00 |
+| d) acima de R$ 2.400,00 até 4.800,00 | R$ | 91,00 |
+| e) acima de R$ 4.800,00 até 9.600,00 | R$ | 117,00 |
+| f) acima de R$ 9.600,00 até 19.200,00 | R$ | 143,00 |
+| g) acima de R$ 19.200,00 até 38.400,00 | R$ | 169,00 |
+| h) acima de R$ 38.400,00 | R$ | 195,00 |
+| **III. Averbação** | **R$** | 13,00 |
 
 **TABELA G**
 
@@ -350,7 +459,16 @@ a) Os emolumentos previstos no item II não incluem as despesas de condução do
 
 **DO PROTESTO DE TÍTULOS**
 
-<table>   <tbody>     <tr>       <td>         <p><strong>I.</strong>	<strong>Títulos – já incluída a intimação</strong></p>       </td>       <td>         <p>4% do valor do título até o limite máximo de R$ 200,00</p>       </td>     </tr>     <tr>       <td>         <p><strong>II.</strong>	<strong>Sustação de Protesto</strong></p>       </td>       <td>         <p>50% do item I</p>       </td>     </tr>     <tr>       <td>         <p><strong>III.</strong>	<strong>Cancelamento de Protesto</strong></p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>6,50</p>       </td>     </tr>     <tr>       <td>         <p><strong>IV.</strong>	<strong>Certidões:</strong></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>c)	uma folha</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>13,00</p>       </td>     </tr>     <tr>       <td>         <p>d)	por folha que exceder</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>1,30</p>       </td>     </tr>     <tr>       <td>         <p><strong>V.</strong>	<strong>Expedição e Publicação de Edital</strong></p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>6,50</p>       </td>     </tr>     <tr>       <td>         <p><strong>VI.</strong>	<strong>Simples apontamento com resgate do título em cartório</strong></p>       </td>       <td>         <p>50% do item I</p>       </td>     </tr>     <tr>       <td>         <p><strong>VII.</strong>	<strong>Informação com emissão de relatório</strong></p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>6,50</p>       </td>     </tr>   </tbody> </table>
+| **I. Títulos – já incluída a intimação** | 4% do valor do título até o limite máximo de R$ 200,00 |  |
+| --- | --- | --- |
+| **II. Sustação de Protesto** | 50% do item I |  |
+| **III. Cancelamento de Protesto** | R$ | 6,50 |
+| **IV. Certidões:** |  |  |
+| c) uma folha | R$ | 13,00 |
+| d) por folha que exceder | R$ | 1,30 |
+| **V. Expedição e Publicação de Edital** | R$ | 6,50 |
+| **VI. Simples apontamento com resgate do título em cartório** | 50% do item I |  |
+| **VII. Informação com emissão de relatório** | R$ | 6,50 |
 
 **TABELA H**
 
@@ -358,7 +476,9 @@ a) Os emolumentos previstos no item II não incluem as despesas de condução do
 
 **Das Cartas Precatórias e Assemelhados**
 
-<table>   <tbody>     <tr>       <td>         <p><strong>I. Oriunda do próprio Estado</strong> </p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>20,00</p>       </td>     </tr>     <tr>       <td>         <p><strong>II. Oriunda de outros Estados ou de outro País</strong></p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>30,00</p>       </td>     </tr>   </tbody> </table>
+| **I. Oriunda do próprio Estado** | R$ | 20,00 |
+| --- | --- | --- |
+| **II. Oriunda de outros Estados ou de outro País** | R$ | 30,00 |
 
 Notas:
 
@@ -372,7 +492,11 @@ b) igualmente excluem-se da presente tabela as cartas expedidas para os outros e
 
 **Das Ações e Procedimentos Penais**
 
-<table>   <tbody>     <tr>       <td>         <p><strong>I. Ações e Procedimentos penais diversos</strong></p>       </td>     </tr>     <tr>       <td>         <p>a) até trezentas folhas</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>50,00</p>       </td>     </tr>     <tr>       <td>         <p>b) a cada conjunto de cem folhas que exceder</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>20,00</p>       </td>     </tr>     <tr>       <td>         <p><strong>II. Interpelação e pedido de explicações:</strong></p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>30,00</p>       </td>     </tr>   </tbody> </table>
+| **I. Ações e Procedimentos penais diversos** |  |  |
+| --- | --- | --- |
+| a) até trezentas folhas | R$ | 50,00 |
+| b) a cada conjunto de cem folhas que exceder | R$ | 20,00 |
+| **II. Interpelação e pedido de explicações:** | R$ | 30,00 |
 
 Notas:
 
@@ -388,7 +512,30 @@ c) na ação penal privada subsidiária, o querelante fica isento do recolhiment
 
 **Segunda Instância – Tribunal de Justiça**
 
-<table>   <tbody>     <tr>       <td>         <p><strong>I. Mandado de Segurança:</strong></p>       </td>     </tr>     <tr>       <td>         <p>a) Um impetrante</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>50,00</p>       </td>     </tr>     <tr>       <td>         <p>b) Por impetrante que exceder</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>25,00</p>       </td>     </tr>     <tr>       <td>         <p><strong>II. Mandado de Injunção:</strong></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>a) Um impetrante</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>20,00</p>       </td>     </tr>     <tr>       <td>         <p>b) Por impetrante que exceder</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>10,00</p>       </td>     </tr>     <tr>       <td>         <p><strong>III. Revisão Criminal:</strong></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>a) Ação penal privada</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>20,00</p>       </td>     </tr>     <tr>       <td>         <p>b) Ação penal pública</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>20,00</p>       </td>     </tr>     <tr>       <td>         <p><strong>IV. Reclamações e Conflitos de Jurisdição:</strong></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>a) Independente do valor em discussão </p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>20,00</p>       </td>     </tr>     <tr>       <td>         <p><strong>V. Desaforamento:</strong></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>a) um independente da comarca</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>20,00</p>       </td>     </tr>     <tr>       <td>         <p><strong>VI. Recursos:</strong></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>a) Agravo de instrumento</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>35,00</p>       </td>     </tr>     <tr>       <td>         <p>b) Agravo Regimental</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>20,00</p>       </td>     </tr>     <tr>       <td>         <p>c) Apelação em mandato de segurança</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>25,00</p>       </td>     </tr>     <tr>       <td>         <p>d) Carta Testemunhável</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>35,00</p>       </td>     </tr>     <tr>       <td>         <p>e) Deserção</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>20,00</p>       </td>     </tr>     <tr>       <td>         <p>f) Embargos Infringente</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>30,00</p>       </td>     </tr>     <tr>       <td>         <p>g) Recursos Criminais – até trezentas folhas</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>50,00</p>       </td>     </tr>     <tr>       <td>         <p>h) Recursos Criminais – cada conjunto de cem folhas que exceder da alínea “g”</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>20,00</p>       </td>     </tr>     <tr>       <td>         <p>i) Recursos interpostos para Tribunais Superiores</p>       </td>       <td>         <p>R$</p>       </td>       <td>         <p>35,00</p>       </td>     </tr>   </tbody> </table>
+| **I. Mandado de Segurança:** |  |  |
+| --- | --- | --- |
+| a) Um impetrante | R$ | 50,00 |
+| b) Por impetrante que exceder | R$ | 25,00 |
+| **II. Mandado de Injunção:** |  |  |
+| a) Um impetrante | R$ | 20,00 |
+| b) Por impetrante que exceder | R$ | 10,00 |
+| **III. Revisão Criminal:** |  |  |
+| a) Ação penal privada | R$ | 20,00 |
+| b) Ação penal pública | R$ | 20,00 |
+| **IV. Reclamações e Conflitos de Jurisdição:** |  |  |
+| a) Independente do valor em discussão | R$ | 20,00 |
+| **V. Desaforamento:** |  |  |
+| a) um independente da comarca | R$ | 20,00 |
+| **VI. Recursos:** |  |  |
+| a) Agravo de instrumento | R$ | 35,00 |
+| b) Agravo Regimental | R$ | 20,00 |
+| c) Apelação em mandato de segurança | R$ | 25,00 |
+| d) Carta Testemunhável | R$ | 35,00 |
+| e) Deserção | R$ | 20,00 |
+| f) Embargos Infringente | R$ | 30,00 |
+| g) Recursos Criminais – até trezentas folhas | R$ | 50,00 |
+| h) Recursos Criminais – cada conjunto de cem folhas que exceder da alínea “g” | R$ | 20,00 |
+| i) Recursos interpostos para Tribunais Superiores | R$ | 35,00 |
 
 Nota:
 

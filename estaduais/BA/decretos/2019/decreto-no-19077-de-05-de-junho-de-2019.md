@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Estação de Tratamento de Água<br> 			MUNICÍPIO: Nova Canaã - Bahia<br> 			LOCALIDADE: Fazenda Boa Esperança.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>376.165,1036</p> 			</td> 			<td> 			<p>8.364.219,1982</p> 			</td> 			<td> 			<p>295°02'29"</p> 			</td> 			<td> 			<p>33,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>376.188,5255</p> 			</td> 			<td> 			<p>8.364.273,2592</p> 			</td> 			<td> 			<p>23°25'29"</p> 			</td> 			<td> 			<p>58,92</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>376.219,1384</p> 			</td> 			<td> 			<p>8.364.258,7868</p> 			</td> 			<td> 			<p>115°18'10"</p> 			</td> 			<td> 			<p>33,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>376.195,7493</p> 			</td> 			<td> 			<p>8.364.204,8810</p> 			</td> 			<td> 			<p>203°27'20"</p> 			</td> 			<td> 			<p>58,76</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 1.990,39m²<br> 			Perímetro: 185,36m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação de Tratamento de Água<br>MUNICÍPIO: Nova Canaã - Bahia<br>LOCALIDADE: Fazenda Boa Esperança.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>376.165,1036</td><td>8.364.219,1982</td><td>295°02'29"</td><td>33,83</td></tr>
+<tr><td>V2</td><td>V3</td><td>376.188,5255</td><td>8.364.273,2592</td><td>23°25'29"</td><td>58,92</td></tr>
+<tr><td>V3</td><td>V4</td><td>376.219,1384</td><td>8.364.258,7868</td><td>115°18'10"</td><td>33,86</td></tr>
+<tr><td>V4</td><td>V5</td><td>376.195,7493</td><td>8.364.204,8810</td><td>203°27'20"</td><td>58,76</td></tr>
+<tr><td colspan="6">Área: 1.990,39m²<br>Perímetro: 185,36m</td></tr>
+</table>

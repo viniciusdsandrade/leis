@@ -44,24 +44,66 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="5">   <p>Itiúba  ?  Pau Branco   Área 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>392896,5</p>   </td>   <td>   <p>8796138,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>392889,5</p>   </td>   <td>   <p>8796138,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>392889,5</p>   </td>   <td>   <p>8796131,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>392896,5</p>   </td>   <td>   <p>8796131,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Itiúba ? Pau Branco Área 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>392896,5</td><td>8796138,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>392889,5</td><td>8796138,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>392889,5</td><td>8796131,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>392896,5</td><td>8796131,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="5">   <p>Itiúba  ?  Pau Branco   Área 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>395345,5</p>   </td>   <td>   <p>8800333,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>395338,5</p>   </td>   <td>   <p>8800333,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>395338,5</p>   </td>   <td>   <p>8800326,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>395345,5</p>   </td>   <td>   <p>8800326,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Itiúba ? Pau Branco Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>395345,5</td><td>8800333,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>395338,5</td><td>8800333,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>395338,5</td><td>8800326,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>395345,5</td><td>8800326,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="5">   <p>Itiúba  ?  Mangabeira   Área 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>407993,5</p>   </td>   <td>   <p>8793127,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>407986,5</p>   </td>   <td>   <p>8793127,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>407986,5</p>   </td>   <td>   <p>8793120,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>407993,5</p>   </td>   <td>   <p>8793120,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Itiúba ? Mangabeira Área 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>407993,5</td><td>8793127,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>407986,5</td><td>8793127,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>407986,5</td><td>8793120,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>407993,5</td><td>8793120,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>  <tr>   <td colspan="5">   <p>Itiúba  ?  Mangabeira   Área 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>411724,5</p>   </td>   <td>   <p>8828938,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>411717,5</p>   </td>   <td>   <p>8828938,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>411717,5</p>   </td>   <td>   <p>8828931,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>411724,5</p>   </td>   <td>   <p>8828931,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Itiúba ? Mangabeira Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>411724,5</td><td>8828938,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>411717,5</td><td>8828938,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>411717,5</td><td>8828931,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>411724,5</td><td>8828931,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO V
 
-<table>  <tr>   <td colspan="5">   <p>Itiúba  ?  Morcego   Área 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>414588,5</p>   </td>   <td>   <p>8826045,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>414581,5</p>   </td>   <td>   <p>8826045,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>414581,5</p>   </td>   <td>   <p>8826038,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>414588,5</p>   </td>   <td>   <p>8826038,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Itiúba ? Morcego Área 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>414588,5</td><td>8826045,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>414581,5</td><td>8826045,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>414581,5</td><td>8826038,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>414588,5</td><td>8826038,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO VI
 
-<table>  <tr>   <td colspan="5">   <p>Itiúba  ?  Morcego   Área 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>416105,5</p>   </td>   <td>   <p>8827029,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>416098,5</p>   </td>   <td>   <p>8827029,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>416098,5</p>   </td>   <td>   <p>8827022,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>416105,5</p>   </td>   <td>   <p>8827022,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Itiúba ? Morcego Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>416105,5</td><td>8827029,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>416098,5</td><td>8827029,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>416098,5</td><td>8827022,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>416105,5</td><td>8827022,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

@@ -43,4 +43,14 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: Itiúba - Bahia<br> 			LOCALIDADE: Avenida Benjamin Constant, s/n, Bairro Santa Helena</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>407.241,8144</p> 			</td> 			<td> 			<p>8.818.636,9379</p> 			</td> 			<td> 			<p>198º30'52"</p> 			</td> 			<td> 			<p>3,31 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>407.240,7642</p> 			</td> 			<td> 			<p>8.818.633,8018</p> 			</td> 			<td> 			<p>262º19'59"</p> 			</td> 			<td> 			<p>55,90 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>407.185,3615</p> 			</td> 			<td> 			<p>8.818.626,3436</p> 			</td> 			<td> 			<p>188º57'40"</p> 			</td> 			<td> 			<p>1,11 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>407.185,1885</p> 			</td> 			<td> 			<p>8.818.625,2465</p> 			</td> 			<td> 			<p>266º29'42"</p> 			</td> 			<td> 			<p>41,51 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>407.143,7526</p> 			</td> 			<td> 			<p>8.818.622,7086</p> 			</td> 			<td> 			<p>48º08'11"</p> 			</td> 			<td> 			<p>6,10 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>407.148,2935</p> 			</td> 			<td> 			<p>8.818.626,7777</p> 			</td> 			<td> 			<p>83º47'59"</p> 			</td> 			<td> 			<p>94,07 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 390,48m²<br> 			Perímetro: 202,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Itiúba - Bahia<br>LOCALIDADE: Avenida Benjamin Constant, s/n, Bairro Santa Helena</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>407.241,8144</td><td>8.818.636,9379</td><td>198º30'52"</td><td>3,31</td></tr>
+<tr><td>V2</td><td>V3</td><td>407.240,7642</td><td>8.818.633,8018</td><td>262º19'59"</td><td>55,90</td></tr>
+<tr><td>V3</td><td>V4</td><td>407.185,3615</td><td>8.818.626,3436</td><td>188º57'40"</td><td>1,11</td></tr>
+<tr><td>V4</td><td>V5</td><td>407.185,1885</td><td>8.818.625,2465</td><td>266º29'42"</td><td>41,51</td></tr>
+<tr><td>V5</td><td>V6</td><td>407.143,7526</td><td>8.818.622,7086</td><td>48º08'11"</td><td>6,10</td></tr>
+<tr><td>V6</td><td>V1</td><td>407.148,2935</td><td>8.818.626,7777</td><td>83º47'59"</td><td>94,07</td></tr>
+<tr><td colspan="6">Área: 390,48m²<br>Perímetro: 202,00m</td></tr>
+</table>

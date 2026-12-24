@@ -28,7 +28,13 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de Situação de Emergência a seguir indicados:
 
-<table> <tbody> <tr> <td> <p>MUNICÍPIO</p> </td> <td> <p>DECRETO</p> </td> </tr> <tr> <td> <p>Barra da Estiva</p> </td> <td> <p>018, de 06 de dezembro de 2002</p> </td> </tr> <tr> <td> <p>Jussiape</p> </td> <td> <p>01, de 03 de dezembro de 2002</p> </td> </tr> <tr> <td> <p>Oliveira dos Brejinhos</p> </td> <td> <p>017, de 21 de novembro de 2002</p> </td> </tr> <tr> <td> <p>Pé de Serra</p> </td> <td> <p>83, de 25 de outubro de 2002</p> </td> </tr> <tr> <td> <p>Valente</p> </td> <td> <p>241, de 25 de outubro de2002</p> </td> </tr> </tbody> </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Barra da Estiva | 018, de 06 de dezembro de 2002 |
+| Jussiape | 01, de 03 de dezembro de 2002 |
+| Oliveira dos Brejinhos | 017, de 21 de novembro de 2002 |
+| Pé de Serra | 83, de 25 de outubro de 2002 |
+| Valente | 241, de 25 de outubro de2002 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

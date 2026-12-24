@@ -28,7 +28,13 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de "Situação de Emergência" a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Água Fria</p>   </td>   <td>   <p>005-A, de 03 de março de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Castro Alves</p>   </td>   <td>   <p>004, de 12 de março de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Ipirá</p>   </td>   <td>   <p>335, de 03 de abril de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Queimadas</p>   </td>   <td>   <p>005, de 12 de março de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Teofilândia</p>   </td>   <td>   <p>0220, de 12 de março de 2003</p>   </td>  </tr>   </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Água Fria | 005-A, de 03 de março de 2003 |
+| Castro Alves | 004, de 12 de março de 2003 |
+| Ipirá | 335, de 03 de abril de 2003 |
+| Queimadas | 005, de 12 de março de 2003 |
+| Teofilândia | 0220, de 12 de março de 2003 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

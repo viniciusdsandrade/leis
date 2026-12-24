@@ -43,4 +43,15 @@ Jerônimo Rodrigues Souza
 
 Secretário da Educação
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 18.754m²<br> 			LOCALIDADE: Avenida Brasil, nº 5<br> 			MUNICÍPIO: Aporá - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte(m)</p> 			</td> 			<td> 			<p>Coord.Leste(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.711.437,565</p> 			</td> 			<td> 			<p>600.114,335</p> 			</td> 			<td> 			<p>171º18'28"</p> 			</td> 			<td> 			<p>37,85</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.711.400,147</p> 			</td> 			<td> 			<p>600.120,055</p> 			</td> 			<td> 			<p>171º27'06"</p> 			</td> 			<td> 			<p>139,23</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.711.262,463</p> 			</td> 			<td> 			<p>600.140,751</p> 			</td> 			<td> 			<p>256º43'41"</p> 			</td> 			<td> 			<p>128,29</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.711.233,011</p> 			</td> 			<td> 			<p>600.015,885</p> 			</td> 			<td> 			<p>8º49'01"</p> 			</td> 			<td> 			<p>55,85</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>8.711.288,201</p> 			</td> 			<td> 			<p>600.024,446</p> 			</td> 			<td> 			<p>357º41'36"</p> 			</td> 			<td> 			<p>90,64</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>8.711.378,764</p> 			</td> 			<td> 			<p>600.020,798</p> 			</td> 			<td> 			<p>30º35'49"</p> 			</td> 			<td> 			<p>49,14</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>8.711.421,066</p> 			</td> 			<td> 			<p>600.045,812</p> 			</td> 			<td> 			<p>76º27'43"</p> 			</td> 			<td> 			<p>70,48</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área total: 18.754m²<br> 			Perímetro: 571,48m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 18.754m²<br>LOCALIDADE: Avenida Brasil, nº 5<br>MUNICÍPIO: Aporá - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte(m)</td><td>Coord.Leste(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>1</td><td>8.711.437,565</td><td>600.114,335</td><td>171º18'28"</td><td>37,85</td></tr>
+<tr><td>2</td><td>8.711.400,147</td><td>600.120,055</td><td>171º27'06"</td><td>139,23</td></tr>
+<tr><td>3</td><td>8.711.262,463</td><td>600.140,751</td><td>256º43'41"</td><td>128,29</td></tr>
+<tr><td>4</td><td>8.711.233,011</td><td>600.015,885</td><td>8º49'01"</td><td>55,85</td></tr>
+<tr><td>5</td><td>8.711.288,201</td><td>600.024,446</td><td>357º41'36"</td><td>90,64</td></tr>
+<tr><td>6</td><td>8.711.378,764</td><td>600.020,798</td><td>30º35'49"</td><td>49,14</td></tr>
+<tr><td>7</td><td>8.711.421,066</td><td>600.045,812</td><td>76º27'43"</td><td>70,48</td></tr>
+<tr><td colspan="5">Área total: 18.754m²<br>Perímetro: 571,48m</td></tr>
+</table>

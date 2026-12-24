@@ -28,7 +28,16 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos a seguir enumerados, dos Prefeitos Municipais, que declararam a Situação de Emergência nos respectivos municípios:
 
-<table>  <tr>   <td>   <p>Antonio Gonçalves</p>   </td>   <td>   <p>Dec .n° 09/95</p>   </td>   <td>   <p>Macaúbas</p>   </td>   <td>   <p>Dec. n° 752/95</p>   </td>  </tr>  <tr>   <td>   <p>Bom Jesus da Serra</p>   </td>   <td>   <p>Dec .n° 013/95</p>   </td>   <td>   <p>Malhada de Pedras</p>   </td>   <td>   <p>Dec. n° 393/95</p>   </td>  </tr>  <tr>   <td>   <p>Bonito</p>   </td>   <td>   <p>Dec .n° 122/95</p>   </td>   <td>   <p>Manoel Vitorino</p>   </td>   <td>   <p>Dec. n° 18/95</p>   </td>  </tr>  <tr>   <td>   <p>Botuporã</p>   </td>   <td>   <p>Dec. n° 008/95</p>   </td>   <td>   <p>Novo Horizonte</p>   </td>   <td>   <p>Dec. n° 02/95</p>   </td>  </tr>  <tr>   <td>   <p>Brejolândia</p>   </td>   <td>   <p>Dec. n° 07/95</p>   </td>   <td>   <p>Planalto</p>   </td>   <td>   <p>Dec. n° 0022/95</p>   </td>  </tr>  <tr>   <td>   <p>Canarana</p>   </td>   <td>   <p>Dec. n° 014/95</p>   </td>   <td>   <p>Tanque Novo</p>   </td>   <td>   <p>Dec. n° 0014/95</p>   </td>  </tr>  <tr>   <td>   <p>Dom Basílio</p>   </td>   <td>   <p>Dec n°  11/95</p>   </td>   <td>   <p>Umburanas</p>   </td>   <td>   <p>Dec. n° 02/95</p>   </td>  </tr>  <tr>   <td>   <p>Ibiassucê</p>   </td>   <td>   <p>Dec. n° 07/95</p>   </td>   <td>   <p>Vitória da Conquista</p>   </td>   <td>   <p>Dec. n° 8.361/95</p>   </td>  </tr>  <tr>   <td>   <p>Lagoa Real</p>   </td>   <td>   <p>Dec. n° 014/95</p>   </td>     </tr> </table>
+| Antonio Gonçalves | Dec .n° 09/95 | Macaúbas | Dec. n° 752/95 |
+| --- | --- | --- | --- |
+| Bom Jesus da Serra | Dec .n° 013/95 | Malhada de Pedras | Dec. n° 393/95 |
+| Bonito | Dec .n° 122/95 | Manoel Vitorino | Dec. n° 18/95 |
+| Botuporã | Dec. n° 008/95 | Novo Horizonte | Dec. n° 02/95 |
+| Brejolândia | Dec. n° 07/95 | Planalto | Dec. n° 0022/95 |
+| Canarana | Dec. n° 014/95 | Tanque Novo | Dec. n° 0014/95 |
+| Dom Basílio | Dec n° 11/95 | Umburanas | Dec. n° 02/95 |
+| Ibiassucê | Dec. n° 07/95 | Vitória da Conquista | Dec. n° 8.361/95 |
+| Lagoa Real | Dec. n° 014/95 |  |  |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação, revogadas as disposições em contrário.
 

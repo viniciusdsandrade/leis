@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Poço 21<br> 			MUNICÍPIO: Morro do Chapéu - Bahia<br> 			LOCALIDADE: Fazenda Caraíbas, Zona Rural</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>269.458,0936</p> 			</td> 			<td> 			<p>8.729.387,5139</p> 			</td> 			<td> 			<p>90°00'00"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>269.468,0936</p> 			</td> 			<td> 			<p>8.729.387,5139</p> 			</td> 			<td> 			<p>360°00'00"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>269.468,0936</p> 			</td> 			<td> 			<p>8.729.397,5139</p> 			</td> 			<td> 			<p>270°00'00"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>269.458,0936</p> 			</td> 			<td> 			<p>8.729.397,5139</p> 			</td> 			<td> 			<p>180°00'00"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 100,00m²<br> 			Perímetro: 40,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Poço 21<br>MUNICÍPIO: Morro do Chapéu - Bahia<br>LOCALIDADE: Fazenda Caraíbas, Zona Rural</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>269.458,0936</td><td>8.729.387,5139</td><td>90°00'00"</td><td>10,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>269.468,0936</td><td>8.729.387,5139</td><td>360°00'00"</td><td>10,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>269.468,0936</td><td>8.729.397,5139</td><td>270°00'00"</td><td>10,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>269.458,0936</td><td>8.729.397,5139</td><td>180°00'00"</td><td>10,00</td></tr>
+<tr><td colspan="6">Área: 100,00m²<br>Perímetro: 40,00m</td></tr>
+</table>

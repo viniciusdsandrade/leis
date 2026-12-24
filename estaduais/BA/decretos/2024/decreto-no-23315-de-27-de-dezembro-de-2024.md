@@ -47,4 +47,15 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação da Unidade Escolar<br> 			ÁREA: 1.808,11m²<br> 			LOCALIDADE: Rua do Capão, s/n, Distrito de São Tomé<br> 			MUNICÍPIO: Campo Formoso - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte (m)</p> 			</td> 			<td> 			<p>Coord.Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8828148,24</p> 			</td> 			<td> 			<p>288631,25</p> 			</td> 			<td> 			<p>101º26'28''</p> 			</td> 			<td> 			<p>0,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8828148,07</p> 			</td> 			<td> 			<p>288632,09</p> 			</td> 			<td> 			<p>101°04'60''</p> 			</td> 			<td> 			<p>8,43</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8828146,45</p> 			</td> 			<td> 			<p>288640,36</p> 			</td> 			<td> 			<p>101°31'21''</p> 			</td> 			<td> 			<p>9,51</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8828144,55</p> 			</td> 			<td> 			<p>288649,68</p> 			</td> 			<td> 			<p>100°42'37''</p> 			</td> 			<td> 			<p>5,43</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8828143,54</p> 			</td> 			<td> 			<p>288655,02</p> 			</td> 			<td> 			<p>191°54'48''</p> 			</td> 			<td> 			<p>79,88</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8828065,38</p> 			</td> 			<td> 			<p>288638,53</p> 			</td> 			<td> 			<p>302°45'29''</p> 			</td> 			<td> 			<p>25,58</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-07</p> 			</td> 			<td> 			<p>8828079,22</p> 			</td> 			<td> 			<p>288617,02</p> 			</td> 			<td> 			<p>11°38'58''</p> 			</td> 			<td> 			<p>70,47</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 1.808,11m²<br> 			Perímetro: 200,16m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação da Unidade Escolar<br>ÁREA: 1.808,11m²<br>LOCALIDADE: Rua do Capão, s/n, Distrito de São Tomé<br>MUNICÍPIO: Campo Formoso - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte (m)</td><td>Coord.Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8828148,24</td><td>288631,25</td><td>101º26'28''</td><td>0,86</td></tr>
+<tr><td>P-02</td><td>8828148,07</td><td>288632,09</td><td>101°04'60''</td><td>8,43</td></tr>
+<tr><td>P-03</td><td>8828146,45</td><td>288640,36</td><td>101°31'21''</td><td>9,51</td></tr>
+<tr><td>P-04</td><td>8828144,55</td><td>288649,68</td><td>100°42'37''</td><td>5,43</td></tr>
+<tr><td>P-05</td><td>8828143,54</td><td>288655,02</td><td>191°54'48''</td><td>79,88</td></tr>
+<tr><td>P-06</td><td>8828065,38</td><td>288638,53</td><td>302°45'29''</td><td>25,58</td></tr>
+<tr><td>P-07</td><td>8828079,22</td><td>288617,02</td><td>11°38'58''</td><td>70,47</td></tr>
+<tr><td colspan="5">Área Total: 1.808,11m²<br>Perímetro: 200,16m</td></tr>
+</table>

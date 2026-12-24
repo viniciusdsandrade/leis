@@ -43,4 +43,14 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas SIRGAS<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: Salvador - BA<br> 			LOCALIDADE: Avenida 29 de Março, Nova Brasília</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>563.963,1342</p> 			</td> 			<td> 			<p>8.572.439,5801</p> 			</td> 			<td> 			<p>93º32'35''</p> 			</td> 			<td> 			<p>1,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>563.964,1323</p> 			</td> 			<td> 			<p>8.572.439,5183</p> 			</td> 			<td> 			<p>183º32'22''</p> 			</td> 			<td> 			<p>33,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>563.962,0950</p> 			</td> 			<td> 			<p>8.572.406,5812</p> 			</td> 			<td> 			<p>181º56'20''</p> 			</td> 			<td> 			<p>86,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>563.959,1521</p> 			</td> 			<td> 			<p>8.572.319,6446</p> 			</td> 			<td> 			<p>271º56'34''</p> 			</td> 			<td> 			<p>1,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>563.958,1527</p> 			</td> 			<td> 			<p>8.572.319,6785</p> 			</td> 			<td> 			<p>1º56'20''</p> 			</td> 			<td> 			<p>87,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>563.961,0969</p> 			</td> 			<td> 			<p>8.572.406,6429</p> 			</td> 			<td> 			<p>3º32'22''</p> 			</td> 			<td> 			<p>33,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 119,98m²<br> 			Perímetro: 242,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas SIRGAS<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Salvador - BA<br>LOCALIDADE: Avenida 29 de Março, Nova Brasília</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>563.963,1342</td><td>8.572.439,5801</td><td>93º32'35''</td><td>1,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>563.964,1323</td><td>8.572.439,5183</td><td>183º32'22''</td><td>33,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>563.962,0950</td><td>8.572.406,5812</td><td>181º56'20''</td><td>86,99</td></tr>
+<tr><td>V4</td><td>V5</td><td>563.959,1521</td><td>8.572.319,6446</td><td>271º56'34''</td><td>1,00</td></tr>
+<tr><td>V5</td><td>V6</td><td>563.958,1527</td><td>8.572.319,6785</td><td>1º56'20''</td><td>87,01</td></tr>
+<tr><td>V6</td><td>V1</td><td>563.961,0969</td><td>8.572.406,6429</td><td>3º32'22''</td><td>33,00</td></tr>
+<tr><td colspan="6">Área: 119,98m²<br>Perímetro: 242,00m</td></tr>
+</table>

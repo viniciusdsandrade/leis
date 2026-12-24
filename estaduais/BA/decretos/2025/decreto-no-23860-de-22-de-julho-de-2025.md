@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Água Tratada - EEAT2<br> 			MUNICÍPIO: Nazaré - Bahia<br> 			LOCALIDADE: Sítio Ladeira Grande</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>496.744,2140</p> 			</td> 			<td> 			<p>8.560.635,5720</p> 			</td> 			<td> 			<p>22°46'14"</p> 			</td> 			<td> 			<p>22,59</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>496.752,9580</p> 			</td> 			<td> 			<p>8.560.656,4030</p> 			</td> 			<td> 			<p>112°30'49"</p> 			</td> 			<td> 			<p>12,88</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>496.764,8520</p> 			</td> 			<td> 			<p>8.560.651,4730</p> 			</td> 			<td> 			<p>202°28'29"</p> 			</td> 			<td> 			<p>23,03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>496.756,0490</p> 			</td> 			<td> 			<p>8.560.630,1940</p> 			</td> 			<td> 			<p>294°26'16"</p> 			</td> 			<td> 			<p>13,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 295,03m²<br> 			Perímetro: 71,50m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Água Tratada - EEAT2<br>MUNICÍPIO: Nazaré - Bahia<br>LOCALIDADE: Sítio Ladeira Grande</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>496.744,2140</td><td>8.560.635,5720</td><td>22°46'14"</td><td>22,59</td></tr>
+<tr><td>V2</td><td>V3</td><td>496.752,9580</td><td>8.560.656,4030</td><td>112°30'49"</td><td>12,88</td></tr>
+<tr><td>V3</td><td>V4</td><td>496.764,8520</td><td>8.560.651,4730</td><td>202°28'29"</td><td>23,03</td></tr>
+<tr><td>V4</td><td>V1</td><td>496.756,0490</td><td>8.560.630,1940</td><td>294°26'16"</td><td>13,00</td></tr>
+<tr><td colspan="6">Área: 295,03m²<br>Perímetro: 71,50m</td></tr>
+</table>

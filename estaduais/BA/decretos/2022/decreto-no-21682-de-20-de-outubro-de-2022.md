@@ -45,4 +45,18 @@ Marcus Benício Foltz Cavalcanti
 
 Secretário de Infraestrutura
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			<strong>(Alterado pelo Decreto Decreto </strong>21.870<strong> de 16 de janeiro de 2023)</strong><br> 			ZONA 24<br> 			COORDENADAS - UTM<br> 			IMPLANTAÇÃO DA NOVA RODOVIÁRIA - MUNICÍPIO DE ITORORÓ</p> 			</td> 			 		</tr> 		<tr> 			<td colspan="6" rowspan="2"> 			<p>TABELA DE COORDENADAS, AZIMUTES E DISTÂNCIAS </p> 			</td> 			 		</tr> 		<tr> 			 		</tr> 		<tr> 			<td colspan="6"> 			<p> </p> 			</td> 			 		</tr> 		<tr> 			<td colspan="2"> 			<p>LADOS</p> 			</td> 			<td rowspan="2"> 			<p>COORD.  NORTE          </p>  			<p>(m)</p> 			</td> 			<td rowspan="2"> 			<p>COORD.  ESTE              (m)</p> 			</td> 			<td rowspan="2"> 			<p>AZIMUTE</p> 			</td> 			<td rowspan="3"> 			<p>DISTÂNCIA(m)</p> 			</td> 			 		</tr> 		<tr> 			<td> 			<p>VÉRTICE</p> 			</td> 			<td> 			<p>VÉRTICE</p> 			</td> 			 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.327.979,261</p> 			</td> 			<td> 			<p>386.008,300</p> 			</td> 			<td> 			<p>272º35'41"</p> 			</td> 			 		</tr> 		<tr> 			<td colspan="6"> 			<p>47,933</p> 			</td> 			 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.327.931,377</p> 			</td> 			<td> 			<p>386.010,470</p> 			</td> 			<td> 			<p>184º39'46"</p> 			</td> 			<td> 			<p>39,867</p> 			</td> 			 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.327.928.135</p> 			</td> 			<td> 			<p>385.970,721</p> 			</td> 			<td> 			<p>81º44'53"</p> 			</td> 			<td> 			<p>21,253</p> 			</td> 			 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>8.327.949,168</p> 			</td> 			<td> 			<p>385.973,776</p> 			</td> 			<td> 			<p>78º43'23"</p> 			</td> 			<td> 			<p>29,921</p> 			</td> 			 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.327.978,511</p> 			</td> 			<td> 			<p>385.979,627</p> 			</td> 			<td> 			<p> 1º29'54"</p> 			</td> 			<td> 			<p>28,683</p> 			</td> 			 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 167,657m<br> 			Área Total: 1.690,417m²</p> 			</td> 			 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br><strong>(Alterado pelo Decreto Decreto</strong> 21.870 <strong>de 16 de janeiro de 2023)</strong><br>ZONA 24<br>COORDENADAS - UTM<br>IMPLANTAÇÃO DA NOVA RODOVIÁRIA - MUNICÍPIO DE ITORORÓ</td></tr>
+<tr><td colspan="6" rowspan="2">TABELA DE COORDENADAS, AZIMUTES E DISTÂNCIAS</td></tr>
+<tr></tr>
+<tr><td colspan="6"></td></tr>
+<tr><td colspan="2">LADOS</td><td rowspan="2">COORD. NORTE<br>(m)</td><td rowspan="2">COORD. ESTE (m)</td><td rowspan="2">AZIMUTE</td><td rowspan="3">DISTÂNCIA(m)</td></tr>
+<tr><td>VÉRTICE</td><td>VÉRTICE</td></tr>
+<tr><td>1</td><td>2</td><td>8.327.979,261</td><td>386.008,300</td><td>272º35'41"</td></tr>
+<tr><td colspan="6">47,933</td></tr>
+<tr><td>2</td><td>3</td><td>8.327.931,377</td><td>386.010,470</td><td>184º39'46"</td><td>39,867</td></tr>
+<tr><td>3</td><td>4</td><td>8.327.928.135</td><td>385.970,721</td><td>81º44'53"</td><td>21,253</td></tr>
+<tr><td>4</td><td>5</td><td>8.327.949,168</td><td>385.973,776</td><td>78º43'23"</td><td>29,921</td></tr>
+<tr><td>5</td><td>1</td><td>8.327.978,511</td><td>385.979,627</td><td>1º29'54"</td><td>28,683</td></tr>
+<tr><td colspan="6">Perímetro: 167,657m<br>Área Total: 1.690,417m²</td></tr>
+</table>

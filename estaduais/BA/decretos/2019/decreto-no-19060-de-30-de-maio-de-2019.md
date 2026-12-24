@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO ÚNICO<br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Adutora de Água Tratada Emergencial<br> MUNICÍPIO: Feira de Santana - Bahia<br> LOCALIDADE: Estrada Velha São Gonçalo, Km 01, nº 1.197</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.640.453,4100 </p> </td> <td> <p>504.636,1600</p> </td> <td> <p>178°24'5"</p> </td> <td> <p>86,04</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.640.367,4100 </p> </td> <td> <p>504.638,5600</p> </td> <td> <p>270°41'18"</p> </td> <td> <p>20,01</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.640.367,6500 </p> </td> <td> <p>504.618,5500</p> </td> <td> <p>358°24'5"</p> </td> <td> <p>86,24</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.640.453,8600</p> </td> <td> <p>504.616,1400</p> </td> <td> <p>91°16'59"</p> </td> <td> <p>20,03</p> </td> </tr> <tr> <td colspan="6"> <p>Área: 1.722,79m²<br> Perímetro: 212,32m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Adutora de Água Tratada Emergencial<br>MUNICÍPIO: Feira de Santana - Bahia<br>LOCALIDADE: Estrada Velha São Gonçalo, Km 01, nº 1.197</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.640.453,4100</td><td>504.636,1600</td><td>178°24'5"</td><td>86,04</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.640.367,4100</td><td>504.638,5600</td><td>270°41'18"</td><td>20,01</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.640.367,6500</td><td>504.618,5500</td><td>358°24'5"</td><td>86,24</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.640.453,8600</td><td>504.616,1400</td><td>91°16'59"</td><td>20,03</td></tr>
+<tr><td colspan="6">Área: 1.722,79m²<br>Perímetro: 212,32m</td></tr>
+</table>

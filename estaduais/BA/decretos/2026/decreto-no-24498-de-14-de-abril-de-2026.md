@@ -43,4 +43,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Reservatório Elevado de Distribuição 4 - RED-4 100m³<br> 			MUNICÍPIO: Piritiba - Bahia<br> 			LOCALIDADE: Fazenda França 2 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>326.349,92</p> 			</td> 			<td> 			<p>8.721.411,45</p> 			</td> 			<td> 			<p>16,50</p> 			</td> 			<td> 			<p>90°02'05"</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>326.366,42</p> 			</td> 			<td> 			<p>8.721.411,44</p> 			</td> 			<td> 			<p>23,51</p> 			</td> 			<td> 			<p>180°00'00"</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>326.366,42</p> 			</td> 			<td> 			<p>8.721.387,93</p> 			</td> 			<td> 			<p>16,50</p> 			</td> 			<td> 			<p>270°00'00"</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>326.349,92</p> 			</td> 			<td> 			<p>8.721.387,93</p> 			</td> 			<td> 			<p>23,52</p> 			</td> 			<td> 			<p>0°00'00"</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 388,00m²</p>  			<p>Perímetro: 80,03m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Reservatório Elevado de Distribuição 4 - RED-4 100m³<br>MUNICÍPIO: Piritiba - Bahia<br>LOCALIDADE: Fazenda França 2</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>326.349,92</td><td>8.721.411,45</td><td>16,50</td><td>90°02'05"</td></tr>
+<tr><td>V2</td><td>V3</td><td>326.366,42</td><td>8.721.411,44</td><td>23,51</td><td>180°00'00"</td></tr>
+<tr><td>V3</td><td>V4</td><td>326.366,42</td><td>8.721.387,93</td><td>16,50</td><td>270°00'00"</td></tr>
+<tr><td>V4</td><td>V1</td><td>326.349,92</td><td>8.721.387,93</td><td>23,52</td><td>0°00'00"</td></tr>
+<tr><td colspan="6">Área: 388,00m²<br>Perímetro: 80,03m</td></tr>
+</table>

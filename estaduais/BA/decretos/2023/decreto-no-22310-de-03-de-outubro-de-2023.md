@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute, Lados, Coordenadas e UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO<br> 			Município: BOQUIRA<br> 			Localidade: BUCUITUBA                                             UF: Bahia<br> 			Datum: SIRGAS 2000                                    <br> 			Meridiano Central: 45º WGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação (1)</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8596608,92</p> 			</td> 			<td> 			<p>738755,00</p> 			</td> 			<td> 			<p>114º19'37"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8596602,74</p> 			</td> 			<td> 			<p>738768,67</p> 			</td> 			<td> 			<p>204º21'42"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8596589,07</p> 			</td> 			<td> 			<p>738762,48</p> 			</td> 			<td> 			<p>294º20'34"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8596595,25</p> 			</td> 			<td> 			<p>738748,82</p> 			</td> 			<td> 			<p>24º19'37"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 60,00m<br> 			Área Total: 225,00m2 - 0,0225ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas e UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO<br>Município: BOQUIRA<br>Localidade: BUCUITUBA UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 45º WGr</td></tr>
+<tr><td>Estação (1)</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8596608,92</td><td>738755,00</td><td>114º19'37"</td><td>15,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8596602,74</td><td>738768,67</td><td>204º21'42"</td><td>15,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8596589,07</td><td>738762,48</td><td>294º20'34"</td><td>15,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8596595,25</td><td>738748,82</td><td>24º19'37"</td><td>15,00</td></tr>
+<tr><td colspan="6">Perímetro: 60,00m<br>Área Total: 225,00m2 - 0,0225ha</td></tr>
+</table>

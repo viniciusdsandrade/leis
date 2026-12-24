@@ -47,4 +47,12 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 14.668,00m²<br> 			LOCALIDADE: Loteamento Vila Sertaneja, s/n<br> 			MUNICÍPIO: Contendas do Sincorá - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P10</p> 			</td> 			<td> 			<p>8.477.822,908</p> 			</td> 			<td> 			<p>278.695,461</p> 			</td> 			<td> 			<p>146º25'34"</p> 			</td> 			<td> 			<p>74,13</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P11</p> 			</td> 			<td> 			<p>8.477.761,145</p> 			</td> 			<td> 			<p>278.736,456</p> 			</td> 			<td> 			<p>236º47'02"</p> 			</td> 			<td> 			<p>189,84</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P12</p> 			</td> 			<td> 			<p>8.477.657,151</p> 			</td> 			<td> 			<p>278.577,633</p> 			</td> 			<td> 			<p>335º51'38"</p> 			</td> 			<td> 			<p>87,06</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P09</p> 			</td> 			<td> 			<p>8.477.736,599</p> 			</td> 			<td> 			<p>278.542,029</p> 			</td> 			<td> 			<p>60º38'28"</p> 			</td> 			<td> 			<p>176,04</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 527,07m<br> 			Área Total: 14.668,00m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 14.668,00m²<br>LOCALIDADE: Loteamento Vila Sertaneja, s/n<br>MUNICÍPIO: Contendas do Sincorá - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P10</td><td>8.477.822,908</td><td>278.695,461</td><td>146º25'34"</td><td>74,13</td></tr>
+<tr><td>P11</td><td>8.477.761,145</td><td>278.736,456</td><td>236º47'02"</td><td>189,84</td></tr>
+<tr><td>P12</td><td>8.477.657,151</td><td>278.577,633</td><td>335º51'38"</td><td>87,06</td></tr>
+<tr><td>P09</td><td>8.477.736,599</td><td>278.542,029</td><td>60º38'28"</td><td>176,04</td></tr>
+<tr><td colspan="5">Perímetro: 527,07m<br>Área Total: 14.668,00m²</td></tr>
+</table>

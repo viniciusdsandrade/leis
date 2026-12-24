@@ -42,4 +42,12 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table>  <tr>   <td colspan="6">   <p><strong>ANEXO ÚNICO</strong><br>   Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>   IMÓVEL: Rede Coletora de Esgoto<br>   MUNICÍPIO: Itaberaba - Bahia.<br>   LOCALIDADE: Rua Augusto Fagundes - Bairro Oriente.</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Dist. (m)</p>   </td>  </tr>  <tr>   <td>   <p>V1</p>   </td>   <td>   <p>V2</p>   </td>   <td>   <p>8.613.722,0800</p>   </td>   <td>   <p>357.972,2400</p>   </td>   <td>   <p>118[º]29'183853"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td>   <p>V2</p>   </td>   <td>   <p>V3</p>   </td>   <td>   <p>8.613.719,2200</p>   </td>   <td>   <p>357.977,5100</p>   </td>   <td>   <p>208[º]25'391199"</p>   </td>   <td>   <p>15,00</p>   </td>  </tr>  <tr>   <td>   <p>V3</p>   </td>   <td>   <p>V4</p>   </td>   <td>   <p>8.613.706,0300</p>   </td>   <td>   <p>357.970,3700</p>   </td>   <td>   <p>      298[º]29'183853"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td>   <p>V4</p>   </td>   <td>   <p>V1</p>   </td>   <td>   <p>8.613.708,8900</p>   </td>   <td>   <p>357.965,1000</p>   </td>   <td>   <p>28[º]25'391199"</p>   </td>   <td>   <p>15,00</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Área Total: 90,00m²<br>   Perímetro: 42,00m</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Itaberaba - Bahia.<br>LOCALIDADE: Rua Augusto Fagundes - Bairro Oriente.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.613.722,0800</td><td>357.972,2400</td><td>118[º]29'183853"</td><td>6,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.613.719,2200</td><td>357.977,5100</td><td>208[º]25'391199"</td><td>15,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.613.706,0300</td><td>357.970,3700</td><td>298[º]29'183853"</td><td>6,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.613.708,8900</td><td>357.965,1000</td><td>28[º]25'391199"</td><td>15,00</td></tr>
+<tr><td colspan="6">Área Total: 90,00m²<br>Perímetro: 42,00m</td></tr>
+</table>

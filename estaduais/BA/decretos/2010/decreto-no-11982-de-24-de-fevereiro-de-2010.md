@@ -52,21 +52,43 @@ VII - a coluna "Estados Signatários" do item 23 do Anexo 86 (Prot. ICMS 200/09)
 
 VIII - os itens 24, 25, 26 e 27 do Anexo 86, produzindo efeitos a partir de 01/03/2010 (Prots. ICMS 25/10, 27/10, 28/10 e 29/10):
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td> <p>ACORDO</p> </td> <td> <p>ESTADOS SIGNATÁRIOS</p> </td> <td> <p>BASE DE CÁLCULO</p> </td> <td> <p>MVA</p> </td> </tr> <tr> <td> <p>24</p> </td> <td> <p>Materiais de limpeza</p> </td> <td> <p>Protocolo ICMS 106/09</p> </td> <td> <p>BA e SP</p> </td> <td> <p>Cláusula terceira</p> </td> <td> <p>De acordo com a Cláusula terceira e o Anexo Único</p> </td> </tr> <tr> <td> </td> <td> </td> <td> <p>Protocolo ICMS 27/10</p> </td> <td> <p>BA e MG</p> </td> <td> <p>Cláusula terceira</p> </td> <td> <p>De acordo com a Cláusula terceira e o Anexo Único</p> </td> </tr> <tr> <td> <p>25</p> </td> <td> <p>Triciclos, patinetes, carros de pedais e outros brinquedos semelhantes de rodas; carrinhos para bonecos; bonecos; outros brinquedos; modelos reduzidos e modelos semelhantes para divertimento, mesmo animados; quebra-cabeças (puzzles) de qualquer tipo ? NCM 9503.00</p> </td> <td> <p>Protocolo ICMS 108/09</p> </td> <td> <p>BA e SP</p> </td> <td> <p>Cláusula terceira</p> </td> <td> <p>De acordo com a Cláusula terceira e o Anexo Único</p> </td> </tr> <tr> <td> </td> <td> </td> <td> <p>Protocolo ICMS 29/10</p> </td> <td> <p>BA e MG</p> </td> <td> <p>Cláusula terceira</p> </td> <td> <p>De acordo com a Cláusula terceira e o Anexo Único</p> </td> </tr> <tr> <td> <p>26</p> </td> <td> <p>Artigos de papelaria</p> </td> <td> <p>Protocolo ICMS 109/09</p> </td> <td> <p>BA e SP</p> </td> <td> <p>Cláusula terceira</p> </td> <td> <p>De acordo com a Cláusula terceira e o Anexo Único</p> </td> </tr> <tr> <td> </td> <td> </td> <td> <p>Protocolo ICMS 28/10</p> </td> <td> <p>BA e MG</p> </td> <td> <p>Cláusula terceira</p> </td> <td> <p>De acordo com a Cláusula terceira e o Anexo Único</p> </td> </tr> <tr> <td> <p>27</p> </td> <td> <p>Bicicletas e seus acessórios</p> </td> <td> <p>Protocolo ICMS 110/09</p> </td> <td> <p>BA e SP</p> </td> <td> <p>Cláusula terceira</p> </td> <td> <p>De acordo com a Cláusula terceira e o Anexo Único</p> </td> </tr> <tr> <td> </td> <td> </td> <td> <p>Protocolo ICMS 25/10</p> </td> <td> <p>BA e MG</p> </td> <td> <p>Cláusula terceira</p> </td> <td> <p>De acordo com a Cláusula terceira e o Anexo Único</p> </td> </tr> </tbody> </table>
+| ITEM | MERCADORIA | ACORDO | ESTADOS SIGNATÁRIOS | BASE DE CÁLCULO | MVA |
+| --- | --- | --- | --- | --- | --- |
+| 24 | Materiais de limpeza | Protocolo ICMS 106/09 | BA e SP | Cláusula terceira | De acordo com a Cláusula terceira e o Anexo Único |
+|  |  | Protocolo ICMS 27/10 | BA e MG | Cláusula terceira | De acordo com a Cláusula terceira e o Anexo Único |
+| 25 | Triciclos, patinetes, carros de pedais e outros brinquedos semelhantes de rodas; carrinhos para bonecos; bonecos; outros brinquedos; modelos reduzidos e modelos semelhantes para divertimento, mesmo animados; quebra-cabeças (puzzles) de qualquer tipo ? NCM 9503.00 | Protocolo ICMS 108/09 | BA e SP | Cláusula terceira | De acordo com a Cláusula terceira e o Anexo Único |
+|  |  | Protocolo ICMS 29/10 | BA e MG | Cláusula terceira | De acordo com a Cláusula terceira e o Anexo Único |
+| 26 | Artigos de papelaria | Protocolo ICMS 109/09 | BA e SP | Cláusula terceira | De acordo com a Cláusula terceira e o Anexo Único |
+|  |  | Protocolo ICMS 28/10 | BA e MG | Cláusula terceira | De acordo com a Cláusula terceira e o Anexo Único |
+| 27 | Bicicletas e seus acessórios | Protocolo ICMS 110/09 | BA e SP | Cláusula terceira | De acordo com a Cláusula terceira e o Anexo Único |
+|  |  | Protocolo ICMS 25/10 | BA e MG | Cláusula terceira | De acordo com a Cláusula terceira e o Anexo Único |
 
 IX - os itens 2 e 14 do Anexo 88:
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td colspan="2"> <p>MVA</p> </td> </tr> <tr> <td> </td> <td> </td> <td> <p>AQUISIÇÕES NA INDÚSTRIA</p> </td> <td> <p>AQUISIÇÕES NO ATACADO</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>Bebidas alcoólicas, exceto cervejas, chopes, aguardentes de cana e outras aguardentes simples</p> </td> <td colspan="2"> <p>Interna: 29,04% Alíq origem 7%: 64,40% Alíq origem 12%: 55,56%;</p> </td> </tr> <tr> <td> <p>14</p> </td> <td> <p>Produtos Farmacêuticos</p> </td> <td colspan="2"> </td> </tr> <tr> <td> <p>14.1</p> </td> <td> <p>Vacinas, soros e medicamentos de uso não-veterinário, inclusive derivados de plantas medicinais, absorventes higiênicos, fraldas, mamadeiras, bicos, gaze, algodão, atadura, esparadrapo, preservativos, seringas, escovas, pastas dentifrícias, provitaminas, vitaminas,contraceptivos, agulhas para seringas e demais produtos especificados no item 13 do inciso II do art. 353</p> </td> <td colspan="2"> <p>Os percentuais previstos no Convênio ICMS 76/94 e inciso I do § 2º do art. 61, de acordo com o local de origem das mercadorias.</p> </td> </tr> <tr> <td> <p>14.2</p> </td> <td> <p>Luvas cirúrgicas e luvas de procedimento ? NCM 4015.11.00 e 4015. 19.00</p> </td> <td colspan="2"> <p>De acordo com a Cláusula terceira e o Anexo Único do Protocolo ICMS 105/09.</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>ITEM</td><td>MERCADORIA</td><td colspan="2">MVA</td></tr>
+<tr><td></td><td></td><td>AQUISIÇÕES NA INDÚSTRIA</td><td>AQUISIÇÕES NO ATACADO</td></tr>
+<tr><td>2</td><td>Bebidas alcoólicas, exceto cervejas, chopes, aguardentes de cana e outras aguardentes simples</td><td colspan="2">Interna: 29,04% Alíq origem 7%: 64,40% Alíq origem 12%: 55,56%;</td></tr>
+<tr><td>14</td><td>Produtos Farmacêuticos</td><td colspan="2"></td></tr>
+<tr><td>14.1</td><td>Vacinas, soros e medicamentos de uso não-veterinário, inclusive derivados de plantas medicinais, absorventes higiênicos, fraldas, mamadeiras, bicos, gaze, algodão, atadura, esparadrapo, preservativos, seringas, escovas, pastas dentifrícias, provitaminas, vitaminas,contraceptivos, agulhas para seringas e demais produtos especificados no item 13 do inciso II do art. 353</td><td colspan="2">Os percentuais previstos no Convênio ICMS 76/94 e inciso I do § 2º do art. 61, de acordo com o local de origem das mercadorias.</td></tr>
+<tr><td>14.2</td><td>Luvas cirúrgicas e luvas de procedimento ? NCM 4015.11.00 e 4015. 19.00</td><td colspan="2">De acordo com a Cláusula terceira e o Anexo Único do Protocolo ICMS 105/09.</td></tr>
+</table>
 
 **Art. 2º** - Ficam acrescentados ao Regulamento do ICMS, aprovado pelo Decreto nº 6.284, de 14 de março de 1997, os seguintes dispositivos:
 
 I - o item 23-A ao Anexo 86, produzindo efeitos a partir de 1º de março de 2010:
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td> <p>ACORDO</p> </td> <td> <p>ESTADOS SIGNATÁRIOS</p> </td> <td> <p>BASE DE CÁLCULO</p> </td> <td> <p>MVA</p> </td> </tr> <tr> <td> <p>23-A</p> </td> <td> <p>Aguardentes de cana e outras aguardentes simples NCM 2208.40.00</p> </td> <td> <p>Protocolo ICMS 15/06</p> </td> <td> <p>AL, BA, CE, MA, MT, MS, PI, TO</p> </td> <td> <p>Cláusula quarta dos Protocolos 15/06</p> </td> <td> <p>Interna: 29,04% Alíq origem 7%: 44,59% Alíq origem 12%: 36,81%;</p> </td> </tr> </tbody> </table>
+| ITEM | MERCADORIA | ACORDO | ESTADOS SIGNATÁRIOS | BASE DE CÁLCULO | MVA |
+| --- | --- | --- | --- | --- | --- |
+| 23-A | Aguardentes de cana e outras aguardentes simples NCM 2208.40.00 | Protocolo ICMS 15/06 | AL, BA, CE, MA, MT, MS, PI, TO | Cláusula quarta dos Protocolos 15/06 | Interna: 29,04% Alíq origem 7%: 44,59% Alíq origem 12%: 36,81%; |
 
 II - o item 2-A ao Anexo 88:
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td colspan="2"> <p>MVA</p> </td> </tr> <tr> <td> </td> <td> </td> <td> <p>AQUISIÇÕES NA INDÚSTRIA</p> </td> <td> <p>AQUISIÇÕES NO ATACADO</p> </td> </tr> <tr> <td> <p>2-A</p> </td> <td> <p>Aguardentes de cana e outras aguardentes simples - NCM 2208.40.00</p> </td> <td colspan="2"> <p>Interna: 29,04% Alíq origem 7%: 44,59% Alíq origem 12%: 36,81%.</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>ITEM</td><td>MERCADORIA</td><td colspan="2">MVA</td></tr>
+<tr><td></td><td></td><td>AQUISIÇÕES NA INDÚSTRIA</td><td>AQUISIÇÕES NO ATACADO</td></tr>
+<tr><td>2-A</td><td>Aguardentes de cana e outras aguardentes simples - NCM 2208.40.00</td><td colspan="2">Interna: 29,04% Alíq origem 7%: 44,59% Alíq origem 12%: 36,81%.</td></tr>
+</table>
 
 **Art. 3º** - Fica prorrogada a vigência dos benefícios constantes dos dispositivos do Regulamento do ICMS, aprovado pelo Decreto nº 6.284, de 14 de março de 1997, a seguir indicados, alterando-se as datas ali previstas de 31/01/2010 para 31/12/2012, produzindo efeitos a partir de 01/02/2010 (Conv. ICMS 01/10):
 

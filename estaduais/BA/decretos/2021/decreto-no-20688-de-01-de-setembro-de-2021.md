@@ -47,4 +47,12 @@ Nelson Vicente Portela Pellegrino
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 16.001,87m²<br> 			LOCALIDADE: um lote da Fazenda Barreirinho<br> 			MUNICÍPIO: Caetanos - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte(m)</p> 			</td> 			<td> 			<p>Coord.Leste(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.414.606,461</p> 			</td> 			<td> 			<p>293.575,036</p> 			</td> 			<td> 			<p>234º5'30"</p> 			</td> 			<td> 			<p>64,64</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.414.568,553</p> 			</td> 			<td> 			<p>293.522,684</p> 			</td> 			<td> 			<p>238º7'57"</p> 			</td> 			<td> 			<p>154,06</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.414.626,822</p> 			</td> 			<td> 			<p>293.380,072</p> 			</td> 			<td> 			<p>294º31'42"</p> 			</td> 			<td> 			<p>158,66</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.414.735,531</p> 			</td> 			<td> 			<p>293.495,643</p> 			</td> 			<td> 			<p>281º39'3"</p> 			</td> 			<td> 			<p>151,53</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 528,86m<br> 			Área total: 16.001,87m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 16.001,87m²<br>LOCALIDADE: um lote da Fazenda Barreirinho<br>MUNICÍPIO: Caetanos - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte(m)</td><td>Coord.Leste(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>1</td><td>8.414.606,461</td><td>293.575,036</td><td>234º5'30"</td><td>64,64</td></tr>
+<tr><td>2</td><td>8.414.568,553</td><td>293.522,684</td><td>238º7'57"</td><td>154,06</td></tr>
+<tr><td>3</td><td>8.414.626,822</td><td>293.380,072</td><td>294º31'42"</td><td>158,66</td></tr>
+<tr><td>4</td><td>8.414.735,531</td><td>293.495,643</td><td>281º39'3"</td><td>151,53</td></tr>
+<tr><td colspan="5">Perímetro: 528,86m<br>Área total: 16.001,87m²</td></tr>
+</table>

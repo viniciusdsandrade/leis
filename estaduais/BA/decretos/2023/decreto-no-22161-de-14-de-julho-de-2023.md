@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Reservatório Elevado de Distribuição - RED 100m³<br> 			MUNICÍPIO: Santo Amaro - Bahia<br> 			LOCALIDADE: Distrito de Oliveira dos Campinhos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>519.863,2817</p> 			</td> 			<td> 			<p>8.631.606,8381</p> 			</td> 			<td> 			<p>55[º]56'48"</p> 			</td> 			<td> 			<p>15,04</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>519.875,7429</p> 			</td> 			<td> 			<p>8.631.615,2602</p> 			</td> 			<td> 			<p>120[º]44'18"</p> 			</td> 			<td> 			<p>25,35</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>519.897,5339</p> 			</td> 			<td> 			<p>8.631.602,3020</p> 			</td> 			<td> 			<p>239[º]21'04"</p> 			</td> 			<td> 			<p>15,04</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>519.884,5946</p> 			</td> 			<td> 			<p>8.631.594,6348</p> 			</td> 			<td> 			<p>299[º]47'40"</p> 			</td> 			<td> 			<p>24,56</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 333,16m²<br> 			Perímetro: 79,99m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Reservatório Elevado de Distribuição - RED 100m³<br>MUNICÍPIO: Santo Amaro - Bahia<br>LOCALIDADE: Distrito de Oliveira dos Campinhos</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>519.863,2817</td><td>8.631.606,8381</td><td>55[º]56'48"</td><td>15,04</td></tr>
+<tr><td>V2</td><td>V3</td><td>519.875,7429</td><td>8.631.615,2602</td><td>120[º]44'18"</td><td>25,35</td></tr>
+<tr><td>V3</td><td>V4</td><td>519.897,5339</td><td>8.631.602,3020</td><td>239[º]21'04"</td><td>15,04</td></tr>
+<tr><td>V4</td><td>V1</td><td>519.884,5946</td><td>8.631.594,6348</td><td>299[º]47'40"</td><td>24,56</td></tr>
+<tr><td colspan="6">Área: 333,16m²<br>Perímetro: 79,99m</td></tr>
+</table>

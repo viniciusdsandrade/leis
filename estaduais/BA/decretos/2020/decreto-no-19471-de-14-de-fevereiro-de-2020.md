@@ -42,4 +42,14 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: Rio do Antônio - Bahia<br> 			LOCALIDADE: Travessa Euzébio Dias dos Santos, s/n. </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>815.266,45</p> 			</td> 			<td> 			<p>8.404.504,34</p> 			</td> 			<td> 			<p>186°46'07''</p> 			</td> 			<td> 			<p>7,98</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>815.265,51</p> 			</td> 			<td> 			<p>8.404.496,42</p> 			</td> 			<td> 			<p>225°44'39''</p> 			</td> 			<td> 			<p>3,27</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>815.263,17</p> 			</td> 			<td> 			<p>8.404.494,14</p> 			</td> 			<td> 			<p>267°44'03''</p> 			</td> 			<td> 			<p>5,56</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>815.257,61</p> 			</td> 			<td> 			<p>8.404.493,92</p> 			</td> 			<td> 			<p>6°54'53''</p> 			</td> 			<td> 			<p>5,07</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>815.258,22</p> 			</td> 			<td> 			<p>8.404.498,95</p> 			</td> 			<td> 			<p>87°46'27''</p> 			</td> 			<td> 			<p>2,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>815.261,05</p> 			</td> 			<td> 			<p>8.404.499,06</p> 			</td> 			<td> 			<p>45°38'37''</p> 			</td> 			<td> 			<p>7,55</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 48,07m²<br> 			Perímetro: 32,26m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Rio do Antônio - Bahia<br>LOCALIDADE: Travessa Euzébio Dias dos Santos, s/n.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>815.266,45</td><td>8.404.504,34</td><td>186°46'07''</td><td>7,98</td></tr>
+<tr><td>V2</td><td>V3</td><td>815.265,51</td><td>8.404.496,42</td><td>225°44'39''</td><td>3,27</td></tr>
+<tr><td>V3</td><td>V4</td><td>815.263,17</td><td>8.404.494,14</td><td>267°44'03''</td><td>5,56</td></tr>
+<tr><td>V4</td><td>V5</td><td>815.257,61</td><td>8.404.493,92</td><td>6°54'53''</td><td>5,07</td></tr>
+<tr><td>V5</td><td>V6</td><td>815.258,22</td><td>8.404.498,95</td><td>87°46'27''</td><td>2,83</td></tr>
+<tr><td>V6</td><td>V1</td><td>815.261,05</td><td>8.404.499,06</td><td>45°38'37''</td><td>7,55</td></tr>
+<tr><td colspan="6">Área: 48,07m²<br>Perímetro: 32,26m</td></tr>
+</table>

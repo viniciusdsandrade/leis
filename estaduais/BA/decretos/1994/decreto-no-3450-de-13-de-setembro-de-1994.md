@@ -22,15 +22,32 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Assembléia Legislativa, o crédito suplementar no valor de R$632.000,00 (seiscentos e trinta e dois mil reais), a ser consignado às atividades a seguir mencionadas:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR               (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>01.01</p>   </td>   <td>   <p>01010212.003</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>362.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>01010212.014</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>270.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>632.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 01.01 | 01010212.003 | 3.4.00.00 | 362.000 |
+|  | 01010212.014 | 3.4.00.00 | 270.000 |
+|  |  | TOTAL | 632.000 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Legislativo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR      (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>01.01</p>   </td>   <td>   <p>01010212.003</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>362.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>01010212.014</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>270.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>632.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 01.01 | 01010212.003 | 3.4.90.39 | 00 | 362.000 |
+|  | 01010212.014 | 3.4.90.39 | 00 | 270.000 |
+|  |  |  | TOTAL | 632.000 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Legislativo aos projetos e atividades a seguir mencionados:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR      (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>01.01</p>   </td>   <td>   <p>01010212.006</p>   </td>   <td>   <p>3.4.90.92</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>30.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>01010212.007</p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>100.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>01010241.011</p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>65.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>01010241.012</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>125.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>280.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>01010251.014</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>25.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>7.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>632.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 01.01 | 01010212.006 | 3.4.90.92 | 00 | 30.000 |
+|  | 01010212.007 | 4.5.90.52 | 00 | 100.000 |
+|  | 01010241.011 | 4.5.90.52 | 00 | 65.000 |
+|  | 01010241.012 | 3.4.90.39 | 00 | 125.000 |
+|  |  | 4.5.90.52 | 00 | 280.000 |
+|  | 01010251.014 | 3.4.90.39 | 00 | 25.000 |
+|  |  | 4.5.90.52 | 00 | 7.000 |
+|  |  |  | TOTAL | 632.000 |
 
 **Art. 3º** - Este Decreto entra em vigor na data da sua publicação.
 

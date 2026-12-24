@@ -44,12 +44,33 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table> <tbody> <tr> <td colspan="5"> <p>LUIS EDUARDO MAGALHÃES - GALINHO</p> <p>ÁREA 49,00m²</p> <p>POÇO / RESERVATÓRIO</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>413784,5</p> </td> <td> <p>8679480,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>413777,5</p> </td> <td> <p>8679480,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>413777,5</p> </td> <td> <p>8679473,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>413784,5</p> </td> <td> <p>8679473,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">LUIS EDUARDO MAGALHÃES - GALINHO<br>ÁREA 49,00m²<br>POÇO / RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>413784,5</td><td>8679480,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>413777,5</td><td>8679480,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>413777,5</td><td>8679473,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>413784,5</td><td>8679473,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table> <tbody> <tr> <td colspan="5"> <p>LUIS EDUARDO MAGALHÃES - EMBURANA</p> <p>ÁREA 49,00m²</p> <p>POÇO</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>424662,5</p> </td> <td> <p>8661054,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>424655,5</p> </td> <td> <p>8661054,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>424655,5</p> </td> <td> <p>8661047,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>424662,5</p> </td> <td> <p>8661047,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">LUIS EDUARDO MAGALHÃES - EMBURANA<br>ÁREA 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>424662,5</td><td>8661054,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>424655,5</td><td>8661054,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>424655,5</td><td>8661047,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>424662,5</td><td>8661047,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO III
 
-<table> <tbody> <tr> <td colspan="5"> <p>LUIS EDUARDO MAGALHÃES - EMBURANA</p> <p>ÁREA 49,00m²</p> <p>RESERVATÓRIO</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>424583,5</p> </td> <td> <p>8661238,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>424576,5</p> </td> <td> <p>8661238,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>424576,5</p> </td> <td> <p>8661231,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>424583,5</p> </td> <td> <p>8661231,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">LUIS EDUARDO MAGALHÃES - EMBURANA<br>ÁREA 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>424583,5</td><td>8661238,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>424576,5</td><td>8661238,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>424576,5</td><td>8661231,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>424583,5</td><td>8661231,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

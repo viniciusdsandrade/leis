@@ -43,4 +43,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br> 			IMÓVEL: <em>Stand Pipe</em> 02<br> 			MUNICÍPIO: Iramaia - Bahia<br> 			LOCALIDADE: Fazenda Diamantina</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>298.763,764</p> 			</td> 			<td> 			<p>8.511.698,273</p> 			</td> 			<td> 			<p>90°21'05"</p> 			</td> 			<td> 			<p>8,15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>298.771,913</p> 			</td> 			<td> 			<p>8.511.698,223</p> 			</td> 			<td> 			<p>180°21'31"</p> 			</td> 			<td> 			<p>8,15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>298.771,863</p> 			</td> 			<td> 			<p>8.511.690,073</p> 			</td> 			<td> 			<p>270°21'05"</p> 			</td> 			<td> 			<p>8,15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>298.763,713</p> 			</td> 			<td> 			<p>8.511.690,123</p> 			</td> 			<td> 			<p>0°21'31"</p> 			</td> 			<td> 			<p>8,15</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 66,42m²<br> 			Perímetro: 32,60m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br>IMÓVEL: <em>Stand Pipe</em> 02<br>MUNICÍPIO: Iramaia - Bahia<br>LOCALIDADE: Fazenda Diamantina</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>298.763,764</td><td>8.511.698,273</td><td>90°21'05"</td><td>8,15</td></tr>
+<tr><td>V2</td><td>V3</td><td>298.771,913</td><td>8.511.698,223</td><td>180°21'31"</td><td>8,15</td></tr>
+<tr><td>V3</td><td>V4</td><td>298.771,863</td><td>8.511.690,073</td><td>270°21'05"</td><td>8,15</td></tr>
+<tr><td>V4</td><td>V1</td><td>298.763,713</td><td>8.511.690,123</td><td>0°21'31"</td><td>8,15</td></tr>
+<tr><td colspan="6">Área: 66,42m²<br>Perímetro: 32,60m</td></tr>
+</table>

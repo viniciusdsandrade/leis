@@ -44,4 +44,13 @@ Secretário do Meio Ambiente
 
 ANEXO ÚNICO
 
-<table>  <tr>   <td colspan="6">   <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas   Geográficas e UTM</p>   <p>IMÓVEL:           ESTAÇÃO ELEVATÓRIA DE ÁGUA BRUTA</p>   <p>MUNICÍPIO:     EUCLIDES DA CUNHA</p>   <p>LOCALIDADE: FAZENDA TIJOLO</p>   <p>DATUM:             WGS84</p>   <p>MERID. CENTRAL:                                        39º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte</p>   </td>   <td>   <p>Coord. Este</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8827215.32</p>   </td>   <td>   <p>522104.22</p>   </td>   <td>   <p>99º28'06"</p>   </td>   <td>   <p>60.00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8827205.45</p>   </td>   <td>   <p>522163.40</p>   </td>   <td>   <p>189º27'34"</p>   </td>   <td>   <p>50.00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8827156.14</p>   </td>   <td>   <p>522155.18</p>   </td>   <td>   <p>279º27'44"</p>   </td>   <td>   <p>60.00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8827166.00</p>   </td>   <td>   <p>522096.00</p>   </td>   <td>   <p>9º27'44"</p>   </td>   <td>   <p>50.00</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>Perímetro:220,00m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área Total:3.000,00m²                              0,3000Ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA BRUTA<br>MUNICÍPIO: EUCLIDES DA CUNHA<br>LOCALIDADE: FAZENDA TIJOLO<br>DATUM: WGS84<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8827215.32</td><td>522104.22</td><td>99º28'06"</td><td>60.00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8827205.45</td><td>522163.40</td><td>189º27'34"</td><td>50.00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8827156.14</td><td>522155.18</td><td>279º27'44"</td><td>60.00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8827166.00</td><td>522096.00</td><td>9º27'44"</td><td>50.00</td></tr>
+<tr><td colspan="2">Perímetro:220,00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Área Total:3.000,00m² 0,3000Ha</td><td></td><td></td><td></td></tr>
+</table>

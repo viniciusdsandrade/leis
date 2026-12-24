@@ -44,4 +44,14 @@ Secretário de Infraestrutura Hídrica e Saneamento em exercício
 
 .
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong></p>  <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p>  <p>IMÓVEL: Linha de Recalque III</p>  <p>MUNICÍPIO: Simões Filho - Bahia</p>  <p>LOCALIDADE: Avenida Germínio, s/n, Dame</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.587.056,4842 </p> </td> <td> <p>563.118,1463 </p> </td> <td> <p>23°57'457885''</p> </td> <td> <p>5,06</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.587.061,1061 </p> </td> <td> <p>563.120,2005 </p> </td> <td> <p>302°38'398997''</p> </td> <td> <p>39,12</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.587.082,2058 </p> </td> <td> <p>563.087,2641 </p> </td> <td> <p>238°17'127137''</p> </td> <td> <p>38,80</p> </td> </tr> <tr> <td> <p>V4 </p> </td> <td> <p>V5</p> </td> <td> <p>8.587.061,8082 </p> </td> <td> <p>563.054,2545 </p> </td> <td> <p>163°18'511879''</p> </td> <td> <p>5,18</p> </td> </tr> <tr> <td> <p>V5 </p> </td> <td> <p>V6</p> </td> <td> <p>8.587.056,8493 </p> </td> <td> <p>563.055,7409 </p> </td> <td> <p>58°17'129472''</p> </td> <td> <p>37,00</p> </td> </tr> <tr> <td> <p>V6 </p> </td> <td> <p>V1</p> </td> <td> <p>8.587.076,2987 </p> </td> <td> <p>563.087,2161 </p> </td> <td> <p>122°38'399509''</p> </td> <td> <p>36,73</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 379,12m²</p>  <p>Perímetro: 161,89m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Linha de Recalque III<br>MUNICÍPIO: Simões Filho - Bahia<br>LOCALIDADE: Avenida Germínio, s/n, Dame</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.587.056,4842</td><td>563.118,1463</td><td>23°57'457885''</td><td>5,06</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.587.061,1061</td><td>563.120,2005</td><td>302°38'398997''</td><td>39,12</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.587.082,2058</td><td>563.087,2641</td><td>238°17'127137''</td><td>38,80</td></tr>
+<tr><td>V4</td><td>V5</td><td>8.587.061,8082</td><td>563.054,2545</td><td>163°18'511879''</td><td>5,18</td></tr>
+<tr><td>V5</td><td>V6</td><td>8.587.056,8493</td><td>563.055,7409</td><td>58°17'129472''</td><td>37,00</td></tr>
+<tr><td>V6</td><td>V1</td><td>8.587.076,2987</td><td>563.087,2161</td><td>122°38'399509''</td><td>36,73</td></tr>
+<tr><td colspan="6">Área Total: 379,12m²<br>Perímetro: 161,89m</td></tr>
+</table>

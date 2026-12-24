@@ -47,4 +47,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação da Unidade Escolar<br> 			ÁREA: 4.947,62m²<br> 			MUNICÍPIO: Boa Nova - Bahia<br> 			LOCALIDADE: Rua Padre Vicente, nº 227</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8411568,22</p> 			</td> 			<td> 			<p>370145,61</p> 			</td> 			<td> 			<p>170°48'13''</p> 			</td> 			<td> 			<p>92,10</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8411477,30</p> 			</td> 			<td> 			<p>370160,33</p> 			</td> 			<td> 			<p>242°45'10''</p> 			</td> 			<td> 			<p>50,72</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8411454,08</p> 			</td> 			<td> 			<p>370115,24</p> 			</td> 			<td> 			<p>349°31'38''</p> 			</td> 			<td> 			<p>107,78</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8411560,06</p> 			</td> 			<td> 			<p>370095,65</p> 			</td> 			<td> 			<p>80°43'26''</p> 			</td> 			<td> 			<p>50,62</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 301,21m<br> 			Área Total: 4.947,62m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação da Unidade Escolar<br>ÁREA: 4.947,62m²<br>MUNICÍPIO: Boa Nova - Bahia<br>LOCALIDADE: Rua Padre Vicente, nº 227</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8411568,22</td><td>370145,61</td><td>170°48'13''</td><td>92,10</td></tr>
+<tr><td>P-02</td><td>8411477,30</td><td>370160,33</td><td>242°45'10''</td><td>50,72</td></tr>
+<tr><td>P-03</td><td>8411454,08</td><td>370115,24</td><td>349°31'38''</td><td>107,78</td></tr>
+<tr><td>P-04</td><td>8411560,06</td><td>370095,65</td><td>80°43'26''</td><td>50,62</td></tr>
+<tr><td colspan="5">Perímetro: 301,21m<br>Área Total: 4.947,62m²</td></tr>
+</table>

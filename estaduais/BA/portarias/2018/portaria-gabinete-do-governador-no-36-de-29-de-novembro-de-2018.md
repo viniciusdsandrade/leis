@@ -17,7 +17,9 @@ PORTARIA Nº 36 DE 29 DE NOVEMBRO DE 2018
 
 **O CHEFE DE GABINETE DO GOVERNADOR**, no uso de suas atribuições e tendo em vista os elementos constantes do Processo Administrativo abaixo relacionado, resolve conceder ao servidor nominado a seguir, a Gratificação Adicional por Tempo de Serviço, com base nos arts. 84 e 85, da Lei nº 6.677/94:
 
-<table> <tbody> <tr> <td> <p>    <strong>Processo</strong></p> </td> <td> <p><strong>Matrícula</strong></p> </td> <td> <p><strong>Nome</strong></p> </td> <td> <p><strong>Anuênio</strong></p> </td> <td> <p><strong>Total Grat.Adicional</strong></p> </td> <td> <p><strong>Vigência</strong></p> </td> </tr> <tr> <td> <p>0100180016885</p> </td> <td> <p>01.653.974-0</p> </td> <td> <p>FÁBIO SANTOS DO LAGO</p> </td> <td> <p>11%</p> </td> <td> <p>11%</p> </td> <td> <p>22.11.2018</p> </td> </tr> </tbody> </table>
+| **Processo** | **Matrícula** | **Nome** | **Anuênio** | **Total Grat.Adicional** | **Vigência** |
+| --- | --- | --- | --- | --- | --- |
+| 0100180016885 | 01.653.974-0 | FÁBIO SANTOS DO LAGO | 11% | 11% | 22.11.2018 |
 
 CÍCERO DE CARVALHO MONTEIRO
 

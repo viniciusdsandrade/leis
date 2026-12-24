@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas SIRGAS<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE-C<br> 			MUNICÍPIO: Iraquara - Bahia<br> 			LOCALIDADE: Rua de acesso pela BR-122, Km 24  </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>215.227,698</p> 			</td> 			<td> 			<p>8.646.006,558</p> 			</td> 			<td> 			<p>172º53'45"</p> 			</td> 			<td> 			<p>           8,87</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>215.228,795</p> 			</td> 			<td> 			<p>8.645.997,756</p> 			</td> 			<td> 			<p>244º06'14"</p> 			</td> 			<td> 			<p>         37,43</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>215.195,124</p> 			</td> 			<td> 			<p>8.645.981,409</p> 			</td> 			<td> 			<p>351º09'26"</p> 			</td> 			<td> 			<p>         21,34</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>215.191,843</p> 			</td> 			<td> 			<p>8.646.002,499</p> 			</td> 			<td> 			<p>83º32'29"</p> 			</td> 			<td> 			<p>         36,08</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 541,90m²<br> 			Perímetro: 103,73m </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas SIRGAS<br>IMÓVEL: Estação Elevatória de Esgoto - EEE-C<br>MUNICÍPIO: Iraquara - Bahia<br>LOCALIDADE: Rua de acesso pela BR-122, Km 24</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>215.227,698</td><td>8.646.006,558</td><td>172º53'45"</td><td>8,87</td></tr>
+<tr><td>V2</td><td>V3</td><td>215.228,795</td><td>8.645.997,756</td><td>244º06'14"</td><td>37,43</td></tr>
+<tr><td>V3</td><td>V4</td><td>215.195,124</td><td>8.645.981,409</td><td>351º09'26"</td><td>21,34</td></tr>
+<tr><td>V4</td><td>V1</td><td>215.191,843</td><td>8.646.002,499</td><td>83º32'29"</td><td>36,08</td></tr>
+<tr><td colspan="6">Área: 541,90m²<br>Perímetro: 103,73m</td></tr>
+</table>

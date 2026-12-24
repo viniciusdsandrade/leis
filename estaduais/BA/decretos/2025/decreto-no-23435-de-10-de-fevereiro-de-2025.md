@@ -47,4 +47,15 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 12.639,33m²<br> 			LOCALIDADE: Ligação Jaguara da Rodovia BA-052, Estrada do Feijão - Distrito de Jaguara<br> 			MUNICÍPIO: Feira de Santana - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8659426,10</p> 			</td> 			<td> 			<p>487887,64</p> 			</td> 			<td> 			<p>127°09'35''</p> 			</td> 			<td> 			<p>111,55</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8659358,72</p> 			</td> 			<td> 			<p>487976,54</p> 			</td> 			<td> 			<p>206°09'6''</p> 			</td> 			<td> 			<p>19,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8659340,92</p> 			</td> 			<td> 			<p>487967,80</p> 			</td> 			<td> 			<p>223°50'25''</p> 			</td> 			<td> 			<p>59,39</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8659298,08</p> 			</td> 			<td> 			<p>487926,66</p> 			</td> 			<td> 			<p>210°45'42''</p> 			</td> 			<td> 			<p>49,62</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8659255,44</p> 			</td> 			<td> 			<p>487901,28</p> 			</td> 			<td> 			<p>312°19'7''</p> 			</td> 			<td> 			<p>96,13</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8659320,16</p> 			</td> 			<td> 			<p>487830,20</p> 			</td> 			<td> 			<p>28°25'7''</p> 			</td> 			<td> 			<p>91,80</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-07</p> 			</td> 			<td> 			<p>8659400,90</p> 			</td> 			<td> 			<p>487873,89</p> 			</td> 			<td> 			<p>28°37'6''</p> 			</td> 			<td> 			<p>28,71</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 12.639,33m²<br> 			Perímetro: 457,03m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 12.639,33m²<br>LOCALIDADE: Ligação Jaguara da Rodovia BA-052, Estrada do Feijão - Distrito de Jaguara<br>MUNICÍPIO: Feira de Santana - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8659426,10</td><td>487887,64</td><td>127°09'35''</td><td>111,55</td></tr>
+<tr><td>P-02</td><td>8659358,72</td><td>487976,54</td><td>206°09'6''</td><td>19,83</td></tr>
+<tr><td>P-03</td><td>8659340,92</td><td>487967,80</td><td>223°50'25''</td><td>59,39</td></tr>
+<tr><td>P-04</td><td>8659298,08</td><td>487926,66</td><td>210°45'42''</td><td>49,62</td></tr>
+<tr><td>P-05</td><td>8659255,44</td><td>487901,28</td><td>312°19'7''</td><td>96,13</td></tr>
+<tr><td>P-06</td><td>8659320,16</td><td>487830,20</td><td>28°25'7''</td><td>91,80</td></tr>
+<tr><td>P-07</td><td>8659400,90</td><td>487873,89</td><td>28°37'6''</td><td>28,71</td></tr>
+<tr><td colspan="5">Área Total: 12.639,33m²<br>Perímetro: 457,03m</td></tr>
+</table>

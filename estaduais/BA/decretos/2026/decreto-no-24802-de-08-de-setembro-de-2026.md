@@ -43,4 +43,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br> 			IMÓVEL: Caixa Quebra Pressão 01 - CQP01<br> 			MUNICÍPIO: Vitória da Conquista - Bahia<br> 			LOCALIDADE: Projeto de Assentamento PA Mocambo/Bonfim</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>318.766,887</p> 			</td> 			<td> 			<p>8.349.807,917</p> 			</td> 			<td> 			<p>82°41'34"</p> 			</td> 			<td> 			<p>7,65</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>318.774,475</p> 			</td> 			<td> 			<p>8.349.808,890</p> 			</td> 			<td> 			<p>172°42'01"</p> 			</td> 			<td> 			<p>7,65</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>318.775,447</p> 			</td> 			<td> 			<p>8.349.801,302</p> 			</td> 			<td> 			<p>262°41'34"</p> 			</td> 			<td> 			<p>7,65</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>318.767,859</p> 			</td> 			<td> 			<p>8.349.800,329</p> 			</td> 			<td> 			<p>352°42'01"</p> 			</td> 			<td> 			<p>7,65</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 58,52m²<br> 			Perímetro: 30,60m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br>IMÓVEL: Caixa Quebra Pressão 01 - CQP01<br>MUNICÍPIO: Vitória da Conquista - Bahia<br>LOCALIDADE: Projeto de Assentamento PA Mocambo/Bonfim</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>318.766,887</td><td>8.349.807,917</td><td>82°41'34"</td><td>7,65</td></tr>
+<tr><td>V2</td><td>V3</td><td>318.774,475</td><td>8.349.808,890</td><td>172°42'01"</td><td>7,65</td></tr>
+<tr><td>V3</td><td>V4</td><td>318.775,447</td><td>8.349.801,302</td><td>262°41'34"</td><td>7,65</td></tr>
+<tr><td>V4</td><td>V1</td><td>318.767,859</td><td>8.349.800,329</td><td>352°42'01"</td><td>7,65</td></tr>
+<tr><td colspan="6">Área: 58,52m²<br>Perímetro: 30,60m</td></tr>
+</table>

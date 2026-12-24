@@ -47,4 +47,16 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 6.475,90m²<br> 			LOCALIDADE: Rua da Lagoa, s/n<br> 			MUNICÍPIO: Rafael Jambeiro - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8628078,47</p> 			</td> 			<td> 			<p>445411,94</p> 			</td> 			<td> 			<p>94°42'31''</p> 			</td> 			<td> 			<p>31,19</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8628075,91</p> 			</td> 			<td> 			<p>445443,02</p> 			</td> 			<td> 			<p>94°42'20''</p> 			</td> 			<td> 			<p>22,92</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8628074,03</p> 			</td> 			<td> 			<p>445465,86</p> 			</td> 			<td> 			<p>95°04'41''</p> 			</td> 			<td> 			<p>89,25</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8628066,13</p> 			</td> 			<td> 			<p>445554,76</p> 			</td> 			<td> 			<p>206°47'39''</p> 			</td> 			<td> 			<p>60,41</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8628012,21</p> 			</td> 			<td> 			<p>445527,53</p> 			</td> 			<td> 			<p>295°35'43''</p> 			</td> 			<td> 			<p>31,18</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8628025,68</p> 			</td> 			<td> 			<p>445499,41</p> 			</td> 			<td> 			<p>208°50'35''</p> 			</td> 			<td> 			<p>24,19</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-07</p> 			</td> 			<td> 			<p>8628004,49</p> 			</td> 			<td> 			<p>445487,74</p> 			</td> 			<td> 			<p>303°24'28''</p> 			</td> 			<td> 			<p>105,29</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-08</p> 			</td> 			<td> 			<p>8628062,46</p> 			</td> 			<td> 			<p>445399,85</p> 			</td> 			<td> 			<p>37°03'30''</p> 			</td> 			<td> 			<p>20,06</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 6.475,90m²<br> 			Perímetro: 384,46m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 6.475,90m²<br>LOCALIDADE: Rua da Lagoa, s/n<br>MUNICÍPIO: Rafael Jambeiro - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8628078,47</td><td>445411,94</td><td>94°42'31''</td><td>31,19</td></tr>
+<tr><td>P-02</td><td>8628075,91</td><td>445443,02</td><td>94°42'20''</td><td>22,92</td></tr>
+<tr><td>P-03</td><td>8628074,03</td><td>445465,86</td><td>95°04'41''</td><td>89,25</td></tr>
+<tr><td>P-04</td><td>8628066,13</td><td>445554,76</td><td>206°47'39''</td><td>60,41</td></tr>
+<tr><td>P-05</td><td>8628012,21</td><td>445527,53</td><td>295°35'43''</td><td>31,18</td></tr>
+<tr><td>P-06</td><td>8628025,68</td><td>445499,41</td><td>208°50'35''</td><td>24,19</td></tr>
+<tr><td>P-07</td><td>8628004,49</td><td>445487,74</td><td>303°24'28''</td><td>105,29</td></tr>
+<tr><td>P-08</td><td>8628062,46</td><td>445399,85</td><td>37°03'30''</td><td>20,06</td></tr>
+<tr><td colspan="5">Área Total: 6.475,90m²<br>Perímetro: 384,46m</td></tr>
+</table>

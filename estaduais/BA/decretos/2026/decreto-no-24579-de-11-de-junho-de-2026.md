@@ -43,4 +43,17 @@ Joaquim Belarmino Cardoso Neto
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO ÚNICO<br> 			LOCALIDADE: Lobato, Subúrbio Ferroviário<br> 			MUNICÍPIO: Salvador<br> 			ÁREA: 2.261,254m²</p> 			</td> 		</tr> 		<tr> 			<td rowspan="2"> 			<p>PONTO</p> 			</td> 			<td colspan="2"> 			<p>COORDENADAS (UTM)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V-1</p> 			</td> 			<td> 			<p>555.882.657</p> 			</td> 			<td> 			<p>8.571.165.181</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V-2</p> 			</td> 			<td> 			<p>555.897.567</p> 			</td> 			<td> 			<p>8.571.157.738</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V-3</p> 			</td> 			<td> 			<p>555.908.387</p> 			</td> 			<td> 			<p>8.571.150.449</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V-4</p> 			</td> 			<td> 			<p>555.875.304</p> 			</td> 			<td> 			<p>8.571.090.777</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V-5</p> 			</td> 			<td> 			<p>555.849.722</p> 			</td> 			<td> 			<p>8.571.106.186</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V-6</p> 			</td> 			<td> 			<p>555.859.526</p> 			</td> 			<td> 			<p>8.571.128.238</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V-7</p> 			</td> 			<td> 			<p>555.863.875</p> 			</td> 			<td> 			<p>8.571.136.889</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V-8</p> 			</td> 			<td> 			<p>555.860.159</p> 			</td> 			<td> 			<p>8.571.145.542</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V-1</p> 			</td> 			<td> 			<p>555.882.657</p> 			</td> 			<td> 			<p>8.571.165.181</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>LOCALIDADE: Lobato, Subúrbio Ferroviário<br>MUNICÍPIO: Salvador<br>ÁREA: 2.261,254m²</td></tr>
+<tr><td rowspan="2">PONTO</td><td colspan="2">COORDENADAS (UTM)</td></tr>
+<tr><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>V-1</td><td>555.882.657</td><td>8.571.165.181</td></tr>
+<tr><td>V-2</td><td>555.897.567</td><td>8.571.157.738</td></tr>
+<tr><td>V-3</td><td>555.908.387</td><td>8.571.150.449</td></tr>
+<tr><td>V-4</td><td>555.875.304</td><td>8.571.090.777</td></tr>
+<tr><td>V-5</td><td>555.849.722</td><td>8.571.106.186</td></tr>
+<tr><td>V-6</td><td>555.859.526</td><td>8.571.128.238</td></tr>
+<tr><td>V-7</td><td>555.863.875</td><td>8.571.136.889</td></tr>
+<tr><td>V-8</td><td>555.860.159</td><td>8.571.145.542</td></tr>
+<tr><td>V-1</td><td>555.882.657</td><td>8.571.165.181</td></tr>
+</table>

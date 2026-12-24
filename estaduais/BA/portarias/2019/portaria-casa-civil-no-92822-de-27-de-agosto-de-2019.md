@@ -17,7 +17,9 @@ PORTARIA Nº 00092822 DE 27 DE AGOSTO DE 2019
 
 **O(A) Secretário de Estado do(a) CASA CIVIL - CASA CIVIL,** no uso de suas atribuições e tendo em vista o disposto no(a) art. 116 da Lei nº 6.677, de 26 de setembro de 1994, **resolve** averbar, nos registros funcionais do(s) servidor(es) do Quadro de Pessoal do(a) CASA CIVIL, o tempo de serviço prestado à Administração Pública:
 
-<table> <tbody> <tr> <td> <p>Matrícula</p> </td> <td> <p>Nome</p> </td> <td> <p>Cargo</p> </td> <td> <p>Órgão</p> </td> <td> <p>Poder/Esfera</p> </td> <td> <p>Data Início</p> </td> <td> <p>Data Fim</p> </td> </tr> <tr> <td> <p>14191367</p> </td> <td> <p><strong>REGIVALTER ALVES DE BRITO</strong></p> </td> <td> <p>Analista técnico</p> </td> <td> <p>CASA CIVIL</p> </td> <td> <p>Executivo/Estado</p> </td> <td> <p>11.07.1990</p> </td> <td> <p>06.01.1991</p> </td> </tr> </tbody> </table>
+| Matrícula | Nome | Cargo | Órgão | Poder/Esfera | Data Início | Data Fim |
+| --- | --- | --- | --- | --- | --- | --- |
+| 14191367 | **REGIVALTER ALVES DE BRITO** | Analista técnico | CASA CIVIL | Executivo/Estado | 11.07.1990 | 06.01.1991 |
 
 Finalidade: APOSENTADORIA
 

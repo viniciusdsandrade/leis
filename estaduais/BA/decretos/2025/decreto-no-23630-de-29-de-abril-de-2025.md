@@ -43,4 +43,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong><br> 			OBJETO: Execução de Obras de Contenção e Estabilização de Encostas<br> 			MUNICÍPIO: Salvador – Bahia<br> 			LOCALIDADE: Vale dos Lagos<br> 			ÁREA: 3.896,50m²</p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Vértice</strong></p> 			</td> 			<td> 			<p><strong>E (m)</strong></p> 			</td> 			<td> 			<p><strong>N (m)</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>563.229,04</p> 			</td> 			<td> 			<p>8.569.611,46</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>563.265,69</p> 			</td> 			<td> 			<p>8.569.628,64</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>563.313,65</p> 			</td> 			<td> 			<p>8.569.559,47</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>563.265,94</p> 			</td> 			<td> 			<p>8.569.536,38</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br>OBJETO: Execução de Obras de Contenção e Estabilização de Encostas<br>MUNICÍPIO: Salvador – Bahia<br>LOCALIDADE: Vale dos Lagos<br>ÁREA: 3.896,50m²</td></tr>
+<tr><td><strong>Vértice</strong></td><td><strong>E (m)</strong></td><td><strong>N (m)</strong></td></tr>
+<tr><td>1</td><td>563.229,04</td><td>8.569.611,46</td></tr>
+<tr><td>2</td><td>563.265,69</td><td>8.569.628,64</td></tr>
+<tr><td>3</td><td>563.313,65</td><td>8.569.559,47</td></tr>
+<tr><td>4</td><td>563.265,94</td><td>8.569.536,38</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>

@@ -17,7 +17,9 @@ PORTARIA Nº 12 DE 22 DE MARÇO DE 2018
 
 O CHEFE DE GABINETE DO GOVERNADOR, no uso de suas atribuições, com base no art.116, da Lei Estadual nº 6.677/94, resolve AVERBAR, nos registros funcionais do servidor do Quadro de Pessoal do Gabinete do Governador abaixo relacionado, o tempo de serviço prestado à Administração Pública Estadual:
 
-<table> <tbody> <tr> <td> <p>    Processo</p> </td> <td> <p>Matrícula</p> </td> <td> <p>Nome</p> </td> <td> <p>Cargo/Função</p> </td> <td> <p>Órgão</p> </td> <td> <p>Poder/Esfera</p> </td> <td> <p>Data Início</p> </td> <td> <p>Data Fim</p> </td> <td> <p>Finalidade</p> </td> </tr> <tr> <td> <p>0100180006529</p> </td> <td> <p>01.637.333-0</p> </td> <td> <p>LEANDRO ALFREDO SILVA AZEVEDO</p> </td> <td> <p>Assist. Adm.Clas-se III nív.I/Reda<br> Inspet. Sist.Educacional, DAI-4</p> </td> <td> <p>SEC<br> <br> SEC</p> </td> <td> <p>Executivo Estadual<br> <br> Executivo Estadual</p> </td> <td> <p>03.05.2004<br> <br> 03.05.2008</p> </td> <td> <p>02.05.2008<br> <br> 02.02.2018</p> </td> <td> <p>Grat.Adic.Tempo de Serviço<br> Grat.Adic.Tempo de Serviço.</p> </td> </tr> </tbody> </table>
+| Processo | Matrícula | Nome | Cargo/Função | Órgão | Poder/Esfera | Data Início | Data Fim | Finalidade |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0100180006529 | 01.637.333-0 | LEANDRO ALFREDO SILVA AZEVEDO | Assist. Adm.Clas-se III nív.I/Reda<br>Inspet. Sist.Educacional, DAI-4 | SEC<br>SEC | Executivo Estadual<br>Executivo Estadual | 03.05.2004<br>03.05.2008 | 02.05.2008<br>02.02.2018 | Grat.Adic.Tempo de Serviço<br>Grat.Adic.Tempo de Serviço. |
 
 CÍCERO DE CARVALHO MONTEIRO
 

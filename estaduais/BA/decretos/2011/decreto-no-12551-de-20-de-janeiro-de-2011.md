@@ -82,7 +82,11 @@ VIII - a coluna "MVA", do item 39, do Anexo 88:
 
 IX - a coluna "MVA", do item 40, do Anexo 88:
 
-<table> <tbody> <tr> <td colspan="2"> <p>MVA</p> </td> </tr> <tr> <td> <p>AQUISIÇÕES NA INDÚSTRIA</p> </td> <td> <p>AQUISIÇÕES NO ATACADO</p> </td> </tr> <tr> <td colspan="2"> <p>Interna: 57%</p> <p>Alíq. Origem 7%: 75,92%</p> <p>Alíq. Origem 12%: 66,46%</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="2">MVA</td></tr>
+<tr><td>AQUISIÇÕES NA INDÚSTRIA</td><td>AQUISIÇÕES NO ATACADO</td></tr>
+<tr><td colspan="2">Interna: 57%<br>Alíq. Origem 7%: 75,92%<br>Alíq. Origem 12%: 66,46%</td></tr>
+</table>
 
 X - a coluna "MVA", do item 41, do Anexo 88:
 
@@ -114,7 +118,9 @@ II - consumida, a mercadoria que for utilizada diretamente no processo de indust
 
 IV - o item 193, ao Anexo 93 (Conv. ICMS 176/10), com efeitos a partir de 01/03/2011:
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>NBM/SH</p> </td> <td> <p>EQUIPAMENTOS E INSUMOS</p> </td> </tr> <tr> <td> <p>193</p> </td> <td> <p>9021.29.00</p> <p>9021.10.10</p> <p>9021.10.20</p> </td> <td> <p>Implantes osseointegráveis, na forma de parafuso, e seus componentes manufaturados, tais como tampas de proteção, montadores, conjuntos, pilares (cicatrizador, conector, de transferência ou temporário), cilindros, seus acessórios, destinados a sustentar, amparar, acoplar ou fixar próteses dentárias..</p> </td> </tr> </tbody> </table>
+| ITEM | NBM/SH | EQUIPAMENTOS E INSUMOS |
+| --- | --- | --- |
+| 193 | 9021.29.00<br>9021.10.10<br>9021.10.20 | Implantes osseointegráveis, na forma de parafuso, e seus componentes manufaturados, tais como tampas de proteção, montadores, conjuntos, pilares (cicatrizador, conector, de transferência ou temporário), cilindros, seus acessórios, destinados a sustentar, amparar, acoplar ou fixar próteses dentárias.. |
 
 **Art. 3º** - Fica acrescido o § 3º, ao art. 7º, do Regulamento do Processo Administrativo Fiscal, aprovado pelo Decreto nº 7.629 , de 09 de julho de 1999, com a seguinte redação:
 

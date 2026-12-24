@@ -864,4 +864,149 @@ ANEXO ÚNICO
 
 QUADRO DE CARGOS EM COMISSÃO DA SUPERINTENDÊNCIA DE ASSUNTOS PENAIS - SAP
 
-<table> <tbody> <tr> <td> <p>CARGO</p> </td> <td> <p>SIMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td colspan="3"> <p>1.       GABINETE DO SUPERINTENDENTE DE ASSUNTOS PENAIS</p> </td> </tr> <tr> <td> <p>Superintendente</p> </td> <td> <p>DAS-2A</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador I</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Assessor Administrativo</p> </td> <td> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>2.       COORDENAÇÃO ADMINISTRATIVA E FINANCEIRA</p> </td> </tr> <tr> <td> <p>Coordenador I</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador II</p> </td> <td> <p>DAS-3</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td> <p>DAI-4</p> </td> <td> <p>04</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td> <p>08</p> </td> </tr> <tr> <td> <p>Assistente de Execução Orçamentária</p> </td> <td> <p>DAI-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>3.       COORDENAÇÃO DE GESTÃO INTEGRADA DA AÇÃO PENAL</p> </td> </tr> <tr> <td> <p>Coordenador I</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador II</p> </td> <td> <p>DAS-3</p> </td> <td> <p>04</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador V</p> </td> <td> <p>DAI-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>4.       COORDENAÇÃO DE ESTUDO E DESENVOLVIMENTO DA GESTÃO PENAL</p> </td> </tr> <tr> <td> <p>Coordenador I</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador II</p> </td> <td> <p>DAS-3</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>5.       PRESÍDIO DE SALVADOR</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor Adjunto</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td> <p>08</p> </td> </tr> <tr> <td> <p>Coordenador V</p> </td> <td> <p>DAI-6</p> </td> <td> <p>08</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>6.       PENITENCIÁRIA LEMOS BRITO</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor Adjunto</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td> <p>08</p> </td> </tr> <tr> <td> <p>Coordenador V</p> </td> <td> <p>DAI-6</p> </td> <td> <p>08</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>7.       COLÔNIA LAFAYETE COUTINHO</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-2D</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor Adjunto</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td> <p>05</p> </td> </tr> <tr> <td> <p>Coordenador V</p> </td> <td> <p>DAI-6</p> </td> <td> <p>09</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>8.       COLÔNIA PENAL DE SIMÕES FILHO</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-2D</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor Adjunto</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>9.       CONJUNTO PENAL FEMININO</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor Adjunto</p> </td> <td> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td> <p>05</p> </td> </tr> <tr> <td> <p>Coordenador V</p> </td> <td> <p>DAI-6</p> </td> <td> <p>08</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>10.      CONJUNTO PENAL DE FEIRA DE SANTANA</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor Adjunto</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td> <p>08</p> </td> </tr> <tr> <td> <p>Coordenador V</p> </td> <td> <p>DAI-6</p> </td> <td> <p>08</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>11.      CONJUNTO PENAL DE JEQUIÉ</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor Adjunto</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td> <p>08</p> </td> </tr> <tr> <td> <p>Coordenador V</p> </td> <td> <p>DAI-6</p> </td> <td> <p>08</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>12.      CONJUNTO PENAL DE TEIXEIRA DE FREITAS</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-2D</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor Adjunto</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td> <p>05</p> </td> </tr> <tr> <td> <p>Coordenador V</p> </td> <td> <p>DAI-6</p> </td> <td> <p>09</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>13.      CONJUNTO PENAL DE VALENÇA</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-2D</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor Adjunto</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>14.      CONJUNTO PENAL DE JUAZEIRO</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-2D</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor Adjunto</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>15.      CONJUNTO PENAL DE SERRINHA</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor Adjunto</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>16.      PRESÍDIO ADVOGADO ARISTON CARDOSO</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor Adjunto</p> </td> <td> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td> <p>05</p> </td> </tr> <tr> <td> <p>Coordenador V</p> </td> <td> <p>DAI-6</p> </td> <td> <p>04</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>17.      PRESÍDIO ADVOGADO NILTON GONÇALVES</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor Adjunto</p> </td> <td> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td> <p>05</p> </td> </tr> <tr> <td> <p>Coordenador V</p> </td> <td> <p>DAI-6</p> </td> <td> <p>04</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>18.      PRESÍDIO ADVOGADO RUY PENALVA</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor Adjunto</p> </td> <td> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td> <p>05</p> </td> </tr> <tr> <td> <p>Coordenador V</p> </td> <td> <p>DAI-6</p> </td> <td> <p>04</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>19.      PRESÍDIO REGIONAL DE PAULO AFONSO</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor Adjunto</p> </td> <td> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td> <p>05</p> </td> </tr> <tr> <td> <p>Coordenador V</p> </td> <td> <p>DAI-6</p> </td> <td> <p>04</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>20.      HOSPITAL DE CUSTODIA E TRATAMENTO</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor Adjunto</p> </td> <td> <p>DAS-2D</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador II</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td> <p>DAI-4</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td> <p>08</p> </td> </tr> <tr> <td> <p>Coordenador V</p> </td> <td> <p>DAI-6</p> </td> <td> <p>10</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>21.      CASA DO ALBERGADO E EGRESSOS</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor Adjunto</p> </td> <td> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>Coordenador V</p> </td> <td> <p>DAI-6</p> </td> <td> <p>05</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>22.      CENTRO DE OBSERVAÇÃO PENAL</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor Adjunto</p> </td> <td> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td> <p>04</p> </td> </tr> <tr> <td> <p>Coordenador V</p> </td> <td> <p>DAI-6</p> </td> <td> <p>08</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>23.      CENTRAL MÉDICA PENITENCIÁRIA</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-2D</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor Adjunto</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td> <p>04</p> </td> </tr> <tr> <td> <p>Coordenador V</p> </td> <td> <p>DAI-6</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>24.      UNIDADE ESPECIAL DISCIPLINAR</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor Adjunto</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td> <p>07</p> </td> </tr> <tr> <td> <p>Coordenador V</p> </td> <td> <p>DAI-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td> <p>01</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>CARGO</td><td>SIMBOLO</td><td>QUANTIDADE</td></tr>
+<tr><td colspan="3">1. GABINETE DO SUPERINTENDENTE DE ASSUNTOS PENAIS</td></tr>
+<tr><td>Superintendente</td><td>DAS-2A</td><td>01</td></tr>
+<tr><td>Coordenador I</td><td>DAS-2C</td><td>01</td></tr>
+<tr><td>Assessor Administrativo</td><td>DAI-4</td><td>01</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td>01</td></tr>
+<tr><td colspan="3">2. COORDENAÇÃO ADMINISTRATIVA E FINANCEIRA</td></tr>
+<tr><td>Coordenador I</td><td>DAS-2C</td><td>01</td></tr>
+<tr><td>Coordenador II</td><td>DAS-3</td><td>03</td></tr>
+<tr><td>Coordenador III</td><td>DAI-4</td><td>04</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td>08</td></tr>
+<tr><td>Assistente de Execução Orçamentária</td><td>DAI-5</td><td>01</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td>01</td></tr>
+<tr><td colspan="3">3. COORDENAÇÃO DE GESTÃO INTEGRADA DA AÇÃO PENAL</td></tr>
+<tr><td>Coordenador I</td><td>DAS-2C</td><td>01</td></tr>
+<tr><td>Coordenador II</td><td>DAS-3</td><td>04</td></tr>
+<tr><td>Coordenador III</td><td>DAI-4</td><td>01</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td>01</td></tr>
+<tr><td>Coordenador V</td><td>DAI-6</td><td>01</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td>01</td></tr>
+<tr><td colspan="3">4. COORDENAÇÃO DE ESTUDO E DESENVOLVIMENTO DA GESTÃO PENAL</td></tr>
+<tr><td>Coordenador I</td><td>DAS-2C</td><td>01</td></tr>
+<tr><td>Coordenador II</td><td>DAS-3</td><td>02</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td>01</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td>01</td></tr>
+<tr><td colspan="3">5. PRESÍDIO DE SALVADOR</td></tr>
+<tr><td>Diretor</td><td>DAS-2C</td><td>01</td></tr>
+<tr><td>Diretor Adjunto</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Coordenador III</td><td>DAI-4</td><td>01</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td>08</td></tr>
+<tr><td>Coordenador V</td><td>DAI-6</td><td>08</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td>01</td></tr>
+<tr><td colspan="3">6. PENITENCIÁRIA LEMOS BRITO</td></tr>
+<tr><td>Diretor</td><td>DAS-2C</td><td>01</td></tr>
+<tr><td>Diretor Adjunto</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Coordenador III</td><td>DAI-4</td><td>01</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td>08</td></tr>
+<tr><td>Coordenador V</td><td>DAI-6</td><td>08</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td>01</td></tr>
+<tr><td colspan="3">7. COLÔNIA LAFAYETE COUTINHO</td></tr>
+<tr><td>Diretor</td><td>DAS-2D</td><td>01</td></tr>
+<tr><td>Diretor Adjunto</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td>05</td></tr>
+<tr><td>Coordenador V</td><td>DAI-6</td><td>09</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td>01</td></tr>
+<tr><td colspan="3">8. COLÔNIA PENAL DE SIMÕES FILHO</td></tr>
+<tr><td>Diretor</td><td>DAS-2D</td><td>01</td></tr>
+<tr><td>Diretor Adjunto</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td>01</td></tr>
+<tr><td colspan="3">9. CONJUNTO PENAL FEMININO</td></tr>
+<tr><td>Diretor</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Diretor Adjunto</td><td>DAI-4</td><td>01</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td>05</td></tr>
+<tr><td>Coordenador V</td><td>DAI-6</td><td>08</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td>01</td></tr>
+<tr><td colspan="3">10. CONJUNTO PENAL DE FEIRA DE SANTANA</td></tr>
+<tr><td>Diretor</td><td>DAS-2C</td><td>01</td></tr>
+<tr><td>Diretor Adjunto</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Coordenador III</td><td>DAI-4</td><td>01</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td>08</td></tr>
+<tr><td>Coordenador V</td><td>DAI-6</td><td>08</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td>01</td></tr>
+<tr><td colspan="3">11. CONJUNTO PENAL DE JEQUIÉ</td></tr>
+<tr><td>Diretor</td><td>DAS-2C</td><td>01</td></tr>
+<tr><td>Diretor Adjunto</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Coordenador III</td><td>DAI-4</td><td>01</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td>08</td></tr>
+<tr><td>Coordenador V</td><td>DAI-6</td><td>08</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td>01</td></tr>
+<tr><td colspan="3">12. CONJUNTO PENAL DE TEIXEIRA DE FREITAS</td></tr>
+<tr><td>Diretor</td><td>DAS-2D</td><td>01</td></tr>
+<tr><td>Diretor Adjunto</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td>05</td></tr>
+<tr><td>Coordenador V</td><td>DAI-6</td><td>09</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td>01</td></tr>
+<tr><td colspan="3">13. CONJUNTO PENAL DE VALENÇA</td></tr>
+<tr><td>Diretor</td><td>DAS-2D</td><td>01</td></tr>
+<tr><td>Diretor Adjunto</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td>01</td></tr>
+<tr><td colspan="3">14. CONJUNTO PENAL DE JUAZEIRO</td></tr>
+<tr><td>Diretor</td><td>DAS-2D</td><td>01</td></tr>
+<tr><td>Diretor Adjunto</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td>01</td></tr>
+<tr><td colspan="3">15. CONJUNTO PENAL DE SERRINHA</td></tr>
+<tr><td>Diretor</td><td>DAS-2C</td><td>01</td></tr>
+<tr><td>Diretor Adjunto</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Coordenador III</td><td>DAI-4</td><td>01</td></tr>
+<tr><td colspan="3">16. PRESÍDIO ADVOGADO ARISTON CARDOSO</td></tr>
+<tr><td>Diretor</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Diretor Adjunto</td><td>DAI-4</td><td>01</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td>05</td></tr>
+<tr><td>Coordenador V</td><td>DAI-6</td><td>04</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td>01</td></tr>
+<tr><td colspan="3">17. PRESÍDIO ADVOGADO NILTON GONÇALVES</td></tr>
+<tr><td>Diretor</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Diretor Adjunto</td><td>DAI-4</td><td>01</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td>05</td></tr>
+<tr><td>Coordenador V</td><td>DAI-6</td><td>04</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td>01</td></tr>
+<tr><td colspan="3">18. PRESÍDIO ADVOGADO RUY PENALVA</td></tr>
+<tr><td>Diretor</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Diretor Adjunto</td><td>DAI-4</td><td>01</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td>05</td></tr>
+<tr><td>Coordenador V</td><td>DAI-6</td><td>04</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td>01</td></tr>
+<tr><td colspan="3">19. PRESÍDIO REGIONAL DE PAULO AFONSO</td></tr>
+<tr><td>Diretor</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Diretor Adjunto</td><td>DAI-4</td><td>01</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td>05</td></tr>
+<tr><td>Coordenador V</td><td>DAI-6</td><td>04</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td>01</td></tr>
+<tr><td colspan="3">20. HOSPITAL DE CUSTODIA E TRATAMENTO</td></tr>
+<tr><td>Diretor</td><td>DAS-2C</td><td>01</td></tr>
+<tr><td>Diretor Adjunto</td><td>DAS-2D</td><td>01</td></tr>
+<tr><td>Coordenador II</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Coordenador III</td><td>DAI-4</td><td>02</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td>08</td></tr>
+<tr><td>Coordenador V</td><td>DAI-6</td><td>10</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td>01</td></tr>
+<tr><td colspan="3">21. CASA DO ALBERGADO E EGRESSOS</td></tr>
+<tr><td>Diretor</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Diretor Adjunto</td><td>DAI-4</td><td>01</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td>03</td></tr>
+<tr><td>Coordenador V</td><td>DAI-6</td><td>05</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td>01</td></tr>
+<tr><td colspan="3">22. CENTRO DE OBSERVAÇÃO PENAL</td></tr>
+<tr><td>Diretor</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Diretor Adjunto</td><td>DAI-4</td><td>01</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td>04</td></tr>
+<tr><td>Coordenador V</td><td>DAI-6</td><td>08</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td>01</td></tr>
+<tr><td colspan="3">23. CENTRAL MÉDICA PENITENCIÁRIA</td></tr>
+<tr><td>Diretor</td><td>DAS-2D</td><td>01</td></tr>
+<tr><td>Diretor Adjunto</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td>04</td></tr>
+<tr><td>Coordenador V</td><td>DAI-6</td><td>03</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td>01</td></tr>
+<tr><td colspan="3">24. UNIDADE ESPECIAL DISCIPLINAR</td></tr>
+<tr><td>Diretor</td><td>DAS-2C</td><td>01</td></tr>
+<tr><td>Diretor Adjunto</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Coordenador III</td><td>DAI-4</td><td>01</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td>07</td></tr>
+<tr><td>Coordenador V</td><td>DAI-6</td><td>01</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td>01</td></tr>
+</table>

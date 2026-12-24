@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE-D<br> 			MUNICÍPIO: Serrinha – Bahia<br> 			LOCALIDADE: Sítio Itaporã, Bairro Vaquejada</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute(m)</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>501.452,5402</p> 			</td> 			<td> 			<p>8.708.296,1209</p> 			</td> 			<td> 			<p>234°09'15"</p> 			</td> 			<td> 			<p>20,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>501.436,3283</p> 			</td> 			<td> 			<p>8.708.284,4088</p> 			</td> 			<td> 			<p>324°09'15"</p> 			</td> 			<td> 			<p>20,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>501.424,6161</p> 			</td> 			<td> 			<p>8.708.300,6207</p> 			</td> 			<td> 			<p>54°09'15"</p> 			</td> 			<td> 			<p>20,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>501.440,8280</p> 			</td> 			<td> 			<p>8.708.312,3328</p> 			</td> 			<td> 			<p>144°09'15"</p> 			</td> 			<td> 			<p>20,00 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 400,00m²<br> 			Perímetro: 80,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto - EEE-D<br>MUNICÍPIO: Serrinha – Bahia<br>LOCALIDADE: Sítio Itaporã, Bairro Vaquejada</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute(m)</td><td>Distância(m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>501.452,5402</td><td>8.708.296,1209</td><td>234°09'15"</td><td>20,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>501.436,3283</td><td>8.708.284,4088</td><td>324°09'15"</td><td>20,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>501.424,6161</td><td>8.708.300,6207</td><td>54°09'15"</td><td>20,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>501.440,8280</td><td>8.708.312,3328</td><td>144°09'15"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área: 400,00m²<br>Perímetro: 80,00m</td></tr>
+</table>

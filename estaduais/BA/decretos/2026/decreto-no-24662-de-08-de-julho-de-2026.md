@@ -43,4 +43,14 @@ Saulo Filinto Pontes de Souza
 
 Secretário de Infraestrutura
 
-<table> 	<tbody> 		<tr> 			<td colspan="6" rowspan="2"> 			<p>ANEXO ÚNICO<br> 			ZONA 23<br> 			Coordenadas UTM<br> 			TABELA DE COORDENADAS, AZIMUTES E DISTÂNCIAS<br> 			ZONA 23</p> 			</td> 			 		</tr> 		<tr> 			 		</tr> 		<tr> 			<td colspan="2"> 			<p>LADOS</p> 			</td> 			<td> 			<p>COORD. ESTE</p> 			</td> 			<td> 			<p>COORD. NORTE</p> 			</td> 			<td> 			<p>DISTÂNCIA</p> 			</td> 			<td rowspan="2"> 			<p>AZIMUTE</p> 			</td> 			 		</tr> 		<tr> 			<td> 			<p>VÉRTICE</p> 			</td> 			<td> 			<p>VÉRTICE</p> 			</td> 			<td> 			<p>(m)</p> 			</td> 			<td> 			<p>(m)</p> 			</td> 			<td> 			<p>(m)</p> 			</td> 			 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>621.178,607</p> 			</td> 			<td> 			<p>8.659.593,792</p> 			</td> 			<td> 			<p>17,609</p> 			</td> 			<td> 			<p>64°39'26,582''</p> 			</td> 			 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>621.194,521</p> 			</td> 			<td> 			<p>8.659.601,329</p> 			</td> 			<td> 			<p>10,069</p> 			</td> 			<td> 			<p>342°16'20,054''</p> 			</td> 			 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>621.191,455</p> 			</td> 			<td> 			<p>8.659.610,920</p> 			</td> 			<td> 			<p>18,96</p> 			</td> 			<td> 			<p>252°16'33,784''</p> 			</td> 			 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>621.173,395</p> 			</td> 			<td> 			<p>8.659.605,148</p> 			</td> 			<td> 			<p>12,495</p> 			</td> 			<td> 			<p>155°20'47,619''</p> 			</td> 			 		</tr> 		<tr> 			<td colspan="2"> 			<p>PERÍMETRO</p> 			</td> 			<td> 			<p>59,133m</p> 			</td> 			<td colspan="2"> 			<p>ÁREA</p> 			</td> 			<td> 			<p>205,456m²</p> 			</td> 			 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6" rowspan="2">ANEXO ÚNICO<br>ZONA 23<br>Coordenadas UTM<br>TABELA DE COORDENADAS, AZIMUTES E DISTÂNCIAS<br>ZONA 23</td></tr>
+<tr></tr>
+<tr><td colspan="2">LADOS</td><td>COORD. ESTE</td><td>COORD. NORTE</td><td>DISTÂNCIA</td><td rowspan="2">AZIMUTE</td></tr>
+<tr><td>VÉRTICE</td><td>VÉRTICE</td><td>(m)</td><td>(m)</td><td>(m)</td></tr>
+<tr><td>1</td><td>2</td><td>621.178,607</td><td>8.659.593,792</td><td>17,609</td><td>64°39'26,582''</td></tr>
+<tr><td>2</td><td>3</td><td>621.194,521</td><td>8.659.601,329</td><td>10,069</td><td>342°16'20,054''</td></tr>
+<tr><td>3</td><td>4</td><td>621.191,455</td><td>8.659.610,920</td><td>18,96</td><td>252°16'33,784''</td></tr>
+<tr><td>4</td><td>1</td><td>621.173,395</td><td>8.659.605,148</td><td>12,495</td><td>155°20'47,619''</td></tr>
+<tr><td colspan="2">PERÍMETRO</td><td>59,133m</td><td colspan="2">ÁREA</td><td>205,456m²</td></tr>
+</table>

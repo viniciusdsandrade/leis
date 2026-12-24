@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br> 			SISTEMA INTEGRADO DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: ESTAÇÃO ELEVATÓRIA DE ÁGUA TRATADA - EEAT6<br> 			Município: IBIPITANGA<br> 			Localidade: SEDE MUNICIPAL          UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 45ºWGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação (1)</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8575771,44</p> 			</td> 			<td> 			<p>774070,69</p> 			</td> 			<td> 			<p>137º30'57"</p> 			</td> 			<td> 			<p>24,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8575753,74</p> 			</td> 			<td> 			<p>774086,90</p> 			</td> 			<td> 			<p>227º30'47"</p> 			</td> 			<td> 			<p>30,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8575733,48</p> 			</td> 			<td> 			<p>774064,78</p> 			</td> 			<td> 			<p>317º29'59"</p> 			</td> 			<td> 			<p>24,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8575751,17</p> 			</td> 			<td> 			<p>774048,57</p> 			</td> 			<td> 			<p>47º29'56"</p> 			</td> 			<td> 			<p>30,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<div> 			<p>Perímetro: 108,00m<br> 			Área Total: 720,00m² - 0,0720ha</p> 			</div> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>SISTEMA INTEGRADO DE ABASTECIMENTO DE ÁGUA<br>Imóvel: ESTAÇÃO ELEVATÓRIA DE ÁGUA TRATADA - EEAT6<br>Município: IBIPITANGA<br>Localidade: SEDE MUNICIPAL UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 45ºWGr</td></tr>
+<tr><td>Estação (1)</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8575771,44</td><td>774070,69</td><td>137º30'57"</td><td>24,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8575753,74</td><td>774086,90</td><td>227º30'47"</td><td>30,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8575733,48</td><td>774064,78</td><td>317º29'59"</td><td>24,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8575751,17</td><td>774048,57</td><td>47º29'56"</td><td>30,00</td></tr>
+<tr><td colspan="6">Perímetro: 108,00m<br>Área Total: 720,00m² - 0,0720ha</td></tr>
+</table>

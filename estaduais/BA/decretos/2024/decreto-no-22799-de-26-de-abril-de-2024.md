@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas SIRGAS<br> 			IMÓVEL: Reservatório Elevado de Distribuição 50m³<br> 			MUNICÍPIO: Ubaitaba - BA<br> 			LOCALIDADE: Fazenda Recreio Florestal, Distrito de Melos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>454.766,4190 </p> 			</td> 			<td> 			<p>8.423.336,9021 </p> 			</td> 			<td> 			<p>298º32'07''</p> 			</td> 			<td> 			<p>39,91</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>454.731,3596 </p> 			</td> 			<td> 			<p>8.423.355,9658 </p> 			</td> 			<td> 			<p>28º32'06''</p> 			</td> 			<td> 			<p>3,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>454.732,7927 </p> 			</td> 			<td> 			<p>8.423.358,6014 </p> 			</td> 			<td> 			<p>118º32'07''</p> 			</td> 			<td> 			<p>39,72</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>454.767,6834 </p> 			</td> 			<td> 			<p>8.423.339,6294 </p> 			</td> 			<td> 			<p>204º52'22''</p> 			</td> 			<td> 			<p>3,01</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 119,43m²<br> 			Perímetro: 85,63m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas SIRGAS<br>IMÓVEL: Reservatório Elevado de Distribuição 50m³<br>MUNICÍPIO: Ubaitaba - BA<br>LOCALIDADE: Fazenda Recreio Florestal, Distrito de Melos</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>454.766,4190</td><td>8.423.336,9021</td><td>298º32'07''</td><td>39,91</td></tr>
+<tr><td>V2</td><td>V3</td><td>454.731,3596</td><td>8.423.355,9658</td><td>28º32'06''</td><td>3,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>454.732,7927</td><td>8.423.358,6014</td><td>118º32'07''</td><td>39,72</td></tr>
+<tr><td>V4</td><td>V1</td><td>454.767,6834</td><td>8.423.339,6294</td><td>204º52'22''</td><td>3,01</td></tr>
+<tr><td colspan="6">Área: 119,43m²<br>Perímetro: 85,63m</td></tr>
+</table>

@@ -43,4 +43,13 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Água Tratada - EEAT<br> 			MUNICÍPIO: Jaguarari- Bahia<br> 			LOCALIDADE: Fazenda São José</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>370.574,730</p> 			</td> 			<td> 			<p>8.864.102,687</p> 			</td> 			<td> 			<p>347°07'17"</p> 			</td> 			<td> 			<p>14,80</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>370.571,431</p> 			</td> 			<td> 			<p>8.864.117,114</p> 			</td> 			<td> 			<p>347°07'17"</p> 			</td> 			<td> 			<p>5,20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>370.570,272</p> 			</td> 			<td> 			<p>8.864.122,183</p> 			</td> 			<td> 			<p>77°07'17"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>370.589,769</p> 			</td> 			<td> 			<p>8.864.126,641</p> 			</td> 			<td> 			<p>167°07'17"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>370.594,226</p> 			</td> 			<td> 			<p>8.864.107,144</p> 			</td> 			<td> 			<p>257°07'17"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 400,00m²<br> 			Perímetro: 80,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Água Tratada - EEAT<br>MUNICÍPIO: Jaguarari- Bahia<br>LOCALIDADE: Fazenda São José</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>370.574,730</td><td>8.864.102,687</td><td>347°07'17"</td><td>14,80</td></tr>
+<tr><td>V2</td><td>V3</td><td>370.571,431</td><td>8.864.117,114</td><td>347°07'17"</td><td>5,20</td></tr>
+<tr><td>V3</td><td>V4</td><td>370.570,272</td><td>8.864.122,183</td><td>77°07'17"</td><td>20,00</td></tr>
+<tr><td>V4</td><td>V5</td><td>370.589,769</td><td>8.864.126,641</td><td>167°07'17"</td><td>20,00</td></tr>
+<tr><td>V5</td><td>V1</td><td>370.594,226</td><td>8.864.107,144</td><td>257°07'17"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área: 400,00m²<br>Perímetro: 80,00m</td></tr>
+</table>

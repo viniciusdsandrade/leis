@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			IMÓVEL: Poço II<br> 			MUNICÍPIO: Pedrão - Bahia<br> 			LOCALIDADE: BA 515, Fazenda Areia Pó, antiga Fazenda Brejão.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>544.618,106</p> 			</td> 			<td> 			<p>8.657.810,458</p> 			</td> 			<td> 			<p>247°00'25"</p> 			</td> 			<td> 			<p>    20,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>544.599,695</p> 			</td> 			<td> 			<p>        8.657.802,646</p> 			</td> 			<td> 			<p>336°16'48"</p> 			</td> 			<td> 			<p>    20,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>544.591,649</p> 			</td> 			<td> 			<p>        8.657.820,958</p> 			</td> 			<td> 			<p>67°00'26"</p> 			</td> 			<td> 			<p>    20,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>544.610,060</p> 			</td> 			<td> 			<p>          8.657.828,770</p> 			</td> 			<td> 			<p>156°16'48"</p> 			</td> 			<td> 			<p>    20,00 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 400,00m²<br> 			Perímetro: 80,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>IMÓVEL: Poço II<br>MUNICÍPIO: Pedrão - Bahia<br>LOCALIDADE: BA 515, Fazenda Areia Pó, antiga Fazenda Brejão.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>544.618,106</td><td>8.657.810,458</td><td>247°00'25"</td><td>20,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>544.599,695</td><td>8.657.802,646</td><td>336°16'48"</td><td>20,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>544.591,649</td><td>8.657.820,958</td><td>67°00'26"</td><td>20,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>544.610,060</td><td>8.657.828,770</td><td>156°16'48"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área: 400,00m²<br>Perímetro: 80,00m</td></tr>
+</table>

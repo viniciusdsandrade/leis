@@ -45,8 +45,32 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO I<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Poço Tubular 2<br> 			MUNICÍPIO: Itagimirim - Bahia<br> 			LOCALIDADE: Fazenda Platina</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>433.717,4050</p> 			</td> 			<td> 			<p>8.222.439,5740</p> 			</td> 			<td> 			<p>130º19'57"</p> 			</td> 			<td> 			<p>6,78 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>433.722,5712</p> 			</td> 			<td> 			<p>8.222.435,1877</p> 			</td> 			<td> 			<p>49º55'48"</p> 			</td> 			<td> 			<p>7,31 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>433.728,1652</p> 			</td> 			<td> 			<p>8.222.439,8933</p> 			</td> 			<td> 			<p>306º10'53"</p> 			</td> 			<td> 			<p>6,92 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>433.722,5798</p> 			</td> 			<td> 			<p>8.222.443,9784</p> 			</td> 			<td> 			<p>229º35'53"</p> 			</td> 			<td> 			<p>6,80 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 47,29m²<br> 			Perímetro: 27,80m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO I<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Poço Tubular 2<br>MUNICÍPIO: Itagimirim - Bahia<br>LOCALIDADE: Fazenda Platina</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>433.717,4050</td><td>8.222.439,5740</td><td>130º19'57"</td><td>6,78</td></tr>
+<tr><td>V2</td><td>V3</td><td>433.722,5712</td><td>8.222.435,1877</td><td>49º55'48"</td><td>7,31</td></tr>
+<tr><td>V3</td><td>V4</td><td>433.728,1652</td><td>8.222.439,8933</td><td>306º10'53"</td><td>6,92</td></tr>
+<tr><td>V4</td><td>V1</td><td>433.722,5798</td><td>8.222.443,9784</td><td>229º35'53"</td><td>6,80</td></tr>
+<tr><td colspan="6">Área: 47,29m²<br>Perímetro: 27,80m</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO II<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Poço Tubular 3<br> 			MUNICÍPIO: Itagimirim - Bahia<br> 			LOCALIDADE: Fazenda Platina</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>433.923,9810</p> 			</td> 			<td> 			<p>8.222.323,3530</p> 			</td> 			<td> 			<p>144º38'58"</p> 			</td> 			<td> 			<p>5,53 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>433.927,1791</p> 			</td> 			<td> 			<p>8.222.318,8446</p> 			</td> 			<td> 			<p>58º39'15"</p> 			</td> 			<td> 			<p>5,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>433.931,4493</p> 			</td> 			<td> 			<p>8.222.321,4456</p> 			</td> 			<td> 			<p>325º29'06"</p> 			</td> 			<td> 			<p>5,58 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>433.928,2865</p> 			</td> 			<td> 			<p>8.222.326,0449</p> 			</td> 			<td> 			<p>237º59'07"</p> 			</td> 			<td> 			<p>5,08 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 27,94m²<br> 			Perímetro: 21,19m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO II<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Poço Tubular 3<br>MUNICÍPIO: Itagimirim - Bahia<br>LOCALIDADE: Fazenda Platina</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>433.923,9810</td><td>8.222.323,3530</td><td>144º38'58"</td><td>5,53</td></tr>
+<tr><td>V2</td><td>V3</td><td>433.927,1791</td><td>8.222.318,8446</td><td>58º39'15"</td><td>5,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>433.931,4493</td><td>8.222.321,4456</td><td>325º29'06"</td><td>5,58</td></tr>
+<tr><td>V4</td><td>V1</td><td>433.928,2865</td><td>8.222.326,0449</td><td>237º59'07"</td><td>5,08</td></tr>
+<tr><td colspan="6">Área: 27,94m²<br>Perímetro: 21,19m</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO III<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Poço Tubular 4<br> 			MUNICÍPIO: Itagimirim - Bahia<br> 			LOCALIDADE: Fazenda Platina</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>433.983,0000</p> 			</td> 			<td> 			<p>8.222.181,0000</p> 			</td> 			<td> 			<p>210º57'49,7"</p> 			</td> 			<td> 			<p>5,83 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>433.980,0000</p> 			</td> 			<td> 			<p>8.222.176,0000</p> 			</td> 			<td> 			<p>116º33'54,4"</p> 			</td> 			<td> 			<p>6,71 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>433.986,0000</p> 			</td> 			<td> 			<p>8.222.173,0000</p> 			</td> 			<td> 			<p>30º57'49,7"</p> 			</td> 			<td> 			<p>5,83 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>433.989,0000</p> 			</td> 			<td> 			<p>8.222.178,0000</p> 			</td> 			<td> 			<p>296º33'54,4"</p> 			</td> 			<td> 			<p>6,71 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 39,00m²<br> 			Perímetro: 25,08m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO III<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Poço Tubular 4<br>MUNICÍPIO: Itagimirim - Bahia<br>LOCALIDADE: Fazenda Platina</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>433.983,0000</td><td>8.222.181,0000</td><td>210º57'49,7"</td><td>5,83</td></tr>
+<tr><td>V2</td><td>V3</td><td>433.980,0000</td><td>8.222.176,0000</td><td>116º33'54,4"</td><td>6,71</td></tr>
+<tr><td>V3</td><td>V4</td><td>433.986,0000</td><td>8.222.173,0000</td><td>30º57'49,7"</td><td>5,83</td></tr>
+<tr><td>V4</td><td>V1</td><td>433.989,0000</td><td>8.222.178,0000</td><td>296º33'54,4"</td><td>6,71</td></tr>
+<tr><td colspan="6">Área: 39,00m²<br>Perímetro: 25,08m</td></tr>
+</table>

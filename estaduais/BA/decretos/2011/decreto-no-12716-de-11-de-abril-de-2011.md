@@ -44,20 +44,55 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="6">   <p>Itapicuru - Rainha dos Anjos </p>   <p>Área 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>566963,5</p>   </td>   <td>   <p>8765405,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>566956,5</p>   </td>   <td>   <p>8765405,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>566956,5</p>   </td>   <td>   <p>8765398,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>566963,5</p>   </td>   <td>   <p>8765398,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Itapicuru - Rainha dos Anjos<br>Área 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M01</td><td></td><td>566963,5</td><td>8765405,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M02</td><td></td><td>566956,5</td><td>8765405,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M03</td><td></td><td>566956,5</td><td>8765398,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M04</td><td></td><td>566963,5</td><td>8765398,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="6">   <p>Itapicuru - Rainha dos Anjos</p>   <p>Área 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>566670,5</p>   </td>   <td>   <p>8765694,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>566663,5</p>   </td>   <td>   <p>8765694,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>566663,5</p>   </td>   <td>   <p>8765687,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>566670,5</p>   </td>   <td>   <p>8765687,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Itapicuru - Rainha dos Anjos<br>Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>566670,5</td><td>8765694,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>566663,5</td><td>8765694,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>566663,5</td><td>8765687,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>566670,5</td><td>8765687,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="6">   <p>Itapicuru - Catu de Mangueira</p>   <p>Área 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>585663,5</p>   </td>   <td>   <p>8769323,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>585656,5</p>   </td>   <td>   <p>8769323,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>585656,5</p>   </td>   <td>   <p>8769316,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>585663,5</p>   </td>   <td>   <p>8769316,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Itapicuru - Catu de Mangueira<br>Área 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M01</td><td></td><td>585663,5</td><td>8769323,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M02</td><td></td><td>585656,5</td><td>8769323,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M03</td><td></td><td>585656,5</td><td>8769316,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M04</td><td></td><td>585663,5</td><td>8769316,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>  <tr>   <td colspan="6">   <p>Itapicuru - Catu de Mangueira</p>   <p>Área 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>583125,5</p>   </td>   <td>   <p>8881407,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>583118,5</p>   </td>   <td>   <p>8881407,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>583118,5</p>   </td>   <td>   <p>8881400,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>583125,5</p>   </td>   <td>   <p>8881400,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Itapicuru - Catu de Mangueira<br>Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M01</td><td></td><td>583125,5</td><td>8881407,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M02</td><td></td><td>583118,5</td><td>8881407,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M03</td><td></td><td>583118,5</td><td>8881400,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M04</td><td></td><td>583125,5</td><td>8881400,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO V
 
-<table>  <tr>   <td colspan="6">   <p>Itapicuru - Ass. Catu de Mangueira</p>   <p>Área 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>585667,5</p>   </td>   <td>   <p>8770859,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>585660,5</p>   </td>   <td>   <p>8770859,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>585660,5</p>   </td>   <td>   <p>8770852,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>585667,5</p>   </td>   <td>   <p>8770852,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Itapicuru - Ass. Catu de Mangueira<br>Área 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M01</td><td></td><td>585667,5</td><td>8770859,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M02</td><td></td><td>585660,5</td><td>8770859,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M03</td><td></td><td>585660,5</td><td>8770852,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M04</td><td></td><td>585667,5</td><td>8770852,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

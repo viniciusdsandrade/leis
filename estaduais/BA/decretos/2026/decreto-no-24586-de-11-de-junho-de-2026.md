@@ -43,4 +43,13 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Centro de Reservação Monte Gordo - 02 - CRMG-02<br> 			MUNICÍPIO: Camaçari - Bahia<br> 			LOCALIDADE: Coqueiro, Distrito de Monte Gordo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor Leste(m)</p> 			</td> 			<td> 			<p>Coor Norte(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>596.951,272</p> 			</td> 			<td> 			<p>8.604.321,708</p> 			</td> 			<td> 			<p>159°24'09''</p> 			</td> 			<td> 			<p>52,25</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>596.969,654</p> 			</td> 			<td> 			<p>8.604.272,797</p> 			</td> 			<td> 			<p>245°38'38''</p> 			</td> 			<td> 			<p>73,13</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>596.903,029</p> 			</td> 			<td> 			<p>8.604.242,636</p> 			</td> 			<td> 			<p>335°28'59''</p> 			</td> 			<td> 			<p>58,45</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>596.878,774</p> 			</td> 			<td> 			<p>8.604.295,817</p> 			</td> 			<td> 			<p>76°30'06''</p> 			</td> 			<td> 			<p>14,44</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>596.892,813</p> 			</td> 			<td> 			<p>8.604.299,187</p> 			</td> 			<td> 			<p>68°55'52''</p> 			</td> 			<td> 			<p>62,65</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 4.088,73m²<br> 			Perímetro: 260,92m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Centro de Reservação Monte Gordo - 02 - CRMG-02<br>MUNICÍPIO: Camaçari - Bahia<br>LOCALIDADE: Coqueiro, Distrito de Monte Gordo</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor Leste(m)</td><td>Coor Norte(m)</td><td>Azimute</td><td>Dist (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>596.951,272</td><td>8.604.321,708</td><td>159°24'09''</td><td>52,25</td></tr>
+<tr><td>V2</td><td>V3</td><td>596.969,654</td><td>8.604.272,797</td><td>245°38'38''</td><td>73,13</td></tr>
+<tr><td>V3</td><td>V4</td><td>596.903,029</td><td>8.604.242,636</td><td>335°28'59''</td><td>58,45</td></tr>
+<tr><td>V4</td><td>V5</td><td>596.878,774</td><td>8.604.295,817</td><td>76°30'06''</td><td>14,44</td></tr>
+<tr><td>V5</td><td>V1</td><td>596.892,813</td><td>8.604.299,187</td><td>68°55'52''</td><td>62,65</td></tr>
+<tr><td colspan="6">Área: 4.088,73m²<br>Perímetro: 260,92m</td></tr>
+</table>

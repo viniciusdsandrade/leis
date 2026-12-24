@@ -45,4 +45,13 @@ Secretária de Infraestrutura Hídrica e Saneamento
 
 **ANEXO ÚNICO**
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Adutora de Água Bruta<br> 			MUNICÍPIO: Riachão das Neves – Bahia<br> 			LOCALIDADE: Fazenda Funil, Cariparé<br> 			 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>496.619,569</p> 			</td> 			<td> 			<p>8.729.048,373</p> 			</td> 			<td> 			<p>337°34'21"</p> 			</td> 			<td> 			<p>124,92</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>496.571,911</p> 			</td> 			<td> 			<p>8.729.163,843</p> 			</td> 			<td> 			<p>337°34'13"</p> 			</td> 			<td> 			<p>4,15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>496.570,328</p> 			</td> 			<td> 			<p>8.729.167,678</p> 			</td> 			<td> 			<p>232°12'27"</p> 			</td> 			<td> 			<p>4,15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>496.567,050</p> 			</td> 			<td> 			<p>8.729.165,136</p> 			</td> 			<td> 			<p>157°34'22"</p> 			</td> 			<td> 			<p>127,97</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>496.615,871</p> 			</td> 			<td> 			<p>8.729.046,847</p> 			</td> 			<td> 			<p>67°34'34"</p> 			</td> 			<td> 			<p>4,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 514,10m²<br> 			Perímetro: 265,18m <br> 			 </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Adutora de Água Bruta<br>MUNICÍPIO: Riachão das Neves – Bahia<br>LOCALIDADE: Fazenda Funil, Cariparé</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>P1</td><td>P2</td><td>496.619,569</td><td>8.729.048,373</td><td>337°34'21"</td><td>124,92</td></tr>
+<tr><td>P2</td><td>P3</td><td>496.571,911</td><td>8.729.163,843</td><td>337°34'13"</td><td>4,15</td></tr>
+<tr><td>P3</td><td>P4</td><td>496.570,328</td><td>8.729.167,678</td><td>232°12'27"</td><td>4,15</td></tr>
+<tr><td>P4</td><td>P5</td><td>496.567,050</td><td>8.729.165,136</td><td>157°34'22"</td><td>127,97</td></tr>
+<tr><td>P5</td><td>P1</td><td>496.615,871</td><td>8.729.046,847</td><td>67°34'34"</td><td>4,00</td></tr>
+<tr><td colspan="6">Área: 514,10m²<br>Perímetro: 265,18m</td></tr>
+</table>

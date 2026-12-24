@@ -33,7 +33,11 @@ II – VIGÊNCIA: 31/12/2026.
 
 III – Programa de Trabalho: 18.122.6210.3467.0003 - AQUISIÇÃO DE EQUIPAMENTOS
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>NATUREZA DE DESPESA 			</p></td> 			<td> 			<p>FONTE 			</p></td> 			<td> 			<p>VALOR 			</p></td> 		</tr> 		<tr> 			<td> 			<p>4.4.90.52 			</p></td> 			<td> 			<p>132008131 			</p></td> 			<td> 			<p>138.390,00 			</p></td> 		</tr> 		<tr> 			<td> 			<p>4.4.90.52 			</p></td> 			<td> 			<p>321008131 			</p></td> 			<td> 			<p>802.198,00 			</p></td> 		</tr> 		<tr> 			<td> 			<p>4.4.90.52 			</p></td> 			<td> 			<p>332008131 			</p></td> 			<td> 			<p>1.303.412,00 			</p></td> 		</tr> 	</tbody> </table>
+| NATUREZA DE DESPESA | FONTE | VALOR |
+| --- | --- | --- |
+| 4.4.90.52 | 132008131 | 138.390,00 |
+| 4.4.90.52 | 321008131 | 802.198,00 |
+| 4.4.90.52 | 332008131 | 1.303.412,00 |
 
 **Art. 2º** Após a execução completa do recurso descentralizado, a Unidade Gestora Executante deverá prestar contas com base no Art. 8º do Decreto nº 37.427, de 22 de junho de 2016 e nos moldes das orientações emitidas pela Controladoria-Geral do Distrito Federal (CGDF), atentando-se para o preenchimento do formulário disponível no SEI sob o nome "Formulário de Descentralização de Créditos".
 

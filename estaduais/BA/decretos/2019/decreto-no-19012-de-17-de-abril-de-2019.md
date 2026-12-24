@@ -49,4 +49,11 @@ Secretário de Infraestrutura
 
 Anexo único alterado pelo Decreto nº 19.233 de 12 de setembro de 2019.
 
-<table> <tbody> <tr> <td colspan="4"> <p>ANEXO ÚNICO<br> COORDENADAS - UTM<br> ZONA 23<br> Novo Aeroporto Regional de Bom Jesus da Lapa</p> </td> </tr> <tr> <td> <p><strong>VÉRTICES</strong></p> </td> <td> <p><strong>DISTÂNCIA (m)</strong></p> </td> <td> <p><strong>E</strong></p> </td> <td> <p><strong>N</strong></p> </td> </tr> <tr> <td> <p><strong>P-1</strong></p> </td> <td> <p>4.474,36</p> </td> <td> <p>682.624,165</p> </td> <td> <p>8.534.294.533</p> </td> </tr> <tr> <td> <p><strong>P-2</strong></p> </td> <td> <p>1.000,65</p> </td> <td> <p>683.608,828</p> </td> <td> <p>8.529.929,867</p> </td> </tr> <tr> <td> <p><strong>P-3</strong></p> </td> <td> <p>4.511,04</p> </td> <td> <p>682,641,440</p> </td> <td> <p>8.529.674,020</p> </td> </tr> <tr> <td> <p><strong>P-4</strong></p> </td> <td> <p>1.003,01</p> </td> <td> <p>681.645,743</p> </td> <td> <p>8.534.073,802</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="4">ANEXO ÚNICO<br>COORDENADAS - UTM<br>ZONA 23<br>Novo Aeroporto Regional de Bom Jesus da Lapa</td></tr>
+<tr><td><strong>VÉRTICES</strong></td><td><strong>DISTÂNCIA (m)</strong></td><td><strong>E</strong></td><td><strong>N</strong></td></tr>
+<tr><td><strong>P-1</strong></td><td>4.474,36</td><td>682.624,165</td><td>8.534.294.533</td></tr>
+<tr><td><strong>P-2</strong></td><td>1.000,65</td><td>683.608,828</td><td>8.529.929,867</td></tr>
+<tr><td><strong>P-3</strong></td><td>4.511,04</td><td>682,641,440</td><td>8.529.674,020</td></tr>
+<tr><td><strong>P-4</strong></td><td>1.003,01</td><td>681.645,743</td><td>8.534.073,802</td></tr>
+</table>

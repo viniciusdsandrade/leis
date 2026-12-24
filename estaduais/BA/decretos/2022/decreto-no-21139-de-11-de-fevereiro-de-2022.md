@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA INTEGRADO DE ABASTECIMENTO DE ÁGUA <br> 			Imóvel: POÇO (CAPTAÇÃO)<br> 			Município: JAGUARARI<br> 			Localidade: FLAMENGO                                UF: Bahia<br> 			Datum: Sirgas 2000                     <br> 			Meridiano Central: 39º WGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação (1)</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8895752,42</p> 			</td> 			<td> 			<p>363836,64</p> 			</td> 			<td> 			<p>164°09'33"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8895742,80</p> 			</td> 			<td> 			<p>363839,37</p> 			</td> 			<td> 			<p>254°09'33"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8895740,07</p> 			</td> 			<td> 			<p>363829,75</p> 			</td> 			<td> 			<p>344°09'33"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8895749,69</p> 			</td> 			<td> 			<p>363827,02</p> 			</td> 			<td> 			<p>74°09'33"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 40,00m<br> 			Área Total: 100,00m² - 0,0100ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA INTEGRADO DE ABASTECIMENTO DE ÁGUA<br>Imóvel: POÇO (CAPTAÇÃO)<br>Município: JAGUARARI<br>Localidade: FLAMENGO UF: Bahia<br>Datum: Sirgas 2000<br>Meridiano Central: 39º WGr</td></tr>
+<tr><td>Estação (1)</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8895752,42</td><td>363836,64</td><td>164°09'33"</td><td>10,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8895742,80</td><td>363839,37</td><td>254°09'33"</td><td>10,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8895740,07</td><td>363829,75</td><td>344°09'33"</td><td>10,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8895749,69</td><td>363827,02</td><td>74°09'33"</td><td>10,00</td></tr>
+<tr><td colspan="6">Perímetro: 40,00m<br>Área Total: 100,00m² - 0,0100ha</td></tr>
+</table>

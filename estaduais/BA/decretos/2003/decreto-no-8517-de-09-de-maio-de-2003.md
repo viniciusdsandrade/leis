@@ -28,7 +28,15 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de "Situação de Emergência" a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Ipecaetá</p>   </td>   <td>   <p>443, de 23 de abril de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Lamarão</p>   </td>   <td>   <p>0005, de 29 de abril de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Monte Santo</p>   </td>   <td>   <p>07, de 01 de abril de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Pé de Serra</p>   </td>   <td>   <p>94, de 24 de abril de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Rodelas</p>   </td>   <td>   <p>05, de 12 de março de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Serrinha</p>   </td>   <td>   <p>014, de 29 de abril de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Sítio do Quinto</p>   </td>   <td>   <p>05, de 10 de março de 2003</p>   </td>  </tr>   </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Ipecaetá | 443, de 23 de abril de 2003 |
+| Lamarão | 0005, de 29 de abril de 2003 |
+| Monte Santo | 07, de 01 de abril de 2003 |
+| Pé de Serra | 94, de 24 de abril de 2003 |
+| Rodelas | 05, de 12 de março de 2003 |
+| Serrinha | 014, de 29 de abril de 2003 |
+| Sítio do Quinto | 05, de 10 de março de 2003 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

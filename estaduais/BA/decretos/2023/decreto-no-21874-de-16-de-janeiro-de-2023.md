@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br> 			IMÓVEL:  RESERVATÓRIO<br> 			MUNICÍPIO: URANDI<br> 			LOCALIDADE: NÚCLEO HABITACIONAL I                                      UF: Bahia<br> 			DATUM: Sirgas 2000<br> 			MERIDIANO CENTRAL: 45º WGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação (1)</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8364614,76</p> 			</td> 			<td> 			<p>735716,99</p> 			</td> 			<td> 			<p>93º46'33"</p> 			</td> 			<td> 			<p>12,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8364613,97</p> 			</td> 			<td> 			<p>735728,96</p> 			</td> 			<td> 			<p>183º46'22"</p> 			</td> 			<td> 			<p>12,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8364601,99</p> 			</td> 			<td> 			<p>735728,17</p> 			</td> 			<td> 			<p>273º46'33"</p> 			</td> 			<td> 			<p>12,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8364602,78</p> 			</td> 			<td> 			<p>735716,20</p> 			</td> 			<td> 			<p>3º46'22"</p> 			</td> 			<td> 			<p>12,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 48,00m<br> 			Área Total: 144,00m² - 0,0144ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO<br>MUNICÍPIO: URANDI<br>LOCALIDADE: NÚCLEO HABITACIONAL I UF: Bahia<br>DATUM: Sirgas 2000<br>MERIDIANO CENTRAL: 45º WGr</td></tr>
+<tr><td>Estação (1)</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8364614,76</td><td>735716,99</td><td>93º46'33"</td><td>12,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8364613,97</td><td>735728,96</td><td>183º46'22"</td><td>12,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8364601,99</td><td>735728,17</td><td>273º46'33"</td><td>12,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8364602,78</td><td>735716,20</td><td>3º46'22"</td><td>12,00</td></tr>
+<tr><td colspan="6">Perímetro: 48,00m<br>Área Total: 144,00m² - 0,0144ha</td></tr>
+</table>

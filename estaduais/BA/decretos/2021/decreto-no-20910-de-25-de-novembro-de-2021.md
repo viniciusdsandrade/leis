@@ -47,4 +47,14 @@ Ananda Teixeira Costa Lage
 
 Secretária de Desenvolvimento Urbano em exercício
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 6.109,3826m²<br> 			LOCALIDADE: Av. Roberto Santos, s/n<br> 			MUNICÍPIO: Ilhéus - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte(m)</p> 			</td> 			<td> 			<p>Coord.Leste(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8.364.901,866</p> 			</td> 			<td> 			<p>493.526,703</p> 			</td> 			<td> 			<p>290º21'32"</p> 			</td> 			<td> 			<p>81,18</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8.364.930,109</p> 			</td> 			<td> 			<p>493.450,593</p> 			</td> 			<td> 			<p>33º25'50"</p> 			</td> 			<td> 			<p>22,96</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8.364.949,270</p> 			</td> 			<td> 			<p>493.463,242</p> 			</td> 			<td> 			<p>29º24'43"</p> 			</td> 			<td> 			<p>17,64</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8.364.964,635</p> 			</td> 			<td> 			<p>493.471,904</p> 			</td> 			<td> 			<p>12º45'40"</p> 			</td> 			<td> 			<p>34,03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8.364.997,821</p> 			</td> 			<td> 			<p>493.479,420</p> 			</td> 			<td> 			<p>102º40'38"</p> 			</td> 			<td> 			<p>80,82</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8.364.980,085</p> 			</td> 			<td> 			<p>493.558,267</p> 			</td> 			<td> 			<p>201º58'33"</p> 			</td> 			<td> 			<p>84,35</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 320,97m<br> 			Área Total: 6.109,3826m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 6.109,3826m²<br>LOCALIDADE: Av. Roberto Santos, s/n<br>MUNICÍPIO: Ilhéus - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte(m)</td><td>Coord.Leste(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8.364.901,866</td><td>493.526,703</td><td>290º21'32"</td><td>81,18</td></tr>
+<tr><td>P-02</td><td>8.364.930,109</td><td>493.450,593</td><td>33º25'50"</td><td>22,96</td></tr>
+<tr><td>P-03</td><td>8.364.949,270</td><td>493.463,242</td><td>29º24'43"</td><td>17,64</td></tr>
+<tr><td>P-04</td><td>8.364.964,635</td><td>493.471,904</td><td>12º45'40"</td><td>34,03</td></tr>
+<tr><td>P-05</td><td>8.364.997,821</td><td>493.479,420</td><td>102º40'38"</td><td>80,82</td></tr>
+<tr><td>P-06</td><td>8.364.980,085</td><td>493.558,267</td><td>201º58'33"</td><td>84,35</td></tr>
+<tr><td colspan="5">Perímetro: 320,97m<br>Área Total: 6.109,3826m²</td></tr>
+</table>

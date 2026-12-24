@@ -43,4 +43,15 @@ Joaquim Belarmino Cardoso Neto
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br> 			Objeto: Obras de Contenção e Estabilização de Encostas do Programa de Aceleração do Crescimento - Novo PAC<br> 			Localidade: Travessa Suspiro, Bairro Plataforma<br> 			Município: Salvador - Bahia<br> 			Área: 2.536,05m²<br> 			Perímetro: 202,40m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>556.212,12</p> 			</td> 			<td> 			<p>8.574.976,37</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>556.215,13</p> 			</td> 			<td> 			<p>8.575.004,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>556.215,78</p> 			</td> 			<td> 			<p>8.575.021,73</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>556.225,52</p> 			</td> 			<td> 			<p>8.575.038,40</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>556.257,96</p> 			</td> 			<td> 			<p>8.575.038,20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>556.255,55</p> 			</td> 			<td> 			<p>8.574.989,98</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>556.253,00</p> 			</td> 			<td> 			<p>8.574.974,29</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br>Objeto: Obras de Contenção e Estabilização de Encostas do Programa de Aceleração do Crescimento - Novo PAC<br>Localidade: Travessa Suspiro, Bairro Plataforma<br>Município: Salvador - Bahia<br>Área: 2.536,05m²<br>Perímetro: 202,40m</td></tr>
+<tr><td>Vértice</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>556.212,12</td><td>8.574.976,37</td></tr>
+<tr><td>2</td><td>556.215,13</td><td>8.575.004,86</td></tr>
+<tr><td>3</td><td>556.215,78</td><td>8.575.021,73</td></tr>
+<tr><td>4</td><td>556.225,52</td><td>8.575.038,40</td></tr>
+<tr><td>5</td><td>556.257,96</td><td>8.575.038,20</td></tr>
+<tr><td>6</td><td>556.255,55</td><td>8.574.989,98</td></tr>
+<tr><td>7</td><td>556.253,00</td><td>8.574.974,29</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>

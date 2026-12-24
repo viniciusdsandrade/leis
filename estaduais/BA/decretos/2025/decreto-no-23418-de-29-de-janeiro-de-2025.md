@@ -47,4 +47,13 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 2.280,00m²<br> 			LOCALIDADE: Rua Largo do Rosário, s/n<br> 			MUNICÍPIO: Piatã - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8543864,74 </p> 			</td> 			<td> 			<p>199279,54</p> 			</td> 			<td> 			<p>172°11'56''</p> 			</td> 			<td> 			<p>40,15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8543824,96</p> 			</td> 			<td> 			<p>199284,99</p> 			</td> 			<td> 			<p>261°38'31''</p> 			</td> 			<td> 			<p>31,65</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8543820,36</p> 			</td> 			<td> 			<p>199253,68</p> 			</td> 			<td> 			<p>261°39'10''</p> 			</td> 			<td> 			<p>25,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8543816,73</p> 			</td> 			<td> 			<p>199228,94</p> 			</td> 			<td> 			<p>351°51'21''</p> 			</td> 			<td> 			<p>40,17</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8543856,49</p> 			</td> 			<td> 			<p>199223,25</p> 			</td> 			<td> 			<p>81°39'43''</p> 			</td> 			<td> 			<p>56,89</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 2.280,00m²<br> 			Perímetro: 193,87m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 2.280,00m²<br>LOCALIDADE: Rua Largo do Rosário, s/n<br>MUNICÍPIO: Piatã - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8543864,74</td><td>199279,54</td><td>172°11'56''</td><td>40,15</td></tr>
+<tr><td>P-02</td><td>8543824,96</td><td>199284,99</td><td>261°38'31''</td><td>31,65</td></tr>
+<tr><td>P-03</td><td>8543820,36</td><td>199253,68</td><td>261°39'10''</td><td>25,00</td></tr>
+<tr><td>P-04</td><td>8543816,73</td><td>199228,94</td><td>351°51'21''</td><td>40,17</td></tr>
+<tr><td>P-05</td><td>8543856,49</td><td>199223,25</td><td>81°39'43''</td><td>56,89</td></tr>
+<tr><td colspan="5">Área Total: 2.280,00m²<br>Perímetro: 193,87m</td></tr>
+</table>

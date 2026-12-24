@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			 BOOSTER<br> 			Programa: SISTEMA INTEGRADO DE ABASTECIMENTO DE ÁGUA <br> 			Município: MACURURÉ     <br> 			Localidade: FORMOSA                                        UF: Bahia<br> 			Datum: Sirgas 2000                     <br> 			Meridiano Central: 39ºWGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Estação (1)</strong></p> 			</td> 			<td> 			<p>Vante </p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute </p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8939356,90</p> 			</td> 			<td> 			<p>489100,13</p> 			</td> 			<td> 			<p>157°59'09"</p> 			</td> 			<td> 			<p>8,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8939349,48</p> 			</td> 			<td> 			<p>489103,13</p> 			</td> 			<td> 			<p>248°02'59"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8939347,61</p> 			</td> 			<td> 			<p>489098,49</p> 			</td> 			<td> 			<p>338°03'08"</p> 			</td> 			<td> 			<p>8,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8939355,03</p> 			</td> 			<td> 			<p>489095,50</p> 			</td> 			<td> 			<p>68°00'25"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 26,00m<br> 			Área Total: 40,00m² -        0,0040ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>BOOSTER<br>Programa: SISTEMA INTEGRADO DE ABASTECIMENTO DE ÁGUA<br>Município: MACURURÉ<br>Localidade: FORMOSA UF: Bahia<br>Datum: Sirgas 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td><strong>Estação (1)</strong></td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8939356,90</td><td>489100,13</td><td>157°59'09"</td><td>8,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8939349,48</td><td>489103,13</td><td>248°02'59"</td><td>5,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8939347,61</td><td>489098,49</td><td>338°03'08"</td><td>8,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8939355,03</td><td>489095,50</td><td>68°00'25"</td><td>5,00</td></tr>
+<tr><td colspan="6">Perímetro: 26,00m<br>Área Total: 40,00m² - 0,0040ha</td></tr>
+</table>

@@ -22,7 +22,18 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados, na conformidade dos quadros em anexo , que integram o presente Decreto, o 3º Plano Trimestral de Aplicação das Secretarias abaixo indicadas:
 
-<table>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>(R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA/ÓRGÃO</p>   </td>   <td colspan="3">   <p>RECURSOS ACUMULADOS DO 3º PTA</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p>11.00</p>   </td>   <td>   <p>EDUCAÇÃO</p>   </td>   <td>   <p>24.817.727</p>   </td>   <td>   <p>21.779.233</p>   </td>   <td>   <p>46.596.960</p>   </td>  </tr>  <tr>   <td>   <p>15.00</p>   </td>   <td>   <p>INDÚSTRIA, COMÉRCIO E MINERAÇÃO</p>   </td>   <td>   <p>               2.535.000</p>   </td>   <td>   <p>                 2.483.135</p>   </td>   <td>   <p>              5.018.135</p>   </td>  </tr>  <tr>   <td>   <p>16.00</p>   </td>   <td>   <p>JUSTIÇA E DIREITOS HUMANOS</p>   </td>   <td>   <p>                3.445.500</p>   </td>   <td>   <p></p>   </td>   <td>   <p>              3.445.500</p>   </td>  </tr>  <tr>   <td>   <p>20.00</p>   </td>   <td>   <p>SEGURANÇA PÚBLICA</p>   </td>   <td>   <p>10.028.140</p>   </td>   <td>   <p>578.975</p>   </td>   <td>   <p>10.607.115</p>   </td>  </tr>  <tr>   <td>   <p>21.00</p>   </td>   <td>   <p>TRABALHO E AÇÃO SOCIAL</p>   </td>   <td>   <p>6.674.070</p>   </td>   <td>   <p>1.708.619</p>   </td>   <td>   <p>8.382.689</p>   </td>  </tr>  <tr>   <td>   <p>23.00</p>   </td>   <td>   <p>CULTURA E TURISMO</p>   </td>   <td>   <p>8.762.700</p>   </td>   <td>   <p></p>   </td>   <td>   <p>8.762.700</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>148.037.638</p>   </td>   <td>   <p>84.104.310</p>   </td>   <td>   <p>232.141.948</p>   </td>  </tr> </table>
+<table>
+<tr><td></td><td></td><td></td><td></td><td>(R$1,00)</td></tr>
+<tr><td>CÓDIGO</td><td>SECRETARIA/ÓRGÃO</td><td colspan="3">RECURSOS ACUMULADOS DO 3º PTA</td></tr>
+<tr><td></td><td></td><td>ORDINÁRIOS</td><td>VINCULADOS</td><td>TOTAL</td></tr>
+<tr><td>11.00</td><td>EDUCAÇÃO</td><td>24.817.727</td><td>21.779.233</td><td>46.596.960</td></tr>
+<tr><td>15.00</td><td>INDÚSTRIA, COMÉRCIO E MINERAÇÃO</td><td>2.535.000</td><td>2.483.135</td><td>5.018.135</td></tr>
+<tr><td>16.00</td><td>JUSTIÇA E DIREITOS HUMANOS</td><td>3.445.500</td><td></td><td>3.445.500</td></tr>
+<tr><td>20.00</td><td>SEGURANÇA PÚBLICA</td><td>10.028.140</td><td>578.975</td><td>10.607.115</td></tr>
+<tr><td>21.00</td><td>TRABALHO E AÇÃO SOCIAL</td><td>6.674.070</td><td>1.708.619</td><td>8.382.689</td></tr>
+<tr><td>23.00</td><td>CULTURA E TURISMO</td><td>8.762.700</td><td></td><td>8.762.700</td></tr>
+<tr><td></td><td>ACUMULADO DO ESTADO</td><td>148.037.638</td><td>84.104.310</td><td>232.141.948</td></tr>
+</table>
 
 **Art. 2º** - Os demais projetos e atividades constantes do Plano Trimestral de Aplicação, continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 

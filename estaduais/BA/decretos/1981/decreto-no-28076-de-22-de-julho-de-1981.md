@@ -44,7 +44,21 @@ PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 22 de julho de 1981.
 
 ## ANEXO I — Categorias acrescidas aos Grupos Ocupacionais reestruturados pela Lei nº 3.801, de 16.06.80
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>GRUPOS OCUPACIONAIS</p> 			</td> 			<td> 			<p>CATEGORIAS FUNCIONAIS</p> 			</td> 			<td> 			<p>NÍVEL</p> 			</td> 			<td> 			<p>CLASSE</p> 			</td> 			<td> 			<p>VALOR</p> 			</td> 		</tr> 		<tr> 			<td rowspan="6"> 			<p>Outras Atividades de Nível Superior</p> 			</td> 			<td rowspan="6"> 			<p>Técnico de Desenvolvimento Social</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>A</p> 			</td> 			<td> 			<p>15.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>B</p> 			</td> 			<td> 			<p>16.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>C</p> 			</td> 			<td> 			<p>21.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>A</p> 			</td> 			<td> 			<p>24.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>B</p> 			</td> 			<td> 			<p>27.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>C</p> 			</td> 			<td> 			<p>30.000,00</p> 			</td> 		</tr> 		<tr> 			<td rowspan="6"> 			<p>Outras Atividades de Nível Médio</p> 			</td> 			<td rowspan="6"> 			<p>Auxiliar Técnico de Desenvolvimento Social</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>A</p> 			</td> 			<td> 			<p>9.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>B</p> 			</td> 			<td> 			<p>10.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>C</p> 			</td> 			<td> 			<p>11.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>A</p> 			</td> 			<td> 			<p>12.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>B</p> 			</td> 			<td> 			<p>13.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>C</p> 			</td> 			<td> 			<p>14.000,00</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td>GRUPOS OCUPACIONAIS</td><td>CATEGORIAS FUNCIONAIS</td><td>NÍVEL</td><td>CLASSE</td><td>VALOR</td></tr>
+<tr><td rowspan="6">Outras Atividades de Nível Superior</td><td rowspan="6">Técnico de Desenvolvimento Social</td><td>1</td><td>A</td><td>15.000,00</td></tr>
+<tr><td></td><td>B</td><td>16.000,00</td></tr>
+<tr><td></td><td>C</td><td>21.000,00</td></tr>
+<tr><td>2</td><td>A</td><td>24.000,00</td></tr>
+<tr><td></td><td>B</td><td>27.000,00</td></tr>
+<tr><td></td><td>C</td><td>30.000,00</td></tr>
+<tr><td rowspan="6">Outras Atividades de Nível Médio</td><td rowspan="6">Auxiliar Técnico de Desenvolvimento Social</td><td>1</td><td>A</td><td>9.000,00</td></tr>
+<tr><td></td><td>B</td><td>10.000,00</td></tr>
+<tr><td></td><td>C</td><td>11.000,00</td></tr>
+<tr><td>2</td><td>A</td><td>12.000,00</td></tr>
+<tr><td></td><td>B</td><td>13.000,00</td></tr>
+<tr><td></td><td>C</td><td>14.000,00</td></tr>
+</table>
 
 A N E X O II
 
@@ -52,16 +66,61 @@ SUPERINTENDÊNCIA BAIANA PARA O TRABALHO – SUTRAB
 
 CARGOS EM COMISSÃO
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>DENOMINAÇÃO</p> 			</td> 			<td> 			<p>SIMBOLO</p> 			</td> 			<td> 			<p>QUANTIDADE</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SUPERINTENDENTE GERAL</p> 			</td> 			<td> 			<p>DAS-6</p> 			</td> 			<td> 			<p>1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SUPERINTENDENTE</p> 			</td> 			<td> 			<p>OAS-5</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ASSESSOR CHEFE</p> 			</td> 			<td> 			<p>DAS-5</p> 			</td> 			<td> 			<p>1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PROCURADOR CHEFE</p> 			</td> 			<td> 			<p>OAS-5</p> 			</td> 			<td> 			<p>1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ASSESSOR</p> 			</td> 			<td> 			<p>OAS-4</p> 			</td> 			<td> 			<p>7</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>GERENTE</p> 			</td> 			<td> 			<p>OAS-4</p> 			</td> 			<td> 			<p>7</p> 			</td> 		</tr> 	</tbody> </table>
+| DENOMINAÇÃO | SIMBOLO | QUANTIDADE |
+| --- | --- | --- |
+| SUPERINTENDENTE GERAL | DAS-6 | 1 |
+| SUPERINTENDENTE | OAS-5 | 3 |
+| ASSESSOR CHEFE | DAS-5 | 1 |
+| PROCURADOR CHEFE | OAS-5 | 1 |
+| ASSESSOR | OAS-4 | 7 |
+| GERENTE | OAS-4 | 7 |
 
 ## ANEXO III — QUADRO DE PESSOAL EPETIVO
 
 SUPERINTENDÊNCIA BAIANA PARA O TRABALHO
 
-<table> 	<tbody> 		<tr> 			<td colspan="8"> 			<p>GRUPO OCUPACIONAL: SERVIÇO ADMINISTRATIVO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td colspan="3"> 			<p>CLASSES</p> 			</td> 			<td colspan="2"> 			<p>TOTAL</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CATEGORIA FUNCIONAL</p> 			</td> 			<td> 			<p>NÍVEL</p> 			</td> 			<td> 			<p>A</p> 			</td> 			<td> 			<p>B</p> 			</td> 			<td> 			<p>C</p> 			</td> 			<td colspan="2"> 			<p>POR CATEGORIA</p> 			</td> 			<td> 			<p>GERAL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AGENTE ADMINISTRATIVO</p> 			</td> 			<td> 			<p>3</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>52</p> 			</td> 			<td colspan="2"> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>01</p> 			</td> 			<td colspan="2"> 			<p>63</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AGENTE ADMINISTRATIVO AUX.</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>12</p> 			</td> 			<td colspan="2"> 			<p>13</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>DATILÓGRAFO</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td colspan="2"> 			<p>6</p> 			</td> 			<td> 			<p>82</p> 			</td> 		</tr> 		<tr> 			<td colspan="8"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="8"> 			<p>GRUPO OCUPACIONAL: OUTRAS ATIVIDADES DE NÍVEL MÉDIO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td colspan="3"> 			<p>CLASSES</p> 			</td> 			<td> 			<p>TOTAL</p> 			</td> 			<td colspan="2"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CATEGORIA FUNCIONAL</p> 			</td> 			<td> 			<p>NÍVEL</p> 			</td> 			<td> 			<p>A</p> 			</td> 			<td> 			<p>B</p> 			</td> 			<td> 			<p>C</p> 			</td> 			<td> 			<p>POR CATEGORIA</p> 			</td> 			<td colspan="2"> 			<p>GERAL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AGENTE DE COLOCAÇÃO</p> 			</td> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>9</p> 			</td> 			<td colspan="2"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AUX.TÉCNICO DESENV. SOCIAL</p> 			</td> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>—</p> 			</td> 			<td> 			<p>—</p> 			</td> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>2</p> 			</td> 			<td colspan="2"> 			<p>11</p> 			</td> 		</tr> 		<tr> 			<td colspan="8"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="8"> 			<p>GRUPO OCUPACIONAL: TRANSPORTE OFICIAL E PORTARIA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td colspan="3"> 			<p>CLASSES</p> 			</td> 			<td> 			<p>TOTAL</p> 			</td> 			<td colspan="2"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CATEGORIA FUNCIONAL</p> 			</td> 			<td> 			<p>NÍVEL</p> 			</td> 			<td> 			<p>A</p> 			</td> 			<td> 			<p>B</p> 			</td> 			<td> 			<p>C</p> 			</td> 			<td> 			<p>POR</p>  			<p>CATEGORIA</p> 			</td> 			<td colspan="2"> 			<p>GERAL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AGENTE DE PORTARIA</p> 			</td> 			<td> 			<p>1</p>  			<p>2</p> 			</td> 			<td> 			<p>04</p>  			<p>07</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>02</p> 			</td> 			<td> 			<p>13</p> 			</td> 			<td colspan="2"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MOTORISTA</p> 			</td> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>15</p> 			</td> 			<td colspan="2"> 			<p>28</p> 			</td> 		</tr> 		<tr> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="8">GRUPO OCUPACIONAL: SERVIÇO ADMINISTRATIVO</td></tr>
+<tr><td></td><td></td><td colspan="3">CLASSES</td><td colspan="2">TOTAL</td><td></td></tr>
+<tr><td>CATEGORIA FUNCIONAL</td><td>NÍVEL</td><td>A</td><td>B</td><td>C</td><td colspan="2">POR CATEGORIA</td><td>GERAL</td></tr>
+<tr><td>AGENTE ADMINISTRATIVO</td><td>3</td><td></td><td>-</td><td>52</td><td colspan="2"></td><td></td></tr>
+<tr><td></td><td>4</td><td>-</td><td>10</td><td>01</td><td colspan="2">63</td><td></td></tr>
+<tr><td>AGENTE ADMINISTRATIVO AUX.</td><td>1</td><td>1</td><td>-</td><td>12</td><td colspan="2">13</td><td></td></tr>
+<tr><td>DATILÓGRAFO</td><td>1</td><td>-</td><td>6</td><td>-</td><td colspan="2">6</td><td>82</td></tr>
+<tr><td colspan="8"></td></tr>
+<tr><td colspan="8">GRUPO OCUPACIONAL: OUTRAS ATIVIDADES DE NÍVEL MÉDIO</td></tr>
+<tr><td></td><td></td><td colspan="3">CLASSES</td><td>TOTAL</td><td colspan="2"></td></tr>
+<tr><td>CATEGORIA FUNCIONAL</td><td>NÍVEL</td><td>A</td><td>B</td><td>C</td><td>POR CATEGORIA</td><td colspan="2">GERAL</td></tr>
+<tr><td>AGENTE DE COLOCAÇÃO</td><td>2</td><td>-</td><td>-</td><td>9</td><td>9</td><td colspan="2"></td></tr>
+<tr><td>AUX.TÉCNICO DESENV. SOCIAL</td><td>2</td><td>—</td><td>—</td><td>2</td><td>2</td><td colspan="2">11</td></tr>
+<tr><td colspan="8"></td></tr>
+<tr><td colspan="8">GRUPO OCUPACIONAL: TRANSPORTE OFICIAL E PORTARIA</td></tr>
+<tr><td></td><td></td><td colspan="3">CLASSES</td><td>TOTAL</td><td colspan="2"></td></tr>
+<tr><td>CATEGORIA FUNCIONAL</td><td>NÍVEL</td><td>A</td><td>B</td><td>C</td><td>POR<br>CATEGORIA</td><td colspan="2">GERAL</td></tr>
+<tr><td>AGENTE DE PORTARIA</td><td>1<br>2</td><td>04<br>07</td><td></td><td>02</td><td>13</td><td colspan="2"></td></tr>
+<tr><td>MOTORISTA</td><td>4</td><td>-</td><td>-</td><td>15</td><td>15</td><td colspan="2">28</td></tr>
+<tr></tr>
+</table>
 
 ## ANEXO III — QUADRO DE PESSOAL EFETIVO
 
 SUPERINTENDÊNCIA BAIANA PARA O TRABALHO
 
-<table> 	<tbody> 		<tr> 			<td colspan="9"> 			<p>GRUPO OCUPACIONAL: OUTRAS ATIVIDADES DE NÍVEL SUPERIOR</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td colspan="4"> 			<p>CLASSES</p> 			</td> 			<td colspan="3"> 			<p>TOTAL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CATEGORIA FUNCIONAL</p> 			</td> 			<td> 			<p>NÍVEL</p> 			</td> 			<td> 			<p>A</p> 			</td> 			<td colspan="2"> 			<p>B</p> 			</td> 			<td> 			<p>C</p> 			</td> 			<td> 			<p>POR</p>  			<p>CATEGORIA</p> 			</td> 			<td colspan="2"> 			<p>GERAL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SOCIÓLOGO</p> 			</td> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td colspan="2"> 			<p>-</p> 			</td> 			<td> 			<p>19</p> 			</td> 			<td> 			<p>19</p> 			</td> 			<td colspan="2"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ECONOMISTA</p> 			</td> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td colspan="2"> 			<p>-</p> 			</td> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>10</p> 			</td> 			<td colspan="2"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TEC. EM ADMINISTRAÇÃO</p> 			</td> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>—</p> 			</td> 			<td colspan="2"> 			<p>-</p> 			</td> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>3</p> 			</td> 			<td colspan="2"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ESTATÍSTICO</p> 			</td> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td colspan="2"> 			<p>—</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td colspan="2"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ASSISTENTE SOCIAL</p> 			</td> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td colspan="2"> 			<p>-</p> 			</td> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>11</p> 			</td> 			<td colspan="2"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CONTADOR</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td colspan="2"> 			<p>1</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td colspan="2"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td colspan="2"> 			<p>-</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>3</p> 			</td> 			<td colspan="2"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TÉCNICO DESENV. SOCIAL</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>3</p> 			</td> 			<td colspan="2"> 			<p>7</p> 			</td> 			<td> 			<p>2</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td colspan="2"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td colspan="2"> 			<p>-</p> 			</td> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>29</p> 			</td> 			<td colspan="2"> 			<p>76</p> 			</td> 		</tr> 		<tr> 			<td colspan="4"> 			<p>GRUPO OCUPACIONAL: PROCURADOR</p> 			</td> 			<td colspan="4"> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="4"> 			<p>CATEGORIA FUNCIONAL</p> 			</td> 			<td colspan="4"> 			<p>T O T A L</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="4"> 			<p>PROCURADOR JURÍDICO ESPECIAL</p> 			</td> 			<td colspan="4"> 			<p>1</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="9">GRUPO OCUPACIONAL: OUTRAS ATIVIDADES DE NÍVEL SUPERIOR</td></tr>
+<tr><td></td><td></td><td colspan="4">CLASSES</td><td colspan="3">TOTAL</td></tr>
+<tr><td>CATEGORIA FUNCIONAL</td><td>NÍVEL</td><td>A</td><td colspan="2">B</td><td>C</td><td>POR<br>CATEGORIA</td><td colspan="2">GERAL</td></tr>
+<tr><td>SOCIÓLOGO</td><td>2</td><td>-</td><td colspan="2">-</td><td>19</td><td>19</td><td colspan="2"></td></tr>
+<tr><td>ECONOMISTA</td><td>2</td><td>-</td><td colspan="2">-</td><td>10</td><td>10</td><td colspan="2"></td></tr>
+<tr><td>TEC. EM ADMINISTRAÇÃO</td><td>2</td><td>—</td><td colspan="2">-</td><td>3</td><td>3</td><td colspan="2"></td></tr>
+<tr><td>ESTATÍSTICO</td><td>2</td><td>-</td><td colspan="2">—</td><td>1</td><td>1</td><td colspan="2"></td></tr>
+<tr><td>ASSISTENTE SOCIAL</td><td>2</td><td>-</td><td colspan="2">-</td><td>11</td><td>11</td><td colspan="2"></td></tr>
+<tr><td>CONTADOR</td><td>1</td><td>-</td><td colspan="2">1</td><td>1</td><td></td><td colspan="2"></td></tr>
+<tr><td></td><td>2</td><td>-</td><td colspan="2">-</td><td>1</td><td>3</td><td colspan="2"></td></tr>
+<tr><td>TÉCNICO DESENV. SOCIAL</td><td>1</td><td>3</td><td colspan="2">7</td><td>2</td><td></td><td colspan="2"></td></tr>
+<tr><td></td><td>2</td><td>-</td><td colspan="2">-</td><td>17</td><td>29</td><td colspan="2">76</td></tr>
+<tr><td colspan="4">GRUPO OCUPACIONAL: PROCURADOR</td><td colspan="4"></td><td></td></tr>
+<tr><td colspan="4">CATEGORIA FUNCIONAL</td><td colspan="4">T O T A L</td><td></td></tr>
+<tr><td colspan="4">PROCURADOR JURÍDICO ESPECIAL</td><td colspan="4">1</td><td></td></tr>
+<tr></tr>
+</table>

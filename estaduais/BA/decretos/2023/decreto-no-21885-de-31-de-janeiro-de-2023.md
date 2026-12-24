@@ -49,4 +49,15 @@ Ananda Teixeira Costa Lage
 
 Secretária de Desenvolvimento Urbano em exercício
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 13.624,16m²<br> 			LOCALIDADE BA 652, KM 47, s/n<br> 			MUNICÍPIO: Ibirapitanga - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte(m)</p> 			</td> 			<td> 			<p>Coord. Leste(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8433570,02</p> 			</td> 			<td> 			<p>459408,58</p> 			</td> 			<td> 			<p>98º47'22,04''</p> 			</td> 			<td> 			<p>48,30</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8433562,64</p> 			</td> 			<td> 			<p>459456,31</p> 			</td> 			<td> 			<p>101º41'37,54''</p> 			</td> 			<td> 			<p>92,51</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8433543,89</p> 			</td> 			<td> 			<p>459546,90</p> 			</td> 			<td> 			<p>187º13'31,34''</p> 			</td> 			<td> 			<p>106,22</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8433438,51</p> 			</td> 			<td> 			<p>459533,54</p> 			</td> 			<td> 			<p>277º13'53,12''</p> 			</td> 			<td> 			<p>93,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8433450,28</p> 			</td> 			<td> 			<p>459440,78</p> 			</td> 			<td> 			<p>7º50'55,51''</p> 			</td> 			<td> 			<p>42,91</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8433492,79</p> 			</td> 			<td> 			<p>459446,64</p> 			</td> 			<td> 			<p>277º49'9,18''</p> 			</td> 			<td> 			<p>48,22</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-07</p> 			</td> 			<td> 			<p>8433499,35</p> 			</td> 			<td> 			<p>459398,87</p> 			</td> 			<td> 			<p>7º49'24,27''</p> 			</td> 			<td> 			<p>71,33</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 502,98m</p>  			<p>Área total: 13.624,16m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 13.624,16m²<br>LOCALIDADE BA 652, KM 47, s/n<br>MUNICÍPIO: Ibirapitanga - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte(m)</td><td>Coord. Leste(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8433570,02</td><td>459408,58</td><td>98º47'22,04''</td><td>48,30</td></tr>
+<tr><td>P-02</td><td>8433562,64</td><td>459456,31</td><td>101º41'37,54''</td><td>92,51</td></tr>
+<tr><td>P-03</td><td>8433543,89</td><td>459546,90</td><td>187º13'31,34''</td><td>106,22</td></tr>
+<tr><td>P-04</td><td>8433438,51</td><td>459533,54</td><td>277º13'53,12''</td><td>93,50</td></tr>
+<tr><td>P-05</td><td>8433450,28</td><td>459440,78</td><td>7º50'55,51''</td><td>42,91</td></tr>
+<tr><td>P-06</td><td>8433492,79</td><td>459446,64</td><td>277º49'9,18''</td><td>48,22</td></tr>
+<tr><td>P-07</td><td>8433499,35</td><td>459398,87</td><td>7º49'24,27''</td><td>71,33</td></tr>
+<tr><td colspan="5">Perímetro: 502,98m<br>Área total: 13.624,16m²</td></tr>
+</table>

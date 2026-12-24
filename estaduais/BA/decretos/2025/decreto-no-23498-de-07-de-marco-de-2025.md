@@ -43,4 +43,13 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Poço 03<br> 			MUNICÍPIO: Tucano - Bahia<br> 			LOCALIDADE: Fazenda Serra do Pai Miguel, Zona Rural</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>524.951,020</p> 			</td> 			<td> 			<p>8.770.293,202</p> 			</td> 			<td> 			<p>97°04'57"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>524.960,944</p> 			</td> 			<td> 			<p>8.770.291,969</p> 			</td> 			<td> 			<p>123°57'10"</p> 			</td> 			<td> 			<p>26,07</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>524.982,570</p> 			</td> 			<td> 			<p>8.770.277,408</p> 			</td> 			<td> 			<p>213°51'16"</p> 			</td> 			<td> 			<p>24,66</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>524.968,835</p> 			</td> 			<td> 			<p>8.770.256,933</p> 			</td> 			<td> 			<p>303°51'13"</p> 			</td> 			<td> 			<p>25,67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>524.947,517</p> 			</td> 			<td> 			<p>8.770.271,233</p> 			</td> 			<td> 			<p>9°03'35"</p> 			</td> 			<td> 			<p>22,25</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 749,59m²<br> 			Perímetro: 108,64m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Poço 03<br>MUNICÍPIO: Tucano - Bahia<br>LOCALIDADE: Fazenda Serra do Pai Miguel, Zona Rural</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>524.951,020</td><td>8.770.293,202</td><td>97°04'57"</td><td>10,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>524.960,944</td><td>8.770.291,969</td><td>123°57'10"</td><td>26,07</td></tr>
+<tr><td>V3</td><td>V4</td><td>524.982,570</td><td>8.770.277,408</td><td>213°51'16"</td><td>24,66</td></tr>
+<tr><td>V4</td><td>V5</td><td>524.968,835</td><td>8.770.256,933</td><td>303°51'13"</td><td>25,67</td></tr>
+<tr><td>V5</td><td>V1</td><td>524.947,517</td><td>8.770.271,233</td><td>9°03'35"</td><td>22,25</td></tr>
+<tr><td colspan="6">Área: 749,59m²<br>Perímetro: 108,64m</td></tr>
+</table>

@@ -43,6 +43,30 @@ Joaquim Belarmino Cardoso Neto
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO I<br> 			OBJETO: Execução de Obras de Contenção de Encosta<br> 			LOCALIDADE: Rua Santo Antônio de Pádua - Bairro Saramandaia (PDE 154).<br> 			MUNICÍPIO: Salvador - Bahia<br> 			Área: 11.291,65m²<br> 			Perímetro: 430,70m</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>ÁREA 1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>557.216,35</p> 			</td> 			<td> 			<p>8.565.715,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>557.245,26</p> 			</td> 			<td> 			<p>8.565.803,25</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>557.259,93</p> 			</td> 			<td> 			<p>8.565.797,34</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>557.287,65</p> 			</td> 			<td> 			<p>8.565.815,43</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>557.344,23</p> 			</td> 			<td> 			<p>8.565.739,54</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>557.331,70</p> 			</td> 			<td> 			<p>8.565.716,62</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>557.267,29</p> 			</td> 			<td> 			<p>8.565.656,93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>557.242,34</p> 			</td> 			<td> 			<p>8.565.702,58</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO I<br>OBJETO: Execução de Obras de Contenção de Encosta<br>LOCALIDADE: Rua Santo Antônio de Pádua - Bairro Saramandaia (PDE 154).<br>MUNICÍPIO: Salvador - Bahia<br>Área: 11.291,65m²<br>Perímetro: 430,70m</td></tr>
+<tr><td colspan="3">ÁREA 1</td></tr>
+<tr><td>Vértice</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>557.216,35</td><td>8.565.715,99</td></tr>
+<tr><td>2</td><td>557.245,26</td><td>8.565.803,25</td></tr>
+<tr><td>3</td><td>557.259,93</td><td>8.565.797,34</td></tr>
+<tr><td>4</td><td>557.287,65</td><td>8.565.815,43</td></tr>
+<tr><td>5</td><td>557.344,23</td><td>8.565.739,54</td></tr>
+<tr><td>6</td><td>557.331,70</td><td>8.565.716,62</td></tr>
+<tr><td>7</td><td>557.267,29</td><td>8.565.656,93</td></tr>
+<tr><td>8</td><td>557.242,34</td><td>8.565.702,58</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO II<br> 			OBJETO: Execução de Obras de Contenção de Encosta<br> 			LOCALIDADE: Rua Santo Antônio de Pádua - Bairro Saramandaia (PDE 154).<br> 			MUNICÍPIO: Salvador - Bahia<br> 			Área: 3.212,20m²<br> 			Perímetro: 253,54m</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>ÁREA 2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>557.385,43</p> 			</td> 			<td> 			<p>8.565.755,79</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>557.437,93</p> 			</td> 			<td> 			<p>8.565.773,71</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>557.450,03</p> 			</td> 			<td> 			<p>8.565.738,44</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>557.428,79</p> 			</td> 			<td> 			<p>8.565.732,74</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>557.429,69</p> 			</td> 			<td> 			<p>8.565.697,52</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>557.403,85</p> 			</td> 			<td> 			<p>8.565.683,81</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO II<br>OBJETO: Execução de Obras de Contenção de Encosta<br>LOCALIDADE: Rua Santo Antônio de Pádua - Bairro Saramandaia (PDE 154).<br>MUNICÍPIO: Salvador - Bahia<br>Área: 3.212,20m²<br>Perímetro: 253,54m</td></tr>
+<tr><td colspan="3">ÁREA 2</td></tr>
+<tr><td>Vértice</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>10</td><td>557.385,43</td><td>8.565.755,79</td></tr>
+<tr><td>11</td><td>557.437,93</td><td>8.565.773,71</td></tr>
+<tr><td>12</td><td>557.450,03</td><td>8.565.738,44</td></tr>
+<tr><td>13</td><td>557.428,79</td><td>8.565.732,74</td></tr>
+<tr><td>14</td><td>557.429,69</td><td>8.565.697,52</td></tr>
+<tr><td>15</td><td>557.403,85</td><td>8.565.683,81</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>

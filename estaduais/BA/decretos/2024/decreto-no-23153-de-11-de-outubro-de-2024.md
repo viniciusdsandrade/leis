@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas SIRGAS<br> 			IMÓVEL: Rede Coletora de Esgoto - Área 14C<br> 			MUNICÍPIO: Cruz das Almas – Bahia<br> 			LOCALIDADE: Rua Jorge Curi, Vilarejo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute(m)</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>487.346,458</p> 			</td> 			<td> 			<p>8.598.763,227</p> 			</td> 			<td> 			<p>164°06'56'</p> 			</td> 			<td> 			<p>33,48</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>487.355,621</p> 			</td> 			<td> 			<p>8.598.731,027</p> 			</td> 			<td> 			<p>254°05'10'</p> 			</td> 			<td> 			<p>1,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>487.354,660</p> 			</td> 			<td> 			<p>8.598.730,753</p> 			</td> 			<td> 			<p>344°06'51'</p> 			</td> 			<td> 			<p>33,48</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>487.345,496</p> 			</td> 			<td> 			<p>8.598.762,954</p> 			</td> 			<td> 			<p>74°09'25'</p> 			</td> 			<td> 			<p>1,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 33,47m²<br> 			Perímetro: 68,96m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas SIRGAS<br>IMÓVEL: Rede Coletora de Esgoto - Área 14C<br>MUNICÍPIO: Cruz das Almas – Bahia<br>LOCALIDADE: Rua Jorge Curi, Vilarejo</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute(m)</td><td>Distância(m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>487.346,458</td><td>8.598.763,227</td><td>164°06'56'</td><td>33,48</td></tr>
+<tr><td>V2</td><td>V3</td><td>487.355,621</td><td>8.598.731,027</td><td>254°05'10'</td><td>1,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>487.354,660</td><td>8.598.730,753</td><td>344°06'51'</td><td>33,48</td></tr>
+<tr><td>V4</td><td>V1</td><td>487.345,496</td><td>8.598.762,954</td><td>74°09'25'</td><td>1,00</td></tr>
+<tr><td colspan="6">Área: 33,47m²<br>Perímetro: 68,96m</td></tr>
+</table>

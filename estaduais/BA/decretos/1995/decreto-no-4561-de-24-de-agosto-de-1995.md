@@ -28,7 +28,15 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos a seguir enumerados, dos Prefeitos Municipais, que declararam a Situação de Emergência nos respectivos municípios:
 
-<table>  <tr>   <td>   <p>Barra Alto</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>18/95</p>   </td>   <td>   <p>Mirante</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>028/95</p>   </td>  </tr>  <tr>   <td>   <p>Caetité</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>22/95</p>   </td>   <td>   <p>Nova Fátima</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>55/95</p>   </td>  </tr>  <tr>   <td>   <p>Cansanção</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>011/95</p>   </td>   <td>   <p>Paramirim</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>012/95</p>   </td>  </tr>  <tr>   <td>   <p>Carinhanha</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>15/95</p>   </td>   <td>   <p>Ponto Novo</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>017/95</p>   </td>  </tr>  <tr>   <td>   <p>Ibipitanga</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>04/95</p>   </td>   <td>   <p>Santa Bárbara</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>390/95</p>   </td>  </tr>  <tr>   <td>   <p>Ibitiara</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>022/95</p>   </td>   <td>   <p>Seabra</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>058/95</p>   </td>  </tr>  <tr>   <td>   <p>Ichu</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>007/95</p>   </td>   <td>   <p>Serra Preta</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>68/95</p>   </td>  </tr>  <tr>   <td>   <p>Ipecaetá</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>07/95</p>   </td>   <td>   <p>Teofilândia</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>55/95</p>   </td>  </tr> </table>
+| Barra Alto | Dec. nº | 18/95 | Mirante | Dec. nº | 028/95 |
+| --- | --- | --- | --- | --- | --- |
+| Caetité | Dec. nº | 22/95 | Nova Fátima | Dec. nº | 55/95 |
+| Cansanção | Dec. nº | 011/95 | Paramirim | Dec. nº | 012/95 |
+| Carinhanha | Dec. nº | 15/95 | Ponto Novo | Dec. nº | 017/95 |
+| Ibipitanga | Dec. nº | 04/95 | Santa Bárbara | Dec. nº | 390/95 |
+| Ibitiara | Dec. nº | 022/95 | Seabra | Dec. nº | 058/95 |
+| Ichu | Dec. nº | 007/95 | Serra Preta | Dec. nº | 68/95 |
+| Ipecaetá | Dec. nº | 07/95 | Teofilândia | Dec. nº | 55/95 |
 
 **Art. 2º** - Este Decreto entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

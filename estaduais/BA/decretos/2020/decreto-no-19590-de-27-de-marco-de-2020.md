@@ -45,4 +45,14 @@ Jerônimo Rodrigues Souza
 
 Secretário da Educação
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO (Anexo Único </strong>de acordo com o Decreto nº 20.145 de 11 de dezembro de 2020.)<br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 4.770,10m²<br> 			LOCALIDADE: Rua da Mangueira, s/n<br> 			MUNICÍPIO: Dias d’Ávila</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto </p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute </p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.605.334,38</p> 			</td> 			<td> 			<p>575.682,45</p> 			</td> 			<td> 			<p>218°17'34"</p> 			</td> 			<td> 			<p>57,49</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.605.289,26</p> 			</td> 			<td> 			<p>575.646,83</p> 			</td> 			<td> 			<p>320°55'05"</p> 			</td> 			<td> 			<p>112,63</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.605.376,69</p> 			</td> 			<td> 			<p>575.575,82</p> 			</td> 			<td> 			<p>243°48'09"</p> 			</td> 			<td> 			<p>11,18</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.605.371,75</p> 			</td> 			<td> 			<p>575.565,79</p> 			</td> 			<td> 			<p>34°39'05"</p> 			</td> 			<td> 			<p>35,59</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>8.605.401,03</p> 			</td> 			<td> 			<p>575.586,03</p> 			</td> 			<td> 			<p>124°38'49"</p> 			</td> 			<td> 			<p>61,14</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>8.605.366,27</p> 			</td> 			<td> 			<p>575.636,33</p> 			</td> 			<td> 			<p>124°39'23"</p> 			</td> 			<td> 			<p>56,07</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 334,11m<br> 			Área total: 4.770,10m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO (Anexo Único</strong> de acordo com o Decreto nº 20.145 de 11 de dezembro de 2020.)<br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 4.770,10m²<br>LOCALIDADE: Rua da Mangueira, s/n<br>MUNICÍPIO: Dias d’Ávila</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>1</td><td>8.605.334,38</td><td>575.682,45</td><td>218°17'34"</td><td>57,49</td></tr>
+<tr><td>2</td><td>8.605.289,26</td><td>575.646,83</td><td>320°55'05"</td><td>112,63</td></tr>
+<tr><td>3</td><td>8.605.376,69</td><td>575.575,82</td><td>243°48'09"</td><td>11,18</td></tr>
+<tr><td>4</td><td>8.605.371,75</td><td>575.565,79</td><td>34°39'05"</td><td>35,59</td></tr>
+<tr><td>5</td><td>8.605.401,03</td><td>575.586,03</td><td>124°38'49"</td><td>61,14</td></tr>
+<tr><td>6</td><td>8.605.366,27</td><td>575.636,33</td><td>124°39'23"</td><td>56,07</td></tr>
+<tr><td colspan="5">Perímetro: 334,11m<br>Área total: 4.770,10m²</td></tr>
+</table>

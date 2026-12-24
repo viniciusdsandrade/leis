@@ -34,7 +34,8 @@ RUI COSTA
 
 Governador
 
-<table> <tbody> <tr> <td> <p>Bruno Dauster</p>  <p>Secretário da Casa Civil </p> </td> <td> <p>Wilson Alves de Brito Filho</p>  <p>Secretário de Infraestrutura Hídrica e<br> Saneamento em exercício</p> </td> </tr> </tbody> </table>
+| Bruno Dauster<br>Secretário da Casa Civil | Wilson Alves de Brito Filho<br>Secretário de Infraestrutura Hídrica e<br>Saneamento em exercício |
+| --- | --- |
 
 ANEXO ÚNICO
 
@@ -46,7 +47,18 @@ MUNICÍPIO: Rio do Antônio - Bahia
 
 LOCALIDADE: Fazenda Luz, Estrada Rio do Antônio a Caculé.
 
-<table> <tbody> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>C1</p> </td> <td> <p>C2</p> </td> <td> <p>8.403.794,600</p> </td> <td> <p>818.401,060</p> </td> <td> <p>345°58'47,1233"</p> </td> <td> <p>442,95</p> </td> </tr> <tr> <td> <p>C2</p> </td> <td> <p>C3</p> </td> <td> <p>8.404.224,350</p> </td> <td> <p>818.293,750</p> </td> <td> <p>356°05'16,2877"</p> </td> <td> <p>239,79</p> </td> </tr> <tr> <td> <p>C3</p> </td> <td> <p>C4</p> </td> <td> <p>8.404.463,580</p> </td> <td> <p>818.277,390</p> </td> <td> <p>316°05'22,9065"</p> </td> <td> <p>116,75</p> </td> </tr> <tr> <td> <p>C4</p> </td> <td> <p>C5</p> </td> <td> <p>8.404.547,690</p> </td> <td> <p>818.196,420</p> </td> <td> <p>27°34'22,2843"</p> </td> <td> <p>49,58</p> </td> </tr> <tr> <td> <p>C5</p> </td> <td> <p>C6</p> </td> <td> <p>8.404.591,640</p> </td> <td> <p>818.219,370</p> </td> <td> <p>289°49'32,0439"</p> </td> <td> <p>4,04</p> </td> </tr> <tr> <td> <p>C6</p> </td> <td> <p>C7</p> </td> <td> <p>8.404.593,010</p> </td> <td> <p>818.215,570</p> </td> <td> <p>207°33'43,8176"</p> </td> <td> <p>51,91</p> </td> </tr> <tr> <td> <p>C7</p> </td> <td> <p>C8</p> </td> <td> <p>8.404.546,990</p> </td> <td> <p>818.191,550</p> </td> <td> <p>136°05'24,9596"</p> </td> <td> <p>117,80</p> </td> </tr> <tr> <td> <p>C8</p> </td> <td> <p>C9</p> </td> <td> <p>8.404.462,120</p> </td> <td> <p>818.273,250</p> </td> <td> <p>176°01'39,971"</p> </td> <td> <p>239,05</p> </td> </tr> <tr> <td> <p>C9</p> </td> <td> <p>C10</p> </td> <td> <p>8.404.223,640</p> </td> <td> <p>818.289,810</p> </td> <td> <p>165°58'53,9632"</p> </td> <td> <p>442,51</p> </td> </tr> <tr> <td> <p>C10</p> </td> <td> <p>C1</p> </td> <td> <p>8.403.794,310</p> </td> <td> <p>818.397,000</p> </td> <td> <p>85°54'51,7796"</p> </td> <td> <p>4,07</p> </td> </tr> </tbody> </table>
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância (m) |
+| --- | --- | --- | --- | --- | --- |
+| C1 | C2 | 8.403.794,600 | 818.401,060 | 345°58'47,1233" | 442,95 |
+| C2 | C3 | 8.404.224,350 | 818.293,750 | 356°05'16,2877" | 239,79 |
+| C3 | C4 | 8.404.463,580 | 818.277,390 | 316°05'22,9065" | 116,75 |
+| C4 | C5 | 8.404.547,690 | 818.196,420 | 27°34'22,2843" | 49,58 |
+| C5 | C6 | 8.404.591,640 | 818.219,370 | 289°49'32,0439" | 4,04 |
+| C6 | C7 | 8.404.593,010 | 818.215,570 | 207°33'43,8176" | 51,91 |
+| C7 | C8 | 8.404.546,990 | 818.191,550 | 136°05'24,9596" | 117,80 |
+| C8 | C9 | 8.404.462,120 | 818.273,250 | 176°01'39,971" | 239,05 |
+| C9 | C10 | 8.404.223,640 | 818.289,810 | 165°58'53,9632" | 442,51 |
+| C10 | C1 | 8.403.794,310 | 818.397,000 | 85°54'51,7796" | 4,07 |
 
 Área Total: 3.425,96m²
 

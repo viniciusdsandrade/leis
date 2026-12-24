@@ -44,32 +44,112 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="7">   <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas   Geográficas e UTM</p>   <p>IMÓVEL:           EEAT III-ESTAÇÃO ELEVATÓRIA DE ÁGUA   TRATADA III</p>   <p>MUNICÍPIO:     CAMPO FORMOSO</p>   <p>LOCALIDADE: ABÓBORA</p>   <p>DATUM:             SAD-69</p>   <p>MERID. CENTRAL:                                        39º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord.   Norte(m)</p>   </td>   <td colspan="2">   <p>Coord.   Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância(m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8850091,61</p>   </td>   <td colspan="2">   <p>356454,92</p>   </td>   <td>   <p>169º03'56"</p>   </td>   <td>   <p>31,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8850086,11</p>   </td>   <td colspan="2">   <p>356426,45</p>   </td>   <td>   <p>259º03'56"</p>   </td>   <td>   <p>29,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8850116,54</p>   </td>   <td colspan="2">   <p>356420,57</p>   </td>   <td>   <p>349º03'56"</p>   </td>   <td>   <p>31,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8850122,04</p>   </td>   <td colspan="2">   <p>356449,04</p>   </td>   <td>   <p>79º03'56"</p>   </td>   <td>   <p>29,00</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>Perímetro:   120,00m</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área   Total: 899,00m²</p>   </td>   <td colspan="3">   <p>0,089900Ha</p>   </td>  </tr>  <tr>                       </tr>   </table>
+<table>
+<tr><td colspan="7">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: EEAT III-ESTAÇÃO ELEVATÓRIA DE ÁGUA TRATADA III<br>MUNICÍPIO: CAMPO FORMOSO<br>LOCALIDADE: ABÓBORA<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td colspan="2">Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8850091,61</td><td colspan="2">356454,92</td><td>169º03'56"</td><td>31,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8850086,11</td><td colspan="2">356426,45</td><td>259º03'56"</td><td>29,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8850116,54</td><td colspan="2">356420,57</td><td>349º03'56"</td><td>31,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8850122,04</td><td colspan="2">356449,04</td><td>79º03'56"</td><td>29,00</td></tr>
+<tr><td colspan="7">Perímetro: 120,00m</td></tr>
+<tr><td colspan="4">Área Total: 899,00m²</td><td colspan="3">0,089900Ha</td></tr>
+<tr></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="7">   <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas   Geográficas e UTM</p>   <p>IMÓVEL:           EEAT IV-ESTAÇÃO ELEVATÓRIA DE ÁGUA   TRATADA IV</p>   <p>MUNICÍPIO:     CAMPO FORMOSO</p>   <p>LOCALIDADE: BAIXIO</p>   <p>DATUM:             SAD-69</p>   <p>MERID. CENTRAL:                                        39º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td colspan="2">   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância(m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8849721,42</p>   </td>   <td colspan="2">   <p>354399,47</p>   </td>   <td>   <p>97º56'10"</p>   </td>   <td>   <p>21,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8849708,04</p>   </td>   <td colspan="2">   <p>354397,60</p>   </td>   <td>   <p>187º56'10"</p>   </td>   <td>   <p>13,50</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8849710,94</p>   </td>   <td colspan="2">   <p>354376,81</p>   </td>   <td>   <p>277º56'10"</p>   </td>   <td>   <p>21,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8849724,31</p>   </td>   <td colspan="2">   <p>354378,67</p>   </td>   <td>   <p>7º56'10"</p>   </td>   <td>   <p>13,50</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>Perímetro: 69,00m</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área Total: 283,50m²</p>   </td>   <td colspan="3">   <p>0,028350Ha</p>   </td>  </tr>  <tr>                       </tr>   </table>
+<table>
+<tr><td colspan="7">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: EEAT IV-ESTAÇÃO ELEVATÓRIA DE ÁGUA TRATADA IV<br>MUNICÍPIO: CAMPO FORMOSO<br>LOCALIDADE: BAIXIO<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td colspan="2">Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8849721,42</td><td colspan="2">354399,47</td><td>97º56'10"</td><td>21,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8849708,04</td><td colspan="2">354397,60</td><td>187º56'10"</td><td>13,50</td></tr>
+<tr><td>M03</td><td>M04</td><td>8849710,94</td><td colspan="2">354376,81</td><td>277º56'10"</td><td>21,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8849724,31</td><td colspan="2">354378,67</td><td>7º56'10"</td><td>13,50</td></tr>
+<tr><td colspan="7">Perímetro: 69,00m</td></tr>
+<tr><td colspan="4">Área Total: 283,50m²</td><td colspan="3">0,028350Ha</td></tr>
+<tr></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="7">   <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas   Geográficas e UTM</p>   <p>IMÓVEL:           RED-RESERVATÓRIO ELEVADO DE   DISTRIBUIÇÃO-10m3</p>   <p>MUNICÍPIO:     CAMPO FORMOSO</p>   <p>LOCALIDADE: ANGICO</p>   <p>DATUM:             SAD-69</p>   <p>MERID. CENTRAL:                                        39º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord.   Norte(m)</p>   </td>   <td colspan="2">   <p>Coord.   Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância(m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8849533,81</p>   </td>   <td colspan="2">   <p>356616,05</p>   </td>   <td>   <p>165º26'11"</p>   </td>   <td>   <p>5,90</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8849531,45</p>   </td>   <td colspan="2">   <p>356606,95</p>   </td>   <td>   <p>255º26'11"</p>   </td>   <td>   <p>9,40</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8849537,16</p>   </td>   <td colspan="2">   <p>356605,47</p>   </td>   <td>   <p>345º26'11"</p>   </td>   <td>   <p>5,90</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8849539,52</p>   </td>   <td colspan="2">   <p>356614,56</p>   </td>   <td>   <p>75º26'11"</p>   </td>   <td>   <p>9,40</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>Perímetro:   30,60m</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área   Total: 55,46m²</p>   </td>   <td colspan="3">   <p>0,005546Ha</p>   </td>  </tr>  <tr>                       </tr>   </table>
+<table>
+<tr><td colspan="7">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: RED-RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO-10m3<br>MUNICÍPIO: CAMPO FORMOSO<br>LOCALIDADE: ANGICO<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td colspan="2">Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8849533,81</td><td colspan="2">356616,05</td><td>165º26'11"</td><td>5,90</td></tr>
+<tr><td>M02</td><td>M03</td><td>8849531,45</td><td colspan="2">356606,95</td><td>255º26'11"</td><td>9,40</td></tr>
+<tr><td>M03</td><td>M04</td><td>8849537,16</td><td colspan="2">356605,47</td><td>345º26'11"</td><td>5,90</td></tr>
+<tr><td>M04</td><td>M01</td><td>8849539,52</td><td colspan="2">356614,56</td><td>75º26'11"</td><td>9,40</td></tr>
+<tr><td colspan="7">Perímetro: 30,60m</td></tr>
+<tr><td colspan="4">Área Total: 55,46m²</td><td colspan="3">0,005546Ha</td></tr>
+<tr></tr>
+</table>
 
 ## ANEXO IV
 
-<table>  <tr>   <td colspan="7">   <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas   Geográficas e UTM</p>   <p>IMÓVEL:           RED-RESERVATÓRIO ELEVADO DE   DISTRIBUIÇÃO-10m3</p>   <p>MUNICÍPIO:     CAMPO FORMOSO</p>   <p>LOCALIDADE: SERRADO</p>   <p>DATUM:             SAD-69</p>   <p>MERID. CENTRAL:                                        39º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord.   Norte(m)</p>   </td>   <td colspan="2">   <p>Coord.   Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância(m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8850268,15</p>   </td>   <td colspan="2">   <p>355592,70</p>   </td>   <td>   <p>140º42'08"</p>   </td>   <td>   <p>9,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8850262,45</p>   </td>   <td colspan="2">   <p>355585,73</p>   </td>   <td>   <p>230º42'08"</p>   </td>   <td>   <p>9,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8850269,42</p>   </td>   <td colspan="2">   <p>355580,03</p>   </td>   <td>   <p>320º42'08"</p>   </td>   <td>   <p>9,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8850275,12</p>   </td>   <td colspan="2">   <p>355586,99</p>   </td>   <td>   <p>50º42'08"</p>   </td>   <td>   <p>9,00</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>Perímetro:   36,00m</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área   Total: 81,00m²</p>   </td>   <td colspan="3">   <p>0,008100Ha</p>   </td>  </tr>  <tr>                       </tr>   </table>
+<table>
+<tr><td colspan="7">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: RED-RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO-10m3<br>MUNICÍPIO: CAMPO FORMOSO<br>LOCALIDADE: SERRADO<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td colspan="2">Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8850268,15</td><td colspan="2">355592,70</td><td>140º42'08"</td><td>9,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8850262,45</td><td colspan="2">355585,73</td><td>230º42'08"</td><td>9,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8850269,42</td><td colspan="2">355580,03</td><td>320º42'08"</td><td>9,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8850275,12</td><td colspan="2">355586,99</td><td>50º42'08"</td><td>9,00</td></tr>
+<tr><td colspan="7">Perímetro: 36,00m</td></tr>
+<tr><td colspan="4">Área Total: 81,00m²</td><td colspan="3">0,008100Ha</td></tr>
+<tr></tr>
+</table>
 
 ## ANEXO V
 
-<table>  <tr>   <td colspan="7">   <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas   Geográficas e UTM</p>   <p>IMÓVEL:           RED-RESERVATÓRIO ELEVADO DE   DISTRIBUIÇÃO 15m3</p>   <p>MUNICÍPIO:     CAMPO FORMOSO</p>   <p>LOCALIDADE: ABÓBORA</p>   <p>DATUM:             SAD-69</p>   <p>MERID. CENTRAL:                                        39º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord.   Norte(m)</p>   </td>   <td colspan="2">   <p>Coord.   Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância(m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8850483,88</p>   </td>   <td colspan="2">   <p>356220,37</p>   </td>   <td>   <p>150º08'49"</p>   </td>   <td>   <p>10,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8850479,90</p>   </td>   <td colspan="2">   <p>356213,43</p>   </td>   <td>   <p>240º08'49"</p>   </td>   <td>   <p>8,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8850488,57</p>   </td>   <td colspan="2">   <p>356208,45</p>   </td>   <td>   <p>330º08'49"</p>   </td>   <td>   <p>10,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8850492,56</p>   </td>   <td colspan="2">   <p>356215,39</p>   </td>   <td>   <p>60º08'49"</p>   </td>   <td>   <p>8,00</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>Perímetro:   36,00m</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área   Total: 80,00m²</p>   </td>   <td colspan="3">   <p>0,008000Ha</p>   </td>  </tr>  <tr>                       </tr>   </table>
+<table>
+<tr><td colspan="7">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: RED-RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO 15m3<br>MUNICÍPIO: CAMPO FORMOSO<br>LOCALIDADE: ABÓBORA<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td colspan="2">Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8850483,88</td><td colspan="2">356220,37</td><td>150º08'49"</td><td>10,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8850479,90</td><td colspan="2">356213,43</td><td>240º08'49"</td><td>8,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8850488,57</td><td colspan="2">356208,45</td><td>330º08'49"</td><td>10,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8850492,56</td><td colspan="2">356215,39</td><td>60º08'49"</td><td>8,00</td></tr>
+<tr><td colspan="7">Perímetro: 36,00m</td></tr>
+<tr><td colspan="4">Área Total: 80,00m²</td><td colspan="3">0,008000Ha</td></tr>
+<tr></tr>
+</table>
 
 ## ANEXO VI
 
-<table>  <tr>   <td colspan="7">   <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas   Geográficas e UTM</p>   <p>IMÓVEL:           RED-RESERVATÓRIO ELEVADO DE   DISTRIBUIÇÃO 50m3</p>   <p>MUNICÍPIO:     CAMPO FORMOSO</p>   <p>LOCALIDADE: BAIXIO</p>   <p>DATUM:             SAD-69</p>   <p>MERID. CENTRAL:                                        39º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord.   Norte(m)</p>   </td>   <td colspan="2">   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância(m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8849721,42</p>   </td>   <td colspan="2">   <p>354399,47</p>   </td>   <td>   <p>97º56'10"</p>   </td>   <td>   <p>21,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8849708,04</p>   </td>   <td colspan="2">   <p>354397,60</p>   </td>   <td>   <p>187º56'10"</p>   </td>   <td>   <p>13,50</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8849710,94</p>   </td>   <td colspan="2">   <p>354376,81</p>   </td>   <td>   <p>277º56'10"</p>   </td>   <td>   <p>21,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8849724,31</p>   </td>   <td colspan="2">   <p>354378,67</p>   </td>   <td>   <p>7º56'10"</p>   </td>   <td>   <p>13,50</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>Perímetro:   69,00m</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área   Total: 283,50m²</p>   </td>   <td colspan="3">   <p>0,028350Ha</p>   </td>  </tr>  <tr>                       </tr>   </table>
+<table>
+<tr><td colspan="7">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: RED-RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO 50m3<br>MUNICÍPIO: CAMPO FORMOSO<br>LOCALIDADE: BAIXIO<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td colspan="2">Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8849721,42</td><td colspan="2">354399,47</td><td>97º56'10"</td><td>21,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8849708,04</td><td colspan="2">354397,60</td><td>187º56'10"</td><td>13,50</td></tr>
+<tr><td>M03</td><td>M04</td><td>8849710,94</td><td colspan="2">354376,81</td><td>277º56'10"</td><td>21,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8849724,31</td><td colspan="2">354378,67</td><td>7º56'10"</td><td>13,50</td></tr>
+<tr><td colspan="7">Perímetro: 69,00m</td></tr>
+<tr><td colspan="4">Área Total: 283,50m²</td><td colspan="3">0,028350Ha</td></tr>
+<tr></tr>
+</table>
 
 ## ANEXO VII
 
-<table>  <tr>   <td colspan="7">   <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas   Geográficas e UTM</p>   <p>IMÓVEL:           RED-RESERVATÓRIO ELEVADO DE   DISTRIBUIÇÃO 20m3</p>   <p>MUNICÍPIO:     CAMPO FORMOSO</p>   <p>LOCALIDADE: PUXADEIRA</p>   <p>DATUM:             SAD-69</p>   <p>MERID. CENTRAL:                                        39º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord.   Norte(m)</p>   </td>   <td colspan="2">   <p>Coord.   Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância(m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8849080,84</p>   </td>   <td colspan="2">   <p>353299,27</p>   </td>   <td>   <p>117º02'10"</p>   </td>   <td>   <p>10,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8849071,94</p>   </td>   <td colspan="2">   <p>353294,73</p>   </td>   <td>   <p>207º02'10"</p>   </td>   <td>   <p>10,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8849076,48</p>   </td>   <td colspan="2">   <p>353285,82</p>   </td>   <td>   <p>297º02'10"</p>   </td>   <td>   <p>10,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8849085,39</p>   </td>   <td colspan="2">   <p>353290,37</p>   </td>   <td>   <p>27º02'10"</p>   </td>   <td>   <p>10,00</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>Perímetro:   40,00m</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área   Total: 100,00m²</p>   </td>   <td colspan="3">   <p>0,010000Ha</p>   </td>  </tr>  <tr>                       </tr>   </table>
+<table>
+<tr><td colspan="7">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: RED-RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO 20m3<br>MUNICÍPIO: CAMPO FORMOSO<br>LOCALIDADE: PUXADEIRA<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td colspan="2">Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8849080,84</td><td colspan="2">353299,27</td><td>117º02'10"</td><td>10,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8849071,94</td><td colspan="2">353294,73</td><td>207º02'10"</td><td>10,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8849076,48</td><td colspan="2">353285,82</td><td>297º02'10"</td><td>10,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8849085,39</td><td colspan="2">353290,37</td><td>27º02'10"</td><td>10,00</td></tr>
+<tr><td colspan="7">Perímetro: 40,00m</td></tr>
+<tr><td colspan="4">Área Total: 100,00m²</td><td colspan="3">0,010000Ha</td></tr>
+<tr></tr>
+</table>
 
 ## ANEXO VIII
 
-<table>  <tr>   <td colspan="7">   <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas   Geográficas e UTM</p>   <p>IMÓVEL:           TAU 3</p>   <p>MUNICÍPIO:     CAMPO FORMOSO</p>   <p>LOCALIDADE: SERRADO</p>   <p>DATUM:             SAD-69</p>   <p>MERID. CENTRAL:                                        39º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord.   Norte(m)</p>   </td>   <td colspan="2">   <p>Coord.   Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância(m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8849542,73</p>   </td>   <td colspan="2">   <p>355111,49</p>   </td>   <td>   <p>102º07'07"</p>   </td>   <td>   <p>6,20</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8849537,65</p>   </td>   <td colspan="2">   <p>355110,40</p>   </td>   <td>   <p>192º07'07"</p>   </td>   <td>   <p>5,20</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8849538,95</p>   </td>   <td colspan="2">   <p>355104,33</p>   </td>   <td>   <p>282º07'07"</p>   </td>   <td>   <p>6,20</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8849544,04</p>   </td>   <td colspan="2">   <p>355105,43</p>   </td>   <td>   <p>12º07'07"</p>   </td>   <td>   <p>5,20</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>Perímetro:   22,00m</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área   Total: 32,24m²</p>   </td>   <td colspan="3">   <p>0,003224Ha</p>   </td>  </tr>  <tr>                       </tr>   </table>
+<table>
+<tr><td colspan="7">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: TAU 3<br>MUNICÍPIO: CAMPO FORMOSO<br>LOCALIDADE: SERRADO<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td colspan="2">Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8849542,73</td><td colspan="2">355111,49</td><td>102º07'07"</td><td>6,20</td></tr>
+<tr><td>M02</td><td>M03</td><td>8849537,65</td><td colspan="2">355110,40</td><td>192º07'07"</td><td>5,20</td></tr>
+<tr><td>M03</td><td>M04</td><td>8849538,95</td><td colspan="2">355104,33</td><td>282º07'07"</td><td>6,20</td></tr>
+<tr><td>M04</td><td>M01</td><td>8849544,04</td><td colspan="2">355105,43</td><td>12º07'07"</td><td>5,20</td></tr>
+<tr><td colspan="7">Perímetro: 22,00m</td></tr>
+<tr><td colspan="4">Área Total: 32,24m²</td><td colspan="3">0,003224Ha</td></tr>
+<tr></tr>
+</table>

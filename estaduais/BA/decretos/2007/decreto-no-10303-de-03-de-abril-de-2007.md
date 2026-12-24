@@ -141,4 +141,34 @@ Recursos Ordinários não Vinculados do Tesouro Estadual
 
 Valor em R$ 1,00
 
-<table> <tbody> <tr> <td> <p>SECRETARIAS E ÓRGÃOS</p> </td> <td colspan="2"> <p>Limites da Despesa</p> </td> </tr> <tr> <td> </td> <td> <p>Manutenção</p> </td> <td> <p>Projeto e Atividade Finalística</p> </td> </tr> <tr> <td> <p>Casa Civil</p> </td> <td> <p>8.620.800,00</p> </td> <td> <p>4.436.679,00</p> </td> </tr> <tr> <td> <p>Casa Militar do Governador</p> </td> <td> <p>18.686.400,00</p> </td> <td> <p>0,00</p> </td> </tr> <tr> <td> <p>Encargos Gerais do Estado</p> </td> <td> <p>139.054.000,00</p> </td> <td> <p>67.174.856,80</p> </td> </tr> <tr> <td> <p>Gabinete do Governador</p> </td> <td> <p>1.391.000,00</p> </td> <td> <p>200.000,00</p> </td> </tr> <tr> <td> <p>Gabinete do Vice-Governador</p> </td> <td> <p>294.400,00</p> </td> <td> <p>0,00</p> </td> </tr> <tr> <td> <p>Procuradoria Geral do Estado</p> </td> <td> <p>1.647.200,00</p> </td> <td> <p>536.400,00</p> </td> </tr> <tr> <td> <p>Secretaria da Administração</p> </td> <td> <p>20.326.800,00</p> </td> <td> <p>21.063.600,00</p> </td> </tr> <tr> <td> <p>Secretaria da Agricultura, Irrigação e Reforma Agrária</p> </td> <td> <p>14.000.800,00</p> </td> <td> <p>8.100.000,00</p> </td> </tr> <tr> <td> <p>Secretaria de Cultura</p> </td> <td> <p>26.349.600,00</p> </td> <td> <p>6.412.500,00</p> </td> </tr> <tr> <td> <p>Secretaria da Educação</p> </td> <td> <p>212.739.120,00</p> </td> <td> <p>1.136.025,00</p> </td> </tr> <tr> <td> <p>Secretaria da Fazenda</p> </td> <td> <p>39.502.400,00</p> </td> <td> <p>10.620.000,00</p> </td> </tr> <tr> <td> <p>Secretaria da Indústria, Comércio e Mineração</p> </td> <td> <p>4.017.600,00</p> </td> <td> <p>6.299.100,00</p> </td> </tr> <tr> <td> <p>Secretaria da Justiça, Cidadania e Direitos Humanos</p> </td> <td> <p>54.076.600,00</p> </td> <td> <p>1.794.159,90</p> </td> </tr> <tr> <td> <p>Secretaria de Ciência, Tecnologia e Inovação</p> </td> <td> <p>5.432.400,00</p> </td> <td> <p>33.432.327,00</p> </td> </tr> <tr> <td> <p>Secretaria de Desenvolvimento e Integração Regional</p> </td> <td> <p>3.467.400,000</p> </td> <td> <p>1.120.200,00</p> </td> </tr> <tr> <td> <p>Secretaria de Desenvolvimento Urbano</p> </td> <td> <p>15.640.000,00</p> </td> <td> <p>43.552.040,10</p> </td> </tr> <tr> <td> <p>Secretaria de Desenvolvimento Social e Combate à Pobreza</p> </td> <td> <p>16.688.869,00</p> </td> <td> <p>888.000,00</p> </td> </tr> <tr> <td> <p>Secretaria de Infra-Estrutura</p> </td> <td> <p>8.560.957,60</p> </td> <td> <p>36.293.762,70</p> </td> </tr> <tr> <td> <p>Secretaria de Meio Ambiente e Recursos Hídricos</p> </td> <td> <p>1.132.800,00</p> </td> <td> <p>3.290.396,40</p> </td> </tr> <tr> <td> <p>Secretaria de Promoção da Igualdade</p> </td> <td> <p>538.000,00</p> </td> <td> <p>500.000,00</p> </td> </tr> <tr> <td> <p>Secretaria de Relações Institucionais</p> </td> <td> <p>303.000,00</p> </td> <td> <p>300.000,00</p> </td> </tr> <tr> <td> <p>Secretaria da Segurança Pública</p> </td> <td> <p>115.352.100,00</p> </td> <td> <p>0,00</p> </td> </tr> <tr> <td> <p>Secretaria de Turismo</p> </td> <td> <p>12.693.200,00</p> </td> <td> <p>12.462.600,00</p> </td> </tr> <tr> <td> <p>Secretaria do Planejamento</p> </td> <td> <p>4.045.600,00</p> </td> <td> <p>13.347.000,00</p> </td> </tr> <tr> <td> <p>Secretaria do Trabalho, Emprego, Renda e Esporte</p> </td> <td> <p>13.129.218,00</p> </td> <td> <p>8.070.592,50</p> </td> </tr> <tr> <td> <p>SUB-TOTAL</p> </td> <td> <p>737.690.264,60</p> </td> <td> <p>281.030.239,40</p> </td> </tr> <tr> <td> <p>TOTAL</p> </td> <td colspan="2"> <p>1.018.720.504,00</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>SECRETARIAS E ÓRGÃOS</td><td colspan="2">Limites da Despesa</td></tr>
+<tr><td></td><td>Manutenção</td><td>Projeto e Atividade Finalística</td></tr>
+<tr><td>Casa Civil</td><td>8.620.800,00</td><td>4.436.679,00</td></tr>
+<tr><td>Casa Militar do Governador</td><td>18.686.400,00</td><td>0,00</td></tr>
+<tr><td>Encargos Gerais do Estado</td><td>139.054.000,00</td><td>67.174.856,80</td></tr>
+<tr><td>Gabinete do Governador</td><td>1.391.000,00</td><td>200.000,00</td></tr>
+<tr><td>Gabinete do Vice-Governador</td><td>294.400,00</td><td>0,00</td></tr>
+<tr><td>Procuradoria Geral do Estado</td><td>1.647.200,00</td><td>536.400,00</td></tr>
+<tr><td>Secretaria da Administração</td><td>20.326.800,00</td><td>21.063.600,00</td></tr>
+<tr><td>Secretaria da Agricultura, Irrigação e Reforma Agrária</td><td>14.000.800,00</td><td>8.100.000,00</td></tr>
+<tr><td>Secretaria de Cultura</td><td>26.349.600,00</td><td>6.412.500,00</td></tr>
+<tr><td>Secretaria da Educação</td><td>212.739.120,00</td><td>1.136.025,00</td></tr>
+<tr><td>Secretaria da Fazenda</td><td>39.502.400,00</td><td>10.620.000,00</td></tr>
+<tr><td>Secretaria da Indústria, Comércio e Mineração</td><td>4.017.600,00</td><td>6.299.100,00</td></tr>
+<tr><td>Secretaria da Justiça, Cidadania e Direitos Humanos</td><td>54.076.600,00</td><td>1.794.159,90</td></tr>
+<tr><td>Secretaria de Ciência, Tecnologia e Inovação</td><td>5.432.400,00</td><td>33.432.327,00</td></tr>
+<tr><td>Secretaria de Desenvolvimento e Integração Regional</td><td>3.467.400,000</td><td>1.120.200,00</td></tr>
+<tr><td>Secretaria de Desenvolvimento Urbano</td><td>15.640.000,00</td><td>43.552.040,10</td></tr>
+<tr><td>Secretaria de Desenvolvimento Social e Combate à Pobreza</td><td>16.688.869,00</td><td>888.000,00</td></tr>
+<tr><td>Secretaria de Infra-Estrutura</td><td>8.560.957,60</td><td>36.293.762,70</td></tr>
+<tr><td>Secretaria de Meio Ambiente e Recursos Hídricos</td><td>1.132.800,00</td><td>3.290.396,40</td></tr>
+<tr><td>Secretaria de Promoção da Igualdade</td><td>538.000,00</td><td>500.000,00</td></tr>
+<tr><td>Secretaria de Relações Institucionais</td><td>303.000,00</td><td>300.000,00</td></tr>
+<tr><td>Secretaria da Segurança Pública</td><td>115.352.100,00</td><td>0,00</td></tr>
+<tr><td>Secretaria de Turismo</td><td>12.693.200,00</td><td>12.462.600,00</td></tr>
+<tr><td>Secretaria do Planejamento</td><td>4.045.600,00</td><td>13.347.000,00</td></tr>
+<tr><td>Secretaria do Trabalho, Emprego, Renda e Esporte</td><td>13.129.218,00</td><td>8.070.592,50</td></tr>
+<tr><td>SUB-TOTAL</td><td>737.690.264,60</td><td>281.030.239,40</td></tr>
+<tr><td>TOTAL</td><td colspan="2">1.018.720.504,00</td></tr>
+</table>

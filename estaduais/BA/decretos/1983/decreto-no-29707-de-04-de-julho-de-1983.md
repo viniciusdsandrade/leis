@@ -62,4 +62,10 @@ SEDE-SEABRA
 
 ## ANEXO II — FUNÇÕES GRATIFICADAS
 
-<table> <tbody> <tr> <td> <p>DENOMINAÇÃO</p> </td> <td> <p>SÍMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td> <p>Chefe de Serviço</p> </td> <td> <p>9 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe de Serviço</p> </td> <td> <p>6 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe de Seção</p> </td> <td> <p>4 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe de Seção</p> </td> <td> <p>3 - F</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>Secretario Assistente</p> </td> <td> <p>2 - F</p> </td> <td> <p>01</p> </td> </tr> </tbody> </table>
+| DENOMINAÇÃO | SÍMBOLO | QUANTIDADE |
+| --- | --- | --- |
+| Chefe de Serviço | 9 - F | 01 |
+| Chefe de Serviço | 6 - F | 01 |
+| Chefe de Seção | 4 - F | 01 |
+| Chefe de Seção | 3 - F | 03 |
+| Secretario Assistente | 2 - F | 01 |

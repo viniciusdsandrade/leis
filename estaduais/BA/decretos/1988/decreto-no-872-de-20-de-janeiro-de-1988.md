@@ -88,4 +88,17 @@ RAYMUNDO DA SILVA VASCONCELLOS
 
 CARLOS CÉSAR MEIRELLES VIEIRA
 
-<table> <tbody> <tr> <td colspan="3"> <p>ANEXO ÚNICO<br> FUNÇÕES GRATIFICADAS DOS ESCRITÓRIOS DE REPRESENTAÇÃO DO ESTADO DA BAHIA, DO QUADRO DA SECRETARIA DE GOVERNO</p> </td> </tr> <tr> <td> <p>DENOMINAÇÃO</p> </td> <td> <p>SÍMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td> <p>I - ESCRITÓRIO DE REPRESENTAÇÃO EM BRASÍLIA</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>. Coordenador de Grupo de Trabalho</p> </td> <td> <p>3-F</p> </td> <td> <p>04</p> </td> </tr> <tr> <td> <p>. Secretário Administrativo</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>II - ESCRITÓRIO DE REPRESENTAÇÃO NO RIO DE JANEIRO</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>. Coordenador de Grupo de Trabalho</p> </td> <td> <p>3-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>. Secretário Administrativo</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>III - ESCRITÓRIO DE REPRESENEAÇÃO EM SÃO PAULO</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>. Secretário Administrativo</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>IV - ESCRITÓRIO DE REPRESENTAÇÃO EM PERNAMBUCO</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>. Secretário Administrativo</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>FUNÇÕES GRATIFICADAS DOS ESCRITÓRIOS DE REPRESENTAÇÃO DO ESTADO DA BAHIA, DO QUADRO DA SECRETARIA DE GOVERNO</td></tr>
+<tr><td>DENOMINAÇÃO</td><td>SÍMBOLO</td><td>QUANTIDADE</td></tr>
+<tr><td>I - ESCRITÓRIO DE REPRESENTAÇÃO EM BRASÍLIA</td><td></td><td></td></tr>
+<tr><td>. Coordenador de Grupo de Trabalho</td><td>3-F</td><td>04</td></tr>
+<tr><td>. Secretário Administrativo</td><td>2-F</td><td>01</td></tr>
+<tr><td>II - ESCRITÓRIO DE REPRESENTAÇÃO NO RIO DE JANEIRO</td><td></td><td></td></tr>
+<tr><td>. Coordenador de Grupo de Trabalho</td><td>3-F</td><td>01</td></tr>
+<tr><td>. Secretário Administrativo</td><td>2-F</td><td>01</td></tr>
+<tr><td>III - ESCRITÓRIO DE REPRESENEAÇÃO EM SÃO PAULO</td><td></td><td></td></tr>
+<tr><td>. Secretário Administrativo</td><td>2-F</td><td>01</td></tr>
+<tr><td>IV - ESCRITÓRIO DE REPRESENTAÇÃO EM PERNAMBUCO</td><td></td><td></td></tr>
+<tr><td>. Secretário Administrativo</td><td>2-F</td><td>01</td></tr>
+</table>

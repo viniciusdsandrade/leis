@@ -72,4 +72,14 @@ ANEXO ÚNICO
 
 QUADRO DE CARGOS DE PROVIMENTO TEMPORÁRIO A QUE SE REFERE O ARTIGO 3º DESTE DECRETO.
 
-<table> <tbody> <tr> <td colspan="4"> <p>I - Da Estrutura da Secretaria de Governo</p> </td> </tr> <tr> <td> <p>1 -</p> </td> <td> <p>Coordenador</p> </td> <td> <p>NH-2D</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>2 -</p> </td> <td> <p>Assessor Especial</p> </td> <td> <p>NH-2D</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>3 -</p> </td> <td> <p>Assessor Técnico</p> </td> <td> <p>NH-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>4 -</p> </td> <td> <p>Assessor Administrativo</p> </td> <td> <p>NH-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="4"> <p>II - Artigo 3º, parágrafo único, deste Decreto</p> </td> </tr> <tr> <td> <p>1 -</p> </td> <td> <p>Secretário-Administrativo I</p> </td> <td> <p>NH-5</p> </td> <td> <p>06</p> </td> </tr> <tr> <td> <p>2 -</p> </td> <td> <p>Coordenador de Grupo de Trabalho</p> </td> <td> <p>NH-5</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>3 -</p> </td> <td> <p>Secretário Administrativo II</p> </td> <td> <p>NH-6</p> </td> <td> <p>04</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="4">I - Da Estrutura da Secretaria de Governo</td></tr>
+<tr><td>1 -</td><td>Coordenador</td><td>NH-2D</td><td>02</td></tr>
+<tr><td>2 -</td><td>Assessor Especial</td><td>NH-2D</td><td>01</td></tr>
+<tr><td>3 -</td><td>Assessor Técnico</td><td>NH-3</td><td>01</td></tr>
+<tr><td>4 -</td><td>Assessor Administrativo</td><td>NH-4</td><td>01</td></tr>
+<tr><td colspan="4">II - Artigo 3º, parágrafo único, deste Decreto</td></tr>
+<tr><td>1 -</td><td>Secretário-Administrativo I</td><td>NH-5</td><td>06</td></tr>
+<tr><td>2 -</td><td>Coordenador de Grupo de Trabalho</td><td>NH-5</td><td>02</td></tr>
+<tr><td>3 -</td><td>Secretário Administrativo II</td><td>NH-6</td><td>04</td></tr>
+</table>

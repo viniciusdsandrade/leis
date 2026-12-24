@@ -47,4 +47,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 8.260,93m²<br> 			LOCALIDADE:  Rua Santo Antônio, s/n<br> 			MUNICÍPIO: Ibirapuã - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p>  			<p>(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8044478,77</p> 			</td> 			<td> 			<p>381895,41</p> 			</td> 			<td> 			<p>133º09'49''</p> 			</td> 			<td> 			<p>128,87</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8044390,61</p> 			</td> 			<td> 			<p>381989,41</p> 			</td> 			<td> 			<p>222º11'48''</p> 			</td> 			<td> 			<p>64,48</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8044342,84</p> 			</td> 			<td> 			<p>381946,10</p> 			</td> 			<td> 			<p>313º37'35''</p> 			</td> 			<td> 			<p>129,49</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8044432,18</p> 			</td> 			<td> 			<p>381852,37</p> 			</td> 			<td> 			<p>42º43'55''</p> 			</td> 			<td> 			<p>63,43</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 8.260,93m²<br> 			Perímetro: 386,28m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 8.260,93m²<br>LOCALIDADE: Rua Santo Antônio, s/n<br>MUNICÍPIO: Ibirapuã - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>P-01</td><td>8044478,77</td><td>381895,41</td><td>133º09'49''</td><td>128,87</td></tr>
+<tr><td>P-02</td><td>8044390,61</td><td>381989,41</td><td>222º11'48''</td><td>64,48</td></tr>
+<tr><td>P-03</td><td>8044342,84</td><td>381946,10</td><td>313º37'35''</td><td>129,49</td></tr>
+<tr><td>P-04</td><td>8044432,18</td><td>381852,37</td><td>42º43'55''</td><td>63,43</td></tr>
+<tr><td colspan="5">Área Total: 8.260,93m²<br>Perímetro: 386,28m</td></tr>
+</table>

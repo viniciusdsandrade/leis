@@ -22,7 +22,12 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados, na Secretaria da Fazenda, na forma abaixo indicada, os custos da seguinte atividade:
 
-<table>  <tr>   <td>   <p>UNI. ORÇ.</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR DO ACRÉSC. R$1,00</p>   </td>   <td>   <p>VALOR DA    REDUÇÃO  R$1,00</p>   </td>  </tr>  <tr>   <td>   <p>13.02</p>   </td>   <td>   <p>03070212.004</p>   </td>   <td>   <p>3.1.90.14</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.000.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.15</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>200.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.16</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>1.200.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>1.200.000</p>   </td>   <td>   <p>1.200.000</p>   </td>  </tr> </table>
+| UNI. ORÇ. | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR DO ACRÉSC. R$1,00 | VALOR DA REDUÇÃO R$1,00 |
+| --- | --- | --- | --- | --- | --- |
+| 13.02 | 03070212.004 | 3.1.90.14 | 00 | 1.000.000 |  |
+|  |  | 3.1.90.15 | 00 | 200.000 |  |
+|  |  | 3.1.90.16 | 00 |  | 1.200.000 |
+|  |  |  | TOTAL | 1.200.000 | 1.200.000 |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação.
 

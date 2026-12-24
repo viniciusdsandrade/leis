@@ -28,7 +28,11 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de "Situação de Emergência" a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Irajuba</p>   </td>   <td>   <p>05, de 23 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Itatim</p>   </td>   <td>   <p>05, de 30 de abril de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Santa Terezinha</p>   </td>   <td>   <p>197, de 21 de maio de 2003</p>   </td>  </tr>   </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Irajuba | 05, de 23 de maio de 2003 |
+| Itatim | 05, de 30 de abril de 2003 |
+| Santa Terezinha | 197, de 21 de maio de 2003 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

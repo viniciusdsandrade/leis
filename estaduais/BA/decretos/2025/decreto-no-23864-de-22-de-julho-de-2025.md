@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Tanque de Amortecimento Unidirecional 02 - TAU-2<br> 			MUNICÍPIO: Barrocas - Bahia<br> 			LOCALIDADE: Baixa da Areia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>491.819,6317</p> 			</td> 			<td> 			<p>8.725.377,5651</p> 			</td> 			<td> 			<p>151°53'26"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>491.824,3433</p> 			</td> 			<td> 			<p>8.725.368,7446</p> 			</td> 			<td> 			<p>241°53'26"</p> 			</td> 			<td> 			<p>14,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>491.811,9946</p> 			</td> 			<td> 			<p>8.725.362,1484</p> 			</td> 			<td> 			<p>331°53'26"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>491.807,2830</p> 			</td> 			<td> 			<p>8.725.370,9689</p> 			</td> 			<td> 			<p>61°53'26"</p> 			</td> 			<td> 			<p>14,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 140,00m²<br> 			Perímetro: 48,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Tanque de Amortecimento Unidirecional 02 - TAU-2<br>MUNICÍPIO: Barrocas - Bahia<br>LOCALIDADE: Baixa da Areia</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>491.819,6317</td><td>8.725.377,5651</td><td>151°53'26"</td><td>10,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>491.824,3433</td><td>8.725.368,7446</td><td>241°53'26"</td><td>14,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>491.811,9946</td><td>8.725.362,1484</td><td>331°53'26"</td><td>10,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>491.807,2830</td><td>8.725.370,9689</td><td>61°53'26"</td><td>14,00</td></tr>
+<tr><td colspan="6">Área: 140,00m²<br>Perímetro: 48,00m</td></tr>
+</table>

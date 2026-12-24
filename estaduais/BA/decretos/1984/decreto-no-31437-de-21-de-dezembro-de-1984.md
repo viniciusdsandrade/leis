@@ -32,4 +32,10 @@ SERVIÇO DE ADMINISTRAÇÃO
 
 . Enquadramento de cargos compatíveis Anexo Único
 
-<table> <tbody> <tr> <td colspan="4"> <p>SECRETARIA / SEPLANTBC</p> </td> <td colspan="6"> <p>ÕRGAO - SERVIÇO DE ADMINISTRAÇÃO</p> </td>  <td>  </td>  </tr> <tr> <td> <p>Nº de Ordem</p> </td> <td> <p>Nome do Empregado</p> </td> <td> <p>Emprego Anterior</p> </td> <td> <p>Sumário das atribuições do emprego.</p> </td> <td> <p>Salário básico anterior</p> </td> <td> <p>Cargo estatutário proposto</p> </td> <td> <p>Nível</p> </td> <td> <p>Classe</p> </td> <td> <p>Grupo Ocupacional</p> </td> <td> <p>Vencimento do cargo proposto</p> </td>  <td>  </td>  </tr> <tr> <td rowspan="2"> <p>01</p> </td> <td rowspan="2"> <p>AURORA CHASTINE PITANGUEIRA</p> </td> <td rowspan="2"> <p>Ag. Adm. IV-C</p> </td> <td rowspan="2"> <p>Exercia atividades gerais e participava de estudos e planos de desenvolvimento.</p> </td> <td rowspan="2"> <p>25.376,00</p> </td> <td rowspan="2"> <p>Téc. Nível Superior</p> </td> <td rowspan="2"> <p>2</p> </td> <td rowspan="2"> <p>C</p> </td> <td rowspan="2"> <p>Outras atividades de Nível Superior</p> </td> <td rowspan="2"> <p>30.000,00</p> </td>    </tr> <tr>   </tr> <tr> <td colspan="10"> <p></p> </td>  <td>  </td>  </tr> </tbody> </table>
+<table>
+<tr><td colspan="4">SECRETARIA / SEPLANTBC</td><td colspan="6">ÕRGAO - SERVIÇO DE ADMINISTRAÇÃO</td><td></td></tr>
+<tr><td>Nº de Ordem</td><td>Nome do Empregado</td><td>Emprego Anterior</td><td>Sumário das atribuições do emprego.</td><td>Salário básico anterior</td><td>Cargo estatutário proposto</td><td>Nível</td><td>Classe</td><td>Grupo Ocupacional</td><td>Vencimento do cargo proposto</td><td></td></tr>
+<tr><td rowspan="2">01</td><td rowspan="2">AURORA CHASTINE PITANGUEIRA</td><td rowspan="2">Ag. Adm. IV-C</td><td rowspan="2">Exercia atividades gerais e participava de estudos e planos de desenvolvimento.</td><td rowspan="2">25.376,00</td><td rowspan="2">Téc. Nível Superior</td><td rowspan="2">2</td><td rowspan="2">C</td><td rowspan="2">Outras atividades de Nível Superior</td><td rowspan="2">30.000,00</td></tr>
+<tr></tr>
+<tr><td colspan="10"></td><td></td></tr>
+</table>

@@ -22,11 +22,33 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Secretaria da Educação e Cultura, o crédito suplementar no valor de R$9.265.012,00 (nove milhões, duzentos e sessenta e cinco mil e doze reais), a ser consignado aos projetos e atividades a seguir mencionados:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR              (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>11.02</p>   </td>   <td>   <p>08421882.350</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>5.646.728</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08431992.351</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>1.000.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08070212.003</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>600.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08070232.012</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>188.657</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08421887.009</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>65.950</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08421887.020</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>38.891</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08421887.006</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>26.856</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08421888.002</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>87.930</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08472378.015</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>1.610.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>9.265.012</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 11.02 | 08421882.350 | 3.4.00.00 | 5.646.728 |
+|  | 08431992.351 | 3.4.00.00 | 1.000.000 |
+|  | 08070212.003 | 3.4.00.00 | 600.000 |
+|  | 08070232.012 | 3.4.00.00 | 188.657 |
+|  | 08421887.009 | 4.5.00.00 | 65.950 |
+|  | 08421887.020 | 4.5.00.00 | 38.891 |
+|  | 08421887.006 | 4.5.00.00 | 26.856 |
+|  | 08421888.002 | 4.5.00.00 | 87.930 |
+|  | 08472378.015 | 4.5.00.00 | 1.610.000 |
+|  |  | TOTAL | 9.265.012 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>11.02</p>   </td>   <td>   <p>08421882.350</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.646.728</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08431992.351</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.000.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08070212.003</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>600.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08070232.012</p>   </td>   <td>   <p>3.4.90.34</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>188.657</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08421887.009</p>   </td>   <td>   <p>4.5.90.99</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>65.950</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08421887.020</p>   </td>   <td>   <p>4.5.90.99</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>38.891</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08421887.006</p>   </td>   <td>   <p>4.5.90.99</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>26.856</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08421888.002</p>   </td>   <td>   <p>4.5.90.99</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>87.930</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08472378.015</p>   </td>   <td>   <p>4.5.90.99</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.610.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>9.265.012</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 11.02 | 08421882.350 | 3.4.90.39 | 00 | 5.646.728 |
+|  | 08431992.351 | 3.4.90.39 | 00 | 1.000.000 |
+|  | 08070212.003 | 3.4.90.39 | 00 | 600.000 |
+|  | 08070232.012 | 3.4.90.34 | 00 | 188.657 |
+|  | 08421887.009 | 4.5.90.99 | 00 | 65.950 |
+|  | 08421887.020 | 4.5.90.99 | 00 | 38.891 |
+|  | 08421887.006 | 4.5.90.99 | 00 | 26.856 |
+|  | 08421888.002 | 4.5.90.99 | 00 | 87.930 |
+|  | 08472378.015 | 4.5.90.99 | 00 | 1.610.000 |
+|  |  |  | TOTAL | 9.265.012 |
 
 Art. 2º- As despesas decorrentes da abertura do presente crédito suplementar correrão por conta de recursos oriundos do excesso de arrecadação do Estado, no corrente exercício, conforme demonstrado no Processo nº 30.945/94 - SEPLANTEC.
 

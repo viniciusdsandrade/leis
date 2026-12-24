@@ -42,10 +42,46 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO I</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: LOCAÇÃO DA ELEVATÓRIA</p> <p>MUNICÍPIO: BARRA DO CHOÇA</p> <p>LOCALIDADE: PAU BRASIL</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>5503484,5</p> </td> <td> <p>498849,5</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>5503484,5</p> </td> <td> <p>498856,5</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>5503477,5</p> </td> <td> <p>498856,5</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>5503477,5</p> </td> <td> <p>498849,5</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28.00m</p> <p>Área total = 49.00m² - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO I<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: LOCAÇÃO DA ELEVATÓRIA<br>MUNICÍPIO: BARRA DO CHOÇA<br>LOCALIDADE: PAU BRASIL<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>5503484,5</td><td>498849,5</td><td>90º00'00"</td><td>7.00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>5503484,5</td><td>498856,5</td><td>180º00'00"</td><td>7.00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>5503477,5</td><td>498856,5</td><td>270º00'00"</td><td>7.00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>5503477,5</td><td>498849,5</td><td>360º00'00"</td><td>7.00m</td></tr>
+<tr><td colspan="6">Perímetro = 28.00m<br>Área total = 49.00m² - 0.00490ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO II</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: LOCAÇÃO DA ELEVATÓRIA 01</p> <p>MUNICÍPIO: BARRA DO CHOÇA</p> <p>LOCALIDADE: PAU BRASIL</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>5503064,5</p> </td> <td> <p>499665,5</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>5503064,5</p> </td> <td> <p>499672,5</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>5503057,5</p> </td> <td> <p>499672,5</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>5503057,5</p> </td> <td> <p>499665,5</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28.00m</p> <p>Área total = 49.00m² - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO II<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: LOCAÇÃO DA ELEVATÓRIA 01<br>MUNICÍPIO: BARRA DO CHOÇA<br>LOCALIDADE: PAU BRASIL<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>5503064,5</td><td>499665,5</td><td>90º00'00"</td><td>7.00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>5503064,5</td><td>499672,5</td><td>180º00'00"</td><td>7.00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>5503057,5</td><td>499672,5</td><td>270º00'00"</td><td>7.00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>5503057,5</td><td>499665,5</td><td>360º00'00"</td><td>7.00m</td></tr>
+<tr><td colspan="6">Perímetro = 28.00m<br>Área total = 49.00m² - 0.00490ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO III</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: LOCAÇÃO DA ELEVATÓRIA 02</p> <p>MUNICÍPIO: BARRA DO CHOÇA</p> <p>LOCALIDADE: PAU BRASIL</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>5502355,5</p> </td> <td> <p>362625,5</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>5502355,5</p> </td> <td> <p>362632,5</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>5502348,5</p> </td> <td> <p>362632,5</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>5502348,5</p> </td> <td> <p>362625,5</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28.00m</p> <p>Área total = 49.00m² - 0.00490ha</p> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO III<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: LOCAÇÃO DA ELEVATÓRIA 02<br>MUNICÍPIO: BARRA DO CHOÇA<br>LOCALIDADE: PAU BRASIL<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>5502355,5</td><td>362625,5</td><td>90º00'00"</td><td>7.00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>5502355,5</td><td>362632,5</td><td>180º00'00"</td><td>7.00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>5502348,5</td><td>362632,5</td><td>270º00'00"</td><td>7.00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>5502348,5</td><td>362625,5</td><td>360º00'00"</td><td>7.00m</td></tr>
+<tr><td colspan="6">Perímetro = 28.00m<br>Área total = 49.00m² - 0.00490ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO IV</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: LOCAÇÃO DO RESERVATÓRIO</p> <p>MUNICÍPIO: BARRA DO CHOÇA</p> <p>LOCALIDADE: PAU BRASIL</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>5502185,5</p> </td> <td> <p>417296,5</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>5502185,5</p> </td> <td> <p>417303,5</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>5502178,5</p> </td> <td> <p>417303,5</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>5502178,5</p> </td> <td> <p>417296,5</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28.00m</p> <p>Área total = 49.00m² - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO IV<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: LOCAÇÃO DO RESERVATÓRIO<br>MUNICÍPIO: BARRA DO CHOÇA<br>LOCALIDADE: PAU BRASIL<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>5502185,5</td><td>417296,5</td><td>90º00'00"</td><td>7.00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>5502185,5</td><td>417303,5</td><td>180º00'00"</td><td>7.00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>5502178,5</td><td>417303,5</td><td>270º00'00"</td><td>7.00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>5502178,5</td><td>417296,5</td><td>360º00'00"</td><td>7.00m</td></tr>
+<tr><td colspan="6">Perímetro = 28.00m<br>Área total = 49.00m² - 0.00490ha</td></tr>
+</table>

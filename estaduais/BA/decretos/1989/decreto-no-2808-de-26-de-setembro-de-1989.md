@@ -42,7 +42,11 @@ c) os crimes contra a família.
 
 **Art. 3º** - A Delegacia de Proteção à Mulher tem a seguinte estrutura:
 
-<table> <tbody> <tr> <td> <p>01 Delegado Titular</p> </td> <td> <p>NH-6</p> </td> </tr> <tr> <td> <p>01 Chefe de Cartório</p> </td> <td> <p>NH-8</p> </td> </tr> <tr> <td> <p>01 Chefe da Seção de Vigilância e Investigações</p> </td> <td> <p>NH-8</p> </td> </tr> <tr> <td> <p>01 Chefe da Seção de Custódia de Presos</p> </td> <td> <p>NH-8</p> </td> </tr> </tbody> </table>
+| 01 Delegado Titular | NH-6 |
+| --- | --- |
+| 01 Chefe de Cartório | NH-8 |
+| 01 Chefe da Seção de Vigilância e Investigações | NH-8 |
+| 01 Chefe da Seção de Custódia de Presos | NH-8 |
 
 **Art. 4º** - A Polícia Civil da Bahia, através do DHPIN, promoverá, no prazo de 60 (sessenta) dias, as medidas necessárias à implantação da Delegacia de Proteção à Mulher.
 

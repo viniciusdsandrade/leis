@@ -22,7 +22,14 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados, na conformidade dos quadros em anexo , que integram o presente Decreto, o 2º Plano Trimestral de Aplicação das Secretarias abaixo indicadas:
 
-<table>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td colspan="3">   <p>(R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA/ÓRGÃO</p>   </td>   <td colspan="3">   <p>RECURSOS ACUMULADOS DO 2º PTA</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p>15.00</p>   </td>   <td>   <p>Indústria, Comércio e Mineração</p>   </td>   <td>   <p>2.402.070</p>   </td>   <td>   <p>2.484.500</p>   </td>   <td>   <p>4.886.570</p>   </td>  </tr>  <tr>   <td>   <p>20.00</p>   </td>   <td>   <p>Segurança Pública</p>   </td>   <td>   <p>8.969.000</p>   </td>   <td>   <p>48.000</p>   </td>   <td>   <p>9.017.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>127.662.206</p>   </td>   <td>   <p>95.951.914</p>   </td>   <td>   <p>223.614.120</p>   </td>  </tr> </table>
+<table>
+<tr><td></td><td></td><td colspan="3">(R$1,00)</td></tr>
+<tr><td>CÓDIGO</td><td>SECRETARIA/ÓRGÃO</td><td colspan="3">RECURSOS ACUMULADOS DO 2º PTA</td></tr>
+<tr><td></td><td></td><td>ORDINÁRIOS</td><td>VINCULADOS</td><td>TOTAL</td></tr>
+<tr><td>15.00</td><td>Indústria, Comércio e Mineração</td><td>2.402.070</td><td>2.484.500</td><td>4.886.570</td></tr>
+<tr><td>20.00</td><td>Segurança Pública</td><td>8.969.000</td><td>48.000</td><td>9.017.000</td></tr>
+<tr><td></td><td>ACUMULADO DO ESTADO</td><td>127.662.206</td><td>95.951.914</td><td>223.614.120</td></tr>
+</table>
 
 **Art. 2º** - Os demais projetos e atividades, constantes do Plano Trimestral de Aplicação, continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 

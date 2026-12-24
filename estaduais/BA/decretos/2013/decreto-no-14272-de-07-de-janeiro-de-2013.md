@@ -42,6 +42,28 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table>  <tr>   <td colspan="7">   <p><strong>ANEXO I</strong></p>   </td>  </tr>  <tr>   <td colspan="7">   <p>Cálculo   Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p>   <p>IMÓVEL:                 FAIXA DE ADUTORA_TRAVESSIA EM   CORPO HÍDRICO - ÁREA 1 </p>   <p>MUNICÍPIO:              FEIRA   DA MATA</p>   <p>LOCALIDADE:          SEDE</p>   <p>DATUM:                    WGS84</p>   <p>MERID. CENTRAL:                45º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord.   Norte (m)</p>   </td>   <td colspan="2">   <p>Coord.   Este (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância   (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8428268,03</p>   </td>   <td colspan="2">   <p>577088,52</p>   </td>   <td>   <p>135º00'00"</p>   </td>   <td>   <p>5,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8428260,95</p>   </td>   <td colspan="2">   <p>577081,45</p>   </td>   <td>   <p>225º00'00"</p>   </td>   <td>   <p>10,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8428264,49</p>   </td>   <td colspan="2">   <p>577077,91</p>   </td>   <td>   <p>315º00'00"</p>   </td>   <td>   <p>5,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8428271,56</p>   </td>   <td colspan="2">   <p>577084,99</p>   </td>   <td>   <p>45º00'00"</p>   </td>   <td>   <p>10,00</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>Perímetro:  30,00</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área   Total: 50,00 m²</p>   </td>   <td colspan="3">   <p>0,005000Ha</p>   </td>  </tr>  <tr>                       </tr>   </table>
+<table>
+<tr><td colspan="7"><strong>ANEXO I</strong></td></tr>
+<tr><td colspan="7">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO - ÁREA 1<br>MUNICÍPIO: FEIRA DA MATA<br>LOCALIDADE: SEDE<br>DATUM: WGS84<br>MERID. CENTRAL: 45º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td colspan="2">Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8428268,03</td><td colspan="2">577088,52</td><td>135º00'00"</td><td>5,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8428260,95</td><td colspan="2">577081,45</td><td>225º00'00"</td><td>10,00</td></tr>
+<tr><td>M03</td><td>M01</td><td>8428264,49</td><td colspan="2">577077,91</td><td>315º00'00"</td><td>5,00</td></tr>
+<tr><td>M04</td><td>M04</td><td>8428271,56</td><td colspan="2">577084,99</td><td>45º00'00"</td><td>10,00</td></tr>
+<tr><td colspan="7">Perímetro: 30,00</td></tr>
+<tr><td colspan="4">Área Total: 50,00 m²</td><td colspan="3">0,005000Ha</td></tr>
+<tr></tr>
+</table>
 
-<table>  <tr>   <td colspan="7">   <p><strong>ANEXO II</strong></p>   </td>  </tr>  <tr>   <td colspan="7">   <p>Cálculo   Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p>   <p>IMÓVEL:                   FAIXA   DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO - ÁREA 2</p>   <p>MUNICÍPIO:              FEIRA   DA MATA</p>   <p>LOCALIDADE:          SEDE</p>   <p>DATUM:                    WGS84</p>   <p>MERID. CENTRAL:   45º EGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord.   Norte (m)</p>   </td>   <td colspan="2">   <p>Coord.   Este (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância   (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8428247,42</p>   </td>   <td colspan="2">   <p>577067,91</p>   </td>   <td>   <p>135º00'00"</p>   </td>   <td>   <p>5,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8428240,35</p>   </td>   <td colspan="2">   <p>577060,84</p>   </td>   <td>   <p>225º00'00"</p>   </td>   <td>   <p>10,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8428243,89</p>   </td>   <td colspan="2">   <p>577057,30</p>   </td>   <td>   <p>315º00'00"</p>   </td>   <td>   <p>5,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8428250,96</p>   </td>   <td colspan="2">   <p>577064,37</p>   </td>   <td>   <p>45º00'00"</p>   </td>   <td>   <p>10,00</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>Perímetro:  30,00</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área   Total: 50,00 m²</p>   </td>   <td colspan="3">   <p>0,005000Ha</p>   </td>  </tr>  <tr>                       </tr>   </table>
+<table>
+<tr><td colspan="7"><strong>ANEXO II</strong></td></tr>
+<tr><td colspan="7">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO - ÁREA 2<br>MUNICÍPIO: FEIRA DA MATA<br>LOCALIDADE: SEDE<br>DATUM: WGS84<br>MERID. CENTRAL: 45º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td colspan="2">Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8428247,42</td><td colspan="2">577067,91</td><td>135º00'00"</td><td>5,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8428240,35</td><td colspan="2">577060,84</td><td>225º00'00"</td><td>10,00</td></tr>
+<tr><td>M03</td><td>M01</td><td>8428243,89</td><td colspan="2">577057,30</td><td>315º00'00"</td><td>5,00</td></tr>
+<tr><td>M04</td><td>M04</td><td>8428250,96</td><td colspan="2">577064,37</td><td>45º00'00"</td><td>10,00</td></tr>
+<tr><td colspan="7">Perímetro: 30,00</td></tr>
+<tr><td colspan="4">Área Total: 50,00 m²</td><td colspan="3">0,005000Ha</td></tr>
+<tr></tr>
+</table>

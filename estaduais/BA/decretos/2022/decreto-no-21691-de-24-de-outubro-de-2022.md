@@ -43,4 +43,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Barragem do Rio Galvão<br> 			MUNICÍPIO: Jacarari - Bahia<br> 			LOCALIDADE: Fazenda Buracos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>772.323,367</p> 			</td> 			<td> 			<p>8.345.289,394</p> 			</td> 			<td> 			<p>301°15'33"</p> 			</td> 			<td> 			<p>38,90 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>772.290,115</p> 			</td> 			<td> 			<p>8.345.309,579</p> 			</td> 			<td> 			<p>30°50'52"</p> 			</td> 			<td> 			<p>10,85 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>772.295,679</p> 			</td> 			<td> 			<p>8.345.318,895</p> 			</td> 			<td> 			<p>108°22'36"</p> 			</td> 			<td> 			<p>39,81 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>772.333,460</p> 			</td> 			<td> 			<p>8.345.306,344</p> 			</td> 			<td> 			<p>210°46'19"</p> 			</td> 			<td> 			<p>19,73 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 594,58m²<br> 			Perímetro: 109,29m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Barragem do Rio Galvão<br>MUNICÍPIO: Jacarari - Bahia<br>LOCALIDADE: Fazenda Buracos</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>C1</td><td>C2</td><td>772.323,367</td><td>8.345.289,394</td><td>301°15'33"</td><td>38,90</td></tr>
+<tr><td>C2</td><td>C3</td><td>772.290,115</td><td>8.345.309,579</td><td>30°50'52"</td><td>10,85</td></tr>
+<tr><td>C3</td><td>C4</td><td>772.295,679</td><td>8.345.318,895</td><td>108°22'36"</td><td>39,81</td></tr>
+<tr><td>C4</td><td>C1</td><td>772.333,460</td><td>8.345.306,344</td><td>210°46'19"</td><td>19,73</td></tr>
+<tr><td colspan="6">Área: 594,58m²<br>Perímetro: 109,29m</td></tr>
+</table>

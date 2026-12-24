@@ -28,7 +28,13 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de "Situação de Emergência" a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO Nos</p>   </td>  </tr>  <tr>   <td>   <p>Boquira</p>   </td>   <td>   <p>004, de 30 de abril de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Maetinga</p>   </td>   <td>   <p>007, de 04 de junho de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Malhada de Pedras</p>   </td>   <td>   <p>006, de 14 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Marcionílio Souza</p>   </td>   <td>   <p>006, de 15 de abril de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Rafael Jambeiro</p>   </td>   <td>   <p>969, de 29 de maio de 2003</p>   </td>  </tr>   </table>
+| MUNICÍPIO | DECRETO Nos |
+| --- | --- |
+| Boquira | 004, de 30 de abril de 2003 |
+| Maetinga | 007, de 04 de junho de 2003 |
+| Malhada de Pedras | 006, de 14 de maio de 2003 |
+| Marcionílio Souza | 006, de 15 de abril de 2003 |
+| Rafael Jambeiro | 969, de 29 de maio de 2003 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

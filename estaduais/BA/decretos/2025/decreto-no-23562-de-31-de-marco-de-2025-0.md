@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Poço<br> 			MUNICÍPIO: Canudos – Bahia<br> 			LOCALIDADE: Fazenda Ararinha Azul</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>498.996,5200</p> 			</td> 			<td> 			<p>8.904.824,2800</p> 			</td> 			<td> 			<p>308°42'27"</p> 			</td> 			<td> 			<p>24,32</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>498.977,5400</p> 			</td> 			<td> 			<p>8.904.839,4900</p> 			</td> 			<td> 			<p>42°25'58"</p> 			</td> 			<td> 			<p>24,94</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>498.994,3700</p> 			</td> 			<td> 			<p>8.904.857,9000</p> 			</td> 			<td> 			<p>131°45'41"</p> 			</td> 			<td> 			<p>25,28</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>499.013,2300</p> 			</td> 			<td> 			<p>8.904.841,0600</p> 			</td> 			<td> 			<p>224°52'49"</p> 			</td> 			<td> 			<p>23,68</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 601,64m²<br> 			Perímetro: 98,23m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Poço<br>MUNICÍPIO: Canudos – Bahia<br>LOCALIDADE: Fazenda Ararinha Azul</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>498.996,5200</td><td>8.904.824,2800</td><td>308°42'27"</td><td>24,32</td></tr>
+<tr><td>V2</td><td>V3</td><td>498.977,5400</td><td>8.904.839,4900</td><td>42°25'58"</td><td>24,94</td></tr>
+<tr><td>V3</td><td>V4</td><td>498.994,3700</td><td>8.904.857,9000</td><td>131°45'41"</td><td>25,28</td></tr>
+<tr><td>V4</td><td>V1</td><td>499.013,2300</td><td>8.904.841,0600</td><td>224°52'49"</td><td>23,68</td></tr>
+<tr><td colspan="6">Área: 601,64m²<br>Perímetro: 98,23m</td></tr>
+</table>

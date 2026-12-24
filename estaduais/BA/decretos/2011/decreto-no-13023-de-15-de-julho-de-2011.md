@@ -48,7 +48,12 @@ Secretário do Meio Ambiente
 
 Poço
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>728171,5</p>   </td>   <td>   <p>8405167,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>728164,5</p>   </td>   <td>   <p>8405167,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>728164,5</p>   </td>   <td>   <p>8405160,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>728171,5</p>   </td>   <td>   <p>8405160,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 728171,5 | 8405167,5 | 7,00m | 90º |
+| M 02 | 728164,5 | 8405167,5 | 7,00m | 180º |
+| M 03 | 728164,5 | 8405160,5 | 7,00m | 270º |
+| M 04 | 728171,5 | 8405160,5 | 7,00m | 360º |
 
 ## ANEXO II — CANDIBA - FAZENDA MARRECA I
 
@@ -56,7 +61,12 @@ Poço
 
 Poço
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>728158,5</p>   </td>   <td>   <p>8404405,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>728151,5</p>   </td>   <td>   <p>8404405,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>728151,5</p>   </td>   <td>   <p>8404398,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>728158,5</p>   </td>   <td>   <p>8404398,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 728158,5 | 8404405,5 | 7,00m | 90º |
+| M 02 | 728151,5 | 8404405,5 | 7,00m | 180º |
+| M 03 | 728151,5 | 8404398,5 | 7,00m | 270º |
+| M 04 | 728158,5 | 8404398,5 | 7,00m | 360º |
 
 ## ANEXO III — CANDIBA - FAZENDA PALMEIRINHA
 
@@ -64,7 +74,12 @@ Poço
 
 Poço
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>728690,5</p>   </td>   <td>   <p>8405605,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>728683,5</p>   </td>   <td>   <p>8405605,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>728683,5</p>   </td>   <td>   <p>8405598,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>728690,5</p>   </td>   <td>   <p>8405598,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 728690,5 | 8405605,5 | 7,00m | 90º |
+| M 02 | 728683,5 | 8405605,5 | 7,00m | 180º |
+| M 03 | 728683,5 | 8405598,5 | 7,00m | 270º |
+| M 04 | 728690,5 | 8405598,5 | 7,00m | 360º |
 
 ## ANEXO IV — CANDIBA - FAZENDA PILÕES II
 
@@ -72,7 +87,12 @@ Poço
 
 Poço
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>741281,5</p>   </td>   <td>   <p>8409215,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>741274,5</p>   </td>   <td>   <p>8409215,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>741274,5</p>   </td>   <td>   <p>8409208,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>741281,5</p>   </td>   <td>   <p>8409208,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 741281,5 | 8409215,5 | 7,00m | 90º |
+| M 02 | 741274,5 | 8409215,5 | 7,00m | 180º |
+| M 03 | 741274,5 | 8409208,5 | 7,00m | 270º |
+| M 04 | 741281,5 | 8409208,5 | 7,00m | 360º |
 
 ## ANEXO V — CANDIBA - FAZENDA PILÕES III
 
@@ -80,4 +100,9 @@ Poço
 
 Poço
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>741434,5</p>   </td>   <td>   <p>8409337,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>741427,5</p>   </td>   <td>   <p>8409337,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>741427,5</p>   </td>   <td>   <p>8409330,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>741434,5</p>   </td>   <td>   <p>8409330,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 741434,5 | 8409337,5 | 7,00m | 90º |
+| M 02 | 741427,5 | 8409337,5 | 7,00m | 180º |
+| M 03 | 741427,5 | 8409330,5 | 7,00m | 270º |
+| M 04 | 741434,5 | 8409330,5 | 7,00m | 360º |

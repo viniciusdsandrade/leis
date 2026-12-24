@@ -168,7 +168,12 @@ XXV - o inciso IV do art. 490-A:
 
 XXVI - as colunas "Mercadoria-NCM" e "Acordo Interestadual/Estados signatários" dos itens 15.1 e 15.2 (Prot. ICMS 114/13):
 
-<table> <tbody> <tr> <td> <p>"Item</p> </td> <td> <p>Mercadoria - NCM</p> </td> <td> <p>Acordo Interestadual/</p> <p>Estados signatários</p> </td> </tr> <tr> <td> <p>15.1</p> </td> <td> <p>Colchões - 9404.2</p> </td> <td> <p>Prot. ICMS 190/09 - AP, BA, ES, GO, MG, MS, MT, PR, RJ, SE, SC e RS</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p>Colchões, inclusive Box ? 9404.2</p> </td> <td> <p>Prot. ICMS 26/11</p> <p>BA e SP</p> </td> </tr> <tr> <td> <p>15.2</p> </td> <td> <p>Suportes para cama (somiês), inclusive "box" - 9404.1</p> </td> <td> <p>Prot. ICMS 190/09 ? AP, BA, ES, GO, MG, MS, MT, PR, RJ, SE, SC e RS</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p>Suportes elásticos para cama ? 9404.1</p> </td> <td> <p>Prot. ICMS 26/11</p> <p>BA e SP"</p> </td> </tr> </tbody> </table>
+| "Item | Mercadoria - NCM | Acordo Interestadual/<br>Estados signatários |
+| --- | --- | --- |
+| 15.1 | Colchões - 9404.2 | Prot. ICMS 190/09 - AP, BA, ES, GO, MG, MS, MT, PR, RJ, SE, SC e RS |
+|  | Colchões, inclusive Box ? 9404.2 | Prot. ICMS 26/11<br>BA e SP |
+| 15.2 | Suportes para cama (somiês), inclusive "box" - 9404.1 | Prot. ICMS 190/09 ? AP, BA, ES, GO, MG, MS, MT, PR, RJ, SE, SC e RS |
+|  | Suportes elásticos para cama ? 9404.1 | Prot. ICMS 26/11<br>BA e SP" |
 
 XXVII - o título do item 33:
 

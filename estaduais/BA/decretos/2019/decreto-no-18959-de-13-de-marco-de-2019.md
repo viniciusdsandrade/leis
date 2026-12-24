@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: Rede Coletora de Esgoto<br> MUNICÍPIO: Ipirá - Bahia<br> LOCALIDADE: Loteamento Recreio, s/n</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.656.467,71</p> </td> <td> <p>418.765,99</p> </td> <td> <p>223°36'24"</p> </td> <td> <p>  3,00</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.656.465,54</p> </td> <td> <p>418.763,92</p> </td> <td> <p>313°36'24"</p> </td> <td> <p>69,38</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.656.513,39</p> </td> <td> <p>418.713,68</p> </td> <td> <p>  43°36'24"</p> </td> <td> <p>  3,00</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.656.515,56</p> </td> <td> <p>418.715,75</p> </td> <td> <p>133°36'24"</p> </td> <td> <p>69,38</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 208,15m²<br> Perímetro: 144,76m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Ipirá - Bahia<br>LOCALIDADE: Loteamento Recreio, s/n</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.656.467,71</td><td>418.765,99</td><td>223°36'24"</td><td>3,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.656.465,54</td><td>418.763,92</td><td>313°36'24"</td><td>69,38</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.656.513,39</td><td>418.713,68</td><td>43°36'24"</td><td>3,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.656.515,56</td><td>418.715,75</td><td>133°36'24"</td><td>69,38</td></tr>
+<tr><td colspan="6">Área Total: 208,15m²<br>Perímetro: 144,76m</td></tr>
+</table>

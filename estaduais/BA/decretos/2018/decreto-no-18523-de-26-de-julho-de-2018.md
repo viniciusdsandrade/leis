@@ -52,7 +52,12 @@ MUNICÍPIO: Caculé - Bahia
 
 LOCALIDADE: Fazenda Comocoxico, Estrada Caculé a Comocoxico
 
-<table> <tbody> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>C1</p> </td> <td> <p>C2</p> </td> <td> <p>8.389.053,520</p> </td> <td> <p>795.094,200</p> </td> <td> <p>90°05'07,5517"</p> </td> <td> <p>20,12</p> </td> </tr> <tr> <td> <p>C2</p> </td> <td> <p>C3</p> </td> <td> <p>8.389.053,490</p> </td> <td> <p>795.114,320</p> </td> <td> <p>180°20'37,574"</p> </td> <td> <p>20,00</p> </td> </tr> <tr> <td> <p>C3</p> </td> <td> <p>C4</p> </td> <td> <p>8.389.033,490</p> </td> <td> <p>795.114,200</p> </td> <td> <p>269°35'50,3716"</p> </td> <td> <p>19,92</p> </td> </tr> <tr> <td> <p>C4</p> </td> <td> <p>C1</p> </td> <td> <p>8.389.033,350</p> </td> <td> <p>795.094,280</p> </td> <td> <p>359°46'21,899"</p> </td> <td> <p>20,17</p> </td> </tr> </tbody> </table>
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância |
+| --- | --- | --- | --- | --- | --- |
+| C1 | C2 | 8.389.053,520 | 795.094,200 | 90°05'07,5517" | 20,12 |
+| C2 | C3 | 8.389.053,490 | 795.114,320 | 180°20'37,574" | 20,00 |
+| C3 | C4 | 8.389.033,490 | 795.114,200 | 269°35'50,3716" | 19,92 |
+| C4 | C1 | 8.389.033,350 | 795.094,280 | 359°46'21,899" | 20,17 |
 
 Área total = 402,10m²
 

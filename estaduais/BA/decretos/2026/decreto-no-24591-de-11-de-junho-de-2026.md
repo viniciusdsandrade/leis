@@ -43,4 +43,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Água Tratada - EEAT<br> 			MUNICÍPIO: Feira de Santana - Bahia<br> 			LOCALIDADE: Fazenda Santa Maria 01 e 02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>511.949,030</p> 			</td> 			<td> 			<p>8.650.734,030</p> 			</td> 			<td> 			<p>25°10'17"</p> 			</td> 			<td> 			<p>24,64</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>511.959,510</p> 			</td> 			<td> 			<p>8.650.756,330</p> 			</td> 			<td> 			<p>322°20'46"</p> 			</td> 			<td> 			<p>25,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>511.944,240</p> 			</td> 			<td> 			<p>8.650.776,120</p> 			</td> 			<td> 			<p>198°50'45"</p> 			</td> 			<td> 			<p>22,94</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>511.936,830</p> 			</td> 			<td> 			<p>8.650.754,410</p> 			</td> 			<td> 			<p>149°05'39"</p> 			</td> 			<td> 			<p>23,75</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 481,90m²<br> 			Perímetro: 96,33m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Água Tratada - EEAT<br>MUNICÍPIO: Feira de Santana - Bahia<br>LOCALIDADE: Fazenda Santa Maria 01 e 02</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>511.949,030</td><td>8.650.734,030</td><td>25°10'17"</td><td>24,64</td></tr>
+<tr><td>V2</td><td>V3</td><td>511.959,510</td><td>8.650.756,330</td><td>322°20'46"</td><td>25,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>511.944,240</td><td>8.650.776,120</td><td>198°50'45"</td><td>22,94</td></tr>
+<tr><td>V5</td><td>V1</td><td>511.936,830</td><td>8.650.754,410</td><td>149°05'39"</td><td>23,75</td></tr>
+<tr><td colspan="6">Área: 481,90m²<br>Perímetro: 96,33m</td></tr>
+</table>

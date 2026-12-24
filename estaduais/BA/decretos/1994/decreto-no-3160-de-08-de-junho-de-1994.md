@@ -22,17 +22,28 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Secretaria da Educação e Cultura, o crédito suplementar no valor de CR$ 5.000.000.000,00 (cinco bilhões e quatrocentos milhões de cruzeiros reais), a ser consignado a atividade a seguir mencionada:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   </td>   <td>   <p>PROJETO DE</p>   </td>   <td>   <p>GRUPO DE</p>   </td>   <td>   <p>VALOR DO</p>   </td>  </tr>  <tr>   <td>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>ATIVIDA</p>   </td>   <td>   <p>DESPESA</p>   </td>   <td>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td>   <p>11.02</p>   </td>   <td>   <p>08474278.014</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>5.400.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE | PROJETO DE | GRUPO DE | VALOR DO |
+| --- | --- | --- | --- |
+| ORÇAMENTÁRIA | ATIVIDA | DESPESA | (CR$) |
+| 11.02 | 08474278.014 | 4.5.00.00 | 5.400.000.000,00 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   </td>   <td>   <p>PROJETO</p>   </td>   <td>   <p>NAT. DA</p>   </td>   <td>   <p>FONTE DE</p>   </td>   <td>   <p>VALOR</p>   </td>  </tr>  <tr>   <td>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>ATIVIDADE</p>   </td>   <td>   <p>DESPESA</p>   </td>   <td>   <p>RECURSOS</p>   </td>   <td>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td>   <p>11.02</p>   </td>   <td>   <p>08474278.014</p>   </td>   <td>   <p>4.5.90.99</p>   </td>   <td>   <p>01</p>   </td>   <td>   <p>1.400.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.90.99</p>   </td>   <td>   <p>31</p>   </td>   <td>   <p>4.000.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>5.400.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE | PROJETO | NAT. DA | FONTE DE | VALOR |
+| --- | --- | --- | --- | --- |
+| ORÇAMENTÁRIA | ATIVIDADE | DESPESA | RECURSOS | (CR$) |
+| 11.02 | 08474278.014 | 4.5.90.99 | 01 | 1.400.000.000,00 |
+|  |  | 4.5.90.99 | 31 | 4.000.000.000,00 |
+|  |  |  | TOTAL | 5.400.000.000,00 |
 
 Art. 2º- As despesas decorrentes da abertura do presente crédito suplementar correrão por conta das seguintes fontes de recursos:
 
 a) anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo ao projeto a seguir mencionado:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   </td>   <td>   <p>PROJETO</p>   </td>   <td>   <p>NAT. DA</p>   </td>   <td>   <p>FONTE DE</p>   </td>   <td>   <p>VALOR</p>   </td>  </tr>  <tr>   <td>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>ATIVIDADE</p>   </td>   <td>   <p>DESPESA</p>   </td>   <td>   <p>RECURSOS</p>   </td>   <td>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td>   <p>22.01</p>   </td>   <td>   <p>03091831.952</p>   </td>   <td>   <p>4.5.90.99</p>   </td>   <td>   <p>01</p>   </td>   <td>   <p>1.400.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE | PROJETO | NAT. DA | FONTE DE | VALOR |
+| --- | --- | --- | --- | --- |
+| ORÇAMENTÁRIA | ATIVIDADE | DESPESA | RECURSOS | (CR$) |
+| 22.01 | 03091831.952 | 4.5.90.99 | 01 | 1.400.000.000,00 |
 
 b) parcela do excesso de arrecadação do Estado, no corrente exercício, no valor de CR$ 4.000.000.000,00 (quatro bilhões de cruzeiros reais), conforme demonstrado no processo nº 11.690/94 SEPLANTEC.
 

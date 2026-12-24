@@ -28,7 +28,13 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de Situação de Emergência a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Brotas de Macaúbas</p>   </td>   <td>   <p>52, de 05 de novembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Jaborandi</p>   </td>   <td>   <p>419, 30 de outubro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Jacobina</p>   </td>   <td>   <p>194-1, de 11 de novembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Macururé</p>   </td>   <td>   <p>034, 04 de novembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Santa Rita de Cássia</p>   </td>   <td>   <p>33, de 25 de outubro de 2002</p>   </td>  </tr> </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Brotas de Macaúbas | 52, de 05 de novembro de 2002 |
+| Jaborandi | 419, 30 de outubro de 2002 |
+| Jacobina | 194-1, de 11 de novembro de 2002 |
+| Macururé | 034, 04 de novembro de 2002 |
+| Santa Rita de Cássia | 33, de 25 de outubro de 2002 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

@@ -222,6 +222,23 @@ Ricardo César Mandarino Barretto
 
 Secretário da Segurança Pública
 
-<table> 	<tbody> 		<tr> 			<td colspan="2"> 			<p>ANEXO I<br> 			(Alterado pelo art. 2º do Decreto 20.324 de 19 de março de 2021.) </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>Camaçari</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>Candeias</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>Dias D’Ávila</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>Lauro de Freitas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>Salvador</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>São Francisco do Conde</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>São Sebastião do Passé </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>Simões Filho</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="2">ANEXO I<br>(Alterado pelo art. 2º do Decreto 20.324 de 19 de março de 2021.)</td></tr>
+<tr><td>1</td><td>Camaçari</td></tr>
+<tr><td>2</td><td>Candeias</td></tr>
+<tr><td>3</td><td>Dias D’Ávila</td></tr>
+<tr><td>4</td><td>Lauro de Freitas</td></tr>
+<tr><td>5</td><td>Salvador</td></tr>
+<tr><td>6</td><td>São Francisco do Conde</td></tr>
+<tr><td>7</td><td>São Sebastião do Passé</td></tr>
+<tr><td>8</td><td>Simões Filho</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 			<td colspan="2"> 			<p>ANEXO II<br> 			(Alterado pelo art.2º do Decreto 20.324 de 19 de março de 2021.) </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>Itaparica</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>Madre de Deus</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>Mata de São João</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>Pojuca</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>Vera Cruz</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="2">ANEXO II<br>(Alterado pelo art.2º do Decreto 20.324 de 19 de março de 2021.)</td></tr>
+<tr><td>1</td><td>Itaparica</td></tr>
+<tr><td>2</td><td>Madre de Deus</td></tr>
+<tr><td>3</td><td>Mata de São João</td></tr>
+<tr><td>4</td><td>Pojuca</td></tr>
+<tr><td>5</td><td>Vera Cruz</td></tr>
+</table>

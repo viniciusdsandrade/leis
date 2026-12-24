@@ -40,11 +40,21 @@ b) articular a atuação conjunta de outros órgãos e entidades, públicos ou p
 
 I - para as Delegacias da Região Metropolitana
 
-<table> <tbody> <tr> <td> <p>01 Delegado Titular</p> </td> <td> <p>NH-3</p> </td> </tr> <tr> <td> <p>01 Delegado Assistente</p> </td> <td> <p>NH-4</p> </td> </tr> <tr> <td> <p>01 Chefe de Cartório</p> </td> <td> <p>NH-7</p> </td> </tr> <tr> <td> <p>01 Chefe de Serviço de Vigilância e Investigação</p> </td> <td> <p>NH-7</p> </td> </tr> <tr> <td> <p>01 Chefe de Custódia</p> </td> <td> <p>NH-8</p> </td> </tr> <tr> <td> <p>01 Chefe de Expediente</p> </td> <td> <p>NH-8</p> </td> </tr> </tbody> </table>
+| 01 Delegado Titular | NH-3 |
+| --- | --- |
+| 01 Delegado Assistente | NH-4 |
+| 01 Chefe de Cartório | NH-7 |
+| 01 Chefe de Serviço de Vigilância e Investigação | NH-7 |
+| 01 Chefe de Custódia | NH-8 |
+| 01 Chefe de Expediente | NH-8 |
 
 II - para as Delegacias do Interior do Estado
 
-<table> <tbody> <tr> <td> <p>01 Delegado Titular</p> </td> <td> <p>NH-6</p> </td> </tr> <tr> <td> <p>01 Chefe de Cartório</p> </td> <td> <p>NH-7</p> </td> </tr> <tr> <td> <p>01 Chefe de Serviço de Vigilância e Investigação</p> </td> <td> <p>NH-7</p> </td> </tr> <tr> <td> <p>01 Chefe de Custódia</p> </td> <td> <p>NH-8</p> </td> </tr> </tbody> </table>
+| 01 Delegado Titular | NH-6 |
+| --- | --- |
+| 01 Chefe de Cartório | NH-7 |
+| 01 Chefe de Serviço de Vigilância e Investigação | NH-7 |
+| 01 Chefe de Custódia | NH-8 |
 
 **Art. 4º** - O Delegado Chefe da Polícia Civil, no prazo de 120 (cento e vinte dias), a contar da publicação deste Decreto, adotará as providências necessárias à instalação das Delegacias ora criadas, bem assim para a redistribuição de inquéritos policiais e outros processos em curso, que passam à competência dos novos órgãos.
 

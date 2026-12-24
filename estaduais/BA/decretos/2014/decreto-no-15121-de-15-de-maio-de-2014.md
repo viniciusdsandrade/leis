@@ -42,6 +42,24 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO I</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: LOCAÇÃO DA ELEVATÓRIA</p> <p>MUNICÍPIO: BREJOLÂNDIA</p> <p>LOCALIDADE: BARRINHA</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 45º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8628414,5</p> </td> <td> <p>615341,5</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8628414,5</p> </td> <td> <p>615348,5</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8628407,5</p> </td> <td> <p>615348,5</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8628407,5</p> </td> <td> <p>615341,5</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28.00m</p> <p>Área total = 49.00m² - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO I<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: LOCAÇÃO DA ELEVATÓRIA<br>MUNICÍPIO: BREJOLÂNDIA<br>LOCALIDADE: BARRINHA<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 45º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8628414,5</td><td>615341,5</td><td>90º00'00"</td><td>7.00 m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8628414,5</td><td>615348,5</td><td>180º00'00"</td><td>7.00 m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8628407,5</td><td>615348,5</td><td>270º00'00"</td><td>7.00 m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8628407,5</td><td>615341,5</td><td>360º00'00"</td><td>7.00 m</td></tr>
+<tr><td colspan="6">Perímetro = 28.00m<br>Área total = 49.00m² - 0.00490ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO II</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: LOCAÇÃO DO RESERVATÓRIO</p> <p>MUNICÍPIO: BREJOLÂNDIA</p> <p>LOCALIDADE: BARRINHA</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 45º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8628595,5</p> </td> <td> <p>615363,5</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8628595,5</p> </td> <td> <p>615370,5</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8628588,5</p> </td> <td> <p>615370,5</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8628588,5</p> </td> <td> <p>615363,5</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28.00m</p> <p>Área total = 49.00m² - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO II<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: LOCAÇÃO DO RESERVATÓRIO<br>MUNICÍPIO: BREJOLÂNDIA<br>LOCALIDADE: BARRINHA<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 45º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8628595,5</td><td>615363,5</td><td>90º00'00"</td><td>7.00 m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8628595,5</td><td>615370,5</td><td>180º00'00"</td><td>7.00 m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8628588,5</td><td>615370,5</td><td>270º00'00"</td><td>7.00 m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8628588,5</td><td>615363,5</td><td>360º00'00"</td><td>7.00 m</td></tr>
+<tr><td colspan="6">Perímetro = 28.00m<br>Área total = 49.00m² - 0.00490ha</td></tr>
+</table>

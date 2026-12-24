@@ -43,4 +43,13 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Água Tratada - EEAT 4<br> 			MUNICÍPIO: Caraíbas - Bahia<br> 			LOCALIDADE: Fazenda Campo Vistoso, Região da Serra de José Francisco</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>242.881,3700 </p> 			</td> 			<td> 			<p>8.369.157,3100 </p> 			</td> 			<td> 			<p>144º35'16"</p> 			</td> 			<td> 			<p>    28,14 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>242.897,6800 </p> 			</td> 			<td> 			<p>8.369.134,3700 </p> 			</td> 			<td> 			<p>136º54'42"</p> 			</td> 			<td> 			<p>    22,04 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>242.912,7400 </p> 			</td> 			<td> 			<p>8.369.118,2700 </p> 			</td> 			<td> 			<p>234º35'16"</p> 			</td> 			<td> 			<p>    32,94 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>242.885,8900 </p> 			</td> 			<td> 			<p>8.369.099,1800 </p> 			</td> 			<td> 			<p>324º35'25"</p> 			</td> 			<td> 			<p>    49,99 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>242.856,9200 </p> 			</td> 			<td> 			<p>8.369.139,9300 </p> 			</td> 			<td> 			<p>54º35'36"</p> 			</td> 			<td> 			<p>    29,99 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 1.532,01m²<br> 			Perímetro: 163,13m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Água Tratada - EEAT 4<br>MUNICÍPIO: Caraíbas - Bahia<br>LOCALIDADE: Fazenda Campo Vistoso, Região da Serra de José Francisco</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>242.881,3700</td><td>8.369.157,3100</td><td>144º35'16"</td><td>28,14</td></tr>
+<tr><td>V2</td><td>V3</td><td>242.897,6800</td><td>8.369.134,3700</td><td>136º54'42"</td><td>22,04</td></tr>
+<tr><td>V3</td><td>V4</td><td>242.912,7400</td><td>8.369.118,2700</td><td>234º35'16"</td><td>32,94</td></tr>
+<tr><td>V4</td><td>V5</td><td>242.885,8900</td><td>8.369.099,1800</td><td>324º35'25"</td><td>49,99</td></tr>
+<tr><td>V5</td><td>V1</td><td>242.856,9200</td><td>8.369.139,9300</td><td>54º35'36"</td><td>29,99</td></tr>
+<tr><td colspan="6">Área: 1.532,01m²<br>Perímetro: 163,13m</td></tr>
+</table>

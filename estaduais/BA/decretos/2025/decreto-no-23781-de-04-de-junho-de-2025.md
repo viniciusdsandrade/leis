@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto A - EEE-A<br> 			MUNICÍPIO: Rio Real – Bahia<br> 			LOCALIDADE: Brejos da Fonte Branca</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>617.286,73</p> 			</td> 			<td> 			<p>8.730.952,92</p> 			</td> 			<td> 			<p>139°30'30''</p> 			</td> 			<td> 			<p>17,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>617.297,77</p> 			</td> 			<td> 			<p>8.730.939,99</p> 			</td> 			<td> 			<p>225°56'27"</p> 			</td> 			<td> 			<p>31,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>617.275,49</p> 			</td> 			<td> 			<p>8.730.918,43</p> 			</td> 			<td> 			<p>319°32'02"</p> 			</td> 			<td> 			<p>17,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>617.264,46</p> 			</td> 			<td> 			<p>8.730.931,36</p> 			</td> 			<td> 			<p>45°55'41"</p> 			</td> 			<td> 			<p>31,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 525,93m²<br> 			Perímetro: 96,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto A - EEE-A<br>MUNICÍPIO: Rio Real – Bahia<br>LOCALIDADE: Brejos da Fonte Branca</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>617.286,73</td><td>8.730.952,92</td><td>139°30'30''</td><td>17,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>617.297,77</td><td>8.730.939,99</td><td>225°56'27"</td><td>31,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>617.275,49</td><td>8.730.918,43</td><td>319°32'02"</td><td>17,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>617.264,46</td><td>8.730.931,36</td><td>45°55'41"</td><td>31,00</td></tr>
+<tr><td colspan="6">Área: 525,93m²<br>Perímetro: 96,00m</td></tr>
+</table>

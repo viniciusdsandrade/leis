@@ -42,4 +42,12 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM:<br> <strong>IMÓVEL: </strong>Estação Elevatória de Água Tratada 2 - EEAT-2<br> <strong>MUNICÍPIO: </strong>Rio do Antônio - Bahia<br> <strong>LOCALIDADE: </strong>Fazenda Alagadiço</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist.(m)</p> </td> </tr> <tr> <td> <p>C1</p> </td> <td> <p>C2</p> </td> <td> <p>8.409.360,446</p> </td> <td> <p>815.716,994</p> </td> <td> <p>109°28'10,5336"</p> </td> <td> <p>19,9996</p> </td> </tr> <tr> <td> <p>C2</p> </td> <td> <p>C3</p> </td> <td> <p>8.409.353,780</p> </td> <td> <p>815.735,850</p> </td> <td> <p>183°25'42,9341''</p> </td> <td> <p>19,9818</p> </td> </tr> <tr> <td> <p>C3</p> </td> <td> <p>C4</p> </td> <td> <p>8.409.333,834</p> </td> <td> <p>815.734,655</p> </td> <td> <p>275°55'04,2041''</p> </td> <td> <p>19,9996</p> </td> </tr> <tr> <td> <p>C4</p> </td> <td> <p>C1</p> </td> <td> <p>8.409.335,896</p> </td> <td> <p>815.714,762</p> </td> <td> <p>5°11'41,4591''</p> </td> <td> <p>24,6513</p> </td> </tr> <tr> <td colspan="6"> <p>Área = 438,52m²<br> Perímetro = 84,63m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM:<br><strong>IMÓVEL:</strong> Estação Elevatória de Água Tratada 2 - EEAT-2<br><strong>MUNICÍPIO:</strong> Rio do Antônio - Bahia<br><strong>LOCALIDADE:</strong> Fazenda Alagadiço</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist.(m)</td></tr>
+<tr><td>C1</td><td>C2</td><td>8.409.360,446</td><td>815.716,994</td><td>109°28'10,5336"</td><td>19,9996</td></tr>
+<tr><td>C2</td><td>C3</td><td>8.409.353,780</td><td>815.735,850</td><td>183°25'42,9341''</td><td>19,9818</td></tr>
+<tr><td>C3</td><td>C4</td><td>8.409.333,834</td><td>815.734,655</td><td>275°55'04,2041''</td><td>19,9996</td></tr>
+<tr><td>C4</td><td>C1</td><td>8.409.335,896</td><td>815.714,762</td><td>5°11'41,4591''</td><td>24,6513</td></tr>
+<tr><td colspan="6">Área = 438,52m²<br>Perímetro = 84,63m</td></tr>
+</table>

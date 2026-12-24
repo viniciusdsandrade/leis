@@ -43,4 +43,11 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Rede de Descarga<br> 			MUNICÍPIO: Ipiaú - Bahia<br> 			LOCALIDADE: Rua da ETA, Bairro Aparecida</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p> 417.616,4727 </p> 			</td> 			<td> 			<p> 8.438.532,1950 </p> 			</td> 			<td> 			<p>295°16'16''</p> 			</td> 			<td> 			<p>5,90</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p> 417.611,1380 </p> 			</td> 			<td> 			<p> 8.438.534,7134 </p> 			</td> 			<td> 			<p>25°45'44''</p> 			</td> 			<td> 			<p>23,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p> 417.621,1346 </p> 			</td> 			<td> 			<p> 8.438.555,4273 </p> 			</td> 			<td> 			<p>191°20'47''</p> 			</td> 			<td> 			<p>23,70</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 67,84m²<br> 			Perímetro: 52,59</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Rede de Descarga<br>MUNICÍPIO: Ipiaú - Bahia<br>LOCALIDADE: Rua da ETA, Bairro Aparecida</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>417.616,4727</td><td>8.438.532,1950</td><td>295°16'16''</td><td>5,90</td></tr>
+<tr><td>V2</td><td>V3</td><td>417.611,1380</td><td>8.438.534,7134</td><td>25°45'44''</td><td>23,00</td></tr>
+<tr><td>V3</td><td>V1</td><td>417.621,1346</td><td>8.438.555,4273</td><td>191°20'47''</td><td>23,70</td></tr>
+<tr><td colspan="6">Área: 67,84m²<br>Perímetro: 52,59</td></tr>
+</table>

@@ -43,4 +43,15 @@ Joaquim Belarmino Cardoso Neto
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br> 			OBJETO: Execução de Obras de Contenção e Estabilização de Encostas<br> 			LOCALIDADE: Rua São Luiz<br> 			MUNICÍPIO: Jequié - Bahia<br> 			Área: 8.915,22m²<br> 			Perímetro: 386,34m</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>DUP Jequié</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>VÉRTICE</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8466955,41</p> 			</td> 			<td> 			<p>382934,45</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8466927,05</p> 			</td> 			<td> 			<p>383021,06</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8466843,26</p> 			</td> 			<td> 			<p>382992,03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8466855,95</p> 			</td> 			<td> 			<p>382953,88</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>8466844,12</p> 			</td> 			<td> 			<p>382939,18</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>8466857,86</p> 			</td> 			<td> 			<p>382898,08</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS 2000, fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br>OBJETO: Execução de Obras de Contenção e Estabilização de Encostas<br>LOCALIDADE: Rua São Luiz<br>MUNICÍPIO: Jequié - Bahia<br>Área: 8.915,22m²<br>Perímetro: 386,34m</td></tr>
+<tr><td colspan="3">DUP Jequié</td></tr>
+<tr><td>VÉRTICE</td><td>N (m)</td><td>E (m)</td></tr>
+<tr><td>1</td><td>8466955,41</td><td>382934,45</td></tr>
+<tr><td>2</td><td>8466927,05</td><td>383021,06</td></tr>
+<tr><td>3</td><td>8466843,26</td><td>382992,03</td></tr>
+<tr><td>4</td><td>8466855,95</td><td>382953,88</td></tr>
+<tr><td>5</td><td>8466844,12</td><td>382939,18</td></tr>
+<tr><td>6</td><td>8466857,86</td><td>382898,08</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS 2000, fuso 24</td></tr>
+</table>

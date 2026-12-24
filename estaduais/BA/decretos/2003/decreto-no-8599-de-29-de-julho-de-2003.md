@@ -28,7 +28,12 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de "Situação de Emergência" a seguir indicados:
 
-<table>  <tr>   <td>   <p><strong>MUNICÍPIO</strong></p>   </td>   <td>   <p><strong>DECRETO N</strong><strong>os</strong></p>   </td>  </tr>  <tr>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td>   <p>Cândido Sales</p>   </td>   <td>   <p>140, de 07 de julho de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Novo Horizonte</p>   </td>   <td>   <p>008, de 09 de julho de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Poções</p>   </td>   <td>   <p>850, de 15 de julho de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Urandi</p>   </td>   <td>   <p>033, de 02 de julho de 2003</p>   </td>  </tr>   </table>
+| **MUNICÍPIO** | **DECRETO Nos** |
+| --- | --- |
+| Cândido Sales | 140, de 07 de julho de 2003 |
+| Novo Horizonte | 008, de 09 de julho de 2003 |
+| Poções | 850, de 15 de julho de 2003 |
+| Urandi | 033, de 02 de julho de 2003 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

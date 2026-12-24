@@ -17,7 +17,9 @@ PORTARIA Nº 00760573 DE 01 DE MARÇO DE 2024
 
 **O(A) SECRETÁRIO(A) DE ESTADO do(a) CASA CIVIL - CASA CIVIL**, no uso das suas atribuições, **resolve** exonerar, a pedido, com base no(a) art. 44, I, e art. 47, da Lei nº 6.677, de 26 de setembro de 1994, o(s) servidor(es) abaixo relacionado(s):
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Matrícula</p> 			</td> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>Cargo</p> 			</td> 			<td> 			<p>Símbolo</p> 			</td> 			<td> 			<p>Unidade</p> 			</td> 			<td> 			<p>Data Início</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> 92054137</p> 			</td> 			<td> 			<p><strong> ANTONIO MARCOS ANDRADE SANTOS</strong></p> 			</td> 			<td> 			<p> Coordenador IV</p> 			</td> 			<td> 			<p> DAI-5</p> 			</td> 			<td> 			<p> SERV DE ADM DE PALACIOS</p> 			</td> 			<td> 			<p> Data da Publicação</p> 			</td> 		</tr> 	</tbody> </table>
+| Matrícula | Nome | Cargo | Símbolo | Unidade | Data Início |
+| --- | --- | --- | --- | --- | --- |
+| 92054137 | **ANTONIO MARCOS ANDRADE SANTOS** | Coordenador IV | DAI-5 | SERV DE ADM DE PALACIOS | Data da Publicação |
 
 AFONSO BANDEIRA FLORENCE
 

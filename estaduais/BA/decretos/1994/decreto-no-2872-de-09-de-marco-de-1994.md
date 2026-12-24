@@ -22,29 +22,54 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Secretaria da Educação e Cultura, o crédito suplementar no valor de CR$371.300.000,00 (trezentos e setenta e um milhões e trezentos mil cruzeiros reais), a ser consignado aos seguintes projetos:
 
-<table>  <tr>   <td>   <p>UNIDADE    ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/                ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE        DESPESA</p>   </td>   <td>   <p>VALOR              (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>11.02</p>   </td>   <td>   <p>08482475.151</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>260.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08482475.152</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>111.300.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>371.300.000,00</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (CR$) |
+| --- | --- | --- | --- |
+| 11.02 | 08482475.151 | 3.4.00.00 | 260.000.000,00 |
+|  | 08482475.152 | 3.4.00.00 | 111.300.000,00 |
+|  |  | TOTAL | 371.300.000,00 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE      ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/      ATIVIDADE</p>   </td>   <td>   <p>NATUREZA    DA   DESPESA</p>   </td>   <td>   <p>FONTE DE       RECURSOS</p>   </td>   <td>   <p>VALOR               (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>11.02</p>   </td>   <td>   <p>08482475.151</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>260.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08482475.152</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>111.300.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>371.300.000,00</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NATUREZA DA DESPESA | FONTE DE RECURSOS | VALOR (CR$) |
+| --- | --- | --- | --- | --- |
+| 11.02 | 08482475.151 | 3.4.11.41 | 00 | 260.000.000,00 |
+|  | 08482475.152 | 3.4.11.41 | 00 | 111.300.000,00 |
+|  |  |  | TOTAL | 371.300.000,00 |
 
 Art. 2º- As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo ao seguinte projeto e atividades:
 
-<table>  <tr>   <td>   <p>UNIDADE       ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/        ATIVIDADE</p>   </td>   <td>   <p>NATUREZA     DA   DESPESA</p>   </td>   <td>   <p>FONTE DE      RECURSOS</p>   </td>   <td>   <p>VALOR              (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>11.02</p>   </td>   <td>   <p>08070212.003</p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>221.300.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08482475.155</p>   </td>   <td>   <p>4.5.11.42</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>6.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08482476.221</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>144.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>371.300.000,00</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NATUREZA DA DESPESA | FONTE DE RECURSOS | VALOR (CR$) |
+| --- | --- | --- | --- | --- |
+| 11.02 | 08070212.003 | 3.4.90.36 | 00 | 221.300.000,00 |
+|  | 08482475.155 | 4.5.11.42 | 00 | 6.000.000,00 |
+|  | 08482476.221 | 3.4.11.41 | 00 | 144.000.000,00 |
+|  |  |  | TOTAL | 371.300.000,00 |
 
 **Art. 3º** - Em decorrência do disposto no artigo 1º, fica aberto ao Orçamento vigente na Fundação Cultural do Estado da Bahia - FCEBA, o crédito suplementar que será consignado aos seguintes projetos:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/    ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE     DESPESA</p>   </td>   <td>   <p>VALOR                    (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>11.71</p>   </td>   <td>   <p>08482473.094</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>260.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08482473.075</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>111.300.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>371.300.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (CR$) |
+| --- | --- | --- | --- |
+| 11.71 | 08482473.094 | 3.4.00.00 | 260.000.000,00 |
+|  | 08482473.075 | 3.4.00.00 | 111.300.000,00 |
+|  |  | TOTAL | 371.300.000,00 |
 
 **§1º** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NATUREZA       DA DESPESA</p>   </td>   <td>   <p>FONTE DE       RECURSOS</p>   </td>   <td>   <p>VALOR               (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>11.71</p>   </td>   <td>   <p>08482473.094</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>260.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08482473.075</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>111.300.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>371.300.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NATUREZA DA DESPESA | FONTE DE RECURSOS | VALOR (CR$) |
+| --- | --- | --- | --- | --- |
+| 11.71 | 08482473.094 | 3.4.90.39 | 00 | 260.000.000,00 |
+|  | 08482473.075 | 3.4.90.39 | 00 | 111.300.000,00 |
+|  |  |  | TOTAL | 371.300.000,00 |
 
 **§ 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta das seguintes fontes de recursos:
 
 a) anulação da dotação consignada no Orçamento Analítico vigente da Entidade ao seguinte projeto e atividade:
 
-<table>  <tr>   <td>   <p>            ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NATUREZA  DA   DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR             (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>11.71</p>   </td>   <td>   <p>08482473.107</p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>6.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08482474.337</p>   </td>   <td>   <p>3.4.50.43</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>144.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>150.000.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NATUREZA DA DESPESA | FONTE DE RECURSOS | VALOR (CR$) |
+| --- | --- | --- | --- | --- |
+| 11.71 | 08482473.107 | 4.5.90.52 | 00 | 6.000.000,00 |
+|  | 08482474.337 | 3.4.50.43 | 00 | 144.000.000,00 |
+|  |  |  | TOTAL | 150.000.000,00 |
 
 b) excesso de arrecadação da Entidade, no corrente exercício, no valor de CR$221.300.000,00 (duzentos e vinte e um milhões e trezentos mil cruzeiros reais), conforme consta do Processo 6068/94 - SEPLANTEC.
 

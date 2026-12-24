@@ -28,7 +28,16 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de "Situação de Emergência" a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Aracatu</p>   </td>   <td>   <p>330, de 12 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Bom Jesus da Lapa</p>   </td>   <td>   <p>291, de 07 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Itaguaçu da Bahia</p>   </td>   <td>   <p>7, de 06 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Matina</p>   </td>   <td>   <p>98, de 02 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Nova Redenção</p>   </td>   <td>   <p>04, de 02 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Paramirim</p>   </td>   <td>   <p>012, de 06 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Sebastião Laranjeiras</p>   </td>   <td>   <p>012, de 09 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Serrolândia</p>   </td>   <td>   <p>96, de 07 de maio de 2003</p>   </td>  </tr>   </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Aracatu | 330, de 12 de maio de 2003 |
+| Bom Jesus da Lapa | 291, de 07 de maio de 2003 |
+| Itaguaçu da Bahia | 7, de 06 de maio de 2003 |
+| Matina | 98, de 02 de maio de 2003 |
+| Nova Redenção | 04, de 02 de maio de 2003 |
+| Paramirim | 012, de 06 de maio de 2003 |
+| Sebastião Laranjeiras | 012, de 09 de maio de 2003 |
+| Serrolândia | 96, de 07 de maio de 2003 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

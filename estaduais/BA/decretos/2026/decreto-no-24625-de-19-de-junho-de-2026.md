@@ -43,4 +43,32 @@ Joaquim Belarmino Cardoso Neto
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br> 			Objeto: Obras de Contenção e Estabilização de Encostas.<br> 			Localidade: Rua das Malvinas, BA-420<br> 			Município: Jiquiriçá - Bahia.</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>DUP Jiquiriçá 01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>VERTICE</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.534.946,62</p> 			</td> 			<td> 			<p>438.431,81</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.534.946,45</p> 			</td> 			<td> 			<p>438.480,75</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.534.945,64</p> 			</td> 			<td> 			<p>438.489,20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.534.931,84</p> 			</td> 			<td> 			<p>438.510,77</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>8.534.904,43</p> 			</td> 			<td> 			<p>438.504,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>8.534.894,19</p> 			</td> 			<td> 			<p>438.507,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>8.534.884,34</p> 			</td> 			<td> 			<p>438.506,92</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>8.534.862,73</p> 			</td> 			<td> 			<p>438.495,73</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>8.534.859,66</p> 			</td> 			<td> 			<p>438.480,27</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>8.534.854,53</p> 			</td> 			<td> 			<p>438.475,42</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>8.534.845,23</p> 			</td> 			<td> 			<p>438.459,30</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>8.534.836,15</p> 			</td> 			<td> 			<p>438.438,32</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>8.534.836,77</p> 			</td> 			<td> 			<p>438.400,26</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>8.534.831,89</p> 			</td> 			<td> 			<p>438.370,06</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>8.534.847,61</p> 			</td> 			<td> 			<p>438.360,46</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>8.534.847,74</p> 			</td> 			<td> 			<p>438.338,29</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>8.534.866,07</p> 			</td> 			<td> 			<p>438.322,90</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18</p> 			</td> 			<td> 			<p>8.534.873,37</p> 			</td> 			<td> 			<p>438.313,77</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>19</p> 			</td> 			<td> 			<p>8.534.893,38</p> 			</td> 			<td> 			<p>438.308,93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>20</p> 			</td> 			<td> 			<p>8.534.912,01</p> 			</td> 			<td> 			<p>438.299,53</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>21</p> 			</td> 			<td> 			<p>8.534.930,09</p> 			</td> 			<td> 			<p>438.329,52</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>22</p> 			</td> 			<td> 			<p>8.534.944,43</p> 			</td> 			<td> 			<p>438.376,90</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS 2000, fuso 24</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Área: 18.582,19m²<br> 			Perímetro: 545,81m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br>Objeto: Obras de Contenção e Estabilização de Encostas.<br>Localidade: Rua das Malvinas, BA-420<br>Município: Jiquiriçá - Bahia.</td></tr>
+<tr><td colspan="3">DUP Jiquiriçá 01</td></tr>
+<tr><td>VERTICE</td><td>N (m)</td><td>E (m)</td></tr>
+<tr><td>1</td><td>8.534.946,62</td><td>438.431,81</td></tr>
+<tr><td>2</td><td>8.534.946,45</td><td>438.480,75</td></tr>
+<tr><td>3</td><td>8.534.945,64</td><td>438.489,20</td></tr>
+<tr><td>4</td><td>8.534.931,84</td><td>438.510,77</td></tr>
+<tr><td>5</td><td>8.534.904,43</td><td>438.504,86</td></tr>
+<tr><td>6</td><td>8.534.894,19</td><td>438.507,00</td></tr>
+<tr><td>7</td><td>8.534.884,34</td><td>438.506,92</td></tr>
+<tr><td>8</td><td>8.534.862,73</td><td>438.495,73</td></tr>
+<tr><td>9</td><td>8.534.859,66</td><td>438.480,27</td></tr>
+<tr><td>10</td><td>8.534.854,53</td><td>438.475,42</td></tr>
+<tr><td>11</td><td>8.534.845,23</td><td>438.459,30</td></tr>
+<tr><td>12</td><td>8.534.836,15</td><td>438.438,32</td></tr>
+<tr><td>13</td><td>8.534.836,77</td><td>438.400,26</td></tr>
+<tr><td>14</td><td>8.534.831,89</td><td>438.370,06</td></tr>
+<tr><td>15</td><td>8.534.847,61</td><td>438.360,46</td></tr>
+<tr><td>16</td><td>8.534.847,74</td><td>438.338,29</td></tr>
+<tr><td>17</td><td>8.534.866,07</td><td>438.322,90</td></tr>
+<tr><td>18</td><td>8.534.873,37</td><td>438.313,77</td></tr>
+<tr><td>19</td><td>8.534.893,38</td><td>438.308,93</td></tr>
+<tr><td>20</td><td>8.534.912,01</td><td>438.299,53</td></tr>
+<tr><td>21</td><td>8.534.930,09</td><td>438.329,52</td></tr>
+<tr><td>22</td><td>8.534.944,43</td><td>438.376,90</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS 2000, fuso 24</td></tr>
+<tr><td colspan="3">Área: 18.582,19m²<br>Perímetro: 545,81m</td></tr>
+</table>

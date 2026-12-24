@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Poço<br> 			MUNICÍPIO: Jucuruçu – Bahia<br> 			LOCALIDADE: Sítio JM, localizado em Monte Azul</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>370.769,4061</p> 			</td> 			<td> 			<p>8.151.798,8643</p> 			</td> 			<td> 			<p>94°12'42"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>370.774,3926</p> 			</td> 			<td> 			<p>8.151.798,4971</p> 			</td> 			<td> 			<p>4°12'38"</p> 			</td> 			<td> 			<p>7,68</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>370.774,9562</p> 			</td> 			<td> 			<p>8.151.806,1525</p> 			</td> 			<td> 			<p>274°12'37"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>370.769,9697</p> 			</td> 			<td> 			<p>8.151.806,5196</p> 			</td> 			<td> 			<p>184°12'38"</p> 			</td> 			<td> 			<p>7,68</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 38,38m²<br> 			Perímetro: 25,35m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Poço<br>MUNICÍPIO: Jucuruçu – Bahia<br>LOCALIDADE: Sítio JM, localizado em Monte Azul</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>370.769,4061</td><td>8.151.798,8643</td><td>94°12'42"</td><td>5,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>370.774,3926</td><td>8.151.798,4971</td><td>4°12'38"</td><td>7,68</td></tr>
+<tr><td>V3</td><td>V4</td><td>370.774,9562</td><td>8.151.806,1525</td><td>274°12'37"</td><td>5,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>370.769,9697</td><td>8.151.806,5196</td><td>184°12'38"</td><td>7,68</td></tr>
+<tr><td colspan="6">Área: 38,38m²<br>Perímetro: 25,35m</td></tr>
+</table>

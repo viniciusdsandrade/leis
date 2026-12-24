@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE Buritis<br> 			MUNICÍPIO: Barreiras - Bahia<br> 			LOCALIDADE: Rua Nevada, lote 15, Conjunto Habitacional Buritis I</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>505.548,3100</p> 			</td> 			<td> 			<p>8.661.098,2200</p> 			</td> 			<td> 			<p>359°08'51"</p> 			</td> 			<td> 			<p>100,15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>505.546,8200</p> 			</td> 			<td> 			<p>8.661.198,3600</p> 			</td> 			<td> 			<p>268°17'40"</p> 			</td> 			<td> 			<p>12,10</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>505.534,7300</p> 			</td> 			<td> 			<p>8.661.198,0000</p> 			</td> 			<td> 			<p>178°58'31"</p> 			</td> 			<td> 			<p>100,10</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>505.536,5200</p> 			</td> 			<td> 			<p>8.661.097,9200</p> 			</td> 			<td> 			<p>88°32'33"</p> 			</td> 			<td> 			<p>11,79</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 1.200,00m²<br> 			Perímetro: 224,14m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto - EEE Buritis<br>MUNICÍPIO: Barreiras - Bahia<br>LOCALIDADE: Rua Nevada, lote 15, Conjunto Habitacional Buritis I</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>505.548,3100</td><td>8.661.098,2200</td><td>359°08'51"</td><td>100,15</td></tr>
+<tr><td>V2</td><td>V3</td><td>505.546,8200</td><td>8.661.198,3600</td><td>268°17'40"</td><td>12,10</td></tr>
+<tr><td>V3</td><td>V4</td><td>505.534,7300</td><td>8.661.198,0000</td><td>178°58'31"</td><td>100,10</td></tr>
+<tr><td>V4</td><td>V1</td><td>505.536,5200</td><td>8.661.097,9200</td><td>88°32'33"</td><td>11,79</td></tr>
+<tr><td colspan="6">Área: 1.200,00m²<br>Perímetro: 224,14m</td></tr>
+</table>

@@ -46,4 +46,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO (Alterado pelo Decreto </strong>24.165 de 04 de dezembro de 2025.)<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto - CA6<br> 			MUNICÍPIO: Mata de São João - Bahia<br> 			LOCALIDADE: Fazenda Retiro, Distrito de Açu da Torre</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste(m)</p> 			</td> 			<td> 			<p>Coord. Norte(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist.(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>607.759,871</p> 			</td> 			<td> 			<p>8.614.841,667</p> 			</td> 			<td> 			<p>88°34'21"</p> 			</td> 			<td> 			<p>28,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>607.788,723</p> 			</td> 			<td> 			<p>8.614.842,386</p> 			</td> 			<td> 			<p>187°41'14"</p> 			</td> 			<td> 			<p>27,44</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>607.785,053</p> 			</td> 			<td> 			<p>8.614.815,196</p> 			</td> 			<td> 			<p>270°46'19"</p> 			</td> 			<td> 			<p>23,09</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>607.761,970</p> 			</td> 			<td> 			<p>8.614.815,507</p> 			</td> 			<td> 			<p>355°24'45"</p> 			</td> 			<td> 			<p>26,24</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 692,52m²<br> 			Perímetro: 105,63m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO (Alterado pelo Decreto</strong> 24.165 de 04 de dezembro de 2025.)<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto - CA6<br>MUNICÍPIO: Mata de São João - Bahia<br>LOCALIDADE: Fazenda Retiro, Distrito de Açu da Torre</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste(m)</td><td>Coord. Norte(m)</td><td>Azimute</td><td>Dist.(m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>607.759,871</td><td>8.614.841,667</td><td>88°34'21"</td><td>28,86</td></tr>
+<tr><td>V2</td><td>V3</td><td>607.788,723</td><td>8.614.842,386</td><td>187°41'14"</td><td>27,44</td></tr>
+<tr><td>V3</td><td>V4</td><td>607.785,053</td><td>8.614.815,196</td><td>270°46'19"</td><td>23,09</td></tr>
+<tr><td>V4</td><td>V1</td><td>607.761,970</td><td>8.614.815,507</td><td>355°24'45"</td><td>26,24</td></tr>
+<tr><td colspan="6">Área: 692,52m²<br>Perímetro: 105,63m</td></tr>
+</table>

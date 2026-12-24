@@ -44,12 +44,33 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table> <tbody> <tr> <td colspan="6"> <p>XIQUE - XIQUE / CABORÉ</p> <p>ÁREA 49,00m²</p> <p>POÇO</p> <p> </p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> </td> <td> <p>722415,5</p> </td> <td> <p>8791625,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> </td> <td> <p>722408,5</p> </td> <td> <p>8791625,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> </td> <td> <p>722408,5</p> </td> <td> <p>8791618,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> </td> <td> <p>722415,5</p> </td> <td> <p>8791618,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">XIQUE - XIQUE / CABORÉ<br>ÁREA 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>722415,5</td><td>8791625,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>722408,5</td><td>8791625,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>722408,5</td><td>8791618,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>722415,5</td><td>8791618,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table> <tbody> <tr> <td colspan="6"> <p>XIQUE - XIQUE / CABORÉ</p> <p>ÁREA 49,00m²</p> <p>RESERVATÓRIO</p> <p> </p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> </td> <td> <p>723018,5</p> </td> <td> <p>8884679,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> </td> <td> <p>723011,5</p> </td> <td> <p>8884679,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> </td> <td> <p>723011,5</p> </td> <td> <p>8884672,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> </td> <td> <p>723018,5</p> </td> <td> <p>8884672,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">XIQUE - XIQUE / CABORÉ<br>ÁREA 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>723018,5</td><td>8884679,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>723011,5</td><td>8884679,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>723011,5</td><td>8884672,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>723018,5</td><td>8884672,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO III
 
-<table> <tbody> <tr> <td colspan="6"> <p>XIQUE - XIQUE / CAJUEIRO II</p> <p>ÁREA 49,00m²</p> <p>POÇO / RESERVATÓRIO</p> <p> </p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> </td> <td> <p>818761,5</p> </td> <td> <p>8782470,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> </td> <td> <p>818754,5</p> </td> <td> <p>8782470,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> </td> <td> <p>818754,5</p> </td> <td> <p>8782463,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> </td> <td> <p>818761,5</p> </td> <td> <p>8782463,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">XIQUE - XIQUE / CAJUEIRO II<br>ÁREA 49,00m²<br>POÇO / RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>818761,5</td><td>8782470,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>818754,5</td><td>8782470,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>818754,5</td><td>8782463,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>818761,5</td><td>8782463,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

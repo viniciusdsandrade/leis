@@ -43,4 +43,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Caixa de Passagem - CP2<br> 			MUNICÍPIO: Maracás - Bahia<br> 			LOCALIDADE: Fazenda Jaboticaba</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>345.654,5423</p> 			</td> 			<td> 			<p>8.515.130,7911</p> 			</td> 			<td> 			<p>43º52'40"</p> 			</td> 			<td> 			<p>6,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>345.658,7010</p> 			</td> 			<td> 			<p>8.515.135,1160</p> 			</td> 			<td> 			<p>133º52'40"</p> 			</td> 			<td> 			<p>6,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>345.663,0259</p> 			</td> 			<td> 			<p>8.515.130,9573</p> 			</td> 			<td> 			<p>223º52'40"</p> 			</td> 			<td> 			<p>6,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>345.658,8672</p> 			</td> 			<td> 			<p>8.515.126,6324</p> 			</td> 			<td> 			<p>313º52'40"</p> 			</td> 			<td> 			<p>6,00 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 36,00m²<br> 			Perímetro: 24,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Caixa de Passagem - CP2<br>MUNICÍPIO: Maracás - Bahia<br>LOCALIDADE: Fazenda Jaboticaba</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>345.654,5423</td><td>8.515.130,7911</td><td>43º52'40"</td><td>6,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>345.658,7010</td><td>8.515.135,1160</td><td>133º52'40"</td><td>6,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>345.663,0259</td><td>8.515.130,9573</td><td>223º52'40"</td><td>6,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>345.658,8672</td><td>8.515.126,6324</td><td>313º52'40"</td><td>6,00</td></tr>
+<tr><td colspan="6">Área: 36,00m²<br>Perímetro: 24,00m</td></tr>
+</table>

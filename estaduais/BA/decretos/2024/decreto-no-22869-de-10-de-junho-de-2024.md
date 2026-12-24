@@ -45,16 +45,48 @@ Secretária de Infraestrutura Hídrica e Saneamento
 
 ## ANEXO I
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: POÇO (CAPTAÇÃO)<br> 			Município: GUAJERU</p>  			<p>Localidade: MAXIXE                                       UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39ºWGr<br> 			 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este</p>  			<p>(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p>  			<p>(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8381018,01</p> 			</td> 			<td> 			<p>812863,46</p> 			</td> 			<td> 			<p>90°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8381018,01</p> 			</td> 			<td> 			<p>812870,46</p> 			</td> 			<td> 			<p>180°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8381011,01</p> 			</td> 			<td> 			<p>812870,46</p> 			</td> 			<td> 			<p>270°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8381011,01</p> 			</td> 			<td> 			<p>812863,46</p> 			</td> 			<td> 			<p>360°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 28,00m<br> 			Área Total: 49,00m² - 0,0049ha<br> 			 </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: POÇO (CAPTAÇÃO)<br>Município: GUAJERU<br>Localidade: MAXIXE UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este<br>(m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8381018,01</td><td>812863,46</td><td>90°00'00"</td><td>7,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8381018,01</td><td>812870,46</td><td>180°00'00"</td><td>7,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8381011,01</td><td>812870,46</td><td>270°00'00"</td><td>7,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8381011,01</td><td>812863,46</td><td>360°00'00"</td><td>7,00</td></tr>
+<tr><td colspan="6">Perímetro: 28,00m<br>Área Total: 49,00m² - 0,0049ha</td></tr>
+</table>
 
 ## ANEXO I
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: RESERVATÓRIO<br> 			Município: GUAJERU<br> 			Localidade: MAXIXE                                      UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39ºWGr<br> 			 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte</p>  			<p>(m)</p> 			</td> 			<td> 			<p>Coord. Este</p>  			<p>(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p>  			<p>(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8381005,60</p> 			</td> 			<td> 			<p>812543,70</p> 			</td> 			<td> 			<p>90°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8381005,60</p> 			</td> 			<td> 			<p>812550,70</p> 			</td> 			<td> 			<p>180°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8380998,60</p> 			</td> 			<td> 			<p>812550,70</p> 			</td> 			<td> 			<p>270°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>8380998,60</p> 			</td> 			<td> 			<p>812543,70</p> 			</td> 			<td> 			<p>360°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 28,00m<br> 			Área Total: 49,00m² - 0,0049ha<br> 			 </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: RESERVATÓRIO<br>Município: GUAJERU<br>Localidade: MAXIXE UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte<br>(m)</td><td>Coord. Este<br>(m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8381005,60</td><td>812543,70</td><td>90°00'00"</td><td>7,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8381005,60</td><td>812550,70</td><td>180°00'00"</td><td>7,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8380998,60</td><td>812550,70</td><td>270°00'00"</td><td>7,00</td></tr>
+<tr><td>V4</td><td>V5</td><td>8380998,60</td><td>812543,70</td><td>360°00'00"</td><td>7,00</td></tr>
+<tr><td colspan="6">Perímetro: 28,00m<br>Área Total: 49,00m² - 0,0049ha</td></tr>
+</table>
 
 ## ANEXO III
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: RESERVATÓRIO<br> 			Município: GUAJERU<br> 			Localidade: POSSE                                       UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39ºWGr<br> 			 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte</p>  			<p>(m)</p> 			</td> 			<td> 			<p>Coord. Este</p>  			<p>(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8389001,68</p> 			</td> 			<td> 			<p>185879,77</p> 			</td> 			<td> 			<p>130°11'35"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8388997,16</p> 			</td> 			<td> 			<p>185885,12</p> 			</td> 			<td> 			<p>220°11'35"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8388991,81</p> 			</td> 			<td> 			<p>185880,60</p> 			</td> 			<td> 			<p>310°11'35"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>8388996,33</p> 			</td> 			<td> 			<p>185875,25</p> 			</td> 			<td> 			<p>40°11'35"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 28,00m<br> 			Área Total: 49,00m² - 0,0049ha<br> 			 </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: RESERVATÓRIO<br>Município: GUAJERU<br>Localidade: POSSE UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte<br>(m)</td><td>Coord. Este<br>(m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8389001,68</td><td>185879,77</td><td>130°11'35"</td><td>7,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8388997,16</td><td>185885,12</td><td>220°11'35"</td><td>7,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8388991,81</td><td>185880,60</td><td>310°11'35"</td><td>7,00</td></tr>
+<tr><td>V4</td><td>V5</td><td>8388996,33</td><td>185875,25</td><td>40°11'35"</td><td>7,00</td></tr>
+<tr><td colspan="6">Perímetro: 28,00m<br>Área Total: 49,00m² - 0,0049ha</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: POÇO (CAPTAÇÃO)<br> 			Município: GUAJERU<br> 			Localidade: POSSE                                      UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39ºWGr<br> 			 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte</p>  			<p>(m)</p> 			</td> 			<td> 			<p>Coord. Este</p>  			<p>(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8387925,71</p> 			</td> 			<td> 			<p>185885,11</p> 			</td> 			<td> 			<p>121°50'57"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8387922,02</p> 			</td> 			<td> 			<p>185891,05</p> 			</td> 			<td> 			<p>211°48'21"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8387916,07</p> 			</td> 			<td> 			<p>185887,36</p> 			</td> 			<td> 			<p>301°52'31"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>8387919,77</p> 			</td> 			<td> 			<p>185881,41</p> 			</td> 			<td> 			<p>31°55'07"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 28,00m<br> 			Área Total: 49,00m² - 0,0049ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: POÇO (CAPTAÇÃO)<br>Município: GUAJERU<br>Localidade: POSSE UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte<br>(m)</td><td>Coord. Este<br>(m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8387925,71</td><td>185885,11</td><td>121°50'57"</td><td>7,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8387922,02</td><td>185891,05</td><td>211°48'21"</td><td>7,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8387916,07</td><td>185887,36</td><td>301°52'31"</td><td>7,00</td></tr>
+<tr><td>V4</td><td>V5</td><td>8387919,77</td><td>185881,41</td><td>31°55'07"</td><td>7,00</td></tr>
+<tr><td colspan="6">Perímetro: 28,00m<br>Área Total: 49,00m² - 0,0049ha</td></tr>
+</table>

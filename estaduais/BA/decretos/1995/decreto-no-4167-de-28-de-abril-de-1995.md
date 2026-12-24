@@ -22,7 +22,19 @@ D E C R E T A
 
 **Art. 1º** - Fica alterado, na conformidade do quadro em anexo , que integra o presente Decreto, o 2º Plano Trimestral de Aplicação das Secretarias e órgãos abaixo indicados:
 
-<table>  <tr>      <td colspan="5">   <p>(R$1,00)</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA/ÓRGÃO</p>   </td>   <td colspan="3">   <p>RECURSOS ACUMULADOS DO 2º PTA</p>   </td>  </tr>  <tr>   <td colspan="2">   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>06.00</p>   </td>   <td>   <p>PROCURADORIA GERAL DO ESTADO</p>   </td>   <td>   <p>                    202.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>                       202.000</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>08.00</p>   </td>   <td>   <p>MINISTÉRIO PÚBLICO</p>   </td>   <td>   <p>550.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>550.000</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>09.00</p>   </td>   <td>   <p>ADMINISTRAÇÃO</p>   </td>   <td>   <p>5.987.110</p>   </td>   <td>   <p></p>   </td>   <td>   <p>5.987.110</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>12.00</p>   </td>   <td>   <p>ENERGIA, TRANSPORTES E COMUNICAÇÕES</p>   </td>   <td>   <p>                 14.298.500</p>   </td>   <td>   <p>                  12.163.000</p>   </td>   <td>   <p>               26.461.500</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>16.00</p>   </td>   <td>   <p>JUSTIÇA E DIREITOS HUMANOS</p>   </td>   <td>   <p>                  2.198.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>                2.198.000</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>20.00</p>   </td>   <td>   <p>SEGURANÇA PÚBLICA</p>   </td>   <td>   <p>5.540.000</p>   </td>   <td>   <p>48.000</p>   </td>   <td>   <p>5.588.000</p>   </td>  </tr>  <tr>   <td colspan="2">   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>67.373.386</p>   </td>   <td>   <p>77.549.080</p>   </td>   <td>   <p>144.922.466</p>   </td>  </tr>   <tr>             </tr>  </table>
+<table>
+<tr><td colspan="5">(R$1,00)</td></tr>
+<tr><td colspan="2">CÓDIGO</td><td>SECRETARIA/ÓRGÃO</td><td colspan="3">RECURSOS ACUMULADOS DO 2º PTA</td></tr>
+<tr><td colspan="2"></td><td></td><td>ORDINÁRIOS</td><td>VINCULADOS</td><td>TOTAL</td></tr>
+<tr><td colspan="2">06.00</td><td>PROCURADORIA GERAL DO ESTADO</td><td>202.000</td><td></td><td>202.000</td></tr>
+<tr><td colspan="2">08.00</td><td>MINISTÉRIO PÚBLICO</td><td>550.000</td><td></td><td>550.000</td></tr>
+<tr><td colspan="2">09.00</td><td>ADMINISTRAÇÃO</td><td>5.987.110</td><td></td><td>5.987.110</td></tr>
+<tr><td colspan="2">12.00</td><td>ENERGIA, TRANSPORTES E COMUNICAÇÕES</td><td>14.298.500</td><td>12.163.000</td><td>26.461.500</td></tr>
+<tr><td colspan="2">16.00</td><td>JUSTIÇA E DIREITOS HUMANOS</td><td>2.198.000</td><td></td><td>2.198.000</td></tr>
+<tr><td colspan="2">20.00</td><td>SEGURANÇA PÚBLICA</td><td>5.540.000</td><td>48.000</td><td>5.588.000</td></tr>
+<tr><td colspan="2"></td><td>ACUMULADO DO ESTADO</td><td>67.373.386</td><td>77.549.080</td><td>144.922.466</td></tr>
+<tr></tr>
+</table>
 
 **Art. 2º** - Os demais projetos e atividades constantes do Plano Trimestral de Aplicação, continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 

@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			IMÓVEL: Estação Elevatória de Esgoto<br> 			MUNICÍPIO: Lençóis - Bahia<br> 			LOCALIDADE: Rua do Lavrado, s/n, Centro.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>241.011,1709</p> 			</td> 			<td> 			<p>8.609.970,8385</p> 			</td> 			<td> 			<p>119º53'34"</p> 			</td> 			<td> 			<p>9,400</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>241.019,3203</p> 			</td> 			<td> 			<p>8.609.966,1538</p> 			</td> 			<td> 			<p>209º53'34"</p> 			</td> 			<td> 			<p>10,000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>241.014,3366</p> 			</td> 			<td> 			<p>8.609.957,4842</p> 			</td> 			<td> 			<p>299º53'34"</p> 			</td> 			<td> 			<p>4,866</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>241.010,1176</p> 			</td> 			<td> 			<p>8.609.959,9095</p> 			</td> 			<td> 			<p>5º30'18"</p> 			</td> 			<td> 			<p>10,980</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 71,33m²<br> 			Perímetro: 35,25m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>IMÓVEL: Estação Elevatória de Esgoto<br>MUNICÍPIO: Lençóis - Bahia<br>LOCALIDADE: Rua do Lavrado, s/n, Centro.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>241.011,1709</td><td>8.609.970,8385</td><td>119º53'34"</td><td>9,400</td></tr>
+<tr><td>V2</td><td>V3</td><td>241.019,3203</td><td>8.609.966,1538</td><td>209º53'34"</td><td>10,000</td></tr>
+<tr><td>V3</td><td>V4</td><td>241.014,3366</td><td>8.609.957,4842</td><td>299º53'34"</td><td>4,866</td></tr>
+<tr><td>V4</td><td>V1</td><td>241.010,1176</td><td>8.609.959,9095</td><td>5º30'18"</td><td>10,980</td></tr>
+<tr><td colspan="6">Área: 71,33m²<br>Perímetro: 35,25m</td></tr>
+</table>

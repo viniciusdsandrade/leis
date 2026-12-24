@@ -47,4 +47,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 1.239,22m²<br> 			LOCALIDADE: Rua da Caixa D’Água, s/n<br> 			MUNICÍPIO: Pau Brasil - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte(m)</p> 			</td> 			<td> 			<p>Coord. Leste(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8290185,69</p> 			</td> 			<td> 			<p>430561,77</p> 			</td> 			<td> 			<p>148º10'37"</p> 			</td> 			<td> 			<p>46,31</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8290146,34</p> 			</td> 			<td> 			<p>430586,19</p> 			</td> 			<td> 			<p>236º09'29"</p> 			</td> 			<td> 			<p>26,16</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8290131,77</p> 			</td> 			<td> 			<p>430564,46</p> 			</td> 			<td> 			<p>327º06'46"</p> 			</td> 			<td> 			<p>46,91</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8290171,16</p> 			</td> 			<td> 			<p>430538,99</p> 			</td> 			<td> 			<p>57º28'7"</p> 			</td> 			<td> 			<p>27,02</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 146,40m<br> 			Área Total: 1.239,22m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 1.239,22m²<br>LOCALIDADE: Rua da Caixa D’Água, s/n<br>MUNICÍPIO: Pau Brasil - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte(m)</td><td>Coord. Leste(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8290185,69</td><td>430561,77</td><td>148º10'37"</td><td>46,31</td></tr>
+<tr><td>P-02</td><td>8290146,34</td><td>430586,19</td><td>236º09'29"</td><td>26,16</td></tr>
+<tr><td>P-03</td><td>8290131,77</td><td>430564,46</td><td>327º06'46"</td><td>46,91</td></tr>
+<tr><td>P-04</td><td>8290171,16</td><td>430538,99</td><td>57º28'7"</td><td>27,02</td></tr>
+<tr><td colspan="5">Perímetro: 146,40m<br>Área Total: 1.239,22m²</td></tr>
+</table>

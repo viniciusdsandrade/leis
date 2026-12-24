@@ -22,7 +22,14 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados, na conformidade dos quadros em anexo , que integram o presente Decreto, o 3º Plano Trimestral de Aplicação da Secretaria e órgão abaixo indicados:
 
-<table>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>(R$ 1,00)</p>   </td>  </tr>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA/ÓRGÃO</p>   </td>   <td colspan="3">   <p>RECURSOS ACUMULADOS DO 3º PTA</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p>07.00</p>   </td>   <td>   <p>GABINETE DO VICE -GOVERNADOR</p>   </td>   <td>   <p>                           20.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>                                   20.000</p>   </td>  </tr>  <tr>   <td>   <p>19.00</p>   </td>   <td>   <p>SAÚDE</p>   </td>   <td>   <p>9.781.604</p>   </td>   <td>   <p>31.592.290</p>   </td>   <td>   <p>41.373.894</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>133.009.533</p>   </td>   <td>   <p>84.236.937</p>   </td>   <td>   <p>217.246.470</p>   </td>  </tr> </table>
+<table>
+<tr><td></td><td></td><td></td><td></td><td>(R$ 1,00)</td></tr>
+<tr><td>CÓDIGO</td><td>SECRETARIA/ÓRGÃO</td><td colspan="3">RECURSOS ACUMULADOS DO 3º PTA</td></tr>
+<tr><td></td><td></td><td>ORDINÁRIOS</td><td>VINCULADOS</td><td>TOTAL</td></tr>
+<tr><td>07.00</td><td>GABINETE DO VICE -GOVERNADOR</td><td>20.000</td><td></td><td>20.000</td></tr>
+<tr><td>19.00</td><td>SAÚDE</td><td>9.781.604</td><td>31.592.290</td><td>41.373.894</td></tr>
+<tr><td colspan="2">ACUMULADO DO ESTADO</td><td>133.009.533</td><td>84.236.937</td><td>217.246.470</td></tr>
+</table>
 
 **Art. 2º** - Os demais projetos e atividades constantes do Plano Trimestral de Aplicação, continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 

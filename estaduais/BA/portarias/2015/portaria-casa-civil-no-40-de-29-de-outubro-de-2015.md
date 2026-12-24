@@ -21,7 +21,9 @@ baixado_em: 2026-11-14
 
 **Substituir no Item II, Subitem 2.1 -** As vagas ofertadas neste Processo Seletivo Simplificado serão distribuídas por função temporária, conforme quantitativo indicado na tabela seguinte:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>FUNÇÃO TEMPORÁRIA</p> 			</td> 			<td> 			<p>VAGAS AMPLA CONCORRÊNCIA</p> 			</td> 			<td> 			<p>VAGAS RESERVADAS PARA NEGROS*</p> 			</td> 			<td> 			<p>TOTAL DE VAGAS**</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AGENTE ADMINISTRATIVO/MOTORISTA</p> 			</td> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>5</p> 			</td> 		</tr> 	</tbody> </table>
+| FUNÇÃO TEMPORÁRIA | VAGAS AMPLA CONCORRÊNCIA | VAGAS RESERVADAS PARA NEGROS\* | TOTAL DE VAGAS\*\* |
+| --- | --- | --- | --- |
+| AGENTE ADMINISTRATIVO/MOTORISTA | 4 | 1 | 5 |
 
 (\*) Reserva de vagas para população negra em atendimento a Lei Estadual nº 13.182 de 06/06/2014 e ao Decreto Estadual nº 15.353 de 08/08/2014.
 

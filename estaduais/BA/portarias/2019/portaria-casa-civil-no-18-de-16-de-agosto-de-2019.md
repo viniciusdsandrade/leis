@@ -23,7 +23,8 @@ PORTARIA Nº 18 DE 16 DE AGOSTO DE 2019
 
 **Art. 2º** - Os custos com os serviços estão previstos na seguinte dotação orçamentária:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Unidade Orçamentária:</p>  			<p>3.14.801</p> 			</td> 			<td> 			<p>Fonte:</p>  			<p>0.131.101556</p> 			</td> 			<td> 			<p>Atividade: 08.182.215.2461</p> 			</td> 			<td> 			<p>Elemento de Despesa:</p>  			<p>3.3.90.36</p> 			</td> 		</tr> 	</tbody> </table>
+| Unidade Orçamentária:<br>3.14.801 | Fonte:<br>0.131.101556 | Atividade: 08.182.215.2461 | Elemento de Despesa:<br>3.3.90.36 |
+| --- | --- | --- | --- |
 
 **Art. 3º** - Esta Portaria entra em vigor na data de sua publicação.
 

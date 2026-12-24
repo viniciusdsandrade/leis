@@ -47,4 +47,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 1.641,67m²<br> 			LOCALIDADE: Distrito de Lage dos Negros, s/n<br> 			MUNICÍPIO: Campo Formoso - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte (m)</p> 			</td> 			<td> 			<p>Coord.Leste (e)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8873390,97</p> 			</td> 			<td> 			<p>285405,99</p> 			</td> 			<td> 			<p>154º12'48''</p> 			</td> 			<td> 			<p>34,89</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8873359,55</p> 			</td> 			<td> 			<p>285421,17</p> 			</td> 			<td> 			<p>249º54'9''</p> 			</td> 			<td> 			<p>47,96</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8873343,07</p> 			</td> 			<td> 			<p>285376,13</p> 			</td> 			<td> 			<p>339º30'58''</p> 			</td> 			<td> 			<p>36,18</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8873376,96</p> 			</td> 			<td> 			<p>285363,47</p> 			</td> 			<td> 			<p>71º45'48''</p> 			</td> 			<td> 			<p>44,77</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 1.641,67m²<br> 			Perímetro: 163,79m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 1.641,67m²<br>LOCALIDADE: Distrito de Lage dos Negros, s/n<br>MUNICÍPIO: Campo Formoso - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte (m)</td><td>Coord.Leste (e)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8873390,97</td><td>285405,99</td><td>154º12'48''</td><td>34,89</td></tr>
+<tr><td>P-02</td><td>8873359,55</td><td>285421,17</td><td>249º54'9''</td><td>47,96</td></tr>
+<tr><td>P-03</td><td>8873343,07</td><td>285376,13</td><td>339º30'58''</td><td>36,18</td></tr>
+<tr><td>P-04</td><td>8873376,96</td><td>285363,47</td><td>71º45'48''</td><td>44,77</td></tr>
+<tr><td colspan="5">Área Total: 1.641,67m²<br>Perímetro: 163,79m</td></tr>
+</table>

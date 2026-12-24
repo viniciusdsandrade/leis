@@ -22,27 +22,56 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento da Seguridade, na Secretaria da Saúde, o crédito suplementar no valor R$ 905.000,00 (novecentos e cinco mil reais), a ser consignado ao seguinte projeto:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR               (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>19.02</p>   </td>   <td>   <p>13754285.818</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>905.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 19.02 | 13754285.818 | 4.5.00.00 | 905.000 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>19.02</p>   </td>   <td>   <p>13754285.818</p>   </td>   <td>   <p>4.5.12.41</p>   </td>   <td>   <p>35</p>   </td>   <td>   <p>800.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.12.41</p>   </td>   <td>   <p>01</p>   </td>   <td>   <p>105.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>905.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 19.02 | 13754285.818 | 4.5.12.41 | 35 | 800.000 |
+|  |  | 4.5.12.41 | 01 | 105.000 |
+|  |  |  | TOTAL | 905.000 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo ao seguinte projeto:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>19.02</p>   </td>   <td>   <p>13754285.818</p>   </td>   <td>   <p>3.4.12.41</p>   </td>   <td>   <p>01</p>   </td>   <td>   <p>105.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.12.41</p>   </td>   <td>   <p>35</p>   </td>   <td>   <p>800.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>905.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 19.02 | 13754285.818 | 3.4.12.41 | 01 | 105.000 |
+|  |  | 3.4.12.41 | 35 | 800.000 |
+|  |  |  | TOTAL | 905.000 |
 
 **Art. 3º** - Em decorrência do disposto no artigo 1º, fica aberto ao Orçamento vigente no Fundo Estadual de Saúde - FESBA, o crédito suplementar que será consignado ao seguinte projeto:
 
-<table>  <tr>   <td>   <p>UNIDADE </p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR             (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>19.40</p>   </td>   <td>   <p>13754283.052</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>280.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>13754283.057</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>625.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>905.000</p>   </td>  </tr> </table>
+| UNIDADE | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 19.40 | 13754283.052 | 4.5.00.00 | 280.000 |
+|  | 13754283.057 | 4.5.00.00 | 625.000 |
+|  |  | TOTAL | 905.000 |
 
 **§1º** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Fundo Estadual de Saúde - FESBA, da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE </p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>19.40</p>   </td>   <td>   <p>13754283.052</p>   </td>   <td>   <p>4.5.90.51</p>   </td>   <td>   <p>35</p>   </td>   <td>   <p>280.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>13754283.057</p>   </td>   <td>   <p>4.5.90.51</p>   </td>   <td>   <p>01</p>   </td>   <td>   <p>105.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.90.51</p>   </td>   <td>   <p>35</p>   </td>   <td>   <p>520.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>905.000</p>   </td>  </tr> </table>
+| UNIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 19.40 | 13754283.052 | 4.5.90.51 | 35 | 280.000 |
+|  | 13754283.057 | 4.5.90.51 | 01 | 105.000 |
+|  |  | 4.5.90.51 | 35 | 520.000 |
+|  |  |  | TOTAL | 905.000 |
 
 **§2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Fundo Estadual de Saúde - FESBA aos seguintes projetos:
 
-<table>  <tr>   <td>   <p>UNIDADE </p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>19.40</p>   </td>   <td>   <p>13754283.016</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>35</p>   </td>   <td>   <p>10.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>35</p>   </td>   <td>   <p>25.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.35</p>   </td>   <td>   <p>35</p>   </td>   <td>   <p>45.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>35</p>   </td>   <td>   <p>200.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>13754283.017</p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>01</p>   </td>   <td>   <p>46.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>01</p>   </td>   <td>   <p>59.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>35</p>   </td>   <td>   <p>100.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>35</p>   </td>   <td>   <p>420.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>905.000</p>   </td>  </tr> </table>
+| UNIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 19.40 | 13754283.016 | 3.4.90.30 | 35 | 10.000 |
+|  |  | 3.4.90.33 | 35 | 25.000 |
+|  |  | 3.4.90.35 | 35 | 45.000 |
+|  |  | 3.4.90.39 | 35 | 200.000 |
+|  | 13754283.017 | 3.4.90.36 | 01 | 46.000 |
+|  |  | 3.4.90.30 | 01 | 59.000 |
+|  |  | 3.4.90.36 | 35 | 100.000 |
+|  |  | 3.4.90.30 | 35 | 420.000 |
+|  |  |  | TOTAL | 905.000 |
 
 **Art. 4º** - Este decreto entra em vigor na data da sua publicação.
 

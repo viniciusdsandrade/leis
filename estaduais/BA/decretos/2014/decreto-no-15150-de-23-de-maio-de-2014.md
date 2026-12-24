@@ -42,8 +42,32 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO I</p> <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p> <p>IMÓVEL: RAD ? Reservatório Apoiado de Distribuição 70m³</p> <p>MUNICÍPIO: Formosa do Rio Preto</p> <p>LOCALIDADE: Arroz de Cima</p> <p>DATUM: Sirgas 2000</p> <p>MERID. CENTRAL: 45º w</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8785845.23</p> </td> <td> <p>468997.02</p> </td> <td> <p>147º46'40"</p> </td> <td> <p>14.29</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8785833.14</p> </td> <td> <p>469004.64</p> </td> <td> <p>237º47'20"</p> </td> <td> <p>16.23</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8785824.49</p> </td> <td> <p>468990.91</p> </td> <td> <p>327º46'40"</p> </td> <td> <p>14.29</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8785836.58</p> </td> <td> <p>468983.29</p> </td> <td> <p>57º47'20"</p> </td> <td> <p>16.23</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro: 61,04m</p> <p>Área Total: 231,90m²  0,02319Ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO I<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: RAD ? Reservatório Apoiado de Distribuição 70m³<br>MUNICÍPIO: Formosa do Rio Preto<br>LOCALIDADE: Arroz de Cima<br>DATUM: Sirgas 2000<br>MERID. CENTRAL: 45º w</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8785845.23</td><td>468997.02</td><td>147º46'40"</td><td>14.29</td></tr>
+<tr><td>M02</td><td>M03</td><td>8785833.14</td><td>469004.64</td><td>237º47'20"</td><td>16.23</td></tr>
+<tr><td>M03</td><td>M04</td><td>8785824.49</td><td>468990.91</td><td>327º46'40"</td><td>14.29</td></tr>
+<tr><td>M04</td><td>M01</td><td>8785836.58</td><td>468983.29</td><td>57º47'20"</td><td>16.23</td></tr>
+<tr><td colspan="6">Perímetro: 61,04m<br>Área Total: 231,90m² 0,02319Ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO II</p> <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p> <p>IMÓVEL: ETA ? Estação de Tratamento de Água</p> <p>MUNICÍPIO: Formosa do Rio Preto</p> <p>LOCALIDADE: Arroz de Cima</p> <p>DATUM: Sirgas 2000</p> <p>MERID. CENTRAL: 45º w</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8785763.80</p> </td> <td> <p>469055.65</p> </td> <td> <p>143º53'33"</p> </td> <td> <p>19.99</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8785747.65</p> </td> <td> <p>469067.43</p> </td> <td> <p>233º54'34"</p> </td> <td> <p>20.00</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8785735.87</p> </td> <td> <p>469051.27</p> </td> <td> <p>323º53'33"</p> </td> <td> <p>19.99</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8785752.02</p> </td> <td> <p>469039.49</p> </td> <td> <p>53º54'34"</p> </td> <td> <p>20.00</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro: 79,98m</p> <p>Área Total: 399,80m²    0,03998Ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO II<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: ETA ? Estação de Tratamento de Água<br>MUNICÍPIO: Formosa do Rio Preto<br>LOCALIDADE: Arroz de Cima<br>DATUM: Sirgas 2000<br>MERID. CENTRAL: 45º w</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8785763.80</td><td>469055.65</td><td>143º53'33"</td><td>19.99</td></tr>
+<tr><td>M02</td><td>M03</td><td>8785747.65</td><td>469067.43</td><td>233º54'34"</td><td>20.00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8785735.87</td><td>469051.27</td><td>323º53'33"</td><td>19.99</td></tr>
+<tr><td>M04</td><td>M01</td><td>8785752.02</td><td>469039.49</td><td>53º54'34"</td><td>20.00</td></tr>
+<tr><td colspan="6">Perímetro: 79,98m<br>Área Total: 399,80m² 0,03998Ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO III</p> <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p> <p>IMÓVEL: EEAB ? Estação Elevatória de Água Bruta</p> <p>MUNICÍPIO: Formosa do Rio Preto</p> <p>LOCALIDADE: Arroz de Baixo</p> <p>DATUM: Sirgas 2000</p> <p>MERID. CENTRAL: 45º w</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8779481.99</p> </td> <td> <p>471387.67</p> </td> <td> <p>149º04'08"</p> </td> <td> <p>15.04</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8779469.09</p> </td> <td> <p>471395.40</p> </td> <td> <p>239º23'28"</p> </td> <td> <p>8.31</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8779464.86</p> </td> <td> <p>471388.25</p> </td> <td> <p>329º06'30"</p> </td> <td> <p>15.00</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8779477.73</p> </td> <td> <p>471380.55</p> </td> <td> <p>59º06'26"</p> </td> <td> <p>8.30</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro: 46,64m<br> Área Total: 124,70m²                                                                                     0,01247Ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO III<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: EEAB ? Estação Elevatória de Água Bruta<br>MUNICÍPIO: Formosa do Rio Preto<br>LOCALIDADE: Arroz de Baixo<br>DATUM: Sirgas 2000<br>MERID. CENTRAL: 45º w</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8779481.99</td><td>471387.67</td><td>149º04'08"</td><td>15.04</td></tr>
+<tr><td>M02</td><td>M03</td><td>8779469.09</td><td>471395.40</td><td>239º23'28"</td><td>8.31</td></tr>
+<tr><td>M03</td><td>M04</td><td>8779464.86</td><td>471388.25</td><td>329º06'30"</td><td>15.00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8779477.73</td><td>471380.55</td><td>59º06'26"</td><td>8.30</td></tr>
+<tr><td colspan="6">Perímetro: 46,64m<br>Área Total: 124,70m² 0,01247Ha</td></tr>
+</table>

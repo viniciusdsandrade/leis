@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Adutora de Água Tratada<br> 			MUNICÍPIO: São Gonçalo dos Campos - Bahia<br> 			LOCALIDADE: Fazenda Coqueiros, Rodovia BA-502, Km 12, Povoado Jacaré</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>504.712,6474</p> 			</td> 			<td> 			<p>8.631.525,3371</p> 			</td> 			<td> 			<p>153°32'37"</p> 			</td> 			<td> 			<p>3,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>504.713,9929</p> 			</td> 			<td> 			<p>8.631.522,6333</p> 			</td> 			<td> 			<p>243°02'52"</p> 			</td> 			<td> 			<p>48,22</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>504.671,0060</p> 			</td> 			<td> 			<p>8.631.500,7756</p> 			</td> 			<td> 			<p>331°50'06"</p> 			</td> 			<td> 			<p>3,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>504.669,5900</p> 			</td> 			<td> 			<p>8.631.503,4203</p> 			</td> 			<td> 			<p>63°01'24"</p> 			</td> 			<td> 			<p>48,31</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 145,27m²<br> 			Perímetro: 102,55m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Adutora de Água Tratada<br>MUNICÍPIO: São Gonçalo dos Campos - Bahia<br>LOCALIDADE: Fazenda Coqueiros, Rodovia BA-502, Km 12, Povoado Jacaré</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>504.712,6474</td><td>8.631.525,3371</td><td>153°32'37"</td><td>3,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>504.713,9929</td><td>8.631.522,6333</td><td>243°02'52"</td><td>48,22</td></tr>
+<tr><td>V3</td><td>V4</td><td>504.671,0060</td><td>8.631.500,7756</td><td>331°50'06"</td><td>3,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>504.669,5900</td><td>8.631.503,4203</td><td>63°01'24"</td><td>48,31</td></tr>
+<tr><td colspan="6">Área: 145,27m²<br>Perímetro: 102,55m</td></tr>
+</table>

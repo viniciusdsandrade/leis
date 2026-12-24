@@ -50,4 +50,13 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO (Alterado pelo Decreto Decreto 21.869 de 16 de janeiro de 2023)<br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 13.434,90m²<br> 			LOCALIDADE: Loteamento Alto Paraíso, Fazenda Jaborandi, s/n<br> 			MUNICÍPIO: Jaborandi - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TRLF-M-4032</p> 			</td> 			<td> 			<p>8.494.664,7781</p> 			</td> 			<td> 			<p>557.937,2182</p> 			</td> 			<td> 			<p>118º19'31''</p> 			</td> 			<td> 			<p>85,40</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TRLF-P-5190 </p> 			</td> 			<td> 			<p>8.494.624,2577</p> 			</td> 			<td> 			<p>558.012,3933</p> 			</td> 			<td> 			<p>136º48'14''</p> 			</td> 			<td> 			<p>6,98</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TRLF-M-4028</p> 			</td> 			<td> 			<p>8.494.619,1661</p> 			</td> 			<td> 			<p>558.017,8875</p> 			</td> 			<td> 			<p>206º37'06''</p> 			</td> 			<td> 			<p>141,25</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TRLF-M-4033</p> 			</td> 			<td> 			<p>8.494.492,8872</p> 			</td> 			<td> 			<p>557.953,8875</p> 			</td> 			<td> 			<p>296º39'22''</p> 			</td> 			<td> 			<p>93,73</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TRLF-M-4034</p> 			</td> 			<td> 			<p>8.494.534,9358</p> 			</td> 			<td> 			<p>557.870,1231</p> 			</td> 			<td> 			<p>27º19'38''</p> 			</td> 			<td> 			<p>146,15</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 473,51m<br> 			Área Total: 13.434,90m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO (Alterado pelo Decreto Decreto 21.869 de 16 de janeiro de 2023)<br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 13.434,90m²<br>LOCALIDADE: Loteamento Alto Paraíso, Fazenda Jaborandi, s/n<br>MUNICÍPIO: Jaborandi - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>TRLF-M-4032</td><td>8.494.664,7781</td><td>557.937,2182</td><td>118º19'31''</td><td>85,40</td></tr>
+<tr><td>TRLF-P-5190</td><td>8.494.624,2577</td><td>558.012,3933</td><td>136º48'14''</td><td>6,98</td></tr>
+<tr><td>TRLF-M-4028</td><td>8.494.619,1661</td><td>558.017,8875</td><td>206º37'06''</td><td>141,25</td></tr>
+<tr><td>TRLF-M-4033</td><td>8.494.492,8872</td><td>557.953,8875</td><td>296º39'22''</td><td>93,73</td></tr>
+<tr><td>TRLF-M-4034</td><td>8.494.534,9358</td><td>557.870,1231</td><td>27º19'38''</td><td>146,15</td></tr>
+<tr><td colspan="5">Perímetro: 473,51m<br>Área Total: 13.434,90m²</td></tr>
+</table>

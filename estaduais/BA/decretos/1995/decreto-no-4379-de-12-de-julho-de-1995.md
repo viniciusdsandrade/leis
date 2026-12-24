@@ -22,7 +22,11 @@ D E C R E T A
 
 **Art. 1º** - Fica alterado, na conformidade do quadro anexo , que integra o presente Decreto, o Plano Especial de Aplicação do órgão em Regime Especial de Administração Direta abaixo indicado.
 
-<table>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>DENOMINAÇÃO</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>(R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>21.50</p>   </td>   <td>   <p>Coordenação de Defesa Civil - CORDEC</p>   </td>   <td>   <p>2.844.177</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>TOTAL ACUMULADO DO ESTADO</p>   </td>   <td>   <p>141.366.839</p>   </td>  </tr> </table>
+| CÓDIGO | DENOMINAÇÃO | TOTAL |
+| --- | --- | --- |
+|  |  | (R$1,00) |
+| 21.50 | Coordenação de Defesa Civil - CORDEC | 2.844.177 |
+|  | TOTAL ACUMULADO DO ESTADO | 141.366.839 |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação.
 

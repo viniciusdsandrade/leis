@@ -43,4 +43,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br> 			OBJETO: Contenção e Estabilização de Encostas.<br> 			LOCALIDADE: Área nº 061, Travessa Cipriano, Bairro Nova Brasília.<br> 			MUNICÍPIO: Salvador - Bahia.<br> 			Datum: SIRGAS-2000<br> 			Meridiano Central: 39WGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>564.270,341</p> 			</td> 			<td> 			<p>8.572.109,146</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>564.275,750</p> 			</td> 			<td> 			<p>8.572.104,309</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>564.279,367</p> 			</td> 			<td> 			<p>8.572.108,199</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>564.274,071</p> 			</td> 			<td> 			<p>8.572.113,412</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Área:40,29m²<br> 			Perímetro: 25,67m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br>OBJETO: Contenção e Estabilização de Encostas.<br>LOCALIDADE: Área nº 061, Travessa Cipriano, Bairro Nova Brasília.<br>MUNICÍPIO: Salvador - Bahia.<br>Datum: SIRGAS-2000<br>Meridiano Central: 39WGr</td></tr>
+<tr><td>Vértice</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>564.270,341</td><td>8.572.109,146</td></tr>
+<tr><td>2</td><td>564.275,750</td><td>8.572.104,309</td></tr>
+<tr><td>3</td><td>564.279,367</td><td>8.572.108,199</td></tr>
+<tr><td>4</td><td>564.274,071</td><td>8.572.113,412</td></tr>
+<tr><td colspan="3">Área:40,29m²<br>Perímetro: 25,67m</td></tr>
+</table>

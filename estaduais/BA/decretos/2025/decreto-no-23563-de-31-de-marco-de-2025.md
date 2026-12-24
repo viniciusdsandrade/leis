@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto B2<br> 			MUNICÍPIO: Salvador – Bahia<br> 			LOCALIDADE: Rua Sacramentinas, s/n, Dom Avelar</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>559.733,282</p> 			</td> 			<td> 			<p>8.573.671,211</p> 			</td> 			<td> 			<p>31°20'51"</p> 			</td> 			<td> 			<p>13,27</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>559.740,183</p> 			</td> 			<td> 			<p>8.573.682,540</p> 			</td> 			<td> 			<p>130°42'44"</p> 			</td> 			<td> 			<p>38,22</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>559.769,152</p> 			</td> 			<td> 			<p>8.573.657,612</p> 			</td> 			<td> 			<p>224°35'20"</p> 			</td> 			<td> 			<p>14,68</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>559.758,847</p> 			</td> 			<td> 			<p>8.573.647,158</p> 			</td> 			<td> 			<p>313°15'17"</p> 			</td> 			<td> 			<p>35,10</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 507,67m²<br> 			Perímetro: 101,26m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto B2<br>MUNICÍPIO: Salvador – Bahia<br>LOCALIDADE: Rua Sacramentinas, s/n, Dom Avelar</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>559.733,282</td><td>8.573.671,211</td><td>31°20'51"</td><td>13,27</td></tr>
+<tr><td>V2</td><td>V3</td><td>559.740,183</td><td>8.573.682,540</td><td>130°42'44"</td><td>38,22</td></tr>
+<tr><td>V3</td><td>V4</td><td>559.769,152</td><td>8.573.657,612</td><td>224°35'20"</td><td>14,68</td></tr>
+<tr><td>V4</td><td>V1</td><td>559.758,847</td><td>8.573.647,158</td><td>313°15'17"</td><td>35,10</td></tr>
+<tr><td colspan="6">Área: 507,67m²<br>Perímetro: 101,26m</td></tr>
+</table>

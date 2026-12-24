@@ -40,4 +40,9 @@ Secretário de Energia, Transportes e Comunicações
 
 ANEXO ÚNICO I
 
-<table>  <tr>   <td>   <p>RODOVIA</p>   </td>   <td>   <p>TRECHO</p>   </td>   <td>   <p>EXT. (km)</p>   </td>   <td>   <p>MUNICÍPIOS</p>   </td>  </tr>  <tr>   <td>   <p>BA-142</p>   </td>   <td>   <p>Andaraí-Mucugê</p>   </td>   <td>   <p>42,86</p>   </td>   <td>   <p>Andaraí-Mucugê</p>   </td>  </tr>  <tr>   <td>   <p>BA-142</p>   </td>   <td>   <p>Mucugê-KM 42</p>   </td>   <td>   <p>42,00</p>   </td>   <td>   <p>Mucugê</p>   </td>  </tr>  <tr>   <td>   <p>BA-142</p>   </td>   <td>   <p>KM 42-Barra da Estiva</p>   </td>   <td>   <p>44,68</p>   </td>   <td>   <p>Mucugê-Barra da Estiva</p>   </td>  </tr>  <tr>   <td>   <p>BA-142</p>   </td>   <td>   <p>Cafarnaum-Segredo</p>   </td>   <td>   <p>44,00</p>   </td>   <td>   <p>Cafarnaum-Mulungu do Morro-Souto Soares</p>   </td>  </tr> </table>
+| RODOVIA | TRECHO | EXT. (km) | MUNICÍPIOS |
+| --- | --- | --- | --- |
+| BA-142 | Andaraí-Mucugê | 42,86 | Andaraí-Mucugê |
+| BA-142 | Mucugê-KM 42 | 42,00 | Mucugê |
+| BA-142 | KM 42-Barra da Estiva | 44,68 | Mucugê-Barra da Estiva |
+| BA-142 | Cafarnaum-Segredo | 44,00 | Cafarnaum-Mulungu do Morro-Souto Soares |

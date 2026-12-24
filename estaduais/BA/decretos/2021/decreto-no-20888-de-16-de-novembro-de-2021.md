@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: Muritiba - Bahia<br> 			LOCALIDADE: Rua Vila Serena, nº 03, Centro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>502.135,2090</p> 			</td> 			<td> 			<p>8.605.301,4262</p> 			</td> 			<td> 			<p>143º28'10"</p> 			</td> 			<td> 			<p>18,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>502.146,4177</p> 			</td> 			<td> 			<p>8.605.286,2954</p> 			</td> 			<td> 			<p>242º38'25"</p> 			</td> 			<td> 			<p>3,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>502.143,7452</p> 			</td> 			<td> 			<p>8.605.284,9125</p> 			</td> 			<td> 			<p>323º22'42"</p> 			</td> 			<td> 			<p>18,49</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>502.132,7161</p> 			</td> 			<td> 			<p>8.605.299,7514</p> 			</td> 			<td> 			<p>56º06'21"</p> 			</td> 			<td> 			<p>3,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 55,70m²<br> 			Perímetro: 43,33m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Muritiba - Bahia<br>LOCALIDADE: Rua Vila Serena, nº 03, Centro</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>502.135,2090</td><td>8.605.301,4262</td><td>143º28'10"</td><td>18,83</td></tr>
+<tr><td>V2</td><td>V3</td><td>502.146,4177</td><td>8.605.286,2954</td><td>242º38'25"</td><td>3,01</td></tr>
+<tr><td>V3</td><td>V4</td><td>502.143,7452</td><td>8.605.284,9125</td><td>323º22'42"</td><td>18,49</td></tr>
+<tr><td>V4</td><td>V1</td><td>502.132,7161</td><td>8.605.299,7514</td><td>56º06'21"</td><td>3,00</td></tr>
+<tr><td colspan="6">Área: 55,70m²<br>Perímetro: 43,33m</td></tr>
+</table>

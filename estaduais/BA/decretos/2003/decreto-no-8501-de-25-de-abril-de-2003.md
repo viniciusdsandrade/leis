@@ -28,7 +28,15 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de "Situação de Emergência" a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Anguera</p>   </td>   <td>   <p>017, de 13 de março de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Candiba</p>   </td>   <td>   <p>06, de 03 de março de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Ibiquera</p>   </td>   <td>   <p>166, de 07 de abril de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Macajuba</p>   </td>   <td>   <p>046, de 22 de janeiro de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Ruy Barbosa</p>   </td>   <td>   <p>103, de 06 de março de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Uauá</p>   </td>   <td>   <p>1163, de 02 de abril de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Valente</p>   </td>   <td>   <p>107, de 26 de fevereiro de 2003</p>   </td>  </tr>   </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Anguera | 017, de 13 de março de 2003 |
+| Candiba | 06, de 03 de março de 2003 |
+| Ibiquera | 166, de 07 de abril de 2003 |
+| Macajuba | 046, de 22 de janeiro de 2003 |
+| Ruy Barbosa | 103, de 06 de março de 2003 |
+| Uauá | 1163, de 02 de abril de 2003 |
+| Valente | 107, de 26 de fevereiro de 2003 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

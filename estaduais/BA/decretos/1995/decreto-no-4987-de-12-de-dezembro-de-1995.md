@@ -22,7 +22,15 @@ D E C R E T A
 
 **Art. 1º** - Fica alterado, na conformidade dos quadros em anexo , que integram o presente Decreto, o 4º Plano Trimestral de Aplicação das Secretarias e órgão abaixo indicados:
 
-<table>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>(R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA/ÓRGÃO</p>   </td>   <td>   <p>RECURSOS</p>   </td>   <td>   <p>ACUMULADOS</p>   </td>   <td>   <p>DO 4° PTA</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p>06.00</p>   </td>   <td>   <p>PGE</p>   </td>   <td>   <p>154.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>154.000</p>   </td>  </tr>  <tr>   <td>   <p>12.00</p>   </td>   <td>   <p>ENERGIA, TRANSPORTES E COMUNICAÇÕES</p>   </td>   <td>   <p>                        16.270.000</p>   </td>   <td>   <p>                         19.033.550</p>   </td>   <td>   <p>                         35.303.550</p>   </td>  </tr>  <tr>   <td>   <p>15.00</p>   </td>   <td>   <p>INDÚSTRIA, COMÉRCIO E MINERAÇÃO</p>   </td>   <td>   <p>                          2.950.000</p>   </td>   <td>   <p>                           1.651.904</p>   </td>   <td>   <p>                         4.601.904</p>   </td>  </tr>  <tr>   <td>   <p>19.00</p>   </td>   <td>   <p>SAÚDE</p>   </td>   <td>   <p>13.919.755</p>   </td>   <td>   <p>9.280.581</p>   </td>   <td>   <p>23.200.336</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>133.659.106</p>   </td>   <td>   <p>46.377.745</p>   </td>   <td>   <p>180.036.851</p>   </td>  </tr> </table>
+|  |  |  |  | (R$1,00) |
+| --- | --- | --- | --- | --- |
+| CÓDIGO | SECRETARIA/ÓRGÃO | RECURSOS | ACUMULADOS | DO 4° PTA |
+|  |  | ORDINÁRIOS | VINCULADOS | TOTAL |
+| 06.00 | PGE | 154.000 |  | 154.000 |
+| 12.00 | ENERGIA, TRANSPORTES E COMUNICAÇÕES | 16.270.000 | 19.033.550 | 35.303.550 |
+| 15.00 | INDÚSTRIA, COMÉRCIO E MINERAÇÃO | 2.950.000 | 1.651.904 | 4.601.904 |
+| 19.00 | SAÚDE | 13.919.755 | 9.280.581 | 23.200.336 |
+|  | ACUMULADO DO ESTADO | 133.659.106 | 46.377.745 | 180.036.851 |
 
 **Art. 2º** - Os demais projetos e atividades constantes do Plano Trimestral de Aplicação, continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 

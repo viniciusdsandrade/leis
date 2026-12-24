@@ -390,8 +390,33 @@ Governador
 
 ## ANEXO I — Quadro de cargos em comissão do Serviço de Assistência ao Estudante - S A E
 
-<table> <tbody> <tr> <td> <p>DENOMINAÇÃO</p> </td> <td> <p>SÍMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Gerente</p> </td> <td> <p>DAS-4</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>Chefe de Serviço</p> </td> <td> <p>DAS-3</p> </td> <td> <p>02</p> </td> </tr> </tbody> </table>
+| DENOMINAÇÃO | SÍMBOLO | QUANTIDADE |
+| --- | --- | --- |
+| Diretor | DAS-5 | 01 |
+| Gerente | DAS-4 | 03 |
+| Chefe de Serviço | DAS-3 | 02 |
 
 ## ANEXO II — Quadro de Funções Gratificadas do Serviço de Assistência ao Estudante S A E
 
-<table> <tbody> <tr> <td> <p>DENOMINAÇÃO</p> </td> <td> <p>SÍMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td> <p>GABINETE DO DIRETOR</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>- Secretário Administrativo</p> </td> <td> <p>2 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>COORDENAÇÃO DE PLANEJAMENTO - COPLAN</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>- Secretário-Assistente</p> </td> <td> <p>1 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>SERVIÇO ADMINISTRATIVO - SERAD</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>- Chefe da Seção de Comunicação e Informação</p> </td> <td> <p>2 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>- Chefe de Seção de Material e Patrimônio</p> </td> <td> <p>2 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>- Chefe da Seção de Encargos Auxiliares</p> </td> <td> <p>2 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>- Chefe da Seção de Pessoal</p> </td> <td> <p>2 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>- Secretário-Assistente</p> </td> <td> <p>1 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>GERENCIA FINANCEIRA - GEFIN</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>- Chefe da Seção de Execução Orçamentária</p> </td> <td> <p>2 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>- Chefe da Seção de Contabilidade</p> </td> <td> <p>2 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>- Chefe da Seção de Controle de Convênio</p> </td> <td> <p>2 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>- Secretário-Assistente</p> </td> <td> <p>1 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>GERSNCIA DE ASSISTÊNCIA MATERIAL E APOIO SÓCIO-EDUCATIVO-GAMES</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>- Secretário-Assistente</p> </td> <td> <p>1 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>GERÊNCIA DE SAÚDE ESCOLAR - GERSE</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>- Secretário-Assistente</p> </td> <td> <p>1 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>SUPERVISOR DE GRUPO DE TRABALHO</p> </td> <td> <p>3 - F</p> </td> <td> <p>08</p> </td> </tr> </tbody> </table>
+| DENOMINAÇÃO | SÍMBOLO | QUANTIDADE |
+| --- | --- | --- |
+| GABINETE DO DIRETOR |  |  |
+| - Secretário Administrativo | 2 - F | 01 |
+| COORDENAÇÃO DE PLANEJAMENTO - COPLAN |  |  |
+| - Secretário-Assistente | 1 - F | 01 |
+| SERVIÇO ADMINISTRATIVO - SERAD |  |  |
+| - Chefe da Seção de Comunicação e Informação | 2 - F | 01 |
+| - Chefe de Seção de Material e Patrimônio | 2 - F | 01 |
+| - Chefe da Seção de Encargos Auxiliares | 2 - F | 01 |
+| - Chefe da Seção de Pessoal | 2 - F | 01 |
+| - Secretário-Assistente | 1 - F | 01 |
+| GERENCIA FINANCEIRA - GEFIN |  |  |
+| - Chefe da Seção de Execução Orçamentária | 2 - F | 01 |
+| - Chefe da Seção de Contabilidade | 2 - F | 01 |
+| - Chefe da Seção de Controle de Convênio | 2 - F | 01 |
+| - Secretário-Assistente | 1 - F | 01 |
+| GERSNCIA DE ASSISTÊNCIA MATERIAL E APOIO SÓCIO-EDUCATIVO-GAMES |  |  |
+| - Secretário-Assistente | 1 - F | 01 |
+| GERÊNCIA DE SAÚDE ESCOLAR - GERSE |  |  |
+| - Secretário-Assistente | 1 - F | 01 |
+| SUPERVISOR DE GRUPO DE TRABALHO | 3 - F | 08 |

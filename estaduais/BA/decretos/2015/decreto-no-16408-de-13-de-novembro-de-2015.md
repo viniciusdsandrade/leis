@@ -56,4 +56,11 @@ AEROPORTO DE BOM JESUS DA LAPA
 
 Seguem abaixo pontos E (Leste) e N (Norte), no sistema de coordenadas UTM (Datum: SIRGAS2000) Zona: 23.
 
-<table> <tbody> <tr> <td> <p><strong>VÉRTICES</strong></p> </td> <td colspan="2"> <p><strong>COORDENADAS UTM</strong></p> </td> <td> <p><strong>DISTÂNCIA (m)</strong></p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p><strong>LESTE (m)</strong></p> </td> <td> <p><strong>NORTE (m)</strong></p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>P1</p> </td> <td> <p>682.088,01 </p> </td> <td> <p>8.534.332,03</p> </td> <td> <p>1.268,93</p> </td> </tr> <tr> <td> <p>P2</p> </td> <td> <p>683.356,94  </p> </td> <td> <p>8.534.332,07</p> </td> <td> <p>4.631,90</p> </td> </tr> <tr> <td> <p>P3</p> </td> <td> <p>683.073,14  </p> </td> <td> <p>8.529.708,87</p> </td> <td> <p>1.251,46</p> </td> </tr> <tr> <td> <p>P4  </p> </td> <td> <p>681.821,68 </p> </td> <td> <p>8.529.708,71</p> </td> <td> <p>4.630,99</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td><strong>VÉRTICES</strong></td><td colspan="2"><strong>COORDENADAS UTM</strong></td><td><strong>DISTÂNCIA (m)</strong></td></tr>
+<tr><td></td><td><strong>LESTE (m)</strong></td><td><strong>NORTE (m)</strong></td><td></td></tr>
+<tr><td>P1</td><td>682.088,01</td><td>8.534.332,03</td><td>1.268,93</td></tr>
+<tr><td>P2</td><td>683.356,94</td><td>8.534.332,07</td><td>4.631,90</td></tr>
+<tr><td>P3</td><td>683.073,14</td><td>8.529.708,87</td><td>1.251,46</td></tr>
+<tr><td>P4</td><td>681.821,68</td><td>8.529.708,71</td><td>4.630,99</td></tr>
+</table>

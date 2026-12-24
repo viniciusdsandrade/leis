@@ -21,7 +21,12 @@ R E S O L V E
 
 alterar a Portaria nº 29, de 02 de agosto de 2018, designando os servidores respectivamente indicados, para substituir os titulares dos cargos da Diretoria Geral, abaixo relacionados, em suas ausências e impedimentos eventuais.
 
-<table> <tbody> <tr> <td colspan="2"> <p>TITULAR</p> </td> <td colspan="2"> <p>SUBSTITUTO</p> </td> </tr> <tr> <td> <p>Nome</p> </td> <td> <p>Cargo</p> </td> <td> <p>Nome</p> </td> <td> <p>Cargo</p> </td> </tr> <tr> <td> <p>DAGMAR COSTA NERY</p> </td> <td> <p>Coordenador de Recursos Humanos</p> </td> <td> <p>STELLA MáRCIA RODRIGUES DE BRITTO</p> </td> <td> <p>Coordenador III</p> </td> </tr> <tr> <td> <p>NOÉLIA GONSALVES SOUSA</p> </td> <td> <p>Coordenador do Protocolo</p> </td> <td> <p>ANDRESSA SILVA DA CRUZ </p> </td> <td> <p>Coordenador IV</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="2">TITULAR</td><td colspan="2">SUBSTITUTO</td></tr>
+<tr><td>Nome</td><td>Cargo</td><td>Nome</td><td>Cargo</td></tr>
+<tr><td>DAGMAR COSTA NERY</td><td>Coordenador de Recursos Humanos</td><td>STELLA MáRCIA RODRIGUES DE BRITTO</td><td>Coordenador III</td></tr>
+<tr><td>NOÉLIA GONSALVES SOUSA</td><td>Coordenador do Protocolo</td><td>ANDRESSA SILVA DA CRUZ</td><td>Coordenador IV</td></tr>
+</table>
 
 GABINETE DO SECRETÁRIO, em 21 de novembro de 2018.
 

@@ -17,7 +17,9 @@ PORTARIA Nº 00026011 DE 19 DE FEVEREIRO DE 2019
 
 O(A) Chefe de Gabinete do Governador do(a) GABINETE DO GOVERNADOR - GAB GOV, no uso de suas atribuições e tendo em vista o disposto no(a) ART. 116 DA LEI Nº 6.677/1994, resolve averbar, nos registros funcionais do(s) servidor(es) do Quadro de Pessoal do(a) GABINETE DO GOVERNADOR, o tempo de serviço prestado à Administração Pública:
 
-<table> <tbody> <tr> <td>  </td> <td>  </td> <td>  </td> <td>  </td> <td>  </td> <td> <p>Data Início</p> </td> <td> <p>Data Fim</p> </td> <td> <p>Finalidade</p> </td> </tr> <tr> <td> <p>01620915</p> </td> <td> <p>AYALA MARIUSHA GUEDES GUIMARAES ROCHA</p> </td> <td> <p>DAS2C ASSESSOR ESPECIAL</p> </td> <td> <p>SECRETARAIA DE DESENVOLVI</p> </td> <td> <p>Executivo/Estado</p> </td> <td> <p>01.01.2015</p> </td> <td> <p>16.05.2017</p> </td> <td>  </td> </tr> </tbody> </table>
+|  |  |  |  |  | Data Início | Data Fim | Finalidade |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01620915 | AYALA MARIUSHA GUEDES GUIMARAES ROCHA | DAS2C ASSESSOR ESPECIAL | SECRETARAIA DE DESENVOLVI | Executivo/Estado | 01.01.2015 | 16.05.2017 |  |
 
 CÍCERO DE CARVALHO MONTEIRO
 

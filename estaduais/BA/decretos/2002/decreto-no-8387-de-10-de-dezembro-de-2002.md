@@ -28,7 +28,11 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de Situação de Emergência a seguir indicados:
 
-<table> <tbody> <tr> <td> <p>MUNICÍPIO</p> </td> <td> <p>DECRETO</p> </td> </tr> <tr> <td> <p>Nova Fátima</p> </td> <td> <p>79, de 03 de dezembro de 2002</p> </td> </tr> <tr> <td> <p>Nova Redenção</p> </td> <td> <p>15, de 02 de dezembro de 2002</p> </td> </tr> <tr> <td> <p>Santo Estevão</p> </td> <td> <p>872, de 11 de novembro de 2002</p> </td> </tr> </tbody> </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Nova Fátima | 79, de 03 de dezembro de 2002 |
+| Nova Redenção | 15, de 02 de dezembro de 2002 |
+| Santo Estevão | 872, de 11 de novembro de 2002 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

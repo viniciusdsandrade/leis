@@ -42,4 +42,64 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table>  <tr>  <th> ANEXO I </th>   </tr>  <tr>  <td> Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM </td>   </tr>  <tr>  <td> IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO 1 - ÁREA 1 MUNICÍPIO:SERRA DO RAMALHO LOCALIDADE:MINEIRA DATUM:WGS84 MERID. CENTRAL:45º EGr </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte (m) </td>   <td> Coord. Este (m) </td>   <td> Azimute </td>   <td> Distância (m) </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8497872,35 </td>   <td> 631735,27 </td>   <td> 150º51'00" </td>   <td> 9,82 </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8497869,90 </td>   <td> 631730,90 </td>   <td> 240º44'52" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8497878,64 </td>   <td> 631726,04 </td>   <td> 330º51'58" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8497880,93 </td>   <td> 631730,48 </td>   <td> 62º46'18" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> Perímetro:29,82 </td>   </tr>  <tr>  <td> Área Total:49,54m² </td>   <td> 0,004954Ha </td>   </tr>  <tr>  <td> ANEXO II </td>   </tr>  <tr>  <td> Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM </td>   </tr>  <tr>  <td> IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO 1 - ÁREA 2 MUNICÍPIO:SERRA DO RAMALHO LOCALIDADE:MINEIRA DATUM:WGS84 MERID. CENTRAL:45º EGr </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte (m) </td>   <td> Coord. Este (m) </td>   <td> Azimute </td>   <td> Distância (m) </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8497859,70 </td>   <td> 631744,22 </td>   <td> 145º13'42" </td>   <td> 9,82 </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8497856,84 </td>   <td> 631740,12 </td>   <td> 235º07'35" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8497865,06 </td>   <td> 631734,42 </td>   <td> 325º14'40" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8497867,77 </td>   <td> 631738,62 </td>   <td> 57º09'00" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> Perímetro:29,82 </td>   </tr>  <tr>  <td> Área Total:49,54m² </td>   <td> 0,004954Ha </td>   </tr>  <tr>  <td> ANEXO III </td>   </tr>  <tr>  <td> Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM </td>   </tr>  <tr>  <td> IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO 2 - ÁREA 1 MUNICÍPIO:SERRA DO RAMALHO LOCALIDADE:TAQUARÍ DATUM:WGS84 MERID. CENTRAL:45º EGr </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte (m) </td>   <td> Coord. Este (m) </td>   <td> Azimute </td>   <td> Distância (m) </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8501662,42 </td>   <td> 630459,38 </td>   <td> 130º15'55" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8501658,61 </td>   <td> 630456,15 </td>   <td> 220º15'55" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8501665,07 </td>   <td> 630448,52 </td>   <td> 310º15'55" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8501668,88 </td>   <td> 630451,75 </td>   <td> 40º15'55" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> Perímetro:30,00 </td>   </tr>  <tr>  <td> Área Total:50,00m² </td>   <td> 0,005000Ha </td>   </tr>  <tr>  <td> ANEXO IV </td>   </tr>  <tr>  <td> Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM </td>   </tr>  <tr>  <td> IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO 2 - ÁREA 2 MUNICÍPIO:SERRA DO RAMALHO LOCALIDADE:TAQUARÍ DATUM:WGS84 MERID. CENTRAL:45º EGr </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte (m) </td>   <td> Coord. Este (m) </td>   <td> Azimute </td>   <td> Distância (m) </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8501649,03 </td>   <td> 630472,86 </td>   <td> 130º15'55" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8501645,22 </td>   <td> 630469,63 </td>   <td> 220º15'55" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8501651,68 </td>   <td> 630462,00 </td>   <td> 310º15'55" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8501655,50 </td>   <td> 630465,23 </td>   <td> 40º15'55" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> Perímetro:30,00 </td>   </tr>  <tr>  <td> Área Total:50,00m² </td>   <td> 0,005000Ha </td>   </tr>  <tr>  <td> ANEXO V </td>   </tr>  <tr>  <td> Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM </td>   </tr>  <tr>  <td> IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO 3 - ÁREA 1 MUNICÍPIO:SERRA DO RAMALHO LOCALIDADE:TAQUARÍ DATUM:WGS84 MERID. CENTRAL:45º EGr </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte (m) </td>   <td> Coord. Este (m) </td>   <td> Azimute </td>   <td> Distância (m) </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8501632,61 </td>   <td> 630044,25 </td>   <td> 108º00'36" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8501623,10 </td>   <td> 630041,15 </td>   <td> 198º00'36" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8501624,64 </td>   <td> 630036,40 </td>   <td> 288º00'36" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8501634,15 </td>   <td> 630039,49 </td>   <td> 18º00'36" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> Perímetro:30,00 </td>   </tr>  <tr>  <td> Área Total:50,00m² </td>   <td> 0,005000Ha </td>   </tr>  <tr>  <td> ANEXO VI </td>   </tr>  <tr>  <td> Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM </td>   </tr>  <tr>  <td> IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO 3 - ÁREA 2 MUNICÍPIO:SERRA DO RAMALHO LOCALIDADE:TAQUARÍ DATUM:WGS84 MERID. CENTRAL:45º EGr </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte (m) </td>   <td> Coord. Este (m) </td>   <td> Azimute </td>   <td> Distância (m) </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8501650,42 </td>   <td> 630050,44 </td>   <td> 108º00'36" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8501640,87 </td>   <td> 630047,34 </td>   <td> 198º00'36" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8501642,46 </td>   <td> 630042,60 </td>   <td> 288º29'03" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8501651,97 </td>   <td> 630045,69 </td>   <td> 18º00'36" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> Perímetro:30,00 </td>   </tr>  <tr>  <td> Área Total:50,10m² </td>   <td> 0,005010Ha </td>   </tr>  </table>
+| ANEXO I |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM |  |  |  |  |  |
+| IMÓVEL: FAIXA DE ADUTORA\_TRAVESSIA EM CORPO HÍDRICO 1 - ÁREA 1 MUNICÍPIO:SERRA DO RAMALHO LOCALIDADE:MINEIRA DATUM:WGS84 MERID. CENTRAL:45º EGr |  |  |  |  |  |
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância (m) |
+| M01 | M02 | 8497872,35 | 631735,27 | 150º51'00" | 9,82 |
+| M02 | M03 | 8497869,90 | 631730,90 | 240º44'52" | 5,00 |
+| M03 | M04 | 8497878,64 | 631726,04 | 330º51'58" | 10,00 |
+| M04 | M01 | 8497880,93 | 631730,48 | 62º46'18" | 5,00 |
+| Perímetro:29,82 |  |  |  |  |  |
+| Área Total:49,54m² | 0,004954Ha |  |  |  |  |
+| ANEXO II |  |  |  |  |  |
+| Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM |  |  |  |  |  |
+| IMÓVEL: FAIXA DE ADUTORA\_TRAVESSIA EM CORPO HÍDRICO 1 - ÁREA 2 MUNICÍPIO:SERRA DO RAMALHO LOCALIDADE:MINEIRA DATUM:WGS84 MERID. CENTRAL:45º EGr |  |  |  |  |  |
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância (m) |
+| M01 | M02 | 8497859,70 | 631744,22 | 145º13'42" | 9,82 |
+| M02 | M03 | 8497856,84 | 631740,12 | 235º07'35" | 5,00 |
+| M03 | M04 | 8497865,06 | 631734,42 | 325º14'40" | 10,00 |
+| M04 | M01 | 8497867,77 | 631738,62 | 57º09'00" | 5,00 |
+| Perímetro:29,82 |  |  |  |  |  |
+| Área Total:49,54m² | 0,004954Ha |  |  |  |  |
+| ANEXO III |  |  |  |  |  |
+| Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM |  |  |  |  |  |
+| IMÓVEL: FAIXA DE ADUTORA\_TRAVESSIA EM CORPO HÍDRICO 2 - ÁREA 1 MUNICÍPIO:SERRA DO RAMALHO LOCALIDADE:TAQUARÍ DATUM:WGS84 MERID. CENTRAL:45º EGr |  |  |  |  |  |
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância (m) |
+| M01 | M02 | 8501662,42 | 630459,38 | 130º15'55" | 10,00 |
+| M02 | M03 | 8501658,61 | 630456,15 | 220º15'55" | 5,00 |
+| M03 | M04 | 8501665,07 | 630448,52 | 310º15'55" | 10,00 |
+| M04 | M01 | 8501668,88 | 630451,75 | 40º15'55" | 5,00 |
+| Perímetro:30,00 |  |  |  |  |  |
+| Área Total:50,00m² | 0,005000Ha |  |  |  |  |
+| ANEXO IV |  |  |  |  |  |
+| Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM |  |  |  |  |  |
+| IMÓVEL: FAIXA DE ADUTORA\_TRAVESSIA EM CORPO HÍDRICO 2 - ÁREA 2 MUNICÍPIO:SERRA DO RAMALHO LOCALIDADE:TAQUARÍ DATUM:WGS84 MERID. CENTRAL:45º EGr |  |  |  |  |  |
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância (m) |
+| M01 | M02 | 8501649,03 | 630472,86 | 130º15'55" | 10,00 |
+| M02 | M03 | 8501645,22 | 630469,63 | 220º15'55" | 5,00 |
+| M03 | M04 | 8501651,68 | 630462,00 | 310º15'55" | 10,00 |
+| M04 | M01 | 8501655,50 | 630465,23 | 40º15'55" | 5,00 |
+| Perímetro:30,00 |  |  |  |  |  |
+| Área Total:50,00m² | 0,005000Ha |  |  |  |  |
+| ANEXO V |  |  |  |  |  |
+| Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM |  |  |  |  |  |
+| IMÓVEL: FAIXA DE ADUTORA\_TRAVESSIA EM CORPO HÍDRICO 3 - ÁREA 1 MUNICÍPIO:SERRA DO RAMALHO LOCALIDADE:TAQUARÍ DATUM:WGS84 MERID. CENTRAL:45º EGr |  |  |  |  |  |
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância (m) |
+| M01 | M02 | 8501632,61 | 630044,25 | 108º00'36" | 10,00 |
+| M02 | M03 | 8501623,10 | 630041,15 | 198º00'36" | 5,00 |
+| M03 | M04 | 8501624,64 | 630036,40 | 288º00'36" | 10,00 |
+| M04 | M01 | 8501634,15 | 630039,49 | 18º00'36" | 5,00 |
+| Perímetro:30,00 |  |  |  |  |  |
+| Área Total:50,00m² | 0,005000Ha |  |  |  |  |
+| ANEXO VI |  |  |  |  |  |
+| Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM |  |  |  |  |  |
+| IMÓVEL: FAIXA DE ADUTORA\_TRAVESSIA EM CORPO HÍDRICO 3 - ÁREA 2 MUNICÍPIO:SERRA DO RAMALHO LOCALIDADE:TAQUARÍ DATUM:WGS84 MERID. CENTRAL:45º EGr |  |  |  |  |  |
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância (m) |
+| M01 | M02 | 8501650,42 | 630050,44 | 108º00'36" | 10,00 |
+| M02 | M03 | 8501640,87 | 630047,34 | 198º00'36" | 5,00 |
+| M03 | M04 | 8501642,46 | 630042,60 | 288º29'03" | 10,00 |
+| M04 | M01 | 8501651,97 | 630045,69 | 18º00'36" | 5,00 |
+| Perímetro:30,00 |  |  |  |  |  |
+| Área Total:50,10m² | 0,005010Ha |  |  |  |  |

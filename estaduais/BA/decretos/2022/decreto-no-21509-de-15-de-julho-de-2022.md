@@ -47,4 +47,14 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 6.940,41m²<br> 			LOCALIDADE: Rua Dr. Antônio José Alves, s/n, Centro<br> 			MUNICÍPIO: Cabaceiras do Paraguaçu - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord. Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord. Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p>Distância</p>  			<p>(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8613872,17</p> 			</td> 			<td> 			<p>479656,62</p> 			</td> 			<td> 			<p>131°28'45,51"</p> 			</td> 			<td> 			<p>114,46</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8613796,36</p> 			</td> 			<td> 			<p>479742,37</p> 			</td> 			<td> 			<p>222°02'29,79"</p> 			</td> 			<td> 			<p>38,36</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8613767,87</p> 			</td> 			<td> 			<p>479716,68</p> 			</td> 			<td> 			<p>313°00'47,25"</p> 			</td> 			<td> 			<p>70,16</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8613815,73</p> 			</td> 			<td> 			<p>479665,38</p> 			</td> 			<td> 			<p>223°20'55,89"</p> 			</td> 			<td> 			<p>63,56</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8613769,51</p> 			</td> 			<td> 			<p>479621,75</p> 			</td> 			<td> 			<p>314°17'33,65"</p> 			</td> 			<td> 			<p>42,39</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8613799,11</p> 			</td> 			<td> 			<p>479591,41</p> 			</td> 			<td> 			<p>41°45'2,29"</p> 			</td> 			<td> 			<p>97,93</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 426,85m<br> 			Área Total: 6.940,41m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 6.940,41m²<br>LOCALIDADE: Rua Dr. Antônio José Alves, s/n, Centro<br>MUNICÍPIO: Cabaceiras do Paraguaçu - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord. Norte (m)</strong></td><td><strong>Coord. Leste (m)</strong></td><td><strong>Azimute</strong></td><td>Distância<br>(m)</td></tr>
+<tr><td>P-01</td><td>8613872,17</td><td>479656,62</td><td>131°28'45,51"</td><td>114,46</td></tr>
+<tr><td>P-02</td><td>8613796,36</td><td>479742,37</td><td>222°02'29,79"</td><td>38,36</td></tr>
+<tr><td>P-03</td><td>8613767,87</td><td>479716,68</td><td>313°00'47,25"</td><td>70,16</td></tr>
+<tr><td>P-04</td><td>8613815,73</td><td>479665,38</td><td>223°20'55,89"</td><td>63,56</td></tr>
+<tr><td>P-05</td><td>8613769,51</td><td>479621,75</td><td>314°17'33,65"</td><td>42,39</td></tr>
+<tr><td>P-06</td><td>8613799,11</td><td>479591,41</td><td>41°45'2,29"</td><td>97,93</td></tr>
+<tr><td colspan="5">Perímetro: 426,85m<br>Área Total: 6.940,41m²</td></tr>
+</table>

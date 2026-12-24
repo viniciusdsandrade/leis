@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Água Bruta 2 - EEAB 2<br> 			MUNICÍPIO: Jequié - Bahia<br> 			LOCALIDADE: Fazenda São Pedro, Oriente Novo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>379.008,1920</p> 			</td> 			<td> 			<p>8.433.435,6409</p> 			</td> 			<td> 			<p>305°03'43"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>379.000,0067</p> 			</td> 			<td> 			<p>8.433.441,3855</p> 			</td> 			<td> 			<p>35°03'40"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>379.005,7512</p> 			</td> 			<td> 			<p>8.433.449,5709</p> 			</td> 			<td> 			<p>125°03'42"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>379.013,9366</p> 			</td> 			<td> 			<p>8.433.443,8263</p> 			</td> 			<td> 			<p>215°03'42"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 100,00m²<br> 			Perímetro: 40,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Água Bruta 2 - EEAB 2<br>MUNICÍPIO: Jequié - Bahia<br>LOCALIDADE: Fazenda São Pedro, Oriente Novo</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>379.008,1920</td><td>8.433.435,6409</td><td>305°03'43"</td><td>10,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>379.000,0067</td><td>8.433.441,3855</td><td>35°03'40"</td><td>10,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>379.005,7512</td><td>8.433.449,5709</td><td>125°03'42"</td><td>10,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>379.013,9366</td><td>8.433.443,8263</td><td>215°03'42"</td><td>10,00</td></tr>
+<tr><td colspan="6">Área: 100,00m²<br>Perímetro: 40,00m</td></tr>
+</table>

@@ -42,4 +42,16 @@ Marcos Benicio Foltz Cavalcante
 
 Secretário de Infra-Estrutura
 
-<table> <tbody> <tr> <td colspan="3"> <p><strong>ANEXO ÚNICO</strong><br> Rodovia: BA-084<br> Trecho: Entroncamento da BR-324 - Oliveira - Nova Conquista - Santo Amaro<br> Implantação de uma ponte sobre o Rio Subaé<br> PONTOS DA POLIGONAL DE DESAPROPRIAÇÃO</p> </td> </tr> <tr> <td> <p><strong>PONTO</strong></p> </td> <td> <p><strong>ESTE(m)</strong></p> </td> <td> <p><strong>NORTE(m)</strong></p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>527.766,00</p> </td> <td> <p>8.616.690,00</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>527.788,25</p> </td> <td> <p>8.616.683,65</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>527.688,47</p> </td> <td> <p>8.616.745,67</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>527.725,83</p> </td> <td> <p>8.616.750,71</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>527.731,35</p> </td> <td> <p>8.616.710,20</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>527.724,88</p> </td> <td> <p>8.616.715,16</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>527.729,11</p> </td> <td> <p>8.616.713,82</p> </td> </tr> <tr> <td> <p>8</p> </td> <td> <p>527.731,97</p> </td> <td> <p>8.616.712,61</p> </td> </tr> <tr> <td> <p>9</p> </td> <td> <p>527.736,03</p> </td> <td> <p>8.616.708,89</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br>Rodovia: BA-084<br>Trecho: Entroncamento da BR-324 - Oliveira - Nova Conquista - Santo Amaro<br>Implantação de uma ponte sobre o Rio Subaé<br>PONTOS DA POLIGONAL DE DESAPROPRIAÇÃO</td></tr>
+<tr><td><strong>PONTO</strong></td><td><strong>ESTE(m)</strong></td><td><strong>NORTE(m)</strong></td></tr>
+<tr><td>1</td><td>527.766,00</td><td>8.616.690,00</td></tr>
+<tr><td>2</td><td>527.788,25</td><td>8.616.683,65</td></tr>
+<tr><td>3</td><td>527.688,47</td><td>8.616.745,67</td></tr>
+<tr><td>4</td><td>527.725,83</td><td>8.616.750,71</td></tr>
+<tr><td>5</td><td>527.731,35</td><td>8.616.710,20</td></tr>
+<tr><td>6</td><td>527.724,88</td><td>8.616.715,16</td></tr>
+<tr><td>7</td><td>527.729,11</td><td>8.616.713,82</td></tr>
+<tr><td>8</td><td>527.731,97</td><td>8.616.712,61</td></tr>
+<tr><td>9</td><td>527.736,03</td><td>8.616.708,89</td></tr>
+</table>

@@ -54,4 +54,26 @@ Secretária de Desenvolvimento Social e Combate à Pobreza em exercício
 
 ANEXO ÚNICO
 
-<table> <tbody> <tr> <td> <p><strong>Nº </strong></p> </td> <td> <p><strong>MUNICÍPIOS</strong></p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>Água Fria</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>Aramari</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>Bom Jesus da Lapa</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>Caraíbas</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>Coração de Maria</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>Inhambupe</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>Ipecaetá</p> </td> </tr> <tr> <td> <p>8</p> </td> <td> <p>Itapicuru</p> </td> </tr> <tr> <td> <p>9</p> </td> <td> <p>Itatim</p> </td> </tr> <tr> <td> <p>10</p> </td> <td> <p>Jacobina</p> </td> </tr> <tr> <td> <p>11</p> </td> <td> <p>Malhada</p> </td> </tr> <tr> <td> <p>12</p> </td> <td> <p>Nova Canaã</p> </td> </tr> <tr> <td> <p>13</p> </td> <td> <p>Palmeiras</p> </td> </tr> <tr> <td> <p>14</p> </td> <td> <p>Piripá</p> </td> </tr> <tr> <td> <p>15</p> </td> <td> <p>Ribeirão do Largo</p> </td> </tr> <tr> <td> <p>16</p> </td> <td> <p>São Félix do Coribe</p> </td> </tr> <tr> <td> <p>17</p> </td> <td> <p>São José do Jacuípe</p> </td> </tr> <tr> <td> <p>18</p> </td> <td> <p>Sítio do Mato</p> </td> </tr> <tr> <td> <p>19</p> </td> <td> <p>Sobradinho</p> </td> </tr> <tr> <td> <p>20</p> </td> <td> <p>Souto Soares</p> </td> </tr> <tr> <td> <p>21</p> </td> <td> <p>Utinga</p> </td> </tr> </tbody> </table>
+| **Nº** | **MUNICÍPIOS** |
+| --- | --- |
+| 1 | Água Fria |
+| 2 | Aramari |
+| 3 | Bom Jesus da Lapa |
+| 4 | Caraíbas |
+| 5 | Coração de Maria |
+| 6 | Inhambupe |
+| 7 | Ipecaetá |
+| 8 | Itapicuru |
+| 9 | Itatim |
+| 10 | Jacobina |
+| 11 | Malhada |
+| 12 | Nova Canaã |
+| 13 | Palmeiras |
+| 14 | Piripá |
+| 15 | Ribeirão do Largo |
+| 16 | São Félix do Coribe |
+| 17 | São José do Jacuípe |
+| 18 | Sítio do Mato |
+| 19 | Sobradinho |
+| 20 | Souto Soares |
+| 21 | Utinga |

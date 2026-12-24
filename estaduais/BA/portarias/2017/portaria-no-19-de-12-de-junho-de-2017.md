@@ -21,7 +21,12 @@ baixado_em: 2026-11-14
 
 alterar a Portaria nº 17 de 24 de fevereiro de 2015, designando as servidoras respectivamente indicadas, para substituir os titulares dos cargos da Diretoria Geral, abaixo relacionados, em suas ausências e impedimentos eventuais.
 
-<table> 	<tbody> 		<tr> 			<td colspan="2"> 			<p><strong>TITULAR</strong></p> 			</td> 			<td colspan="2"> 			<p><strong>SUBSTITUTO</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Nome</strong></p> 			</td> 			<td> 			<p><strong>Cargo</strong></p> 			</td> 			<td> 			<p><strong>Nome</strong></p> 			</td> 			<td> 			<p><strong>Cargo</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>VIVIANE MARIA SÁ MOURA</p> 			</td> 			<td> 			<p>Coordenador de Desenvolvimento de Pessoas</p> 			</td> 			<td> 			<p>RAISSA GABRIELLE PONTES ANDRADE</p> 			</td> 			<td> 			<p>Coordenador III</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MARCELO DE FREITAS SANTOS</p> 			</td> 			<td> 			<p>Coordenador de Serviços Gerais</p> 			</td> 			<td> 			<p>KELLY WEST REIS MARINS DE MORAES</p> 			</td> 			<td> 			<p>Coordenador III</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="2"><strong>TITULAR</strong></td><td colspan="2"><strong>SUBSTITUTO</strong></td></tr>
+<tr><td><strong>Nome</strong></td><td><strong>Cargo</strong></td><td><strong>Nome</strong></td><td><strong>Cargo</strong></td></tr>
+<tr><td>VIVIANE MARIA SÁ MOURA</td><td>Coordenador de Desenvolvimento de Pessoas</td><td>RAISSA GABRIELLE PONTES ANDRADE</td><td>Coordenador III</td></tr>
+<tr><td>MARCELO DE FREITAS SANTOS</td><td>Coordenador de Serviços Gerais</td><td>KELLY WEST REIS MARINS DE MORAES</td><td>Coordenador III</td></tr>
+</table>
 
 GABINETE DO SECRETÁRIO, em 12 de junho de 2017.
 

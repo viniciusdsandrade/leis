@@ -22,11 +22,25 @@ DECRETA
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, no Departamento de Estradas de Rodagem da Bahia - DERBA, o crédito suplementar no valor de Cr$4.665.000.000,00 (quatro bilhões, seiscentos e sessenta e cinco milhões de cruzeiros), a ser consignado á seguinte atividade:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ </p>   <p>ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE</p>   <p>DESPESA</p>   </td>   <td>   <p>VALOR </p>   <p>(Cr$)</p>   </td>  </tr>  <tr>   <td rowspan="4">   <p>12.60</p>   </td>   <td rowspan="2">   <p>16880334.911</p>   </td>   <td>   <p>3.2.00.00</p>   </td>   <td>   <p>120.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>4.7.00.00</p>   </td>   <td>   <p>4.500.000.000,00</p>   </td>  </tr>  <tr>   <td rowspan="2">   <p>16880344.915</p>   </td>   <td>   <p>3.3.00.00</p>   </td>   <td>   <p>20.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>4.8.00.00</p>   </td>   <td>   <p>25.000.000,00</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>TOTAL</p>   </td>   <td>   <p>4.665.000.000,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>ENTIDADE</td><td>PROJETO/<br>ATIVIDADE</td><td>GRUPO DE<br>DESPESA</td><td>VALOR<br>(Cr$)</td></tr>
+<tr><td rowspan="4">12.60</td><td rowspan="2">16880334.911</td><td>3.2.00.00</td><td>120.000.000,00</td></tr>
+<tr><td>4.7.00.00</td><td>4.500.000.000,00</td></tr>
+<tr><td rowspan="2">16880344.915</td><td>3.3.00.00</td><td>20.000.000,00</td></tr>
+<tr><td>4.8.00.00</td><td>25.000.000,00</td></tr>
+<tr><td colspan="3">TOTAL</td><td>4.665.000.000,00</td></tr>
+</table>
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA</p>   <p>DA DESPESA </p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR </p>   <p>(Cr$)</p>   </td>  </tr>  <tr>   <td rowspan="4">   <p>12.60</p>   </td>   <td rowspan="2">   <p>16880334.911</p>   </td>   <td>   <p>3.2.90.21</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>120.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>4.7.90.71</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>4.500.000.000,00</p>   </td>  </tr>  <tr>   <td rowspan="2">   <p>16880344.915</p>   </td>   <td>   <p>3.3.90.21</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>20.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>4.8.90.71</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>25.000.000,00</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>TOTAL</p>   </td>   <td>   <p>4.665.000.000,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>ENTIDADE</td><td>PROJETO/<br>ATIVIDADE</td><td>NATUREZA<br>DA DESPESA</td><td>FONTE DE<br>RECURSOS</td><td>VALOR<br>(Cr$)</td></tr>
+<tr><td rowspan="4">12.60</td><td rowspan="2">16880334.911</td><td>3.2.90.21</td><td>00</td><td>120.000.000,00</td></tr>
+<tr><td>4.7.90.71</td><td>00</td><td>4.500.000.000,00</td></tr>
+<tr><td rowspan="2">16880344.915</td><td>3.3.90.21</td><td>00</td><td>20.000.000,00</td></tr>
+<tr><td>4.8.90.71</td><td>00</td><td>25.000.000,00</td></tr>
+<tr><td colspan="4">TOTAL</td><td>4.665.000.000,00</td></tr>
+</table>
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta do excesso de arrecadação da Entidade, no corrente exercício conforme consta do processo 9215/92 - DERBA.
 

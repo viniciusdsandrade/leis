@@ -17,7 +17,9 @@ PORTARIA Nº 00831595 DE 02 DE AGOSTO DE 2024
 
 **O(A) SECRETÁRIO(A)DE ESTADO do(a)CASA CIVIL-CASA CIVIL**, no uso de suas atribuições legais,resolvenomear o(s) listado(s) abaixo para o cargo em comissão:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>Cargo</p> 			</td> 			<td> 			<p>Simbolo</p> 			</td> 			<td> 			<p>Lotação</p> 			</td> 			<td> 			<p>Data Início</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BIANCA DE LIMA DOS SANTOS</p> 			</td> 			<td> 			<p>Coordenador IV</p> 			</td> 			<td> 			<p>DAI-5</p> 			</td> 			<td> 			<p>SUP DE PROTECAO E DEFESA CIVIL</p> 			</td> 			<td> 			<p>01 de Agosto de 2024</p> 			</td> 		</tr> 	</tbody> </table>
+| Nome | Cargo | Simbolo | Lotação | Data Início |
+| --- | --- | --- | --- | --- |
+| BIANCA DE LIMA DOS SANTOS | Coordenador IV | DAI-5 | SUP DE PROTECAO E DEFESA CIVIL | 01 de Agosto de 2024 |
 
 AFONSO BANDEIRA FLORENCE
 

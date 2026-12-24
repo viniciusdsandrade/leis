@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: BEBEDOURO<br> 			Município: CARAÍBAS<br> 			Localidade: BOCAÍNA                                              UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39ºWGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute(m)</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8388594,94</p> 			</td> 			<td> 			<p>256821,42</p> 			</td> 			<td> 			<p>123°06'28"</p> 			</td> 			<td> 			<p>6,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8388591,66</p> 			</td> 			<td> 			<p>256826,45</p> 			</td> 			<td> 			<p>213°08'56"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8388587,48</p> 			</td> 			<td> 			<p>256823,72</p> 			</td> 			<td> 			<p>303°01'40"</p> 			</td> 			<td> 			<p>6,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8388590,75</p> 			</td> 			<td> 			<p>256818,69</p> 			</td> 			<td> 			<p>33°05'11"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 22,00m<br> 			Área Total: 30,00m² - 0,0030ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: BEBEDOURO<br>Município: CARAÍBAS<br>Localidade: BOCAÍNA UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute(m)</td><td>Distância(m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8388594,94</td><td>256821,42</td><td>123°06'28"</td><td>6,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8388591,66</td><td>256826,45</td><td>213°08'56"</td><td>5,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8388587,48</td><td>256823,72</td><td>303°01'40"</td><td>6,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8388590,75</td><td>256818,69</td><td>33°05'11"</td><td>5,00</td></tr>
+<tr><td colspan="6">Perímetro: 22,00m<br>Área Total: 30,00m² - 0,0030ha</td></tr>
+</table>

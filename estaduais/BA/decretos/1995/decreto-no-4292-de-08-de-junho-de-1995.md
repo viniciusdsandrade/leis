@@ -22,7 +22,17 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados, na conformidade dos quadros em anexo , que integram o presente Decreto, o 2º Plano Trimestral de Aplicação das Secretarias abaixo indicadas:
 
-<table>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td colspan="3">   <p>(R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA/ÓRGÃO</p>   </td>   <td colspan="3">   <p>RECURSOS ACUMULADOS DO 2° PTA</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p>10.00</p>   </td>   <td>   <p>AGRICULTURA, IRRIGA-ÇÃO E REFORMA AGRÁRIA</p>   </td>   <td>   <p>                  5.108.822</p>   </td>   <td>   <p>                       320.401</p>   </td>   <td>   <p>                 5.429.223      </p>   </td>  </tr>  <tr>   <td>   <p>12.00</p>   </td>   <td>   <p>ENERGIA, TRANSPOR-TES E COMUNICAÇÕES</p>   </td>   <td>   <p>                   14.780.838</p>   </td>   <td>   <p>                  12.163.000</p>   </td>   <td>   <p>              26.943.838</p>   </td>  </tr>  <tr>   <td>   <p>17.00</p>   </td>   <td>   <p>PLANEJAMENTO, CIÊNCIA E TECNOLOGIA</p>   </td>   <td>   <p>                   7.747.700</p>   </td>   <td>   <p></p>   </td>   <td>   <p>                    7.747.700</p>   </td>  </tr>  <tr>   <td>   <p>19.00</p>   </td>   <td>   <p>SAÚDE</p>   </td>   <td>   <p>14.282.818</p>   </td>   <td>   <p>49.051.966</p>   </td>   <td>   <p>63.334.784</p>   </td>  </tr>  <tr>   <td>   <p>21.00</p>   </td>   <td>   <p>TRABALHO E AÇÃO SOCIAL</p>   </td>   <td>   <p>5.839.000</p>   </td>   <td>   <p>250.000</p>   </td>   <td>   <p>6.089.000</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>124.662.206</p>   </td>   <td>   <p>95.951.914</p>   </td>   <td>   <p>220.614.120</p>   </td>  </tr> </table>
+<table>
+<tr><td></td><td></td><td colspan="3">(R$1,00)</td></tr>
+<tr><td>CÓDIGO</td><td>SECRETARIA/ÓRGÃO</td><td colspan="3">RECURSOS ACUMULADOS DO 2° PTA</td></tr>
+<tr><td></td><td></td><td>ORDINÁRIOS</td><td>VINCULADOS</td><td>TOTAL</td></tr>
+<tr><td>10.00</td><td>AGRICULTURA, IRRIGA-ÇÃO E REFORMA AGRÁRIA</td><td>5.108.822</td><td>320.401</td><td>5.429.223</td></tr>
+<tr><td>12.00</td><td>ENERGIA, TRANSPOR-TES E COMUNICAÇÕES</td><td>14.780.838</td><td>12.163.000</td><td>26.943.838</td></tr>
+<tr><td>17.00</td><td>PLANEJAMENTO, CIÊNCIA E TECNOLOGIA</td><td>7.747.700</td><td></td><td>7.747.700</td></tr>
+<tr><td>19.00</td><td>SAÚDE</td><td>14.282.818</td><td>49.051.966</td><td>63.334.784</td></tr>
+<tr><td>21.00</td><td>TRABALHO E AÇÃO SOCIAL</td><td>5.839.000</td><td>250.000</td><td>6.089.000</td></tr>
+<tr><td colspan="2">ACUMULADO DO ESTADO</td><td>124.662.206</td><td>95.951.914</td><td>220.614.120</td></tr>
+</table>
 
 **Art. 2º** - Os demais projetos e atividades constantes do Plano Trimestral de Aplicação, continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 

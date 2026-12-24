@@ -47,4 +47,16 @@ Joaquim Belarmino Cardoso Neto
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 2.147,48m²<br> 			LOCALIDADE: Loteamento Residencial Vila Thereza, s/n, Distrito de Barreiros<br> 			MUNICÍPIO: Riachão do Jacuípe - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8717322,03</p> 			</td> 			<td> 			<p>443464,89</p> 			</td> 			<td> 			<p>130°32'34''</p> 			</td> 			<td> 			<p>33,94</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8717299,97</p> 			</td> 			<td> 			<p>443490,68</p> 			</td> 			<td> 			<p>216°47'9''</p> 			</td> 			<td> 			<p>42,22</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8717266,16</p> 			</td> 			<td> 			<p>443465,40</p> 			</td> 			<td> 			<p>216°48'22''</p> 			</td> 			<td> 			<p>10,77</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8717257,54</p> 			</td> 			<td> 			<p>443458,95</p> 			</td> 			<td> 			<p>216°49'4''</p> 			</td> 			<td> 			<p>6,61</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8717252,25</p> 			</td> 			<td> 			<p>443454,99</p> 			</td> 			<td> 			<p>309°12'42''</p> 			</td> 			<td> 			<p>10,38</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8717258,81</p> 			</td> 			<td> 			<p>443446,95</p> 			</td> 			<td> 			<p>309°10'30''</p> 			</td> 			<td> 			<p>11,64</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-07</p> 			</td> 			<td> 			<p>8717266,16</p> 			</td> 			<td> 			<p>443437,93</p> 			</td> 			<td> 			<p>309°13'22''</p> 			</td> 			<td> 			<p>15,74</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-08</p> 			</td> 			<td> 			<p>8717276,11</p> 			</td> 			<td> 			<p>443425,74</p> 			</td> 			<td> 			<p>40°26'60''</p> 			</td> 			<td> 			<p>60,34</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área: 2.147,48m²<br> 			Perímetro: 191,61m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 2.147,48m²<br>LOCALIDADE: Loteamento Residencial Vila Thereza, s/n, Distrito de Barreiros<br>MUNICÍPIO: Riachão do Jacuípe - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8717322,03</td><td>443464,89</td><td>130°32'34''</td><td>33,94</td></tr>
+<tr><td>P-02</td><td>8717299,97</td><td>443490,68</td><td>216°47'9''</td><td>42,22</td></tr>
+<tr><td>P-03</td><td>8717266,16</td><td>443465,40</td><td>216°48'22''</td><td>10,77</td></tr>
+<tr><td>P-04</td><td>8717257,54</td><td>443458,95</td><td>216°49'4''</td><td>6,61</td></tr>
+<tr><td>P-05</td><td>8717252,25</td><td>443454,99</td><td>309°12'42''</td><td>10,38</td></tr>
+<tr><td>P-06</td><td>8717258,81</td><td>443446,95</td><td>309°10'30''</td><td>11,64</td></tr>
+<tr><td>P-07</td><td>8717266,16</td><td>443437,93</td><td>309°13'22''</td><td>15,74</td></tr>
+<tr><td>P-08</td><td>8717276,11</td><td>443425,74</td><td>40°26'60''</td><td>60,34</td></tr>
+<tr><td colspan="5">Área: 2.147,48m²<br>Perímetro: 191,61m</td></tr>
+</table>

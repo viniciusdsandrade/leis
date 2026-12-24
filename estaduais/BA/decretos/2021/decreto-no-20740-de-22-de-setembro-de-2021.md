@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Água Tratada<br> 			MUNICÍPIO: Cícero Dantas - Bahia<br> 			LOCALIDADE: Fazenda Pombos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>565.791,21</p> 			</td> 			<td> 			<p>8.831.407,60</p> 			</td> 			<td> 			<p>  36°52'12"</p> 			</td> 			<td> 			<p>      6,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>565.794,81</p> 			</td> 			<td> 			<p>8.831.412,40</p> 			</td> 			<td> 			<p>126°44'11"</p> 			</td> 			<td> 			<p>      6,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>565.799,62</p> 			</td> 			<td> 			<p>8.831.408,81</p> 			</td> 			<td> 			<p>216°52'12"</p> 			</td> 			<td> 			<p>      6,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>565.796,02</p> 			</td> 			<td> 			<p>8.831.404,01</p> 			</td> 			<td> 			<p>306°44'11"</p> 			</td> 			<td> 			<p>      6,00 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 36,00m²<br> 			Perímetro: 24,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Água Tratada<br>MUNICÍPIO: Cícero Dantas - Bahia<br>LOCALIDADE: Fazenda Pombos</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>565.791,21</td><td>8.831.407,60</td><td>36°52'12"</td><td>6,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>565.794,81</td><td>8.831.412,40</td><td>126°44'11"</td><td>6,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>565.799,62</td><td>8.831.408,81</td><td>216°52'12"</td><td>6,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>565.796,02</td><td>8.831.404,01</td><td>306°44'11"</td><td>6,00</td></tr>
+<tr><td colspan="6">Área: 36,00m²<br>Perímetro: 24,00m</td></tr>
+</table>

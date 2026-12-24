@@ -45,4 +45,12 @@ Secretária de Infraestrutura Hídrica e Saneamento
 
 ANEXO ÚNICO
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: FAIXA DE ACESSO AO POÇO<br> 			Município: ITIÚBA<br> 			Localidade: PIAUS            UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39ºWGr<br> 			 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte</p> 			</td> 			<td> 			<p>Coord. Este</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8832300,30</p> 			</td> 			<td> 			<p>414738,28</p> 			</td> 			<td> 			<p>183°16'31"</p> 			</td> 			<td> 			<p>82,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8832218,36</p> 			</td> 			<td> 			<p>414733,59</p> 			</td> 			<td> 			<p>257°53'57"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8832217,31</p> 			</td> 			<td> 			<p>414728,71</p> 			</td> 			<td> 			<p>3°16'42"</p> 			</td> 			<td> 			<p>82,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8832299,24</p> 			</td> 			<td> 			<p>414733,40</p> 			</td> 			<td> 			<p>77°42'38"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 174,00m<br> 			Área Total: 410,00m2 - 0,0410ha<br> 			 </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: FAIXA DE ACESSO AO POÇO<br>Município: ITIÚBA<br>Localidade: PIAUS UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>V1</td><td>V2</td><td>8832300,30</td><td>414738,28</td><td>183°16'31"</td><td>82,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8832218,36</td><td>414733,59</td><td>257°53'57"</td><td>5,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8832217,31</td><td>414728,71</td><td>3°16'42"</td><td>82,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8832299,24</td><td>414733,40</td><td>77°42'38"</td><td>5,00</td></tr>
+<tr><td colspan="6">Perímetro: 174,00m<br>Área Total: 410,00m2 - 0,0410ha</td></tr>
+</table>

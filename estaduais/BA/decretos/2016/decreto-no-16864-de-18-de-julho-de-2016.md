@@ -42,4 +42,18 @@ Carlos Martins Marques de Santana
 
 Secretário de Desenvolvimento Urbano
 
-<table> <tbody> <tr> <td colspan="3"> <p>ANEXO ÚNICO</p> </td> </tr> <tr> <td> <p>Vértices</p> </td> <td colspan="2"> <p>Coordenadas</p> </td> </tr> <tr> <td> <p>Pontos</p> </td> <td> <p>E = X (m)</p> </td> <td> <p>N = Y (m)</p> </td> </tr> <tr> <td> <p>0</p> </td> <td> <p>553269,2466</p> </td> <td> <p>8570053,2267</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>553320,6721</p> </td> <td> <p>8570115,6855</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>553325,8373</p> </td> <td> <p>8570111,6886</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>553333,9960</p> </td> <td> <p>8570105,7181</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>553283,1179</p> </td> <td> <p>8570042,4405</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>553275,5979</p> </td> <td> <p>8570048,1328</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>553269,2466</p> </td> <td> <p>8570053,2267</p> </td> </tr> <tr> <td colspan="2"> <p>Área (m²)</p> </td> <td> <p>1.385,84</p> </td> </tr> <tr> <td colspan="2"> <p>Perímetro (m²)</p> </td> <td> <p>196,31</p> </td> </tr> <tr> <td colspan="3"> <p>SISTEMA DE REFERÊNCIA<br>  SIRGAS2000 FUSO 24</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO</td></tr>
+<tr><td>Vértices</td><td colspan="2">Coordenadas</td></tr>
+<tr><td>Pontos</td><td>E = X (m)</td><td>N = Y (m)</td></tr>
+<tr><td>0</td><td>553269,2466</td><td>8570053,2267</td></tr>
+<tr><td>1</td><td>553320,6721</td><td>8570115,6855</td></tr>
+<tr><td>2</td><td>553325,8373</td><td>8570111,6886</td></tr>
+<tr><td>3</td><td>553333,9960</td><td>8570105,7181</td></tr>
+<tr><td>4</td><td>553283,1179</td><td>8570042,4405</td></tr>
+<tr><td>5</td><td>553275,5979</td><td>8570048,1328</td></tr>
+<tr><td>6</td><td>553269,2466</td><td>8570053,2267</td></tr>
+<tr><td colspan="2">Área (m²)</td><td>1.385,84</td></tr>
+<tr><td colspan="2">Perímetro (m²)</td><td>196,31</td></tr>
+<tr><td colspan="3">SISTEMA DE REFERÊNCIA<br>SIRGAS2000 FUSO 24</td></tr>
+</table>

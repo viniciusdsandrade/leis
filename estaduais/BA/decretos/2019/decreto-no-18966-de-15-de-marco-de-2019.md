@@ -44,6 +44,25 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO I</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Rede de Energia Elétrica<br> MUNICÍPIO: Presidente Jânio Quadros - Bahia<br> LOCALIDADE: Fazenda Tabuleiro Grande<br> ÁREA 01</p> </td> </tr> <tr> <td> <p>Vértices</p> </td> <td> <p>Vértices</p> </td> <td> <p>Coord. Norte (N)</p> </td> <td> <p>Coord. Leste (E)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.377.554,0235</p> </td> <td> <p>208.789,6038</p> </td> <td> <p>305°11'31''</p> </td> <td> <p>64,21</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.377.561,1464</p> </td> <td> <p>208.793,2378</p> </td> <td> <p>27°01'48''</p> </td> <td> <p>8,00</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.377.568,0886</p> </td> <td> <p>208.795,6865</p> </td> <td> <p>19°25'45''</p> </td> <td> <p>7,36</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V5</p> </td> <td> <p>8.377.531,1744</p> </td> <td> <p>208.848,0316</p> </td> <td> <p>125°11'31''</p> </td> <td> <p>64,05</p> </td> </tr> <tr> <td> <p>V5</p> </td> <td> <p>V6</p> </td> <td> <p>8.377.523,9385</p> </td> <td> <p>208.845,2786</p> </td> <td> <p>200°49'48''</p> </td> <td> <p>7,74</p> </td> </tr> <tr> <td> <p>V6</p> </td> <td> <p>V1</p> </td> <td> <p>8.377.517,0161</p> </td> <td> <p>208.842,0810</p> </td> <td> <p>204°47'35''</p> </td> <td> <p>7,63</p> </td> </tr> <tr> <td colspan="6"> <p>Área = 960,14m²<br> Perímetro = 158,99m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO I</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Rede de Energia Elétrica<br>MUNICÍPIO: Presidente Jânio Quadros - Bahia<br>LOCALIDADE: Fazenda Tabuleiro Grande<br>ÁREA 01</td></tr>
+<tr><td>Vértices</td><td>Vértices</td><td>Coord. Norte (N)</td><td>Coord. Leste (E)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.377.554,0235</td><td>208.789,6038</td><td>305°11'31''</td><td>64,21</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.377.561,1464</td><td>208.793,2378</td><td>27°01'48''</td><td>8,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.377.568,0886</td><td>208.795,6865</td><td>19°25'45''</td><td>7,36</td></tr>
+<tr><td>V4</td><td>V5</td><td>8.377.531,1744</td><td>208.848,0316</td><td>125°11'31''</td><td>64,05</td></tr>
+<tr><td>V5</td><td>V6</td><td>8.377.523,9385</td><td>208.845,2786</td><td>200°49'48''</td><td>7,74</td></tr>
+<tr><td>V6</td><td>V1</td><td>8.377.517,0161</td><td>208.842,0810</td><td>204°47'35''</td><td>7,63</td></tr>
+<tr><td colspan="6">Área = 960,14m²<br>Perímetro = 158,99m</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO II</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Rede de Energia Elétrica<br> MUNICÍPIO: Presidente Jânio Quadros - Bahia<br> LOCALIDADE: Fazenda Tabuleiro Grande<br> ÁREA 02</p> </td> </tr> <tr> <td> <p>Vértices</p> </td> <td> <p>Vértices</p> </td> <td> <p>Coord. Norte (N)</p> </td> <td> <p>Coord. Leste (E)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist.(m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.377.225,7384</p> </td> <td> <p>208.622,8617</p> </td> <td> <p>302°57'58''</p> </td> <td> <p>75,80</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.377.232,8042</p> </td> <td> <p>208.625,7503</p> </td> <td> <p>22°14'08''</p> </td> <td> <p>7,63</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.377.239,5345</p> </td> <td> <p>208.629,1563</p> </td> <td> <p>26°50'33''</p> </td> <td> <p>7,54</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V5</p> </td> <td> <p>8.377.198,2052</p> </td> <td> <p>208.692,8802</p> </td> <td> <p>122°57'58''</p> </td> <td> <p>75,95</p> </td> </tr> <tr> <td> <p>V5</p> </td> <td> <p>V1</p> </td> <td> <p>8.377.184,4929</p> </td> <td> <p>208.686,4564</p> </td> <td> <p>205°06'06''</p> </td> <td> <p>15,14</p> </td> </tr> <tr> <td colspan="6"> <p>Área = 1.140,45m²<br> Perímetro = 182,07m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO II</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Rede de Energia Elétrica<br>MUNICÍPIO: Presidente Jânio Quadros - Bahia<br>LOCALIDADE: Fazenda Tabuleiro Grande<br>ÁREA 02</td></tr>
+<tr><td>Vértices</td><td>Vértices</td><td>Coord. Norte (N)</td><td>Coord. Leste (E)</td><td>Azimute</td><td>Dist.(m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.377.225,7384</td><td>208.622,8617</td><td>302°57'58''</td><td>75,80</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.377.232,8042</td><td>208.625,7503</td><td>22°14'08''</td><td>7,63</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.377.239,5345</td><td>208.629,1563</td><td>26°50'33''</td><td>7,54</td></tr>
+<tr><td>V4</td><td>V5</td><td>8.377.198,2052</td><td>208.692,8802</td><td>122°57'58''</td><td>75,95</td></tr>
+<tr><td>V5</td><td>V1</td><td>8.377.184,4929</td><td>208.686,4564</td><td>205°06'06''</td><td>15,14</td></tr>
+<tr><td colspan="6">Área = 1.140,45m²<br>Perímetro = 182,07m</td></tr>
+</table>

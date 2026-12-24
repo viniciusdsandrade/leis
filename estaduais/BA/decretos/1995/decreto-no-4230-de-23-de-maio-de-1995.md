@@ -894,31 +894,92 @@ Tabela B - Tributação pelo ICMS
 
 LXII - as posições 2401 e 2403 do Anexo 7, surtindo efeitos a partir de 01/5/95 (Conv. ICMS 22/95):
 
-<table>  <tr>   <td>   <p>2401</p>   </td>   <td>   <p>FUMO (TABACO) NÃO MANUFATURADO; DESPERDÍCIOS DE FUMO   (TABACO):</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>a) até 30/4/97</p>   </td>   <td>   <p>53,83</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>b) dessa data em diante</p>   </td>   <td>   <p>35</p>   </td>  </tr>  <tr>   <td>   <p>2403</p>   </td>   <td>   <p>OUTROS PRODUTOS DE FUMO  (TABACO) E SEUS SUCEDÂNEOS, MANUFATURADOS; FUMO (TABACO)   HOMOGENEIZADO OU RECONS-TITUÍDO; EXTRATOS E MOLHOS, DE FUMO (TABACO):</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>a) até 30/4/97</p>   </td>   <td>   <p>53,83</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>b) dessa data em diante</p>   </td>   <td>   <p>35</p>   </td>  </tr> </table>
+| 2401 | FUMO (TABACO) NÃO MANUFATURADO; DESPERDÍCIOS DE FUMO (TABACO): |  |
+| --- | --- | --- |
+|  | a) até 30/4/97 | 53,83 |
+|  | b) dessa data em diante | 35 |
+| 2403 | OUTROS PRODUTOS DE FUMO (TABACO) E SEUS SUCEDÂNEOS, MANUFATURADOS; FUMO (TABACO) HOMOGENEIZADO OU RECONS-TITUÍDO; EXTRATOS E MOLHOS, DE FUMO (TABACO): |  |
+|  | a) até 30/4/97 | 53,83 |
+|  | b) dessa data em diante | 35 |
 
 LXIII - a posição 2519 do Anexo 7, surtindo efeitos a partir de 27/4/95 (Conv. ICMS 29/95):
 
-<table>  <tr>   <td>   <p>2519</p>   </td>   <td>   <p>CARBONATO DE MAGNÉSIO NATURAL (MAGNESITA); MAGNÉSIA   ELETROFUNDIDA; MAGNÉSIA CALCINADA A FUNDO (SINTERI-ZADA), MESMO CONTENDO   PEQUENAS QUAN-TIDADES DE OUTROS ÓXIDOS ADICIONADOS ANTES DA SINTERIZAÇÃO;   OUTRO ÓXIDO DE MAGNÉSIO, MESMO PURO</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>Nota: Exclui-se a magnésia eletrofundida, classificada   no código 2519.90.0100 da NBM/SH</p>   </td>   <td>   <p>             70</p>   </td>  </tr> </table>
+| 2519 | CARBONATO DE MAGNÉSIO NATURAL (MAGNESITA); MAGNÉSIA ELETROFUNDIDA; MAGNÉSIA CALCINADA A FUNDO (SINTERI-ZADA), MESMO CONTENDO PEQUENAS QUAN-TIDADES DE OUTROS ÓXIDOS ADICIONADOS ANTES DA SINTERIZAÇÃO; OUTRO ÓXIDO DE MAGNÉSIO, MESMO PURO |  |
+| --- | --- | --- |
+|  | Nota: Exclui-se a magnésia eletrofundida, classificada no código 2519.90.0100 da NBM/SH | 70 |
 
 LXIV - o código 2818.20 do Anexo 7, surtindo efeitos a partir de 01/5/95 (Conv. ICMS 22/95)
 
-<table>  <tr>   <td>   <p>2818.20 0000</p>   </td>   <td>   <p>ÓXIDO DE ALUMÍNIO:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>a) de 07/7/93 até 30/4/97</p>   </td>   <td>   <p>75</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>b) dessa data em diante</p>   </td>   <td>   <p>60</p>   </td>  </tr> </table>
+| 2818.20 0000 | ÓXIDO DE ALUMÍNIO: |  |
+| --- | --- | --- |
+|  | a) de 07/7/93 até 30/4/97 | 75 |
+|  | b) dessa data em diante | 60 |
 
 LXV - as posições 7101 a 7112 do Anexo 7, surtindo efeitos a partir de 01/5/95 (Conv. ICMS 22/95):
 
-<table>  <tr>   <td>   <p>7101</p>   </td>   <td>   <p>PÉROLAS NATURAIS OU CULTIVADAS, MESMO TRABALHADAS OU   COMBINADAS, MAS NÃO ENFIADAS, NEM MONTADAS, NEM ENGAS-TADAS; PÉROLAS NATURAIS   OU CULTIVADAS, NÃO COMBINADAS, ENFIADAS TEMPORARIA-MENTE PARA FACILIDADE DE   TRANSPORTE:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>a) de 01/5/94 até 30/4/96</p>   </td>   <td>   <p>92,30</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>b) dessa data em diante</p>   </td>   <td>   <p>80</p>   </td>  </tr>  <tr>   <td>   <p>7102</p>   </td>   <td>   <p>DIAMANTES, MESMO TRABALHADOS, MAS NÃO MONTADOS NEM   ENGASTADOS:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>a) de 01/5/94 até 30/4/96</p>   </td>   <td>   <p>92,30</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>b) dessa data em diante</p>   </td>   <td>   <p>80</p>   </td>  </tr>  <tr>   <td>   <p>7103</p>   </td>   <td>   <p>PEDRAS PRECIOSAS (EXCETO DIAMANTES) OU SEMIPRECIOSAS,   MESMO TRABALHADAS OU COMBINADAS, MAS NÃO ENFIADAS, NEM MONTADAS, NEM   ENGASTADAS; PEDRAS PRECIOSAS (EXCETO DIAMANTES) OU SEMIPRECIOSAS, NÃO   COMBINADAS, ENFIA-DAS TEMPORARIAMENTE PARA FACILIDADE DE TRANSPORTE:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>a) de 01/5/94 até 30/4/96</p>   </td>   <td>   <p>92,30</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>b) dessa data em diante</p>   </td>   <td>   <p>80</p>   </td>  </tr>  <tr>   <td>   <p>7104</p>   </td>   <td>   <p>PEDRAS SINTÉTICAS OU RECONSTITUÍDAS, MESMO TRABALHADAS   OU COMBINADAS, MAS NÃO ENFIADAS, NEM MONTADAS, NEM ENGASTADAS; PEDRAS   SINTÉTICAS OU RECONSTITUÍDAS, NÃO COMBINADAS, ENFIA-DAS TEMPORARIAMENTE PARA   FACILIDADE DE TRANSPORTE:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>a) 01/5/94 até 30/4/96</p>   </td>   <td>   <p>92,30</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>b) dessa data em diante</p>   </td>   <td>   <p>80</p>   </td>  </tr>  <tr>   <td>   <p>7105</p>   </td>   <td>   <p>PÓ DE DIAMANTES, DE PEDRAS PRECIOSAS OU SEMIPRECIOSAS   OU DE PEDRAS SINTÉTICAS:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>a) de 01/5/94 até 30/4/96</p>   </td>   <td>   <p>92,30</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>b) dessa data em diante</p>   </td>   <td>   <p>80</p>   </td>  </tr>  <tr>   <td>   <p>7106</p>   </td>   <td>   <p>PRATA (INCLUÍDA A PRATA DOURADA OU PLATINADA), EM   FORMAS BRUTAS OU SEMIMANUFATURADAS, OU EM PÓ:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>a) de 01/5/94 até 30/4/96</p>   </td>   <td>   <p>92,30</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>b) dessa data em diante</p>   </td>   <td>   <p>80</p>   </td>  </tr>  <tr>   <td>   <p>7107</p>   </td>   <td>   <p>METAIS COMUNS FOLHEADOS OU CHAPEADOS DE PRATA, EM   FORMAS BRUTAS OU SEMIMA-NUFATURADAS: </p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>a) de 01/5/94 até 30/4/96</p>   </td>   <td>   <p>92,30</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>b) dessa data em diante</p>   </td>   <td>   <p>80</p>   </td>  </tr>  <tr>   <td>   <p>7108</p>   </td>   <td>   <p>OURO (INCLUÍDO O OURO PLATINADO), EM FORMAS BRUTAS OU   SEMIMANUFATURADAS, OU EM PÓ:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>a) de 01/5/94 até 30/4/96</p>   </td>   <td>   <p>92,30</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>b) dessa data em diante</p>   </td>   <td>   <p>80</p>   </td>  </tr>  <tr>   <td>   <p>7109</p>   </td>   <td>   <p>METAIS COMUNS OU PRATA, FOLHEADOS OU CHAPEADOS DE OURO,   EM FORMAS BRUTAS OU SEMIMANUFATURADAS:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>a) de 01/5/94 até 30/4/96</p>   </td>   <td>   <p>92,30</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>b) dessa data em diante</p>   </td>   <td>   <p>80</p>   </td>  </tr>  <tr>   <td>   <p>7110</p>   </td>   <td>   <p>PLATINA, EM FORMAS BRUTAS OU SEMIMA-NUFATURADAS, OU EM   PÓ:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>a) de 01/5/94 até 30/4/96</p>   </td>   <td>   <p>92,30</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>b) dessa data em diante</p>   </td>   <td>   <p>80</p>   </td>  </tr>  <tr>   <td>   <p>7111</p>   </td>   <td>   <p>METAIS COMUNS, PRATA OU OURO, FOLHEA-DOS OU CHAPEADOS   DE PLATINA, EM FORMAS BRUTAS OU SEMIMANUFATURADAS:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>a) de 01/5/94 até 30/4/96</p>   </td>   <td>   <p>92,30</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>b) dessa data em diante</p>   </td>   <td>   <p>80</p>   </td>  </tr>  <tr>   <td>   <p>7112</p>   </td>   <td>   <p>DESPERDÍCIOS E RESÍDUOS, DE METAIS PRECIOSOS OU DE   METAIS FOLHEADOS OU CHAPEADOS DE METAIS PRECIOSOS:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>a) de 01/5/94 até 30/4/96</p>   </td>   <td>   <p>92,30</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>b) dessa data em diante</p>   </td>   <td>   <p>80</p>   </td>  </tr> </table>
+| 7101 | PÉROLAS NATURAIS OU CULTIVADAS, MESMO TRABALHADAS OU COMBINADAS, MAS NÃO ENFIADAS, NEM MONTADAS, NEM ENGAS-TADAS; PÉROLAS NATURAIS OU CULTIVADAS, NÃO COMBINADAS, ENFIADAS TEMPORARIA-MENTE PARA FACILIDADE DE TRANSPORTE: |  |
+| --- | --- | --- |
+|  | a) de 01/5/94 até 30/4/96 | 92,30 |
+|  | b) dessa data em diante | 80 |
+| 7102 | DIAMANTES, MESMO TRABALHADOS, MAS NÃO MONTADOS NEM ENGASTADOS: |  |
+|  | a) de 01/5/94 até 30/4/96 | 92,30 |
+|  | b) dessa data em diante | 80 |
+| 7103 | PEDRAS PRECIOSAS (EXCETO DIAMANTES) OU SEMIPRECIOSAS, MESMO TRABALHADAS OU COMBINADAS, MAS NÃO ENFIADAS, NEM MONTADAS, NEM ENGASTADAS; PEDRAS PRECIOSAS (EXCETO DIAMANTES) OU SEMIPRECIOSAS, NÃO COMBINADAS, ENFIA-DAS TEMPORARIAMENTE PARA FACILIDADE DE TRANSPORTE: |  |
+|  | a) de 01/5/94 até 30/4/96 | 92,30 |
+|  | b) dessa data em diante | 80 |
+| 7104 | PEDRAS SINTÉTICAS OU RECONSTITUÍDAS, MESMO TRABALHADAS OU COMBINADAS, MAS NÃO ENFIADAS, NEM MONTADAS, NEM ENGASTADAS; PEDRAS SINTÉTICAS OU RECONSTITUÍDAS, NÃO COMBINADAS, ENFIA-DAS TEMPORARIAMENTE PARA FACILIDADE DE TRANSPORTE: |  |
+|  | a) 01/5/94 até 30/4/96 | 92,30 |
+|  | b) dessa data em diante | 80 |
+| 7105 | PÓ DE DIAMANTES, DE PEDRAS PRECIOSAS OU SEMIPRECIOSAS OU DE PEDRAS SINTÉTICAS: |  |
+|  | a) de 01/5/94 até 30/4/96 | 92,30 |
+|  | b) dessa data em diante | 80 |
+| 7106 | PRATA (INCLUÍDA A PRATA DOURADA OU PLATINADA), EM FORMAS BRUTAS OU SEMIMANUFATURADAS, OU EM PÓ: |  |
+|  | a) de 01/5/94 até 30/4/96 | 92,30 |
+|  | b) dessa data em diante | 80 |
+| 7107 | METAIS COMUNS FOLHEADOS OU CHAPEADOS DE PRATA, EM FORMAS BRUTAS OU SEMIMA-NUFATURADAS: |  |
+|  | a) de 01/5/94 até 30/4/96 | 92,30 |
+|  | b) dessa data em diante | 80 |
+| 7108 | OURO (INCLUÍDO O OURO PLATINADO), EM FORMAS BRUTAS OU SEMIMANUFATURADAS, OU EM PÓ: |  |
+|  | a) de 01/5/94 até 30/4/96 | 92,30 |
+|  | b) dessa data em diante | 80 |
+| 7109 | METAIS COMUNS OU PRATA, FOLHEADOS OU CHAPEADOS DE OURO, EM FORMAS BRUTAS OU SEMIMANUFATURADAS: |  |
+|  | a) de 01/5/94 até 30/4/96 | 92,30 |
+|  | b) dessa data em diante | 80 |
+| 7110 | PLATINA, EM FORMAS BRUTAS OU SEMIMA-NUFATURADAS, OU EM PÓ: |  |
+|  | a) de 01/5/94 até 30/4/96 | 92,30 |
+|  | b) dessa data em diante | 80 |
+| 7111 | METAIS COMUNS, PRATA OU OURO, FOLHEA-DOS OU CHAPEADOS DE PLATINA, EM FORMAS BRUTAS OU SEMIMANUFATURADAS: |  |
+|  | a) de 01/5/94 até 30/4/96 | 92,30 |
+|  | b) dessa data em diante | 80 |
+| 7112 | DESPERDÍCIOS E RESÍDUOS, DE METAIS PRECIOSOS OU DE METAIS FOLHEADOS OU CHAPEADOS DE METAIS PRECIOSOS: |  |
+|  | a) de 01/5/94 até 30/4/96 | 92,30 |
+|  | b) dessa data em diante | 80 |
 
 LXVI - as posições 7601, 7602, 7603 e 7604 do Anexo 7, surtindo efeitos a partir de 01/5/95 (Conv. ICMS 22/95):
 
-<table>  <tr>   <td>   <p>7601</p>   </td>   <td>   <p>ALUMÍNIO EM FORMAS BRUTAS:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>a) até 30/4/96</p>   </td>   <td>   <p>75</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>b) dessa data em diante</p>   </td>   <td>   <p>60</p>   </td>  </tr>  <tr>   <td>   <p>7602</p>   </td>   <td>   <p>DESPERDÍCIOS E RESÍDUOS:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>a) até 30/4/96</p>   </td>   <td>   <p>75</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>b) dessa data em diante</p>   </td>   <td>   <p>60</p>   </td>  </tr>  <tr>   <td>   <p>7603</p>   </td>   <td>   <p>PÓS E ESCAMAS, DE ALUMÍNIO:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>a) até 30/4/96</p>   </td>   <td>   <p>75</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>b) dessa data em diante</p>   </td>   <td>   <p>60</p>   </td>  </tr>  <tr>   <td>   <p>7604</p>   </td>   <td>   <p>BARRAS E PERFIS, DE ALUMÍNIO:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>a) até 30/4/96</p>   </td>   <td>   <p>75</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>b) dessa data em diante</p>   </td>   <td>   <p>60</p>   </td>  </tr> </table>
+| 7601 | ALUMÍNIO EM FORMAS BRUTAS: |  |
+| --- | --- | --- |
+|  | a) até 30/4/96 | 75 |
+|  | b) dessa data em diante | 60 |
+| 7602 | DESPERDÍCIOS E RESÍDUOS: |  |
+|  | a) até 30/4/96 | 75 |
+|  | b) dessa data em diante | 60 |
+| 7603 | PÓS E ESCAMAS, DE ALUMÍNIO: |  |
+|  | a) até 30/4/96 | 75 |
+|  | b) dessa data em diante | 60 |
+| 7604 | BARRAS E PERFIS, DE ALUMÍNIO: |  |
+|  | a) até 30/4/96 | 75 |
+|  | b) dessa data em diante | 60 |
 
 LXVII - o caput do item 13 do Anexo 69:
 
-<table>  <tr>   <td>   <p>13</p>   </td>   <td>   <p>Combustíveis, lubrificantes e demais produtos   especificados no inciso V do art. 19, derivados ou não de petróleo:</p>   </td>   <td>   <p></p>   </td>  </tr> </table>
+| 13 | Combustíveis, lubrificantes e demais produtos especificados no inciso V do art. 19, derivados ou não de petróleo: |
+| --- | --- |
 
 LXVIII - o item 19 do Anexo 69, surtindo efeitos a partir de 01/6/95 (Conv. ICMS 28/95):
 
-<table>  <tr>   <td>   <p>19</p>   </td>   <td>   <p>Tintas, vernizes, ceras de polir, massas de polir,   xadrez, piche, impermeabilizantes, removedores, solventes, aguarraz,   secantes, catalisadores, corantes e demais produtos relacionados na alínea   t do inciso II do art. 19</p>   </td>   <td>   <p>                       35</p>   </td>   <td>   <p>                  35</p>   </td>  </tr> </table>
+| 19 | Tintas, vernizes, ceras de polir, massas de polir, xadrez, piche, impermeabilizantes, removedores, solventes, aguarraz, secantes, catalisadores, corantes e demais produtos relacionados na alínea t do inciso II do art. 19 | 35 | 35 |
+| --- | --- | --- | --- |
 
 LXIX - os Anexos 39, 39-A, 40, 41, 42, 43, 44, 45, 46, 47, 47-A, 47-B e 47-C, que passarão a ter configuração dos modelos publicados com este Decreto.
 
@@ -1078,7 +1139,10 @@ IV - fica autorizada a emissão, por processamento de dados, da guia de recolhim
 
 XXVI - a posição e subposições a seguir especificadas ao Anexo 7 (Conv. ICMS 98/92):
 
-<table>  <tr>   <td>   <p>6802</p>   </td>   <td>   <p>PEDRAS DE CANTARIA OU DE CONSTRUÇÃO (EXCETO AS DE   ARDÓSIA) TRABALHADAS E OBRAS DESTAS PEDRAS, EXCETO AS DA POSIÇÃO 6801; CUBOS,   PASTILHAS E ARTIGOS SEMELHANTES, PARA MOSAICOS, DE PEDRA NATURAL (INCLUÍDA A   ARDÓSIA), MESMO COM SUPORTE; GRÂNULOS, FRAGMENTOS E PÓS, DE PEDRA NATURAL   (INCLUÍDA A ARDÓSIA), CORADOS ARTIFICIALMENTE:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>6802.2</p>   </td>   <td>   <p>OUTRAS PEDRAS DE CANTARIA OU DE CONSTRUÇÃO E SUAS   OBRAS, SIMPLESMENTE TALHADAS OU SERRADAS, DE SUPERFÍCIE PLANA OU LISA</p>   </td>   <td>   <p>             70</p>   </td>  </tr>  <tr>   <td>   <p>6802.9</p>   </td>   <td>   <p>OUTRAS</p>   </td>   <td>   <p>70</p>   </td>  </tr> </table>
+| 6802 | PEDRAS DE CANTARIA OU DE CONSTRUÇÃO (EXCETO AS DE ARDÓSIA) TRABALHADAS E OBRAS DESTAS PEDRAS, EXCETO AS DA POSIÇÃO 6801; CUBOS, PASTILHAS E ARTIGOS SEMELHANTES, PARA MOSAICOS, DE PEDRA NATURAL (INCLUÍDA A ARDÓSIA), MESMO COM SUPORTE; GRÂNULOS, FRAGMENTOS E PÓS, DE PEDRA NATURAL (INCLUÍDA A ARDÓSIA), CORADOS ARTIFICIALMENTE: |  |
+| --- | --- | --- |
+| 6802.2 | OUTRAS PEDRAS DE CANTARIA OU DE CONSTRUÇÃO E SUAS OBRAS, SIMPLESMENTE TALHADAS OU SERRADAS, DE SUPERFÍCIE PLANA OU LISA | 70 |
+| 6802.9 | OUTRAS | 70 |
 
 XXVII - o Anexo 90: NOTA FISCAL - OPERAÇÕES EM BOLSA, conforme modelo publicado com este Decreto.
 

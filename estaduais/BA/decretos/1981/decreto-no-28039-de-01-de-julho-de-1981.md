@@ -36,4 +36,18 @@ ANEXO - I
 
 Categorias acrescidas nos Grupos Ocupacionais reestruturados pela Lei nº 3.801, de 16.06.80.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>GRUPOS OCUPACIONAIS</p> 			</td> 			<td> 			<p>CATEGORIAS FUNCIONAIS</p> 			</td> 			<td> 			<p>NÍVEL</p> 			</td> 			<td> 			<p>CIASSE</p> 			</td> 			<td> 			<p>VALOR</p> 			</td> 		</tr> 		<tr> 			<td rowspan="4"> 			<p>Outras Atividades de Nível Superior</p> 			</td> 			<td rowspan="4"> 			<p>Engenheiro Eletrônico - Pedagogo –Produtor - Programador Visual - Técnico em Avaliação</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>A</p> 			</td> 			<td> 			<p>15.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>B</p> 			</td> 			<td> 			<p>18.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>C</p> 			</td> 			<td> 			<p>21.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>A</p> 			</td> 			<td> 			<p>24.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>B</p> 			</td> 			<td> 			<p>27.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>C</p> 			</td> 			<td> 			<p>30.000,00</p> 			</td> 		</tr> 		<tr> 			<td rowspan="4"> 			<p>Outras Atividades de Nível Médio</p> 			</td> 			<td rowspan="4"> 			<p>Discotecário - Locutor - Operador de Áudio - Operador de Gravação -  Rádio-Escuta - Realizador - Repórter</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>A</p> 			</td> 			<td> 			<p>9.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>B</p> 			</td> 			<td> 			<p>10.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>C</p> 			</td> 			<td> 			<p>11.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>A</p> 			</td> 			<td> 			<p>12.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>B</p> 			</td> 			<td> 			<p>13.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>C</p> 			</td> 			<td> 			<p>14.000,00</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td>GRUPOS OCUPACIONAIS</td><td>CATEGORIAS FUNCIONAIS</td><td>NÍVEL</td><td>CIASSE</td><td>VALOR</td></tr>
+<tr><td rowspan="4">Outras Atividades de Nível Superior</td><td rowspan="4">Engenheiro Eletrônico - Pedagogo –Produtor - Programador Visual - Técnico em Avaliação</td><td>1</td><td>A</td><td>15.000,00</td></tr>
+<tr><td></td><td>B</td><td>18.000,00</td></tr>
+<tr><td></td><td>C</td><td>21.000,00</td></tr>
+<tr><td>2</td><td>A</td><td>24.000,00</td></tr>
+<tr><td></td><td></td><td></td><td>B</td><td>27.000,00</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td>30.000,00</td></tr>
+<tr><td rowspan="4">Outras Atividades de Nível Médio</td><td rowspan="4">Discotecário - Locutor - Operador de Áudio - Operador de Gravação - Rádio-Escuta - Realizador - Repórter</td><td>1</td><td>A</td><td>9.000,00</td></tr>
+<tr><td></td><td>B</td><td>10.000,00</td></tr>
+<tr><td></td><td>C</td><td>11.000,00</td></tr>
+<tr><td>2</td><td>A</td><td>12.000,00</td></tr>
+<tr><td></td><td></td><td></td><td>B</td><td>13.000,00</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td>14.000,00</td></tr>
+</table>

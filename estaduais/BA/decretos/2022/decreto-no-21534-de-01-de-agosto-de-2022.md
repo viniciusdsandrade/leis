@@ -49,4 +49,16 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO </strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 21.737,77m²<br> 			LOCALIDADE: Rua Jardim Novo Brasil<br> 			MUNICÍPIO: Porto Seguro - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8185631,26</p> 			</td> 			<td> 			<p>489434,27</p> 			</td> 			<td> 			<p>28º27'4,77''</p> 			</td> 			<td> 			<p>100,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8185719,18</p> 			</td> 			<td> 			<p>489481,91</p> 			</td> 			<td> 			<p>298º09'4,87''</p> 			</td> 			<td> 			<p>100,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8185766,36</p> 			</td> 			<td> 			<p>489393,74</p> 			</td> 			<td> 			<p>208º29'31,32''</p> 			</td> 			<td> 			<p>  11,97</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8185755,84</p> 			</td> 			<td> 			<p>489388,03</p> 			</td> 			<td> 			<p>287º43'32,72''</p> 			</td> 			<td> 			<p>102,71</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8185787,11</p> 			</td> 			<td> 			<p>489290,20</p> 			</td> 			<td> 			<p>285º48'35,66''</p> 			</td> 			<td> 			<p>  36,59</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8185797,08</p> 			</td> 			<td> 			<p>489254,99</p> 			</td> 			<td> 			<p>321º50'20,34''</p> 			</td> 			<td> 			<p>  25,47</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-07</p> 			</td> 			<td> 			<p>8185817,11</p> 			</td> 			<td> 			<p>489239,25</p> 			</td> 			<td> 			<p>208º26'41,99''</p> 			</td> 			<td> 			<p>  71,02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-08</p> 			</td> 			<td> 			<p>8185754,66</p> 			</td> 			<td> 			<p>489205,42</p> 			</td> 			<td> 			<p>118º20'3,62''</p> 			</td> 			<td> 			<p>260,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 707,77mÁrea total: 21.737,77m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 21.737,77m²<br>LOCALIDADE: Rua Jardim Novo Brasil<br>MUNICÍPIO: Porto Seguro - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8185631,26</td><td>489434,27</td><td>28º27'4,77''</td><td>100,00</td></tr>
+<tr><td>P-02</td><td>8185719,18</td><td>489481,91</td><td>298º09'4,87''</td><td>100,00</td></tr>
+<tr><td>P-03</td><td>8185766,36</td><td>489393,74</td><td>208º29'31,32''</td><td>11,97</td></tr>
+<tr><td>P-04</td><td>8185755,84</td><td>489388,03</td><td>287º43'32,72''</td><td>102,71</td></tr>
+<tr><td>P-05</td><td>8185787,11</td><td>489290,20</td><td>285º48'35,66''</td><td>36,59</td></tr>
+<tr><td>P-06</td><td>8185797,08</td><td>489254,99</td><td>321º50'20,34''</td><td>25,47</td></tr>
+<tr><td>P-07</td><td>8185817,11</td><td>489239,25</td><td>208º26'41,99''</td><td>71,02</td></tr>
+<tr><td>P-08</td><td>8185754,66</td><td>489205,42</td><td>118º20'3,62''</td><td>260,00</td></tr>
+<tr><td colspan="5">Perímetro: 707,77mÁrea total: 21.737,77m²</td></tr>
+</table>

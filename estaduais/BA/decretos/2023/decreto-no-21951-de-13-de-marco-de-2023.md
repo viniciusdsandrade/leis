@@ -47,4 +47,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 12.732,27m²<br> 			LOCALIDADE: Rua Vicinal Capão, s/n, Distrito de Palmas<br> 			MUNICÍPIO: Jaguaripe - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord. Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord. Leste</strong></p>  			<p><strong>(m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p>Distância<br> 			(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8545934,28</p> 			</td> 			<td> 			<p>485551,49</p> 			</td> 			<td> 			<p>140°06'0,24''</p> 			</td> 			<td> 			<p>147,71</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8545820,96</p> 			</td> 			<td> 			<p>485646,24</p> 			</td> 			<td> 			<p>263°23'2,30''</p> 			</td> 			<td> 			<p>138,09</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8545805,05</p> 			</td> 			<td> 			<p>485509,07</p> 			</td> 			<td> 			<p>323°44'41,81''</p> 			</td> 			<td> 			<p>76,04</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8545866,37</p> 			</td> 			<td> 			<p>485464,10</p> 			</td> 			<td> 			<p>52°08'58,33''</p> 			</td> 			<td> 			<p>110,67</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 472,53m<br> 			Área Total: 12.732,27m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 12.732,27m²<br>LOCALIDADE: Rua Vicinal Capão, s/n, Distrito de Palmas<br>MUNICÍPIO: Jaguaripe - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord. Norte (m)</strong></td><td><strong>Coord. Leste</strong><br><strong>(m)</strong></td><td><strong>Azimute</strong></td><td>Distância<br>(m)</td></tr>
+<tr><td>P-01</td><td>8545934,28</td><td>485551,49</td><td>140°06'0,24''</td><td>147,71</td></tr>
+<tr><td>P-02</td><td>8545820,96</td><td>485646,24</td><td>263°23'2,30''</td><td>138,09</td></tr>
+<tr><td>P-03</td><td>8545805,05</td><td>485509,07</td><td>323°44'41,81''</td><td>76,04</td></tr>
+<tr><td>P-04</td><td>8545866,37</td><td>485464,10</td><td>52°08'58,33''</td><td>110,67</td></tr>
+<tr><td colspan="5">Perímetro: 472,53m<br>Área Total: 12.732,27m²</td></tr>
+</table>

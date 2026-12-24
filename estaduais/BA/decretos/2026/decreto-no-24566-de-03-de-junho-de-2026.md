@@ -47,4 +47,12 @@ Joaquim Belarmino Cardoso Neto
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 5.959,13m²<br> 			LOCALIDADE: Estrada Vicinal, s/n, Distrito de Angico<br> 			MUNICÍPIO: Juazeiro - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8940792,47</p> 			</td> 			<td> 			<p>373042,89</p> 			</td> 			<td> 			<p>113°28'13''</p> 			</td> 			<td> 			<p>75,88</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8940762,25</p> 			</td> 			<td> 			<p>373112,49</p> 			</td> 			<td> 			<p>202°16'19''</p> 			</td> 			<td> 			<p>78,26</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8940689,83</p> 			</td> 			<td> 			<p>373082,83</p> 			</td> 			<td> 			<p>293°43'15''</p> 			</td> 			<td> 			<p>76,79</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8940720,72</p> 			</td> 			<td> 			<p>373012,53</p> 			</td> 			<td> 			<p>22°56'6''</p> 			</td> 			<td> 			<p>77,91</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área: 5.959,13m²<br> 			Perímetro: 308,83m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 5.959,13m²<br>LOCALIDADE: Estrada Vicinal, s/n, Distrito de Angico<br>MUNICÍPIO: Juazeiro - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste(m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8940792,47</td><td>373042,89</td><td>113°28'13''</td><td>75,88</td></tr>
+<tr><td>P-02</td><td>8940762,25</td><td>373112,49</td><td>202°16'19''</td><td>78,26</td></tr>
+<tr><td>P-03</td><td>8940689,83</td><td>373082,83</td><td>293°43'15''</td><td>76,79</td></tr>
+<tr><td>P-04</td><td>8940720,72</td><td>373012,53</td><td>22°56'6''</td><td>77,91</td></tr>
+<tr><td colspan="5">Área: 5.959,13m²<br>Perímetro: 308,83m</td></tr>
+</table>

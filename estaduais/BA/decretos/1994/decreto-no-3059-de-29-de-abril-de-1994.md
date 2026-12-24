@@ -22,7 +22,20 @@ D E C R E T A
 
 **Art. 1º** - Ficam reajustados para o exercício de 1994, na conformidade dos quadros anexos que integram este decreto, os Planos Especiais dos seguintes órgãos em Regime Especial de Administração Direta:
 
-<table>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>DENOMINAÇÃO</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>11.50</p>   </td>   <td>   <p>Serviço de Assistência ao Educando </p>   </td>   <td>   <p>SAE</p>   </td>  </tr>  <tr>   <td>   <p>11.51</p>   </td>   <td>   <p>Serviço de Construções Escolares </p>   </td>   <td>   <p>CONESC</p>   </td>  </tr>  <tr>   <td>   <p>11.52</p>   </td>   <td>   <p>Instituto Anísio Teixeira </p>   </td>   <td>   <p>IAT</p>   </td>  </tr>  <tr>   <td>   <p>11.53</p>   </td>   <td>   <p>Arquivo Público do Estado da Bahia </p>   </td>   <td>   <p>APEB</p>   </td>  </tr>  <tr>   <td>   <p>12.50</p>   </td>   <td>   <p>Departamento de Transportes e Terminais </p>   </td>   <td>   <p>DTT</p>   </td>  </tr>  <tr>   <td>   <p>15.50</p>   </td>   <td>   <p>Instituto de Pesos e Medidas do Estado da Bahia </p>   </td>   <td>   <p>IPEMBA</p>   </td>  </tr>  <tr>   <td>   <p>16.50</p>   </td>   <td>   <p>Departamento de Assuntos Penais </p>   </td>   <td>   <p>DAP</p>   </td>  </tr>  <tr>   <td>   <p>17.51</p>   </td>   <td>   <p>Estância Hidromineral de Olivença</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>17.52</p>   </td>   <td>   <p>Estância Hidromineral de Caldas do Jorro</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>19.50</p>   </td>   <td>   <p>Serviço de Engenharia e Manutenção de Unidades de Saúde   </p>   </td>   <td>   <p>SEMUS</p>   </td>  </tr>  <tr>   <td>   <p>20.50</p>   </td>   <td>   <p>Polícia Militar da Bahia </p>   </td>   <td>   <p>PM/BA</p>   </td>  </tr>  <tr>   <td>   <p>21.50</p>   </td>   <td>   <p>Coordenação de Defesa Civil </p>   </td>   <td>   <p>CORDEC</p>   </td>  </tr> </table>
+| CÓDIGO | DENOMINAÇÃO |  |
+| --- | --- | --- |
+| 11.50 | Serviço de Assistência ao Educando | SAE |
+| 11.51 | Serviço de Construções Escolares | CONESC |
+| 11.52 | Instituto Anísio Teixeira | IAT |
+| 11.53 | Arquivo Público do Estado da Bahia | APEB |
+| 12.50 | Departamento de Transportes e Terminais | DTT |
+| 15.50 | Instituto de Pesos e Medidas do Estado da Bahia | IPEMBA |
+| 16.50 | Departamento de Assuntos Penais | DAP |
+| 17.51 | Estância Hidromineral de Olivença |  |
+| 17.52 | Estância Hidromineral de Caldas do Jorro |  |
+| 19.50 | Serviço de Engenharia e Manutenção de Unidades de Saúde | SEMUS |
+| 20.50 | Polícia Militar da Bahia | PM/BA |
+| 21.50 | Coordenação de Defesa Civil | CORDEC |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação, retroagindo seus efeitos a 01 de abril do ano em curso.
 

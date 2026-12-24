@@ -50,8 +50,38 @@ Poligonais das áreas de terra localizadas no Município de Camacan, destinadas 
 
 Área A - medindo 11.424,50 m²
 
-<table> <tbody> <tr> <td> <p>ESTAÇÃO</p> </td> <td> <p>AZIMUTH</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>LIMITES</p> </td> </tr> <tr> <td> <p>01</p> </td> <td> <p>220º0600</p> </td> <td> <p>344,17</p> </td> <td> <p>Cosvar Empreendimentos Imobiliários</p> </td> </tr> <tr> <td> <p>02</p> </td> <td> <p>130º2140</p> </td> <td> <p>18,44</p> </td> <td> <p>Lions Clube de Camacan</p> </td> </tr> <tr> <td> <p>03</p> </td> <td> <p>219º1315</p> </td> <td> <p>50,45</p> </td> <td> <p>Lions Clube de Camacan</p> </td> </tr> <tr> <td> <p>04</p> </td> <td> <p>131º3530</p> </td> <td> <p>13,45</p> </td> <td> <p>Rua Passarela dos Estudantes</p> </td> </tr> <tr> <td> <p>05</p> </td> <td> <p>39º2610</p> </td> <td> <p>400,50</p> </td> <td> <p>Fazenda Bom Sossego</p> </td> </tr> <tr> <td> <p>06</p> </td> <td> <p>306º0050</p> </td> <td> <p>13,60</p> </td> <td> <p>Rua Barão do Rio Branco</p> </td> </tr> <tr> <td> <p>07</p> </td> <td> <p>295º0040</p> </td> <td> <p>16,55</p> </td> <td> <p>Rua Barão do Rio Branco</p> </td> </tr> </tbody> </table>
+| ESTAÇÃO | AZIMUTH | DISTÂNCIA | LIMITES |
+| --- | --- | --- | --- |
+| 01 | 220º0600 | 344,17 | Cosvar Empreendimentos Imobiliários |
+| 02 | 130º2140 | 18,44 | Lions Clube de Camacan |
+| 03 | 219º1315 | 50,45 | Lions Clube de Camacan |
+| 04 | 131º3530 | 13,45 | Rua Passarela dos Estudantes |
+| 05 | 39º2610 | 400,50 | Fazenda Bom Sossego |
+| 06 | 306º0050 | 13,60 | Rua Barão do Rio Branco |
+| 07 | 295º0040 | 16,55 | Rua Barão do Rio Branco |
 
-<table> <tbody> <tr> <td> <p>ESTAÇÃO</p> </td> <td> <p>AZIMUTH</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>LIMITES</p> </td> </tr> <tr> <td> <p>01</p> </td> <td> <p>218º0040</p> </td> <td> <p>69,81</p> </td> <td> <p>Cosvar Emp. Imob.Ltda</p> </td> </tr> <tr> <td> <p>02</p> </td> <td> <p>162º1700</p> </td> <td> <p>19,92</p> </td> <td> <p>Cosvar Emp. Imob.Ltda</p> </td> </tr> <tr> <td> <p>03</p> </td> <td> <p>142º0800</p> </td> <td> <p>50,60</p> </td> <td> <p>Cosvar Emp. Imob.Ltda</p> </td> </tr> <tr> <td> <p>04</p> </td> <td> <p>68º3010</p> </td> <td> <p>33,24</p> </td> <td> <p>Cosvar Emp. Imob.Ltda</p> </td> </tr> <tr> <td> <p>05</p> </td> <td> <p>104º2640</p> </td> <td> <p>19,65</p> </td> <td> <p>Cosvar Emp. Imob.Ltda</p> </td> </tr> <tr> <td> <p>06</p> </td> <td> <p>340º0900</p> </td> <td> <p>82,87</p> </td> <td> <p>Área Urbana do Município</p> </td> </tr> <tr> <td> <p>07</p> </td> <td> <p>331º0350</p> </td> <td> <p>33,12</p> </td> <td> <p>Área Urbana do Município</p> </td> </tr> </tbody> </table>
+| ESTAÇÃO | AZIMUTH | DISTÂNCIA | LIMITES |
+| --- | --- | --- | --- |
+| 01 | 218º0040 | 69,81 | Cosvar Emp. Imob.Ltda |
+| 02 | 162º1700 | 19,92 | Cosvar Emp. Imob.Ltda |
+| 03 | 142º0800 | 50,60 | Cosvar Emp. Imob.Ltda |
+| 04 | 68º3010 | 33,24 | Cosvar Emp. Imob.Ltda |
+| 05 | 104º2640 | 19,65 | Cosvar Emp. Imob.Ltda |
+| 06 | 340º0900 | 82,87 | Área Urbana do Município |
+| 07 | 331º0350 | 33,12 | Área Urbana do Município |
 
-<table> <tbody> <tr> <td> <p>ESTAÇÃO</p> </td> <td> <p>AZIMUTH</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>LIMITES</p> </td> </tr> <tr> <td> <p>01</p> </td> <td> <p>270º0000</p> </td> <td> <p>42,00</p> </td> <td> <p>Loteamento São José</p> </td> </tr> <tr> <td> <p>02</p> </td> <td> <p>175º2140</p> </td> <td> <p>26,08</p> </td> <td> <p>Loteamento São José</p> </td> </tr> <tr> <td> <p>03</p> </td> <td> <p>251º0230</p> </td> <td> <p>148,00</p> </td> <td> <p>Loteamento São José</p> </td> </tr> <tr> <td> <p>04</p> </td> <td> <p>260º0940</p> </td> <td> <p>71,02</p> </td> <td> <p>Loteamento São José</p> </td> </tr> <tr> <td> <p>05</p> </td> <td> <p>339º1550</p> </td> <td> <p>17,09</p> </td> <td> <p>Loteamento São José</p> </td> </tr> <tr> <td> <p>06</p> </td> <td> <p>234º1630</p> </td> <td> <p>17,20</p> </td> <td> <p>Loteamento São José</p> </td> </tr> <tr> <td> <p>07</p> </td> <td> <p>147º3540</p> </td> <td> <p>18,87</p> </td> <td> <p>Loteamento São José</p> </td> </tr> <tr> <td> <p>08</p> </td> <td> <p>238º2220</p> </td> <td> <p>48,02</p> </td> <td> <p>Loteamento São José</p> </td> </tr> <tr> <td> <p>09</p> </td> <td> <p>148º2910</p> </td> <td> <p>44,42</p> </td> <td> <p>Área Urbana do Município</p> </td> </tr> <tr> <td> <p>10</p> </td> <td> <p>160º0710</p> </td> <td> <p>106,28</p> </td> <td> <p>Área Urbana do Município</p> </td> </tr> <tr> <td> <p>11</p> </td> <td> <p>90º0000</p> </td> <td> <p>7,00</p> </td> <td> <p>Lions Clube</p> </td> </tr> <tr> <td> <p>12</p> </td> <td> <p>108º1538</p> </td> <td> <p>12,65</p> </td> <td> <p>Lions Clube</p> </td> </tr> <tr> <td> <p>13</p> </td> <td> <p>40º3230</p> </td> <td> <p>344,17</p> </td> <td> <p>Fazenda Bom Sossego</p> </td> </tr> </tbody> </table>
+| ESTAÇÃO | AZIMUTH | DISTÂNCIA | LIMITES |
+| --- | --- | --- | --- |
+| 01 | 270º0000 | 42,00 | Loteamento São José |
+| 02 | 175º2140 | 26,08 | Loteamento São José |
+| 03 | 251º0230 | 148,00 | Loteamento São José |
+| 04 | 260º0940 | 71,02 | Loteamento São José |
+| 05 | 339º1550 | 17,09 | Loteamento São José |
+| 06 | 234º1630 | 17,20 | Loteamento São José |
+| 07 | 147º3540 | 18,87 | Loteamento São José |
+| 08 | 238º2220 | 48,02 | Loteamento São José |
+| 09 | 148º2910 | 44,42 | Área Urbana do Município |
+| 10 | 160º0710 | 106,28 | Área Urbana do Município |
+| 11 | 90º0000 | 7,00 | Lions Clube |
+| 12 | 108º1538 | 12,65 | Lions Clube |
+| 13 | 40º3230 | 344,17 | Fazenda Bom Sossego |

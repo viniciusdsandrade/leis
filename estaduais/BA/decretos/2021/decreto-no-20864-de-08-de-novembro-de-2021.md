@@ -49,4 +49,12 @@ Ananda Teixeira Costa Lage
 
 Secretária de Desenvolvimento Urbano em exercício
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO </strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 7.287,7053m²<br> 			LOCALIDADE: Quadra S-09, Rua 04, s/n<br> 			MUNICÍPIO: Sobradinho - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord.Norte</strong><br><strong> 			(m)</strong></p> 			</td> 			<td> 			<p>Coord.Leste<br> 			 (m)</p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p><strong>Distância</strong><br><strong> 			(m)</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8.952,381,709</p> 			</td> 			<td> 			<p>302.122,789</p> 			</td> 			<td> 			<p>179°39'33"</p> 			</td> 			<td> 			<p>118,49</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8.952,263,218</p> 			</td> 			<td> 			<p>302.123,494</p> 			</td> 			<td> 			<p>269°49'30"</p> 			</td> 			<td> 			<p>61,53</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8.952,263,030</p> 			</td> 			<td> 			<p>302.061,965</p> 			</td> 			<td> 			<p>359°32'31"</p> 			</td> 			<td> 			<p>117,93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8.952,380,956</p> 			</td> 			<td> 			<p>302.061,022</p> 			</td> 			<td> 			<p>89°18'06"</p> 			</td> 			<td> 			<p>61,77</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 359.72m<br> 			Área total: 7.287,7053m².</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 7.287,7053m²<br>LOCALIDADE: Quadra S-09, Rua 04, s/n<br>MUNICÍPIO: Sobradinho - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord.Norte</strong><br><strong>(m)</strong></td><td>Coord.Leste<br>(m)</td><td><strong>Azimute</strong></td><td><strong>Distância</strong><br><strong>(m)</strong></td></tr>
+<tr><td>P-01</td><td>8.952,381,709</td><td>302.122,789</td><td>179°39'33"</td><td>118,49</td></tr>
+<tr><td>P-02</td><td>8.952,263,218</td><td>302.123,494</td><td>269°49'30"</td><td>61,53</td></tr>
+<tr><td>P-03</td><td>8.952,263,030</td><td>302.061,965</td><td>359°32'31"</td><td>117,93</td></tr>
+<tr><td>P-04</td><td>8.952,380,956</td><td>302.061,022</td><td>89°18'06"</td><td>61,77</td></tr>
+<tr><td colspan="5">Perímetro: 359.72m<br>Área total: 7.287,7053m².</td></tr>
+</table>

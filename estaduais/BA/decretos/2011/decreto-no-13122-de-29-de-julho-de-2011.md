@@ -48,7 +48,12 @@ Secretário do Meio Ambiente
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>469978,5</p>   </td>   <td>   <p>8313767,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>469971,5</p>   </td>   <td>   <p>8313767,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>469971,5</p>   </td>   <td>   <p>8313760,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>469978,5</p>   </td>   <td>   <p>8313760,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 469978,5 | 8313767,5 | 7,00m | 90º |
+| M 02 | 469971,5 | 8313767,5 | 7,00m | 180º |
+| M 03 | 469971,5 | 8313760,5 | 7,00m | 270º |
+| M 04 | 469978,5 | 8313760,5 | 7,00m | 360º |
 
 ## ANEXO II — UNA / VILA BRASIL
 
@@ -56,4 +61,9 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>482440,5</p>   </td>   <td>   <p>8330549,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>482433,5</p>   </td>   <td>   <p>8330549,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>482433,5</p>   </td>   <td>   <p>8330542,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>482440,5</p>   </td>   <td>   <p>8330542,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 482440,5 | 8330549,5 | 7,00m | 90º |
+| M 02 | 482433,5 | 8330549,5 | 7,00m | 180º |
+| M 03 | 482433,5 | 8330542,5 | 7,00m | 270º |
+| M 04 | 482440,5 | 8330542,5 | 7,00m | 360º |

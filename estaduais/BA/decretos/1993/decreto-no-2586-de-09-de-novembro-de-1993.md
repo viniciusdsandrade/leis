@@ -266,15 +266,41 @@ I - os veículos favorecidos com aquele tratamento fiscal são os compreendidos 
 
 a) de 06/04/92 a 31/10/92, calculando-se a redução em 33,33%, para as seguintes posições (Cl. 20ª do Conv. ICMS 132/92):
 
-<table>  <tr>   <td>   <p>8701.20.0000, </p>   </td>   <td>   <p>8701.20.9900, </p>   </td>   <td>   <p>8702.10.0100,</p>   </td>  </tr>  <tr>   <td>   <p>8702.10.0200,</p>   </td>   <td>   <p>8702.10.9900,</p>   </td>   <td>   <p>8702.90.0000,</p>   </td>  </tr>  <tr>   <td>   <p>8703.21.9900,</p>   </td>   <td>   <p>8703.22.0101,</p>   </td>   <td>   <p>8703.22.0199,</p>   </td>  </tr>  <tr>   <td>   <p>8703.22.0201,</p>   </td>   <td>   <p>8703.22.0299,</p>   </td>   <td>   <p>8703.22.0400,</p>   </td>  </tr>  <tr>   <td>   <p>8703.22.9900,</p>   </td>   <td>   <p>8703.23.0101,</p>   </td>   <td>   <p>8703.23.0199,</p>   </td>  </tr>  <tr>   <td>   <p>8703.23.0201,</p>   </td>   <td>   <p>8703.23.0299,</p>   </td>   <td>   <p>8703.23.0301,</p>   </td>  </tr>  <tr>   <td>   <p>8703.23.0399,</p>   </td>   <td>   <p>8703.23.0401,</p>   </td>   <td>   <p>8703.23.0499,</p>   </td>  </tr>  <tr>   <td>   <p>8703.23.0700,</p>   </td>   <td>   <p>8703.23.9900,</p>   </td>   <td>   <p>8703.24.0101,</p>   </td>  </tr>  <tr>   <td>   <p>8703.24.0199,</p>   </td>   <td>   <p>8703.24.0201,</p>   </td>   <td>   <p>8703.24.0299,</p>   </td>  </tr>  <tr>   <td>   <p>8703.24.9900,</p>   </td>   <td>   <p>8703.32.0400,</p>   </td>   <td>   <p>8703.33.0400,</p>   </td>  </tr>  <tr>   <td>   <p>8703.33.9900,</p>   </td>   <td>   <p>8704.21.0100,</p>   </td>   <td>   <p>8704.21.0200,</p>   </td>  </tr>  <tr>   <td>   <p>8704.22.0100,</p>   </td>   <td>   <p>8704.23.0100,</p>   </td>   <td>   <p>8704.31.0100,</p>   </td>  </tr>  <tr>   <td>   <p>8704.31.0200,</p>   </td>   <td>   <p>8704.32.0100,</p>   </td>   <td>   <p>8704.32.9900,</p>   </td>  </tr>  <tr>   <td>   <p>8706.00.0100,</p>   </td>   <td>   <p>  8706.00.0200;</p>   </td>   <td>   <p></p>   </td>  </tr> </table>
+| 8701.20.0000, | 8701.20.9900, | 8702.10.0100, |
+| --- | --- | --- |
+| 8702.10.0200, | 8702.10.9900, | 8702.90.0000, |
+| 8703.21.9900, | 8703.22.0101, | 8703.22.0199, |
+| 8703.22.0201, | 8703.22.0299, | 8703.22.0400, |
+| 8703.22.9900, | 8703.23.0101, | 8703.23.0199, |
+| 8703.23.0201, | 8703.23.0299, | 8703.23.0301, |
+| 8703.23.0399, | 8703.23.0401, | 8703.23.0499, |
+| 8703.23.0700, | 8703.23.9900, | 8703.24.0101, |
+| 8703.24.0199, | 8703.24.0201, | 8703.24.0299, |
+| 8703.24.9900, | 8703.32.0400, | 8703.33.0400, |
+| 8703.33.9900, | 8704.21.0100, | 8704.21.0200, |
+| 8704.22.0100, | 8704.23.0100, | 8704.31.0100, |
+| 8704.31.0200, | 8704.32.0100, | 8704.32.9900, |
+| 8706.00.0100, | 8706.00.0200; |  |
 
 b) de 01/11/92 a 30/09/93, calculando-se a redução em 33,33, para as seguintes posições (Convs. ICMS 133/92, 148/92 e 01/93):
 
-<table>  <tr>   <td>   <p>8701.20.0200,</p>   </td>   <td>   <p>8701.20.9900,</p>   </td>   <td>   <p>8702.10.0100,</p>   </td>  </tr>  <tr>   <td>   <p>8702.10.0200,</p>   </td>   <td>   <p>8702.10.9900,</p>   </td>   <td>   <p>8704.21.0100,</p>   </td>  </tr>  <tr>   <td>   <p>8704.22.0100,</p>   </td>   <td>   <p>8704.23.0100,</p>   </td>   <td>   <p>8704.31.0100,</p>   </td>  </tr>  <tr>   <td>   <p>8704.32.0100,</p>   </td>   <td>   <p>8704.32.9900,</p>   </td>   <td>   <p>8706.00.0100,</p>   </td>  </tr>  <tr>   <td>   <p>8706.00.0200;</p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>  </tr> </table>
+| 8701.20.0200, | 8701.20.9900, | 8702.10.0100, |
+| --- | --- | --- |
+| 8702.10.0200, | 8702.10.9900, | 8704.21.0100, |
+| 8704.22.0100, | 8704.23.0100, | 8704.31.0100, |
+| 8704.32.0100, | 8704.32.9900, | 8706.00.0100, |
+| 8706.00.0200; |  |  |
 
 c) para as seguintes posições (Conv. ICMS 86/93):
 
-<table>  <tr>   <td colspan="2">   <p>                                                        8701.20.0200,</p>   </td>   <td colspan="2">   <p>8701.20.9900,</p>   </td>   <td>   <p>8702.10.0100,</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>8702.10.0200,</p>   </td>   <td colspan="2">   <p>8702.10.9900,</p>   </td>   <td>   <p>8704.21.0100,</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>8704.22.0100,</p>   </td>   <td colspan="2">   <p>8704.23.0100,</p>   </td>   <td>   <p>8704.31.0100,</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>8704.32.0100,</p>   </td>   <td colspan="2">   <p>8704.32.9900,</p>   </td>   <td>   <p>8706.00.0100</p>   </td>  </tr>  <tr>      <td colspan="2">   <p>8706.00.0200,</p>   </td>   <td colspan="2">   <p> calculando-se a   redução:</p>   </td>  </tr>   <tr>           </tr>  </table>
+<table>
+<tr><td colspan="2">8701.20.0200,</td><td colspan="2">8701.20.9900,</td><td>8702.10.0100,</td></tr>
+<tr><td colspan="2">8702.10.0200,</td><td colspan="2">8702.10.9900,</td><td>8704.21.0100,</td></tr>
+<tr><td colspan="2">8704.22.0100,</td><td colspan="2">8704.23.0100,</td><td>8704.31.0100,</td></tr>
+<tr><td colspan="2">8704.32.0100,</td><td colspan="2">8704.32.9900,</td><td>8706.00.0100</td></tr>
+<tr><td colspan="2">8706.00.0200,</td><td colspan="2">calculando-se a redução:</td></tr>
+<tr></tr>
+</table>
 
 1 - em 33,33%, de 01/10/93 a 31/03/94;
 
@@ -722,15 +748,50 @@ XCI - os códigos 52.21-9 e 52.23-5 do Anexo 3:
 
 XCII - as posições, subposições, itens e subitens a seguir especificadas do Anexo 7, surtindo efeitos a partir de 04/10/93 (Conv. ICMS 56/93):
 
-<table>  <tr>   <td>   <p>POSIÇÃO E</p>   <p>SUBPOSIÇÃO</p>   </td>   <td>   <p>ITEM E</p>   <p>SUBITEM</p>   </td>   <td>   <p>DISCRIMINAÇÃO</p>   <p>DAS MERCADORIAS</p>   </td>   <td>   <p>REDUÇÃO DA</p>   <p>BASE DE CÁLCULO (%)</p>   </td>  </tr>  <tr>   <td>   <p>1602</p>   </td>   <td>   <p></p>   </td>   <td>   <p>OUTRAS PREPARAÇÕES E CONSERVAS DE CARNE, MIUDEZAS OU DE   SANGUE:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>1602.10</p>   </td>   <td>   <p></p>   </td>   <td>   <p>PREPARAÇÕES HOMOGENEIZADAS</p>   </td>   <td>   <p>60</p>   </td>  </tr>  <tr>   <td>   <p>1602.20</p>   </td>   <td>   <p></p>   </td>   <td>   <p>DE FÍGADO DE QUAISQUER ANIMAIS</p>   </td>   <td>   <p>60</p>   </td>  </tr>  <tr>   <td>   <p>1602.3</p>   </td>   <td>   <p></p>   </td>   <td>   <p>DE AVES DA POSIÇÃO 0105</p>   </td>   <td>   <p>60</p>   </td>  </tr>  <tr>   <td>   <p>1602.4</p>   </td>   <td>   <p></p>   </td>   <td>   <p>DA ESPÉCIE SUÍNA</p>   </td>   <td>   <p>60</p>   </td>  </tr>  <tr>   <td>   <p>1602.50</p>   </td>   <td>   <p></p>   </td>   <td>   <p>DA ESPÉCIE BOVINA:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>0100</p>   </td>   <td>   <p>Preparações alimentícias compostas homoge-neizadas, não   compreendidas na posição 2104</p>   </td>   <td>   <p></p>   <p>60</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>99</p>   </td>   <td>   <p>Outras:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>9901</p>   </td>   <td>   <p>Línguas</p>   </td>   <td>   <p>60</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>9904</p>   </td>   <td>   <p>Gelantinas</p>   </td>   <td>   <p>60</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>9999</p>   </td>   <td>   <p>Qualquer outra - Nota: exceto carne bovina cozida   (corneed beef, roast beef, etc.), código 1602.50.9902, e carne bovina   cozida e congelada, código 1602.50.9903</p>   </td>   <td>   <p></p>   <p></p>   <p>60</p>   </td>  </tr>  <tr>   <td>   <p>1602.90</p>   </td>   <td>   <p></p>   </td>   <td>   <p>OUTRAS, INCLUÍDAS AS PREPARA-ÇÕES DE SANGUE DE   QUAISQUER ANIMAIS</p>   </td>   <td>   <p></p>   <p>60</p>   </td>  </tr>  <tr>   <td>   <p>1603</p>   </td>   <td>   <p></p>   </td>   <td>   <p>EXTRATOS E SUCOS DE CARNE, PEIXES OU CRUSTÁCEOS,   MOLUSCOS OU DE OUTROS INVERTEBRADOS AQUÁTICOS:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>01</p>   </td>   <td>   <p>Extratos:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>0102</p>   </td>   <td>   <p>De peixes</p>   </td>   <td>   <p>60</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>0103</p>   </td>   <td>   <p>De crustáceos, moluscos e demais invertebrados   aquáticos</p>   </td>   <td>   <p></p>   <p>60</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02</p>   </td>   <td>   <p>Sucos:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>0201</p>   </td>   <td>   <p>De carne</p>   </td>   <td>   <p>60</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>0299</p>   </td>   <td>   <p>Qualquer outro</p>   </td>   <td>   <p>60</p>   </td>  </tr> </table>
+| POSIÇÃO E<br>SUBPOSIÇÃO | ITEM E<br>SUBITEM | DISCRIMINAÇÃO<br>DAS MERCADORIAS | REDUÇÃO DA<br>BASE DE CÁLCULO (%) |
+| --- | --- | --- | --- |
+| 1602 |  | OUTRAS PREPARAÇÕES E CONSERVAS DE CARNE, MIUDEZAS OU DE SANGUE: |  |
+| 1602.10 |  | PREPARAÇÕES HOMOGENEIZADAS | 60 |
+| 1602.20 |  | DE FÍGADO DE QUAISQUER ANIMAIS | 60 |
+| 1602.3 |  | DE AVES DA POSIÇÃO 0105 | 60 |
+| 1602.4 |  | DA ESPÉCIE SUÍNA | 60 |
+| 1602.50 |  | DA ESPÉCIE BOVINA: |  |
+|  | 0100 | Preparações alimentícias compostas homoge-neizadas, não compreendidas na posição 2104 | 60 |
+|  | 99 | Outras: |  |
+|  | 9901 | Línguas | 60 |
+|  | 9904 | Gelantinas | 60 |
+|  | 9999 | Qualquer outra - Nota: exceto carne bovina cozida (corneed beef, roast beef, etc.), código 1602.50.9902, e carne bovina cozida e congelada, código 1602.50.9903 | 60 |
+| 1602.90 |  | OUTRAS, INCLUÍDAS AS PREPARA-ÇÕES DE SANGUE DE QUAISQUER ANIMAIS | 60 |
+| 1603 |  | EXTRATOS E SUCOS DE CARNE, PEIXES OU CRUSTÁCEOS, MOLUSCOS OU DE OUTROS INVERTEBRADOS AQUÁTICOS: |  |
+|  | 01 | Extratos: |  |
+|  | 0102 | De peixes | 60 |
+|  | 0103 | De crustáceos, moluscos e demais invertebrados aquáticos | 60 |
+|  | 02 | Sucos: |  |
+|  | 0201 | De carne | 60 |
+|  | 0299 | Qualquer outro | 60 |
 
 XCIV - as posições a seguir especificadas do Anexo 7, surtindo efeitos a partir de 04/10/93 (Conv. ICMS 84/93):
 
-<table>  <tr>   <td>   <p>POSIÇÃO E</p>   <p>SUBPOSIÇÃO</p>   </td>   <td>   <p>ITEM E</p>   <p>SUBITEM</p>   </td>   <td>   <p>DISCRIMINAÇÃO</p>   <p>DAS MERCADORIAS</p>   </td>   <td>   <p>REDUÇÃO DA</p>   <p>BASE DE CÁLCULO (%)</p>   </td>  </tr>  <tr>   <td>   <p>3903</p>   </td>   <td>   <p></p>   </td>   <td>   <p>POLÍMEROS DE ESTIRENO, EM  FORMAS PRIMÁRIAS (NOTA: EXCE-TUA-SE O PRODUTO DENOMINADO LÁTEX   204 B, CÓDIGO 3903.19.0000)</p>   </td>   <td>   <p></p>   <p></p>   <p>100</p>   </td>  </tr>  <tr>   <td>   <p>4002</p>   </td>   <td>   <p></p>   </td>   <td>   <p>BORRACHA SINTÉTICA E BORRACHA ARTIFICIAL DERIVADA DOS   ÓLEOS, EM FORMAS PRIMÁRIAS OU EM CHAPAS, FOLHAS OU TIRAS; MISTU-RAS DOS   PRODUTOS DA POSIÇÃO 4001 COM PRODUTOS DA PRESENTE POSIÇÃO, EM FORMAS   PRIMÁRIAS OU EM CHAPAS, FOLHAS OU TIRAS (NOTA: EXCETUA-SE O PRODUTO   DENOMINADO LÁTEX 120 B, CÓDIGO 4002.11.0100)</p>   </td>   <td>   <p></p>   <p></p>   <p></p>   <p></p>   <p></p>   <p></p>   <p></p>   <p>70</p>   </td>  </tr>  <tr>   <td>   <p>4005</p>   </td>   <td>   <p></p>   </td>   <td>   <p>BORRACHA MISTURADA, NÃO VUL-CANIZADA, EM FORMAS PRIMÁRIAS   OU EM CHAPAS, FOLHAS OU TIRAS (NOTA: EXCETUA-SE O PRODUTO DENOMINADO LÁTEX   685 B, CÓDIGO 4005.20.9900)</p>   </td>   <td>   <p></p>   <p></p>   <p></p>   <p>70</p>   </td>  </tr> </table>
+| POSIÇÃO E<br>SUBPOSIÇÃO | ITEM E<br>SUBITEM | DISCRIMINAÇÃO<br>DAS MERCADORIAS | REDUÇÃO DA<br>BASE DE CÁLCULO (%) |
+| --- | --- | --- | --- |
+| 3903 |  | POLÍMEROS DE ESTIRENO, EM FORMAS PRIMÁRIAS (NOTA: EXCE-TUA-SE O PRODUTO DENOMINADO LÁTEX 204 B, CÓDIGO 3903.19.0000) | 100 |
+| 4002 |  | BORRACHA SINTÉTICA E BORRACHA ARTIFICIAL DERIVADA DOS ÓLEOS, EM FORMAS PRIMÁRIAS OU EM CHAPAS, FOLHAS OU TIRAS; MISTU-RAS DOS PRODUTOS DA POSIÇÃO 4001 COM PRODUTOS DA PRESENTE POSIÇÃO, EM FORMAS PRIMÁRIAS OU EM CHAPAS, FOLHAS OU TIRAS (NOTA: EXCETUA-SE O PRODUTO DENOMINADO LÁTEX 120 B, CÓDIGO 4002.11.0100) | 70 |
+| 4005 |  | BORRACHA MISTURADA, NÃO VUL-CANIZADA, EM FORMAS PRIMÁRIAS OU EM CHAPAS, FOLHAS OU TIRAS (NOTA: EXCETUA-SE O PRODUTO DENOMINADO LÁTEX 685 B, CÓDIGO 4005.20.9900) | 70 |
 
 XCVI - as posições e subposições a seguir especificadas do Anexo 7, (Conv. ICMS 22/90):
 
-<table>  <tr>   <td>   <p>POSIÇÃO E</p>   <p>SUBPOSIÇÃO</p>   </td>   <td>   <p>ITEM E</p>   <p>SUBITEM</p>   </td>   <td>   <p>DISCRIMINAÇÃO</p>   <p>DAS MERCADORIAS</p>   </td>   <td>   <p>REDUÇÃO DA</p>   <p>BASE DE CÁLCULO (%)</p>   </td>  </tr>  <tr>   <td>   <p>7205</p>   </td>   <td>   <p></p>   </td>   <td>   <p>GRANALHAS E PÓS, DE FERRO   FUN-DIDO BRUTO, DE FERRO SPIEGEL (ESPECULAR), DE FERRO OU AÇO:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td rowspan="5">   <p>7205.10</p>   </td>   <td>   <p></p>   </td>   <td>   <p>GRANALHAS:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>0100</p>   </td>   <td>   <p>De polimento</p>   </td>   <td>   <p>83</p>   </td>  </tr>  <tr>   <td>   <p>9900</p>   </td>   <td>   <p>Granalha de aço</p>   </td>   <td>   <p>83</p>   </td>  </tr>  <tr>   <td>   <p>9900</p>   </td>   <td>   <p>Microgranalha de aço</p>   </td>   <td>   <p>83</p>   </td>  </tr>  <tr>   <td>   <p>9900</p>   </td>   <td>   <p>Outras</p>   </td>   <td>   <p>83</p>   </td>  </tr>  <tr>   <td>   <p>7205.2</p>   </td>   <td>   <p></p>   </td>   <td>   <p>PÓS:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>7205.21</p>   </td>   <td>   <p></p>   </td>   <td>   <p>De ligas de aço</p>   </td>   <td>   <p>83</p>   </td>  </tr>  <tr>   <td>   <p>7205.29</p>   </td>   <td>   <p></p>   </td>   <td>   <p>Outros</p>   </td>   <td>   <p>83</p>   </td>  </tr> </table>
+<table>
+<tr><td>POSIÇÃO E<br>SUBPOSIÇÃO</td><td>ITEM E<br>SUBITEM</td><td>DISCRIMINAÇÃO<br>DAS MERCADORIAS</td><td>REDUÇÃO DA<br>BASE DE CÁLCULO (%)</td></tr>
+<tr><td>7205</td><td></td><td>GRANALHAS E PÓS, DE FERRO FUN-DIDO BRUTO, DE FERRO SPIEGEL (ESPECULAR), DE FERRO OU AÇO:</td><td></td></tr>
+<tr><td rowspan="5">7205.10</td><td></td><td>GRANALHAS:</td><td></td></tr>
+<tr><td>0100</td><td>De polimento</td><td>83</td></tr>
+<tr><td>9900</td><td>Granalha de aço</td><td>83</td></tr>
+<tr><td>9900</td><td>Microgranalha de aço</td><td>83</td></tr>
+<tr><td>9900</td><td>Outras</td><td>83</td></tr>
+<tr><td>7205.2</td><td></td><td>PÓS:</td><td></td></tr>
+<tr><td>7205.21</td><td></td><td>De ligas de aço</td><td>83</td></tr>
+<tr><td>7205.29</td><td></td><td>Outros</td><td>83</td></tr>
+</table>
 
 **Art. 2º** - Ficam acrescentados ao Regulamento do ICMS aprovado pelo Decreto nº 2.460/89 os seguintes dispositivos:
 
@@ -944,7 +1005,16 @@ h) tenha sido emitido após expirado o prazo de validade.
 
 XXX - as posições, subposições, itens e subitens a seguir especificados ao Anexo 8, surtindo efeitos a partir de 04/10/93 (Conv. ICMS 56/93):
 
-<table>  <tr>   <td>   <p>POSIÇÃO E SUBPOSIÇÃO</p>   </td>   <td>   <p>ITEM E SUBITEM</p>   </td>   <td>   <p>MERCADORIAS</p>   </td>  </tr>  <tr>   <td>   <p>1602</p>   </td>   <td>   <p></p>   </td>   <td>   <p>OUTRAS PREPARAÇÕES E CONSERVAS DE CARNE, MIUDEZAS OU DE   SANGUE;</p>   </td>  </tr>  <tr>   <td rowspan="2">   <p>1602.50</p>   </td>   <td>   <p></p>   </td>   <td>   <p>DA ESPÉCIE BOVINA:</p>   </td>  </tr>  <tr>   <td>   <p>9902</p>   </td>   <td>   <p>Carne cozida (corneed beef , roast beef , etc)</p>   </td>  </tr>  <tr>   <td>   <p>1602.50</p>   </td>   <td>   <p>9903</p>   </td>   <td>   <p>Carne cozida e congelada</p>   </td>  </tr>  <tr>   <td rowspan="3">   <p>1603.00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>EXTRATOS E SUCOS DE CARNE, PEIXE OU CRUSTÁCEOS,   MOLUSCOS OU DE OUTROS INVERTEBRADOS AQUÁTICOS:</p>   </td>  </tr>  <tr>   <td>   <p>01</p>   </td>   <td>   <p>Extratos:</p>   </td>  </tr>  <tr>   <td>   <p>0101</p>   </td>   <td>   <p>De carne</p>   </td>  </tr> </table>
+<table>
+<tr><td>POSIÇÃO E SUBPOSIÇÃO</td><td>ITEM E SUBITEM</td><td>MERCADORIAS</td></tr>
+<tr><td>1602</td><td></td><td>OUTRAS PREPARAÇÕES E CONSERVAS DE CARNE, MIUDEZAS OU DE SANGUE;</td></tr>
+<tr><td rowspan="2">1602.50</td><td></td><td>DA ESPÉCIE BOVINA:</td></tr>
+<tr><td>9902</td><td>Carne cozida (corneed beef , roast beef , etc)</td></tr>
+<tr><td>1602.50</td><td>9903</td><td>Carne cozida e congelada</td></tr>
+<tr><td rowspan="3">1603.00</td><td></td><td>EXTRATOS E SUCOS DE CARNE, PEIXE OU CRUSTÁCEOS, MOLUSCOS OU DE OUTROS INVERTEBRADOS AQUÁTICOS:</td></tr>
+<tr><td>01</td><td>Extratos:</td></tr>
+<tr><td>0101</td><td>De carne</td></tr>
+</table>
 
 **Art. 3º** - O Anexo 53 do Regulamento do ICMS passa a denominar-se DOCUMENTO DE ARRECADAÇÃO ESTADUAL. (DAE).
 

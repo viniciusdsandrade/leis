@@ -47,4 +47,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 589,36m²<br> 			LOCALIDADE: Avenida Polivalente, s/n<br> 			MUNICÍPIO: Simões Filho - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8584830,58</p> 			</td> 			<td> 			<p>564989,97</p> 			</td> 			<td> 			<p>163°15'31''</p> 			</td> 			<td> 			<p>27,39</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8584804,35</p> 			</td> 			<td> 			<p>564997,86</p> 			</td> 			<td> 			<p>247°55'13''</p> 			</td> 			<td> 			<p>21,79</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8584796,16</p> 			</td> 			<td> 			<p>564977,67</p> 			</td> 			<td> 			<p>341°30'58''</p> 			</td> 			<td> 			<p>25,90</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8584820,72</p> 			</td> 			<td> 			<p>564969,46</p> 			</td> 			<td> 			<p>64°19'28''</p> 			</td> 			<td> 			<p>22,76</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 589,36m²<br> 			Perímetro: 97,83m  </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 589,36m²<br>LOCALIDADE: Avenida Polivalente, s/n<br>MUNICÍPIO: Simões Filho - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8584830,58</td><td>564989,97</td><td>163°15'31''</td><td>27,39</td></tr>
+<tr><td>P-02</td><td>8584804,35</td><td>564997,86</td><td>247°55'13''</td><td>21,79</td></tr>
+<tr><td>P-03</td><td>8584796,16</td><td>564977,67</td><td>341°30'58''</td><td>25,90</td></tr>
+<tr><td>P-04</td><td>8584820,72</td><td>564969,46</td><td>64°19'28''</td><td>22,76</td></tr>
+<tr><td colspan="5">Área Total: 589,36m²<br>Perímetro: 97,83m</td></tr>
+</table>

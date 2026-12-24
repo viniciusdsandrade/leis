@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Poço 10<br> 			MUNICÍPIO: Dias D’Ávila – Bahia<br> 			LOCALIDADE: Boa Vista de Santa Helena</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>589.504,198</p> 			</td> 			<td> 			<p>8.607.305,192</p> 			</td> 			<td> 			<p>252°28'33"</p> 			</td> 			<td> 			<p>22,70</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>589.482,552</p> 			</td> 			<td> 			<p>8.607.298,357</p> 			</td> 			<td> 			<p>359°04'45"</p> 			</td> 			<td> 			<p>44,55</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>589.481,836</p> 			</td> 			<td> 			<p>8.607.342,905</p> 			</td> 			<td> 			<p>106°25'04"</p> 			</td> 			<td> 			<p>29,16</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>589.509,811</p> 			</td> 			<td> 			<p>8.607.334,662</p> 			</td> 			<td> 			<p>190°47'01"</p> 			</td> 			<td> 			<p>30,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 919,94m²<br> 			Perímetro: 126,42</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Poço 10<br>MUNICÍPIO: Dias D’Ávila – Bahia<br>LOCALIDADE: Boa Vista de Santa Helena</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>589.504,198</td><td>8.607.305,192</td><td>252°28'33"</td><td>22,70</td></tr>
+<tr><td>V2</td><td>V3</td><td>589.482,552</td><td>8.607.298,357</td><td>359°04'45"</td><td>44,55</td></tr>
+<tr><td>V3</td><td>V4</td><td>589.481,836</td><td>8.607.342,905</td><td>106°25'04"</td><td>29,16</td></tr>
+<tr><td>V4</td><td>V1</td><td>589.509,811</td><td>8.607.334,662</td><td>190°47'01"</td><td>30,00</td></tr>
+<tr><td colspan="6">Área: 919,94m²<br>Perímetro: 126,42</td></tr>
+</table>

@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Interceptor MA - RCE 09 - Área 06<br> 			MUNICÍPIO: Mata de São João - Bahia<br> 			LOCALIDADE: Rua da Ferrugem, Malhadas </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>606.927,344</p> 			</td> 			<td> 			<p>8.615.714,305</p> 			</td> 			<td> 			<p>121°00'54''</p> 			</td> 			<td> 			<p>4,22</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>606.930,960</p> 			</td> 			<td> 			<p>8.615.712,131</p> 			</td> 			<td> 			<p>229°35'20''</p> 			</td> 			<td> 			<p>18,32</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>606.917,010</p> 			</td> 			<td> 			<p>8.615.700,254</p> 			</td> 			<td> 			<p>291°20'57"</p> 			</td> 			<td> 			<p>4,54</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>606.912,781</p> 			</td> 			<td> 			<p>8.615.701,907</p> 			</td> 			<td> 			<p>49°35'28"</p> 			</td> 			<td> 			<p>19,13</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 74,89m²<br> 			Perímetro: 46,21m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Interceptor MA - RCE 09 - Área 06<br>MUNICÍPIO: Mata de São João - Bahia<br>LOCALIDADE: Rua da Ferrugem, Malhadas</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>606.927,344</td><td>8.615.714,305</td><td>121°00'54''</td><td>4,22</td></tr>
+<tr><td>V2</td><td>V3</td><td>606.930,960</td><td>8.615.712,131</td><td>229°35'20''</td><td>18,32</td></tr>
+<tr><td>V3</td><td>V4</td><td>606.917,010</td><td>8.615.700,254</td><td>291°20'57"</td><td>4,54</td></tr>
+<tr><td>V4</td><td>V1</td><td>606.912,781</td><td>8.615.701,907</td><td>49°35'28"</td><td>19,13</td></tr>
+<tr><td colspan="6">Área: 74,89m²<br>Perímetro: 46,21m</td></tr>
+</table>

@@ -44,16 +44,44 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table> <tbody> <tr> <td colspan="5"> <p>ITAGI - HERDEIROS</p> <p>ÁREA 49,00m²</p> <p>POÇO</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>395998,5</p> </td> <td> <p>8434949,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>395991,5</p> </td> <td> <p>8434949,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>395991,5</p> </td> <td> <p>8434942,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>395998,5</p> </td> <td> <p>8434942,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">ITAGI - HERDEIROS<br>ÁREA 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>395998,5</td><td>8434949,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>395991,5</td><td>8434949,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>395991,5</td><td>8434942,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>395998,5</td><td>8434942,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table> <tbody> <tr> <td colspan="5"> <p>ITAGI - HERDEIROS</p> <p>ÁREA 49,00m²</p> <p>RESERVATÓRIO</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>395875,5</p> </td> <td> <p>8434958,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>395868,5</p> </td> <td> <p>8434958,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>395868,5</p> </td> <td> <p>8434951,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>395875,5</p> </td> <td> <p>8434951,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">ITAGI - HERDEIROS<br>ÁREA 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>395875,5</td><td>8434958,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>395868,5</td><td>8434958,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>395868,5</td><td>8434951,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>395875,5</td><td>8434951,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO III
 
-<table> <tbody> <tr> <td colspan="5"> <p>ITAGI - BOA PAZ</p> <p>ÁREA 49,00m²</p> <p>POÇO</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>395290,5</p> </td> <td> <p>8441580,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>395283,5</p> </td> <td> <p>8441580,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>395283,5</p> </td> <td> <p>8441573,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>395290,5</p> </td> <td> <p>8441573,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">ITAGI - BOA PAZ<br>ÁREA 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>395290,5</td><td>8441580,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>395283,5</td><td>8441580,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>395283,5</td><td>8441573,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>395290,5</td><td>8441573,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table> <tbody> <tr> <td colspan="5"> <p>ITAGI - BOA PAZ</p> <p>ÁREA 49,00m²</p> <p>RESERVATÓRIO</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>395262,5</p> </td> <td> <p>8441119,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>395255,5</p> </td> <td> <p>8441119,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>395255,5</p> </td> <td> <p>8441112,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>395262,5</p> </td> <td> <p>8441112,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">ITAGI - BOA PAZ<br>ÁREA 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>395262,5</td><td>8441119,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>395255,5</td><td>8441119,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>395255,5</td><td>8441112,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>395262,5</td><td>8441112,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

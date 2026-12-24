@@ -43,4 +43,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br> 			IMÓVEL: Ampliação da Estação de Tratamento de Água (ETA)<br> 			MUNICÍPIO: Camaçari - Bahia<br> 			LOCALIDADE: Rua Esmerindo Neto, s/n, Barra do Pojuca</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>602.906,301</p> 			</td> 			<td> 			<p>8.608.066,024</p> 			</td> 			<td> 			<p>193°02'40"</p> 			</td> 			<td> 			<p>  2,41</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>602.905,757</p> 			</td> 			<td> 			<p>8.608.063,676</p> 			</td> 			<td> 			<p>285°14'48"</p> 			</td> 			<td> 			<p>26,10</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>602.880,571</p> 			</td> 			<td> 			<p>8.608.070,541</p> 			</td> 			<td> 			<p>  15°54'11"</p> 			</td> 			<td> 			<p>   2,41</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>602.881,232</p> 			</td> 			<td> 			<p>8.608.072,861</p> 			</td> 			<td> 			<p>105°15'18"</p> 			</td> 			<td> 			<p>25,98</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 62,78m²<br> 			Perímetro: 56,91m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br>IMÓVEL: Ampliação da Estação de Tratamento de Água (ETA)<br>MUNICÍPIO: Camaçari - Bahia<br>LOCALIDADE: Rua Esmerindo Neto, s/n, Barra do Pojuca</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>602.906,301</td><td>8.608.066,024</td><td>193°02'40"</td><td>2,41</td></tr>
+<tr><td>V2</td><td>V3</td><td>602.905,757</td><td>8.608.063,676</td><td>285°14'48"</td><td>26,10</td></tr>
+<tr><td>V3</td><td>V4</td><td>602.880,571</td><td>8.608.070,541</td><td>15°54'11"</td><td>2,41</td></tr>
+<tr><td>V4</td><td>V1</td><td>602.881,232</td><td>8.608.072,861</td><td>105°15'18"</td><td>25,98</td></tr>
+<tr><td colspan="6">Área: 62,78m²<br>Perímetro: 56,91m</td></tr>
+</table>

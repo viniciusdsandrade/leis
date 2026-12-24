@@ -30,7 +30,25 @@ I - o Anexo 69:
 
 Mercadorias Enquadradas no Regime de Substituição Tributária e Respectivos Percentuais de Lucro - Conforme previsto no art. 76, para as hipóteses dos arts. 19, II e 54, § 1º, I do RICMS.
 
-<table> <tbody> <tr> <td> <p>ÍTEM</p> </td> <td> <p>MERCADORIAS/PRODUTO</p> </td> <td colspan="2"> <p>PERCENTUAIS NA IND. NO ATAC.</p> </td> </tr> <tr> <td> <p>01</p> </td> <td> <p>Cigarros, cigarrilhas, charutos, fumos e artigos correlatos</p> </td> <td> <p>30</p> </td> <td> <p>15</p> </td> </tr> <tr> <td> <p>02</p> </td> <td> <p>Bebidas alcoólicas, exceto cervejas e chopes</p> </td> <td> <p>60</p> </td> <td> <p>40</p> </td> </tr> <tr> <td> <p>03</p> </td> <td> <p>Cervejas, chopes e refrigerantes</p> </td> <td>  </td> <td>  </td> </tr> <tr> <td>  </td> <td> <p>03.1. em garrafas e outros acondicionamentos iguais ou superiores a 1.000 ml, exceto em lata</p> </td> <td> <p>140</p> </td> <td> <p>40</p> </td> </tr> <tr> <td>  </td> <td> <p>03.2. em garrafa e outros acondicionamentos inferiores a 1.000 ml, exceto em lata</p> </td> <td> <p>140</p> </td> <td> <p>60</p> </td> </tr> <tr> <td>  </td> <td> <p>03.3. em lata</p> </td> <td> <p>100</p> </td> <td> <p>60</p> </td> </tr> <tr> <td>  </td> <td> <p>03.4.chopes e extratos concentrados destinados ao preparo de refrigerantes em máquinas ("pré-mix" e "pos-mix"), em qualquer acondicionamento independente de volume</p> </td> <td> <p>140</p> </td> <td> <p>80</p> </td> </tr> <tr> <td> <p>04</p> </td> <td> <p>Águas minerais e gasosas e gelo</p> </td> <td> <p>30</p> </td> <td> <p>15</p> </td> </tr> <tr> <td> <p>05</p> </td> <td> <p>Refresco, néctares, bebidas alimentares à base de leite ou de cacau, e outros produtos semelhantes</p> </td> <td> <p>40</p> </td> <td> <p>20</p> </td> </tr> <tr> <td> <p>06</p> </td> <td> <p>Sucos concentrados de frutas: em líquido, em pasta ou em pó</p> </td> <td> <p>60</p> </td> <td> <p>30</p> </td> </tr> <tr> <td> <p>07</p> </td> <td> <p>Sorvetes, picolés, bombons, gomas de mascar, caramelos, pastilhas, drops, chocolates, pipocas doces e salgados, e outras guloseimas semelhantes</p> </td> <td> <p>40</p> </td> <td> <p>30</p> </td> </tr> <tr> <td> <p>08</p> </td> <td> <p>Charque</p> </td> <td> <p>10</p> </td> <td> <p>10</p> </td> </tr> <tr> <td> <p>09</p> </td> <td> <p>Café torrado ou moldo</p> </td> <td> <p>10</p> </td> <td> <p>10</p> </td> </tr> <tr> <td> <p>10</p> </td> <td> <p>Farinha de trigo</p> </td> <td> <p>120</p> </td> <td> <p>120</p> </td> </tr> <tr> <td> <p>11</p> </td> <td> <p>Cimento</p> </td> <td> <p>20</p> </td> <td> <p>20</p> </td> </tr> <tr> <td> <p>12</p> </td> <td> <p>Blocos, tijolos e demais produtos cerâmicos (barro cozido) de uso em construção civil</p> </td> <td> <p>40</p> </td> <td> <p>30</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>ÍTEM</td><td>MERCADORIAS/PRODUTO</td><td colspan="2">PERCENTUAIS NA IND. NO ATAC.</td></tr>
+<tr><td>01</td><td>Cigarros, cigarrilhas, charutos, fumos e artigos correlatos</td><td>30</td><td>15</td></tr>
+<tr><td>02</td><td>Bebidas alcoólicas, exceto cervejas e chopes</td><td>60</td><td>40</td></tr>
+<tr><td>03</td><td>Cervejas, chopes e refrigerantes</td><td></td><td></td></tr>
+<tr><td></td><td>03.1. em garrafas e outros acondicionamentos iguais ou superiores a 1.000 ml, exceto em lata</td><td>140</td><td>40</td></tr>
+<tr><td></td><td>03.2. em garrafa e outros acondicionamentos inferiores a 1.000 ml, exceto em lata</td><td>140</td><td>60</td></tr>
+<tr><td></td><td>03.3. em lata</td><td>100</td><td>60</td></tr>
+<tr><td></td><td>03.4.chopes e extratos concentrados destinados ao preparo de refrigerantes em máquinas ("pré-mix" e "pos-mix"), em qualquer acondicionamento independente de volume</td><td>140</td><td>80</td></tr>
+<tr><td>04</td><td>Águas minerais e gasosas e gelo</td><td>30</td><td>15</td></tr>
+<tr><td>05</td><td>Refresco, néctares, bebidas alimentares à base de leite ou de cacau, e outros produtos semelhantes</td><td>40</td><td>20</td></tr>
+<tr><td>06</td><td>Sucos concentrados de frutas: em líquido, em pasta ou em pó</td><td>60</td><td>30</td></tr>
+<tr><td>07</td><td>Sorvetes, picolés, bombons, gomas de mascar, caramelos, pastilhas, drops, chocolates, pipocas doces e salgados, e outras guloseimas semelhantes</td><td>40</td><td>30</td></tr>
+<tr><td>08</td><td>Charque</td><td>10</td><td>10</td></tr>
+<tr><td>09</td><td>Café torrado ou moldo</td><td>10</td><td>10</td></tr>
+<tr><td>10</td><td>Farinha de trigo</td><td>120</td><td>120</td></tr>
+<tr><td>11</td><td>Cimento</td><td>20</td><td>20</td></tr>
+<tr><td>12</td><td>Blocos, tijolos e demais produtos cerâmicos (barro cozido) de uso em construção civil</td><td>40</td><td>30</td></tr>
+</table>
 
 Nota: Para fina de aplicação do percentual de lucro, equipara-se a industriais ou torrefadores, moinhos, frigoríficos, abatedouros, produtores agropecuários e importadores de mercadorias do exterior."
 

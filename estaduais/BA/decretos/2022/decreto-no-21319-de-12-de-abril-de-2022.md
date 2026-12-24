@@ -47,4 +47,12 @@ Ananda Teixeira Costa Lage
 
 Secretária de Desenvolvimento Urbano em exercício
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 15.600,00m²<br> 			LOCALIDADE: Avenida Paramirim, s/n, Centro<br> 			MUNICÍPIO: Érico Cardoso - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord. Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord. Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.514.845,24</p> 			</td> 			<td> 			<p>809.223,83</p> 			</td> 			<td> 			<p>155°48'20"</p> 			</td> 			<td> 			<p>130,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.514.726,65</p> 			</td> 			<td> 			<p>809.277,11</p> 			</td> 			<td> 			<p>245°48'20"</p> 			</td> 			<td> 			<p>120,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.514.677,47</p> 			</td> 			<td> 			<p>809.167,65</p> 			</td> 			<td> 			<p>335°48'20"</p> 			</td> 			<td> 			<p>130,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.514.796,06</p> 			</td> 			<td> 			<p>809.114,37</p> 			</td> 			<td> 			<p>65°48'20"</p> 			</td> 			<td> 			<p>120,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 500,00m<br> 			Área Total: 15.600,00m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 15.600,00m²<br>LOCALIDADE: Avenida Paramirim, s/n, Centro<br>MUNICÍPIO: Érico Cardoso - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord. Norte (m)</strong></td><td><strong>Coord. Leste (m)</strong></td><td><strong>Azimute</strong></td><td>Distância (m)</td></tr>
+<tr><td>1</td><td>8.514.845,24</td><td>809.223,83</td><td>155°48'20"</td><td>130,00</td></tr>
+<tr><td>2</td><td>8.514.726,65</td><td>809.277,11</td><td>245°48'20"</td><td>120,00</td></tr>
+<tr><td>3</td><td>8.514.677,47</td><td>809.167,65</td><td>335°48'20"</td><td>130,00</td></tr>
+<tr><td>4</td><td>8.514.796,06</td><td>809.114,37</td><td>65°48'20"</td><td>120,00</td></tr>
+<tr><td colspan="5">Perímetro: 500,00m<br>Área Total: 15.600,00m²</td></tr>
+</table>

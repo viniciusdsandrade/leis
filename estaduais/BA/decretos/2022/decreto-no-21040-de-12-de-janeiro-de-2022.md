@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Reservatório Apoiado de Distribuição - RAD Jardim Tropical - 200m³<br> 			MUNICÍPIO: Jequié - Bahia<br> 			LOCALIDADE: Loteamento Granjas Reunidas Provisão, Quadra 10</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>387.141,81</p> 			</td> 			<td> 			<p>8.465.874,66</p> 			</td> 			<td> 			<p>32º45'07"</p> 			</td> 			<td> 			<p>    24,40 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>387.155,01</p> 			</td> 			<td> 			<p>8.465.895,18</p> 			</td> 			<td> 			<p>122º44'31"</p> 			</td> 			<td> 			<p>    30,51 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>387.180,67</p> 			</td> 			<td> 			<p>8.465.878,68</p> 			</td> 			<td> 			<p>212º45'07"</p> 			</td> 			<td> 			<p>    24,40 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>387.167,47</p> 			</td> 			<td> 			<p>8.465.858,16</p> 			</td> 			<td> 			<p>302º44'31"</p> 			</td> 			<td> 			<p>    30,51 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 744,34m²<br> 			Perímetro: 109,81m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Reservatório Apoiado de Distribuição - RAD Jardim Tropical - 200m³<br>MUNICÍPIO: Jequié - Bahia<br>LOCALIDADE: Loteamento Granjas Reunidas Provisão, Quadra 10</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>387.141,81</td><td>8.465.874,66</td><td>32º45'07"</td><td>24,40</td></tr>
+<tr><td>V2</td><td>V3</td><td>387.155,01</td><td>8.465.895,18</td><td>122º44'31"</td><td>30,51</td></tr>
+<tr><td>V3</td><td>V4</td><td>387.180,67</td><td>8.465.878,68</td><td>212º45'07"</td><td>24,40</td></tr>
+<tr><td>V4</td><td>V1</td><td>387.167,47</td><td>8.465.858,16</td><td>302º44'31"</td><td>30,51</td></tr>
+<tr><td colspan="6">Área: 744,34m²<br>Perímetro: 109,81m</td></tr>
+</table>

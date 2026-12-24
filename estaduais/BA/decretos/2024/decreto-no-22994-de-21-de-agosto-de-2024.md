@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA <br> 			Imóvel: POÇO (CAPTAÇÃO) <br> 			Município: BANZAÊ.<br> 			Localidade: PEDRA FURADA                                         UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39º WGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte</p> 			</td> 			<td> 			<p>Coord. Este</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8832437,23</p> 			</td> 			<td> 			<p>540486,32</p> 			</td> 			<td> 			<p>124°25'25"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8832433,27</p> 			</td> 			<td> 			<p>540492,09</p> 			</td> 			<td> 			<p>214°25'25"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8832427,50</p> 			</td> 			<td> 			<p>540488,13</p> 			</td> 			<td> 			<p>304°25'25"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8832431,45</p> 			</td> 			<td> 			<p>540482,36</p> 			</td> 			<td> 			<p>34°25'25"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 28,00m<br> 			Área Total: 49,00m2 - 0,0049ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: POÇO (CAPTAÇÃO)<br>Município: BANZAÊ.<br>Localidade: PEDRA FURADA UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39º WGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>V1</td><td>V2</td><td>8832437,23</td><td>540486,32</td><td>124°25'25"</td><td>7,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8832433,27</td><td>540492,09</td><td>214°25'25"</td><td>7,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8832427,50</td><td>540488,13</td><td>304°25'25"</td><td>7,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8832431,45</td><td>540482,36</td><td>34°25'25"</td><td>7,00</td></tr>
+<tr><td colspan="6">Perímetro: 28,00m<br>Área Total: 49,00m2 - 0,0049ha</td></tr>
+</table>

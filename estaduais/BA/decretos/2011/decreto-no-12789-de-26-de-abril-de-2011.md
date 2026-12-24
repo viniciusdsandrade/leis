@@ -44,8 +44,22 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="5">   <p>IUIÚ/MORRO DO DEFUNTO </p>   <p>ÁREA - 49,00m²</p>   <p>POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>657898,5</p>   </td>   <td>   <p>8403535,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>657891,5</p>   </td>   <td>   <p>8403535,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>657891,5</p>   </td>   <td>   <p>8403528,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>657898,5</p>   </td>   <td>   <p>8403528,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º00'00</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">IUIÚ/MORRO DO DEFUNTO<br>ÁREA - 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>657898,5</td><td>8403535,5</td><td>7,00m</td><td>90º00'00</td></tr>
+<tr><td>M 02</td><td>657891,5</td><td>8403535,5</td><td>7,00m</td><td>180º00'00</td></tr>
+<tr><td>M 03</td><td>657891,5</td><td>8403528,5</td><td>7,00m</td><td>270º00'00</td></tr>
+<tr><td>M 04</td><td>657898,5</td><td>8403528,5</td><td>7,00m</td><td>360º00'00</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="5">   <p>IUIÚ/MORRO DO DEFUNTO </p>   <p>ÁREA - 49,00m²</p>   <p>RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>657208,5</p>   </td>   <td>   <p>8402400,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>657201,5</p>   </td>   <td>   <p>8402400,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>657201,5</p>   </td>   <td>   <p>8402393,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>657208,5</p>   </td>   <td>   <p>8402393,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º00'00</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">IUIÚ/MORRO DO DEFUNTO<br>ÁREA - 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>657208,5</td><td>8402400,5</td><td>7,00m</td><td>90º00'00</td></tr>
+<tr><td>M 02</td><td>657201,5</td><td>8402400,5</td><td>7,00m</td><td>180º00'00</td></tr>
+<tr><td>M 03</td><td>657201,5</td><td>8402393,5</td><td>7,00m</td><td>270º00'00</td></tr>
+<tr><td>M 04</td><td>657208,5</td><td>8402393,5</td><td>7,00m</td><td>360º00'00</td></tr>
+</table>

@@ -44,12 +44,39 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table> <tbody> <tr> <td colspan="6"> <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p> <p>IMÓVEL:              RED_10m3 - RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO 10m3</p> <p>MUNICÍPIO:     BOM JESUS DA SERRA</p> <p>LOCALIDADE: MANDACARÚ</p> <p>DATUM:             WGS84</p> <p>MERID. CENTRAL:                                        39º EGr</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8411694.78</p> </td> <td> <p>332918.26</p> </td> <td> <p>93º31'45"</p> </td> <td> <p>9.10</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8411694.22</p> </td> <td> <p>332927.34</p> </td> <td> <p>183º32'05"</p> </td> <td> <p>6.00</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8411688.23</p> </td> <td> <p>332926.97</p> </td> <td> <p>273º31'45"</p> </td> <td> <p>9.10</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8411688.79</p> </td> <td> <p>332917.89</p> </td> <td> <p>3º32'05"</p> </td> <td> <p>6.00</p> </td> </tr> <tr> <td colspan="2"> <p>Perímetro:           30,20m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Área Total:54,60m²                              0,005460Ha</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: RED_10m3 - RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO 10m3<br>MUNICÍPIO: BOM JESUS DA SERRA<br>LOCALIDADE: MANDACARÚ<br>DATUM: WGS84<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8411694.78</td><td>332918.26</td><td>93º31'45"</td><td>9.10</td></tr>
+<tr><td>M02</td><td>M03</td><td>8411694.22</td><td>332927.34</td><td>183º32'05"</td><td>6.00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8411688.23</td><td>332926.97</td><td>273º31'45"</td><td>9.10</td></tr>
+<tr><td>M04</td><td>M01</td><td>8411688.79</td><td>332917.89</td><td>3º32'05"</td><td>6.00</td></tr>
+<tr><td colspan="2">Perímetro: 30,20m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Área Total:54,60m² 0,005460Ha</td><td></td><td></td><td></td></tr>
+</table>
 
 ## ANEXO II
 
-<table> <tbody> <tr> <td colspan="6"> <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p> <p>IMÓVEL:           RED_5m3 - RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO 5m3</p> <p>MUNICÍPIO:     BOM JESUS DA SERRA</p> <p>LOCALIDADE: TÁBUA</p> <p>DATUM:             WGS84</p> <p>MERID. CENTRAL:                                        39º EGr</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8412475.90</p> </td> <td> <p>328644.20</p> </td> <td> <p>144º42'37"</p> </td> <td> <p>6.00</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8412471.00</p> </td> <td> <p>328647.67</p> </td> <td> <p>234º45'19"</p> </td> <td> <p>9.10</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8412465.75</p> </td> <td> <p>328640.24</p> </td> <td> <p>324º41'43"</p> </td> <td> <p>6.00</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8412470.65</p> </td> <td> <p>328636.77</p> </td> <td> <p>54º46'45"</p> </td> <td> <p>9.10</p> </td> </tr> <tr> <td colspan="2"> <p>Perímetro:           30,20m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Área Total:54,61m²                              0,005461Ha</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: RED_5m3 - RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO 5m3<br>MUNICÍPIO: BOM JESUS DA SERRA<br>LOCALIDADE: TÁBUA<br>DATUM: WGS84<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8412475.90</td><td>328644.20</td><td>144º42'37"</td><td>6.00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8412471.00</td><td>328647.67</td><td>234º45'19"</td><td>9.10</td></tr>
+<tr><td>M03</td><td>M04</td><td>8412465.75</td><td>328640.24</td><td>324º41'43"</td><td>6.00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8412470.65</td><td>328636.77</td><td>54º46'45"</td><td>9.10</td></tr>
+<tr><td colspan="2">Perímetro: 30,20m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Área Total:54,61m² 0,005461Ha</td><td></td><td></td><td></td></tr>
+</table>
 
 ## ANEXO III
 
-<table> <tbody> <tr> <td colspan="6"> <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p> <p>IMÓVEL:           RED_10m3 - RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO 10m3</p> <p>MUNICÍPIO:     BOM JESUS DA SERRA</p> <p>LOCALIDADE: SEGREDO</p> <p>DATUM:             WGS84</p> <p>MERID. CENTRAL:                                        39º EGr</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8413888.95</p> </td> <td> <p>328029.75</p> </td> <td> <p>93º54'22"</p> </td> <td> <p>9.10</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8413888.33</p> </td> <td> <p>328038.83</p> </td> <td> <p>183º55'20"</p> </td> <td> <p>5.99</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8413882.35</p> </td> <td> <p>328038.42</p> </td> <td> <p>273º50'36"</p> </td> <td> <p>9.10</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8413882.96</p> </td> <td> <p>328029.34</p> </td> <td> <p>3º54'56"</p> </td> <td> <p>6.00</p> </td> </tr> <tr> <td colspan="2"> <p>Perímetro:           30,20m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Área Total:54,60m²                              0,005460Ha</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: RED_10m3 - RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO 10m3<br>MUNICÍPIO: BOM JESUS DA SERRA<br>LOCALIDADE: SEGREDO<br>DATUM: WGS84<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8413888.95</td><td>328029.75</td><td>93º54'22"</td><td>9.10</td></tr>
+<tr><td>M02</td><td>M03</td><td>8413888.33</td><td>328038.83</td><td>183º55'20"</td><td>5.99</td></tr>
+<tr><td>M03</td><td>M04</td><td>8413882.35</td><td>328038.42</td><td>273º50'36"</td><td>9.10</td></tr>
+<tr><td>M04</td><td>M01</td><td>8413882.96</td><td>328029.34</td><td>3º54'56"</td><td>6.00</td></tr>
+<tr><td colspan="2">Perímetro: 30,20m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Área Total:54,60m² 0,005460Ha</td><td></td><td></td><td></td></tr>
+</table>

@@ -42,4 +42,20 @@ Cícero de Carvalho Monteiro
 
 Secretário de Desenvolvimento Urbano
 
-<table> <tbody> <tr> <td colspan="4"> <p>ANEXO ÚNICO</p> </td> </tr> <tr> <td colspan="4"> <p>Poligonal utilidade Pública - SAD 69</p> </td> </tr> <tr> <td colspan="4"> <p>2ª Travessa Barletta, nº 15 </p> </td> </tr> <tr> <td> <p>Pontos</p> </td> <td colspan="2"> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>Ponto 01</p> </td> <td colspan="2"> <p>554951,16</p> </td> <td> <p>8566718,73</p> </td> </tr> <tr> <td> <p>Ponto 02</p> </td> <td colspan="2"> <p>554961,47</p> </td> <td> <p>8566724,23</p> </td> </tr> <tr> <td> <p>Ponto 03</p> </td> <td colspan="2"> <p>554966,06</p> </td> <td> <p>8566716,32</p> </td> </tr> <tr> <td> <p>Ponto 04</p> </td> <td colspan="2"> <p>554968,20</p> </td> <td> <p>8566717,29</p> </td> </tr> <tr> <td> <p>Ponto 05</p> </td> <td colspan="2"> <p>554971,36</p> </td> <td> <p>8566711,87</p> </td> </tr> <tr> <td> <p>Ponto 06</p> </td> <td colspan="2"> <p>554969,17</p> </td> <td> <p>8566710,50</p> </td> </tr> <tr> <td> <p>Ponto 07</p> </td> <td colspan="2"> <p>554978,37</p> </td> <td> <p>8566692,31</p> </td> </tr> <tr> <td> <p>Ponto 08</p> </td> <td colspan="2"> <p>554968,05</p> </td> <td> <p>8566686,97</p> </td> </tr> <tr> <td colspan="4"> <p> </p> </td> </tr> <tr> <td colspan="2"> <p>Área da Poligonal :</p> </td> <td colspan="2"> <p>443,76 m²</p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="4">ANEXO ÚNICO</td></tr>
+<tr><td colspan="4">Poligonal utilidade Pública - SAD 69</td></tr>
+<tr><td colspan="4">2ª Travessa Barletta, nº 15</td></tr>
+<tr><td>Pontos</td><td colspan="2">X</td><td>Y</td></tr>
+<tr><td>Ponto 01</td><td colspan="2">554951,16</td><td>8566718,73</td></tr>
+<tr><td>Ponto 02</td><td colspan="2">554961,47</td><td>8566724,23</td></tr>
+<tr><td>Ponto 03</td><td colspan="2">554966,06</td><td>8566716,32</td></tr>
+<tr><td>Ponto 04</td><td colspan="2">554968,20</td><td>8566717,29</td></tr>
+<tr><td>Ponto 05</td><td colspan="2">554971,36</td><td>8566711,87</td></tr>
+<tr><td>Ponto 06</td><td colspan="2">554969,17</td><td>8566710,50</td></tr>
+<tr><td>Ponto 07</td><td colspan="2">554978,37</td><td>8566692,31</td></tr>
+<tr><td>Ponto 08</td><td colspan="2">554968,05</td><td>8566686,97</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="2">Área da Poligonal :</td><td colspan="2">443,76 m²</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+</table>

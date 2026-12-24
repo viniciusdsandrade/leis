@@ -40,7 +40,21 @@ PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 06 de julho de 1981.
 
 REESTRUTURADOS PELA LEI Nº 3801, DE 16.06.80
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>GRUPOS OCUPACIONAIS</p> 			</td> 			<td> 			<p>CATEGORIAS FUNCIONAIS</p> 			</td> 			<td> 			<p>NÍVEL</p> 			</td> 			<td> 			<p>CLASSE</p> 			</td> 			<td> 			<p>VALOR</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td rowspan="2"> 			<p>Técnico de Pesquisa-Técnico de Restauração</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>A</p> 			</td> 			<td> 			<p>9.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>B</p> 			</td> 			<td> 			<p>10.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>C</p> 			</td> 			<td> 			<p>11.000,00</p> 			</td> 		</tr> 		<tr> 			<td rowspan="2"> 			<p>Outras Atividades de Nível Médio</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>A</p> 			</td> 			<td> 			<p>12.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>B</p> 			</td> 			<td> 			<p>13.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>C</p> 			</td> 			<td> 			<p>14.000,00</p> 			</td> 		</tr> 		<tr> 			<td rowspan="2"> 			<p>Artesanato e Outras Profissões</p> 			</td> 			<td> 			<p>Artífice de Restauração</p> 			</td> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>A</p> 			</td> 			<td> 			<p>4.795,20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>B</p> 			</td> 			<td> 			<p>4.795,20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>C</p> 			</td> 			<td> 			<p>4.795,20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>.</p> 			</td> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>A</p> 			</td> 			<td> 			<p>4.795,20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>B</p> 			</td> 			<td> 			<p>4.950,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>-</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>C</p> 			</td> 			<td> 			<p>5.250,00</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td>GRUPOS OCUPACIONAIS</td><td>CATEGORIAS FUNCIONAIS</td><td>NÍVEL</td><td>CLASSE</td><td>VALOR</td></tr>
+<tr><td></td><td rowspan="2">Técnico de Pesquisa-Técnico de Restauração</td><td>1</td><td>A</td><td>9.000,00</td></tr>
+<tr><td></td><td></td><td>B</td><td>10.000,00</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td>11.000,00</td></tr>
+<tr><td rowspan="2">Outras Atividades de Nível Médio</td><td></td><td>2</td><td>A</td><td>12.000,00</td></tr>
+<tr><td></td><td></td><td>B</td><td>13.000,00</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td>14.000,00</td></tr>
+<tr><td rowspan="2">Artesanato e Outras Profissões</td><td>Artífice de Restauração</td><td>2</td><td>A</td><td>4.795,20</td></tr>
+<tr><td></td><td></td><td>B</td><td>4.795,20</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td>4.795,20</td></tr>
+<tr><td></td><td>.</td><td>3</td><td>A</td><td>4.795,20</td></tr>
+<tr><td></td><td></td><td></td><td>B</td><td>4.950,00</td></tr>
+<tr><td>-</td><td></td><td></td><td>C</td><td>5.250,00</td></tr>
+</table>
 
 FORMULÁRIO 1 - ENQUADRAMENTO COM IDENTIDADE DE NOMENCLATURA
 

@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: Lauro de Freitas - Bahia<br> 			LOCALIDADE: Rua Marginal II, 326.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8.576.399,0808</p> 			</td> 			<td> 			<p>572.666,7421</p> 			</td> 			<td> 			<p>209º25'03,74''</p> 			</td> 			<td> 			<p>56,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8.576.350,3013</p> 			</td> 			<td> 			<p>572.639,2364</p> 			</td> 			<td> 			<p>119º24'56,92''</p> 			</td> 			<td> 			<p>1,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8.576.349,8102</p> 			</td> 			<td> 			<p>572.640,1074</p> 			</td> 			<td> 			<p>29º25'04,24''</p> 			</td> 			<td> 			<p>56,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8.576.398,5896</p> 			</td> 			<td> 			<p>572.667,6132</p> 			</td> 			<td> 			<p>299º25'04,76''</p> 			</td> 			<td> 			<p>1,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 114,00m<br> 			Área: 56,00m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Lauro de Freitas - Bahia<br>LOCALIDADE: Rua Marginal II, 326.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.576.399,0808</td><td>572.666,7421</td><td>209º25'03,74''</td><td>56,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.576.350,3013</td><td>572.639,2364</td><td>119º24'56,92''</td><td>1,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.576.349,8102</td><td>572.640,1074</td><td>29º25'04,24''</td><td>56,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.576.398,5896</td><td>572.667,6132</td><td>299º25'04,76''</td><td>1,00</td></tr>
+<tr><td colspan="6">Perímetro: 114,00m<br>Área: 56,00m²</td></tr>
+</table>

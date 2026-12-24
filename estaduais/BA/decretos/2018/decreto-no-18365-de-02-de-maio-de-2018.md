@@ -42,4 +42,13 @@ Wilson Alves de Brito Filho
 
 Secretário de Infraestrutura Hídrica e Saneamento em exercício
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO ÚNICO<br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: POÇO 10<br> MUNICÍPIO: RIO DO PIRES<br> LOCALIDADE: LAGOA DO DOURADO</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>C1</p> </td> <td> <p>C2</p> </td> <td> <p>8.546.852,890</p> </td> <td> <p>794.863,290</p> </td> <td> <p>330º27'40,3839''</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>C2</p> </td> <td> <p>C3</p> </td> <td> <p>8.546.861,590</p> </td> <td> <p>794.858,360</p> </td> <td> <p>240º27'40,3839''</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>C3</p> </td> <td> <p>C4</p> </td> <td> <p>8.546.856,660</p> </td> <td> <p>794.849,660</p> </td> <td> <p>150º27'40,3839''</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>C4</p> </td> <td> <p>C5</p> </td> <td> <p>8.546.847,960</p> </td> <td> <p>794.854,590</p> </td> <td> <p>  60º43'51,9066''</p> </td> <td> <p>   6,00</p> </td> </tr> <tr> <td> <p>C5</p> </td> <td> <p>C6</p> </td> <td> <p>8.546.850,880</p> </td> <td> <p>794.859,800</p> </td> <td> <p>60º03'39,6580''</p> </td> <td> <p>   4,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total = 100,14m²<br> Perímetro = 39,9991m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: POÇO 10<br>MUNICÍPIO: RIO DO PIRES<br>LOCALIDADE: LAGOA DO DOURADO</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>C1</td><td>C2</td><td>8.546.852,890</td><td>794.863,290</td><td>330º27'40,3839''</td><td>10,00</td></tr>
+<tr><td>C2</td><td>C3</td><td>8.546.861,590</td><td>794.858,360</td><td>240º27'40,3839''</td><td>10,00</td></tr>
+<tr><td>C3</td><td>C4</td><td>8.546.856,660</td><td>794.849,660</td><td>150º27'40,3839''</td><td>10,00</td></tr>
+<tr><td>C4</td><td>C5</td><td>8.546.847,960</td><td>794.854,590</td><td>60º43'51,9066''</td><td>6,00</td></tr>
+<tr><td>C5</td><td>C6</td><td>8.546.850,880</td><td>794.859,800</td><td>60º03'39,6580''</td><td>4,00</td></tr>
+<tr><td colspan="6">Área Total = 100,14m²<br>Perímetro = 39,9991m</td></tr>
+</table>

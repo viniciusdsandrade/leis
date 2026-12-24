@@ -22,7 +22,10 @@ D E C R E T A
 
 **Art. 1º** - Fica alterado, na conformidade do quadro anexo , que integra o presente decreto, o Plano Especial de Aplicação do órgão em Regime Especial de Administração Direta abaixo indicado:
 
-<table>  <tr>   <td>   <p>CODIGO</p>   </td>   <td>   <p>DENOMINAÇÃO</p>   </td>   <td>   <p>TOTAL                    (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>11.53</p>   </td>   <td>   <p>Arquivo Público do Estado da Bahia - APEB</p>   </td>   <td>   <p>117.202</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>TOTAL ACUMULADO DO ESTADO</p>   </td>   <td>   <p>140.501.839</p>   </td>  </tr> </table>
+| CODIGO | DENOMINAÇÃO | TOTAL (R$1,00) |
+| --- | --- | --- |
+| 11.53 | Arquivo Público do Estado da Bahia - APEB | 117.202 |
+|  | TOTAL ACUMULADO DO ESTADO | 140.501.839 |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação, retroagindo seus efeitos a 07 de junho do ano em curso.
 

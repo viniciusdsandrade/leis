@@ -40,7 +40,10 @@ IV -o § 5º do art. 572 (Conv. ICMS 55/06):
 
 V -o item 07-A do Anexo 86 (Prot. ICMS 16/06), com efeitos a partir de 14 de julho de 2006:
 
-<table>  <tr>   <td>   <p>ITEM</p>   </td>   <td>   <p>MERCADORIA</p>   </td>   <td>   <p>ACORDO</p>   </td>   <td>   <p>ESTADOS SIGNATÁRIOS</p>   </td>   <td>   <p>BASE DE CÁLCULO</p>   </td>   <td>   <p>M.V.A. (atacado/industria)</p>   </td>  </tr>  <tr>   <td>   <p>07-A</p>   </td>   <td>   <p>AEHC ou álcool para uso  não automotivo, transportado a granel</p>   </td>   <td>   <p>Protocolo ICMS 17/04</p>   </td>   <td>   <p>AL, BA, CE, MA, PB, PE, PI, RO, RN e SE</p>   </td>   <td colspan="2">   <p>Ver o art. 515-C</p>   </td>  </tr> </table>
+<table>
+<tr><td>ITEM</td><td>MERCADORIA</td><td>ACORDO</td><td>ESTADOS SIGNATÁRIOS</td><td>BASE DE CÁLCULO</td><td>M.V.A. (atacado/industria)</td></tr>
+<tr><td>07-A</td><td>AEHC ou álcool para uso não automotivo, transportado a granel</td><td>Protocolo ICMS 17/04</td><td>AL, BA, CE, MA, PB, PE, PI, RO, RN e SE</td><td colspan="2">Ver o art. 515-C</td></tr>
+</table>
 
 **Art. 2º** - Ficam acrescentados ao Regulamento do ICMS, aprovado pelo Decreto nº 6.284, de 14 de março de 1997 , os seguintes dispositivos:
 
@@ -352,7 +355,10 @@ II -o art. 3º- F , produzindo efeitos a partir de 1º de agosto de 2006:
 
 III - os itens 6-A e 8-C ao anexo único , produzindo efeitos a partir de 1º de agosto de 2006:
 
-<table>  <tr>   <td>   <p>ITEM</p>   </td>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>ATIVIDADE ECONÔMICA</p>   </td>  </tr>  <tr>   <td>   <p>6  A</p>   </td>   <td>   <p>5136-5/99</p>   </td>   <td>   <p>Comércio atacadista de outras bebidas em geral</p>   </td>  </tr>  <tr>   <td>   <p>8  C</p>   </td>   <td>   <p>5142-0/01</p>   </td>   <td>   <p>Comércio atacadista de artigos do vestuário e   complementos (exclusive profissionais e de    segurança)</p>   </td>  </tr> </table>
+| ITEM | CÓDIGO | ATIVIDADE ECONÔMICA |
+| --- | --- | --- |
+| 6 A | 5136-5/99 | Comércio atacadista de outras bebidas em geral |
+| 8 C | 5142-0/01 | Comércio atacadista de artigos do vestuário e complementos (exclusive profissionais e de segurança) |
 
 **Art. 6º** - Passam a vigorar com a redação abaixo os seguintes dispositivos do Decreto nº 7.907, de 13 de fevereiro de 2001 :
 

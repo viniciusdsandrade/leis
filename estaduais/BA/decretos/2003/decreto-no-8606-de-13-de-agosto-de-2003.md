@@ -288,19 +288,429 @@ II - no Anexo 3:
 
 a) ficam alterados os seguintes códigos e atividades:
 
-<table> <tbody> <tr> <td> <p><strong>CNAE-F</strong></p> </td> <td> <p><strong>DENOMINAÇÃO</strong></p> </td> </tr> <tr> <td> <p>0145-7/01</p> </td> <td> <p>Criação de frangos para corte</p> </td> </tr> <tr> <td> <p>1410-9/02</p> </td> <td> <p>Extração de granito </p> </td> </tr> <tr> <td> <p>1410-9/03</p> </td> <td> <p>Extração de mármore </p> </td> </tr> <tr> <td> <p>1410-9/05</p> </td> <td> <p>Extração de gesso e caulim </p> </td> </tr> <tr> <td> <p>1555-5/00</p> </td> <td> <p>Fabricação de farinha de milho e derivados</p> </td> </tr> <tr> <td> <p>1600-4/01</p> </td> <td> <p>Fabricação de cigarros</p> </td> </tr> <tr> <td> <p>1600-4/02</p> </td> <td> <p>Fabricação de fumo em rolo, ou em corda e outros produtos do fumo - exceto cigarros, cigarrilhas e charutos</p> </td> </tr> <tr> <td> <p>1719-1/00</p> </td> <td> <p>Beneficiamento de outras fibras têxteis naturais - exceto algodão</p> </td> </tr> <tr> <td> <p>1722-1/00</p> </td> <td> <p>Fiação de outras fibras têxteis naturais - exceto algodão</p> </td> </tr> <tr> <td> <p>1724-8/00</p> </td> <td> <p>Fabricação de linhas e fios para costurar e bordar</p> </td> </tr> <tr> <td> <p>1732-9/00</p> </td> <td> <p>Tecelagem de fios de fibras têxteis naturais - exceto algodão</p> </td> </tr> <tr> <td> <p>1811-2/01</p> </td> <td> <p>Confecção de peças íntimas, blusas, camisas e semelhantes, exceto sob medida</p> </td> </tr> <tr> <td> <p>1811-2/02</p> </td> <td> <p>Confecção, sob medida, de roupas íntimas, blusas, camisas e semelhantes</p> </td> </tr> <tr> <td> <p>1812-0/01</p> </td> <td> <p>Confecção de peças de vestuário, exceto roupas íntimas, blusas camisas e semelhantes e as confeccionadas sob medida</p> </td> </tr> <tr> <td> <p>1812-0/02</p> </td> <td> <p>Confecção, sob medida, de outras peças do vestuário, exceto roupas íntimas, blusas, camisas e semelhantes</p> </td> </tr> <tr> <td> <p>2413-9/00</p> </td> <td> <p>Fabricação de adubos e fertilizantes</p> </td> </tr> <tr> <td> <p>2691-3/03</p> </td> <td> <p>Aparelhamento de placas e execução de trabalhos em mármore, granito, ardósia e outras pedras</p> </td> </tr> <tr> <td> <p>3121-6/00</p> </td> <td> <p>Fab. de subestações, quadros de comando, reguladores de voltagem e outros ap e equip para distribuição e controle de energia, inclusive peças</p> </td> </tr> <tr> <td> <p>4512-8/01</p> </td> <td> <p>Fundações destinadas à construção civil</p> </td> </tr> <tr> <td> <p>4523-3/00</p> </td> <td> <p>Obras de arte especiais</p> </td> </tr> <tr> <td> <p>4525-0/01</p> </td> <td> <p>Montagem de estruturas metálicas, exceto temporárias</p> </td> </tr> <tr> <td> <p>4525-0/02</p> </td> <td> <p>Montagem e desmontagem de andaimes e outras estruturas temporárias</p> </td> </tr> <tr> <td> <p>5020-2/05</p> </td> <td> <p>Serviços de manutenção e reparação e instalação de acessorios para veículosde ar cond. para veículos automotores</p> </td> </tr> <tr> <td> <p>5121-7/09</p> </td> <td> <p>Comércio atacadista de produtos agrícolas in natura com atividade de fracionamento e acondicionamento associada</p> </td> </tr> <tr> <td> <p>5132-2/03</p> </td> <td> <p>Comércio atacadista de cereais e leguminosas beneficiados, farinhas, amidos e féculas, com atividade de fracionamento e acond. associada</p> </td> </tr> <tr> <td> <p>5136-5/03</p> </td> <td> <p>Comércio atacadista de bebidas com atividade de fracionamento e acondicionamento associada</p> </td> </tr> <tr> <td> <p>5139-0/09</p> </td> <td> <p>Comércio atacadista de outros produtos alimentícios não especificados anteriormente, com atividade de fracionamento e acond. associada</p> </td> </tr> <tr> <td> <p>5145-4/03</p> </td> <td> <p>Comércio atacadista de instrumentos e materiais médico-cirúrgico- hospitalares e laboratoriais</p> </td> </tr> <tr> <td> <p>5149-7/07</p> </td> <td> <p>Comércio atacadista de produtos de higiene, limpeza e conservação domiciliar, com atividade de fracionamento e acondicionamento associada</p> </td> </tr> <tr> <td> <p>5152-7/00</p> </td> <td> <p>Comércio atacadista de produtos extrativos de origem mineral - exceto combustíveis</p> </td> </tr> <tr> <td> <p>5153-5/04</p> </td> <td> <p>Comércio atacadista de tintas, vernizes e similares</p> </td> </tr> <tr> <td> <p>5169-1/01</p> </td> <td> <p>Comércio atacadista de máquinas, aparelhos e equipamentos para uso industrial; suas peças e acessórios</p> </td> </tr> <tr> <td> <p>5169-1/02</p> </td> <td> <p>Comércio atacadista de máquinas, aparelhos, equipamentos e materiais odonto-medico-hospitalares e laboratoriais; suas peças e acessórios</p> </td> </tr> <tr> <td> <p>5169-1/03</p> </td> <td> <p>Comércio atacadista de bombas e compressores;  suas peças e acessórios</p> </td> </tr> <tr> <td> <p>5169-1/99</p> </td> <td> <p>Comércio atacadista de máquinas, aparelhos e equipamentos para outros usos não especificados anteriormente; suas peças e acessórios</p> </td> </tr> <tr> <td> <p>5241-8/01</p> </td> <td> <p>Comércio varejista de produtos farmacêuticos - sem manipulação</p> </td> </tr> <tr> <td> <p>5241-8/02</p> </td> <td> <p>Comércio varejista de produtos farmacêuticos homeopáticos</p> </td> </tr> <tr> <td> <p>5241-8/03</p> </td> <td> <p>Comércio varejista de produtos farmacêuticos - com manipulação</p> </td> </tr> <tr> <td> <p>5244-2/99</p> </td> <td> <p>Comércio varejista de  materiais de construção não especificados anteriormente</p> </td> </tr> <tr> <td> <p>6321-5/02</p> </td> <td> <p>Operação de pontes, túneis e rodovias e serviços relacionados</p> </td> </tr> <tr> <td> <p>6591-9/00</p> </td> <td> <p>Fundos de investimento</p> </td> </tr> <tr> <td> <p>6621-4/00</p> </td> <td> <p>Previdência complementar fechada</p> </td> </tr> <tr> <td> <p>6622-2/00</p> </td> <td> <p>Previdência complementar aberta</p> </td> </tr> <tr> <td> <p>6720-2/01</p> </td> <td> <p>Corretores e agentes de seguros e de planos de previdência complementar e de saúde</p> </td> </tr> <tr> <td> <p>6720-2/99</p> </td> <td> <p>Outras atividades auxiliares dos seguros e da previdência complementar, não especificadas anteriormente</p> </td> </tr> <tr> <td> <p>7210-9/00</p> </td> <td> <p>Consultoria em hardwere</p> </td> </tr> <tr> <td> <p>7240-0/00</p> </td> <td> <p>Atividades de banco de dados e distribuição online de conteúdo eletrônico</p> </td> </tr> <tr> <td> <p>7470-5/02</p> </td> <td> <p>Atividade de imunização e controle de pragas urbanas</p> </td> </tr> <tr> <td> <p>7499-3/02</p> </td> <td> <p>Serviços de fotocópias</p> </td> </tr> <tr> <td> <p>7499-3/07</p> </td> <td> <p>Serviços de organização de festas e eventos - exceto culturais e desportivos</p> </td> </tr> <tr> <td> <p>9261-4/05</p> </td> <td> <p>Atividades de condicionamento físico</p> </td> </tr> <tr> <td> <p>9309-2/02</p> </td> <td> <p>Alojamento, higiene e embelezamento de animais</p> </td> </tr> </tbody> </table>
+| **CNAE-F** | **DENOMINAÇÃO** |
+| --- | --- |
+| 0145-7/01 | Criação de frangos para corte |
+| 1410-9/02 | Extração de granito |
+| 1410-9/03 | Extração de mármore |
+| 1410-9/05 | Extração de gesso e caulim |
+| 1555-5/00 | Fabricação de farinha de milho e derivados |
+| 1600-4/01 | Fabricação de cigarros |
+| 1600-4/02 | Fabricação de fumo em rolo, ou em corda e outros produtos do fumo - exceto cigarros, cigarrilhas e charutos |
+| 1719-1/00 | Beneficiamento de outras fibras têxteis naturais - exceto algodão |
+| 1722-1/00 | Fiação de outras fibras têxteis naturais - exceto algodão |
+| 1724-8/00 | Fabricação de linhas e fios para costurar e bordar |
+| 1732-9/00 | Tecelagem de fios de fibras têxteis naturais - exceto algodão |
+| 1811-2/01 | Confecção de peças íntimas, blusas, camisas e semelhantes, exceto sob medida |
+| 1811-2/02 | Confecção, sob medida, de roupas íntimas, blusas, camisas e semelhantes |
+| 1812-0/01 | Confecção de peças de vestuário, exceto roupas íntimas, blusas camisas e semelhantes e as confeccionadas sob medida |
+| 1812-0/02 | Confecção, sob medida, de outras peças do vestuário, exceto roupas íntimas, blusas, camisas e semelhantes |
+| 2413-9/00 | Fabricação de adubos e fertilizantes |
+| 2691-3/03 | Aparelhamento de placas e execução de trabalhos em mármore, granito, ardósia e outras pedras |
+| 3121-6/00 | Fab. de subestações, quadros de comando, reguladores de voltagem e outros ap e equip para distribuição e controle de energia, inclusive peças |
+| 4512-8/01 | Fundações destinadas à construção civil |
+| 4523-3/00 | Obras de arte especiais |
+| 4525-0/01 | Montagem de estruturas metálicas, exceto temporárias |
+| 4525-0/02 | Montagem e desmontagem de andaimes e outras estruturas temporárias |
+| 5020-2/05 | Serviços de manutenção e reparação e instalação de acessorios para veículosde ar cond. para veículos automotores |
+| 5121-7/09 | Comércio atacadista de produtos agrícolas in natura com atividade de fracionamento e acondicionamento associada |
+| 5132-2/03 | Comércio atacadista de cereais e leguminosas beneficiados, farinhas, amidos e féculas, com atividade de fracionamento e acond. associada |
+| 5136-5/03 | Comércio atacadista de bebidas com atividade de fracionamento e acondicionamento associada |
+| 5139-0/09 | Comércio atacadista de outros produtos alimentícios não especificados anteriormente, com atividade de fracionamento e acond. associada |
+| 5145-4/03 | Comércio atacadista de instrumentos e materiais médico-cirúrgico- hospitalares e laboratoriais |
+| 5149-7/07 | Comércio atacadista de produtos de higiene, limpeza e conservação domiciliar, com atividade de fracionamento e acondicionamento associada |
+| 5152-7/00 | Comércio atacadista de produtos extrativos de origem mineral - exceto combustíveis |
+| 5153-5/04 | Comércio atacadista de tintas, vernizes e similares |
+| 5169-1/01 | Comércio atacadista de máquinas, aparelhos e equipamentos para uso industrial; suas peças e acessórios |
+| 5169-1/02 | Comércio atacadista de máquinas, aparelhos, equipamentos e materiais odonto-medico-hospitalares e laboratoriais; suas peças e acessórios |
+| 5169-1/03 | Comércio atacadista de bombas e compressores; suas peças e acessórios |
+| 5169-1/99 | Comércio atacadista de máquinas, aparelhos e equipamentos para outros usos não especificados anteriormente; suas peças e acessórios |
+| 5241-8/01 | Comércio varejista de produtos farmacêuticos - sem manipulação |
+| 5241-8/02 | Comércio varejista de produtos farmacêuticos homeopáticos |
+| 5241-8/03 | Comércio varejista de produtos farmacêuticos - com manipulação |
+| 5244-2/99 | Comércio varejista de materiais de construção não especificados anteriormente |
+| 6321-5/02 | Operação de pontes, túneis e rodovias e serviços relacionados |
+| 6591-9/00 | Fundos de investimento |
+| 6621-4/00 | Previdência complementar fechada |
+| 6622-2/00 | Previdência complementar aberta |
+| 6720-2/01 | Corretores e agentes de seguros e de planos de previdência complementar e de saúde |
+| 6720-2/99 | Outras atividades auxiliares dos seguros e da previdência complementar, não especificadas anteriormente |
+| 7210-9/00 | Consultoria em hardwere |
+| 7240-0/00 | Atividades de banco de dados e distribuição online de conteúdo eletrônico |
+| 7470-5/02 | Atividade de imunização e controle de pragas urbanas |
+| 7499-3/02 | Serviços de fotocópias |
+| 7499-3/07 | Serviços de organização de festas e eventos - exceto culturais e desportivos |
+| 9261-4/05 | Atividades de condicionamento físico |
+| 9309-2/02 | Alojamento, higiene e embelezamento de animais |
 
 b) ficam acrescentados os seguintes códigos e atividades:
 
-<table> <tbody> <tr> <td> <p><strong>CNAE-F</strong></p> </td> <td> <p>DENOMINAÇÃO</p> </td> </tr> <tr> <td> <p>0145-7/05</p> </td> <td> <p>Criação de outros galináceos - exceto para corte</p> </td> </tr> <tr> <td> <p>0512-6/06</p> </td> <td> <p>Ranicultura</p> </td> </tr> <tr> <td> <p>1324-2/01</p> </td> <td> <p>Extração de minérios de metais preciosos</p> </td> </tr> <tr> <td> <p>1324-2/02</p> </td> <td> <p>Beneficiamento de minério de metais preciosos associado ou em continuação da extração</p> </td> </tr> <tr> <td> <p>1410-9/10</p> </td> <td> <p>Beneficiamento de gesso e caulim associado à extração</p> </td> </tr> <tr> <td> <p>1600-4/04</p> </td> <td> <p>Fabricação de cigarrilhas e charutos</p> </td> </tr> <tr> <td> <p>2029-0/01</p> </td> <td> <p>Fabricação de artefatos diversos de madeira - exceto móveis</p> </td> </tr> <tr> <td> <p>2029-0/02</p> </td> <td> <p>Fabricação de artefatos diversos de bambu, palha, vime, cortiça, material trançado - exceto móveis</p> </td> </tr> <tr> <td> <p>2215-2/00</p> </td> <td> <p>Edição de livros, jornais e revistas</p> </td> </tr> <tr> <td> <p>2216-0/00</p> </td> <td> <p>Edição e impressão de livros</p> </td> </tr> <tr> <td> <p>2217-9/00</p> </td> <td> <p>Edição e impressão de jornais</p> </td> </tr> <tr> <td> <p>2218-7/00</p> </td> <td> <p>Edição e impressão de revistas</p> </td> </tr> <tr> <td> <p>2229-2/03</p> </td> <td> <p>Serviços de acabamentos gráficos</p> </td> </tr> <tr> <td> <p>2321-3/00</p> </td> <td> <p>Refino de Petróleo</p> </td> </tr> <tr> <td> <p>2329-9/01</p> </td> <td> <p>Formulação de Combustíveis</p> </td> </tr> <tr> <td> <p>2329-9/02</p> </td> <td> <p>Refino de óleos lubrificantes</p> </td> </tr> <tr> <td> <p>2429-5/01</p> </td> <td> <p>Produção de carvão vegetal</p> </td> </tr> <tr> <td> <p>2429-5/99</p> </td> <td> <p>Fabricação de outros produtos químicos orgânicos</p> </td> </tr> <tr> <td> <p>2713-8/00</p> </td> <td> <p>Produção de ferro gusa</p> </td> </tr> <tr> <td> <p>2714-6/00</p> </td> <td> <p>Produção de ferroligas</p> </td> </tr> <tr> <td> <p>2723-5/00</p> </td> <td> <p>Produção de semi-acabados de aço</p> </td> </tr> <tr> <td> <p>2724-3/01</p> </td> <td> <p>Produção de laminados planos de aço carbono revestidos ou não</p> </td> </tr> <tr> <td> <p>2724-3/02</p> </td> <td> <p>Produção de laminados planos de aços especiais</p> </td> </tr> <tr> <td> <p>2725-1/01</p> </td> <td> <p>Produção de tubos e canos sem costura</p> </td> </tr> <tr> <td> <p>2725-1/99</p> </td> <td> <p>Produção de outros laminados longos de aço</p> </td> </tr> <tr> <td> <p>2726-0/01</p> </td> <td> <p>Produção de arames de aço</p> </td> </tr> <tr> <td> <p>2726-0/02</p> </td> <td> <p>Produção de relaminados, trefilados e perfilados de aço - exceto arames</p> </td> </tr> <tr> <td> <p>2821-5/00</p> </td> <td> <p>Fabricação de tanques, reservatórios metálicos e caldeiras para aquecimento central</p> </td> </tr> <tr> <td> <p>2822-3/00</p> </td> <td> <p>Fabricação de caldeiras geradoras de vapor - exceto para aquecimento central e para veículos</p> </td> </tr> <tr> <td> <p>2881-9/00</p> </td> <td> <p>Manutenção e reparação de tanques, reservatórios metálicos e caldeiras para aquecimento central</p> </td> </tr> <tr> <td> <p>2882-7/00</p> </td> <td> <p>Manutenção e reparação de caldeiras geradoras de vapor - exceto  para aquecimento central e para veículos</p> </td> </tr> <tr> <td> <p>2911-4/00</p> </td> <td> <p>Fab de motores estacion. de comb. interna, turb. e outras máq. motrizes não elétricas, inclusive peças -exclusive para aviões e veículos rod</p> </td> </tr> <tr> <td> <p>2912-2/00</p> </td> <td> <p>Fabricação de bombas e carneiros hidráulicos, inclusive peças</p> </td> </tr> <tr> <td> <p>2913-0/00</p> </td> <td> <p>Fabricação de válvulas, torneiras e registros, inclusive peças</p> </td> </tr> <tr> <td> <p>2914-9/00</p> </td> <td> <p>Fabricação de compressores, inclusive peças</p> </td> </tr> <tr> <td> <p>2915-7/00</p> </td> <td> <p>Fabricação de equipamentos de transmissão para  fins industriais - inclusive rolamentos e peças</p> </td> </tr> <tr> <td> <p>2921-1/00</p> </td> <td> <p>Fabricação de fornos industriais, aparelhos e equipamentos não-elétricos para instalações térmicas, inclusive peças</p> </td> </tr> <tr> <td> <p>2922-0/00</p> </td> <td> <p>Fabricação de estufas elétricas para fins industriais - inclusive peças</p> </td> </tr> <tr> <td> <p>2924-6/00</p> </td> <td> <p>Fabricação de máquinas e aparelhos de refrigeração e ventilação de uso industrial - inclusive peças</p> </td> </tr> <tr> <td> <p>2929-7/00</p> </td> <td> <p>Fabricação de outras máquinas e equipamentos de uso geral - inclusive peças</p> </td> </tr> <tr> <td> <p>2931-9/00</p> </td> <td> <p>Fabricação de máquinas e equipamentos para agricultura, avicultura e obtenção de produtos animais</p> </td> </tr> <tr> <td> <p>2932-7/00</p> </td> <td> <p>Fabricação de tratores agrícolas - inclusive peças</p> </td> </tr> <tr> <td> <p>2940-8/00</p> </td> <td> <p>Fabricação de máquinas-ferramenta - inclusive peças</p> </td> </tr> <tr> <td> <p>2951-3/00</p> </td> <td> <p>Fabricação de máquinas e equipamentos para a prospecção e a extração de petróleo - inclusive peças</p> </td> </tr> <tr> <td> <p>2952-1/00</p> </td> <td> <p>Fabricação de outras máquinas e equipamentos de uso na extração de mineral e construção - inclusive peças</p> </td> </tr> <tr> <td> <p>2953-0/00</p> </td> <td> <p>Fabricação de tratores de esteira e tratores de uso na extração mineral e construção - inclusive peças</p> </td> </tr> <tr> <td> <p>2954-8/00</p> </td> <td> <p>Fabricação de máquinas e equipamentos de terraplenagem e pavimentação</p> </td> </tr> <tr> <td> <p>2961-0/00</p> </td> <td> <p>Fabricação de máquinas para a indústria metalúrgica, inclusive peças ? exceto máquinas-ferramenta</p> </td> </tr> <tr> <td> <p>2962-9/00</p> </td> <td> <p>Fabricação de máquinas e equipamentos para as industrias alimentar, de bebidas e fumo - inclusive peças</p> </td> </tr> <tr> <td> <p>2963-7/00</p> </td> <td> <p>Fabricação de máquinas e equipamentos para a indústria têxtil - inclusive peças</p> </td> </tr> <tr> <td> <p>2964-5/00</p> </td> <td> <p>Fabricação de máquinas e equipamentos para as indústrias do vestuário e de couro e calçados - inclusive peças</p> </td> </tr> <tr> <td> <p>2965-3/00</p> </td> <td> <p>Fabricação de máquinas e equipamentos para indústrias de celulose, papel e papelão e artefatos - inclusive peças</p> </td> </tr> <tr> <td> <p>2969-6/00</p> </td> <td> <p>Fabricação de outras máquinas e equipamentos de uso específico ? inclusive peças</p> </td> </tr> <tr> <td> <p>2991-2/01</p> </td> <td> <p>Manutenção e reparação de máquinas motrizes não-elétricas</p> </td> </tr> <tr> <td> <p>2991-2/02</p> </td> <td> <p>Manutenção e reparação de bombas e carneiros hidráulicos</p> </td> </tr> <tr> <td> <p>2991-2/03</p> </td> <td> <p>Manutenção e reparação de válvulas industriais</p> </td> </tr> <tr> <td> <p>2991-2/04</p> </td> <td> <p>Manutenção e reparação de compressores</p> </td> </tr> <tr> <td> <p>2991-2/05</p> </td> <td> <p>Manutenção e reparação de equipamentos de transmissão para  fins industriais</p> </td> </tr> <tr> <td> <p>2992-0/01</p> </td> <td> <p>Manutenção e reparação de fornos industriais, aparelhos e equipamentos não-elétricos para instalações térmicas</p> </td> </tr> <tr> <td> <p>2992-0/02</p> </td> <td> <p>Manutenção e reparação de estufas e fornos elétricos para fins industriais</p> </td> </tr> <tr> <td> <p>2992-0/03</p> </td> <td> <p>Manutenção e reparação de máquinas e aparelhos de refrigeração e ventilação para uso industrial e comercial</p> </td> </tr> <tr> <td> <p>2992-0/04</p> </td> <td> <p>Manutenção e reparação de  máquinas, equipamentos  e aparelhos para transporte e elevação de cargas</p> </td> </tr> <tr> <td> <p>2992-0/05</p> </td> <td> <p>Manutenção e reparação de elevadores, escadas e esteiras rolantes de fabricação própria</p> </td> </tr> <tr> <td> <p>2992-0/99</p> </td> <td> <p>Manutenção e reparação de outras máquinas e equipamentos de uso geral.</p> </td> </tr> <tr> <td> <p>2993-9/01</p> </td> <td> <p>Manutenção e reparação de máquinas e equipamentos para agricultura, avicultura e obtenção de produtos animais</p> </td> </tr> <tr> <td> <p>2993-9/02</p> </td> <td> <p>Manutenção e reparação de tratores agrícolas</p> </td> </tr> <tr> <td> <p>2994-7/00</p> </td> <td> <p>Manutenção e reparação de máquinas-ferramenta</p> </td> </tr> <tr> <td> <p>2995-5/01</p> </td> <td> <p>Manutenção e reparação de máquinas e equipamentos para a prospecção e extração de petróleo</p> </td> </tr> <tr> <td> <p>2995-5/02</p> </td> <td> <p>Manutenção e reparação de outras máquinas e equipamentos de uso na extração mineral e construção</p> </td> </tr> <tr> <td> <p>2995-5/03</p> </td> <td> <p>Manutenção e reparação de  tratores de esteira e tratores de uso na extração mineral e construção</p> </td> </tr> <tr> <td> <p>2995-5/04</p> </td> <td> <p>Manutenção e reparação de máquinas e equipamentos de terraplenagem e pavimentação</p> </td> </tr> <tr> <td> <p>2996-3/01</p> </td> <td> <p>Manutenção e reparação de  máquinas para a indústria metalúrgica,</p> </td> </tr> <tr> <td> <p>2996-3/02</p> </td> <td> <p>Manutenção e reparação de máquinas e equipamentos para as industrias alimentar, de bebidas e fumo</p> </td> </tr> <tr> <td> <p>2996-3/03</p> </td> <td> <p>Manutenção e reparação de máquinas e equipamentos para a indústria têxtil</p> </td> </tr> <tr> <td> <p>2996-3/04</p> </td> <td> <p>Manutenção e reparação de de maquinas e equipamentos para as industrias do vestuário e de couros e calçado</p> </td> </tr> <tr> <td> <p>2996-3/05</p> </td> <td> <p>Manutenção e reparação de máquinas e aparelhos para a indústria de celulose, papel e papelão e artefatos</p> </td> </tr> <tr> <td> <p>2996-3/99</p> </td> <td> <p>Manutenção e reparação de outras máquinas e equipamentos de uso específico</p> </td> </tr> <tr> <td> <p>3111-9/00</p> </td> <td> <p>Fabricação de geradores de corrente contínua ou alternada, inclusive peças</p> </td> </tr> <tr> <td> <p>3112-7/00</p> </td> <td> <p>Fabricação de transformadores, indutores, conversores, sincronizadores e semelhantes, inclusive peças</p> </td> </tr> <tr> <td> <p>3113-5/00</p> </td> <td> <p>Fabricação de motores elétricos, inclusive peças</p> </td> </tr> <tr> <td> <p>3181-0/01</p> </td> <td> <p>Manutenção e reparação de geradores de corrente contínua ou alternada</p> </td> </tr> <tr> <td> <p>3181-0/02</p> </td> <td> <p>Manutenção e reparação de transformadores, indutores, conversores, sincronizadores e semelhantes</p> </td> </tr> <tr> <td> <p>3181-0/03</p> </td> <td> <p>Manutenção e reparação de  motores elétricos</p> </td> </tr> <tr> <td> <p>3182-8/00</p> </td> <td> <p>Manutenção e reparação de baterias e acumuladores elétricos - exceto para veículos</p> </td> </tr> <tr> <td> <p>3189-5/00</p> </td> <td> <p>Manutenção e reparação de máquinas e aparelhos e materias elétricos não especificados anteriormente</p> </td> </tr> <tr> <td> <p>3221-2/00</p> </td> <td> <p>Fab. de equip. transmis. de rád. e telev. e de equip. p/estações telefônicas, p/radiotelef e radioteleg.,  de microondas e repet. - inclusive peças</p> </td> </tr> <tr> <td> <p>3222-0/00</p> </td> <td> <p>Fabricação de aparelhos telefônicos, sistemas de intercomunicação e semelhantes, inclusive peças</p> </td> </tr> <tr> <td> <p>3290-5/01</p> </td> <td> <p>Manutenção e reparação de  equipamentos transmissores de rádio e televisão e de equipamentos para estações telefônicas, para radiotelefonia e radiotelegrafia - inclusive de microondas e repetidoras</p> </td> </tr> <tr> <td> <p>3290-5/02</p> </td> <td> <p>Manutenção e reparação de  sistemas  de intercomunicação s semelhantes - exceto telefones</p> </td> </tr> <tr> <td> <p>3320-0/00</p> </td> <td> <p>Fab. de aparelhos e instrumentos de medida, teste e controle - exceto equip. para controle de processos industriais</p> </td> </tr> <tr> <td> <p>3330-8/00</p> </td> <td> <p>Fab. de máq., aparelhos e equip. de sist. eletrônicos dedicados a automação industrial e controle do proc. Produtivo</p> </td> </tr> <tr> <td> <p>3391-0/00</p> </td> <td> <p>Manutenção e reparação de aparelhos e utensílios para usos médico-hospitalares, odontológicos e de laboratório</p> </td> </tr> <tr> <td> <p>3392-8/00</p> </td> <td> <p>Manutenção e reparação de aparelhos e instrumentos de medida, teste e controle - exceto equipamentos para controle de processos industriais</p> </td> </tr> <tr> <td> <p>3393-5/00</p> </td> <td> <p>Manutenção e instalação de máquinas, aparelhos e equipamentos de sistemas eletrônicos dedicados a automação industrial e controle do processo produtivo</p> </td> </tr> <tr> <td> <p>3394-4/00</p> </td> <td> <p>Manutenção e reparação de aparelhos e instrumentos ópticos e cinematográficos</p> </td> </tr> <tr> <td> <p>3449-5/01</p> </td> <td> <p>Fabricação de bancos e estofados para veículos automotores</p> </td> </tr> <tr> <td> <p>3449-5/02</p> </td> <td> <p>Fabricação de peças e acessórios para veículos automotores não classificado em outra subclasse</p> </td> </tr> <tr> <td> <p>4011-8/00</p> </td> <td> <p>Produção (geração) de energia elétrica -inclusive produção integrada</p> </td> </tr> <tr> <td> <p>4012-6/00</p> </td> <td> <p>Transmissão de energia elétrica</p> </td> </tr> <tr> <td> <p>4013-4/00</p> </td> <td> <p>Comercialização de energia elétrica</p> </td> </tr> <tr> <td> <p>4014-2/00</p> </td> <td> <p>Distribuição de energia elétrica</p> </td> </tr> <tr> <td> <p>4100-9/00</p> </td> <td> <p>Captação, tratamento e distribuição de água</p> </td> </tr> <tr> <td> <p>4521-7/01</p> </td> <td> <p>Edificações (residenciais, industriais, comerciais e de serviços)</p> </td> </tr> <tr> <td> <p>4521-7/02</p> </td> <td> <p>Administração de obras</p> </td> </tr> <tr> <td> <p>4522-5/03</p> </td> <td> <p>Obras de urbanização e paisagismo</p> </td> </tr> <tr> <td> <p>4525-0/03</p> </td> <td> <p>Obras de montagem industrial</p> </td> </tr> <tr> <td> <p>4531-4/01</p> </td> <td> <p>Construção de barragens e represas para geração de energia elétrica</p> </td> </tr> <tr> <td> <p>4531-4/02</p> </td> <td> <p>Construção de estações e redes de distribuição de energia elétrica</p> </td> </tr> <tr> <td> <p>4531-4/03</p> </td> <td> <p>Manutenção de redes de distribuição de energia elétrica</p> </td> </tr> <tr> <td> <p>4541-1/01</p> </td> <td> <p>Instalação, e manutenção elétrica em edificações, escadas e esteiras rolantes, exceto de fabricação própria</p> </td> </tr> <tr> <td> <p>4541-1/02</p> </td> <td> <p>Instalação e manutenção e reparação de elevadores, escadas e esteiras rolantes, exceto de fabricação própria</p> </td> </tr> <tr> <td> <p>4550-0/01</p> </td> <td> <p>Obras de alvenaria e reboco</p> </td> </tr> <tr> <td> <p>4550-0/02</p> </td> <td> <p>Obras de acabamento em gesso e estuque</p> </td> </tr> <tr> <td> <p>4550-0/03</p> </td> <td> <p>Impermeabilização em obras de engenharia civil</p> </td> </tr> <tr> <td> <p>4550-0/04</p> </td> <td> <p>Serviços de pintura em edificações em geral</p> </td> </tr> <tr> <td> <p>4550-0/05</p> </td> <td> <p>Instalação de portas, janelas, tetos, divisórias e armários embutidos de qualquer material, inclusive de esquadrias</p> </td> </tr> <tr> <td> <p>4550-0/06</p> </td> <td> <p>Serviços de revestimentos e aplicação de resinas em interiores e exteriores</p> </td> </tr> <tr> <td> <p>4550-0/99</p> </td> <td> <p>Outras obras de acabamento da construção</p> </td> </tr> <tr> <td> <p>5149-7/08</p> </td> <td> <p>Comércio atacadista de jóias, relógios e bijuterias, inclusive pedras preciosas e semi-preciosas lapidadas</p> </td> </tr> <tr> <td> <p>5154-3/03</p> </td> <td> <p>Comércio atacadista de solventes</p> </td> </tr> <tr> <td> <p>5159-4/03</p> </td> <td> <p>Comércio atacadista de produtos siderúrgicos e metalúrgicos - exceto para construção</p> </td> </tr> <tr> <td> <p>5164-0/01</p> </td> <td> <p>Comércio atacadista de máquinas e equipamentos para o comercio, partes e peças</p> </td> </tr> <tr> <td> <p>5164-0/02</p> </td> <td> <p>Comércio atacadista de máquinas e equipamentos para escritório, partes e peças</p> </td> </tr> <tr> <td> <p>5165-9/01</p> </td> <td> <p>Comércio atacadista de equipamentos de informática, partes e peças</p> </td> </tr> <tr> <td> <p>5165-9/02</p> </td> <td> <p>Comércio atacadista de equipamentos de comunicação, partes e peças</p> </td> </tr> <tr> <td> <p>5244-2/07</p> </td> <td> <p>Comércio varejista de cal, areia, pedra britada, tijolos e telhas</p> </td> </tr> <tr> <td> <p>5244-2/08</p> </td> <td> <p>Comércio varejista de material de construção em geral</p> </td> </tr> <tr> <td> <p>5249-3/15</p> </td> <td> <p>Comércio varejistas de produtos saneantes - domissanitários.</p> </td> </tr> <tr> <td> <p>5269-8/00</p> </td> <td> <p>Comércio de água através de carro-pipa</p> </td> </tr> <tr> <td> <p>5513-1/01</p> </td> <td> <p>Hotel</p> </td> </tr> <tr> <td> <p>5513-1/02</p> </td> <td> <p>Apart-Hotel</p> </td> </tr> <tr> <td> <p>5513-1/03</p> </td> <td> <p>Motel</p> </td> </tr> <tr> <td> <p>5519-0/05</p> </td> <td> <p>Pensão</p> </td> </tr> <tr> <td> <p>6340-1/04</p> </td> <td> <p>Orgalização logística do transporte de carga - operador de transporte MULTIMODAL</p> </td> </tr> <tr> <td> <p>6412-2/01</p> </td> <td> <p>Serviço de malote não realizado pelo Correio Nacional</p> </td> </tr> <tr> <td> <p>6412-2/02</p> </td> <td> <p>Serviço de entrega rápida</p> </td> </tr> <tr> <td> <p>6420-3/11</p> </td> <td> <p>Telecomunicação com fio - telefonia fixa comutada</p> </td> </tr> <tr> <td> <p>6420-3/12</p> </td> <td> <p>Telecomunicação com fio -serviços de redes de transporte de telecomunicação (SRTT)</p> </td> </tr> <tr> <td> <p>6420-3/19</p> </td> <td> <p>Outros serviços de telecomunicações com fio</p> </td> </tr> <tr> <td> <p>6420-3/21</p> </td> <td> <p>Telecomunicação sem fio - telefonia móvel celular</p> </td> </tr> <tr> <td> <p>6420-3/22</p> </td> <td> <p>Telecomunicação sem fio - serviço móvel especializado - SME (trunking)</p> </td> </tr> <tr> <td> <p>6420-3/29</p> </td> <td> <p>Outros serviços de telecomunicações sem fio</p> </td> </tr> <tr> <td> <p>6420-3/30</p> </td> <td> <p>Telecomunicações por satélite</p> </td> </tr> <tr> <td> <p>6420-3/40</p> </td> <td> <p>Transmissão e retransmissão de sinais de rádio</p> </td> </tr> <tr> <td> <p>6420-3/51</p> </td> <td> <p>Transmissão e retransmissão de sinais de televisão aberta</p> </td> </tr> <tr> <td> <p>6420-3/52</p> </td> <td> <p>Transmissão e retransmissão de televisão por assinatura</p> </td> </tr> <tr> <td> <p>6420-3/80</p> </td> <td> <p>Provedores de acesso às redes de telecomunicações</p> </td> </tr> <tr> <td> <p>6420-3/91</p> </td> <td> <p>Redes e circuitos especializados - serviço limitado especializado</p> </td> </tr> <tr> <td> <p>6420-3/92</p> </td> <td> <p>Serviço de conexão a redes de telecomunicações públicas</p> </td> </tr> <tr> <td> <p>6420-3/99</p> </td> <td> <p>Outras telecomunicações</p> </td> </tr> <tr> <td> <p>6551-0/01</p> </td> <td> <p>Agências de desenvolvimento ou fomento</p> </td> </tr> <tr> <td> <p>6551-0/02</p> </td> <td> <p>Fundos de desenvolvimento ou fomento</p> </td> </tr> <tr> <td> <p>6559-5/07</p> </td> <td> <p>Concessão de crédito pelas OSCIP</p> </td> </tr> <tr> <td> <p>6593-5/01</p> </td> <td> <p>Licenciamento, compra e venda e leasing de ativos intangíveis não financeiros, exceto direitos autorais.</p> </td> </tr> <tr> <td> <p>6593-5/02</p> </td> <td> <p>Gestão de direitos autorais</p> </td> </tr> <tr> <td> <p>6599-4/08</p> </td> <td> <p>Fundo garantidor de crédito</p> </td> </tr> <tr> <td> <p>6611-7/01</p> </td> <td> <p>Seguros de vida</p> </td> </tr> <tr> <td> <p>6611-7/02</p> </td> <td> <p>Plano de auxilio funeral</p> </td> </tr> <tr> <td> <p>6719-0/04</p> </td> <td> <p>Correspondentes aos serviços bancários</p> </td> </tr> <tr> <td> <p>6719-9/05</p> </td> <td> <p>Representação de bancos estrangeiros</p> </td> </tr> <tr> <td> <p>7139-9/04</p> </td> <td> <p>Aluguel de materiais e equipamentos para eventos</p> </td> </tr> <tr> <td> <p>7221-4/00</p> </td> <td> <p>Desenvolvimento e edição de softwere pronto para uso</p> </td> </tr> <tr> <td> <p>7229-0/00</p> </td> <td> <p>Desenvolvimento de softwere sob encomenda e outras consultorias em softwere</p> </td> </tr> <tr> <td> <p>7411-0/04</p> </td> <td> <p>Agente de propriedade industrial</p> </td> </tr> <tr> <td> <p>7460-8/05</p> </td> <td> <p>Serviços de administração de penitenciárias</p> </td> </tr> <tr> <td> <p>7491-8/05</p> </td> <td> <p>Filmagem de festas e eventos</p> </td> </tr> <tr> <td> <p>7491-8/06</p> </td> <td> <p>Serviços de microfilmagem</p> </td> </tr> <tr> <td> <p>7499-3/10</p> </td> <td> <p>Serviço de medição de consumo de energia elétrica, gás e água</p> </td> </tr> <tr> <td> <p>7499-3/11</p> </td> <td> <p>Emissão de vales alimentação, transporte e similares</p> </td> </tr> <tr> <td> <p>7499-3/12</p> </td> <td> <p>Atividades de intermediação e agenciamento de serviços e negócios em geral sem especialização definida</p> </td> </tr> <tr> <td> <p>7499-3/13</p> </td> <td> <p>Gestão de casas de festas</p> </td> </tr> <tr> <td> <p>8013-6/00</p> </td> <td> <p>Educação infantil - creches</p> </td> </tr> <tr> <td> <p>8014-4/00</p> </td> <td> <p>Educação infantil pré-escola</p> </td> </tr> <tr> <td> <p>8015-2/00</p> </td> <td> <p>Ensino Fundamental</p> </td> </tr> <tr> <td> <p>8020-9/00</p> </td> <td> <p>Ensino médio</p> </td> </tr> <tr> <td> <p>8031-4/00</p> </td> <td> <p>Ensino superior - graduação</p> </td> </tr> <tr> <td> <p>8032-2/00</p> </td> <td> <p>Ensino superior - graduação e pós-graduação</p> </td> </tr> <tr> <td> <p>8033-0/00</p> </td> <td> <p>Ensino superior - pós-graduação e extensão</p> </td> </tr> <tr> <td> <p>8096-9/00</p> </td> <td> <p>Educação profissional de nível técnico</p> </td> </tr> <tr> <td> <p>8099-3/01</p> </td> <td> <p>Formação de condutores</p> </td> </tr> <tr> <td> <p>8099-3/02</p> </td> <td> <p>Curso de pilotagem</p> </td> </tr> <tr> <td> <p>8099-3/03</p> </td> <td> <p>Curso de idiomas</p> </td> </tr> <tr> <td> <p>8099-3/04</p> </td> <td> <p>Cursos de informática</p> </td> </tr> <tr> <td> <p>8099-3/05</p> </td> <td> <p>Cursos de treinamento e desenvolvimento profissional e gerencial</p> </td> </tr> <tr> <td> <p>8099-3/06</p> </td> <td> <p>Cursos ligados às artes e cultura</p> </td> </tr> <tr> <td> <p>8099-3/07</p> </td> <td> <p>Cursos preparatórios de concursos</p> </td> </tr> <tr> <td> <p>8099-3/99</p> </td> <td> <p>Outros cursos de educação continuada ou permanente</p> </td> </tr> <tr> <td> <p>8515-4/06</p> </td> <td> <p>Serviços de terapia de nutrição enteral e parenteral</p> </td> </tr> <tr> <td> <p>9211-8/04</p> </td> <td> <p>Serviços de gravação de som</p> </td> </tr> <tr> <td> <p>9303-6/05</p> </td> <td> <p>Serviço de somato-conservação</p> </td> </tr> <tr> <td> <p>9309-2/03</p> </td> <td> <p>Exploração de máquinas de serviços pessoais acionadas por moeda</p> </td> </tr> </tbody> </table>
+| **CNAE-F** | DENOMINAÇÃO |
+| --- | --- |
+| 0145-7/05 | Criação de outros galináceos - exceto para corte |
+| 0512-6/06 | Ranicultura |
+| 1324-2/01 | Extração de minérios de metais preciosos |
+| 1324-2/02 | Beneficiamento de minério de metais preciosos associado ou em continuação da extração |
+| 1410-9/10 | Beneficiamento de gesso e caulim associado à extração |
+| 1600-4/04 | Fabricação de cigarrilhas e charutos |
+| 2029-0/01 | Fabricação de artefatos diversos de madeira - exceto móveis |
+| 2029-0/02 | Fabricação de artefatos diversos de bambu, palha, vime, cortiça, material trançado - exceto móveis |
+| 2215-2/00 | Edição de livros, jornais e revistas |
+| 2216-0/00 | Edição e impressão de livros |
+| 2217-9/00 | Edição e impressão de jornais |
+| 2218-7/00 | Edição e impressão de revistas |
+| 2229-2/03 | Serviços de acabamentos gráficos |
+| 2321-3/00 | Refino de Petróleo |
+| 2329-9/01 | Formulação de Combustíveis |
+| 2329-9/02 | Refino de óleos lubrificantes |
+| 2429-5/01 | Produção de carvão vegetal |
+| 2429-5/99 | Fabricação de outros produtos químicos orgânicos |
+| 2713-8/00 | Produção de ferro gusa |
+| 2714-6/00 | Produção de ferroligas |
+| 2723-5/00 | Produção de semi-acabados de aço |
+| 2724-3/01 | Produção de laminados planos de aço carbono revestidos ou não |
+| 2724-3/02 | Produção de laminados planos de aços especiais |
+| 2725-1/01 | Produção de tubos e canos sem costura |
+| 2725-1/99 | Produção de outros laminados longos de aço |
+| 2726-0/01 | Produção de arames de aço |
+| 2726-0/02 | Produção de relaminados, trefilados e perfilados de aço - exceto arames |
+| 2821-5/00 | Fabricação de tanques, reservatórios metálicos e caldeiras para aquecimento central |
+| 2822-3/00 | Fabricação de caldeiras geradoras de vapor - exceto para aquecimento central e para veículos |
+| 2881-9/00 | Manutenção e reparação de tanques, reservatórios metálicos e caldeiras para aquecimento central |
+| 2882-7/00 | Manutenção e reparação de caldeiras geradoras de vapor - exceto para aquecimento central e para veículos |
+| 2911-4/00 | Fab de motores estacion. de comb. interna, turb. e outras máq. motrizes não elétricas, inclusive peças -exclusive para aviões e veículos rod |
+| 2912-2/00 | Fabricação de bombas e carneiros hidráulicos, inclusive peças |
+| 2913-0/00 | Fabricação de válvulas, torneiras e registros, inclusive peças |
+| 2914-9/00 | Fabricação de compressores, inclusive peças |
+| 2915-7/00 | Fabricação de equipamentos de transmissão para fins industriais - inclusive rolamentos e peças |
+| 2921-1/00 | Fabricação de fornos industriais, aparelhos e equipamentos não-elétricos para instalações térmicas, inclusive peças |
+| 2922-0/00 | Fabricação de estufas elétricas para fins industriais - inclusive peças |
+| 2924-6/00 | Fabricação de máquinas e aparelhos de refrigeração e ventilação de uso industrial - inclusive peças |
+| 2929-7/00 | Fabricação de outras máquinas e equipamentos de uso geral - inclusive peças |
+| 2931-9/00 | Fabricação de máquinas e equipamentos para agricultura, avicultura e obtenção de produtos animais |
+| 2932-7/00 | Fabricação de tratores agrícolas - inclusive peças |
+| 2940-8/00 | Fabricação de máquinas-ferramenta - inclusive peças |
+| 2951-3/00 | Fabricação de máquinas e equipamentos para a prospecção e a extração de petróleo - inclusive peças |
+| 2952-1/00 | Fabricação de outras máquinas e equipamentos de uso na extração de mineral e construção - inclusive peças |
+| 2953-0/00 | Fabricação de tratores de esteira e tratores de uso na extração mineral e construção - inclusive peças |
+| 2954-8/00 | Fabricação de máquinas e equipamentos de terraplenagem e pavimentação |
+| 2961-0/00 | Fabricação de máquinas para a indústria metalúrgica, inclusive peças ? exceto máquinas-ferramenta |
+| 2962-9/00 | Fabricação de máquinas e equipamentos para as industrias alimentar, de bebidas e fumo - inclusive peças |
+| 2963-7/00 | Fabricação de máquinas e equipamentos para a indústria têxtil - inclusive peças |
+| 2964-5/00 | Fabricação de máquinas e equipamentos para as indústrias do vestuário e de couro e calçados - inclusive peças |
+| 2965-3/00 | Fabricação de máquinas e equipamentos para indústrias de celulose, papel e papelão e artefatos - inclusive peças |
+| 2969-6/00 | Fabricação de outras máquinas e equipamentos de uso específico ? inclusive peças |
+| 2991-2/01 | Manutenção e reparação de máquinas motrizes não-elétricas |
+| 2991-2/02 | Manutenção e reparação de bombas e carneiros hidráulicos |
+| 2991-2/03 | Manutenção e reparação de válvulas industriais |
+| 2991-2/04 | Manutenção e reparação de compressores |
+| 2991-2/05 | Manutenção e reparação de equipamentos de transmissão para fins industriais |
+| 2992-0/01 | Manutenção e reparação de fornos industriais, aparelhos e equipamentos não-elétricos para instalações térmicas |
+| 2992-0/02 | Manutenção e reparação de estufas e fornos elétricos para fins industriais |
+| 2992-0/03 | Manutenção e reparação de máquinas e aparelhos de refrigeração e ventilação para uso industrial e comercial |
+| 2992-0/04 | Manutenção e reparação de máquinas, equipamentos e aparelhos para transporte e elevação de cargas |
+| 2992-0/05 | Manutenção e reparação de elevadores, escadas e esteiras rolantes de fabricação própria |
+| 2992-0/99 | Manutenção e reparação de outras máquinas e equipamentos de uso geral. |
+| 2993-9/01 | Manutenção e reparação de máquinas e equipamentos para agricultura, avicultura e obtenção de produtos animais |
+| 2993-9/02 | Manutenção e reparação de tratores agrícolas |
+| 2994-7/00 | Manutenção e reparação de máquinas-ferramenta |
+| 2995-5/01 | Manutenção e reparação de máquinas e equipamentos para a prospecção e extração de petróleo |
+| 2995-5/02 | Manutenção e reparação de outras máquinas e equipamentos de uso na extração mineral e construção |
+| 2995-5/03 | Manutenção e reparação de tratores de esteira e tratores de uso na extração mineral e construção |
+| 2995-5/04 | Manutenção e reparação de máquinas e equipamentos de terraplenagem e pavimentação |
+| 2996-3/01 | Manutenção e reparação de máquinas para a indústria metalúrgica, |
+| 2996-3/02 | Manutenção e reparação de máquinas e equipamentos para as industrias alimentar, de bebidas e fumo |
+| 2996-3/03 | Manutenção e reparação de máquinas e equipamentos para a indústria têxtil |
+| 2996-3/04 | Manutenção e reparação de de maquinas e equipamentos para as industrias do vestuário e de couros e calçado |
+| 2996-3/05 | Manutenção e reparação de máquinas e aparelhos para a indústria de celulose, papel e papelão e artefatos |
+| 2996-3/99 | Manutenção e reparação de outras máquinas e equipamentos de uso específico |
+| 3111-9/00 | Fabricação de geradores de corrente contínua ou alternada, inclusive peças |
+| 3112-7/00 | Fabricação de transformadores, indutores, conversores, sincronizadores e semelhantes, inclusive peças |
+| 3113-5/00 | Fabricação de motores elétricos, inclusive peças |
+| 3181-0/01 | Manutenção e reparação de geradores de corrente contínua ou alternada |
+| 3181-0/02 | Manutenção e reparação de transformadores, indutores, conversores, sincronizadores e semelhantes |
+| 3181-0/03 | Manutenção e reparação de motores elétricos |
+| 3182-8/00 | Manutenção e reparação de baterias e acumuladores elétricos - exceto para veículos |
+| 3189-5/00 | Manutenção e reparação de máquinas e aparelhos e materias elétricos não especificados anteriormente |
+| 3221-2/00 | Fab. de equip. transmis. de rád. e telev. e de equip. p/estações telefônicas, p/radiotelef e radioteleg., de microondas e repet. - inclusive peças |
+| 3222-0/00 | Fabricação de aparelhos telefônicos, sistemas de intercomunicação e semelhantes, inclusive peças |
+| 3290-5/01 | Manutenção e reparação de equipamentos transmissores de rádio e televisão e de equipamentos para estações telefônicas, para radiotelefonia e radiotelegrafia - inclusive de microondas e repetidoras |
+| 3290-5/02 | Manutenção e reparação de sistemas de intercomunicação s semelhantes - exceto telefones |
+| 3320-0/00 | Fab. de aparelhos e instrumentos de medida, teste e controle - exceto equip. para controle de processos industriais |
+| 3330-8/00 | Fab. de máq., aparelhos e equip. de sist. eletrônicos dedicados a automação industrial e controle do proc. Produtivo |
+| 3391-0/00 | Manutenção e reparação de aparelhos e utensílios para usos médico-hospitalares, odontológicos e de laboratório |
+| 3392-8/00 | Manutenção e reparação de aparelhos e instrumentos de medida, teste e controle - exceto equipamentos para controle de processos industriais |
+| 3393-5/00 | Manutenção e instalação de máquinas, aparelhos e equipamentos de sistemas eletrônicos dedicados a automação industrial e controle do processo produtivo |
+| 3394-4/00 | Manutenção e reparação de aparelhos e instrumentos ópticos e cinematográficos |
+| 3449-5/01 | Fabricação de bancos e estofados para veículos automotores |
+| 3449-5/02 | Fabricação de peças e acessórios para veículos automotores não classificado em outra subclasse |
+| 4011-8/00 | Produção (geração) de energia elétrica -inclusive produção integrada |
+| 4012-6/00 | Transmissão de energia elétrica |
+| 4013-4/00 | Comercialização de energia elétrica |
+| 4014-2/00 | Distribuição de energia elétrica |
+| 4100-9/00 | Captação, tratamento e distribuição de água |
+| 4521-7/01 | Edificações (residenciais, industriais, comerciais e de serviços) |
+| 4521-7/02 | Administração de obras |
+| 4522-5/03 | Obras de urbanização e paisagismo |
+| 4525-0/03 | Obras de montagem industrial |
+| 4531-4/01 | Construção de barragens e represas para geração de energia elétrica |
+| 4531-4/02 | Construção de estações e redes de distribuição de energia elétrica |
+| 4531-4/03 | Manutenção de redes de distribuição de energia elétrica |
+| 4541-1/01 | Instalação, e manutenção elétrica em edificações, escadas e esteiras rolantes, exceto de fabricação própria |
+| 4541-1/02 | Instalação e manutenção e reparação de elevadores, escadas e esteiras rolantes, exceto de fabricação própria |
+| 4550-0/01 | Obras de alvenaria e reboco |
+| 4550-0/02 | Obras de acabamento em gesso e estuque |
+| 4550-0/03 | Impermeabilização em obras de engenharia civil |
+| 4550-0/04 | Serviços de pintura em edificações em geral |
+| 4550-0/05 | Instalação de portas, janelas, tetos, divisórias e armários embutidos de qualquer material, inclusive de esquadrias |
+| 4550-0/06 | Serviços de revestimentos e aplicação de resinas em interiores e exteriores |
+| 4550-0/99 | Outras obras de acabamento da construção |
+| 5149-7/08 | Comércio atacadista de jóias, relógios e bijuterias, inclusive pedras preciosas e semi-preciosas lapidadas |
+| 5154-3/03 | Comércio atacadista de solventes |
+| 5159-4/03 | Comércio atacadista de produtos siderúrgicos e metalúrgicos - exceto para construção |
+| 5164-0/01 | Comércio atacadista de máquinas e equipamentos para o comercio, partes e peças |
+| 5164-0/02 | Comércio atacadista de máquinas e equipamentos para escritório, partes e peças |
+| 5165-9/01 | Comércio atacadista de equipamentos de informática, partes e peças |
+| 5165-9/02 | Comércio atacadista de equipamentos de comunicação, partes e peças |
+| 5244-2/07 | Comércio varejista de cal, areia, pedra britada, tijolos e telhas |
+| 5244-2/08 | Comércio varejista de material de construção em geral |
+| 5249-3/15 | Comércio varejistas de produtos saneantes - domissanitários. |
+| 5269-8/00 | Comércio de água através de carro-pipa |
+| 5513-1/01 | Hotel |
+| 5513-1/02 | Apart-Hotel |
+| 5513-1/03 | Motel |
+| 5519-0/05 | Pensão |
+| 6340-1/04 | Orgalização logística do transporte de carga - operador de transporte MULTIMODAL |
+| 6412-2/01 | Serviço de malote não realizado pelo Correio Nacional |
+| 6412-2/02 | Serviço de entrega rápida |
+| 6420-3/11 | Telecomunicação com fio - telefonia fixa comutada |
+| 6420-3/12 | Telecomunicação com fio -serviços de redes de transporte de telecomunicação (SRTT) |
+| 6420-3/19 | Outros serviços de telecomunicações com fio |
+| 6420-3/21 | Telecomunicação sem fio - telefonia móvel celular |
+| 6420-3/22 | Telecomunicação sem fio - serviço móvel especializado - SME (trunking) |
+| 6420-3/29 | Outros serviços de telecomunicações sem fio |
+| 6420-3/30 | Telecomunicações por satélite |
+| 6420-3/40 | Transmissão e retransmissão de sinais de rádio |
+| 6420-3/51 | Transmissão e retransmissão de sinais de televisão aberta |
+| 6420-3/52 | Transmissão e retransmissão de televisão por assinatura |
+| 6420-3/80 | Provedores de acesso às redes de telecomunicações |
+| 6420-3/91 | Redes e circuitos especializados - serviço limitado especializado |
+| 6420-3/92 | Serviço de conexão a redes de telecomunicações públicas |
+| 6420-3/99 | Outras telecomunicações |
+| 6551-0/01 | Agências de desenvolvimento ou fomento |
+| 6551-0/02 | Fundos de desenvolvimento ou fomento |
+| 6559-5/07 | Concessão de crédito pelas OSCIP |
+| 6593-5/01 | Licenciamento, compra e venda e leasing de ativos intangíveis não financeiros, exceto direitos autorais. |
+| 6593-5/02 | Gestão de direitos autorais |
+| 6599-4/08 | Fundo garantidor de crédito |
+| 6611-7/01 | Seguros de vida |
+| 6611-7/02 | Plano de auxilio funeral |
+| 6719-0/04 | Correspondentes aos serviços bancários |
+| 6719-9/05 | Representação de bancos estrangeiros |
+| 7139-9/04 | Aluguel de materiais e equipamentos para eventos |
+| 7221-4/00 | Desenvolvimento e edição de softwere pronto para uso |
+| 7229-0/00 | Desenvolvimento de softwere sob encomenda e outras consultorias em softwere |
+| 7411-0/04 | Agente de propriedade industrial |
+| 7460-8/05 | Serviços de administração de penitenciárias |
+| 7491-8/05 | Filmagem de festas e eventos |
+| 7491-8/06 | Serviços de microfilmagem |
+| 7499-3/10 | Serviço de medição de consumo de energia elétrica, gás e água |
+| 7499-3/11 | Emissão de vales alimentação, transporte e similares |
+| 7499-3/12 | Atividades de intermediação e agenciamento de serviços e negócios em geral sem especialização definida |
+| 7499-3/13 | Gestão de casas de festas |
+| 8013-6/00 | Educação infantil - creches |
+| 8014-4/00 | Educação infantil pré-escola |
+| 8015-2/00 | Ensino Fundamental |
+| 8020-9/00 | Ensino médio |
+| 8031-4/00 | Ensino superior - graduação |
+| 8032-2/00 | Ensino superior - graduação e pós-graduação |
+| 8033-0/00 | Ensino superior - pós-graduação e extensão |
+| 8096-9/00 | Educação profissional de nível técnico |
+| 8099-3/01 | Formação de condutores |
+| 8099-3/02 | Curso de pilotagem |
+| 8099-3/03 | Curso de idiomas |
+| 8099-3/04 | Cursos de informática |
+| 8099-3/05 | Cursos de treinamento e desenvolvimento profissional e gerencial |
+| 8099-3/06 | Cursos ligados às artes e cultura |
+| 8099-3/07 | Cursos preparatórios de concursos |
+| 8099-3/99 | Outros cursos de educação continuada ou permanente |
+| 8515-4/06 | Serviços de terapia de nutrição enteral e parenteral |
+| 9211-8/04 | Serviços de gravação de som |
+| 9303-6/05 | Serviço de somato-conservação |
+| 9309-2/03 | Exploração de máquinas de serviços pessoais acionadas por moeda |
 
 c) ficam revogados os seguintes códigos e atividades:
 
-<table> <tbody> <tr> <td> <p><strong>CNAE-F</strong></p> </td> <td> <p><strong>DENOMINAÇÃO</strong></p> </td> </tr> <tr> <td> <p>0146-5/04</p> </td> <td> <p>Ranicultura</p> </td> </tr> <tr> <td> <p>0150-3/00</p> </td> <td> <p>Agropecuária </p> </td> </tr> <tr> <td> <p>0162-7/02</p> </td> <td> <p>Serviço de inspeção sanitária</p> </td> </tr> <tr> <td> <p>1324-2/00</p> </td> <td> <p>Extração de minérios de metais preciosos</p> </td> </tr> <tr> <td> <p>2029-0/00</p> </td> <td> <p>Fabricação de artefatos diversos de madeira, palha, cortiça e material trançado - exclusive móveis</p> </td> </tr> <tr> <td> <p>2211-0/00</p> </td> <td> <p>Edição; edição e impressão de jornais</p> </td> </tr> <tr> <td> <p>2212-8/00</p> </td> <td> <p>Edição; edição e impressão de revistas</p> </td> </tr> <tr> <td> <p>2213-6/00</p> </td> <td> <p>Edição; edição e impressão de livros</p> </td> </tr> <tr> <td> <p>2233-0/00</p> </td> <td> <p>Reprodução de filmes</p> </td> </tr> <tr> <td> <p>2320-5/00</p> </td> <td> <p>Refino de petróleo</p> </td> </tr> <tr> <td> <p>2429-5/00</p> </td> <td> <p>Fabricação de outros produtos químicos orgânicos</p> </td> </tr> <tr> <td> <p>2711-1/01</p> </td> <td> <p>Produção de laminados planos de aço comum revestidos ou não</p> </td> </tr> <tr> <td> <p>2711-1/02</p> </td> <td> <p>Produção de laminados planos de aços especiais</p> </td> </tr> <tr> <td> <p>2712-0/01</p> </td> <td> <p>Produção de tubos e canos sem costura</p> </td> </tr> <tr> <td> <p>2712-0/99</p> </td> <td> <p>Produção de outros laminados não-planos de aço</p> </td> </tr> <tr> <td> <p>2721-9/00</p> </td> <td> <p>Produção de gusa</p> </td> </tr> <tr> <td> <p>2722-7/00</p> </td> <td> <p>Produção de ferro, aço e ferro ligas em formas primárias e semi-acabados</p> </td> </tr> <tr> <td> <p>2729-4/01</p> </td> <td> <p>Produção de arames de aço</p> </td> </tr> <tr> <td> <p>2729-4/02</p> </td> <td> <p>Produção de relaminados, trefilados e retrefilados de aço, e de perfis estampados - exclusive em siderúrgicas integradas</p> </td> </tr> <tr> <td> <p>2821-5/01</p> </td> <td> <p>Fabricação de tanques, reservatórios metálicos e caldeiras para aquecimento central</p> </td> </tr> <tr> <td> <p>2821-5/02</p> </td> <td> <p>Manutenção e reparação de tanques, reservatórios metálicos e caldeiras para aquecimento central</p> </td> </tr> <tr> <td> <p>2822-3/01</p> </td> <td> <p>Fabricação de caldeiras geradoras de vapor - exclusive para aquecimento central e para veículos</p> </td> </tr> <tr> <td> <p>2822-3/02</p> </td> <td> <p>Manutenção e reparação de caldeiras geradoras de vapor - exclusive para aquecimento central e para veículos</p> </td> </tr> <tr> <td> <p>2911-4/01</p> </td> <td> <p>Fabricação de motores estacionários de combustão interna, turbinas e outras máquinas motrizes não elétricas, inclusive peças -exclusive para aviões e veículos rodoviários</p> </td> </tr> <tr> <td> <p>2911-4/02</p> </td> <td> <p>Instalação, reparação e manutenção de máquinas motrizes não-elétricas</p> </td> </tr> <tr> <td> <p>2912-2/01</p> </td> <td> <p>Fabricação de bombas e carneiros hidráulicos, inclusive peças</p> </td> </tr> <tr> <td> <p>2912-2/02</p> </td> <td> <p>Reparação e manutenção de bombas e carneiros hidráulicos</p> </td> </tr> <tr> <td> <p>2913-0/01</p> </td> <td> <p>Fabricação de válvulas, torneiras e registros, inclusive peças</p> </td> </tr> <tr> <td> <p>2913-0/02</p> </td> <td> <p>Reparação e manutenção de válvulas industriais</p> </td> </tr> <tr> <td> <p>2914-9/01</p> </td> <td> <p>Fabricação de compressores, inclusive peças</p> </td> </tr> <tr> <td> <p>2914-9/02</p> </td> <td> <p>Reparação e manutenção de compressores</p> </td> </tr> <tr> <td> <p>2915-7/01</p> </td> <td> <p>Fabricação de equipamentos de transmissão para  fins industriais - inclusive rolamentos e peças</p> </td> </tr> <tr> <td> <p>2915-7/02</p> </td> <td> <p>Reparação e manutenção de equipamentos de transmissão para  fins industriais</p> </td> </tr> <tr> <td> <p>2921-1/01</p> </td> <td> <p>Fabricação de fornos industriais, aparelhos e equipamentos não-elétricos para instalações térmicas, inclusive peças</p> </td> </tr> <tr> <td> <p>2921-1/02</p> </td> <td> <p>Instalação, reparação e manutenção de fornos industriais, aparelhos e equipamentos não-elétricos para instalações térmicas</p> </td> </tr> <tr> <td> <p>2922-0/01</p> </td> <td> <p>Fabricação de estufas elétricas para fins industriais - inclusive peças</p> </td> </tr> <tr> <td> <p>2922-0/02</p> </td> <td> <p>Instalação, reparação e manutenção de estufas elétricas para fins industriais</p> </td> </tr> <tr> <td> <p>2923-8/00</p> </td> <td> <p>Fabricação de máquinas, equipamentos para transporte e elevação de cargas e pessoas - inclusive peças</p> </td> </tr> <tr> <td> <p>2924-6/01</p> </td> <td> <p>Fabricação de máquinas e aparelhos de refrigeração e ventilação de uso industrial - inclusive peças</p> </td> </tr> <tr> <td> <p>2924-6/02</p> </td> <td> <p>Instalação, reparação e manutenção de máquinas e aparelhos de refrigeração e ventilação de uso industrial</p> </td> </tr> <tr> <td> <p>2929-7/01</p> </td> <td> <p>Fabricação de outras máquinas e equipamentos de uso geral - inclusive peças</p> </td> </tr> <tr> <td> <p>2929-7/02</p> </td> <td> <p>Instalação, reparação e manutenção de outras máquinas e equipamentos de uso geral</p> </td> </tr> <tr> <td> <p>2931-9/01</p> </td> <td> <p>Fabricação de máquinas e equipamentos para agricultura, avicultura e obtenção de produtos animais - inclusive peças</p> </td> </tr> <tr> <td> <p>2931-9/02</p> </td> <td> <p>Instalação, reparação e manutenção de máquinas e equipamentos para agricultura, avicultura e obtenção de produtos animais</p> </td> </tr> <tr> <td> <p>2932-7/01</p> </td> <td> <p>Fabricação de tratores agrícolas - inclusive peças</p> </td> </tr> <tr> <td> <p>2932-7/02</p> </td> <td> <p>Reparação e manutenção de tratores agrícolas</p> </td> </tr> <tr> <td> <p>2940-8/01</p> </td> <td> <p>Fabricação de máquinas-ferramenta - inclusive peças</p> </td> </tr> <tr> <td> <p>2940-8/02</p> </td> <td> <p>Instalação, reparação e manutenção de máquinas-ferramenta</p> </td> </tr> <tr> <td> <p>2951-3/01</p> </td> <td> <p>Fabricação de máquinas e equipamentos para a indústria de prospecção e extração de petróleo - inclusive peças</p> </td> </tr> <tr> <td> <p>2951-3/02</p> </td> <td> <p>Instalação, reparação e manutenção de maquinas e equipamentos para prospecção e extração  de petróleo</p> </td> </tr> <tr> <td> <p>2952-1/01</p> </td> <td> <p>Fabricação de outras máquinas e equipamentos para a extração de minérios e indústria da construção - inclusive peças</p> </td> </tr> <tr> <td> <p>2952-1/02</p> </td> <td> <p>Instalação, reparação e manutenção de outras máquinas e equipamentos para a extração de minérios e indústria da construção</p> </td> </tr> <tr> <td> <p>2953-0/01</p> </td> <td> <p>Fabricação de tratores de esteira e tratores de uso na construção e mineração - inclusive peças</p> </td> </tr> <tr> <td> <p>2953-0/02</p> </td> <td> <p>Reparação e manutenção de tratores de esteira e tratores de uso na construção e mineração</p> </td> </tr> <tr> <td> <p>2954-8/01</p> </td> <td> <p>Fabricação de máquinas e equipamentos de terraplenagem e pavimentação</p> </td> </tr> <tr> <td> <p>2954-8/02</p> </td> <td> <p>Reparação e manutenção de máquinas e equipamentos de terraplenagem e pavimentação</p> </td> </tr> <tr> <td> <p>2961-0/01</p> </td> <td> <p>Fabricação de máquinas para a indústria metalúrgica, inclusive peças - exclusive máquinas-ferramenta</p> </td> </tr> <tr> <td> <p>2961-0/02</p> </td> <td> <p>Instalação, reparação e manutenção de máquinas para indústria metalúrgica</p> </td> </tr> <tr> <td> <p>2962-9/01</p> </td> <td> <p>Fabricação de máquinas e equipamentos para as industrias alimentar, de bebidas e fumo - inclusive peças</p> </td> </tr> <tr> <td> <p>2962-9/02</p> </td> <td> <p>Instalação, reparação e manutenção de máquinas e equipamentos para as industrias alimentar, de bebidas e fumo</p> </td> </tr> <tr> <td> <p>2963-7/01</p> </td> <td> <p>Fabricação de máquinas e equipamentos para a indústria têxtil - inclusive peças</p> </td> </tr> <tr> <td> <p>2963-7/02</p> </td> <td> <p>Instalação, reparação e manutenção de máquinas e equipamentos para a indústria têxtil</p> </td> </tr> <tr> <td> <p>2964-5/01</p> </td> <td> <p>Fabricação de máquinas e equipamentos para as indústrias do vestuário e de couro e calçados - inclusive peças</p> </td> </tr> <tr> <td> <p>2964-5/02</p> </td> <td> <p>Instalação, reparação e manutenção de maquinas e equipamentos do vestuário</p> </td> </tr> <tr> <td> <p>2965-3/01</p> </td> <td> <p>Fabricação de máquinas e aparelhos para a indústria de celulose, papel e papelão - inclusive peças</p> </td> </tr> <tr> <td> <p>2965-3/02</p> </td> <td> <p>Instalação, reparação e manutenção de máquinas e aparelhos para a indústria de celulose, papel e papelão</p> </td> </tr> <tr> <td> <p>2969-6/01</p> </td> <td> <p>Fabricação de outras máquinas e equipamentos de uso específico - inclusive peças</p> </td> </tr> <tr> <td> <p>2969-6/02</p> </td> <td> <p>Instalação, reparação e manutenção de outras máquinas e equipamentos de uso específico</p> </td> </tr> <tr> <td> <p>3111-9/01</p> </td> <td> <p>Fabricação de geradores de corrente contínua ou alternada, inclusive peças</p> </td> </tr> <tr> <td> <p>3111-9/02</p> </td> <td> <p>Instalação, reparação e manutenção de geradores de corrente contínua ou alternada</p> </td> </tr> <tr> <td> <p>3112-7/01</p> </td> <td> <p>Fabricação de transformadores, indutores, conversores, sincronizadores e semelhantes, inclusive peças</p> </td> </tr> <tr> <td> <p>3112-7/02</p> </td> <td> <p>Instalação, reparação e manutenção de transformadores, indutores, conversores, sincronizadores e semelhantes</p> </td> </tr> <tr> <td> <p>3113-5/01</p> </td> <td> <p>Fabricação de motores elétricos, inclusive peças</p> </td> </tr> <tr> <td> <p>3113-5/02</p> </td> <td> <p>Recuperação de motores elétricos</p> </td> </tr> <tr> <td> <p>3221-2/01</p> </td> <td> <p>Fabricação de equipamentos transmissores de rádio e televisão e de equipamentos para estações telefônicas, para radiotelefonia e radiotelegrafia, de microondas e repetidoras - inclusive peças</p> </td> </tr> <tr> <td> <p>3221-2/02</p> </td> <td> <p>Manutenção de equipamentos transmissores de rádio e televisão e de equipamentos para estações telefônicas, para radiotelefonia e radiotelegrafia - inclusive de microondas e repetidoras</p> </td> </tr> <tr> <td> <p>3222-0/01</p> </td> <td> <p>Fabricação de aparelhos telefônicos, sistemas de intercomunicação e semelhantes, inclusive peças</p> </td> </tr> <tr> <td> <p>3222-0/02</p> </td> <td> <p>Manutenção e reparação de sistemas de intercomunicação e semelhantes</p> </td> </tr> <tr> <td> <p>3310-3/04</p> </td> <td> <p>Manutenção e reparação de aparelhos e utensílios para usos médico-hospitalares, odontológicos e de laboratório</p> </td> </tr> <tr> <td> <p>3320-0/01</p> </td> <td> <p>Fabricação de aparelhos e instrumentos de medida, teste e controle - exclusive equipamentos para controle de processos industriais</p> </td> </tr> <tr> <td> <p>3320-0/02</p> </td> <td> <p>Manutenção e reparação de aparelhos e instrumentos de medida, teste e controle - exclusive equipamentos para controle de processos industriais</p> </td> </tr> <tr> <td> <p>3330-8/01</p> </td> <td> <p>Fabricação de máquinas, aparelhos e equipamentos de sistemas eletrônicos dedicados a automação industrial e controle do processo produtivo</p> </td> </tr> <tr> <td> <p>3330-8/02</p> </td> <td> <p>Manutenção e instalação de máquinas, aparelhos e equipamentos de sistemas eletrônicos dedicados a automação industrial e controle do processo produtivo</p> </td> </tr> <tr> <td> <p>3340-5/05</p> </td> <td> <p>Manutenção e reparação de aparelhos e instrumentos ópticos e cinematográficos</p> </td> </tr> <tr> <td> <p>3449-5/00</p> </td> <td> <p>Fabricação de peças e acessórios de metal para veículos automotores não classificados em outra classe</p> </td> </tr> <tr> <td> <p>3613-7/03</p> </td> <td> <p>Fabricação de bancos e estofados para veículos</p> </td> </tr> <tr> <td> <p>4010-0/01</p> </td> <td> <p>Produção de energia elétrica (inclusive produção integrada)</p> </td> </tr> <tr> <td> <p>4010-0/02</p> </td> <td> <p>Transmissão de energia elétrica</p> </td> </tr> <tr> <td> <p>4010-0/03</p> </td> <td> <p>Serviço de medição de consumo de energia elétrica</p> </td> </tr> <tr> <td> <p>4010-0/04</p> </td> <td> <p>Comércio atacadista de energia elétrica</p> </td> </tr> <tr> <td> <p>4010-0/05</p> </td> <td> <p>Distribuição de energia elétrica</p> </td> </tr> <tr> <td> <p>4020-7/03</p> </td> <td> <p>Serviços de medição de consumo de gás</p> </td> </tr> <tr> <td> <p>4100-9/01</p> </td> <td> <p>Captação, tratamento e distribuição de água canalizada</p> </td> </tr> <tr> <td> <p>4100-9/02</p> </td> <td> <p>Serviço de medição de consumo de água</p> </td> </tr> <tr> <td> <p>4521-7/00</p> </td> <td> <p>Edificações (residenciais, industriais, comerciais e de serviços)</p> </td> </tr> <tr> <td> <p>4524-1/00</p> </td> <td> <p>Obras de urbanização e paisagismo</p> </td> </tr> <tr> <td> <p>4531-4/00</p> </td> <td> <p>Construção de barragens e represas para geração de energia elétrica</p> </td> </tr> <tr> <td> <p>4532-2/01</p> </td> <td> <p>Construção de estações e redes de distribuição de energia elétrica</p> </td> </tr> <tr> <td> <p>4532-2/02</p> </td> <td> <p>Manutenção de redes de distribuição de energia elétrica</p> </td> </tr> <tr> <td> <p>4534-9/00</p> </td> <td> <p>Construção de obras de prevenção e recuperação do meio ambiente</p> </td> </tr> <tr> <td> <p>4541-1/00</p> </td> <td> <p>Instalação e manutenção elétrica em edificações, inclusive elevadores, escadas, esteiras rolantes e antenas</p> </td> </tr> <tr> <td> <p>4551-9/01</p> </td> <td> <p>Obras de alvenaria e reboco</p> </td> </tr> <tr> <td> <p>4551-9/02</p> </td> <td> <p>Obras de acabamento em gesso e estuque</p> </td> </tr> <tr> <td> <p>4552-7/01</p> </td> <td> <p>Impermeabilização em obras de engenharia civil</p> </td> </tr> <tr> <td> <p>4552-7/02</p> </td> <td> <p>Serviços de pintura em edificações em geral</p> </td> </tr> <tr> <td> <p>4559-4/01</p> </td> <td> <p>Instalação de portas, janelas, tetos, divisórias e armários embutidos de qualquer material, inclusive de esquadrias</p> </td> </tr> <tr> <td> <p>4559-4/02</p> </td> <td> <p>Serviços de revestimentos e aplicação de resinas em interiores e exteriores</p> </td> </tr> <tr> <td> <p>4559-4/99</p> </td> <td> <p>Outras obras de acabamento da construção</p> </td> </tr> <tr> <td> <p>5162-4/00</p> </td> <td> <p>Comércio atacadista de máquinas e equipamentos para o comércio; suas peças e acessórios</p> </td> </tr> <tr> <td> <p>5163-2/01</p> </td> <td> <p>Comércio atacadista de máquinas e equipamentos para escritório</p> </td> </tr> <tr> <td> <p>5163-2/02</p> </td> <td> <p>Comércio atacadista de equipamentos de informática e comunicação</p> </td> </tr> <tr> <td> <p>5261-2/01</p> </td> <td> <p>Comércio varejista de artigos em geral, por catálogo ou pedido pelo correio</p> </td> </tr> <tr> <td> <p>5261-2/02</p> </td> <td> <p>Comércio varejista de artigos em geral, por televisão, internet e outros meios de comunicação</p> </td> </tr> <tr> <td> <p>5269-8/01</p> </td> <td> <p>Comércio varejista realizado em vias públicas</p> </td> </tr> <tr> <td> <p>5269-8/02</p> </td> <td> <p>Comércio varejista a domicílio</p> </td> </tr> <tr> <td> <p>5269-8/03</p> </td> <td> <p>Comércio varejista realizado em postos móveis</p> </td> </tr> <tr> <td> <p>5269-8/04</p> </td> <td> <p>Comércio varejista realizado através de máquinas automáticas</p> </td> </tr> <tr> <td> <p>5269-8/99</p> </td> <td> <p>Outros tipos de comércio varejista não realizado em lojas</p> </td> </tr> <tr> <td> <p>5511-5/01</p> </td> <td> <p>Hotel com restaurante</p> </td> </tr> <tr> <td> <p>5511-5/02</p> </td> <td> <p>Apart-hotel (usado como hotel), com restaurante</p> </td> </tr> <tr> <td> <p>5511-5/03</p> </td> <td> <p>Motel (com serviço de alimentação)</p> </td> </tr> <tr> <td> <p>5512-3/01</p> </td> <td> <p>Hotel sem restaurante</p> </td> </tr> <tr> <td> <p>5512-3/02</p> </td> <td> <p>Apart-hotel (usado como hotel), sem restaurante</p> </td> </tr> <tr> <td> <p>5512-3/03</p> </td> <td> <p>Motel (sem serviço de alimentação)</p> </td> </tr> <tr> <td> <p>5519-0/03</p> </td> <td> <p>Pensão com serviço de alimentação</p> </td> </tr> <tr> <td> <p>5519-0/04</p> </td> <td> <p>Pensão sem serviço de alimentação</p> </td> </tr> <tr> <td> <p>6312-6/03</p> </td> <td> <p>Depósitos de mercadorias próprias</p> </td> </tr> <tr> <td> <p>6412-2/00</p> </td> <td> <p>Serviços de malotes e entrega rápida não realizados pelo Correio Nacional</p> </td> </tr> <tr> <td> <p>6420-3/01</p> </td> <td> <p>Telecomunicações por fio</p> </td> </tr> <tr> <td> <p>6420-3/02</p> </td> <td> <p>Telecomunicações sem fio</p> </td> </tr> <tr> <td> <p>6420-3/03</p> </td> <td> <p>Telecomunicações por satélite</p> </td> </tr> <tr> <td> <p>6420-3/04</p> </td> <td> <p>Outras telecomunicações</p> </td> </tr> <tr> <td> <p>6420-3/05</p> </td> <td> <p>Provedores de acesso as redes de telecomunicações</p> </td> </tr> <tr> <td> <p>6551-0/00</p> </td> <td> <p>Agências de desenvolvimento</p> </td> </tr> <tr> <td> <p>6599-4/04</p> </td> <td> <p>Escritórios de representação de bancos estrangeiros</p> </td> </tr> <tr> <td> <p>6599-4/06</p> </td> <td> <p>Licenciamento, compra e venda e leasing de ativos intangíveis não financeiros, exclusive direitos autorais</p> </td> </tr> <tr> <td> <p>6611-7/00</p> </td> <td> <p>Seguros de vida</p> </td> </tr> <tr> <td> <p>6719-9/03</p> </td> <td> <p>Emissão de vales alimentação, transporte e similares</p> </td> </tr> <tr> <td> <p>7220-6/00</p> </td> <td> <p>Desenvolvimento de programas de informática</p> </td> </tr> <tr> <td> <p>7415-2/00</p> </td> <td> <p>Sedes de empresas e unidades administrativas locais</p> </td> </tr> <tr> <td> <p>7491-8/02</p> </td> <td> <p>Exploração de máquinas fotográficas de auto atendimento</p> </td> </tr> <tr> <td> <p>8011-0/00</p> </td> <td> <p>Educação pré-escolar</p> </td> </tr> <tr> <td> <p>8012-8/00</p> </td> <td> <p>Educação fundamental</p> </td> </tr> <tr> <td> <p>8021-7/00</p> </td> <td> <p>Educação média de formação geral</p> </td> </tr> <tr> <td> <p>8022-5/00</p> </td> <td> <p>Educação média de formação técnica e profissional</p> </td> </tr> <tr> <td> <p>8030-6/00</p> </td> <td> <p>Educação Superior</p> </td> </tr> <tr> <td> <p>8091-8/00</p> </td> <td> <p>Ensino em auto-escolas e cursos de pilotagem</p> </td> </tr> <tr> <td> <p>8092-6/00</p> </td> <td> <p>Educação supletiva</p> </td> </tr> <tr> <td> <p>8093-4/01</p> </td> <td> <p>Cursos de línguas estrangeiras</p> </td> </tr> <tr> <td> <p>8093-4/02</p> </td> <td> <p>Cursos de informática</p> </td> </tr> <tr> <td> <p>8093-4/03</p> </td> <td> <p>Cursos de aprendizagem e treinamento gerencial e profissional</p> </td> </tr> <tr> <td> <p>8093-4/04</p> </td> <td> <p>Cursos ligados às artes e cultura</p> </td> </tr> <tr> <td> <p>8093-4/99</p> </td> <td> <p>Outros cursos de educação continuada ou permanente</p> </td> </tr> <tr> <td> <p>8094-2/00</p> </td> <td> <p>Ensino à distância</p> </td> </tr> <tr> <td> <p>8095-0/00</p> </td> <td> <p>Educação especial</p> </td> </tr> <tr> <td> <p>8532-4/01</p> </td> <td> <p>Creches</p> </td> </tr> <tr> <td> <p>9231-2/05</p> </td> <td> <p>Gestão de direitos autorais de obras artísticas, literárias e musicais</p> </td> </tr> <tr> <td> <p>9232-0/03</p> </td> <td> <p>Estúdios de gravação de som</p> </td> </tr> </tbody> </table>
+| **CNAE-F** | **DENOMINAÇÃO** |
+| --- | --- |
+| 0146-5/04 | Ranicultura |
+| 0150-3/00 | Agropecuária |
+| 0162-7/02 | Serviço de inspeção sanitária |
+| 1324-2/00 | Extração de minérios de metais preciosos |
+| 2029-0/00 | Fabricação de artefatos diversos de madeira, palha, cortiça e material trançado - exclusive móveis |
+| 2211-0/00 | Edição; edição e impressão de jornais |
+| 2212-8/00 | Edição; edição e impressão de revistas |
+| 2213-6/00 | Edição; edição e impressão de livros |
+| 2233-0/00 | Reprodução de filmes |
+| 2320-5/00 | Refino de petróleo |
+| 2429-5/00 | Fabricação de outros produtos químicos orgânicos |
+| 2711-1/01 | Produção de laminados planos de aço comum revestidos ou não |
+| 2711-1/02 | Produção de laminados planos de aços especiais |
+| 2712-0/01 | Produção de tubos e canos sem costura |
+| 2712-0/99 | Produção de outros laminados não-planos de aço |
+| 2721-9/00 | Produção de gusa |
+| 2722-7/00 | Produção de ferro, aço e ferro ligas em formas primárias e semi-acabados |
+| 2729-4/01 | Produção de arames de aço |
+| 2729-4/02 | Produção de relaminados, trefilados e retrefilados de aço, e de perfis estampados - exclusive em siderúrgicas integradas |
+| 2821-5/01 | Fabricação de tanques, reservatórios metálicos e caldeiras para aquecimento central |
+| 2821-5/02 | Manutenção e reparação de tanques, reservatórios metálicos e caldeiras para aquecimento central |
+| 2822-3/01 | Fabricação de caldeiras geradoras de vapor - exclusive para aquecimento central e para veículos |
+| 2822-3/02 | Manutenção e reparação de caldeiras geradoras de vapor - exclusive para aquecimento central e para veículos |
+| 2911-4/01 | Fabricação de motores estacionários de combustão interna, turbinas e outras máquinas motrizes não elétricas, inclusive peças -exclusive para aviões e veículos rodoviários |
+| 2911-4/02 | Instalação, reparação e manutenção de máquinas motrizes não-elétricas |
+| 2912-2/01 | Fabricação de bombas e carneiros hidráulicos, inclusive peças |
+| 2912-2/02 | Reparação e manutenção de bombas e carneiros hidráulicos |
+| 2913-0/01 | Fabricação de válvulas, torneiras e registros, inclusive peças |
+| 2913-0/02 | Reparação e manutenção de válvulas industriais |
+| 2914-9/01 | Fabricação de compressores, inclusive peças |
+| 2914-9/02 | Reparação e manutenção de compressores |
+| 2915-7/01 | Fabricação de equipamentos de transmissão para fins industriais - inclusive rolamentos e peças |
+| 2915-7/02 | Reparação e manutenção de equipamentos de transmissão para fins industriais |
+| 2921-1/01 | Fabricação de fornos industriais, aparelhos e equipamentos não-elétricos para instalações térmicas, inclusive peças |
+| 2921-1/02 | Instalação, reparação e manutenção de fornos industriais, aparelhos e equipamentos não-elétricos para instalações térmicas |
+| 2922-0/01 | Fabricação de estufas elétricas para fins industriais - inclusive peças |
+| 2922-0/02 | Instalação, reparação e manutenção de estufas elétricas para fins industriais |
+| 2923-8/00 | Fabricação de máquinas, equipamentos para transporte e elevação de cargas e pessoas - inclusive peças |
+| 2924-6/01 | Fabricação de máquinas e aparelhos de refrigeração e ventilação de uso industrial - inclusive peças |
+| 2924-6/02 | Instalação, reparação e manutenção de máquinas e aparelhos de refrigeração e ventilação de uso industrial |
+| 2929-7/01 | Fabricação de outras máquinas e equipamentos de uso geral - inclusive peças |
+| 2929-7/02 | Instalação, reparação e manutenção de outras máquinas e equipamentos de uso geral |
+| 2931-9/01 | Fabricação de máquinas e equipamentos para agricultura, avicultura e obtenção de produtos animais - inclusive peças |
+| 2931-9/02 | Instalação, reparação e manutenção de máquinas e equipamentos para agricultura, avicultura e obtenção de produtos animais |
+| 2932-7/01 | Fabricação de tratores agrícolas - inclusive peças |
+| 2932-7/02 | Reparação e manutenção de tratores agrícolas |
+| 2940-8/01 | Fabricação de máquinas-ferramenta - inclusive peças |
+| 2940-8/02 | Instalação, reparação e manutenção de máquinas-ferramenta |
+| 2951-3/01 | Fabricação de máquinas e equipamentos para a indústria de prospecção e extração de petróleo - inclusive peças |
+| 2951-3/02 | Instalação, reparação e manutenção de maquinas e equipamentos para prospecção e extração de petróleo |
+| 2952-1/01 | Fabricação de outras máquinas e equipamentos para a extração de minérios e indústria da construção - inclusive peças |
+| 2952-1/02 | Instalação, reparação e manutenção de outras máquinas e equipamentos para a extração de minérios e indústria da construção |
+| 2953-0/01 | Fabricação de tratores de esteira e tratores de uso na construção e mineração - inclusive peças |
+| 2953-0/02 | Reparação e manutenção de tratores de esteira e tratores de uso na construção e mineração |
+| 2954-8/01 | Fabricação de máquinas e equipamentos de terraplenagem e pavimentação |
+| 2954-8/02 | Reparação e manutenção de máquinas e equipamentos de terraplenagem e pavimentação |
+| 2961-0/01 | Fabricação de máquinas para a indústria metalúrgica, inclusive peças - exclusive máquinas-ferramenta |
+| 2961-0/02 | Instalação, reparação e manutenção de máquinas para indústria metalúrgica |
+| 2962-9/01 | Fabricação de máquinas e equipamentos para as industrias alimentar, de bebidas e fumo - inclusive peças |
+| 2962-9/02 | Instalação, reparação e manutenção de máquinas e equipamentos para as industrias alimentar, de bebidas e fumo |
+| 2963-7/01 | Fabricação de máquinas e equipamentos para a indústria têxtil - inclusive peças |
+| 2963-7/02 | Instalação, reparação e manutenção de máquinas e equipamentos para a indústria têxtil |
+| 2964-5/01 | Fabricação de máquinas e equipamentos para as indústrias do vestuário e de couro e calçados - inclusive peças |
+| 2964-5/02 | Instalação, reparação e manutenção de maquinas e equipamentos do vestuário |
+| 2965-3/01 | Fabricação de máquinas e aparelhos para a indústria de celulose, papel e papelão - inclusive peças |
+| 2965-3/02 | Instalação, reparação e manutenção de máquinas e aparelhos para a indústria de celulose, papel e papelão |
+| 2969-6/01 | Fabricação de outras máquinas e equipamentos de uso específico - inclusive peças |
+| 2969-6/02 | Instalação, reparação e manutenção de outras máquinas e equipamentos de uso específico |
+| 3111-9/01 | Fabricação de geradores de corrente contínua ou alternada, inclusive peças |
+| 3111-9/02 | Instalação, reparação e manutenção de geradores de corrente contínua ou alternada |
+| 3112-7/01 | Fabricação de transformadores, indutores, conversores, sincronizadores e semelhantes, inclusive peças |
+| 3112-7/02 | Instalação, reparação e manutenção de transformadores, indutores, conversores, sincronizadores e semelhantes |
+| 3113-5/01 | Fabricação de motores elétricos, inclusive peças |
+| 3113-5/02 | Recuperação de motores elétricos |
+| 3221-2/01 | Fabricação de equipamentos transmissores de rádio e televisão e de equipamentos para estações telefônicas, para radiotelefonia e radiotelegrafia, de microondas e repetidoras - inclusive peças |
+| 3221-2/02 | Manutenção de equipamentos transmissores de rádio e televisão e de equipamentos para estações telefônicas, para radiotelefonia e radiotelegrafia - inclusive de microondas e repetidoras |
+| 3222-0/01 | Fabricação de aparelhos telefônicos, sistemas de intercomunicação e semelhantes, inclusive peças |
+| 3222-0/02 | Manutenção e reparação de sistemas de intercomunicação e semelhantes |
+| 3310-3/04 | Manutenção e reparação de aparelhos e utensílios para usos médico-hospitalares, odontológicos e de laboratório |
+| 3320-0/01 | Fabricação de aparelhos e instrumentos de medida, teste e controle - exclusive equipamentos para controle de processos industriais |
+| 3320-0/02 | Manutenção e reparação de aparelhos e instrumentos de medida, teste e controle - exclusive equipamentos para controle de processos industriais |
+| 3330-8/01 | Fabricação de máquinas, aparelhos e equipamentos de sistemas eletrônicos dedicados a automação industrial e controle do processo produtivo |
+| 3330-8/02 | Manutenção e instalação de máquinas, aparelhos e equipamentos de sistemas eletrônicos dedicados a automação industrial e controle do processo produtivo |
+| 3340-5/05 | Manutenção e reparação de aparelhos e instrumentos ópticos e cinematográficos |
+| 3449-5/00 | Fabricação de peças e acessórios de metal para veículos automotores não classificados em outra classe |
+| 3613-7/03 | Fabricação de bancos e estofados para veículos |
+| 4010-0/01 | Produção de energia elétrica (inclusive produção integrada) |
+| 4010-0/02 | Transmissão de energia elétrica |
+| 4010-0/03 | Serviço de medição de consumo de energia elétrica |
+| 4010-0/04 | Comércio atacadista de energia elétrica |
+| 4010-0/05 | Distribuição de energia elétrica |
+| 4020-7/03 | Serviços de medição de consumo de gás |
+| 4100-9/01 | Captação, tratamento e distribuição de água canalizada |
+| 4100-9/02 | Serviço de medição de consumo de água |
+| 4521-7/00 | Edificações (residenciais, industriais, comerciais e de serviços) |
+| 4524-1/00 | Obras de urbanização e paisagismo |
+| 4531-4/00 | Construção de barragens e represas para geração de energia elétrica |
+| 4532-2/01 | Construção de estações e redes de distribuição de energia elétrica |
+| 4532-2/02 | Manutenção de redes de distribuição de energia elétrica |
+| 4534-9/00 | Construção de obras de prevenção e recuperação do meio ambiente |
+| 4541-1/00 | Instalação e manutenção elétrica em edificações, inclusive elevadores, escadas, esteiras rolantes e antenas |
+| 4551-9/01 | Obras de alvenaria e reboco |
+| 4551-9/02 | Obras de acabamento em gesso e estuque |
+| 4552-7/01 | Impermeabilização em obras de engenharia civil |
+| 4552-7/02 | Serviços de pintura em edificações em geral |
+| 4559-4/01 | Instalação de portas, janelas, tetos, divisórias e armários embutidos de qualquer material, inclusive de esquadrias |
+| 4559-4/02 | Serviços de revestimentos e aplicação de resinas em interiores e exteriores |
+| 4559-4/99 | Outras obras de acabamento da construção |
+| 5162-4/00 | Comércio atacadista de máquinas e equipamentos para o comércio; suas peças e acessórios |
+| 5163-2/01 | Comércio atacadista de máquinas e equipamentos para escritório |
+| 5163-2/02 | Comércio atacadista de equipamentos de informática e comunicação |
+| 5261-2/01 | Comércio varejista de artigos em geral, por catálogo ou pedido pelo correio |
+| 5261-2/02 | Comércio varejista de artigos em geral, por televisão, internet e outros meios de comunicação |
+| 5269-8/01 | Comércio varejista realizado em vias públicas |
+| 5269-8/02 | Comércio varejista a domicílio |
+| 5269-8/03 | Comércio varejista realizado em postos móveis |
+| 5269-8/04 | Comércio varejista realizado através de máquinas automáticas |
+| 5269-8/99 | Outros tipos de comércio varejista não realizado em lojas |
+| 5511-5/01 | Hotel com restaurante |
+| 5511-5/02 | Apart-hotel (usado como hotel), com restaurante |
+| 5511-5/03 | Motel (com serviço de alimentação) |
+| 5512-3/01 | Hotel sem restaurante |
+| 5512-3/02 | Apart-hotel (usado como hotel), sem restaurante |
+| 5512-3/03 | Motel (sem serviço de alimentação) |
+| 5519-0/03 | Pensão com serviço de alimentação |
+| 5519-0/04 | Pensão sem serviço de alimentação |
+| 6312-6/03 | Depósitos de mercadorias próprias |
+| 6412-2/00 | Serviços de malotes e entrega rápida não realizados pelo Correio Nacional |
+| 6420-3/01 | Telecomunicações por fio |
+| 6420-3/02 | Telecomunicações sem fio |
+| 6420-3/03 | Telecomunicações por satélite |
+| 6420-3/04 | Outras telecomunicações |
+| 6420-3/05 | Provedores de acesso as redes de telecomunicações |
+| 6551-0/00 | Agências de desenvolvimento |
+| 6599-4/04 | Escritórios de representação de bancos estrangeiros |
+| 6599-4/06 | Licenciamento, compra e venda e leasing de ativos intangíveis não financeiros, exclusive direitos autorais |
+| 6611-7/00 | Seguros de vida |
+| 6719-9/03 | Emissão de vales alimentação, transporte e similares |
+| 7220-6/00 | Desenvolvimento de programas de informática |
+| 7415-2/00 | Sedes de empresas e unidades administrativas locais |
+| 7491-8/02 | Exploração de máquinas fotográficas de auto atendimento |
+| 8011-0/00 | Educação pré-escolar |
+| 8012-8/00 | Educação fundamental |
+| 8021-7/00 | Educação média de formação geral |
+| 8022-5/00 | Educação média de formação técnica e profissional |
+| 8030-6/00 | Educação Superior |
+| 8091-8/00 | Ensino em auto-escolas e cursos de pilotagem |
+| 8092-6/00 | Educação supletiva |
+| 8093-4/01 | Cursos de línguas estrangeiras |
+| 8093-4/02 | Cursos de informática |
+| 8093-4/03 | Cursos de aprendizagem e treinamento gerencial e profissional |
+| 8093-4/04 | Cursos ligados às artes e cultura |
+| 8093-4/99 | Outros cursos de educação continuada ou permanente |
+| 8094-2/00 | Ensino à distância |
+| 8095-0/00 | Educação especial |
+| 8532-4/01 | Creches |
+| 9231-2/05 | Gestão de direitos autorais de obras artísticas, literárias e musicais |
+| 9232-0/03 | Estúdios de gravação de som |
 
 III - os itens 5 e 5-A do Anexo 86:
 
-<table> <tbody> <tr> <td> <p><strong>"ITEM</strong></p> </td> <td> <p>MERCADORIA</p> </td> <td> <p><strong>ACORDO</strong></p> </td> <td> <p><strong>ESTADOS SIGNATÁRIOS</strong></p> </td> <td> <p><strong>BASE DE CÁLCULO</strong></p> </td> <td> <p><strong>M.V.A. (atacado/industria)</strong></p> </td> </tr> <tr> <td> <p><strong>...</strong></p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>05</p> </td> <td> <p>FARINHA DE TRIGO</p> <p>Ver Nota 4</p> </td> <td> <p>Protocolo. ICM 22/85</p> </td> <td> <p>BA, ES, RJ</p> </td> <td> <p>Ver Notas 1 e 3</p> </td> <td> <p>Ver inciso II do § 2º do art. 506-A do RICMS/BA</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Protocolo. ICMS 13/97</p> </td> <td> <p>BA, AC, GO, MG</p> <p>Ver Nota  12</p> </td> <td> <p>Ver Notas 1 e 3</p> </td> <td> <p>120%</p> </td> </tr> <tr> <td> <p>05-A</p> </td> <td> <p>FARINHA DE TRIGO,TRIGO EM GRÃO  e  MISTURA DE FARINHA DE TRIGO</p> </td> <td> <p>Protocolo ICMS 46/00</p> </td> <td> <p>Acre, Alagoas, Bahia, Ceará, Maranhão, Paraíba, Pernambuco, Piauí, Rio Grande do Norte, Roraima, e Sergipe</p> </td> <td colspan="2"> <p>Ver o art. 506-B do RICMS</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td><strong>"ITEM</strong></td><td>MERCADORIA</td><td><strong>ACORDO</strong></td><td><strong>ESTADOS SIGNATÁRIOS</strong></td><td><strong>BASE DE CÁLCULO</strong></td><td><strong>M.V.A. (atacado/industria)</strong></td></tr>
+<tr><td><strong>...</strong></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>05</td><td>FARINHA DE TRIGO<br>Ver Nota 4</td><td>Protocolo. ICM 22/85</td><td>BA, ES, RJ</td><td>Ver Notas 1 e 3</td><td>Ver inciso II do § 2º do art. 506-A do RICMS/BA</td></tr>
+<tr><td></td><td></td><td>Protocolo. ICMS 13/97</td><td>BA, AC, GO, MG<br>Ver Nota 12</td><td>Ver Notas 1 e 3</td><td>120%</td></tr>
+<tr><td>05-A</td><td>FARINHA DE TRIGO,TRIGO EM GRÃO e MISTURA DE FARINHA DE TRIGO</td><td>Protocolo ICMS 46/00</td><td>Acre, Alagoas, Bahia, Ceará, Maranhão, Paraíba, Pernambuco, Piauí, Rio Grande do Norte, Roraima, e Sergipe</td><td colspan="2">Ver o art. 506-B do RICMS</td></tr>
+</table>
 
 **Art. 4º** - Ficam convalidados os procedimentos adotados em relação às prestações de serviço de acesso à Internet efetuadas nos termos do inciso VI do artigo 86 do RICMS-BA, ocorridas no período de 01 de janeiro de 2003 até 28 de julho de 2003 (Conv. ICMS 50/03).
 

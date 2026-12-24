@@ -22,7 +22,14 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados, na conformidade dos quadros em anexo , que integram o presente Decreto, o 3º Plano Trimestral de Aplicação das Secretarias abaixo indicadas:
 
-<table>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>(R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA/ÓRGÃO</p>   </td>   <td colspan="3">   <p>RECURSOS ACUMULADOS DO 3º PTA</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p>12.00</p>   </td>   <td>   <p>ENERGIA, TRANSPORTES E CO-MUNICAÇÕES</p>   </td>   <td>   <p>               16.642.000</p>   </td>   <td>   <p>                 11.416.345</p>   </td>   <td>   <p>              28.058.345</p>   </td>  </tr>  <tr>   <td>   <p>18.00</p>   </td>   <td>   <p>RECURSOS HÍDRICOS, SANEA-MENTO E HABITAÇÃO</p>   </td>   <td>   <p>               22.006.000</p>   </td>   <td>   <p>                6.578.000</p>   </td>   <td>   <p>              28.584.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>144.873.638</p>   </td>   <td>   <p>84.104.310</p>   </td>   <td>   <p>228.977.948</p>   </td>  </tr> </table>
+<table>
+<tr><td></td><td></td><td></td><td></td><td>(R$1,00)</td></tr>
+<tr><td>CÓDIGO</td><td>SECRETARIA/ÓRGÃO</td><td colspan="3">RECURSOS ACUMULADOS DO 3º PTA</td></tr>
+<tr><td></td><td></td><td>ORDINÁRIOS</td><td>VINCULADOS</td><td>TOTAL</td></tr>
+<tr><td>12.00</td><td>ENERGIA, TRANSPORTES E CO-MUNICAÇÕES</td><td>16.642.000</td><td>11.416.345</td><td>28.058.345</td></tr>
+<tr><td>18.00</td><td>RECURSOS HÍDRICOS, SANEA-MENTO E HABITAÇÃO</td><td>22.006.000</td><td>6.578.000</td><td>28.584.000</td></tr>
+<tr><td></td><td>ACUMULADO DO ESTADO</td><td>144.873.638</td><td>84.104.310</td><td>228.977.948</td></tr>
+</table>
 
 **Art. 2º** - Os demais projetos e atividades constantes do Plano Trimestral de Aplicação, continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 

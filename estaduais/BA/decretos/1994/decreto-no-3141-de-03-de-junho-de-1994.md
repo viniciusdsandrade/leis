@@ -22,11 +22,17 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Fundação da Criança e do Adolescente - FUNDAC, o crédito suplementar no valor de CR$70.000.000,00 (setenta milhões de cruzeiros reais), a ser consignado à seguinte atividade:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO</p>   </td>   <td>   <p>GRUPO DE</p>   </td>   <td>   <p>VALOR</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ATIVIDADE</p>   </td>   <td>   <p>DESPESA</p>   </td>   <td>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td>   <p>21.70</p>   </td>   <td>   <p>15814834.846</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>70.000.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO | GRUPO DE | VALOR |
+| --- | --- | --- | --- |
+|  | ATIVIDADE | DESPESA | (CR$) |
+| 21.70 | 15814834.846 | 3.4.00.00 | 70.000.000,00 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO</p>   </td>   <td>   <p>GRUPO DE</p>   </td>   <td>   <p>FONTE DE</p>   </td>   <td>   <p>VALOR</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ATIVIDADE</p>   </td>   <td>   <p>DESPESA</p>   </td>   <td>   <p>RECURSOS</p>   </td>   <td>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td>   <p>21.70</p>   </td>   <td>   <p>15814834.846</p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>70.000.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO | GRUPO DE | FONTE DE | VALOR |
+| --- | --- | --- | --- | --- |
+|  | ATIVIDADE | DESPESA | RECURSOS | (CR$) |
+| 21.70 | 15814834.846 | 3.4.90.36 | 40 | 70.000.000,00 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta do excesso de arrecadação da Entidade, no corrente exercício conforme consta do processo 13.110/94 - SEPLANTEC.
 

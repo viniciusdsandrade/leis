@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Drenagem do Centro de Reservação do Aeroporto<br> 			MUNICÍPIO: Paulo Afonso - Bahia<br> 			LOCALIDADE: À margem do Canal PA-IV</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>582.625,560 </p> 			</td> 			<td> 			<p>8.961.363,180 </p> 			</td> 			<td> 			<p>269º37'18"</p> 			</td> 			<td> 			<p>3,03 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>582.622,530 </p> 			</td> 			<td> 			<p>8.961.363,160 </p> 			</td> 			<td> 			<p>351º05'16"</p> 			</td> 			<td> 			<p>133,55 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>582.601,840 </p> 			</td> 			<td> 			<p>8.961.495,100 </p> 			</td> 			<td> 			<p>80º23'00"</p> 			</td> 			<td> 			<p>3,05 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>582.604,850 </p> 			</td> 			<td> 			<p>8.961.495,610 </p> 			</td> 			<td> 			<p>171º06'42"</p> 			</td> 			<td> 			<p>134,04 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 404,68m²<br> 			Perímetro: 273,67m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Drenagem do Centro de Reservação do Aeroporto<br>MUNICÍPIO: Paulo Afonso - Bahia<br>LOCALIDADE: À margem do Canal PA-IV</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>582.625,560</td><td>8.961.363,180</td><td>269º37'18"</td><td>3,03</td></tr>
+<tr><td>V2</td><td>V3</td><td>582.622,530</td><td>8.961.363,160</td><td>351º05'16"</td><td>133,55</td></tr>
+<tr><td>V3</td><td>V4</td><td>582.601,840</td><td>8.961.495,100</td><td>80º23'00"</td><td>3,05</td></tr>
+<tr><td>V4</td><td>V1</td><td>582.604,850</td><td>8.961.495,610</td><td>171º06'42"</td><td>134,04</td></tr>
+<tr><td colspan="6">Área: 404,68m²<br>Perímetro: 273,67m</td></tr>
+</table>

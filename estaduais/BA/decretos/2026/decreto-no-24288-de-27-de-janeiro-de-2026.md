@@ -43,4 +43,17 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br> 			OBJETO: Execução de Obras de Contenção e Estabilização de Encostas do Programa de Aceleração do Crescimento - Novo PAC.<br> 			MUNICÍPIO: Salvador - Bahia.<br> 			ÁREA: 15.169,54m²<br> 			PERÍMETRO: 500,83m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E(m)</p> 			</td> 			<td> 			<p>N(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>555.947,75</p> 			</td> 			<td> 			<p>8.568.357,55</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>556.021,27</p> 			</td> 			<td> 			<p>8.568.325,90</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>555.992,68</p> 			</td> 			<td> 			<p>8.568.249,12</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>555.991,09</p> 			</td> 			<td> 			<p>8.568.232,38</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>555.991,58</p> 			</td> 			<td> 			<p>8.568.218,54</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>555.930,84</p> 			</td> 			<td> 			<p>8.568.177,19</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>555.866,25</p> 			</td> 			<td> 			<p>8.568.270,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>555.923,75</p> 			</td> 			<td> 			<p>8.568.319,91</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>555.938,24</p> 			</td> 			<td> 			<p>8.568.335,29</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br>OBJETO: Execução de Obras de Contenção e Estabilização de Encostas do Programa de Aceleração do Crescimento - Novo PAC.<br>MUNICÍPIO: Salvador - Bahia.<br>ÁREA: 15.169,54m²<br>PERÍMETRO: 500,83m</td></tr>
+<tr><td>Vértice</td><td>E(m)</td><td>N(m)</td></tr>
+<tr><td>1</td><td>555.947,75</td><td>8.568.357,55</td></tr>
+<tr><td>2</td><td>556.021,27</td><td>8.568.325,90</td></tr>
+<tr><td>3</td><td>555.992,68</td><td>8.568.249,12</td></tr>
+<tr><td>4</td><td>555.991,09</td><td>8.568.232,38</td></tr>
+<tr><td>5</td><td>555.991,58</td><td>8.568.218,54</td></tr>
+<tr><td>6</td><td>555.930,84</td><td>8.568.177,19</td></tr>
+<tr><td>7</td><td>555.866,25</td><td>8.568.270,95</td></tr>
+<tr><td>8</td><td>555.923,75</td><td>8.568.319,91</td></tr>
+<tr><td>9</td><td>555.938,24</td><td>8.568.335,29</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>

@@ -44,8 +44,22 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="6">   <p>Itapetinga/Palmares</p>   <p>Área - 36,00m²</p>   <p>Estação Elevatória de Água Bruta</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>400.368,8897</p>   </td>   <td>   <p>8.292.338,7485</p>   </td>   <td>   <p>6,00m</p>   </td>   <td>   <p>208º44'27"</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>400.366,0046</p>   </td>   <td>   <p>8.292.333,4876</p>   </td>   <td>   <p>6,00m</p>   </td>   <td>   <p>298º44'27"</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>400.360,7438</p>   </td>   <td>   <p>8.292.336,3728</p>   </td>   <td>   <p>6,00m</p>   </td>   <td>   <p>28º44'27"</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>400.363,6289</p>   </td>   <td>   <p>8.292.341,6336</p>   </td>   <td>   <p>6,00m</p>   </td>   <td>   <p>118º44'27"</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Itapetinga/Palmares<br>Área - 36,00m²<br>Estação Elevatória de Água Bruta</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>400.368,8897</td><td>8.292.338,7485</td><td>6,00m</td><td>208º44'27"</td></tr>
+<tr><td>M 02</td><td></td><td>400.366,0046</td><td>8.292.333,4876</td><td>6,00m</td><td>298º44'27"</td></tr>
+<tr><td>M 03</td><td></td><td>400.360,7438</td><td>8.292.336,3728</td><td>6,00m</td><td>28º44'27"</td></tr>
+<tr><td>M 04</td><td></td><td>400.363,6289</td><td>8.292.341,6336</td><td>6,00m</td><td>118º44'27"</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="6">   <p>Itapetinga/Palmares</p>   <p>Área - 900,00m²</p>   <p>Estação de Tratamento de Água</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>400.827,8592</p>   </td>   <td>   <p>8.293.335,4951</p>   </td>   <td>   <p>30,00m</p>   </td>   <td>   <p>240º53'30"</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>400.801,6365</p>   </td>   <td>   <p>8.293.320,9222</p>   </td>   <td>   <p>30,00m</p>   </td>   <td>   <p>330º53'30"</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>400.787,0543</p>   </td>   <td>   <p>8.293.347,1123</p>   </td>   <td>   <p>30,00m</p>   </td>   <td>   <p>60º53'30"</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>400.813,2654</p>   </td>   <td>   <p>8.293.361,7062</p>   </td>   <td>   <p>30,00m</p>   </td>   <td>   <p>150º53'30"</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Itapetinga/Palmares<br>Área - 900,00m²<br>Estação de Tratamento de Água</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>400.827,8592</td><td>8.293.335,4951</td><td>30,00m</td><td>240º53'30"</td></tr>
+<tr><td>M 02</td><td></td><td>400.801,6365</td><td>8.293.320,9222</td><td>30,00m</td><td>330º53'30"</td></tr>
+<tr><td>M 03</td><td></td><td>400.787,0543</td><td>8.293.347,1123</td><td>30,00m</td><td>60º53'30"</td></tr>
+<tr><td>M 04</td><td></td><td>400.813,2654</td><td>8.293.361,7062</td><td>30,00m</td><td>150º53'30"</td></tr>
+</table>

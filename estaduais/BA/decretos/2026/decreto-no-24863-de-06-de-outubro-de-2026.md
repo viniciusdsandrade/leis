@@ -43,4 +43,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br> 			IMÓVEL: Coletor Tronco - Bacia C<br> 			MUNICÍPIO: Irecê - Bahia<br> 			LOCALIDADE: Fazenda Sossego (Encravada nos terrenos da Fazenda Lagoa Grande)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>187.759,3477</p> 			</td> 			<td> 			<p>8.750.033,5849</p> 			</td> 			<td> 			<p>116°22'30"</p> 			</td> 			<td> 			<p>166,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>187.908,8426</p> 			</td> 			<td> 			<p>8.749.959,4563</p> 			</td> 			<td> 			<p>202°26'47"</p> 			</td> 			<td> 			<p>    5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>187.906,9335</p> 			</td> 			<td> 			<p>8.749.954,8351</p> 			</td> 			<td> 			<p>296°22'37"</p> 			</td> 			<td> 			<p>167,63</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>187.756,7514</p> 			</td> 			<td> 			<p>8.750.029,3105</p> 			</td> 			<td> 			<p>  31°16'29"</p> 			</td> 			<td> 			<p>    5,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 833,83m²<br> 			Perímetro: 344,49m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br>IMÓVEL: Coletor Tronco - Bacia C<br>MUNICÍPIO: Irecê - Bahia<br>LOCALIDADE: Fazenda Sossego (Encravada nos terrenos da Fazenda Lagoa Grande)</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>187.759,3477</td><td>8.750.033,5849</td><td>116°22'30"</td><td>166,86</td></tr>
+<tr><td>V2</td><td>V3</td><td>187.908,8426</td><td>8.749.959,4563</td><td>202°26'47"</td><td>5,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>187.906,9335</td><td>8.749.954,8351</td><td>296°22'37"</td><td>167,63</td></tr>
+<tr><td>V4</td><td>V1</td><td>187.756,7514</td><td>8.750.029,3105</td><td>31°16'29"</td><td>5,00</td></tr>
+<tr><td colspan="6">Área: 833,83m²<br>Perímetro: 344,49m</td></tr>
+</table>

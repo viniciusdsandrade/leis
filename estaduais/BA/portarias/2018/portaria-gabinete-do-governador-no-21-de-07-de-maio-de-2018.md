@@ -17,7 +17,15 @@ PORTARIA Nº 021 DE 07 DE MAIO DE 2018
 
 O CHEFE DE GABINETE DO GOVERNADOR, no uso de suas atribuições, com base no art.116, da Lei Estadual nº 6.677/94, resolve AVERBAR, nos registros funcionais do servidor do Quadro de Pessoal do Gabinete do Governador abaixo relacionado, o tempo de serviço prestado à Administração Pública Estadual:
 
-<table> <tbody> <tr> <td> <p>Processo</p> </td> <td> <p>Matrícula</p> </td> <td> <p>Nome</p> </td> <td> <p>Cargo/Função</p> </td> <td> <p>Órgão</p> </td> <td> <p>Poder/</p>  <p>Esfera</p> </td> <td> <p>Data Início</p> </td> <td> <p>Data Fim</p> </td> <td> <p>Finalidade</p> </td> </tr> <tr> <td rowspan="6"> <p>0100180008726</p> </td> <td rowspan="6"> <p>01.640.680-8</p> </td> <td rowspan="6"> <p>FERNANDO OLIVEIRA CERQUEIRA</p> </td> <td> <p>Técnico Nível Médio sob o REDA</p> </td> <td> <p>SECOMP</p> </td> <td> <p>Executivo Estadual</p> </td> <td> <p>23.07.2004</p> </td> <td> <p>08.06.2005</p> </td> <td rowspan="6">     <p>Grat.Adicional por  Tempo de Serviço</p>       </td> </tr> <tr> <td> <p>Coordenador III,</p>  <p>Símbolo DAI-4</p> </td> <td> <p>SEDES</p> </td> <td> <p>Executivo Estadual</p> </td> <td> <p>09.06.2005</p> </td> <td> <p>08.01.2007</p> </td> </tr> <tr> <td> <p>Assessor Adminis-</p>  <p>trativo, símb.DAI-4</p> </td> <td> <p>SERIN</p> </td> <td> <p>Executivo Estadual</p> </td> <td> <p>09.01.2007</p> </td> <td> <p>31.08.2009</p> </td> </tr> <tr> <td> <p>Coordenador II,sim-</p>  <p>bolo DAS-3</p> </td> <td> <p>SERIN</p> </td> <td> <p>Executivo Estadual</p> </td> <td> <p>01.09.2009</p> </td> <td> <p>11.08.2016</p> </td> </tr> <tr> <td> <p>Assessor de Comu-</p>  <p>nicação Social I</p> </td> <td> <p>SEC</p> </td> <td> <p>Executivo Estadual</p> </td> <td> <p>12.08.2016</p> </td> <td> <p>01.12.2016</p> </td> </tr> <tr> <td> <p>Assessor Técnico, símbolo DAS-3</p> </td> <td> <p>CASA CIVIL</p> </td> <td> <p>Executivo Estadual</p> </td> <td> <p>02.12.2016</p> </td> <td> <p>24.04.2018</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>Processo</td><td>Matrícula</td><td>Nome</td><td>Cargo/Função</td><td>Órgão</td><td>Poder/<br>Esfera</td><td>Data Início</td><td>Data Fim</td><td>Finalidade</td></tr>
+<tr><td rowspan="6">0100180008726</td><td rowspan="6">01.640.680-8</td><td rowspan="6">FERNANDO OLIVEIRA CERQUEIRA</td><td>Técnico Nível Médio sob o REDA</td><td>SECOMP</td><td>Executivo Estadual</td><td>23.07.2004</td><td>08.06.2005</td><td rowspan="6">Grat.Adicional por Tempo de Serviço</td></tr>
+<tr><td>Coordenador III,<br>Símbolo DAI-4</td><td>SEDES</td><td>Executivo Estadual</td><td>09.06.2005</td><td>08.01.2007</td></tr>
+<tr><td>Assessor Adminis-<br>trativo, símb.DAI-4</td><td>SERIN</td><td>Executivo Estadual</td><td>09.01.2007</td><td>31.08.2009</td></tr>
+<tr><td>Coordenador II,sim-<br>bolo DAS-3</td><td>SERIN</td><td>Executivo Estadual</td><td>01.09.2009</td><td>11.08.2016</td></tr>
+<tr><td>Assessor de Comu-<br>nicação Social I</td><td>SEC</td><td>Executivo Estadual</td><td>12.08.2016</td><td>01.12.2016</td></tr>
+<tr><td>Assessor Técnico, símbolo DAS-3</td><td>CASA CIVIL</td><td>Executivo Estadual</td><td>02.12.2016</td><td>24.04.2018</td></tr>
+</table>
 
 CÍCERO DE CARVALHO MONTEIRO
 

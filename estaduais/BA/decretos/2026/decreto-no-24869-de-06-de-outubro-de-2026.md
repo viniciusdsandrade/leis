@@ -43,4 +43,13 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Extravasor da Estação Elevatória de Esgoto - EEE A<br> 			MUNICÍPIO: Iaçu - Bahia<br> 			LOCALIDADE: Rua Bomba Velha, nº 402, Bairro da Boiadeira</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>367.193,1556</p> 			</td> 			<td> 			<p>8.588.301,6296</p> 			</td> 			<td> 			<p>275°53'12"</p> 			</td> 			<td> 			<p>  1,42</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>367.191,7454</p> 			</td> 			<td> 			<p>8.588.301,7750</p> 			</td> 			<td> 			<p>342°57'35"</p> 			</td> 			<td> 			<p>30,61</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>367.182,7764</p> 			</td> 			<td> 			<p>8.588.331,0375</p> 			</td> 			<td> 			<p>  72°57'36"</p> 			</td> 			<td> 			<p>  5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>367.187,5569</p> 			</td> 			<td> 			<p>8.588.332,5027</p> 			</td> 			<td> 			<p>162°57'34"</p> 			</td> 			<td> 			<p>22,42</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>367.194,1279</p> 			</td> 			<td> 			<p>8.588.311,0641</p> 			</td> 			<td> 			<p>185°53'02"</p> 			</td> 			<td> 			<p>  9,48</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 139,30m²<br> 			Perímetro: 68,93m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Extravasor da Estação Elevatória de Esgoto - EEE A<br>MUNICÍPIO: Iaçu - Bahia<br>LOCALIDADE: Rua Bomba Velha, nº 402, Bairro da Boiadeira</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>367.193,1556</td><td>8.588.301,6296</td><td>275°53'12"</td><td>1,42</td></tr>
+<tr><td>V2</td><td>V3</td><td>367.191,7454</td><td>8.588.301,7750</td><td>342°57'35"</td><td>30,61</td></tr>
+<tr><td>V3</td><td>V4</td><td>367.182,7764</td><td>8.588.331,0375</td><td>72°57'36"</td><td>5,00</td></tr>
+<tr><td>V4</td><td>V5</td><td>367.187,5569</td><td>8.588.332,5027</td><td>162°57'34"</td><td>22,42</td></tr>
+<tr><td>V5</td><td>V1</td><td>367.194,1279</td><td>8.588.311,0641</td><td>185°53'02"</td><td>9,48</td></tr>
+<tr><td colspan="6">Área: 139,30m²<br>Perímetro: 68,93m</td></tr>
+</table>

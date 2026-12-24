@@ -244,11 +244,13 @@ b) R$ 13.800,00 (treze mil e oitocentos reais):;
 
 XXXII -o item 14 do Anexo 88:
 
-<table>  <tr>   <td>   <p>14</p>   </td>   <td>   <p>Vacinas, soros e medicamentos de uso não-veterinário,   inclusive derivados de plantas medicinais, absorventes higiênicos, fraldas,   mamadeiras, bicos, gaze, algodão, atadura, esparadrapo, preservativos,   seringas, escovas, pastas dentifrícias, provitaminas,   vitaminas,contraceptivos, agulhas para seringas e demais produtos   especificados no item 13, do inciso II, do art. 353</p>   </td>   <td>   <p>Os percentuais previstos no Convênio ICMS 76/94 e   inciso I, do § 2º do art. 61, de acordo com o local de origem das   mercadorias.</p>   </td>  </tr> </table>
+| 14 | Vacinas, soros e medicamentos de uso não-veterinário, inclusive derivados de plantas medicinais, absorventes higiênicos, fraldas, mamadeiras, bicos, gaze, algodão, atadura, esparadrapo, preservativos, seringas, escovas, pastas dentifrícias, provitaminas, vitaminas,contraceptivos, agulhas para seringas e demais produtos especificados no item 13, do inciso II, do art. 353 | Os percentuais previstos no Convênio ICMS 76/94 e inciso I, do § 2º do art. 61, de acordo com o local de origem das mercadorias. |
+| --- | --- | --- |
 
 XXXIII -o item 10 do Anexo 93:
 
-<table>  <tr>   <td>   <p>10</p>   </td>   <td>   <p> 3701.10.10</p>   </td>   <td>   <p>Chapas e Filmes para raios-X,   sensibilizados em uma face</p>   </td>  </tr> </table>
+| 10 | 3701.10.10 | Chapas e Filmes para raios-X, sensibilizados em uma face |
+| --- | --- | --- |
 
 **Art. 2º** - Ficam acrescentadas ao Regulamento do ICMS, aprovado pelo Decreto nº 6.284, de 14 de março de 1997 , as seguintes disposições:
 
@@ -342,7 +344,75 @@ Tabela I
 
 Percentuais de ICMS com dilação de prazo e de desconto pela antecipação do pagamento da parcela, segundo a classe de enquadramento
 
-<table>  <tr>   <td>   <p>Classe de Enquadramento</p>   </td>   <td>   <p>Prazo de fruição (em anos)</p>   </td>   <td>   <p>Prazo de carência (em anos)</p>   </td>   <td>   <p>Percentual do ICMS incentivado</p>   </td>   <td>   <p>Antecipação (em anos)</p>   </td>   <td>   <p>Percentual de desconto por anos de antecipação</p>   </td>  </tr>  <tr>   <td rowspan="6">   <p>I</p>   </td>   <td rowspan="6">   <p> 12</p>   </td>   <td rowspan="6">   <p>6</p>   </td>   <td rowspan="6">   <p>90%</p>   </td>   <td>   <p>0</p>   </td>   <td>   <p>0%</p>   </td>  </tr>  <tr>   <td>   <p>1</p>   </td>   <td>   <p>30%</p>   </td>  </tr>  <tr>   <td>   <p>2</p>   </td>   <td>   <p>45%</p>   </td>  </tr>  <tr>   <td>   <p>3</p>   </td>   <td>   <p>80%</p>   </td>  </tr>  <tr>   <td>   <p>4</p>   </td>   <td>   <p>85%</p>   </td>  </tr>  <tr>   <td>   <p>5</p>   </td>   <td>   <p>90%</p>   </td>  </tr>  <tr>   <td rowspan="18">   <p>II</p>   </td>   <td rowspan="6">   <p>Até 10º ano</p>   </td>   <td rowspan="6">   <p>6</p>   </td>   <td rowspan="6">   <p>80%</p>   </td>   <td>   <p>0</p>   </td>   <td>   <p>0%</p>   </td>  </tr>  <tr>   <td>   <p>1</p>   </td>   <td>   <p>20%</p>   </td>  </tr>  <tr>   <td>   <p>2</p>   </td>   <td>   <p>35%</p>   </td>  </tr>  <tr>   <td>   <p>3</p>   </td>   <td>   <p>70%</p>   </td>  </tr>  <tr>   <td>   <p>4</p>   </td>   <td>   <p>75%</p>   </td>  </tr>  <tr>   <td>   <p>5</p>   </td>   <td>   <p>80%</p>   </td>  </tr>  <tr>   <td rowspan="6">   <p>11º ano</p>   </td>   <td rowspan="6">   <p>6</p>   </td>   <td rowspan="6">   <p>70%</p>   </td>   <td>   <p>0</p>   </td>   <td>   <p>0%</p>   </td>  </tr>  <tr>   <td>   <p>1</p>   </td>   <td>   <p>20%</p>   </td>  </tr>  <tr>   <td>   <p>2</p>   </td>   <td>   <p>35%</p>   </td>  </tr>  <tr>   <td>   <p>3</p>   </td>   <td>   <p>70%</p>   </td>  </tr>  <tr>   <td>   <p>4</p>   </td>   <td>   <p>75%</p>   </td>  </tr>  <tr>   <td>   <p>5</p>   </td>   <td>   <p>80%</p>   </td>  </tr>  <tr>   <td rowspan="6">   <p>12º ano</p>   </td>   <td rowspan="6">   <p>6</p>   </td>   <td rowspan="6">   <p>50%</p>   </td>   <td>   <p>0</p>   </td>   <td>   <p>0%</p>   </td>  </tr>  <tr>   <td>   <p>1</p>   </td>   <td>   <p>20%</p>   </td>  </tr>  <tr>   <td>   <p>2</p>   </td>   <td>   <p>35%</p>   </td>  </tr>  <tr>   <td>   <p>3</p>   </td>   <td>   <p>70%</p>   </td>  </tr>  <tr>   <td>   <p>4</p>   </td>   <td>   <p>75%</p>   </td>  </tr>  <tr>   <td>   <p>5</p>   </td>   <td>   <p>80%</p>   </td>  </tr>  <tr>   <td rowspan="18">   <p>III</p>   </td>   <td rowspan="6">   <p>Até 8º ano</p>   </td>   <td rowspan="6">   <p>6</p>   </td>   <td rowspan="6">   <p>70%</p>   </td>   <td>   <p>0</p>   </td>   <td>   <p>0%</p>   </td>  </tr>  <tr>   <td>   <p>1</p>   </td>   <td>   <p>20%</p>   </td>  </tr>  <tr>   <td>   <p>2</p>   </td>   <td>   <p>35%</p>   </td>  </tr>  <tr>   <td>   <p>3</p>   </td>   <td>   <p>70%</p>   </td>  </tr>  <tr>   <td>   <p>4</p>   </td>   <td>   <p>75%</p>   </td>  </tr>  <tr>   <td>   <p>5</p>   </td>   <td>   <p>80%</p>   </td>  </tr>  <tr>   <td rowspan="6">   <p>9º ano</p>   </td>   <td rowspan="6">   <p>6</p>   </td>   <td rowspan="6">   <p>60%</p>   </td>   <td>   <p>0</p>   </td>   <td>   <p>0</p>   </td>  </tr>  <tr>   <td>   <p>1</p>   </td>   <td>   <p>20%</p>   </td>  </tr>  <tr>   <td>   <p>2</p>   </td>   <td>   <p>35%</p>   </td>  </tr>  <tr>   <td>   <p>3</p>   </td>   <td>   <p>70%</p>   </td>  </tr>  <tr>   <td>   <p>4</p>   </td>   <td>   <p>75%</p>   </td>  </tr>  <tr>   <td>   <p>5</p>   </td>   <td>   <p>80%</p>   </td>  </tr>  <tr>   <td rowspan="6">   <p>10º ano</p>   </td>   <td rowspan="6">   <p>6</p>   </td>   <td rowspan="6">   <p>40%</p>   </td>   <td>   <p>0</p>   </td>   <td>   <p>0%</p>   </td>  </tr>  <tr>   <td>   <p>1</p>   </td>   <td>   <p>20%</p>   </td>  </tr>  <tr>   <td>   <p>2</p>   </td>   <td>   <p>35%</p>   </td>  </tr>  <tr>   <td>   <p>3</p>   </td>   <td>   <p>70%</p>   </td>  </tr>  <tr>   <td>   <p>4</p>   </td>   <td>   <p>75%</p>   </td>  </tr>  <tr>   <td>   <p>5</p>   </td>   <td>   <p>80%</p>   </td>  </tr>  <tr>   <td rowspan="6">   <p>IV</p>   </td>   <td rowspan="6">   <p>até 8 anos</p>   </td>   <td rowspan="6">   <p>6</p>   </td>   <td rowspan="6">   <p>60%</p>   </td>   <td>   <p>0</p>   </td>   <td>   <p>0%</p>   </td>  </tr>  <tr>   <td>   <p>1</p>   </td>   <td>   <p>20%</p>   </td>  </tr>  <tr>   <td>   <p>2</p>   </td>   <td>   <p>35%</p>   </td>  </tr>  <tr>   <td>   <p>3</p>   </td>   <td>   <p>70%</p>   </td>  </tr>  <tr>   <td>   <p>4</p>   </td>   <td>   <p>75%</p>   </td>  </tr>  <tr>   <td>   <p>5</p>   </td>   <td>   <p>80%</p>   </td>  </tr>  <tr>   <td rowspan="6">   <p>V</p>   </td>   <td rowspan="6">   <p>até 8 anos</p>   </td>   <td rowspan="6">   <p>6</p>   </td>   <td rowspan="6">   <p>50%</p>   </td>   <td>   <p>0</p>   </td>   <td>   <p>0%</p>   </td>  </tr>  <tr>   <td>   <p>1</p>   </td>   <td>   <p>20%</p>   </td>  </tr>  <tr>   <td>   <p>2</p>   </td>   <td>   <p>35%</p>   </td>  </tr>  <tr>   <td>   <p>3</p>   </td>   <td>   <p>70%</p>   </td>  </tr>  <tr>   <td>   <p>4</p>   </td>   <td>   <p>75%</p>   </td>  </tr>  <tr>   <td>   <p>5</p>   </td>   <td>   <p>80%</p>   </td>  </tr>  <tr>   <td rowspan="6">   <p>VI</p>   </td>   <td rowspan="6">   <p>até 8 anos</p>   </td>   <td rowspan="6">   <p>6</p>   </td>   <td rowspan="6">   <p>40%</p>   </td>   <td>   <p>0</p>   </td>   <td>   <p>0%</p>   </td>  </tr>  <tr>   <td>   <p>1</p>   </td>   <td>   <p>20%</p>   </td>  </tr>  <tr>   <td>   <p>2</p>   </td>   <td>   <p>35%</p>   </td>  </tr>  <tr>   <td>   <p>3</p>   </td>   <td>   <p>70%</p>   </td>  </tr>  <tr>   <td>   <p>4</p>   </td>   <td>   <p>75%</p>   </td>  </tr>  <tr>   <td>   <p>5</p>   </td>   <td>   <p>80%</p>   </td>  </tr>  <tr>   <td rowspan="6">   <p>VII</p>   </td>   <td rowspan="6">   <p>até 8 anos</p>   </td>   <td rowspan="6">   <p>6</p>   </td>   <td rowspan="6">   <p>35%</p>   </td>   <td>   <p>0</p>   </td>   <td>   <p>0%</p>   </td>  </tr>  <tr>   <td>   <p>1</p>   </td>   <td>   <p>20%</p>   </td>  </tr>  <tr>   <td>   <p>2</p>   </td>   <td>   <p>35%</p>   </td>  </tr>  <tr>   <td>   <p>3</p>   </td>   <td>   <p>70%</p>   </td>  </tr>  <tr>   <td>   <p>4</p>   </td>   <td>   <p>75%</p>   </td>  </tr>  <tr>   <td>   <p>5</p>   </td>   <td>   <p>80%</p>   </td>  </tr> </table>
+<table>
+<tr><td>Classe de Enquadramento</td><td>Prazo de fruição (em anos)</td><td>Prazo de carência (em anos)</td><td>Percentual do ICMS incentivado</td><td>Antecipação (em anos)</td><td>Percentual de desconto por anos de antecipação</td></tr>
+<tr><td rowspan="6">I</td><td rowspan="6">12</td><td rowspan="6">6</td><td rowspan="6">90%</td><td>0</td><td>0%</td></tr>
+<tr><td>1</td><td>30%</td></tr>
+<tr><td>2</td><td>45%</td></tr>
+<tr><td>3</td><td>80%</td></tr>
+<tr><td>4</td><td>85%</td></tr>
+<tr><td>5</td><td>90%</td></tr>
+<tr><td rowspan="18">II</td><td rowspan="6">Até 10º ano</td><td rowspan="6">6</td><td rowspan="6">80%</td><td>0</td><td>0%</td></tr>
+<tr><td>1</td><td>20%</td></tr>
+<tr><td>2</td><td>35%</td></tr>
+<tr><td>3</td><td>70%</td></tr>
+<tr><td>4</td><td>75%</td></tr>
+<tr><td>5</td><td>80%</td></tr>
+<tr><td rowspan="6">11º ano</td><td rowspan="6">6</td><td rowspan="6">70%</td><td>0</td><td>0%</td></tr>
+<tr><td>1</td><td>20%</td></tr>
+<tr><td>2</td><td>35%</td></tr>
+<tr><td>3</td><td>70%</td></tr>
+<tr><td>4</td><td>75%</td></tr>
+<tr><td>5</td><td>80%</td></tr>
+<tr><td rowspan="6">12º ano</td><td rowspan="6">6</td><td rowspan="6">50%</td><td>0</td><td>0%</td></tr>
+<tr><td>1</td><td>20%</td></tr>
+<tr><td>2</td><td>35%</td></tr>
+<tr><td>3</td><td>70%</td></tr>
+<tr><td>4</td><td>75%</td></tr>
+<tr><td>5</td><td>80%</td></tr>
+<tr><td rowspan="18">III</td><td rowspan="6">Até 8º ano</td><td rowspan="6">6</td><td rowspan="6">70%</td><td>0</td><td>0%</td></tr>
+<tr><td>1</td><td>20%</td></tr>
+<tr><td>2</td><td>35%</td></tr>
+<tr><td>3</td><td>70%</td></tr>
+<tr><td>4</td><td>75%</td></tr>
+<tr><td>5</td><td>80%</td></tr>
+<tr><td rowspan="6">9º ano</td><td rowspan="6">6</td><td rowspan="6">60%</td><td>0</td><td>0</td></tr>
+<tr><td>1</td><td>20%</td></tr>
+<tr><td>2</td><td>35%</td></tr>
+<tr><td>3</td><td>70%</td></tr>
+<tr><td>4</td><td>75%</td></tr>
+<tr><td>5</td><td>80%</td></tr>
+<tr><td rowspan="6">10º ano</td><td rowspan="6">6</td><td rowspan="6">40%</td><td>0</td><td>0%</td></tr>
+<tr><td>1</td><td>20%</td></tr>
+<tr><td>2</td><td>35%</td></tr>
+<tr><td>3</td><td>70%</td></tr>
+<tr><td>4</td><td>75%</td></tr>
+<tr><td>5</td><td>80%</td></tr>
+<tr><td rowspan="6">IV</td><td rowspan="6">até 8 anos</td><td rowspan="6">6</td><td rowspan="6">60%</td><td>0</td><td>0%</td></tr>
+<tr><td>1</td><td>20%</td></tr>
+<tr><td>2</td><td>35%</td></tr>
+<tr><td>3</td><td>70%</td></tr>
+<tr><td>4</td><td>75%</td></tr>
+<tr><td>5</td><td>80%</td></tr>
+<tr><td rowspan="6">V</td><td rowspan="6">até 8 anos</td><td rowspan="6">6</td><td rowspan="6">50%</td><td>0</td><td>0%</td></tr>
+<tr><td>1</td><td>20%</td></tr>
+<tr><td>2</td><td>35%</td></tr>
+<tr><td>3</td><td>70%</td></tr>
+<tr><td>4</td><td>75%</td></tr>
+<tr><td>5</td><td>80%</td></tr>
+<tr><td rowspan="6">VI</td><td rowspan="6">até 8 anos</td><td rowspan="6">6</td><td rowspan="6">40%</td><td>0</td><td>0%</td></tr>
+<tr><td>1</td><td>20%</td></tr>
+<tr><td>2</td><td>35%</td></tr>
+<tr><td>3</td><td>70%</td></tr>
+<tr><td>4</td><td>75%</td></tr>
+<tr><td>5</td><td>80%</td></tr>
+<tr><td rowspan="6">VII</td><td rowspan="6">até 8 anos</td><td rowspan="6">6</td><td rowspan="6">35%</td><td>0</td><td>0%</td></tr>
+<tr><td>1</td><td>20%</td></tr>
+<tr><td>2</td><td>35%</td></tr>
+<tr><td>3</td><td>70%</td></tr>
+<tr><td>4</td><td>75%</td></tr>
+<tr><td>5</td><td>80%</td></tr>
+</table>
 
 .
 

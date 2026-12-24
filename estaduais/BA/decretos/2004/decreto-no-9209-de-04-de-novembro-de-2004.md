@@ -82,15 +82,21 @@ II - emitir nota fiscal, sem valor comercial, para documentar a remessa dos prod
 
 IX -o item 19 do Anexo 86, produzindo efeitos a partir de 01 de janeiro de 2005:
 
-<table>  <tr>   <td>   <p>ITEM</p>   </td>   <td>   <p>MERCADORIA</p>   </td>   <td>   <p>ACORDO</p>   </td>   <td>   <p>ESTADOS SIGNATÁRIOS</p>   </td>   <td>   <p>BASE DE CÁLCULO</p>   </td>   <td>   <p>M.V.A. (atacado/indústria)</p>   </td>  </tr>  <tr>   <td>   <p>19</p>   </td>   <td>   <p>SORVETE</p>   </td>   <td>   <p>Protocolo ICMS 45/91 (adesão da BA: Protocolo ICMS   16/99)</p>   </td>   <td>   <p>AC, AP, BA, ES, DF, MS, MG, PA, PB, PE, PI, PR, RJ, RN,   RO, RS, SC, SE, SP e TO</p>   </td>   <td>   <p>Ver Nota 2 (na falta de tabela de preços: ver Nota 1)</p>   </td>   <td>   <p>Na falta de tabela de preços: 70%</p>   </td>  </tr> </table>
+| ITEM | MERCADORIA | ACORDO | ESTADOS SIGNATÁRIOS | BASE DE CÁLCULO | M.V.A. (atacado/indústria) |
+| --- | --- | --- | --- | --- | --- |
+| 19 | SORVETE | Protocolo ICMS 45/91 (adesão da BA: Protocolo ICMS 16/99) | AC, AP, BA, ES, DF, MS, MG, PA, PB, PE, PI, PR, RJ, RN, RO, RS, SC, SE, SP e TO | Ver Nota 2 (na falta de tabela de preços: ver Nota 1) | Na falta de tabela de preços: 70% |
 
 X -o item 20 do Anexo 86:
 
-<table>  <tr>   <td>   <p>ITEM</p>   </td>   <td>   <p>MERCADORIA</p>   </td>   <td>   <p>ACORDO</p>   </td>   <td>   <p>ESTADOS SIGNATÁRIOS</p>   </td>   <td>   <p>BASE DE CÁLCULO</p>   </td>   <td>   <p>M.V.A. (atacado/indústria)</p>   </td>  </tr>  <tr>   <td>   <p>20</p>   </td>   <td>   <p>Ração para animais domésticos   de estimação (tipo pet)</p>   </td>   <td>   <p>Protocolo 26/04</p>   </td>   <td>   <p>AC, AL, AM, AP, BA, CE, DF, ES, MA, MG, MS, MT, PA, PB,   PE, PI, RJ, RN, RO, RR, SE e TO</p>   </td>   <td>   <p>Ver Nota 2 (na falta de   tabela de preços: ver Nota 1)</p>   </td>   <td>   <p>Do Sul/Sudeste, exceto do Espírito Santo: 63,59%;   Dos Demais Estados e do Espírito Santo: 54,80%;</p>   </td>  </tr> </table>
+| ITEM | MERCADORIA | ACORDO | ESTADOS SIGNATÁRIOS | BASE DE CÁLCULO | M.V.A. (atacado/indústria) |
+| --- | --- | --- | --- | --- | --- |
+| 20 | Ração para animais domésticos de estimação (tipo pet) | Protocolo 26/04 | AC, AL, AM, AP, BA, CE, DF, ES, MA, MG, MS, MT, PA, PB, PE, PI, RJ, RN, RO, RR, SE e TO | Ver Nota 2 (na falta de tabela de preços: ver Nota 1) | Do Sul/Sudeste, exceto do Espírito Santo: 63,59%; Dos Demais Estados e do Espírito Santo: 54,80%; |
 
 XI -o item 4 do Anexo 93:
 
-<table>  <tr>   <td>   <p>ITENS</p>   </td>   <td>   <p>NBM/SH</p>   </td>   <td>   <p>EQUIPAMEMTOS E INSUMOS</p>   </td>  </tr>  <tr>   <td>   <p>4</p>   </td>   <td>   <p>3004.90.99</p>   </td>   <td>   <p>Conjuntos de troca e concentrados polieletrolíticos   para diálise</p>   </td>  </tr> </table>
+| ITENS | NBM/SH | EQUIPAMEMTOS E INSUMOS |
+| --- | --- | --- |
+| 4 | 3004.90.99 | Conjuntos de troca e concentrados polieletrolíticos para diálise |
 
 **Art. 2º** - Ficam acrescentados ao Regulamento do ICMS, aprovado pelo Decreto nº 6.284, de 14 de março de 1997 , os seguintes dispositivos:
 

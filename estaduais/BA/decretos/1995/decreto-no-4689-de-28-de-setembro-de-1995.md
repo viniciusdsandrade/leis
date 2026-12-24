@@ -22,7 +22,22 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados, na Secretaria do Trabalho e Ação Social, na forma abaixo indicada, os custos dos seguintes projeto e atividades:
 
-<table>  <tr>   <td>   <p>UNI. ORÇ.</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR DO ACRÉSC. R$1,00</p>   </td>   <td>   <p>VALOR DA     REDUÇÃO     R$1,00</p>   </td>  </tr>  <tr>   <td>   <p>21.02</p>   </td>   <td>   <p>15814836.803</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>103.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>31</p>   </td>   <td>   <p></p>   </td>   <td>   <p>103.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15814836.807</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>21.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>31</p>   </td>   <td>   <p></p>   </td>   <td>   <p>21.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15814836.809</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>591.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>31</p>   </td>   <td>   <p></p>   </td>   <td>   <p>591.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15814835.919</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>800.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>21</p>   </td>   <td>   <p></p>   </td>   <td>   <p>300.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>31</p>   </td>   <td>   <p></p>   </td>   <td>   <p>500.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15814836.808</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>22.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>31</p>   </td>   <td>   <p></p>   </td>   <td>   <p>22.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15814836.806</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>53.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>31</p>   </td>   <td>   <p></p>   </td>   <td>   <p>53.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>1.590.000</p>   </td>   <td>   <p>1.590.000</p>   </td>  </tr> </table>
+| UNI. ORÇ. | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR DO ACRÉSC. R$1,00 | VALOR DA REDUÇÃO R$1,00 |
+| --- | --- | --- | --- | --- | --- |
+| 21.02 | 15814836.803 | 3.4.11.41 | 00 | 103.000 |  |
+|  |  | 3.4.11.41 | 31 |  | 103.000 |
+|  | 15814836.807 | 3.4.11.41 | 00 | 21.000 |  |
+|  |  | 3.4.11.41 | 31 |  | 21.000 |
+|  | 15814836.809 | 3.4.11.41 | 00 | 591.000 |  |
+|  |  | 3.4.11.41 | 31 |  | 591.000 |
+|  | 15814835.919 | 3.4.11.41 | 00 | 800.000 |  |
+|  |  | 3.4.11.41 | 21 |  | 300.000 |
+|  |  | 3.4.11.41 | 31 |  | 500.000 |
+|  | 15814836.808 | 3.4.11.41 | 00 | 22.000 |  |
+|  |  | 3.4.11.41 | 31 |  | 22.000 |
+|  | 15814836.806 | 3.4.11.41 | 00 | 53.000 |  |
+|  |  | 3.4.11.41 | 31 |  | 53.000 |
+|  |  |  | TOTAL | 1.590.000 | 1.590.000 |
 
 **Art. 2º** - Este decreto entra em vigor na data da sua publicação, retroagindo seus efeitos a 01 de setembro do corrente ano.
 

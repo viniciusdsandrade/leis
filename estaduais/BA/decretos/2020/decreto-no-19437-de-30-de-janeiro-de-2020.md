@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: Jacobina - Bahia<br> 			LOCALIDADE: Rua dos Veteranos, s/n, Centro.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>335.556,83</p> 			</td> 			<td> 			<p>8.763.074,81</p> 			</td> 			<td> 			<p>103[º]26'43''</p> 			</td> 			<td> 			<p>3,53</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>335.560,26</p> 			</td> 			<td> 			<p>8.763.073,99</p> 			</td> 			<td> 			<p>190[º]27'14''</p> 			</td> 			<td> 			<p>14,44</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>335.557,64</p> 			</td> 			<td> 			<p>8.763.059,79</p> 			</td> 			<td> 			<p>252[º]51'35''</p> 			</td> 			<td> 			<p>5,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>335.552,29</p> 			</td> 			<td> 			<p>8.763.058,14</p> 			</td> 			<td> 			<p>15[º]14'05''</p> 			</td> 			<td> 			<p>17,28</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 66,27m²<br> 			Perímetro: 40,84m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Jacobina - Bahia<br>LOCALIDADE: Rua dos Veteranos, s/n, Centro.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>335.556,83</td><td>8.763.074,81</td><td>103[º]26'43''</td><td>3,53</td></tr>
+<tr><td>V2</td><td>V3</td><td>335.560,26</td><td>8.763.073,99</td><td>190[º]27'14''</td><td>14,44</td></tr>
+<tr><td>V3</td><td>V4</td><td>335.557,64</td><td>8.763.059,79</td><td>252[º]51'35''</td><td>5,60</td></tr>
+<tr><td>V4</td><td>V1</td><td>335.552,29</td><td>8.763.058,14</td><td>15[º]14'05''</td><td>17,28</td></tr>
+<tr><td colspan="6">Área: 66,27m²<br>Perímetro: 40,84m</td></tr>
+</table>

@@ -70,4 +70,26 @@ Secretário da Educação
 
 FORMULÁRIO DE INFORMAÇÕES SOBRE OS IMÓVEIS DESTINADOS ÀS ATIVIDADES ESCOLARES DA REDE ESTADUAL DE ENSINO
 
-<table> <tbody> <tr> <td colspan="3"> <p>Proprietário do imóvel  _____________________________________________________________________</p> </td> </tr> <tr> <td colspan="3"> <p>Endereço do imóvel ________________________________________________________________________</p> </td> </tr> <tr> <td colspan="3"> <p>Forma de aquisição do imóvel ________________________________________________________________</p> </td> </tr> <tr> <td colspan="3"> <p>Tamanho da área e áreas limítrofes ____________________________________________________________</p> </td> </tr> <tr> <td colspan="3"> <p>Matrícula/Transcrição ou nº de ordem no R.I. _____________________________________</p> </td> </tr> <tr> <td> <p>Planta</p> </td> <td> <p>Sim</p> </td> <td> <p>Não</p> </td> </tr> <tr> <td> <p>Laudo de vistoria ocupacional</p> </td> <td> <p>Sim</p> </td> <td> <p>Não</p> </td> </tr> <tr> <td> <p>Utilização/ocupação atual</p> </td> <td> <p>Sim</p> </td> <td> <p>Não</p> </td> </tr> <tr> <td> <p>Laudo de avaliação patrimonial</p> </td> <td> <p>Sim   </p> </td> <td> <p>Não   </p> </td> </tr> <tr> <td> <p>Título/Instrumento Contratual/Escritura/Outros</p> </td> <td> <p>Sim   </p> </td> <td> <p>Não   </p> </td> </tr> <tr> <td> <p>Benfeitorias</p> </td> <td> <p>Sim   </p> </td> <td> <p>Não  </p> </td> </tr> <tr> <td> </td> <td colspan="2"> <p>Quais_____________________________</p> </td> </tr> <tr> <td colspan="3"> <p>__________________________________________________________________________________________</p> </td> </tr> <tr> <td colspan="3"> <p>__________________________________________________________________________________________</p> </td> </tr> <tr> <td colspan="3"> <p>Documentos a serem apresentados :</p> </td> </tr> <tr> <td colspan="3"> <p>__________________________________________________________________________________________</p> </td> </tr> <tr> <td colspan="3"> <p>__________________________________________________________________________________________</p> </td> </tr> <tr> <td colspan="3"> <p>__________________________________________________________________________________________</p> </td> </tr> <tr> <td colspan="3"> </td> </tr> <tr> <td colspan="3"> <p>Data _______/_________/_________</p> </td> </tr> <tr> <td colspan="3"> <p>____________________________________________________________________________</p> <p>                   Assinatura/nome/cargo/matrícula/órgão ou entidade</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3">Proprietário do imóvel _____________________________________________________________________</td></tr>
+<tr><td colspan="3">Endereço do imóvel ________________________________________________________________________</td></tr>
+<tr><td colspan="3">Forma de aquisição do imóvel ________________________________________________________________</td></tr>
+<tr><td colspan="3">Tamanho da área e áreas limítrofes ____________________________________________________________</td></tr>
+<tr><td colspan="3">Matrícula/Transcrição ou nº de ordem no R.I. _____________________________________</td></tr>
+<tr><td>Planta</td><td>Sim</td><td>Não</td></tr>
+<tr><td>Laudo de vistoria ocupacional</td><td>Sim</td><td>Não</td></tr>
+<tr><td>Utilização/ocupação atual</td><td>Sim</td><td>Não</td></tr>
+<tr><td>Laudo de avaliação patrimonial</td><td>Sim</td><td>Não</td></tr>
+<tr><td>Título/Instrumento Contratual/Escritura/Outros</td><td>Sim</td><td>Não</td></tr>
+<tr><td>Benfeitorias</td><td>Sim</td><td>Não</td></tr>
+<tr><td></td><td colspan="2">Quais_____________________________</td></tr>
+<tr><td colspan="3">__________________________________________________________________________________________</td></tr>
+<tr><td colspan="3">__________________________________________________________________________________________</td></tr>
+<tr><td colspan="3">Documentos a serem apresentados :</td></tr>
+<tr><td colspan="3">__________________________________________________________________________________________</td></tr>
+<tr><td colspan="3">__________________________________________________________________________________________</td></tr>
+<tr><td colspan="3">__________________________________________________________________________________________</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Data _______/_________/_________</td></tr>
+<tr><td colspan="3">____________________________________________________________________________<br>Assinatura/nome/cargo/matrícula/órgão ou entidade</td></tr>
+</table>

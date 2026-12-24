@@ -50,4 +50,15 @@ COORDENADAS - UTM
 
 MUNICÍPIO DE VITÓRIA DA CONQUISTA
 
-<table> 	<tbody> 		<tr> 			<td colspan="6" rowspan="2"> 			<p>TABELA DE COORDENADAS, AZIMUTES E DISTÂNCIAS</p> 			</td> 			 		</tr> 		<tr> 			 		</tr> 		<tr> 			<td colspan="2"> 			<p>LADOS</p> 			</td> 			<td rowspan="2"> 			<p>COORD.  NORTE          (m)</p> 			</td> 			<td rowspan="2"> 			<p>COORD.  ESTE              (m)</p> 			</td> 			<td rowspan="2"> 			<p>AZIMUTE</p> 			</td> 			<td rowspan="3"> 			<p>DISTÂNCIA(m)</p> 			</td> 			 		</tr> 		<tr> 			<td> 			<p>VÉRTICE</p> 			</td> 			<td> 			<p>VÉRTICE</p> 			</td> 			 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.356.186,496</p> 			</td> 			<td> 			<p>306.916,225</p> 			</td> 			<td> 			<p>99º48'27"</p> 			</td> 			 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.356.182,178</p> 			</td> 			<td> 			<p>306.941,205</p> 			</td> 			<td> 			<p>151º53'37"</p> 			</td> 			<td> 			<p>399,861</p> 			</td> 			 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.355.829,470</p> 			</td> 			<td> 			<p>307.129,583</p> 			</td> 			<td> 			<p>259º41'19"</p> 			</td> 			<td> 			<p>  21,006</p> 			</td> 			 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.355.825,710</p> 			</td> 			<td> 			<p>307.108,917</p> 			</td> 			<td> 			<p>331º53'38"</p> 			</td> 			<td> 			<p>409,019</p> 			</td> 			 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			 		</tr> 		<tr> 			<td colspan="3"> 			<p> ÁREA TOTAL: 8.088,903m² </p> 			</td> 			<td colspan="3"> 			<p> PERÍMETRO: 855,236m </p> 			</td> 			 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6" rowspan="2">TABELA DE COORDENADAS, AZIMUTES E DISTÂNCIAS</td></tr>
+<tr></tr>
+<tr><td colspan="2">LADOS</td><td rowspan="2">COORD. NORTE (m)</td><td rowspan="2">COORD. ESTE (m)</td><td rowspan="2">AZIMUTE</td><td rowspan="3">DISTÂNCIA(m)</td></tr>
+<tr><td>VÉRTICE</td><td>VÉRTICE</td></tr>
+<tr><td>1</td><td>2</td><td>8.356.186,496</td><td>306.916,225</td><td>99º48'27"</td></tr>
+<tr><td>2</td><td>3</td><td>8.356.182,178</td><td>306.941,205</td><td>151º53'37"</td><td>399,861</td></tr>
+<tr><td>3</td><td>4</td><td>8.355.829,470</td><td>307.129,583</td><td>259º41'19"</td><td>21,006</td></tr>
+<tr><td>4</td><td>1</td><td>8.355.825,710</td><td>307.108,917</td><td>331º53'38"</td><td>409,019</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="3">ÁREA TOTAL: 8.088,903m²</td><td colspan="3">PERÍMETRO: 855,236m</td></tr>
+</table>

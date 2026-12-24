@@ -43,4 +43,26 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br> 			OBJETO: Execução de Obras de Contenção e Estabilização de Encostas<br> 			MUNICÍPIO: Salvador - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>565781,32</p> 			</td> 			<td> 			<p>8572118,94</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>565882,92</p> 			</td> 			<td> 			<p>8572050,77</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>565877,51</p> 			</td> 			<td> 			<p>8572042,25</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>565874,40</p> 			</td> 			<td> 			<p>8572004,56</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>565872,59</p> 			</td> 			<td> 			<p>8571991,28</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>565861,37</p> 			</td> 			<td> 			<p>8571977,11</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>565847,36</p> 			</td> 			<td> 			<p>8571976,45</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>565832,28</p> 			</td> 			<td> 			<p>8571981,70</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>565818,03</p> 			</td> 			<td> 			<p>8571985,30</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>565800,98</p> 			</td> 			<td> 			<p>8571987,27</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>565785,25</p> 			</td> 			<td> 			<p>8571980,06</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>565770,18</p> 			</td> 			<td> 			<p>8571966,62</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>565759,52</p> 			</td> 			<td> 			<p>8571954,66</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>565748,87</p> 			</td> 			<td> 			<p>8571939,42</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>565732,32</p> 			</td> 			<td> 			<p>8571915,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>565665,05</p> 			</td> 			<td> 			<p>8571992,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>565697,91</p> 			</td> 			<td> 			<p>8572022,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18</p> 			</td> 			<td> 			<p>565723,64</p> 			</td> 			<td> 			<p>8572048,64</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br>OBJETO: Execução de Obras de Contenção e Estabilização de Encostas<br>MUNICÍPIO: Salvador - Bahia</td></tr>
+<tr><td>Vértice</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>565781,32</td><td>8572118,94</td></tr>
+<tr><td>2</td><td>565882,92</td><td>8572050,77</td></tr>
+<tr><td>3</td><td>565877,51</td><td>8572042,25</td></tr>
+<tr><td>4</td><td>565874,40</td><td>8572004,56</td></tr>
+<tr><td>5</td><td>565872,59</td><td>8571991,28</td></tr>
+<tr><td>6</td><td>565861,37</td><td>8571977,11</td></tr>
+<tr><td>7</td><td>565847,36</td><td>8571976,45</td></tr>
+<tr><td>8</td><td>565832,28</td><td>8571981,70</td></tr>
+<tr><td>9</td><td>565818,03</td><td>8571985,30</td></tr>
+<tr><td>10</td><td>565800,98</td><td>8571987,27</td></tr>
+<tr><td>11</td><td>565785,25</td><td>8571980,06</td></tr>
+<tr><td>12</td><td>565770,18</td><td>8571966,62</td></tr>
+<tr><td>13</td><td>565759,52</td><td>8571954,66</td></tr>
+<tr><td>14</td><td>565748,87</td><td>8571939,42</td></tr>
+<tr><td>15</td><td>565732,32</td><td>8571915,99</td></tr>
+<tr><td>16</td><td>565665,05</td><td>8571992,60</td></tr>
+<tr><td>17</td><td>565697,91</td><td>8572022,50</td></tr>
+<tr><td>18</td><td>565723,64</td><td>8572048,64</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>

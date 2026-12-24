@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Água Tratada - EEAT 02<br> 			MUNICÍPIO: Livramento de Nossa Senhora - Bahia<br> 			LOCALIDADE: Sítio Pé de Serra, estrada para Água Branca</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>176.161,716</p> 			</td> 			<td> 			<p>8.471.347,253</p> 			</td> 			<td> 			<p>33°47'21,2181"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>176.172,839</p> 			</td> 			<td> 			<p>8.471.363,875</p> 			</td> 			<td> 			<p>123°47'21,2181"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>176.189,460</p> 			</td> 			<td> 			<p>8.471.352,752</p> 			</td> 			<td> 			<p>213°47'21,2181"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>176.178,338</p> 			</td> 			<td> 			<p>8.471.336,131</p> 			</td> 			<td> 			<p>303°47'21,2181"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 400,00m²</p>  			<p>Perímetro: 80,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Água Tratada - EEAT 02<br>MUNICÍPIO: Livramento de Nossa Senhora - Bahia<br>LOCALIDADE: Sítio Pé de Serra, estrada para Água Branca</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>C1</td><td>C2</td><td>176.161,716</td><td>8.471.347,253</td><td>33°47'21,2181"</td><td>20,00</td></tr>
+<tr><td>C2</td><td>C3</td><td>176.172,839</td><td>8.471.363,875</td><td>123°47'21,2181"</td><td>20,00</td></tr>
+<tr><td>C3</td><td>C4</td><td>176.189,460</td><td>8.471.352,752</td><td>213°47'21,2181"</td><td>20,00</td></tr>
+<tr><td>C4</td><td>C1</td><td>176.178,338</td><td>8.471.336,131</td><td>303°47'21,2181"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área: 400,00m²<br>Perímetro: 80,00m</td></tr>
+</table>

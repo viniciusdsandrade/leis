@@ -42,4 +42,22 @@ Sérgio Luís Lacerda Brito
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte</p> 			</td> 			<td> 			<p>Coord.Este</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>(m)</p> 			</td> 			<td> 			<p>(m)</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.957.964,85</p> 			</td> 			<td> 			<p>334.560,08</p> 			</td> 			<td> 			<p>156°04'59"</p> 			</td> 			<td> 			<p>17,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.957.948,55</p> 			</td> 			<td> 			<p>334.567,31</p> 			</td> 			<td> 			<p>164°25'23"</p> 			</td> 			<td> 			<p>8,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.957.939,90</p> 			</td> 			<td> 			<p>334.569,72</p> 			</td> 			<td> 			<p>173°44'03"</p> 			</td> 			<td> 			<p>10,28</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.957.929,68</p> 			</td> 			<td> 			<p>334.570,84</p> 			</td> 			<td> 			<p>183°13'13"</p> 			</td> 			<td> 			<p>10,77</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>8.957.918,93</p> 			</td> 			<td> 			<p>334.570,24</p> 			</td> 			<td> 			<p>193°11'02"</p> 			</td> 			<td> 			<p>15,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>8.957.903,51</p> 			</td> 			<td> 			<p>334.566,63</p> 			</td> 			<td> 			<p>203°12'59"</p> 			</td> 			<td> 			<p>12,45</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>8.957.892,07</p> 			</td> 			<td> 			<p>334.561,72</p> 			</td> 			<td> 			<p>194°18'53"</p> 			</td> 			<td> 			<p>12,45</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>8.957.880,01</p> 			</td> 			<td> 			<p>334.558,64</p> 			</td> 			<td> 			<p>281°15'08"</p> 			</td> 			<td> 			<p>3,10</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>8.957.880,61</p> 			</td> 			<td> 			<p>334.555,60</p> 			</td> 			<td> 			<p>  1°46'08"</p> 			</td> 			<td> 			<p>12,64</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>8.957.893,24</p> 			</td> 			<td> 			<p>334.555,99</p> 			</td> 			<td> 			<p>350°39'16"</p> 			</td> 			<td> 			<p>12,64</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>8.957.905,71</p> 			</td> 			<td> 			<p>334.553,94</p> 			</td> 			<td> 			<p>338°30'19"</p> 			</td> 			<td> 			<p>50,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>8.957.953,12</p> 			</td> 			<td> 			<p>334.535,27</p> 			</td> 			<td> 			<p>  64°41'31"</p> 			</td> 			<td> 			<p>27,44</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Perímetro:</p> 			</td> 			<td> 			<p>195,37m</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Área total:</p> 			</td> 			<td> 			<p>1.524,28m²</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong></td></tr>
+<tr><td>Ponto</td><td>Coord.Norte</td><td>Coord.Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td></td><td>(m)</td><td>(m)</td><td></td><td>(m)</td></tr>
+<tr><td>1</td><td>8.957.964,85</td><td>334.560,08</td><td>156°04'59"</td><td>17,83</td></tr>
+<tr><td>2</td><td>8.957.948,55</td><td>334.567,31</td><td>164°25'23"</td><td>8,99</td></tr>
+<tr><td>3</td><td>8.957.939,90</td><td>334.569,72</td><td>173°44'03"</td><td>10,28</td></tr>
+<tr><td>4</td><td>8.957.929,68</td><td>334.570,84</td><td>183°13'13"</td><td>10,77</td></tr>
+<tr><td>5</td><td>8.957.918,93</td><td>334.570,24</td><td>193°11'02"</td><td>15,83</td></tr>
+<tr><td>6</td><td>8.957.903,51</td><td>334.566,63</td><td>203°12'59"</td><td>12,45</td></tr>
+<tr><td>7</td><td>8.957.892,07</td><td>334.561,72</td><td>194°18'53"</td><td>12,45</td></tr>
+<tr><td>8</td><td>8.957.880,01</td><td>334.558,64</td><td>281°15'08"</td><td>3,10</td></tr>
+<tr><td>9</td><td>8.957.880,61</td><td>334.555,60</td><td>1°46'08"</td><td>12,64</td></tr>
+<tr><td>10</td><td>8.957.893,24</td><td>334.555,99</td><td>350°39'16"</td><td>12,64</td></tr>
+<tr><td>11</td><td>8.957.905,71</td><td>334.553,94</td><td>338°30'19"</td><td>50,95</td></tr>
+<tr><td>12</td><td>8.957.953,12</td><td>334.535,27</td><td>64°41'31"</td><td>27,44</td></tr>
+<tr><td>Perímetro:</td><td>195,37m</td><td></td><td></td><td></td></tr>
+<tr><td>Área total:</td><td>1.524,28m²</td><td></td><td></td><td></td></tr>
+</table>

@@ -34,4 +34,41 @@ RAYMUNDO DA SILVA VASCONCELLOS
 
 CARLOS CÉSAR MEIRELLES
 
-<table> <tbody> <tr> <td colspan="3"> <p>ANEXO ÚNICO<br> QUADRO DE CARGOS DE PROVIMENTO TEMPORÁRIO DA SECRETARIA DAS MINAS E ENERGIA - SME</p> </td> </tr> <tr> <td> <p>DENOMINAÇÃO</p> </td> <td> <p>SÍMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td> <p>Chefe de Gabinete</p> </td> <td> <p>NH-2B</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Assessor Especial</p> </td> <td> <p>NH-2D</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Assessor Chefe</p> </td> <td> <p>NH-2D</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>NH-2D</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Inspetor Setorial</p> </td> <td> <p>NH-2D</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador</p> </td> <td> <p>NH-2D</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador Adjunto</p> </td> <td> <p>NH-3</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Assessor Técnico</p> </td> <td> <p>NH-3</p> </td> <td> <p>05</p> </td> </tr> <tr> <td> <p>Assessor de Comunicação Social</p> </td> <td> <p>NH-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor Assistente de Conselho</p> </td> <td> <p>NH-3</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Diretor Adjunto</p> </td> <td> <p>NH-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe de Seção</p> </td> <td> <p>NH-5</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>Oficial de Gabinete</p> </td> <td> <p>NH-5</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>I - GABINETE DO SECRETÁRIO</p> </td> <td>  </td> <td>  </td> </tr> <tr> <td> <p>Secretário Administrativo I</p> </td> <td> <p>NH-5</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>II - ASSESSORIA DE PLANEJAMENTO</p> </td> <td>  </td> <td>  </td> </tr> <tr> <td> <p>Coordenador de Grupo de Trabalho</p> </td> <td> <p>NH-5</p> </td> <td> <p>04</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>NH-6</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>III - SERVIÇO DE ADMINISTRAÇÃO</p> </td> <td>  </td> <td>  </td> </tr> <tr> <td> <p>Subgerente de Pessoal</p> </td> <td> <p>NH-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Subgerente de Material</p> </td> <td> <p>NH-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Subgerente de Patrimônio</p> </td> <td> <p>NH-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Subgerente de Serv. Auxiliares</p> </td> <td> <p>NH-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Subgerente de Transporte</p> </td> <td> <p>NH-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>NH-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>IV - INSPETORIA SETORIAL DE FINANÇAS</p> </td> <td>  </td> <td>  </td> </tr> <tr> <td> <p>Chefe da Seção de Controle Orçam. e Financeiro</p> </td> <td> <p>NH-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Contabilidade</p> </td> <td> <p>NH-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Comprovação e Arquivo</p> </td> <td> <p>NH-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Administração</p> </td> <td> <p>NH-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>NH-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>V - COORDENAÇÃO DE ENERGIA</p> </td> <td>  </td> <td>  </td> </tr> <tr> <td> <p>Coordenador de Grupo de Trabalho</p> </td> <td> <p>NH-5</p> </td> <td> <p>16</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>NH-6</p> </td> <td> <p>01</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>QUADRO DE CARGOS DE PROVIMENTO TEMPORÁRIO DA SECRETARIA DAS MINAS E ENERGIA - SME</td></tr>
+<tr><td>DENOMINAÇÃO</td><td>SÍMBOLO</td><td>QUANTIDADE</td></tr>
+<tr><td>Chefe de Gabinete</td><td>NH-2B</td><td>01</td></tr>
+<tr><td>Assessor Especial</td><td>NH-2D</td><td>02</td></tr>
+<tr><td>Assessor Chefe</td><td>NH-2D</td><td>01</td></tr>
+<tr><td>Diretor</td><td>NH-2D</td><td>01</td></tr>
+<tr><td>Inspetor Setorial</td><td>NH-2D</td><td>01</td></tr>
+<tr><td>Coordenador</td><td>NH-2D</td><td>01</td></tr>
+<tr><td>Coordenador Adjunto</td><td>NH-3</td><td>02</td></tr>
+<tr><td>Assessor Técnico</td><td>NH-3</td><td>05</td></tr>
+<tr><td>Assessor de Comunicação Social</td><td>NH-3</td><td>01</td></tr>
+<tr><td>Diretor Assistente de Conselho</td><td>NH-3</td><td>02</td></tr>
+<tr><td>Diretor Adjunto</td><td>NH-3</td><td>01</td></tr>
+<tr><td>Chefe de Seção</td><td>NH-5</td><td>03</td></tr>
+<tr><td>Oficial de Gabinete</td><td>NH-5</td><td>02</td></tr>
+<tr><td>I - GABINETE DO SECRETÁRIO</td><td></td><td></td></tr>
+<tr><td>Secretário Administrativo I</td><td>NH-5</td><td>02</td></tr>
+<tr><td>II - ASSESSORIA DE PLANEJAMENTO</td><td></td><td></td></tr>
+<tr><td>Coordenador de Grupo de Trabalho</td><td>NH-5</td><td>04</td></tr>
+<tr><td>Secretário Administrativo II</td><td>NH-6</td><td>02</td></tr>
+<tr><td>III - SERVIÇO DE ADMINISTRAÇÃO</td><td></td><td></td></tr>
+<tr><td>Subgerente de Pessoal</td><td>NH-4</td><td>01</td></tr>
+<tr><td>Subgerente de Material</td><td>NH-4</td><td>01</td></tr>
+<tr><td>Subgerente de Patrimônio</td><td>NH-4</td><td>01</td></tr>
+<tr><td>Subgerente de Serv. Auxiliares</td><td>NH-4</td><td>01</td></tr>
+<tr><td>Subgerente de Transporte</td><td>NH-4</td><td>01</td></tr>
+<tr><td>Secretário Administrativo II</td><td>NH-6</td><td>01</td></tr>
+<tr><td>IV - INSPETORIA SETORIAL DE FINANÇAS</td><td></td><td></td></tr>
+<tr><td>Chefe da Seção de Controle Orçam. e Financeiro</td><td>NH-5</td><td>01</td></tr>
+<tr><td>Chefe da Seção de Contabilidade</td><td>NH-5</td><td>01</td></tr>
+<tr><td>Chefe da Seção de Comprovação e Arquivo</td><td>NH-5</td><td>01</td></tr>
+<tr><td>Chefe da Seção de Administração</td><td>NH-5</td><td>01</td></tr>
+<tr><td>Secretário Administrativo II</td><td>NH-6</td><td>01</td></tr>
+<tr><td>V - COORDENAÇÃO DE ENERGIA</td><td></td><td></td></tr>
+<tr><td>Coordenador de Grupo de Trabalho</td><td>NH-5</td><td>16</td></tr>
+<tr><td>Secretário Administrativo II</td><td>NH-6</td><td>01</td></tr>
+</table>

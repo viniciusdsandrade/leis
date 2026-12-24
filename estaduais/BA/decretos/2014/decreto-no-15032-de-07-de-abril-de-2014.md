@@ -44,4 +44,10 @@ Secretário de Infra-Estrutura
 
 ANEXO ÚNICO
 
-<table> <tbody> <tr> <td> <p><strong>VÉRTICE</strong></p> </td> <td> <p><strong>LATITUDE </strong></p> </td> <td> <p><strong>LONGITUDE</strong></p> </td> </tr> <tr> <td> <p>01</p> </td> <td> <p>8.435.077,24 m S</p> </td> <td> <p>498.500,24 m E</p> </td> </tr> <tr> <td> <p>02</p> </td> <td> <p>8.437.606,25 m S</p> </td> <td> <p>499.693,60 m E</p> </td> </tr> <tr> <td> <p>03</p> </td> <td> <p>8.437.468,01 m S</p> </td> <td> <p>500.078,25 m E</p> </td> </tr> <tr> <td> <p>04</p> </td> <td> <p>8.437.257,57 m S</p> </td> <td> <p>500.158,89 m E</p> </td> </tr> <tr> <td> <p>05</p> </td> <td> <p>8.434.925,19 m S</p> </td> <td> <p>498.857,88 m E</p> </td> </tr> </tbody> </table>
+| **VÉRTICE** | **LATITUDE** | **LONGITUDE** |
+| --- | --- | --- |
+| 01 | 8.435.077,24 m S | 498.500,24 m E |
+| 02 | 8.437.606,25 m S | 499.693,60 m E |
+| 03 | 8.437.468,01 m S | 500.078,25 m E |
+| 04 | 8.437.257,57 m S | 500.158,89 m E |
+| 05 | 8.434.925,19 m S | 498.857,88 m E |

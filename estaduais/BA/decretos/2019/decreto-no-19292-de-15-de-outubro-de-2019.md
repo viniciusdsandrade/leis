@@ -46,4 +46,13 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Poço<br> 			MUNICÍPIO: Mortugaba - Bahia<br> 			LOCALIDADE: Fazenda Sangradeira</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Ângulos</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>8.328.995,532</p> 			</td> 			<td> 			<p>786.934,526</p> 			</td> 			<td> 			<p>269°41'10,7115"</p> 			</td> 			<td> 			<p>4,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>8.328.995,510</p> 			</td> 			<td> 			<p>786.930,526</p> 			</td> 			<td> 			<p>269°41'08,9549"</p> 			</td> 			<td> 			<p>6,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>8.328.995,477</p> 			</td> 			<td> 			<p>786.924,526</p> 			</td> 			<td> 			<p>179°41'11,7202"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>C5</p> 			</td> 			<td> 			<p>8.328.985,477</p> 			</td> 			<td> 			<p>786.924,581</p> 			</td> 			<td> 			<p>89°41'09,6689"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C5</p> 			</td> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>8.328.985,532</p> 			</td> 			<td> 			<p>786.934,581</p> 			</td> 			<td> 			<p>359°41'09,6576"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área Total: 100,00m²<br> 			Perímetro: 40,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Poço<br>MUNICÍPIO: Mortugaba - Bahia<br>LOCALIDADE: Fazenda Sangradeira</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Ângulos</td><td>Dist. (m)</td></tr>
+<tr><td>C1</td><td>C2</td><td>8.328.995,532</td><td>786.934,526</td><td>269°41'10,7115"</td><td>4,00</td></tr>
+<tr><td>C2</td><td>C3</td><td>8.328.995,510</td><td>786.930,526</td><td>269°41'08,9549"</td><td>6,00</td></tr>
+<tr><td>C3</td><td>C4</td><td>8.328.995,477</td><td>786.924,526</td><td>179°41'11,7202"</td><td>10,00</td></tr>
+<tr><td>C4</td><td>C5</td><td>8.328.985,477</td><td>786.924,581</td><td>89°41'09,6689"</td><td>10,00</td></tr>
+<tr><td>C5</td><td>C1</td><td>8.328.985,532</td><td>786.934,581</td><td>359°41'09,6576"</td><td>10,00</td></tr>
+<tr><td colspan="6">Área Total: 100,00m²<br>Perímetro: 40,00m</td></tr>
+</table>

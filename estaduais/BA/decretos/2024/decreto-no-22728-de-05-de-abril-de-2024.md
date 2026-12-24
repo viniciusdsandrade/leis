@@ -49,4 +49,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas Geográficas UTM<br> 			IMÓVEL: Construção de Unidade Escolar<br> 			ÁREA: 11.643,37m²<br> 			MUNICÍPIO: Itaquara - Bahia<br> 			LOCALIDADE: Travessa da Rua Aurélio Cardoso, s/n  </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>Coord. Norte               (m)</p> 			</td> 			<td> 			<p>Coord. Leste(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8513360,60</p> 			</td> 			<td> 			<p>398058,28</p> 			</td> 			<td> 			<p>108º12'29''</p> 			</td> 			<td> 			<p>88,59</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8513332,92</p> 			</td> 			<td> 			<p>398142,43</p> 			</td> 			<td> 			<p>198º46'43''</p> 			</td> 			<td> 			<p>134,48</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8513205,60</p> 			</td> 			<td> 			<p>398099,14</p> 			</td> 			<td> 			<p>289º32'25''</p> 			</td> 			<td> 			<p>85,90</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8513234,33</p> 			</td> 			<td> 			<p>398018,19</p> 			</td> 			<td> 			<p>17º36'52''</p> 			</td> 			<td> 			<p>132,48</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 441,45m<br> 			Área Total: 11.643,37m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas Geográficas UTM<br>IMÓVEL: Construção de Unidade Escolar<br>ÁREA: 11.643,37m²<br>MUNICÍPIO: Itaquara - Bahia<br>LOCALIDADE: Travessa da Rua Aurélio Cardoso, s/n</td></tr>
+<tr><td>Vértice</td><td>Coord. Norte (m)</td><td>Coord. Leste(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8513360,60</td><td>398058,28</td><td>108º12'29''</td><td>88,59</td></tr>
+<tr><td>P-02</td><td>8513332,92</td><td>398142,43</td><td>198º46'43''</td><td>134,48</td></tr>
+<tr><td>P-03</td><td>8513205,60</td><td>398099,14</td><td>289º32'25''</td><td>85,90</td></tr>
+<tr><td>P-04</td><td>8513234,33</td><td>398018,19</td><td>17º36'52''</td><td>132,48</td></tr>
+<tr><td colspan="5">Perímetro: 441,45m<br>Área Total: 11.643,37m²</td></tr>
+</table>

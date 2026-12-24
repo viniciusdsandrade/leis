@@ -44,4 +44,18 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO ÚNICO<br> Cálculo Analítico de Área. Ângulos Internos. Coordenadas UTM<br> IMÓVEL: Linha de Recalque AC/CB/TB - E-126+5,00 a E-135+8,69<br> MUNICÍPIO: Salvador - BA<br> LOCALIDADE: Loteamento Santo Amaro, Trobogy</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Leste (m)</p> </td> <td> <p>Ângulo Interno</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.570.715,31</p> </td> <td> <p>564.664,98</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>4,00</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.570.715,90</p> </td> <td> <p>564.661,02</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>81,35</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.570.635,43</p> </td> <td> <p>564.649,07</p> </td> <td> <p>286°00'00"</p> </td> <td> <p>23,67</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V5</p> </td> <td> <p>8.570.645,13</p> </td> <td> <p>564.627,47</p> </td> <td> <p>237°00'00"</p> </td> <td> <p>58,25</p> </td> </tr> <tr> <td> <p>V5</p> </td> <td> <p>V6</p> </td> <td> <p>8.570.702,66</p> </td> <td> <p>564.618,34</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>16,98</p> </td> </tr> <tr> <td> <p>V6</p> </td> <td> <p>V7</p> </td> <td> <p>8.570.700,00</p> </td> <td> <p>564.601,57</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>4,00</p> </td> </tr> <tr> <td> <p>V7</p> </td> <td> <p>V8</p> </td> <td> <p>8.570.696,00</p> </td> <td> <p>564.602,20</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>12,98</p> </td> </tr> <tr> <td> <p>V8</p> </td> <td> <p>V9</p> </td> <td> <p>8.570.698,07</p> </td> <td> <p>564.615,02</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>56,40</p> </td> </tr> <tr> <td> <p>V9</p> </td> <td> <p>V10</p> </td> <td> <p>8.570.642,36</p> </td> <td> <p>564.623,86</p> </td> <td> <p>123°00'00"</p> </td> <td> <p>31,11</p> </td> </tr> <tr> <td> <p>V10</p> </td> <td> <p>V1</p> </td> <td> <p>8.570.629,62</p> </td> <td> <p>564.652,25</p> </td> <td> <p>74°00'00"</p> </td> <td> <p>86,63</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 735,15m²<br> Perímetro: 375,37m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Ângulos Internos. Coordenadas UTM<br>IMÓVEL: Linha de Recalque AC/CB/TB - E-126+5,00 a E-135+8,69<br>MUNICÍPIO: Salvador - BA<br>LOCALIDADE: Loteamento Santo Amaro, Trobogy</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Ângulo Interno</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.570.715,31</td><td>564.664,98</td><td>90°00'00"</td><td>4,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.570.715,90</td><td>564.661,02</td><td>90°00'00"</td><td>81,35</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.570.635,43</td><td>564.649,07</td><td>286°00'00"</td><td>23,67</td></tr>
+<tr><td>V4</td><td>V5</td><td>8.570.645,13</td><td>564.627,47</td><td>237°00'00"</td><td>58,25</td></tr>
+<tr><td>V5</td><td>V6</td><td>8.570.702,66</td><td>564.618,34</td><td>90°00'00"</td><td>16,98</td></tr>
+<tr><td>V6</td><td>V7</td><td>8.570.700,00</td><td>564.601,57</td><td>90°00'00"</td><td>4,00</td></tr>
+<tr><td>V7</td><td>V8</td><td>8.570.696,00</td><td>564.602,20</td><td>90°00'00"</td><td>12,98</td></tr>
+<tr><td>V8</td><td>V9</td><td>8.570.698,07</td><td>564.615,02</td><td>270°00'00"</td><td>56,40</td></tr>
+<tr><td>V9</td><td>V10</td><td>8.570.642,36</td><td>564.623,86</td><td>123°00'00"</td><td>31,11</td></tr>
+<tr><td>V10</td><td>V1</td><td>8.570.629,62</td><td>564.652,25</td><td>74°00'00"</td><td>86,63</td></tr>
+<tr><td colspan="6">Área Total: 735,15m²<br>Perímetro: 375,37m</td></tr>
+</table>

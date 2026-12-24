@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			IMÓVEL: RESERVATÓRIO<br> 			MUNICÍPIO: CONDEÚBA<br> 			LOCALIDADE: FEIRINHA                                       UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 45ºWGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute(m)</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8338998,07</p> 			</td> 			<td> 			<p>815874,98</p> 			</td> 			<td> 			<p>146°10'58"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8338989,77</p> 			</td> 			<td> 			<p>815880,54</p> 			</td> 			<td> 			<p>236°10'01"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8338984,20</p> 			</td> 			<td> 			<p>815872,23</p> 			</td> 			<td> 			<p>326°12'52"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8338992,51</p> 			</td> 			<td> 			<p>815866,67</p> 			</td> 			<td> 			<p> 56°12'52"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 40,00m<br> 			Área Total: 100,00m2 - 0,0100ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>IMÓVEL: RESERVATÓRIO<br>MUNICÍPIO: CONDEÚBA<br>LOCALIDADE: FEIRINHA UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 45ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute(m)</td><td>Distância(m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8338998,07</td><td>815874,98</td><td>146°10'58"</td><td>10,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8338989,77</td><td>815880,54</td><td>236°10'01"</td><td>10,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8338984,20</td><td>815872,23</td><td>326°12'52"</td><td>10,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8338992,51</td><td>815866,67</td><td>56°12'52"</td><td>10,00</td></tr>
+<tr><td colspan="6">Perímetro: 40,00m<br>Área Total: 100,00m2 - 0,0100ha</td></tr>
+</table>

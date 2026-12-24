@@ -47,4 +47,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 13.535,03m²<br> 			LOCALIDADE: Av. João Durval Carneiro, s/n,<br> 			MUNICÍPIO: Ipupiara - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8693043,94</p> 			</td> 			<td> 			<p>759628,90</p> 			</td> 			<td> 			<p>147º50’29,01"</p> 			</td> 			<td> 			<p>114,15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8692947,30</p> 			</td> 			<td> 			<p>759689,66</p> 			</td> 			<td> 			<p>210º30’27,70"</p> 			</td> 			<td> 			<p>107,51</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8692854,67</p> 			</td> 			<td> 			<p>759635,08</p> 			</td> 			<td> 			<p>328º11’19,84"</p> 			</td> 			<td> 			<p>171,84</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8693000,02</p> 			</td> 			<td> 			<p>759544,92</p> 			</td> 			<td> 			<p>62º23’28,53"</p> 			</td> 			<td> 			<p>94,77</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 487,49m<br> 			Área Total: 13.535,03m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 13.535,03m²<br>LOCALIDADE: Av. João Durval Carneiro, s/n,<br>MUNICÍPIO: Ipupiara - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8693043,94</td><td>759628,90</td><td>147º50’29,01"</td><td>114,15</td></tr>
+<tr><td>P-02</td><td>8692947,30</td><td>759689,66</td><td>210º30’27,70"</td><td>107,51</td></tr>
+<tr><td>P-03</td><td>8692854,67</td><td>759635,08</td><td>328º11’19,84"</td><td>171,84</td></tr>
+<tr><td>P-04</td><td>8693000,02</td><td>759544,92</td><td>62º23’28,53"</td><td>94,77</td></tr>
+<tr><td colspan="5">Perímetro: 487,49m<br>Área Total: 13.535,03m²</td></tr>
+</table>

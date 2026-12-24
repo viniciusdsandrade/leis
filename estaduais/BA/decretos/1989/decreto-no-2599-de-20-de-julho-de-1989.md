@@ -46,6 +46,65 @@ ANEXO ÚNICO
 
 QUADRO DE CARGOS DE PROVIMENTO TEMPORÁRIO DA SECRETARIA DOS TRANSPORTES E COMUNICAÇÕES
 
-<table> <tbody> <tr> <td> <p>DENOMINAÇÃO</p> </td> <td> <p>SÍMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td colspan="3"> <p>I. GABINETE DO SECRETÁRIO</p> </td> </tr> <tr> <td> <p>SUB-SECRETÁRIO</p> </td> <td> <p>NH-2A</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>CHEFE DE GABINETE</p> </td> <td> <p>NH-2B</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>ASSESSOR ESPECIAL</p> </td> <td> <p>NH-2D</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>ASSESSOR TÉCNICO</p> </td> <td> <p>NH-3</p> </td> <td> <p>08</p> </td> </tr> <tr> <td> <p>ASSESSOR DE COMUNICAÇÃO SOCIAL</p> </td> <td> <p>NH-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>OFICIAL DE GABINETE</p> </td> <td> <p>NH-5</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>COORDENADOR DE GRUPO DE TRABALHO</p> </td> <td> <p>NH-5</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>SECRETÁRIO ADMINISTRATIVO I</p> </td> <td> <p>NH-5</p> </td> <td> <p>03</p> </td> </tr> <tr> <td colspan="3"> <p>II. ASSESSORIA DE PLANEJAMENTO - ASPLAN</p> </td> </tr> <tr> <td> <p>ASSESSOR-CHEFE</p> </td> <td> <p>NH-2D</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>ASSESSOR-TÉCNICO</p> </td> <td> <p>NH-3</p> </td> <td> <p>04</p> </td> </tr> <tr> <td> <p>COORDENADOR DE GRUPO DE TRABALHO</p> </td> <td> <p>NH-5</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>SECRETÁRIO ADMINISTRATIVO I</p> </td> <td> <p>NH-5</p> </td> <td> <p>02</p> </td> </tr> <tr> <td colspan="3"> <p>III. SERVIÇO DE ADMINISTRAÇÃO - SA</p> </td> </tr> <tr> <td> <p>DIRETOR</p> </td> <td> <p>NH-2D</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>ASSESSOR ADMINISTRATIVO</p> </td> <td> <p>NH-4</p> </td> <td> <p>06</p> </td> </tr> <tr> <td> <p>SUBGERENTE</p> </td> <td> <p>NH-4</p> </td> <td> <p>04</p> </td> </tr> <tr> <td> <p>SECRETÁRIO ADMINISTRATIVO I</p> </td> <td> <p>NH-5</p> </td> <td> <p>03</p> </td> </tr> <tr> <td colspan="3"> <p>IV. INSPETORIA SETORIAL DE FINANÇAS - ISF</p> </td> </tr> <tr> <td> <p>INSPETOR SETORIAL</p> </td> <td> <p>NH-2D</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>CHEFE DE SEÇÃO</p> </td> <td> <p>NH-5</p> </td> <td> <p>04</p> </td> </tr> <tr> <td> <p>SECRETÁRIO ADMINISTRATIVO I</p> </td> <td> <p>NH-5</p> </td> <td> <p>01</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>DENOMINAÇÃO</td><td>SÍMBOLO</td><td>QUANTIDADE</td></tr>
+<tr><td colspan="3">I. GABINETE DO SECRETÁRIO</td></tr>
+<tr><td>SUB-SECRETÁRIO</td><td>NH-2A</td><td>01</td></tr>
+<tr><td>CHEFE DE GABINETE</td><td>NH-2B</td><td>01</td></tr>
+<tr><td>ASSESSOR ESPECIAL</td><td>NH-2D</td><td>02</td></tr>
+<tr><td>ASSESSOR TÉCNICO</td><td>NH-3</td><td>08</td></tr>
+<tr><td>ASSESSOR DE COMUNICAÇÃO SOCIAL</td><td>NH-3</td><td>01</td></tr>
+<tr><td>OFICIAL DE GABINETE</td><td>NH-5</td><td>02</td></tr>
+<tr><td>COORDENADOR DE GRUPO DE TRABALHO</td><td>NH-5</td><td>02</td></tr>
+<tr><td>SECRETÁRIO ADMINISTRATIVO I</td><td>NH-5</td><td>03</td></tr>
+<tr><td colspan="3">II. ASSESSORIA DE PLANEJAMENTO - ASPLAN</td></tr>
+<tr><td>ASSESSOR-CHEFE</td><td>NH-2D</td><td>01</td></tr>
+<tr><td>ASSESSOR-TÉCNICO</td><td>NH-3</td><td>04</td></tr>
+<tr><td>COORDENADOR DE GRUPO DE TRABALHO</td><td>NH-5</td><td>03</td></tr>
+<tr><td>SECRETÁRIO ADMINISTRATIVO I</td><td>NH-5</td><td>02</td></tr>
+<tr><td colspan="3">III. SERVIÇO DE ADMINISTRAÇÃO - SA</td></tr>
+<tr><td>DIRETOR</td><td>NH-2D</td><td>01</td></tr>
+<tr><td>ASSESSOR ADMINISTRATIVO</td><td>NH-4</td><td>06</td></tr>
+<tr><td>SUBGERENTE</td><td>NH-4</td><td>04</td></tr>
+<tr><td>SECRETÁRIO ADMINISTRATIVO I</td><td>NH-5</td><td>03</td></tr>
+<tr><td colspan="3">IV. INSPETORIA SETORIAL DE FINANÇAS - ISF</td></tr>
+<tr><td>INSPETOR SETORIAL</td><td>NH-2D</td><td>01</td></tr>
+<tr><td>CHEFE DE SEÇÃO</td><td>NH-5</td><td>04</td></tr>
+<tr><td>SECRETÁRIO ADMINISTRATIVO I</td><td>NH-5</td><td>01</td></tr>
+</table>
 
-<table> <tbody> <tr> <td> <p>V. COORDENAÇÃO TÉCNICA DE TRANSPORTES E COMUNICAÇÕES - CTTC</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>COORDENADOR</p> </td> <td> <p>NH-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>COORDENADOR DE GRUPO DE TRABALHO</p> </td> <td> <p>NH-5</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>SECRETÁRIO ADMINISTRATIVO I</p> </td> <td> <p>NH-5</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>VI. DEPARTAMENTO DE APOIO ESPECIALIZADO - DAE</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>DIRETOR</p> </td> <td> <p>NH-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>GERENTE</p> </td> <td> <p>NH-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>COORDENADOR DE GRUPO DE TRABALHO</p> </td> <td> <p>NH-5</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>CHEFE DE SEÇÃO</p> </td> <td> <p>NH-5</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>SECRETÁRIO ADMINISTRATIVO I</p> </td> <td> <p>NH-5</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>VII. DEPARTAMENTO DE TELECOMUNICAÇÕES DO ESTADO DA BAHIA - DETELBA</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>DIRETOR</p> </td> <td> <p>NH-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>GERENTE</p> </td> <td> <p>NH-3</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>SUBGERENTE</p> </td> <td> <p>NH-4</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>COORDENADOR DE GRUPO DE TRABALHO</p> </td> <td> <p>NH-5</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>CHEFE DE SEÇÃO</p> </td> <td> <p>NH-5</p> </td> <td> <p>12</p> </td> </tr> <tr> <td> <p>SECRETÁRIO ADMINISTRATIVO I</p> </td> <td> <p>NH-5</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>CHEFE DE SETOR I</p> </td> <td> <p>NH-6</p> </td> <td> <p>18</p> </td> </tr> <tr> <td> <p>CHEFE DE SETOR II</p> </td> <td> <p>NH-7</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>VIII. DEPARTAMENTO DE TRANSPORTES E TERMINAIS - DTT</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>DIRETOR</p> </td> <td> <p>NH-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>GERENTE</p> </td> <td> <p>NH-3</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>SUBGERENTE</p> </td> <td> <p>NH-4</p> </td> <td> <p>04</p> </td> </tr> <tr> <td> <p>COORDENADOR DE GRUPO DE TRABALHO</p> </td> <td> <p>NH-5</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>CHEFE DE SEÇÃO</p> </td> <td> <p>NH-5</p> </td> <td> <p>11</p> </td> </tr> <tr> <td> <p>SECRETÁRIO ADMINISTRATIVO I</p> </td> <td> <p>NH-5</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>CHEFE DE SETOR I</p> </td> <td> <p>NH-6</p> </td> <td> <p>12</p> </td> </tr> <tr> <td> <p>IX. DEPARTAMENTO DE AEROVIAS E HIDROVIAS - DAH</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>DIRETOR</p> </td> <td> <p>NH-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>GERENTE</p> </td> <td> <p>NH-3</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>SUBGERENTE</p> </td> <td> <p>NH-4</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>COORDENADOR DE GRUPO DE TRABALHO</p> </td> <td> <p>NH-5</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>CHEFE DE SEÇÃO</p> </td> <td> <p>NH-5</p> </td> <td> <p>07</p> </td> </tr> <tr> <td> <p>SECRETÁRIO ADMINISTRATIVO I</p> </td> <td> <p>NH-5</p> </td> <td> <p>02</p> </td> </tr> </tbody> </table>
+| V. COORDENAÇÃO TÉCNICA DE TRANSPORTES E COMUNICAÇÕES - CTTC |  |  |
+| --- | --- | --- |
+| COORDENADOR | NH-2C | 01 |
+| COORDENADOR DE GRUPO DE TRABALHO | NH-5 | 03 |
+| SECRETÁRIO ADMINISTRATIVO I | NH-5 | 02 |
+| VI. DEPARTAMENTO DE APOIO ESPECIALIZADO - DAE |  |  |
+| DIRETOR | NH-2C | 01 |
+| GERENTE | NH-3 | 01 |
+| COORDENADOR DE GRUPO DE TRABALHO | NH-5 | 03 |
+| CHEFE DE SEÇÃO | NH-5 | 03 |
+| SECRETÁRIO ADMINISTRATIVO I | NH-5 | 02 |
+| VII. DEPARTAMENTO DE TELECOMUNICAÇÕES DO ESTADO DA BAHIA - DETELBA |  |  |
+| DIRETOR | NH-2C | 01 |
+| GERENTE | NH-3 | 02 |
+| SUBGERENTE | NH-4 | 02 |
+| COORDENADOR DE GRUPO DE TRABALHO | NH-5 | 02 |
+| CHEFE DE SEÇÃO | NH-5 | 12 |
+| SECRETÁRIO ADMINISTRATIVO I | NH-5 | 02 |
+| CHEFE DE SETOR I | NH-6 | 18 |
+| CHEFE DE SETOR II | NH-7 | 02 |
+| VIII. DEPARTAMENTO DE TRANSPORTES E TERMINAIS - DTT |  |  |
+| DIRETOR | NH-2C | 01 |
+| GERENTE | NH-3 | 02 |
+| SUBGERENTE | NH-4 | 04 |
+| COORDENADOR DE GRUPO DE TRABALHO | NH-5 | 03 |
+| CHEFE DE SEÇÃO | NH-5 | 11 |
+| SECRETÁRIO ADMINISTRATIVO I | NH-5 | 02 |
+| CHEFE DE SETOR I | NH-6 | 12 |
+| IX. DEPARTAMENTO DE AEROVIAS E HIDROVIAS - DAH |  |  |
+| DIRETOR | NH-2C | 01 |
+| GERENTE | NH-3 | 02 |
+| SUBGERENTE | NH-4 | 02 |
+| COORDENADOR DE GRUPO DE TRABALHO | NH-5 | 02 |
+| CHEFE DE SEÇÃO | NH-5 | 07 |
+| SECRETÁRIO ADMINISTRATIVO I | NH-5 | 02 |

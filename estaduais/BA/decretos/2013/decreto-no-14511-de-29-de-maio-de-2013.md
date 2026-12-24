@@ -44,16 +44,64 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>  <th> IMÓVEL:LOCAÇÃO DA ELEVATÓRIA </th>   </tr>  <tr>  <td> MUNICÍPIO: MUCUGÊ </td>   </tr>  <tr>  <td> LOCALIDADE: PASSAGEM DO LAJEDO </td>   </tr>  <tr>  <td> DATUM: WGS-84 </td>   </tr>  <tr>  <td> MERIDIANO CENTRAL: 39º00" </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8592102,5 </td>   <td> 224081,5 </td>   <td> 90 º00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8592102,5 </td>   <td> 224088,5 </td>   <td> 180º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8592095,5 </td>   <td> 224088,5 </td>   <td> 270º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8592095,5 </td>   <td> 224081,5 </td>   <td> 360º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> Perímetro =28.00m </td>   </tr>  <tr>  <td> Área total= 49.00m²    - 0.00490 ha </td>   </tr>  </table>
+| IMÓVEL:LOCAÇÃO DA ELEVATÓRIA |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| MUNICÍPIO: MUCUGÊ |  |  |  |  |  |
+| LOCALIDADE: PASSAGEM DO LAJEDO |  |  |  |  |  |
+| DATUM: WGS-84 |  |  |  |  |  |
+| MERIDIANO CENTRAL: 39º00" |  |  |  |  |  |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8592102,5 | 224081,5 | 90 º00' 00'' | 7.00 m |
+| M02 | M03 | 8592102,5 | 224088,5 | 180º 00' 00'' | 7.00 m |
+| M03 | M04 | 8592095,5 | 224088,5 | 270º 00' 00'' | 7.00 m |
+| M04 | M01 | 8592095,5 | 224081,5 | 360º 00' 00'' | 7.00 m |
+| Perímetro =28.00m |  |  |  |  |  |
+| Área total= 49.00m² - 0.00490 ha |  |  |  |  |  |
 
 ## ANEXO II
 
-<table>  <tr>  <th> IMÓVEL: RESERVATÓRIO </th>   </tr>  <tr>  <td> MUNICÍPIO: MUCUGÊ </td>   </tr>  <tr>  <td> LOCALIDADE: PASSAGEM DO LAJEDO </td>   </tr>  <tr>  <td> DATUM: WGS-84 </td>   </tr>  <tr>  <td> MERIDIANO CENTRAL: 39º00" </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8592016,5 </td>   <td> 223133,5 </td>   <td> 90º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8592016,5 </td>   <td> 223140,5 </td>   <td> 180º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8592009,5 </td>   <td> 223140,5 </td>   <td> 270º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8592009,5 </td>   <td> 223133,5 </td>   <td> 360º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> Perímetro = 28.00m </td>   </tr>  <tr>  <td> Área total = 49.00m²- 0.00490 ha </td>   </tr>  </table>
+| IMÓVEL: RESERVATÓRIO |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| MUNICÍPIO: MUCUGÊ |  |  |  |  |  |
+| LOCALIDADE: PASSAGEM DO LAJEDO |  |  |  |  |  |
+| DATUM: WGS-84 |  |  |  |  |  |
+| MERIDIANO CENTRAL: 39º00" |  |  |  |  |  |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8592016,5 | 223133,5 | 90º 00' 00'' | 7.00 m |
+| M02 | M03 | 8592016,5 | 223140,5 | 180º 00' 00'' | 7.00 m |
+| M03 | M04 | 8592009,5 | 223140,5 | 270º 00' 00'' | 7.00 m |
+| M04 | M01 | 8592009,5 | 223133,5 | 360º 00' 00'' | 7.00 m |
+| Perímetro = 28.00m |  |  |  |  |  |
+| Área total = 49.00m²- 0.00490 ha |  |  |  |  |  |
 
 ## ANEXO III
 
-<table>  <tr>  <th> IMÓVEL:LOCAÇÃO DA ELEVATÓRIA </th>   </tr>  <tr>  <td> MUNICÍPIO: MUCUGÊ </td>   </tr>  <tr>  <td> LOCALIDADE: SANTO ANTONIO </td>   </tr>  <tr>  <td> DATUM: WGS-84 </td>   </tr>  <tr>  <td> MERIDIANO CENTRAL: 39º00" </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8582832,5 </td>   <td> 223477,5 </td>   <td> 90º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8582832,5 </td>   <td> 223484,5 </td>   <td> 180º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8582825,5 </td>   <td> 223484,5 </td>   <td> 270º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8582825,5 </td>   <td> 223477,5 </td>   <td> 360º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> Perímetro =28.00m </td>   </tr>  <tr>  <td> Área total= 49.00m²    - 0.00490 ha </td>   </tr>  </table>
+| IMÓVEL:LOCAÇÃO DA ELEVATÓRIA |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| MUNICÍPIO: MUCUGÊ |  |  |  |  |  |
+| LOCALIDADE: SANTO ANTONIO |  |  |  |  |  |
+| DATUM: WGS-84 |  |  |  |  |  |
+| MERIDIANO CENTRAL: 39º00" |  |  |  |  |  |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8582832,5 | 223477,5 | 90º 00' 00'' | 7.00 m |
+| M02 | M03 | 8582832,5 | 223484,5 | 180º 00' 00'' | 7.00 m |
+| M03 | M04 | 8582825,5 | 223484,5 | 270º 00' 00'' | 7.00 m |
+| M04 | M01 | 8582825,5 | 223477,5 | 360º 00' 00'' | 7.00 m |
+| Perímetro =28.00m |  |  |  |  |  |
+| Área total= 49.00m² - 0.00490 ha |  |  |  |  |  |
 
 ## ANEXO IV
 
-<table>  <tr>  <th> IMÓVEL:LOCAÇÃO DO RESERVATÓRIO </th>   </tr>  <tr>  <td> MUNICÍPIO: MUCUGÊ </td>   </tr>  <tr>  <td> LOCALIDADE: SANTO ANTONIO </td>   </tr>  <tr>  <td> DATUM: WGS-84 </td>   </tr>  <tr>  <td> MERIDIANO CENTRAL: 39º00" </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8583645,5 </td>   <td> 221776,5 </td>   <td> 90 º00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8583645,5 </td>   <td> 221783,5 </td>   <td> 180º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8583638,5 </td>   <td> 221783,5 </td>   <td> 270º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8583638,5 </td>   <td> 221776,5 </td>   <td> 360º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> Perímetro =28.00m </td>   </tr>  <tr>  <td> Área total= 49.00m²    - 0.00490 ha </td>   </tr>  </table>
+| IMÓVEL:LOCAÇÃO DO RESERVATÓRIO |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| MUNICÍPIO: MUCUGÊ |  |  |  |  |  |
+| LOCALIDADE: SANTO ANTONIO |  |  |  |  |  |
+| DATUM: WGS-84 |  |  |  |  |  |
+| MERIDIANO CENTRAL: 39º00" |  |  |  |  |  |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8583645,5 | 221776,5 | 90 º00' 00'' | 7.00 m |
+| M02 | M03 | 8583645,5 | 221783,5 | 180º 00' 00'' | 7.00 m |
+| M03 | M04 | 8583638,5 | 221783,5 | 270º 00' 00'' | 7.00 m |
+| M04 | M01 | 8583638,5 | 221776,5 | 360º 00' 00'' | 7.00 m |
+| Perímetro =28.00m |  |  |  |  |  |
+| Área total= 49.00m² - 0.00490 ha |  |  |  |  |  |

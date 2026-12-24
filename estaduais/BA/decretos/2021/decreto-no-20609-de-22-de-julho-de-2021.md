@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA INTEGRADO DE ABASTECIMENTO DE ÁGUA <br> 			Imóvel: TANQUE UNIDIRECIONAL SIMPLIFICADO - TUS 03<br> 			Município: EUCLIDES DA CUNHA<br> 			Localidade: LAGOA DO ARIBICÉ                   UF: Bahia<br> 			Datum: sirgas 2000<br> 			Meridiano Central: 39ºWGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação (1)</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord.Norte  (m)</p> 			</td> 			<td> 			<p>Coord.Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8832068,27</p> 			</td> 			<td> 			<p>523930,11</p> 			</td> 			<td> 			<p>173°16'33"</p> 			</td> 			<td> 			<p>14,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8832054,36</p> 			</td> 			<td> 			<p>523931,75</p> 			</td> 			<td> 			<p>220°43'47"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8832042,99</p> 			</td> 			<td> 			<p>523921,96</p> 			</td> 			<td> 			<p>329°13'57"</p> 			</td> 			<td> 			<p>15,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8832055,89</p> 			</td> 			<td> 			<p>523914,28</p> 			</td> 			<td> 			<p>51°58'21"</p> 			</td> 			<td> 			<p>20,10</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 64,12m<br> 			Área Total: 227,06m2 - 0,0227ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA INTEGRADO DE ABASTECIMENTO DE ÁGUA<br>Imóvel: TANQUE UNIDIRECIONAL SIMPLIFICADO - TUS 03<br>Município: EUCLIDES DA CUNHA<br>Localidade: LAGOA DO ARIBICÉ UF: Bahia<br>Datum: sirgas 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação (1)</td><td>Vante</td><td>Coord.Norte (m)</td><td>Coord.Este (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8832068,27</td><td>523930,11</td><td>173°16'33"</td><td>14,01</td></tr>
+<tr><td>V2</td><td>V3</td><td>8832054,36</td><td>523931,75</td><td>220°43'47"</td><td>15,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8832042,99</td><td>523921,96</td><td>329°13'57"</td><td>15,01</td></tr>
+<tr><td>V4</td><td>V1</td><td>8832055,89</td><td>523914,28</td><td>51°58'21"</td><td>20,10</td></tr>
+<tr><td colspan="6">Perímetro: 64,12m<br>Área Total: 227,06m2 - 0,0227ha</td></tr>
+</table>

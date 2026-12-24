@@ -21,7 +21,8 @@ baixado_em: 2026-11-14
 
 alterar a Portaria nº 58 de 18 de novembro de 2013, designando a servidora respectivamente indicada, para substituir o titular do cargo da Diretoria Geral, abaixo relacionado, em suas ausências e impedimentos eventuais.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>VIVIANE MARIA SÁ MOURA</p> 			</td> 			<td> 			<p>Coordenador de Desenvolvimento de Pessoas</p> 			</td> 			<td> 			<p>Ana Carolina Macêdo Gatis</p> 			</td> 			<td> 			<p>Assistente V</p> 			</td> 		</tr> 	</tbody> </table>
+| VIVIANE MARIA SÁ MOURA | Coordenador de Desenvolvimento de Pessoas | Ana Carolina Macêdo Gatis | Assistente V |
+| --- | --- | --- | --- |
 
 GABINETE DO SECRETÁRIO, em 30 de julho de 2014.
 

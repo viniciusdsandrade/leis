@@ -43,4 +43,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Tanque Unidirecional Simplificado - TUS 03<br> 			MUNICÍPIO: Caraíbas - Bahia<br> 			LOCALIDADE: Fazenda Malhada de Aroeira</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>244.541,8294 </p> 			</td> 			<td> 			<p>8.369.559,8118 </p> 			</td> 			<td> 			<p>159º12'31"</p> 			</td> 			<td> 			<p>12,11</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>244.546,1265 </p> 			</td> 			<td> 			<p>8.369.548,4944 </p> 			</td> 			<td> 			<p>249º13'44"</p> 			</td> 			<td> 			<p>6,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>244.540,5165 </p> 			</td> 			<td> 			<p>8.369.546,3666 </p> 			</td> 			<td> 			<p>339º12'30"</p> 			</td> 			<td> 			<p>12,16</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>244.536,2016 </p> 			</td> 			<td> 			<p>8.369.557,7306 </p> 			</td> 			<td> 			<p>69º42'19"</p> 			</td> 			<td> 			<p>6,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 72,78m²<br> 			Perímetro: 36,26m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Tanque Unidirecional Simplificado - TUS 03<br>MUNICÍPIO: Caraíbas - Bahia<br>LOCALIDADE: Fazenda Malhada de Aroeira</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>244.541,8294</td><td>8.369.559,8118</td><td>159º12'31"</td><td>12,11</td></tr>
+<tr><td>V2</td><td>V3</td><td>244.546,1265</td><td>8.369.548,4944</td><td>249º13'44"</td><td>6,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>244.540,5165</td><td>8.369.546,3666</td><td>339º12'30"</td><td>12,16</td></tr>
+<tr><td>V4</td><td>V1</td><td>244.536,2016</td><td>8.369.557,7306</td><td>69º42'19"</td><td>6,00</td></tr>
+<tr><td colspan="6">Área: 72,78m²<br>Perímetro: 36,26m</td></tr>
+</table>

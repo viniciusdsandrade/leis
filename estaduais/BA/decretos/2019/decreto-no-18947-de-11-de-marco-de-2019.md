@@ -44,4 +44,14 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Rede de Energia Elétrica<br> MUNICÍPIO: Presidente Jânio Quadros - Bahia<br> LOCALIDADE: Fazenda Tabuleiro Grande </p> </td> </tr> <tr> <td> <p>Vértices</p> </td> <td> <p>Vértices</p> </td> <td> <p>Coord. Norte (N)</p> </td> <td> <p>Coord. Leste (E)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.377.121,8093</p> </td> <td> <p>208.657,1276</p> </td> <td> <p>307°36'07''</p> </td> <td> <p>15,37</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.377.523,9385</p> </td> <td> <p>208.845,2786</p> </td> <td> <p>25°04'27''</p> </td> <td> <p>443,97</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.377.529,0655</p> </td> <td> <p>208.847,2292</p> </td> <td> <p>20°49'47''</p> </td> <td> <p>5,49</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V5</p> </td> <td> <p>8.377.522,6176</p> </td> <td> <p>208.860,8250</p> </td> <td> <p>115°22'23''</p> </td> <td> <p>15,05</p> </td> </tr> <tr> <td> <p>V5</p> </td> <td> <p>V6</p> </td> <td> <p>8.377.517,6043</p> </td> <td> <p>208.858,9176</p> </td> <td> <p>200°49'49''</p> </td> <td> <p>5,36</p> </td> </tr> <tr> <td> <p>V6</p> </td> <td> <p>V1</p> </td> <td> <p>8.377.112,4337</p> </td> <td> <p>208.669,3012</p> </td> <td> <p>205°04'45''</p> </td> <td> <p>447,35</p> </td> </tr> <tr> <td colspan="6"> <p>Área: 6.774,68m²<br> Perímetro: 932,58m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Rede de Energia Elétrica<br>MUNICÍPIO: Presidente Jânio Quadros - Bahia<br>LOCALIDADE: Fazenda Tabuleiro Grande</td></tr>
+<tr><td>Vértices</td><td>Vértices</td><td>Coord. Norte (N)</td><td>Coord. Leste (E)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.377.121,8093</td><td>208.657,1276</td><td>307°36'07''</td><td>15,37</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.377.523,9385</td><td>208.845,2786</td><td>25°04'27''</td><td>443,97</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.377.529,0655</td><td>208.847,2292</td><td>20°49'47''</td><td>5,49</td></tr>
+<tr><td>V4</td><td>V5</td><td>8.377.522,6176</td><td>208.860,8250</td><td>115°22'23''</td><td>15,05</td></tr>
+<tr><td>V5</td><td>V6</td><td>8.377.517,6043</td><td>208.858,9176</td><td>200°49'49''</td><td>5,36</td></tr>
+<tr><td>V6</td><td>V1</td><td>8.377.112,4337</td><td>208.669,3012</td><td>205°04'45''</td><td>447,35</td></tr>
+<tr><td colspan="6">Área: 6.774,68m²<br>Perímetro: 932,58m</td></tr>
+</table>

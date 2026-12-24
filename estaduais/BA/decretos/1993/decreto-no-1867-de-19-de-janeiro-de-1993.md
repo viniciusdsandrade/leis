@@ -40,4 +40,22 @@ Francisco de Souza Andrade Netto
 
 Secretário da Segurança Pública
 
-<table>  <tr>   <td>   <p>DEPARTAMENTO ESTADUAL DE TRÂNSITO   ANEXO I   ÁREA DE ATUAÇÃO DA 25ª CIRETRAN  E DAS   REGIÕES DE TRÂNSITO - RETRAN'S, QUE AS INTEGRAM</p>   </td>  </tr>  <tr>   <td>   <p>25ª Circunscrição Regional de Trânsito - 25ª CIRETRAN   SEDE: Cidade de Simões Filho</p>   </td>  </tr>  <tr>   <td>   <p>1ª Região de Trânsito - RETRAN 01/25   SEDE: Cidade de Simões Filho</p>   </td>  </tr>  <tr>   <td>   <p>2ª Região de Trânsito - RETRAN 02/25   SEDE: Cidade de Camaçari</p>   </td>  </tr>  <tr>   <td>   <p>3ª Região de Trânsito - RETRAN 03/25   SEDE: Cidade de Candeias   MUNICÍPIOS DE: Madre de Deus                                    São   Francisco do Conde</p>   </td>  </tr>  <tr>   <td>   <p>4ª Região de Trânsito - RETRAN 04/25   SEDE: Cidade de Dias D'Ávila</p>   </td>  </tr>  <tr>   <td>   <p>5ª Região de Trânsito - RETRAN 05/25   SEDE: Cidade de Mata de São João   MUNICÍPIO DE: Itanagra</p>   </td>  </tr>  <tr>   <td>   <p>6ª Região de Trânsito - RETRAN 06/25   SEDE: Cidade de São Sebastião do Passé</p>   </td>  </tr>  <tr>   <td>   <p>7ª Região de Trânsito - RETRAN 07/25   SEDE: Cidade de Lauro de Freitas</p>   </td>  </tr>  <tr>   <td>   <p>8ª Região de Trânsito - RETRAN 08/25   SEDE: Cidade de Pojuca   MUNICÍPIO DE: Catu</p>   </td>  </tr> </table>
+DEPARTAMENTO ESTADUAL DE TRÂNSITO ANEXO I ÁREA DE ATUAÇÃO DA 25ª CIRETRAN E DAS REGIÕES DE TRÂNSITO - RETRAN'S, QUE AS INTEGRAM
+
+25ª Circunscrição Regional de Trânsito - 25ª CIRETRAN SEDE: Cidade de Simões Filho
+
+1ª Região de Trânsito - RETRAN 01/25 SEDE: Cidade de Simões Filho
+
+2ª Região de Trânsito - RETRAN 02/25 SEDE: Cidade de Camaçari
+
+3ª Região de Trânsito - RETRAN 03/25 SEDE: Cidade de Candeias MUNICÍPIOS DE: Madre de Deus São Francisco do Conde
+
+4ª Região de Trânsito - RETRAN 04/25 SEDE: Cidade de Dias D'Ávila
+
+5ª Região de Trânsito - RETRAN 05/25 SEDE: Cidade de Mata de São João MUNICÍPIO DE: Itanagra
+
+6ª Região de Trânsito - RETRAN 06/25 SEDE: Cidade de São Sebastião do Passé
+
+7ª Região de Trânsito - RETRAN 07/25 SEDE: Cidade de Lauro de Freitas
+
+8ª Região de Trânsito - RETRAN 08/25 SEDE: Cidade de Pojuca MUNICÍPIO DE: Catu

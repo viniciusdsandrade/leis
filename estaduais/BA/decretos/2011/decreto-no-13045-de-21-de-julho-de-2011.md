@@ -44,16 +44,44 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="5">   <p>BOM JESUS DA SERRA / BREJOS   ÁREA 49,00m²   POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>323135,5</p>   </td>   <td>   <p>8408395,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>323128,5</p>   </td>   <td>   <p>8408395,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>323128,5</p>   </td>   <td>   <p>8408388,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>323135,5</p>   </td>   <td>   <p>8408388,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">BOM JESUS DA SERRA / BREJOS ÁREA 49,00m² POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>323135,5</td><td>8408395,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>323128,5</td><td>8408395,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>323128,5</td><td>8408388,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>323135,5</td><td>8408388,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="5">   <p>BOM JESUS DA SERRA / LAGOA NOVA   ÁREA 49,00m²   POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>349948,5</p>   </td>   <td>   <p>8407038,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>349941,5</p>   </td>   <td>   <p>8407038,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>349941,5</p>   </td>   <td>   <p>8407031,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>349948,5</p>   </td>   <td>   <p>8407031,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">BOM JESUS DA SERRA / LAGOA NOVA ÁREA 49,00m² POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>349948,5</td><td>8407038,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>349941,5</td><td>8407038,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>349941,5</td><td>8407031,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>349948,5</td><td>8407031,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="5">   <p>BOM JESUS DA SERRA / NORATOS   ÁREA 49,00m²   POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>345378,5</p>   </td>   <td>   <p>8407351,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>345371,5</p>   </td>   <td>   <p>8407351,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>345371,5</p>   </td>   <td>   <p>8407344,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>345378,5</p>   </td>   <td>   <p>8407344,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">BOM JESUS DA SERRA / NORATOS ÁREA 49,00m² POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>345378,5</td><td>8407351,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>345371,5</td><td>8407351,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>345371,5</td><td>8407344,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>345378,5</td><td>8407344,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>  <tr>   <td colspan="5">   <p>BOM JESUS DA SERRA / OLHO D'ÁGUA   ÁREA 49,00m²   POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>323455,5</p>   </td>   <td>   <p>8411858,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>323448,5</p>   </td>   <td>   <p>8411858,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>323448,5</p>   </td>   <td>   <p>8411851,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>323455,5</p>   </td>   <td>   <p>8411851,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">BOM JESUS DA SERRA / OLHO D'ÁGUA ÁREA 49,00m² POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>323455,5</td><td>8411858,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>323448,5</td><td>8411858,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>323448,5</td><td>8411851,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>323455,5</td><td>8411851,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

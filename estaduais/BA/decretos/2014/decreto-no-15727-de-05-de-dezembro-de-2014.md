@@ -42,6 +42,33 @@ Marcus Benício Foltz Cavalcanti
 
 Secretário de Infra-Estrutura
 
-<table> <tbody> <tr> <td colspan="3"> <p>ANEXO ÚNICO<br> PARTE 1 (ÁREA B)<br> COORDENADAS UTM</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>ESTE (m)</p> </td> <td> <p>NORTE(m)</p> </td> </tr> <tr> <td> <p>B01</p> </td> <td> <p>741962.7700</p> </td> <td> <p>8428611.0130</p> </td> </tr> <tr> <td> <p>B02</p> </td> <td> <p>741979.3640</p> </td> <td> <p>8428584.6720</p> </td> </tr> <tr> <td> <p>B03</p> </td> <td> <p>742151.7960</p> </td> <td> <p>8428507.9750</p> </td> </tr> <tr> <td> <p>B04</p> </td> <td> <p>742348.3330</p> </td> <td> <p>8428420.6140</p> </td> </tr> <tr> <td> <p>B05</p> </td> <td> <p>742562.4590</p> </td> <td> <p>8428320.7030</p> </td> </tr> <tr> <td> <p>B06</p> </td> <td> <p>742680.6400</p> </td> <td> <p>8428266.3500</p> </td> </tr> <tr> <td> <p>B07</p> </td> <td> <p>742844.8483</p> </td> <td> <p>8428185.6646</p> </td> </tr> <tr> <td> <p>B08</p> </td> <td> <p>742809.2470</p> </td> <td> <p>8428105.9384</p> </td> </tr> <tr> <td> <p>B09</p> </td> <td> <p>742651.8918</p> </td> <td> <p>8428182.2290</p> </td> </tr> <tr> <td> <p>B10</p> </td> <td> <p>742649.3375</p> </td> <td> <p>8428187.6751</p> </td> </tr> <tr> <td> <p>B11</p> </td> <td> <p>742638.5431</p> </td> <td> <p>8428166.1992</p> </td> </tr> <tr> <td> <p>B12</p> </td> <td> <p>742536.3309</p> </td> <td> <p>8428215.6103</p> </td> </tr> <tr> <td> <p>B13</p> </td> <td> <p>742369.6922</p> </td> <td> <p>8428303.5914</p> </td> </tr> <tr> <td> <p>B14</p> </td> <td> <p>741928.8249</p> </td> <td> <p>8428493.5756</p> </td> </tr> <tr> <td> <p>B15</p> </td> <td> <p>741904.8408</p> </td> <td> <p>8428469.8858</p> </td> </tr> <tr> <td> <p>B16</p> </td> <td> <p>741859.5076</p> </td> <td> <p>8428523.4467</p> </td> </tr> <tr> <td colspan="3"> <p>ÁREA TOTAL: 102.308,41m²</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>PARTE 1 (ÁREA B)<br>COORDENADAS UTM</td></tr>
+<tr><td>PONTOS</td><td>ESTE (m)</td><td>NORTE(m)</td></tr>
+<tr><td>B01</td><td>741962.7700</td><td>8428611.0130</td></tr>
+<tr><td>B02</td><td>741979.3640</td><td>8428584.6720</td></tr>
+<tr><td>B03</td><td>742151.7960</td><td>8428507.9750</td></tr>
+<tr><td>B04</td><td>742348.3330</td><td>8428420.6140</td></tr>
+<tr><td>B05</td><td>742562.4590</td><td>8428320.7030</td></tr>
+<tr><td>B06</td><td>742680.6400</td><td>8428266.3500</td></tr>
+<tr><td>B07</td><td>742844.8483</td><td>8428185.6646</td></tr>
+<tr><td>B08</td><td>742809.2470</td><td>8428105.9384</td></tr>
+<tr><td>B09</td><td>742651.8918</td><td>8428182.2290</td></tr>
+<tr><td>B10</td><td>742649.3375</td><td>8428187.6751</td></tr>
+<tr><td>B11</td><td>742638.5431</td><td>8428166.1992</td></tr>
+<tr><td>B12</td><td>742536.3309</td><td>8428215.6103</td></tr>
+<tr><td>B13</td><td>742369.6922</td><td>8428303.5914</td></tr>
+<tr><td>B14</td><td>741928.8249</td><td>8428493.5756</td></tr>
+<tr><td>B15</td><td>741904.8408</td><td>8428469.8858</td></tr>
+<tr><td>B16</td><td>741859.5076</td><td>8428523.4467</td></tr>
+<tr><td colspan="3">ÁREA TOTAL: 102.308,41m²</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="2"> <p>ORIENTAÇÃO</p> </td> </tr> <tr> <td> <p>DATUM:</p> </td> <td> <p>SIRGAS2000</p> </td> </tr> <tr> <td> <p>COORDENADAS:</p> </td> <td> <p>UTM</p> </td> </tr> <tr> <td> <p>ZONA:</p> </td> <td> <p>23</p> </td> </tr> <tr> <td> <p>MERIDIANO CENTRAL:</p> </td> <td> <p>45<strong>º</strong></p> </td> </tr> <tr> <td> <p>HEMISFÉRIO:</p> </td> <td> <p>SUL</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="2">ORIENTAÇÃO</td></tr>
+<tr><td>DATUM:</td><td>SIRGAS2000</td></tr>
+<tr><td>COORDENADAS:</td><td>UTM</td></tr>
+<tr><td>ZONA:</td><td>23</td></tr>
+<tr><td>MERIDIANO CENTRAL:</td><td>45<strong>º</strong></td></tr>
+<tr><td>HEMISFÉRIO:</td><td>SUL</td></tr>
+</table>

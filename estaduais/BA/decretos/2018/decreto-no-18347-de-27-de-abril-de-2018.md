@@ -34,7 +34,8 @@ RUI COSTA
 
 Governador
 
-<table> <tbody> <tr> <td> <p>Bruno Dauster</p>  <p>Secretário da Casa Civil</p> </td> <td> <p>Wilson Alves de Brito Filho</p>  <p>Secretário de Infraestrutura Hídrica e<br> Saneamento em exercício</p> </td> </tr> </tbody> </table>
+| Bruno Dauster<br>Secretário da Casa Civil | Wilson Alves de Brito Filho<br>Secretário de Infraestrutura Hídrica e<br>Saneamento em exercício |
+| --- | --- |
 
 ANEXO ÚNICO
 
@@ -46,7 +47,20 @@ MUNICÍPIO: Mata de São João - Bahia
 
 LOCALIDADE: Área de Terra, Distrito de Açu da Torre.
 
-<table> <tbody> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>V1 </p> </td> <td> <p>V2 </p> </td> <td> <p>8.611.854,3500</p> </td> <td> <p>607.276,7430</p> </td> <td> <p>183°47'28,2" </p> </td> <td> <p>30,62</p> </td> </tr> <tr> <td> <p>V2 </p> </td> <td> <p>V3 </p> </td> <td> <p>8.611.823,8000</p> </td> <td> <p>607.274,7180</p> </td> <td> <p>179°5'5,7"</p> </td> <td> <p>22,12</p> </td> </tr> <tr> <td> <p>V3 </p> </td> <td> <p>V4 </p> </td> <td> <p>8.611.801.6900</p> </td> <td> <p>607.275,0720</p> </td> <td> <p>152°38'57,6"</p> </td> <td> <p>12,02</p> </td> </tr> <tr> <td> <p>V4 </p> </td> <td> <p>V5 </p> </td> <td> <p>8.611.791,0100</p> </td> <td> <p>607.280,5930</p> </td> <td> <p>180°10'15,3"</p> </td> <td> <p>56,27</p> </td> </tr> <tr> <td> <p>V5 </p> </td> <td> <p>V6 </p> </td> <td> <p>8.611.734,7400</p> </td> <td> <p>607.280,4260</p> </td> <td> <p>209°16'24,1"</p> </td> <td> <p>16,87</p> </td> </tr> <tr> <td> <p>V6 </p> </td> <td> <p>V7 </p> </td> <td> <p>8.611.720,0300</p> </td> <td> <p>607.272,1780</p> </td> <td> <p>314°56'12,1"</p> </td> <td> <p>1,00</p> </td> </tr> <tr> <td> <p>V7</p> </td> <td> <p>V8</p> </td> <td> <p>8.611.720.7400</p> </td> <td> <p>607.271,4700</p> </td> <td> <p>29°35'45,3"</p> </td> <td> <p>16,11</p> </td> </tr> <tr> <td> <p>V8</p> </td> <td> <p>V9</p> </td> <td> <p>8.611.734,7400</p> </td> <td> <p>607.279,4250</p> </td> <td> <p>0°12'20,7"</p> </td> <td> <p>56,02</p> </td> </tr> <tr> <td> <p>V9</p> </td> <td> <p>V10</p> </td> <td> <p>8.611.790,7600</p> </td> <td> <p>607.279,6260</p> </td> <td> <p>332°39'3,3"</p> </td> <td> <p>12,02</p> </td> </tr> <tr> <td> <p>V10</p> </td> <td> <p>V11</p> </td> <td> <p>8.611.801,4300</p> </td> <td> <p>607.274,1040</p> </td> <td> <p>359°1'2,0"</p> </td> <td> <p>22,39</p> </td> </tr> <tr> <td> <p>V11</p> </td> <td> <p>V12</p> </td> <td> <p>8.611.823,8200</p> </td> <td> <p>607.273,7200</p> </td> <td> <p>3°47'16,5"</p> </td> <td> <p>30,66</p> </td> </tr> <tr> <td> <p>V12</p> </td> <td> <p>V1</p> </td> <td> <p>8.611.854,4200</p> </td> <td> <p>607.275,7450</p> </td> <td> <p>93°47'28,2"</p> </td> <td> <p>1,00</p> </td> </tr> </tbody> </table>
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância (m) |
+| --- | --- | --- | --- | --- | --- |
+| V1 | V2 | 8.611.854,3500 | 607.276,7430 | 183°47'28,2" | 30,62 |
+| V2 | V3 | 8.611.823,8000 | 607.274,7180 | 179°5'5,7" | 22,12 |
+| V3 | V4 | 8.611.801.6900 | 607.275,0720 | 152°38'57,6" | 12,02 |
+| V4 | V5 | 8.611.791,0100 | 607.280,5930 | 180°10'15,3" | 56,27 |
+| V5 | V6 | 8.611.734,7400 | 607.280,4260 | 209°16'24,1" | 16,87 |
+| V6 | V7 | 8.611.720,0300 | 607.272,1780 | 314°56'12,1" | 1,00 |
+| V7 | V8 | 8.611.720.7400 | 607.271,4700 | 29°35'45,3" | 16,11 |
+| V8 | V9 | 8.611.734,7400 | 607.279,4250 | 0°12'20,7" | 56,02 |
+| V9 | V10 | 8.611.790,7600 | 607.279,6260 | 332°39'3,3" | 12,02 |
+| V10 | V11 | 8.611.801,4300 | 607.274,1040 | 359°1'2,0" | 22,39 |
+| V11 | V12 | 8.611.823,8200 | 607.273,7200 | 3°47'16,5" | 30,66 |
+| V12 | V1 | 8.611.854,4200 | 607.275,7450 | 93°47'28,2" | 1,00 |
 
 Área Total: 134,62m²
 

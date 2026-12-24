@@ -42,4 +42,13 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="7"> <p>ANEXO ÚNICO</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas UTM</p> <p>IMÓVEL: ADUTORA/REDE DE DISTRIBUIÇÃO</p> <p>MUNICÍPIO: TAPIRAMUTÁ</p> <p>LOCALIDADE: MORRO BONITO</p> <p>ÁREA: 1664,25m²                                          </p> <p>PERÍMETRO: 1666.246m</p> </td> </tr> <tr> <td> <p>SEG</p> </td> <td> <p>UTM X1</p> </td> <td> <p>UTM Y1</p> </td> <td> <p>UTM X2</p> </td> <td> <p>UTM Y2</p> </td> <td> <p>Distância</p> </td> <td> <p>Azimute</p> </td> </tr> <tr> <td> <p>01--02</p> </td> <td> <p>297342,48</p> </td> <td> <p>8692246,86</p> </td> <td> <p>297650,17</p> </td> <td> <p>8692433,27</p> </td> <td> <p>359,75</p> </td> <td> <p>5847"24'</p> </td> </tr> <tr> <td> <p>02--03</p> </td> <td> <p>297650,17</p> </td> <td> <p>8692433,27</p> </td> <td> <p>297977,72</p> </td> <td> <p>8692090,69</p> </td> <td> <p>473,98</p> </td> <td> <p>13617"04'</p> </td> </tr> <tr> <td> <p>03--04</p> </td> <td> <p>297977,72</p> </td> <td> <p>8692090,69</p> </td> <td> <p>297976,28</p> </td> <td> <p>8692089,31</p> </td> <td> <p>2</p> </td> <td> <p>22617"04'</p> </td> </tr> <tr> <td> <p>04--05</p> </td> <td> <p>297976,28</p> </td> <td> <p>8692089,31</p> </td> <td> <p>297649,83</p> </td> <td> <p>8692430,73</p> </td> <td> <p>472,37</p> </td> <td> <p>31617"04'</p> </td> </tr> <tr> <td> <p>05--06</p> </td> <td> <p>297649,83</p> </td> <td> <p>8692430,73</p> </td> <td> <p>297343,52</p> </td> <td> <p>8692245,15</p> </td> <td> <p>358,15</p> </td> <td> <p>23847"23'</p> </td> </tr> <tr> <td> <p>06--01</p> </td> <td> <p>297343,52</p> </td> <td> <p>8692245,15</p> </td> <td> <p>297342,48</p> </td> <td> <p>8692246,86</p> </td> <td> <p>2</p> </td> <td> <p>32847"23'</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: ADUTORA/REDE DE DISTRIBUIÇÃO<br>MUNICÍPIO: TAPIRAMUTÁ<br>LOCALIDADE: MORRO BONITO<br>ÁREA: 1664,25m²<br>PERÍMETRO: 1666.246m</td></tr>
+<tr><td>SEG</td><td>UTM X1</td><td>UTM Y1</td><td>UTM X2</td><td>UTM Y2</td><td>Distância</td><td>Azimute</td></tr>
+<tr><td>01--02</td><td>297342,48</td><td>8692246,86</td><td>297650,17</td><td>8692433,27</td><td>359,75</td><td>5847"24'</td></tr>
+<tr><td>02--03</td><td>297650,17</td><td>8692433,27</td><td>297977,72</td><td>8692090,69</td><td>473,98</td><td>13617"04'</td></tr>
+<tr><td>03--04</td><td>297977,72</td><td>8692090,69</td><td>297976,28</td><td>8692089,31</td><td>2</td><td>22617"04'</td></tr>
+<tr><td>04--05</td><td>297976,28</td><td>8692089,31</td><td>297649,83</td><td>8692430,73</td><td>472,37</td><td>31617"04'</td></tr>
+<tr><td>05--06</td><td>297649,83</td><td>8692430,73</td><td>297343,52</td><td>8692245,15</td><td>358,15</td><td>23847"23'</td></tr>
+<tr><td>06--01</td><td>297343,52</td><td>8692245,15</td><td>297342,48</td><td>8692246,86</td><td>2</td><td>32847"23'</td></tr>
+</table>

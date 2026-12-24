@@ -38,4 +38,11 @@ PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 06 de julho de 1981.
 
 ## ANEXO I — Categoria acrescida aos Grupos Ocupacionais reestruturados pela Lei nº 3.601, de 16.06.61
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>GRUPO OCUPACIONAL</p> 			</td> 			<td> 			<p>CATEGORIA FUNCIONAL</p> 			</td> 			<td> 			<p>NIVEL</p> 			</td> 			<td> 			<p>CLASSE</p> 			</td> 			<td> 			<p>VALOR</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras Atividades</p> 			</td> 			<td> 			<p>Técnico em Assun</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>A</p> 			</td> 			<td> 			<p>15.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>de Nível Superior</p> 			</td> 			<td> 			<p>tos Educacionais</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>B</p> 			</td> 			<td> 			<p>18.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>C</p> 			</td> 			<td> 			<p>21.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>A</p> 			</td> 			<td> 			<p>24.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>B</p> 			</td> 			<td> 			<p>27.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>C</p> 			</td> 			<td> 			<p>30.000,00</p> 			</td> 		</tr> 	</tbody> </table>
+| GRUPO OCUPACIONAL | CATEGORIA FUNCIONAL | NIVEL | CLASSE | VALOR |
+| --- | --- | --- | --- | --- |
+| Outras Atividades | Técnico em Assun | 1 | A | 15.000,00 |
+| de Nível Superior | tos Educacionais |  | B | 18.000,00 |
+|  |  |  | C | 21.000,00 |
+|  |  | 2 | A | 24.000,00 |
+|  |  |  | B | 27.000,00 |
+|  |  |  | C | 30.000,00 |

@@ -50,4 +50,15 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 11.264,79m²<br> 			LOCALIDADE: Avenida Antônio Carlos Magalhães, s/n, Distrito de Serra Grande<br> 			MUNICÍPIO: Uruçuca - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord. Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord. Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8400800,02</p> 			</td> 			<td> 			<p>495784,78</p> 			</td> 			<td> 			<p>110°59'8''</p> 			</td> 			<td> 			<p>101,97</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8400763,50</p> 			</td> 			<td> 			<p>495879,99</p> 			</td> 			<td> 			<p>226°26'8''</p> 			</td> 			<td> 			<p>124,48</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8400677,71</p> 			</td> 			<td> 			<p>495789,79</p> 			</td> 			<td> 			<p>317°45'50''</p> 			</td> 			<td> 			<p>135,05</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8400777,70</p> 			</td> 			<td> 			<p>495699,01</p> 			</td> 			<td> 			<p>52°00'12''</p> 			</td> 			<td> 			<p>28,48</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8400795,23</p> 			</td> 			<td> 			<p>495721,45</p> 			</td> 			<td> 			<p>86°51'35''</p> 			</td> 			<td> 			<p>29,75</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8400796,86</p> 			</td> 			<td> 			<p>495751,16</p> 			</td> 			<td> 			<p>140°40'13''</p> 			</td> 			<td> 			<p>18,03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-07</p> 			</td> 			<td> 			<p>8400782,91</p> 			</td> 			<td> 			<p>495762,59</p> 			</td> 			<td> 			<p>52°21'55''</p> 			</td> 			<td> 			<p>28,02</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 11.264,79m²<br> 			Perímetro: 465,80m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 11.264,79m²<br>LOCALIDADE: Avenida Antônio Carlos Magalhães, s/n, Distrito de Serra Grande<br>MUNICÍPIO: Uruçuca - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord. Norte (m)</strong></td><td><strong>Coord. Leste (m)</strong></td><td><strong>Azimute</strong></td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8400800,02</td><td>495784,78</td><td>110°59'8''</td><td>101,97</td></tr>
+<tr><td>P-02</td><td>8400763,50</td><td>495879,99</td><td>226°26'8''</td><td>124,48</td></tr>
+<tr><td>P-03</td><td>8400677,71</td><td>495789,79</td><td>317°45'50''</td><td>135,05</td></tr>
+<tr><td>P-04</td><td>8400777,70</td><td>495699,01</td><td>52°00'12''</td><td>28,48</td></tr>
+<tr><td>P-05</td><td>8400795,23</td><td>495721,45</td><td>86°51'35''</td><td>29,75</td></tr>
+<tr><td>P-06</td><td>8400796,86</td><td>495751,16</td><td>140°40'13''</td><td>18,03</td></tr>
+<tr><td>P-07</td><td>8400782,91</td><td>495762,59</td><td>52°21'55''</td><td>28,02</td></tr>
+<tr><td colspan="5">Área Total: 11.264,79m²<br>Perímetro: 465,80m</td></tr>
+</table>

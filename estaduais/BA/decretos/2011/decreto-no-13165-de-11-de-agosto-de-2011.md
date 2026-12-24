@@ -90,11 +90,15 @@ XV - o inciso III do § 1º do art. 506-E:
 
 XVI - o item 05 do Anexo 86 (Prot. ICMS 42/11), produzindo efeitos a partir de 01/07/2011:
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td> <p>ACORDO</p> </td> <td> <p>ESTADOS SIGNATÁRIOS</p> </td> <td> <p>BASE DE CÁLCULO</p> </td> <td> <p>M.V.A. (atacado/indústria)</p> </td> </tr> <tr> <td> <p>05</p> </td> <td> <p>FARINHA DE TRIGO</p> </td> <td> <p>Protocolo ICMS 13/97</p> </td> <td> <p>BA, AC, GO, MG</p> </td> <td> <p>Ver Nota 12</p> </td> <td> <p>Ver Notas 1 e 3";</p> </td> </tr> </tbody> </table>
+| ITEM | MERCADORIA | ACORDO | ESTADOS SIGNATÁRIOS | BASE DE CÁLCULO | M.V.A. (atacado/indústria) |
+| --- | --- | --- | --- | --- | --- |
+| 05 | FARINHA DE TRIGO | Protocolo ICMS 13/97 | BA, AC, GO, MG | Ver Nota 12 | Ver Notas 1 e 3"; |
 
 XVII - as colunas "BASE DE CÁLCULO" e "M.V.A. (atacado/indústria)" do item 19 do Anexo 86 (Prot. ICMS 38/11), produzindo efeitos a partir 01/09/2011:
 
-<table> <tbody> <tr> <td> <p>BASE DE CÁLCULO</p> </td> <td> <p>M.V.A. (atacado/indústria)</p> </td> </tr> <tr> <td> <p>Ver a cláusula segunda do Protocolo 20/05</p> </td> <td> <p>Ver a cláusula segunda do Protocolo 20/05";</p> </td> </tr> </tbody> </table>
+| BASE DE CÁLCULO | M.V.A. (atacado/indústria) |
+| --- | --- |
+| Ver a cláusula segunda do Protocolo 20/05 | Ver a cláusula segunda do Protocolo 20/05"; |
 
 XVIII - a coluna "ESTADOS SIGNATÁRIOS" do item 20 do Anexo 86 (Prot. ICMS 39/11), produzindo efeitos a partir de 01/09/2011:
 
@@ -110,7 +114,13 @@ XX - a coluna "ESTADOS SIGNATÁRIOS" do item 22-A do Anexo 86 (Prot. ICMS 46/11)
 
 XXI - o item 08 do Anexo 88, produzindo efeitos a partir 01/09/2011:
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td colspan="2"> <p>MVA (%)</p> </td> </tr> <tr> <td colspan="2"> </td> <td> <p>AQUISIÇÕES NA INDÚSTRIA</p> </td> <td> <p>AQUISIÇÕES NO ATACADO</p> </td> </tr> <tr> <td> <p>08</p> </td> <td colspan="3"> <p>Sorvetes e seus preparados</p> </td> </tr> <tr> <td> <p>8.1</p> </td> <td> <p>Preparados para fabricação de sorvete em máquina</p> </td> <td colspan="2"> <p>Interna: 328,00%</p> <p>Aliq Origem 7%: 379,57%</p> <p>Aliq Origem 12%: 353,78%</p> </td> </tr> <tr> <td> <p>8.2</p> </td> <td> <p>Sorvetes e Picolés</p> </td> <td colspan="2"> <p>Interna: 70,00%</p> <p>Aliq Origem 7%: 90,48%</p> <p>Aliq Origem 12%: 80,24%.</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>ITEM</td><td>MERCADORIA</td><td colspan="2">MVA (%)</td></tr>
+<tr><td colspan="2"></td><td>AQUISIÇÕES NA INDÚSTRIA</td><td>AQUISIÇÕES NO ATACADO</td></tr>
+<tr><td>08</td><td colspan="3">Sorvetes e seus preparados</td></tr>
+<tr><td>8.1</td><td>Preparados para fabricação de sorvete em máquina</td><td colspan="2">Interna: 328,00%<br>Aliq Origem 7%: 379,57%<br>Aliq Origem 12%: 353,78%</td></tr>
+<tr><td>8.2</td><td>Sorvetes e Picolés</td><td colspan="2">Interna: 70,00%<br>Aliq Origem 7%: 90,48%<br>Aliq Origem 12%: 80,24%.</td></tr>
+</table>
 
 **Art. 2º** - Ficam acrescentados ao Regulamento do ICMS, aprovado pelo Decreto nº 6.284, de 14 de março de 1997, os seguintes dispositivos:
 
@@ -204,7 +214,11 @@ XVI - o § 11 ao art. 347:
 
 XVII - o item 8-A ao Anexo 88, produzindo efeitos a partir 01/09/2011:
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td colspan="2"> <p>MVA (%)</p> </td> </tr> <tr> <td colspan="2"> </td> <td> <p>AQUISIÇÕES NA INDÚSTRIA</p> </td> <td> <p>AQUISIÇÕES NO ATACADO</p> </td> </tr> <tr> <td> <p>8-A</p> </td> <td> <p>Ovos de páscoa e chocolates, desde que industrializados</p> </td> <td> <p>40%</p> </td> <td> <p>30%.</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>ITEM</td><td>MERCADORIA</td><td colspan="2">MVA (%)</td></tr>
+<tr><td colspan="2"></td><td>AQUISIÇÕES NA INDÚSTRIA</td><td>AQUISIÇÕES NO ATACADO</td></tr>
+<tr><td>8-A</td><td>Ovos de páscoa e chocolates, desde que industrializados</td><td>40%</td><td>30%.</td></tr>
+</table>
 
 **Art. 3º** - Ficam acrescentados os seguintes dispositivos ao Decreto nº 6.734 , de 09 de setembro de 1997, com as seguintes redações:
 

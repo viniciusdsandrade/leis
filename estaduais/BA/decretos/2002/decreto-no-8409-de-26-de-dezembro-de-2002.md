@@ -64,7 +64,25 @@ IV o anexo único :
 
 ANEXO ÚNICO
 
-<table>  <tr>   <td>   <p>ITEM</p>   </td>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>ATIVIDADE ECONÔMICA</p>   </td>  </tr>  <tr>   <td>   <p>1</p>   </td>   <td>   <p>5131-4/00</p>   </td>   <td>   <p>Comércio atacadista de leite e produtos do leite</p>   </td>  </tr>  <tr>   <td>   <p>2</p>   </td>   <td>   <p>5132-2/02</p>   </td>   <td>   <p>Comércio atacadista de farinhas, amidos e féculas</p>   </td>  </tr>  <tr>   <td>   <p>3</p>   </td>   <td>   <p>5133-0/01</p>   </td>   <td>   <p>Comércio atacadista de frutas, verduras, raízes,   tubérculos, hortaliças e legumes frescos</p>   </td>  </tr>  <tr>   <td>   <p>4</p>   </td>   <td>   <p>5133-0/02</p>   </td>   <td>   <p>Comércio atacadista de aves vivas e ovos</p>   </td>  </tr>  <tr>   <td>   <p>5</p>   </td>   <td>   <p>5134-9/00</p>   </td>   <td>   <p>Comércio atacadista de carnes e produtos de carnes</p>   </td>  </tr>  <tr>   <td>   <p>6</p>   </td>   <td>   <p>5135-7/00</p>   </td>   <td>   <p>Comércio atacadista de pescados e frutos do mar</p>   </td>  </tr>  <tr>   <td>   <p>7</p>   </td>   <td>   <p>5139-0/05</p>   </td>   <td>   <p>Comércio atacadista de massas alimentícias em geral</p>   </td>  </tr>  <tr>   <td>   <p>8</p>   </td>   <td>   <p>5139-0/99</p>   </td>   <td>   <p>Comércio atacadista de outros produtos alimentícios</p>   </td>  </tr>  <tr>   <td>   <p>9</p>   </td>   <td>   <p>5144-6/01</p>   </td>   <td>   <p>Comércio atacadista de máquinas, aparelhos e   equipamentos elétricos de uso pessoal e doméstico</p>   </td>  </tr>  <tr>   <td>   <p>10</p>   </td>   <td>   <p>5144-6/02</p>   </td>   <td>   <p>Comércio atacadista de aparelhos eletrônicos de uso   pessoal e doméstico</p>   </td>  </tr>  <tr>   <td>   <p>{ ;../../decretos - 2003/maio -   2003/decn20038548.doc;DEC 8.548 Art. 9}  11</p>   </td>   <td>   <p>5146-1/01</p>   </td>   <td>   <p>Comércio atacadista de cosméticos e produtos de   perfumaria</p>   </td>  </tr>  <tr>   <td>   <p>12</p>   </td>   <td>   <p>5146-2/02</p>   </td>   <td>   <p>Comércio atacadista de produtos de higiene pessoal</p>   </td>  </tr>  <tr>   <td>   <p>13</p>   </td>   <td>   <p>5147-0/01</p>   </td>   <td>   <p>Comércio atacadista de artigos de escritório e   papelaria, papel, papelão e seus artefatos</p>   </td>  </tr>  <tr>   <td>   <p>14</p>   </td>   <td>   <p>5149-7/03</p>   </td>   <td>   <p>Comércio atacadista de móveis </p>   </td>  </tr>  <tr>   <td>   <p>15</p>   </td>   <td>   <p>5159-4/01</p>   </td>   <td>   <p>Comércio atacadista de embalagens</p>   </td>  </tr>  <tr>   <td>   <p>16</p>   </td>   <td>   <p>5163-2/02</p>   </td>   <td>   <p>Comércio atacadista de equipamentos de informática e   comunicação</p>   </td>  </tr>  <tr>   <td>   <p>17</p>   </td>   <td>   <p>5191-8/01</p>   </td>   <td>   <p>Comércio atacadista de mercadorias em geral sem   predominância de artigos para uso na agropecuária</p>   </td>  </tr> </table>
+| ITEM | CÓDIGO | ATIVIDADE ECONÔMICA |
+| --- | --- | --- |
+| 1 | 5131-4/00 | Comércio atacadista de leite e produtos do leite |
+| 2 | 5132-2/02 | Comércio atacadista de farinhas, amidos e féculas |
+| 3 | 5133-0/01 | Comércio atacadista de frutas, verduras, raízes, tubérculos, hortaliças e legumes frescos |
+| 4 | 5133-0/02 | Comércio atacadista de aves vivas e ovos |
+| 5 | 5134-9/00 | Comércio atacadista de carnes e produtos de carnes |
+| 6 | 5135-7/00 | Comércio atacadista de pescados e frutos do mar |
+| 7 | 5139-0/05 | Comércio atacadista de massas alimentícias em geral |
+| 8 | 5139-0/99 | Comércio atacadista de outros produtos alimentícios |
+| 9 | 5144-6/01 | Comércio atacadista de máquinas, aparelhos e equipamentos elétricos de uso pessoal e doméstico |
+| 10 | 5144-6/02 | Comércio atacadista de aparelhos eletrônicos de uso pessoal e doméstico |
+| { ;../../decretos - 2003/maio - 2003/decn20038548.doc;DEC 8.548 Art. 9} 11 | 5146-1/01 | Comércio atacadista de cosméticos e produtos de perfumaria |
+| 12 | 5146-2/02 | Comércio atacadista de produtos de higiene pessoal |
+| 13 | 5147-0/01 | Comércio atacadista de artigos de escritório e papelaria, papel, papelão e seus artefatos |
+| 14 | 5149-7/03 | Comércio atacadista de móveis |
+| 15 | 5159-4/01 | Comércio atacadista de embalagens |
+| 16 | 5163-2/02 | Comércio atacadista de equipamentos de informática e comunicação |
+| 17 | 5191-8/01 | Comércio atacadista de mercadorias em geral sem predominância de artigos para uso na agropecuária |
 
 **Art. 3º** - Ficam acrescentadas as disposições a seguir indicadas do Decreto nº 7.799, de 09 de maio de 2000 , com a seguinte redação:
 

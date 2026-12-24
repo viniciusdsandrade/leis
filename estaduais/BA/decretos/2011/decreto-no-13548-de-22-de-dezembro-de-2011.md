@@ -42,34 +42,218 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO I</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: RESERVATÓRIO APOIADO DE DISTRIBUIÇÃO-5m³</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: NOVA REDENÇÃO<br>   LOCALIDADE: ESPÍRITO SANTO<br>   DATUM: SAD-69<br>   MERID CENTRAL: 39º EGr</p>   </td>  </tr>  <tr>   <td>   <p>MARCO</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord Norte<br>   (m)</p>   </td>   <td>   <p>Coord Este<br>   (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância<br>   (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8585016,97</p>   </td>   <td>   <p>276180,69</p>   </td>   <td>   <p>119º04'22"</p>   </td>   <td>   <p>20,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8585008,23</p>   </td>   <td>   <p>276175,83</p>   </td>   <td>   <p>209º04'22"</p>   </td>   <td>   <p>10,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8585017,95</p>   </td>   <td>   <p>276158,35</p>   </td>   <td>   <p>299º04'22"</p>   </td>   <td>   <p>20,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8585026,69</p>   </td>   <td>   <p>276163,21</p>   </td>   <td>   <p>29º04'22"</p>   </td>   <td>   <p>10,00</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td>   <p>60,00m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>200,00m2</p>   </td>   <td>   <p>0,020000 Há</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO I</td></tr>
+<tr><td colspan="6">IMÓVEL: RESERVATÓRIO APOIADO DE DISTRIBUIÇÃO-5m³</td></tr>
+<tr><td colspan="6">MUNICÍPIO: NOVA REDENÇÃO<br>LOCALIDADE: ESPÍRITO SANTO<br>DATUM: SAD-69<br>MERID CENTRAL: 39º EGr</td></tr>
+<tr><td>MARCO</td><td>Vante</td><td>Coord Norte<br>(m)</td><td>Coord Este<br>(m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8585016,97</td><td>276180,69</td><td>119º04'22"</td><td>20,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8585008,23</td><td>276175,83</td><td>209º04'22"</td><td>10,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8585017,95</td><td>276158,35</td><td>299º04'22"</td><td>20,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8585026,69</td><td>276163,21</td><td>29º04'22"</td><td>10,00</td></tr>
+<tr><td>Perímetro:</td><td>60,00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Área Total:</td><td>200,00m2</td><td>0,020000 Há</td><td></td><td></td><td></td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO II</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: RESERVATÓRIO APOIADO DE DISTRIBUIÇÃO-5m³</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: NOVA REDENÇÃO<br>   LOCALIDADE: FAVELA<br>   DATUM: SAD-69<br>   MERID CENTRAL: 39º EGr</p>   </td>  </tr>  <tr>   <td>   <p>MARCO</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord Norte<br>   (m)</p>   </td>   <td>   <p>Coord Este<br>   (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância<br>   (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8582404,97</p>   </td>   <td>   <p>282883,21</p>   </td>   <td>   <p>178º38'17</p>   </td>   <td>   <p>12,01</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8582404,43</p>   </td>   <td>   <p>282861,11</p>   </td>   <td>   <p>268º37'18</p>   </td>   <td>   <p>22,11</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8582416,43</p>   </td>   <td>   <p>282860,83</p>   </td>   <td>   <p>358º38'28</p>   </td>   <td>   <p>12,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8582416,97</p>   </td>   <td>   <p>282882,93</p>   </td>   <td>   <p>88º35'31</p>   </td>   <td>   <p>22,11</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td>   <p>68,22m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>265,39m2</p>   </td>   <td>   <p>0,026539 Ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO II</td></tr>
+<tr><td colspan="6">IMÓVEL: RESERVATÓRIO APOIADO DE DISTRIBUIÇÃO-5m³</td></tr>
+<tr><td colspan="6">MUNICÍPIO: NOVA REDENÇÃO<br>LOCALIDADE: FAVELA<br>DATUM: SAD-69<br>MERID CENTRAL: 39º EGr</td></tr>
+<tr><td>MARCO</td><td>Vante</td><td>Coord Norte<br>(m)</td><td>Coord Este<br>(m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8582404,97</td><td>282883,21</td><td>178º38'17</td><td>12,01</td></tr>
+<tr><td>M02</td><td>M03</td><td>8582404,43</td><td>282861,11</td><td>268º37'18</td><td>22,11</td></tr>
+<tr><td>M03</td><td>M04</td><td>8582416,43</td><td>282860,83</td><td>358º38'28</td><td>12,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8582416,97</td><td>282882,93</td><td>88º35'31</td><td>22,11</td></tr>
+<tr><td>Perímetro:</td><td>68,22m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Área Total:</td><td>265,39m2</td><td>0,026539 Ha</td><td></td><td></td><td></td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO III</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO-20m³ </p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: NOVA REDENÇÃO<br>   LOCALIDADE: PERUCAS<br>   DATUM: SAD-69<br>   MERID CENTRAL: 39º EGr</p>   </td>  </tr>  <tr>   <td>   <p>MARCO</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord Norte<br>   (m)</p>   </td>   <td>   <p>Coord Este<br>   (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância<br>   (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8587240,21</p>   </td>   <td>   <p>265935,52</p>   </td>   <td>   <p>138º56'39</p>   </td>   <td>   <p>21,18</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8587232,53</p>   </td>   <td>   <p>265926,70</p>   </td>   <td>   <p>228º56'41"</p>   </td>   <td>   <p>11,69</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8587248,50</p>   </td>   <td>   <p>265912,79</p>   </td>   <td>   <p>318º56'39"</p>   </td>   <td>   <p>21,18</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8587256,18</p>   </td>   <td>   <p>265921,61</p>   </td>   <td>   <p>48º56'39"</p>   </td>   <td>   <p>11,69</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td>   <p>65,75m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>247,65m2</p>   </td>   <td>   <p>0,024765 Ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO III</td></tr>
+<tr><td colspan="6">IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO-20m³</td></tr>
+<tr><td colspan="6">MUNICÍPIO: NOVA REDENÇÃO<br>LOCALIDADE: PERUCAS<br>DATUM: SAD-69<br>MERID CENTRAL: 39º EGr</td></tr>
+<tr><td>MARCO</td><td>Vante</td><td>Coord Norte<br>(m)</td><td>Coord Este<br>(m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8587240,21</td><td>265935,52</td><td>138º56'39</td><td>21,18</td></tr>
+<tr><td>M02</td><td>M03</td><td>8587232,53</td><td>265926,70</td><td>228º56'41"</td><td>11,69</td></tr>
+<tr><td>M03</td><td>M04</td><td>8587248,50</td><td>265912,79</td><td>318º56'39"</td><td>21,18</td></tr>
+<tr><td>M04</td><td>M01</td><td>8587256,18</td><td>265921,61</td><td>48º56'39"</td><td>11,69</td></tr>
+<tr><td>Perímetro:</td><td>65,75m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Área Total:</td><td>247,65m2</td><td>0,024765 Ha</td><td></td><td></td><td></td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO IV</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO-10m³</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: NOVA REDENÇÃO<br>   LOCALIDADE: TABOCAS 1 E 2<br>   DATUM: SAD-69<br>   MERID CENTRAL: 39º EGr</p>   </td>  </tr>  <tr>   <td>   <p>MARCO</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord Norte<br>   (m)</p>   </td>   <td>   <p>Coord Este<br>   (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância<br>   (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8593413,99</p>   </td>   <td>   <p>269132,50</p>   </td>   <td>   <p>178º37'18"</p>   </td>   <td>   <p>12,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8593413,82</p>   </td>   <td>   <p>269114,12</p>   </td>   <td>   <p>269º27'07"</p>   </td>   <td>   <p>18,38</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8593425,82</p>   </td>   <td>   <p>269113,83</p>   </td>   <td>   <p>358º37'05"</p>   </td>   <td>   <p>12,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M05</p>   </td>   <td>   <p>8593425,95</p>   </td>   <td>   <p>269121,83</p>   </td>   <td>   <p>89º02'30"</p>   </td>   <td>   <p>8,00</p>   </td>  </tr>  <tr>   <td>   <p>M05</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8593425,99</p>   </td>   <td>   <p>269132,21</p>   </td>   <td>   <p>89º47'21"</p>   </td>   <td>   <p>10,38</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td>   <p>60,77m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>221,12m2</p>   </td>   <td>   <p>0,022112 Ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO IV</td></tr>
+<tr><td colspan="6">IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO-10m³</td></tr>
+<tr><td colspan="6">MUNICÍPIO: NOVA REDENÇÃO<br>LOCALIDADE: TABOCAS 1 E 2<br>DATUM: SAD-69<br>MERID CENTRAL: 39º EGr</td></tr>
+<tr><td>MARCO</td><td>Vante</td><td>Coord Norte<br>(m)</td><td>Coord Este<br>(m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8593413,99</td><td>269132,50</td><td>178º37'18"</td><td>12,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8593413,82</td><td>269114,12</td><td>269º27'07"</td><td>18,38</td></tr>
+<tr><td>M03</td><td>M04</td><td>8593425,82</td><td>269113,83</td><td>358º37'05"</td><td>12,00</td></tr>
+<tr><td>M04</td><td>M05</td><td>8593425,95</td><td>269121,83</td><td>89º02'30"</td><td>8,00</td></tr>
+<tr><td>M05</td><td>M01</td><td>8593425,99</td><td>269132,21</td><td>89º47'21"</td><td>10,38</td></tr>
+<tr><td>Perímetro:</td><td>60,77m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Área Total:</td><td>221,12m2</td><td>0,022112 Ha</td><td></td><td></td><td></td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO V</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO-10m³</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: NOVA REDENÇÃO<br>   LOCALIDADE: AMAZONAS<br>   DATUM: SAD-69<br>   MERID CENTRAL: 39º EGr</p>   </td>  </tr>  <tr>   <td>   <p>MARCO</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord Norte<br>   (m)</p>   </td>   <td>   <p>Coord Este<br>   (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância<br>   (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8578368,40</p>   </td>   <td>   <p>279982,57</p>   </td>   <td>   <p>105º13'43"</p>   </td>   <td>   <p>7,53</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8578349,42</p>   </td>   <td>   <p>279977,39</p>   </td>   <td>   <p>195º14'25"</p>   </td>   <td>   <p>19,67</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8578351,36</p>   </td>   <td>   <p>279970,24</p>   </td>   <td>   <p>285º13'10"</p>   </td>   <td>   <p>7,41</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M05</p>   </td>   <td>   <p>8578354,21</p>   </td>   <td>   <p>279971,02</p>   </td>   <td>   <p>15º13'43"</p>   </td>   <td>   <p>2,95</p>   </td>  </tr>  <tr>   <td>   <p>M05</p>   </td>   <td>   <p>M06</p>   </td>   <td>   <p>8578358,80</p>   </td>   <td>   <p>279972,15</p>   </td>   <td>   <p>13º48'46"</p>   </td>   <td>   <p>4,73</p>   </td>  </tr>  <tr>   <td>   <p>M06</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8578370,38</p>   </td>   <td>   <p>279975,30</p>   </td>   <td>   <p>15º13'43"</p>   </td>   <td>   <p>12,00</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td>   <p>54,29m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>147,54m2</p>   </td>   <td>   <p>0,014754 Ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO V</td></tr>
+<tr><td colspan="6">IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO-10m³</td></tr>
+<tr><td colspan="6">MUNICÍPIO: NOVA REDENÇÃO<br>LOCALIDADE: AMAZONAS<br>DATUM: SAD-69<br>MERID CENTRAL: 39º EGr</td></tr>
+<tr><td>MARCO</td><td>Vante</td><td>Coord Norte<br>(m)</td><td>Coord Este<br>(m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8578368,40</td><td>279982,57</td><td>105º13'43"</td><td>7,53</td></tr>
+<tr><td>M02</td><td>M03</td><td>8578349,42</td><td>279977,39</td><td>195º14'25"</td><td>19,67</td></tr>
+<tr><td>M03</td><td>M04</td><td>8578351,36</td><td>279970,24</td><td>285º13'10"</td><td>7,41</td></tr>
+<tr><td>M04</td><td>M05</td><td>8578354,21</td><td>279971,02</td><td>15º13'43"</td><td>2,95</td></tr>
+<tr><td>M05</td><td>M06</td><td>8578358,80</td><td>279972,15</td><td>13º48'46"</td><td>4,73</td></tr>
+<tr><td>M06</td><td>M01</td><td>8578370,38</td><td>279975,30</td><td>15º13'43"</td><td>12,00</td></tr>
+<tr><td>Perímetro:</td><td>54,29m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Área Total:</td><td>147,54m2</td><td>0,014754 Ha</td><td></td><td></td><td></td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO VI</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO-30m³</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: NOVA REDENÇÃO<br>   LOCALIDADE: MURIÇOCA<br>   DATUM: SAD-69<br>   MERID CENTRAL: 39º EGr</p>   </td>  </tr>  <tr>   <td>   <p>MARCO</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord Norte<br>   (m)</p>   </td>   <td>   <p>Coord Este<br>   (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância<br>   (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8588712,75</p>   </td>   <td>   <p>269585,13</p>   </td>   <td>   <p>172º36'57"</p>   </td>   <td>   <p>17,91</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8588710,17</p>   </td>   <td>   <p>269565,29</p>   </td>   <td>   <p>262º35'56"</p>   </td>   <td>   <p>20,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8588727,92</p>   </td>   <td>   <p>269562,99</p>   </td>   <td>   <p>352º35'44"</p>   </td>   <td>   <p>17,90</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8588730,51</p>   </td>   <td>   <p>269582,83</p>   </td>   <td>   <p>82º34'02"</p>   </td>   <td>   <p>20,01</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td>   <p>75,82m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>358,17m2</p>   </td>   <td>   <p>0,035817 Ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO VI</td></tr>
+<tr><td colspan="6">IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO-30m³</td></tr>
+<tr><td colspan="6">MUNICÍPIO: NOVA REDENÇÃO<br>LOCALIDADE: MURIÇOCA<br>DATUM: SAD-69<br>MERID CENTRAL: 39º EGr</td></tr>
+<tr><td>MARCO</td><td>Vante</td><td>Coord Norte<br>(m)</td><td>Coord Este<br>(m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8588712,75</td><td>269585,13</td><td>172º36'57"</td><td>17,91</td></tr>
+<tr><td>M02</td><td>M03</td><td>8588710,17</td><td>269565,29</td><td>262º35'56"</td><td>20,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8588727,92</td><td>269562,99</td><td>352º35'44"</td><td>17,90</td></tr>
+<tr><td>M04</td><td>M01</td><td>8588730,51</td><td>269582,83</td><td>82º34'02"</td><td>20,01</td></tr>
+<tr><td>Perímetro:</td><td>75,82m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Área Total:</td><td>358,17m2</td><td>0,035817 Ha</td><td></td><td></td><td></td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO VII</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA TRATADA 1 E 2</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: NOVA REDENÇÃO<br>   LOCALIDADE: FAZENDA MORENO<br>   DATUM: SAD-69<br>   MERID CENTRAL: 39º EGr</p>   </td>  </tr>  <tr>   <td>   <p>MARCO</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord Norte<br>   (m)</p>   </td>   <td>   <p>Coord Este<br>   (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância<br>   (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8586644,28</p>   </td>   <td>   <p>266701,72</p>   </td>   <td>   <p>90º22'40"</p>   </td>   <td>   <p>39,38</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8586600,00</p>   </td>   <td>   <p>266701,63</p>   </td>   <td>   <p>180º06'46"</p>   </td>   <td>   <p>44,28</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8586600,00</p>   </td>   <td>   <p>266693,28</p>   </td>   <td>   <p>270º00'00"</p>   </td>   <td>   <p>8,35</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M05</p>   </td>   <td>   <p>8586600,00</p>   </td>   <td>   <p>266662,34</p>   </td>   <td>   <p>270º00'00"</p>   </td>   <td>   <p>30,94</p>   </td>  </tr>  <tr>   <td>   <p>M05</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8586644,54</p>   </td>   <td>   <p>266662,33</p>   </td>   <td>   <p>359º59'35"</p>   </td>   <td>   <p>44,54</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td>   <p>167,49m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>1.746,77m2</p>   </td>   <td>   <p>0,174677 Ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO VII</td></tr>
+<tr><td colspan="6">IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA TRATADA 1 E 2</td></tr>
+<tr><td colspan="6">MUNICÍPIO: NOVA REDENÇÃO<br>LOCALIDADE: FAZENDA MORENO<br>DATUM: SAD-69<br>MERID CENTRAL: 39º EGr</td></tr>
+<tr><td>MARCO</td><td>Vante</td><td>Coord Norte<br>(m)</td><td>Coord Este<br>(m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8586644,28</td><td>266701,72</td><td>90º22'40"</td><td>39,38</td></tr>
+<tr><td>M02</td><td>M03</td><td>8586600,00</td><td>266701,63</td><td>180º06'46"</td><td>44,28</td></tr>
+<tr><td>M03</td><td>M04</td><td>8586600,00</td><td>266693,28</td><td>270º00'00"</td><td>8,35</td></tr>
+<tr><td>M04</td><td>M05</td><td>8586600,00</td><td>266662,34</td><td>270º00'00"</td><td>30,94</td></tr>
+<tr><td>M05</td><td>M01</td><td>8586644,54</td><td>266662,33</td><td>359º59'35"</td><td>44,54</td></tr>
+<tr><td>Perímetro:</td><td>167,49m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Área Total:</td><td>1.746,77m2</td><td>0,174677 Ha</td><td></td><td></td><td></td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO VIII</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA TRATADA-03</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: NOVA REDENÇÃO<br>   LOCALIDADE: QUEIMADAS<br>   DATUM: SAD-69<br>   MERID CENTRAL: 39º EGr</p>   </td>  </tr>  <tr>   <td>   <p>MARCO</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord Norte<br>   (m)</p>   </td>   <td>   <p>Coord Este<br>   (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância<br>   (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8587104,42</p>   </td>   <td>   <p>268285,72</p>   </td>   <td>   <p>160º31'50"</p>   </td>   <td>   <p>10,95</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8587098,62</p>   </td>   <td>   <p>268267,98</p>   </td>   <td>   <p>251º53'21"</p>   </td>   <td>   <p>18,66</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8587108,91</p>   </td>   <td>   <p>268264,19</p>   </td>   <td>   <p>339º48'49"</p>   </td>   <td>   <p>10,96</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8587114,75</p>   </td>   <td>   <p>268282,06</p>   </td>   <td>   <p>71º53'21"</p>   </td>   <td>   <p>18,80</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td>   <p>59,38m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>205,13m2</p>   </td>   <td>   <p>0,020513 Ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO VIII</td></tr>
+<tr><td colspan="6">IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA TRATADA-03</td></tr>
+<tr><td colspan="6">MUNICÍPIO: NOVA REDENÇÃO<br>LOCALIDADE: QUEIMADAS<br>DATUM: SAD-69<br>MERID CENTRAL: 39º EGr</td></tr>
+<tr><td>MARCO</td><td>Vante</td><td>Coord Norte<br>(m)</td><td>Coord Este<br>(m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8587104,42</td><td>268285,72</td><td>160º31'50"</td><td>10,95</td></tr>
+<tr><td>M02</td><td>M03</td><td>8587098,62</td><td>268267,98</td><td>251º53'21"</td><td>18,66</td></tr>
+<tr><td>M03</td><td>M04</td><td>8587108,91</td><td>268264,19</td><td>339º48'49"</td><td>10,96</td></tr>
+<tr><td>M04</td><td>M01</td><td>8587114,75</td><td>268282,06</td><td>71º53'21"</td><td>18,80</td></tr>
+<tr><td>Perímetro:</td><td>59,38m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Área Total:</td><td>205,13m2</td><td>0,020513 Ha</td><td></td><td></td><td></td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO IX</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO PULMÃO</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: NOVA REDENÇÃO<br>   LOCALIDADE: DIVERSAS<br>   DATUM: SAD-69<br>   MERID CENTRAL: 39º EGr</p>   </td>  </tr>  <tr>   <td>   <p>MARCO</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord Norte<br>   (m)</p>   </td>   <td>   <p>Coord Este<br>   (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância<br>   (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8586770,93</p>   </td>   <td>   <p>270049,33</p>   </td>   <td>   <p>99º36'49"</p>   </td>   <td>   <p>23,81</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8586738,38</p>   </td>   <td>   <p>270043,81</p>   </td>   <td>   <p>189º37'47"</p>   </td>   <td>   <p>33,02</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8586742,35</p>   </td>   <td>   <p>270020,34</p>   </td>   <td>   <p>279º36'45"</p>   </td>   <td>   <p>23,80</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8586774,91</p>   </td>   <td>   <p>270025,86</p>   </td>   <td>   <p>9º36'45"</p>   </td>   <td>   <p>33,02</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td>   <p>113,64m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>785,96m2</p>   </td>   <td>   <p>0,078596 Ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO IX</td></tr>
+<tr><td colspan="6">IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO PULMÃO</td></tr>
+<tr><td colspan="6">MUNICÍPIO: NOVA REDENÇÃO<br>LOCALIDADE: DIVERSAS<br>DATUM: SAD-69<br>MERID CENTRAL: 39º EGr</td></tr>
+<tr><td>MARCO</td><td>Vante</td><td>Coord Norte<br>(m)</td><td>Coord Este<br>(m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8586770,93</td><td>270049,33</td><td>99º36'49"</td><td>23,81</td></tr>
+<tr><td>M02</td><td>M03</td><td>8586738,38</td><td>270043,81</td><td>189º37'47"</td><td>33,02</td></tr>
+<tr><td>M03</td><td>M04</td><td>8586742,35</td><td>270020,34</td><td>279º36'45"</td><td>23,80</td></tr>
+<tr><td>M04</td><td>M01</td><td>8586774,91</td><td>270025,86</td><td>9º36'45"</td><td>33,02</td></tr>
+<tr><td>Perímetro:</td><td>113,64m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Área Total:</td><td>785,96m2</td><td>0,078596 Ha</td><td></td><td></td><td></td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p><strong>ANEXO X</strong></p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: RESERVATÓRIO   ELEVADO DE DISTRIBUIÇÃO-10m³</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: NOVA REDENÇÃO<br>   LOCALIDADE: SETORES 10 E 11<br>   DATUM: SAD-69<br>   MERID CENTRAL: 39º EGr</p>   </td>  </tr>  <tr>   <td>   <p>MARCO</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord Norte<br>   (m)</p>   </td>   <td>   <p>Coord Este<br>   (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância<br>   (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8592055,04</p>   </td>   <td>   <p>266830,46</p>   </td>   <td>   <p>90º00'00</p>   </td>   <td>   <p>11,69</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8592038,03</p>   </td>   <td>   <p>266830,46</p>   </td>   <td>   <p>180º00'00</p>   </td>   <td>   <p>17,01</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8592038,03</p>   </td>   <td>   <p>266818,77</p>   </td>   <td>   <p>270º00'00"</p>   </td>   <td>   <p>11,69</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8592055,04</p>   </td>   <td>   <p>266818,77</p>   </td>   <td>   <p>0º00'00"</p>   </td>   <td>   <p>17,01</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td>   <p>57,41m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>198,91m2</p>   </td>   <td>   <p>0,019891 Ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO X</strong></td></tr>
+<tr><td colspan="6">IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO-10m³</td></tr>
+<tr><td colspan="6">MUNICÍPIO: NOVA REDENÇÃO<br>LOCALIDADE: SETORES 10 E 11<br>DATUM: SAD-69<br>MERID CENTRAL: 39º EGr</td></tr>
+<tr><td>MARCO</td><td>Vante</td><td>Coord Norte<br>(m)</td><td>Coord Este<br>(m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8592055,04</td><td>266830,46</td><td>90º00'00</td><td>11,69</td></tr>
+<tr><td>M02</td><td>M03</td><td>8592038,03</td><td>266830,46</td><td>180º00'00</td><td>17,01</td></tr>
+<tr><td>M03</td><td>M04</td><td>8592038,03</td><td>266818,77</td><td>270º00'00"</td><td>11,69</td></tr>
+<tr><td>M04</td><td>M01</td><td>8592055,04</td><td>266818,77</td><td>0º00'00"</td><td>17,01</td></tr>
+<tr><td>Perímetro:</td><td>57,41m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Área Total:</td><td>198,91m2</td><td>0,019891 Ha</td><td></td><td></td><td></td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO XI</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO-20m³</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: NOVA REDENÇÃO<br>   LOCALIDADE: CALHAUZINHO<br>   DATUM: SAD-69<br>   MERID CENTRAL: 39º EGr</p>   </td>  </tr>  <tr>   <td>   <p>MARCO</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord Norte<br>   (m)</p>   </td>   <td>   <p>Coord Este<br>   (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância<br>   (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8588712,75</p>   </td>   <td>   <p>269585,13</p>   </td>   <td>   <p>172º36'25"</p>   </td>   <td>   <p>17,90</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8588710,17</p>   </td>   <td>   <p>269565,29</p>   </td>   <td>   <p>262º35'56"</p>   </td>   <td>   <p>20,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8588727,92</p>   </td>   <td>   <p>269562,99</p>   </td>   <td>   <p>352º35'56"</p>   </td>   <td>   <p>17,90</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M05</p>   </td>   <td>   <p>8588728,59</p>   </td>   <td>   <p>269567,69</p>   </td>   <td>   <p>81º54'08"</p>   </td>   <td>   <p>4,75</p>   </td>  </tr>  <tr>   <td>   <p>M05</p>   </td>   <td>   <p>M06</p>   </td>   <td>   <p>8588729,12</p>   </td>   <td>   <p>269571,86</p>   </td>   <td>   <p>82º46'48"</p>   </td>   <td>   <p>4,20</p>   </td>  </tr>  <tr>   <td>   <p>M06</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8588730,50</p>   </td>   <td>   <p>269582,83</p>   </td>   <td>   <p>82º49'51"</p>   </td>   <td>   <p>11,06</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td>   <p>75,80m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>358,62m2</p>   </td>   <td>   <p>0,035862 Ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO XI</td></tr>
+<tr><td colspan="6">IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO-20m³</td></tr>
+<tr><td colspan="6">MUNICÍPIO: NOVA REDENÇÃO<br>LOCALIDADE: CALHAUZINHO<br>DATUM: SAD-69<br>MERID CENTRAL: 39º EGr</td></tr>
+<tr><td>MARCO</td><td>Vante</td><td>Coord Norte<br>(m)</td><td>Coord Este<br>(m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8588712,75</td><td>269585,13</td><td>172º36'25"</td><td>17,90</td></tr>
+<tr><td>M02</td><td>M03</td><td>8588710,17</td><td>269565,29</td><td>262º35'56"</td><td>20,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8588727,92</td><td>269562,99</td><td>352º35'56"</td><td>17,90</td></tr>
+<tr><td>M04</td><td>M05</td><td>8588728,59</td><td>269567,69</td><td>81º54'08"</td><td>4,75</td></tr>
+<tr><td>M05</td><td>M06</td><td>8588729,12</td><td>269571,86</td><td>82º46'48"</td><td>4,20</td></tr>
+<tr><td>M06</td><td>M01</td><td>8588730,50</td><td>269582,83</td><td>82º49'51"</td><td>11,06</td></tr>
+<tr><td>Perímetro:</td><td>75,80m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Área Total:</td><td>358,62m2</td><td>0,035862 Ha</td><td></td><td></td><td></td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO XII</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO-10m³</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: NOVA REDENÇÃO<br>   LOCALIDADE: CAMPO FORMOSO<br>   DATUM: SAD-69<br>   MERID CENTRAL: 39º EGr</p>   </td>  </tr>  <tr>   <td>   <p>MARCO</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord Norte<br>   (m)</p>   </td>   <td>   <p>Coord Este<br>   (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância<br>   (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8584517,02</p>   </td>   <td>   <p>278830,66</p>   </td>   <td>   <p>124º43'12"</p>   </td>   <td>   <p>21,18</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8584507,41</p>   </td>   <td>   <p>278824,00</p>   </td>   <td>   <p>214º43'13"</p>   </td>   <td>   <p>11,69</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8584519,47</p>   </td>   <td>   <p>278806,59</p>   </td>   <td>   <p>304º43'12"</p>   </td>   <td>   <p>21,18</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8584529,08</p>   </td>   <td>   <p>278813,25</p>   </td>   <td>   <p>34º43'23"</p>   </td>   <td>   <p>11,69</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td>   <p>65,75m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>247,65m2</p>   </td>   <td>   <p>0,024765 Ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO XII</td></tr>
+<tr><td colspan="6">IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO-10m³</td></tr>
+<tr><td colspan="6">MUNICÍPIO: NOVA REDENÇÃO<br>LOCALIDADE: CAMPO FORMOSO<br>DATUM: SAD-69<br>MERID CENTRAL: 39º EGr</td></tr>
+<tr><td>MARCO</td><td>Vante</td><td>Coord Norte<br>(m)</td><td>Coord Este<br>(m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8584517,02</td><td>278830,66</td><td>124º43'12"</td><td>21,18</td></tr>
+<tr><td>M02</td><td>M03</td><td>8584507,41</td><td>278824,00</td><td>214º43'13"</td><td>11,69</td></tr>
+<tr><td>M03</td><td>M04</td><td>8584519,47</td><td>278806,59</td><td>304º43'12"</td><td>21,18</td></tr>
+<tr><td>M04</td><td>M01</td><td>8584529,08</td><td>278813,25</td><td>34º43'23"</td><td>11,69</td></tr>
+<tr><td>Perímetro:</td><td>65,75m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Área Total:</td><td>247,65m2</td><td>0,024765 Ha</td><td></td><td></td><td></td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO XIII</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: CAIXA DE QUEBRA PRESSÃO 1</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: NOVA REDENÇÃO<br>   LOCALIDADE: FAVELA<br>   DATUM: SAD-69<br>   MERID CENTRAL: 39º EGr</p>   </td>  </tr>  <tr>   <td>   <p>MARCO</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord Norte<br>   (m)</p>   </td>   <td>   <p>Coord Este<br>   (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância<br>   (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8583122,36</p>   </td>   <td>   <p>280938,62</p>   </td>   <td>   <p>99º35'26"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8583116,45</p>   </td>   <td>   <p>280937,62</p>   </td>   <td>   <p>189º35'26"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8583117,45</p>   </td>   <td>   <p>280931,70</p>   </td>   <td>   <p>279º35'26"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8583123,36</p>   </td>   <td>   <p>280932,70</p>   </td>   <td>   <p>9º35'26"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td>   <p>24,00m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>36,00m2</p>   </td>   <td>   <p>0,003600 Ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO XIII</td></tr>
+<tr><td colspan="6">IMÓVEL: CAIXA DE QUEBRA PRESSÃO 1</td></tr>
+<tr><td colspan="6">MUNICÍPIO: NOVA REDENÇÃO<br>LOCALIDADE: FAVELA<br>DATUM: SAD-69<br>MERID CENTRAL: 39º EGr</td></tr>
+<tr><td>MARCO</td><td>Vante</td><td>Coord Norte<br>(m)</td><td>Coord Este<br>(m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8583122,36</td><td>280938,62</td><td>99º35'26"</td><td>6,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8583116,45</td><td>280937,62</td><td>189º35'26"</td><td>6,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8583117,45</td><td>280931,70</td><td>279º35'26"</td><td>6,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8583123,36</td><td>280932,70</td><td>9º35'26"</td><td>6,00</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Perímetro:</td><td>24,00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Área Total:</td><td>36,00m2</td><td>0,003600 Ha</td><td></td><td></td><td></td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO XIV</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: CAIXA DE QUEBRA PRESSÃO 2</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: NOVA REDENÇÃO<br>   LOCALIDADE: MURIÇOCA<br>   DATUM: SAD-69<br>   MERID CENTRAL: 39º EGr</p>   </td>  </tr>  <tr>   <td>   <p>MARCO</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord Norte<br>   (m)</p>   </td>   <td>   <p>Coord Este<br>   (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância<br>   (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8588863,14</p>   </td>   <td>   <p>270306,60</p>   </td>   <td>   <p>170º35'50"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8588862,16</p>   </td>   <td>   <p>270300,68</p>   </td>   <td>   <p>260º35'50"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8588868,08</p>   </td>   <td>   <p>270299,70</p>   </td>   <td>   <p>350º35'50"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8588869,06</p>   </td>   <td>   <p>270305,62</p>   </td>   <td>   <p>80º35'50"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td>   <p>24,00 m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>36,00m2</p>   </td>   <td>   <p>0,003600 Ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO XIV</td></tr>
+<tr><td colspan="6">IMÓVEL: CAIXA DE QUEBRA PRESSÃO 2</td></tr>
+<tr><td colspan="6">MUNICÍPIO: NOVA REDENÇÃO<br>LOCALIDADE: MURIÇOCA<br>DATUM: SAD-69<br>MERID CENTRAL: 39º EGr</td></tr>
+<tr><td>MARCO</td><td>Vante</td><td>Coord Norte<br>(m)</td><td>Coord Este<br>(m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8588863,14</td><td>270306,60</td><td>170º35'50"</td><td>6,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8588862,16</td><td>270300,68</td><td>260º35'50"</td><td>6,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8588868,08</td><td>270299,70</td><td>350º35'50"</td><td>6,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8588869,06</td><td>270305,62</td><td>80º35'50"</td><td>6,00</td></tr>
+<tr><td>Perímetro:</td><td>24,00 m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Área Total:</td><td>36,00m2</td><td>0,003600 Ha</td><td></td><td></td><td></td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO XV</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: CAIXA DE QUEBRA PRESSÃO 3</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: NOVA REDENÇÃO<br>   LOCALIDADE: SETORES 10 E 11<br>   DATUM: SAD-69<br>   MERID CENTRAL: 39º EGr</p>   </td>  </tr>  <tr>   <td>   <p>MARCO</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord Norte<br>   (m)</p>   </td>   <td>   <p>Coord Este<br>   (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância<br>   (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8592198,14</p>   </td>   <td>   <p>266547,30</p>   </td>   <td>   <p>97º14'59"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8592192,19</p>   </td>   <td>   <p>266546,54</p>   </td>   <td>   <p>187º14'59"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8592192,95</p>   </td>   <td>   <p>266540,59</p>   </td>   <td>   <p>277º14'59"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8592198,90</p>   </td>   <td>   <p>266541,35</p>   </td>   <td>   <p>7º14'59"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td>   <p>24,00m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>36,00m2</p>   </td>   <td>   <p>0,003600 Ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO XV</td></tr>
+<tr><td colspan="6">IMÓVEL: CAIXA DE QUEBRA PRESSÃO 3</td></tr>
+<tr><td colspan="6">MUNICÍPIO: NOVA REDENÇÃO<br>LOCALIDADE: SETORES 10 E 11<br>DATUM: SAD-69<br>MERID CENTRAL: 39º EGr</td></tr>
+<tr><td>MARCO</td><td>Vante</td><td>Coord Norte<br>(m)</td><td>Coord Este<br>(m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8592198,14</td><td>266547,30</td><td>97º14'59"</td><td>6,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8592192,19</td><td>266546,54</td><td>187º14'59"</td><td>6,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8592192,95</td><td>266540,59</td><td>277º14'59"</td><td>6,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8592198,90</td><td>266541,35</td><td>7º14'59"</td><td>6,00</td></tr>
+<tr><td>Perímetro:</td><td>24,00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Área Total:</td><td>36,00m2</td><td>0,003600 Ha</td><td></td><td></td><td></td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO XVI</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL CAIXA DE QUEBRA PRESSÃO 4</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: NOVA REDENÇÃO<br>   LOCALIDADE: TABOCAS<br>   DATUM: SAD-69<br>   MERID CENTRAL: 39º EGr</p>   </td>  </tr>  <tr>   <td>   <p>MARCO</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord Norte<br>   (m)</p>   </td>   <td>   <p>Coord Este<br>   (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância<br>   (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8594144,39</p>   </td>   <td>   <p>269740,88</p>   </td>   <td>   <p>90º00'00"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8594138,39</p>   </td>   <td>   <p>269740,88</p>   </td>   <td>   <p>180º00'00"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8594138,39</p>   </td>   <td>   <p>269734,88</p>   </td>   <td>   <p>270º00'00"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8594144,39</p>   </td>   <td>   <p>269734,88</p>   </td>   <td>   <p>0º00'00"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td>   <p>24,00m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>36,00m2</p>   </td>   <td>   <p>0,003600 Ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO XVI</td></tr>
+<tr><td colspan="6">IMÓVEL CAIXA DE QUEBRA PRESSÃO 4</td></tr>
+<tr><td colspan="6">MUNICÍPIO: NOVA REDENÇÃO<br>LOCALIDADE: TABOCAS<br>DATUM: SAD-69<br>MERID CENTRAL: 39º EGr</td></tr>
+<tr><td>MARCO</td><td>Vante</td><td>Coord Norte<br>(m)</td><td>Coord Este<br>(m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8594144,39</td><td>269740,88</td><td>90º00'00"</td><td>6,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8594138,39</td><td>269740,88</td><td>180º00'00"</td><td>6,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8594138,39</td><td>269734,88</td><td>270º00'00"</td><td>6,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8594144,39</td><td>269734,88</td><td>0º00'00"</td><td>6,00</td></tr>
+<tr><td>Perímetro:</td><td>24,00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Área Total:</td><td>36,00m2</td><td>0,003600 Ha</td><td></td><td></td><td></td></tr>
+</table>

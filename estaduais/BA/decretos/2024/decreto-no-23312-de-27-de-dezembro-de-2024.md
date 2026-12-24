@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE-D<br> 			MUNICÍPIO: Caravelas - Bahia<br> 			LOCALIDADE: Rua Getúlio Vargas, s/n, Ponta de Areia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>475.974,6143 </p> 			</td> 			<td> 			<p>8.037.515,9855 </p> 			</td> 			<td> 			<p>179°59'58"</p> 			</td> 			<td> 			<p>40,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>475.974,6147 </p> 			</td> 			<td> 			<p>8.037.475,9855 </p> 			</td> 			<td> 			<p>270°20'50"</p> 			</td> 			<td> 			<p>20,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>475.954,6168 </p> 			</td> 			<td> 			<p>8.037.476,1067 </p> 			</td> 			<td> 			<p>359°59'46"</p> 			</td> 			<td> 			<p>40,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>475.954,6141 </p> 			</td> 			<td> 			<p>8.037.516,1101 </p> 			</td> 			<td> 			<p>90°21'25"</p> 			</td> 			<td> 			<p>20,00 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 800,00m²<br> 			Perímetro: 120,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto - EEE-D<br>MUNICÍPIO: Caravelas - Bahia<br>LOCALIDADE: Rua Getúlio Vargas, s/n, Ponta de Areia</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>475.974,6143</td><td>8.037.515,9855</td><td>179°59'58"</td><td>40,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>475.974,6147</td><td>8.037.475,9855</td><td>270°20'50"</td><td>20,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>475.954,6168</td><td>8.037.476,1067</td><td>359°59'46"</td><td>40,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>475.954,6141</td><td>8.037.516,1101</td><td>90°21'25"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área: 800,00m²<br>Perímetro: 120,00m</td></tr>
+</table>

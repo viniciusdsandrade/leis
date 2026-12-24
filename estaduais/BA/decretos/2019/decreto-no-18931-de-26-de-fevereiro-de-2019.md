@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Estação Elevatória de Esgoto E<br> MUNICÍPIO: Jeremoabo - Bahia<br> LOCALIDADE: Fazenda Bela Vista, Povoado Boa Vista, nº 915</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.887.243,94</p> </td> <td> <p>571.286,92</p> </td> <td> <p>156°16'29''</p> </td> <td> <p>25,00</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.887.221,05</p> </td> <td> <p>571.296,98</p> </td> <td> <p>235°03'04''</p> </td> <td> <p>11,99</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.887.214,18</p> </td> <td> <p>571.287,15</p> </td> <td> <p>336°15'56''</p> </td> <td> <p>24,99</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.887.237,06</p> </td> <td> <p>571.277,09</p> </td> <td> <p>55°00'43''</p> </td> <td> <p>12,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área: 294,12m²<br> Perímetro: 73,99m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto E<br>MUNICÍPIO: Jeremoabo - Bahia<br>LOCALIDADE: Fazenda Bela Vista, Povoado Boa Vista, nº 915</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.887.243,94</td><td>571.286,92</td><td>156°16'29''</td><td>25,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.887.221,05</td><td>571.296,98</td><td>235°03'04''</td><td>11,99</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.887.214,18</td><td>571.287,15</td><td>336°15'56''</td><td>24,99</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.887.237,06</td><td>571.277,09</td><td>55°00'43''</td><td>12,00</td></tr>
+<tr><td colspan="6">Área: 294,12m²<br>Perímetro: 73,99m</td></tr>
+</table>

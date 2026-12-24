@@ -45,4 +45,14 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			Reservatório Elevado de Distribuição - RED 50m³<br> 			MUNICÍPIO: Caetité - Bahia<br> 			LOCALIDADE: Sítio Lacraia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>782.488,6206</p> 			</td> 			<td> 			<p>8.435.621,5319</p> 			</td> 			<td> 			<p>18°57'12"</p> 			</td> 			<td> 			<p>4,90 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>782.490,2121</p> 			</td> 			<td> 			<p>8.435.626,1662</p> 			</td> 			<td> 			<p>108°57'14"</p> 			</td> 			<td> 			<p>15,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>782.504,3988</p> 			</td> 			<td> 			<p>8.435.621,2941</p> 			</td> 			<td> 			<p>198°57'13"</p> 			</td> 			<td> 			<p>8,50 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>782.501,6380</p> 			</td> 			<td> 			<p>8.435.613,2550</p> 			</td> 			<td> 			<p>289°02'07"</p> 			</td> 			<td> 			<p>6,30 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>782.495,6829</p> 			</td> 			<td> 			<p>8.435.615,3096</p> 			</td> 			<td> 			<p>18°53'42"</p> 			</td> 			<td> 			<p>3,60 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>782.496,8487</p> 			</td> 			<td> 			<p>8.435.618,7156</p> 			</td> 			<td> 			<p>288°53'42"</p> 			</td> 			<td> 			<p>8,70 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 96,12m²<br> 			Perímetro: 47,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>Reservatório Elevado de Distribuição - RED 50m³<br>MUNICÍPIO: Caetité - Bahia<br>LOCALIDADE: Sítio Lacraia</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>782.488,6206</td><td>8.435.621,5319</td><td>18°57'12"</td><td>4,90</td></tr>
+<tr><td>V2</td><td>V3</td><td>782.490,2121</td><td>8.435.626,1662</td><td>108°57'14"</td><td>15,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>782.504,3988</td><td>8.435.621,2941</td><td>198°57'13"</td><td>8,50</td></tr>
+<tr><td>V4</td><td>V5</td><td>782.501,6380</td><td>8.435.613,2550</td><td>289°02'07"</td><td>6,30</td></tr>
+<tr><td>V5</td><td>V6</td><td>782.495,6829</td><td>8.435.615,3096</td><td>18°53'42"</td><td>3,60</td></tr>
+<tr><td>V6</td><td>V1</td><td>782.496,8487</td><td>8.435.618,7156</td><td>288°53'42"</td><td>8,70</td></tr>
+<tr><td colspan="6">Área: 96,12m²<br>Perímetro: 47,00m</td></tr>
+</table>

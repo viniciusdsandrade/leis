@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto - CA3 (Área Complementar)<br> 			MUNICÍPIO: Mata de São João – Bahia<br> 			LOCALIDADE: Rua de Campinas, Açu da Torre, Praia do Forte</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>608.730,183</p> 			</td> 			<td> 			<p>8.614.667,661</p> 			</td> 			<td> 			<p>89°51'55"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>608.750,184</p> 			</td> 			<td> 			<p>8.614.667,708</p> 			</td> 			<td> 			<p>179°26'60"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>608.750,376</p> 			</td> 			<td> 			<p>8.614.647,709</p> 			</td> 			<td> 			<p>269°51'55"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>608.730,376</p> 			</td> 			<td> 			<p>8.614.647,662</p> 			</td> 			<td> 			<p>359°26'50"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 400,00m²<br> 			Perímetro: 80,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto - CA3 (Área Complementar)<br>MUNICÍPIO: Mata de São João – Bahia<br>LOCALIDADE: Rua de Campinas, Açu da Torre, Praia do Forte</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>608.730,183</td><td>8.614.667,661</td><td>89°51'55"</td><td>20,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>608.750,184</td><td>8.614.667,708</td><td>179°26'60"</td><td>20,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>608.750,376</td><td>8.614.647,709</td><td>269°51'55"</td><td>20,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>608.730,376</td><td>8.614.647,662</td><td>359°26'50"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área: 400,00m²<br>Perímetro: 80,00m</td></tr>
+</table>

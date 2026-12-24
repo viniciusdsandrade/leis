@@ -42,4 +42,13 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			Programa: SISTEMA INTEGRADO DE ABASTECIMENTO DE ÁGUA<br> 			Município: TUCANO<br> 			Localidade: FAZENDA PAI MIGUEL UF: Bahia<br> 			Datum: Sirgas 2000<br> 			Meridiano Central: 39ºWGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte(m)</p> 			</td> 			<td> 			<p>Coord. Este(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8770006,84    </p> 			</td> 			<td> 			<p>524421,63</p> 			</td> 			<td> 			<p>124°17'22"</p> 			</td> 			<td> 			<p>500,06</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8769725,12</p> 			</td> 			<td> 			<p>524834,78</p> 			</td> 			<td> 			<p>228°05'17"</p> 			</td> 			<td> 			<p>9,06</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8769719,07</p> 			</td> 			<td> 			<p>524828,04</p> 			</td> 			<td> 			<p>309°29'33"</p> 			</td> 			<td> 			<p>37,72</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>8769743,06</p> 			</td> 			<td> 			<p>524798,93</p> 			</td> 			<td> 			<p>304°20'09"</p> 			</td> 			<td> 			<p>460,34</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8770002,71</p> 			</td> 			<td> 			<p>524418,81</p> 			</td> 			<td> 			<p>34°19'32"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área total = 2.664,00m² - 0,2664ha<br> 			Perímetro = 1.012,17m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>Programa: SISTEMA INTEGRADO DE ABASTECIMENTO DE ÁGUA<br>Município: TUCANO<br>Localidade: FAZENDA PAI MIGUEL UF: Bahia<br>Datum: Sirgas 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8770006,84</td><td>524421,63</td><td>124°17'22"</td><td>500,06</td></tr>
+<tr><td>V2</td><td>V3</td><td>8769725,12</td><td>524834,78</td><td>228°05'17"</td><td>9,06</td></tr>
+<tr><td>V3</td><td>V4</td><td>8769719,07</td><td>524828,04</td><td>309°29'33"</td><td>37,72</td></tr>
+<tr><td>V4</td><td>V5</td><td>8769743,06</td><td>524798,93</td><td>304°20'09"</td><td>460,34</td></tr>
+<tr><td>V5</td><td>V1</td><td>8770002,71</td><td>524418,81</td><td>34°19'32"</td><td>5,00</td></tr>
+<tr><td colspan="6">Área total = 2.664,00m² - 0,2664ha<br>Perímetro = 1.012,17m</td></tr>
+</table>

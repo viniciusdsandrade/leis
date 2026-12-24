@@ -68,7 +68,9 @@ VIII - a coluna "MVA nas aquisições de UF signatária de acordo interestadual"
 
 IX - o item 10 do Anexo 1:
 
-<table>  <tr>   <td>   <p>"10</p>   </td>   <td>   <p>Cervejas e chopes - 2203 e 2202 (cerveja não   alcoólica)</p>   </td>   <td>   <p>Prot. ICMS 11/91. Todos</p>   </td>   <td>   <p>Cerveja:</p>   <p>Indústria: 140%</p>   <p>Distribuidor: 70%</p>   <p>Chope:</p>   <p>Indústria: 140%</p>   <p>Distribuidor: 115%</p>   </td>   <td>   <p>______</p>   </td>   <td>   <p>Cerveja em garrafa e chopes: 140%;</p>   <p>Cerveja em lata:</p>   <p>100%"</p>   </td>  </tr>  <tr>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p>Prot. ICMS 10/92, AC, AL,   AM, AP, BA, CE, MA, PA, PB, PE, PI, RN, RR, SE e TO</p>   <p>(prevalece em relação ao Prot. ICMS 11/91)</p>   </td>   <td>   <p>Cerveja:</p>   <p>Indústria/Distribuidor: 140%</p>   <p>Chope:</p>   <p>Indústria/Distribuidor: 115%</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+| "10 | Cervejas e chopes - 2203 e 2202 (cerveja não alcoólica) | Prot. ICMS 11/91. Todos | Cerveja:<br>Indústria: 140%<br>Distribuidor: 70%<br>Chope:<br>Indústria: 140%<br>Distribuidor: 115% | \_\_\_\_\_\_ | Cerveja em garrafa e chopes: 140%;<br>Cerveja em lata:<br>100%" |
+| --- | --- | --- | --- | --- | --- |
+|  |  | Prot. ICMS 10/92, AC, AL, AM, AP, BA, CE, MA, PA, PB, PE, PI, RN, RR, SE e TO<br>(prevalece em relação ao Prot. ICMS 11/91) | Cerveja:<br>Indústria/Distribuidor: 140%<br>Chope:<br>Indústria/Distribuidor: 115% |  |  |
 
 X - a coluna "mercadoria - NCM" do item 11 do Anexo 1:
 
@@ -80,11 +82,14 @@ XI - a coluna "MVA nas operações internas" do item 12.2 do Anexo 1:
 
 XII - o item 13 do Anexo 1:
 
-<table>  <tr>   <td>   <p>"13</p>   </td>   <td>   <p>Cigarros, cigarrilhas, charutos e fumos   industrializados - 2402 e 2403.1 (exceto: fumo total ou parcialmente   destalado (NCM 2401.20) ou não destalado (NCM 2401.10), fumo curado (NCM   2401.10 e 2401.20), fumo em corda ou em rolo (NCM 2403.1), fumo homogeneizado   ou reconstituído (NCM 2403.91.00), extratos e molhos de fumo (NCM   2403.99.10), rapé (NCM 2403.99.90) e desperdícios de fumo (NCM 2401.30.00))</p>   </td>   <td>   <p>Conv. ICMS 37/94 - Todos</p>   </td>   <td>   <p>50%</p>   </td>   <td>   <p>___</p>   </td>   <td>   <p>50%";</p>   </td>  </tr>   </table>
+| "13 | Cigarros, cigarrilhas, charutos e fumos industrializados - 2402 e 2403.1 (exceto: fumo total ou parcialmente destalado (NCM 2401.20) ou não destalado (NCM 2401.10), fumo curado (NCM 2401.10 e 2401.20), fumo em corda ou em rolo (NCM 2403.1), fumo homogeneizado ou reconstituído (NCM 2403.91.00), extratos e molhos de fumo (NCM 2403.99.10), rapé (NCM 2403.99.90) e desperdícios de fumo (NCM 2401.30.00)) | Conv. ICMS 37/94 - Todos | 50% | \_\_\_ | 50%"; |
+| --- | --- | --- | --- | --- | --- |
 
 XIII - o item 42.2 do Anexo 1:
 
-<table>  <tr>   <td>   <p>"42.2</p>   </td>   <td>   <p>Motocicletas (incluídos os ciclomotores) e outros   ciclos equipados com motor auxiliar, mesmo com carro lateral; carros laterais   - 8711</p>   </td>   <td>   <p>Conv. ICMS 52/93 - Todos</p>   </td>   <td>   <p>34% (quando não houver preço de tabela)</p>   </td>   <td>   <p>_____</p>   </td>   <td>   <p>34% (quando não houver preço de tabela)</p>   </td>  </tr>  <tr>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p>Conv. ICMS 51/00</p>   </td>   <td>   <p>Ver Conv. ICMS 51/00</p>   </td>   <td>   <p>_____</p>   </td>   <td>   <p>Ver Conv. ICMS 51/00".</p>   </td>  </tr>   </table>
+| "42.2 | Motocicletas (incluídos os ciclomotores) e outros ciclos equipados com motor auxiliar, mesmo com carro lateral; carros laterais - 8711 | Conv. ICMS 52/93 - Todos | 34% (quando não houver preço de tabela) | \_\_\_\_\_ | 34% (quando não houver preço de tabela) |
+| --- | --- | --- | --- | --- | --- |
+|  |  | Conv. ICMS 51/00 | Ver Conv. ICMS 51/00 | \_\_\_\_\_ | Ver Conv. ICMS 51/00". |
 
 **Art. 2º** - Ficam acrescentados ao Regulamento do ICMS, publicado pelo Decreto nº 13.780, de 16 de março de 2012, os seguintes dispositivos:
 
@@ -148,7 +153,8 @@ VIII - o inciso IV ao caput do art. 318:
 
 IX - o item 15.4 ao Anexo 1:
 
-<table>  <tr>   <td>   <p>15.4</p>   </td>   <td>   <p>Protetores de colchões - 9404.9</p>   </td>   <td>   <p>Prot. ICMS 190/09 - AP, BA, GO, MG, MS, MT, PR, RJ,   SE, SC e RS</p>   </td>   <td>   <p>105,65% (Alíq.7%)</p>   <p> </p>   <p>94,60% (Alíq. 12%)</p>   </td>   <td>   <p>105,65% (Alíq.7%)</p>   <p> </p>   <p>94,60% (Alíq. 12%)</p>   </td>   <td>   <p>83,54 %</p>   </td>  </tr>   </table>
+| 15.4 | Protetores de colchões - 9404.9 | Prot. ICMS 190/09 - AP, BA, GO, MG, MS, MT, PR, RJ, SE, SC e RS | 105,65% (Alíq.7%)<br>94,60% (Alíq. 12%) | 105,65% (Alíq.7%)<br>94,60% (Alíq. 12%) | 83,54 % |
+| --- | --- | --- | --- | --- | --- |
 
 **Art. 3º** - Na coluna "Acordo Interestadual/ Estados signatários" do item 7 do Anexo 1 do Decreto nº 13.780, de 16 de março de 2012, onde se lê: "Prot. ICMS 29/09 - BA e MG", leia-se: "Prot. ICMS 29/10 - BA e MG".
 

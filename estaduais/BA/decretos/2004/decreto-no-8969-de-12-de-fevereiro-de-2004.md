@@ -52,15 +52,20 @@ V - o § 2º do art. 409-A:
 
 VI - o item 02 do Anexo 86, produzindo efeitos retroativos a 1º de fevereiro de 2004:
 
-<table>  <tr>   <td>   <p>02</p>   </td>   <td>   <p>CERVEJAS, CHOPES E REFRIGERANTES   Ver Nota 4   Ver nota 10</p>   </td>   <td>   <p>Protocolo ICMS 11/91   Ver Nota 15</p>   </td>   <td>   <p>AC,   AL, AM, AP, BA, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO,   RR, RS, SC, SP, TO</p>   </td>   <td>   <p>Ver Notas 1</p>   </td>   <td>   <p>Ver Nota 8</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>Protocolo ICMS 10/92</p>   </td>   <td>   <p>AC,   AL, AM, AP, BA, CE, MA, PA, PB, PE, PI, RN, RR, SE, TO</p>   </td>   <td>   <p>Ver Notas 1</p>   </td>   <td>   <p>Ver Nota 9</p>   </td>  </tr> </table>
+| 02 | CERVEJAS, CHOPES E REFRIGERANTES Ver Nota 4 Ver nota 10 | Protocolo ICMS 11/91 Ver Nota 15 | AC, AL, AM, AP, BA, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SP, TO | Ver Notas 1 | Ver Nota 8 |
+| --- | --- | --- | --- | --- | --- |
+|  |  | Protocolo ICMS 10/92 | AC, AL, AM, AP, BA, CE, MA, PA, PB, PE, PI, RN, RR, SE, TO | Ver Notas 1 | Ver Nota 9 |
 
 VII - o item 10 do Anexo 86, produzindo efeitos retroativos a 1º de janeiro de 2004:
 
-<table>  <tr>   <td>   <p>10</p>   </td>   <td>   <p>VACINAS, SOROS E MEDICAMENTOS DE USO NÃO VETERINÁRIO,   ABSORVENTES HIGIÊNICOS, FRALDAS, MAMADEIRAS, BICOS, GAZE, ALGODÃO, ATADURA,   ESPARADRAPO, PRESERVATIVOS, SERINGAS, ESCOVAS, PASTAS DENTIFRÍCIAS,   PROVITAMINAS, VITAMINAS, CONTRACEPTIVOS, AGULHAS PARA SERINGAS E DEMAIS   PRODUTOS ESPECIFICADOS NO ITEM 13 NO INCISO II DO ART. 353      Ver nota 4</p>   </td>   <td>   <p>Convênio ICMS 76/94</p>   </td>   <td>   <p>TODOS, EXCETO:      SP (ATO COTEPE Nº 15/97),       CE (Despacho COTEPE nº 14/99);      GO (Despacho COTEPE nº 10/00);      DF (Despacho COTEPE nº 29/00);      AM (ATO COTEPE nº 100/99);      PR    (Despacho COTEPE nº 19/03, ver nota 16);      RR (Despacho COTEPE nº 20/03);      MG (Despacho COTEPE   nº 05/01) </p>   </td>   <td>   <p>Ver a cláusula segunda do Convênio ICMS 76/94 e inciso   I do § 2º do art. 61 do RICMS</p>   </td>  </tr> </table>
+| 10 | VACINAS, SOROS E MEDICAMENTOS DE USO NÃO VETERINÁRIO, ABSORVENTES HIGIÊNICOS, FRALDAS, MAMADEIRAS, BICOS, GAZE, ALGODÃO, ATADURA, ESPARADRAPO, PRESERVATIVOS, SERINGAS, ESCOVAS, PASTAS DENTIFRÍCIAS, PROVITAMINAS, VITAMINAS, CONTRACEPTIVOS, AGULHAS PARA SERINGAS E DEMAIS PRODUTOS ESPECIFICADOS NO ITEM 13 NO INCISO II DO ART. 353 Ver nota 4 | Convênio ICMS 76/94 | TODOS, EXCETO: SP (ATO COTEPE Nº 15/97), CE (Despacho COTEPE nº 14/99); GO (Despacho COTEPE nº 10/00); DF (Despacho COTEPE nº 29/00); AM (ATO COTEPE nº 100/99); PR (Despacho COTEPE nº 19/03, ver nota 16); RR (Despacho COTEPE nº 20/03); MG (Despacho COTEPE nº 05/01) | Ver a cláusula segunda do Convênio ICMS 76/94 e inciso I do § 2º do art. 61 do RICMS |
+| --- | --- | --- | --- | --- |
 
 VIII - os itens 11 e 12 do Anexo 86:
 
-<table>  <tr>   <td>   <p>11</p>   </td>   <td>   <p>VEÍCULOS AUTOMOTORES DE 4 RODAS</p>   </td>   <td>   <p>Convênio ICMS 132/92</p>   </td>   <td>   <p>TODOS</p>   </td>   <td>   <p>Ver Nota 6 (na falta de tabela: ver Nota 1)</p>   </td>   <td>   <p>Ver Cláusula Terceira do Convênio 132/92</p>   </td>  </tr>  <tr>   <td>   <p>12</p>   </td>   <td>   <p>VEÍCULOS NOVOS MOTORIZADOS DA POSIÇÃO 8711 DA NCM</p>   </td>   <td>   <p>Convênio ICMS 52/93</p>   </td>   <td>   <p>TODOS</p>   </td>   <td>   <p>Ver Nota 6 (na falta de tabela: ver Nota 1)</p>   </td>   <td>   <p>Na falta de tabela de preços: 34%</p>   </td>  </tr> </table>
+| 11 | VEÍCULOS AUTOMOTORES DE 4 RODAS | Convênio ICMS 132/92 | TODOS | Ver Nota 6 (na falta de tabela: ver Nota 1) | Ver Cláusula Terceira do Convênio 132/92 |
+| --- | --- | --- | --- | --- | --- |
+| 12 | VEÍCULOS NOVOS MOTORIZADOS DA POSIÇÃO 8711 DA NCM | Convênio ICMS 52/93 | TODOS | Ver Nota 6 (na falta de tabela: ver Nota 1) | Na falta de tabela de preços: 34% |
 
 **Art. 2º** - Ficam acrescentados ao Regulamento do ICMS, aprovado pelo Decreto nº 6.284, de 14 de março de 1997 , os seguintes dispositivos:
 
@@ -164,7 +169,10 @@ LII - 2431-7/00 fabricação de resinas termoplásticas;.
 
 **Art. 6º** - Ficam incluídos os seguintes itens ao Anexo Único do Decreto nº 7.799, de 09 de maio de 2000 , produzindo efeitos retroativos a 1º de fevereiro de 2004:
 
-<table>  <tr>   <td>   <p>ITEM</p>   </td>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>ATIVIDADE ECONÔMICA</p>   </td>  </tr>  <tr>   <td>   <p>12-A</p>   </td>   <td>   <p>5149-7/01</p>   </td>   <td>   <p>Comércio atacadista de produtos de higiene, limpeza e   conservação domiciliar</p>   </td>  </tr>  <tr>   <td>   <p>12-B</p>   </td>   <td>   <p>5149-7/07</p>   </td>   <td>   <p>Comércio atacadista de produtos de higiene, limpeza e   conservação domiciliar, com atividade de fracionamento e acondicionamento   associada</p>   </td>  </tr> </table>
+| ITEM | CÓDIGO | ATIVIDADE ECONÔMICA |
+| --- | --- | --- |
+| 12-A | 5149-7/01 | Comércio atacadista de produtos de higiene, limpeza e conservação domiciliar |
+| 12-B | 5149-7/07 | Comércio atacadista de produtos de higiene, limpeza e conservação domiciliar, com atividade de fracionamento e acondicionamento associada |
 
 **Art. 7º** - Para os atacadistas já habilitados ao tratamento previsto no Decreto nº 7.799, de 09 de maio de 2000 , com os códigos de atividade constantes nos itens 1 a 17 do Anexo Único , aplicam-se as regras vigentes na legislação à data da assinatura dos respectivos termos de acordo, inclusive nas operações com as mercadorias relacionadas aos códigos de atividade econômica 5149-7/01 e 5149-7/07, ocorridas até 31 de janeiro de 2004.
 

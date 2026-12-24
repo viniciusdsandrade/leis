@@ -232,6 +232,20 @@ ANEXO ÚNICO
 
 Percentuais mínimos relativos às provisões de encargos trabalhistas, sociais e previdenciários, indicadas no art. 2º da Lei nº 12.949 de 14 de fevereiro de 2014.
 
-<table> <tbody> <tr> <td> <p>Itens dos encargos trabalhistas a serem provisionados</p> <p>(para todos os serviços previstos no Decreto 12.366/10, exceto para os serviços de vigilância/segurança patrimonial)</p> </td> <td> <p>Percentuais</p> <p>(%)</p> </td> </tr> <tr> <td> <p>Férias e abono de férias</p> </td> <td> <p>11,11</p> </td> </tr> <tr> <td> <p>Décimo terceiro salário</p> </td> <td> <p>8,33</p> </td> </tr> <tr> <td> <p>multa do FGTS por dispensa sem justa causa</p> </td> <td> <p>3,20</p> </td> </tr> <tr> <td> <p>FGTS incidente sobre férias, abono de férias e décimo terceiro salário</p> </td> <td> <p>1,56</p> </td> </tr> <tr> <td> <p>Contribuições previdenciárias incidentes sobre férias, abono de férias e décimo terceiro salário</p> </td> <td> <p>3,89</p> </td> </tr> <tr> <td> <p>Contribuições sociais, tais como salário educação, SESI/SESC, SENAI/SENAC, INCRA, seguro acidente do trabalho e SEBRAE, incidentes sobre férias, abono de férias e décimo terceiro salário</p> </td> <td> <p>1,71</p> </td> </tr> </tbody> </table>
+| Itens dos encargos trabalhistas a serem provisionados<br>(para todos os serviços previstos no Decreto 12.366/10, exceto para os serviços de vigilância/segurança patrimonial) | Percentuais<br>(%) |
+| --- | --- |
+| Férias e abono de férias | 11,11 |
+| Décimo terceiro salário | 8,33 |
+| multa do FGTS por dispensa sem justa causa | 3,20 |
+| FGTS incidente sobre férias, abono de férias e décimo terceiro salário | 1,56 |
+| Contribuições previdenciárias incidentes sobre férias, abono de férias e décimo terceiro salário | 3,89 |
+| Contribuições sociais, tais como salário educação, SESI/SESC, SENAI/SENAC, INCRA, seguro acidente do trabalho e SEBRAE, incidentes sobre férias, abono de férias e décimo terceiro salário | 1,71 |
 
-<table> <tbody> <tr> <td> <p>Itens dos encargos trabalhistas a serem provisionados</p> <p>(exclusivamente para os serviços terceirizados de vigilância/segurança patrimonial)</p> </td> <td> <p>Percentuais</p> <p>(%)</p> </td> </tr> <tr> <td> <p>Férias e abono de férias</p> </td> <td> <p>12,58</p> </td> </tr> <tr> <td> <p>Décimo terceiro salário</p> </td> <td> <p>8,33</p> </td> </tr> <tr> <td> <p>Multa do FGTS por dispensa sem justa causa</p> </td> <td> <p>3,20</p> </td> </tr> <tr> <td> <p>FGTS incidente sobre férias, abono de férias e décimo terceiro salário</p> </td> <td> <p>1,67</p> </td> </tr> <tr> <td> <p>Contribuições previdenciárias incidentes sobre férias, abono de férias e décimo terceiro salário</p> </td> <td> <p>4,18</p> </td> </tr> <tr> <td> <p>Contribuições sociais, tais como salário educação, SESI/SESC, SENAI/SENAC, INCRA, seguro acidente do trabalho e SEBRAE, incidentes sobre férias, abono de férias e décimo terceiro salário</p> </td> <td> <p>1,84</p> </td> </tr> </tbody> </table>
+| Itens dos encargos trabalhistas a serem provisionados<br>(exclusivamente para os serviços terceirizados de vigilância/segurança patrimonial) | Percentuais<br>(%) |
+| --- | --- |
+| Férias e abono de férias | 12,58 |
+| Décimo terceiro salário | 8,33 |
+| Multa do FGTS por dispensa sem justa causa | 3,20 |
+| FGTS incidente sobre férias, abono de férias e décimo terceiro salário | 1,67 |
+| Contribuições previdenciárias incidentes sobre férias, abono de férias e décimo terceiro salário | 4,18 |
+| Contribuições sociais, tais como salário educação, SESI/SESC, SENAI/SENAC, INCRA, seguro acidente do trabalho e SEBRAE, incidentes sobre férias, abono de férias e décimo terceiro salário | 1,84 |

@@ -42,24 +42,177 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO I</p>   <p>Cálculo Analítico de Área. Azimute. Coordenadas   Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: RE  ?  RESERVATÓRIO ESTRATÉGICO</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: SANTA LUZ</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>LOCALIDADE: VOLTA DA SERRA</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>DATUM: WGS-84</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MERIDIANO CENTRAL: 39º WGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8764885,98</p>   </td>   <td>   <p>463643,63</p>   </td>   <td>   <p>175º22'38"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8764881,95</p>   </td>   <td>   <p>463593,79</p>   </td>   <td>   <p>265º22'38"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8764931,79</p>   </td>   <td>   <p>463589,76</p>   </td>   <td>   <p>355º22'38"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8764935,82</p>   </td>   <td>   <p>463639,60</p>   </td>   <td>   <p>85º22'38"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>Perímetro = 200,01m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área total  = 2.500,27m²    - 0,2500ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO I<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: RE ? RESERVATÓRIO ESTRATÉGICO</td></tr>
+<tr><td colspan="6">MUNICÍPIO: SANTA LUZ</td></tr>
+<tr><td colspan="6">LOCALIDADE: VOLTA DA SERRA</td></tr>
+<tr><td colspan="6">DATUM: WGS-84</td></tr>
+<tr><td colspan="6">MERIDIANO CENTRAL: 39º WGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8764885,98</td><td>463643,63</td><td>175º22'38"</td><td>50,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8764881,95</td><td>463593,79</td><td>265º22'38"</td><td>50,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8764931,79</td><td>463589,76</td><td>355º22'38"</td><td>50,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8764935,82</td><td>463639,60</td><td>85º22'38"</td><td>50,00</td></tr>
+<tr><td colspan="2">Perímetro = 200,01m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 2.500,27m² - 0,2500ha</td><td></td><td></td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO II</p>   <p>Cálculo Analítico de Área. Azimute. Coordenadas   Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: EEAB 4  ?  ESTAÇÃO ELEVATÓRIA DE ÁGUA BRUTA 4</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: ARACI</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>LOCALIDADE: BENTO</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>DATUM: WGS-84</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MERIDIANO CENTRAL: 39º WGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8772399,29</p>   </td>   <td>   <p>475580,62</p>   </td>   <td>   <p>175º22'38"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8772395,26</p>   </td>   <td>   <p>475530,78</p>   </td>   <td>   <p>265º22'38"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8772445,10</p>   </td>   <td>   <p>475526,75</p>   </td>   <td>   <p>355º22'38"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8772449,13</p>   </td>   <td>   <p>475576,59</p>   </td>   <td>   <p>85º22'38"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>Perímetro = 200,00m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área total  = 2.500,00m²    - 0,2500ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO II<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: EEAB 4 ? ESTAÇÃO ELEVATÓRIA DE ÁGUA BRUTA 4</td></tr>
+<tr><td colspan="6">MUNICÍPIO: ARACI</td></tr>
+<tr><td colspan="6">LOCALIDADE: BENTO</td></tr>
+<tr><td colspan="6">DATUM: WGS-84</td></tr>
+<tr><td colspan="6">MERIDIANO CENTRAL: 39º WGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8772399,29</td><td>475580,62</td><td>175º22'38"</td><td>50,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8772395,26</td><td>475530,78</td><td>265º22'38"</td><td>50,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8772445,10</td><td>475526,75</td><td>355º22'38"</td><td>50,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8772449,13</td><td>475576,59</td><td>85º22'38"</td><td>50,00</td></tr>
+<tr><td colspan="2">Perímetro = 200,00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 2.500,00m² - 0,2500ha</td><td></td><td></td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO III</p>   <p>Cálculo Analítico de Área. Azimute. Coordenadas   Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: EEAB 3  ?  ESTAÇÃO ELEVATÓRIA DE ÁGUA BRUTA 3</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: ARACI</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>LOCALIDADE: BARBOSA</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>DATUM: WGS-84</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MERIDIANO CENTRAL: 39º WGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8768482,12</p>   </td>   <td>   <p>490765,00</p>   </td>   <td>   <p>175º22'38"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8768478,09</p>   </td>   <td>   <p>490715,16</p>   </td>   <td>   <p>265º22'38"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8768527,93</p>   </td>   <td>   <p>490711,13</p>   </td>   <td>   <p>355º22'38"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8768531,96</p>   </td>   <td>   <p>490760,97</p>   </td>   <td>   <p>85º22'38"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>Perímetro = 200,00m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área total  = 2.500,00m²    - 0,2500ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO III<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: EEAB 3 ? ESTAÇÃO ELEVATÓRIA DE ÁGUA BRUTA 3</td></tr>
+<tr><td colspan="6">MUNICÍPIO: ARACI</td></tr>
+<tr><td colspan="6">LOCALIDADE: BARBOSA</td></tr>
+<tr><td colspan="6">DATUM: WGS-84</td></tr>
+<tr><td colspan="6">MERIDIANO CENTRAL: 39º WGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8768482,12</td><td>490765,00</td><td>175º22'38"</td><td>50,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8768478,09</td><td>490715,16</td><td>265º22'38"</td><td>50,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8768527,93</td><td>490711,13</td><td>355º22'38"</td><td>50,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8768531,96</td><td>490760,97</td><td>85º22'38"</td><td>50,00</td></tr>
+<tr><td colspan="2">Perímetro = 200,00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 2.500,00m² - 0,2500ha</td><td></td><td></td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO IV</p>   <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas   e UTM</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: EEAB 2  ?  ESTAÇÃO ELEVATÓRIA DE ÁGUA BRUTA 2</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: ARACI</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>LOCALIDADE: JOÃO VIEIRA</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>DATUM: WGS-84</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MERIDIANO CENTRAL: 39º WGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8768050,25</p>   </td>   <td>   <p>500606,31</p>   </td>   <td>   <p>130º17'13"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8768012,11</p>   </td>   <td>   <p>500573,99</p>   </td>   <td>   <p>220º16'41"</p>   </td>   <td>   <p>49,99</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8768044,43</p>   </td>   <td>   <p>500535,84          </p>   </td>   <td>   <p>310º16'14"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8768082,58</p>   </td>   <td>   <p>500568,17</p>   </td>   <td>   <p>40º16'46"</p>   </td>   <td>   <p>50,01</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>Perímetro = 200,00m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área total  = 2.500,00m²    - 0,2500ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO IV<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: EEAB 2 ? ESTAÇÃO ELEVATÓRIA DE ÁGUA BRUTA 2</td></tr>
+<tr><td colspan="6">MUNICÍPIO: ARACI</td></tr>
+<tr><td colspan="6">LOCALIDADE: JOÃO VIEIRA</td></tr>
+<tr><td colspan="6">DATUM: WGS-84</td></tr>
+<tr><td colspan="6">MERIDIANO CENTRAL: 39º WGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8768050,25</td><td>500606,31</td><td>130º17'13"</td><td>50,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8768012,11</td><td>500573,99</td><td>220º16'41"</td><td>49,99</td></tr>
+<tr><td>M03</td><td>M04</td><td>8768044,43</td><td>500535,84</td><td>310º16'14"</td><td>50,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8768082,58</td><td>500568,17</td><td>40º16'46"</td><td>50,01</td></tr>
+<tr><td colspan="2">Perímetro = 200,00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 2.500,00m² - 0,2500ha</td><td></td><td></td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO V</p>   <p>Cálculo Analítico de Área. Azimute. Coordenadas   Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: EEAB 1  ?  ESTAÇÃO ELEVATÓRIA DE ÁGUA BRUTA 1</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: TUCANO</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>LOCALIDADE: JORRINHO</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>DATUM: WGS-84</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MERIDIANO CENTRAL: 39º WGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8775521,60</p>   </td>   <td>   <p>517093,02</p>   </td>   <td>   <p>145º50'57"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8775493,53</p>   </td>   <td>   <p>517051,64</p>   </td>   <td>   <p>235º50'57"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8775534,91</p>   </td>   <td>   <p>517023,57</p>   </td>   <td>   <p>325º50'57"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8775562,98</p>   </td>   <td>   <p>517064,95</p>   </td>   <td>   <p>55º50'57"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>Perímetro = 200,00m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área total  = 2.500,00m²    - 0,2500ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO V<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: EEAB 1 ? ESTAÇÃO ELEVATÓRIA DE ÁGUA BRUTA 1</td></tr>
+<tr><td colspan="6">MUNICÍPIO: TUCANO</td></tr>
+<tr><td colspan="6">LOCALIDADE: JORRINHO</td></tr>
+<tr><td colspan="6">DATUM: WGS-84</td></tr>
+<tr><td colspan="6">MERIDIANO CENTRAL: 39º WGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8775521,60</td><td>517093,02</td><td>145º50'57"</td><td>50,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8775493,53</td><td>517051,64</td><td>235º50'57"</td><td>50,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8775534,91</td><td>517023,57</td><td>325º50'57"</td><td>50,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8775562,98</td><td>517064,95</td><td>55º50'57"</td><td>50,00</td></tr>
+<tr><td colspan="2">Perímetro = 200,00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 2.500,00m² - 0,2500ha</td><td></td><td></td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO VI</p>   <p>Cálculo Analítico de Área. Azimute. Coordenadas   Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: POÇO 01</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: TUCANO</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>LOCALIDADE: OLHOS D'ÁGUA DA SERRA</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>DATUM: WGS-84</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MERIDIANO CENTRAL: 39º WGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8770993,36</p>   </td>   <td>   <p>524641,09</p>   </td>   <td>   <p>163º08'30"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8770978,86</p>   </td>   <td>   <p>524593,24</p>   </td>   <td>   <p>253º08'30"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8771026,71</p>   </td>   <td>   <p>524578,74</p>   </td>   <td>   <p>343º08'30"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8771041,21</p>   </td>   <td>   <p>524626,59</p>   </td>   <td>   <p>73º08'30"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>Perímetro = 200,00m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área total  = 2.500,00m²    - 0,2500ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO VI<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: POÇO 01</td></tr>
+<tr><td colspan="6">MUNICÍPIO: TUCANO</td></tr>
+<tr><td colspan="6">LOCALIDADE: OLHOS D'ÁGUA DA SERRA</td></tr>
+<tr><td colspan="6">DATUM: WGS-84</td></tr>
+<tr><td colspan="6">MERIDIANO CENTRAL: 39º WGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8770993,36</td><td>524641,09</td><td>163º08'30"</td><td>50,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8770978,86</td><td>524593,24</td><td>253º08'30"</td><td>50,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8771026,71</td><td>524578,74</td><td>343º08'30"</td><td>50,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8771041,21</td><td>524626,59</td><td>73º08'30"</td><td>50,00</td></tr>
+<tr><td colspan="2">Perímetro = 200,00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 2.500,00m² - 0,2500ha</td><td></td><td></td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO VII</p>   <p>Cálculo Analítico de Área. Azimute. Coordenadas   Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: POÇO 02</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: TUCANO</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>LOCALIDADE: OLHOS D'ÁGUA DA SERRA</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>DATUM: WGS-84</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MERIDIANO CENTRAL: 39º WGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8772327,92</p>   </td>   <td>   <p>525058,95</p>   </td>   <td>   <p>169º25'14"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8772318,74</p>   </td>   <td>   <p>525009,80</p>   </td>   <td>   <p>259º25'14"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8772367,89</p>   </td>   <td>   <p>525000,62</p>   </td>   <td>   <p>349º25'14"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8772377,07</p>   </td>   <td>   <p>525049,77</p>   </td>   <td>   <p>79º25'14"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>Perímetro = 200,00m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área total  = 2.500,00m²    - 0,2500ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO VII<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: POÇO 02</td></tr>
+<tr><td colspan="6">MUNICÍPIO: TUCANO</td></tr>
+<tr><td colspan="6">LOCALIDADE: OLHOS D'ÁGUA DA SERRA</td></tr>
+<tr><td colspan="6">DATUM: WGS-84</td></tr>
+<tr><td colspan="6">MERIDIANO CENTRAL: 39º WGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8772327,92</td><td>525058,95</td><td>169º25'14"</td><td>50,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8772318,74</td><td>525009,80</td><td>259º25'14"</td><td>50,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8772367,89</td><td>525000,62</td><td>349º25'14"</td><td>50,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8772377,07</td><td>525049,77</td><td>79º25'14"</td><td>50,00</td></tr>
+<tr><td colspan="2">Perímetro = 200,00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 2.500,00m² - 0,2500ha</td><td></td><td></td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO VIII</p>   <p>Cálculo Analítico de Área. Azimute. Coordenadas   Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: POÇO 04</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: TUCANO</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>LOCALIDADE: OLHOS D'ÁGUA DA SERRA</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>DATUM: WGS-84</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MERIDIANO CENTRAL: 39º WGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8773259,73</p>   </td>   <td>   <p>528069,58</p>   </td>   <td>   <p>115º02'16"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8773214,43</p>   </td>   <td>   <p>528048,42</p>   </td>   <td>   <p>205º02'16"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8773235,59</p>   </td>   <td>   <p>528003,12</p>   </td>   <td>   <p>295º02'16"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8773280,89</p>   </td>   <td>   <p>528024,28</p>   </td>   <td>   <p>25º02'16"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>Perímetro = 200,00m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área total  = 2.500,00m²    - 0,2500ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO VIII<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: POÇO 04</td></tr>
+<tr><td colspan="6">MUNICÍPIO: TUCANO</td></tr>
+<tr><td colspan="6">LOCALIDADE: OLHOS D'ÁGUA DA SERRA</td></tr>
+<tr><td colspan="6">DATUM: WGS-84</td></tr>
+<tr><td colspan="6">MERIDIANO CENTRAL: 39º WGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8773259,73</td><td>528069,58</td><td>115º02'16"</td><td>50,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8773214,43</td><td>528048,42</td><td>205º02'16"</td><td>50,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8773235,59</td><td>528003,12</td><td>295º02'16"</td><td>50,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8773280,89</td><td>528024,28</td><td>25º02'16"</td><td>50,00</td></tr>
+<tr><td colspan="2">Perímetro = 200,00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 2.500,00m² - 0,2500ha</td><td></td><td></td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO IX</p>   <p>Cálculo Analítico de Área. Azimute. Coordenadas   Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: POÇO 05</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: TUCANO</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>LOCALIDADE: OLHOS D'ÁGUA DA SERRA</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>DATUM: WGS-84</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MERIDIANO CENTRAL: 39º WGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8772685,61</p>   </td>   <td>   <p>529416,59</p>   </td>   <td>   <p>115º02'16"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8772640,31</p>   </td>   <td>   <p>529395,43</p>   </td>   <td>   <p>205º02'16"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8772661,47</p>   </td>   <td>   <p>529350,13</p>   </td>   <td>   <p>295º02'16"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8772706,77</p>   </td>   <td>   <p>529371,29</p>   </td>   <td>   <p>25º02'16"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>Perímetro = 200,00m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO IX<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: POÇO 05</td></tr>
+<tr><td colspan="6">MUNICÍPIO: TUCANO</td></tr>
+<tr><td colspan="6">LOCALIDADE: OLHOS D'ÁGUA DA SERRA</td></tr>
+<tr><td colspan="6">DATUM: WGS-84</td></tr>
+<tr><td colspan="6">MERIDIANO CENTRAL: 39º WGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8772685,61</td><td>529416,59</td><td>115º02'16"</td><td>50,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8772640,31</td><td>529395,43</td><td>205º02'16"</td><td>50,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8772661,47</td><td>529350,13</td><td>295º02'16"</td><td>50,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8772706,77</td><td>529371,29</td><td>25º02'16"</td><td>50,00</td></tr>
+<tr><td colspan="2">Perímetro = 200,00m</td><td></td><td></td><td></td><td></td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO X</p>   <p>Cálculo Analítico de Área. Azimute. Coordenadas   Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: POÇO 06</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: TUCANO</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>LOCALIDADE: OLHOS D'ÁGUA DA SERRA</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>DATUM: WGS-84</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MERIDIANO CENTRAL: 39º WGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8770255,39</p>   </td>   <td>   <p>529478,08</p>   </td>   <td>   <p>130º17'13"</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8770217,24</p>   </td>   <td>   <p>529445,76</p>   </td>   <td>   <p>220º16'14</p>   </td>   <td>   <p>50,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8770249,57</p>   </td>   <td>   <p>529407,61</p>   </td>   <td>   <p>310º16'46"</p>   </td>   <td>   <p>50,01</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8770287,72</p>   </td>   <td>   <p>529439,94</p>   </td>   <td>   <p>40º16'46"</p>   </td>   <td>   <p>50,01</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>Perímetro = 200,00m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área total  = 2.500,00m²    - 0,2500ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO X<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: POÇO 06</td></tr>
+<tr><td colspan="6">MUNICÍPIO: TUCANO</td></tr>
+<tr><td colspan="6">LOCALIDADE: OLHOS D'ÁGUA DA SERRA</td></tr>
+<tr><td colspan="6">DATUM: WGS-84</td></tr>
+<tr><td colspan="6">MERIDIANO CENTRAL: 39º WGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8770255,39</td><td>529478,08</td><td>130º17'13"</td><td>50,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8770217,24</td><td>529445,76</td><td>220º16'14</td><td>50,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8770249,57</td><td>529407,61</td><td>310º16'46"</td><td>50,01</td></tr>
+<tr><td>M04</td><td>M01</td><td>8770287,72</td><td>529439,94</td><td>40º16'46"</td><td>50,01</td></tr>
+<tr><td colspan="2">Perímetro = 200,00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 2.500,00m² - 0,2500ha</td><td></td><td></td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO XI</p>   <p>Cálculo Analítico de Área. Azimute. Coordenadas   Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: RED  ? RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: QUEIMADAS</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>LOCALIDADE: CANCELAS</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>DATUM: WGS-84</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MERIDIANO CENTRAL: 39º WGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8774327,18</p>   </td>   <td>   <p>435078,68</p>   </td>   <td>   <p>155º47'04"</p>   </td>   <td>   <p>25,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8774316,93</p>   </td>   <td>   <p>435055,88</p>   </td>   <td>   <p>245º47'04"</p>   </td>   <td>   <p>25,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8774339,73</p>   </td>   <td>   <p>435045,63</p>   </td>   <td>   <p>335º47'04"</p>   </td>   <td>   <p>25,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8774349,98</p>   </td>   <td>   <p>435068,43</p>   </td>   <td>   <p>65º47'04"</p>   </td>   <td>   <p>25,00</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>Perímetro = 100,00m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área total  = 625,00m²    - 0,0625ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO XI<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: RED ? RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO</td></tr>
+<tr><td colspan="6">MUNICÍPIO: QUEIMADAS</td></tr>
+<tr><td colspan="6">LOCALIDADE: CANCELAS</td></tr>
+<tr><td colspan="6">DATUM: WGS-84</td></tr>
+<tr><td colspan="6">MERIDIANO CENTRAL: 39º WGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8774327,18</td><td>435078,68</td><td>155º47'04"</td><td>25,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8774316,93</td><td>435055,88</td><td>245º47'04"</td><td>25,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8774339,73</td><td>435045,63</td><td>335º47'04"</td><td>25,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8774349,98</td><td>435068,43</td><td>65º47'04"</td><td>25,00</td></tr>
+<tr><td colspan="2">Perímetro = 100,00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 625,00m² - 0,0625ha</td><td></td><td></td></tr>
+</table>

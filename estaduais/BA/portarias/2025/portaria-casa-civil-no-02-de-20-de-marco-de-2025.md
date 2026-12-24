@@ -21,7 +21,20 @@ baixado_em: 2026-11-14
 
 **Art. 1º** - Indicar os servidores abaixo relacionados como responsáveis pelo cadastro e alimentação das informações de que trata o art. 2º do Decreto nº 22.929, de 25 de julho de 2024, na plataforma informatizada do Monitoramento de Políticas Públicas Estratégicas no âmbito do Poder Executivo Estadual - Monitora Bahia:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p><strong>UNIDADE SETORIAL DE PLANEJAMENTO</strong></p> 			</td> 			<td> 			<p><strong>SERVIDOR (A)</strong></p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Assessoria de Planejamento e Gestão - APG</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Assessoria de Planejamento e Gestão - APG</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Assessoria de Planejamento e Gestão - APG</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Superintendência de Proteção e Defesa Civil - SUDEC </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Superintendência de Proteção e Defesa Civil - SUDEC</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Fundo Estadual de Combate e Erradicação da Pobreza - FUNCEP  </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Coordenação Geral de Ações Estratégicas de Combate à Fome - CGCFOME </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Coordenação Geral de Ações Estratégicas de Combate à Fome - CGCFOME</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Coordenação de Acompanhamento de Políticas Sociais - COAPS </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Coordenação de Acompanhamento de Políticas de Inclusão Socioprodutiva e Sustentabilidade - COPIS </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Empresa Gráfica da Bahia - EGBA</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Empresa Gráfica da Bahia - EGBA</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+| **UNIDADE SETORIAL DE PLANEJAMENTO** | **SERVIDOR (A)** |
+| --- | --- |
+| Assessoria de Planejamento e Gestão - APG |  |
+| Assessoria de Planejamento e Gestão - APG |  |
+| Assessoria de Planejamento e Gestão - APG |  |
+| Superintendência de Proteção e Defesa Civil - SUDEC |  |
+| Superintendência de Proteção e Defesa Civil - SUDEC |  |
+| Fundo Estadual de Combate e Erradicação da Pobreza - FUNCEP |  |
+| Coordenação Geral de Ações Estratégicas de Combate à Fome - CGCFOME |  |
+| Coordenação Geral de Ações Estratégicas de Combate à Fome - CGCFOME |  |
+| Coordenação de Acompanhamento de Políticas Sociais - COAPS |  |
+| Coordenação de Acompanhamento de Políticas de Inclusão Socioprodutiva e Sustentabilidade - COPIS |  |
+| Empresa Gráfica da Bahia - EGBA |  |
+| Empresa Gráfica da Bahia - EGBA |  |
 
 **Art. 2º** - Esta Portaria entra em vigor na data de sua publicação.
 

@@ -44,4 +44,36 @@ Secretário da Segurança Pública
 
 ## ANEXO II — RELAÇÃO DAS CIRETRANS E RESPECTIVAS SEDES
 
-<table>  <tr>   <td>   <p>1ª CIRETRAN</p>   </td>   <td>   <p>SANTO AMARO</p>   </td>  </tr>  <tr>   <td>   <p>2ª CIRETRAN</p>   </td>   <td>   <p>ALAGOINHAS</p>   </td>  </tr>  <tr>   <td>   <p>3ª CIRETRAN</p>   </td>   <td>   <p>FEIRA DE SANTANA</p>   </td>  </tr>  <tr>   <td>   <p>4ª CIRETRAN</p>   </td>   <td>   <p>VITÓRIA DA CONQUISTA</p>   </td>  </tr>  <tr>   <td>   <p>5ª CIRETRAN</p>   </td>   <td>   <p>ITABUNA</p>   </td>  </tr>  <tr>   <td>   <p>6ª CIRETRAN</p>   </td>   <td>   <p>PAULO AFONSO</p>   </td>  </tr>  <tr>   <td>   <p>7ª CIRETRAN</p>   </td>   <td>   <p>JEQUIÉ</p>   </td>  </tr>  <tr>   <td>   <p>8ª CIRETRAN</p>   </td>   <td>   <p>JUAZEIRO</p>   </td>  </tr>  <tr>   <td>   <p>9ª CIRETRAN</p>   </td>   <td>   <p>ITABERABA</p>   </td>  </tr>  <tr>   <td>   <p>10ª CIRETRAN</p>   </td>   <td>   <p>BARREIRAS</p>   </td>  </tr>  <tr>   <td>   <p>11ª CIRETRAN</p>   </td>   <td>   <p>SANTO ANTONIO DE JESUS</p>   </td>  </tr>  <tr>   <td>   <p>12ª CIRETRAN</p>   </td>   <td>   <p>ITAMARAJU</p>   </td>  </tr>  <tr>   <td>   <p>13ª CIRETRAN</p>   </td>   <td>   <p>ILHÉUS</p>   </td>  </tr>  <tr>   <td>   <p>14ª CIRETRAN</p>   </td>   <td>   <p>EUCLIDES DA CUNHA</p>   </td>  </tr>  <tr>   <td>   <p>15ª CIRETRAN</p>   </td>   <td>   <p>IRECÊ</p>   </td>  </tr>  <tr>   <td>   <p>16ª CIRETRAN</p>   </td>   <td>   <p>GUANAMBI</p>   </td>  </tr>  <tr>   <td>   <p>17ª CIRETRAN</p>   </td>   <td>   <p>SANTA MARIA DA VITÓRIA</p>   </td>  </tr>  <tr>   <td>   <p>18ª CIRETRAN</p>   </td>   <td>   <p>BRUMADO</p>   </td>  </tr>  <tr>   <td>   <p>19ª CIRETRAN</p>   </td>   <td>   <p>ITAPETINGA</p>   </td>  </tr>  <tr>   <td>   <p>20ª CIRETRAN</p>   </td>   <td>   <p>JACOBINA</p>   </td>  </tr>  <tr>   <td>   <p>21ª CIRETRAN</p>   </td>   <td>   <p>IPIRÁ</p>   </td>  </tr>  <tr>   <td>   <p>22ª CIRETRAN</p>   </td>   <td>   <p>EUNÁPOLIS</p>   </td>  </tr>  <tr>   <td>   <p>23ª CIRETRAN</p>   </td>   <td>   <p>VALENÇA</p>   </td>  </tr>  <tr>   <td>   <p>24ª CIRETRAN</p>   </td>   <td>   <p>TEIXEIRA DE FREITAS</p>   </td>  </tr>  <tr>   <td>   <p>25ª CIRETRAN</p>   </td>   <td>   <p>SIMÕES FILHO</p>   </td>  </tr>  <tr>   <td>   <p>26ª CIRETRAN</p>   </td>   <td>   <p>CONCEIÇÃO DO COITÉ</p>   </td>  </tr>  <tr>   <td>   <p>27ª CIRETRAN</p>   </td>   <td>   <p>SENHOR DO BONFIM</p>   </td>  </tr>  <tr>   <td>   <p>28ª CIRETRAN</p>   </td>   <td>   <p>CAMAÇARI</p>   </td>  </tr>  <tr>   <td>   <p>29ª CIRETRAN</p>   </td>   <td>   <p>SERRINHA</p>   </td>  </tr>  <tr>   <td>   <p>30ª CIRETRAN</p>   </td>   <td>   <p>SEABRA</p>   </td>  </tr>  <tr>   <td>   <p>31ª CIRETRAN</p>   </td>   <td>   <p>AMARGOSA</p>   </td>  </tr>  <tr>   <td>   <p>32ª CIRETRAN</p>   </td>   <td>   <p>CACHOEIRA</p>   </td>  </tr> </table>
+| 1ª CIRETRAN | SANTO AMARO |
+| --- | --- |
+| 2ª CIRETRAN | ALAGOINHAS |
+| 3ª CIRETRAN | FEIRA DE SANTANA |
+| 4ª CIRETRAN | VITÓRIA DA CONQUISTA |
+| 5ª CIRETRAN | ITABUNA |
+| 6ª CIRETRAN | PAULO AFONSO |
+| 7ª CIRETRAN | JEQUIÉ |
+| 8ª CIRETRAN | JUAZEIRO |
+| 9ª CIRETRAN | ITABERABA |
+| 10ª CIRETRAN | BARREIRAS |
+| 11ª CIRETRAN | SANTO ANTONIO DE JESUS |
+| 12ª CIRETRAN | ITAMARAJU |
+| 13ª CIRETRAN | ILHÉUS |
+| 14ª CIRETRAN | EUCLIDES DA CUNHA |
+| 15ª CIRETRAN | IRECÊ |
+| 16ª CIRETRAN | GUANAMBI |
+| 17ª CIRETRAN | SANTA MARIA DA VITÓRIA |
+| 18ª CIRETRAN | BRUMADO |
+| 19ª CIRETRAN | ITAPETINGA |
+| 20ª CIRETRAN | JACOBINA |
+| 21ª CIRETRAN | IPIRÁ |
+| 22ª CIRETRAN | EUNÁPOLIS |
+| 23ª CIRETRAN | VALENÇA |
+| 24ª CIRETRAN | TEIXEIRA DE FREITAS |
+| 25ª CIRETRAN | SIMÕES FILHO |
+| 26ª CIRETRAN | CONCEIÇÃO DO COITÉ |
+| 27ª CIRETRAN | SENHOR DO BONFIM |
+| 28ª CIRETRAN | CAMAÇARI |
+| 29ª CIRETRAN | SERRINHA |
+| 30ª CIRETRAN | SEABRA |
+| 31ª CIRETRAN | AMARGOSA |
+| 32ª CIRETRAN | CACHOEIRA |

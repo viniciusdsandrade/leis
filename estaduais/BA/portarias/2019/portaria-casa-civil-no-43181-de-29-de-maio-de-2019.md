@@ -17,7 +17,9 @@ PORTARIA Nº 00043181 DE 29 DE MAIO DE 2019
 
 **O(A) Secretário de Estado do(a) CASA CIVIL - CASA CIVIL**, no uso das suas atribuições, resolve exonerar, a pedido, com base no(a) art. 44, I, e art. 47, da Lei nº 6.677, de 26 de setembro de 1994:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Matrícula</p> 			</td> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>Cargo</p> 			</td> 			<td> 			<p>Símbolo</p> 			</td> 			<td> 			<p>Unidade Organizacional</p> 			</td> 			<td> 			<p>Data Início</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> 14603213</p> 			</td> 			<td> 			<p> JAQUELINE SOARES NASCIMENTO</p> 			</td> 			<td> 			<p> Oficial De Gabinete</p> 			</td> 			<td> 			<p>DAI-5</p> 			</td> 			<td> 			<p> DIRETORIA EXECUTIVA DO FUNCEP</p> 			</td> 			<td> 			<p> 29.05.2019</p> 			</td> 		</tr> 	</tbody> </table>
+| Matrícula | Nome | Cargo | Símbolo | Unidade Organizacional | Data Início |
+| --- | --- | --- | --- | --- | --- |
+| 14603213 | JAQUELINE SOARES NASCIMENTO | Oficial De Gabinete | DAI-5 | DIRETORIA EXECUTIVA DO FUNCEP | 29.05.2019 |
 
 BRUNO DAUSTER MAGALHAES E SILVA
 

@@ -47,4 +47,13 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			 OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 10.729,97m²<br> 			LOCALIDADE:  Via da Rua Getúlio Vargas, s/n, Fazenda Baixa Verde<br> 			MUNICÍPIO:  Piraí do Norte - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância<br> 			(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8478038,21</p> 			</td> 			<td> 			<p>460113,13</p> 			</td> 			<td> 			<p>133°43'17,45''</p> 			</td> 			<td> 			<p>56,09</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8477999,44</p> 			</td> 			<td> 			<p>460153,67</p> 			</td> 			<td> 			<p>162°05'21,18''</p> 			</td> 			<td> 			<p>54,27</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8477947,80</p> 			</td> 			<td> 			<p>460170,36</p> 			</td> 			<td> 			<p>257°34'44,95''</p> 			</td> 			<td> 			<p>111,67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8477923,78</p> 			</td> 			<td> 			<p>460061,30</p> 			</td> 			<td> 			<p>345°27'51,31''</p> 			</td> 			<td> 			<p> 111,28</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8478031,50</p> 			</td> 			<td> 			<p>460033,37</p> 			</td> 			<td> 			<p>85°11'28,25''</p> 			</td> 			<td> 			<p>80,04</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 10.729,97m²<br> 			Perímetro 413,35m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 10.729,97m²<br>LOCALIDADE: Via da Rua Getúlio Vargas, s/n, Fazenda Baixa Verde<br>MUNICÍPIO: Piraí do Norte - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>P-01</td><td>8478038,21</td><td>460113,13</td><td>133°43'17,45''</td><td>56,09</td></tr>
+<tr><td>P-02</td><td>8477999,44</td><td>460153,67</td><td>162°05'21,18''</td><td>54,27</td></tr>
+<tr><td>P-03</td><td>8477947,80</td><td>460170,36</td><td>257°34'44,95''</td><td>111,67</td></tr>
+<tr><td>P-04</td><td>8477923,78</td><td>460061,30</td><td>345°27'51,31''</td><td>111,28</td></tr>
+<tr><td>P-05</td><td>8478031,50</td><td>460033,37</td><td>85°11'28,25''</td><td>80,04</td></tr>
+<tr><td colspan="5">Área Total: 10.729,97m²<br>Perímetro 413,35m</td></tr>
+</table>

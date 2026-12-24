@@ -22,15 +22,21 @@ DECRETA
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Escola de Serviço Público - FUNDESP, o crédito suplementar, no valor de Cr$250.000.000,00 (duzentos e cinquenta milhões de cruzeiros), a ser consignado à seguinte atividade:
 
-<table> <tbody> <tr> <td> <p>ENTIDADE</p> </td> <td> <p>PROJETO/</p>  <p>ATIVIDADE</p> </td> <td> <p>GRUPO DE</p>  <p>DESPESA</p> </td> <td> <p>VALOR</p>  <p>(Cr$)</p> </td> </tr> <tr> <td> <p>09.70</p> </td> <td> <p>03070214.005</p> </td> <td> <p>3.4.00.00</p> </td> <td> <p>250.000.000,00</p> </td> </tr> </tbody> </table>
+| ENTIDADE | PROJETO/<br>ATIVIDADE | GRUPO DE<br>DESPESA | VALOR<br>(Cr$) |
+| --- | --- | --- | --- |
+| 09.70 | 03070214.005 | 3.4.00.00 | 250.000.000,00 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento da Entidade da seguinte forma:
 
-<table> <tbody> <tr> <td> <p>ENTIDADE</p> </td> <td> <p>PROJETO/</p>  <p>ATIVIDADE</p> </td> <td> <p>NATUREZA</p>  <p>DA DESPESA</p> </td> <td> <p>FONTE DE</p>  <p>RECURSOS</p> </td> <td> <p>VALOR</p>  <p>(Cr$)</p> </td> </tr> <tr> <td> <p>09.70</p> </td> <td> <p>03070214.005</p> </td> <td> <p>3.4.90.92</p> </td> <td> <p>40</p> </td> <td> <p>250.000.000,00</p> </td> </tr> </tbody> </table>
+| ENTIDADE | PROJETO/<br>ATIVIDADE | NATUREZA<br>DA DESPESA | FONTE DE<br>RECURSOS | VALOR<br>(Cr$) |
+| --- | --- | --- | --- | --- |
+| 09.70 | 03070214.005 | 3.4.90.92 | 40 | 250.000.000,00 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente da Entidade, à seguinte atividade:
 
-<table> <tbody> <tr> <td> <p>ENTIDADE</p> </td> <td> <p>PROJETO/</p>  <p>ATIVIDADE</p> </td> <td> <p>NATUREZA</p>  <p>DA DESPESA</p> </td> <td> <p>FONTE DE</p>  <p>RECURSOS</p> </td> <td> <p>VALOR</p>  <p>(CR$)</p> </td> </tr> <tr> <td> <p>09.70</p> </td> <td> <p>03070214.007</p> </td> <td> <p>3.4.90.36</p> </td> <td> <p>40</p> </td> <td> <p>250.000.000,00</p> </td> </tr> </tbody> </table>
+| ENTIDADE | PROJETO/<br>ATIVIDADE | NATUREZA<br>DA DESPESA | FONTE DE<br>RECURSOS | VALOR<br>(CR$) |
+| --- | --- | --- | --- | --- |
+| 09.70 | 03070214.007 | 3.4.90.36 | 40 | 250.000.000,00 |
 
 **Art. 3º** - Este Decreto entra em vigor na data da sua publicação, retroagindo seus efeitos a 21 e dezembro do ano em curso.
 

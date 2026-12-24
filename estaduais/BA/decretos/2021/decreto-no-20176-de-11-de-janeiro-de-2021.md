@@ -42,4 +42,14 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Acesso ao Poço 27<br> 			MUNICÍPIO: Seabra - Bahia<br> 			LOCALIDADE: Fazenda Morais</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>185.037,8102</p> 			</td> 			<td> 			<p>8.624.225,9306</p> 			</td> 			<td> 			<p>322°34'3"</p> 			</td> 			<td> 			<p>         5,03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>185.034,7488</p> 			</td> 			<td> 			<p>8.624.229,9301</p> 			</td> 			<td> 			<p>45°39'15"</p> 			</td> 			<td> 			<p>     263,10</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>185.222,8982</p> 			</td> 			<td> 			<p>8.624.413,8312</p> 			</td> 			<td> 			<p>61°0'34"</p> 			</td> 			<td> 			<p>     187,87</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>185.387,2292</p> 			</td> 			<td> 			<p>8.624.504,8857</p> 			</td> 			<td> 			<p>151°20'48"</p> 			</td> 			<td> 			<p>         5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>185.389,6268</p> 			</td> 			<td> 			<p>8.624.500,4980</p> 			</td> 			<td> 			<p>241°0'34"</p> 			</td> 			<td> 			<p>     187,17</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>185.225,9111</p> 			</td> 			<td> 			<p>8.624.409,7844</p> 			</td> 			<td> 			<p>225°39'15"</p> 			</td> 			<td> 			<p>     263,03</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 2.252,91m²<br> 			Perímetro: 911,20m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Acesso ao Poço 27<br>MUNICÍPIO: Seabra - Bahia<br>LOCALIDADE: Fazenda Morais</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>185.037,8102</td><td>8.624.225,9306</td><td>322°34'3"</td><td>5,03</td></tr>
+<tr><td>V2</td><td>V3</td><td>185.034,7488</td><td>8.624.229,9301</td><td>45°39'15"</td><td>263,10</td></tr>
+<tr><td>V3</td><td>V4</td><td>185.222,8982</td><td>8.624.413,8312</td><td>61°0'34"</td><td>187,87</td></tr>
+<tr><td>V4</td><td>V5</td><td>185.387,2292</td><td>8.624.504,8857</td><td>151°20'48"</td><td>5,00</td></tr>
+<tr><td>V5</td><td>V6</td><td>185.389,6268</td><td>8.624.500,4980</td><td>241°0'34"</td><td>187,17</td></tr>
+<tr><td>V6</td><td>V1</td><td>185.225,9111</td><td>8.624.409,7844</td><td>225°39'15"</td><td>263,03</td></tr>
+<tr><td colspan="6">Área: 2.252,91m²<br>Perímetro: 911,20m</td></tr>
+</table>

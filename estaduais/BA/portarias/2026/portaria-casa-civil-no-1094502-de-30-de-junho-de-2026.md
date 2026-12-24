@@ -17,7 +17,9 @@ PORTARIA Nº 01094502 DE 30 DE JUNHO DE 2026
 
 **O(A) SECRETÁRIO(A) DE ESTADO EM EXERCÍCIO do(a) CASA CIVIL - CASA CIVIL**, no uso de suas atribuições legais, resolve nomear o(s) listado(s) abaixo para o cargo em comissão:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>Cargo</p> 			</td> 			<td> 			<p>Símbolo</p> 			</td> 			<td> 			<p>Lotação</p> 			</td> 			<td> 			<p>Data Início</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>FRANCISCO PAULO NEVES DE JESUS</p> 			</td> 			<td> 			<p>Secretário Administrativo I</p> 			</td> 			<td> 			<p>DAI-5</p> 			</td> 			<td> 			<p>COOR.DE TRANSPORTES</p> 			</td> 			<td> 			<p>29 de Junho de 2026</p> 			</td> 		</tr> 	</tbody> </table>
+| Nome | Cargo | Símbolo | Lotação | Data Início |
+| --- | --- | --- | --- | --- |
+| FRANCISCO PAULO NEVES DE JESUS | Secretário Administrativo I | DAI-5 | COOR.DE TRANSPORTES | 29 de Junho de 2026 |
 
 CARLOS PALMA DE MELLO
 

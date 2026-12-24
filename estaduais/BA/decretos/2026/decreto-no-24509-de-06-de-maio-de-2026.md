@@ -45,4 +45,12 @@ Joaquim Belarmino Cardoso Neto
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO ÚNICO<br> 			ENCOSTA DE SALVADOR - POLIGONAL PDE 424<br> 			VALE DAS PEDRINHAS <br> 			COORDENADAS UTM REFERENCIADAS AO SIRGAS 200</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>ÁREA TOTAL: 312,00m²</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PONTO</p> 			</td> 			<td> 			<p>X</p> 			</td> 			<td> 			<p>Y</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>555890,43</p> 			</td> 			<td> 			<p>8562012,62</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>555903,13</p> 			</td> 			<td> 			<p>8562009,82</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>555895,06</p> 			</td> 			<td> 			<p>8561987,22</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>555882,36</p> 			</td> 			<td> 			<p>8561990,02</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>ENCOSTA DE SALVADOR - POLIGONAL PDE 424<br>VALE DAS PEDRINHAS<br>COORDENADAS UTM REFERENCIADAS AO SIRGAS 200</td></tr>
+<tr><td colspan="3">ÁREA TOTAL: 312,00m²</td></tr>
+<tr><td>PONTO</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>555890,43</td><td>8562012,62</td></tr>
+<tr><td>2</td><td>555903,13</td><td>8562009,82</td></tr>
+<tr><td>3</td><td>555895,06</td><td>8561987,22</td></tr>
+<tr><td>4</td><td>555882,36</td><td>8561990,02</td></tr>
+</table>

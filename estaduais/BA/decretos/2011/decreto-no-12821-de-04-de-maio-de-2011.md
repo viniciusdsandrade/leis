@@ -44,8 +44,22 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="5">   <p>POJUCA/ RIACHO DO MEIO</p>   <p>ÁREA - 49,00m²</p>   <p>POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>573600,5</p>   </td>   <td>   <p>8634802,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>573593,5</p>   </td>   <td>   <p>8634802,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>573593,5</p>   </td>   <td>   <p>8634795,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>573600,5</p>   </td>   <td>   <p>8634795,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º00'00</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">POJUCA/ RIACHO DO MEIO<br>ÁREA - 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>573600,5</td><td>8634802,5</td><td>7,00m</td><td>90º00'00</td></tr>
+<tr><td>M 02</td><td>573593,5</td><td>8634802,5</td><td>7,00m</td><td>180º00'00</td></tr>
+<tr><td>M 03</td><td>573593,5</td><td>8634795,5</td><td>7,00m</td><td>270º00'00</td></tr>
+<tr><td>M 04</td><td>573600,5</td><td>8634795,5</td><td>7,00m</td><td>360º00'00</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="5">   <p>POJUCA/ RIACHO DO MEIO</p>   <p>ÁREA - 49,00m²</p>   <p>RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>573176,5</p>   </td>   <td>   <p>8634281,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>573169,5</p>   </td>   <td>   <p>8634281,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>573169,5</p>   </td>   <td>   <p>8634274,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>573176,5</p>   </td>   <td>   <p>8634274,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º00'00</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">POJUCA/ RIACHO DO MEIO<br>ÁREA - 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>573176,5</td><td>8634281,5</td><td>7,00m</td><td>90º00'00</td></tr>
+<tr><td>M 02</td><td>573169,5</td><td>8634281,5</td><td>7,00m</td><td>180º00'00</td></tr>
+<tr><td>M 03</td><td>573169,5</td><td>8634274,5</td><td>7,00m</td><td>270º00'00</td></tr>
+<tr><td>M 04</td><td>573176,5</td><td>8634274,5</td><td>7,00m</td><td>360º00'00</td></tr>
+</table>

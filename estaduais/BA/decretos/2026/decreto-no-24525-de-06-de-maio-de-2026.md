@@ -43,4 +43,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br> 			IMÓVEL: Estação Elevatória de Água Tratada - EEAT 02<br> 			MUNICÍPIO: Licínio de Almeida - Bahia<br> 			LOCALIDADE: Fazenda Pau Louro, Povoado de Jurema, Distrito de Tauape</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>774.129,7271</p> 			</td> 			<td> 			<p>8.397.616,4497</p> 			</td> 			<td> 			<p>66°19'09"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>774.148,0430</p> 			</td> 			<td> 			<p>8.397.624,4825</p> 			</td> 			<td> 			<p>156°19'09"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>774.156,0758</p> 			</td> 			<td> 			<p>8.397.606,1665</p> 			</td> 			<td> 			<p>246°19'09"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>774.137,7599</p> 			</td> 			<td> 			<p>8.397.598,1337</p> 			</td> 			<td> 			<p>336°19'09"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 400,00m²<br> 			Perímetro: 80,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br>IMÓVEL: Estação Elevatória de Água Tratada - EEAT 02<br>MUNICÍPIO: Licínio de Almeida - Bahia<br>LOCALIDADE: Fazenda Pau Louro, Povoado de Jurema, Distrito de Tauape</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>774.129,7271</td><td>8.397.616,4497</td><td>66°19'09"</td><td>20,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>774.148,0430</td><td>8.397.624,4825</td><td>156°19'09"</td><td>20,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>774.156,0758</td><td>8.397.606,1665</td><td>246°19'09"</td><td>20,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>774.137,7599</td><td>8.397.598,1337</td><td>336°19'09"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área: 400,00m²<br>Perímetro: 80,00m</td></tr>
+</table>

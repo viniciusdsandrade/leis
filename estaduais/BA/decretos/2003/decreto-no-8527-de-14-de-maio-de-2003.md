@@ -28,7 +28,18 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de "Situação de Emergência" a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Baixa Grande</p>   </td>   <td>   <p>278, de 05 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Barra da Estiva</p>   </td>   <td>   <p>032, de 05 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Iramaia</p>   </td>   <td>   <p>010, de 06 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Lapão</p>   </td>   <td>   <p>0010, de 06 de abril de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Licínio de Almeida</p>   </td>   <td>   <p>003, de 07 de abril de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Mairi</p>   </td>   <td>   <p>022, de 06 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Oliveira dos Brejinhos</p>   </td>   <td>   <p>004, de 06 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Pindaí</p>   </td>   <td>   <p>010, de 06 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Tabocas do Brejo Velho</p>   </td>   <td>   <p>07, de 06 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Várzea da Roça</p>   </td>   <td>   <p>049, de 14 de abril de 2003</p>   </td>  </tr>   </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Baixa Grande | 278, de 05 de maio de 2003 |
+| Barra da Estiva | 032, de 05 de maio de 2003 |
+| Iramaia | 010, de 06 de maio de 2003 |
+| Lapão | 0010, de 06 de abril de 2003 |
+| Licínio de Almeida | 003, de 07 de abril de 2003 |
+| Mairi | 022, de 06 de maio de 2003 |
+| Oliveira dos Brejinhos | 004, de 06 de maio de 2003 |
+| Pindaí | 010, de 06 de maio de 2003 |
+| Tabocas do Brejo Velho | 07, de 06 de maio de 2003 |
+| Várzea da Roça | 049, de 14 de abril de 2003 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

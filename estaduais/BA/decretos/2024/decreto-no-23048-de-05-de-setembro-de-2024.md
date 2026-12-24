@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estrutura de Apoio 02<br> 			MUNICÍPIO: Caetité - Bahia<br> 			LOCALIDADE: Rua Doze de Outubro, nº 01, Bairro Lameirão</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste(m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>773.614,5030</p> 			</td> 			<td> 			<p>8.443.145,6560</p> 			</td> 			<td> 			<p>103°16'45"</p> 			</td> 			<td> 			<p>10,79</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>773.625,0070</p> 			</td> 			<td> 			<p>8.443.143,1770</p> 			</td> 			<td> 			<p>190°17'07"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>773.624,1140</p> 			</td> 			<td> 			<p>8.443.138,2560</p> 			</td> 			<td> 			<p>281°03'25"</p> 			</td> 			<td> 			<p>8,08</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>773.616,1820</p> 			</td> 			<td> 			<p>8.443.139,8060</p> 			</td> 			<td> 			<p>343°59'10"</p> 			</td> 			<td> 			<p>6,09</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 48,85m²<br> 			Perímetro: 29,96m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estrutura de Apoio 02<br>MUNICÍPIO: Caetité - Bahia<br>LOCALIDADE: Rua Doze de Outubro, nº 01, Bairro Lameirão</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste(m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>773.614,5030</td><td>8.443.145,6560</td><td>103°16'45"</td><td>10,79</td></tr>
+<tr><td>V2</td><td>V3</td><td>773.625,0070</td><td>8.443.143,1770</td><td>190°17'07"</td><td>5,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>773.624,1140</td><td>8.443.138,2560</td><td>281°03'25"</td><td>8,08</td></tr>
+<tr><td>V4</td><td>V1</td><td>773.616,1820</td><td>8.443.139,8060</td><td>343°59'10"</td><td>6,09</td></tr>
+<tr><td colspan="6">Área: 48,85m²<br>Perímetro: 29,96m</td></tr>
+</table>

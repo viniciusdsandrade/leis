@@ -22,7 +22,13 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados na Secretaria da Administração, na forma abaixo indicada, os custos das seguintes atividades:
 
-<table>  <tr>   <td>   <p>UNID. ORÇ.</p>   </td>   <td>   <p>PROJETO/    ATIVIDADE</p>   </td>   <td>   <p>NATUREZA   DA   DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR DO    ACRÉSC.  CR$</p>   </td>   <td>   <p>VALOR DA    REDUÇÃO    CR$</p>   </td>  </tr>  <tr>   <td>   <p>09.02</p>   </td>   <td>   <p>03090402.002</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.000.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>2.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>03070432.009</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.000.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>5.000.000,00</p>   </td>   <td>   <p>5.000.000,00</p>   </td>  </tr> </table>
+| UNID. ORÇ. | PROJETO/ ATIVIDADE | NATUREZA DA DESPESA | FONTE DE RECURSOS | VALOR DO ACRÉSC. CR$ | VALOR DA REDUÇÃO CR$ |
+| --- | --- | --- | --- | --- | --- |
+| 09.02 | 03090402.002 | 3.4.90.30 | 00 | 2.000.000,00 |  |
+|  |  | 3.4.90.33 | 00 |  | 2.000.000,00 |
+|  | 03070432.009 | 3.4.90.39 | 00 | 3.000.000,00 |  |
+|  |  | 3.4.90.30 | 00 |  | 3.000.000,00 |
+|  |  |  | TOTAL | 5.000.000,00 | 5.000.000,00 |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação, retroagindo seus efeitos a 01 de abril do corrente ano.
 

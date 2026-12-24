@@ -21,7 +21,11 @@ baixado_em: 2026-11-14
 
 alterar a Portaria nº 58 de 18 de novembro de 2013, designando a servidora respectivamente indicada, para substituir o titular do cargo da Diretoria Geral, abaixo relacionado, em suas ausências e impedimentos eventuais.
 
-<table> 	<tbody> 		<tr> 			<td colspan="2"> 			<p><strong>TITULAR</strong></p> 			</td> 			<td colspan="2"> 			<p><strong>SUBSTITUTO</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Nome</strong></p> 			</td> 			<td> 			<p><strong>Cargo</strong></p> 			</td> 			<td> 			<p><strong>Nome</strong></p> 			</td> 			<td> 			<p><strong>Cargo</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CARLA ANDRÉA BRITO NASCIMENTO SANTOS</p> 			</td> 			<td> 			<p>Coordenador do Núcleo de Licitações, Contratos e Convênios</p> 			</td> 			<td> 			<p>ARIANE ARMENTANO RANGEL</p> 			</td> 			<td> 			<p>Assistente II</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="2"><strong>TITULAR</strong></td><td colspan="2"><strong>SUBSTITUTO</strong></td></tr>
+<tr><td><strong>Nome</strong></td><td><strong>Cargo</strong></td><td><strong>Nome</strong></td><td><strong>Cargo</strong></td></tr>
+<tr><td>CARLA ANDRÉA BRITO NASCIMENTO SANTOS</td><td>Coordenador do Núcleo de Licitações, Contratos e Convênios</td><td>ARIANE ARMENTANO RANGEL</td><td>Assistente II</td></tr>
+</table>
 
 GABINETE DO SECRETÁRIO, em 03 de junho de 2014.
 

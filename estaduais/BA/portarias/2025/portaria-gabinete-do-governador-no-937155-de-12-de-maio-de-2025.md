@@ -17,7 +17,9 @@ PORTARIA Nº 00937155 DE 12 DE MAIO DE 2025
 
 **O(A) Chefe de Gabinete do Governador do(a) GABINETE DO GOVERNADOR - GAB GOV**, no uso das suas atribuições, resolve exonerar, com base no(a) art. 44, I, e art. 47, da Lei nº 6.677, de 26 de setembro de 1994, o(s) servidor(es) abaixo relacionado(s):
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Matrícula</p> 			</td> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>Cargo</p> 			</td> 			<td> 			<p>Símbolo</p> 			</td> 			<td> 			<p>Unidade Organizacional</p> 			</td> 			<td> 			<p>Data Início</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>92100822</p> 			</td> 			<td> 			<p>SAMARA DA CONCEICAO GOMES</p> 			</td> 			<td> 			<p> Secretário Administrativo I</p> 			</td> 			<td> 			<p>DAI-5</p> 			</td> 			<td> 			<p>CHEFIA DO GABINETE</p> 			</td> 			<td> 			<p>10.05.2025</p> 			</td> 		</tr> 	</tbody> </table>
+| Matrícula | Nome | Cargo | Símbolo | Unidade Organizacional | Data Início |
+| --- | --- | --- | --- | --- | --- |
+| 92100822 | SAMARA DA CONCEICAO GOMES | Secretário Administrativo I | DAI-5 | CHEFIA DO GABINETE | 10.05.2025 |
 
 GABINETE DO GOVERNADOR, em 20 de março de 2025.
 

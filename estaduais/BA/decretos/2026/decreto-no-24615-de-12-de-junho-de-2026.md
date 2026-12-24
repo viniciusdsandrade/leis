@@ -43,6 +43,31 @@ Joaquim Belarmino Cardoso Neto
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO I<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			DUP: PDE 404 - TRECHO 01<br> 			Município: Salvador - Bahia<br> 			Bairro: Engomadeira<br> 			Localidade: Beiru/4ª Travessa Senhor do Bonfim<br> 			Área: 1808,36m²<br> 			Perímetro: 167,59m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E(m)</p> 			</td> 			<td> 			<p>N(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>558.932,81</p> 			</td> 			<td> 			<p>8.568.479,94</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>558.933,22</p> 			</td> 			<td> 			<p>8.568.442,81</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>558.924,06</p> 			</td> 			<td> 			<p>8.568.441,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>558.901,64</p> 			</td> 			<td> 			<p>8.568.443,87</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>558.894,73</p> 			</td> 			<td> 			<p>8.568.454,78</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>558.890,35</p> 			</td> 			<td> 			<p>8.568.464,13</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>558.888,37</p> 			</td> 			<td> 			<p>8.568.472,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>558.910,72</p> 			</td> 			<td> 			<p>8.568.489,94</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>558.931,73</p> 			</td> 			<td> 			<p>8.568.496,55</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO I<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>DUP: PDE 404 - TRECHO 01<br>Município: Salvador - Bahia<br>Bairro: Engomadeira<br>Localidade: Beiru/4ª Travessa Senhor do Bonfim<br>Área: 1808,36m²<br>Perímetro: 167,59m</td></tr>
+<tr><td>Vértice</td><td>E(m)</td><td>N(m)</td></tr>
+<tr><td>1</td><td>558.932,81</td><td>8.568.479,94</td></tr>
+<tr><td>2</td><td>558.933,22</td><td>8.568.442,81</td></tr>
+<tr><td>3</td><td>558.924,06</td><td>8.568.441,60</td></tr>
+<tr><td>4</td><td>558.901,64</td><td>8.568.443,87</td></tr>
+<tr><td>5</td><td>558.894,73</td><td>8.568.454,78</td></tr>
+<tr><td>6</td><td>558.890,35</td><td>8.568.464,13</td></tr>
+<tr><td>7</td><td>558.888,37</td><td>8.568.472,00</td></tr>
+<tr><td>8</td><td>558.910,72</td><td>8.568.489,94</td></tr>
+<tr><td>9</td><td>558.931,73</td><td>8.568.496,55</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO II<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			DUP: PDE 404 - TRECHO 02<br> 			Município: Salvador - Bahia<br> 			Bairro: Engomadeira<br> 			Localidade: Beiru/4ª Travessa Senhor do Bonfim<br> 			Área: 3308,64m²<br> 			Perímetro: 241,59m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E(m)</p> 			</td> 			<td> 			<p>N(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>558.989,55</p> 			</td> 			<td> 			<p>8.568.646,37</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>559.012,42</p> 			</td> 			<td> 			<p>8.568.627,72</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>559.016,85</p> 			</td> 			<td> 			<p>8.568.614,78</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>559.005,38</p> 			</td> 			<td> 			<p>8.568.598,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>558.997,18</p> 			</td> 			<td> 			<p>8.568.581,75</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>558.978,81</p> 			</td> 			<td> 			<p>8.568.552,56</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>558.945,51</p> 			</td> 			<td> 			<p>8.568.571,24</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>558.970,78</p> 			</td> 			<td> 			<p>8.568.618,80</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO II<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>DUP: PDE 404 - TRECHO 02<br>Município: Salvador - Bahia<br>Bairro: Engomadeira<br>Localidade: Beiru/4ª Travessa Senhor do Bonfim<br>Área: 3308,64m²<br>Perímetro: 241,59m</td></tr>
+<tr><td>Vértice</td><td>E(m)</td><td>N(m)</td></tr>
+<tr><td>1</td><td>558.989,55</td><td>8.568.646,37</td></tr>
+<tr><td>2</td><td>559.012,42</td><td>8.568.627,72</td></tr>
+<tr><td>3</td><td>559.016,85</td><td>8.568.614,78</td></tr>
+<tr><td>4</td><td>559.005,38</td><td>8.568.598,01</td></tr>
+<tr><td>5</td><td>558.997,18</td><td>8.568.581,75</td></tr>
+<tr><td>6</td><td>558.978,81</td><td>8.568.552,56</td></tr>
+<tr><td>7</td><td>558.945,51</td><td>8.568.571,24</td></tr>
+<tr><td>8</td><td>558.970,78</td><td>8.568.618,80</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>

@@ -44,4 +44,16 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Adutora de interligação entre os poços<br> MUNICÍPIO: Presidente Jânio Quadros - Bahia<br> LOCALIDADE: Fazenda Tabuleiro Grande</p> </td> </tr> <tr> <td> <p>Vértices</p> </td> <td> <p>Vértices</p> </td> <td> <p>Coord. Norte (N)</p> </td> <td> <p>Coord. Leste (E)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.376.966,3973</p> </td> <td> <p>208.512,5163</p> </td> <td> <p>295°20'14''</p> </td> <td> <p>4,01</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.377.234,7462</p> </td> <td> <p>208.622,2229</p> </td> <td> <p>22°14'09''</p> </td> <td> <p>289,91</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.377.562,7276</p> </td> <td> <p>208.789,5540</p> </td> <td> <p>27°01'48''</p> </td> <td> <p>368,20</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V5</p> </td> <td> <p>8.377.782,7848</p> </td> <td> <p>208.942,7011</p> </td> <td> <p>34°50'08''</p> </td> <td> <p>268,10</p> </td> </tr> <tr> <td> <p>V5</p> </td> <td> <p>V6</p> </td> <td> <p>8.377.781,3371</p> </td> <td> <p>208.946,5669</p> </td> <td> <p>110°31'49''</p> </td> <td> <p>4,13</p> </td> </tr> <tr> <td> <p>V6</p> </td> <td> <p>V7</p> </td> <td> <p>8.377.561,1464</p> </td> <td> <p>208.793,2378</p> </td> <td> <p>214°51'05''</p> </td> <td> <p>268,32</p> </td> </tr> <tr> <td> <p>V7</p> </td> <td> <p>V8</p> </td> <td> <p>8.377.233,0775</p> </td> <td> <p>208.625,8620</p> </td> <td> <p>207°01'48''</p> </td> <td> <p>368,30</p> </td> </tr> <tr> <td> <p>V8</p> </td> <td> <p>V1</p> </td> <td> <p>8.376.964,6817</p> </td> <td> <p>208.516,1396</p> </td> <td> <p>202°14'07''</p> </td> <td> <p>289,96</p> </td> </tr> <tr> <td colspan="6"> <p>Área: 3.696,18m²<br> Perímetro: 1.860,92m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Adutora de interligação entre os poços<br>MUNICÍPIO: Presidente Jânio Quadros - Bahia<br>LOCALIDADE: Fazenda Tabuleiro Grande</td></tr>
+<tr><td>Vértices</td><td>Vértices</td><td>Coord. Norte (N)</td><td>Coord. Leste (E)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.376.966,3973</td><td>208.512,5163</td><td>295°20'14''</td><td>4,01</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.377.234,7462</td><td>208.622,2229</td><td>22°14'09''</td><td>289,91</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.377.562,7276</td><td>208.789,5540</td><td>27°01'48''</td><td>368,20</td></tr>
+<tr><td>V4</td><td>V5</td><td>8.377.782,7848</td><td>208.942,7011</td><td>34°50'08''</td><td>268,10</td></tr>
+<tr><td>V5</td><td>V6</td><td>8.377.781,3371</td><td>208.946,5669</td><td>110°31'49''</td><td>4,13</td></tr>
+<tr><td>V6</td><td>V7</td><td>8.377.561,1464</td><td>208.793,2378</td><td>214°51'05''</td><td>268,32</td></tr>
+<tr><td>V7</td><td>V8</td><td>8.377.233,0775</td><td>208.625,8620</td><td>207°01'48''</td><td>368,30</td></tr>
+<tr><td>V8</td><td>V1</td><td>8.376.964,6817</td><td>208.516,1396</td><td>202°14'07''</td><td>289,96</td></tr>
+<tr><td colspan="6">Área: 3.696,18m²<br>Perímetro: 1.860,92m</td></tr>
+</table>

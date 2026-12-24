@@ -43,4 +43,14 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Abrigo dos Quadros de Comando da Captação<br> 			MUNICÍPIO: Miguel Calmon - Bahia<br> 			LOCALIDADE: Comunidade de Cachoeira Grande</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>343.694,344</p> 			</td> 			<td> 			<p>8.744.622,578</p> 			</td> 			<td> 			<p>103°53'05"</p> 			</td> 			<td> 			<p>26,61 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>343.720,178</p> 			</td> 			<td> 			<p>8.744.616,192</p> 			</td> 			<td> 			<p>98°00'54"</p> 			</td> 			<td> 			<p>17,94 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>343.737,947</p> 			</td> 			<td> 			<p>8.744.613,690</p> 			</td> 			<td> 			<p>88°56'49"</p> 			</td> 			<td> 			<p>16,49 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>343.754,432</p> 			</td> 			<td> 			<p>8.744.613,993</p> 			</td> 			<td> 			<p>165°34'51"</p> 			</td> 			<td> 			<p>0,98 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>343.754,676</p> 			</td> 			<td> 			<p>8.744.613,044</p> 			</td> 			<td> 			<p>250°05'30"</p> 			</td> 			<td> 			<p>34,42 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>343.722,312</p> 			</td> 			<td> 			<p>8.744.601,323</p> 			</td> 			<td> 			<p>307°14'02"</p> 			</td> 			<td> 			<p>35,13 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 431,04m²<br> 			Perímetro: 131,57m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Abrigo dos Quadros de Comando da Captação<br>MUNICÍPIO: Miguel Calmon - Bahia<br>LOCALIDADE: Comunidade de Cachoeira Grande</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>343.694,344</td><td>8.744.622,578</td><td>103°53'05"</td><td>26,61</td></tr>
+<tr><td>V2</td><td>V3</td><td>343.720,178</td><td>8.744.616,192</td><td>98°00'54"</td><td>17,94</td></tr>
+<tr><td>V3</td><td>V4</td><td>343.737,947</td><td>8.744.613,690</td><td>88°56'49"</td><td>16,49</td></tr>
+<tr><td>V4</td><td>V5</td><td>343.754,432</td><td>8.744.613,993</td><td>165°34'51"</td><td>0,98</td></tr>
+<tr><td>V5</td><td>V6</td><td>343.754,676</td><td>8.744.613,044</td><td>250°05'30"</td><td>34,42</td></tr>
+<tr><td>V6</td><td>V1</td><td>343.722,312</td><td>8.744.601,323</td><td>307°14'02"</td><td>35,13</td></tr>
+<tr><td colspan="6">Área: 431,04m²<br>Perímetro: 131,57m</td></tr>
+</table>

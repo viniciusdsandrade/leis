@@ -43,4 +43,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br> 			IMÓVEL: Reservatório Apoiado de Distribuição 1.500m³<br> 			MUNICÍPIO: Seabra - Bahia<br> 			LOCALIDADE: Fazendinha, Poço Grande</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>199.178,15</p> 			</td> 			<td> 			<p>8.623.341,43</p> 			</td> 			<td> 			<p>98°09'50''</p> 			</td> 			<td> 			<p>60,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>199.237,54</p> 			</td> 			<td> 			<p>8.623.332,91</p> 			</td> 			<td> 			<p>188°09'52''</p> 			</td> 			<td> 			<p>40,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>199.231,86</p> 			</td> 			<td> 			<p>8.623.293,32</p> 			</td> 			<td> 			<p>278°09'50''</p> 			</td> 			<td> 			<p>60,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>199.172,47</p> 			</td> 			<td> 			<p>8.623.301,84</p> 			</td> 			<td> 			<p>8°09'52''</p> 			</td> 			<td> 			<p>40,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 2.400,00m²<br> 			Perímetro: 200,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br>IMÓVEL: Reservatório Apoiado de Distribuição 1.500m³<br>MUNICÍPIO: Seabra - Bahia<br>LOCALIDADE: Fazendinha, Poço Grande</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>V1</td><td>V2</td><td>199.178,15</td><td>8.623.341,43</td><td>98°09'50''</td><td>60,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>199.237,54</td><td>8.623.332,91</td><td>188°09'52''</td><td>40,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>199.231,86</td><td>8.623.293,32</td><td>278°09'50''</td><td>60,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>199.172,47</td><td>8.623.301,84</td><td>8°09'52''</td><td>40,00</td></tr>
+<tr><td colspan="6">Área: 2.400,00m²<br>Perímetro: 200,00m</td></tr>
+</table>

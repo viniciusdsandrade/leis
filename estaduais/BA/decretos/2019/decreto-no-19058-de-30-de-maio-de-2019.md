@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Rede Coletora de Esgoto<br> MUNICÍPIO: Itiúba - Bahia<br> LOCALIDADE: Rua Antônio Pimentel, Bairro Jacobina</p> </td> </tr> <tr> <td> <p>Vértices</p> </td> <td> <p>Vértices</p> </td> <td> <p>Coord. Norte (N)</p> </td> <td> <p>Coord. Leste (E)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.818.724,1735</p> </td> <td> <p>405.131,6495 </p> </td> <td> <p>208°54'44"</p> </td> <td> <p>21,561</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.818.705,2999</p> </td> <td> <p>405.121,2254 </p> </td> <td> <p>124°01'04"</p> </td> <td> <p>3,012</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.818.703,6149</p> </td> <td> <p>405.123,7219</p> </td> <td> <p>28°54'43"</p> </td> <td> <p>21,956</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V5</p> </td> <td> <p>8.818.722,8343</p> </td> <td> <p>405.134,3370</p> </td> <td> <p>296°29'18"</p> </td> <td> <p>3,003</p> </td> </tr> <tr> <td colspan="6"> <p>Área: 65,27m²<br> Perímetro: 49,532m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Itiúba - Bahia<br>LOCALIDADE: Rua Antônio Pimentel, Bairro Jacobina</td></tr>
+<tr><td>Vértices</td><td>Vértices</td><td>Coord. Norte (N)</td><td>Coord. Leste (E)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.818.724,1735</td><td>405.131,6495</td><td>208°54'44"</td><td>21,561</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.818.705,2999</td><td>405.121,2254</td><td>124°01'04"</td><td>3,012</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.818.703,6149</td><td>405.123,7219</td><td>28°54'43"</td><td>21,956</td></tr>
+<tr><td>V4</td><td>V5</td><td>8.818.722,8343</td><td>405.134,3370</td><td>296°29'18"</td><td>3,003</td></tr>
+<tr><td colspan="6">Área: 65,27m²<br>Perímetro: 49,532m</td></tr>
+</table>

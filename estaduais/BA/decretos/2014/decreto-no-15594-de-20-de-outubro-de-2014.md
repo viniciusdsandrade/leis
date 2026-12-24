@@ -42,4 +42,13 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="7"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: ADUTORA/REDE DE DISTRIBUIÇÃO<br> MUNICÍPIO: NOVO HORIZONTE<br> LOCALIDADE: COSTA<br> ÁREA: 178,89m²<br> PERÍMETRO: 180.895m</p> </td> </tr> <tr> <td> <p>SEG</p> </td> <td> <p>UTM X1</p> </td> <td> <p>UTM Y1</p> </td> <td> <p>UTM X2</p> </td> <td> <p>UTM Y2</p> </td> <td> <p>Distância</p> </td> <td> <p>Azimute</p> </td> </tr> <tr> <td> <p>01--02</p> </td> <td> <p>806506,36</p> </td> <td> <p>8577854,94</p> </td> <td> <p>806549,38</p> </td> <td> <p>8577869,95</p> </td> <td> <p>45,56</p> </td> <td> <p>7046"10'</p> </td> </tr> <tr> <td> <p>02--03</p> </td> <td> <p>806549,38</p> </td> <td> <p>8577869,95</p> </td> <td> <p>806591,33</p> </td> <td> <p>8577882,96</p> </td> <td> <p>43,92</p> </td> <td> <p>7246"38'</p> </td> </tr> <tr> <td> <p>03--04</p> </td> <td> <p>806591,33</p> </td> <td> <p>8577882,96</p> </td> <td> <p>806591,92</p> </td> <td> <p>8577881,05</p> </td> <td> <p>2</p> </td> <td> <p>16246"38'</p> </td> </tr> <tr> <td> <p>04--05</p> </td> <td> <p>806591,92</p> </td> <td> <p>8577881,05</p> </td> <td> <p>806550</p> </td> <td> <p>8577868,05</p> </td> <td> <p>43,89</p> </td> <td> <p>25246"38'</p> </td> </tr> <tr> <td> <p>05--06</p> </td> <td> <p>806550</p> </td> <td> <p>8577868,05</p> </td> <td> <p>806507,02</p> </td> <td> <p>8577853,06</p> </td> <td> <p>45,52</p> </td> <td> <p>25046"10'</p> </td> </tr> <tr> <td> <p>06--01</p> </td> <td> <p>806507,02</p> </td> <td> <p>8577853,06</p> </td> <td> <p>806506,36</p> </td> <td> <p>8577854,94</p> </td> <td> <p>2</p> </td> <td> <p>34046"10'</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: ADUTORA/REDE DE DISTRIBUIÇÃO<br>MUNICÍPIO: NOVO HORIZONTE<br>LOCALIDADE: COSTA<br>ÁREA: 178,89m²<br>PERÍMETRO: 180.895m</td></tr>
+<tr><td>SEG</td><td>UTM X1</td><td>UTM Y1</td><td>UTM X2</td><td>UTM Y2</td><td>Distância</td><td>Azimute</td></tr>
+<tr><td>01--02</td><td>806506,36</td><td>8577854,94</td><td>806549,38</td><td>8577869,95</td><td>45,56</td><td>7046"10'</td></tr>
+<tr><td>02--03</td><td>806549,38</td><td>8577869,95</td><td>806591,33</td><td>8577882,96</td><td>43,92</td><td>7246"38'</td></tr>
+<tr><td>03--04</td><td>806591,33</td><td>8577882,96</td><td>806591,92</td><td>8577881,05</td><td>2</td><td>16246"38'</td></tr>
+<tr><td>04--05</td><td>806591,92</td><td>8577881,05</td><td>806550</td><td>8577868,05</td><td>43,89</td><td>25246"38'</td></tr>
+<tr><td>05--06</td><td>806550</td><td>8577868,05</td><td>806507,02</td><td>8577853,06</td><td>45,52</td><td>25046"10'</td></tr>
+<tr><td>06--01</td><td>806507,02</td><td>8577853,06</td><td>806506,36</td><td>8577854,94</td><td>2</td><td>34046"10'</td></tr>
+</table>

@@ -47,4 +47,15 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO(Alterado pelo Decreto <strong>22.841</strong> de 24 de maio de 2024)<br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 4.182,32m²<br> 			LOCALIDADE: Avenida Brasil, nº 7, no Distrito de Itamira<br> 			MUNICÍPIO: Aporá - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste </p>  			<p>(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância </p>  			<p>(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8704288,92</p> 			</td> 			<td> 			<p>584371,32</p> 			</td> 			<td> 			<p>134°31'9''</p> 			</td> 			<td> 			<p>69,09</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8704240,48</p> 			</td> 			<td> 			<p>584420,58</p> 			</td> 			<td> 			<p>217°58'26''</p> 			</td> 			<td> 			<p>30,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8704216,83</p> 			</td> 			<td> 			<p>584402,12</p> 			</td> 			<td> 			<p>213°48'16''</p> 			</td> 			<td> 			<p>22,22</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8704198,37</p> 			</td> 			<td> 			<p>584389,76</p> 			</td> 			<td> 			<p>305°13'1''</p> 			</td> 			<td> 			<p>41,12</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8704222,08</p> 			</td> 			<td> 			<p>584356,17</p> 			</td> 			<td> 			<p>307°19'9''</p> 			</td> 			<td> 			<p>37,25</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8704244,66</p> 			</td> 			<td> 			<p>584326,55</p> 			</td> 			<td> 			<p>49°30'44''</p> 			</td> 			<td> 			<p>17,53</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-07</p> 			</td> 			<td> 			<p>8704256,04</p> 			</td> 			<td> 			<p>584339,88</p> 			</td> 			<td> 			<p>43°43'3''</p> 			</td> 			<td> 			<p>45,49</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 262,69m<br> 			Área total: 4.182,32m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO(Alterado pelo Decreto <strong>22.841</strong> de 24 de maio de 2024)<br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 4.182,32m²<br>LOCALIDADE: Avenida Brasil, nº 7, no Distrito de Itamira<br>MUNICÍPIO: Aporá - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste<br>(m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>P-01</td><td>8704288,92</td><td>584371,32</td><td>134°31'9''</td><td>69,09</td></tr>
+<tr><td>P-02</td><td>8704240,48</td><td>584420,58</td><td>217°58'26''</td><td>30,00</td></tr>
+<tr><td>P-03</td><td>8704216,83</td><td>584402,12</td><td>213°48'16''</td><td>22,22</td></tr>
+<tr><td>P-04</td><td>8704198,37</td><td>584389,76</td><td>305°13'1''</td><td>41,12</td></tr>
+<tr><td>P-05</td><td>8704222,08</td><td>584356,17</td><td>307°19'9''</td><td>37,25</td></tr>
+<tr><td>P-06</td><td>8704244,66</td><td>584326,55</td><td>49°30'44''</td><td>17,53</td></tr>
+<tr><td>P-07</td><td>8704256,04</td><td>584339,88</td><td>43°43'3''</td><td>45,49</td></tr>
+<tr><td colspan="5">Perímetro: 262,69m<br>Área total: 4.182,32m²</td></tr>
+</table>

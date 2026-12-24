@@ -38,4 +38,18 @@ Governador
 
 Francisco de Souza Andrade Netto
 
-<table>  <tr>   <td>   <p>/#DEC_2_750_Anexo_I#/ANEXO I   ÁREA DE ATUAÇÃO DA 20ª CIRETRAN E DAS REGIÕES DE TRÂNSITO - RETRAN'S, QUE AS   INTEGRAM</p>   </td>  </tr>  <tr>   <td>   <p>20ª Circunscrição Regional de Trânsito - 20ª CIRETRAN   SEDE: Cidade de Jacobina</p>   </td>  </tr>  <tr>   <td>   <p>1ª Região de Trânsito - RETRAN 01/20   SEDE: Cidade de Jacobina   MUNICÍPIOS DE: Mirangaba                                      Ourolândia                                      Várzea Nova</p>   </td>  </tr>  <tr>   <td>   <p>2ª Região de Trânsito - RETRAN 02/20   SEDE: Cidade de Miguel Calmon</p>   </td>  </tr>  <tr>   <td>   <p>3ª Região de Trânsito - RETRAN 03/20   SEDE: Cidade de Morro do Chapéu   MUNICÍPIOS DE: Bonito                                      Cafarnaum                                      Utinga</p>   </td>  </tr>  <tr>   <td>   <p>4ª Região de Trânsito - RETRAN 04/20   SEDE: Cidade de Várzea do Poço   MUNICÍPIOS DE: Serrolândia                                      Quixabeira</p>   </td>  </tr>  <tr>   <td>   <p>5ª Região de Trânsito - RETRAN 05/20   SEDE: Cidade de Capim Grosso   MUNICÍPIO DE: São José do Jacuípe</p>   </td>  </tr>  <tr>   <td>   <p>6ª Região de Trânsito - RETRAN 06/20   SEDE: Cidade de Caldeirão Grande   MUNICÍPIOS DE: Caém                                    Ponto   Novo                                    Saúde</p>   </td>  </tr> </table>
+/#DEC\_2\_750\_Anexo\_I#/ANEXO I ÁREA DE ATUAÇÃO DA 20ª CIRETRAN E DAS REGIÕES DE TRÂNSITO - RETRAN'S, QUE AS INTEGRAM
+
+20ª Circunscrição Regional de Trânsito - 20ª CIRETRAN SEDE: Cidade de Jacobina
+
+1ª Região de Trânsito - RETRAN 01/20 SEDE: Cidade de Jacobina MUNICÍPIOS DE: Mirangaba Ourolândia Várzea Nova
+
+2ª Região de Trânsito - RETRAN 02/20 SEDE: Cidade de Miguel Calmon
+
+3ª Região de Trânsito - RETRAN 03/20 SEDE: Cidade de Morro do Chapéu MUNICÍPIOS DE: Bonito Cafarnaum Utinga
+
+4ª Região de Trânsito - RETRAN 04/20 SEDE: Cidade de Várzea do Poço MUNICÍPIOS DE: Serrolândia Quixabeira
+
+5ª Região de Trânsito - RETRAN 05/20 SEDE: Cidade de Capim Grosso MUNICÍPIO DE: São José do Jacuípe
+
+6ª Região de Trânsito - RETRAN 06/20 SEDE: Cidade de Caldeirão Grande MUNICÍPIOS DE: Caém Ponto Novo Saúde

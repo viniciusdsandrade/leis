@@ -17,7 +17,9 @@ Portaria Nº 01022187 de 12 de Janeiro de 2026
 
 **O(A) SECRETÁRIO(A) DE ESTADO do(a) CASA CIVIL - CASA CIVIL**, no uso de suas atribuições e tendo em vista o disposto no(a) arts. 145 a 153 da Lei nº 6.677, de 26 de setembro de 1994, resolve conceder Licença para Tratamento de Saúde ao(s) servidor(es) abaixo relacionado(s):
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Matrícula</p> 			</td> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>Cargo</p> 			</td> 			<td> 			<p>Data Início</p> 			</td> 			<td> 			<p>Data Fim</p> 			</td> 			<td> 			<p>Total de Dias</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14172099</p> 			</td> 			<td> 			<p>MARIA LUCIA NOBRE VIANA</p> 			</td> 			<td> 			<p>Técnico administrativo</p> 			</td> 			<td> 			<p>19.12.2025</p> 			</td> 			<td> 			<p>16.02.2026</p> 			</td> 			<td> 			<p>60</p> 			</td> 		</tr> 	</tbody> </table>
+| Matrícula | Nome | Cargo | Data Início | Data Fim | Total de Dias |
+| --- | --- | --- | --- | --- | --- |
+| 14172099 | MARIA LUCIA NOBRE VIANA | Técnico administrativo | 19.12.2025 | 16.02.2026 | 60 |
 
 AFONSO BANDEIRA FLORENCE
 

@@ -400,7 +400,14 @@ I A VII
 
 LOTAÇÃO
 
-<table> <tbody> <tr> <td> <p>CODIGO</p> </td> <td> <p>NÍVEL</p> </td> <td> <p>DENOMINAÇÃO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td> <p>* DAS</p> </td> <td> <p>6</p> </td> <td> <p>Diretor do DETRAN*</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>** CC</p> </td> <td> <p>2</p> </td> <td> <p>Chefe de Gabinete</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>** CC</p> </td> <td> <p>2</p> </td> <td> <p>Assessor Chefe</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>** CC</p> </td> <td> <p>2</p> </td> <td> <p>Gerente</p> </td> <td> <p>5</p> </td> </tr> <tr> <td> <p>** CC</p> </td> <td> <p>1</p> </td> <td> <p>Diretor de Serviço</p> </td> <td> <p>9</p> </td> </tr> <tr> <td>  </td> <td>  </td> <td> <p>TOTAL GERAL</p> </td> <td> <p>17</p> </td> </tr> </tbody> </table>
+| CODIGO | NÍVEL | DENOMINAÇÃO | QUANTIDADE |
+| --- | --- | --- | --- |
+| \* DAS | 6 | Diretor do DETRAN\* | 1 |
+| \*\* CC | 2 | Chefe de Gabinete | 1 |
+| \*\* CC | 2 | Assessor Chefe | 1 |
+| \*\* CC | 2 | Gerente | 5 |
+| \*\* CC | 1 | Diretor de Serviço | 9 |
+|  |  | TOTAL GERAL | 17 |
 
 \* Cargo regido pela Lei 2.323 de 11.04.66. Reclassificado pela de nº 3.802 de 16.06.80 que cria o Grupo "Direção e Assessoramento".
 
@@ -410,7 +417,15 @@ LOTAÇÃO
 
 LOTAÇÃO
 
-<table> <tbody> <tr> <td> <p>CODIGO</p> </td> <td> <p>NÍVEL</p> </td> <td> <p>DENOMINADO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td> <p>* FC</p> </td> <td> <p>5</p> </td> <td> <p>Chefe de CIRETRAN's</p> </td> <td> <p>20</p> </td> </tr> <tr> <td> <p>* FC</p> </td> <td> <p>5</p> </td> <td> <p>Chefe de Seção</p> </td> <td> <p>09</p> </td> </tr> <tr> <td> <p>* FC</p> </td> <td> <p>4</p> </td> <td> <p>Chefe de Setor</p> </td> <td> <p>20</p> </td> </tr> <tr> <td> <p>** FC</p> </td> <td> <p>3</p> </td> <td> <p>Chefe de Seção</p> </td> <td> <p>08</p> </td> </tr> <tr> <td> <p>** FC</p> </td> <td> <p>2</p> </td> <td> <p>Chefe de RETRAN's</p> </td> <td> <p>78</p> </td> </tr> <tr> <td> <p>** FC</p> </td> <td> <p>1</p> </td> <td> <p>Chefe de Setor</p> </td> <td> <p>103</p> </td> </tr> <tr> <td>  </td> <td>  </td> <td> <p>TOTAL GERAL</p> </td> <td> <p>238</p> </td> </tr> </tbody> </table>
+| CODIGO | NÍVEL | DENOMINADO | QUANTIDADE |
+| --- | --- | --- | --- |
+| \* FC | 5 | Chefe de CIRETRAN's | 20 |
+| \* FC | 5 | Chefe de Seção | 09 |
+| \* FC | 4 | Chefe de Setor | 20 |
+| \*\* FC | 3 | Chefe de Seção | 08 |
+| \*\* FC | 2 | Chefe de RETRAN's | 78 |
+| \*\* FC | 1 | Chefe de Setor | 103 |
+|  |  | TOTAL GERAL | 238 |
 
 \* Funções de Nível Superior
 
@@ -420,31 +435,81 @@ LOTAÇÃO
 
 LOTAÇÃO
 
-<table> <tbody> <tr> <td colspan="4"> <p>GRUPO II: FUNÇÕES DE NÍVEL TÉCNICO CIENTIFICO SEM ESPECIALIZAÇÃO</p> </td> </tr> <tr> <td rowspan="2"> <p>DENOMINAÇÃO</p> </td> <td colspan="2"> <p>QUANTIDADE</p> </td> <td rowspan="2"> <p>TOTAL</p> </td> </tr> <tr> <td> <p>CAPITAL</p> </td> <td> <p>INTERIOR</p> </td> </tr> <tr> <td> <p>Arquiteto</p> </td> <td> <p>02</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Assistente Social</p> </td> <td> <p>02</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Bacharel em Direito</p> </td> <td> <p>02</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Bibliotecário</p> </td> <td> <p>01</p> </td> <td> <p>-</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Contador</p> </td> <td> <p>01</p> </td> <td> <p>-</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Economista;</p> </td> <td> <p>02</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Engenheiro Civil</p> </td> <td> <p>04</p> </td> <td> <p>-</p> </td> <td> <p>04</p> </td> </tr> <tr> <td> <p>Estatístico</p> </td> <td> <p>01</p> </td> <td> <p>-</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Jornalista</p> </td> <td> <p>01</p> </td> <td> <p>-</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Psicólogo</p> </td> <td> <p>11</p> </td> <td> <p>20</p> </td> <td> <p>31</p> </td> </tr> <tr> <td> <p>Técnico de Administração</p> </td> <td> <p>03</p> </td> <td> <p>-</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>Técnico de Nível Superior</p> </td> <td> <p>21</p> </td> <td> <p>20</p> </td> <td> <p>41</p> </td> </tr> <tr> <td> <p>TOTAL GERAL</p> </td> <td> <p>51</p> </td> <td> <p>40</p> </td> <td> <p>91</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="4">GRUPO II: FUNÇÕES DE NÍVEL TÉCNICO CIENTIFICO SEM ESPECIALIZAÇÃO</td></tr>
+<tr><td rowspan="2">DENOMINAÇÃO</td><td colspan="2">QUANTIDADE</td><td rowspan="2">TOTAL</td></tr>
+<tr><td>CAPITAL</td><td>INTERIOR</td></tr>
+<tr><td>Arquiteto</td><td>02</td><td>-</td><td>02</td></tr>
+<tr><td>Assistente Social</td><td>02</td><td>-</td><td>02</td></tr>
+<tr><td>Bacharel em Direito</td><td>02</td><td>-</td><td>02</td></tr>
+<tr><td>Bibliotecário</td><td>01</td><td>-</td><td>01</td></tr>
+<tr><td>Contador</td><td>01</td><td>-</td><td>01</td></tr>
+<tr><td>Economista;</td><td>02</td><td>-</td><td>02</td></tr>
+<tr><td>Engenheiro Civil</td><td>04</td><td>-</td><td>04</td></tr>
+<tr><td>Estatístico</td><td>01</td><td>-</td><td>01</td></tr>
+<tr><td>Jornalista</td><td>01</td><td>-</td><td>01</td></tr>
+<tr><td>Psicólogo</td><td>11</td><td>20</td><td>31</td></tr>
+<tr><td>Técnico de Administração</td><td>03</td><td>-</td><td>03</td></tr>
+<tr><td>Técnico de Nível Superior</td><td>21</td><td>20</td><td>41</td></tr>
+<tr><td>TOTAL GERAL</td><td>51</td><td>40</td><td>91</td></tr>
+</table>
 
 ## ANEXO IV — CARGOS PERMANENTES
 
 LOTAÇÃO
 
-<table> <tbody> <tr> <td colspan="4"> <p>GRUPO III: FUNÇÕES TÉCNICAS DE NÍVEL MEDIO OU 2º GRAU</p> </td> </tr> <tr> <td rowspan="2"> <p>DENOMINAÇÃO</p> </td> <td colspan="2"> <p>QUANTIDADE</p> </td> <td> <p>TOTAL</p> </td> </tr> <tr> <td> <p>CAPITAL</p> </td> <td> <p>INTERIOR</p> </td> <td>  </td> </tr> <tr> <td> <p>Agente Administrativo</p> </td> <td> <p>255</p> </td> <td> <p>303</p> </td> <td> <p>558</p> </td> </tr> <tr> <td> <p>Agente de Telecomunicações e Eletricidade</p> </td> <td> <p>16</p> </td> <td> <p>-</p> </td> <td> <p>16</p> </td> </tr> <tr> <td> <p>Desenhista Técnico</p> </td> <td> <p>04</p> </td> <td> <p>-</p> </td> <td> <p>04</p> </td> </tr> <tr> <td> <p>Técnico em Contabilidade</p> </td> <td> <p>07</p> </td> <td> <p>-</p> </td> <td> <p>07</p> </td> </tr> <tr> <td> <p>Técnico em Estatística</p> </td> <td> <p>02</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Técnico de Nível Médio</p> </td> <td> <p>36</p> </td> <td> <p>20</p> </td> <td> <p>56</p> </td> </tr> <tr> <td> <p>TOTAL GERAL</p> </td> <td> <p>320</p> </td> <td> <p>323</p> </td> <td> <p>643</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="4">GRUPO III: FUNÇÕES TÉCNICAS DE NÍVEL MEDIO OU 2º GRAU</td></tr>
+<tr><td rowspan="2">DENOMINAÇÃO</td><td colspan="2">QUANTIDADE</td><td>TOTAL</td></tr>
+<tr><td>CAPITAL</td><td>INTERIOR</td><td></td></tr>
+<tr><td>Agente Administrativo</td><td>255</td><td>303</td><td>558</td></tr>
+<tr><td>Agente de Telecomunicações e Eletricidade</td><td>16</td><td>-</td><td>16</td></tr>
+<tr><td>Desenhista Técnico</td><td>04</td><td>-</td><td>04</td></tr>
+<tr><td>Técnico em Contabilidade</td><td>07</td><td>-</td><td>07</td></tr>
+<tr><td>Técnico em Estatística</td><td>02</td><td>-</td><td>02</td></tr>
+<tr><td>Técnico de Nível Médio</td><td>36</td><td>20</td><td>56</td></tr>
+<tr><td>TOTAL GERAL</td><td>320</td><td>323</td><td>643</td></tr>
+</table>
 
 ## ANEXO V — CARGOS PERMANENTES
 
 LOTAÇÃO
 
-<table> <tbody> <tr> <td colspan="4"> <p>GRUPO IV: FUNÇÕES DE NÍVEL GINASIAL OU 1º GRAU</p> </td> </tr> <tr> <td rowspan="2"> <p>DENOMINAÇÃO</p> </td> <td colspan="2"> <p>QUANTIDADE</p> </td> <td>  </td> </tr> <tr> <td> <p>CAPITAL</p> </td> <td> <p>INTERIOR</p> </td> <td> <p>TOTAL</p> </td> </tr> <tr> <td> <p>Agente Administrativo Auxiliar</p> </td> <td> <p>03</p> </td> <td> <p>60</p> </td> <td> <p>63</p> </td> </tr> <tr> <td> <p>Agente de Serviços Diversos</p> </td> <td> <p>15</p> </td> <td> <p>-</p> </td> <td> <p>15</p> </td> </tr> <tr> <td> <p>Artífice de Eletricidade e Comunicação</p> </td> <td> <p>05</p> </td> <td> <p>-</p> </td> <td> <p>05</p> </td> </tr> <tr> <td> <p>Artífice em Mecânica</p> </td> <td> <p>01</p> </td> <td> <p>-</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Datilografo</p> </td> <td> <p>24</p> </td> <td> <p>192</p> </td> <td> <p>216</p> </td> </tr> <tr> <td> <p>Motorista Oficial</p> </td> <td> <p>60</p> </td> <td> <p>40</p> </td> <td> <p>100</p> </td> </tr> <tr> <td> <p>TOTAL GERAL</p> </td> <td> <p>108</p> </td> <td> <p>292</p> </td> <td> <p>379</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="4">GRUPO IV: FUNÇÕES DE NÍVEL GINASIAL OU 1º GRAU</td></tr>
+<tr><td rowspan="2">DENOMINAÇÃO</td><td colspan="2">QUANTIDADE</td><td></td></tr>
+<tr><td>CAPITAL</td><td>INTERIOR</td><td>TOTAL</td></tr>
+<tr><td>Agente Administrativo Auxiliar</td><td>03</td><td>60</td><td>63</td></tr>
+<tr><td>Agente de Serviços Diversos</td><td>15</td><td>-</td><td>15</td></tr>
+<tr><td>Artífice de Eletricidade e Comunicação</td><td>05</td><td>-</td><td>05</td></tr>
+<tr><td>Artífice em Mecânica</td><td>01</td><td>-</td><td>01</td></tr>
+<tr><td>Datilografo</td><td>24</td><td>192</td><td>216</td></tr>
+<tr><td>Motorista Oficial</td><td>60</td><td>40</td><td>100</td></tr>
+<tr><td>TOTAL GERAL</td><td>108</td><td>292</td><td>379</td></tr>
+</table>
 
 ## ANEXO VI — CARGOS PERMANENTES
 
 LOTAÇÃO
 
-<table> <tbody> <tr> <td colspan="4"> <p>GRUPO V = FUNÇÕES OE NÍVEL ELEMENTAR OU 1º GRAU</p> </td> </tr> <tr> <td rowspan="2"> <p>DENOMINAÇÃO</p> </td> <td colspan="2"> <p>QUANTIDADE</p> </td> <td>  </td> </tr> <tr> <td> <p>CAPITAL</p> </td> <td> <p>INTERIOR</p> </td> <td> <p>TOTAL</p> </td> </tr> <tr> <td> <p>Agente de Portaria</p> </td> <td> <p>68</p> </td> <td> <p>60</p> </td> <td> <p>128</p> </td> </tr> <tr> <td> <p>Auxiliar de Serviços Diversos</p> </td> <td>  </td> <td> <p>40</p> </td> <td> <p>40</p> </td> </tr> <tr> <td> <p>TOTAL GERAL</p> </td> <td> <p>68</p> </td> <td> <p>100</p> </td> <td> <p>168</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="4">GRUPO V = FUNÇÕES OE NÍVEL ELEMENTAR OU 1º GRAU</td></tr>
+<tr><td rowspan="2">DENOMINAÇÃO</td><td colspan="2">QUANTIDADE</td><td></td></tr>
+<tr><td>CAPITAL</td><td>INTERIOR</td><td>TOTAL</td></tr>
+<tr><td>Agente de Portaria</td><td>68</td><td>60</td><td>128</td></tr>
+<tr><td>Auxiliar de Serviços Diversos</td><td></td><td>40</td><td>40</td></tr>
+<tr><td>TOTAL GERAL</td><td>68</td><td>100</td><td>168</td></tr>
+</table>
 
 ## ANEXO VII — GRUPO MÉDICO
 
 LOTAÇÃO
 
-<table> <tbody> <tr> <td rowspan="2"> <p>DENOMINAÇÃO</p> </td> <td> <p>QUANTIC</p> </td> <td> <p>ADE</p> </td> <td rowspan="2"> <p>TOTAL</p> </td> </tr> <tr> <td> <p>CAPITAL</p> </td> <td> <p>INTERIOR</p> </td> </tr> <tr> <td> <p>MÉDICO</p> </td> <td> <p>28</p> </td> <td> <p>60</p> </td> <td> <p>88</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td rowspan="2">DENOMINAÇÃO</td><td>QUANTIC</td><td>ADE</td><td rowspan="2">TOTAL</td></tr>
+<tr><td>CAPITAL</td><td>INTERIOR</td></tr>
+<tr><td>MÉDICO</td><td>28</td><td>60</td><td>88</td></tr>
+</table>
 
 TABELAS
 
@@ -456,7 +521,10 @@ CARGOS DE CONFIANÇA
 
 NÍVEIS DE SALÁRIOS
 
-<table> <tbody> <tr> <td> <p>CODIGO</p> </td> <td> <p>NIVEL</p> </td> <td> <p>VALOR</p> </td> </tr> <tr> <td> <p>CC</p> </td> <td> <p>2</p> </td> <td> <p>97.200,00*</p> </td> </tr> <tr> <td> <p>CC</p> </td> <td> <p>1</p> </td> <td> <p>81.000,00*</p> </td> </tr> </tbody> </table>
+| CODIGO | NIVEL | VALOR |
+| --- | --- | --- |
+| CC | 2 | 97.200,00\* |
+| CC | 1 | 81.000,00\* |
 
 \* O Titular do Cargo poderá perceber, enquanto permanecer no exercício do mesmo, até 150% de gratificação sobre o vencimento ou salário básico, por dedicação exclusiva, ouvido o Conselho Administrativo e de Fiscalização.
 
@@ -468,7 +536,13 @@ FUNÇÕES BE CONFIANÇA
 
 NÍVEIS DE SALÁRIOS
 
-<table> <tbody> <tr> <td> <p>COOIGO</p> </td> <td> <p>NÍVEL</p> </td> <td> <p>VALOR</p> </td> </tr> <tr> <td> <p>FC</p> </td> <td> <p>5</p> </td> <td> <p>64.400,00</p> </td> </tr> <tr> <td> <p>FC</p> </td> <td> <p>4</p> </td> <td> <p>61.200,00</p> </td> </tr> <tr> <td> <p>FC</p> </td> <td> <p>3</p> </td> <td> <p>54.000,00</p> </td> </tr> <tr> <td> <p>FC</p> </td> <td> <p>2</p> </td> <td> <p>46.800,00</p> </td> </tr> <tr> <td> <p>FC</p> </td> <td> <p>1</p> </td> <td> <p>39.600,00</p> </td> </tr> </tbody> </table>
+| COOIGO | NÍVEL | VALOR |
+| --- | --- | --- |
+| FC | 5 | 64.400,00 |
+| FC | 4 | 61.200,00 |
+| FC | 3 | 54.000,00 |
+| FC | 2 | 46.800,00 |
+| FC | 1 | 39.600,00 |
 
 Os Titulares das Funções acima poderão perceber, enquanto permanecer no exercício das mesmas, por dedicação exclusiva e ouvido o Conselho Administrativo e de Fiscalização, a gratificação de ate 150% para os de níveis 4 e 5 e ate 100% para os de níveis 1 à 3.
 
@@ -478,7 +552,11 @@ TABELA III
 
 TABELA DE NÍVEIS SALARIAIS
 
-<table> <tbody> <tr> <td colspan="7"> <p>GRUPO 1: FUNÇÕES OE NÍVEL TÉCNICO CIENTÍFICO COM ESPECIALIZAÇÃO </p>  <p>NÍVEIS</p> </td> </tr> <tr> <td> <p>I</p> </td> <td> <p>II</p> </td> <td> <p>III</p> </td> <td> <p>IV</p> </td> <td> <p>V</p> </td> <td> <p>VI _</p> </td> <td> <p>VII</p> </td> </tr> <tr> <td> <p>165.000,00</p> </td> <td> <p>170.833,00</p> </td> <td> <p>176.666,00</p> </td> <td> <p>182.499,00</p> </td> <td> <p>190.059,00</p> </td> <td> <p>195.592,00</p> </td> <td> <p>200.000,00</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7">GRUPO 1: FUNÇÕES OE NÍVEL TÉCNICO CIENTÍFICO COM ESPECIALIZAÇÃO<br>NÍVEIS</td></tr>
+<tr><td>I</td><td>II</td><td>III</td><td>IV</td><td>V</td><td>VI _</td><td>VII</td></tr>
+<tr><td>165.000,00</td><td>170.833,00</td><td>176.666,00</td><td>182.499,00</td><td>190.059,00</td><td>195.592,00</td><td>200.000,00</td></tr>
+</table>
 
 Vigência = a 1º de julho de 1982.
 
@@ -486,7 +564,11 @@ TABELA IV
 
 TABELA DE NÍVEIS SALARIAIS
 
-<table> <tbody> <tr> <td colspan="7"> <p>GRUPO II: FUNÇÕES DE NÍVEL TÉCNICO CIENTIFICO SEM ESPECIALIZAÇÃO</p>  <p>NÍVEIS</p> </td> </tr> <tr> <td> <p>I</p> </td> <td> <p>II</p> </td> <td> <p>III</p> </td> <td> <p>IV</p> </td> <td> <p>V</p> </td> <td> <p>VI</p> </td> <td> <p>VII</p> </td> </tr> <tr> <td> <p>85.311,00</p> </td> <td> <p>97.759,00</p> </td> <td> <p>110.207,00</p> </td> <td> <p>122.655,00</p> </td> <td> <p>135.103,00</p> </td> <td> <p>147.551,00</p> </td> <td> <p>160.000,00</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7">GRUPO II: FUNÇÕES DE NÍVEL TÉCNICO CIENTIFICO SEM ESPECIALIZAÇÃO<br>NÍVEIS</td></tr>
+<tr><td>I</td><td>II</td><td>III</td><td>IV</td><td>V</td><td>VI</td><td>VII</td></tr>
+<tr><td>85.311,00</td><td>97.759,00</td><td>110.207,00</td><td>122.655,00</td><td>135.103,00</td><td>147.551,00</td><td>160.000,00</td></tr>
+</table>
 
 Vigência: a partir de 1º de julho de 1982.
 
@@ -494,7 +576,11 @@ TABELA V
 
 TABELA DE NÍVEIS SALARIAIS
 
-<table> <tbody> <tr> <td colspan="7"> <p>GRUPO III: FUNÇÕES TÉCNICAS DE NÍVEL MEDIO OU 2º GRAU</p>  <p>NÍVEIS</p> </td> </tr> <tr> <td> <p>I</p> </td> <td> <p>II</p> </td> <td> <p>III</p> </td> <td> <p>IV</p> </td> <td> <p>V</p> </td> <td> <p>VI</p> </td> <td> <p>VII</p> </td> </tr> <tr> <td> <p>32.580,00</p> </td> <td> <p>34.655,00</p> </td> <td> <p>39.826,00</p> </td> <td> <p>44.998,00</p> </td> <td> <p>50.169,00</p> </td> <td> <p>55.339,00</p> </td> <td> <p>60.510,00</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7">GRUPO III: FUNÇÕES TÉCNICAS DE NÍVEL MEDIO OU 2º GRAU<br>NÍVEIS</td></tr>
+<tr><td>I</td><td>II</td><td>III</td><td>IV</td><td>V</td><td>VI</td><td>VII</td></tr>
+<tr><td>32.580,00</td><td>34.655,00</td><td>39.826,00</td><td>44.998,00</td><td>50.169,00</td><td>55.339,00</td><td>60.510,00</td></tr>
+</table>
 
 Vigência = a partir de 1º de julho de 1982.
 
@@ -502,7 +588,11 @@ TABELA VI
 
 TABELA DE NÍVEIS SALARIAIS
 
-<table> <tbody> <tr> <td colspan="7"> <p>GRUPO IV: FUNÇÕES OE NÍVEL GINASIAL OU 1º GRAU</p>  <p>NÍVEIS</p> </td> </tr> <tr> <td> <p>I</p> </td> <td> <p>II</p> </td> <td> <p>III</p> </td> <td> <p>IV</p> </td> <td> <p>V</p> </td> <td> <p>VI</p> </td> <td> <p>VII</p> </td> </tr> <tr> <td> <p>22.000,00</p> </td> <td> <p>23.250,00</p> </td> <td> <p>25.500,00</p> </td> <td> <p>27.250,00</p> </td> <td> <p>29.000,00</p> </td> <td> <p>31.080,00</p> </td> <td> <p>32.500,00</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7">GRUPO IV: FUNÇÕES OE NÍVEL GINASIAL OU 1º GRAU<br>NÍVEIS</td></tr>
+<tr><td>I</td><td>II</td><td>III</td><td>IV</td><td>V</td><td>VI</td><td>VII</td></tr>
+<tr><td>22.000,00</td><td>23.250,00</td><td>25.500,00</td><td>27.250,00</td><td>29.000,00</td><td>31.080,00</td><td>32.500,00</td></tr>
+</table>
 
 Vigência= a partir de 1º de julho de 1982.
 
@@ -510,7 +600,11 @@ TABELA VII
 
 TABELA DE NÍVEIS SALARIAIS
 
-<table> <tbody> <tr> <td colspan="7"> <p>GRUPO V: FUNÇÕES DE NIVEL ELEMENTAR OU 1º GRAU</p>  <p>NÍVEIS</p> </td> </tr> <tr> <td> <p>I</p> </td> <td> <p>II</p> </td> <td> <p>III</p> </td> <td> <p>IV</p> </td> <td> <p>V</p> </td> <td> <p>VI</p> </td> <td> <p>VII</p> </td> </tr> <tr> <td> <p>20.400,00</p> </td> <td> <p>20.650,00</p> </td> <td> <p>20.900,00</p> </td> <td> <p>21.150,00</p> </td> <td> <p>21.400,00</p> </td> <td> <p>21.650,00</p> </td> <td> <p>21.900,00</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7">GRUPO V: FUNÇÕES DE NIVEL ELEMENTAR OU 1º GRAU<br>NÍVEIS</td></tr>
+<tr><td>I</td><td>II</td><td>III</td><td>IV</td><td>V</td><td>VI</td><td>VII</td></tr>
+<tr><td>20.400,00</td><td>20.650,00</td><td>20.900,00</td><td>21.150,00</td><td>21.400,00</td><td>21.650,00</td><td>21.900,00</td></tr>
+</table>
 
 Vigência= a partir de 1º de julho de 1982.
 
@@ -518,6 +612,11 @@ TABELA VIII
 
 TABELA DE NÍVEIS SALARIAIS
 
-<table> <tbody> <tr> <td colspan="3"> <p>GRUPO MÉDICO</p> </td> </tr> <tr> <td colspan="3"> <p>REFERENCIAS</p> </td> </tr> <tr> <td> <p>I</p> </td> <td> <p>II</p> </td> <td> <p>III</p> </td> </tr> <tr> <td> <p>85.311,00</p> </td> <td> <p>100.601,00</p> </td> <td> <p>122.694,00</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3">GRUPO MÉDICO</td></tr>
+<tr><td colspan="3">REFERENCIAS</td></tr>
+<tr><td>I</td><td>II</td><td>III</td></tr>
+<tr><td>85.311,00</td><td>100.601,00</td><td>122.694,00</td></tr>
+</table>
 
 Vigência= a partir de 1º de julho de 1982.

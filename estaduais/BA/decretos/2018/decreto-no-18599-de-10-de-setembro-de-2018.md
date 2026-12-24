@@ -42,20 +42,92 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO I</p>  <p>Cálculo Analítico de Área. Azimute. Coordenadas UTM</p>  <p>IMÓVEL: Estação de Tratamento de Água e Estação Elevatória de Água Tratada 01</p>  <p>MUNICÍPIO: Pilão Arcado - Bahia</p>  <p>LOCALIDADE: Fazenda Passagem</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.885.736,11</p> </td> <td> <p>780.558,49</p> </td> <td> <p>166°52'04"</p> </td> <td> <p>135,92</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.885.603,74</p> </td> <td> <p>780.589,38</p> </td> <td> <p>76°32'24"</p> </td> <td> <p>150,00</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.885.638,65</p> </td> <td> <p>780.735,76</p> </td> <td> <p>346°52'04"</p> </td> <td> <p>135,07</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.885.770,19</p> </td> <td> <p>780.704,57</p> </td> <td> <p>256°52'04"</p> </td> <td> <p>150,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área: 20.324,26m²</p>  <p>Perímetro: 570,99m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO I<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação de Tratamento de Água e Estação Elevatória de Água Tratada 01<br>MUNICÍPIO: Pilão Arcado - Bahia<br>LOCALIDADE: Fazenda Passagem</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.885.736,11</td><td>780.558,49</td><td>166°52'04"</td><td>135,92</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.885.603,74</td><td>780.589,38</td><td>76°32'24"</td><td>150,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.885.638,65</td><td>780.735,76</td><td>346°52'04"</td><td>135,07</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.885.770,19</td><td>780.704,57</td><td>256°52'04"</td><td>150,00</td></tr>
+<tr><td colspan="6">Área: 20.324,26m²<br>Perímetro: 570,99m</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO II</p>  <p>Cálculo Analítico de Área. Azimute. Coordenadas UTM</p>  <p>IMÓVEL: Reservatório Elevado de 75m3</p>  <p>MUNICÍPIO: Campo Alegre de Lourdes - Bahia</p>  <p>LOCALIDADE: Angico</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.935.694,88</p> </td> <td> <p>746.779,32</p> </td> <td> <p>320°09'32"</p> </td> <td> <p>20,00</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.935.710,23</p> </td> <td> <p>746.766,51</p> </td> <td> <p>230°09'32"</p> </td> <td> <p>20,00</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.935.697,42</p> </td> <td> <p>746.751,15</p> </td> <td> <p>140°09'32"</p> </td> <td> <p>20,00</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.935.682,06</p> </td> <td> <p>746.763,97</p> </td> <td> <p>50°09'32"</p> </td> <td> <p>20,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área: 400,00m²</p>  <p>Perímetro: 80,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO II<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Reservatório Elevado de 75m3<br>MUNICÍPIO: Campo Alegre de Lourdes - Bahia<br>LOCALIDADE: Angico</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.935.694,88</td><td>746.779,32</td><td>320°09'32"</td><td>20,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.935.710,23</td><td>746.766,51</td><td>230°09'32"</td><td>20,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.935.697,42</td><td>746.751,15</td><td>140°09'32"</td><td>20,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.935.682,06</td><td>746.763,97</td><td>50°09'32"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área: 400,00m²<br>Perímetro: 80,00m</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO III</p>  <p>Cálculo Analítico de Área. Azimute. Coordenadas UTM</p>  <p>IMÓVEL: Estação Elevatória de Água Tratada 02</p>  <p>MUNICÍPIO: Pilão Arcado - Bahia</p>  <p>LOCALIDADE: Espinheira</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.907.409,606</p> </td> <td> <p>765.861,300</p> </td> <td> <p>158°59'41"</p> </td> <td> <p>40,31</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.907.372,171</p> </td> <td> <p>765.875,751</p> </td> <td> <p>294°05'33"</p> </td> <td> <p>38,29</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.907.358,506</p> </td> <td> <p>765.839,979</p> </td> <td> <p>339°05'33"</p> </td> <td> <p>40,31</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.907.396,115</p> </td> <td> <p>765.825,593</p> </td> <td> <p>69°05'33"</p> </td> <td> <p>38,22</p> </td> </tr> <tr> <td colspan="6"> <p>Área: 1.542,34m²</p>  <p>Perímetro: 157,13m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO III<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Água Tratada 02<br>MUNICÍPIO: Pilão Arcado - Bahia<br>LOCALIDADE: Espinheira</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.907.409,606</td><td>765.861,300</td><td>158°59'41"</td><td>40,31</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.907.372,171</td><td>765.875,751</td><td>294°05'33"</td><td>38,29</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.907.358,506</td><td>765.839,979</td><td>339°05'33"</td><td>40,31</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.907.396,115</td><td>765.825,593</td><td>69°05'33"</td><td>38,22</td></tr>
+<tr><td colspan="6">Área: 1.542,34m²<br>Perímetro: 157,13m</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO IV</p>  <p>Cálculo Analítico de Área. Azimute. Coordenadas UTM</p>  <p>IMÓVEL: Centro de Reservação 01 </p>  <p>MUNICÍPIO: Pilão Arcado - Bahia</p>  <p>LOCALIDADE: Tanque Velho</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.914.574,548</p> </td> <td> <p>761.969,756</p> </td> <td> <p>191°44'01"</p> </td> <td> <p>46,01</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.914.571,008</p> </td> <td> <p>761.989,448</p> </td> <td> <p>280°11'35"</p> </td> <td> <p>20,00</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.914.616,063</p> </td> <td> <p>761.998,806</p> </td> <td> <p>11°44'01"</p> </td> <td> <p>46,01</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.914.619,603</p> </td> <td> <p>761.979,114</p> </td> <td> <p>100°11'35"</p> </td> <td> <p>20,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área: 920,33m²</p>  <p>Perímetro: 132,02m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO IV<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Centro de Reservação 01<br>MUNICÍPIO: Pilão Arcado - Bahia<br>LOCALIDADE: Tanque Velho</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.914.574,548</td><td>761.969,756</td><td>191°44'01"</td><td>46,01</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.914.571,008</td><td>761.989,448</td><td>280°11'35"</td><td>20,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.914.616,063</td><td>761.998,806</td><td>11°44'01"</td><td>46,01</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.914.619,603</td><td>761.979,114</td><td>100°11'35"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área: 920,33m²<br>Perímetro: 132,02m</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO V</p>  <p>Cálculo Analítico de Área. Azimute. Coordenadas UTM</p>  <p>IMÓVEL: Estação Elevatória de Água Tratada 03</p>  <p>MUNICÍPIO: Campo Alegre de Lourdes - Bahia</p>  <p>LOCALIDADE: Tapagem</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.933.372,43</p> </td> <td> <p>736.816,32</p> </td> <td> <p>146°01'44"</p> </td> <td> <p>42,00</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.933.337,60</p> </td> <td> <p>736.839,79</p> </td> <td> <p>56°08'29"</p> </td> <td> <p>37,00</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.933.358,22</p> </td> <td> <p>736.870,51</p> </td> <td> <p>326°01'44"</p> </td> <td> <p>42,00</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.933.393,05</p> </td> <td> <p>736.847,05</p> </td> <td> <p>236°08'29"</p> </td> <td> <p>37,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área: 1.554,00m²</p>  <p>Perímetro: 158,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO V<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Água Tratada 03<br>MUNICÍPIO: Campo Alegre de Lourdes - Bahia<br>LOCALIDADE: Tapagem</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.933.372,43</td><td>736.816,32</td><td>146°01'44"</td><td>42,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.933.337,60</td><td>736.839,79</td><td>56°08'29"</td><td>37,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.933.358,22</td><td>736.870,51</td><td>326°01'44"</td><td>42,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.933.393,05</td><td>736.847,05</td><td>236°08'29"</td><td>37,00</td></tr>
+<tr><td colspan="6">Área: 1.554,00m²<br>Perímetro: 158,00m</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO VI</p>  <p>Cálculo Analítico de Área. Azimute. Coordenadas UTM</p>  <p>IMÓVEL: Estação Elevatória de Água Tratada 04 e Centro de Reservação 04 </p>  <p>MUNICÍPIO: Campo Alegre de Lourdes - Bahia</p>  <p>LOCALIDADE: Sede Municipal</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.946.453,75</p> </td> <td> <p>719.879,07</p> </td> <td> <p>147°15'38"</p> </td> <td> <p>66,06</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.946.398,18</p> </td> <td> <p>719.914,80</p> </td> <td> <p>239°36'32"</p> </td> <td> <p>97,47</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.946.348,87</p> </td> <td> <p>719.830,72</p> </td> <td> <p>320°27'54"</p> </td> <td> <p>83,48</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.946.413,25</p> </td> <td> <p>719.777,59</p> </td> <td> <p>68°14'38"</p> </td> <td> <p>109,27</p> </td> </tr> <tr> <td colspan="6"> <p>Área: 7.560,07m²</p>  <p>Perímetro: 356,28m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO VI<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Água Tratada 04 e Centro de Reservação 04<br>MUNICÍPIO: Campo Alegre de Lourdes - Bahia<br>LOCALIDADE: Sede Municipal</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.946.453,75</td><td>719.879,07</td><td>147°15'38"</td><td>66,06</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.946.398,18</td><td>719.914,80</td><td>239°36'32"</td><td>97,47</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.946.348,87</td><td>719.830,72</td><td>320°27'54"</td><td>83,48</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.946.413,25</td><td>719.777,59</td><td>68°14'38"</td><td>109,27</td></tr>
+<tr><td colspan="6">Área: 7.560,07m²<br>Perímetro: 356,28m</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO VII</p>  <p>Cálculo Analítico de Área. Azimute. Coordenadas UTM</p>  <p>IMÓVEL: Centro de Reservação 02 </p>  <p>MUNICÍPIO: Pilão Arcado - Bahia</p>  <p>LOCALIDADE: Lagoinha</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.923.792,123</p> </td> <td> <p>752.957,822</p> </td> <td> <p>121°52'51"</p> </td> <td> <p>30,00</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.923.776,278</p> </td> <td> <p>752.983,296</p> </td> <td> <p>211°52'51"</p> </td> <td> <p>35,00</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.923.746,558</p> </td> <td> <p>752.964,811</p> </td> <td> <p>301°52'51"</p> </td> <td> <p>30,00</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.923.762,402</p> </td> <td> <p>752.939,336</p> </td> <td> <p>31°52'51"</p> </td> <td> <p>35,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área: 1.050,00m²</p>  <p>Perímetro: 130,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO VII<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Centro de Reservação 02<br>MUNICÍPIO: Pilão Arcado - Bahia<br>LOCALIDADE: Lagoinha</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.923.792,123</td><td>752.957,822</td><td>121°52'51"</td><td>30,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.923.776,278</td><td>752.983,296</td><td>211°52'51"</td><td>35,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.923.746,558</td><td>752.964,811</td><td>301°52'51"</td><td>30,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.923.762,402</td><td>752.939,336</td><td>31°52'51"</td><td>35,00</td></tr>
+<tr><td colspan="6">Área: 1.050,00m²<br>Perímetro: 130,00m</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO VIII</p>  <p>Cálculo Analítico de Área. Azimute. Coordenadas UTM</p>  <p>IMÓVEL: Booster </p>  <p>MUNICÍPIO: Campo Alegre de Lourdes - Bahia</p>  <p>LOCALIDADE: Angico</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.932.166,05</p> </td> <td> <p>748.292,77</p> </td> <td> <p>319°52'00"</p> </td> <td> <p>15,00</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.932.177,52</p> </td> <td> <p>748.283,10</p> </td> <td> <p>49°52'00"</p> </td> <td> <p>15,00</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.932.187,19</p> </td> <td> <p>748.294,57</p> </td> <td> <p>139°52'00"</p> </td> <td> <p>15,00</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.932.175,73</p> </td> <td> <p>748.304,24</p> </td> <td> <p>229°52'00"</p> </td> <td> <p>15,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área: 225,00m²</p>  <p>Perímetro: 60,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO VIII<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Booster<br>MUNICÍPIO: Campo Alegre de Lourdes - Bahia<br>LOCALIDADE: Angico</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.932.166,05</td><td>748.292,77</td><td>319°52'00"</td><td>15,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.932.177,52</td><td>748.283,10</td><td>49°52'00"</td><td>15,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.932.187,19</td><td>748.294,57</td><td>139°52'00"</td><td>15,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.932.175,73</td><td>748.304,24</td><td>229°52'00"</td><td>15,00</td></tr>
+<tr><td colspan="6">Área: 225,00m²<br>Perímetro: 60,00m</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO IX</p>  <p>Cálculo Analítico de Área. Azimute. Coordenadas UTM</p>  <p>IMÓVEL: Centro de Reservação 03 </p>  <p>MUNICÍPIO: Campo Alegre de Lourdes - Bahia</p>  <p>LOCALIDADE: Lagoa da Pedra</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.939.609,253</p> </td> <td> <p>730.092,180</p> </td> <td> <p>100°24'43"</p> </td> <td> <p>30,00</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.939.603,832</p> </td> <td> <p>730.121,686</p> </td> <td> <p>190°24'43"</p> </td> <td> <p>45,05</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.939.559,519</p> </td> <td> <p>730.113,544</p> </td> <td> <p>280°24'43"</p> </td> <td> <p>30,00</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.939.564,941</p> </td> <td> <p>730.084,038</p> </td> <td> <p>10°24'43"</p> </td> <td> <p>45,05</p> </td> </tr> <tr> <td colspan="6"> <p>Área: 1.351,63m²</p>  <p>Perímetro: 150,10m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO IX<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Centro de Reservação 03<br>MUNICÍPIO: Campo Alegre de Lourdes - Bahia<br>LOCALIDADE: Lagoa da Pedra</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.939.609,253</td><td>730.092,180</td><td>100°24'43"</td><td>30,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.939.603,832</td><td>730.121,686</td><td>190°24'43"</td><td>45,05</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.939.559,519</td><td>730.113,544</td><td>280°24'43"</td><td>30,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.939.564,941</td><td>730.084,038</td><td>10°24'43"</td><td>45,05</td></tr>
+<tr><td colspan="6">Área: 1.351,63m²<br>Perímetro: 150,10m</td></tr>
+</table>

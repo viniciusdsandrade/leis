@@ -43,4 +43,13 @@ Joaquim Belarmino Cardoso Neto
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br> 			Objeto: Obras de Contenção de Encostas em áreas de alto risco geológico<br> 			Localidade: Rua H e final da Avenida Botafogo, Bairro Candolândia<br> 			Município: Santo Amaro - Bahia<br> 			Área: 9.965,01m²<br> 			Perímetro: 405,57m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>531.830,24</p> 			</td> 			<td> 			<p>8.612.910,85</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>531.830,44</p> 			</td> 			<td> 			<p>8.612.980,42</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>531.959,62</p> 			</td> 			<td> 			<p>8.612.969,82</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>531.963,43</p> 			</td> 			<td> 			<p>8.612.920,62</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>531.947,37</p> 			</td> 			<td> 			<p>8.612.886,78</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br>Objeto: Obras de Contenção de Encostas em áreas de alto risco geológico<br>Localidade: Rua H e final da Avenida Botafogo, Bairro Candolândia<br>Município: Santo Amaro - Bahia<br>Área: 9.965,01m²<br>Perímetro: 405,57m</td></tr>
+<tr><td>Vértice</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>531.830,24</td><td>8.612.910,85</td></tr>
+<tr><td>2</td><td>531.830,44</td><td>8.612.980,42</td></tr>
+<tr><td>3</td><td>531.959,62</td><td>8.612.969,82</td></tr>
+<tr><td>4</td><td>531.963,43</td><td>8.612.920,62</td></tr>
+<tr><td>5</td><td>531.947,37</td><td>8.612.886,78</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>

@@ -42,4 +42,12 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: Rede Coletora de Esgoto<br> MUNICÍPIO: Cruz das Almas - BA<br> LOCALIDADE: Loteamento Leobino Alves, Lote 01, Bairro Itapicuru</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Ângulo Interno</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.600.759,4281</p> </td> <td> <p>488.058,8302</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.600.763,4200</p> </td> <td> <p>488.053,0281</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>25,00</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.600.742,6792</p> </td> <td> <p>488.039,1222</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.600.738,6873</p> </td> <td> <p>488.044,8724</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>25,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 175,00m²<br> Perímetro: 64,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Cruz das Almas - BA<br>LOCALIDADE: Loteamento Leobino Alves, Lote 01, Bairro Itapicuru</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Ângulo Interno</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.600.759,4281</td><td>488.058,8302</td><td>90°00'00"</td><td>7,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.600.763,4200</td><td>488.053,0281</td><td>90°00'00"</td><td>25,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.600.742,6792</td><td>488.039,1222</td><td>90°00'00"</td><td>7,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.600.738,6873</td><td>488.044,8724</td><td>90°00'00"</td><td>25,00</td></tr>
+<tr><td colspan="6">Área Total: 175,00m²<br>Perímetro: 64,00m</td></tr>
+</table>

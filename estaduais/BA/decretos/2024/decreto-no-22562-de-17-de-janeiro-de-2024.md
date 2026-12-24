@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas Geográficas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: ESTAÇÃO DE TRATAMENTO DE ÁGUA<br> 			Município: JACOBINA<br> 			Localidade: CACHOEIRA GRANDE                           UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39[º] WGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação (1)</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8744574,25</p> 			</td> 			<td> 			<p>343951,27</p> 			</td> 			<td> 			<p>94[º]19'20"</p> 			</td> 			<td> 			<p>38,09</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8744571,38</p> 			</td> 			<td> 			<p>343989,26</p> 			</td> 			<td> 			<p>183[º]55'48"</p> 			</td> 			<td> 			<p>37,78</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8744533,70</p> 			</td> 			<td> 			<p>343986,67</p> 			</td> 			<td> 			<p>274[º]19'20"</p> 			</td> 			<td> 			<p>37,81</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8744536,55</p> 			</td> 			<td> 			<p>343948,96</p> 			</td> 			<td> 			<p>3[º]30'15"</p> 			</td> 			<td> 			<p>37,78</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 151,46m<br> 			Área Total: 1.433,63m² - 0,1434ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas Geográficas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: ESTAÇÃO DE TRATAMENTO DE ÁGUA<br>Município: JACOBINA<br>Localidade: CACHOEIRA GRANDE UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39[º] WGr</td></tr>
+<tr><td>Estação (1)</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8744574,25</td><td>343951,27</td><td>94[º]19'20"</td><td>38,09</td></tr>
+<tr><td>V2</td><td>V3</td><td>8744571,38</td><td>343989,26</td><td>183[º]55'48"</td><td>37,78</td></tr>
+<tr><td>V3</td><td>V4</td><td>8744533,70</td><td>343986,67</td><td>274[º]19'20"</td><td>37,81</td></tr>
+<tr><td>V4</td><td>V1</td><td>8744536,55</td><td>343948,96</td><td>3[º]30'15"</td><td>37,78</td></tr>
+<tr><td colspan="6">Perímetro: 151,46m<br>Área Total: 1.433,63m² - 0,1434ha</td></tr>
+</table>

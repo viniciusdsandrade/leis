@@ -42,6 +42,26 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO I</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Cálculo Analítico de Área. Azimute. Coordenadas   Geográficas e UTM </p>   <p>IMÓVEL: LOCAÇÃO DA ELEVATÓRIA</p>   <p>MUNICÍPIO: BARRA</p>   <p>LOCALIDADE: BAIXÃO DO ARCANJO</p>   <p>DATUM: WGS-84</p>   <p>MERIDIANO CENTRAL: 45º00"</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8791634,5</p>   </td>   <td>   <p>650833,5</p>   </td>   <td>   <p>90º 00' 00''</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8791634,5</p>   </td>   <td>   <p>650840,5</p>   </td>   <td>   <p>180º 00' 00''</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8791627,5</p>   </td>   <td>   <p>650840,5</p>   </td>   <td>   <p>270º 00' 00''</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8791627,5</p>   </td>   <td>   <p>650833,5</p>   </td>   <td>   <p>360º 00' 00''</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Perímetro = 28.00m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área total = 49.00m²   - 0.00490 ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO I</td></tr>
+<tr><td colspan="6">Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: LOCAÇÃO DA ELEVATÓRIA<br>MUNICÍPIO: BARRA<br>LOCALIDADE: BAIXÃO DO ARCANJO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 45º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8791634,5</td><td>650833,5</td><td>90º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8791634,5</td><td>650840,5</td><td>180º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8791627,5</td><td>650840,5</td><td>270º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8791627,5</td><td>650833,5</td><td>360º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td colspan="3">Perímetro = 28.00m</td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 49.00m² - 0.00490 ha</td><td></td><td></td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO II</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Cálculo Analítico de Área. Azimute. Coordenadas   Geográficas e UTM</p>   <p>IMÓVEL: LOCAÇÃO DO RESERVATÓRIO</p>   <p>MUNICÍPIO: BARRA</p>   <p>LOCALIDADE: BAIXÃO DO ARCANJO</p>   <p>DATUM: WGS-84</p>   <p>MERIDIANO CENTRAL: 45º00"</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8791512,5</p>   </td>   <td>   <p>650711,5</p>   </td>   <td>   <p>90º 00' 00''</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8791512,5</p>   </td>   <td>   <p>650718,5</p>   </td>   <td>   <p>180º 00' 00''</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8791505,5</p>   </td>   <td>   <p>650718,5</p>   </td>   <td>   <p>270º 00' 00''</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8791505,5</p>   </td>   <td>   <p>650711,5</p>   </td>   <td>   <p>360º 00' 00''</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Perímetro = 28.00m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área total = 49.00m² - 0.00490 ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO II</td></tr>
+<tr><td colspan="6">Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: LOCAÇÃO DO RESERVATÓRIO<br>MUNICÍPIO: BARRA<br>LOCALIDADE: BAIXÃO DO ARCANJO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 45º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8791512,5</td><td>650711,5</td><td>90º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8791512,5</td><td>650718,5</td><td>180º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8791505,5</td><td>650718,5</td><td>270º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8791505,5</td><td>650711,5</td><td>360º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td colspan="3">Perímetro = 28.00m</td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 49.00m² - 0.00490 ha</td><td></td><td></td></tr>
+</table>

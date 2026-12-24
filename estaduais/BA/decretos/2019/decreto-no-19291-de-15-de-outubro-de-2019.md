@@ -42,6 +42,30 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO I</strong><br> 			Projeto: SISTEMA INTEGRADO DE ABASTECIMENTO DE ÁGUA <br> 			Município: SAÚDE <br> 			Localidade: JENIPAPEIRO       UF: Bahia<br> 			Área: 1.123,37m²  <br> 			 </p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>DATUM WGS 84 - Z = 24 L</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PT</p> 			</td> 			<td> 			<p>UTM - X</p> 			</td> 			<td> 			<p>UTM - Y</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>345605,38</p> 			</td> 			<td> 			<p>8796637,93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>345729,99</p> 			</td> 			<td> 			<p>8796587,89</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>345820,88</p> 			</td> 			<td> 			<p>8796627,04</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>345991,25</p> 			</td> 			<td> 			<p>8796596,97</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>346137,33</p> 			</td> 			<td> 			<p>8796545,94</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>346736,67</p> 			</td> 			<td> 			<p>8796544,06</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>345990,75</p> 			</td> 			<td> 			<p>8796595,03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>345821,12</p> 			</td> 			<td> 			<p>8796624,96</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>345730,01</p> 			</td> 			<td> 			<p>8796584,91</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>345604,62</p> 			</td> 			<td> 			<p>8796636,07</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO I</strong><br>Projeto: SISTEMA INTEGRADO DE ABASTECIMENTO DE ÁGUA<br>Município: SAÚDE<br>Localidade: JENIPAPEIRO UF: Bahia<br>Área: 1.123,37m²</td></tr>
+<tr><td colspan="3">DATUM WGS 84 - Z = 24 L</td></tr>
+<tr><td>PT</td><td>UTM - X</td><td>UTM - Y</td></tr>
+<tr><td>1</td><td>345605,38</td><td>8796637,93</td></tr>
+<tr><td>2</td><td>345729,99</td><td>8796587,89</td></tr>
+<tr><td>3</td><td>345820,88</td><td>8796627,04</td></tr>
+<tr><td>4</td><td>345991,25</td><td>8796596,97</td></tr>
+<tr><td>5</td><td>346137,33</td><td>8796545,94</td></tr>
+<tr><td>6</td><td>346736,67</td><td>8796544,06</td></tr>
+<tr><td>7</td><td>345990,75</td><td>8796595,03</td></tr>
+<tr><td>8</td><td>345821,12</td><td>8796624,96</td></tr>
+<tr><td>9</td><td>345730,01</td><td>8796584,91</td></tr>
+<tr><td>10</td><td>345604,62</td><td>8796636,07</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO II</strong><br> 			Projeto: SISTEMA INTEGRADO DE ABASTECIMENTO DE ÁGUA <br> 			Município: SAÚDE <br> 			Localidade: JENIPAPEIRO       UF: Bahia<br> 			Área: 1.155,47m²<br> 			 </p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>DATUM WGS 84 - Z = 24 L</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PT</p> 			</td> 			<td> 			<p>UTM - X</p> 			</td> 			<td> 			<p>UTM - Y</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>346136,95</p> 			</td> 			<td> 			<p>8796546,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>346386,09</p> 			</td> 			<td> 			<p>8796559,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>346705,24</p> 			</td> 			<td> 			<p>8796480,97</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>346704,76</p> 			</td> 			<td> 			<p>8796479,03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>346385,91</p> 			</td> 			<td> 			<p>8796556,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>346137,05</p> 			</td> 			<td> 			<p>8796544,00</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO II</strong><br>Projeto: SISTEMA INTEGRADO DE ABASTECIMENTO DE ÁGUA<br>Município: SAÚDE<br>Localidade: JENIPAPEIRO UF: Bahia<br>Área: 1.155,47m²</td></tr>
+<tr><td colspan="3">DATUM WGS 84 - Z = 24 L</td></tr>
+<tr><td>PT</td><td>UTM - X</td><td>UTM - Y</td></tr>
+<tr><td>1</td><td>346136,95</td><td>8796546,00</td></tr>
+<tr><td>2</td><td>346386,09</td><td>8796559,01</td></tr>
+<tr><td>3</td><td>346705,24</td><td>8796480,97</td></tr>
+<tr><td>4</td><td>346704,76</td><td>8796479,03</td></tr>
+<tr><td>5</td><td>346385,91</td><td>8796556,99</td></tr>
+<tr><td>6</td><td>346137,05</td><td>8796544,00</td></tr>
+</table>

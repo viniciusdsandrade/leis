@@ -44,22 +44,64 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table> <tbody> <tr> <td colspan="5"> <p>Ribeira do Pombal - Caruara Área 49,00m²</p> <p>Poço</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>552490,5</p> </td> <td> <p>8795526,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>552483,5</p> </td> <td> <p>8795526,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>552483,5</p> </td> <td> <p>8795519,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>552490,5</p> </td> <td> <p>8795519,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">Ribeira do Pombal - Caruara Área 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>552490,5</td><td>8795526,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>552483,5</td><td>8795526,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>552483,5</td><td>8795519,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>552490,5</td><td>8795519,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table> <tbody> <tr> <td colspan="5"> <p>Ribeira do Pombal - Caruara Área 49,00m²</p> <p>Reservatório</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>550245,5</p> </td> <td> <p>8794786,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>550238,5</p> </td> <td> <p>8794786,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>550238,5</p> </td> <td> <p>8794779,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>550245,5</p> </td> <td> <p>8794779,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">Ribeira do Pombal - Caruara Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>550245,5</td><td>8794786,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>550238,5</td><td>8794786,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>550238,5</td><td>8794779,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>550245,5</td><td>8794779,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="5"> <p>Ribeira do Pombal - Curralinho Área 49,00m²</p> <p>Poço</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>555500,5</p> </td> <td> <p>8798283,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>555493,5</p> </td> <td> <p>8798283,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>555493,5</p> </td> <td> <p>8798276,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>555500,5</p> </td> <td> <p>8798276,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">Ribeira do Pombal - Curralinho Área 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>555500,5</td><td>8798283,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>555493,5</td><td>8798283,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>555493,5</td><td>8798276,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>555500,5</td><td>8798276,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table> <tbody> <tr> <td colspan="5"> <p>Ribeira do Pombal - Curralinho Área 49,00m²</p> <p>Reservatório</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>555879,5</p> </td> <td> <p>8798586,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>555872,5</p> </td> <td> <p>8798586,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>555872,5</p> </td> <td> <p>8798579,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>555879,5</p> </td> <td> <p>8798579,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">Ribeira do Pombal - Curralinho Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>555879,5</td><td>8798586,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>555872,5</td><td>8798586,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>555872,5</td><td>8798579,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>555879,5</td><td>8798579,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO V
 
-<table> <tbody> <tr> <td colspan="5"> <p>Ribeira do Pombal - Raso da Marcação Área 49,00m²</p> <p>Poço</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>548788,5</p> </td> <td> <p>8796635,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>548781,5</p> </td> <td> <p>8796635,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>548781,5</p> </td> <td> <p>8796628,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>548788,5</p> </td> <td> <p>8796628,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">Ribeira do Pombal - Raso da Marcação Área 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>548788,5</td><td>8796635,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>548781,5</td><td>8796635,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>548781,5</td><td>8796628,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>548788,5</td><td>8796628,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO VI
 
-<table> <tbody> <tr> <td colspan="5"> <p>Ribeira do Pombal - Raso da Marcação Área 49,00m²</p> <p>Reservatório</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>548095,5</p> </td> <td> <p>8796513,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>548088,5</p> </td> <td> <p>8796513,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>548088,5</p> </td> <td> <p>8796506,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>548095,5</p> </td> <td> <p>8796506,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">Ribeira do Pombal - Raso da Marcação Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>548095,5</td><td>8796513,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>548088,5</td><td>8796513,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>548088,5</td><td>8796506,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>548095,5</td><td>8796506,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

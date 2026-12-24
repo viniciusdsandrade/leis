@@ -54,7 +54,12 @@ MUNICÍPIO: Saubara - Bahia
 
 LOCALIDADE: Travessa Segunda da Paz
 
-<table> <tbody> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.591.642,9060</p> </td> <td> <p>524.575,7032</p> </td> <td> <p>26°54'47"</p> </td> <td> <p>5,14</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.591.647,4900</p> </td> <td> <p>524.578,0300</p> </td> <td> <p>291°16'17"</p> </td> <td> <p>61,75</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.591.669,8930</p> </td> <td> <p>524.520,4841</p> </td> <td> <p>169°06'11"</p> </td> <td> <p>4,40</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.591.665,5692</p> </td> <td> <p>524.521,3165</p> </td> <td> <p>112°37'18"</p> </td> <td> <p>58,92</p> </td> </tr> </tbody> </table>
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Dist. (m) |
+| --- | --- | --- | --- | --- | --- |
+| V1 | V2 | 8.591.642,9060 | 524.575,7032 | 26°54'47" | 5,14 |
+| V2 | V3 | 8.591.647,4900 | 524.578,0300 | 291°16'17" | 61,75 |
+| V3 | V4 | 8.591.669,8930 | 524.520,4841 | 169°06'11" | 4,40 |
+| V4 | V1 | 8.591.665,5692 | 524.521,3165 | 112°37'18" | 58,92 |
 
 Área Total = 266,10m²
 

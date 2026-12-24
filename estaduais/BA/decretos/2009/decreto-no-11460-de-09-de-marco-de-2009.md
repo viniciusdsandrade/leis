@@ -139,4 +139,31 @@ Limites das Despesas de Manutenção e Ações do PPA
 
 Recursos Próprios do Tesouro e FIES (R$1)
 
-<table> <tbody> <tr> <td> <p>Órgão</p> </td> <td> <p>Ações do PPA</p> </td> <td> <p>Manutenção</p> </td> </tr> <tr> <td> <p>Casa Militar do Governador</p> </td> <td> <p>0</p> </td> <td> <p>15.038.937</p> </td> </tr> <tr> <td> <p>Procuradoria Geral do Estado</p> </td> <td> <p>313.000</p> </td> <td> <p>1.996.936</p> </td> </tr> <tr> <td> <p>Gabinete do Vice-Governador</p> </td> <td> <p>0</p> </td> <td> <p>360.674</p> </td> </tr> <tr> <td> <p>Secretaria da Administração</p> </td> <td> <p>39.875.409</p> </td> <td> <p>23.384.272</p> </td> </tr> <tr> <td> <p>Secretaria da Agricultura, Irrigação e Reforma Agrária</p> </td> <td> <p>51.404.650</p> </td> <td> <p>19.413.935</p> </td> </tr> <tr> <td> <p>Secretaria da Educação</p> </td> <td> <p>1.963.294.828</p> </td> <td> <p>131.176.453</p> </td> </tr> <tr> <td> <p>Secretaria da Fazenda</p> </td> <td> <p>21.474.500</p> </td> <td> <p>32.478.450</p> </td> </tr> <tr> <td> <p>Casa Civil</p> </td> <td> <p>49.546.446</p> </td> <td> <p>9.801.941</p> </td> </tr> <tr> <td> <p>Secretaria da Indústria, Comércio e Mineração</p> </td> <td> <p>16.795.111</p> </td> <td> <p>9.876.960</p> </td> </tr> <tr> <td> <p>Secretaria da Justiça, Cidadania e Direitos Humanos</p> </td> <td> <p>95.858.900</p> </td> <td> <p>18.331.625</p> </td> </tr> <tr> <td> <p>Secretaria do Planejamento</p> </td> <td> <p>14.682.400</p> </td> <td> <p>5.946.975</p> </td> </tr> <tr> <td> <p>Secretaria da Saúde</p> </td> <td> <p>1.009.647.493</p> </td> <td> <p>99.562.685</p> </td> </tr> <tr> <td> <p>Secretaria da Segurança Pública</p> </td> <td> <p>1.645.155.400</p> </td> <td> <p>75.568.198</p> </td> </tr> <tr> <td> <p>Secretaria do Trabalho, Emprego, Renda e Esporte</p> </td> <td> <p>26.701.450</p> </td> <td> <p>14.391.260</p> </td> </tr> <tr> <td> <p>Secretaria de Cultura</p> </td> <td> <p>26.863.600</p> </td> <td> <p>31.502.834</p> </td> </tr> <tr> <td> <p>Secretaria de Infra-Estrutura</p> </td> <td> <p>48.277.000</p> </td> <td> <p>11.892.292</p> </td> </tr> <tr> <td> <p>Secretaria de Desenvolvimento Social e Combate à Pobreza</p> </td> <td> <p>107.075.850</p> </td> <td> <p>18.678.087</p> </td> </tr> <tr> <td> <p>Secretaria de Desenvolvimento Urbano</p> </td> <td> <p>69.956.900</p> </td> <td> <p>24.749.557</p> </td> </tr> <tr> <td> <p>Secretaria de Meio Ambiente</p> </td> <td> <p>14.366.100</p> </td> <td> <p>1.378.577</p> </td> </tr> <tr> <td> <p>Secretaria de Ciência, Tecnologia e Inovação</p> </td> <td> <p>58.920.336</p> </td> <td> <p>6.632.435</p> </td> </tr> <tr> <td> <p>Secretaria de Relações Institucionais</p> </td> <td> <p>1.275.000</p> </td> <td> <p>1.026.081</p> </td> </tr> <tr> <td> <p>Secretaria de Promoção da Igualdade</p> </td> <td> <p>4.103.000</p> </td> <td> <p>682.296</p> </td> </tr> <tr> <td> <p>Secretaria de Desenvolvimento e Integração Regional</p> </td> <td> <p>35.116.702</p> </td> <td> <p>4.875.086</p> </td> </tr> <tr> <td> <p>Secretaria de Turismo</p> </td> <td> <p>35.806.500</p> </td> <td> <p>15.254.028</p> </td> </tr> <tr> <td> <p>Gabinete do Governador</p> </td> <td> <p>259.000</p> </td> <td> <p>3.118.423</p> </td> </tr> <tr> <td> <p>Encargos Gerais do Estado</p> </td> <td> <p>65.525.000</p> </td> <td> <p>0</p> </td> </tr> </tbody> </table>
+| Órgão | Ações do PPA | Manutenção |
+| --- | --- | --- |
+| Casa Militar do Governador | 0 | 15.038.937 |
+| Procuradoria Geral do Estado | 313.000 | 1.996.936 |
+| Gabinete do Vice-Governador | 0 | 360.674 |
+| Secretaria da Administração | 39.875.409 | 23.384.272 |
+| Secretaria da Agricultura, Irrigação e Reforma Agrária | 51.404.650 | 19.413.935 |
+| Secretaria da Educação | 1.963.294.828 | 131.176.453 |
+| Secretaria da Fazenda | 21.474.500 | 32.478.450 |
+| Casa Civil | 49.546.446 | 9.801.941 |
+| Secretaria da Indústria, Comércio e Mineração | 16.795.111 | 9.876.960 |
+| Secretaria da Justiça, Cidadania e Direitos Humanos | 95.858.900 | 18.331.625 |
+| Secretaria do Planejamento | 14.682.400 | 5.946.975 |
+| Secretaria da Saúde | 1.009.647.493 | 99.562.685 |
+| Secretaria da Segurança Pública | 1.645.155.400 | 75.568.198 |
+| Secretaria do Trabalho, Emprego, Renda e Esporte | 26.701.450 | 14.391.260 |
+| Secretaria de Cultura | 26.863.600 | 31.502.834 |
+| Secretaria de Infra-Estrutura | 48.277.000 | 11.892.292 |
+| Secretaria de Desenvolvimento Social e Combate à Pobreza | 107.075.850 | 18.678.087 |
+| Secretaria de Desenvolvimento Urbano | 69.956.900 | 24.749.557 |
+| Secretaria de Meio Ambiente | 14.366.100 | 1.378.577 |
+| Secretaria de Ciência, Tecnologia e Inovação | 58.920.336 | 6.632.435 |
+| Secretaria de Relações Institucionais | 1.275.000 | 1.026.081 |
+| Secretaria de Promoção da Igualdade | 4.103.000 | 682.296 |
+| Secretaria de Desenvolvimento e Integração Regional | 35.116.702 | 4.875.086 |
+| Secretaria de Turismo | 35.806.500 | 15.254.028 |
+| Gabinete do Governador | 259.000 | 3.118.423 |
+| Encargos Gerais do Estado | 65.525.000 | 0 |

@@ -101,10 +101,27 @@ Secretário da Administração
 
 Anexo I de acordo com o Decreto nº 8.263 , de 28 de maio de 2002.
 
-<table> <tbody> <tr> <td> <p>Grupo</p> </td> <td colspan="2"> <p>Índice</p> </td> </tr> <tr> <td> </td> <td> <p>Jornada Normal</p> </td> <td> <p>Jornada Ampliada</p> </td> </tr> <tr> <td> <p>Ocupantes do cargo de Auditor em Saúde Pública, nível 7, do Grupo Ocupacional Serviços Públicos de Saúde</p> </td> <td> <p>2,00</p> </td> <td> <p>-</p> </td> </tr> <tr> <td> <p>Ocupantes do cargo de médico do Grupo Ocupacional Serviços Públicos de Saúde e ocupados por servidores, profissionais de saúde, integrado em quadros especiais, em exercício na SESAB e no HEMOBA</p> </td> <td> <p>1,00</p> </td> <td> <p>1,33</p> </td> </tr> <tr> <td> <p>Demais ocupantes de cargos dos níveis 6 e 7 do Grupo Ocupacional Serviços Públicos de Saúde e cargos correlatos, ocupados por servidores, profissionais de saúde, integrado em quadros especiais, em exercício na SESAB e no HEMOBA</p> </td> <td> <p>0,82</p> </td> <td> <p>1,09</p> </td> </tr> <tr> <td> <p>Ocupantes de cargos das classes 4 e Especial do plano de Carreira do Servidor Civil</p> </td> <td> <p>0,66</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> <p>Ocupantes de cargos dos níveis 2, 3, 4 e 5 do grupo Ocupacional Serviços Públicos de Saúde e cargos correlatos, ocupados por servidores, profissionais de saúde, integrado em quadros especiais, em exercício na SESAB e no HEMOBA</p> </td> <td> <p>0,38</p> </td> <td> <p>0,50</p> </td> </tr> <tr> <td> <p>Ocupantes de cargos das classes 2 e 3 do Plano de carreira do Servidor Civil</p> </td> <td> <p>0,30</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> <p>Ocupantes de cargos do nível 1 do grupo Ocupacional Serviços Públicos de Saúde e cargos correlatos, ocupados por servidores, profissionais de saúde, integrado em quadros especiais, em exercício na SESAB e no HEMOBA</p> </td> <td> <p>0,26</p> </td> <td> <p>0,34</p> </td> </tr> <tr> <td> <p>Ocupantes de cargos da classe 1 do Plano de carreira do Servidor Civil</p> </td> <td> <p>0,21</p> </td> <td> <p>--</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>Grupo</td><td colspan="2">Índice</td></tr>
+<tr><td></td><td>Jornada Normal</td><td>Jornada Ampliada</td></tr>
+<tr><td>Ocupantes do cargo de Auditor em Saúde Pública, nível 7, do Grupo Ocupacional Serviços Públicos de Saúde</td><td>2,00</td><td>-</td></tr>
+<tr><td>Ocupantes do cargo de médico do Grupo Ocupacional Serviços Públicos de Saúde e ocupados por servidores, profissionais de saúde, integrado em quadros especiais, em exercício na SESAB e no HEMOBA</td><td>1,00</td><td>1,33</td></tr>
+<tr><td>Demais ocupantes de cargos dos níveis 6 e 7 do Grupo Ocupacional Serviços Públicos de Saúde e cargos correlatos, ocupados por servidores, profissionais de saúde, integrado em quadros especiais, em exercício na SESAB e no HEMOBA</td><td>0,82</td><td>1,09</td></tr>
+<tr><td>Ocupantes de cargos das classes 4 e Especial do plano de Carreira do Servidor Civil</td><td>0,66</td><td>--</td></tr>
+<tr><td>Ocupantes de cargos dos níveis 2, 3, 4 e 5 do grupo Ocupacional Serviços Públicos de Saúde e cargos correlatos, ocupados por servidores, profissionais de saúde, integrado em quadros especiais, em exercício na SESAB e no HEMOBA</td><td>0,38</td><td>0,50</td></tr>
+<tr><td>Ocupantes de cargos das classes 2 e 3 do Plano de carreira do Servidor Civil</td><td>0,30</td><td>--</td></tr>
+<tr><td>Ocupantes de cargos do nível 1 do grupo Ocupacional Serviços Públicos de Saúde e cargos correlatos, ocupados por servidores, profissionais de saúde, integrado em quadros especiais, em exercício na SESAB e no HEMOBA</td><td>0,26</td><td>0,34</td></tr>
+<tr><td>Ocupantes de cargos da classe 1 do Plano de carreira do Servidor Civil</td><td>0,21</td><td>--</td></tr>
+</table>
 
 ## ANEXO II
 
 Anexo II de acordo com o Decreto nº 8.263 , de 28 de maio de 2002.
 
-<table> <tbody> <tr> <td> <p>Garantia de Percentuais Mínimos da GIQ</p> </td> <td> <p>Percentual (%)</p> </td> </tr> <tr> <td> <p>Auditor em Saúde Pública</p> </td> <td> <p>200</p> </td> </tr> <tr> <td> <p>Médico do Grupo Ocupacional Serviços Públicos de Saúde e cargos correlatos, ocupados por servidores, profissionais de saúde, integrado em quadros especiais, em exercício na SESAB e no HEMOBA</p> </td> <td> <p>100</p> </td> </tr> <tr> <td> <p>Demais ocupantes dos níveis 6 e 7 do grupo Ocupacional Serviços Públicos de Saúde e cargos correlatos, ocupados por servidores, profissionais de saúde, integrado em quadros especiais, em exercício na SESAB e no HEMOBA</p> </td> <td> <p>80</p> </td> </tr> <tr> <td> <p>Ocupantes dos níveis 1, 2, 3, 4 e 5 do grupo Ocupacional Serviços Públicos de Saúde e cargos correlatos, ocupados por servidores, profissionais de saúde, integrado em quadros especiais, em exercício na SESAB e no HEMOBA</p> </td> <td> <p>50</p> </td> </tr> <tr> <td> <p>Demais servidores lotados na Secretaria da Saúde do Estado da Bahia</p> </td> <td> <p>50</p> </td> </tr> </tbody> </table>
+| Garantia de Percentuais Mínimos da GIQ | Percentual (%) |
+| --- | --- |
+| Auditor em Saúde Pública | 200 |
+| Médico do Grupo Ocupacional Serviços Públicos de Saúde e cargos correlatos, ocupados por servidores, profissionais de saúde, integrado em quadros especiais, em exercício na SESAB e no HEMOBA | 100 |
+| Demais ocupantes dos níveis 6 e 7 do grupo Ocupacional Serviços Públicos de Saúde e cargos correlatos, ocupados por servidores, profissionais de saúde, integrado em quadros especiais, em exercício na SESAB e no HEMOBA | 80 |
+| Ocupantes dos níveis 1, 2, 3, 4 e 5 do grupo Ocupacional Serviços Públicos de Saúde e cargos correlatos, ocupados por servidores, profissionais de saúde, integrado em quadros especiais, em exercício na SESAB e no HEMOBA | 50 |
+| Demais servidores lotados na Secretaria da Saúde do Estado da Bahia | 50 |

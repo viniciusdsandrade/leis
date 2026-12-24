@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: Salvador - Bahia<br> 			LOCALIDADE: 1ª Travessa Lima Borges, nº 06, Sítio do Pombal, Pituaçu</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>564.278,1518</p> 			</td> 			<td> 			<p>8.567.169,8048</p> 			</td> 			<td> 			<p>87°27'42,12''</p> 			</td> 			<td> 			<p>9,21</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>564.287,3531</p> 			</td> 			<td> 			<p>8.567.170,2127</p> 			</td> 			<td> 			<p>177°15'57,81''</p> 			</td> 			<td> 			<p>1,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>564.287,4008</p> 			</td> 			<td> 			<p>8.567.169,2138</p> 			</td> 			<td> 			<p>267°27'43,58''</p> 			</td> 			<td> 			<p>9,21</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>564.278,2048</p> 			</td> 			<td> 			<p>8.567.168,8062</p> 			</td> 			<td> 			<p>356°57'42,90''</p> 			</td> 			<td> 			<p>1,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 9,21m²<br> 			Perímetro: 20,42m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Salvador - Bahia<br>LOCALIDADE: 1ª Travessa Lima Borges, nº 06, Sítio do Pombal, Pituaçu</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>564.278,1518</td><td>8.567.169,8048</td><td>87°27'42,12''</td><td>9,21</td></tr>
+<tr><td>V2</td><td>V3</td><td>564.287,3531</td><td>8.567.170,2127</td><td>177°15'57,81''</td><td>1,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>564.287,4008</td><td>8.567.169,2138</td><td>267°27'43,58''</td><td>9,21</td></tr>
+<tr><td>V4</td><td>V1</td><td>564.278,2048</td><td>8.567.168,8062</td><td>356°57'42,90''</td><td>1,00</td></tr>
+<tr><td colspan="6">Área: 9,21m²<br>Perímetro: 20,42m</td></tr>
+</table>

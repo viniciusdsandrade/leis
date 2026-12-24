@@ -43,4 +43,13 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute, Coordenadas e UTM.<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE-07<br> 			MUNICÍPIO: Gandu - Bahia<br> 			LOCALIDADE: Travessa da Ponte, Bairro Matadouro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>446.386,0112</p> 			</td> 			<td> 			<p>8.479.520,5695</p> 			</td> 			<td> 			<p>154º19'01''</p> 			</td> 			<td> 			<p>11,26</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>446.390,8922</p> 			</td> 			<td> 			<p>8.479.510,4198</p> 			</td> 			<td> 			<p>250º09'05''</p> 			</td> 			<td> 			<p>13,91</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>446.377,8053</p> 			</td> 			<td> 			<p>8.479.505,6957</p> 			</td> 			<td> 			<p>336º35'02''</p> 			</td> 			<td> 			<p>2,66</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>446.376,7496</p> 			</td> 			<td> 			<p>8.479.508,1334</p> 			</td> 			<td> 			<p>343º14'02''</p> 			</td> 			<td> 			<p>8,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>446.374,1687</p> 			</td> 			<td> 			<p>8.479.516,7000</p> 			</td> 			<td> 			<p>71º54'19''</p> 			</td> 			<td> 			<p>12,46</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 151,51m²<br> 			Perímetro: 49,24m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Coordenadas e UTM.<br>IMÓVEL: Estação Elevatória de Esgoto - EEE-07<br>MUNICÍPIO: Gandu - Bahia<br>LOCALIDADE: Travessa da Ponte, Bairro Matadouro</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>446.386,0112</td><td>8.479.520,5695</td><td>154º19'01''</td><td>11,26</td></tr>
+<tr><td>V2</td><td>V3</td><td>446.390,8922</td><td>8.479.510,4198</td><td>250º09'05''</td><td>13,91</td></tr>
+<tr><td>V3</td><td>V4</td><td>446.377,8053</td><td>8.479.505,6957</td><td>336º35'02''</td><td>2,66</td></tr>
+<tr><td>V4</td><td>V5</td><td>446.376,7496</td><td>8.479.508,1334</td><td>343º14'02''</td><td>8,95</td></tr>
+<tr><td>V5</td><td>V1</td><td>446.374,1687</td><td>8.479.516,7000</td><td>71º54'19''</td><td>12,46</td></tr>
+<tr><td colspan="6">Área: 151,51m²<br>Perímetro: 49,24m</td></tr>
+</table>

@@ -42,4 +42,15 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong></p> <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p> <p>IMÓVEL: ESTAÇÃO DE TRATAMENTO DE ÁGUA - ETA</p> <p>MUNICÍPIO: ITUBERÁ</p> <p>COMARCA: LAGOA SANTA</p> <p>DATUM: SIRGAS 2000</p> <p>MERID. CENTRAL: 39º W</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância(m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8487519.66</p> </td> <td> <p>478176.77</p> </td> <td> <p>168º31'14"</p> </td> <td> <p>32,46</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8487487.85</p> </td> <td> <p>478183.23</p> </td> <td> <p>257º50'09"</p> </td> <td> <p>4,60</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8487486.88</p> </td> <td> <p>478178.73</p> </td> <td> <p>348º28'02"</p> </td> <td> <p>6,55</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M05</p> </td> <td> <p>8487493.30</p> </td> <td> <p>478177.42</p> </td> <td> <p>258º33'49"</p> </td> <td> <p>13,31</p> </td> </tr> <tr> <td> <p>M05</p> </td> <td> <p>M06</p> </td> <td> <p>8487490.66</p> </td> <td> <p>478164.37</p> </td> <td> <p>351º03'45"</p> </td> <td> <p>26,20</p> </td> </tr> <tr> <td> <p>M06</p> </td> <td> <p>M01</p> </td> <td> <p>8487516.54</p> </td> <td> <p>478160.30</p> </td> <td> <p>79º16'24</p> </td> <td> <p>16,76</p> </td> </tr> <tr> <td colspan="2"> <p>Perímetro: 99,89m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Área Total: 482,21m²         0,048221Ha</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: ESTAÇÃO DE TRATAMENTO DE ÁGUA - ETA<br>MUNICÍPIO: ITUBERÁ<br>COMARCA: LAGOA SANTA<br>DATUM: SIRGAS 2000<br>MERID. CENTRAL: 39º W</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8487519.66</td><td>478176.77</td><td>168º31'14"</td><td>32,46</td></tr>
+<tr><td>M02</td><td>M03</td><td>8487487.85</td><td>478183.23</td><td>257º50'09"</td><td>4,60</td></tr>
+<tr><td>M03</td><td>M04</td><td>8487486.88</td><td>478178.73</td><td>348º28'02"</td><td>6,55</td></tr>
+<tr><td>M04</td><td>M05</td><td>8487493.30</td><td>478177.42</td><td>258º33'49"</td><td>13,31</td></tr>
+<tr><td>M05</td><td>M06</td><td>8487490.66</td><td>478164.37</td><td>351º03'45"</td><td>26,20</td></tr>
+<tr><td>M06</td><td>M01</td><td>8487516.54</td><td>478160.30</td><td>79º16'24</td><td>16,76</td></tr>
+<tr><td colspan="2">Perímetro: 99,89m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Área Total: 482,21m² 0,048221Ha</td><td></td><td></td><td></td></tr>
+</table>

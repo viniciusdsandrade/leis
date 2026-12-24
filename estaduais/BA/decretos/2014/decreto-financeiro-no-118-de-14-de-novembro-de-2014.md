@@ -12,8 +12,6 @@ baixado_em: 2026-10-16
 ---
 # Decreto nº 118, de 14/11/2014
 
-<table> <tbody> <tr> <td> </td> <td> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> </tbody> </table>
-
 DECRETO FINANCEIRO Nº 118 DE 14 DE NOVEMBRO DE 2014
 
 Abre aos Orçamentos Fiscal e da Seguridade Social crédito suplementar, na forma que indica, e dá outras providências.

@@ -49,4 +49,13 @@ A área tem como P.A. (Ponto de Amarração), o Marco Geodésico de 3ª ordem n�
 
 A partir daí os seguintes Rumos Verdadeiros, Comprimentos e Coordenadas, conforme descrição abaixo:
 
-<table> <tbody> <tr> <td rowspan="2"> <p>EST.</p> </td> <td rowspan="2"> <p>RUMO</p> </td> <td rowspan="2"> <p>DIST.</p> </td> <td colspan="2"> <p>COORDENADAS</p> </td> <td rowspan="2"> <p>MUNICÍPIO</p> </td> </tr> <tr> <td> <p>GEOGRÁFICAS</p> </td> <td> <p>U.T.M.</p> </td> </tr> <tr> <td> <p>P.A.</p> </td> <td> <p>-</p> </td> <td> <p>-</p> </td> <td> <p>11°05'35"S<br> 41°24'38"W</p> </td> <td> <p>8.772.662, 35N<br> 236.668, 05E</p> </td> <td> <p>João Dourado</p> </td> </tr> <tr> <td> <p>V.1</p> </td> <td> <p>70ºNE</p> </td> <td> <p>4.000m</p> </td> <td> <p>11°04'51"S<br> 41°22'34"W</p> </td> <td> <p>8.774.030, 43N<br> 240.426, 82E</p> </td> <td> <p>João Dourado e Morro do Chapéu</p> </td> </tr> <tr> <td> <p>V.2</p> </td> <td> <p>20ºNW</p> </td> <td> <p>17.000m</p> </td> <td> <p>10°56'10"S<br> 41°25'41"W</p> </td> <td> <p>8.790.005, 21N<br> 234.612, 48E</p> </td> <td> <p>Morro do Chapéu</p> </td> </tr> <tr> <td> <p>V.3</p> </td> <td> <p>70ºSW.</p> </td> <td> <p>7.000m</p> </td> <td> <p>10°57'26"S<br> 41°29'18"W</p> </td> <td> <p>8.787.611, 07N<br> 228.034, 63E</p> </td> <td> <p>Morro do Chapéu</p> </td> </tr> <tr> <td> <p>V.4</p> </td> <td> <p>20ºSE</p> </td> <td> <p>17.000m</p> </td> <td> <p>11°06'07"S<br> 41°26'11"W</p> </td> <td> <p>8.771.636, 29N<br> 233.848, 97E</p> </td> <td> <p>Morro do Chapéu, São Gabriel e João Dourado</p> </td> </tr> <tr> <td> <p>P.A.</p> </td> <td> <p>70ºNE</p> </td> <td> <p>3.000m</p> </td> <td> <p>11°05'35"S<br> 41°24'38"W</p> </td> <td> <p>8.772.662, 35N<br> 236.668, 05E</p> </td> <td> <p>João Dourado</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td rowspan="2">EST.</td><td rowspan="2">RUMO</td><td rowspan="2">DIST.</td><td colspan="2">COORDENADAS</td><td rowspan="2">MUNICÍPIO</td></tr>
+<tr><td>GEOGRÁFICAS</td><td>U.T.M.</td></tr>
+<tr><td>P.A.</td><td>-</td><td>-</td><td>11°05'35"S<br>41°24'38"W</td><td>8.772.662, 35N<br>236.668, 05E</td><td>João Dourado</td></tr>
+<tr><td>V.1</td><td>70ºNE</td><td>4.000m</td><td>11°04'51"S<br>41°22'34"W</td><td>8.774.030, 43N<br>240.426, 82E</td><td>João Dourado e Morro do Chapéu</td></tr>
+<tr><td>V.2</td><td>20ºNW</td><td>17.000m</td><td>10°56'10"S<br>41°25'41"W</td><td>8.790.005, 21N<br>234.612, 48E</td><td>Morro do Chapéu</td></tr>
+<tr><td>V.3</td><td>70ºSW.</td><td>7.000m</td><td>10°57'26"S<br>41°29'18"W</td><td>8.787.611, 07N<br>228.034, 63E</td><td>Morro do Chapéu</td></tr>
+<tr><td>V.4</td><td>20ºSE</td><td>17.000m</td><td>11°06'07"S<br>41°26'11"W</td><td>8.771.636, 29N<br>233.848, 97E</td><td>Morro do Chapéu, São Gabriel e João Dourado</td></tr>
+<tr><td>P.A.</td><td>70ºNE</td><td>3.000m</td><td>11°05'35"S<br>41°24'38"W</td><td>8.772.662, 35N<br>236.668, 05E</td><td>João Dourado</td></tr>
+</table>

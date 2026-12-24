@@ -43,4 +43,11 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: Itiúba - Bahia<br> 			LOCALIDADE: Rua Isabel Simões de Freitas, nº 43, Bairro Padre Eduardo Clemente</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>405.975,447</p> 			</td> 			<td> 			<p>8.818.587,627</p> 			</td> 			<td> 			<p>118°40'16"</p> 			</td> 			<td> 			<p>4,50 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>405.979,395</p> 			</td> 			<td> 			<p>8.818.585,468</p> 			</td> 			<td> 			<p>241°06'32"</p> 			</td> 			<td> 			<p>7,69 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>405.972,663</p> 			</td> 			<td> 			<p>8.818.581,753</p> 			</td> 			<td> 			<p>25°21'23"</p> 			</td> 			<td> 			<p>6,50 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 14,60m²<br> 			Perímetro: 18,69m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Itiúba - Bahia<br>LOCALIDADE: Rua Isabel Simões de Freitas, nº 43, Bairro Padre Eduardo Clemente</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>405.975,447</td><td>8.818.587,627</td><td>118°40'16"</td><td>4,50</td></tr>
+<tr><td>V2</td><td>V3</td><td>405.979,395</td><td>8.818.585,468</td><td>241°06'32"</td><td>7,69</td></tr>
+<tr><td>V3</td><td>V1</td><td>405.972,663</td><td>8.818.581,753</td><td>25°21'23"</td><td>6,50</td></tr>
+<tr><td colspan="6">Área: 14,60m²<br>Perímetro: 18,69m</td></tr>
+</table>

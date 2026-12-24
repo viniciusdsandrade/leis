@@ -44,8 +44,22 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="6">   <p>Dário Meira - Ponto Novo</p>   <p>Área - 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>390129,5</p>   </td>   <td>   <p>8418882,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>390122,5</p>   </td>   <td>   <p>8418882,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>390122,5</p>   </td>   <td>   <p>8418875,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>390129,5</p>   </td>   <td>   <p>8418875,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Dário Meira - Ponto Novo<br>Área - 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>390129,5</td><td>8418882,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>390122,5</td><td>8418882,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>390122,5</td><td>8418875,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>390129,5</td><td>8418875,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="6">   <p>Dário Meira - Ponto Novo</p>   <p>Área - 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>389962,5</p>   </td>   <td>   <p>8417928,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>389955,5</p>   </td>   <td>   <p>8417928,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>389955,5</p>   </td>   <td>   <p>8417921,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>389962,5</p>   </td>   <td>   <p>8417921,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Dário Meira - Ponto Novo<br>Área - 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>389962,5</td><td>8417928,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>389955,5</td><td>8417928,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>389955,5</td><td>8417921,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>389962,5</td><td>8417921,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

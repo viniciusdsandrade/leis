@@ -22,7 +22,13 @@ D E C R E T A
 
 **Art. 1º** - Fica alterado, na conformidade do quadro em anexo que integra o presente Decreto, o 2º Plano Trimestral de Aplicação da Secretaria abaixo indicada:
 
-<table>  <tr>   <td colspan="5">   <p>(R$ 1,00)</p>   </td>  </tr>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA/ÓRGÃO</p>   </td>   <td colspan="3">   <p>RECURSOS ACUMULADOS DO 2º PTA</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p>17.00</p>   </td>   <td>   <p>PLANEJAMENTO, CIÊNCIA E TECNOLOGIA</p>   </td>   <td>   <p>                 7.430.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>                 7.430.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>107.821.662</p>   </td>   <td>   <p>94.647.867</p>   </td>   <td>   <p>202.469.529</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">(R$ 1,00)</td></tr>
+<tr><td>CÓDIGO</td><td>SECRETARIA/ÓRGÃO</td><td colspan="3">RECURSOS ACUMULADOS DO 2º PTA</td></tr>
+<tr><td></td><td></td><td>ORDINÁRIOS</td><td>VINCULADOS</td><td>TOTAL</td></tr>
+<tr><td>17.00</td><td>PLANEJAMENTO, CIÊNCIA E TECNOLOGIA</td><td>7.430.000</td><td></td><td>7.430.000</td></tr>
+<tr><td></td><td>ACUMULADO DO ESTADO</td><td>107.821.662</td><td>94.647.867</td><td>202.469.529</td></tr>
+</table>
 
 Art. 2º- Os demais projetos e atividades constantes do Plano Trimestral de Aplicação, continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 

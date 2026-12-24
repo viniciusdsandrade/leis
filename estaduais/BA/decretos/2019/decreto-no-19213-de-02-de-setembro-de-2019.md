@@ -42,6 +42,28 @@ Marcus Benício Foltz Cavalcanti
 
 Secretário de Infraestrutura
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO I<br> 			VÉRTICES DA PONTE</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>Longitude</p> 			</td> 			<td> 			<p>Latitude</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>704.417,00</p> 			</td> 			<td> 			<p>8.774.641,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>704.423,00</p> 			</td> 			<td> 			<p>8.774.658,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>704.453,00</p> 			</td> 			<td> 			<p>8.774.715,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>704.456,00</p> 			</td> 			<td> 			<p>8.774.722,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>704.418,00</p> 			</td> 			<td> 			<p>8.774.640,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>704.426,00</p> 			</td> 			<td> 			<p>8.774.659,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>704.449,00</p> 			</td> 			<td> 			<p>8.774.714,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>704.455,00</p> 			</td> 			<td> 			<p>8.774.722,00</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO I<br>VÉRTICES DA PONTE</td></tr>
+<tr><td>Vértice</td><td>Longitude</td><td>Latitude</td></tr>
+<tr><td>1</td><td>704.417,00</td><td>8.774.641,00</td></tr>
+<tr><td>2</td><td>704.423,00</td><td>8.774.658,00</td></tr>
+<tr><td>3</td><td>704.453,00</td><td>8.774.715,00</td></tr>
+<tr><td>4</td><td>704.456,00</td><td>8.774.722,00</td></tr>
+<tr><td>5</td><td>704.418,00</td><td>8.774.640,00</td></tr>
+<tr><td>6</td><td>704.426,00</td><td>8.774.659,00</td></tr>
+<tr><td>7</td><td>704.449,00</td><td>8.774.714,00</td></tr>
+<tr><td>8</td><td>704.455,00</td><td>8.774.722,00</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO II<br> 			VÉRTICES DA PRAÇA DE PEDÁGIO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>Longitude</p> 			</td> 			<td> 			<p>Latitude</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>706.797,00</p> 			</td> 			<td> 			<p>8.773.476,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>706.804,00</p> 			</td> 			<td> 			<p>8.773.493,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>706.829,00</p> 			</td> 			<td> 			<p>8.773.547,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>706.833,00</p> 			</td> 			<td> 			<p>8.773.557,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>707.248,00</p> 			</td> 			<td> 			<p>8.773.255,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>707.257,00</p> 			</td> 			<td> 			<p>8.773.271,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>707.281,00</p> 			</td> 			<td> 			<p>8.773.326,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>707.286,00</p> 			</td> 			<td> 			<p>8.773.335,00</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO II<br>VÉRTICES DA PRAÇA DE PEDÁGIO</td></tr>
+<tr><td>Vértice</td><td>Longitude</td><td>Latitude</td></tr>
+<tr><td>9</td><td>706.797,00</td><td>8.773.476,00</td></tr>
+<tr><td>10</td><td>706.804,00</td><td>8.773.493,00</td></tr>
+<tr><td>11</td><td>706.829,00</td><td>8.773.547,00</td></tr>
+<tr><td>12</td><td>706.833,00</td><td>8.773.557,00</td></tr>
+<tr><td>13</td><td>707.248,00</td><td>8.773.255,00</td></tr>
+<tr><td>14</td><td>707.257,00</td><td>8.773.271,00</td></tr>
+<tr><td>15</td><td>707.281,00</td><td>8.773.326,00</td></tr>
+<tr><td>16</td><td>707.286,00</td><td>8.773.335,00</td></tr>
+</table>

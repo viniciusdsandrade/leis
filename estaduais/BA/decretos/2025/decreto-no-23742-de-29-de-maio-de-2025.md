@@ -47,4 +47,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação da Unidade Escolar<br> 			ÁREA: 10.234,29 m²<br> 			LOCALIDADE: Pista Marginal Rodovia BR 110<br> 			MUNICÍPIO: Nova Soure - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8.756.876,677</p> 			</td> 			<td> 			<p>557.353,424</p> 			</td> 			<td> 			<p>130°58'50"</p> 			</td> 			<td> 			<p>90,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8.756.817,008</p> 			</td> 			<td> 			<p>557.422,113</p> 			</td> 			<td> 			<p>226°20'12"</p> 			</td> 			<td> 			<p>121,46</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8.756.733,149</p> 			</td> 			<td> 			<p>557.334,247</p> 			</td> 			<td> 			<p>318°45'14''</p> 			</td> 			<td> 			<p>86,80</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8.756.798,415</p> 			</td> 			<td> 			<p>557.277,018</p> 			</td> 			<td> 			<p>44°18'45''</p> 			</td> 			<td> 			<p>109,37</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 10.234,29m²</p>  			<p>Perímetro: 408,62m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação da Unidade Escolar<br>ÁREA: 10.234,29 m²<br>LOCALIDADE: Pista Marginal Rodovia BR 110<br>MUNICÍPIO: Nova Soure - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8.756.876,677</td><td>557.353,424</td><td>130°58'50"</td><td>90,99</td></tr>
+<tr><td>P-02</td><td>8.756.817,008</td><td>557.422,113</td><td>226°20'12"</td><td>121,46</td></tr>
+<tr><td>P-03</td><td>8.756.733,149</td><td>557.334,247</td><td>318°45'14''</td><td>86,80</td></tr>
+<tr><td>P-04</td><td>8.756.798,415</td><td>557.277,018</td><td>44°18'45''</td><td>109,37</td></tr>
+<tr><td colspan="5">Área Total: 10.234,29m²<br>Perímetro: 408,62m</td></tr>
+</table>

@@ -30,4 +30,12 @@ PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 28 de junho de 1985.
 
 ANEXO ÚNICO
 
-<table> <tbody> <tr> <td> <p>SÍMBOLOS</p> </td> <td> <p>PERCENTUAL</p> </td> </tr> <tr> <td> <p>DAS-4</p> </td> <td> <p>150%</p> </td> </tr> <tr> <td> <p>DAS-3</p> </td> <td> <p>130%</p> </td> </tr> <tr> <td> <p>DAS-2</p> </td> <td> <p>120%</p> </td> </tr> <tr> <td> <p>DAS-1</p> </td> <td> <p>110%</p> </td> </tr> <tr> <td> <p>3 - F</p> </td> <td> <p>150%</p> </td> </tr> <tr> <td> <p>2 - F</p> </td> <td> <p>140%</p> </td> </tr> <tr> <td> <p>1 - F</p> </td> <td> <p>120%</p> </td> </tr> </tbody> </table>
+| SÍMBOLOS | PERCENTUAL |
+| --- | --- |
+| DAS-4 | 150% |
+| DAS-3 | 130% |
+| DAS-2 | 120% |
+| DAS-1 | 110% |
+| 3 - F | 150% |
+| 2 - F | 140% |
+| 1 - F | 120% |

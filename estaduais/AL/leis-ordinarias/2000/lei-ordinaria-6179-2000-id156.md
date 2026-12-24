@@ -167,4 +167,10 @@ Governador
 
 **Quadro de Cargos e Funções de Confiança**
 
-<table>   <tbody>     <tr>       <td>         <p><strong>CARGO/FUNÇÃO</strong></p>       </td>       <td>         <p><strong>SÍMBOLO</strong></p>       </td>       <td>         <p><strong>QUANTIDADE</strong></p>       </td>       <td>         <p><strong>VALOR UNITÁRIO</strong></p>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>Chefe da Casa Militar</p>       </td>       <td>         <p>SE-1</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>6.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Subchefe da Casa Militar</p>       </td>       <td>         <p>FG-1</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>271,00</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Seção</p>       </td>       <td>         <p>FG-3</p>       </td>       <td>         <p>04</p>       </td>       <td>         <p>203,00</p>       </td>     </tr>     <tr>       <td>         <p>Ajudante de Ordens do Governador</p>       </td>       <td>         <p>FG-4</p>       </td>       <td>         <p>02</p>       </td>       <td>         <p>169,00</p>       </td>     </tr>     <tr>       <td>         <p>Adjunto ao Chefe da Casa Militar</p>       </td>       <td>         <p>FG-4</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>169,00</p>       </td>     </tr>   </tbody> </table>
+| **CARGO/FUNÇÃO** | **SÍMBOLO** | **QUANTIDADE** | **VALOR UNITÁRIO** |
+| --- | --- | --- | --- |
+| Chefe da Casa Militar | SE-1 | 01 | 6.000,00 |
+| Subchefe da Casa Militar | FG-1 | 01 | 271,00 |
+| Chefe de Seção | FG-3 | 04 | 203,00 |
+| Ajudante de Ordens do Governador | FG-4 | 02 | 169,00 |
+| Adjunto ao Chefe da Casa Militar | FG-4 | 01 | 169,00 |

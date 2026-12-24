@@ -48,4 +48,410 @@ Secretário da Saúde
 
 ANEXO ÚNICO
 
-<table>  <tr>   <td>   <p>EQUIPAMENTO</p>   </td>   <td>   <p>Nº SÉRIE</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR DE TRANSPORTE COM MÓDULOS:   PNI;SPO2;ECG;TEMP;RESP DX-2020</p>   </td>   <td>   <p>41500035</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR DE TRANSPORTE COM MÓDULOS:   PNI;SPO2;ECG;TEMP;RESP DX-2020</p>   </td>   <td>   <p>41500114</p>   </td>  </tr>  <tr>   <td>   <p>MÓDULO DE BATERIA</p>   </td>   <td>   <p>0 61700978</p>   </td>  </tr>  <tr>   <td>   <p>MÓDULO DE BATERIA</p>   </td>   <td>   <p>0 61700987</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301706</p>   </td>  </tr>  <tr>   <td>   <p>DESFIBRILADOR TEC-5531K</p>   </td>   <td>   <p>574</p>   </td>  </tr>  <tr>   <td>   <p>DESFIBRILADOR TEC-5531K</p>   </td>   <td>   <p>941</p>   </td>  </tr>  <tr>   <td>   <p>DESFIBRILADOR TEC-5531K</p>   </td>   <td>   <p>943</p>   </td>  </tr>  <tr>   <td>   <p>DESFIBRILADOR TEC-5531K</p>   </td>   <td>   <p>957</p>   </td>  </tr>  <tr>   <td>   <p>DESFIBRILADOR TEC-5531K</p>   </td>   <td>   <p>969</p>   </td>  </tr>  <tr>   <td>   <p>DESFIBRILADOR TEC-5531K</p>   </td>   <td>   <p>970</p>   </td>  </tr>  <tr>   <td>   <p>DESFIBRILADOR TEC-5531K</p>   </td>   <td>   <p>975</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR DE TRANSPORTE COM MÓDULOS:   PNI;SPO2;ECG;TEMP;RESP DX-2020</p>   </td>   <td>   <p>65301852</p>   </td>  </tr>  <tr>   <td>   <p>ELETROCARDIÓGRAFO DX-00203-0</p>   </td>   <td>   <p>0 60306712</p>   </td>  </tr>  <tr>   <td>   <p>ELETROCARDIÓGRAFO DX-00203-0</p>   </td>   <td>   <p>0 60306713</p>   </td>  </tr>  <tr>   <td>   <p>ELETROCARDIÓGRAFO DX-00203-0</p>   </td>   <td>   <p>0 60306737</p>   </td>  </tr>  <tr>   <td>   <p>ELETROCARDIÓGRAFO DX-00203-0</p>   </td>   <td>   <p>0 60306739</p>   </td>  </tr>  <tr>   <td>   <p>ELETROCARDIÓGRAFO DX-00203-0</p>   </td>   <td>   <p>0 60306744</p>   </td>  </tr>  <tr>   <td>   <p>ELETROCARDIÓGRAFO DX-00203-0</p>   </td>   <td>   <p>0 60306749</p>   </td>  </tr>  <tr>   <td>   <p>ELETROCARDIÓGRAFO DX-00203-0</p>   </td>   <td>   <p>0 60306755</p>   </td>  </tr>  <tr>   <td>   <p>ELETROCARDIÓGRAFO DX-00203-0</p>   </td>   <td>   <p>0 60306756</p>   </td>  </tr>  <tr>   <td>   <p>ELETROCARDIÓGRAFO DX-00203-0</p>   </td>   <td>   <p>0 60306768</p>   </td>  </tr>  <tr>   <td>   <p>ESPIRÔMETRO</p>   </td>   <td>   <p>65301852</p>   </td>  </tr>  <tr>   <td>   <p>ESPIRÔMETRO</p>   </td>   <td>   <p>65301853</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301723</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301788</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301801</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301806</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301809</p>   </td>  </tr>  <tr>   <td>   <p>ARCO C DIGITAL</p>   </td>   <td>   <p>0075-003-062</p>   </td>  </tr>  <tr>   <td>   <p>HEMOGASOMETRO ABL 715</p>   </td>   <td>   <p>441R0681N009</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AFT 05332</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AFT 05368</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AFT 05373</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AFT 05398</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AFT 05418</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01227</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01240</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01351</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR AVEA</p>   </td>   <td>   <p>AGV 01386</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR AVEA</p>   </td>   <td>   <p>AGV 01397</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR AVEA</p>   </td>   <td>   <p>AGV 01398</p>   </td>  </tr>  <tr>   <td>   <p>TOMÓGRAFO COMP. C/ DRY E PROCESSADOR DE IMAGEM   MULTISLICE 64</p>   </td>   <td>   <p>HCA0662228</p>   </td>  </tr>  <tr>   <td>   <p>USG C/DOPPLER, COLOR E ECO</p>   </td>   <td>   <p>P6525477</p>   </td>  </tr>  <tr>   <td>   <p>USG C/ DOPPLER, COLOR E ECO</p>   </td>   <td>   <p>P6535710</p>   </td>  </tr>  <tr>   <td>   <p>USG C/ DOPPLER, COLOR E ECO</p>   </td>   <td>   <p>P6535713</p>   </td>  </tr>  <tr>   <td>   <p>CARRO DE ANESTESIA</p>   </td>   <td>   <p>SP20106-66</p>   </td>  </tr>  <tr>   <td>   <p>CARRO DE ANESTESIA</p>   </td>   <td>   <p>SP20106-68</p>   </td>  </tr>  <tr>   <td>   <p>ELETROCARDIÓGRAFO DX-00203-0</p>   </td>   <td>   <p>0 60306714</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301777</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301811</p>   </td>  </tr>  <tr>   <td>   <p>CENTRAL DE MONITORAÇÃO DX-2020</p>   </td>   <td>   <p>230</p>   </td>  </tr>  <tr>   <td>   <p>DESFIBRILADOR TEC-5531K</p>   </td>   <td>   <p>965</p>   </td>  </tr>  <tr>   <td>   <p>DESFIBRILADOR TEC-5531K</p>   </td>   <td>   <p>973</p>   </td>  </tr>  <tr>   <td>   <p>ESPIRÔMETRO</p>   </td>   <td>   <p>65301854</p>   </td>  </tr>  <tr>   <td>   <p>BISTURI ELÉTRICO SS-501S</p>   </td>   <td>   <p>1492</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR DE TRANSPORTE COM MÓDULOS:   PNI;SPO2;ECG;TEMP;RESP DX-2020</p>   </td>   <td>   <p>41500086</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR DE TRANSPORTE COM MÓDULOS:   PNI;SPO2;ECG;TEMP;RESP DX-2020</p>   </td>   <td>   <p>61500567</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR DE TRANSPORTE COM MÓDULOS:   PNI;SPO2;ECG;TEMP;RESP DX-2020</p>   </td>   <td>   <p>61500569</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR DE TRANSPORTE COM MÓDULOS:   PNI;SPO2;ECG;TEMP;RESP DX-2020</p>   </td>   <td>   <p>65301853</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301557</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301617</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301632</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301642</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301650</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301660</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301673</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301682</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301695</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301702</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301704</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301709</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301720</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301724</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301728</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301729</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301730</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301731</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301732</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PINV;SATO2;ECG;CAPNOGRAFIA,TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301754</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301767</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301776</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301782</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301783</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301785</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301786</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301803</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301805</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301808</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301810</p>   </td>  </tr>  <tr>   <td>   <p>MÓDULO DE BATERIA</p>   </td>   <td>   <p>0 61700899</p>   </td>  </tr>  <tr>   <td>   <p>MÓDULO DE BATERIA</p>   </td>   <td>   <p>0 61700905</p>   </td>  </tr>  <tr>   <td>   <p>MÓDULO DE BATERIA</p>   </td>   <td>   <p>0 61700989</p>   </td>  </tr>  <tr>   <td>   <p>TOMÓGRAFO COMP. C/ DRY E PROCESSADOR D EIMAGEM   HELICOIDAL</p>   </td>   <td>   <p>6KA0675127</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01229</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01231</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01233</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01244</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01248</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01252</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01288</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01289</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01293</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01294</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01301</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01317</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01333</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01334</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01338</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01341</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01354</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR DE TRANSPORTE VELA</p>   </td>   <td>   <p>AGT 01374</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR AVEA</p>   </td>   <td>   <p>AGV 01273</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR AVEA</p>   </td>   <td>   <p>AGV 01310</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR AVEA</p>   </td>   <td>   <p>AGV 01311</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR AVEA</p>   </td>   <td>   <p>AGV 01315</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR AVEA</p>   </td>   <td>   <p>AGV 01320</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR AVEA</p>   </td>   <td>   <p>AGV 01344</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR AVEA</p>   </td>   <td>   <p>AGV 01360</p>   </td>  </tr>  <tr>   <td>   <p>CARRO DE ANESTESIA</p>   </td>   <td>   <p>SP20106-61</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301613</p>   </td>  </tr>  <tr>   <td>   <p>ELETROCARDIÓGRAFO DX-00203-0</p>   </td>   <td>   <p>0 60306797</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301804</p>   </td>  </tr>  <tr>   <td>   <p>USG C/ DOPPLER,COLOR</p>   </td>   <td>   <p>P6525636</p>   </td>  </tr>  <tr>   <td>   <p>HEMOGASOMETRO ABL 735</p>   </td>   <td>   <p>441R0681N005</p>   </td>  </tr>  <tr>   <td>   <p>BISTURI ELÉTRICO SS-501S</p>   </td>   <td>   <p>1494</p>   </td>  </tr>  <tr>   <td>   <p>ELETROCARDIÓGRAFO DX-00203-0</p>   </td>   <td>   <p>0 60306802</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301641</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301781</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301790</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301796</p>   </td>  </tr>  <tr>   <td>   <p>CENTRAL DE MONITORAÇÃO DX-2020</p>   </td>   <td>   <p>229</p>   </td>  </tr>  <tr>   <td>   <p>DESFIBRILADOR TEC-5531K</p>   </td>   <td>   <p>944</p>   </td>  </tr>  <tr>   <td>   <p>DESFIBRILADOR TEC-5531K</p>   </td>   <td>   <p>962</p>   </td>  </tr>  <tr>   <td>   <p>DESFIBRILADOR TEC-5531K</p>   </td>   <td>   <p>963</p>   </td>  </tr>  <tr>   <td>   <p>DESFIBRILADOR TEC-5531K</p>   </td>   <td>   <p>964</p>   </td>  </tr>  <tr>   <td>   <p>DESFIBRILADOR TEC-5531K</p>   </td>   <td>   <p>967</p>   </td>  </tr>  <tr>   <td>   <p>DESFIBRILADOR TEC-5531K</p>   </td>   <td>   <p>971</p>   </td>  </tr>  <tr>   <td>   <p>DESFIBRILADOR TEC-5531K</p>   </td>   <td>   <p>972</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR DE TRANSPORTE COM MÓDULOS:   PNI;SPO2;ECG;TEMP;RESP DX-2020</p>   </td>   <td>   <p>41500085</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR DE TRANSPORTE COM MÓDULOS:   PNI;SPO2;ECG;TEMP;RESP DX-2020</p>   </td>   <td>   <p>61500563</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR DE TRANSPORTE COM MÓDULOS:   PNI;SPO2;ECG;TEMP;RESP DX-2020</p>   </td>   <td>   <p>61500566</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR DE TRANSPORTE COM MÓDULOS:   PNI;SPO2;ECG;TEMP;RESP DX-2020</p>   </td>   <td>   <p>61500568</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR DE TRANSPORTE COM MÓDULOS:   PNI;SPO2;ECG;TEMP;RESP DX-2020</p>   </td>   <td>   <p>65301854</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR DE TRANSPORTE COM MÓDULOS:   PNI;SPO2;ECG;TEMP;RESP DX-2020</p>   </td>   <td>   <p>0 51301303</p>   </td>  </tr>  <tr>   <td>   <p>ELETROCARDIÓGRAFO DX-00203-0</p>   </td>   <td>   <p>0 60306735</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301558</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301560</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301565</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301608</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301610</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301615</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301619</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301634</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301651</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301655</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301656</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301662</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301663</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301666</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301668</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301677</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301683</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301692</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301694</p>   </td>  </tr>  <tr>   <td>   <p>MÓDULO DE BATERIA</p>   </td>   <td>   <p>0 61700902</p>   </td>  </tr>  <tr>   <td>   <p>MÓDULO DE BATERIA</p>   </td>   <td>   <p>0 61700903</p>   </td>  </tr>  <tr>   <td>   <p>MÓDULO DE BATERIA</p>   </td>   <td>   <p>0 61700908</p>   </td>  </tr>  <tr>   <td>   <p>MÓDULO DE BATERIA</p>   </td>   <td>   <p>0 61700976</p>   </td>  </tr>  <tr>   <td>   <p>HEMOGASOMETRO ABL 735</p>   </td>   <td>   <p>441R0544N003</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01236</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01250</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01251</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01268</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01281</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01302</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01306</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01320</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01345</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR DE TRANSPORTE VELA</p>   </td>   <td>   <p>AGT 01365</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR DE TRANSPORTE VELA</p>   </td>   <td>   <p>AGT 01367</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR DE TRANSPORTE VELA</p>   </td>   <td>   <p>AGT 01380</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR DE TRANSPORTE VELA</p>   </td>   <td>   <p>AGT 01385</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR DE TRANSPORTE VELA</p>   </td>   <td>   <p>AGT 01395</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR DE TRANSPORTE VELA</p>   </td>   <td>   <p>AGT 05439</p>   </td>  </tr>  <tr>   <td>   <p>USG C/ DOPLLER, COLOR E ECO</p>   </td>   <td>   <p>P6535711</p>   </td>  </tr>  <tr>   <td>   <p>BISTURI ELÉTRICO SS-501S</p>   </td>   <td>   <p>1504</p>   </td>  </tr>  <tr>   <td>   <p>ELETROCARDIÓGRAFO DX-00203-0</p>   </td>   <td>   <p>0 60306732</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301630</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301631</p>   </td>  </tr>  <tr>   <td>   <p>BISTURI ELÉTRICO SS-501S</p>   </td>   <td>   <p>1500</p>   </td>  </tr>  <tr>   <td>   <p>ELETROCARDIÓGRAFO DX-00203-0</p>   </td>   <td>   <p>0 60306733</p>   </td>  </tr>  <tr>   <td>   <p>RAIO-X 300MA COM PROCESSADORA AUTOMÁTICA COMPLETA</p>   </td>   <td>   <p>0117-001-024</p>   </td>  </tr>  <tr>   <td>   <p>ELETROCARDIÓGRAFO DX-00203-0</p>   </td>   <td>   <p>0 60306800</p>   </td>  </tr>  <tr>   <td>   <p>USG C/ DOPPLER,COLOR</p>   </td>   <td>   <p>P6535650</p>   </td>  </tr>  <tr>   <td>   <p>RAIO-X 300MA COM PROCESSADORA AUTOMÁTICA COMPLETA</p>   </td>   <td>   <p>0117-001-032</p>   </td>  </tr>  <tr>   <td>   <p>BISTURI ELÉTRICO SS-501S</p>   </td>   <td>   <p>1506</p>   </td>  </tr>  <tr>   <td>   <p>ELETROCARDIÓGRAFO DX-00203-0</p>   </td>   <td>   <p>0 60306805</p>   </td>  </tr>  <tr>   <td>   <p>RAIO-X 300MA COM PROCESSADORA AUTOMÁTICA COMPLETA</p>   </td>   <td>   <p>0117-001-033</p>   </td>  </tr>  <tr>   <td>   <p>BISTURI ELÉTRICO SS-501S</p>   </td>   <td>   <p>1499</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR DE TRANSPORTE COM MÓDULOS:   PNI;SPO2;ECG;TEMP;RESP DX-2020</p>   </td>   <td>   <p>0 51301302</p>   </td>  </tr>  <tr>   <td>   <p>ELETROCARDIÓGRAFO DX-00203-0</p>   </td>   <td>   <p>0 60306731</p>   </td>  </tr>  <tr>   <td>   <p>ELETROCARDIÓGRAFO DX-00203-0</p>   </td>   <td>   <p>0 60306787</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301531</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301556</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301633</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301654</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301679</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301680</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301691</p>   </td>  </tr>  <tr>   <td>   <p>RAIO-X 300MA COM PROCESSADORA AUTOMÁTICA COMPLETA</p>   </td>   <td>   <p>0117-001-034</p>   </td>  </tr>  <tr>   <td>   <p>RAIO-X 600MA COM PROCESSADORA AUTOMÁTICA COMPLETA</p>   </td>   <td>   <p>0124-001-080</p>   </td>  </tr>  <tr>   <td>   <p>HEMOGASOMETRO ABL 715</p>   </td>   <td>   <p>441R0681N006</p>   </td>  </tr>  <tr>   <td>   <p>CARRO DE ANESTESIA</p>   </td>   <td>   <p>SP20106-65</p>   </td>  </tr>  <tr>   <td>   <p>CARRO DE ANESTESIA</p>   </td>   <td>   <p>SP20106-67</p>   </td>  </tr>  <tr>   <td>   <p>BISTURI ELÉTRICO SS-501S</p>   </td>   <td>   <p>1497</p>   </td>  </tr>  <tr>   <td>   <p>ELETROCARDIÓGRAFO DX-00203-0</p>   </td>   <td>   <p>0 60306793</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301769</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301834</p>   </td>  </tr>  <tr>   <td>   <p>USG C/ DOPPLER,COLOR</p>   </td>   <td>   <p>P6535654</p>   </td>  </tr>  <tr>   <td>   <p>BISTURI ELÉTRICO SS-501S</p>   </td>   <td>   <p>1502</p>   </td>  </tr>  <tr>   <td>   <p>ELETROCARDIÓGRAFO DX-00203-0</p>   </td>   <td>   <p>0 60306790</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301719</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301721</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301773</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301842</p>   </td>  </tr>  <tr>   <td>   <p>ARCO C DIGITAL</p>   </td>   <td>   <p>0075-003-063</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01243</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01332</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01349</p>   </td>  </tr>  <tr>   <td>   <p>USG TRANSESOFÁGICO</p>   </td>   <td>   <p>P6535709</p>   </td>  </tr>  <tr>   <td>   <p>CARRO DE ANESTESIA</p>   </td>   <td>   <p>SP20106-63</p>   </td>  </tr>  <tr>   <td>   <p>BISTURI ELÉTRICO SS-501S</p>   </td>   <td>   <p>1505</p>   </td>  </tr>  <tr>   <td>   <p>ELETROCARDIÓGRAFO DX-00203-0</p>   </td>   <td>   <p>0 60306741</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301629</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301771</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301784</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301789</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301795</p>   </td>  </tr>  <tr>   <td>   <p>RAIO-X 300MA COM PROCESSADORA AUTOMÁTICA COMPLETA</p>   </td>   <td>   <p>0117-001-035</p>   </td>  </tr>  <tr>   <td>   <p>RAIO-X 600MA COM PROCESSADORA AUTOMÁTICA COMPLETA</p>   </td>   <td>   <p>0124-001-076</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01284</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01313</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01352</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR DE TRANSPORTE VELA</p>   </td>   <td>   <p>AGT 01369</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR DE TRANSPORTE VELA</p>   </td>   <td>   <p>AGT 01376</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR AVEA</p>   </td>   <td>   <p>AGV 01326</p>   </td>  </tr>  <tr>   <td>   <p>CARRO DE ANESTESIA</p>   </td>   <td>   <p>SP20106-64</p>   </td>  </tr>  <tr>   <td>   <p>ELETROCARDIÓGRAFO DX-00203-0</p>   </td>   <td>   <p>0 60306734</p>   </td>  </tr>  <tr>   <td>   <p>USG C/ DOPPLER,COLOR</p>   </td>   <td>   <p>P6535653</p>   </td>  </tr>  <tr>   <td>   <p>BISTURI ELÉTRICO SS-501S</p>   </td>   <td>   <p>1507</p>   </td>  </tr>  <tr>   <td>   <p>ELETROCARDIÓGRAFO DX-00203-0</p>   </td>   <td>   <p>0 60306757</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301561</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301588</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301726</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301764</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301765</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301812</p>   </td>  </tr>  <tr>   <td>   <p>ARCO C DIGITAL</p>   </td>   <td>   <p>0075-003-068</p>   </td>  </tr>  <tr>   <td>   <p>RAIO-X 300MA COM PROCESSADORA AUTOMÁTICA COMPLETA</p>   </td>   <td>   <p>0117-001-029</p>   </td>  </tr>  <tr>   <td>   <p>RAIO-X 600MA COM PROCESSADORA AUTOMÁTICA COMPLETA</p>   </td>   <td>   <p>0124-001-072</p>   </td>  </tr>  <tr>   <td>   <p>TOMÓGRAFO COMP. C/ DRY E PROCESSADOR D EIMAGEM   HELICOIDAL</p>   </td>   <td>   <p>6KAO675132</p>   </td>  </tr>  <tr>   <td>   <p>HEMOGASOMETRO ABL 835</p>   </td>   <td>   <p>754R0135N008</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01234</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01309</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01336</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01346</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR DE TRANSPORTE VELA</p>   </td>   <td>   <p>AGT 01381</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AFT 05485</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR AVEA</p>   </td>   <td>   <p>AGV 01403</p>   </td>  </tr>  <tr>   <td>   <p>USG TRANSESOFÁGICO</p>   </td>   <td>   <p>P6535705</p>   </td>  </tr>  <tr>   <td>   <p>CARRO DE ANESTESIA</p>   </td>   <td>   <p>SP20106-70</p>   </td>  </tr>  <tr>   <td>   <p>ELETROCARDIÓGRAFO DX-00203-0</p>   </td>   <td>   <p>0 60306740</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301620</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301681</p>   </td>  </tr>  <tr>   <td>   <p>BISTURI ELÉTRICO SS-501S</p>   </td>   <td>   <p>1503</p>   </td>  </tr>  <tr>   <td>   <p>ELETROCARDIÓGRAFO DX-00203-0</p>   </td>   <td>   <p>0 60306765</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301787</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301816</p>   </td>  </tr>  <tr>   <td>   <p>RAIO-X 600MA COM PROCESSADORA AUTOMÁTICA COMPLETA</p>   </td>   <td>   <p>0124-001-070</p>   </td>  </tr>  <tr>   <td>   <p>USG C/ DOPPLER,COLOR</p>   </td>   <td>   <p>P6535652</p>   </td>  </tr>  <tr>   <td>   <p>BISTURI ELÉTRICO SS-501S</p>   </td>   <td>   <p>1508</p>   </td>  </tr>  <tr>   <td>   <p>ELETROCARDIÓGRAFO DX-00203-0</p>   </td>   <td>   <p>0 60306738</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301722</p>   </td>  </tr>  <tr>   <td>   <p>RAIO-X 600MA COM PROCESSADORA AUTOMÁTICA COMPLETA</p>   </td>   <td>   <p>0124-001-067</p>   </td>  </tr>  <tr>   <td>   <p>BISTURI ELÉTRICO SS-501S</p>   </td>   <td>   <p>1498</p>   </td>  </tr>  <tr>   <td>   <p>ELETROCARDIÓGRAFO DX-00203-0</p>   </td>   <td>   <p>0 60306718</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301563</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301669</p>   </td>  </tr>  <tr>   <td>   <p>RAIO-X 300MA COM PROCESSADORA AUTOMÁTICA COMPLETA</p>   </td>   <td>   <p>0117-001-030</p>   </td>  </tr>  <tr>   <td>   <p>BISTURI ELÉTRICO SS-501S</p>   </td>   <td>   <p>1489</p>   </td>  </tr>  <tr>   <td>   <p>BISTURI ELÉTRICO SS-501S</p>   </td>   <td>   <p>1496</p>   </td>  </tr>  <tr>   <td>   <p>BISTURI ELÉTRICO SS-501S</p>   </td>   <td>   <p>1490</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301528</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301559</p>   </td>  </tr>  <tr>   <td>   <p>MAMÓGRAFO</p>   </td>   <td>   <p>0093-002-079</p>   </td>  </tr>  <tr>   <td>   <p>CARRO DE ANESTESIA</p>   </td>   <td>   <p>SP20106-62</p>   </td>  </tr>  <tr>   <td>   <p>ELETROCARDIÓGRAFO DX-00203-0</p>   </td>   <td>   <p>0 60306746</p>   </td>  </tr>  <tr>   <td>   <p>BISTURI ELÉTRICO SS-501S</p>   </td>   <td>   <p>1501</p>   </td>  </tr>  <tr>   <td>   <p>ELETROCARDIÓGRAFO DX-00203-0</p>   </td>   <td>   <p>0 60306855</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301727</p>   </td>  </tr>  <tr>   <td>   <p>RAIO-X 300MA COM PROCESSADORA AUTOMÁTICA COMPLETA</p>   </td>   <td>   <p>0117-001-028</p>   </td>  </tr>  <tr>   <td>   <p>BISTURI ELÉTRICO SS-501S</p>   </td>   <td>   <p>1493</p>   </td>  </tr>  <tr>   <td>   <p>RAIO-X 300MA COM PROCESSADORA AUTOMÁTICA COMPLETA</p>   </td>   <td>   <p>0117-001-022</p>   </td>  </tr>  <tr>   <td>   <p>CENTRAL DE MONITORAÇÃO DX-2020</p>   </td>   <td>   <p>231</p>   </td>  </tr>  <tr>   <td>   <p>DESFIBRILADOR TEC-5531K</p>   </td>   <td>   <p>956</p>   </td>  </tr>  <tr>   <td>   <p>DESFIBRILADOR TEC-5531K</p>   </td>   <td>   <p>958</p>   </td>  </tr>  <tr>   <td>   <p>DESFIBRILADOR TEC-5531K</p>   </td>   <td>   <p>961</p>   </td>  </tr>  <tr>   <td>   <p>DESFIBRILADOR TEC-5531K</p>   </td>   <td>   <p>966</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR DE TRANSPORTE COM MÓDULOS:   PNI;SPO2;ECG;TEMP;RESP DX-2020</p>   </td>   <td>   <p>41500019</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR DE TRANSPORTE COM MÓDULOS:   PNI;SPO2;ECG;TEMP;RESP DX-2020</p>   </td>   <td>   <p>41500043</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR DE TRANSPORTE COM MÓDULOS:   PNI;SPO2;ECG;TEMP;RESP DX-2020</p>   </td>   <td>   <p>41500083</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR DE TRANSPORTE COM MÓDULOS:   PNI;SPO2;ECG;TEMP;RESP DX-2020</p>   </td>   <td>   <p>41500082</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR DE TRANSPORTE COM MÓDULOS:   PNI;SPO2;ECG;TEMP;RESP DX-2020</p>   </td>   <td>   <p>41500088</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR DE TRANSPORTE COM MÓDULOS:   PNI;SPO2;ECG;TEMP;RESP DX-2020</p>   </td>   <td>   <p>41500100</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR DE TRANSPORTE COM MÓDULOS:   PNI;SPO2;ECG;TEMP;RESP DX-2020</p>   </td>   <td>   <p>61500561</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR DE TRANSPORTE COM MÓDULOS:   PNI;SPO2;ECG;TEMP;RESP DX-2020</p>   </td>   <td>   <p>61500562</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR DE TRANSPORTE COM MÓDULOS:   PNI;SPO2;ECG;TEMP;RESP DX-2020</p>   </td>   <td>   <p>61500564</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR DE TRANSPORTE COM MÓDULOS:   PNI;SPO2;ECG;TEMP;RESP DX-2020</p>   </td>   <td>   <p>61500565</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR DE TRANSPORTE COM MÓDULOS:   PNI;SPO2;ECG;TEMP;RESP DX-2020</p>   </td>   <td>   <p>61500570</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR DE TRANSPORTE COM MÓDULOS:   PNI;SPO2;ECG;TEMP;RESP DX-2020</p>   </td>   <td>   <p>0 51301305</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301550</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301564</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301609</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301611</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301612</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301618</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301621</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301622</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301623</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301624</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301626</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301627</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301628</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301635</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301637</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301639</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301645</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301647</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301658</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301659</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301661</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301675</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301676</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301684</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301685</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301686</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301687</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301697</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301703</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301718</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301725</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301766</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301778</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301818</p>   </td>  </tr>  <tr>   <td>   <p>MÓDULO DE BATERIA</p>   </td>   <td>   <p>0 61700898</p>   </td>  </tr>  <tr>   <td>   <p>MÓDULO DE BATERIA</p>   </td>   <td>   <p>0 61700900</p>   </td>  </tr>  <tr>   <td>   <p>MÓDULO DE BATERIA</p>   </td>   <td>   <p>0 61700901</p>   </td>  </tr>  <tr>   <td>   <p>MÓDULO DE BATERIA</p>   </td>   <td>   <p>0 61700906</p>   </td>  </tr>  <tr>   <td>   <p>MÓDULO DE BATERIA</p>   </td>   <td>   <p>0 61700977</p>   </td>  </tr>  <tr>   <td>   <p>MÓDULO DE BATERIA</p>   </td>   <td>   <p>0 61700981</p>   </td>  </tr>  <tr>   <td>   <p>MÓDULO DE BATERIA</p>   </td>   <td>   <p>0 61700982</p>   </td>  </tr>  <tr>   <td>   <p>MÓDULO DE BATERIA</p>   </td>   <td>   <p>0 61700984</p>   </td>  </tr>  <tr>   <td>   <p>MÓDULO DE BATERIA</p>   </td>   <td>   <p>0 61700994</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01232</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01242</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01285</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01292</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01305</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR VELA</p>   </td>   <td>   <p>AGT 01340</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR DE TRANSPORTE VELA</p>   </td>   <td>   <p>AGT 01356</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR DE TRANSPORTE VELA</p>   </td>   <td>   <p>AGT 01363</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR DE TRANSPORTE VELA</p>   </td>   <td>   <p>AGT 01382</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR DE TRANSPORTE VELA</p>   </td>   <td>   <p>AGT 01384</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR AVEA</p>   </td>   <td>   <p>AGV 01347</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR AVEA</p>   </td>   <td>   <p>AGV 01348</p>   </td>  </tr>  <tr>   <td>   <p>VENTILADOR AVEA</p>   </td>   <td>   <p>AGV 01378</p>   </td>  </tr>  <tr>   <td>   <p>INCUBADORA VISION 2186</p>   </td>   <td>   <p>CJ-2537</p>   </td>  </tr>  <tr>   <td>   <p>INCUBADORA VISION 2186</p>   </td>   <td>   <p>CJ-2538</p>   </td>  </tr>  <tr>   <td>   <p>INCUBADORA VISION 2186</p>   </td>   <td>   <p>CJ-2539</p>   </td>  </tr>  <tr>   <td>   <p>INCUBADORA VISION 2186</p>   </td>   <td>   <p>CJ-2540</p>   </td>  </tr>  <tr>   <td>   <p>INCUBADORA VISION 2186</p>   </td>   <td>   <p>CJ-2541</p>   </td>  </tr>  <tr>   <td>   <p>INCUBADORA VISION 2186</p>   </td>   <td>   <p>CJ-2542</p>   </td>  </tr>  <tr>   <td>   <p>INCUBADORA VISION 2186</p>   </td>   <td>   <p>CJ-2543</p>   </td>  </tr>  <tr>   <td>   <p>INCUBADORA VISION 2186</p>   </td>   <td>   <p>CJ-2544</p>   </td>  </tr>  <tr>   <td>   <p>INCUBADORA VISION 2186</p>   </td>   <td>   <p>CJ-2545</p>   </td>  </tr>  <tr>   <td>   <p>INCUBADORA VISION 2186</p>   </td>   <td>   <p>CJ-2546</p>   </td>  </tr>  <tr>   <td>   <p>INCUBADORA VISION 2186</p>   </td>   <td>   <p>CJ-2547</p>   </td>  </tr>  <tr>   <td>   <p>INCUBADORA VISION 2186</p>   </td>   <td>   <p>CJ-2548</p>   </td>  </tr>  <tr>   <td>   <p>INCUBADORA VISION 2186</p>   </td>   <td>   <p>CJ-2549</p>   </td>  </tr>  <tr>   <td>   <p>INCUBADORA VISION 2186</p>   </td>   <td>   <p>CJ-2550</p>   </td>  </tr>  <tr>   <td>   <p>INCUBADORA VISION 2186</p>   </td>   <td>   <p>CJ-2551</p>   </td>  </tr>  <tr>   <td>   <p>INCUBADORA VISION 2186</p>   </td>   <td>   <p>CJ-2552</p>   </td>  </tr>  <tr>   <td>   <p>INCUBADORA VISION 2186</p>   </td>   <td>   <p>CJ-2553</p>   </td>  </tr>  <tr>   <td>   <p>INCUBADORA VISION 2186</p>   </td>   <td>   <p>CJ-2554</p>   </td>  </tr>  <tr>   <td>   <p>INCUBADORA VISION 2186</p>   </td>   <td>   <p>CJ-2555</p>   </td>  </tr>  <tr>   <td>   <p>INCUBADORA VISION 2186</p>   </td>   <td>   <p>CJ-2556</p>   </td>  </tr>  <tr>   <td>   <p>USG C/DOPPLER, COLOR E ECO</p>   </td>   <td>   <p>P6525478</p>   </td>  </tr>  <tr>   <td>   <p>MÓDULO DE BATERIA</p>   </td>   <td>   <p>0 61700907</p>   </td>  </tr>  <tr>   <td>   <p>MÓDULO DE BATERIA</p>   </td>   <td>   <p>0 61700979</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301625</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301614</p>   </td>  </tr>  <tr>   <td>   <p>RAIO-X 300MA COM PROCESSADORA AUTOMÁTICA COMPLETA</p>   </td>   <td>   <p>0117-001-031</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301690</p>   </td>  </tr>  <tr>   <td>   <p>MONITOR MULTIPARÂMETRO COM MÓDULOA:   PNI;SATO2;ECG;TEMP;RESP.-DX-2020</p>   </td>   <td>   <p>0 61301701</p>   </td>  </tr> </table>
+| EQUIPAMENTO | Nº SÉRIE |
+| --- | --- |
+| MONITOR DE TRANSPORTE COM MÓDULOS: PNI;SPO2;ECG;TEMP;RESP DX-2020 | 41500035 |
+| MONITOR DE TRANSPORTE COM MÓDULOS: PNI;SPO2;ECG;TEMP;RESP DX-2020 | 41500114 |
+| MÓDULO DE BATERIA | 0 61700978 |
+| MÓDULO DE BATERIA | 0 61700987 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301706 |
+| DESFIBRILADOR TEC-5531K | 574 |
+| DESFIBRILADOR TEC-5531K | 941 |
+| DESFIBRILADOR TEC-5531K | 943 |
+| DESFIBRILADOR TEC-5531K | 957 |
+| DESFIBRILADOR TEC-5531K | 969 |
+| DESFIBRILADOR TEC-5531K | 970 |
+| DESFIBRILADOR TEC-5531K | 975 |
+| MONITOR DE TRANSPORTE COM MÓDULOS: PNI;SPO2;ECG;TEMP;RESP DX-2020 | 65301852 |
+| ELETROCARDIÓGRAFO DX-00203-0 | 0 60306712 |
+| ELETROCARDIÓGRAFO DX-00203-0 | 0 60306713 |
+| ELETROCARDIÓGRAFO DX-00203-0 | 0 60306737 |
+| ELETROCARDIÓGRAFO DX-00203-0 | 0 60306739 |
+| ELETROCARDIÓGRAFO DX-00203-0 | 0 60306744 |
+| ELETROCARDIÓGRAFO DX-00203-0 | 0 60306749 |
+| ELETROCARDIÓGRAFO DX-00203-0 | 0 60306755 |
+| ELETROCARDIÓGRAFO DX-00203-0 | 0 60306756 |
+| ELETROCARDIÓGRAFO DX-00203-0 | 0 60306768 |
+| ESPIRÔMETRO | 65301852 |
+| ESPIRÔMETRO | 65301853 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301723 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301788 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301801 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301806 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301809 |
+| ARCO C DIGITAL | 0075-003-062 |
+| HEMOGASOMETRO ABL 715 | 441R0681N009 |
+| VENTILADOR VELA | AFT 05332 |
+| VENTILADOR VELA | AFT 05368 |
+| VENTILADOR VELA | AFT 05373 |
+| VENTILADOR VELA | AFT 05398 |
+| VENTILADOR VELA | AFT 05418 |
+| VENTILADOR VELA | AGT 01227 |
+| VENTILADOR VELA | AGT 01240 |
+| VENTILADOR VELA | AGT 01351 |
+| VENTILADOR AVEA | AGV 01386 |
+| VENTILADOR AVEA | AGV 01397 |
+| VENTILADOR AVEA | AGV 01398 |
+| TOMÓGRAFO COMP. C/ DRY E PROCESSADOR DE IMAGEM MULTISLICE 64 | HCA0662228 |
+| USG C/DOPPLER, COLOR E ECO | P6525477 |
+| USG C/ DOPPLER, COLOR E ECO | P6535710 |
+| USG C/ DOPPLER, COLOR E ECO | P6535713 |
+| CARRO DE ANESTESIA | SP20106-66 |
+| CARRO DE ANESTESIA | SP20106-68 |
+| ELETROCARDIÓGRAFO DX-00203-0 | 0 60306714 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301777 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301811 |
+| CENTRAL DE MONITORAÇÃO DX-2020 | 230 |
+| DESFIBRILADOR TEC-5531K | 965 |
+| DESFIBRILADOR TEC-5531K | 973 |
+| ESPIRÔMETRO | 65301854 |
+| BISTURI ELÉTRICO SS-501S | 1492 |
+| MONITOR DE TRANSPORTE COM MÓDULOS: PNI;SPO2;ECG;TEMP;RESP DX-2020 | 41500086 |
+| MONITOR DE TRANSPORTE COM MÓDULOS: PNI;SPO2;ECG;TEMP;RESP DX-2020 | 61500567 |
+| MONITOR DE TRANSPORTE COM MÓDULOS: PNI;SPO2;ECG;TEMP;RESP DX-2020 | 61500569 |
+| MONITOR DE TRANSPORTE COM MÓDULOS: PNI;SPO2;ECG;TEMP;RESP DX-2020 | 65301853 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301557 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301617 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301632 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301642 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301650 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301660 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301673 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301682 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301695 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301702 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301704 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301709 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301720 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301724 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301728 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301729 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301730 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301731 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301732 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PINV;SATO2;ECG;CAPNOGRAFIA,TEMP;RESP.-DX-2020 | 0 61301754 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301767 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301776 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301782 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301783 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301785 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301786 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301803 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301805 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301808 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301810 |
+| MÓDULO DE BATERIA | 0 61700899 |
+| MÓDULO DE BATERIA | 0 61700905 |
+| MÓDULO DE BATERIA | 0 61700989 |
+| TOMÓGRAFO COMP. C/ DRY E PROCESSADOR D EIMAGEM HELICOIDAL | 6KA0675127 |
+| VENTILADOR VELA | AGT 01229 |
+| VENTILADOR VELA | AGT 01231 |
+| VENTILADOR VELA | AGT 01233 |
+| VENTILADOR VELA | AGT 01244 |
+| VENTILADOR VELA | AGT 01248 |
+| VENTILADOR VELA | AGT 01252 |
+| VENTILADOR VELA | AGT 01288 |
+| VENTILADOR VELA | AGT 01289 |
+| VENTILADOR VELA | AGT 01293 |
+| VENTILADOR VELA | AGT 01294 |
+| VENTILADOR VELA | AGT 01301 |
+| VENTILADOR VELA | AGT 01317 |
+| VENTILADOR VELA | AGT 01333 |
+| VENTILADOR VELA | AGT 01334 |
+| VENTILADOR VELA | AGT 01338 |
+| VENTILADOR VELA | AGT 01341 |
+| VENTILADOR VELA | AGT 01354 |
+| VENTILADOR DE TRANSPORTE VELA | AGT 01374 |
+| VENTILADOR AVEA | AGV 01273 |
+| VENTILADOR AVEA | AGV 01310 |
+| VENTILADOR AVEA | AGV 01311 |
+| VENTILADOR AVEA | AGV 01315 |
+| VENTILADOR AVEA | AGV 01320 |
+| VENTILADOR AVEA | AGV 01344 |
+| VENTILADOR AVEA | AGV 01360 |
+| CARRO DE ANESTESIA | SP20106-61 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301613 |
+| ELETROCARDIÓGRAFO DX-00203-0 | 0 60306797 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301804 |
+| USG C/ DOPPLER,COLOR | P6525636 |
+| HEMOGASOMETRO ABL 735 | 441R0681N005 |
+| BISTURI ELÉTRICO SS-501S | 1494 |
+| ELETROCARDIÓGRAFO DX-00203-0 | 0 60306802 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301641 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301781 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301790 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301796 |
+| CENTRAL DE MONITORAÇÃO DX-2020 | 229 |
+| DESFIBRILADOR TEC-5531K | 944 |
+| DESFIBRILADOR TEC-5531K | 962 |
+| DESFIBRILADOR TEC-5531K | 963 |
+| DESFIBRILADOR TEC-5531K | 964 |
+| DESFIBRILADOR TEC-5531K | 967 |
+| DESFIBRILADOR TEC-5531K | 971 |
+| DESFIBRILADOR TEC-5531K | 972 |
+| MONITOR DE TRANSPORTE COM MÓDULOS: PNI;SPO2;ECG;TEMP;RESP DX-2020 | 41500085 |
+| MONITOR DE TRANSPORTE COM MÓDULOS: PNI;SPO2;ECG;TEMP;RESP DX-2020 | 61500563 |
+| MONITOR DE TRANSPORTE COM MÓDULOS: PNI;SPO2;ECG;TEMP;RESP DX-2020 | 61500566 |
+| MONITOR DE TRANSPORTE COM MÓDULOS: PNI;SPO2;ECG;TEMP;RESP DX-2020 | 61500568 |
+| MONITOR DE TRANSPORTE COM MÓDULOS: PNI;SPO2;ECG;TEMP;RESP DX-2020 | 65301854 |
+| MONITOR DE TRANSPORTE COM MÓDULOS: PNI;SPO2;ECG;TEMP;RESP DX-2020 | 0 51301303 |
+| ELETROCARDIÓGRAFO DX-00203-0 | 0 60306735 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301558 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301560 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301565 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301608 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301610 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301615 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301619 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301634 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301651 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301655 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301656 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301662 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301663 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301666 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301668 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301677 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301683 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301692 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301694 |
+| MÓDULO DE BATERIA | 0 61700902 |
+| MÓDULO DE BATERIA | 0 61700903 |
+| MÓDULO DE BATERIA | 0 61700908 |
+| MÓDULO DE BATERIA | 0 61700976 |
+| HEMOGASOMETRO ABL 735 | 441R0544N003 |
+| VENTILADOR VELA | AGT 01236 |
+| VENTILADOR VELA | AGT 01250 |
+| VENTILADOR VELA | AGT 01251 |
+| VENTILADOR VELA | AGT 01268 |
+| VENTILADOR VELA | AGT 01281 |
+| VENTILADOR VELA | AGT 01302 |
+| VENTILADOR VELA | AGT 01306 |
+| VENTILADOR VELA | AGT 01320 |
+| VENTILADOR VELA | AGT 01345 |
+| VENTILADOR DE TRANSPORTE VELA | AGT 01365 |
+| VENTILADOR DE TRANSPORTE VELA | AGT 01367 |
+| VENTILADOR DE TRANSPORTE VELA | AGT 01380 |
+| VENTILADOR DE TRANSPORTE VELA | AGT 01385 |
+| VENTILADOR DE TRANSPORTE VELA | AGT 01395 |
+| VENTILADOR DE TRANSPORTE VELA | AGT 05439 |
+| USG C/ DOPLLER, COLOR E ECO | P6535711 |
+| BISTURI ELÉTRICO SS-501S | 1504 |
+| ELETROCARDIÓGRAFO DX-00203-0 | 0 60306732 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301630 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301631 |
+| BISTURI ELÉTRICO SS-501S | 1500 |
+| ELETROCARDIÓGRAFO DX-00203-0 | 0 60306733 |
+| RAIO-X 300MA COM PROCESSADORA AUTOMÁTICA COMPLETA | 0117-001-024 |
+| ELETROCARDIÓGRAFO DX-00203-0 | 0 60306800 |
+| USG C/ DOPPLER,COLOR | P6535650 |
+| RAIO-X 300MA COM PROCESSADORA AUTOMÁTICA COMPLETA | 0117-001-032 |
+| BISTURI ELÉTRICO SS-501S | 1506 |
+| ELETROCARDIÓGRAFO DX-00203-0 | 0 60306805 |
+| RAIO-X 300MA COM PROCESSADORA AUTOMÁTICA COMPLETA | 0117-001-033 |
+| BISTURI ELÉTRICO SS-501S | 1499 |
+| MONITOR DE TRANSPORTE COM MÓDULOS: PNI;SPO2;ECG;TEMP;RESP DX-2020 | 0 51301302 |
+| ELETROCARDIÓGRAFO DX-00203-0 | 0 60306731 |
+| ELETROCARDIÓGRAFO DX-00203-0 | 0 60306787 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301531 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301556 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301633 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301654 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301679 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301680 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301691 |
+| RAIO-X 300MA COM PROCESSADORA AUTOMÁTICA COMPLETA | 0117-001-034 |
+| RAIO-X 600MA COM PROCESSADORA AUTOMÁTICA COMPLETA | 0124-001-080 |
+| HEMOGASOMETRO ABL 715 | 441R0681N006 |
+| CARRO DE ANESTESIA | SP20106-65 |
+| CARRO DE ANESTESIA | SP20106-67 |
+| BISTURI ELÉTRICO SS-501S | 1497 |
+| ELETROCARDIÓGRAFO DX-00203-0 | 0 60306793 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301769 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301834 |
+| USG C/ DOPPLER,COLOR | P6535654 |
+| BISTURI ELÉTRICO SS-501S | 1502 |
+| ELETROCARDIÓGRAFO DX-00203-0 | 0 60306790 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301719 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301721 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301773 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301842 |
+| ARCO C DIGITAL | 0075-003-063 |
+| VENTILADOR VELA | AGT 01243 |
+| VENTILADOR VELA | AGT 01332 |
+| VENTILADOR VELA | AGT 01349 |
+| USG TRANSESOFÁGICO | P6535709 |
+| CARRO DE ANESTESIA | SP20106-63 |
+| BISTURI ELÉTRICO SS-501S | 1505 |
+| ELETROCARDIÓGRAFO DX-00203-0 | 0 60306741 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301629 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301771 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301784 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301789 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301795 |
+| RAIO-X 300MA COM PROCESSADORA AUTOMÁTICA COMPLETA | 0117-001-035 |
+| RAIO-X 600MA COM PROCESSADORA AUTOMÁTICA COMPLETA | 0124-001-076 |
+| VENTILADOR VELA | AGT 01284 |
+| VENTILADOR VELA | AGT 01313 |
+| VENTILADOR VELA | AGT 01352 |
+| VENTILADOR DE TRANSPORTE VELA | AGT 01369 |
+| VENTILADOR DE TRANSPORTE VELA | AGT 01376 |
+| VENTILADOR AVEA | AGV 01326 |
+| CARRO DE ANESTESIA | SP20106-64 |
+| ELETROCARDIÓGRAFO DX-00203-0 | 0 60306734 |
+| USG C/ DOPPLER,COLOR | P6535653 |
+| BISTURI ELÉTRICO SS-501S | 1507 |
+| ELETROCARDIÓGRAFO DX-00203-0 | 0 60306757 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301561 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301588 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301726 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301764 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301765 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301812 |
+| ARCO C DIGITAL | 0075-003-068 |
+| RAIO-X 300MA COM PROCESSADORA AUTOMÁTICA COMPLETA | 0117-001-029 |
+| RAIO-X 600MA COM PROCESSADORA AUTOMÁTICA COMPLETA | 0124-001-072 |
+| TOMÓGRAFO COMP. C/ DRY E PROCESSADOR D EIMAGEM HELICOIDAL | 6KAO675132 |
+| HEMOGASOMETRO ABL 835 | 754R0135N008 |
+| VENTILADOR VELA | AGT 01234 |
+| VENTILADOR VELA | AGT 01309 |
+| VENTILADOR VELA | AGT 01336 |
+| VENTILADOR VELA | AGT 01346 |
+| VENTILADOR DE TRANSPORTE VELA | AGT 01381 |
+| VENTILADOR VELA | AFT 05485 |
+| VENTILADOR AVEA | AGV 01403 |
+| USG TRANSESOFÁGICO | P6535705 |
+| CARRO DE ANESTESIA | SP20106-70 |
+| ELETROCARDIÓGRAFO DX-00203-0 | 0 60306740 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301620 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301681 |
+| BISTURI ELÉTRICO SS-501S | 1503 |
+| ELETROCARDIÓGRAFO DX-00203-0 | 0 60306765 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301787 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301816 |
+| RAIO-X 600MA COM PROCESSADORA AUTOMÁTICA COMPLETA | 0124-001-070 |
+| USG C/ DOPPLER,COLOR | P6535652 |
+| BISTURI ELÉTRICO SS-501S | 1508 |
+| ELETROCARDIÓGRAFO DX-00203-0 | 0 60306738 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301722 |
+| RAIO-X 600MA COM PROCESSADORA AUTOMÁTICA COMPLETA | 0124-001-067 |
+| BISTURI ELÉTRICO SS-501S | 1498 |
+| ELETROCARDIÓGRAFO DX-00203-0 | 0 60306718 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301563 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301669 |
+| RAIO-X 300MA COM PROCESSADORA AUTOMÁTICA COMPLETA | 0117-001-030 |
+| BISTURI ELÉTRICO SS-501S | 1489 |
+| BISTURI ELÉTRICO SS-501S | 1496 |
+| BISTURI ELÉTRICO SS-501S | 1490 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301528 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301559 |
+| MAMÓGRAFO | 0093-002-079 |
+| CARRO DE ANESTESIA | SP20106-62 |
+| ELETROCARDIÓGRAFO DX-00203-0 | 0 60306746 |
+| BISTURI ELÉTRICO SS-501S | 1501 |
+| ELETROCARDIÓGRAFO DX-00203-0 | 0 60306855 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301727 |
+| RAIO-X 300MA COM PROCESSADORA AUTOMÁTICA COMPLETA | 0117-001-028 |
+| BISTURI ELÉTRICO SS-501S | 1493 |
+| RAIO-X 300MA COM PROCESSADORA AUTOMÁTICA COMPLETA | 0117-001-022 |
+| CENTRAL DE MONITORAÇÃO DX-2020 | 231 |
+| DESFIBRILADOR TEC-5531K | 956 |
+| DESFIBRILADOR TEC-5531K | 958 |
+| DESFIBRILADOR TEC-5531K | 961 |
+| DESFIBRILADOR TEC-5531K | 966 |
+| MONITOR DE TRANSPORTE COM MÓDULOS: PNI;SPO2;ECG;TEMP;RESP DX-2020 | 41500019 |
+| MONITOR DE TRANSPORTE COM MÓDULOS: PNI;SPO2;ECG;TEMP;RESP DX-2020 | 41500043 |
+| MONITOR DE TRANSPORTE COM MÓDULOS: PNI;SPO2;ECG;TEMP;RESP DX-2020 | 41500083 |
+| MONITOR DE TRANSPORTE COM MÓDULOS: PNI;SPO2;ECG;TEMP;RESP DX-2020 | 41500082 |
+| MONITOR DE TRANSPORTE COM MÓDULOS: PNI;SPO2;ECG;TEMP;RESP DX-2020 | 41500088 |
+| MONITOR DE TRANSPORTE COM MÓDULOS: PNI;SPO2;ECG;TEMP;RESP DX-2020 | 41500100 |
+| MONITOR DE TRANSPORTE COM MÓDULOS: PNI;SPO2;ECG;TEMP;RESP DX-2020 | 61500561 |
+| MONITOR DE TRANSPORTE COM MÓDULOS: PNI;SPO2;ECG;TEMP;RESP DX-2020 | 61500562 |
+| MONITOR DE TRANSPORTE COM MÓDULOS: PNI;SPO2;ECG;TEMP;RESP DX-2020 | 61500564 |
+| MONITOR DE TRANSPORTE COM MÓDULOS: PNI;SPO2;ECG;TEMP;RESP DX-2020 | 61500565 |
+| MONITOR DE TRANSPORTE COM MÓDULOS: PNI;SPO2;ECG;TEMP;RESP DX-2020 | 61500570 |
+| MONITOR DE TRANSPORTE COM MÓDULOS: PNI;SPO2;ECG;TEMP;RESP DX-2020 | 0 51301305 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301550 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301564 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301609 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301611 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301612 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301618 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301621 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301622 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301623 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301624 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301626 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301627 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301628 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301635 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301637 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301639 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301645 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301647 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301658 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301659 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301661 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301675 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301676 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301684 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301685 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301686 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301687 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301697 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301703 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301718 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301725 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301766 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301778 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301818 |
+| MÓDULO DE BATERIA | 0 61700898 |
+| MÓDULO DE BATERIA | 0 61700900 |
+| MÓDULO DE BATERIA | 0 61700901 |
+| MÓDULO DE BATERIA | 0 61700906 |
+| MÓDULO DE BATERIA | 0 61700977 |
+| MÓDULO DE BATERIA | 0 61700981 |
+| MÓDULO DE BATERIA | 0 61700982 |
+| MÓDULO DE BATERIA | 0 61700984 |
+| MÓDULO DE BATERIA | 0 61700994 |
+| VENTILADOR VELA | AGT 01232 |
+| VENTILADOR VELA | AGT 01242 |
+| VENTILADOR VELA | AGT 01285 |
+| VENTILADOR VELA | AGT 01292 |
+| VENTILADOR VELA | AGT 01305 |
+| VENTILADOR VELA | AGT 01340 |
+| VENTILADOR DE TRANSPORTE VELA | AGT 01356 |
+| VENTILADOR DE TRANSPORTE VELA | AGT 01363 |
+| VENTILADOR DE TRANSPORTE VELA | AGT 01382 |
+| VENTILADOR DE TRANSPORTE VELA | AGT 01384 |
+| VENTILADOR AVEA | AGV 01347 |
+| VENTILADOR AVEA | AGV 01348 |
+| VENTILADOR AVEA | AGV 01378 |
+| INCUBADORA VISION 2186 | CJ-2537 |
+| INCUBADORA VISION 2186 | CJ-2538 |
+| INCUBADORA VISION 2186 | CJ-2539 |
+| INCUBADORA VISION 2186 | CJ-2540 |
+| INCUBADORA VISION 2186 | CJ-2541 |
+| INCUBADORA VISION 2186 | CJ-2542 |
+| INCUBADORA VISION 2186 | CJ-2543 |
+| INCUBADORA VISION 2186 | CJ-2544 |
+| INCUBADORA VISION 2186 | CJ-2545 |
+| INCUBADORA VISION 2186 | CJ-2546 |
+| INCUBADORA VISION 2186 | CJ-2547 |
+| INCUBADORA VISION 2186 | CJ-2548 |
+| INCUBADORA VISION 2186 | CJ-2549 |
+| INCUBADORA VISION 2186 | CJ-2550 |
+| INCUBADORA VISION 2186 | CJ-2551 |
+| INCUBADORA VISION 2186 | CJ-2552 |
+| INCUBADORA VISION 2186 | CJ-2553 |
+| INCUBADORA VISION 2186 | CJ-2554 |
+| INCUBADORA VISION 2186 | CJ-2555 |
+| INCUBADORA VISION 2186 | CJ-2556 |
+| USG C/DOPPLER, COLOR E ECO | P6525478 |
+| MÓDULO DE BATERIA | 0 61700907 |
+| MÓDULO DE BATERIA | 0 61700979 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301625 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301614 |
+| RAIO-X 300MA COM PROCESSADORA AUTOMÁTICA COMPLETA | 0117-001-031 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301690 |
+| MONITOR MULTIPARÂMETRO COM MÓDULOA: PNI;SATO2;ECG;TEMP;RESP.-DX-2020 | 0 61301701 |

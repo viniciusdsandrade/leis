@@ -34,4 +34,14 @@ Em 18 / 06 / 1980.
 
 ANEXO ÚNICO
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>CATEGORIA</p> 			</td> 			<td> 			<p>VALOE</p>  			<p>CR$</p> 			</td> 			<td> 			<p>UNIDADE DE REMUNERAÇÃO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1. Professor de 1º Grau Nível 1</p> 			</td> 			<td> 			<p>6.000,00</p> 			</td> 			<td> 			<p>Salario Mensal</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2. Professor Não Licenciado 1º Grau</p> 			</td> 			<td> 			<p>78,12</p> 			</td> 			<td> 			<p>Hora/Aula</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3. Professor Não Licenciado 2º Grau</p> 			</td> 			<td> 			<p>112,42</p> 			</td> 			<td> 			<p>Hora/Aula</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4. Professor com Licenciatura Curta</p> 			</td> 			<td> 			<p>89,00</p> 			</td> 			<td> 			<p>Hora/Aula</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5. Professor com Licenciatura Plena</p> 			</td> 			<td> 			<p>144,84</p> 			</td> 			<td> 			<p>. Hora/Aula</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6. Supervisor e Orientador Educacional com Licenciatura Plena</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>a)Regime de 40 horas semanais</p> 			</td> 			<td> 			<p>26.071,00</p> 			</td> 			<td> 			<p>Salário Mensal</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>b)Regime de 20 horas semanais</p> 			</td> 			<td> 			<p>13.035,00</p> 			</td> 			<td> 			<p>Salário Mensal</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7. Professor de 3º Grau</p> 			</td> 			<td> 			<p>203.87</p> 			</td> 			<td> 			<p>Hora/Aula</p> 			</td> 		</tr> 	</tbody> </table>
+| CATEGORIA | VALOE<br>CR$ | UNIDADE DE REMUNERAÇÃO |
+| --- | --- | --- |
+| 1. Professor de 1º Grau Nível 1 | 6.000,00 | Salario Mensal |
+| 2. Professor Não Licenciado 1º Grau | 78,12 | Hora/Aula |
+| 3. Professor Não Licenciado 2º Grau | 112,42 | Hora/Aula |
+| 4. Professor com Licenciatura Curta | 89,00 | Hora/Aula |
+| 5. Professor com Licenciatura Plena | 144,84 | . Hora/Aula |
+| 6. Supervisor e Orientador Educacional com Licenciatura Plena |  |  |
+| a)Regime de 40 horas semanais | 26.071,00 | Salário Mensal |
+| b)Regime de 20 horas semanais | 13.035,00 | Salário Mensal |
+| 7. Professor de 3º Grau | 203.87 | Hora/Aula |

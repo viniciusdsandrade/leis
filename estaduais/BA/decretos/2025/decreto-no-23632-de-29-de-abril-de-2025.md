@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE - 02<br> 			MUNICÍPIO: Cícero Dantas – Bahia<br> 			LOCALIDADE: Fazenda Cavunza</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>566.024,28</p> 			</td> 			<td> 			<p>8.829.089,61</p> 			</td> 			<td> 			<p>97°17'50''</p> 			</td> 			<td> 			<p>42,12</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>566.066,06</p> 			</td> 			<td> 			<p>8.829.084,26</p> 			</td> 			<td> 			<p>190°39'34"</p> 			</td> 			<td> 			<p>45,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>566.057,56</p> 			</td> 			<td> 			<p>8.829.039,10</p> 			</td> 			<td> 			<p>277°17'28"</p> 			</td> 			<td> 			<p>41,05</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>566.016,84</p> 			</td> 			<td> 			<p>8.829.044,31</p> 			</td> 			<td> 			<p>09°19'37"</p> 			</td> 			<td> 			<p>45,91</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 1.907,82m²<br> 			Perímetro: 175,03m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto - EEE - 02<br>MUNICÍPIO: Cícero Dantas – Bahia<br>LOCALIDADE: Fazenda Cavunza</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>566.024,28</td><td>8.829.089,61</td><td>97°17'50''</td><td>42,12</td></tr>
+<tr><td>V2</td><td>V3</td><td>566.066,06</td><td>8.829.084,26</td><td>190°39'34"</td><td>45,95</td></tr>
+<tr><td>V3</td><td>V4</td><td>566.057,56</td><td>8.829.039,10</td><td>277°17'28"</td><td>41,05</td></tr>
+<tr><td>V4</td><td>V1</td><td>566.016,84</td><td>8.829.044,31</td><td>09°19'37"</td><td>45,91</td></tr>
+<tr><td colspan="6">Área: 1.907,82m²<br>Perímetro: 175,03m</td></tr>
+</table>

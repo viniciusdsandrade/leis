@@ -21,7 +21,12 @@ R E S O L V E
 
 **Art. 1º** - Designar os servidores abaixo para exercerem as funções de Gestores e Fiscais dos Contratos, sendo responsáveis pelo acompanhamento, fiscalização e demais incumbências pertinentes à execução:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p><strong>Nº do Contrato</strong></p> 			</td> 			<td> 			<p><strong>Objeto</strong></p> 			</td> 			<td> 			<p><strong>Empresa</strong></p> 			</td> 			<td> 			<p><strong>Gestor</strong></p> 			</td> 			<td> 			<p><strong>Fiscal</strong></p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>SETOR RESPONSÁVEL PELA GESTÃO CONTRATUAL: COORDENAÇÃO DE SERVIÇOS GERAIS/ CSG</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>02/2019</p> 			</td> 			<td> 			<p>Serviços Gráficos</p> 			</td> 			<td> 			<p>Empresa Gráfica da Bahia - EGBA</p> 			</td> 			<td> 			<p>Silvia Carla M. Barreto<br> 			Mat. 14.647.561-8</p> 			</td> 			<td> 			<p>Rosimeire de Jesus Cerqueira<br> 			Mat. 92081980</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01/2020</p> 			</td> 			<td> 			<p>LD Nacional e Internacional e Local</p> 			</td> 			<td> 			<p>OI S.A.</p> 			</td> 			<td> 			<p>Silvia Carla M. Barreto<br> 			Mat. 14.647.561-8</p> 			</td> 			<td> 			<p>Rosimeire de Jesus Cerqueira<br> 			Mat. 92081980</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td><strong>Nº do Contrato</strong></td><td><strong>Objeto</strong></td><td><strong>Empresa</strong></td><td><strong>Gestor</strong></td><td><strong>Fiscal</strong></td></tr>
+<tr><td colspan="5">SETOR RESPONSÁVEL PELA GESTÃO CONTRATUAL: COORDENAÇÃO DE SERVIÇOS GERAIS/ CSG</td></tr>
+<tr><td>02/2019</td><td>Serviços Gráficos</td><td>Empresa Gráfica da Bahia - EGBA</td><td>Silvia Carla M. Barreto<br>Mat. 14.647.561-8</td><td>Rosimeire de Jesus Cerqueira<br>Mat. 92081980</td></tr>
+<tr><td>01/2020</td><td>LD Nacional e Internacional e Local</td><td>OI S.A.</td><td>Silvia Carla M. Barreto<br>Mat. 14.647.561-8</td><td>Rosimeire de Jesus Cerqueira<br>Mat. 92081980</td></tr>
+</table>
 
 **Art. 2º** - Esta Portaria entrar em vigor na data de sua publicação, revogando-se, no que couber, as disposições constantes na Portaria nº 28, de 03 de dezembro de 2021.
 

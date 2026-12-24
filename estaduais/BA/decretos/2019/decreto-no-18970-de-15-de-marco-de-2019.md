@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO </strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: Poço de Sucção da Estação Elevatória de Água Bruta - EEAB-I<br> MUNICÍPIO: Macaúbas - Bahia<br> LOCALIDADE: Povoado de Jurema</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Leste (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>C1</p> </td> <td> <p>C2</p> </td> <td> <p>8.566.304,944</p> </td> <td> <p>776.483,642</p> </td> <td> <p>35°04'37,5484"</p> </td> <td> <p>4,00</p> </td> </tr> <tr> <td> <p>C2</p> </td> <td> <p>C3</p> </td> <td> <p>8.566.308,218</p> </td> <td> <p>776.485,940</p> </td> <td> <p>123°19'01,6224"</p> </td> <td> <p>8,00</p> </td> </tr> <tr> <td> <p>C3</p> </td> <td> <p>C4</p> </td> <td> <p>8.566.303,827</p> </td> <td> <p>776.492,620</p> </td> <td> <p>214°59'12,2415"</p> </td> <td> <p>4,00</p> </td> </tr> <tr> <td> <p>C4</p> </td> <td> <p>C1</p> </td> <td> <p>8.566.300,554</p> </td> <td> <p>776.490,329</p> </td> <td> <p>303°17'12,5743"</p> </td> <td> <p>8,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 32,00m²<br> Perímetro: 24,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Poço de Sucção da Estação Elevatória de Água Bruta - EEAB-I<br>MUNICÍPIO: Macaúbas - Bahia<br>LOCALIDADE: Povoado de Jurema</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>C1</td><td>C2</td><td>8.566.304,944</td><td>776.483,642</td><td>35°04'37,5484"</td><td>4,00</td></tr>
+<tr><td>C2</td><td>C3</td><td>8.566.308,218</td><td>776.485,940</td><td>123°19'01,6224"</td><td>8,00</td></tr>
+<tr><td>C3</td><td>C4</td><td>8.566.303,827</td><td>776.492,620</td><td>214°59'12,2415"</td><td>4,00</td></tr>
+<tr><td>C4</td><td>C1</td><td>8.566.300,554</td><td>776.490,329</td><td>303°17'12,5743"</td><td>8,00</td></tr>
+<tr><td colspan="6">Área Total: 32,00m²<br>Perímetro: 24,00m</td></tr>
+</table>

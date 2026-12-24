@@ -22,7 +22,20 @@ DECRETA
 
 **Art. 1º** -Ficam alterados na Secretaria da Educação e Cultura, na forma abaixo indicada, os custos dos seguintes projeto e atividades:
 
-<table>  <tr>   <td>   <p>UNID.</p>   <p>ORÇ.</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NAT. DA</p>   <p>DESPESA</p>   </td>   <td>   <p>FONTE DE </p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR DO</p>   <p>ACRÉSC.</p>   <p>CR$</p>   </td>   <td>   <p>VALOR DA </p>   <p>REDUÇÃO</p>   <p>CR$</p>   </td>  </tr>  <tr>   <td rowspan="10">   <p>11.02</p>   </td>   <td rowspan="3">   <p>08421882.350</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>08</p>   </td>   <td>   <p>50.000.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>08</p>   </td>   <td>   <p>180.000.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>08</p>   </td>   <td>   <p></p>   </td>   <td>   <p>230.000.000,00</p>   </td>  </tr>  <tr>   <td rowspan="2">   <p>08090431.240</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>8.645.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>8.645.000,00</p>   </td>  </tr>  <tr>   <td rowspan="5">   <p>08070202.345</p>   </td>   <td>   <p>3.4.90.38</p>   </td>   <td>   <p>08</p>   </td>   <td>   <p>260.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>08</p>   </td>   <td>   <p>2.747.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>08</p>   </td>   <td>   <p></p>   </td>   <td>   <p>1.500.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>08</p>   </td>   <td>   <p></p>   </td>   <td>   <p>900.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>08</p>   </td>   <td>   <p></p>   </td>   <td>   <p>607.000,00</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>TOTAL</p>   </td>   <td>   <p>241.652.000,00</p>   </td>   <td>   <p>241.652.000,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>UNID.<br>ORÇ.</td><td>PROJETO/<br>ATIVIDADE</td><td>NAT. DA<br>DESPESA</td><td>FONTE DE<br>RECURSOS</td><td>VALOR DO<br>ACRÉSC.<br>CR$</td><td>VALOR DA<br>REDUÇÃO<br>CR$</td></tr>
+<tr><td rowspan="10">11.02</td><td rowspan="3">08421882.350</td><td>3.4.90.30</td><td>08</td><td>50.000.000,00</td><td></td></tr>
+<tr><td>3.4.90.36</td><td>08</td><td>180.000.000,00</td><td></td></tr>
+<tr><td>3.4.90.39</td><td>08</td><td></td><td>230.000.000,00</td></tr>
+<tr><td rowspan="2">08090431.240</td><td>3.4.90.39</td><td>00</td><td>8.645.000,00</td><td></td></tr>
+<tr><td>3.4.90.30</td><td>00</td><td></td><td>8.645.000,00</td></tr>
+<tr><td rowspan="5">08070202.345</td><td>3.4.90.38</td><td>08</td><td>260.000,00</td><td></td></tr>
+<tr><td>3.4.90.39</td><td>08</td><td>2.747.000,00</td><td></td></tr>
+<tr><td>3.4.90.30</td><td>08</td><td></td><td>1.500.000,00</td></tr>
+<tr><td>3.4.90.33</td><td>08</td><td></td><td>900.000,00</td></tr>
+<tr><td>3.4.90.36</td><td>08</td><td></td><td>607.000,00</td></tr>
+<tr><td colspan="4">TOTAL</td><td>241.652.000,00</td><td>241.652.000,00</td></tr>
+</table>
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação.
 

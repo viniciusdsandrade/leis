@@ -22,11 +22,29 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Secretaria do Planejamento, Ciência e Tecnologia, o crédito suplementar no valor de R$4.911.000,00 (quatro milhões, novecentos e onze mil reais), a ser consignado às atividades a seguir mencionadas:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR               (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>17.02</p>   </td>   <td>   <p>03070212.003</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>100.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>03070212.011</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>74.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>60.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>03090212.006</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>383.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>07593236.551</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>1.630.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>07401836.552</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>2.500.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>164.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>4.911.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 17.02 | 03070212.003 | 3.4.00.00 | 100.000 |
+|  | 03070212.011 | 3.4.00.00 | 74.000 |
+|  |  | 4.5.00.00 | 60.000 |
+|  | 03090212.006 | 3.4.00.00 | 383.000 |
+|  | 07593236.551 | 3.1.00.00 | 1.630.000 |
+|  | 07401836.552 | 3.1.00.00 | 2.500.000 |
+|  |  | 3.4.00.00 | 164.000 |
+|  |  | TOTAL | 4.911.000 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>17.02</p>   </td>   <td>   <p>03070212.003</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>100.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>03070212.011</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>74.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>60.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>03090212.006</p>   </td>   <td>   <p>3.4.90.92</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>383.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>07593236.551</p>   </td>   <td>   <p>3.1.14.44</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.630.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>07401836.552</p>   </td>   <td>   <p>3.1.14.44</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.500.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.14.44</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>164.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>4.911.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 17.02 | 03070212.003 | 3.4.90.39 | 00 | 100.000 |
+|  | 03070212.011 | 3.4.90.39 | 00 | 74.000 |
+|  |  | 4.5.90.52 | 00 | 60.000 |
+|  | 03090212.006 | 3.4.90.92 | 00 | 383.000 |
+|  | 07593236.551 | 3.1.14.44 | 00 | 1.630.000 |
+|  | 07401836.552 | 3.1.14.44 | 00 | 2.500.000 |
+|  |  | 3.4.14.44 | 00 | 164.000 |
+|  |  |  | TOTAL | 4.911.000 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta de recursos oriundos do excesso de arrecadação do Estado, no corrente exercício, conforme demonstrado no Processo nº 28.515/95 - SEPLANTEC.
 

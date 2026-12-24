@@ -47,4 +47,14 @@ Eures Ribeiro Pereira
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			LOCALIDADE: Rua do Colégio, ao lado do Ginásio Gustavo Abreu Pereira<br> 			MUNICÍPIO: Piatã - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.543.856,35</p> 			</td> 			<td> 			<p>199.222,55</p> 			</td> 			<td> 			<p>352º15'58"</p> 			</td> 			<td> 			<p>43,42</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.543.899,37</p> 			</td> 			<td> 			<p>199.216,71</p> 			</td> 			<td> 			<p>76º51'25"</p> 			</td> 			<td> 			<p>48,55</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.543.910,41</p> 			</td> 			<td> 			<p>199.263,99</p> 			</td> 			<td> 			<p>81º05'23"</p> 			</td> 			<td> 			<p>11,10</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.543.912,13</p> 			</td> 			<td> 			<p>199.274,96</p> 			</td> 			<td> 			<p>171º15'44"</p> 			</td> 			<td> 			<p>19,57</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>8.543.892,79</p> 			</td> 			<td> 			<p>199.277,93</p> 			</td> 			<td> 			<p>178º22'02"</p> 			</td> 			<td> 			<p>26,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>8.543.865,97</p> 			</td> 			<td> 			<p>199.278,69</p> 			</td> 			<td> 			<p>260º16'38"</p> 			</td> 			<td> 			<p>56,96</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 206,43m<br> 			Área Total: 2.656,52m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>LOCALIDADE: Rua do Colégio, ao lado do Ginásio Gustavo Abreu Pereira<br>MUNICÍPIO: Piatã - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>1</td><td>8.543.856,35</td><td>199.222,55</td><td>352º15'58"</td><td>43,42</td></tr>
+<tr><td>2</td><td>8.543.899,37</td><td>199.216,71</td><td>76º51'25"</td><td>48,55</td></tr>
+<tr><td>3</td><td>8.543.910,41</td><td>199.263,99</td><td>81º05'23"</td><td>11,10</td></tr>
+<tr><td>4</td><td>8.543.912,13</td><td>199.274,96</td><td>171º15'44"</td><td>19,57</td></tr>
+<tr><td>5</td><td>8.543.892,79</td><td>199.277,93</td><td>178º22'02"</td><td>26,83</td></tr>
+<tr><td>6</td><td>8.543.865,97</td><td>199.278,69</td><td>260º16'38"</td><td>56,96</td></tr>
+<tr><td colspan="5">Perímetro: 206,43m<br>Área Total: 2.656,52m²</td></tr>
+</table>

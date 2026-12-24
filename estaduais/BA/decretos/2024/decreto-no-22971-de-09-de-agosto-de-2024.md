@@ -47,4 +47,13 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 17.375,49m²<br> 			LOCALIDADE: Travessa Estrada para Mucugê, s/n<br> 			MUNICÍPIO: Jussiape - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte (m)</p> 			</td> 			<td> 			<p>Coord.Leste(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8505621,20</p> 			</td> 			<td> 			<p>219339,05</p> 			</td> 			<td> 			<p>97°16'48''</p> 			</td> 			<td> 			<p>124,21</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8505605,46</p> 			</td> 			<td> 			<p>219462,26</p> 			</td> 			<td> 			<p>187°53'26''</p> 			</td> 			<td> 			<p>178,54</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8505428,61</p> 			</td> 			<td> 			<p>219437,75</p> 			</td> 			<td> 			<p>278°43'59''</p> 			</td> 			<td> 			<p>79,04</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8505440,61</p> 			</td> 			<td> 			<p>219359,63</p> 			</td> 			<td> 			<p>359°29'6''</p> 			</td> 			<td> 			<p>67,85</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8505508,46</p> 			</td> 			<td> 			<p>219359,02</p> 			</td> 			<td> 			<p>349°57'19''</p> 			</td> 			<td> 			<p>114,50</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 17.375,49m²<br> 			Perímetro: 564,15m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 17.375,49m²<br>LOCALIDADE: Travessa Estrada para Mucugê, s/n<br>MUNICÍPIO: Jussiape - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte (m)</td><td>Coord.Leste(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8505621,20</td><td>219339,05</td><td>97°16'48''</td><td>124,21</td></tr>
+<tr><td>P-02</td><td>8505605,46</td><td>219462,26</td><td>187°53'26''</td><td>178,54</td></tr>
+<tr><td>P-03</td><td>8505428,61</td><td>219437,75</td><td>278°43'59''</td><td>79,04</td></tr>
+<tr><td>P-04</td><td>8505440,61</td><td>219359,63</td><td>359°29'6''</td><td>67,85</td></tr>
+<tr><td>P-05</td><td>8505508,46</td><td>219359,02</td><td>349°57'19''</td><td>114,50</td></tr>
+<tr><td colspan="5">Área Total: 17.375,49m²<br>Perímetro: 564,15m</td></tr>
+</table>

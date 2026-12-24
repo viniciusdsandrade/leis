@@ -17,7 +17,9 @@ PORTARIA Nº 00151472 DE 10 DE JANEIRO DE 2020
 
 O(A) Secretário de Estado do(a) CASA CIVIL - CASA CIVIL, no uso de suas atribuições e tendo em vista o disposto no(a) Emenda Constitucional nº 22, de 28 de dezembro de 2015 e arts. 3º a 7º da Lei nº 13.471, de 30 de dezembro de 2015, resolve conceder o direito à Licença-Prêmio ao(s) servidor(es) integrante(s) do Quadro de Pessoal deste órgão, abaixo relacionado(s):
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Matrícula</p> 			</td> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>Quinquênio</p> 			</td> 			<td> 			<p>Data Início</p> 			</td> 			<td> 			<p>Data Fim</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> 21223209</p> 			</td> 			<td> 			<p> JOSE LUIS SILVA SANTOS</p> 			</td> 			<td> 			<p> 06.05.2013/05.05.2018</p> 			</td> 			<td> 			<p> 20.01.2020</p> 			</td> 			<td> 			<p> 18.04.2020</p> 			</td> 		</tr> 	</tbody> </table>
+| Matrícula | Nome | Quinquênio | Data Início | Data Fim |
+| --- | --- | --- | --- | --- |
+| 21223209 | JOSE LUIS SILVA SANTOS | 06.05.2013/05.05.2018 | 20.01.2020 | 18.04.2020 |
 
 BRUNO DAUSTER MAGALHAES E SILVA
 

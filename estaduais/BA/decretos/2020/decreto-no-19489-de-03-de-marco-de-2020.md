@@ -42,4 +42,13 @@ Jerônimo Rodrigues Souza
 
 Secretário da Educação
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO </strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: Implantação de Unidade Escolar<br> 			ÁREA: 15.681,25m²<br> 			LOCALIDADE: Rua Godofredo Cruz, s/n<br> 			MUNICÍPIO: Barreiras</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte(m)</p> 			</td> 			<td> 			<p>Coord.Este(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.657.771,012</p> 			</td> 			<td> 			<p>502.130,040</p> 			</td> 			<td> 			<p>237°38'20,62''</p> 			</td> 			<td> 			<p>79,09</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.657.728,678</p> 			</td> 			<td> 			<p>502.063,232</p> 			</td> 			<td> 			<p>329°13'33,47''</p> 			</td> 			<td> 			<p>205,55</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.657.905,288</p> 			</td> 			<td> 			<p>501.958,060</p> 			</td> 			<td> 			<p>44°59'59,96''</p> 			</td> 			<td> 			<p>6,55</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.657.909,918</p> 			</td> 			<td> 			<p>501.962,690</p> 			</td> 			<td> 			<p>61°26'03,00''</p> 			</td> 			<td> 			<p>67,78</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>8.657.942,330</p> 			</td> 			<td> 			<p>502.022,222</p> 			</td> 			<td> 			<p>147°48'57,61''</p> 			</td> 			<td> 			<p>202,42</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro:561,40m<br> 			Área total: 5.681,25m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: Implantação de Unidade Escolar<br>ÁREA: 15.681,25m²<br>LOCALIDADE: Rua Godofredo Cruz, s/n<br>MUNICÍPIO: Barreiras</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte(m)</td><td>Coord.Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>1</td><td>8.657.771,012</td><td>502.130,040</td><td>237°38'20,62''</td><td>79,09</td></tr>
+<tr><td>2</td><td>8.657.728,678</td><td>502.063,232</td><td>329°13'33,47''</td><td>205,55</td></tr>
+<tr><td>3</td><td>8.657.905,288</td><td>501.958,060</td><td>44°59'59,96''</td><td>6,55</td></tr>
+<tr><td>4</td><td>8.657.909,918</td><td>501.962,690</td><td>61°26'03,00''</td><td>67,78</td></tr>
+<tr><td>5</td><td>8.657.942,330</td><td>502.022,222</td><td>147°48'57,61''</td><td>202,42</td></tr>
+<tr><td colspan="5">Perímetro:561,40m<br>Área total: 5.681,25m²</td></tr>
+</table>

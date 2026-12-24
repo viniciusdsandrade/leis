@@ -43,4 +43,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA <br> 			Imóvel: RESERVATÓRIO E POÇO TUBULAR <br> 			Município: PRADO<br> 			Localidade: JAPARAMIRIM   UF:  Bahia<br> 			Datum: SIRGAS 2000                                             <br> 			Meridiano Central: 39ºWGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação (1)</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8102230,27</p> 			</td> 			<td> 			<p>475943,68</p> 			</td> 			<td> 			<p>90º00'00"</p> 			</td> 			<td> 			<p>14,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8102230,27</p> 			</td> 			<td> 			<p>475957,68</p> 			</td> 			<td> 			<p>180º00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8102223,27</p> 			</td> 			<td> 			<p>475957,68</p> 			</td> 			<td> 			<p>270º00'00"</p> 			</td> 			<td> 			<p>14,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8102223,27</p> 			</td> 			<td> 			<p>475943,68</p> 			</td> 			<td> 			<p>360º00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 42,00m<br> 			Área Total: 98,00m2 - 0,0098ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: RESERVATÓRIO E POÇO TUBULAR<br>Município: PRADO<br>Localidade: JAPARAMIRIM UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação (1)</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8102230,27</td><td>475943,68</td><td>90º00'00"</td><td>14,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8102230,27</td><td>475957,68</td><td>180º00'00"</td><td>7,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8102223,27</td><td>475957,68</td><td>270º00'00"</td><td>14,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8102223,27</td><td>475943,68</td><td>360º00'00"</td><td>7,00</td></tr>
+<tr><td colspan="6">Perímetro: 42,00m<br>Área Total: 98,00m2 - 0,0098ha</td></tr>
+</table>

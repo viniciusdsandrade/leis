@@ -43,4 +43,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Água Bruta - EEAB-05<br> 			MUNICÍPIO:  Planaltino - Bahia<br> 			LOCALIDADE: Fazenda Machadinho</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p> 338.854,4412 </p> 			</td> 			<td> 			<p>  8.544.872,7871 </p> 			</td> 			<td> 			<p>136°14'05"</p> 			</td> 			<td> 			<p>    52,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p> 338.890,4099 </p> 			</td> 			<td> 			<p>  8.544.835,2337 </p> 			</td> 			<td> 			<p>226°14'05"</p> 			</td> 			<td> 			<p>    38,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p> 338.862,9671 </p> 			</td> 			<td> 			<p>  8.544.808,9490 </p> 			</td> 			<td> 			<p>316°14'05"</p> 			</td> 			<td> 			<p>    52,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p> 338.826,9984 </p> 			</td> 			<td> 			<p>  8.544.846,5023 </p> 			</td> 			<td> 			<p>46°14'05"</p> 			</td> 			<td> 			<p>    38,00 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 1.976,00m²<br> 			Perímetro: 180,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Água Bruta - EEAB-05<br>MUNICÍPIO: Planaltino - Bahia<br>LOCALIDADE: Fazenda Machadinho</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>338.854,4412</td><td>8.544.872,7871</td><td>136°14'05"</td><td>52,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>338.890,4099</td><td>8.544.835,2337</td><td>226°14'05"</td><td>38,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>338.862,9671</td><td>8.544.808,9490</td><td>316°14'05"</td><td>52,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>338.826,9984</td><td>8.544.846,5023</td><td>46°14'05"</td><td>38,00</td></tr>
+<tr><td colspan="6">Área: 1.976,00m²<br>Perímetro: 180,00m</td></tr>
+</table>

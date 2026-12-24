@@ -38,6 +38,36 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table>  <tr>   <td colspan="7">   <p>ANEXO I</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>Cálculo Analítico de   Área, Azimute, Lados, Coordenadas Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA   EM CORPO HÍDRICO - ÁREA 1</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>MUNICÍPIO: NOVO HORIZONTE</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>LOCALIDADE: SEDE</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>DATUM: WGS84</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>MERID. CENTRAL: 45º EGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte</p>   <p>(m)</p>   </td>   <td>   <p>Coord. Este</p>   <p>(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância(m)</p>   </td>   <td><p> </p></td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8581720,49</p>   </td>   <td>   <p>807705,36</p>   </td>   <td>   <p>150º37'31"</p>   </td>   <td>   <p>10,00</p>   </td>   <td><p> </p></td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8581718,01</p>   </td>   <td>   <p>807701,01</p>   </td>   <td>   <p>240º21'12"</p>   </td>   <td>   <p>5,00</p>   </td>   <td><p> </p></td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8581726,72</p>   </td>   <td>   <p>807696,11</p>   </td>   <td>   <p>330º37'32"</p>   </td>   <td>   <p>9,99</p>   </td>   <td><p> </p></td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8581729,20</p>   </td>   <td>   <p>807700,45</p>   </td>   <td>   <p>60º13'43"</p>   </td>   <td>   <p>5,00</p>   </td>   <td><p> </p></td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td>   <p>29,99</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td><p> </p></td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>49,97m²</p>   </td>   <td>   <p>0,004997Ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td><p> </p></td>  </tr>   </table>
+<table>
+<tr><td colspan="7">ANEXO I</td></tr>
+<tr><td colspan="7">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="7">IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO - ÁREA 1</td></tr>
+<tr><td colspan="7">MUNICÍPIO: NOVO HORIZONTE</td></tr>
+<tr><td colspan="7">LOCALIDADE: SEDE</td></tr>
+<tr><td colspan="7">DATUM: WGS84</td></tr>
+<tr><td colspan="7">MERID. CENTRAL: 45º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte<br>(m)</td><td>Coord. Este<br>(m)</td><td>Azimute</td><td>Distância(m)</td><td></td></tr>
+<tr><td>M01</td><td>M02</td><td>8581720,49</td><td>807705,36</td><td>150º37'31"</td><td>10,00</td><td></td></tr>
+<tr><td>M02</td><td>M03</td><td>8581718,01</td><td>807701,01</td><td>240º21'12"</td><td>5,00</td><td></td></tr>
+<tr><td>M03</td><td>M04</td><td>8581726,72</td><td>807696,11</td><td>330º37'32"</td><td>9,99</td><td></td></tr>
+<tr><td>M04</td><td>M01</td><td>8581729,20</td><td>807700,45</td><td>60º13'43"</td><td>5,00</td><td></td></tr>
+<tr><td>Perímetro:</td><td>29,99</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Área Total:</td><td>49,97m²</td><td>0,004997Ha</td><td></td><td></td><td></td><td></td></tr>
+</table>
 
-<table>  <tr>   <td colspan="7">   <p>ANEXO II</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>Cálculo Analítico de   Área, Azimute, Lados, Coordenadas Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>IMÓVEL: FAIXA DE   ADUTORA_TRAVESSIA EM CORPO HIDRICO - ÁREA 2</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>MUNICÍPIO: NOVO HORIZONTE</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>LOCALIDADE: SEDE</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>DATUM: WGS84</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>MERID. CENTRAL: 45º EGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte</p>   <p>(m)</p>   </td>   <td>   <p>Coord. Este</p>   <p>(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância(m)</p>   </td>   <td><p> </p></td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8581734,43</p>   </td>   <td>   <p>807697,51</p>   </td>   <td>   <p>150º37'31"</p>   </td>   <td>   <p>10,00</p>   </td>   <td><p> </p></td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8581731,95</p>   </td>   <td>   <p>807693,16</p>   </td>   <td>   <p>240º21'12"</p>   </td>   <td>   <p>5,00</p>   </td>   <td><p> </p></td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8581740,66</p>   </td>   <td>   <p>807688,26</p>   </td>   <td>   <p>330º37'32"</p>   </td>   <td>   <p>9,99</p>   </td>   <td><p> </p></td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8581743,14</p>   </td>   <td>   <p>807692,60</p>   </td>   <td>   <p>60º13'43"</p>   </td>   <td>   <p>5,00</p>   </td>   <td><p> </p></td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td>   <p>29,99</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td><p> </p></td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>49,97m²</p>   </td>   <td>   <p>0,004997Ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td><p> </p></td>  </tr>   </table>
+<table>
+<tr><td colspan="7">ANEXO II</td></tr>
+<tr><td colspan="7">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="7">IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HIDRICO - ÁREA 2</td></tr>
+<tr><td colspan="7">MUNICÍPIO: NOVO HORIZONTE</td></tr>
+<tr><td colspan="7">LOCALIDADE: SEDE</td></tr>
+<tr><td colspan="7">DATUM: WGS84</td></tr>
+<tr><td colspan="7">MERID. CENTRAL: 45º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte<br>(m)</td><td>Coord. Este<br>(m)</td><td>Azimute</td><td>Distância(m)</td><td></td></tr>
+<tr><td>M01</td><td>M02</td><td>8581734,43</td><td>807697,51</td><td>150º37'31"</td><td>10,00</td><td></td></tr>
+<tr><td>M02</td><td>M03</td><td>8581731,95</td><td>807693,16</td><td>240º21'12"</td><td>5,00</td><td></td></tr>
+<tr><td>M03</td><td>M04</td><td>8581740,66</td><td>807688,26</td><td>330º37'32"</td><td>9,99</td><td></td></tr>
+<tr><td>M04</td><td>M01</td><td>8581743,14</td><td>807692,60</td><td>60º13'43"</td><td>5,00</td><td></td></tr>
+<tr><td>Perímetro:</td><td>29,99</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Área Total:</td><td>49,97m²</td><td>0,004997Ha</td><td></td><td></td><td></td><td></td></tr>
+</table>

@@ -99,8 +99,21 @@ Secretário da Segurança Pública
 
 ## ANEXO I
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>Camaçari</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>Candeias</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>Dias D’Ávila</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>Lauro de Freitas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>Salvador</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>São Francisco do Conde</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>São Sebastião do Passé </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>Simões Filho</p> 			</td> 		</tr> 	</tbody> </table>
+| 1 | Camaçari |
+| --- | --- |
+| 2 | Candeias |
+| 3 | Dias D’Ávila |
+| 4 | Lauro de Freitas |
+| 5 | Salvador |
+| 6 | São Francisco do Conde |
+| 7 | São Sebastião do Passé |
+| 8 | Simões Filho |
 
 ## ANEXO II
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>Itaparica</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>Madre de Deus</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>Mata de São João</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>Pojuca</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>Vera Cruz</p> 			</td> 		</tr> 	</tbody> </table>
+| 1 | Itaparica |
+| --- | --- |
+| 2 | Madre de Deus |
+| 3 | Mata de São João |
+| 4 | Pojuca |
+| 5 | Vera Cruz |

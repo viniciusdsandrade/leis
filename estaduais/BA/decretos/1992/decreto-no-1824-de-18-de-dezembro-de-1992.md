@@ -50,11 +50,39 @@ I - os veículos favorecidos com aquele tratamento fiscal são os compreendidos 
 
 a) de 06/04/92 a 31/10/92, para as seguintes posições (Cl. 20º do Conv. ICMS 132/92):
 
-<table>  <tr>   <td>   <p>8701.20.0000,</p>   </td>   <td>   <p>8701.20.9900,</p>   </td>  </tr>  <tr>   <td>   <p>8702.10.0100,</p>   </td>   <td>   <p>8702.10.0200,</p>   </td>  </tr>  <tr>   <td>   <p>8702.10.9900,</p>   </td>   <td>   <p>8702.90.0000,</p>   </td>  </tr>  <tr>   <td>   <p>8703.21.9900,</p>   </td>   <td>   <p>8703.22.0101,</p>   </td>  </tr>  <tr>   <td>   <p>8703.22.0199,</p>   </td>   <td>   <p>8703.22.0201,</p>   </td>  </tr>  <tr>   <td>   <p>8703.22.0299,</p>   </td>   <td>   <p>8703.22.0400,</p>   </td>  </tr>  <tr>   <td>   <p>8703.22.9900,</p>   </td>   <td>   <p>8703.23.0101,</p>   </td>  </tr>  <tr>   <td>   <p>8703.23.0199,</p>   </td>   <td>   <p>8703.23.0201,</p>   </td>  </tr>  <tr>   <td>   <p>8703.23.0299,</p>   </td>   <td>   <p>8703.23.0301,</p>   </td>  </tr>  <tr>   <td>   <p>8703.23.0399,</p>   </td>   <td>   <p>8703.23.0401,</p>   </td>  </tr>  <tr>   <td>   <p>8703.23.0499,</p>   </td>   <td>   <p>8703.23.0700,</p>   </td>  </tr>  <tr>   <td>   <p>8703.23.9900,</p>   </td>   <td>   <p>8703.24.0101,</p>   </td>  </tr>  <tr>   <td>   <p>8703.24.0199,</p>   </td>   <td>   <p>8703.24.0201,</p>   </td>  </tr>  <tr>   <td>   <p>8703.24.0299,</p>   </td>   <td>   <p>8703.24.9900,</p>   </td>  </tr>  <tr>   <td>   <p>8703.32.0400,</p>   </td>   <td>   <p>8703.33.0400,</p>   </td>  </tr>  <tr>   <td>   <p>8703.33.9900,</p>   </td>   <td>   <p>8704.21.0100,</p>   </td>  </tr>  <tr>   <td>   <p>8704.21.0200,</p>   </td>   <td>   <p>8704.22.0100,</p>   </td>  </tr>  <tr>   <td>   <p>8704.23.0100,</p>   </td>   <td>   <p>8704.31.0100,</p>   </td>  </tr>  <tr>   <td>   <p>8704.31.0200,</p>   </td>   <td>   <p>8704.32.0100,</p>   </td>  </tr>  <tr>   <td>   <p>8704.32.9900,</p>   </td>   <td>   <p>8706.00.0100,</p>   </td>  </tr>  <tr>   <td>   <p>8706.00.0200,</p>   </td>   <td>   <p></p>   </td>  </tr> </table>
+| 8701.20.0000, | 8701.20.9900, |
+| --- | --- |
+| 8702.10.0100, | 8702.10.0200, |
+| 8702.10.9900, | 8702.90.0000, |
+| 8703.21.9900, | 8703.22.0101, |
+| 8703.22.0199, | 8703.22.0201, |
+| 8703.22.0299, | 8703.22.0400, |
+| 8703.22.9900, | 8703.23.0101, |
+| 8703.23.0199, | 8703.23.0201, |
+| 8703.23.0299, | 8703.23.0301, |
+| 8703.23.0399, | 8703.23.0401, |
+| 8703.23.0499, | 8703.23.0700, |
+| 8703.23.9900, | 8703.24.0101, |
+| 8703.24.0199, | 8703.24.0201, |
+| 8703.24.0299, | 8703.24.9900, |
+| 8703.32.0400, | 8703.33.0400, |
+| 8703.33.9900, | 8704.21.0100, |
+| 8704.21.0200, | 8704.22.0100, |
+| 8704.23.0100, | 8704.31.0100, |
+| 8704.31.0200, | 8704.32.0100, |
+| 8704.32.9900, | 8706.00.0100, |
+| 8706.00.0200, |  |
 
 b) de 01/11/92 a 28/02/93, para as seguintes posições (Conv. ICMS 133/92):
 
-<table>  <tr>   <td>   <p>8701.20.0200,</p>   </td>   <td>   <p>8701.20.9900,</p>   </td>  </tr>  <tr>   <td>   <p>8702.10.0100,</p>   </td>   <td>   <p>8702.10.0200,</p>   </td>  </tr>  <tr>   <td>   <p>8702.10.9900,</p>   </td>   <td>   <p>8704.21.0100,</p>   </td>  </tr>  <tr>   <td>   <p>8704.22.0100,</p>   </td>   <td>   <p>8704.23.0100,</p>   </td>  </tr>  <tr>   <td>   <p>8704.31.0100,</p>   </td>   <td>   <p>8704.32.0100,</p>   </td>  </tr>  <tr>   <td>   <p>8704.32.9900,</p>   </td>   <td>   <p>8706.00.0100,</p>   </td>  </tr>  <tr>   <td>   <p>8706.00.0200,</p>   </td>   <td>   <p></p>   </td>  </tr> </table>
+| 8701.20.0200, | 8701.20.9900, |
+| --- | --- |
+| 8702.10.0100, | 8702.10.0200, |
+| 8702.10.9900, | 8704.21.0100, |
+| 8704.22.0100, | 8704.23.0100, |
+| 8704.31.0100, | 8704.32.0100, |
+| 8704.32.9900, | 8706.00.0100, |
+| 8706.00.0200, |  |
 
 II - implicará a extinção imediata da redução da base de cálculo prevista no inciso XXXIII:
 
@@ -160,11 +188,19 @@ XII - o 1º do art. 341, surtindo efeitos a partir de 16/10/92:
 
 XIII - as posições a seguir especificadas do Anexo 7 (Conv. ICMS 116/92):
 
-<table>  <tr>   <td>   <p>POSIÇÃO E</p>   <p>SUBPOSIÇÃO</p>   </td>   <td>   <p>ITEM E</p>   <p>SUBITEM</p>   </td>   <td>   <p>DISCRIMINAÇÃO DAS MERCADORIAS</p>   </td>   <td>   <p>RED.B.CÁLC. (%)</p>   </td>  </tr>  <tr>   <td>   <p>4410</p>   </td>   <td>   <p></p>   </td>   <td>   <p>PAINÉIS DE PARTÍCULAS E PAINÉIS SEMELHANTES, DE MADEIRA   OU DE OUTRAS MATÉRIAS LENHOSAS, MESMO AGLOMERADAS COM RESINAS OU COM OUTROS   AGLUTI-NANTES ORGÂNICOS.</p>   </td>   <td>   <p></p>   <p></p>   <p></p>   <p></p>   <p></p>   <p>50,00</p>   </td>  </tr>  <tr>   <td>   <p>4411</p>   </td>   <td>   <p></p>   </td>   <td>   <p>PAINÉIS DE FIBRAS DE MADEI-RA OU DE OUTRAS MATÉRIAS   LENHOSAS, MESMO AGLOME-RADAS COM RESINAS OU COM OUTROS AGLUTINANTES   ORGÂ-NICOS</p>   </td>   <td>   <p></p>   <p></p>   <p></p>   <p></p>   <p>50,00</p>   </td>  </tr>  <tr>   <td>   <p>4412</p>   </td>   <td>   <p></p>   </td>   <td>   <p>MADEIRA COMPENSADA OU (CONTRAPLACADA), MADEIRA   FOLHEADA, E MADEIRAS ES-TRATIFICADAS SEMELHANTES</p>   </td>   <td>   <p></p>   <p></p>   <p></p>   <p>50,00</p>   </td>  </tr>  <tr>   <td>   <p>4413</p>   </td>   <td>   <p></p>   </td>   <td>   <p>MADEIRA DENSIFICADA EM BLOCOS, PRANCHAS, LÂMINAS OU PERFIS</p>   </td>   <td>   <p></p>   <p></p>   <p>50,00</p>   </td>  </tr> </table>
+| POSIÇÃO E<br>SUBPOSIÇÃO | ITEM E<br>SUBITEM | DISCRIMINAÇÃO DAS MERCADORIAS | RED.B.CÁLC. (%) |
+| --- | --- | --- | --- |
+| 4410 |  | PAINÉIS DE PARTÍCULAS E PAINÉIS SEMELHANTES, DE MADEIRA OU DE OUTRAS MATÉRIAS LENHOSAS, MESMO AGLOMERADAS COM RESINAS OU COM OUTROS AGLUTI-NANTES ORGÂNICOS. | 50,00 |
+| 4411 |  | PAINÉIS DE FIBRAS DE MADEI-RA OU DE OUTRAS MATÉRIAS LENHOSAS, MESMO AGLOME-RADAS COM RESINAS OU COM OUTROS AGLUTINANTES ORGÂ-NICOS | 50,00 |
+| 4412 |  | MADEIRA COMPENSADA OU (CONTRAPLACADA), MADEIRA FOLHEADA, E MADEIRAS ES-TRATIFICADAS SEMELHANTES | 50,00 |
+| 4413 |  | MADEIRA DENSIFICADA EM BLOCOS, PRANCHAS, LÂMINAS OU PERFIS | 50,00 |
 
 XIV - a posição a seguir especificada do Anexo 8, surtindo efeitos a partir de 16/10/92 (Conv. ICMS 98/92):
 
-<table>  <tr>   <td>   <p>POSIÇÃO E</p>   <p>SUBPOSIÇÃO</p>   </td>   <td>   <p>ITEM E</p>   <p>SUBITEM</p>   </td>   <td>   <p>MERCADORIAS</p>   </td>  </tr>  <tr>   <td>   <p>6802</p>   </td>   <td>   <p></p>   </td>   <td>   <p>PEDRAS DE CANTARIA OU DE CONS-TRUÇÃO (EXCETO AS DE   ARDÓSIA) TRA-BALHADAS E OBRAS DESTAS PEDRAS, EXCETO AS DA POSIÇÃO 6801;   CUBOS, PASTILHAS E ARTIGOS SEMELHANTES, PARA MOSAICOS, DE PEDRA NATURAL   (INCLUÍDA A ARDÓSIA), MESMO COM SUPORTE; GRÂNULOS, FRAGMENTOS E PÓS, DE PEDRA   NATURAL (INCLUÍDA A ARDÓSIA), CORADOS ARTIFICIALMENTE:</p>   </td>  </tr>  <tr>   <td>   <p>6802.10</p>   </td>   <td>   <p></p>   </td>   <td>   <p>LADRILHOS, CUBOS, PASTILHAS E ARTI-GOS SEMELHANTES,   MESMO DE FORMA DIFERENTE DA QUADRADA OU RETAN-GULAR, CUJA MAIOR SUPERFÍCIE   POSSA SER INSCRITA NUM QUADRADO DE LADO INFERIOR A 7cm; GRÂNULOS, FRAGMEN-TOS   E PÓS, CORADOS ARTIFICIALMENTE.</p>   </td>  </tr> </table>
+| POSIÇÃO E<br>SUBPOSIÇÃO | ITEM E<br>SUBITEM | MERCADORIAS |
+| --- | --- | --- |
+| 6802 |  | PEDRAS DE CANTARIA OU DE CONS-TRUÇÃO (EXCETO AS DE ARDÓSIA) TRA-BALHADAS E OBRAS DESTAS PEDRAS, EXCETO AS DA POSIÇÃO 6801; CUBOS, PASTILHAS E ARTIGOS SEMELHANTES, PARA MOSAICOS, DE PEDRA NATURAL (INCLUÍDA A ARDÓSIA), MESMO COM SUPORTE; GRÂNULOS, FRAGMENTOS E PÓS, DE PEDRA NATURAL (INCLUÍDA A ARDÓSIA), CORADOS ARTIFICIALMENTE: |
+| 6802.10 |  | LADRILHOS, CUBOS, PASTILHAS E ARTI-GOS SEMELHANTES, MESMO DE FORMA DIFERENTE DA QUADRADA OU RETAN-GULAR, CUJA MAIOR SUPERFÍCIE POSSA SER INSCRITA NUM QUADRADO DE LADO INFERIOR A 7cm; GRÂNULOS, FRAGMEN-TOS E PÓS, CORADOS ARTIFICIALMENTE. |
 
 **Art. 2º** - Ficam acrescentados ao Regulamento do ICMS aprovado pelo Decreto nº 2.460/89 os seguintes dispositivos:
 
@@ -246,7 +282,16 @@ VIII - o inciso XXXVII ao art. 71:
 
 XXXVII - até 31/12/92, nas operações de exportação para o exterior dos produtos abaixo relacionados, sendo que a presente redução será adotada em substituição à prevista no Anexo 7 (Conv. ICMS 115/92):
 
-<table>  <tr>   <td>   <p>PRODUTO</p>   </td>   <td>   <p>CÓDIGO NBM/SH</p>   </td>   <td>   <p>RED.BASE CÁLC.</p>   </td>  </tr>  <tr>   <td>   <p>a) Grumos e sêmolas de milho</p>   </td>   <td>   <p>1103.13.0000</p>   </td>   <td>   <p>77</p>   </td>  </tr>  <tr>   <td>   <p>b) Pellets de milho</p>   </td>   <td>   <p>1103.29.0100</p>   </td>   <td>   <p>50</p>   </td>  </tr>  <tr>   <td>   <p>c) Farinha de milho</p>   </td>   <td>   <p>1102.20.0000</p>   </td>   <td>   <p>50</p>   </td>  </tr>  <tr>   <td>   <p>d) Farinha pré-cozida de milho</p>   </td>   <td>   <p>1102.90.9900</p>   </td>   <td>   <p>50</p>   </td>  </tr>  <tr>   <td>   <p>e) Grãos de milho esmagados ou em flocos</p>   </td>   <td>   <p>1104.19.0100</p>   </td>   <td>   <p>50</p>   </td>  </tr>  <tr>   <td>   <p>f) Grãos de milho trabalhados, inclusive canjica</p>   </td>   <td>   <p>1104.23</p>   </td>   <td>   <p>50</p>   </td>  </tr>  <tr>   <td>   <p>g) Germe de milho </p>   </td>   <td>   <p>1104.30.9900</p>   </td>   <td>   <p>50</p>   </td>  </tr>  <tr>   <td>   <p>h) Amido de milho</p>   </td>   <td>   <p>1108.12.0000</p>   </td>   <td>   <p>50</p>   </td>  </tr> </table>
+| PRODUTO | CÓDIGO NBM/SH | RED.BASE CÁLC. |
+| --- | --- | --- |
+| a) Grumos e sêmolas de milho | 1103.13.0000 | 77 |
+| b) Pellets de milho | 1103.29.0100 | 50 |
+| c) Farinha de milho | 1102.20.0000 | 50 |
+| d) Farinha pré-cozida de milho | 1102.90.9900 | 50 |
+| e) Grãos de milho esmagados ou em flocos | 1104.19.0100 | 50 |
+| f) Grãos de milho trabalhados, inclusive canjica | 1104.23 | 50 |
+| g) Germe de milho | 1104.30.9900 | 50 |
+| h) Amido de milho | 1108.12.0000 | 50 |
 
 IX - o inciso XXXVIII ao art. 71:
 
@@ -266,19 +311,35 @@ XXII - às entradas dos insumos empregados na produção das mercadorias objeto 
 
 XII - a posição e subposições a seguir especificadas ao Anexo 7, surtindo efeitos a partir de 16/10/92 (Conv. ICMS 98/92):
 
-<table>  <tr>   <td>   <p>POSIÇÃO E</p>   <p>SUBPOSIÇÃO</p>   </td>   <td>   <p>ITEM E</p>   <p>SUBITEM</p>   </td>   <td>   <p>DISCRIMINAÇÃO DAS</p>   <p>MERCADORIAS</p>   </td>   <td>   <p>RED.B.</p>   <p>CÁLC. (%)</p>   </td>  </tr>  <tr>   <td>   <p>6802</p>   </td>   <td>   <p></p>   </td>   <td>   <p>PEDRAS DE CANTARIA OU DE CONSTRUÇÃO (EXCETO AS DE   ARDÓSIA) TRABALHADAS E OBRAS DESTAS PEDRAS, EXCETO AS DA POSIÇÃO 6801; CUBOS,   PASTILHAS E ARTIGOS SEMELHANTES, PARA MOSAICOS, DE PEDRA NATU-RAL (INCLUÍDA A   ARDÓSIA), MESMO COM SUPORTE; GRÂNULOS, FRAGMENTOS E PÓS, DE PEDRA NATURAL   (INCLUÍ-DA A ARDÓSIA), CORADOS ARTIFICIALMENTE.</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>6802.2</p>   </td>   <td>   <p></p>   </td>   <td>   <p>OUTRAS PEDRAS DE CANTARIA OU DE CONSTRUÇÃO E SUAS   OBRAS, SIMPLESMENTE TALHADAS OU SERRADAS, DE SUPERFÍCIE PLANA OU LISA</p>   </td>   <td>   <p></p>   <p></p>   <p></p>   <p></p>   <p>70</p>   </td>  </tr>  <tr>   <td>   <p>6802.9</p>   </td>   <td>   <p></p>   </td>   <td>   <p>OUTRAS</p>   </td>   <td>   <p>70</p>   </td>  </tr> </table>
+| POSIÇÃO E<br>SUBPOSIÇÃO | ITEM E<br>SUBITEM | DISCRIMINAÇÃO DAS<br>MERCADORIAS | RED.B.<br>CÁLC. (%) |
+| --- | --- | --- | --- |
+| 6802 |  | PEDRAS DE CANTARIA OU DE CONSTRUÇÃO (EXCETO AS DE ARDÓSIA) TRABALHADAS E OBRAS DESTAS PEDRAS, EXCETO AS DA POSIÇÃO 6801; CUBOS, PASTILHAS E ARTIGOS SEMELHANTES, PARA MOSAICOS, DE PEDRA NATU-RAL (INCLUÍDA A ARDÓSIA), MESMO COM SUPORTE; GRÂNULOS, FRAGMENTOS E PÓS, DE PEDRA NATURAL (INCLUÍ-DA A ARDÓSIA), CORADOS ARTIFICIALMENTE. |  |
+| 6802.2 |  | OUTRAS PEDRAS DE CANTARIA OU DE CONSTRUÇÃO E SUAS OBRAS, SIMPLESMENTE TALHADAS OU SERRADAS, DE SUPERFÍCIE PLANA OU LISA | 70 |
+| 6802.9 |  | OUTRAS | 70 |
 
 XIII - a posição, subposição e item a seguir especificados ao Anexo 8, surtindo efeitos a partir de 19/06/92 (Conv. ICMS 102/92):
 
-<table>  <tr>   <td>   <p>POSIÇÃO E</p>   <p>SUBPOSIÇÃO</p>   </td>   <td>   <p>ITEM E</p>   <p>SUBITEM</p>   </td>   <td>   <p>MERCADORIAS</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>1302.20.0100</p>   </td>   <td>   <p>PECTINA CÍTRICA</p>   </td>  </tr> </table>
+<table>
+<tr><td>POSIÇÃO E<br>SUBPOSIÇÃO</td><td>ITEM E<br>SUBITEM</td><td>MERCADORIAS</td></tr>
+<tr><td colspan="2">1302.20.0100</td><td>PECTINA CÍTRICA</td></tr>
+</table>
 
 XIV - o seguinte item ao Anexo 69 (Conv. ICMS 105/92):
 
-<table>  <tr>   <td>   <p>ITEM</p>   </td>   <td>   <p>MERCADORIA/PRODUTO</p>   </td>   <td colspan="2">   <p>PERCENTUAIS</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>NA IND.</p>   </td>   <td>   <p>NO ATAC.</p>   </td>  </tr>  <tr>   <td rowspan="4">   <p>13</p>   </td>   <td>   <p>Derivados de petróleo e demais combustíveis e   lubrificantes, inclusive álcool carburante:</p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>13.1 - álcool carburante, óleo diesel e gasolina   automotiva.......................</p>   </td>   <td>   <p></p>   <p>13</p>   </td>   <td>   <p></p>   <p>13</p>   </td>  </tr>  <tr>   <td>   <p>13.2  lubrificantes   ...................................</p>   </td>   <td>   <p>50</p>   </td>   <td>   <p>50</p>   </td>  </tr>  <tr>   <td>   <p>13.3 - demais produtos ..............................</p>   </td>   <td>   <p>30</p>   </td>   <td>   <p>30</p>   </td>  </tr> </table>
+<table>
+<tr><td>ITEM</td><td>MERCADORIA/PRODUTO</td><td colspan="2">PERCENTUAIS</td></tr>
+<tr><td></td><td></td><td>NA IND.</td><td>NO ATAC.</td></tr>
+<tr><td rowspan="4">13</td><td>Derivados de petróleo e demais combustíveis e lubrificantes, inclusive álcool carburante:</td><td></td><td></td></tr>
+<tr><td>13.1 - álcool carburante, óleo diesel e gasolina automotiva.......................</td><td>13</td><td>13</td></tr>
+<tr><td>13.2 lubrificantes ...................................</td><td>50</td><td>50</td></tr>
+<tr><td>13.3 - demais produtos ..............................</td><td>30</td><td>30</td></tr>
+</table>
 
 XV - o subitem 43.05 ao Anexo 84, surtindo efeitos a partir de 16/10/92 (Conv. ICMS 109/92):
 
-<table>  <tr>   <td>   <p>ITEM</p>   </td>   <td>   <p>SUBITEM</p>   </td>   <td>   <p>CÓDIGO NBM/SH</p>   </td>   <td>   <p>DISCRIMINAÇÃO DAS MERCADORIAS</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>43.05</p>   </td>   <td>   <p>8515.21.0100</p>   </td>   <td>   <p>Máquina de soldar telas de aço</p>   </td>  </tr> </table>
+| ITEM | SUBITEM | CÓDIGO NBM/SH | DISCRIMINAÇÃO DAS MERCADORIAS |
+| --- | --- | --- | --- |
+|  | 43.05 | 8515.21.0100 | Máquina de soldar telas de aço |
 
 **Art. 3º** - Fica restabelecido o Anexo 61 do Regulamento do ICMS, denominado DECLARAÇÃO DE EXONERAÇÃO DO ICMS NA ENTRADA DE MERCADORIA ESTRANGEIRA, instituída pelo Protocolo ICM 10/81.
 

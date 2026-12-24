@@ -184,4 +184,33 @@ ANEXO ÚNICO
 
 QUADRO DE CARGOS EM COMISSÃO DA SECRETARIA DA FAZENDA
 
-<table> <tbody> <tr> <td> <p>UNIDADE</p> </td> <td> <p>SÍMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td colspan="3"> <p>1.        GABINETE DO SECRETÁRIO</p> </td> </tr> <tr> <td> <p>Subsecretário</p> </td> <td> <p>DAS-1</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>Chefe de Gabinete</p> </td> <td> <p>DAS-2A</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>Assessor Especial</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>3</p> </td> </tr> <tr> <td> <p>Coordenador I</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>5</p> </td> </tr> <tr> <td> <p>Coordenador Técnico</p> </td> <td> <p>DAS-2D</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>Assessor Técnico         </p> </td> <td> <p>DAS-3</p> </td> <td> <p>6</p> </td> </tr> <tr> <td> <p>Assessor de Comunicação Social I</p> </td> <td> <p>DAS-3</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>Coordenador II</p> </td> <td> <p>DAS-3</p> </td> <td> <p>3</p> </td> </tr> <tr> <td> <p>Secretário de Gabinete</p> </td> <td> <p>DAS-3</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>Assessor Administrativo</p> </td> <td> <p>DAI-4</p> </td> <td> <p>2</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td> <p>DAI-4</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>Oficial de Gabinete</p> </td> <td> <p>DAI-5</p> </td> <td> <p>2</p> </td> </tr> <tr> <td> <p>Secretário Administrativo I</p> </td> <td> <p>DAI-5</p> </td> <td> <p>5</p> </td> </tr> <tr> <td colspan="3"> <p>8.        SUPERINTENDÊNCIA DA ADMINISTRAÇÃO FINANCEIRA</p> </td> </tr> <tr> <td> <p>Superintendente</p> </td> <td> <p>DAS-2A</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-2B</p> </td> <td> <p>3</p> </td> </tr> <tr> <td> <p>Coordenador I</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>Gerente</p> </td> <td> <p>DAS-3</p> </td> <td> <p>8</p> </td> </tr> <tr> <td> <p>Coordenador II</p> </td> <td> <p>DAS-3</p> </td> <td> <p>6</p> </td> </tr> <tr> <td> <p>Assessor Administrativo</p> </td> <td> <p>DAI-4</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td> <p>10</p> </td> </tr> <tr> <td> <p>Secretário Administrativo I</p> </td> <td> <p>DAI-5</p> </td> <td> <p>3</p> </td> </tr> <tr> <td colspan="3"> <p>10.       SECRETARIA EXECUTIVA DO PROGRAMA DE PARCERIAS PÚBLICO-PRIVADAS</p> </td> </tr> <tr> <td> <p>Secretário Executivo</p> </td> <td> <p>DAS-2A</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>Coordenador I</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>2</p> </td> </tr> <tr> <td> <p>Assessor Administrativo</p> </td> <td> <p>DAI-4</p> </td> <td> <p>1</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>UNIDADE</td><td>SÍMBOLO</td><td>QUANTIDADE</td></tr>
+<tr><td colspan="3">1. GABINETE DO SECRETÁRIO</td></tr>
+<tr><td>Subsecretário</td><td>DAS-1</td><td>1</td></tr>
+<tr><td>Chefe de Gabinete</td><td>DAS-2A</td><td>1</td></tr>
+<tr><td>Assessor Especial</td><td>DAS-2C</td><td>3</td></tr>
+<tr><td>Coordenador I</td><td>DAS-2C</td><td>5</td></tr>
+<tr><td>Coordenador Técnico</td><td>DAS-2D</td><td>1</td></tr>
+<tr><td>Assessor Técnico</td><td>DAS-3</td><td>6</td></tr>
+<tr><td>Assessor de Comunicação Social I</td><td>DAS-3</td><td>1</td></tr>
+<tr><td>Coordenador II</td><td>DAS-3</td><td>3</td></tr>
+<tr><td>Secretário de Gabinete</td><td>DAS-3</td><td>1</td></tr>
+<tr><td>Assessor Administrativo</td><td>DAI-4</td><td>2</td></tr>
+<tr><td>Coordenador III</td><td>DAI-4</td><td>1</td></tr>
+<tr><td>Oficial de Gabinete</td><td>DAI-5</td><td>2</td></tr>
+<tr><td>Secretário Administrativo I</td><td>DAI-5</td><td>5</td></tr>
+<tr><td colspan="3">8. SUPERINTENDÊNCIA DA ADMINISTRAÇÃO FINANCEIRA</td></tr>
+<tr><td>Superintendente</td><td>DAS-2A</td><td>1</td></tr>
+<tr><td>Diretor</td><td>DAS-2B</td><td>3</td></tr>
+<tr><td>Coordenador I</td><td>DAS-2C</td><td>1</td></tr>
+<tr><td>Gerente</td><td>DAS-3</td><td>8</td></tr>
+<tr><td>Coordenador II</td><td>DAS-3</td><td>6</td></tr>
+<tr><td>Assessor Administrativo</td><td>DAI-4</td><td>1</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td>10</td></tr>
+<tr><td>Secretário Administrativo I</td><td>DAI-5</td><td>3</td></tr>
+<tr><td colspan="3">10. SECRETARIA EXECUTIVA DO PROGRAMA DE PARCERIAS PÚBLICO-PRIVADAS</td></tr>
+<tr><td>Secretário Executivo</td><td>DAS-2A</td><td>1</td></tr>
+<tr><td>Coordenador I</td><td>DAS-2C</td><td>2</td></tr>
+<tr><td>Assessor Administrativo</td><td>DAI-4</td><td>1</td></tr>
+</table>

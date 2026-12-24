@@ -43,4 +43,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE 19<br> 			MUNICÍPIO: Jequié - Bahia<br> 			LOCALIDADE: Avenida Beira Rio</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>383.600,228</p> 			</td> 			<td> 			<p>8.465.217,080</p> 			</td> 			<td> 			<p>318º12'38"</p> 			</td> 			<td> 			<p>19,87 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>383.586,985</p> 			</td> 			<td> 			<p>8.465.231,897</p> 			</td> 			<td> 			<p>48º13'24"</p> 			</td> 			<td> 			<p>10,49 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>383.594,806</p> 			</td> 			<td> 			<p>8.465.238,884</p> 			</td> 			<td> 			<p>138º10'41"</p> 			</td> 			<td> 			<p>19,87 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>383.608,056</p> 			</td> 			<td> 			<p>8.465.224,076</p> 			</td> 			<td> 			<p>228º12'44"</p> 			</td> 			<td> 			<p>10,50 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 208,51m²<br> 			Perímetro: 60,73m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto - EEE 19<br>MUNICÍPIO: Jequié - Bahia<br>LOCALIDADE: Avenida Beira Rio</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>383.600,228</td><td>8.465.217,080</td><td>318º12'38"</td><td>19,87</td></tr>
+<tr><td>V2</td><td>V3</td><td>383.586,985</td><td>8.465.231,897</td><td>48º13'24"</td><td>10,49</td></tr>
+<tr><td>V3</td><td>V4</td><td>383.594,806</td><td>8.465.238,884</td><td>138º10'41"</td><td>19,87</td></tr>
+<tr><td>V4</td><td>V1</td><td>383.608,056</td><td>8.465.224,076</td><td>228º12'44"</td><td>10,50</td></tr>
+<tr><td colspan="6">Área: 208,51m²<br>Perímetro: 60,73m</td></tr>
+</table>

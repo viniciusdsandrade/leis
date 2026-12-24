@@ -47,4 +47,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 15.079,76m²<br> 			LOCALIDADE: Rodovia Joel Mares, s/n, Distrito de Vera Cruz<br> 			MUNICÍPIO: Porto Seguro - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte (m)</p> 			</td> 			<td> 			<p>Coord.Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8187930,81</p> 			</td> 			<td> 			<p>458897,06</p> 			</td> 			<td> 			<p>162°38'37''</p> 			</td> 			<td> 			<p>97,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8187837,32</p> 			</td> 			<td> 			<p>458926,28</p> 			</td> 			<td> 			<p>253°53'29''</p> 			</td> 			<td> 			<p>156,13</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8187794,00</p> 			</td> 			<td> 			<p>458776,28</p> 			</td> 			<td> 			<p>343°10'35''</p> 			</td> 			<td> 			<p>95,81</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8187885,71</p> 			</td> 			<td> 			<p>458748,55</p> 			</td> 			<td> 			<p>73°06'26''</p> 			</td> 			<td> 			<p>155,21</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 505,09m<br> 			Área Total: 15.079,76m² </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 15.079,76m²<br>LOCALIDADE: Rodovia Joel Mares, s/n, Distrito de Vera Cruz<br>MUNICÍPIO: Porto Seguro - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte (m)</td><td>Coord.Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8187930,81</td><td>458897,06</td><td>162°38'37''</td><td>97,95</td></tr>
+<tr><td>P-02</td><td>8187837,32</td><td>458926,28</td><td>253°53'29''</td><td>156,13</td></tr>
+<tr><td>P-03</td><td>8187794,00</td><td>458776,28</td><td>343°10'35''</td><td>95,81</td></tr>
+<tr><td>P-04</td><td>8187885,71</td><td>458748,55</td><td>73°06'26''</td><td>155,21</td></tr>
+<tr><td colspan="5">Perímetro: 505,09m<br>Área Total: 15.079,76m²</td></tr>
+</table>

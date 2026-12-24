@@ -62,6 +62,25 @@ ANEXO ÚNICO
 
 LINHAS DEMARCATÓRIAS DE LIMITES / PONTO DA POLIGONAL/ COORDENADAS UTM
 
-<table>  <tr>   <td colspan="6">   <p>COORDENADAS UTM</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>PONTOS</p>   </td>   <td colspan="2">   <p>N</p>   </td>   <td colspan="2">   <p>E</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>0</p>   </td>   <td colspan="2">   <p>8.061.000</p>   </td>   <td colspan="2">   <p>480.000</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>1</p>   </td>   <td colspan="2">   <p>8.061.000</p>   </td>   <td colspan="2">   <p>479.000</p>   </td>  </tr>  <tr>   <td colspan="2">   <p></p>   </td>   <td colspan="2">   <p></p>   </td>   <td colspan="2">   <p></p>   </td>  </tr>  <tr>   <td colspan="2">   <p>2</p>   </td>   <td colspan="2">   <p>8.024.000</p>   </td>   <td colspan="2">   <p>460.000</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>3</p>   </td>   <td colspan="2">   <p>8.021.000</p>   </td>   <td colspan="2">   <p>463.000</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>COORDENADAS GEOGRÁFICAS (SEGUINDO O OCEANO ATLÂNTICO)</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>LATITUDE</p>   </td>   <td colspan="3">   <p>LONGITUDE</p>   </td>  </tr>  <tr>   <td>   <p>GRAU</p>   </td>   <td colspan="2">   <p>MIN</p>   </td>   <td colspan="2">   <p>GRAU</p>   </td>   <td>   <p>MIN</p>   </td>  </tr>  <tr>   <td>   <p>18</p>   </td>   <td colspan="2">   <p>06</p>   </td>   <td colspan="2">   <p>39</p>   </td>   <td>   <p>13</p>   </td>  </tr>  <tr>   <td>   <p>18</p>   </td>   <td colspan="2">   <p>06</p>   </td>   <td colspan="2">   <p>38</p>   </td>   <td>   <p>45</p>   </td>  </tr>  <tr>   <td>   <p>17</p>   </td>   <td colspan="2">   <p>43</p>   </td>   <td colspan="2">   <p>38</p>   </td>   <td>   <p>45</p>   </td>  </tr>  <tr>   <td>   <p>17</p>   </td>   <td colspan="2">   <p>32</p>   </td>   <td colspan="2">   <p>39</p>   </td>   <td>   <p>02</p>   </td>  </tr>  <tr>   <td>   <p>17</p>   </td>   <td colspan="2">   <p>29</p>   </td>   <td colspan="2">   <p>39</p>   </td>   <td>   <p>05</p>   </td>  </tr>  <tr>   <td>   <p>17</p>   </td>   <td colspan="2">   <p>20</p>   </td>   <td colspan="2">   <p>39</p>   </td>   <td>   <p>09</p>   </td>  </tr>  <tr>   <td>   <p>17</p>   </td>   <td colspan="2">   <p>20</p>   </td>   <td colspan="2">   <p>39</p>   </td>   <td>   <p>10</p>   </td>  </tr>   <tr>             </tr>  </table>
+<table>
+<tr><td colspan="6">COORDENADAS UTM</td></tr>
+<tr><td colspan="2">PONTOS</td><td colspan="2">N</td><td colspan="2">E</td></tr>
+<tr><td colspan="2">0</td><td colspan="2">8.061.000</td><td colspan="2">480.000</td></tr>
+<tr><td colspan="2">1</td><td colspan="2">8.061.000</td><td colspan="2">479.000</td></tr>
+<tr><td colspan="2"></td><td colspan="2"></td><td colspan="2"></td></tr>
+<tr><td colspan="2">2</td><td colspan="2">8.024.000</td><td colspan="2">460.000</td></tr>
+<tr><td colspan="2">3</td><td colspan="2">8.021.000</td><td colspan="2">463.000</td></tr>
+<tr><td colspan="6">COORDENADAS GEOGRÁFICAS (SEGUINDO O OCEANO ATLÂNTICO)</td></tr>
+<tr><td colspan="3">LATITUDE</td><td colspan="3">LONGITUDE</td></tr>
+<tr><td>GRAU</td><td colspan="2">MIN</td><td colspan="2">GRAU</td><td>MIN</td></tr>
+<tr><td>18</td><td colspan="2">06</td><td colspan="2">39</td><td>13</td></tr>
+<tr><td>18</td><td colspan="2">06</td><td colspan="2">38</td><td>45</td></tr>
+<tr><td>17</td><td colspan="2">43</td><td colspan="2">38</td><td>45</td></tr>
+<tr><td>17</td><td colspan="2">32</td><td colspan="2">39</td><td>02</td></tr>
+<tr><td>17</td><td colspan="2">29</td><td colspan="2">39</td><td>05</td></tr>
+<tr><td>17</td><td colspan="2">20</td><td colspan="2">39</td><td>09</td></tr>
+<tr><td>17</td><td colspan="2">20</td><td colspan="2">39</td><td>10</td></tr>
+<tr></tr>
+</table>
 
 Obs.: Fechando com a coordenada UTM inicial.

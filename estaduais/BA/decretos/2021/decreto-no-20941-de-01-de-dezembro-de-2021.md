@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO I</strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas Geográficas UTM<br> 			Imóvel: POÇO (CAPTAÇÃO)<br> 			Localidade: BARREIRINHO                                               <br> 			Município: SEABRA                          UF: Bahia<br> 			Datum: Sirgas 2000                     <br> 			Meridiano Central: 39ºWGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação (1)</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Coor. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8.620.178,06</p> 			</td> 			<td> 			<p>206.899,00</p> 			</td> 			<td> 			<p>90°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8.620.178,06</p> 			</td> 			<td> 			<p>206.906,00</p> 			</td> 			<td> 			<p>180°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8.620.171,06</p> 			</td> 			<td> 			<p>206.906,00</p> 			</td> 			<td> 			<p>270°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8.620.171,06</p> 			</td> 			<td> 			<p>206.899,00</p> 			</td> 			<td> 			<p>360°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 28,00m<br> 			Área Total: 49,00m² - 0,0049ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO I</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas Geográficas UTM<br>Imóvel: POÇO (CAPTAÇÃO)<br>Localidade: BARREIRINHO<br>Município: SEABRA UF: Bahia<br>Datum: Sirgas 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação (1)</td><td>Vante</td><td>Coor. Norte (m)</td><td>Coor. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.620.178,06</td><td>206.899,00</td><td>90°00'00"</td><td>7,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.620.178,06</td><td>206.906,00</td><td>180°00'00"</td><td>7,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.620.171,06</td><td>206.906,00</td><td>270°00'00"</td><td>7,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.620.171,06</td><td>206.899,00</td><td>360°00'00"</td><td>7,00</td></tr>
+<tr><td colspan="6">Perímetro: 28,00m<br>Área Total: 49,00m² - 0,0049ha</td></tr>
+</table>

@@ -47,4 +47,12 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 1.904,00m²<br> 			LOCALIDADE: Rua Franklin Queiroz, s/n<br> 			MUNICÍPIO: Seabra - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte(m)</p> 			</td> 			<td> 			<p>Coord. Leste(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8626127,15</p> 			</td> 			<td> 			<p>198756,30</p> 			</td> 			<td> 			<p>90º00'0,00''</p> 			</td> 			<td> 			<p>40,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8626127,15</p> 			</td> 			<td> 			<p>198796,30</p> 			</td> 			<td> 			<p>179º59'16,01''</p> 			</td> 			<td> 			<p>46,89</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8626080,26</p> 			</td> 			<td> 			<p>198796,31</p> 			</td> 			<td> 			<p>269º09'19,46''</p> 			</td> 			<td> 			<p>40,70</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8626079,66</p> 			</td> 			<td> 			<p>198755,61</p> 			</td> 			<td> 			<p>0º49'56,69''</p> 			</td> 			<td> 			<p>47,50</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 175,09m<br> 			Área total: 1.904,00m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 1.904,00m²<br>LOCALIDADE: Rua Franklin Queiroz, s/n<br>MUNICÍPIO: Seabra - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte(m)</td><td>Coord. Leste(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8626127,15</td><td>198756,30</td><td>90º00'0,00''</td><td>40,00</td></tr>
+<tr><td>P-02</td><td>8626127,15</td><td>198796,30</td><td>179º59'16,01''</td><td>46,89</td></tr>
+<tr><td>P-03</td><td>8626080,26</td><td>198796,31</td><td>269º09'19,46''</td><td>40,70</td></tr>
+<tr><td>P-04</td><td>8626079,66</td><td>198755,61</td><td>0º49'56,69''</td><td>47,50</td></tr>
+<tr><td colspan="5">Perímetro: 175,09m<br>Área total: 1.904,00m²</td></tr>
+</table>

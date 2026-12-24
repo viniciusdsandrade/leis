@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO ÚNICO</p>  <p>Cálculo Analítico de Área. Azimute. Coordenadas UTM</p>  <p>IMÓVEL: Quadro de Comando da Captação de Água Bruta</p>  <p>MUNICÍPIO: Vereda - Bahia</p>  <p>LOCALIDADE: Fazenda Herança Mineira, na Zona do Rio do Sul.</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coor. Leste (m)</p> </td> <td> <p>Coor. Norte (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>367.541,8585</p> </td> <td> <p>8.123.113,1382</p> </td> <td> <p>183°11'06"</p> </td> <td> <p>      5,97</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>367.541,5255</p> </td> <td> <p>8.123.107,1819</p> </td> <td> <p>273°11'56"</p> </td> <td> <p>      5,00</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>367.536,5333</p> </td> <td> <p>8.123.107,4609</p> </td> <td> <p>3°11'06"</p> </td> <td> <p>      5,97</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>367.536,8663</p> </td> <td> <p>8.123.113,4172</p> </td> <td> <p>93°11'56"</p> </td> <td> <p>      5,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área: 29,83m²</p>  <p>Perímetro: 21,93m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Quadro de Comando da Captação de Água Bruta<br>MUNICÍPIO: Vereda - Bahia<br>LOCALIDADE: Fazenda Herança Mineira, na Zona do Rio do Sul.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>367.541,8585</td><td>8.123.113,1382</td><td>183°11'06"</td><td>5,97</td></tr>
+<tr><td>V2</td><td>V3</td><td>367.541,5255</td><td>8.123.107,1819</td><td>273°11'56"</td><td>5,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>367.536,5333</td><td>8.123.107,4609</td><td>3°11'06"</td><td>5,97</td></tr>
+<tr><td>V4</td><td>V1</td><td>367.536,8663</td><td>8.123.113,4172</td><td>93°11'56"</td><td>5,00</td></tr>
+<tr><td colspan="6">Área: 29,83m²<br>Perímetro: 21,93m</td></tr>
+</table>

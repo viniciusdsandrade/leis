@@ -68,4 +68,16 @@ Partindo-se do ponto 1, de coordenadas UTM de Latitude S 8.923.000 e Longitude W
 
 Tabela de coordenadas UTM da poligonal da APA Serra Branca / Raso da Catarina
 
-<table>  <tr>   <td>   <p>PONTO</p>   </td>   <td>   <p>LATITUDE  S</p>   </td>   <td>   <p>LONGITUDE W</p>   </td>  </tr>  <tr>   <td>   <p>1</p>   </td>   <td>   <p>8.923.000</p>   </td>   <td>   <p>529.000</p>   </td>  </tr>  <tr>   <td>   <p>2</p>   </td>   <td>   <p>8.923.000</p>   </td>   <td>   <p>514.000</p>   </td>  </tr>  <tr>   <td>   <p>3</p>   </td>   <td>   <p>8.907.000</p>   </td>   <td>   <p>519.000</p>   </td>  </tr>  <tr>   <td>   <p>4</p>   </td>   <td>   <p>8.906.500</p>   </td>   <td>   <p>516.519</p>   </td>  </tr>  <tr>   <td>   <p>5</p>   </td>   <td>   <p>8.894.500</p>   </td>   <td>   <p>543.000</p>   </td>  </tr>  <tr>   <td>   <p>6</p>   </td>   <td>   <p>8.894.500</p>   </td>   <td>   <p>562.000</p>   </td>  </tr>  <tr>   <td>   <p>7</p>   </td>   <td>   <p>8.920.000</p>   </td>   <td>   <p>562.000</p>   </td>  </tr>  <tr>   <td>   <p>8</p>   </td>   <td>   <p>8.920.000</p>   </td>   <td>   <p>556.000</p>   </td>  </tr>  <tr>   <td>   <p>9</p>   </td>   <td>   <p>8.905.000</p>   </td>   <td>   <p>556.500</p>   </td>  </tr>  <tr>   <td>   <p>10</p>   </td>   <td>   <p>8.905.000</p>   </td>   <td>   <p>540.000</p>   </td>  </tr>  <tr>   <td>   <p>11</p>   </td>   <td>   <p>8.912.990</p>   </td>   <td>   <p>529.241</p>   </td>  </tr> </table>
+| PONTO | LATITUDE S | LONGITUDE W |
+| --- | --- | --- |
+| 1 | 8.923.000 | 529.000 |
+| 2 | 8.923.000 | 514.000 |
+| 3 | 8.907.000 | 519.000 |
+| 4 | 8.906.500 | 516.519 |
+| 5 | 8.894.500 | 543.000 |
+| 6 | 8.894.500 | 562.000 |
+| 7 | 8.920.000 | 562.000 |
+| 8 | 8.920.000 | 556.000 |
+| 9 | 8.905.000 | 556.500 |
+| 10 | 8.905.000 | 540.000 |
+| 11 | 8.912.990 | 529.241 |

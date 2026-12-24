@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE-02<br> 			MUNICÍPIO: Senhor do Bonfim - Bahia<br> 			LOCALIDADE: Estrada Vicinal Alto da Rainha, a 1,3 km do km 125 da BA-407</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>370.385,9047 </p> 			</td> 			<td> 			<p>8.846.079,6555 </p> 			</td> 			<td> 			<p>100°55'15"</p> 			</td> 			<td> 			<p>20,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>370.405,5425 </p> 			</td> 			<td> 			<p>8.846.075,8665 </p> 			</td> 			<td> 			<p>190°55'14"</p> 			</td> 			<td> 			<p>15,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>370.402,7008 </p> 			</td> 			<td> 			<p>8.846.061,1381 </p> 			</td> 			<td> 			<p>280°55'15"</p> 			</td> 			<td> 			<p>20,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>370.383,0630 </p> 			</td> 			<td> 			<p>8.846.064,9271 </p> 			</td> 			<td> 			<p>10°55'14"</p> 			</td> 			<td> 			<p>15,00 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 300,00m²<br> 			Perímetro 70,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto - EEE-02<br>MUNICÍPIO: Senhor do Bonfim - Bahia<br>LOCALIDADE: Estrada Vicinal Alto da Rainha, a 1,3 km do km 125 da BA-407</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>370.385,9047</td><td>8.846.079,6555</td><td>100°55'15"</td><td>20,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>370.405,5425</td><td>8.846.075,8665</td><td>190°55'14"</td><td>15,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>370.402,7008</td><td>8.846.061,1381</td><td>280°55'15"</td><td>20,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>370.383,0630</td><td>8.846.064,9271</td><td>10°55'14"</td><td>15,00</td></tr>
+<tr><td colspan="6">Área: 300,00m²<br>Perímetro 70,00m</td></tr>
+</table>

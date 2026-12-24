@@ -42,4 +42,11 @@ Fábio Vilas-Boas Pinto
 
 Secretário da Saúde
 
-<table> <tbody> <tr> <td colspan="3"> <p><strong>ANEXO ÚNICO</strong><br> Memorial Descritivo<br> Poligonal com 1.197,62m²<br> Referenciadas ao SIRGAS 2000</p> </td> </tr> <tr> <td> <p>V</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>550272,9161 </p> </td> <td> <p>8801995,6243 </p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>550308,3080</p> </td> <td> <p>8801998,3353 </p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>550308,7025 </p> </td> <td> <p>8801962,0542 </p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>550276,2910 </p> </td> <td> <p>8801960,5989 </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br>Memorial Descritivo<br>Poligonal com 1.197,62m²<br>Referenciadas ao SIRGAS 2000</td></tr>
+<tr><td>V</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>550272,9161</td><td>8801995,6243</td></tr>
+<tr><td>2</td><td>550308,3080</td><td>8801998,3353</td></tr>
+<tr><td>3</td><td>550308,7025</td><td>8801962,0542</td></tr>
+<tr><td>4</td><td>550276,2910</td><td>8801960,5989</td></tr>
+</table>

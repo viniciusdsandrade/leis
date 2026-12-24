@@ -22,7 +22,18 @@ DECRETA
 
 **Art. 1º** - O Quadro de Cotas Trimestral de Despesas do Poder Executivo, referente ao 4º trimestre de 1992, aprovado pelo Decreto nº 1.611 de 14 de outubro de 1992 , fica acrescido do valor de Cr$312.462.342.000,00 (trezentos e doze bilhões, quatrocentos e sessenta e dois milhões, trezentos e quarenta e dois mil cruzeiros), detalhado conforme discriminação abaixo:
 
-<table>  <tr>   <td>   <p>SECRETARIA/ ÓRGÃO</p>   </td>   <td>   <p>ATIVIDADES</p>   </td>   <td>   <p>PROJETOS</p>   </td>   <td>   <p>RESTOS A</p>   <p>PAGAR</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p>ADMINISTRAÇÃO</p>   </td>   <td>   <p>1.175.870.000,00</p>   </td>   <td>   <p>0,00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>1.175.870.000,00</p>   </td>  </tr>  <tr>   <td>   <p>ENERGIA, TRANSPORTES E COMUNICAÇÕES</p>   </td>   <td>   <p></p>   <p>75.382.157.000,00</p>   </td>   <td>   <p></p>   <p>145.877.400.000,00</p>   </td>   <td>   <p></p>   <p>0,00</p>   </td>   <td>   <p></p>   <p>221.259.557.000,00</p>   </td>  </tr>  <tr>   <td>   <p>GOVERNO</p>   </td>   <td>   <p>70.000.000,00</p>   </td>   <td>   <p>0,00</p>   </td>   <td>   <p>0,00</p>   </td>   <td>   <p>70.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>JUSTIÇA E DIREITOS HUMANOS</p>   </td>   <td>   <p></p>   <p>0,00</p>   </td>   <td>   <p></p>   <p>0,00</p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   <p>4.806.000,00</p>   </td>  </tr>  <tr>   <td>   <p>REC. HÍDRICOS, SANEAM. E HABITAÇÃO. </p>   </td>   <td>   <p></p>   <p>0,00</p>   </td>   <td>   <p></p>   <p>89.927.000.000,00</p>   </td>   <td>   <p></p>   <p>0,00</p>   </td>   <td>   <p></p>   <p>89.927.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>CASA MILITAR DO GOVERNADOR</p>   </td>   <td>   <p></p>   <p>0,00</p>   </td>   <td>   <p></p>   <p>0,00</p>   </td>   <td>   <p></p>   <p>10.000.000,00</p>   </td>   <td>   <p></p>   <p>10.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>GABINETE DO </p>   <p>VICE-GOVERNADOR</p>   </td>   <td>   <p></p>   <p>15.109.000,00</p>   </td>   <td>   <p></p>   <p>0,00</p>   </td>   <td>   <p></p>   <p>0,00</p>   </td>   <td>   <p></p>   <p>15.109.000,00</p>   </td>  </tr>  <tr>   <td>   <p>TOTAL</p>   </td>   <td>   <p>76.643.136.000,00</p>   </td>   <td>   <p>235.804.400.000,00</p>   </td>   <td>   <p>14.806.000,00</p>   </td>   <td>   <p>312.462.342.000,00</p>   </td>  </tr>  <tr>   <td colspan="5">   <p>ATIVIDADES INCLUI DEA, DIÁRIAS, AJUDA DE CUSTO, ETAPA   ALIMENTAÇÃO E  PARA-ESTATAIS</p>   </td>  </tr> </table>
+<table>
+<tr><td>SECRETARIA/ ÓRGÃO</td><td>ATIVIDADES</td><td>PROJETOS</td><td>RESTOS A<br>PAGAR</td><td>TOTAL</td></tr>
+<tr><td>ADMINISTRAÇÃO</td><td>1.175.870.000,00</td><td>0,00</td><td></td><td>1.175.870.000,00</td></tr>
+<tr><td>ENERGIA, TRANSPORTES E COMUNICAÇÕES</td><td>75.382.157.000,00</td><td>145.877.400.000,00</td><td>0,00</td><td>221.259.557.000,00</td></tr>
+<tr><td>GOVERNO</td><td>70.000.000,00</td><td>0,00</td><td>0,00</td><td>70.000.000,00</td></tr>
+<tr><td>JUSTIÇA E DIREITOS HUMANOS</td><td>0,00</td><td>0,00</td><td></td><td>4.806.000,00</td></tr>
+<tr><td>REC. HÍDRICOS, SANEAM. E HABITAÇÃO.</td><td>0,00</td><td>89.927.000.000,00</td><td>0,00</td><td>89.927.000.000,00</td></tr>
+<tr><td>CASA MILITAR DO GOVERNADOR</td><td>0,00</td><td>0,00</td><td>10.000.000,00</td><td>10.000.000,00</td></tr>
+<tr><td>GABINETE DO<br>VICE-GOVERNADOR</td><td>15.109.000,00</td><td>0,00</td><td>0,00</td><td>15.109.000,00</td></tr>
+<tr><td>TOTAL</td><td>76.643.136.000,00</td><td>235.804.400.000,00</td><td>14.806.000,00</td><td>312.462.342.000,00</td></tr>
+<tr><td colspan="5">ATIVIDADES INCLUI DEA, DIÁRIAS, AJUDA DE CUSTO, ETAPA ALIMENTAÇÃO E PARA-ESTATAIS</td></tr>
+</table>
 
 **Art. 2º** - A Secretaria da Fazenda fará o detalhamento do Quadro de Cotas nos limites fixados neste Decreto e procederá o seu lançamento no Sistema de Contabilidade Estadual, independente de nova publicação.
 

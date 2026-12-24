@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE B Simão<br> 			MUNICÍPIO: Vitória da Conquista – Bahia<br> 			LOCALIDADE: Fazenda Simão</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>294.768,0595</p> 			</td> 			<td> 			<p>8.352.449,2220</p> 			</td> 			<td> 			<p>159°11'32"</p> 			</td> 			<td> 			<p>36,04</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>294.780,8606</p> 			</td> 			<td> 			<p>8.352.415,5367</p> 			</td> 			<td> 			<p>225º27"36"</p> 			</td> 			<td> 			<p>17,67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>294.768,2684</p> 			</td> 			<td> 			<p>8.352.403,1451</p> 			</td> 			<td> 			<p>315°27'37"</p> 			</td> 			<td> 			<p>34,08</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>294.744,3635</p> 			</td> 			<td> 			<p>8.352.427,4372</p> 			</td> 			<td> 			<p>47°24'23"</p> 			</td> 			<td> 			<p>32,19</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 839,59m²<br> 			Perímetro: 119,98m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto - EEE B Simão<br>MUNICÍPIO: Vitória da Conquista – Bahia<br>LOCALIDADE: Fazenda Simão</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>294.768,0595</td><td>8.352.449,2220</td><td>159°11'32"</td><td>36,04</td></tr>
+<tr><td>V2</td><td>V3</td><td>294.780,8606</td><td>8.352.415,5367</td><td>225º27"36"</td><td>17,67</td></tr>
+<tr><td>V3</td><td>V4</td><td>294.768,2684</td><td>8.352.403,1451</td><td>315°27'37"</td><td>34,08</td></tr>
+<tr><td>V4</td><td>V1</td><td>294.744,3635</td><td>8.352.427,4372</td><td>47°24'23"</td><td>32,19</td></tr>
+<tr><td colspan="6">Área: 839,59m²<br>Perímetro: 119,98m</td></tr>
+</table>

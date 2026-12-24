@@ -4,7 +4,7 @@
   "pendentes": [
     {
       "path": "estaduais/PE/resolucoes/2013/res-1185-2013-id569.md",
-      "sha256_md": "8fa2a5bdafcfacc81f8673e86ab25ad40c1c2aaca20a9220559475f33c969c50",
+      "sha256_md": "361b2411bde09c8afa0ad6dc2196a3904223f9bf57e76ca46d5dfbbc067f45d5",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -40,7 +40,7 @@
     },
     {
       "path": "estaduais/PE/resolucoes/2014/res-1270-2014-id5675.md",
-      "sha256_md": "cc72444732c865a9c8262a63f743566c61ca25de2660a84009aa488de58e04fa",
+      "sha256_md": "f1b6494fa44d66704e0653f6f40f41d3bec52d1084bcd9a510059834fabb4f30",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -164,7 +164,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2013/dec-39172-2013-id15891.md",
-      "sha256_md": "e5a07bb4ce4f0428e46268fb37ee5e4fa5cc5f5a8ccdf7679d7b23c6e84a19d1",
+      "sha256_md": "18d9840a8bc53f96c13f1224a7b3d399425d711fe1c4a398685504db40ba7ef9",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -313,7 +313,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2013/dec-39789-2013-id14319.md",
-      "sha256_md": "c9c0149c665101d7253b042ec8ab33d22ebeccfdf4d8f902300d7641842e558d",
+      "sha256_md": "b1c9b0d6919cb1d228a3be6c08f207f5e88a97af08f2205c027d85798238fd46",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -326,7 +326,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2013/dec-39938-2013-id14509.md",
-      "sha256_md": "969a6c2364b461266e6c758feb0507537b7b1c39a33f428bfdb222ccc03ea69f",
+      "sha256_md": "e45b6ef65728e7c8d67c06a58b7c2a96e71a4cdd3d47d95992bcd3254cb78cde",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -504,7 +504,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2014/dec-40773-2014-id10996.md",
-      "sha256_md": "85a716c8813c8d8760404336dd2a63325b35aef750e1e5250d515fe5fab20148",
+      "sha256_md": "2ec173fbe5687d719a05503e0133fd324fcd381b3d4ad6b84b3e115c33111c68",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -517,7 +517,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2014/dec-41029-2014-id4268.md",
-      "sha256_md": "c88a3ef804c028922aa0bc1a83be4656924d49b077d5552ce2ec86b265db38ba",
+      "sha256_md": "2efab6939e7bc0221fc02b156622eeebf68c97f8394396232ba058dc7b1400b8",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -556,7 +556,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2022/dec-52885-2022-id63235.md",
-      "sha256_md": "16707f9b7b49f5b9efdf202e909d2155b93a626f5d66044264c1438f83bf10b5",
+      "sha256_md": "3643f17d00f260396c0b8314259390fde5ff2e59e3f234a06ce038ace77cc661",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -582,7 +582,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2015/dec-41546-2015-id1214.md",
-      "sha256_md": "6c4e51c44d3d24cddaae3881448a3c6249fe9b4c0ac67f3a75e8b467d5183e48",
+      "sha256_md": "746a2519376ccfc77805347549069004881569fe8677c6d58eb8c55551f00dff",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -758,7 +758,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2012/dec-38787-2012-id2576.md",
-      "sha256_md": "22a08bfc4182156a62eb1893db1b8624adc8296d7e0b3fbbdffc8ec59aaeda23",
+      "sha256_md": "7c0b60bc8ac1f99f142d9369b7e3ae5226f3048186567b01fec2c54e8e51e41a",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -784,7 +784,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2008/dec-31852-2008-id32956.md",
-      "sha256_md": "120758c2ce1c294f0d9accc69d078e5b68c7dc816e4ac308c1634bd125706738",
+      "sha256_md": "9985f6c0bcac0091ba5d3acd7338df4c684d9730408b574170309dbe75203994",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -810,7 +810,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2006/dec-28805-2006-id45865.md",
-      "sha256_md": "abe79ce3bb3449b4ba47cb73cd97e3bd35064559a608abbdf8aa03400dfce6ae",
+      "sha256_md": "31b63cc1f6733af3d0a3bc8276747964369ab0e620761da2cbc398999c583c32",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -824,7 +824,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2006/dec-29155-2006-id41910.md",
-      "sha256_md": "10e875e18269af6e43cb99a7dd0f06747dacca8fa61104e8161cf9ca80c69c73",
+      "sha256_md": "d80a4255683a58079022645189aa8e17a31222216db5c455831c3767ad434b30",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -837,7 +837,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2006/dec-29986-2006-id39395.md",
-      "sha256_md": "ef03e4c10715837db3471c6935862a39cb45ee36632df0e933b025ff4cff0edc",
+      "sha256_md": "44746bd5748b9406ebce66519038c3bbf4a6d9589c0bcebd9c20c492b2c01e0a",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -850,7 +850,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2007/dec-30182-2007-id39027.md",
-      "sha256_md": "1168277ec4723379ac2ae8ded7338c22a2bcdf572054d0e1276061703dfa554d",
+      "sha256_md": "c82495e85e5158884235e88a5da79e379455f2afb17c8032257858f152afcbe0",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -864,7 +864,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2007/dec-30316-2007-id38628.md",
-      "sha256_md": "0919a9588a048c249134bb3f53d1b7dc15d5d94d6067b24db3bffa0af8d71b33",
+      "sha256_md": "044401a208f98b62abc131acdfb4b549c8781f0d0d6d1508deb6cf7e27953338",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -878,7 +878,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2007/dec-30357-2007-id38662.md",
-      "sha256_md": "f0a427464af9a08c7e2ff72789a7823bc09855c4b68379c9a94d0ab9b681837c",
+      "sha256_md": "8773bfae8eb1c9ba1699364b59e89e5cfa53c8e114acb4712259541e918887ee",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -3051,7 +3051,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2017/dec-44937-2017-id31628.md",
-      "sha256_md": "a9f691da0dbabe06e9bbf425003ed07a9db81daf709317e1202417249192f59f",
+      "sha256_md": "5058aa45b6a368c161dde6c77806e4df860ad9f13f8654c079e05c74b169cbbe",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -3091,7 +3091,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2017/dec-45262-2017-id33853.md",
-      "sha256_md": "34da2b42fac4c3212c1416ce6ec20fb14f84d62049d3822e2064d1d24460a998",
+      "sha256_md": "a1bd21e7c0bdd60ec5dadd729f6e6370aa8c141ac4c8efcc78aa0eaa3595f339",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -3117,7 +3117,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2010/dec-34680-2010-id23383.md",
-      "sha256_md": "5170bdf0cf03a5986a2a3b752a6962407789720d8803c3e88cc3ba4ef2104b62",
+      "sha256_md": "64206217b5fefaed65f6d49d1d3f58e3021b9cec693a505b1ffb546a435e84f8",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -3137,7 +3137,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2010/dec-34692-2010-id23333.md",
-      "sha256_md": "391fb58faedd1ee16f2e2142e626f29f79d82994197e947d39f908cd1759e655",
+      "sha256_md": "5e0d757d5434b1e84e6816c0085dad2e17f9c89d610d4958b798d6f726c65a9c",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -3150,7 +3150,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2010/dec-35085-2010-id23647.md",
-      "sha256_md": "33d0f4fd3b7d874ae4b550f408a75017b40938f7a7a73206ea8b26a34bf32da1",
+      "sha256_md": "184f9eb13b9fb2437383830b936cc9664e3583ac2e4e4f66762e764236241710",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -3163,7 +3163,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2010/dec-35170-2010-id18591.md",
-      "sha256_md": "894817814833e6b86af10822d5e662e49f07430ee999e607830b269616de61db",
+      "sha256_md": "725284448ba361faef2c5fd66d6f5fc9a7b354b1eee6f53584d01188451d0a29",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -3177,7 +3177,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2010/dec-35520-2010-id20939.md",
-      "sha256_md": "16c8d5e2f5a9b0388674ac8b03c34b8149a8ee92df6450294405c132aeab4828",
+      "sha256_md": "c8e24d4722dcd76f4759fdd546fca5a657e8ee0a2158949e93a1918b66a36164",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -3194,7 +3194,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2010/dec-35829-2010-id22438.md",
-      "sha256_md": "f16327168b6568581d557304fb4d74bc82833ea15b34b09791c044788c208512",
+      "sha256_md": "c03428e459b0fae36805e0374b82b9f58109fc212aa637567edf74dd826667b1",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -3210,7 +3210,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2026/dec-61600-2026-id90392.md",
-      "sha256_md": "d3be6ea41231cc7e6a4504ab350d3977208b906478c2acf8b343935d29186d6a",
+      "sha256_md": "63c8dd5a1e66a863c76f09acc23d4e6eeae8d68f8479d8ffac680fd839d7b8fe",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -3224,7 +3224,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2019/dec-47027-2019-id41645.md",
-      "sha256_md": "d8b13cbb10980a42b4dd0fe88395056763092124321696e21eb5291beaa97e25",
+      "sha256_md": "37b4833f2f88b02f35ae6bc78e4ff7e025a5cff0dd6d40f9035caf2d8d5e399c",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -3321,7 +3321,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2021/dec-51247-2021-id57444.md",
-      "sha256_md": "10f9204b3c681cfa9b17e51955485e00327a8e95b4d6aed0f95a770ce7a4360c",
+      "sha256_md": "4b96c89c72a39325467be8da54e1ef677156564fd08a744c1070ba417f71c094",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -3335,7 +3335,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2021/dec-51784-2021-id59651.md",
-      "sha256_md": "8068069ffb986da6f1fd4a0206c383367a2ad66a9c1050b6832cd08d4dd7b992",
+      "sha256_md": "8f523b12f6cb878ecf36a07e1bf60cf5ca0485b56c297be817e1316565b47ecb",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -3463,7 +3463,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2018/dec-46524-2018-id39298.md",
-      "sha256_md": "507015fad4faabb9dd9da3c27e48d958499ac48bb0d1d1509d4f795a8b768a80",
+      "sha256_md": "d2a5765d9b21a6729142e1ec5f06505b05d0b7c007925f1714d9abe183fffc06",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -3477,7 +3477,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2018/dec-46901-2018-id41384.md",
-      "sha256_md": "c4eed7e3be4a4357bbffceec29e34db7151b67d280895ece51fd73de88167256",
+      "sha256_md": "927e0197353a0cb806add6e51b6a8035e8366a550a15a7b906129438ec954bfa",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -3490,7 +3490,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2011/dec-36089-2011-id19918.md",
-      "sha256_md": "b5f9f79d208a1a72e04b9fd6d53d051eae423fb0cce53f490b12622ecda864d5",
+      "sha256_md": "b195d129aefee962b11861ccf500840a3bb2238ac089ce07f1d99d060e7890b3",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -3531,7 +3531,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2016/dec-42765-2016-id19281.md",
-      "sha256_md": "e9b2b2edb2534629e048aa6ae8fcf4ccf41e251ab9ba0b6e46e2472ad45ac7a6",
+      "sha256_md": "9811f01e1764cb725ff4015d0a18769f45547951083dacc4122c51f0e7908bce",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -3700,7 +3700,7 @@
     },
     {
       "path": "estaduais/PE/decretos/1999/dec-21799-1999-id71338.md",
-      "sha256_md": "49d80e5ec51e486ae98808e7b28bc8151d9586b940621cfcb24f1483caf7de06",
+      "sha256_md": "922b806cc8c87cfbf08b9f9cfa04280d975acb0f8f1a554ba2fcbc06448050d9",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -3830,7 +3830,7 @@
     },
     {
       "path": "estaduais/PE/decretos/1998/dec-20698-1998-id81039.md",
-      "sha256_md": "0ce1f2e3614c6bf9e750291f5808691701099c96eb87cdb5ad3f198a3132c0e5",
+      "sha256_md": "0891e13538aaadd32822eb65b8c97aa1378b2f581f0bfbd3a9d453c26793e5c3",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -3869,7 +3869,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2005/dec-28063-2005-id47224.md",
-      "sha256_md": "031ca4f35fe1a5c0035113109d496ead7de9147b42976e089c54887637e0ccc2",
+      "sha256_md": "7a434c7ec149116ed36e0a5e7b491775b4df497bf847845acd8ce9a02d8e2cc9",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -3883,7 +3883,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2005/dec-28764-2005-id45883.md",
-      "sha256_md": "778e35df34da9ed2011a0b737c7541ba0fd2efa32dd41b84d53ccb93f4017a83",
+      "sha256_md": "a20bb320f4fa026abcb56bc56008ec588ae81e1b96a10100916c9247a8d6d010",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -3897,7 +3897,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2002/dec-23982-2002-id58616.md",
-      "sha256_md": "741a147ce26c44453b19bd40eca767e1604a8075deb18396073372e67c8d7a3c",
+      "sha256_md": "9056479cb6b869440f56ac2b99804e3751d0760e2b87053b4398d7af1448b18c",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -3912,7 +3912,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2002/dec-24203-2002-id58423.md",
-      "sha256_md": "1db03f9bbff601775104764c14502e43089b4085df2933709153e39ae44e6169",
+      "sha256_md": "9c23dee0006093f2966486fdb91b04b862a8b89fbbd3410492bcda0ae033d087",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -3925,7 +3925,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2002/dec-24205-2002-id58421.md",
-      "sha256_md": "e6a46f982289bedf646558e9d170f2aac826f2aa11a2068775f9f7763e7c9b48",
+      "sha256_md": "66b1d9eeb3dd61b802b1a620466cce4208db2c853ebdd242c261661e36db4527",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -3952,7 +3952,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2003/dec-26111-2003-id51649.md",
-      "sha256_md": "7d93ea88d52badf51f8386a136780d101cc50e397f88eedfd0839781c57dc63f",
+      "sha256_md": "8ad30ea78faa9a14cc9fbc5b3edac350e1ef2c5a8c559818ac0feb830ca4f6f9",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -3966,7 +3966,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2004/dec-26306-2004-id50873.md",
-      "sha256_md": "a92ba4a1457bfbcdfd954917dcbdba30b3d241e48945faf5b9026c9e15f829b7",
+      "sha256_md": "8d2d31e0dcd5f6ca6bb20abc0ebacffb3235d7d640b95538f18e77e77d1f2f82",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -4006,7 +4006,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2004/dec-27301-2004-id48899.md",
-      "sha256_md": "36c5e468a900d46cfa297a566118746a05e9b978d60b42ee4646ae4761d4e0cb",
+      "sha256_md": "5e3fa5b3984a624c3a5935724274f8888acf7381bc5760d2f76a2dbee6a3f546",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {
@@ -4022,7 +4022,7 @@
     },
     {
       "path": "estaduais/PE/decretos/2004/dec-27526-2004-id48439.md",
-      "sha256_md": "8f03f4a79dabc1ece9dbdf93f3b7dc50184e98b3eb08f3258b2dbcdfce088ca3",
+      "sha256_md": "edfd1b8dfe30f79fb36aef8b4204139557f32dad6f8766313454580776a7c18d",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
       "evidencia": {

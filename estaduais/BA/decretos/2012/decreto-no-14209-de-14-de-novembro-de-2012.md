@@ -336,7 +336,10 @@ I - o art. 1º-A:
 
 II - os seguintes itens ao Anexo Único:
 
-<table> <tbody> <tr> <td> <p>"CÓDIGO NBM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr> <tr> <td> <p>4002</p> </td> <td> <p>Látex</p> </td> </tr> <tr> <td> <p>5601</p> </td> <td> <p>Fibra têxtil de algodão"</p> </td> </tr> </tbody> </table>
+| "CÓDIGO NBM/SH | DESCRIÇÃO |
+| --- | --- |
+| 4002 | Látex |
+| 5601 | Fibra têxtil de algodão" |
 
 **Art. 12** - O caput do art. 1º do Decreto nº 7.726, de 28 de dezembro de 1999, passa a vigorar com a seguinte redação:
 

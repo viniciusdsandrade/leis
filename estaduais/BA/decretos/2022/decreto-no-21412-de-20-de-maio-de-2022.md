@@ -43,4 +43,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Água Tratada - EEAT 6<br> 			MUNICÍPIO: Rio do Antônio - Bahia<br> 			LOCALIDADE: Fazenda Santa Rita</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>823.550,993</p> 			</td> 			<td> 			<p>8.429.076,981</p> 			</td> 			<td> 			<p>111°44'36"</p> 			</td> 			<td> 			<p>20,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>823.569,570</p> 			</td> 			<td> 			<p>8.429.069,572</p> 			</td> 			<td> 			<p>201°48'09"</p> 			</td> 			<td> 			<p>20,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>823.562,142</p> 			</td> 			<td> 			<p>8.429.051,003</p> 			</td> 			<td> 			<p>291°47'55"</p> 			</td> 			<td> 			<p>20,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>823.543,572</p> 			</td> 			<td> 			<p>8.429.058,430</p> 			</td> 			<td> 			<p>21°48'11"</p> 			</td> 			<td> 			<p>19,98 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 399,80m²<br> 			Perímetro: 79,98m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Água Tratada - EEAT 6<br>MUNICÍPIO: Rio do Antônio - Bahia<br>LOCALIDADE: Fazenda Santa Rita</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>C1</td><td>C2</td><td>823.550,993</td><td>8.429.076,981</td><td>111°44'36"</td><td>20,00</td></tr>
+<tr><td>C2</td><td>C3</td><td>823.569,570</td><td>8.429.069,572</td><td>201°48'09"</td><td>20,00</td></tr>
+<tr><td>C3</td><td>C4</td><td>823.562,142</td><td>8.429.051,003</td><td>291°47'55"</td><td>20,00</td></tr>
+<tr><td>C4</td><td>C1</td><td>823.543,572</td><td>8.429.058,430</td><td>21°48'11"</td><td>19,98</td></tr>
+<tr><td colspan="6">Área: 399,80m²<br>Perímetro: 79,98m</td></tr>
+</table>

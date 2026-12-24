@@ -22,29 +22,84 @@ DECRETA
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Secretaria de Energia, Transportes e Comunicações, o crédito suplementar no valor de Cr$47.792.709.000,00 (quarenta e sete bilhões, setecentos e noventa e dois milhões, setecentos e nove mil cruzeiros), a ser consignado ao seguinte projeto:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE</p>   <p>DESPESA</p>   </td>   <td>   <p>VALOR</p>   <p>(Cr$)</p>   </td>  </tr>  <tr>   <td>   <p>12.02</p>   </td>   <td>   <p>16885375.266</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>47.792.709.000,00</p>   </td>  </tr> </table>
+| UNIDADE<br>ORÇAMENTÁRIA | PROJETO/<br>ATIVIDADE | GRUPO DE<br>DESPESA | VALOR<br>(Cr$) |
+| --- | --- | --- | --- |
+| 12.02 | 16885375.266 | 4.5.00.00 | 47.792.709.000,00 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA</p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR</p>   <p>(Cr$)</p>   </td>  </tr>  <tr>   <td>   <p>12.02</p>   </td>   <td>   <p>16885375.266</p>   </td>   <td>   <p>4.5.11.51</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>47.792.709.000,00</p>   </td>  </tr> </table>
+| UNIDADE<br>ORÇAMENTÁRIA | PROJETO/<br>ATIVIDADE | NATUREZA<br>DA DESPESA | FONTE DE<br>RECURSOS | VALOR<br>(Cr$) |
+| --- | --- | --- | --- | --- |
+| 12.02 | 16885375.266 | 4.5.11.51 | 00 | 47.792.709.000,00 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo, ao seguinte projeto e atividades:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA</p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR</p>   <p>(Cr$)</p>   </td>  </tr>  <tr>   <td rowspan="19">   <p>12.02</p>   </td>   <td rowspan="4">   <p>16070212.003</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>330.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.34</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>470.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>200.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.000.000.000,00</p>   </td>  </tr>  <tr>   <td rowspan="2">   <p>16070212.011</p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>32.709.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>560.000.000,00</p>   </td>  </tr>  <tr>   <td rowspan="2">   <p>16090452.386</p>   </td>   <td>   <p>3.4.90.35</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>600.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>400.000.000,00</p>   </td>  </tr>  <tr>   <td rowspan="3">   <p>09100562.388</p>   </td>   <td>   <p>3.4.90.35</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>150.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>300.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>550.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>05221362.389</p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.200.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>16885375.254</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.000.000.000,00</p>   </td>  </tr>  <tr>   <td rowspan="6">   <p>16885376.305</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>12.729.154.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.11.92</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>16.000.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>4.5.11.42</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>546.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>4.5.11.91</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.263.425.000,00</p>   </td>  </tr>  <tr>   <td>   <p>4.5.11.92</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>4.625.326.000,00</p>   </td>  </tr>  <tr>   <td>   <p>4.9.11.92</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>4.836.095.000,00</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>TOTAL</p>   </td>   <td>   <p>47.792.709.000,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>UNIDADE<br>ORÇAMENTÁRIA</td><td>PROJETO/<br>ATIVIDADE</td><td>NATUREZA<br>DA DESPESA</td><td>FONTE DE<br>RECURSOS</td><td>VALOR<br>(Cr$)</td></tr>
+<tr><td rowspan="19">12.02</td><td rowspan="4">16070212.003</td><td>3.4.90.30</td><td>00</td><td>330.000.000,00</td></tr>
+<tr><td>3.4.90.34</td><td>00</td><td>470.000.000,00</td></tr>
+<tr><td>3.4.90.36</td><td>00</td><td>200.000.000,00</td></tr>
+<tr><td>3.4.90.39</td><td>00</td><td>1.000.000.000,00</td></tr>
+<tr><td rowspan="2">16070212.011</td><td>3.4.90.36</td><td>00</td><td>32.709.000,00</td></tr>
+<tr><td>3.4.90.39</td><td>00</td><td>560.000.000,00</td></tr>
+<tr><td rowspan="2">16090452.386</td><td>3.4.90.35</td><td>00</td><td>600.000.000,00</td></tr>
+<tr><td>3.4.90.36</td><td>00</td><td>400.000.000,00</td></tr>
+<tr><td rowspan="3">09100562.388</td><td>3.4.90.35</td><td>00</td><td>150.000.000,00</td></tr>
+<tr><td>3.4.90.36</td><td>00</td><td>300.000.000,00</td></tr>
+<tr><td>3.4.90.39</td><td>00</td><td>550.000.000,00</td></tr>
+<tr><td>05221362.389</td><td>4.5.90.52</td><td>00</td><td>1.200.000.000,00</td></tr>
+<tr><td>16885375.254</td><td>3.4.11.41</td><td>00</td><td>2.000.000.000,00</td></tr>
+<tr><td rowspan="6">16885376.305</td><td>3.4.11.41</td><td>00</td><td>12.729.154.000,00</td></tr>
+<tr><td>3.4.11.92</td><td>00</td><td>16.000.000.000,00</td></tr>
+<tr><td>4.5.11.42</td><td>00</td><td>546.000.000,00</td></tr>
+<tr><td>4.5.11.91</td><td>00</td><td>1.263.425.000,00</td></tr>
+<tr><td>4.5.11.92</td><td>00</td><td>4.625.326.000,00</td></tr>
+<tr><td>4.9.11.92</td><td>00</td><td>4.836.095.000,00</td></tr>
+<tr><td colspan="4">TOTAL</td><td>47.792.709.000,00</td></tr>
+</table>
 
 **Art. 3º** - Em decorrência do disposto no artigo 1º, fica aberto ao Orçamento vigente no Departamento de Estradas de Rodagem da Bahia - DERBA, o crédito suplementar que será consignado ao seguinte projeto:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE</p>   <p>DESPESA</p>   </td>   <td>   <p>VALOR</p>   <p>(Cr$)</p>   </td>  </tr>  <tr>   <td>   <p>12.60</p>   </td>   <td>   <p>16885373.197</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>47.792.709.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/<br>ATIVIDADE | GRUPO DE<br>DESPESA | VALOR<br>(Cr$) |
+| --- | --- | --- | --- |
+| 12.60 | 16885373.197 | 4.5.00.00 | 47.792.709.000,00 |
 
 **§ 1º** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA</p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR</p>   <p>(Cr$)</p>   </td>  </tr>  <tr>   <td>   <p>12.60</p>   </td>   <td>   <p>16885373.197</p>   </td>   <td>   <p>4.5.90.51</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>47.792.709.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/<br>ATIVIDADE | NATUREZA<br>DA DESPESA | FONTE DE<br>RECURSOS | VALOR<br>(Cr$) |
+| --- | --- | --- | --- | --- |
+| 12.60 | 16885373.197 | 4.5.90.51 | 00 | 47.792.709.000,00 |
 
 **§ 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta das seguintes fontes de recursos:
 
 a) anulação da dotação consignada no Orçamento Analítico vigente da Entidade, ao seguinte projeto e atividades:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA</p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR</p>   <p>(Cr$)</p>   </td>  </tr>  <tr>   <td rowspan="22">   <p>12.60</p>   </td>   <td>   <p>15824924.003</p>   </td>   <td>   <p>3.4.90.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.800.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>16814864.390</p>   </td>   <td>   <p>3.4.90.43</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.679.154.000,00</p>   </td>  </tr>  <tr>   <td rowspan="3">   <p>16880214.005</p>   </td>   <td>   <p>3.4.90.92</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>16.000.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>4.5.90.92</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>4.625.326.000,00</p>   </td>  </tr>  <tr>   <td>   <p>4.9.90.92</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>4.836.095.000,00</p>   </td>  </tr>  <tr>   <td>   <p>16880214.006</p>   </td>   <td>   <p>4.5.90.91</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.263.425.000,00</p>   </td>  </tr>  <tr>   <td rowspan="7">   <p>16880214.007</p>   </td>   <td>   <p>3.4.90.18</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>50.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.000.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.000.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.34</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.300.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.35</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.200.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>100.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>200.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>16880214.008</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.000.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>16880214.009</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>800.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>16880214.012</p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>546.000.000,00</p>   </td>  </tr>  <tr>   <td rowspan="2">   <p>16882174.013</p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>100.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>500.000.000,00</p>   </td>  </tr>  <tr>   <td rowspan="4">   <p>16885373.179</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>80.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.35</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.500.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>200.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>220.000.000,00</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>TOTAL</p>   </td>   <td>   <p>42.000.000.000,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>ENTIDADE</td><td>PROJETO/<br>ATIVIDADE</td><td>NATUREZA<br>DA DESPESA</td><td>FONTE DE<br>RECURSOS</td><td>VALOR<br>(Cr$)</td></tr>
+<tr><td rowspan="22">12.60</td><td>15824924.003</td><td>3.4.90.41</td><td>00</td><td>1.800.000.000,00</td></tr>
+<tr><td>16814864.390</td><td>3.4.90.43</td><td>00</td><td>2.679.154.000,00</td></tr>
+<tr><td rowspan="3">16880214.005</td><td>3.4.90.92</td><td>00</td><td>16.000.000.000,00</td></tr>
+<tr><td>4.5.90.92</td><td>00</td><td>4.625.326.000,00</td></tr>
+<tr><td>4.9.90.92</td><td>00</td><td>4.836.095.000,00</td></tr>
+<tr><td>16880214.006</td><td>4.5.90.91</td><td>00</td><td>1.263.425.000,00</td></tr>
+<tr><td rowspan="7">16880214.007</td><td>3.4.90.18</td><td>00</td><td>50.000.000,00</td></tr>
+<tr><td>3.4.90.30</td><td>00</td><td>1.000.000.000,00</td></tr>
+<tr><td>3.4.90.33</td><td>00</td><td>1.000.000.000,00</td></tr>
+<tr><td>3.4.90.34</td><td>00</td><td>1.300.000.000,00</td></tr>
+<tr><td>3.4.90.35</td><td>00</td><td>1.200.000.000,00</td></tr>
+<tr><td>3.4.90.36</td><td>00</td><td>100.000.000,00</td></tr>
+<tr><td>3.4.90.39</td><td>00</td><td>200.000.000,00</td></tr>
+<tr><td>16880214.008</td><td>3.4.90.39</td><td>00</td><td>2.000.000.000,00</td></tr>
+<tr><td>16880214.009</td><td>3.4.90.39</td><td>00</td><td>800.000.000,00</td></tr>
+<tr><td>16880214.012</td><td>4.5.90.52</td><td>00</td><td>546.000.000,00</td></tr>
+<tr><td rowspan="2">16882174.013</td><td>3.4.90.36</td><td>00</td><td>100.000.000,00</td></tr>
+<tr><td>3.4.90.39</td><td>00</td><td>500.000.000,00</td></tr>
+<tr><td rowspan="4">16885373.179</td><td>3.4.90.30</td><td>00</td><td>80.000.000,00</td></tr>
+<tr><td>3.4.90.35</td><td>00</td><td>1.500.000.000,00</td></tr>
+<tr><td>3.4.90.36</td><td>00</td><td>200.000.000,00</td></tr>
+<tr><td>3.4.90.39</td><td>00</td><td>220.000.000,00</td></tr>
+<tr><td colspan="4">TOTAL</td><td>42.000.000.000,00</td></tr>
+</table>
 
 b) recurso no valor de Cr$5.792.709.000,00 (cinco bilhões, setecentos e noventa e dois milhões, setecentos e nove mil cruzeiros), oriundo do excesso de arrecadação da Entidade, no corrente exercício, conforme consta do processo 25805/92 - STC.
 

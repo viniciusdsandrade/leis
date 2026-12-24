@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Poço<br> 			MUNICÍPIO: Lajedão - Bahia<br> 			LOCALIDADE: Recanto Bonito, Córrego Olho D’água, Distrito de Vila Betinho</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>370.757,3367</p> 			</td> 			<td> 			<p>8.052.493,9245</p> 			</td> 			<td> 			<p>133º03'41"</p> 			</td> 			<td> 			<p>5,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>370.760,9898</p> 			</td> 			<td> 			<p>8.052.490,5106</p> 			</td> 			<td> 			<p>223º03'38"</p> 			</td> 			<td> 			<p>5,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>370.757,5760</p> 			</td> 			<td> 			<p>8.052.486,8575</p> 			</td> 			<td> 			<p>313º03'26"</p> 			</td> 			<td> 			<p>5,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>370.753,9228</p> 			</td> 			<td> 			<p>8.052.490,2710</p> 			</td> 			<td> 			<p>43º03'30"</p> 			</td> 			<td> 			<p>5,00 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 25,00m2<br> 			Perímetro: 20,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Poço<br>MUNICÍPIO: Lajedão - Bahia<br>LOCALIDADE: Recanto Bonito, Córrego Olho D’água, Distrito de Vila Betinho</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>370.757,3367</td><td>8.052.493,9245</td><td>133º03'41"</td><td>5,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>370.760,9898</td><td>8.052.490,5106</td><td>223º03'38"</td><td>5,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>370.757,5760</td><td>8.052.486,8575</td><td>313º03'26"</td><td>5,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>370.753,9228</td><td>8.052.490,2710</td><td>43º03'30"</td><td>5,00</td></tr>
+<tr><td colspan="6">Área: 25,00m2<br>Perímetro: 20,00m</td></tr>
+</table>

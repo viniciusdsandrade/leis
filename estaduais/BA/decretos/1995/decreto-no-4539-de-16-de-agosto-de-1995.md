@@ -22,7 +22,10 @@ D E C R E T A
 
 **Art. 1º** - Fica alterado, na conformidade do quadro anexo que integra este Decreto, o Plano de Aplicação de Recursos do Fundo abaixo indicado:
 
-<table>  <tr>   <td>   <p>ANEXO DISCRIMINAÇÃO</p>   </td>   <td>   <p>TOTAL                   (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>FUNDO DE DESENVOLVIMENTO SOCIAL E ECONÔMICO - FUNDESE</p>   </td>   <td>   <p>13.683.107,13</p>   </td>  </tr>  <tr>   <td>   <p>TOTAL DO ESTADO</p>   </td>   <td>   <p>82.312.202,62</p>   </td>  </tr> </table>
+| ANEXO DISCRIMINAÇÃO | TOTAL (R$1,00) |
+| --- | --- |
+| FUNDO DE DESENVOLVIMENTO SOCIAL E ECONÔMICO - FUNDESE | 13.683.107,13 |
+| TOTAL DO ESTADO | 82.312.202,62 |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação.
 

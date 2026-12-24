@@ -609,4 +609,7 @@ Governador
 
 **QUADRO DE CARGOS EM COMISSÃO E FUNÇÕES GRATIFICADAS**
 
-<table>   <tbody>     <tr>       <td>         <p><strong>CARGO/FUNÇÃO</strong></p>       </td>       <td>         <p><strong>SÍMBOLO</strong></p>       </td>       <td>         <p><strong>QUANT.</strong></p>       </td>       <td>         <p><strong>VALOR UNITÁRIO</strong></p>       </td>     </tr>     <tr>       <td>         <p>Comandante Geral</p>       </td>       <td>         <p>SE-2</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>R$ 4.100,00</p>       </td>     </tr>     <tr>       <td>         <p>Função Gratificada</p>       </td>       <td>         <p>FG-3</p>       </td>       <td>         <p>02</p>       </td>       <td>         <p>R$ 203,00</p>       </td>     </tr>   </tbody> </table>
+| **CARGO/FUNÇÃO** | **SÍMBOLO** | **QUANT.** | **VALOR UNITÁRIO** |
+| --- | --- | --- | --- |
+| Comandante Geral | SE-2 | 01 | R$ 4.100,00 |
+| Função Gratificada | FG-3 | 02 | R$ 203,00 |

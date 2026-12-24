@@ -42,4 +42,12 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO ÚNICO<br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: ESTAÇÃO DE BOMBEAMENTO DE ÁGUA TRATADA 10 - EBAT-10<br> MUNICÍPIO: BOQUIRA<br> LOCALIDADE: SEDE<br> DATUM: SIRGAS2000/ZONA 23<br> MERIDIANO CENTRAL: 45° WGr</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8581502,35</p> </td> <td> <p>747240,25</p> </td> <td> <p>144°03'30''</p> </td> <td> <p>30,00m</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8581478,06</p> </td> <td> <p>747257,86</p> </td> <td> <p>234°03'30''</p> </td> <td> <p>30,00m</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8581460,45</p> </td> <td> <p>747233,57</p> </td> <td> <p>324°03'30''</p> </td> <td> <p>30,00m</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8581484,74</p> </td> <td> <p>747215,96</p> </td> <td> <p>54°03'30''</p> </td> <td> <p>30,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 120,00m<br> Área total = 900,00m² - 0,0900ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: ESTAÇÃO DE BOMBEAMENTO DE ÁGUA TRATADA 10 - EBAT-10<br>MUNICÍPIO: BOQUIRA<br>LOCALIDADE: SEDE<br>DATUM: SIRGAS2000/ZONA 23<br>MERIDIANO CENTRAL: 45° WGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>V1</td><td>V2</td><td>8581502,35</td><td>747240,25</td><td>144°03'30''</td><td>30,00m</td></tr>
+<tr><td>V2</td><td>V3</td><td>8581478,06</td><td>747257,86</td><td>234°03'30''</td><td>30,00m</td></tr>
+<tr><td>V3</td><td>V4</td><td>8581460,45</td><td>747233,57</td><td>324°03'30''</td><td>30,00m</td></tr>
+<tr><td>V4</td><td>V1</td><td>8581484,74</td><td>747215,96</td><td>54°03'30''</td><td>30,00m</td></tr>
+<tr><td colspan="6">Perímetro = 120,00m<br>Área total = 900,00m² - 0,0900ha</td></tr>
+</table>

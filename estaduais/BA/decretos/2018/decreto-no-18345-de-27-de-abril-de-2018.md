@@ -34,7 +34,8 @@ RUI COSTA
 
 Governador
 
-<table> <tbody> <tr> <td> <p>Bruno Dauster</p>  <p>Secretário da Casa Civil </p> </td> <td> <p>Wilson Alves de Brito Filho</p>  <p>Secretário de Infraestrutura Hídrica e<br> Saneamento em exercício</p> </td> </tr> </tbody> </table>
+| Bruno Dauster<br>Secretário da Casa Civil | Wilson Alves de Brito Filho<br>Secretário de Infraestrutura Hídrica e<br>Saneamento em exercício |
+| --- | --- |
 
 ANEXO ÚNICO
 
@@ -46,7 +47,14 @@ MUNICÍPIO: Rio do Antônio - Bahia
 
 LOCALIDADE: Fazenda Boa Vista do Oliveira
 
-<table> <tbody> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>C1</p> </td> <td> <p>C2</p> </td> <td> <p>8.404.458,630</p> </td> <td> <p>817.037,180</p> </td> <td> <p>356°58'59,5207"</p> </td> <td> <p>  45,03</p> </td> </tr> <tr> <td> <p>C2</p> </td> <td> <p>C3</p> </td> <td> <p>8.404.503,600</p> </td> <td> <p>817.034,810</p> </td> <td> <p>  10°24'13,0234"</p> </td> <td> <p>115,18</p> </td> </tr> <tr> <td> <p>C3</p> </td> <td> <p>C4</p> </td> <td> <p>8.404.616,890</p> </td> <td> <p>817.055,610</p> </td> <td> <p>111°59'01,0709"</p> </td> <td> <p>    4,09</p> </td> </tr> <tr> <td> <p>C4</p> </td> <td> <p>C5</p> </td> <td> <p>8.404.615,360</p> </td> <td> <p>817.059,400</p> </td> <td> <p>190°24'28,488"</p> </td> <td> <p>113,86</p> </td> </tr> <tr> <td> <p>C5</p> </td> <td> <p>C6</p> </td> <td> <p>8.404.503,370</p> </td> <td> <p>817.038,830</p> </td> <td> <p>176°59'36,0241"</p> </td> <td> <p>  44,23</p> </td> </tr> <tr> <td> <p>C6</p> </td> <td> <p>C1</p> </td> <td> <p>8.404.459,200</p> </td> <td> <p>817.041,150</p> </td> <td> <p> 261°49'46,1698"</p> </td> <td> <p>     4,01</p> </td> </tr> </tbody> </table>
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância |
+| --- | --- | --- | --- | --- | --- |
+| C1 | C2 | 8.404.458,630 | 817.037,180 | 356°58'59,5207" | 45,03 |
+| C2 | C3 | 8.404.503,600 | 817.034,810 | 10°24'13,0234" | 115,18 |
+| C3 | C4 | 8.404.616,890 | 817.055,610 | 111°59'01,0709" | 4,09 |
+| C4 | C5 | 8.404.615,360 | 817.059,400 | 190°24'28,488" | 113,86 |
+| C5 | C6 | 8.404.503,370 | 817.038,830 | 176°59'36,0241" | 44,23 |
+| C6 | C1 | 8.404.459,200 | 817.041,150 | 261°49'46,1698" | 4,01 |
 
 Área total = 636,52m²
 

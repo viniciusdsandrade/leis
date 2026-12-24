@@ -44,16 +44,44 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="5">   <p>BARRA DO CHOÇA - PALMEIRINHA</p>   <p>ÁREA 49,00m²</p>   <p>POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>322662,5</p>   </td>   <td>   <p>8351107,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>322655,5</p>   </td>   <td>   <p>8351107,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>322655,5</p>   </td>   <td>   <p>8351100,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>322662,5</p>   </td>   <td>   <p>8351100,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">BARRA DO CHOÇA - PALMEIRINHA<br>ÁREA 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>322662,5</td><td>8351107,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>322655,5</td><td>8351107,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>322655,5</td><td>8351100,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>322662,5</td><td>8351100,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="5">   <p>BARRA DO CHOÇA - PALMEIRINHA</p>   <p>ÁREA 49,00m²</p>   <p>RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>322056,5</p>   </td>   <td>   <p>8351462,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>322049,5</p>   </td>   <td>   <p>8351462,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>322049,5</p>   </td>   <td>   <p>8351455,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>322056,5</p>   </td>   <td>   <p>8351455,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">BARRA DO CHOÇA - PALMEIRINHA<br>ÁREA 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>322056,5</td><td>8351462,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>322049,5</td><td>8351462,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>322049,5</td><td>8351455,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>322056,5</td><td>8351455,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="5">   <p>BARRA DO CHOÇA - COQUEIRO</p>   <p>ÁREA 49,00m²</p>   <p>POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>336737,5</p>   </td>   <td>   <p>8357984,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>336730,5</p>   </td>   <td>   <p>8357984,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>336730,5</p>   </td>   <td>   <p>8357977,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>336737,5</p>   </td>   <td>   <p>8357977,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">BARRA DO CHOÇA - COQUEIRO<br>ÁREA 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>336737,5</td><td>8357984,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>336730,5</td><td>8357984,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>336730,5</td><td>8357977,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>336737,5</td><td>8357977,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>  <tr>   <td colspan="5">   <p>BARRA DO CHOÇA - COQUEIRO</p>   <p>ÁREA 49,00m²</p>   <p>RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>322056,5</p>   </td>   <td>   <p>8351462,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>322049,5</p>   </td>   <td>   <p>8351462,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>322049,5</p>   </td>   <td>   <p>8351455,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>322056,5</p>   </td>   <td>   <p>8351455,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">BARRA DO CHOÇA - COQUEIRO<br>ÁREA 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>322056,5</td><td>8351462,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>322049,5</td><td>8351462,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>322049,5</td><td>8351455,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>322056,5</td><td>8351455,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

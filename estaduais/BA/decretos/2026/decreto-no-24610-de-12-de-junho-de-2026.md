@@ -43,4 +43,27 @@ Joaquim Belarmino Cardoso Neto
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			Objeto: Execução de Obras de Contenção e Estabilização de Encostas<br> 			Município: Ilhéus - Bahia<br> 			Área: 13.587,79m²<br> 			Perímetro: 539,01m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>493.134,84</p> 			</td> 			<td> 			<p>8.363.305,70</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>493.196,42</p> 			</td> 			<td> 			<p>8.363.301,64</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>493.202,83</p> 			</td> 			<td> 			<p>8.363.247,28</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>493.207,84</p> 			</td> 			<td> 			<p>8.363.191,31</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>493.190,38</p> 			</td> 			<td> 			<p>8.363.123,97</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>493.177,57</p> 			</td> 			<td> 			<p>8.363.125,19</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>493.139,97</p> 			</td> 			<td> 			<p>8.363.139,29</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>493.123,51</p> 			</td> 			<td> 			<p>8.363.155,68</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>493.122,88</p> 			</td> 			<td> 			<p>8.363.163,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>493.127,67</p> 			</td> 			<td> 			<p>8.363.170,55</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>493.141,33</p> 			</td> 			<td> 			<p>8.363.185,91</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>493.126,98</p> 			</td> 			<td> 			<p>8.363.190,02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>493.128,30</p> 			</td> 			<td> 			<p>8.363.197,65</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>493.117,31</p> 			</td> 			<td> 			<p>8.363.204,48</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>493.114,61</p> 			</td> 			<td> 			<p>8.363.233,62</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>493.097,40</p> 			</td> 			<td> 			<p>8.363.238,33</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>493.098,00</p> 			</td> 			<td> 			<p>8.363.266,11</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18</p> 			</td> 			<td> 			<p>493.128,37</p> 			</td> 			<td> 			<p>8.363.265,70</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>19</p> 			</td> 			<td> 			<p>493.136,66</p> 			</td> 			<td> 			<p>8.363.277,27</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>Objeto: Execução de Obras de Contenção e Estabilização de Encostas<br>Município: Ilhéus - Bahia<br>Área: 13.587,79m²<br>Perímetro: 539,01m</td></tr>
+<tr><td>Vértice</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>493.134,84</td><td>8.363.305,70</td></tr>
+<tr><td>2</td><td>493.196,42</td><td>8.363.301,64</td></tr>
+<tr><td>3</td><td>493.202,83</td><td>8.363.247,28</td></tr>
+<tr><td>4</td><td>493.207,84</td><td>8.363.191,31</td></tr>
+<tr><td>5</td><td>493.190,38</td><td>8.363.123,97</td></tr>
+<tr><td>6</td><td>493.177,57</td><td>8.363.125,19</td></tr>
+<tr><td>7</td><td>493.139,97</td><td>8.363.139,29</td></tr>
+<tr><td>8</td><td>493.123,51</td><td>8.363.155,68</td></tr>
+<tr><td>9</td><td>493.122,88</td><td>8.363.163,60</td></tr>
+<tr><td>10</td><td>493.127,67</td><td>8.363.170,55</td></tr>
+<tr><td>11</td><td>493.141,33</td><td>8.363.185,91</td></tr>
+<tr><td>12</td><td>493.126,98</td><td>8.363.190,02</td></tr>
+<tr><td>13</td><td>493.128,30</td><td>8.363.197,65</td></tr>
+<tr><td>14</td><td>493.117,31</td><td>8.363.204,48</td></tr>
+<tr><td>15</td><td>493.114,61</td><td>8.363.233,62</td></tr>
+<tr><td>16</td><td>493.097,40</td><td>8.363.238,33</td></tr>
+<tr><td>17</td><td>493.098,00</td><td>8.363.266,11</td></tr>
+<tr><td>18</td><td>493.128,37</td><td>8.363.265,70</td></tr>
+<tr><td>19</td><td>493.136,66</td><td>8.363.277,27</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>

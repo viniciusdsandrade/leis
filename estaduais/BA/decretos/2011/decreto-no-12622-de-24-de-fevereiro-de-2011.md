@@ -44,8 +44,22 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="6">   <p>Pojuca - Assentamento Rural Fazenda Ana Rosa</p>   <p>Área  ?  49,00m²</p>   <p>Reservatório </p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>588876,5</p>   </td>   <td>   <p>8642471,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>588869,5</p>   </td>   <td>   <p>8642471,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>588869,5</p>   </td>   <td>   <p>8642464,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>588876,5</p>   </td>   <td>   <p>8642464,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Pojuca - Assentamento Rural Fazenda Ana Rosa<br>Área ? 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>588876,5</td><td>8642471,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>588869,5</td><td>8642471,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>588869,5</td><td>8642464,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>588876,5</td><td>8642464,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="6">   <p>Pojuca - Assentamento Rural Fazenda Ana Rosa</p>   <p>Área  ?  49,00m²</p>   <p>Poço </p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>589270,5</p>   </td>   <td>   <p>8642900,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>589263,5</p>   </td>   <td>   <p>8642900,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>589263,5</p>   </td>   <td>   <p>8642893,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>589270,5</p>   </td>   <td>   <p>8642893,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Pojuca - Assentamento Rural Fazenda Ana Rosa<br>Área ? 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>589270,5</td><td>8642900,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>589263,5</td><td>8642900,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>589263,5</td><td>8642893,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>589270,5</td><td>8642893,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

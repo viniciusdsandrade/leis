@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Reservatório Elevado - REDO2<br> 			MUNICÍPIO: Boa Nova - Bahia<br> 			LOCALIDADE: Fazenda Capim Branco</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>355.070,847</p> 			</td> 			<td> 			<p>8.411.343,865</p> 			</td> 			<td> 			<p>33°18'18"</p> 			</td> 			<td> 			<p>12,30</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>355.077,601</p> 			</td> 			<td> 			<p>8.411.354,145</p> 			</td> 			<td> 			<p>123°18'44"</p> 			</td> 			<td> 			<p>10,30</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>355.086,209</p> 			</td> 			<td> 			<p>8.411.348,488</p> 			</td> 			<td> 			<p>213°30'07"</p> 			</td> 			<td> 			<p>12,33</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>355.079,405</p> 			</td> 			<td> 			<p>8.411.338,209</p> 			</td> 			<td> 			<p>303°27'39"</p> 			</td> 			<td> 			<p>10,26</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 126,57m²<br> 			Perímetro: 45,19m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Reservatório Elevado - REDO2<br>MUNICÍPIO: Boa Nova - Bahia<br>LOCALIDADE: Fazenda Capim Branco</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>355.070,847</td><td>8.411.343,865</td><td>33°18'18"</td><td>12,30</td></tr>
+<tr><td>V2</td><td>V3</td><td>355.077,601</td><td>8.411.354,145</td><td>123°18'44"</td><td>10,30</td></tr>
+<tr><td>V3</td><td>V4</td><td>355.086,209</td><td>8.411.348,488</td><td>213°30'07"</td><td>12,33</td></tr>
+<tr><td>V4</td><td>V1</td><td>355.079,405</td><td>8.411.338,209</td><td>303°27'39"</td><td>10,26</td></tr>
+<tr><td colspan="6">Área: 126,57m²<br>Perímetro: 45,19m</td></tr>
+</table>

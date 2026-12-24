@@ -50,4 +50,12 @@ P L A N I L H A
 
 COORDENADAS GEOGRÁFICAS DO CONTORNO DE EUCLIDES DA CUNHA
 
-<table> <tbody> <tr> <td> <p>PONTO</p> </td> <td colspan="2"> <p>COORDENADAS</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> </tr> <tr> <td> <p>P - 0 (ENTR. BR.116)</p> </td> <td> <p>498.405,00</p> </td> <td> <p>8.839.985,00</p> </td> </tr> <tr> <td> <p>P - 1</p> </td> <td> <p>498.057,00</p> </td> <td> <p>8.839.881,00</p> </td> </tr> <tr> <td> <p>P - 2</p> </td> <td> <p>497.131,00</p> </td> <td> <p>8.839.619,00</p> </td> </tr> <tr> <td> <p> P - 3</p> </td> <td> <p>496.936,00</p> </td> <td> <p>8.838.543,00</p> </td> </tr> <tr> <td> <p>P - 4 (ENTR. BA.220)</p> </td> <td> <p>496.269,00</p> </td> <td> <p>8.838.336,00</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>PONTO</td><td colspan="2">COORDENADAS</td></tr>
+<tr><td></td><td>E</td><td>N</td></tr>
+<tr><td>P - 0 (ENTR. BR.116)</td><td>498.405,00</td><td>8.839.985,00</td></tr>
+<tr><td>P - 1</td><td>498.057,00</td><td>8.839.881,00</td></tr>
+<tr><td>P - 2</td><td>497.131,00</td><td>8.839.619,00</td></tr>
+<tr><td>P - 3</td><td>496.936,00</td><td>8.838.543,00</td></tr>
+<tr><td>P - 4 (ENTR. BA.220)</td><td>496.269,00</td><td>8.838.336,00</td></tr>
+</table>

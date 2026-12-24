@@ -44,24 +44,66 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="5">   <p>ALCOBAÇA/ASSENTAMENTO CANTA GALO   ÁREA DE 49,00m²</p>   <p>POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>1</p>   </td>   <td>   <p>437970,5</p>   </td>   <td>   <p>8065229,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>2</p>   </td>   <td>   <p>437963,5</p>   </td>   <td>   <p>8065229,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>3</p>   </td>   <td>   <p>437963,5</p>   </td>   <td>   <p>8065222,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>4</p>   </td>   <td>   <p>437970,5</p>   </td>   <td>   <p>8065222,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">ALCOBAÇA/ASSENTAMENTO CANTA GALO ÁREA DE 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>1</td><td>437970,5</td><td>8065229,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>2</td><td>437963,5</td><td>8065229,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>3</td><td>437963,5</td><td>8065222,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>4</td><td>437970,5</td><td>8065222,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="5">   <p>ALCOBAÇA/ASSENTAMENTO CANTA GALO   ÁREA DE 49,00m²</p>   <p>RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>1</p>   </td>   <td>   <p>438003,5</p>   </td>   <td>   <p>8065281,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>2</p>   </td>   <td>   <p>437996,5</p>   </td>   <td>   <p>8065281,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>3</p>   </td>   <td>   <p>437996,5</p>   </td>   <td>   <p>8065274,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>4</p>   </td>   <td>   <p>438003,5</p>   </td>   <td>   <p>8065274,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">ALCOBAÇA/ASSENTAMENTO CANTA GALO ÁREA DE 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>1</td><td>438003,5</td><td>8065281,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>2</td><td>437996,5</td><td>8065281,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>3</td><td>437996,5</td><td>8065274,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>4</td><td>438003,5</td><td>8065274,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="5">   <p>ALCOBAÇA/ITAITINGA II   ÁREA 49,00m²</p>   <p>POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>1</p>   </td>   <td>   <p>441432,5</p>   </td>   <td>   <p>8077729,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>2</p>   </td>   <td>   <p>441425,5</p>   </td>   <td>   <p>8077729,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>3</p>   </td>   <td>   <p>441425,5</p>   </td>   <td>   <p>8077722,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>4</p>   </td>   <td>   <p>441432,5</p>   </td>   <td>   <p>8077722,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">ALCOBAÇA/ITAITINGA II ÁREA 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>1</td><td>441432,5</td><td>8077729,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>2</td><td>441425,5</td><td>8077729,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>3</td><td>441425,5</td><td>8077722,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>4</td><td>441432,5</td><td>8077722,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>  <tr>   <td colspan="5">   <p>ALCOBAÇA/ITAITINGA II   ÁREA 49,00m²</p>   <p>RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>1</p>   </td>   <td>   <p>440205,5</p>   </td>   <td>   <p>8078441,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>2</p>   </td>   <td>   <p>440198,5</p>   </td>   <td>   <p>8078441,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>3</p>   </td>   <td>   <p>440198,5</p>   </td>   <td>   <p>8078434,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>4</p>   </td>   <td>   <p>440205,5</p>   </td>   <td>   <p>8078434,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">ALCOBAÇA/ITAITINGA II ÁREA 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>1</td><td>440205,5</td><td>8078441,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>2</td><td>440198,5</td><td>8078441,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>3</td><td>440198,5</td><td>8078434,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>4</td><td>440205,5</td><td>8078434,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO V
 
-<table>  <tr>   <td colspan="5">   <p>ALCOBAÇA/MANOEL CORDEIRO   ÁREA 49,00m²</p>   <p>POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>1</p>   </td>   <td>   <p>436367,5</p>   </td>   <td>   <p>8079997,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>2</p>   </td>   <td>   <p>436360,5</p>   </td>   <td>   <p>8079997,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>3</p>   </td>   <td>   <p>436360,5</p>   </td>   <td>   <p>8079990,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>4</p>   </td>   <td>   <p>436367,5</p>   </td>   <td>   <p>8079990,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">ALCOBAÇA/MANOEL CORDEIRO ÁREA 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>1</td><td>436367,5</td><td>8079997,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>2</td><td>436360,5</td><td>8079997,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>3</td><td>436360,5</td><td>8079990,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>4</td><td>436367,5</td><td>8079990,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO VI
 
-<table>  <tr>   <td colspan="5">   <p>ALCOBAÇA/MANOEL CORDEIRO   ÁREA 49,00m²</p>   <p>RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>1</p>   </td>   <td>   <p>500003,5</p>   </td>   <td>   <p>8080179,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>2</p>   </td>   <td>   <p>499996,5</p>   </td>   <td>   <p>8080179,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>3</p>   </td>   <td>   <p>499996,5</p>   </td>   <td>   <p>8080172,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>4</p>   </td>   <td>   <p>500003,5</p>   </td>   <td>   <p>8080172,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">ALCOBAÇA/MANOEL CORDEIRO ÁREA 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>1</td><td>500003,5</td><td>8080179,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>2</td><td>499996,5</td><td>8080179,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>3</td><td>499996,5</td><td>8080172,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>4</td><td>500003,5</td><td>8080172,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

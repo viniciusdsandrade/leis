@@ -43,4 +43,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br> 			IMÓVEL: Reservatório Apoiado de Distribuição - RAP 100m³<br> 			MUNICÍPIO: Caetité - Bahia<br> 			LOCALIDADE: Fazenda Gameleira, localidade de Espigão, Distrito de Maniaçu</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>792.999,3526</p> 			</td> 			<td> 			<p>8.464.977,7975</p> 			</td> 			<td> 			<p>79°55'24"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>793.019,0441</p> 			</td> 			<td> 			<p>8.464.981,2968</p> 			</td> 			<td> 			<p>169°55'24"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>793.022,5434</p> 			</td> 			<td> 			<p>8.464.961,6053</p> 			</td> 			<td> 			<p>259°55'24"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>793.002,8518</p> 			</td> 			<td> 			<p>8.464.958,1060</p> 			</td> 			<td> 			<p>349°55'25"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 400,00m²<br> 			Perímetro: 80,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br>IMÓVEL: Reservatório Apoiado de Distribuição - RAP 100m³<br>MUNICÍPIO: Caetité - Bahia<br>LOCALIDADE: Fazenda Gameleira, localidade de Espigão, Distrito de Maniaçu</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>792.999,3526</td><td>8.464.977,7975</td><td>79°55'24"</td><td>20,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>793.019,0441</td><td>8.464.981,2968</td><td>169°55'24"</td><td>20,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>793.022,5434</td><td>8.464.961,6053</td><td>259°55'24"</td><td>20,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>793.002,8518</td><td>8.464.958,1060</td><td>349°55'25"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área: 400,00m²<br>Perímetro: 80,00m</td></tr>
+</table>

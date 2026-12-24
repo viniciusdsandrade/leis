@@ -42,4 +42,12 @@ Fábio Vilas-Boas Pinto
 
 Secretário da Saúde
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO ÚNICO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>VÉRTICES</p> 			</td> 			<td> 			<p>X</p> 			</td> 			<td> 			<p> Y</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>-11,656043</p> 			</td> 			<td> 			<p>-38,997729</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>-11,655759</p> 			</td> 			<td> 			<p>-38,996833</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>-11,656626</p> 			</td> 			<td> 			<p>-38,996243</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>-11,657556</p> 			</td> 			<td> 			<p>-38,996693</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>-11,657351</p> 			</td> 			<td> 			<p>-38,996951</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO</td></tr>
+<tr><td>VÉRTICES</td><td>X</td><td>Y</td></tr>
+<tr><td>P1</td><td>-11,656043</td><td>-38,997729</td></tr>
+<tr><td>P2</td><td>-11,655759</td><td>-38,996833</td></tr>
+<tr><td>P3</td><td>-11,656626</td><td>-38,996243</td></tr>
+<tr><td>P4</td><td>-11,657556</td><td>-38,996693</td></tr>
+<tr><td>P5</td><td>-11,657351</td><td>-38,996951</td></tr>
+</table>
