@@ -10,14 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/7975"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/7975/7975_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.827, de 27 de outubro de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÁRIO OFICIAL NESTJOTA b EM.K' '~- GABINETE CIVIL DO GOVERN D:\
-
-LEI Nº 7. s21 \* ESTADO DA PARAÍBA ' DE 27 DE OUTUBRO DE2005
+LEI Nº 7.827, DE 27 DE OUTUBRO DE 2005.
 
 Concede Titulo de Cidadão Paraibano ao músico e compositor Geraldo Azevedo e dá outras providências.
 

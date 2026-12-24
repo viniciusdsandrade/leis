@@ -10,18 +10,13 @@ publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/7547"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2004/7547/7547_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.691, de 22 de dezembro de 2004
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OFICIAL NESTA DATA Em, 6l3 1...M1. I (!{ ,
-
-LEI N" 7. 691 \* ESTADO DA PARAÍBA
-
-, DE 22 DE DEZEMBRO GABINETS,CMUlO OOVE~
-
-DE2004
+LEI Nº 7.691, DE 22 DE DEZEMBRO DE 2004.
 
 Concede Título de Cidadão Paraibano ao Senbor Geraldo Dezena.
 

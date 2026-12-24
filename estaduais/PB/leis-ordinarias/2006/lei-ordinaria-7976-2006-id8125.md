@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8125"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/8125/8125_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.976, de 07 de abril de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OACIAl NESTA DATA f2. . \_{)É\_\_.M \_ . EM:,.. ~ J
-
-LEINº 7.976 \*
-
-,DE 01 DE abril C&sa Civil do Governador
-
-DE2006
+LEI Nº 7.976, DE 07 DE ABRIL DE 2006.
 
 Fixa subsídios de Membros do Ministério Público do Estado da Paraíba.
 

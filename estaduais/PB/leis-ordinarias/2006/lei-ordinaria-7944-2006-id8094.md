@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8094"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/8094/8094_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.944, de 10 de janeiro de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIARIO OFICIAL NEST \ ['f,Ti\
-
-EM:... A. A. / ol . . IÍL .1 .•• Casa Civil do Governador Obs: Os Ane~os estão encadernado~ em 3 volumes em esp)ral.
-
-LEI Nº 7. 944 , DE 1 o DE JANEIRO DE 2006
+LEI Nº 7.944, DE 10 DE JANEIRO DE 2006.
 
 Estima a Receita e Fixa a Despesa do Estado para o Exercício Financeiro de 2006 e dá outras providências.
 

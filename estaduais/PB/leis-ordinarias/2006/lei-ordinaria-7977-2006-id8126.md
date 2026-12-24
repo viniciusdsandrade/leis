@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8126"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/8126/8126_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.977, de 07 de abril de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÁRIO OFICIAL NESTA DATA
-
-0..$.. 0.4. . . QÓ.\_\_ \_
-
-EM:.•.. ..1 ... 1 .. Casa Civil do Governador
-
-LEI Nº 1 .977 ,DE 01 DE abril DE2006
+LEI Nº 7.977, DE 07 DE ABRIL DE 2006.
 
 Fixa o subsídio dos Membros do Tribunal de Contas do Estado da Paraíba e dá outras providências.
 

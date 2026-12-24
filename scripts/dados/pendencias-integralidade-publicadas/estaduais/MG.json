@@ -19,7 +19,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1990/dec-32372-1990.md",
-      "sha256_md": "20291509f2dc589581332c1f8314d680013cc4f8197456e1d845ecb8cfc6c110",
+      "sha256_md": "4f4f9bcf33d3015633b321e963aab9d36736ac908b769fceeba0e760d1d6370c",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -79,7 +79,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1987/dec-27788-1987.md",
-      "sha256_md": "d7674886b7321047f960a479fd8a43143330d00db008305e208b596389cbd62a",
+      "sha256_md": "e4b585ff489e3244f349cbf123160461d1456eb6ff92ad2b3adfea5b962e5d13",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -94,7 +94,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1987/dec-27787-1987.md",
-      "sha256_md": "dabe1d97e1d0bfc2789d70665257e6b1f23b94f95e1ae216ee715ee917e68b0a",
+      "sha256_md": "080115257fc94e4121a8ad014ed5059e9d475bf287a1db1676c4676158b93289",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -154,7 +154,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1997/dec-39184-1997.md",
-      "sha256_md": "dce2bd6b7b28129b978ea4ee9dcb2a0f2f068a3a6611a1a898d7f2524b92d458",
+      "sha256_md": "a3dd7bee7c7cfbecea8333860702f5a328f58ce0bb59355c6a5aba4580fb1ef0",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -506,7 +506,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1986/dec-26476-1986.md",
-      "sha256_md": "8af71c518d1d226a2c1bda69a57f2eecee633406e84d1f8c5f4275b03a359fde",
+      "sha256_md": "5d74cc4e7da683653141e558ddfc1c283b380cd07ca0591fd41aae6a24a81e84",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -521,7 +521,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1986/dec-26211-1986.md",
-      "sha256_md": "4344b39cca721c874cc508214638a0ed509518f4cbf1659dafbb09683a2301c8",
+      "sha256_md": "dc33c5818c63e5afb8686e795afad7b7a45b18334747fe3c369d87961d07833f",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -536,7 +536,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1986/dec-26057-1986.md",
-      "sha256_md": "45ab4d72f2a1bb3cc23c04612cd811f87c5315c38c29c1c580db810a64156f6e",
+      "sha256_md": "906e3f28b6e7129592955a9644bb41bbc2c87b752e351160d798cba2f7d6ba5c",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -551,7 +551,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1986/dec-25983-1986.md",
-      "sha256_md": "de6cb54b8825199f53d839dc89126214edab7e32a8749355bbc8a7fd89422e9c",
+      "sha256_md": "4cf9639f4856bcf84630cc3fbeb0eed518baadee564e263e0162f0273f967c97",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -657,7 +657,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1984/dec-24214-1984.md",
-      "sha256_md": "657276231e9aff9e88b98818fb413a27f800af64bb7f33576c9d499465777d4d",
+      "sha256_md": "ed855a9d515ef611c2813694b010655585e8b5b498619a9ae5c7cdc7f4d222a8",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -687,7 +687,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1984/dec-23531-1984.md",
-      "sha256_md": "6657879745baf1d09e609b5bef11021cc2879bcaeed893dbc4e229d33ca40cad",
+      "sha256_md": "e00e53f818598ca60ea33f15b26336fddafca0a5005d47135d68e6359567fb06",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -810,7 +810,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1982/dec-22054-1982.md",
-      "sha256_md": "4df758152fff615883981951bfb672926d87b669a50aec3b94686979430a63be",
+      "sha256_md": "2fba3f9b6de5db7695d5bd654d55fd5526ba4349d5dc619b11f823cf546e7726",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -856,7 +856,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1981/dec-21732-1981.md",
-      "sha256_md": "94722991c24983aa575a87f3593843dbe4e2d6effe844c5f9667ddb288df1d91",
+      "sha256_md": "3521d6598f45772a81828dea86059142772c970e8a644f3f30ff36912609cc52",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -963,7 +963,7 @@
     },
     {
       "path": "estaduais/MG/decretos/2009/dec-45015-2009.md",
-      "sha256_md": "48a19cf31f3241921589995f33865ab248f013a02547f7495cf12749ca17d715",
+      "sha256_md": "7f5be86f66d5f7e554954cc4fbb990c44590a1021cd0a58bd0b2891a3e51bf6f",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -978,7 +978,7 @@
     },
     {
       "path": "estaduais/MG/decretos/2008/dec-44908-2008.md",
-      "sha256_md": "137cf682c8046f02acdee8f658f402193948894ce5392d6677696d55137aaca2",
+      "sha256_md": "1f9faf6d06da2642ef10dd42a0b5f0474ae4ac7870e3f0c9257598dc6f8c1a6f",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -1069,7 +1069,7 @@
     },
     {
       "path": "estaduais/MG/decretos/2005/dec-43996-2005.md",
-      "sha256_md": "9352a0bdbaca9bc598f235caab9bbf4a78ef95024d4d511de00299ea2ab7d74d",
+      "sha256_md": "92ff6a57ba18108f7104998c1f4fcaa434cae34598044342ad8662e6ad255a06",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -1099,7 +1099,7 @@
     },
     {
       "path": "estaduais/MG/decretos/2004/dec-43779-2004.md",
-      "sha256_md": "ea1a21f53313486aaa1e811cbb54c2919b28d639f750deeb5ec88c0903bf98d6",
+      "sha256_md": "f461af7614d93067eead7851a772ddc269bd682d047041b3720882efe72f1593",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -1114,7 +1114,7 @@
     },
     {
       "path": "estaduais/MG/decretos/2003/dec-43635-2003.md",
-      "sha256_md": "3a71d6f84c94a67f716a6ca2d213fc4c99560952991ac0f516dee6be870e73d5",
+      "sha256_md": "6400c15cb2bf894266a36738bef6d20742e43fa0e510e2daad1515fae8ed2fe2",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -1131,7 +1131,7 @@
     },
     {
       "path": "estaduais/MG/decretos/2003/dec-43539-2003.md",
-      "sha256_md": "ee211bb640041815441983d02488afea0ffb8fbad9660b5324a2d10dbdf48aa5",
+      "sha256_md": "2f58189c4486eb1abac400be5bafde7463b3200867ad9581361ea2bde1baeb68",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -1165,7 +1165,7 @@
     },
     {
       "path": "estaduais/MG/decretos/2002/dec-42958-2002.md",
-      "sha256_md": "a41f0166363f5e9de1af4f013dd464603be571cca6440fdbdeeee170b4eb2b3d",
+      "sha256_md": "8129d3f2e4007b667edbe7915dcd048dbd2daeffb6c3f29f1ee27c84ef06fb6b",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -1180,7 +1180,7 @@
     },
     {
       "path": "estaduais/MG/decretos/2000/dec-40938-2000.md",
-      "sha256_md": "dad518d660be28ceccee9de9c97746736e51d655feae27f5513d06964b1ae320",
+      "sha256_md": "5f83b25e98557bdb79296ef0e1b8804095847f52f567763af527c4064b0ffa59",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -1195,7 +1195,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1999/dec-40838-1999.md",
-      "sha256_md": "4e77a9cdb5d0d9e966c594faed748867bf4b777506254a6caf228d2a077a62fa",
+      "sha256_md": "e0b42cc825880a16c4e3fcf20a5e44aade0162b6cf3e18f03e2927a2138fdb05",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -1210,7 +1210,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1999/dec-40323-1999.md",
-      "sha256_md": "8bd32cfbff73ca19a94ed3a2ed70285f3ace08c7d62251c9d0defb3c84d21371",
+      "sha256_md": "1d5e7455f5b10b41ede4c244596358f2aff0980ad1c67d0c64aeffea145eed4d",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -1255,7 +1255,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1979/dec-19769-1979.md",
-      "sha256_md": "062a06d3af386a92179fa74a1f7ecd449af95c3e19d652b7788ddfcb5fba70f2",
+      "sha256_md": "3a8ee1698f9ded19e85306564df14fbef3b91225a3ec591f08abcc0871ebf413",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -1270,7 +1270,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1978/dec-19726-1978.md",
-      "sha256_md": "0adf7e227283d775788d08daec03d12619eb22f5c6bc5624f9abf8fcd69b7d5b",
+      "sha256_md": "4ce4641b80e0f9b28417aeaa4e2e630291c394410c8363438db7990749001895",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -1288,7 +1288,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1978/dec-19475-1978.md",
-      "sha256_md": "adfc8c735b29b959764ebe76d656a9b61bdc44c92e0bb84394e46cdc068e7083",
+      "sha256_md": "1c75265c72037908f4b38497bd60f27201b74b2e84a8d61caa110a57c8b7f5e3",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -1318,7 +1318,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1977/dec-19028-1977.md",
-      "sha256_md": "74db0028509015f5d27bf6cb61a90ff4d249d42f52f00207acb1185a720d33c4",
+      "sha256_md": "007184a19213425a1c65ceeaa76c0ca317f5cae72e6c51cb51f7975a2a51e58c",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -1334,7 +1334,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1977/dec-19008-1977.md",
-      "sha256_md": "33da8078ad12241217b9f0d88c1927bf2be86d35d5118106165df9b4c8a5d650",
+      "sha256_md": "0d413f5f636c1bc40b5f56b6fe6cb0304b3eb12a76dd28a6dc3d0a04ad7235b5",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -1350,7 +1350,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1976/dec-18122-1976.md",
-      "sha256_md": "2e29dcc7726587676d919a4267418c5dde4f4319f3b6e052b7e7573be077c328",
+      "sha256_md": "439091a840e05712be3ce40bb4ff507b412baaffbeea0cbb7123afa1787697ec",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -1366,7 +1366,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1976/dec-17964-1976.md",
-      "sha256_md": "6084ffa6c653c7ac6cf33b1cc6de16f0b50387574d1ff90598e34fa52697150d",
+      "sha256_md": "8364332172006c11b82c1553f02709abde9950be9b0e61bc02514b7fd3fb6931",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -1382,7 +1382,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1976/dec-17909-1976.md",
-      "sha256_md": "9c3effe70d2b917bc17bb4b36b7ece317d7bc1dd8b55d9b590b793b5f48e3cb5",
+      "sha256_md": "53c7fe033dd3429ebab735443e05eea2b5d4163cb732c832083068343210c6d3",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -1397,7 +1397,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1975/dec-17649-1975.md",
-      "sha256_md": "67e43f277b4fd27745f432cad371a4ddbfcb547687b6f480f4524c4423d70498",
+      "sha256_md": "9b86a19c21c57eeb030224979c247d35af8980893007828c326410a3e1a0ad38",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -1444,7 +1444,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1994/ral-5150-1994.md",
-      "sha256_md": "746fcc185004117b0d40a73095256ea8a3f2c27e8468ce57adfdf51b9536137b",
+      "sha256_md": "5a6c6d0b6864bad58b22197f2eca9c76c10d907d60c346c5c699731b2e6671c3",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -1731,7 +1731,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1972/dec-14374-1972.md",
-      "sha256_md": "b8da8b673d9ddb944fd22f59781f054cfeaa91787a4558ad157f08b6ac5420cf",
+      "sha256_md": "7e6abcd19775d9972b03fd40fd2bd57e5998822049f3c515bd7039a3ece9a20f",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -1746,7 +1746,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1972/dec-14326-1972.md",
-      "sha256_md": "a19e2934921c9444a2e2dee2e5f94ae70b0477a031152dd37c94e3183eae5119",
+      "sha256_md": "98563b4a3dbc4fef977bc24ce1945a97e8beb9b61c5aa5ff7159b7a738255da7",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -1762,7 +1762,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1972/dec-14310-1972.md",
-      "sha256_md": "7fa23d32d95825d7ab1a731d8cbf263d0c795cb937f3f2a00744df764ed6209b",
+      "sha256_md": "35ea8052b131fe5bcc0d9325364aebd8d0b3c656da00cb201b0fd6062d1af2b9",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -1778,7 +1778,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1972/dec-14309-1972.md",
-      "sha256_md": "db3ac64dcce353b91e8bc25048e56ff074ca54576d09cbf8a61049e7b496b928",
+      "sha256_md": "86d02dee3e1ad8d046b94ed64a1af7e95cf197196598634d29bcd204f9093ff6",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -1794,7 +1794,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1972/dec-14308-1972.md",
-      "sha256_md": "78578949d9d23b858bd46eeb6ca48c55899deb21c8868931855cbb35d090f1f7",
+      "sha256_md": "292b134cc4c876bd133ed5d289d594c88a66fcc6fa9058b1e95d9f5a964e42ba",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -1810,7 +1810,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1972/dec-14260-1972.md",
-      "sha256_md": "1dfd2227a06c0a538ed595862d312135f8b71ac888838bb9ff0262cf4baa157e",
+      "sha256_md": "47e34b2dca28a2df867d787e91f88f1608cf70363ab977dadfbf877c2fd661a2",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -1825,7 +1825,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1971/dec-14198-1971.md",
-      "sha256_md": "39545615a513b8ae361ed7e7bf22c3006d64e31a2c94905c426837c1e351a802",
+      "sha256_md": "486817f65db1065a016e544fcf312db0a83e91f31004b591e5c1876f704646cd",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -1841,7 +1841,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1971/dec-14191-1971.md",
-      "sha256_md": "c41e28817ec1d31630f35ab4ecb1eea2c334a9a778ba99f6e57f0ff2c050e8af",
+      "sha256_md": "d24ac32784de71a41bc168fe033d57e0af809f449f9c881b57e51526e3e4c3a2",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -1856,7 +1856,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1971/dec-14002-1971.md",
-      "sha256_md": "ab4f8d542470839a59fcde6ac19eefad6ed97236eb283ea95eaacc924df75011",
+      "sha256_md": "105e8e2494bb128af4ac8db7ccfdbb031d36df2e6b9c57fd8394630c8bf31f84",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -1886,7 +1886,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1971/dec-13367-1971.md",
-      "sha256_md": "4abc89438659b2a397833b5a65f88de0cb29229d1327ae5316367ebace85a205",
+      "sha256_md": "cb25869152c782a611d835b36486b9b2df14c93361818fbcc02c08d719e0dc69",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -1917,7 +1917,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1971/dec-13351-1971.md",
-      "sha256_md": "8b4df0a47ebee7f2e213a4b451415bd098317253d414ea02c0851b4ba6570d36",
+      "sha256_md": "2ff50c31bb6194510d0d7f7eaffee5496415729cb9b93be14f05d64f708772e9",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -2071,7 +2071,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1970/dec-12486-1970.md",
-      "sha256_md": "92d2dd8f1f51c0168697d8ac475f337a1c52ec908259149e12ca2f0225e96982",
+      "sha256_md": "a51929fe61f628f2e3d540dfc385da2874f5646a128024f71fa24482e7a7f5e7",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -2101,7 +2101,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1969/dec-11908-1969.md",
-      "sha256_md": "5816d74c3849d6dabb77fc2d89abfa9cd6d3af2a704da14e9d98f78ab76da1b3",
+      "sha256_md": "8c5e37da1fade50ce75adb5ef8a15751af6ba36e5d6461157cda44cb3b7dcce9",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -2161,7 +2161,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1969/dec-11656-1969.md",
-      "sha256_md": "0796b26ae10233800a6623994d2eded0988afaec1b41ad579873bce2022e6ada",
+      "sha256_md": "0c1c12b5cba91d6496b69269b973c8d551bbc06e80406224bc1c3c6abbfb4f9a",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -2191,7 +2191,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1969/dec-11624-1969.md",
-      "sha256_md": "bb5edfa3d64253449497ddca3d3b259aab664958b103562c87c45eddb7d30178",
+      "sha256_md": "10fc28398c59ce7573dd25bc919b26cb8a2c56f7c9594c4c5ac3311f03dad988",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -2356,7 +2356,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1975/dec-17262-1975.md",
-      "sha256_md": "628dbf881f2a4109fd3dacc80a39ae3a2012f030ee31de44bc955242a4cc8326",
+      "sha256_md": "5da3fc2e1089fb7ab6f6c3c445aca437f2d5c998de8580f1ea12d259f2de2b9d",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -2387,7 +2387,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1975/dec-16998-1975.md",
-      "sha256_md": "09a0f78827ef524af70093ed5ded7da1c7ed69f805087b97d36e4ce057483813",
+      "sha256_md": "111d4429bbd067b7c6d4bece04e50b8284d69a1c60878da9469e805abc38e656",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -2448,7 +2448,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1974/dec-16583-1974.md",
-      "sha256_md": "04de00f9ec30772dcf53d2bb49cfe8402ef5f29a9a7354eed39d51de74066d40",
+      "sha256_md": "84c76614f94cade0237d2cdc35306761533a28a975ca6e77722faaffb115ab44",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -2524,7 +2524,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1974/dec-16053-1974.md",
-      "sha256_md": "69d37bb69c23d92ec29a8fb301e293c492fee0ea66d694364ee137368778c268",
+      "sha256_md": "fa5016285eb222d06a16d840160786ab0a1650101d36b7e47da1601d9bec3f91",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -2540,7 +2540,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1974/dec-16037-1974.md",
-      "sha256_md": "79667f9868bd92e58975f7da79d0b33d9ec5b0f4922905e7122aedb1cc08e153",
+      "sha256_md": "4366383cb9aaae9c1d34bc0a95f05d11553458fb7798a4c0533fb2d81bd87f1d",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -2586,7 +2586,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1973/dec-15666-1973.md",
-      "sha256_md": "61733365faafe6e73468dfe6fc73de2169f1afd37189b8e549de08567738c9c3",
+      "sha256_md": "c0e85c162350c4e69d9f8b4fb89aa2bea158d2beb1535093c3d8ec3d7e801a18",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -2617,7 +2617,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1973/dec-15475-1973.md",
-      "sha256_md": "0f6c60a48a8a8983998517f64317df710ed08179a431b469617e20d5f53b5e72",
+      "sha256_md": "7c5c6964267beffecc35b19b5ff27276987ffdddd9ae309fc81101ed05a7b6e7",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -2633,7 +2633,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1973/dec-15323-1973.md",
-      "sha256_md": "61be8da142a26296c1e0d2472068de38f90035cb4d4b651d9e87f07893de5de4",
+      "sha256_md": "1694c39b31f6b89886b81cc61dfa3593dbb8ec929c93d77da64086c886a5c874",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -2664,7 +2664,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1973/dec-15276-1973.md",
-      "sha256_md": "830890eb72a34c10427dc59b4803fcacde456305df517ff34375afd309db6268",
+      "sha256_md": "b4728bec9ec4a7df51c727e40ab7254bc95b6da7b1e9f71febad3fa24ea416ea",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -2680,7 +2680,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1973/dec-15228-1973.md",
-      "sha256_md": "cb713dd59f86658bd27690fcb6120d61928abc55d80afea0a123dff2231e9183",
+      "sha256_md": "e80a60fb3bb616c391d0c82ff0c917e546b7b2cdc6d211c04f2b36a07fb60da7",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -2696,7 +2696,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1973/dec-15223-1973.md",
-      "sha256_md": "8f39f562083ceaafcf3120f220a8bb595ba263918da24c6bc5992f3e0674d6ec",
+      "sha256_md": "929538037364e6dbec5765543609a81349de2adc634b8b3971a180294862bb37",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -2712,7 +2712,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1973/dec-15220-1973.md",
-      "sha256_md": "4a7fd63579bec5223f748e9987b3a8ede84ac41d53440cd3ae778312865ee035",
+      "sha256_md": "b587e9ee15baecd91e349e751d2715ea5fd8d7165d9dd22e4b875fde29d28111",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -2728,7 +2728,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1973/dec-15219-1973.md",
-      "sha256_md": "638df29535f913f11fb8c8e5affb466da249d4d1f4c13b7f39ad4d7779f24cd6",
+      "sha256_md": "c5e14b3d3902facd80b36d6dcb6318bf35d3f7b13a475efd9d276f9a043e3792",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -2744,7 +2744,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1973/dec-15168-1973.md",
-      "sha256_md": "9b0b04ddbb5f6c0a21baa37d41e95bed660c9352e2634f7c9c30769c796bda82",
+      "sha256_md": "4e0051cd4b9ddab30fc2ab5d1252720aab2d78fbd7910b83e76c052c8a07516e",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -2760,7 +2760,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1973/dec-15165-1973.md",
-      "sha256_md": "ffd215344607193cc565ebb4ea35cad6647fc58915e1742fb6895e6417a12ae1",
+      "sha256_md": "52684dcbe92539e985ee0999cbb6efc27c46d884c4f7a46b4474e3a033bd7e87",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -2792,7 +2792,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1973/dec-15163-1973.md",
-      "sha256_md": "b1e429553b2fbb7951f2a81a602b1265eb138e65c58cd7f88760feeb77017642",
+      "sha256_md": "631002eba187b35bc75ac0dc118e553b99867105694f8e65918c7e4a6a5ed584",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -2808,7 +2808,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1973/dec-15159-1973.md",
-      "sha256_md": "3884a2d9afcdc1cb7fbe7b076a6930983b820dc79b751f6747ec89f1ce40ec2b",
+      "sha256_md": "db42a3dcf364c164d2f37cff74a517be1246fac87b8fe29d1c937ff077a86e55",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -2871,7 +2871,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1972/dec-14770-1972.md",
-      "sha256_md": "daed8977474b0ba33dc3c301430169ca6785b964e976eac1138e73612d22c436",
+      "sha256_md": "2d524537ad766a2c6728e5d8d725abdf524f8cd9bbe3cafbf407bbfa2a0f5871",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -2949,7 +2949,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1972/dec-14530-1972.md",
-      "sha256_md": "c47842f0d962929bc73104f9b42e972e2e4bc531256fd1039fab14177281ef46",
+      "sha256_md": "e674804d67deb4d2c94aeec9055ecf1147e9f7d4aa244dc3d05c924ec6d8e579",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -2965,7 +2965,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1972/dec-14529-1972.md",
-      "sha256_md": "1691fe72ac8f31ca44621811d6cc83dae3b3f0c6dff18bc06736dfb3ad6ab37c",
+      "sha256_md": "0829ac66867a6c44b44335122566f6e552007fe77674eb2470b5ef0d8acc42ae",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -2981,7 +2981,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1972/dec-14488-1972.md",
-      "sha256_md": "2a73d54e7f80060756da366d3def047b28750bf7d1cb6a7f0d94ef2a3e9df5cd",
+      "sha256_md": "7d62183ae5fc4caa46b0d6396c4161c80143467fafeb1d62601fbd88cab807bc",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -2997,7 +2997,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1972/dec-14486-1972.md",
-      "sha256_md": "e2faac911f0ada3f51d0ede142a1600da666b8e970146bf935939a98d48f231e",
+      "sha256_md": "ab298dbb3ab238ab2f56ee183105b37a119484bbb507f9e6df9657e7950ada60",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -3013,7 +3013,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1972/dec-14484-1972.md",
-      "sha256_md": "fd1b4199b687a33017566d20256abaf62a1707f3781efd9028b668f3a908c64c",
+      "sha256_md": "187969b5666034c175babc148720eee2ed1ec8778d58e77a43ff96ebf45ead50",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -3029,7 +3029,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1970/dec-12428-1970.md",
-      "sha256_md": "48103b7cd3e3af4b320f905ea2ea7337cc4c09c9adaf99df96b82762e9578507",
+      "sha256_md": "ce139416b78d6424aba25afba3b81712bfefba28e0175a83f0b0350ce903b1e6",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -3059,7 +3059,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1971/dec-13354-1971.md",
-      "sha256_md": "9a64163b2b3f7aeb8517cc5fdf39c704d3d4efee779e9ae48093c4dd1b3333ca",
+      "sha256_md": "4958dc622d955ca7e22966111a9f16bde9b004cc16d86ffce379fabc6d6d99ca",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -3074,7 +3074,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1971/dec-13355-1971.md",
-      "sha256_md": "3474036ec970bf6bee976fc0dae93d319a0f4c4107a9e3a0de1f61f4a7834e59",
+      "sha256_md": "0f4eb5f9d02f8be48a9654a1b82841ad1326b1620c0319ab07132f4e277dd36b",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -3089,7 +3089,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1971/dec-13357-1971.md",
-      "sha256_md": "b07f2b4155a96ab9185cc9a2c4c3b58087def7b23207b37dfbcb131477f1cde5",
+      "sha256_md": "5bf695cade3eb7786e3dcf5bf83145672f5ea74ddcb23a6d7b3d225686f141d2",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -3104,7 +3104,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1971/dec-13358-1971.md",
-      "sha256_md": "555d41011b2a5ef7dfd2169b57e9ebc252c5dc8ac4cc8ee0fc8eed3fa40db7cc",
+      "sha256_md": "23d7937b1a520b5694bf96a579e64dd62f587e6ba72e053ca395e21fdab787cb",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -3119,7 +3119,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1971/dec-13406-1971.md",
-      "sha256_md": "2a15e70e0f228a7fcd95afa55d1f770232490237f6a69b38082c650a85af719b",
+      "sha256_md": "172a85dea5840be9a2ba6d6c7450f3066a63bd224a10caf078f7f153aeb74032",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -3134,7 +3134,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1971/dec-13489-1971.md",
-      "sha256_md": "455864a1bf1ad2c1e2c12941aa129fa1abc67f96034b4df19e0a28c663975cf2",
+      "sha256_md": "13e56195f3677c30fa67135864e8bbd7e5e19ce82da23df4cca4292d5a0662ab",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -3149,7 +3149,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1971/dec-13490-1971.md",
-      "sha256_md": "7462ccd91b465d1fc00688eca295a65283e8e07481bb71a6797aa54149943391",
+      "sha256_md": "d1289562b359213c7057830935fba03a6cb2002f549e4e301573ae9484312e8c",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -3284,7 +3284,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1976/dec-18293-1976.md",
-      "sha256_md": "2ac3a6af268d5779bdac751e61b29e2c970de3cb4c6dcf26e3bbc8eafacb3117",
+      "sha256_md": "f6672ec1a501a253d9e9639dd6cc865c0a922c9f69c6e7dfe0d87aa6e168fdda",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -3314,7 +3314,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1977/dec-18895-1977.md",
-      "sha256_md": "d121962a266fe10bd71d763f97d89db5a72e909a2bad32f3046c2cfb426d1358",
+      "sha256_md": "a9af5d42087ce65a141a8b1a5af44e6693eccc9a01d5138a1a25efe64f398f4b",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -3419,7 +3419,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1981/dec-21206-1981.md",
-      "sha256_md": "2aef4090e9b65f9085fbb55507704391fe30fbeffcc3c7df17afaa6d98ebb527",
+      "sha256_md": "34e770cc8eab84440b6a21533061f02761fcc6ad2aba1e2d38dee24e53276c6e",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -3434,7 +3434,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1981/dec-21436-1981.md",
-      "sha256_md": "ffa217a13a61bf0974f0bac74c6b85848fb3bf878315a7e87b2442dbabad8b54",
+      "sha256_md": "d3eb1c15372a79b3d0fe6b70a2ec42dc66c2a35ce77d3d78f56f2428254684ac",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -3464,7 +3464,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1981/dec-21483-1981.md",
-      "sha256_md": "f5b9288fe4fa767d9b4e578c568118295846e0389421c52e7d397dd147b26646",
+      "sha256_md": "76d3f538bf9a880752e390466ae65db95e403d128581a5903a84aeaee6d12020",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -3615,7 +3615,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1984/dec-23498-1984.md",
-      "sha256_md": "fd3381e4465a6d8a2df24e6dbc60fca75b8ff4e2327ee77205b7e58501ed8bf7",
+      "sha256_md": "6cd400bda8b34d61c1032f3384d22de622fde2ed15edb91b55f042fbf4ff12f6",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -3720,7 +3720,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1984/dec-24224-1984.md",
-      "sha256_md": "0b0f764eaf274a07e1d69e4254893501c7ff8e9602d58ee71634443b954ea6f2",
+      "sha256_md": "ce8f55b14d4d7094e3b9dded9e9aac18b39ded9bb51e9a14eae26f69e46a15c5",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -3826,7 +3826,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1985/dec-25263-1985.md",
-      "sha256_md": "d7a45bb7e711bb35f6082d69493cc68d34f440c649752c49e25e68b1b2a36dab",
+      "sha256_md": "8f7144cc58e76d752e0403973e674f9abb713028c1dfa7ac927a001456c34b3b",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -3894,7 +3894,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1987/dec-27009-1987.md",
-      "sha256_md": "a389d0ce42ec3c19c93b3c3059ca74e3d386d64d2de324d42e2287d0627e3231",
+      "sha256_md": "db022453adac8cdeab5c37f07e91f01faa5d24d1ca6249cf5ee08bae3c50ecc5",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -3969,7 +3969,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1988/dec-28089-1988.md",
-      "sha256_md": "b30f02fc94feb46dcc3a6b397a1c67be64cac3290ca1db6c26b931daa8ac0f3e",
+      "sha256_md": "91399cff108d845574c27c2a971101e1d482240ea58d5a76dbc6e2e862799ea6",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -4015,7 +4015,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1989/dec-29203-1989.md",
-      "sha256_md": "dcc1f59870e0822689af09bcf28142d1266e3df73d52659acd6040a742a5a057",
+      "sha256_md": "5f25852e9b177b138bcfe4a6ce4601abe9d8807b18f1548d6e968ddf63b65733",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -4031,7 +4031,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1989/dec-29493-1989.md",
-      "sha256_md": "ef6d36297b3a31dcc1624f2138a6d66ee752aba9a287eaeab5e2106aa56d306f",
+      "sha256_md": "4216d276409980dcd14fa5c8404baad295f3bf4e0dba878341669e72ae99f102",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -4091,7 +4091,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1989/dec-30441-1989.md",
-      "sha256_md": "4922753c715b0bc9f871aec063c5e209cb5ef0da8cbf396b004fcce3bfd6c31f",
+      "sha256_md": "8084b6568754bdb397a0cb266a0e28f11e81ee27fb69a0c387bfdbda93ba9a75",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -4166,7 +4166,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1992/dec-33528-1992.md",
-      "sha256_md": "00b132ca044014e13600c544a6cdaec8ca97cc4be591f69559f90b464477234c",
+      "sha256_md": "0ed318352cd53e00d15c14efec661691abc7925c8fc8cc9e77dd69c461a85bb0",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -4181,7 +4181,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1992/dec-34032-1992.md",
-      "sha256_md": "4c0fcd5bd1de3f95c36afb2e6f22e935e6d46c8ca861186c2c42de0971a09353",
+      "sha256_md": "7d6c7da0a82c7f95d62531f60007b0fcba2337976897e051462af0471bec0bf1",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -4211,7 +4211,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1993/dec-34566-1993.md",
-      "sha256_md": "8fec8da2826ab1d57e54380b69044bec75a1cb954b98f5758e8aac7625cf9387",
+      "sha256_md": "9dc6f331ecbd50e0c9eccf390f11ff366ed600021a1149fb71b27c7ea1c6f5b1",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -4316,7 +4316,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1995/dec-36836-1995.md",
-      "sha256_md": "6a6119aa43437ea933137f91ada55766a716f191e58665b5148ef55124d441b1",
+      "sha256_md": "e06e8e00048e329a7faf7a17f7eb3beaaf9c54be5d4ba0bcf01fe43b4b3e3dd3",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -4421,7 +4421,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1996/dec-38106-1996.md",
-      "sha256_md": "ee71e12c06cd9cb5636b83a55956b57c81621c060fdfd6ac483b3fd261a3126f",
+      "sha256_md": "cb94746b0bb91eb28d992a123fd539db526c29c5871e7f37f2cc086557ee57ea",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -4451,7 +4451,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1996/dec-38339-1996.md",
-      "sha256_md": "caa1354feaa554509e825797750926082bc2cb8cd28906382b137916fda39ca4",
+      "sha256_md": "3f97e52e0491407977ed65608d8e5a784d8c58c87661254abf8e5d705165d08b",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -4511,7 +4511,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1997/dec-38596-1997.md",
-      "sha256_md": "7167a4f970b3ce294d0516fedd020c4813003541b6bf2d7c72a14a95cf618ac9",
+      "sha256_md": "5e609042303851b0a53e5720eb801aa08e08275b0fa21523bc3e5eeec27d49c3",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -4558,7 +4558,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1997/dec-38904-1997.md",
-      "sha256_md": "b5c5669bffc9dd8292842fe77f14967a58056326e5e737861575a403439484dd",
+      "sha256_md": "b815f019b9766d4d19d20986dc1afa821247c3ae8c3de311772f74e8e59579cb",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -4588,7 +4588,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1998/dec-39529-1998.md",
-      "sha256_md": "ef6e58d722655acb5cb85273289a52e373c76777c31762b156852d3a97573bfc",
+      "sha256_md": "3e82d263e8998d4b01988b7cbb202bb95b94eb37630125e80c5a550976d1233a",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -4603,7 +4603,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1998/dec-40059-1998.md",
-      "sha256_md": "5a6acd843c904e69d1f66d2cda50ce732ef784d5a9de9fc35ebd5202775687f2",
+      "sha256_md": "8c320cf0590c007bc9bb2108c2a7fdeb5a76ccb5634c5f5ca51026b0d81bf594",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -4648,7 +4648,7 @@
     },
     {
       "path": "estaduais/MG/decretos/2001/dec-42145-2001.md",
-      "sha256_md": "22962e26e5e86099bd13f9bd110f73eccd5d939870589e271a38944812541671",
+      "sha256_md": "033d96df1b091c5af39a184738d2f516b60f98432f27635652743599130b8437",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -4678,7 +4678,7 @@
     },
     {
       "path": "estaduais/MG/decretos/2002/dec-42442-2002.md",
-      "sha256_md": "5adf88325898e510a4f0446a8e87dfff17fc25155ad82a9c56e1cccc7231c4fa",
+      "sha256_md": "77fde624e4b1a811b67fe9e70e7153d0adffb4b615c275f029b5cc63016bae27",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -4708,7 +4708,7 @@
     },
     {
       "path": "estaduais/MG/decretos/2002/dec-42929-2002.md",
-      "sha256_md": "e3264e83cc6ac26ff5a9631f4670704139b53010e9bcf2a30b4ec8815656fdf1",
+      "sha256_md": "734c686aaee00fdcc5c02ba8c90c62ac7a1dc37b925a1a6e6b372e39ba490e89",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -4738,7 +4738,7 @@
     },
     {
       "path": "estaduais/MG/decretos/2003/dec-43443-2003.md",
-      "sha256_md": "da16e57048d94999c163b757dc0b062be6aac8fff0dc4162e115143fdb63cf43",
+      "sha256_md": "3e03ca76aaf25a8c7fd11af44427dd1be233a0fb2387c7f5398697ff04ee9bb1",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -4768,7 +4768,7 @@
     },
     {
       "path": "estaduais/MG/decretos/2004/dec-43943-2004.md",
-      "sha256_md": "5bd3acec520eeb5365bf8a91bc49469d9bb704570e1261521928f02a15a9d53a",
+      "sha256_md": "429bdd463b65bbc98c08ff88f09a9638921cedf824c7d6b3ec4bd47405eafb10",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -4783,7 +4783,7 @@
     },
     {
       "path": "estaduais/MG/decretos/2008/dec-44761-2008.md",
-      "sha256_md": "550c1b7cd739b47073d4c13f5b5b480b864845e0b4e5cdd6bdeb26050b7086f5",
+      "sha256_md": "751361b859f1d3dd8a3aee49b80ac6660bbb72e5a338f59ca06e2652bcb98aae",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -4813,7 +4813,7 @@
     },
     {
       "path": "estaduais/MG/decretos/2008/dec-44836-2008.md",
-      "sha256_md": "a5cb554bfbfb6fa577582c3ef6baa20920c63012b269d34c0ff3471a1702589d",
+      "sha256_md": "bada76fba0e27608c024f33181f75bd7f1764914edc4e42e3af1f3b0086b3b2a",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -9933,7 +9933,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1986/ral-4143-1986.md",
-      "sha256_md": "777f387e91918fc89b0d5050a015559dc3485ac46231b46ca82567bd53d5b242",
+      "sha256_md": "64a058528c8792f89c9810a03dc6d0f7631c4db8be9c66b97eeeab5656912bb6",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -9946,7 +9946,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1986/ral-4138-1986.md",
-      "sha256_md": "a40ebf3a23d09de2373c26ba443a6824bf4ec9e29742fe7bf2ab37248859b83b",
+      "sha256_md": "25b89fa45bffb8980adff926c781975ba006c3db1918e868c5efe9f175fd6517",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -10050,7 +10050,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1986/ral-4087-1986.md",
-      "sha256_md": "6cb77008c96a62104f60f1657837bcf42a436a67f84c07f8278b53ed92cd7106",
+      "sha256_md": "2a63779e577243ccb134dd04e7c1b9026986d492c4e005650aa608438059b426",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -10609,7 +10609,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1986/ral-3977-1986.md",
-      "sha256_md": "1d7e14a75ebe4b2e112a9e50b8052d7a11173447995262a38321791b06e69d84",
+      "sha256_md": "8875ee536e400d48f33be533247a27e962fa0911d6c0d6622784a330ba8bbc16",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -12390,7 +12390,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1985/ral-3714-1985.md",
-      "sha256_md": "104232af06f3ffdff4bedcbc42ef6d8add8ebf9492b9ca19fd56eb912ad7100b",
+      "sha256_md": "a314f58418ada26a8be687d1e36a4480ae799acf426bda1919fbad92750ecc20",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -12611,7 +12611,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1985/ral-3606-1985.md",
-      "sha256_md": "6b45c58372c256163fad10a668d15b1b087779733efdfb5f985965bcb267602b",
+      "sha256_md": "049d88ba64834b998cf037113921ebd637efcde4ab21ffbb12d46484ef032699",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -12741,7 +12741,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1985/ral-3569-1985.md",
-      "sha256_md": "0c35a4cacc00cf1eee01bea2f5cac7ab5f3b6730b17692f48f7af6fcb27596ca",
+      "sha256_md": "e24b65d6469e5294ad9723f13849eec3cbf44cfec75591c72cd25f832c2d4cf1",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -12806,7 +12806,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1984/ral-3447-1984.md",
-      "sha256_md": "1a9bd2763ed2a5640384847ed0747478f32165d630cb6856aa153c849cb5501a",
+      "sha256_md": "a918b58a4e6e50a34b9f18aa5d95a499933cea4d783322bcf6649265e14c9846",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -12819,7 +12819,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1984/ral-3430-1984.md",
-      "sha256_md": "6ace8c961f32262443ce2c7e524a78f2c022ac11088fb70a8bee7f31182af948",
+      "sha256_md": "4de5350b94e2a42726d43bdbb39f5048c44550f3e74618eb45af030fa00cf9ed",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -13118,7 +13118,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1983/ral-3143-1983.md",
-      "sha256_md": "f4710d540cb7fa7f516ae6a8e63f18e5a672d6cb31d1ce403a9ebf00e4f52aa3",
+      "sha256_md": "b2d9465b8af85f956f76e33d90a38413e0ba14a10a079700e7608fe093ffd88b",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -13157,7 +13157,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1983/ral-3099-1983.md",
-      "sha256_md": "6f75b38d31e5c4a110c3984ef602960f4479bb4ce8315a3cd292c9137652a8af",
+      "sha256_md": "bc1bdcb69786f8442f7c87166e4bcb78e55ef2a1aad10997242dd3c75540e4e4",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -13248,7 +13248,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1982/ral-2859-1982.md",
-      "sha256_md": "74fe9d1db8aa22c59555395ed2ecae3e82063e683f930282224e99d173a4190b",
+      "sha256_md": "269d71cc95b6d0ce7af4954a89f79b0d55d98a5b51a878cc257dd46fc3c9bcd3",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -13508,7 +13508,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1981/ral-2478-1981.md",
-      "sha256_md": "e92f6e1a6fe7d1a12375d711c0f3dabf827730ea7d958423b1c9f6e441475e60",
+      "sha256_md": "2fd8d10ae8a8265e3ee223c3992383239e80125d7bac496e97048b3dd6e89d93",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -13586,7 +13586,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1980/ral-2291-1980.md",
-      "sha256_md": "f494bf807f3ce24573be1e52cb420653f0a274b4ee7ea66bb072e989880cc55b",
+      "sha256_md": "876a45daddc616819a280c890c59c3f15202a85bdf8f11e425f00285774c50f3",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -14197,7 +14197,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1975/ral-1195-1975.md",
-      "sha256_md": "7fdbf88d7e6a9dfe0c1a148ffeb396ea57edefa1567053a091f6faf43cc84c83",
+      "sha256_md": "0c992f0ca5f9d2234f4381fff3ebd7b075acf1a3d2e4b1e8dc6a41a1bf298713",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -14223,7 +14223,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1975/ral-1193-1975.md",
-      "sha256_md": "17f8e60d25000334e25ccc1bdd1fe8aa1abb0e475024ad084044a83430904969",
+      "sha256_md": "c2a0e0c3789bffc0d39dc74a53884fa2c5df507c6ae6abf542f06964d154178e",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -15003,7 +15003,7 @@
     },
     {
       "path": "estaduais/MG/deliberacoes/1974/dlb-165-1974.md",
-      "sha256_md": "ec90fbda4af8373814e9a79889d651695995aa926544081c996e96f73f711976",
+      "sha256_md": "e7a9d5862da6f3fd781e60d4b7396adcb1bc664224a58aebc3e989f1212cc92f",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -15042,7 +15042,7 @@
     },
     {
       "path": "estaduais/MG/decretos/2004/dec-43932-2004.md",
-      "sha256_md": "5bc90d64eb0aca343da390d040c4015a06b444d52cbe07038b9cdde4f09ab674",
+      "sha256_md": "8556bb73ca24f7e2a7784ba225347b6bfc3ea7548f3fc690ed2534b8ef656b94",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -15081,7 +15081,7 @@
     },
     {
       "path": "estaduais/MG/decretos/2003/dec-43709-2003.md",
-      "sha256_md": "55919c11c17aad193e85df932c97502138f35072478263fb14ceb845d0f37bb5",
+      "sha256_md": "1c84628c00b308717541252612156874ededf7ba9e3ddc6d9e5b442635c67f47",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -15094,7 +15094,7 @@
     },
     {
       "path": "estaduais/MG/decretos/2003/dec-43690-2003.md",
-      "sha256_md": "47c0c515bfd64e597ef1c7eb45c356c8a54aa7566074f67b7779b2ee8f111486",
+      "sha256_md": "cb4c450574ba6f20652dcf81ac51c974c398e8645a8056b692b5db3220091d65",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -15107,7 +15107,7 @@
     },
     {
       "path": "estaduais/MG/decretos/2003/dec-43566-2003.md",
-      "sha256_md": "ccaead693948d876079dc24c0dd66e8699d8769592cd667b03f2c100ee1e9dfc",
+      "sha256_md": "42688b7daa49fc440df3f76bb7fa69ea9bf03ee5ed3aee451d7e9067418336d2",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -15120,7 +15120,7 @@
     },
     {
       "path": "estaduais/MG/decretos/2002/dec-42602-2002.md",
-      "sha256_md": "6b043cbd95237a8b042d6e56704144af50b15061dfe37bc6821f7d14c770b0b2",
+      "sha256_md": "c7bec3e101a8e7e1140f8322c2c592618d9ce8bfc24da2ec7b2e5bbd51a9a63f",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -15146,7 +15146,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1998/dec-39652-1998.md",
-      "sha256_md": "4817770e4478eb336bdb815a8c3289048cfb1774d5a6b109f647dadcaf040a62",
+      "sha256_md": "af99b4ea3a17163ca82c241a0078fbab39a36323cac325b055b75494a0c58345",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -15224,7 +15224,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1994/dec-35683-1994.md",
-      "sha256_md": "c35240c27852567175c0a0c31dd50776a1b885b789d7e08320b436620a6365fa",
+      "sha256_md": "a6d23b56ca4646a113ba59a2cae2615743df4c1a7b8e707849e7c37e886b2cc1",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -15237,7 +15237,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1993/dec-35218-1993.md",
-      "sha256_md": "4e0df1a87519514e39466507939d808456b9b8f9abab82f0bb108ee759c2e98d",
+      "sha256_md": "813f2e32f69e78e8443e95d124cb434e863db737413bda35df803a72f3162974",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -15250,7 +15250,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1993/dec-34734-1993.md",
-      "sha256_md": "c9448d0567660d978952fb4714335ea58e14739848f918b450c0d26f667005e3",
+      "sha256_md": "1f5610698e62e692094d950024b7ab028ea9ed0c204cec6e629c73e8947a0f28",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -15263,7 +15263,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1992/dec-33797-1992.md",
-      "sha256_md": "3b7158a342a45fbeae15eed2c9af3f17523f1d8cc4c0a1dabdc2f5bac68c9162",
+      "sha256_md": "f59d375e5a7cfe7d8528d070032caefb81f632da764e2b809cf25496c28ccc46",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -15328,7 +15328,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1991/dec-32438-1991.md",
-      "sha256_md": "cd7eccbb72be4f87e530cc6fcc27cccb81ffe6ff397bfefda28d9c70ce68c55e",
+      "sha256_md": "1f173fde55e495a5b5bcf41cde6998b5d13839995fe343d21cf9729be60e8f85",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -15367,7 +15367,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1990/dec-31114-1990.md",
-      "sha256_md": "28a5765d352c49737313c2f95aa49732a27d60bafcad231120d7fb5543679000",
+      "sha256_md": "865d1643bb78ffea6b279b48884569ebcf5d02c17dec8539556289a33ccd29f9",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -15393,7 +15393,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1989/dec-30797-1989.md",
-      "sha256_md": "75992aeac87a984b50cdcf001ceccd46769415f7d1f10bad113e9c6d07ad43bd",
+      "sha256_md": "5b5b8628ad0a6396b81c6f6de9570bd6350e50881c2ac30f7d5251aeb6daa26e",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -15419,7 +15419,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1989/dec-29565-1989.md",
-      "sha256_md": "abfd9973b742938d968517b8f3fe114ce9d65d662905fe15a478bfda69f82724",
+      "sha256_md": "f0a34c30b89b6abfff748062cc131487e3b6593e18e46dbba5d9b07351e79272",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -15432,7 +15432,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1989/dec-29272-1989.md",
-      "sha256_md": "9c0a87b9d0e1c9aa20f5b906a52c736be00232b3a4f5b2b4ff5b45decb9fc2a3",
+      "sha256_md": "92237ec48a68d04ecc3f51307dfad5661147d6a2eb48bb51a42a31a4f08506c2",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -15445,7 +15445,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1988/dec-28443-1988.md",
-      "sha256_md": "ecadc4995ef21b435851801ef6e5ea78bf31a5a1438a583af3122cd6c0a2a2ff",
+      "sha256_md": "a93061c86f0cdb2d224667e17062198fd350477d8d1bf9dc012846abe914347c",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -15484,7 +15484,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1988/dec-27808-1988.md",
-      "sha256_md": "c63dbdb1162889604baa6ea25cc5fe8368ecd75a513138a859f8a9292fe6ebcd",
+      "sha256_md": "f4ffe7e4a08f75995b91898d141c9cc91c70eb935e1fef8e7b6887fbb54a834c",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -15510,7 +15510,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1987/dec-26514-1987.md",
-      "sha256_md": "be3191f2bad45213d45aa49fddb62c5fdaa2c9b9a29818886950312c61ca0d63",
+      "sha256_md": "0e0c412cbce6330c7edccdc0f4c3f3c2ae2b71c6ccf3c6a477495b6316102760",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -15523,7 +15523,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1986/dec-26210-1986.md",
-      "sha256_md": "8cd29123978a3e524610cd1923ea51b16ff5217a540c93d62f4950e0b7faf8c9",
+      "sha256_md": "7f8f9153d78ecb1cd0e2d89d3aa8e35347ea3e2aed1df8e55a2a36085f551b7f",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -15549,7 +15549,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1986/dec-25381-1986.md",
-      "sha256_md": "f6918ba3ca835b70a182fcaf5bfd89fe221861f6871370b3a7e6d072539116ee",
+      "sha256_md": "b14cdddae9b2878885c1a45ab97f941d8aec0d8e2be44ebff004adae32aaceb0",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -15562,7 +15562,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1985/dec-25356-1985.md",
-      "sha256_md": "def8a5ad6333a9b16ad11015317bb29d6d7a3d40b606812950493dfe317d9911",
+      "sha256_md": "d1be60072724d90d40c9e9a8d17fb2faa5a5490d9271b9f0196f987a2e34cc9b",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -15588,7 +15588,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1984/dec-23490-1984.md",
-      "sha256_md": "cf0e0a58a12de83ad0545368091119212e628f1c0bced4f9c264812480b38889",
+      "sha256_md": "ab6d160005de971a042fc0016115dd6d748209684660453f4f07cdb1df61251c",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -15627,7 +15627,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1980/dec-21154-1980.md",
-      "sha256_md": "b66132d329660cde224798c8f598a2c5a80ac70ed50b90cb3f21a747c25e452d",
+      "sha256_md": "a7d7ec70d2bbba9e59e31fb185ce5f2d01d8442a12f85e5e2070dcca64ccbef2",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -15653,7 +15653,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1979/dec-20321-1979.md",
-      "sha256_md": "2119b9fc50e9b9aa72bfa5d22220ad61053228a726cfc4d7136f73e3d580460f",
+      "sha256_md": "6a990b678a969e4090afdccf0116c113468c8273fd350ed8ff6c0fbfb37c382e",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -15705,7 +15705,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1978/dec-19092-1978.md",
-      "sha256_md": "043f3cfcdc609d2ba730077390cb623c20ef75147cf7a026970947b36f7324ff",
+      "sha256_md": "7036b156e7e95a1091feccbefa1515674684b0c45ca60c2a43e246a05d79455e",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -15796,7 +15796,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1975/dec-17095-1975.md",
-      "sha256_md": "5045e47b62167af3c0634588180d600d62bd76ad6fce7a28055e07ae1d53b03a",
+      "sha256_md": "011d21bd75d9d7b04463b2d6b3437f678594cde05256fb9258a77b4895b2f7bc",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -15861,7 +15861,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1974/dec-16004-1974.md",
-      "sha256_md": "a2b312bf5ad6c91125cea0f1c1470ec0462d977d742f9d80600b0a162510201d",
+      "sha256_md": "cb496e9a2f00521855e16e544b90bb323584cc9426d42beca66d32ada3178d14",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -15874,7 +15874,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1973/dec-15874-1973.md",
-      "sha256_md": "ee3a4a271dbdb47e202b88b4127bd427899696a3afc0876b188fa8a0d8c6c8d7",
+      "sha256_md": "1fa4516c93c6ba915e8957bc804995df9d6f847d0552e0e04f213e09f3c27534",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -15939,7 +15939,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1972/dec-15124-1972.md",
-      "sha256_md": "2d65583697d2375389c9ff2609c04f4f094bcfaa1c7fa1fe307494997ccd6f7a",
+      "sha256_md": "f0eed04d6a79a4d100a87051375ff0b9f01cb33340b1e68e1356955bfcd4006a",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -15978,7 +15978,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1972/dec-15074-1972.md",
-      "sha256_md": "d7ecd3d1cac521f05f0558cd09db84ad4321bf876aad483c24ac62e6c0de4765",
+      "sha256_md": "c0f5ca7dd5a31aa7f6a71887329feeb2637b3a924b0e25fe7ecdf3251ce4fe44",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -16004,7 +16004,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1972/dec-15069-1972.md",
-      "sha256_md": "e40693df7478104a91e8f6a761418e2741a5e9920da2fcdd4d35fe09d0ce76f9",
+      "sha256_md": "2ecdf9d6e67c7fc5e9560bc8fa16886ac18923cf24f1e895436e46ef18a49605",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -16030,7 +16030,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1972/dec-15064-1972.md",
-      "sha256_md": "73ccdf111746038de6aa653bdce52bc8a558dc564ab669d23687f6c6a36040ec",
+      "sha256_md": "a332520fbb3e0dc224a02fd855d150e389bafe0e3166a3a6ea6be872f15d197d",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -16069,7 +16069,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1972/dec-14482-1972.md",
-      "sha256_md": "fcf7fca38b03b7c0bf331da941bd975055b2bd7b109cb5932454ffcb965863d5",
+      "sha256_md": "8929a29fa6e6c779d26fc155a33d32f727b8caed477287dddb3512dce6e91493",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -16212,7 +16212,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1970/dec-13004-1970.md",
-      "sha256_md": "f67991fd95c4bf191562f3ee0e59e54c35868e51d77c2ce7bcb88a561e49213d",
+      "sha256_md": "ae1ba06efe71469403d79aae02236925606f105a1bd45b4bbc2d3619fe662a22",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {

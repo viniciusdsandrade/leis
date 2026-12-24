@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/9243"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2009/9243/9243_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.819, de 12 de junho de 2009
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. pnra o~ d;:-v;dcc • .>. -.>-· .... ,...
+LEI Nº 8.819, DE 12 DE JUNHO DE 2009.
 
-LEI te: ...~·~··~c:t1d8 nn DO : .;:-ta D.Jta \_ j 11 ! Qt\_j\_Q\_Cf\_ ~ ;/ \_\_[~-~:i C-i~ 0... <J
-
-GP.~énc•a Execd;va .h~· : r!g:s:~o de ,\los • L f>Q•slcção d:t Cõsa C. ;;I do Go11cmm!or
-
-LEI N°. 8. 819 DE 12 DE JUNHO DE 2009 AlJTORIA: DEPUTADO DUNGA JUNIOR
+AUTORIA: DEPUTADO DUNGA JUNIOR
 
 Institui o Programa Estadual de Incentivo à doação de medula óssea e de sangue do cordão umbilical e placentário pró-medula e dá outras providências.
 

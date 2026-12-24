@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico pura os devidos file; que esta
-
-LEI foi publicada no DOE, Nesta Data, 18t. Q7/ 2003
-
-erência Executiva de Registro de Atos
-
-ESTADO DA PARAÍBA egislação da Casa Civil do Governador ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI N° 7.374 DE 16 DE JULHO DE 2003
+LEI Nº 7.374, DE 16 DE JULHO DE 2003.
 
 Assegura Espaço Ambulatorial a Gestantes, Lactentes, Idosos e Deficientes, e da outras providências.
 
