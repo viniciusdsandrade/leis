@@ -4037,6 +4037,308 @@
         ],
         "regra": "scripts/estados/pe.py: a imagem do corpo do ato fica marcada como \"[imagem não transcrita]\""
       }
+    },
+    {
+      "path": "estaduais/PE/decretos/2014/dec-40545-2014-id11388.md",
+      "sha256_md": "9f2b9aeba48f4b75754f9bfd8b89bda6cf60afc692c6fcc9b81043ab5ecb5d49",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
+      "evidencia": {
+        "fonte": "https://legis.alepe.pe.gov.br/texto.aspx?id=11388&tipo=TEXTOATUALIZADO",
+        "imagens": [
+          "Imagens Leis\\ADE405452014_arquivos\\image001.jpg",
+          "Imagens Leis\\ADE405452014_arquivos\\image002.gif"
+        ],
+        "regra": "scripts/estados/pe.py: a imagem do corpo do ato fica marcada como \"[imagem não transcrita]\""
+      }
+    },
+    {
+      "path": "estaduais/PE/decretos/2014/dec-40576-2014-id11331.md",
+      "sha256_md": "2522ea167ecd6939439cb6e721b7e491da581506aa48b9c17153160abea634cc",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
+      "evidencia": {
+        "fonte": "https://legis.alepe.pe.gov.br/texto.aspx?id=11331&tipo=TEXTOATUALIZADO",
+        "imagens": [
+          "Imagens Leis\\ADE405762014_arquivos\\image001.gif"
+        ],
+        "regra": "scripts/estados/pe.py: a imagem do corpo do ato fica marcada como \"[imagem não transcrita]\""
+      }
+    },
+    {
+      "path": "estaduais/PE/decretos/2014/dec-41189-2014-id5663.md",
+      "sha256_md": "cf297ddaddffec4a3e5426fdbe9bb0c98f59ece853537a623fef0758fbdd14a6",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
+      "evidencia": {
+        "fonte": "https://legis.alepe.pe.gov.br/texto.aspx?id=5663&tipo=TEXTOORIGINAL",
+        "imagens": [
+          "Imagens Leis\\ODE411892014_arquivos\\image001.gif",
+          "Imagens Leis\\ODE411892014_arquivos\\image002.gif",
+          "Imagens Leis\\ODE411892014_arquivos\\image003.gif"
+        ],
+        "regra": "scripts/estados/pe.py: a imagem do corpo do ato fica marcada como \"[imagem não transcrita]\""
+      }
+    },
+    {
+      "path": "estaduais/PE/decretos/2015/dec-41483-2015-id6742.md",
+      "sha256_md": "64a3ee72cd95e2f647428350d54afb8a886890dfa04565ee9046fe94c506c735",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
+      "evidencia": {
+        "fonte": "https://legis.alepe.pe.gov.br/texto.aspx?id=6742&tipo=TEXTOORIGINAL",
+        "imagens": [
+          "Imagens Leis\\ODE414832015_arquivos\\image001.gif"
+        ],
+        "regra": "scripts/estados/pe.py: a imagem do corpo do ato fica marcada como \"[imagem não transcrita]\""
+      }
+    },
+    {
+      "path": "estaduais/PE/decretos/2008/dec-32799-2008-id22439.md",
+      "sha256_md": "38a1b236eef6e9e71b09e217372afe1c19acc8330536fb1b539961aeb2b9196f",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
+      "evidencia": {
+        "fonte": "https://legis.alepe.pe.gov.br/texto.aspx?id=22439&tipo=TEXTOATUALIZADO",
+        "imagens": [
+          "Imagens Leis\\ADE327992008_arquivos\\image001.jpg",
+          "Imagens Leis\\ADE327992008_arquivos\\image002.jpg",
+          "Imagens Leis\\ADE327992008_arquivos\\image003.png",
+          "Imagens Leis\\ADE327992008_arquivos\\image003.png",
+          "Imagens Leis\\ADE327992008_arquivos\\image004.jpg"
+        ],
+        "regra": "scripts/estados/pe.py: a imagem do corpo do ato fica marcada como \"[imagem não transcrita]\""
+      }
+    },
+    {
+      "path": "estaduais/PE/decretos/2001/dec-23056-2001-id53315.md",
+      "sha256_md": "b41959c12c6c6c1d09b469d06a2ef473bb4a277c9cb577d196695cbf9e77997a",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
+      "evidencia": {
+        "fonte": "https://legis.alepe.pe.gov.br/texto.aspx?id=53315&tipo=TEXTOATUALIZADO",
+        "imagens": [
+          "Imagens Leis\\ADE230562001_arquivos\\image001.png",
+          "Imagens Leis\\ADE230562001_arquivos\\image002.png"
+        ],
+        "regra": "scripts/estados/pe.py: a imagem do corpo do ato fica marcada como \"[imagem não transcrita]\""
+      }
+    },
+    {
+      "path": "estaduais/PE/decretos/2019/dec-47699-2019-id46387.md",
+      "sha256_md": "825dd3783550eae7c53d611aefda636449486634fd886427603d530ae03739e9",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
+      "evidencia": {
+        "fonte": "https://legis.alepe.pe.gov.br/texto.aspx?id=46387&tipo=TEXTOATUALIZADO",
+        "imagens": [
+          "Imagens Leis\\ADE476992019_arquivos\\image001.png",
+          "Imagens Leis\\ADE476992019_arquivos\\image002.png",
+          "Imagens Leis\\ADE476992019_arquivos\\image003.png",
+          "Imagens Leis\\ADE476992019_arquivos\\image004.png",
+          "Imagens Leis\\ADE476992019_arquivos\\image005.png",
+          "Imagens Leis\\ADE476992019_arquivos\\image006.png",
+          "Imagens Leis\\ADE476992019_arquivos\\image007.png",
+          "Imagens Leis\\ADE476992019_arquivos\\image008.png",
+          "Imagens Leis\\ADE476992019_arquivos\\image009.png",
+          "Imagens Leis\\ADE476992019_arquivos\\image010.png",
+          "Imagens Leis\\ADE476992019_arquivos\\image011.png",
+          "Imagens Leis\\ADE476992019_arquivos\\image012.png",
+          "Imagens Leis\\ADE476992019_arquivos\\image013.png",
+          "Imagens Leis\\ADE476992019_arquivos\\image014.png",
+          "Imagens Leis\\ADE476992019_arquivos\\image015.png",
+          "Imagens Leis\\ADE476992019_arquivos\\image016.png",
+          "Imagens Leis\\ADE476992019_arquivos\\image017.png",
+          "Imagens Leis\\ADE476992019_arquivos\\image018.png",
+          "Imagens Leis\\ADE476992019_arquivos\\image019.png",
+          "Imagens Leis\\ADE476992019_arquivos\\image020.png",
+          "Imagens Leis\\ADE476992019_arquivos\\image021.png",
+          "Imagens Leis\\ADE476992019_arquivos\\image022.png",
+          "Imagens Leis\\ADE476992019_arquivos\\image023.png",
+          "Imagens Leis\\ADE476992019_arquivos\\image024.png",
+          "Imagens Leis\\ADE476992019_arquivos\\image025.jpg",
+          "Imagens Leis\\ADE476992019_arquivos\\image026.jpg",
+          "Imagens Leis\\ADE476992019_arquivos\\image027.png",
+          "Imagens Leis\\ADE476992019_arquivos\\image028.png",
+          "Imagens Leis\\ADE476992019_arquivos\\image029.png",
+          "Imagens Leis\\ADE476992019_arquivos\\image030.png",
+          "Imagens Leis\\ADE476992019_arquivos\\image031.png",
+          "Imagens Leis\\ADE476992019_arquivos\\image032.png",
+          "Imagens Leis\\ADE476992019_arquivos\\image033.png",
+          "Imagens Leis\\ADE476992019_arquivos\\image034.png",
+          "Imagens Leis\\ADE476992019_arquivos\\image035.png",
+          "Imagens Leis\\ADE476992019_arquivos\\image036.png",
+          "Imagens Leis\\ADE476992019_arquivos\\image037.png"
+        ],
+        "regra": "scripts/estados/pe.py: a imagem do corpo do ato fica marcada como \"[imagem não transcrita]\""
+      }
+    },
+    {
+      "path": "estaduais/PE/decretos/2019/dec-47604-2019-id46122.md",
+      "sha256_md": "a2fe0dee2911b0bafa70e73434648d55ccb57cb7815ebab25bf4c726dd13745a",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
+      "evidencia": {
+        "fonte": "https://legis.alepe.pe.gov.br/texto.aspx?id=46122&tipo=TEXTOATUALIZADO",
+        "imagens": [
+          "Imagens Leis\\ADE476042019_arquivos\\image001.png"
+        ],
+        "regra": "scripts/estados/pe.py: a imagem do corpo do ato fica marcada como \"[imagem não transcrita]\""
+      }
+    },
+    {
+      "path": "estaduais/PE/decretos/2021/dec-51083-2021-id56211.md",
+      "sha256_md": "75f4f89c3030fd3ce945e9a400d9cacc51dcdb2130310c5824ef372c7bcd8eea",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
+      "evidencia": {
+        "fonte": "https://legis.alepe.pe.gov.br/texto.aspx?id=56211&tipo=TEXTOATUALIZADO",
+        "imagens": [
+          "Imagens Leis\\ADE510832021_arquivos\\image001.png",
+          "Imagens Leis\\ADE510832021_arquivos\\image002.png"
+        ],
+        "regra": "scripts/estados/pe.py: a imagem do corpo do ato fica marcada como \"[imagem não transcrita]\""
+      }
+    },
+    {
+      "path": "estaduais/PE/decretos/2020/dec-49445-2020-id51844.md",
+      "sha256_md": "6b9a5cdf85ece8ca4d025fbdb685b0c9c2012f53b3573040e75c030314b40c61",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
+      "evidencia": {
+        "fonte": "https://legis.alepe.pe.gov.br/texto.aspx?id=51844&tipo=TEXTOATUALIZADO",
+        "imagens": [
+          "Imagens Leis\\ADE494452020_arquivos\\image001.png"
+        ],
+        "regra": "scripts/estados/pe.py: a imagem do corpo do ato fica marcada como \"[imagem não transcrita]\""
+      }
+    },
+    {
+      "path": "estaduais/PE/decretos/2011/dec-37160-2011-id11216.md",
+      "sha256_md": "4a1c88af37419335420a0a83c3c7aa0e54e209ecc504d7429cef6089303020cd",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
+      "evidencia": {
+        "fonte": "https://legis.alepe.pe.gov.br/texto.aspx?id=11216&tipo=TEXTOATUALIZADO",
+        "imagens": [
+          "Imagens Leis\\ADE371602011_arquivos\\image001.jpg",
+          "Imagens Leis\\ADE371602011_arquivos\\image002.jpg"
+        ],
+        "regra": "scripts/estados/pe.py: a imagem do corpo do ato fica marcada como \"[imagem não transcrita]\""
+      }
+    },
+    {
+      "path": "estaduais/PE/decretos/2016/dec-42864-2016-id19803.md",
+      "sha256_md": "baa7f3a16ff0e616af372f3763f40167710d9c0219b5e5120c1a564391298a94",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
+      "evidencia": {
+        "fonte": "https://legis.alepe.pe.gov.br/texto.aspx?id=19803&tipo=TEXTOATUALIZADO",
+        "imagens": [
+          "ADE428642016_arquivos/image001.jpg",
+          "ADE428642016_arquivos/image002.jpg",
+          "ADE428642016_arquivos/image003.jpg",
+          "ADE428642016_arquivos/image002.jpg"
+        ],
+        "regra": "scripts/estados/pe.py: a imagem do corpo do ato fica marcada como \"[imagem não transcrita]\""
+      }
+    },
+    {
+      "path": "estaduais/PE/decretos/1998/dec-20303-1998-id47876.md",
+      "sha256_md": "5a3a2f506ac7b6c2be627eaa0a1b53acde03faddf663324e797a93bd7d6197f5",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
+      "evidencia": {
+        "fonte": "https://legis.alepe.pe.gov.br/texto.aspx?id=47876&tipo=TEXTOATUALIZADO",
+        "imagens": [
+          "Imagens Leis\\ADE203031998_arquivos\\image001.png"
+        ],
+        "regra": "scripts/estados/pe.py: a imagem do corpo do ato fica marcada como \"[imagem não transcrita]\""
+      }
+    },
+    {
+      "path": "estaduais/PE/leis-ordinarias/2025/lei-18899-2025-id84676.md",
+      "sha256_md": "e3bd331a543c43cdf6d99c0789e5dbc43835dae343deedfee0d5a33c8a898c39",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
+      "evidencia": {
+        "fonte": "https://legis.alepe.pe.gov.br/texto.aspx?id=84676&tipo=TEXTOATUALIZADO",
+        "imagens": [
+          "Imagens Leis\\ALO188992025_arquivos\\image001.png",
+          "Imagens Leis\\ALO188992025_arquivos\\image002.png",
+          "Imagens Leis\\ALO188992025_arquivos\\image003.png"
+        ],
+        "regra": "scripts/estados/pe.py: a imagem do corpo do ato fica marcada como \"[imagem não transcrita]\""
+      }
+    },
+    {
+      "path": "estaduais/PE/leis-ordinarias/2023/lei-18297-2023-id74304.md",
+      "sha256_md": "0a965ab41e7930e14a7bd87909633053f87339c31745b433327c63408df5e1d6",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
+      "evidencia": {
+        "fonte": "https://legis.alepe.pe.gov.br/texto.aspx?id=74304&tipo=TEXTOATUALIZADO",
+        "imagens": [
+          "Imagens Leis\\ALO182972023_arquivos\\image001.gif",
+          "Imagens Leis\\ALO182972023_arquivos\\image002.jpg",
+          "Imagens Leis\\ALO182972023_arquivos\\image003.jpg",
+          "Imagens Leis\\ALO182972023_arquivos\\image004.jpg",
+          "Imagens Leis\\ALO182972023_arquivos\\image005.jpg",
+          "Imagens Leis\\ALO182972023_arquivos\\image006.gif",
+          "Imagens Leis\\ALO182972023_arquivos\\image007.jpg",
+          "Imagens Leis\\ALO182972023_arquivos\\image008.jpg",
+          "Imagens Leis\\ALO182972023_arquivos\\image009.jpg",
+          "Imagens Leis\\ALO182972023_arquivos\\image010.gif",
+          "Imagens Leis\\ALO182972023_arquivos\\image011.jpg",
+          "Imagens Leis\\ALO182972023_arquivos\\image012.jpg",
+          "Imagens Leis\\ALO182972023_arquivos\\image013.jpg",
+          "Imagens Leis\\ALO182972023_arquivos\\image014.jpg"
+        ],
+        "regra": "scripts/estados/pe.py: a imagem do corpo do ato fica marcada como \"[imagem não transcrita]\""
+      }
+    },
+    {
+      "path": "estaduais/PE/leis-ordinarias/1990/lei-10489-1990-id1699.md",
+      "sha256_md": "74551640ff8fc7f26cad09364afb747e0e57fc4950b0237b1c2db8a4ece77106",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
+      "evidencia": {
+        "fonte": "https://legis.alepe.pe.gov.br/texto.aspx?id=1699&tipo=TEXTOATUALIZADO",
+        "imagens": [
+          "Imagens Leis\\ALO104891990_arquivos\\image001.gif",
+          "Imagens Leis\\ALO104891990_arquivos\\image002.gif",
+          "Imagens Leis\\ALO104891990_arquivos\\image003.gif",
+          "Imagens Leis\\ALO104891990_arquivos\\image004.gif",
+          "Imagens Leis\\ALO104891990_arquivos\\image005.gif",
+          "Imagens Leis\\ALO104891990_arquivos\\image006.gif",
+          "Imagens Leis\\ALO104891990_arquivos\\image007.gif",
+          "Imagens Leis\\ALO104891990_arquivos\\image008.gif",
+          "Imagens Leis\\ALO104891990_arquivos\\image009.gif",
+          "Imagens Leis\\ALO104891990_arquivos\\image010.gif",
+          "Imagens Leis\\ALO104891990_arquivos\\image011.gif",
+          "Imagens Leis\\ALO104891990_arquivos\\image012.gif",
+          "Imagens Leis\\ALO104891990_arquivos\\image013.gif",
+          "Imagens Leis\\ALO104891990_arquivos\\image014.gif"
+        ],
+        "regra": "scripts/estados/pe.py: a imagem do corpo do ato fica marcada como \"[imagem não transcrita]\""
+      }
+    },
+    {
+      "path": "estaduais/PE/leis-ordinarias/2002/lei-12252-2002-id3978.md",
+      "sha256_md": "8b0b81c45c9cb9bb7e159890495e9d61051dbd7bcb4c79d12d074837e5d3b4b6",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O texto da fonte tem imagem no corpo do ato (quadro, figura, medalha ou organograma): o arquivo marca o lugar dela, sem transcrição.",
+      "evidencia": {
+        "fonte": "https://legis.alepe.pe.gov.br/texto.aspx?id=3978&tipo=TEXTOATUALIZADO",
+        "imagens": [
+          "Imagens Leis\\ALO122522002_arquivos\\image001.gif",
+          "Imagens Leis\\ALO122522002_arquivos\\image002.gif",
+          "Imagens Leis\\ALO122522002_arquivos\\image003.gif",
+          "Imagens Leis\\ALO122522002_arquivos\\image004.gif",
+          "Imagens Leis\\ALO122522002_arquivos\\image005.gif"
+        ],
+        "regra": "scripts/estados/pe.py: a imagem do corpo do ato fica marcada como \"[imagem não transcrita]\""
+      }
     }
   ]
 }

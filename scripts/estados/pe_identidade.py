@@ -65,7 +65,7 @@ def identidade_do_texto(item, corpo):
     numero = numero_indice(item)
     linhas = [re.sub(r'^#{1,6}\s+', '', ln.strip()) for ln in corpo.splitlines() if ln.strip()][:6]
     semzeros = NUMERO_ERRADO_NO_TEXTO.get(str(item.get('id'))) or numero.lstrip('0') or '0'
-    ep = re.compile(r'^\s*\*{0,2}\s*' + TIPOS_EPIGRAFE[item['tipo']] + r"\s*[-–]?\s*(?:N[º°o0.'’\s]*|[º°]\s*)?(?<![\d.])" + numero_flexivel(semzeros) + r'\b', re.I)
+    ep = re.compile(r'^\s*\*{0,2}\s*' + TIPOS_EPIGRAFE[item['tipo']] + r"\s*[-–]?\s*(?:N[º°o0.'’\s]*|[º°]\s*)?(?:(?<![\d.])|(?<=[\sº°]\.))" + numero_flexivel(semzeros) + r'\b', re.I)
     proprias = [ln for ln in linhas if ep.search(ln)]
     data = data_do_texto('\n'.join(proprias), numero=semzeros, mes_aproximado=True) or (
         proprias and (data_colada(proprias[0], ep) or data_da_assinatura(corpo, item.get('publicacao'))))
