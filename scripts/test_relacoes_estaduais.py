@@ -156,6 +156,20 @@ class NoAcervo(unittest.TestCase):
         self.assertEqual(r.ligar("PR", normas, textos.get)[0], [{"norma": "PR/leis-ordinarias/2026/lei-9", "altera": esperado}])
         self.assertEqual(r.ligar("PR", normas)[0], [])  # sem os textos, não há como saber
 
+    def test_o_orgao_desempata_as_portarias_de_mesmo_numero(self):
+        orgaos = {"port-7-see": "see", "port-7-ses": "ses", "port-8-ses": "ses", "port-9-sef": "sef", "port-1-see": "see", "port-2-sefp": "sefp", "port-3-tcdf": "tcdf"}
+        def liga(quem, numero, dia):
+            normas = [(c, c.split("-")[1], "2020-01-13", []) for c in ("DF/portarias/2020/" + o for o in ("port-7-see", "port-7-ses", "port-8-ses", "port-9-sef"))]
+            normas.append((quem, "99", "2021-01-01", [("altera", "portaria", numero, dia, "2020", [])]))
+            achado = r.ligar("DF", normas, orgao=lambda c: orgaos.get(c.split("/")[-1]))[0]
+            return [c.split("/")[-1] for c in achado[0]["altera"]] if achado else []
+        see, sefp, tcdf = "DF/portarias/2021/port-1-see", "DF/portarias/2021/port-2-sefp", "DF/portarias/2021/port-3-tcdf"
+        self.assertEqual((liga(see, "7", "2020-01-13"), liga(see, "7", "")), (["port-7-see"], ["port-7-see"]))
+        self.assertEqual((liga(tcdf, "7", "2020-01-13"), liga(tcdf, "7", "")), ([], []))
+        self.assertEqual(liga(sefp, "9", "2020-01-13"), ["port-9-sef"])  # o mesmo dia e número: a Secretaria de Fazenda mudou de nome
+        self.assertEqual(liga(see, "8", ""), [])  # só o ano, e a única Portaria 8 do acervo é da Saúde
+        self.assertEqual(r.ORGAO_NO_ARQUIVO.search('fonte: "https://www.sinj.df.gov.br/sinj/Norma/7eb6/see_secex_prt_16_2023.html"')[1], "see_secex")
+
     def test_quem_revoga_a_norma_inteira_nao_a_altera(self):
         normas = [("SP/decretos/1990/dec-5", "5", "1990-05-01", []), ("SP/decretos/2000/dec-7", "7", "2000-01-01", [("altera", "decreto", "5", "", "1990", ["Art. 1"]), ("revoga", "decreto", "5", "", "1990", [""])])]
         self.assertEqual(r.ligar("SP", normas)[0], [{"norma": "SP/decretos/2000/dec-7", "revoga": {"SP/decretos/1990/dec-5": [""]}}])

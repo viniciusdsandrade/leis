@@ -34,6 +34,16 @@ class RetomadaTests(unittest.TestCase):
         self.assertFalse((self.raiz/'PE/resolucoes/sem-ano').exists())
         self.assertEqual(pe.processar(self.item)[0],'pulado');self.assertEqual(self.get.call_count,1)
 
+    def test_numero_cortado_no_indice_das_portarias(self):
+        for texto, numero in (('60 - CT', '60-CT'), ('60-C', '60-C')):
+            html = self.html.replace('RESOLUÇÃO Nº 321'.encode(), f'PORTARIA Nº {texto}'.encode())
+            with patch.object(pe.rede, 'get', return_value=(200, html, 'text/html; charset=utf-8')), patch.object(pe, 'RAIZ_ESTADUAIS', str(self.raiz / numero)):
+                pe._ID_RAIZ = None
+                item = dict(self.item, id='9' + numero[-1:].replace('T', '1').replace('C', '2'), tipo='8', nome='Portaria Administrativa da Alepe n° 60-C')
+                self.assertEqual(pe.processar(item), ('ok', None))
+            nome = self.raiz / 'PE/portarias/2000' / f"port-{numero}-2000-id{item['id']}.md"
+            self.assertIn(f'numero: "{numero}"', nome.read_text(encoding='utf-8'))
+
     def test_ano_da_publicacao_nao_vence_epigrafe(self):
         item=dict(self.item,ano='2001',publicacao='DOE 03/01/2001')
         self.assertEqual(pe.processar(item),('ok',None));t=self.md().read_text()
@@ -99,6 +109,27 @@ class RetomadaTests(unittest.TestCase):
         novo, quantas = pe.imagens(trecho)
         self.assertEqual((quantas, '<img' in novo, novo.count('[imagem não transcrita]')), (1, False, 1))
         self.assertIn('imagem não transcrita', pe.html_para_md(novo))
+
+
+class DataDaAssinatura(unittest.TestCase):
+    def data(self, nome, tipo, publicacao, corpo):
+        return identidade_do_texto(dict(id='1', nome=nome, tipo=tipo, publicacao=publicacao), corpo)[1]
+
+    def test_epigrafe_com_o_numero_e_sem_a_data_usa_a_assinatura(self):
+        fim = '\n\nArt. 1º Fica aberto o crédito de 21 de março de 1998.\n\nPalácio do Campo das Princesas, em %s.'
+        for nome, epigrafe, assinado, diario, data in (
+                ('Decreto do Executivo n° 20.660', '**DECRETO Nº 20.660, DE JUNHO DE 1998.**', '10 de junho de 1998', '11/06/1998', '1998-06-10'),
+                ('Decreto do Executivo n° 24.010', 'DECRETO Nº 24.010, DE 01 DE FEVEREIRO DE 002.', '01 de fevereiro de 2002', '02/02/2002', '2002-02-01'),
+                ('Decreto do Executivo n° 30.469', 'DECRETO 30.469, DE MAIO DE 2007.', '28 de maio de 2007', '29/05/2007', '2007-05-28'),
+                ('Decreto do Executivo n° 29.714', 'DECRETO º 29.714, DE OUTUBRO.', '02 de outubro de 2006', '03/10/2006', '2006-10-02')):
+            self.assertEqual(self.data(nome, '6', 'Publicada no DOE ' + diario, epigrafe + fim % assinado), data)
+        self.assertEqual(self.data('Resolução da Alepe n° 812', '4', 'Publicada no DOE 04/04/2007',
+                                   'Resolução 866\n\nRESOLUÇÃO Nº 812\n\nConcede licença.\n\nSala Torres Galvão, em 03 de abril de 2007.'), '2007-04-03')
+
+    def test_assinatura_longe_do_diario_ou_numero_de_outro_nao_prova(self):
+        for epigrafe, assinado in (('DECRETO Nº 20.660, DE JUNHO DE 1998.', '10 de junho de 1997'), ('DECRETO Nº 20.661, DE JUNHO DE 1998.', '10 de junho de 1998')):
+            with self.assertRaises(ValueError):
+                self.data('Decreto do Executivo n° 20.660', '6', 'Publicada no DOE 11/06/1998', epigrafe + '\n\nRecife, em ' + assinado + '.')
 
 
 if __name__=='__main__':unittest.main()

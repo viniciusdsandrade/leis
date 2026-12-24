@@ -24,6 +24,7 @@ duas ficam de fora.
 import argparse
 import collections
 import concurrent.futures
+import functools
 import json
 import os
 import re
@@ -343,10 +344,12 @@ def sequencias(texto):
 
 class Indice:
     """Acha a norma da UF pelo tipo, número e data. De duas com os mesmos dados não dá para saber, a não ser que sejam o mesmo ato em dois cadastros da
-    fonte (a publicação e a republicação): aí valem as duas. `texto` devolve o corpo de uma norma pelo caminho."""
+    fonte (a publicação e a republicação): aí valem as duas. Nos atos que cada órgão numera por si, desempata o órgão de quem cita. `texto` devolve o
+    corpo de uma norma pelo caminho, e `orgao`, o órgão que a fez ("see", "ses_cg"), ou None."""
 
-    def __init__(self, texto=None):
+    def __init__(self, texto=None, orgao=None):
         self.exatas, self.pelo_ano, self.constituicao, self.datas, self.texto, self.lidas = {}, {}, {}, {}, texto, {}
+        self.orgao = functools.lru_cache(maxsize=None)(orgao or (lambda caminho: None))
 
     def por(self, caminho, numero, data):
         uf, pasta = caminho.split("/")[:2]
@@ -362,11 +365,21 @@ class Indice:
                 chave = uf, pasta, n, quando
                 indice.setdefault(chave, []).append(caminho)
 
-    def do_ato(self, caminhos, por_orgao):
+    def do_orgao(self, caminhos, quem, so_o_ano):
+        """O ato do órgão de `quem`, entre os de mesmo número. Um só serve ainda que seja de outro órgão, que muda de nome ("sef", "sefp", "seec"),
+        a não ser que a citação só dê o ano."""
+        meu = self.orgao(quem) if quem else None
+        if len(caminhos) == 1:
+            dele = self.orgao(caminhos[0]) if so_o_ano and meu and caminhos != [""] else None
+            return [] if dele and dele.split("_")[0] != meu.split("_")[0] else caminhos
+        do_mesmo = [c for c in caminhos if meu and self.orgao(c) == meu]
+        return do_mesmo if len(do_mesmo) == 1 else []
+
+    def do_ato(self, caminhos):
         """Os cadastros do ato citado, ou [] se são atos diferentes. A corrigenda só conta o que mudou na publicação: não é o ato."""
         if len(caminhos) == 1:
             return caminhos
-        if not self.texto or por_orgao or len({self.datas[c] for c in caminhos}) > 1:
+        if not self.texto or len({self.datas[c] for c in caminhos}) > 1:
             return []
         chave = tuple(caminhos)
         if chave not in self.lidas:
@@ -377,26 +390,33 @@ class Indice:
             self.lidas[chave] = atos if iguais else []
         return self.lidas[chave]
 
-    def achar(self, uf, tipo, numero, data, ano):
-        """Os caminhos da norma citada: nenhum, um ou os vários cadastros do mesmo ato."""
+    def achar(self, uf, tipo, numero, data, ano, quem=None):
+        """Os caminhos da norma que `quem` cita: nenhum, um ou os vários cadastros do mesmo ato."""
         if tipo == "constituicao":
             return [self.constituicao[uf]] if self.constituicao.get(uf) else []
         if not numero:
             return []
+
+        def escolher(caminhos, so_o_ano):
+            return self.do_orgao(caminhos, quem, so_o_ano) if tipo in POR_ORGAO else self.do_ato(caminhos)
         for pasta in PASTAS[tipo]:
-            if data and (achadas := self.do_ato(self.exatas.get((uf, pasta, numero, data), [""]), tipo in POR_ORGAO)) and achadas != [""]:
+            if data and (achadas := escolher(self.exatas.get((uf, pasta, numero, data), [""]), False)) and achadas != [""]:
                 return achadas
         if data and tipo in POR_ORGAO:  # cada órgão tem a sua numeração: a do mesmo número e outra data pode ser de outro
             return []
         for pasta in PASTAS[tipo][:1]:
-            if ano and (achadas := self.do_ato(self.pelo_ano.get((uf, pasta, numero, ano), [""]), tipo in POR_ORGAO)) and achadas != [""]:
+            if ano and (achadas := escolher(self.pelo_ano.get((uf, pasta, numero, ano), [""]), True)) and achadas != [""]:
                 return achadas
         return []
 
 
-def ligar(uf, normas, texto=None):
+# "https://www.sinj.df.gov.br/sinj/Norma/7eb6…/see_secex_prt_16_2023.html": o órgão vem antes do tipo no nome do arquivo do SINJ-DF
+ORGAO_NO_ARQUIVO = re.compile(r'(?m)^fonte: "https?://www\.sinj\.df\.gov\.br/[^"]*/([a-z_]+?)_(?:prt|poc|res|int|dlb|ors|[a-z]{3})_[^/"]*"')
+
+
+def ligar(uf, normas, texto=None, orgao=None):
     """[(caminho, número, data, o que faz)] das normas da UF -> (registros, contagem, citadas que faltam)."""
-    indice = Indice(texto)
+    indice = Indice(texto, orgao)
     for caminho, numero, data, _faz in normas:
         indice.por(caminho, numero, data)
     datas = {c: d for c, _n, d, _f in normas}
@@ -404,7 +424,7 @@ def ligar(uf, normas, texto=None):
     for caminho, _numero, data, faz in normas:
         registro = {}
         for relacao, tipo, numero, dia, ano, onde in faz:
-            alvos = indice.achar(uf, tipo, numero, dia, ano)
+            alvos = indice.achar(uf, tipo, numero, dia, ano, caminho)
             if not alvos:
                 conta["fora do acervo"] += 1
                 if ano and numero:
@@ -492,10 +512,16 @@ def o_que_faz(ementa, corpo, numero=""):
 def uma_uf(raiz, uf, mais=None):
     normas = ler(raiz, uf, mais)
 
+    def inteira(caminho):
+        return next(a for a in (Path(r, "estaduais", caminho + ".md") for r in (mais, raiz) if r) if a.exists()).read_text(encoding="utf-8")
+
     def texto(caminho):
-        arquivo = next(a for a in (Path(r, "estaduais", caminho + ".md") for r in (mais, raiz) if r) if a.exists())
-        return arquivo.read_text(encoding="utf-8").split("\n---\n", 1)[1].lstrip("\n").split("\n\n", 1)[-1]
-    return uf, len(normas), *ligar(uf, normas, texto)
+        return inteira(caminho).split("\n---\n", 1)[1].lstrip("\n").split("\n\n", 1)[-1]
+
+    def orgao(caminho):
+        achado = ORGAO_NO_ARQUIVO.search(inteira(caminho)[:3000])
+        return achado[1] if achado else None
+    return uf, len(normas), *ligar(uf, normas, texto, orgao if uf == "DF" else None)
 
 
 def main(argv=None):

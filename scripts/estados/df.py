@@ -125,6 +125,19 @@ def arquivo_texto(s):
     return None, False
 
 
+NUMERO_NO_ARQUIVO = re.compile(r"_(\d+)(?:_[a-z]+)?_\d{4}\.html?$", re.I)
+EPIGRAFE = re.compile(r"(?im)^[\W_]*(?:DECRETO|LEI|PORTARIA|RESOLU[ÇC][ÃA]O|INSTRU[ÇC][ÃA]O|DELIBERA[ÇC][ÃA]O)\b[^\d\n]{0,60}(\d[\d.]*)")
+
+
+def numero_de_outra(numero, nome_arq, corpo):
+    """O número da epígrafe, quando é o do nome do arquivo e não o da ficha ("exec_dec_21586_2000.html" na ficha do Decreto 21.856): o
+    SINJ ligou à norma o arquivo de outra, ou errou o número da ficha. Senão, None."""
+    if not (numero.isdigit() and (arquivo := NUMERO_NO_ARQUIVO.search(nome_arq)) and (epigrafe := EPIGRAFE.search(corpo[:3000]))):
+        return None
+    achado = epigrafe[1].replace(".", "").lstrip("0")
+    return epigrafe[1].strip(".") if achado == arquivo[1].lstrip("0") != numero.lstrip("0") else None
+
+
 DONOS, TRANCA = {}, threading.Lock()  # caminho sem .md -> ch_norma de quem o tem
 
 
@@ -149,7 +162,7 @@ def lugar(pasta, ano, slug, ch):
 
 def processar(s):
     pasta, nome, prefixo = TIPOS[s["_ch_tipo"]]
-    d, m, a = (s.get("dt_assinatura") or "01/01/0000").split("/")
+    d, m, a = (x.zfill(2) for x in (s.get("dt_assinatura") or "01/01/0000").split("/"))  # uma ficha traz "21/1/1985"
     numero = s.get("nr_norma") or ""
     slug = f"{prefixo}-{numero or 'sn'}-{a}-{m}-{d}"
     if s.get("nr_sequencial"):
@@ -190,6 +203,8 @@ def processar(s):
     if corpo is None:
         return "sem_texto", {"ch": s["ch_norma"], "url": url, "motivo": motivo}
     corpo = corpo.replace("\x00", "")
+    if outro := numero_de_outra(numero, nome_arq, corpo):
+        return "sem_texto", {"ch": s["ch_norma"], "url": url, "motivo": f"o arquivo da fonte e a epígrafe do texto dão o número {outro}, e a ficha, {numero}; conferir"}
     titulo = "Lei Orgânica do Distrito Federal" if nome == "Lei Orgânica" else f"{nome} nº {numero}, de {d}/{m}/{a}"
     situacao = s.get("nm_situacao") or ""
     meta = [
