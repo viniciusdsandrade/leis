@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 5285/2008
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  5285/2008</td><td><br> <strong> Data da Lei</strong></td><td><br>  09/07/2008</td></tr> </table>
+**LEI Nº 5285, DE 09 DE JULHO DE 2008.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 5285, DE 09 DE JULHO DE 2008.**
-
-<table> <tr><td><strong>DISPÕE SOBRE A CAMPANHA CONTINUADA DE REPÚDIO AOS CRIMES DE VIOLÊNCIA PRATICADOS CONTRA A MULHER.</strong></td></tr> </table>
+**DISPÕE SOBRE A CAMPANHA CONTINUADA DE REPÚDIO AOS CRIMES DE VIOLÊNCIA PRATICADOS CONTRA A MULHER.**
 
 **O GOVERNADOR DO ESTADO DO RIO DE JANEIRO**<br>
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:

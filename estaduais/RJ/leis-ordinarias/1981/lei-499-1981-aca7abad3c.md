@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 499/1981
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  499/1981</td><td><br> <strong> Data da Lei</strong></td><td><br>  01/12/1981</td></tr> </table>
+**LEI Nº 499, DE 1º DE DEZEMBRO DE 1981.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 499, DE 1º DE DEZEMBRO DE 1981.**
-
-<table> <tr><td><strong>CRIA O FUNDO ESPECIAL DE SEGURANÇA PÚBLICA - FUNESP, DISPÕE SOBRE SUA CONSTITUIÇÃO E DÁ OUTRAS PROVIDÊNCIAS.</strong></td></tr> </table>
+**CRIA O FUNDO ESPECIAL DE SEGURANÇA PÚBLICA - FUNESP, DISPÕE SOBRE SUA CONSTITUIÇÃO E DÁ OUTRAS PROVIDÊNCIAS.**
 
 **O GOVERNADOR DO ESTADO DO RIO DE JANEIRO,**<br>
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:

@@ -9583,6 +9583,12 @@
 {"norma":"SP/decretos-lei-complementares/1969/dlc-5-1969-09-01-id47471","altera":{"SP/leis-ordinarias/1968/lei-10106-1968-05-08-id28405":["Art. 4","Art. 5"]}}
 {"norma":"SP/decretos-lei-complementares/1969/dlc-8-1969-11-25-id47610","altera":{"SP/leis-ordinarias/1967/lei-9842-1967-09-19-id45920":["Art. 53"]}}
 {"norma":"SP/decretos-lei-complementares/1970/dlc-11-1970-03-02-id47637","revoga":{"SP/leis-ordinarias/1968/lei-10218-1968-09-10-id28543":[""],"SP/leis-ordinarias/1968/lei-10293-1968-11-28-id28631":[""],"SP/leis-ordinarias/1968/lei-10315-1968-12-12-id28661":[""]}}
+{"norma":"SP/decretos-lei-complementares/1970/dlc-13-1970-03-25-id47809","altera":{"SP/decretos-lei-complementares/1970/dlc-11-1970-03-02-id47637":[]}}
+{"norma":"SP/decretos-lei-complementares/1970/dlc-17-1970-04-03-id47815","altera":{"SP/decretos-lei-complementares/1969/dlc-7-1969-11-06-id47473":[]}}
+{"norma":"SP/decretos-lei-complementares/1970/dlc-19-1970-04-30-id48157","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":["Art. 55"]}}
+{"norma":"SP/decretos-lei-complementares/1970/dlc-20-1970-05-15-id48158","altera":{"SP/decretos-lei-complementares/1969/dlc-7-1969-11-06-id47473":["Art. 26, § 1"]}}
+{"norma":"SP/decretos-lei-complementares/1970/dlc-22-1970-05-29-id48160","altera":{"SP/decretos-lei-complementares/1969/dlc-4-1969-09-01-id46940":["Art. 22, Parágrafo Único"]},"acrescenta":{"SP/decretos-lei-complementares/1969/dlc-4-1969-09-01-id46940":["Art. 6, Parágrafo Único"]}}
+{"norma":"SP/decretos-lei-complementares/1970/dlc-23-1970-05-29-id48161","altera":{"SP/decretos-lei-complementares/1969/dlc-7-1969-11-06-id47473":["Art. 3, Parágrafo Único","Art. 10","Art. 11"]}}
 {"norma":"SP/emendas-constitucionais/1929/ec-0-1929-07-08-id202160","altera":{"SP/constituicao/1989/constituicao-sp":["Art. 57"]}}
 {"norma":"SP/emendas-constitucionais/1969/ec-2-1969-10-30-id154951","altera":{"SP/constituicao/1989/constituicao-sp":[]}}
 {"norma":"SP/emendas-constitucionais/1980/ec-14-1980-03-20-id154963","altera":{"SP/constituicao/1989/constituicao-sp":["Art. 8","Art. 10, § 2","Art. 19, § 1"]}}
@@ -9641,22 +9647,44 @@
 {"norma":"SP/emendas-constitucionais/2023/ec-53-2023-12-19-id208971","altera":{"SP/constituicao/1989/constituicao-sp":["Art. 167, § 1"]}}
 {"norma":"SP/emendas-constitucionais/2024/ec-54-2024-10-29-id210171","altera":{"SP/constituicao/1989/constituicao-sp":["Art. 11, § 2"]}}
 {"norma":"SP/emendas-constitucionais/2024/ec-55-2024-11-27-id210266","altera":{"SP/constituicao/1989/constituicao-sp":["Art. 255"]},"revoga":{"SP/constituicao/1989/constituicao-sp":["Art. 99, Inciso IX"]}}
-{"norma":"SP/leis-complementares/1971/lc-44-1971-12-03-id38806","altera":{"SP/leis-complementares/1970/lc-32-1970-12-15-id36130":[]}}
+{"norma":"SP/leis-complementares/1970/lc-24-1970-09-29-id32285","altera":{"SP/decretos-lei-complementares/1970/dlc-11-1970-03-02-id47637":[]}}
+{"norma":"SP/leis-complementares/1970/lc-26-1970-11-06-id32792","altera":{"SP/decretos-lei-complementares/1970/dlc-21-1970-05-20-id48159":["Anexo II"]}}
+{"norma":"SP/leis-complementares/1970/lc-27-1970-11-23-id33043","altera":{"SP/decretos-lei-complementares/1970/dlc-11-1970-03-02-id47637":["Anexo II"]}}
+{"norma":"SP/leis-complementares/1970/lc-30-1970-12-14-id35635","altera":{"SP/decretos-lei-complementares/1970/dlc-11-1970-03-02-id47637":["Art. 14, Parágrafo Único"]}}
+{"norma":"SP/leis-complementares/1970/lc-32-1970-12-15-id36130","altera":{"SP/decretos-lei-complementares/1970/dlc-21-1970-05-20-id48159":[],"SP/decretos-lei-complementares/1970/dlc-11-1970-03-02-id47637":[]}}
+{"norma":"SP/leis-complementares/1971/lc-34-1971-05-07-id36622","altera":{"SP/decretos-lei-complementares/1970/dlc-11-1970-03-02-id47637":["Anexo II"]}}
+{"norma":"SP/leis-complementares/1971/lc-44-1971-12-03-id38806","altera":{"SP/decretos-lei-complementares/1970/dlc-11-1970-03-02-id47637":[],"SP/decretos-lei-complementares/1970/dlc-21-1970-05-20-id48159":[],"SP/leis-complementares/1970/lc-32-1970-12-15-id36130":[]}}
+{"norma":"SP/leis-complementares/1971/lc-54-1971-12-17-id40190","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":[]}}
+{"norma":"SP/leis-complementares/1972/lc-56-1972-07-10-id40462","altera":{"SP/decretos-lei-complementares/1970/dlc-11-1970-03-02-id47637":["Art. 33, § 7","Art. 33"]}}
 {"norma":"SP/leis-complementares/1972/lc-61-1972-08-21-id41153","altera":{"SP/leis-ordinarias/1968/lei-10261-1968-10-28-id28593":["Art. 261"]}}
 {"norma":"SP/leis-complementares/1973/lc-76-1973-05-07-id43075","altera":{"SP/leis-ordinarias/1968/lei-10261-1968-10-28-id28593":["Art. 198"]}}
+{"norma":"SP/leis-complementares/1973/lc-77-1973-06-13-id43201","altera":{"SP/decretos-lei-complementares/1970/dlc-11-1970-03-02-id47637":["Anexo II"]}}
 {"norma":"SP/leis-complementares/1973/lc-78-1973-06-25-id43327","acrescenta":{"SP/leis-ordinarias/1968/lei-10261-1968-10-28-id28593":["Art. 215, Parágrafo Único"]}}
+{"norma":"SP/leis-complementares/1973/lc-79-1973-07-11-id43456","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":["Art. 25, Inciso XV"]}}
+{"norma":"SP/leis-complementares/1974/lc-107-1974-09-24-id28874","altera":{"SP/decretos-lei-complementares/1970/dlc-18-1970-04-17-id47816":["Art. 8"]}}
+{"norma":"SP/leis-complementares/1974/lc-110-1974-10-01-id28957","altera":{"SP/decretos-lei-complementares/1970/dlc-11-1970-03-02-id47637":["Art. 15, Inciso II"]}}
 {"norma":"SP/leis-complementares/1974/lc-116-1974-12-12-id29108","altera":{"SP/leis-complementares/1973/lc-77-1973-06-13-id43201":[]}}
-{"norma":"SP/leis-complementares/1974/lc-117-1974-12-17-id29133","altera":{"SP/leis-complementares/1970/lc-32-1970-12-15-id36130":[]}}
+{"norma":"SP/leis-complementares/1974/lc-117-1974-12-17-id29133","altera":{"SP/decretos-lei-complementares/1970/dlc-11-1970-03-02-id47637":["Art. 7"],"SP/decretos-lei-complementares/1970/dlc-21-1970-05-20-id48159":[],"SP/leis-complementares/1970/lc-32-1970-12-15-id36130":[]}}
 {"norma":"SP/leis-complementares/1974/lc-87-1974-04-25-id44476","altera":{"SP/leis-ordinarias/1968/lei-10261-1968-10-28-id28593":["Art. 73","Art. 74"]}}
 {"norma":"SP/leis-complementares/1974/lc-88-1974-04-25-id44601","revoga":{"SP/decretos-lei/1970/dl-198-1970-02-27-id48954":[""]}}
 {"norma":"SP/leis-complementares/1974/lc-89-1974-05-13-id44726","altera":{"SP/leis-complementares/1972/lc-75-1972-12-14-id42951":[]}}
 {"norma":"SP/leis-complementares/1974/lc-91-1974-05-27-id44992","altera":{"SP/leis-complementares/1972/lc-64-1972-11-27-id41557":["Art. 3"]}}
+{"norma":"SP/leis-complementares/1974/lc-98-1974-06-17-id45864","altera":{"SP/decretos-lei-complementares/1970/dlc-11-1970-03-02-id47637":["Anexo II"]}}
 {"norma":"SP/leis-complementares/1975/lc-121-1975-10-03-id29245","altera":{"SP/leis-complementares/1974/lc-105-1974-08-16-id28826":["Art. 4"]}}
 {"norma":"SP/leis-complementares/1975/lc-124-1975-11-11-id29321","altera":{"SP/leis-ordinarias/1968/lei-10261-1968-10-28-id28593":["Art. 79"]}}
+{"norma":"SP/leis-complementares/1975/lc-133-1975-12-18-id29557","altera":{"SP/decretos-lei-complementares/1970/dlc-11-1970-03-02-id47637":["Anexo II"]}}
 {"norma":"SP/leis-complementares/1975/lc-134-1975-12-18-id29583","altera":{"SP/leis-complementares/1972/lc-75-1972-12-14-id42951":["Art. 12"]}}
+{"norma":"SP/leis-complementares/1976/lc-136-1976-04-06-id29635","altera":{"SP/decretos-lei-complementares/1970/dlc-11-1970-03-02-id47637":["Anexo II"]}}
 {"norma":"SP/leis-complementares/1976/lc-137-1976-05-17-id29660","altera":{"SP/leis-complementares/1974/lc-93-1974-05-28-id45241":["Art. 55, § 5"]}}
+{"norma":"SP/leis-complementares/1976/lc-143-1976-08-09-id29814","altera":{"SP/decretos-lei-complementares/1970/dlc-11-1970-03-02-id47637":["Anexo II"]}}
 {"norma":"SP/leis-complementares/1976/lc-144-1976-09-22-id29841","altera":{"SP/leis-complementares/1974/lc-94-1974-05-29-id45368":["Art. 2"]}}
+{"norma":"SP/leis-complementares/1977/lc-159-1977-07-15-id30223","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":["Art. 38"]}}
+{"norma":"SP/leis-complementares/1977/lc-164-1977-11-04-id30355","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":["Art. 14"]}}
+{"norma":"SP/leis-complementares/1977/lc-170-1977-12-12-id30508","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":[]}}
+{"norma":"SP/leis-complementares/1977/lc-171-1977-12-15-id30534","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":["Art. 4"]}}
+{"norma":"SP/leis-complementares/1978/lc-175-1978-04-06-id30630","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":["Art. 12"]}}
 {"norma":"SP/leis-complementares/1978/lc-177-1978-04-28-id30679","altera":{"SP/leis-ordinarias/1968/lei-10261-1968-10-28-id28593":[]}}
+{"norma":"SP/leis-complementares/1978/lc-179-1978-05-10-id30730","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":["Art. 4, Inciso VIII"]}}
 {"norma":"SP/leis-complementares/1978/lc-180-1978-05-12-id30762","altera":{"SP/leis-ordinarias/1972/lei-71-1972-12-11-id42453":["Art. 2, § 1"],"SP/leis-complementares/1974/lc-112-1974-10-15-id29007":["Art. 21","Art. 3"],"SP/leis-ordinarias/1974/lei-443-1974-09-24-id38847":["Art. 1","Art. 2","Art. 12"],"SP/leis-ordinarias/1974/lei-500-1974-11-13-id39651":["Art. 1","Art. 3","Art. 5","Art. 6","Art. 11","Art. 44"]}}
 {"norma":"SP/leis-complementares/1978/lc-186-1978-07-05-id30909","altera":{"SP/leis-complementares/1975/lc-125-1975-11-18-id29346":["Art. 1","Art. 3, Parágrafo Único","Art. 4","Art. 5","Art. 6","Art. 15"]}}
 {"norma":"SP/leis-complementares/1978/lc-191-1978-08-31-id31041","altera":{"SP/leis-complementares/1975/lc-132-1975-12-18-id29532":["Art. 3, Inciso III"]}}
@@ -9666,9 +9694,12 @@
 {"norma":"SP/leis-complementares/1979/lc-205-1979-01-02-id31410","altera":{"SP/leis-complementares/1974/lc-93-1974-05-28-id45241":["Art. 55"]}}
 {"norma":"SP/leis-complementares/1979/lc-209-1979-01-17-id31512","altera":{"SP/leis-complementares/1978/lc-180-1978-05-12-id30762":["Anexo II","Anexo VIII","Anexo III","Anexo V"],"SP/leis-complementares/1974/lc-112-1974-10-15-id29007":[],"SP/leis-ordinarias/1974/lei-443-1974-09-24-id38847":["Art. 1","Art. 2"]},"revoga":{"SP/leis-ordinarias/1968/lei-10168-1968-07-10-id28479":["Art. 24"]}}
 {"norma":"SP/leis-complementares/1979/lc-211-1979-05-10-id31568","altera":{"SP/leis-complementares/1978/lc-183-1978-06-01-id30838":["Art. 2"]}}
+{"norma":"SP/leis-complementares/1979/lc-214-1979-05-23-id31639","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":["Art. 14","Art. 18"]}}
 {"norma":"SP/leis-complementares/1979/lc-215-1979-06-28-id31664","altera":{"SP/leis-complementares/1975/lc-128-1975-12-15-id29419":["Art. 8"]}}
 {"norma":"SP/leis-complementares/1979/lc-217-1979-07-02-id31713","altera":{"SP/leis-complementares/1978/lc-201-1978-11-09-id31309":[]}}
 {"norma":"SP/leis-complementares/1979/lc-221-1979-09-19-id31816","revoga":{"SP/leis-complementares/1978/lc-180-1978-05-12-id30762":["Art. 108"]}}
+{"norma":"SP/leis-complementares/1979/lc-222-1979-10-17-id31840","acrescenta":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":["Art. 9-A"]}}
+{"norma":"SP/leis-complementares/1979/lc-223-1979-11-07-id31865","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":[]}}
 {"norma":"SP/leis-complementares/1979/lc-228-1979-12-28-id31986","altera":{"SP/leis-complementares/1974/lc-93-1974-05-28-id45241":["Art. 55, § 5"]}}
 {"norma":"SP/leis-complementares/1980/lc-229-1980-03-28-id32010","altera":{"SP/leis-complementares/1978/lc-192-1978-09-12-id31065":["Anexo 4"]}}
 {"norma":"SP/leis-complementares/1980/lc-234-1980-03-28-id32138","altera":{"SP/leis-complementares/1978/lc-183-1978-06-01-id30838":["Art. 2","Art. 11"]}}
@@ -9676,6 +9707,7 @@
 {"norma":"SP/leis-complementares/1980/lc-238-1980-06-27-id32235","altera":{"SP/leis-complementares/1979/lc-207-1979-01-05-id31460":["Art. 15"]},"acrescenta":{"SP/leis-complementares/1979/lc-207-1979-01-05-id31460":["Art. 15, Parágrafo Único"]}}
 {"norma":"SP/leis-complementares/1981/lc-245-1981-01-08-id32410","altera":{"SP/leis-complementares/1978/lc-201-1978-11-09-id31309":["Art. 68"]}}
 {"norma":"SP/leis-complementares/1981/lc-247-1981-04-06-id32458","altera":{"SP/leis-complementares/1978/lc-180-1978-05-12-id30762":["Art. 78"],"SP/leis-complementares/1978/lc-201-1978-11-09-id31309":["Art. 20, § 3"],"SP/leis-complementares/1979/lc-207-1979-01-05-id31460":["Art. 45"],"SP/leis-complementares/1974/lc-112-1974-10-15-id29007":[],"SP/leis-ordinarias/1974/lei-443-1974-09-24-id38847":["Art. 1","Art. 2","Art. 12"]},"acrescenta":{"SP/leis-complementares/1979/lc-207-1979-01-05-id31460":["Art. 12, Inciso II"]}}
+{"norma":"SP/leis-complementares/1981/lc-253-1981-05-20-id32614","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":[]}}
 {"norma":"SP/leis-complementares/1981/lc-255-1981-05-21-id32663","altera":{"SP/leis-ordinarias/1974/lei-452-1974-10-02-id38971":["Art. 24, § 1"]}}
 {"norma":"SP/leis-complementares/1981/lc-258-1981-05-22-id32738","altera":{"SP/leis-complementares/1974/lc-93-1974-05-28-id45241":["Art. 55, § 1"]}}
 {"norma":"SP/leis-complementares/1981/lc-259-1981-05-22-id32762","altera":{"SP/leis-complementares/1979/lc-207-1979-01-05-id31460":["Art. 45, Inciso I"]}}
@@ -9691,6 +9723,7 @@
 {"norma":"SP/leis-complementares/1982/lc-285-1982-06-22-id33783","altera":{"SP/leis-complementares/1979/lc-207-1979-01-05-id31460":["Art. 45"]}}
 {"norma":"SP/leis-complementares/1982/lc-294-1982-09-02-id34901","altera":{"SP/leis-ordinarias/1968/lei-10261-1968-10-28-id28593":["Art. 110, § 1"],"SP/leis-ordinarias/1974/lei-500-1974-11-13-id39651":["Art. 20, § 1"]}}
 {"norma":"SP/leis-complementares/1982/lc-297-1982-10-06-id35271","altera":{"SP/leis-complementares/1978/lc-203-1978-12-14-id31360":["Art. 1"]}}
+{"norma":"SP/leis-complementares/1982/lc-299-1982-12-10-id35515","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":["Art. 26, § 3"]},"revoga":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":["Art. 31"]}}
 {"norma":"SP/leis-complementares/1983/lc-308-1983-02-07-id35832","altera":{"SP/leis-complementares/1981/lc-258-1981-05-22-id32738":["Art. 5, § 3"],"SP/leis-complementares/1974/lc-93-1974-05-28-id45241":["Art. 55, § 1","Art. 55, § 9"],"SP/leis-complementares/1982/lc-304-1982-12-28-id35736":["Art. 85, § 2"]}}
 {"norma":"SP/leis-complementares/1983/lc-310-1983-02-09-id35886","altera":{"SP/leis-complementares/1979/lc-219-1979-07-10-id31761":["Art. 9"]}}
 {"norma":"SP/leis-complementares/1983/lc-312-1983-02-09-id35934","altera":{"SP/leis-complementares/1981/lc-256-1981-05-22-id32690":["Art. 1"]}}
@@ -9702,26 +9735,48 @@
 {"norma":"SP/leis-complementares/1983/lc-322-1983-05-13-id36184","acrescenta":{"SP/leis-ordinarias/1968/lei-10261-1968-10-28-id28593":["Art. 274, Parágrafo Único"]}}
 {"norma":"SP/leis-complementares/1983/lc-325-1983-07-14-id36255","altera":{"SP/leis-complementares/1981/lc-256-1981-05-22-id32690":["Art. 1"]}}
 {"norma":"SP/leis-complementares/1983/lc-326-1983-07-14-id36279","altera":{"SP/leis-complementares/1981/lc-258-1981-05-22-id32738":["Art. 1"]}}
+{"norma":"SP/leis-complementares/1983/lc-329-1983-09-01-id36352","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":["Art. 18, Caput"]}}
+{"norma":"SP/leis-complementares/1983/lc-330-1983-09-01-id36382","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":["Art. 19, § 6"]}}
 {"norma":"SP/leis-complementares/1983/lc-331-1983-11-09-id36406","acrescenta":{"SP/leis-complementares/1978/lc-180-1978-05-12-id30762":["Art. 149, § 3"]}}
+{"norma":"SP/leis-complementares/1983/lc-333-1983-12-02-id36453","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":["Art. 35"]}}
+{"norma":"SP/leis-complementares/1983/lc-334-1983-12-08-id36477","altera":{"SP/decretos-lei-complementares/1969/dlc-3-1969-08-27-id46939":["Art. 49"]}}
 {"norma":"SP/leis-complementares/1983/lc-335-1983-12-22-id36502","altera":{"SP/leis-complementares/1975/lc-125-1975-11-18-id29346":["Art. 6","Art. 7","Art. 8","Art. 9","Art. 10","Art. 11"]}}
+{"norma":"SP/leis-complementares/1983/lc-336-1983-12-22-id36526","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":["Art. 6"]}}
+{"norma":"SP/leis-complementares/1983/lc-337-1983-12-26-id36550","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":["Art. 25"]}}
 {"norma":"SP/leis-complementares/1983/lc-339-1983-12-28-id36597","altera":{"SP/leis-complementares/1983/lc-308-1983-02-07-id35832":["Art. 4"],"SP/leis-complementares/1974/lc-93-1974-05-28-id45241":["Art. 55, § 1"]}}
+{"norma":"SP/leis-complementares/1984/lc-346-1984-05-23-id36776","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":["Art. 7"]}}
+{"norma":"SP/leis-complementares/1984/lc-347-1984-06-01-id36799","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":["Art. 19, § 4"]}}
 {"norma":"SP/leis-complementares/1984/lc-348-1984-06-18-id36823","altera":{"SP/leis-complementares/1979/lc-207-1979-01-05-id31460":["Art. 45"]}}
 {"norma":"SP/leis-complementares/1984/lc-350-1984-06-25-id36937","altera":{"SP/leis-complementares/1979/lc-207-1979-01-05-id31460":["Art. 18"]},"acrescenta":{"SP/leis-complementares/1979/lc-207-1979-01-05-id31460":["Art. 18, Parágrafo Único"]}}
+{"norma":"SP/leis-complementares/1984/lc-351-1984-06-26-id36961","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":["Art. 38, § 1"]}}
 {"norma":"SP/leis-complementares/1984/lc-352-1984-06-26-id36985","altera":{"SP/leis-complementares/1974/lc-112-1974-10-15-id29007":[]}}
+{"norma":"SP/leis-complementares/1984/lc-355-1984-07-23-id28082","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":["Art. 100"]}}
+{"norma":"SP/leis-complementares/1984/lc-356-1984-07-24-id28094","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":["Art. 71"]}}
+{"norma":"SP/leis-complementares/1984/lc-358-1984-09-28-id27951","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":["Art. 90"]}}
 {"norma":"SP/leis-complementares/1984/lc-363-1984-12-05-id27769","altera":{"SP/leis-complementares/1978/lc-190-1978-08-15-id31016":[]}}
 {"norma":"SP/leis-complementares/1984/lc-366-1984-12-14-id27785","altera":{"SP/leis-complementares/1979/lc-207-1979-01-05-id31460":["Art. 45"]}}
 {"norma":"SP/leis-complementares/1984/lc-372-1984-12-17-id27739","altera":{"SP/leis-complementares/1984/lc-341-1984-01-06-id36653":["Art. 2, Inciso I"]}}
 {"norma":"SP/leis-complementares/1984/lc-373-1984-12-17-id27740","altera":{"SP/leis-complementares/1984/lc-342-1984-01-06-id36679":[]}}
 {"norma":"SP/leis-complementares/1984/lc-375-1984-12-19-id27745","altera":{"SP/leis-complementares/1978/lc-201-1978-11-09-id31309":[]}}
+{"norma":"SP/leis-complementares/1984/lc-376-1984-12-19-id27746","altera":{"SP/decretos-lei-complementares/1969/dlc-4-1969-09-01-id46940":["Art. 13"]}}
 {"norma":"SP/leis-complementares/1984/lc-378-1984-12-19-id27748","altera":{"SP/leis-complementares/1978/lc-180-1978-05-12-id30762":["Art. 137"]}}
 {"norma":"SP/leis-complementares/1984/lc-379-1984-12-20-id27759","altera":{"SP/leis-complementares/1974/lc-93-1974-05-28-id45241":["Art. 49"]}}
+{"norma":"SP/leis-complementares/1984/lc-381-1984-12-21-id27702","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":[]}}
+{"norma":"SP/leis-complementares/1984/lc-384-1984-12-28-id27723","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":[]}}
+{"norma":"SP/leis-complementares/1985/lc-391-1985-04-03-id27631","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":["Art. 101, Inciso III"]}}
 {"norma":"SP/leis-complementares/1985/lc-394-1985-06-14-id27580","altera":{"SP/leis-complementares/1984/lc-353-1984-06-27-id37009":["Art. 9"]}}
 {"norma":"SP/leis-complementares/1985/lc-400-1985-07-10-id27565","altera":{"SP/leis-complementares/1979/lc-207-1979-01-05-id31460":["Art. 45"],"SP/leis-complementares/1984/lc-366-1984-12-14-id27785":[]}}
 {"norma":"SP/leis-complementares/1985/lc-402-1985-07-11-id27515","altera":{"SP/leis-complementares/1984/lc-342-1984-01-06-id36679":[]}}
 {"norma":"SP/leis-complementares/1985/lc-405-1985-07-15-id27525","altera":{"SP/leis-complementares/1984/lc-341-1984-01-06-id36653":[]}}
 {"norma":"SP/leis-complementares/1985/lc-407-1985-07-19-id27533","altera":{"SP/leis-complementares/1978/lc-201-1978-11-09-id31309":[]}}
 {"norma":"SP/leis-complementares/1985/lc-408-1985-07-19-id27534","altera":{"SP/leis-complementares/1984/lc-383-1984-12-28-id27722":[]}}
+{"norma":"SP/leis-complementares/1985/lc-410-1985-08-28-id27465","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":["Art. 108, Inciso I"]}}
 {"norma":"SP/leis-complementares/1985/lc-411-1985-09-09-id27422","regulamenta":{"SP/constituicao/1989/constituicao-sp":["Art. 84, Parágrafo Único"]}}
+{"norma":"SP/leis-complementares/1985/lc-415-1985-09-24-id27402","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":[]}}
+{"norma":"SP/leis-complementares/1985/lc-417-1985-10-22-id27301","altera":{"SP/decretos-lei-complementares/1969/dlc-7-1969-11-06-id47473":[]}}
+{"norma":"SP/leis-complementares/1985/lc-423-1985-11-07-id27272","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":["Art. 19"]}}
+{"norma":"SP/leis-complementares/1985/lc-424-1985-11-20-id27223","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":[]}}
+{"norma":"SP/leis-complementares/1985/lc-425-1985-11-25-id27240","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":["Art. 18, § 2"]}}
 {"norma":"SP/leis-complementares/1985/lc-428-1985-12-09-id27213","altera":{"SP/leis-complementares/1974/lc-112-1974-10-15-id29007":["Art. 15"],"SP/leis-complementares/1984/lc-352-1984-06-26-id36985":["Art. 3"]}}
 {"norma":"SP/leis-complementares/1985/lc-430-1985-12-16-id27183","altera":{"SP/leis-complementares/1979/lc-207-1979-01-05-id31460":["Art. 45"],"SP/leis-complementares/1985/lc-400-1985-07-10-id27565":[]}}
 {"norma":"SP/leis-complementares/1985/lc-432-1985-12-18-id27123","altera":{"SP/leis-complementares/1978/lc-180-1978-05-12-id30762":[]}}
@@ -9743,10 +9798,15 @@
 {"norma":"SP/leis-complementares/1986/lc-490-1986-12-19-id26470","altera":{"SP/leis-complementares/1984/lc-383-1984-12-28-id27722":["Art. 3"]}}
 {"norma":"SP/leis-complementares/1986/lc-491-1986-12-23-id26483","altera":{"SP/leis-complementares/1979/lc-207-1979-01-05-id31460":["Art. 45"],"SP/leis-complementares/1986/lc-473-1986-07-07-id26789":[]}}
 {"norma":"SP/leis-complementares/1986/lc-496-1986-12-29-id26436","altera":{"SP/leis-complementares/1986/lc-446-1986-04-22-id27017":["Art. 12, Inciso I"],"SP/leis-complementares/1986/lc-463-1986-06-10-id26859":[],"SP/leis-complementares/1986/lc-462-1986-06-04-id26850":["Art. 9"],"SP/leis-complementares/1986/lc-467-1986-07-02-id26769":["Art. 1"]}}
+{"norma":"SP/leis-complementares/1987/lc-502-1987-01-05-id26411","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":["Art. 39"]}}
 {"norma":"SP/leis-complementares/1987/lc-504-1987-01-15-id26430","altera":{"SP/leis-complementares/1986/lc-457-1986-05-19-id26867":["Art. 9"]}}
 {"norma":"SP/leis-complementares/1987/lc-507-1987-04-24-id26259","altera":{"SP/leis-complementares/1978/lc-180-1978-05-12-id30762":["Art. 147","Art. 148, § 2"]}}
 {"norma":"SP/leis-complementares/1987/lc-514-1987-05-19-id26207","altera":{"SP/leis-complementares/1981/lc-248-1981-04-06-id32482":[],"SP/leis-complementares/1986/lc-468-1986-07-02-id26770":["Art. 1"]}}
+{"norma":"SP/leis-complementares/1987/lc-518-1987-09-28-id26007","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":[]}}
+{"norma":"SP/leis-complementares/1987/lc-519-1987-10-01-id26013","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":[]}}
+{"norma":"SP/leis-complementares/1987/lc-521-1987-10-23-id25946","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":["Art. 100"]}}
 {"norma":"SP/leis-complementares/1987/lc-523-1987-11-18-id25891","altera":{"SP/leis-complementares/1979/lc-207-1979-01-05-id31460":["Art. 94"]},"acrescenta":{"SP/leis-complementares/1979/lc-207-1979-01-05-id31460":["Art. 94, Parágrafo Único"]}}
+{"norma":"SP/leis-complementares/1987/lc-526-1987-12-08-id25802","altera":{"SP/decretos-lei-complementares/1969/dlc-9-1969-12-31-id47615":["Art. 24"]}}
 {"norma":"SP/leis-complementares/1987/lc-527-1987-12-14-id25809","altera":{"SP/leis-complementares/1978/lc-180-1978-05-12-id30762":["Art. 149, § 2"]}}
 {"norma":"SP/leis-complementares/1988/lc-534-1988-01-04-id25727","altera":{"SP/leis-complementares/1986/lc-478-1986-07-18-id26701":["Art. 46"]}}
 {"norma":"SP/leis-complementares/1988/lc-536-1988-04-15-id25661","altera":{"SP/leis-complementares/1982/lc-297-1982-10-06-id35271":["Art. 10, § 2"]}}
@@ -9764,7 +9824,8 @@
 {"norma":"SP/leis-complementares/1989/lc-598-1989-05-19-id24891","altera":{"SP/leis-complementares/1988/lc-556-1988-07-15-id25456":["Art. 9"]}}
 {"norma":"SP/leis-complementares/1989/lc-614-1989-06-16-id24841","altera":{"SP/leis-complementares/1984/lc-370-1984-12-17-id27737":["Art. 1","Art. 3"]}}
 {"norma":"SP/leis-complementares/1989/lc-615-1989-06-16-id24842","altera":{"SP/leis-complementares/1984/lc-371-1984-12-17-id27738":["Art. 1","Art. 3"]}}
-{"norma":"SP/leis-complementares/1989/lc-628-1989-09-05-id24499","altera":{"SP/leis-complementares/1981/lc-252-1981-05-12-id32590":["Art. 1"]}}
+{"norma":"SP/leis-complementares/1989/lc-628-1989-09-05-id24499","altera":{"SP/decretos-lei-complementares/1970/dlc-11-1970-03-02-id47637":["Anexo II"],"SP/leis-complementares/1981/lc-252-1981-05-12-id32590":["Art. 1"]}}
+{"norma":"SP/leis-complementares/1989/lc-629-1989-09-06-id24431","altera":{"SP/decretos-lei-complementares/1970/dlc-11-1970-03-02-id47637":["Anexo II"]}}
 {"norma":"SP/leis-complementares/1989/lc-632-1989-10-26-id24181","altera":{"SP/leis-complementares/1988/lc-563-1988-07-20-id25445":["Art. 5"]}}
 {"norma":"SP/leis-complementares/1989/lc-636-1989-11-16-id23976","altera":{"SP/leis-complementares/1986/lc-478-1986-07-18-id26701":["Art. 21, Inciso VI","Art. 38, § 2","Art. 52","Art. 66"]}}
 {"norma":"SP/leis-complementares/1989/lc-637-1989-11-16-id23977","altera":{"SP/leis-complementares/1987/lc-503-1987-01-06-id26418":["Art. 3, § 1","Art. 3"]}}
@@ -9784,6 +9845,7 @@
 {"norma":"SP/leis-complementares/1992/lc-695-1992-11-17-id16825","altera":{"SP/leis-complementares/1975/lc-125-1975-11-18-id29346":["Art. 15"]}}
 {"norma":"SP/leis-complementares/1992/lc-698-1992-12-04-id16704","altera":{"SP/leis-complementares/1978/lc-180-1978-05-12-id30762":["Art. 147"]}}
 {"norma":"SP/leis-complementares/1992/lc-699-1992-12-15-id16607","altera":{"SP/leis-complementares/1988/lc-567-1988-07-20-id25426":["Art. 6"]}}
+{"norma":"SP/leis-complementares/1992/lc-701-1992-12-15-id16609","altera":{"SP/decretos-lei-complementares/1969/dlc-3-1969-08-27-id46939":[]}}
 {"norma":"SP/leis-complementares/1993/lc-702-1993-01-04-id16349","altera":{"SP/leis-complementares/1991/lc-669-1991-12-20-id18937":["Art. 5"],"SP/leis-complementares/1991/lc-670-1991-12-20-id18938":[],"SP/leis-complementares/1991/lc-671-1991-12-20-id18939":[],"SP/leis-complementares/1991/lc-672-1991-12-20-id18940":[]}}
 {"norma":"SP/leis-complementares/1993/lc-720-1993-06-22-id15712","altera":{"SP/leis-ordinarias/1992/lei-7698-1992-01-10-id18776":[]}}
 {"norma":"SP/leis-complementares/1993/lc-722-1993-07-01-id15569","altera":{"SP/leis-complementares/1992/lc-693-1992-11-11-id16890":["Art. 3"]}}
@@ -9822,7 +9884,7 @@
 {"norma":"SP/leis-complementares/1994/lc-789-1994-12-28-id11862","altera":{"SP/leis-complementares/1988/lc-540-1988-05-27-id25538":[]}}
 {"norma":"SP/leis-complementares/1994/lc-790-1994-12-29-id11900","altera":{"SP/leis-complementares/1988/lc-567-1988-07-20-id25426":[]}}
 {"norma":"SP/leis-complementares/1995/lc-792-1995-03-20-id11573","altera":{"SP/leis-ordinarias/1968/lei-10261-1968-10-28-id28593":["Art. 127, Parágrafo Único"]}}
-{"norma":"SP/leis-complementares/1995/lc-795-1995-07-18-id11332","revoga":{"SP/leis-ordinarias/1960/lei-5588-1960-01-27-id40445":["Art. 3"],"SP/leis-ordinarias/1968/lei-10168-1968-07-10-id28479":["Art. 1"],"SP/leis-complementares/1978/lc-180-1978-05-12-id30762":["Art. 64"],"SP/leis-ordinarias/1983/lei-3787-1983-07-14-id37613":["Art. 1"],"SP/leis-ordinarias/1983/lei-3788-1983-07-14-id52939":["Art. 1"]}}
+{"norma":"SP/leis-complementares/1995/lc-795-1995-07-18-id11332","revoga":{"SP/leis-ordinarias/1960/lei-5588-1960-01-27-id40445":["Art. 3"],"SP/leis-ordinarias/1968/lei-10168-1968-07-10-id28479":["Art. 1"],"SP/decretos-lei-complementares/1970/dlc-11-1970-03-02-id47637":["Art. 30"],"SP/leis-complementares/1978/lc-180-1978-05-12-id30762":["Art. 64"],"SP/leis-ordinarias/1983/lei-3787-1983-07-14-id37613":["Art. 1"],"SP/leis-ordinarias/1983/lei-3788-1983-07-14-id52939":["Art. 1"]}}
 {"norma":"SP/leis-complementares/1995/lc-800-1995-11-22-id10988","altera":{"SP/leis-complementares/1992/lc-674-1992-04-08-id18412":["Art. 35, § 2"]}}
 {"norma":"SP/leis-complementares/1995/lc-802-1995-12-07-id10923","altera":{"SP/leis-complementares/1986/lc-478-1986-07-18-id26701":["Art. 12, Inciso I"]}}
 {"norma":"SP/leis-complementares/1995/lc-805-1995-12-22-id10793","altera":{"SP/leis-complementares/1991/lc-656-1991-06-28-id20241":["Art. 1","Art. 3"]}}
@@ -9836,6 +9898,7 @@
 {"norma":"SP/leis-complementares/1997/lc-831-1997-10-01-id5579","altera":{"SP/leis-complementares/1995/lc-804-1995-12-21-id10789":["Art. 3"]}}
 {"norma":"SP/leis-complementares/1997/lc-835-1997-11-04-id5694","altera":{"SP/leis-complementares/1992/lc-674-1992-04-08-id18412":["Art. 4, § 4"],"SP/leis-complementares/1993/lc-712-1993-04-12-id16084":[],"SP/leis-complementares/1992/lc-696-1992-11-18-id16760":["Art. 5"],"SP/leis-complementares/1985/lc-432-1985-12-18-id27123":[]},"acrescenta":{"SP/leis-complementares/1992/lc-674-1992-04-08-id18412":["Art. 25, § 1"]}}
 {"norma":"SP/leis-complementares/1997/lc-836-1997-12-30-id6190","altera":{"SP/leis-complementares/1991/lc-669-1991-12-20-id18937":["Art. 2"],"SP/leis-complementares/1992/lc-679-1992-07-22-id17720":["Art. 3"],"SP/leis-complementares/1985/lc-444-1985-12-27-id27099":["Art. 64"]}}
+{"norma":"SP/leis-complementares/1997/lc-837-1997-12-30-id6191","altera":{"SP/decretos-lei-complementares/1969/dlc-7-1969-11-06-id47473":[]}}
 {"norma":"SP/leis-complementares/1997/lc-840-1997-12-31-id6168","altera":{"SP/leis-complementares/1992/lc-674-1992-04-08-id18412":["Anexo I","Anexo II"]}}
 {"norma":"SP/leis-complementares/1998/lc-843-1998-03-31-id6408","altera":{"SP/leis-complementares/1993/lc-722-1993-07-01-id15569":[]}}
 {"norma":"SP/leis-complementares/1998/lc-846-1998-06-04-id6680","altera":{"SP/leis-complementares/1995/lc-791-1995-03-09-id11613":["Art. 20"]}}

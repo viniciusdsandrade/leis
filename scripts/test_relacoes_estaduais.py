@@ -161,14 +161,27 @@ class NoAcervo(unittest.TestCase):
         self.assertEqual(registros, [{"norma": "SP/leis-ordinarias/2000/lei-7", "altera": {"SP/leis-ordinarias/1990/lei-5": ["Art. 1", "Art. 2"]}}])
         self.assertEqual((conta["fora do acervo"], conta["ela mesma ou mais nova"], sorted(faltam)), (2, 2, [("lei", "6", "1991-05-01"), ("portaria", "9", "2021-08-27")]))
 
+    def test_lei_promulgada_e_decreto_lei_complementar(self):
+        def liga(uf, alvo, tipo, numero, dia, ano):
+            normas = [(f"{uf}/{alvo}/x", numero, "2010-04-26", []), (f"{uf}/leis-ordinarias/2015/lei-9", "9", "2015-01-01", [("altera", tipo, numero, dia, ano, [])])]
+            return bool(r.ligar(uf, normas)[0])
+        self.assertTrue(liga("SC", "leis-promulgadas/2010", "lei", "15156", "", "2010"))  # em Santa Catarina a numeração é uma só
+        self.assertFalse(liga("AM", "leis-promulgadas/2010", "lei", "70", "", "2010"))  # no Amazonas, a promulgada tem a sua
+        self.assertTrue(liga("SP", "decretos-lei-complementares/2010", "lei complementar", "9", "2010-04-26", "2010"))
+        self.assertFalse(liga("SP", "decretos-lei-complementares/2010", "lei complementar", "9", "", "2010"))
+
     def test_o_mesmo_ato_em_dois_cadastros_vale_nos_dois(self):
         lei = "Art. 1º Fica criado o Código Estadual da Mulher Paranaense, que consolida a legislação. Art. 2º Esta Lei entra em vigor na data da publicação."
         textos = {"PR/leis-ordinarias/2024/lei-1-id1": lei, "PR/leis-ordinarias/2024/lei-1-id2": lei + " Reproduzida por ter saído com incorreção.",
                   "PR/leis-ordinarias/2024/lei-2-id3": lei, "PR/leis-ordinarias/2024/lei-2-id4": "Art. 1º Declara de utilidade pública a associação dos moradores do bairro.",
                   "PR/leis-ordinarias/2024/lei-3-id5": lei, "PR/leis-ordinarias/2024/lei-3-id6": "CORRIGENDA. Na Lei nº 3, onde se lê X, leia-se Y."}
+        abre = "Lei 4 - 11 de Abril de 2024. Súmula: Cria a Agência Reguladora de Serviços Públicos do Paraná. A Assembleia Legislativa decretou e eu sanciono a seguinte lei: " + "Capítulo I. Da agência e das suas competências. " * 18
+        textos |= {"PR/leis-ordinarias/2024/lei-4-id7": "# Lei 4\n\n" + abre + "Art. 1º Um texto.", "PR/leis-ordinarias/2024/lei-4-id8": "# Lei 4\n\n> Aviso.\n\n" + abre + "Outro texto, republicado. " * 1 + " ".join(f"Item {i} do anexo {i}." for i in range(400)),
+                   "PR/leis-ordinarias/2024/lei-5-id9": lei, "PR/leis-ordinarias/2024/lei-5-id10": "Dispositivos vetados pelo Senhor Governador e mantidos pela Assembleia Legislativa: Art. 7º Vale."}
         normas = [(c, c.split("/")[-1].split("-")[1], "2024-04-11", []) for c in textos] + [("PR/leis-ordinarias/2026/lei-9", "9", "2026-01-01", [
-            ("altera", "lei", n, "2024-04-11", "2024", ["Art. 1"]) for n in "123"])]
-        esperado = {"PR/leis-ordinarias/2024/lei-1-id1": ["Art. 1"], "PR/leis-ordinarias/2024/lei-1-id2": ["Art. 1"], "PR/leis-ordinarias/2024/lei-3-id5": ["Art. 1"]}
+            ("altera", "lei", n, "2024-04-11", "2024", ["Art. 1"]) for n in "12345"])]
+        esperado = {"PR/leis-ordinarias/2024/lei-1-id1": ["Art. 1"], "PR/leis-ordinarias/2024/lei-1-id2": ["Art. 1"], "PR/leis-ordinarias/2024/lei-3-id5": ["Art. 1"],
+                    "PR/leis-ordinarias/2024/lei-4-id7": ["Art. 1"], "PR/leis-ordinarias/2024/lei-4-id8": ["Art. 1"], "PR/leis-ordinarias/2024/lei-5-id9": ["Art. 1"]}
         self.assertEqual(r.ligar("PR", normas, textos.get)[0], [{"norma": "PR/leis-ordinarias/2026/lei-9", "altera": esperado}])
         self.assertEqual(r.ligar("PR", normas)[0], [])  # sem os textos, não há como saber
 

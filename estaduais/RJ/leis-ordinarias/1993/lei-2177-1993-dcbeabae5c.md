@@ -14,15 +14,11 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 2177/1993
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  2177/1993</td><td><br> <strong> Data da Lei</strong></td><td><br>  03/11/1993</td></tr> </table>
-
-**Texto da Lei [ Em Vigor ]**
-
 O Presidente da Assembléia Legislativa do Estado do Rio de Janeiro, nos termos do inciso XXIV do Artigo 99 da Constituição Estadual, promulga a Lei nº 2.177, de 03 de novembro de 1993, oriunda do Projeto de Lei nº 988, de 1992.
 
 **LEI Nº 2177, DE 03 DE NOVEMBRO DE 1993.**
 
-<table> <tr><td><strong>AUTORIZA A CRIAÇÃO DE CURSOS PROFISSIONALIZANTES NAS ESCOLAS DE 2º GRAU DO ESTADO DO RIO DE JANEIRO, NAS CONDIÇÕES QUE MENCIONA.</strong></td></tr> </table>
+**AUTORIZA A CRIAÇÃO DE CURSOS PROFISSIONALIZANTES NAS ESCOLAS DE 2º GRAU DO ESTADO DO RIO DE JANEIRO, NAS CONDIÇÕES QUE MENCIONA.**
 
 **Art. 1º** -Fica autorizado o Poder Executivo a criar, nas escolas de 2º grau do estado do Rio de Janeiro, cursos destinados a formar profissionais nas especialidades de retista, colarista, modelista e cortador.
 

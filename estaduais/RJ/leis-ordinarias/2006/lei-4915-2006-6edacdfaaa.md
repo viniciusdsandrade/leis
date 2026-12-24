@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 4915/2006
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  4915/2006</td><td><br> <strong> Data da Lei</strong></td><td><br>  08/12/2006</td></tr> </table>
+**LEI Nº 4.915, DE 08 DE DEZEMBRO DE 2006.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 4.915, DE 08 DE DEZEMBRO DE 2006.**
-
-<table> <tr><td><strong>CONCEDE ANISTIA DE MULTAS, MORA E DEMAIS ACRÉSCIMOS, BEM COMO REMISSÃO DE CRÉDITOS TRIBUTÁRIOS NOS CASOS QUE ESPECIFICA, E DETERMINA OUTRAS PROVIDÊNCIAS.</strong></td></tr> </table>
+**CONCEDE ANISTIA DE MULTAS, MORA E DEMAIS ACRÉSCIMOS, BEM COMO REMISSÃO DE CRÉDITOS TRIBUTÁRIOS NOS CASOS QUE ESPECIFICA, E DETERMINA OUTRAS PROVIDÊNCIAS.**
 
 **A Governadora do Estado do Rio de Janeiro,**<br>
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:

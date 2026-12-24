@@ -15,15 +15,9 @@ baixado_em: 2026-12-06
 ---
 # Decreto nº 26776/2000
 
-**Decretos Estaduais**
-
-<table> <tr><td><strong> Decreto nº:</strong></td><td> 26776/2000</td><td><strong> Data do Decreto:</strong></td><td> 14/07/2000</td></tr> </table>
-
-**Texto do Decreto Estadual [ Em Vigor ]**
-
 DECRETO Nº 26.776 DE 14 DE JULHO DE 2000
 
-<table> <tr><td>ABRE CRÉDITO SUPLEMENTAR À SECRETARIA DE ESTADO DE EDUCAÇÃO, NO VALOR DE R$ 475.721,00 PARA REFORÇO DE DOTAÇÃO CONSIGNADA E DÁ OUTRAS PROVIDÊNCIAS.</td></tr> </table>
+ABRE CRÉDITO SUPLEMENTAR À SECRETARIA DE ESTADO DE EDUCAÇÃO, NO VALOR DE R$ 475.721,00 PARA REFORÇO DE DOTAÇÃO CONSIGNADA E DÁ OUTRAS PROVIDÊNCIAS.
 
 O GOVERNADOR DO ESTADO DO RIO DE JANEIRO, no uso de suas atribuições legais, de acordo com o art. 5º, da Lei nº 3.371, de 17 de janeiro de 2000, que estima a Receita e fixa a despesa do Estado do Rio de Janeiro, Decreto nº 25.992, de 26 de janeiro de 2000, que dispõe sobre a Execução Orçamentária e Financeira do Estado para o exercício de 2000, Decreto nº 25.996, de 27 de janeiro de 2000, que aprova os Quadros de Detalhamento das Despesas Orçamentárias - QDD, e o que consta no processo Nº E – 03/05528/99
 
@@ -39,7 +33,14 @@ DECRETA:
 
 **Art. 5º** - A liberação financeira dos recursos se processará da seguinte forma:
 
-<table> <tr><td><div>PARCELAS</div></td><td><div>VALOR (R$)</div></td></tr>  <tr><td><div>1ª</div></td><td><div>66.027,00</div></td></tr>  <tr><td><div>2ª</div></td><td><div>99.040,00</div></td></tr>  <tr><td><div>3ª</div></td><td><div>112.244,00</div></td></tr>  <tr><td><div>4ª</div></td><td><div>99.370,00</div></td></tr>  <tr><td><div>5ª</div></td><td><div>99.040,00</div></td></tr>  <tr><td><div>TOTAL</div></td><td><div>475.721,00</div></td></tr> </table>
+| PARCELAS | VALOR (R$) |
+| --- | --- |
+| 1ª | 66.027,00 |
+| 2ª | 99.040,00 |
+| 3ª | 112.244,00 |
+| 4ª | 99.370,00 |
+| 5ª | 99.040,00 |
+| TOTAL | 475.721,00 |
 
 **Art. 6º** - Ficam liberadas financeiramente as 1ª e 2ª parcelas referidas no artigo anterior, no valor de R$ 165.067,00 (cento e sessenta e cinco mil, e sete reais), ficando a autorização das demais a ser efetuada pela Secretaria de Estado de Fazenda e Controle Geral, mediante a comprovação da aplicação dos recursos ora liberados, nos termos do disposto no § 3º do art. 14, do Decreto nº 25.992, de 26 de janeiro de 2000.
 
@@ -57,7 +58,12 @@ ANEXO I<br>
 CRÉDITO ADICIONAL<br>
 DOTAÇÃO ORÇAMENTÁRIA SUPLEMENTADA
 
-<table> <tr><td>CÓDIGOS</td><td></td><td></td><td></td><td></td></tr>  <tr><td>PROGRAMA DE TRABALHO</td><td><div>ESFERA</div></td><td><div>NATUREZA DA DESPESA</div></td><td><div>FONTE DE RECURSOS</div></td><td><div>VALOR SUPLEMENTADO<br> (R$)</div></td></tr>  <tr><td>Secretaria de Estado de Educação - SEE</td><td></td><td></td><td></td><td></td></tr>  <tr><td>1802.1212201561240<br> Ampliação e Reforma da Rede Física – Convênio EMOP - OPE</td><td></td><td><div>4590.51<br> Obras e Instalações</div></td><td><div>00</div></td><td><div>475.721,00</div></td></tr>  <tr><td>TOTAL SUPLEMENTAÇÃO</td><td></td><td></td><td></td><td><div>475.721,00</div></td></tr> </table>
+| CÓDIGOS |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| PROGRAMA DE TRABALHO | ESFERA | NATUREZA DA DESPESA | FONTE DE RECURSOS | VALOR SUPLEMENTADO<br>(R$) |
+| Secretaria de Estado de Educação - SEE |  |  |  |  |
+| 1802.1212201561240<br>Ampliação e Reforma da Rede Física – Convênio EMOP - OPE |  | 4590.51<br>Obras e Instalações | 00 | 475.721,00 |
+| TOTAL SUPLEMENTAÇÃO |  |  |  | 475.721,00 |
 
 Processo Nº E – 03/05528/99<br>
 NOTAS ESFERA’’F’’ Orçamento Fiscal<br>
@@ -67,7 +73,12 @@ ANEXO II<br>
 CRÉDITO ADICIONAL<br>
 DOTAÇÃO ORÇAMENTÁRIA CANCELADA
 
-<table> <tr><td>CÓDIGOS</td><td></td><td></td><td></td><td></td></tr>  <tr><td>PROGRAMA DE TRABALHO</td><td><div>ESFERA</div></td><td><div>NATUREZA DA DESPESA</div></td><td><div>FONTE DE RECURSOS</div></td><td><div>VALOR CANCELADO<br> (R$)</div></td></tr>  <tr><td>Encargos Gerais do Estado – Recursos sob a Supervisão da SEFCON</td><td></td><td></td><td></td><td></td></tr>  <tr><td>3702.2884100322.174<br> Gestão da Dívida Interna - Refinanciada</td><td><div>F</div></td><td><div>4790.76<br> Principal Corrigido da Dívida Mobiliária Refinanciado</div></td><td><div>00</div></td><td><div>475.721,00</div></td></tr>  <tr><td>TOTAL CANCELAMENTO</td><td></td><td></td><td></td><td><div>475.721,00</div></td></tr> </table>
+| CÓDIGOS |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| PROGRAMA DE TRABALHO | ESFERA | NATUREZA DA DESPESA | FONTE DE RECURSOS | VALOR CANCELADO<br>(R$) |
+| Encargos Gerais do Estado – Recursos sob a Supervisão da SEFCON |  |  |  |  |
+| 3702.2884100322.174<br>Gestão da Dívida Interna - Refinanciada | F | 4790.76<br>Principal Corrigido da Dívida Mobiliária Refinanciado | 00 | 475.721,00 |
+| TOTAL CANCELAMENTO |  |  |  | 475.721,00 |
 
 Processo Nº E – 03/05528/99<br>
 NOTAS ESFERA’’F’’ Orçamento Fiscal<br>
@@ -76,15 +87,17 @@ FONTE 00: ‘’Recursos Ordinários não Vinculados’’
 ANEXO III<br>
 LIBERAÇÃO PARA EFEITO DE EMEPNHO E COMPROMETIMENTO DA DESPESA
 
-<table> <tr><td>CÓDIGOS</td><td></td><td></td><td></td><td></td></tr>  <tr><td>PROGRAMA DE TRABALHO</td><td><div>ESFERA</div></td><td><div>NATUREZA DA DESPESA</div></td><td><div>FONTE DE RECURSOS</div></td><td><div>VALOR SUPLEMENTADO<br> (R$)</div></td></tr>  <tr><td>Secretaria de Estado de Educação - SEE</td><td></td><td></td><td></td><td></td></tr>  <tr><td>1802.1212201561240<br> Ampliação e Reforma da Rede Física – Convênio EMOP - OPE</td><td></td><td><div>4590.51<br> Obras e Instalações</div></td><td><div>00</div></td><td><div>475.721,00</div></td></tr>  <tr><td>TOTAL - SEE</td><td></td><td></td><td></td><td><div>475.721,00</div></td></tr>  <tr><td>Empresa de Obras Públicas do Estado do Rio de Janeiro – EMOP</td><td></td><td></td><td></td><td></td></tr>  <tr><td>0452.1236201635.169<br> Obras a Cargo EMOP – Educação - OPE</td><td><div>F</div></td><td><div>4590.51<br> Obras e Instalações</div></td><td><div>16</div></td><td><div>475.721,00</div></td></tr>  <tr><td>TOTAL - EMOP</td><td></td><td></td><td></td><td><div>475.721,00</div></td></tr> </table>
+| CÓDIGOS |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| PROGRAMA DE TRABALHO | ESFERA | NATUREZA DA DESPESA | FONTE DE RECURSOS | VALOR SUPLEMENTADO<br>(R$) |
+| Secretaria de Estado de Educação - SEE |  |  |  |  |
+| 1802.1212201561240<br>Ampliação e Reforma da Rede Física – Convênio EMOP - OPE |  | 4590.51<br>Obras e Instalações | 00 | 475.721,00 |
+| TOTAL - SEE |  |  |  | 475.721,00 |
+| Empresa de Obras Públicas do Estado do Rio de Janeiro – EMOP |  |  |  |  |
+| 0452.1236201635.169<br>Obras a Cargo EMOP – Educação - OPE | F | 4590.51<br>Obras e Instalações | 16 | 475.721,00 |
+| TOTAL - EMOP |  |  |  | 475.721,00 |
 
 Processo Nº E – 03/05528/99<br>
 NOTAS ESFERA’’F’’ Orçamento Fiscal<br>
 FONTE 00: ‘’Recursos Ordinários não Vinculados’’<br>
 FONTE 16 – ‘’Convênios Diretos’’
-
-<table> <tr><td><strong> Área:</strong></td><td></td></tr>  <tr><td><strong>Data de publicação:</strong></td><td>17/07/2000</td></tr> </table>
-
-**Texto da Revogação :**
-
-<table> <tr><td> <strong>Tipo de Revogação:</strong></td><td>Em Vigor</td></tr> </table>

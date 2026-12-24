@@ -15,15 +15,9 @@ baixado_em: 2026-12-06
 ---
 # Decreto nº 55/1975
 
-**Decretos Estaduais**
-
-<table> <tr><td><strong> Decreto nº:</strong></td><td> 55/1975</td><td><strong> Data do Decreto:</strong></td><td> 25/04/1975</td></tr> </table>
-
-**Texto do Decreto Estadual [ Em Vigor ]**
-
 DECRETO Nº 55 EM 25 DE ABRIL DE 1975
 
-<table> <tr><td>APROVA OS ESTATUTOS DA IMPRENSA OFICIAL DO ESTADO DO RIO DE JANEIRO (IO).</td></tr> </table>
+APROVA OS ESTATUTOS DA IMPRENSA OFICIAL DO ESTADO DO RIO DE JANEIRO (IO).
 
 O GOVERNADOR DO ESTADO DO RIO DE JANEIRO, no uso de suas atribuição que lhe confere o art. 7º do Decreto - Lei nº 1, de 15 de março de 1975,
 
@@ -182,9 +176,3 @@ IV – quadro comparativo da despesa realizada com a prevista.
 **Art. 24º** - A IO subrogar – se – á em todos os direitos e obrigações da IO Empresa Fluminense de Sistemas Gráficos.
 
 **Art. 25º** - Os casos omissos serão resolvidos pelo Secretário de Estado de Administração.
-
-<table> <tr><td><strong> Área:</strong></td><td></td></tr>  <tr><td><strong>Data de publicação:</strong></td><td>25/04/1975</td></tr> </table>
-
-**Texto da Revogação :**
-
-<table> <tr><td> <strong>Tipo de Revogação:</strong></td><td>Em Vigor</td></tr> </table>

@@ -1118,7 +1118,7 @@
 {"norma":"MS/decretos/2005/dec-11787-2005-d886590f22b7","altera":{"MS/decretos/2004/dec-11749-2004-8dca0a8de114":["Anexo II"]}}
 {"norma":"MS/decretos/2005/dec-11789-2005-92596f7d5dd2","altera":{"MS/decretos/2000/dec-10100-2000-90d75e2ff2df":["Anexo"]}}
 {"norma":"MS/decretos/2005/dec-11790-2005-a4e39710aef0","altera":{"MS/decretos/1998/dec-9203-1998-9c9e3a59ea62":[],"MS/decretos/2002/dec-10996-2002-36f5f6732bed":["Art. 2"]}}
-{"norma":"MS/decretos/2005/dec-11793-2005-4d47a0c8b2fe","altera":{"MS/decretos/1998/dec-9203-1998-9c9e3a59ea62":[]}}
+{"norma":"MS/decretos/2005/dec-11793-2005-4d47a0c8b2fe","altera":{"MS/decretos/1998/dec-9203-1998-9c9e3a59ea62":[],"MS/decretos/2003/dec-11327-2003-0be33d8478da":["Anexo Único"],"MS/decretos/2003/dec-11327-2003-6a8a3e2e7baf":["Anexo Único"]}}
 {"norma":"MS/decretos/2005/dec-11796-2005-f3f3655b343c","acrescenta":{"MS/decretos/2000/dec-9930-2000-22a0da21a292":["Art. 1, Parágrafo Único"]}}
 {"norma":"MS/decretos/2005/dec-11797-2005-3613bc6b75f7","acrescenta":{"MS/decretos/2004/dec-11663-2004-8a5e05e6d331":["Art. 5, § 6"]}}
 {"norma":"MS/decretos/2005/dec-11803-2005-b3f8bfaf5c80","revoga":{"MS/decretos/2000/dec-9833-2000-435f62bf5c72":[""]}}
@@ -1689,6 +1689,7 @@
 {"norma":"MS/decretos/2011/dec-13233-2011-34ff20135b7b","altera":{"MS/decretos/2010/dec-13036-2010-45ebc1570e46":["Art. 1, § 1"]}}
 {"norma":"MS/decretos/2011/dec-13234-2011-1b25971addeb","altera":{"MS/decretos/2011/dec-13150-2011-f50b019d69c4":["Art. 8"]}}
 {"norma":"MS/decretos/2011/dec-13235-2011-a5e8bbe11993","altera":{"MS/decretos/1998/dec-9203-1998-9c9e3a59ea62":[]}}
+{"norma":"MS/decretos/2011/dec-13236-2011-89cf1bce0446","altera":{"MS/decretos/2003/dec-11327-2003-0be33d8478da":["Anexo Único"],"MS/decretos/2003/dec-11327-2003-6a8a3e2e7baf":["Anexo Único"]}}
 {"norma":"MS/decretos/2011/dec-13237-2011-496e356be04c","altera":{"MS/decretos/1998/dec-9203-1998-9c9e3a59ea62":[]}}
 {"norma":"MS/decretos/2011/dec-13239-2011-c5b133a0f727","acrescenta":{"MS/decretos/2003/dec-11261-2003-d85aabb3c3c8":["Art. 34-B"]}}
 {"norma":"MS/decretos/2011/dec-13242-2011-6d7b21f52b75","altera":{"MS/decretos/2011/dec-13231-2011-9505457a2cb4":["Art. 10"]}}

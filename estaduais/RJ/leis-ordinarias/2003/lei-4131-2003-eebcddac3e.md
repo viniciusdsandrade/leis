@@ -16,11 +16,9 @@ vigente_fonte: false
 ---
 # Lei Ordinária nº 4131/2003
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  4131/2003</td><td><br> <strong> Data da Lei</strong></td><td><br>  21/07/2003</td></tr> </table>
+**LEI Nº 4131, DE 18 DE JULHO DE 2003.**
 
-**Texto da Lei [ Declarado Inconstitucional ] LEI Nº 4131, DE 18 DE JULHO DE 2003.**
-
-<table> <tr><td><strong>OBRIGA EMPRESAS CONCESSIONÁRIAS DE SERVIÇO PÚBLICO ESTADUAL A DISPONIBILIZAREM BANHEIROS PARA OS SEUS USUÁRIOS</strong></td></tr> </table>
+**OBRIGA EMPRESAS CONCESSIONÁRIAS DE SERVIÇO PÚBLICO ESTADUAL A DISPONIBILIZAREM BANHEIROS PARA OS SEUS USUÁRIOS**
 
 **A Governadora do Estado do Rio de Janeiro,**  
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:

@@ -14,13 +14,11 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 8244/2018
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  8244/2018</td><td><br> <strong> Data da Lei</strong></td><td><br>  10/12/2018</td></tr> </table>
-
-**Texto da Lei [ Em Vigor ] O Presidente da Assembleia Legislativa do Estado do Rio de Janeiro, em conformidade com o que dispõe o § 5º combinado com o § 7º do artigo 115 da Constituição Estadual, promulga a Lei nº 8.244, de 10 de dezembro de 2018, oriunda do Projeto de Lei nº 4135, de 2018.**
+**O Presidente da Assembleia Legislativa do Estado do Rio de Janeiro, em conformidade com o que dispõe o § 5º combinado com o § 7º do artigo 115 da Constituição Estadual, promulga a Lei nº 8.244, de 10 de dezembro de 2018, oriunda do Projeto de Lei nº 4135, de 2018.**
 
 **LEI Nº 8244 DE 10 DE DEZEMBRO DE 2018.**
 
-<table> <tr><td><strong>DISPÕE SOBRE A OBRIGATORIEDADE DE INCLUSÃO DE PRODUTOS MAJORITARIAMENTE PRODUZIDOS PELOS PRODUTORES RURAIS, AQUICULTORES E PESCADORES DE NOSSO ESTADO NOS CARDÁPIOS DAS ENTIDADES PÚBLICAS E DÁ OUTRAS PROVIDÊNCIAS.</strong></td></tr> </table>
+**DISPÕE SOBRE A OBRIGATORIEDADE DE INCLUSÃO DE PRODUTOS MAJORITARIAMENTE PRODUZIDOS PELOS PRODUTORES RURAIS, AQUICULTORES E PESCADORES DE NOSSO ESTADO NOS CARDÁPIOS DAS ENTIDADES PÚBLICAS E DÁ OUTRAS PROVIDÊNCIAS.**
 
 **A ASSEMBLEIA LEGISLATIVA DO ESTADO DO RIO DE JANEIRO**
 

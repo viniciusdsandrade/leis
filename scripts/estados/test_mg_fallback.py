@@ -49,6 +49,27 @@ class RetomadaMG(unittest.TestCase):
             self.assertEqual(mg.processar(self.r), ('pulado', None))
         get.assert_not_called()
 
+    def test_a_pagina_do_site_devolve_a_tabela_e_o_risco_que_a_api_perde(self):
+        self.md.unlink()
+        xml = '<root><conteudo><![CDATA[<p>Art. 1º Fica criado o cargo de teste.</p><p>Art. 2º Revogado.</p>Cargo Padrão Técnico AL-39]]></conteudo></root>'.encode()
+        corpo = ('<p>Art. 1º Fica criado o cargo de teste.</p><p><strike>Art. 2º Revogado.</strike></p>'
+                 '<table><col><col><tr><td><p> Cargo </p></td><td><p>Padrão</p></td></tr><tr><td>Técnico</td><td>AL-39</td></tr></table>')
+        for corpo_do_site, tem in ((corpo, True), (corpo.replace('AL-39', 'AL-40'), False)):
+            pagina = f'<html><span class="textNorma">{corpo_do_site}</span></html>'.encode()
+            with patch.object(mg.rede, 'get', side_effect=[(200, xml, 'application/xml'), (200, pagina, 'text/html')]), patch.object(mg, 'gravar') as gravar:
+                self.assertEqual(mg.processar(self.r), ('ok', None))
+            texto, fonte = gravar.call_args.args[4], dict(gravar.call_args.args[3])['fonte']
+            self.assertEqual('| Cargo | Padrão |\n| --- | --- |\n| Técnico | AL-39 |' in texto, tem)  # letras diferentes: vale a API
+            self.assertEqual(('~~' in texto, 'www.almg.gov.br' in fonte), (tem, tem))
+            for arquivo in (self.raiz / 'MG/_indice/documentos').iterdir():
+                arquivo.unlink()
+
+    def test_tabela_com_mescla_moldura_e_marcas(self):
+        mescla = '<table>  <col>  <tr> <td colspan="2"><p> <strong>TOTAL </strong></p> <p>GERAL</p></td> </tr> <tr><td>a_b</td><td><del>1</del></td></tr></table>'
+        self.assertEqual(mg.tabelas_enxutas(mescla), '<table>\n<tr><td colspan="2"><strong>TOTAL</strong><br>GERAL</td></tr>\n<tr><td>a_b</td><td><del>1</del></td></tr>\n</table>')
+        self.assertEqual(mg.tabelas_enxutas('<table><tr><td><p>Um</p><p>Dois</p></td></tr></table>'), 'Um\n\nDois')
+        self.assertEqual(mg.tabelas_enxutas('<table><tr><td>a_b</td><td><del>x </del>y|z</td></tr></table>'), '| a\\_b | ~~x~~ y\\|z |\n| --- | --- |')
+
 
 if __name__ == '__main__':
     unittest.main()

@@ -25,6 +25,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from comum import RAIZ_ESTADUAIS, Rede, caminhos, decodificar, executar, gravar, html_para_md
 from datas import data_do_texto
+from tabela_enxuta import tabelas_enxutas
 from tachado import tachado_que_aparece
 
 UF = "RJ"
@@ -36,9 +37,14 @@ FORMS = {
     # Os decretos do governador, de 1975 a 2009, ficam noutra base do mesmo servidor, sem item no menu do site. O wrapper
     # só mostra o documento com o código de um item do menu; vai o das leis ordinárias, que só muda o título da página.
     "decretoestadual": (53, "decretos", "Decreto", "dec"),
+    # Na mesma base dos decretos, também sem item no menu: os decretos-leis de 1975 a 1979, entre eles o Código Tributário
+    # (nº 5/1975) e o Estatuto dos Funcionários (nº 220/1975).
+    "decretolei": (53, "decretos-lei", "Decreto-Lei", "dl"),
+    "DecretoInt": (50, "decretos-legislativos", "Decreto Legislativo", "dlg"),
+    "ResolucaoInt": (54, "resolucoes", "Resolução", "res"),
 }
 # O índice das leis e emendas é um formulário da contlei.nsf; o dos decretos, uma visão da decest.nsf.
-INDICES = {"decretoestadual": "/decest.nsf/decretoestadual?OpenView"}
+INDICES = {"decretoestadual": "/decest.nsf/decretoestadual?OpenView", "decretolei": "/decest.nsf/decretolei?OpenView"}
 CACHE = Path(RAIZ_ESTADUAIS) / UF / "_indice" / "paginas-wrapper"
 # O índice vem em páginas de 200 linhas, e não nas 15 do formulário: 13 vezes menos pedidos.
 POR_PAGINA = 200
@@ -47,12 +53,16 @@ POR_PAGINA = 200
 # fora do formato a interrompe.
 REGISTROS_DE_TESTE = {("0", "0", "lll"), ("1", "95", "teste")}
 # Linhas do índice com o ano errado, como (forma, número, ano), vistas em 6/12/2026: o Decreto nº 41.677, de 2009, aparece
-# com o ano 5. A coleta as pula, para não pôr no acervo um ano que a base não dá; o decreto fica de fora.
-ANO_ERRADO_NO_INDICE = {("decretoestadual", "41677", "5")}
+# com o ano 5. A coleta as pula, para não pôr no acervo um ano que a base não dá; o decreto fica de fora. As duas resoluções
+# de número 99 aparecem com o ano 100.
+ANO_ERRADO_NO_INDICE = {("decretoestadual", "41677", "5"), ("ResolucaoInt", "99", "100")}
+# O ano do índice que a epígrafe, a data e o Diário Oficial do próprio ato desmentem, visto em 23/12/2026.
+ANO_CERTO = {("decretolei", "368", "1978"): "1977", ("DecretoInt", "13", "1998"): "1997"}
 # Colunas do índice: nas leis e emendas, número, ano, autor, situação e ementa; nos decretos, número, ano, órgão e ementa.
-# A situação do decreto fica na página dele.
+# A situação fica na página do ato.
 COLUNAS_DAS_LEIS = {"ano": 1, "situacao": 3, "ementa": 4}
-COLUNAS = {"decretoestadual": {"ano": 1, "orgao": 2, "ementa": 3}}
+COLUNAS = {"decretoestadual": {"ano": 1, "orgao": 2, "ementa": 3}, "decretolei": {"ano": 1, "orgao": 2, "ementa": 3},
+           "DecretoInt": {"ano": 1, "autor": 2, "ementa": 3}, "ResolucaoInt": {"ano": 1, "autor": 2, "ementa": 3}}
 rede = Rede(rps=3)
 bloqueado = threading.Event()
 
@@ -149,7 +159,7 @@ ICONES_NOTES = "http://alerjln1.alerj.rj.gov.br/icons/"
 LARGURAS_DO_ESPACADOR = {"1", "76", "113", "150", "151", "170", "178"}
 # O alt da seta que abre a seção do texto repete o título da seção, com a situação da norma. Fica de fora a situação
 # "Trabalhando o texto", de texto ainda em edição na base.
-SECAO_DO_TEXTO = re.compile(r"Hide details for Texto (?:da (?:Lei|Lei Complementar|Emenda Constitucional)|do Decreto Estadual)   \[ "
+SECAO_DO_TEXTO = re.compile(r"Hide details for Texto (?:da (?:Lei|Lei Complementar|Emenda Constitucional|Resolução)|do Decreto (?:Estadual|Lei)|do Decreto-Lei)   \[ "
                             r"(?:Em Vigor|Em Vigor com alterações|Revogado|Declarado Inconstitucional"
                             r"|Declarado Parcialmente Inconstitucional|Suspenso|) \]")
 
@@ -210,6 +220,101 @@ def corpo_normativo(pagina):
     return sem_lista_acidental(tachado_que_aparece(html_para_md(trecho)))
 
 
+# O portal põe a ficha da norma em volta do texto. Em cima, o número, a data e o título da seção, com a situação; embaixo, o
+# projeto, a autoria, a publicação e a revogação. Nada disso é do ato: vai para o cabeçalho.
+ROTULO_DE_CIMA = re.compile(r"(?:Lei|Lei Complementar|Emenda Constitucional|Decreto|Decreto-Lei|Decreto Legislativo|Resolução) nº:?|Data (?:da Lei|do Decreto|da promulgação):?")
+ROTULO_DE_BAIXO = re.compile(r"(?P<projeto>(?:Projeto (?:de )?)?(?:Lei |Lei Complementar |Decreto Legislativo |resolução |Resolução |Emenda Constitucional |Proposta de Emenda Constitucional )nº|Proposta de Emenda Constitucional nº)"
+                             r"|(?P<mensagem>Mensagem nº)|(?P<autoria>Autoria)|(?P<area>Área:)|(?P<publicacao>Data de publicação:?)|(?P<vetadas>Data Publ\. partes vetadas)"
+                             r"|(?P<tipo_de_revogacao>Tipo de Revogação:?)|(?P<revogacao>Revogação:?)|(?P<regulamentacao>Regulamentação)")
+TITULO_DA_SECAO = re.compile(r"\*\*Texto d(?:(?:a (?:Lei Complementar|Lei|Emenda Constitucional|Resolução)|o Decreto(?: Estadual|-Lei)) \[[^\]\n]*\]|o Decreto Legislativo)(?:\*\*(?:<br>|[ \t]*\n|\s)*|\s+(?=\S))")
+# Nas leis mais novas a ficha de cima vem em parágrafos, sem tabela
+FICHA_EM_PARAGRAFOS = re.compile(r"\s*\*\*Lei nº\*\*\s+[\d.]+/\d{4}\s+\*\*Data da Lei\*\*\s+\d\d/\d\d/\d{4}\s+(?=\*\*Texto da Lei)")
+SOLTO_NO_PE = re.compile(r"\*\*(?:Atalho para outros documentos|Informações Básicas|Revogação:?|Regulamentação:?)\*\*|\*\*Texto da Revogação ?:(?P<revogacao>[^*]*)\*\*(?P<depois>[^\n]*)|\*\*Assunto:\*\*(?:<br>|\s)*(?P<assunto>[^\n]*)|\*\*Sub Assunto:\*\*")
+
+
+def so_alfanumericos(texto):
+    return re.sub(r"[\W_]+", "", texto).lower()
+
+
+def ficha_da_tabela(tabela, rotulo):
+    """{rótulo: valor} de uma tabela em que cada célula em negrito é um rótulo de `rotulo` seguido do valor, ou None se ela é outra coisa."""
+    celulas = [limpar(c) for c in re.findall(r"<td[^>]*>(.*?)</td>", tabela, re.S)]
+    ficha, i = {}, 0
+    while i < len(celulas):
+        if not celulas[i]:
+            i += 1
+            continue
+        if not rotulo.fullmatch(celulas[i]):
+            return None
+        ficha[celulas[i]] = celulas[i + 1] if i + 1 < len(celulas) else ""
+        i += 2
+    return ficha or None
+
+
+def separa_ficha(corpo):
+    """(o texto do ato, {campo: valor da ficha}). O que não tem a forma conhecida fica no texto."""
+    campos = {}
+    m = re.match(r"\s*(?:\*\*Decretos Estaduais\*\*\s*)?(<table>.*?</table>)\s*", corpo, re.S)
+    if m and not ficha_da_tabela(m[1], ROTULO_DE_CIMA):
+        m = None
+    m = m or FICHA_EM_PARAGRAFOS.match(corpo)
+    if not m:
+        return corpo, campos
+    texto = corpo[m.end():]
+    if s := TITULO_DA_SECAO.match(texto):
+        texto = ("" if s[0].rstrip("<br> \t\n").endswith("**") and len(s[0].strip()) > 4 else "**") + texto[s.end():]
+    blocos = re.split(r"\n{2,}", texto.rstrip())
+    # A lista de ligações para outros atos, no fim, também é do portal.
+    atalho = next((i for i, b in enumerate(blocos) if b.strip().startswith("**Atalho para outros documentos**")), None)
+    if atalho and sum(map(len, blocos[atalho:])) < 1200 and not re.search(r"\bArt\.? ?\d+º? ?[-–]", " ".join(blocos[atalho:])):
+        blocos[atalho:] = []
+    fim, obs = len(blocos), []
+    # Depois da linha "Revogação", a última da ficha, o portal às vezes repete a decisão que derrubou o ato.
+    ultima = next((i for i in range(len(blocos) - 1, max(len(blocos) - 6, 0), -1) if blocos[i].strip().startswith("<table>")), None)
+    if ultima and ultima + 1 < len(blocos) and list(ficha_da_tabela(blocos[ultima].strip(), ROTULO_DE_BAIXO) or {}) in (["Revogação"], ["Tipo de Revogação", "Revogação"], ["Tipo de Revogação:", "Revogação:"]):
+        depois = " ".join(blocos[ultima + 1:])
+        if len(depois) < 900 and not re.search(r"\bArt\.? ?\d", depois):
+            campos["decisao"] = " ".join(re.sub(r"<br>|[*\\]", " ", depois).split())
+            blocos[ultima + 1:] = []
+            fim = len(blocos)
+    for i in range(len(blocos) - 1, -1, -1):
+        bloco = blocos[i].strip()
+        ficha = ficha_da_tabela(bloco, ROTULO_DE_BAIXO) if bloco.startswith("<table>") and bloco.endswith("</table>") else None
+        if ficha:
+            for rotulo, valor in ficha.items():
+                campo = ROTULO_DE_BAIXO.fullmatch(rotulo).lastgroup
+                if valor and campo not in campos:
+                    campos[campo] = valor
+            fim = i
+        elif solto := SOLTO_NO_PE.fullmatch(bloco):
+            for campo, valor in (("revogacao", limpar((solto["revogacao"] or "") + " " + (solto["depois"] or ""))), ("assunto", limpar(solto["assunto"] or ""))):
+                if valor and campo not in campos:
+                    campos[campo] = valor
+            fim = i
+        elif bloco:
+            # a observação do portal fica entre as tabelas da ficha
+            abre = next((j for j in range(i, max(i - 12, -1), -1) if re.match(r"\*\*(?:Sub Assunto: )?OBS ?:?\*\*|OBS:", blocos[j].strip())), None)
+            antes = blocos[abre - 1].strip() if abre else ""
+            if fim == len(blocos) or not abre or not (antes.startswith("<table>") and ficha_da_tabela(antes, ROTULO_DE_BAIXO)):
+                break
+            obs = [b for b in blocos[abre:i + 1] if b.strip()] + obs
+            blocos[abre:i + 1] = [""] * (i + 1 - abre)
+    if obs:
+        campos["obs"] = " ".join(re.sub(r"<br>|[*\\]|^(?:Sub Assunto: )?OBS ?:", " ", re.sub(r"\*\*", "", " ".join(obs))).split())
+    if (decisao := campos.pop("decisao", None)) and so_alfanumericos(decisao)[:60] not in so_alfanumericos(campos.get("obs", "")):
+        campos["obs"] = (campos.get("obs", "") + " " + decisao).strip()
+    return "\n\n".join(b for b in blocos[:fim] if b.strip()), campos
+
+
+def campos_da_ficha(ficha):
+    """O que a ficha diz da norma, para o cabeçalho; a situação e a data de publicação têm campo próprio."""
+    nomes = {"area": "orgao", "projeto": "projeto", "mensagem": "mensagem", "autoria": "autoria", "assunto": "assunto", "vetadas": "publicacao_das_partes_vetadas", "revogacao": "revogada_por", "regulamentacao": "regulamentacao", "obs": "observacao_fonte"}
+    ficha = dict(ficha)
+    if re.match(r"\W*(?:a[çc][ãa]o direta|mandado de seguran[çc]a|representa[çc][ãa]o)\b", ficha.get("revogacao", ""), re.I):  # a decisão judicial não revoga
+        ficha["obs"] = " ".join(filter(None, (ficha.get("obs"), ficha.pop("revogacao"))))
+    return [(nome, ficha[campo]) for campo, nome in nomes.items() if ficha.get(campo)]
+
+
 def pagina_indice(form, route):
     raw = obter(form, route)
     pagina = decodificar(raw, "text/html; charset=utf-8")
@@ -246,6 +351,7 @@ def pagina_indice(form, route):
 
 def processar(it):
     _, pasta, nome, prefixo = FORMS[it["form"]]
+    it = {**it, "ano": ANO_CERTO.get((it["form"], it["numero"], it["ano"]), it["ano"])}
     # O número do arquivo e da conferência é o do começo, sem o sufixo: o Decreto nº 23996-X1 é o 23996, e não o 239961.
     base = re.match(r"[\d.]+", it["numero"])
     numero = base[0].replace(".", "") if base else re.sub(r"\D", "", it["numero"])
@@ -263,10 +369,10 @@ def processar(it):
     # do fim do campo, nada.
     if it["form"] == "decretoestadual" and re.search(r"Texto do Decreto Estadual \[[^\]]*\] Área:", plano):
         return "sem_texto", {"url": url_publica(it["form"], it["href"]), "motivo": "a base traz só a ficha do decreto, sem o texto"}
-    num_rx = r"\b" + r"\.?".join(numero) + r"\b"
+    num_rx = r"\b0*" + r"\.?".join(numero.lstrip("0")) + r"\b"
     if (len(re.sub(r"\W", "", corpo)) < 80
             or not re.search(num_rx, plano[:1000])
-            or not re.search(r"\bArt(?:\.|igo)\s*(?:\d|[úu]nico)", plano, re.I)):
+            or not re.search(r"\bArt(?:\.|igo)?\s*(?:\d|[úu]nico)", plano, re.I)):
         return "sem_texto", {"url": url_publica(it["form"], it["href"]), "motivo": "texto normativo não reconhecido"}
     m = re.search(r"Data d(?:a (?:Lei|Emenda(?: Constitucional)?)|o Decreto:)\s*(\d{2})/(\d{2})/(\d{4})", plano)
     data = ""
@@ -280,26 +386,32 @@ def processar(it):
         raw_data = "/".join(m.groups())
         try:
             d = dt.date(int(m[3]), int(m[2]), int(m[1]))
-            data = d.isoformat() if d <= dt.date.today() else ""
+            # A Resolução 301/1993, publicada em agosto de 1993, tem na ficha 17/08/1998.
+            data = d.isoformat() if d <= dt.date.today() and abs(d.year - int(it["ano"])) < 2 else ""
         except ValueError:
             pass
+    corpo, ficha = separa_ficha(corpo)
+    corpo = tabelas_enxutas(corpo)
     situacao, publicacao = it.get("situacao"), None
-    if it["form"] == "decretoestadual":
-        # O índice dos decretos não traz a situação: ela vem no título da seção do texto, como nas leis ("Texto do Decreto
-        # Estadual [ Em Vigor ]"). A data de publicação vem na tabela do fim do campo.
-        s = re.search(r"Texto do Decreto Estadual \[ ([^\]]*?) ?\]", plano)
+    if situacao is None:
+        # O índice dos decretos e das resoluções não traz a situação: ela vem no título da seção do texto, como nas leis
+        # ("Texto do Decreto Estadual [ Em Vigor ]"). O decreto legislativo não a tem.
+        s = re.search(r"Texto d(?:o Decreto(?: Estadual|-Lei)|a Resolução) \[ ([^\]]*?) ?\]", plano)
         situacao = s[1] if s else ""
-        p = re.search(r"Data de publicação:\s*(\d{2})/(\d{2})/(\d{4})", plano)
+    # Nas leis ordinárias, a data de publicação fica numa seção que não entra no texto.
+    if p := re.fullmatch(r"(\d{2})/(\d{2})/(\d{4})", ficha.get("publicacao", "")):
         try:
-            publicacao = dt.date(int(p[3]), int(p[2]), int(p[1])) if p else None
+            publicacao = dt.date(int(p[3]), int(p[2]), int(p[1]))
         except ValueError:
-            publicacao = None
+            pass
     titulo = f"{nome} nº {it['numero']}/{it['ano']}"
     meta = [("titulo", titulo), ("uf", UF), ("tipo", nome), ("numero", it["numero"]), ("data", data)]
     if publicacao and publicacao <= dt.date.today():
         meta.append(("data_publicacao", publicacao.isoformat()))
-    meta += [("ementa", it["ementa"]), ("situacao", situacao),
-             ("revogada", {"revogada": True, "revogado": True, "vigente": False, "em vigor": False}.get(situacao.strip().lower())),
+    meta += [("ementa", it["ementa"]), *campos_da_ficha(ficha), ("situacao", situacao),
+             # A ficha do Decreto 32.724/2003 diz "Em Vigor" e, embaixo, "revogado pelo decreto nº 41991".
+             ("revogada", True if re.match(r"revogad[oa] pel", ficha.get("revogacao", ""), re.I)
+              else {"revogada": True, "revogado": True, "vigente": False, "em vigor": False}.get(situacao.strip().lower())),
              ("versao_texto", "texto da base de legislação da ALERJ"),
              ("fonte", url_publica(it["form"], it["href"])),
              ("fonte_original", "http://alerjln1.alerj.rj.gov.br" + it["href"])]

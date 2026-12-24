@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 1779/1990
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  1779/1990</td><td><br> <strong> Data da Lei</strong></td><td><br>  28/12/1990</td></tr> </table>
+**LEI Nº 1779, DE 28 DE DEZEMBRO DE 1990.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 1779, DE 28 DE DEZEMBRO DE 1990.**
-
-<table> <tr><td><strong>RECONHECE COM DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DOS MORADORES E AMIGOS DE CANTAGALO E PARQUE DA COLINA.</strong></td></tr> </table>
+**RECONHECE COM DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DOS MORADORES E AMIGOS DE CANTAGALO E PARQUE DA COLINA.**
 
 **O Governador do Estado do Rio de Janeiro,**<br>
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:

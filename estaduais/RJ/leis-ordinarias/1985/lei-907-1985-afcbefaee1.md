@@ -14,15 +14,11 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 907/1985
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  907/1985</td><td><br> <strong> Data da Lei</strong></td><td><br>  31/10/1985</td></tr> </table>
-
-**Texto da Lei [ Em Vigor ]**
-
 O Presidente da Assembléia Legislativa do Estado do Rio de Janeiro, nos termos do Art. 45, §§ 2º e 5º, da Constituição Estadual, promulga a Lei nº 907, de 31 de outubro de 1985, oriunda do Projeto de Lei nº 519, de 1984.
 
 **LEI Nº 907, DE 31 DE OUTUBRO DE 1985.**
 
-<table> <tr><td><strong>INSTITUI A OBRIGATORIEDADE DA MENÇÃO EM TODOS OS DOCUMENTOS OFICIAIS DO ESTADO, A PARTIR DA PUBLICAÇÃO DESTA LEI, DE DIZERES QUE ESTABELECE, ALUSIVOS À CAMPANHA DA UTILIZAÇÃO DE PRODUTOS AGROTÓXICOS.</strong></td></tr> </table>
+**INSTITUI A OBRIGATORIEDADE DA MENÇÃO EM TODOS OS DOCUMENTOS OFICIAIS DO ESTADO, A PARTIR DA PUBLICAÇÃO DESTA LEI, DE DIZERES QUE ESTABELECE, ALUSIVOS À CAMPANHA DA UTILIZAÇÃO DE PRODUTOS AGROTÓXICOS.**
 
 **O GOVERNADOR DO ESTADO DO RIO DE JANEIRO,**<br>
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:

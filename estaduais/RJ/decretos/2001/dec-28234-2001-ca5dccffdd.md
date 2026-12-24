@@ -15,15 +15,9 @@ baixado_em: 2026-12-06
 ---
 # Decreto nº 28234/2001
 
-**Decretos Estaduais**
-
-<table> <tr><td><strong> Decreto nº:</strong></td><td> 28234/2001</td><td><strong> Data do Decreto:</strong></td><td> 27/04/2001</td></tr> </table>
-
-**Texto do Decreto Estadual [ Em Vigor ]**
-
 DECRETO N.º 28.234 DE 27 DE ABRIL DE 2001
 
-<table> <tr><td>RATIFICA AUTORIZAÇÃO CONCEDIDA PARA A SECRETARIA DE ESTADO DE MEIO AMBIENTE E DESENVOLVIMENTO SUSTENTÁVEL – SEMADS NO VALOR DE R$11.499.199,00 E DÁ OUTRAS PROVIDÊNCIAS.</td></tr> </table>
+RATIFICA AUTORIZAÇÃO CONCEDIDA PARA A SECRETARIA DE ESTADO DE MEIO AMBIENTE E DESENVOLVIMENTO SUSTENTÁVEL – SEMADS NO VALOR DE R$11.499.199,00 E DÁ OUTRAS PROVIDÊNCIAS.
 
 O GOVERNO DO ESTADO DO RIO DE JANEIRO, no uso de suas atribuições legais, e de acordo com o Decreto nº 27.817, de 26 de janeiro de 2001, que dispõe sobre a Execução Orçamentária e Financeira do Estado para o exercício de 2001, com a redação alterada pelo Decreto nº 27.895, de 08 de março de 2001, Decreto nº 27.818, de 26 de janeiro de 2001, que aprova os Quadros de Detalhamento das Receitas e Despesas Orçamentárias – QDRD e o que consta do Processo nº E-07/001.180/01.
 
@@ -54,7 +48,9 @@ Publicação 02/05/01
 
 ## ANEXO
 
-<table> <tr><td><div>CÓDIGOS</div></td><td><div>VALOR<br> R$</div></td><td></td></tr>  <tr><td><div>PROGRAMA DE TRABALHO</div></td><td><div>ESF</div></td><td><div>NATUREZA DA DESPESAFONTE DE RECURSOS</div></td></tr> </table>
+| CÓDIGOS | VALOR<br>R$ |  |
+| --- | --- | --- |
+| PROGRAMA DE TRABALHO | ESF | NATUREZA DA DESPESAFONTE DE RECURSOS |
 
 Secretaria de Estado de Meio Ambiente e Desenvolvimento Sustentável-<br>
 SEMADS
@@ -63,17 +59,9 @@ SEMADS
 Controle Ambiental Regime de Execução<br>
 Especial
 
-
-
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>
 TOTAL 5.219.629,00<br>
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>
 PROC. N.º E-07/001.180/00<br>
 NOTAS: Esfera “F” Orçamento Fiscal<br>
 Fonte 04- Indenização pela Extração de Petróleo
-
-<table> <tr><td><strong> Área:</strong></td><td></td></tr>  <tr><td><strong>Data de publicação:</strong></td><td>02/05/2001</td></tr> </table>
-
-**Texto da Revogação :**
-
-<table> <tr><td> <strong>Tipo de Revogação:</strong></td><td>Em Vigor</td></tr> </table>

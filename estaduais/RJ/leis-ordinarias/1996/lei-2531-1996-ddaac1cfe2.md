@@ -14,13 +14,11 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 2531/1996
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  2531/1996</td><td><br> <strong> Data da Lei</strong></td><td><br>  20/03/1996</td></tr> </table>
+**LEI Nº 2531, DE 20 DE MARÇO DE 1996.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 2531, DE 20 DE MARÇO DE 1996.**
+~~**CONSIDERA DE UTILIDADE PÚBLICA O SINDICATO DO PODER JUDICIÁRIO DO ESTADO DO RIO DE JANEIRO .**~~
 
-<table> <tr><td><del><strong>CONSIDERA DE UTILIDADE PÚBLICA O SINDICATO DO PODER JUDICIÁRIO DO ESTADO DO RIO DE JANEIRO</strong></del> <del><strong>.</strong></del></td></tr> </table>
-
-<table> <tr><td><strong>CONSIDERA DE UTILIDADE PÚBLICA O</strong> SIND-JUSTIÇA - Sindicato dos Servidores do Poder Judiciário do Estado do Rio de Janeiro do Estado do Rio de Janeiro<strong>.</strong></td></tr> </table>
+**CONSIDERA DE UTILIDADE PÚBLICA O** SIND-JUSTIÇA - Sindicato dos Servidores do Poder Judiciário do Estado do Rio de Janeiro do Estado do Rio de Janeiro**.**
 
 \* Nova redação dada pela Lei nº 2551/1996.<br>
 **O Governador do Estado do Rio de Janeiro,**<br>

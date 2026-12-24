@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 5157/2007
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  5157/2007</td><td><br> <strong> Data da Lei</strong></td><td><br>  11/12/2007</td></tr> </table>
+**LEI Nº 5157 DE 11 DE DEZEMBRO DE 2007.**
 
-**Texto da Lei [ Revogado ] LEI Nº 5157 DE 11 DE DEZEMBRO DE 2007.**
-
-<table> <tr><td><strong>CONCEDE O NOME DE IRMÃOS FREITAS À RODOVIA RJ137, DE CONSERVATÓRIA A SANTA  ISABEL DO RIO PRETO, EM VALENÇA.</strong></td></tr> </table>
+**CONCEDE O NOME DE IRMÃOS FREITAS À RODOVIA RJ137, DE CONSERVATÓRIA A SANTA ISABEL DO RIO PRETO, EM VALENÇA.**
 
 **O Governador do Estado do Rio de Janeiro,**<br>
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:
@@ -27,9 +25,7 @@ Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e 
 
 **Art. 2o -** Esta Lei entrará em vigor na data de sua publicação revogando-se às disposições em contrário.
 
-
 Rio de Janeiro, 11 de dezembro de 2007.
-
 
 **SÉRGIO CABRAL**
 

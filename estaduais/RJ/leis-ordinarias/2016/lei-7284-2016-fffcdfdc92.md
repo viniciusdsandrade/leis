@@ -14,11 +14,9 @@ baixado_em: 2026-12-23
 ---
 # Lei Ordinária nº 7284/2016
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  7284/2016</td><td><br> <strong> Data da Lei</strong></td><td><br>  25/05/2016</td></tr> </table>
+**LEI Nº 7284 DE 25 DE MAIO 2016.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 7284 DE 25 DE MAIO 2016.**
-
-<table> <tr><td><strong>ALTERA A LEI Nº 5.645, DE 06 DE JANEIRO DE 2010, PARA INSTITUIR O DIA ESTADUAL EM MEMÓRIA DAS VÍTIMAS DE ACIDENTE DE TRANSITO NO ESTADO DO RIO DE JANEIRO</strong><strong>.</strong></td></tr> </table>
+**ALTERA A LEI Nº 5.645, DE 06 DE JANEIRO DE 2010, PARA INSTITUIR O DIA ESTADUAL EM MEMÓRIA DAS VÍTIMAS DE ACIDENTE DE TRANSITO NO ESTADO DO RIO DE JANEIRO.**
 
 **O GOVERNADOR DO ESTADO DO RIO DE JANEIRO**  
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:

@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 9203/2021
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  9203/2021</td><td><br> <strong> Data da Lei</strong></td><td><br>  10/03/2021</td></tr> </table>
+**LEI Nº 9.203 DE 10 DE MARÇO DE 2021.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 9.203 DE 10 DE MARÇO DE 2021.**
-
-<table> <tr><td><strong>ALTERA O PARÁGRAFO 6º DO ARTIGO 1º DA LEI N.º 9.040, DE 02 DE OUTUBRO DE 2020.</strong></td></tr> </table>
+**ALTERA O PARÁGRAFO 6º DO ARTIGO 1º DA LEI N.º 9.040, DE 02 DE OUTUBRO DE 2020.**
 
 **GOVERNADOR DO ESTADO DO RIO DE JANEIRO**<br>
 Faço saber que a Assembleia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:
@@ -33,9 +31,6 @@ Faço saber que a Assembleia Legislativa do Estado do Rio de Janeiro decreta e e
 **V – motoristas de ônibus e cobradores que estejam no exercício de suas funções.” Art. 4º V E T A D O. Art. 5º** É obrigatória, ao conjunto de profissionais contemplados nesta Lei, a apresentação de documento que possa comprovar a atuação na área.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
-
-
-
 
 Rio de Janeiro, em 10 de março de 2021.
 

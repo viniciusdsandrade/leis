@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 7509/2017
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  7509/2017</td><td><br> <strong> Data da Lei</strong></td><td><br>  05/01/2017</td></tr> </table>
+**LEI Nº 7509 DE 05 DE JANEIRO DE 2017.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 7509 DE 05 DE JANEIRO DE 2017.**
-
-<table> <tr><td><strong>DISPÕE SOBRE O REGISTRO E A COMUNICAÇÃO DOS NASCIMENTOS DE CRIANÇAS COM SÍNDROME DE DOWN NOS HOSPITAIS DO ESTADO DO RIO DE JANEIRO.</strong></td></tr> </table>
+**DISPÕE SOBRE O REGISTRO E A COMUNICAÇÃO DOS NASCIMENTOS DE CRIANÇAS COM SÍNDROME DE DOWN NOS HOSPITAIS DO ESTADO DO RIO DE JANEIRO.**
 
 **O GOVERNADOR DO ESTADO DO RIO DE JANEIRO**<br>
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:

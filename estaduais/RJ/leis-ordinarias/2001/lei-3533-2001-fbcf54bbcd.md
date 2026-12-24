@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 3533/2001
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  3533/2001</td><td><br> <strong> Data da Lei</strong></td><td><br>  09/01/2001</td></tr> </table>
+**LEI Nº 3533, DE 09 DE JANEIRO DE 2001.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 3533, DE 09 DE JANEIRO DE 2001.**
-
-<table> <tr><td><strong>DETERMINA AOS ESTABELECIMENTOS BANCÁRIOS SITUADOS NO TERRITÓRIO DO ESTADO DO RIO DE JANEIRO A INSTALAÇÃO DE ASSENTOS NAS FILAS ESPECIAIS PARA APOSENTADOS, PENSIONISTAS, GESTANTES E DEFICIENTES FÍSICOS</strong></td></tr> </table>
+**DETERMINA AOS ESTABELECIMENTOS BANCÁRIOS SITUADOS NO TERRITÓRIO DO ESTADO DO RIO DE JANEIRO A INSTALAÇÃO DE ASSENTOS NAS FILAS ESPECIAIS PARA APOSENTADOS, PENSIONISTAS, GESTANTES E DEFICIENTES FÍSICOS**
 
 **O Governador do Estado do Rio de Janeiro,**<br>
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:

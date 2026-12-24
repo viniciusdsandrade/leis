@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "9"
 data: 1977-12-12
 ementa: "DISPÕE SOBRE A ORGANIZAÇÃO DO TRIBUNAL DE CONTAS DO ESTADO DO RIO DE JANEIRO."
+data_publicacao: "1977-12-14"
+projeto: "23/77"
+autoria: "PODER EXECUTIVO"
 situacao: ""
 revogada: null
 versao_texto: "texto da base de legislação da ALERJ"
@@ -14,11 +17,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Complementar nº 9/1977
 
-<table> <tr><td><br> <strong> Lei Complementar nº</strong></td><td><br>  9/1977</td><td><br> <strong> Data da promulgação</strong></td><td><br>  12/12/1977</td></tr> </table>
+**LEI COMPLEMENTAR Nº 9, DE 12 DE DEZEMBRO DE 1977.**
 
-**Texto da Lei Complementar [ ] LEI COMPLEMENTAR Nº 9, DE 12 DE DEZEMBRO DE 1977.**
-
-<table> <tr><td><strong>DISPÕE SOBRE A ORGANIZAÇÃO DO TRIBUNAL DE CONTAS DO ESTADO DO RIO DE JANEIRO.</strong></td></tr> </table>
+**DISPÕE SOBRE A ORGANIZAÇÃO DO TRIBUNAL DE CONTAS DO ESTADO DO RIO DE JANEIRO.**
 
 **O GOVERNADOR DO ESTADO DO RIO DE JANEIRO**<br>
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:
@@ -97,7 +98,4 @@ Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e 
 
 **III -** nomear, contratar, exonerar, dispensar, demitir, promover, aposentar e praticar quaisquer atos relativos aos servidores do Tribunal, observadas as normas prescritas para funcionários públicos em geral, inclusive a publicação de todos os atos no Diário Oficial.
 
-
 **PROJETO DE Lei Complementar nº 23/77 Autor: PODER EXECUTIVO Publicado em 14/12/77**
-
-<table> <tr><td><br> <strong>Projeto de Lei </strong><br> <strong>Complementar nº</strong></td><td><br>  23/77</td><td><br>  <strong>Mensagem nº</strong></td><td><br>  </td></tr>  <tr><td><br> <strong> Autoria</strong></td><td><br>   PODER EXECUTIVO</td><td><br> </td><td><br> </td></tr>  <tr><td><br> <strong>Data de publicação</strong></td><td><br>  14/12/1977</td><td><br> <strong> Data Publ. partes vetadas</strong></td><td><br>  </td></tr> </table>

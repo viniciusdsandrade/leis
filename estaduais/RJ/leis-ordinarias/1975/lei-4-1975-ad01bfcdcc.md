@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 4/1975
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  4/1975</td><td><br> <strong> Data da Lei</strong></td><td><br>  04/12/1975</td></tr> </table>
+**LEI Nº 4, DE 04 DE DEZEMBRO DE 1975.**
 
-**Texto da Lei [ Revogado ] LEI Nº 4, DE 04 DE DEZEMBRO DE 1975.**
-
-<table> <tr><td><strong>ESTIMA A RECEITA E FIXA A DESPESA DO ESTADO DO RIO DE JANEIRO PARA O EXERCÍCIO FINANCEIRO DE 1976.</strong></td></tr> </table>
+**ESTIMA A RECEITA E FIXA A DESPESA DO ESTADO DO RIO DE JANEIRO PARA O EXERCÍCIO FINANCEIRO DE 1976.**
 
 **O GOVERNADOR DO ESTADO DO RIO DE JANEIRO,**<br>
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:
@@ -27,31 +25,87 @@ Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e 
 
 **Art. 2º** - A Receita será realizada com o produto de que for arrecadado na forma da legislação em vigor e das especificações do Anexo I, de acordo com o seguinte desdobramento:
 
-<table> <tr><td>1 – RECEITA DO TESOURO</td><td><div>Cr$ 1,00</div></td></tr> </table>
+| 1 – RECEITA DO TESOURO | Cr$ 1,00 |
+| --- | --- |
 
-<table> <tr><td>1.1 – RECEITAS CORRENTES</td><td><div>10.584.250.833</div></td></tr>  <tr><td>Receita Tributária</td><td><div>9.576.000.200</div></td></tr>  <tr><td>Receita Patrimonial</td><td><div>94.926.033</div></td></tr>  <tr><td>Receita Industrial</td><td><div>3.552.000</div></td></tr>  <tr><td>Transferências Correntes</td><td><div>446.966.000</div></td></tr>  <tr><td>Receitas Diversas</td><td><div>462.806.600</div></td></tr> </table>
+| 1.1 – RECEITAS CORRENTES | 10.584.250.833 |
+| --- | --- |
+| Receita Tributária | 9.576.000.200 |
+| Receita Patrimonial | 94.926.033 |
+| Receita Industrial | 3.552.000 |
+| Transferências Correntes | 446.966.000 |
+| Receitas Diversas | 462.806.600 |
 
-<table> <tr><td>1.2 – RECEITAS DE CAPITAL</td><td><div>4.057.932.143</div></td></tr>  <tr><td>Operações de Crédito</td><td><div>3.025.000.000</div></td></tr>  <tr><td>Alienação de Bens Móveis e Imóveis</td><td><div>6.000.000</div></td></tr>  <tr><td>Transferências de Capital</td><td><div>811.734.000</div></td></tr>  <tr><td>Outras Receitas de Capital</td><td><div>215.198.143</div></td></tr>  <tr><td>TOTAL</td><td><div>14.642.182.976</div></td></tr> </table>
+| 1.2 – RECEITAS DE CAPITAL | 4.057.932.143 |
+| --- | --- |
+| Operações de Crédito | 3.025.000.000 |
+| Alienação de Bens Móveis e Imóveis | 6.000.000 |
+| Transferências de Capital | 811.734.000 |
+| Outras Receitas de Capital | 215.198.143 |
+| TOTAL | 14.642.182.976 |
 
-<table> <tr><td>2 – RECEITAS DOS ÓRGÃOS DA ADMINISTRAÇÃO INDIRETA (excluídas as Transferências do Tesouro)</td><td><div>318.900.000</div></td></tr>  <tr><td>TOTAL GERAL</td><td><div>14.961.082.976</div></td></tr> </table>
+| 2 – RECEITAS DOS ÓRGÃOS DA ADMINISTRAÇÃO INDIRETA (excluídas as Transferências do Tesouro) | 318.900.000 |
+| --- | --- |
+| TOTAL GERAL | 14.961.082.976 |
 
 **Art. 3º** - A Despesa será realizada segundo a discriminação do Anexo II, que apresenta a sua composição por Funções e por Poderes conforme o seguinte desdobramento sintético:
 
 I – PROGRAMAÇÃO À CONTA DE RECURSOS DO TESOURO
 
-<table> <tr><td>A – DESPESA POR FUNÇÕES</td><td><div>Cr$ 1,00</div></td></tr> </table>
+| A – DESPESA POR FUNÇÕES | Cr$ 1,00 |
+| --- | --- |
 
-<table> <tr><td>01 – Legislativa</td><td><div>248.089.000</div></td></tr>  <tr><td>02 – Judiciária</td><td><div>456.613.249</div></td></tr>  <tr><td>03 – Administração e Planejamento</td><td><div>5.576.368.321</div></td></tr>  <tr><td>04 – Agricultura</td><td><div>87.100.000</div></td></tr>  <tr><td>06 – Defesa Nacional e Segurança Pública</td><td><div>1.527.462.185</div></td></tr>  <tr><td>07 – Desenvolvimento Regional</td><td><div>61.700.000</div></td></tr>  <tr><td>08 – Educação e Cultura</td><td><div>1.850.152.333</div></td></tr>  <tr><td>09 – Energia e Recursos Minerais</td><td><div>165.600.000</div></td></tr>  <tr><td>10 – Habitação e Urbanismo</td><td><div>72.700.000</div></td></tr>  <tr><td>11 – Indústria, Comércio e Serviços</td><td><div>422.228.124</div></td></tr>  <tr><td>13 – Saúde e Saneamento</td><td><div>761.638.000</div></td></tr>  <tr><td>15 – Assistência e Previdência</td><td><div>1.382.828.764</div></td></tr>  <tr><td>16 – Transporte</td><td><div>929.703.000</div></td></tr>  <tr><td>99 – Reserva de Contingência</td><td><div>1.100.000.000</div></td></tr>  <tr><td>TOTAL</td><td><div>14.642.182.976</div></td></tr> </table>
+| 01 – Legislativa | 248.089.000 |
+| --- | --- |
+| 02 – Judiciária | 456.613.249 |
+| 03 – Administração e Planejamento | 5.576.368.321 |
+| 04 – Agricultura | 87.100.000 |
+| 06 – Defesa Nacional e Segurança Pública | 1.527.462.185 |
+| 07 – Desenvolvimento Regional | 61.700.000 |
+| 08 – Educação e Cultura | 1.850.152.333 |
+| 09 – Energia e Recursos Minerais | 165.600.000 |
+| 10 – Habitação e Urbanismo | 72.700.000 |
+| 11 – Indústria, Comércio e Serviços | 422.228.124 |
+| 13 – Saúde e Saneamento | 761.638.000 |
+| 15 – Assistência e Previdência | 1.382.828.764 |
+| 16 – Transporte | 929.703.000 |
+| 99 – Reserva de Contingência | 1.100.000.000 |
+| TOTAL | 14.642.182.976 |
 
-<table> <tr><td>B – DESPESA POR PODERES</td><td></td></tr> </table>
+B – DESPESA POR PODERES
 
-<table> <tr><td>Poder Legislativo</td><td></td></tr>  <tr><td>01 – Assembléia Legislativa</td><td><div>223.200.000</div></td></tr>  <tr><td>02 – Tribunal de Contas</td><td><div>63.500.000</div></td></tr>  <tr><td>03 – Conselho de Contas dos Municípios</td><td><div>13.100.000</div></td></tr> </table>
+| Poder Legislativo |  |
+| --- | --- |
+| 01 – Assembléia Legislativa | 223.200.000 |
+| 02 – Tribunal de Contas | 63.500.000 |
+| 03 – Conselho de Contas dos Municípios | 13.100.000 |
 
-<table> <tr><td>Poder Judiciário</td><td></td></tr>  <tr><td>04 – Tribunal de Justiça</td><td><div>371.182.976</div></td></tr>  <tr><td>05 – Tribunal de Alçada</td><td><div>8.100.000</div></td></tr> </table>
+| Poder Judiciário |  |
+| --- | --- |
+| 04 – Tribunal de Justiça | 371.182.976 |
+| 05 – Tribunal de Alçada | 8.100.000 |
 
-<table> <tr><td>Poder Executivo</td><td></td></tr>  <tr><td>11 – Secretaria de Governo</td><td><div>65.000.000</div></td></tr>  <tr><td>12 – Gabinete Militar</td><td><div>4.200.000</div></td></tr>  <tr><td>13 – Secretaria de Estado de Administração</td><td><div>362.000.000</div></td></tr>  <tr><td>14 – Secretaria de Estado de Agricultura e Abastecimento</td><td><div>81.100.000</div></td></tr>  <tr><td>15 – Secretaria de Estado de Educação e Cultura</td><td><div>1.551.200.000</div></td></tr>  <tr><td>16 – Secretaria de Estado de Fazenda</td><td><div>379.100.000</div></td></tr>  <tr><td>17 – Secretaria de Estado de Indústria, Comércio e Turismo</td><td><div>37.800.000</div></td></tr>  <tr><td>18 – Secretaria de Estado de Justiça</td><td><div>270.000.000</div></td></tr>  <tr><td>19 – Secretaria de Estado de Obras e Serviços Públicos</td><td><div>29.500.000</div></td></tr>  <tr><td>20 – Secretaria de Planejamento e Coordenação Geral da Governadoria do Estado</td><td><div>42.000.000</div></td></tr>  <tr><td>21 – Secretaria de Estado de Saúde</td><td><div>650.800.000</div></td></tr>  <tr><td>22 – Secretaria de Estado de Segurança Pública</td><td><div>1.635.000.000</div></td></tr>  <tr><td>23 – Secretaria de Estado de Transportes</td><td><div>84.000.000</div></td></tr>  <tr><td>24 – Encargos Gerais do Estado</td><td><div>8.771.400.000</div></td></tr>  <tr><td>TOTAL</td><td><div>14.642.182.976</div></td></tr> </table>
+| Poder Executivo |  |
+| --- | --- |
+| 11 – Secretaria de Governo | 65.000.000 |
+| 12 – Gabinete Militar | 4.200.000 |
+| 13 – Secretaria de Estado de Administração | 362.000.000 |
+| 14 – Secretaria de Estado de Agricultura e Abastecimento | 81.100.000 |
+| 15 – Secretaria de Estado de Educação e Cultura | 1.551.200.000 |
+| 16 – Secretaria de Estado de Fazenda | 379.100.000 |
+| 17 – Secretaria de Estado de Indústria, Comércio e Turismo | 37.800.000 |
+| 18 – Secretaria de Estado de Justiça | 270.000.000 |
+| 19 – Secretaria de Estado de Obras e Serviços Públicos | 29.500.000 |
+| 20 – Secretaria de Planejamento e Coordenação Geral da Governadoria do Estado | 42.000.000 |
+| 21 – Secretaria de Estado de Saúde | 650.800.000 |
+| 22 – Secretaria de Estado de Segurança Pública | 1.635.000.000 |
+| 23 – Secretaria de Estado de Transportes | 84.000.000 |
+| 24 – Encargos Gerais do Estado | 8.771.400.000 |
+| TOTAL | 14.642.182.976 |
 
-<table> <tr><td>II – PROGRAMAÇÃO À CONTA DE RECURSOS PRÓPRIOS DA ADMINISTRAÇÃO INDIRETA</td><td><div>318.900.000</div></td></tr>  <tr><td>TOTAL GERAL DA DESPESA</td><td><div>14.961.082.976</div></td></tr> </table>
+| II – PROGRAMAÇÃO À CONTA DE RECURSOS PRÓPRIOS DA ADMINISTRAÇÃO INDIRETA | 318.900.000 |
+| --- | --- |
+| TOTAL GERAL DA DESPESA | 14.961.082.976 |
 
 **Art. 4º** - O Poder Executivo, no interesse da Administração, poderá designar órgãos centrais para movimentar dotações atribuídas às Unidades Orçamentárias.
 

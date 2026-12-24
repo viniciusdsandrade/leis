@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 2753/1997
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  2753/1997</td><td><br> <strong> Data da Lei</strong></td><td><br>  03/07/1997</td></tr> </table>
+**LEI Nº 2753, DE 03 DE JULHO DE 1997.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 2753, DE 03 DE JULHO DE 1997.**
-
-<table> <tr><td><strong>INSTITUI REGIME DE AUTOGESTÃO NA ADMINISTRAÇÃO DO INSTITUTO DE ASSISTÊNCIA DOS SERVIDORES DO ESTADO DO RIO DE JANEIRO E DÁ OUTRAS PROVIDÊNCIAS.</strong></td></tr> </table>
+**INSTITUI REGIME DE AUTOGESTÃO NA ADMINISTRAÇÃO DO INSTITUTO DE ASSISTÊNCIA DOS SERVIDORES DO ESTADO DO RIO DE JANEIRO E DÁ OUTRAS PROVIDÊNCIAS.**
 
 **O GOVERNADOR DO ESTADO DO RIO DE JANEIRO,**<br>
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:

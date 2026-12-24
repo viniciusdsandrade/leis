@@ -14,16 +14,11 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 9/1975
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  9/1975</td><td><br> <strong> Data da Lei</strong></td><td><br>  12/12/1975</td></tr> </table>
-
-**Texto da Lei [ Em Vigor ]**
-
 O Presidente da Assembléia Legislativa do Estado do Rio de Janeiro, nos termos do Art. 45, §§ 2º e 5º, da Constituição Estadual, promulga a Lei nº 9, de 12 de dezembro de 1975, oriunda do Projeto de Lei nº 34, de 1975:
-
 
 **LEI Nº 9, DE 12 DE DEZEMBRO DE 1975.**
 
-<table> <tr><td><strong>AUTORIZA O PODER EXECUTIVO A DAR À ESCOLA REUNIDA DE AREAL (E. R. DE AREAL), 3º DISTRITO DO MUNICÍPIO DE CACHOEIRAS DE MACACU, NO NOME DE JOSÉ VIDAL SOBRINHO.</strong></td></tr> </table>
+**AUTORIZA O PODER EXECUTIVO A DAR À ESCOLA REUNIDA DE AREAL (E. R. DE AREAL), 3º DISTRITO DO MUNICÍPIO DE CACHOEIRAS DE MACACU, NO NOME DE JOSÉ VIDAL SOBRINHO.**
 
 **Art. 1º** - Fica o Poder Executivo autorizado a dar o nome de José Vidal Sobrinho à Escola Reunida de Areal (E. R. de Areal), no 3º Distrito do Município de Cachoeiras de Macacu.
 

@@ -15,15 +15,9 @@ baixado_em: 2026-12-06
 ---
 # Decreto nº 56/1975
 
-**Decretos Estaduais**
-
-<table> <tr><td><strong> Decreto nº:</strong></td><td> 56/1975</td><td><strong> Data do Decreto:</strong></td><td> 25/04/1975</td></tr> </table>
-
-**Texto do Decreto Estadual [ Em Vigor ]**
-
 DECRETO Nº 56 EM 25 DE ABRIL DE 1975
 
-<table> <tr><td> REDUZ O TEMPO DE DURAÇÃO DO CURSO DA ESCOLA DE FORMAÇÃO DE OFICIAIS DA POLICIA MILITAR DO ANTIGO ESTADO DA GUANABARA, NO ANO LETIVO DE 1975.</td></tr> </table>
+REDUZ O TEMPO DE DURAÇÃO DO CURSO DA ESCOLA DE FORMAÇÃO DE OFICIAIS DA POLICIA MILITAR DO ANTIGO ESTADO DA GUANABARA, NO ANO LETIVO DE 1975.
 
 O GOVERNADOR DO ESTADO DO RIO DE JANEIRO, no uso de suas atribuição que lhe confere o art. 7º do Decreto - Lei nº 1, de 15 de março de 1975,
 
@@ -42,9 +36,3 @@ FLORIANO FARIA LIMA
 OSWALDO IGNÁCIO DOMINGUES
 
 Data da publicação 02/05/1975.
-
-<table> <tr><td><strong> Área:</strong></td><td></td></tr>  <tr><td><strong>Data de publicação:</strong></td><td>02/05/1975</td></tr> </table>
-
-**Texto da Revogação :**
-
-<table> <tr><td> <strong>Tipo de Revogação:</strong></td><td>Em Vigor</td></tr> </table>

@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 4153/2003
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  4153/2003</td><td><br> <strong> Data da Lei</strong></td><td><br>  11/09/2003</td></tr> </table>
+**LEI Nº 4153, DE 11 DE SETEMBRO DE 2003. \***
 
-**Texto da Lei [ Em Vigor ] LEI Nº 4153, DE 11 DE SETEMBRO DE 2003. \***
-
-<table> <tr><td><strong>ALTERA A REDAÇÃO DO ARTIGO 2º DA LEI Nº 2.519, DE 17 DE JANEIRO DE 1996.</strong></td></tr> </table>
+**ALTERA A REDAÇÃO DO ARTIGO 2º DA LEI Nº 2.519, DE 17 DE JANEIRO DE 1996.**
 
 **A Governadora do Estado do Rio de Janeiro,**<br>
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:

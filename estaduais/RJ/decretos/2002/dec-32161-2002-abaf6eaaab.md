@@ -15,13 +15,9 @@ baixado_em: 2026-12-06
 ---
 # Decreto nº 32161/2002
 
-**Decretos Estaduais**
+**DECRETO Nº 32.161 DE 11 DE NOVEMBRO DE 2002**
 
-<table> <tr><td><strong> Decreto nº:</strong></td><td> 32161/2002</td><td><strong> Data do Decreto:</strong></td><td> 11/11/2002</td></tr> </table>
-
-**Texto do Decreto Estadual [ Em Vigor ] DECRETO Nº 32.161 DE 11 DE NOVEMBRO DE 2002**
-
-<table> <tr><td><strong>DISPÕE SOBRE O ICMS INCIDENTE NAS OPERAÇÕES DAS MERCADORIAS QUE COMPÕEM A CESTA BÁSICA.</strong></td></tr> </table>
+**DISPÕE SOBRE O ICMS INCIDENTE NAS OPERAÇÕES DAS MERCADORIAS QUE COMPÕEM A CESTA BÁSICA.**
 
 **A GOVERNADORA DO ESTADO DO RIO DE JANEIRO**, no uso de suas atribuições legais, considerando o disposto no Convênio ICMS 128/94, de 20 de outubro de 1994, e no artigo 4º, da Lei nº 3.188, de 22 de fevereiro de 1999,
 
@@ -42,7 +38,6 @@ baixado_em: 2026-12-06
 **Art. 4º** - Este Decreto entra em vigor na data de sua publicação, revogadas as disposições em contrário, em especial o Decreto nº 21.320, de 16 de fevereiro de 1995, o Decreto nº 25.221, de 24 de março de 1999 e a Resolução SEEF nº 2.548, de 22 de fevereiro de 1995.
 
 Rio de Janeiro, 11 de novembro de 2002.
-
 
 **BENEDITA DA SILVA ANEXO**
 
@@ -78,11 +73,4 @@ A margarina é um produto cujo preço é inferior ao da manteiga e, por se trata
 
 O fubá de milho igualmente consta da cesta básica de outras unidades da Federação, como a dos Estados de Pernambuco e do Paraná É também produto de consumo popular e que deve integrar a cesta básica deste Estado.
 
-
 Data da Publicação: 12/11/2002
-
-<table> <tr><td><strong> Área:</strong></td><td></td></tr>  <tr><td><strong>Data de publicação:</strong></td><td>12/11/2002</td></tr> </table>
-
-**Texto da Revogação :**
-
-<table> <tr><td> <strong>Tipo de Revogação:</strong></td><td>Em Vigor</td></tr> </table>

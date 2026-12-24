@@ -15,13 +15,11 @@ baixado_em: 2026-12-23
 ---
 # Lei Ordinária nº 3417/2000
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  3417/2000</td><td><br> <strong> Data da Lei</strong></td><td><br>  12/06/2000</td></tr> </table>
-
-**Texto da Lei [ Em Vigor ] O Presidente da Assembléia Legislativa do Estado do Rio de Janeiro, em conformidade com o que dispõe o § 3º combinado com o § 7º do artigo 115 da Constituição Estadual, promulga a Lei nº 3.417, de 05 de junho de 2000, oriunda do Projeto de Lei nº 1005, de 1999.**
+**O Presidente da Assembléia Legislativa do Estado do Rio de Janeiro, em conformidade com o que dispõe o § 3º combinado com o § 7º do artigo 115 da Constituição Estadual, promulga a Lei nº 3.417, de 05 de junho de 2000, oriunda do Projeto de Lei nº 1005, de 1999.**
 
 **LEI Nº 3417 DE 05 DE JUNHO DE 2000**
 
-<table> <tr><td><strong>AUTORIZA O PODER EXECUTIVO A CRIAR, NO CALENDÁRIO OFICIAL DE EVENTOS DO ESTADO DO RIO DE JANEIRO A SEMANA PROTESTANTE</strong></td></tr> </table>
+**AUTORIZA O PODER EXECUTIVO A CRIAR, NO CALENDÁRIO OFICIAL DE EVENTOS DO ESTADO DO RIO DE JANEIRO A SEMANA PROTESTANTE**
 
 **A ASSEMBLÉIA LEGISLATIVA DO ESTADO DO RIO DE JANEIRO**
 

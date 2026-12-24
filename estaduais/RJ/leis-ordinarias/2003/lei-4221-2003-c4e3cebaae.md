@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 4221/2003
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  4221/2003</td><td><br> <strong> Data da Lei</strong></td><td><br>  24/11/2003</td></tr> </table>
+**LEI Nº 4221, DE 24 DE NOVEMBRO DE 2003.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 4221, DE 24 DE NOVEMBRO DE 2003.**
-
-<table> <tr><td><strong>AUTORIZA O PODER EXECUTIVO A FORMALIZAR CONVÊNIO COM O MUNICÍPIO DE BÚZIOS – RJ, PARA IMPLANTAR UMA  UNIDADE DO CORPO DE BOMBEIROS  NAQUELE MUNICÍPIO.</strong></td></tr> </table>
+**AUTORIZA O PODER EXECUTIVO A FORMALIZAR CONVÊNIO COM O MUNICÍPIO DE BÚZIOS – RJ, PARA IMPLANTAR UMA UNIDADE DO CORPO DE BOMBEIROS NAQUELE MUNICÍPIO.**
 
 **A Governadora do Estado do Rio de Janeiro,** Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:
 

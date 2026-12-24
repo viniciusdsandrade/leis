@@ -14,11 +14,9 @@ baixado_em: 2026-10-21
 ---
 # Lei Ordinária nº 9893/2022
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  9893/2022</td><td><br> <strong> Data da Lei</strong></td><td><br>  28/10/2022</td></tr> </table>
+**LEI Nº 9893, DE 28 DE OUTUBRO DE 2022.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 9893, DE 28 DE OUTUBRO DE 2022.**
-
-<table> <tr><td><strong>DENOMINA A FUTURA ESTAÇÃO DE BARCAS DO MUNICÍPIO DE DUQUE DE CAXIAS “ESTAÇÃO BAIXADA FLUMINENSE”.</strong></td></tr> </table>
+**DENOMINA A FUTURA ESTAÇÃO DE BARCAS DO MUNICÍPIO DE DUQUE DE CAXIAS “ESTAÇÃO BAIXADA FLUMINENSE”.**
 
 **GOVERNADOR DO ESTADO DO RIO DE JANEIRO**<br>
 Faço saber que a Assembleia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:

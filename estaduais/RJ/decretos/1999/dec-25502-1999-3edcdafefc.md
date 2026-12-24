@@ -15,15 +15,9 @@ baixado_em: 2026-12-06
 ---
 # Decreto nº 25502/1999
 
-**Decretos Estaduais**
-
-<table> <tr><td><strong> Decreto nº:</strong></td><td> 25502/1999</td><td><strong> Data do Decreto:</strong></td><td> 11/08/1999</td></tr> </table>
-
-**Texto do Decreto Estadual [ Em Vigor ]**
-
 DECRETO Nº 25.502 DE 11 DE AGOSTO DE 1999
 
-<table> <tr><td>DISPÕE SOBRE OS CARGOS EM COMISSÃO QUE MENCIONA.</td></tr> </table>
+DISPÕE SOBRE OS CARGOS EM COMISSÃO QUE MENCIONA.
 
 O GOVERNADOR DO ESTADO DO RIO DE JANEIRO, no uso de suas atribuições constitucionais e legais.
 
@@ -39,9 +33,3 @@ ANHONY GAROTINHO<br>
 Governador
 
 Data da Publicação 12/08/99
-
-<table> <tr><td><strong> Área:</strong></td><td></td></tr>  <tr><td><strong>Data de publicação:</strong></td><td>12/08/1999</td></tr> </table>
-
-**Texto da Revogação :**
-
-<table> <tr><td> <strong>Tipo de Revogação:</strong></td><td>Em Vigor</td></tr> </table>

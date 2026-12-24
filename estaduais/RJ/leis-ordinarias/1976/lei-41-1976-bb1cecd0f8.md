@@ -14,15 +14,11 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 41/1976
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  41/1976</td><td><br> <strong> Data da Lei</strong></td><td><br>  12/05/1976</td></tr> </table>
-
-**Texto da Lei [ Em Vigor ]**
-
 O Presidente da Assembléia Legislativa do Estado do Rio de Janeiro, nos termos do artigo 45, §§ 2º e 5º, da Constituição Estadual, promulga a Lei n.º 41, de 12 de maio de 1976, oriunda do Projeto de Lei n.º 183, de 1975:
 
 **LEI Nº 41, DE 12 DE MAIO DE 1976.**
 
-<table> <tr><td><strong>AUTORIZA O PODER EXECUTIVO MUNICIPAL A CRIAR UMA ESCOLA PARA CRIANÇAS EXCEPCIONAIS, EM SANTA CRUZ, MUNICÍPIO DO RIO.</strong></td></tr> </table>
+**AUTORIZA O PODER EXECUTIVO MUNICIPAL A CRIAR UMA ESCOLA PARA CRIANÇAS EXCEPCIONAIS, EM SANTA CRUZ, MUNICÍPIO DO RIO.**
 
 **Art. 1º** - Fica a Prefeitura do Município do Rio de Janeiro autorizada a criar uma escola para crianças excepcionais, em Santa Cruz, jurisdição da XIXª Região Administrativa, no terreno de propriedade municipal, sito à Rua Felipe Cardoso, n.º 750.
 

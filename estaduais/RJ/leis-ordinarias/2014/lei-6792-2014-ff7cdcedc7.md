@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 6792/2014
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  6792/2014</td><td><br> <strong> Data da Lei</strong></td><td><br>  28/05/2014</td></tr> </table>
+**LEI Nº 6792 DE 28 DE MAIO DE 2014.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 6792 DE 28 DE MAIO DE 2014.**
-
-<table> <tr><td><strong>DECLARA A ORAÇÃO COMO PATRIMÔNIO IMATERIAL DO ESTADO DO RIO DE JANEIRO.</strong></td></tr> </table>
+**DECLARA A ORAÇÃO COMO PATRIMÔNIO IMATERIAL DO ESTADO DO RIO DE JANEIRO.**
 
 **O GOVERNADOR DO ESTADO DO RIO DE JANEIRO**<br>
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:

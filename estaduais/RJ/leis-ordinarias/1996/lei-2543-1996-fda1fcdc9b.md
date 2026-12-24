@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 2543/1996
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  2543/1996</td><td><br> <strong> Data da Lei</strong></td><td><br>  26/04/1996</td></tr> </table>
+**LEI Nº 2543, DE 26 DE ABRIL DE 1996.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 2543, DE 26 DE ABRIL DE 1996.**
-
-<table> <tr><td><strong>ALTERA A </strong><strong>LEI  Nº</strong><sup>  </sup><strong>2.339  DE  10  DE OUTUBRO DE 1994</strong></td></tr> </table>
+<table> <tr><td><strong>ALTERA A </strong><strong>LEI Nº</strong><sup> </sup><strong>2.339 DE 10 DE OUTUBRO DE 1994</strong></td></tr> </table>
 
 **O Governador do Estado do Rio de Janeiro, em exercício.**<br>
 Faço saber que a Assembléia Legislativa da Estada do Ria de Janeiro decreta e eu sanciono a seguinte Lei:

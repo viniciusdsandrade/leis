@@ -14,11 +14,9 @@ baixado_em: 2026-12-23
 ---
 # Lei Ordinária nº 7072/2015
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  7072/2015</td><td><br> <strong> Data da Lei</strong></td><td><br>  05/10/2015</td></tr> </table>
+**LEI Nº 7072 DE 05 DE OUTUBRO 2015.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 7072 DE 05 DE OUTUBRO 2015.**
-
-<table> <tr><td><strong>RECONHECE, EM FAVOR DOS MEMBROS DO MINISTÉRIO PÚBLICO, O DIREITO AO DESLIGAMENTO DO FUNDO DE RESERVA INSTITUÍDO PELA LEI Nº 7.301/1973, DO ANTIGO ESTADO DO RIO DE JANEIRO.</strong></td></tr> </table>
+**RECONHECE, EM FAVOR DOS MEMBROS DO MINISTÉRIO PÚBLICO, O DIREITO AO DESLIGAMENTO DO FUNDO DE RESERVA INSTITUÍDO PELA LEI Nº 7.301/1973, DO ANTIGO ESTADO DO RIO DE JANEIRO.**
 
 **O GOVERNADOR DO ESTADO DO RIO DE JANEIRO**  
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:

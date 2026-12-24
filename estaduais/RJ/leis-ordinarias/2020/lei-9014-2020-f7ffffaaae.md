@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 9014/2020
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  9014/2020</td><td><br> <strong> Data da Lei</strong></td><td><br>  18/09/2020</td></tr> </table>
+**LEI Nº 9.014 DE 18 DE SETEMBRO DE 2020.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 9.014 DE 18 DE SETEMBRO DE 2020.**
-
-<table> <tr><td><strong>DISPÕE SOBRE A COMUNICAÇÃO DE OCORRÊNCIAS OU DE INDÍCIOS DE VIOLÊNCIA DOMÉSTICA E FAMILIAR NAS DEPENDÊNCIAS DE CONDOMÍNIOS RESIDENCIAIS, NA FORMA QUE MENCIONA.</strong></td></tr> </table>
+**DISPÕE SOBRE A COMUNICAÇÃO DE OCORRÊNCIAS OU DE INDÍCIOS DE VIOLÊNCIA DOMÉSTICA E FAMILIAR NAS DEPENDÊNCIAS DE CONDOMÍNIOS RESIDENCIAIS, NA FORMA QUE MENCIONA.**
 
 **GOVERNADOR DO ESTADO DO RIO DE JANEIRO**<br>
 Faço saber que a Assembleia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:
@@ -32,7 +30,6 @@ Faço saber que a Assembleia Legislativa do Estado do Rio de Janeiro decreta e e
 **Art. 3º** Fica autorizada a criação de meios de comunicação interna pelos condomínios, com vistas ao recebimento de denúncias sobre violência doméstica ocorrida nas dependências de suas unidades ou de suas áreas coletivas, garantido, quando necessário ou solicitado, o anonimato do condômino que fizer a notificação do fato à autoridade condominial.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
-
 
 Rio de Janeiro, em 18 de setembro de 2020.
 

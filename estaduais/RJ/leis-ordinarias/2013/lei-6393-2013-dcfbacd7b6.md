@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 6393/2013
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  6393/2013</td><td><br> <strong> Data da Lei</strong></td><td><br>  16/01/2013</td></tr> </table>
+**LEI Nº 6393, DE 16 DE JANEIRO DE 2013.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 6393, DE 16 DE JANEIRO DE 2013.**
-
-<table> <tr><td><strong>DISPÕE SOBRE O PROGRAMA DE ATENDIMENTO VOLUNTÁRIO AOS ALUNOS  COM DEFICIÊNCIA NO APRENDIZADO ESCOLAR.</strong></td></tr> </table>
+**DISPÕE SOBRE O PROGRAMA DE ATENDIMENTO VOLUNTÁRIO AOS ALUNOS COM DEFICIÊNCIA NO APRENDIZADO ESCOLAR.**
 
 O GOVERNADOR DO ESTADO DO RIO DE JANEIRO<br>
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:

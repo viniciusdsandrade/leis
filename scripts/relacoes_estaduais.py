@@ -34,10 +34,12 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 MESES = {m: i for i, m in enumerate("janeiro fevereiro marco abril maio junho julho agosto setembro outubro novembro dezembro".split(), 1)}
-PASTAS = {"lei complementar": ("leis-complementares",), "lei delegada": ("leis-delegadas",), "decreto-lei": ("decretos-lei",), "decreto legislativo": ("decretos-legislativos",),
+PASTAS = {"lei complementar": ("leis-complementares", "decretos-lei-complementares"), "lei delegada": ("leis-delegadas",), "decreto-lei": ("decretos-lei",), "decreto legislativo": ("decretos-legislativos",),
           "emenda constitucional": ("emendas-constitucionais",), "lei promulgada": ("leis-promulgadas", "leis-ordinarias"), "lei": ("leis-ordinarias", "leis-promulgadas"),
           "decreto": ("decretos", "decretos-nao-numerados"), "resolucao": ("resolucoes",), "portaria": ("portarias",), "instrucao normativa": ("instrucoes-normativas",),
           "deliberacao": ("deliberacoes",)}
+# Em Santa Catarina a lei promulgada pela Assembleia segue a numeração das outras: o número e o ano bastam para achá-la. No Amazonas ela tem a sua.
+MESMA_SERIE = {("SC", "lei"): 2}
 POR_ORGAO = {"portaria", "resolucao", "instrucao normativa", "deliberacao"}
 VERBOS = (("revoga", r"revogam?(?:-se)?"),
           ("acrescenta", r"acrescentam?(?:-se)?|acrescem?|acresc[ei]a?|adicionam?|incluem?|inclui|inserem?|adita"),
@@ -350,7 +352,9 @@ def tipo_citado(tipo):
     return "emenda constitucional" if t.startswith("emenda") else "decreto-lei" if re.fullmatch(r"decreto ?- ?lei", t) else "lei" if t.startswith("lei ordinaria") else t
 
 
-CORRIGENDA = re.compile(r"\b(?:corrigenda|errata)\b", re.I)
+# O cadastro que não é o ato: a correção da publicação e a parte vetada que a Assembleia promulgou depois.
+CORRIGENDA = re.compile(r"\b(?:corrigenda|errata|retifica[çc][ãa]o)\b|\bonde se l[êeé]\b|\b(?:partes?|dispositivos?|textos?)\s+vetad[oa]s?\b|\bvetad[oa]s?\s+pel[oa]\b[^.;]{0,80}\bmantid[oa]s?\b", re.I)
+TITULO_E_AVISO = re.compile(r"\A\s*# [^\n]*\n+(?:> [^\n]*\n+)*")
 
 
 def sequencias(texto):
@@ -401,9 +405,11 @@ class Indice:
         chave = tuple(caminhos)
         if chave not in self.lidas:
             textos = {c: self.texto(c) for c in caminhos}
-            atos = [c for c in caminhos if not CORRIGENDA.search(textos[c][:700])] or caminhos
-            seq = [sequencias(textos[c]) for c in atos]
-            iguais = all(sum((a & b).values()) >= 0.6 * sum((a | b).values()) for i, a in enumerate(seq) for b in seq[:i])
+            atos = [c for c in caminhos if not CORRIGENDA.search(TITULO_E_AVISO.sub("", textos[c])[:900])] or caminhos
+            # A republicação pode mudar muito o texto, mas abre com a mesma epígrafe, ementa e preâmbulo. Só o número e a data não bastam: São Paulo
+            # cadastra sem a letra o 19.347 e o 19.347-A.
+            aberturas = [sequencias(TITULO_E_AVISO.sub("", textos[c])[:900]) for c in atos]
+            iguais = any(all(sum((a & b).values()) >= 0.6 * sum((a | b).values()) for i, a in enumerate(partes) for b in partes[:i]) for partes in (aberturas, [sequencias(textos[c]) for c in atos]))
             self.lidas[chave] = atos if iguais else []
         return self.lidas[chave]
 
@@ -421,7 +427,7 @@ class Indice:
                 return achadas
         if data and tipo in POR_ORGAO:  # cada órgão tem a sua numeração: a do mesmo número e outra data pode ser de outro
             return []
-        for pasta in PASTAS[tipo][:1]:
+        for pasta in PASTAS[tipo][:MESMA_SERIE.get((uf, tipo), 1)]:
             if ano and (achadas := escolher(self.pelo_ano.get((uf, pasta, numero, ano), [""]), True)) and achadas != [""]:
                 return achadas
         return []

@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 9795/2022
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  9795/2022</td><td><br> <strong> Data da Lei</strong></td><td><br>  14/07/2022</td></tr> </table>
+**LEI Nº 9795, DE 14 DE JULHO DE 2022.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 9795, DE 14 DE JULHO DE 2022.**
-
-<table> <tr><td><strong>DECLARA PATRIMÔNIO CULTURAL IMATERIAL DO ESTADO DO RIO DE JANEIRO A FESTA DA FOGUEIRA EM LOUVOR A SÃO JOÃO, DO MUNICÍPIO DE PARAÍBA DO SUL E DÁ OUTRAS PROVIDÊNCIAS.</strong></td></tr> </table>
+**DECLARA PATRIMÔNIO CULTURAL IMATERIAL DO ESTADO DO RIO DE JANEIRO A FESTA DA FOGUEIRA EM LOUVOR A SÃO JOÃO, DO MUNICÍPIO DE PARAÍBA DO SUL E DÁ OUTRAS PROVIDÊNCIAS.**
 
 **GOVERNADOR DO ESTADO DO RIO DE JANEIRO**<br>
 Faço saber que a Assembleia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:
@@ -26,7 +24,6 @@ Faço saber que a Assembleia Legislativa do Estado do Rio de Janeiro decreta e e
 **Art. 1º** Fica declarada como patrimônio cultural de natureza imaterial do Estado do Rio de Janeiro a Festa da Fogueira em louvor a São João, realizada anualmente entre os dias 23 e 24 de junho, no município de Paraíba do Sul.
 
 **Art. 2º** Autoriza ao Poder Público celebrar convênios com entidades vinculadas à cultura, ao turismo, ao lazer e à economia criativa com a finalidade de assegurar a história e fomentar o conhecimento e a apreciação da manifestação cultural conhecida como Festa da Fogueira em louvor a São João, ampliando o desenvolvimento econômico.
-
 
 Rio de Janeiro, 14 de julho de 2022.
 

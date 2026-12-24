@@ -14,15 +14,11 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 4585/2005
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  4585/2005</td><td><br> <strong> Data da Lei</strong></td><td><br>  09/08/2005</td></tr> </table>
-
-**Texto da Lei [ Em Vigor ]**
-
 O Presidente da Assembléia Legislativa do Estado do Rio de Janeiro, em conformidade com o que dispõe o § 5º combinado com o § 7º do artigo 115 da Constituição Estadual, promulga a Lei nº 4.585, de 09 de agosto de 2005, oriunda do Projeto de Lei nº 2.495, de 2001.
 
 **LEI Nº 4.585, DE 09 DE AGOSTO DE 2005.**
 
-<table> <tr><td><strong>DISPÕE SOBRE O FORNECIMENTO DE MATERIAL DIDÁTICO, NA FORMA QUE MENCIONA.</strong></td></tr> </table>
+**DISPÕE SOBRE O FORNECIMENTO DE MATERIAL DIDÁTICO, NA FORMA QUE MENCIONA.**
 
 **A ASSEMBLÉIA LEGISLATIVA DO ESTADO DO RIO DE JANEIRO**
 

@@ -5,6 +5,7 @@ tipo: "Lei Complementar"
 numero: "5"
 data: 1976-10-06
 ementa: "DISPÕE SOBRE A ORGANIZAÇÃO DO MINISTÉRIO PÚBLICO ESTADUAL JUNTO AO PODER JUDICIÁRIO, ESTABELECE O REGIME JURÍDICO DE SEUS MEMBROS E DÁ OUTRAS PROVIDÊNCIAS."
+revogada_por: "Lei Complementar 28/82"
 situacao: "Revogado"
 revogada: true
 versao_texto: "texto da base de legislação da ALERJ"
@@ -14,11 +15,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Complementar nº 5/1976
 
-<table> <tr><td><br> <strong> Lei Complementar nº</strong></td><td><br>  5/1976</td><td><br> <strong> Data da promulgação</strong></td><td><br>  06/10/1976</td></tr> </table>
+**LEI COMPLEMENTAR Nº 5, DE 06 DE OUTUBRO DE 1976.**
 
-**Texto da Lei Complementar [ Revogado ] LEI COMPLEMENTAR Nº 5, DE 06 DE OUTUBRO DE 1976.**
-
-<table> <tr><td><strong>DISPÕE SOBRE A ORGANIZAÇÃO DO MINISTÉRIO PÚBLICO ESTADUAL JUNTO AO PODER JUDICIÁRIO, ESTABELECE O REGIME JURÍDICO DE SEUS MEMBROS E DÁ OUTRAS PROVIDÊNCIAS.</strong></td></tr> </table>
+**DISPÕE SOBRE A ORGANIZAÇÃO DO MINISTÉRIO PÚBLICO ESTADUAL JUNTO AO PODER JUDICIÁRIO, ESTABELECE O REGIME JURÍDICO DE SEUS MEMBROS E DÁ OUTRAS PROVIDÊNCIAS.**
 
 **O GOVERNADOR DO ESTADO DO RIO DE JANEIRO,**<br>
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte lei complementar:
@@ -1623,18 +1622,18 @@ Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e 
 
 Rio de Janeiro, 6 de outubro de 1976.
 
-
 **FLORIANO FARIA LIMA Laudo de Almeida Camargo Ilmar Penna Marinho Júnior**
 
 Projeto de Lei Complementar nº 10/76 (Mensagem nº 38/76<br>
 Autoria : Poder Executivo<br>
 Data de Publicação: 08/10/76
 
-<table> <tr><td><br> <strong>Projeto de Lei </strong><br> <strong>Complementar nº</strong></td><td><br>  10/76</td><td><br>  <strong>Mensagem nº</strong></td><td><br>  38/76</td></tr>  <tr><td><br> <strong> Autoria</strong></td><td><br>   PODER EXECUTIVO</td><td><br> </td><td><br> </td></tr>  <tr><td><br> <strong>Data de publicação</strong></td><td><br>  08/10/1976</td><td><br> <strong> Data Publ. partes vetadas</strong></td><td><br>  </td></tr> </table>
+| **Projeto de Lei**<br>**Complementar nº** | 10/76 | **Mensagem nº** | 38/76 |
+| --- | --- | --- | --- |
+| **Autoria** | PODER EXECUTIVO |  |  |
+| **Data de publicação** | 08/10/1976 | **Data Publ. partes vetadas** |  |
 
 **Assunto:**<br>
 Ministério Público
 
 <table> <tr><td> <ul><strong>Alterações</strong></ul> </td><td> <ul>Leis Complementares nºs. 12/79, 16/81 e 17/81. </ul> </td></tr> </table>
-
-<table> <tr><td><strong> Tipo de Revogação:</strong></td><td> Expressa</td></tr>  <tr><td><strong> Revogação:</strong></td><td> Lei Complementar 28/82</td></tr> </table>

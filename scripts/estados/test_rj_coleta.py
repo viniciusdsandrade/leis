@@ -54,6 +54,49 @@ class IndiceTests(unittest.TestCase):
             self.indice(linha("1", "95", "DISPÕE SOBRE"))
 
 
+class FichaTests(unittest.TestCase):
+    """A ficha que o portal põe em volta do texto sai dele e vai para o cabeçalho."""
+
+    def test_decreto_lei(self):
+        corpo = ('<table> <tr><td><br> <div><strong>Decreto-Lei nº:</strong></div></td><td><br>  2/1975</td><td><br> <strong>Data do Decreto:</strong></td><td><br>  15/03/1975</td></tr> </table>\n\n'
+                 '**Texto do Decreto-Lei [ Em Vigor ] DECRETO-LEI Nº 2 DE 15 DE MARÇO DE 1975.**\n\n**Art. 1º** Texto da lei.\n\nFLORIANO FARIA LIMA\n\n'
+                 '<table> <tr><td><strong> Área:</strong></td><td>Secretaria de Fazenda</td></tr>  <tr><td><strong> Data de publicação:</strong></td><td>15/03/1975</td></tr> </table>\n\n'
+                 '**Texto da Revogação :** revogado pelo Decreto-Lei nº 9/1975\n\n<table> <tr><td> <strong>Tipo de Revogação:</strong></td><td>Expressa</td></tr> </table>')
+        texto, ficha = rj.separa_ficha(corpo)
+        self.assertEqual(texto, "**DECRETO-LEI Nº 2 DE 15 DE MARÇO DE 1975.**\n\n**Art. 1º** Texto da lei.\n\nFLORIANO FARIA LIMA")
+        self.assertEqual(ficha, {"area": "Secretaria de Fazenda", "publicacao": "15/03/1975", "revogacao": "revogado pelo Decreto-Lei nº 9/1975", "tipo_de_revogacao": "Expressa"})
+        self.assertEqual(rj.campos_da_ficha(ficha), [("orgao", "Secretaria de Fazenda"), ("revogada_por", "revogado pelo Decreto-Lei nº 9/1975")])
+
+    def test_lei_complementar_com_observacao(self):
+        corpo = ('<table> <tr><td><br> <strong> Lei Complementar nº</strong></td><td><br>  7/1977</td><td><br> <strong> Data da promulgação</strong></td><td><br>  01/02/1977</td></tr> </table>\n\n'
+                 '**Texto da Lei Complementar [ Em Vigor ]**<br>\nLEI COMPLEMENTAR Nº 7\n\n**Art. 1º** Cargo:\n\n<table> <tr><td><strong>Cargo</strong></td><td>Autoria</td></tr> </table>\n\n'
+                 '<table> <tr><td><br> <strong>Projeto de Lei </strong><br> <strong>Complementar nº</strong></td><td><br>  3/1976</td><td><br> <strong> Autoria</strong></td><td><br> MESA</td></tr> </table>\n\n'
+                 '**OBS:** \\* Republicada no D.O.<br>\nEm 03.02.77\n\n<table> <tr><td><strong> Tipo de Revogação:</strong></td><td> Em Vigor</td></tr>  <tr><td><strong> Revogação:</strong></td><td> </td></tr> </table>')
+        texto, ficha = rj.separa_ficha(corpo)
+        self.assertTrue(texto.startswith("LEI COMPLEMENTAR Nº 7\n\n") and texto.endswith("<td>Autoria</td></tr> </table>"), texto)  # a tabela da lei fica
+        self.assertEqual(ficha, {"projeto": "3/1976", "autoria": "MESA", "obs": "Republicada no D.O. Em 03.02.77", "tipo_de_revogacao": "Em Vigor"})
+
+    def test_lista_de_atalhos(self):
+        cima = "<table> <tr><td><strong>Resolução nº</strong></td><td>362/1989</td><td><strong>Data da promulgação</strong></td><td>15/08/1989</td></tr> </table>\n\n"
+        ficha = "<table> <tr><td><strong>Autoria</strong></td><td>MESA DIRETORA</td></tr> </table>\n\n<table> <tr><td><strong>Revogação:</strong></td><td>Resolução 443/89</td></tr> </table>\n\n**Regulamentação**\n\n"
+        corpo = cima + "**Texto da Resolução [ Revogado ] RESOLUÇÃO Nº 362 DE 1989**\n\n**Art. 1º** Texto.\n\n" + ficha + "**Atalho para outros documentos**<br>\n<br>\nResolução 338/89<br>\nResolução 443/89"
+        self.assertEqual(rj.separa_ficha(corpo), ("**RESOLUÇÃO Nº 362 DE 1989**\n\n**Art. 1º** Texto.", {"autoria": "MESA DIRETORA", "revogacao": "Resolução 443/89"}))
+
+    def test_decisao_depois_da_ultima_linha(self):
+        corpo = ('<table> <tr><td><strong>Decreto Legislativo nº</strong></td><td>11/2002</td><td><strong> Data da promulgação</strong></td><td>02/05/2002</td></tr> </table>\n\n'
+                 '**Texto do Decreto Legislativo**<br>\n**DECRETO LEGISLATIVO Nº 11, DE 2002**\n\n**Art. 1º** Texto.\n\n'
+                 '<table> <tr><td><strong>Autoria</strong></td><td>FULANO</td></tr> </table>\n\n**OBS:**<br>\n\\* REPRESENTAÇÃO Nº 52/2002\n\nDecisão: procedente.\n\n'
+                 '<table> <tr><td><strong> Revogação</strong></td><td> </td></tr> </table>\n\n\\* REPRESENTAÇÃO Nº 52/2002\n\n**Decisão:** procedente.')
+        texto, ficha = rj.separa_ficha(corpo)
+        self.assertEqual(texto, "**DECRETO LEGISLATIVO Nº 11, DE 2002**\n\n**Art. 1º** Texto.")
+        self.assertEqual(ficha, {"autoria": "FULANO", "obs": "REPRESENTAÇÃO Nº 52/2002 Decisão: procedente."})
+
+    def test_ficha_em_paragrafos_e_texto_sem_ficha(self):
+        corpo = "**Lei nº**\n\n10.877/2025\n\n**Data da Lei**\n\n14/07/2025\n\n**Texto da Lei [ Em Vigor ] LEI Nº 10.877 DE 14 DE JULHO DE 2025.**\n\n**Art. 1º** Texto."
+        self.assertEqual(rj.separa_ficha(corpo), ("**LEI Nº 10.877 DE 14 DE JULHO DE 2025.**\n\n**Art. 1º** Texto.", {}))
+        self.assertEqual(rj.separa_ficha("**LEI Nº 1**\n\nArt. 1º Data da Lei."), ("**LEI Nº 1**\n\nArt. 1º Data da Lei.", {}))
+
+
 def pagina_com(*imagens, texto="LEI COMPLEMENTAR Nº 200, DE 1º DE JULHO DE 2022. Art. 1º Fica criado o fundo."):
     celulas = "".join(f"<td>{img}</td>" for img in imagens)
     return f'<a name="TOPO"></a><table><tr>{celulas}<td>{texto}</td></tr></table><a name="_Section2"></a>'

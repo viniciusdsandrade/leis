@@ -14,11 +14,9 @@ baixado_em: 2026-12-23
 ---
 # Lei Ordinária nº 3140/1998
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  3140/1998</td><td><br> <strong> Data da Lei</strong></td><td><br>  23/12/1998</td></tr> </table>
+**LEI Nº 3140, 23 DE DEZEMBRO DE 1998.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 3140, 23 DE DEZEMBRO DE 1998.**
-
-<table> <tr><td><strong>DISPÕE SOBRE AVISO DIRECIONADO ÀS PESSOAS ALÉRGICAS AOS ADITIVOS QUÍMICOS USADOS NA COMPOSIÇÃO DE MEDICAMENTOS.</strong></td></tr> </table>
+**DISPÕE SOBRE AVISO DIRECIONADO ÀS PESSOAS ALÉRGICAS AOS ADITIVOS QUÍMICOS USADOS NA COMPOSIÇÃO DE MEDICAMENTOS.**
 
 **O Governador do Estado do Rio de Janeiro,**  
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:

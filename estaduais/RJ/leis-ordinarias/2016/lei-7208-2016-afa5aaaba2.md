@@ -14,11 +14,9 @@ baixado_em: 2026-12-23
 ---
 # Lei Ordinária nº 7208/2016
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  7208/2016</td><td><br> <strong> Data da Lei</strong></td><td><br>  14/01/2016</td></tr> </table>
+**LEI Nº 7208 DE 14 DE JANEIRO 2016.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 7208 DE 14 DE JANEIRO 2016.**
-
-<table> <tr><td><strong>ALTERA O ANEXO DA LEI Nº 5.645, DE 06 DE JANEIRO DE 2010, INCLUINDO NO CALENDÁRIO OFICIAL DO ESTADO DO RIO DE JANEIRO O DIA DO PROFISIONAL DA MODA, A SER COMEMORADO ANUALMENTE NO DIA 04 DE ABRIL.</strong></td></tr> </table>
+**ALTERA O ANEXO DA LEI Nº 5.645, DE 06 DE JANEIRO DE 2010, INCLUINDO NO CALENDÁRIO OFICIAL DO ESTADO DO RIO DE JANEIRO O DIA DO PROFISIONAL DA MODA, A SER COMEMORADO ANUALMENTE NO DIA 04 DE ABRIL.**
 
 **O GOVERNADOR DO ESTADO DO RIO DE JANEIRO**  
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:

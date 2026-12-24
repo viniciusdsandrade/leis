@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 3733/2001
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  3733/2001</td><td><br> <strong> Data da Lei</strong></td><td><br>  13/12/2001</td></tr> </table>
+**LEI Nº 3733, DE 13 DE DEZEMBRO DE 2001.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 3733, DE 13 DE DEZEMBRO DE 2001.**
-
-<table> <tr><td><strong>ALTERA A LEI Nº 2657, DE 26 DE DEZEMBRO DE 1996, E DÁ OUTRAS PROVIDÊNCIAS.</strong></td></tr> </table>
+**ALTERA A LEI Nº 2657, DE 26 DE DEZEMBRO DE 1996, E DÁ OUTRAS PROVIDÊNCIAS.**
 
 **O Governador do Estado do Rio de Janeiro,**<br>
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:

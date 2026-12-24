@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 9356/2021
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  9356/2021</td><td><br> <strong> Data da Lei</strong></td><td><br>  15/07/2021</td></tr> </table>
+**LEI Nº 9356 DE 15 DE JULHO DE 2021.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 9356 DE 15 DE JULHO DE 2021.**
-
-<table> <tr><td><strong>ALTERA A LEI ESTADUAL Nº 8.769, DE 23 DE MARÇO DE 2020, E DÁ OUTRAS PROVIDÊNCIAS.</strong></td></tr> </table>
+**ALTERA A LEI ESTADUAL Nº 8.769, DE 23 DE MARÇO DE 2020, E DÁ OUTRAS PROVIDÊNCIAS.**
 
 **GOVERNADOR DO ESTADO DO RIO DE JANEIRO**<br>
 Faço saber que a Assembleia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:

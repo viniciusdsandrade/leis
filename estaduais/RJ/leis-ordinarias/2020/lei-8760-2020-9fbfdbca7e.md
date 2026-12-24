@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 8760/2020
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  8760/2020</td><td><br> <strong> Data da Lei</strong></td><td><br>  18/03/2020</td></tr> </table>
+**LEI Nº 8.760 DE 18 DE MARÇO DE 2020.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 8.760 DE 18 DE MARÇO DE 2020.**
-
-<table> <tr><td><strong>DISPÕE SOBRE A INCLUSÃO DOS NOMES DOS COMPONENTES DA DIRETORIA NO SÍTIO ELETRÔNICO DAS EMPRESAS CONCESSIONÁRIAS DE SERVIÇOS PÚBLICOS, DAS EMPRESAS CONTROLADORAS DAS CONCESSIONÁRIAS E TAMBÉM DE TELEFONE PARA INFORMAÇÕES RECLAMAÇÕES E DÚVIDAS E DÁ OUTRAS PROVIDÊNCIAS.</strong></td></tr> </table>
+**DISPÕE SOBRE A INCLUSÃO DOS NOMES DOS COMPONENTES DA DIRETORIA NO SÍTIO ELETRÔNICO DAS EMPRESAS CONCESSIONÁRIAS DE SERVIÇOS PÚBLICOS, DAS EMPRESAS CONTROLADORAS DAS CONCESSIONÁRIAS E TAMBÉM DE TELEFONE PARA INFORMAÇÕES RECLAMAÇÕES E DÚVIDAS E DÁ OUTRAS PROVIDÊNCIAS.**
 
 **O GOVERNADOR DO ESTADO DO RIO DE JANEIRO**<br>
 Faço saber que a Assembleia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:
@@ -36,8 +34,6 @@ Faço saber que a Assembleia Legislativa do Estado do Rio de Janeiro decreta e e
 **§ 2º** O valor das penas pecuniárias recebidos pelo órgão responsável do Poder Executivo será utilizado para a sua própria manutenção administrativa.
 
 **Art. 5º** Esta lei entra em vigor na data de sua publicação.
-
-
 
 Rio de Janeiro, em 18 de março de 2020.
 

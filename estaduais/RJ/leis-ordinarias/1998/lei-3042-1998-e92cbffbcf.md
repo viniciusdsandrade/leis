@@ -14,15 +14,11 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 3042/1998
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  3042/1998</td><td><br> <strong> Data da Lei</strong></td><td><br>  11/09/1998</td></tr> </table>
-
-**Texto da Lei [ Em Vigor ]**
-
 O Presidente da Assembléia Legislativa do Estado do Rio de Janeiro, em conformidade com o que dispõe o § 3º combinado com o § 7º do artigo 115 da Constituição Estadual, promulga a Lei nº, 3042 de 11 de setembro de 1998, oriunda do Projeto de Lei nº 2331, de 1998.
 
 **LEI Nº 3042, DE 11 DE SETEMBRO DE 1998.**
 
-<table> <tr><td><strong>DISPÕE SOBRE ANISTIA DE MULTAS APLICADAS POR SINALIZAÇÃO ELETRÔNICA, E DÁ OUTRAS PROVIDÊNCIAS.</strong></td></tr> </table>
+**DISPÕE SOBRE ANISTIA DE MULTAS APLICADAS POR SINALIZAÇÃO ELETRÔNICA, E DÁ OUTRAS PROVIDÊNCIAS.**
 
 **A ASSEMBLÉIA LEGISLATIVA DO ESTADO DO RIO DE JANEIRO**
 

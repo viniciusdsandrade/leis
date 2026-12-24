@@ -14,15 +14,11 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 3114/1998
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  3114/1998</td><td><br> <strong> Data da Lei</strong></td><td><br>  19/11/1998</td></tr> </table>
-
-**Texto da Lei [ Em Vigor ]**
-
 O Presidente da Assembléia Legislativa do Estado do Rio de Janeiro, em conformidade com o que dispõe o § 5º combinado com o § 7º do Artigo 115 da Constituição Estadual, promulga a Lei nº 3114, de 19 de novembro de 1998, oriunda do Projeto de Lei nº 1799, de 1997.
 
 **LEI Nº 3114, DE 19 DE NOVEMBRO DE 1998.**
 
-<table> <tr><td><strong>VEDA A COBRANÇA DE INGRESSO NAS INSTITUIÇÕES PÚBLICAS PARA OS EVENTOS CULTURAIS E DÁ OUTRAS PROVIDÊNCIAS.</strong></td></tr> </table>
+**VEDA A COBRANÇA DE INGRESSO NAS INSTITUIÇÕES PÚBLICAS PARA OS EVENTOS CULTURAIS E DÁ OUTRAS PROVIDÊNCIAS.**
 
 **A ASSEMBLÉIA LEGISLATIVA DO ESTADO DO RIO DE JANEIRO, DECRETA:**
 

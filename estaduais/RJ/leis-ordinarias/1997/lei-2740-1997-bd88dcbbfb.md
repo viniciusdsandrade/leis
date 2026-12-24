@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 2740/1997
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  2740/1997</td><td><br> <strong> Data da Lei</strong></td><td><br>  16/06/1997</td></tr> </table>
+**LEI Nº 2740, DE 16 DE JUNHO DE 1997.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 2740, DE 16 DE JUNHO DE 1997.**
-
-<table> <tr><td><strong>CONSIDERA DE UTILIDADE PÚBLICA, O INSTITUTO DE ENSINO, PESQUISA E ASSISTÊNCIA EM GINECOLOGIA DO RIO DE JANEIRO - IEPAG/RJ.</strong></td></tr> </table>
+**CONSIDERA DE UTILIDADE PÚBLICA, O INSTITUTO DE ENSINO, PESQUISA E ASSISTÊNCIA EM GINECOLOGIA DO RIO DE JANEIRO - IEPAG/RJ.**
 
 **O Governador do Estado do Rio de Janeiro,**<br>
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:
