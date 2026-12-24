@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1022"
 data: 1992-01-21
 ementa: "\"INSTITUI O SISTEMA ESTADUAL DE MEIO AMBIENTE, CIÊNCIA E TECNOLOGIA E O CONSELHO ESTADUAL DE MEIO AMBIENTE, CIÊNCIA E TECNOLOGIA E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Modificada pelas Leis nº 1.643, de 28 de Abril de 2005; 2.308, de 22 de Outubro de 2010; 3.595, de 20 de Dezembro de 2019."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/2664"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/458"

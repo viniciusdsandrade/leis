@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1072"
 data: 1992-12-30
 ementa: "\"ALTERA E CONSOLIDA A COBRANÇA DE EXPEDIENTE E CRIA A TAXA DE SEGURANÇA PÚBLICA E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Revogada pela Lei Complementar nº 56, de 10 de Julho de 1997."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/2783"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1348"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1033"
 data: 1992-04-28
 ementa: "\"CRIA O MUNICÍPIO DE PORTO WALTER, DESMEMBRADO DO MUNICÍPIO DE CRUZEIRO DO SUL E FIXA SEUS LIMITES.\""
+situacao: "Modificada pelas Leis nº 1.068, de 09 de Dezembro de 1992; 1.549, de 29 de Janeiro de 2004; 1.585, de 04 de Agosto de 2004."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/2678"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/469"

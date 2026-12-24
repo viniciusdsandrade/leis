@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1160"
 data: 1995-07-19
 ementa: "“INSTITUI O HORÁRIO LEGISLATIVO NA RÁDIO DIFUSORA ACREANA, COM O TEMPO DE DEZ MINUTOS DE DURAÇÃO.”"
+situacao: "Revogada pela Lei nº 1.493, de 26 de Maio de 2003."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3199"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/417"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1702"
 data: 2006-01-26
 ementa: "“DISPÕE SOBRE A REESTRUTURAÇÃO DO GRUPO DE TRIBUTAÇÃO E FISCO DA SECRETARIA DE ESTADO DA FAZENDA E GESTÃO PÚBLICA - SEFAZ.”"
+situacao: "Revogada pela Lei nº 4.294, de 27 de Dezembro de 2023."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1741"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1901"

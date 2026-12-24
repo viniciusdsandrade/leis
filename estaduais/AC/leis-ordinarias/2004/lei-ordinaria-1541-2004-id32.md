@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1541"
 data: 2004-01-29
 ementa: "“ALTERA A LEI N. 1.034, DE 28 DE ABRIL DE 1992, QUE CRIOU O MUNICÍPIO DE JORDÃO.\""
+situacao: "Revogada pela Lei nº 1.586, de 04 de Agosto de 2004."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1090"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/32"

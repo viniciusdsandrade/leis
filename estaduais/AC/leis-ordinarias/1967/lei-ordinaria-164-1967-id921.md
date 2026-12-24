@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "164"
 data: 1967-12-18
 ementa: "“DISPÕE SOBRE O QUADRO DE PESSOAL - PARTE PERMANENTE DA AUDITORIA GERAL DE CONTAS DO ESTADO E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 636, de 06 de Dezembro de 1977."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/817"
 versao_texto: "original (arquivo anexado ao SAPL)"
 imagens_nao_transcritas: "organograma do anexo do .doc da fonte, desenhado com formas e caixas de texto: as palavras das caixas estão no fim deste arquivo, sem o desenho"
 publicacao: ""

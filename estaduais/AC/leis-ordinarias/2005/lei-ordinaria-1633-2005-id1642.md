@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1633"
 data: 2005-03-18
 ementa: "“INSTITUI A NOVA ESTRUTURA DE VENCIMENTOS DOS INTEGRANTES DE NÍVEL SUPERIOR DA POLÍCIA CIVIL DO ESTADO DO ACRE.”"
+situacao: "Modificada pelas Leis nº 1.639, de 08 de Abril de 2005; 1.907, de 24 de Julho de 2007 e Lei Complementar nº 201, de 04 de Setembro de 2009. Revogada pela Lei nº 2.250, de 21 de Dezembro de 2009."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1633"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1642"

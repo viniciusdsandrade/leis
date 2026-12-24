@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "133"
 data: 2004-01-29
 ementa: "“TRANSFERE PARA A FUNDAÇÃO HOSPITAL ESTADUAL DO ACRE– FUNDHACRE A RESPONSABILIDADE GERENCIAL, TÉCNICA E ADMINISTRATIVA DAS UNIDADES ESPECIALIZADAS EM ATENDIMENTO À CRIANÇA E À MULHER – MATERNIDADE BÁRBARA HELIODORA E HOSPITAL DA CRIANÇA, UNIDADE HOSPITALAR MANOEL MARINHO MONTE E CENTRO ESTADUAL DE FORMAÇÃO DE PESSOAL EM SAÚDE DE FAMÍLIA – POLICLÍNICA DO TUCUMÃ; ALTERA A LEI N. 930, DE 19 DE DEZEMBRO DE 1989, QUE CRIA A FUNDHACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis Complementares nº 151, de 06 de Outubro de 2005; 428, de 16 de Fevereiro de 2023."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/678"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1723"

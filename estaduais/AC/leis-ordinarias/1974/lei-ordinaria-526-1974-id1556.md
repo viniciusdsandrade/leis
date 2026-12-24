@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "526"
 data: 1974-04-23
 ementa: "“DISPÕE SOBRE A REMUNERAÇÃO DO PESSOAL DA POLÍCIA MILITAR DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 538, de 05 de Setembro de 1974; 730, de 30 de Dezembro de 1980; 764, de 27 de Dezembro de 1982; 776, de 28 de Novembro de 1983; 1.008, de 05 de Dezembro de 1991; 1.045, de 07 de Julho de 1992. Revogada pela Lei nº 1.236, de 12 de Agosto de 1997."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3298"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1556"

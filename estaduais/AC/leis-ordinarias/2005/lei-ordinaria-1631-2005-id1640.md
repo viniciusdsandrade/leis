@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1631"
 data: 2005-03-04
 ementa: "“INSTITUI A GRATIFICAÇÃO POR RISCO DE VIDA AOS POLICIAIS MILITARES E BOMBEIROS MILITARES DE CARREIRA DO ESTADO DO ACRE.”"
+situacao: "Modificada pela Lei Complementar nº 164, de 03 de Julho de 2006."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1603"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1640"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1362"
 data: 2000-12-29
 ementa: "“REESTRUTURA O CONSELHO ESTADUAL DE EDUCAÇÃO – CEE.”"
+situacao: "Revogada pela Lei Complementar nº 162, de 20 de Junho de 2006."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1779"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/271"

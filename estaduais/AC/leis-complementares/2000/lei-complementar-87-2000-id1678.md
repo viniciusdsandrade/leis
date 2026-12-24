@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "87"
 data: 2000-07-25
 ementa: "“ACRESCENTA E RENUMERA INCISOS AOS ARTS. 13 E 14 DA LEI COMPLEMENTAR N. 67, DE 29 DE JUNHO DE 1999 E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei Complementar nº 91, de 14 de Fevereiro de 2001."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/501"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1678"

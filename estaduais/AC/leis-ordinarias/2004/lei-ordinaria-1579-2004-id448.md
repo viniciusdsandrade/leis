@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1579"
 data: 2004-07-30
 ementa: "“AUTORIZA O PODER EXECUTIVO A ALIENAR BENS IMÓVEIS DOMINICAIS, PARA FINS DE EXECUÇÃO DE PROGRAMAS HABITACIONAIS DE INTERESSE SOCIAL, ALTERA DISPOSITIVOS DA LEI N. 1.312, DE 29 DE DEZEMBRO DE 1999 E REVOGA A LEI N. 1.421, DE 18 DE DEZEMBRO DE 2001.”"
+situacao: "Modificada pelas Leis nº 1.968, de 04 de Dezembro de 2007; 2.271, de 09 de Abril de 2010; 2.278, de 07 de Julho de 2010."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1367"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/448"

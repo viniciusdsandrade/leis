@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "192"
 data: 1968-07-09
 ementa: "“CRIA A FUNDAÇÃO DO BEM ESTAR SOCIAL DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 554, de 06 de Maio de 1975."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/845"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1144"

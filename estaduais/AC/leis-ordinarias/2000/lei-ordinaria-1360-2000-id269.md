@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1360"
 data: 2000-12-29
 ementa: "“AUTORIZA O PODER EXECUTIVO A ARCAR PARCIALMENTE COM OS CUSTOS DE OPERAÇÃO DE AERONAVES DE EMPRESAS AÉREAS PRIVADAS AUTORIZADAS A OPERAR NO ESTADO DO ACRE, COM A FINALIDADE DE INTEGRAÇÃO AÉREA REGULAR AOS MUNICÍPIOS ACREANOS, NOTADAMENTE ISOLADOS, E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 1.765, de 06 de Fevereiro de 2006; 2.417, de 25 de Maio de 2011. Revogada pela Lei nº 4.738, de 17 de Dezembro de 2025."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1777"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/269"

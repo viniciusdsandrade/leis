@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "80"
 data: 1999-12-29
 ementa: "“INSTITUI O FUNDO DE DESENVOLVIMENTO DE RECURSOS HUMANOS DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 4.284, de 27 de Dezembro de 2023; 4.290, de 27 de Dezembro de 2023."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/495"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1825"

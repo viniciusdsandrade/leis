@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "975"
 data: 1991-01-04
 ementa: "\"DISPÕE SOBRE A CONCESSÃO DE ADICIONAL POR TEMPO DE SERVIÇO AOS SERVIDORES DA ADMINISTRAÇÃO DIRETA ESTADUAL E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Revogada pela Lei Complementar nº 39, de 29 de Dezembro de 1993."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/254"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/518"

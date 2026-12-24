@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "5"
 data: 1981-12-16
 ementa: "“DISPÕE SOBRE A NOVA REDAÇÃO DA LEI N. 529/74 DO ESTATUTO DO MAGISTÉRIO DE 1º E 2º GRAUS.”"
+situacao: "Modificada pelas Leis Complementares nº 10, de 04 de Dezembro de 1985; 24, de 10 de Julho de 1989."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/9"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1744"

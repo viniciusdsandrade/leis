@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "713"
 data: 1980-11-04
 ementa: "“DISPÕE SOBRE A PARIDADE DE REMUNERAÇÃO DO PESSOAL DO MAGISTÉRIO DE 1º E 2º GRAUS, VINCULADO AO SISTEMA ESTADUAL DE ENSINO E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 796, de 14 de Novembro de 1984."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/547"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1154"

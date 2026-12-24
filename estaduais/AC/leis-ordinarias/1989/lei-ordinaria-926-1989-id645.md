@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "926"
 data: 1989-12-14
 ementa: "“REAJUSTA OS SALÁRIOS DOS OCUPANTES DE CARGOS DOS GRUPOS I, II E III, DA NOVA ESTRUTURA SALARIAL DA ADMINISTRAÇÃO DIRETA, CONCEDE ABONO SALARIAL, MAJORA O SOLDO DO POLICIAL MILITAR E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 934, de 19 de Janeiro de 1990."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1568"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/645"

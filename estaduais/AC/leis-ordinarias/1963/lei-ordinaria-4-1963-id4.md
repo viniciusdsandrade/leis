@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "4"
 data: 1963-07-26
 ementa: "“ESTRUTURA O SISTEMA ADMINISTRATIVO DO ESTADO.”"
+situacao: "Modificada pelas Leis nº 134, de 29 de Novembro de 1967; 157, de 15 de Dezembro de 1967; 167, de 18 de Dezembro de 1967; 202, de 27 de Setembro de 1968; 208, de 24 de Outubro de 1968; 249, de 06 de Dezembro de 1968; 279, de 13 de Agosto de 1969; 289, de 07 de Outubro de 1969; 310, de 05 de Dezembro de 1969; 439, de 08 de Julho de 1971; 447, de 16 de Setembro de 1971; 475, de 10 de Julho de 1972; 517, de 04 de Dezembro de 1973; 522, de 29 de Março de 1974; 679, de 11 de Setembro de 1979; 854, de 24 de Outubro de 1986."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/608"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/4"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1245"
 data: 1997-11-14
 ementa: "“AUTORIZA O PODER EXECUTIVO A ADQUIRIR IMÓVEIS QUE ESPECIFICA E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 1.247, de 04 de Dezembro de 1997."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/693"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/309"

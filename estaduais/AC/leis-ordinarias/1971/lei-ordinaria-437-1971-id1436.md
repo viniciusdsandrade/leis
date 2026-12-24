@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "437"
 data: 1971-06-04
 ementa: "“ALTERA A LEI N. 51, DE 7 DE DEZEMBRO DE 1965, QUE CRIOU O FUNDO DE EXPANSÃO AGROPECUÁRIO DO ESTADO DO ACRE.”"
+situacao: "Revogada pela Lei nº 565, de 30 de Setembro de 1975."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1975"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1436"

@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "35"
 data: 1991-12-18
 ementa: "“ESTABELECE REQUISITOS PARA CRIAÇÃO, INCORPORAÇÃO, DESMEMBRAMENTO E FUSÃO DE MUNICÍPIOS E A CRIAÇÃO E EXTINÇÃO DE DISTRITOS MUNICIPAIS NO ESTADO DO ACRE.”"
+situacao: "Modificada pela Lei Complementar nº 132, de 29 de Janeiro de 2004."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/106"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1763"

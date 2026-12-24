@@ -1,34 +1,57 @@
 ---
-titulo: "Lei Ordinária nº 1.914, de 03 de agosto de 2007"
+titulo: "Lei nº 1.914, de 03/08/2007"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1914"
 data: 2007-08-03
-ementa: "\"MODIFICA OS ANEXOS VI E XIII DA LEI N. 1.566, DE 4 DE JUNHO DE 2004.\""
-versao_texto: "original (arquivo anexado ao SAPL)"
-publicacao: ""
-fonte: "https://sapl.al.ac.leg.br/norma/3371"
-arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2007/3371/3371_texto_integral.pdf"
-baixado_em: 2026-10-13
+ementa: "Modifica os Anexos VI e XIII da Lei n. 1.566, de 4 de junho de 2004."
+revogada: null
+publicacao: "DOE de 20/08/2007"
+versao_texto: "LEGIS/AC, modo Padrão"
+fonte: "https://legis.ac.gov.br/detalhar/3428"
+id_fonte: "LEGIS-AC:3428"
+observacao_fonte: "A Assembleia tem o ato escaneado: https://sapl.al.ac.leg.br/norma/3371"
+baixado_em: 2026-12-24
 ---
-# Lei Ordinária nº 1.914, de 03 de agosto de 2007
+# Lei nº 1.914, de 03/08/2007
 
-> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+**LEI Nº 1.914, DE 03 DE AGOSTO DE 2007**
 
-ASSEMBLEIA LEGISLATIVA
+Modifica os Anexos VI e XIII da Lei n. 1.566, de 4 de junho de 2004.
 
-LEI N. 1.914, DE 3 DE AGOSTO DE 2007 "Modifica os Anexos VI e XIII da Lei n. 1.566, de 4 de junho de 2004."
+**O PRESIDENTE DO PODER LEGISLATIVO DO ESTADO DO ACRE,** com fulcro no art. 58, §§ 3º e 8º da Constituição Estadual c/c o art. 15, § 1º, X do Regimento Interno da Assembléia Legislativa do Estado do Acre, promulga o seguinte:
 
-O PRESIDENTE DO PODER LEGISLATIVO DO ESTADO DO ACRE, com fulcro no art. 58, §§ 3° e 8° da Constituição Estadual c/c o art. 15, § 1°, X do Regimento Interno da Assembléia Legislativa do Estado do Acre, promulga o seguinte:
+**Art. 1º** O Anexo VI e XIII da Lei n. 1.566, de 4 de junho de 2007, passa a vigorar com a seguinte alteração:
 
-**Art. 1°** O Anexo VI e XIII da Lei n. 1.566, de 4 de junho de 2007, passa a vigorar com a seguinte alteração:
+## ANEXO VI — QUADRO DE PROVIMENTO EM COMISSÃO
 
-ANEXO VI QUADRO DE PROVIMENTO EM COMISSÃO CARGOS DE DIREÇÃO E ASSESSORAMENTO SUPERIOR QUANTIFICAÇÃO E VALOR DA REMUNERAÇÃO DOS CARGOS DE DIREÇÃO E ASSESSORAMENTO SUPERIOR SÍMBOLO DENOMINAÇÃO VALOR DA QUANTITATIVO REMUNERAÇÃO R$ .... CARGOS DE DIREÇÃO E ASSESSORAMENTO DAS - 3
+**CARGOS DE DIREÇÃO E ASSESSORAMENTO SUPERIOR**
 
-3.000,0ął SUPERIOR ...
+**QUANTIFICAÇÃO E VALOR DA REMUNERAÇÃO DOS CARGOS DE DIREÇÃO E ASSESSORAMENTO SUPERIOR**
 
-ANEXO XIII UNIDADES QUE COMPÕE A ASSEMBLÉIA LEGISLATIVA 18 - Escola do Legislativo .... 18.6 - Coordenadoria de Projetos Especiais DAS 3 18.7 - Coordenadoria de Projetos Especiais DAS 3 Radiodifusão Sonora e Coordenadoria 18.8 DAS 3 de Geral Imagens
+<table>
+<tr><td>DENOMINAÇÃO</td><td>SÍMBOLO</td><td>VALOR DA REMUNERAÇÃO R$</td><td>QUANTITATIVO</td></tr>
+<tr><td rowspan="3"><strong>CARGOS DE DIREÇÃO E ASSESSORAMENTO SUPERIOR</strong></td><td>...</td><td></td><td></td></tr>
+<tr><td>DAS – 3</td><td>3.000,00</td><td>24</td></tr>
+<tr><td>...</td><td></td><td></td></tr>
+</table>
 
-ASSEMBLÉIA LEGISLATIVA
+## ANEXO XIII — UNIDADES QUE COMPÕE A ASSEMBLÉIA LEGISLATIVA
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicação. Rio Branco, 3 de agosto de 2007, 119° da República, 105° do Tratado de Petrópolis e 46° do Estado do Acre. тива Deputado EDVALDO MAGALHÃES Presidente da Assembléia Legislativa do Estado do Acre
+| **...** |  |
+| --- | --- |
+| **18 – Escola do Legislativo** |  |
+| ... |  |
+| 18.6 – Coordenadoria de Projetos Especiais | DAS 3 |
+| 18.7 – Coordenadoria de Projetos Especiais | DAS 3 |
+| 18.8 – Coordenadoria Geral de Radiodifusão Sonora e de Imagens | DAS 3 |
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+Rio Branco, 3 de agosto de 2007, 119º da República, 105º do Tratado de Petrópolis e 46º do Estado do Acre.
+
+**Deputado EDVALDO MAGALHÃES**
+
+Presidente da Assembléia Legislativa do Estado do Acre
+
+Este texto não substitui o publicado no DOE de 20/08/2007.

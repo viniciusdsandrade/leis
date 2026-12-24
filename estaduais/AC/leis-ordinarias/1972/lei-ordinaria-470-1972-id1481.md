@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "470"
 data: 1972-06-21
 ementa: "\"AUTORIZA O PODER EXECUTIVO A DOAR AO INPS O TERRENO QUE ESPECIFICA E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Revogada pela Lei nº 497, de 01 de Junho de 1973."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/2424"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1481"

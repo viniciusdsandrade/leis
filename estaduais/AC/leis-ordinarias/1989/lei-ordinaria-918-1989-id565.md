@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "918"
 data: 1989-09-14
 ementa: "“INSTITUI O QUADRO GERAL DE PESSOAL DA ADMINISTRAÇÃO DIRETA DO PODER EXECUTIVO, DISPÕE SOBRE O SEU RESPECTIVO SISTEMA DE CLASSIFICAÇÃO DE CARGOS E A CORRESPONDENTE ESTRUTURA SALARIAL E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 919, de 28 de Setembro de 1989; 971, de 04 de Janeiro de 1991; 1.038, de 21 de Janeiro de 1992; 1.384, de 24 de Maio de 2001. Revogada pela Lei nº 1.394, de 28 de Junho de 2001."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1547"
 versao_texto: "original (arquivo anexado ao SAPL); o ato recortado do arquivo, que traz também outro ato"
 publicacao: ""
 observacao_fonte: "O arquivo da fonte traz também a Lei nº 918-A, de 14 de setembro de 1989."

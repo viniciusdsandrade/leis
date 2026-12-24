@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "857"
 data: 1986-12-05
 ementa: "“CRIA O CONSELHO ESTADUAL DOS DIREITOS DA MULHER - CEDIM E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 1.396, de 11 de Julho de 2001."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1378"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1109"

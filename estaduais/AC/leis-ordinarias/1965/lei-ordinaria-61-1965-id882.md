@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "61"
 data: 1965-12-17
 ementa: "“AUTORIZA O PODER EXECUTIVO A CONSTITUIR A SOCIEDADE DE ECONOMIA MISTA COMPANHIA DE HABITAÇÃO DO ACRE.”"
+situacao: "Modificada pelas Leis nº 107, de 14 de Junho de 1967; 658, de 05 de Dezembro de 1978."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/697"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/882"

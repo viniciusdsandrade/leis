@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1120"
 data: 1994-04-19
 ementa: "\"INSTITUI GRATIFICAÇÕES PARA O QUADRO DE PESSOAL DO TRIBUNAL DE CONTAS DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Revogada pela Lei nº 1.781, de 03 de Julho de 2006."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3027"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/591"

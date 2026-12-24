@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1434"
 data: 2002-01-17
 ementa: "“INSTITUI O PLANO DE CARGOS, CARREIRA E REMUNERAÇÃO DOS SERVIDORES DA FUNDAÇÃO DE APOIO AO DESENVOLVIMENTO ECONÔMICO E SOCIAL DO ESTADO - FADES.”"
+situacao: "Modificada pelas Leis nº 2.000, de 25 de Março de 2008; 2.147, de 04 de Setembro de 2009 e Lei Complementar nº 118, de 09 de Julho de 2003."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3791"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/126"

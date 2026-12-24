@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1133"
 data: 1994-07-26
 ementa: "\"AUTORIZA O PODER EXECUTIVO A DOAR AO TRIBUNAL REGIONAL ELEITORAL DO ESTADO DO ACRE, PARA A CONSTRUÇÃO DE SUA SEDE PRÓPRIA, O IMÓVEL QUE ESPECIFICA E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Modificada pelas Leis nº 1.166, de 03 de Novembro de 1995; 1.337, de 04 de Julho de 2000."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3065"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/607"

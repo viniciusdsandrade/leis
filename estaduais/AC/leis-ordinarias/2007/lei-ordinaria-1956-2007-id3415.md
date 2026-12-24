@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1956"
 data: 2007-12-04
 ementa: "“ESTABELECE NOVO ENQUADRAMENTO E JORNADA DE TRABALHO PARA OS SERVIDORES DA SECRETARIA DE ESTADO DE SAÚDE - SESACRE.”"
+situacao: "Modificada pela Lei nº 2.110, de 31 de Dezembro de 2008 e Lei Complementar nº 199, de 23 de Julho de 2009."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3470"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/3415"

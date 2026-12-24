@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "26"
 data: 1990-01-17
 ementa: "“ACRESCENTA OS PARÁGRAFOS 3º, 4º E 5º AO ART. 5º DA LEI COMPLEMENTAR N. 23, DE 6.7.89, QUE ESTABELECE OS REQUISITOS MÍNIMOS DE POPULAÇÃO E RENDA PÚBLICA E A FORMA DE CONSULTA PRÉVIA ÀS POPULAÇÕES LOCAIS, PARA CRIAÇÃO DE NOVOS MUNICÍPIOS, DISTRITOS E SUBDISTRITOS.”"
+situacao: "Modificada pela Lei Complementar nº 35, de 18 de Dezembro de 1991."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/55"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1814"

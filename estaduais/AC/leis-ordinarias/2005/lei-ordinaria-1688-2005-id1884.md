@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1688"
 data: 2005-12-08
 ementa: "“CRIA O INSTITUTO DE PREVIDÊNCIA DO ESTADO DO ACRE – ACREPREVIDÊNCIA, COM NATUREZA JURÍDICA DE AUTARQUIA E DISPÕE SOBRE SUA ESTRUTURA, COMPETÊNCIAS E QUADRO DE PESSOAL.”"
+situacao: "Modificada pelas Leis nº 1.970, de 04 de Dezembro de 2007; 2.106, de 29 de Dezembro de 2008; 4.346, de 23 de Abril de 2024; 4.625, de 24 de Julho de 2025; 4.650, de 22 de Setembro de 2025 e Leis Complementares nº 301, de 22 de Julho de 2015; 364, de 03 de Dezembro de 2019; 428, de 16 de Fevereiro de 2023; 516, de 28 de Maio de 2026."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1726"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1884"

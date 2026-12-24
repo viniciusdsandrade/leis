@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1469"
 data: 2002-07-24
 ementa: "“AUTORIZA O PODER EXECUTIVO A DOAR A UNIÃO – MINISTÉRIO PÚBLICO FEDERAL, ÁREA DE TERRA QUE ESPECIFICA E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 1.495, de 16 de Junho de 2003."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3767"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/161"

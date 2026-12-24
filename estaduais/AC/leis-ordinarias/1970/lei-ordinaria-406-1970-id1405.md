@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "406"
 data: 1970-12-07
 ementa: "“AUTORIZA A ABERTURA DE CRÉDITOS ADICIONAIS NO TOTAL DE CR$ 32.625,52 NAS SECRETARIAS PARA ASSUNTOS DE GABINETE, PLANEJAMENTO E COORDENAÇÃO GERAL E REPRESENTAÇÃO DO GOVERNO NA GUANABARA.”"
+situacao: "Modificada pela Lei nº 413, de 18 de Dezembro de 1970."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1625"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1405"

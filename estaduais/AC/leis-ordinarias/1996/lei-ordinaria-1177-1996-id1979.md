@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1177"
 data: 1996-05-02
 ementa: "\"ALTERA A LEI N. 5, DE 4 DE DEZEMBRO DE 1963.\""
+situacao: "Revogada pela Lei nº 4.200, de 22 de Novembro de 2023."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3252"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1979"

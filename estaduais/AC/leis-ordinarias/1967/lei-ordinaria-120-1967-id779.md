@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "120"
 data: 1967-10-27
 ementa: "“AUTORIZA O PODER EXECUTIVO A DOAR UM TERRENO URBANO PERTENCENTE AO PATRIMÔNIO DO ESTADO, AO INSTITUTO NACIONAL DE PREVIDÊNCIA SOCIAL -INPS.”"
+situacao: "Modificada pela Lei nº 173, de 06 de Junho de 1968."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/776"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/779"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "428"
 data: 1971-02-24
 ementa: "“AUTORIZA O PODER EXECUTIVO A DOAR AO PROJETO RONDON UMA ÁREA DE TERRAS DE PROPRIEDADE DO ESTADO.”"
+situacao: "Revogada pela Lei nº 472, de 21 de Junho de 1972."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1949"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1427"

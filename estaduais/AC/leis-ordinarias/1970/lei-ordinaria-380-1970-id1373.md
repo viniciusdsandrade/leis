@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "380"
 data: 1970-10-22
 ementa: "“AUTORIZA O PODER EXECUTIVO A ABRIR NA SECRETARIA DO PLANEJAMENTO E COORDENAÇÃO GERAL, O CRÉDITO SUPLEMENTAR DE CR$ 8.640,00, E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 413, de 18 de Dezembro de 1970."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1583"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1373"

@@ -1,56 +1,94 @@
 ---
-titulo: "Lei Ordinária nº 2.155, de 30 de novembro de 2009"
+titulo: "Lei nº 2.155, de 30/11/2009"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "2155"
 data: 2009-11-30
-ementa: "\"ALTERA ANEXOS DAS LEIS NS. 1418, DE 24 DE OUTUBRO DE 2001, E 1704, DE 26 DE JANEIRO DE 2006.\""
-versao_texto: "original (arquivo anexado ao SAPL)"
-publicacao: ""
-fonte: "https://sapl.al.ac.leg.br/norma/3758"
-arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2009/3758/3758_texto_integral.pdf"
-baixado_em: 2026-10-13
+ementa: "Altera anexos das Leis ns. 1.418, de 24 de outubro de 2001, e 1.704, de 26 de janeiro de 2006."
+revogada: null
+publicacao: "DOE de 03/12/2009"
+versao_texto: "LEGIS/AC, modo Padrão"
+fonte: "https://legis.ac.gov.br/detalhar/307"
+id_fonte: "LEGIS-AC:307"
+observacao_fonte: "A Assembleia tem o ato escaneado: https://sapl.al.ac.leg.br/norma/3758"
+baixado_em: 2026-12-24
 ---
-# Lei Ordinária nº 2.155, de 30 de novembro de 2009
+# Lei nº 2.155, de 30/11/2009
 
-> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+**LEI Nº 2.155, DE 30 DE NOVEMBRO DE 2009**
 
-Palácio Rio Branco, em de de 200 , da Repúbli do Tratado de Petrópolis ASSEMBLÉIA LEGISLATIVA DO ESTADO DO ACRE do Estado do Acre SUBSECRETARIA DE ATIVIDADES LEGISLATIVAS Governador "Altera anexos das Leis ns. 1.418, de 24 de outubro de 2001, e 1.704, de 26 de janeiro de 2006."
+Altera anexos das Leis ns. 1.418, de 24 de outubro de 2001, e 1.704, de 26 de janeiro de 2006.
 
-O GOVERNADOR DO ESTADO DO ACRE FAÇO SABER que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
+**O GOVERNADOR DO ESTADO DO ACRE**
 
-**Art. 1°** O Anexo I, da Lei n. 1.418, de 24 de outubro de 2001, passa a vigorar com a seguinte redação: "ANEXO I DOS CARGOS: QUANTIDADE E DENOMINAÇÃO GRUPO OCUPACIONAL QUANTIDADE NOMENCLATURA servente
+**FAÇO SABER** que a Assembleia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
 
-vigia BÁSICO I desenhista projetista
+**Art. 1º** O Anexo I, da Lei n. 1.418, de 24 de outubro de 2001, passa a vigorar com a seguinte redação:
 
-motorista
+“**ANEXO I**
 
-agente administrativo técnico em gestão pública GRUPO MÉDIO secretária
+**DOS CARGOS: QUANTIDADE E DENOMINAÇÃO**
 
-técnico agroflorestal técnico em contabilidade .iạỊiNR)
+<table>
+<tr><td><strong>GRUPO OCUPACIONAL</strong></td><td><strong>QUANTIDADE</strong></td><td><strong>NOMENCLATURA</strong></td></tr>
+<tr><td rowspan="4"><strong>BÁSICO I</strong></td><td>01</td><td>servente</td></tr>
+<tr><td>02</td><td>vigia</td></tr>
+<tr><td>01</td><td>desenhista projetista</td></tr>
+<tr><td>02</td><td>motorista</td></tr>
+<tr><td rowspan="5"><strong>GRUPO MÉDIO</strong></td><td>03</td><td>agente administrativo</td></tr>
+<tr><td>39</td><td>técnico em gestão pública</td></tr>
+<tr><td>01</td><td>secretária</td></tr>
+<tr><td>12</td><td>técnico agroflorestal</td></tr>
+<tr><td>03</td><td>técnico em contabilidade</td></tr>
+</table>
 
-**Art. 2°** O Anexo III, da Lei n. 1.704, de 26 de janeiro de 2006, passa a vigorar com a seguinte redação:
+...” **(NR)**
 
-ESTADO DO ACRE ASSEMBLEIA LEGISLATIVA \*ANEXO III AUTARQUIAS QUANT ENTIDADES CARGOS DE NIVEL SUPERIOR ... Administrador
+**Art. 2º** O Anexo III, da Lei n. 1.704, de 26 de janeiro de 2006, passa a vigorar com a seguinte redação:
 
-advogado autarquico analista de geoprocessamento analista de suporte técnico Biólogo
+“**ANEXO III**
 
-cientista social Contador
+<table>
+<tr><td colspan="3"><strong>AUTARQUIAS</strong></td></tr>
+<tr><td><strong>ENTIDADES</strong></td><td><strong>CARGOS DE NÍVEL SUPERIOR</strong></td><td>QUANT</td></tr>
+<tr><td>...</td><td>...</td><td>...</td></tr>
+<tr><td rowspan="4"></td><td>administrador</td><td>2</td></tr>
+<tr><td>advogado autárquico</td><td>6</td></tr>
+<tr><td>analista de geoprocessamento</td><td>6</td></tr>
+<tr><td>analista de suporte técnico</td><td>3</td></tr>
+</table>
 
-economista
+<table>
+<tr><td rowspan="17"><strong>INSTITUTO DE MEIO AMBIENTE DO ACRE</strong></td><td>biólogo</td><td>12</td></tr>
+<tr><td>cientista social</td><td>2</td></tr>
+<tr><td>contador</td><td>1</td></tr>
+<tr><td>economista</td><td>1</td></tr>
+<tr><td>engenheiro agrícola</td><td>2</td></tr>
+<tr><td>engenheiro agrônomo</td><td>16</td></tr>
+<tr><td>engenheiro ambiental</td><td>5</td></tr>
+<tr><td>engenheiro civil</td><td>10</td></tr>
+<tr><td>engenheiro florestal</td><td>22</td></tr>
+<tr><td>engenheiro químico</td><td>2</td></tr>
+<tr><td>engenheiro sanitarista</td><td>4</td></tr>
+<tr><td>geógrafo</td><td>10</td></tr>
+<tr><td>geólogo</td><td>3</td></tr>
+<tr><td>gestor de políticas públicas</td><td>5</td></tr>
+<tr><td>historiador</td><td>1</td></tr>
+<tr><td>pedadogo</td><td>3</td></tr>
+<tr><td>tecnólogo</td><td>5</td></tr>
+<tr><td>...</td><td>...</td><td>...</td></tr>
+</table>
 
-engenheiro agricola engenheiro agrônomo
+...” **(NR)**
 
-engenheiro ambiental
+**Art. 3º** Os cargos de servente, vigia, motorista, desenhista projetista, agente administrativo, secretária, técnico em contabilidade, historiador e economista passam a integrar o quadro de cargos em extinção do Instituto de Meio Ambiente do Acre - IMAC, ficando assegurados aos servidores, todos os direitos inerentes aos demais integrantes do quadro de provimento efetivo.
 
-engenheiro civil engenheiro florestal INSTITUTO DE MEIO AMBIENTE DO ACRE
+**Art. 4º** Esta Lei entra em vigor na data de sua publicação.
 
-engenheiro quimico engenheiro sanitarista
+Rio Branco, 30 de novembro de 2009, 121º da República, 107º do Tratado de Petrópolis e 48º do Estado do Acre.
 
-geograto geologo gestor de politicas públicas
+**ARNÓBIO MARQUES DE ALMEIDA JÚNIOR**
 
-historiador pedadogo tecnólogo ạỊẠỊNR)
+Governador do Estado do Acre
 
-**Art. 3°** Os cargos de servente, vigia, motorista, desenhista projetista, agente administrativo, secretária, técnico em contabilidade, historiador e economista passam a integrar o quadro de cargos em extinção do Instituto de Meio Ambiente do Acre - IMAC, ficando assegurados aos servidores, todos os direitos inerentes aos demais integrantes do quadro de provimento efetivo.
-
-**Art. 4°** Esta Lei entra em vigor na data de sua publicação. Sala das Sessões "Deputado Francisco Cartaxo", 23 de novembro de 2009 Deputado EBVALBO MAGALHÃES Presidente Deputado TAUMATURGO LIMA Deputado 1° Secretário 2° Secretário
+Este texto não substitui o publicado no DOE de 03/12/2009.

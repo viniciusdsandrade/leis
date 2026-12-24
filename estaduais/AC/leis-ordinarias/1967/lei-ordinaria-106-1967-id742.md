@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "106"
 data: 1967-06-07
 ementa: "“AUTORIZA O PODER EXECUTIVO DOAR TERRENOS DO PATRIMÔNIO ESTADUAL, EM BRASILÉIA, AO PATRIMÔNIO DA UNIÃO - MINISTÉRIO DO EXÉRCITO PARA A INSTALAÇÃO DO 10º PELOTÃO DE FRONTEIRA.”"
+situacao: "Modificada pela Lei nº 530, de 16 de Maio de 1974."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/762"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/742"

@@ -4,7 +4,7 @@
   "pendentes": [
     {
       "path": "estaduais/AC/leis-complementares/2003/lei-complementar-116-2003-id1707.md",
-      "sha256_md": "6c1edccd3ef39bfabf3c24a1ef3086867c447c89d2fe3697ee8a354f693ee0e6",
+      "sha256_md": "79579cf33656ea742010a51ebeeee1bcbd60718ea1f0764c2d921b11b1958c1a",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O .doc da fonte traz o organograma do anexo em formas e caixas de texto: o arquivo traz as palavras das caixas, no fim, sem a hierarquia e as ligações do desenho.",
       "evidencia": {
@@ -19,7 +19,7 @@
     },
     {
       "path": "estaduais/AC/leis-complementares/2003/lei-complementar-124-2003-id1715.md",
-      "sha256_md": "465195b2b4831a1f20cddcf35b8fadb1193eff73cff619896485281ffde6fc8b",
+      "sha256_md": "292249b5728885b0f9ebf910bf386a1bd1bf415b7f63c9fd201233a13a9c8f71",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O .doc da fonte traz o organograma do anexo em formas e caixas de texto: o arquivo traz as palavras das caixas, no fim, sem a hierarquia e as ligações do desenho.",
       "evidencia": {
@@ -49,7 +49,7 @@
     },
     {
       "path": "estaduais/AC/leis-ordinarias/1967/lei-ordinaria-164-1967-id921.md",
-      "sha256_md": "fa9eabd34e0bcfaaa1bedf34bf6e85ac04dcb6ebb552393c97fd51b78df45249",
+      "sha256_md": "91dd9c1448b928eee7835a6d9cd8bbd7c1e1a8c9381dd0e5b1808cc54192bb26",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O .doc da fonte traz o organograma do anexo em formas e caixas de texto: o arquivo traz as palavras das caixas, no fim, sem a hierarquia e as ligações do desenho.",
       "evidencia": {
@@ -64,7 +64,7 @@
     },
     {
       "path": "estaduais/AC/leis-ordinarias/1986/lei-ordinaria-851-1986-id1103.md",
-      "sha256_md": "74cb45fe45e5812bd5e55373ea378e10d7bb9d8fd368ee2580464666b91c7411",
+      "sha256_md": "a5f16a2b31a4861c0be9f4847ce69ee6125e046c0aaf401ccd1992dd1b67cb4a",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O .doc da fonte traz o organograma do anexo em formas e caixas de texto: o arquivo traz as palavras das caixas, no fim, sem a hierarquia e as ligações do desenho.",
       "evidencia": {
@@ -79,7 +79,7 @@
     },
     {
       "path": "estaduais/AC/leis-ordinarias/1989/lei-ordinaria-930-1989-id649.md",
-      "sha256_md": "ebbbdce9a99a32486b6ad84020a5348ce508ebded32e3314346481b1ae636304",
+      "sha256_md": "e509ca62a2a762b7a55bfbe4562ad08e1b63d9f91cd3b4635cf4664641162542",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O .doc da fonte traz o organograma do anexo em formas e caixas de texto: o arquivo traz as palavras das caixas, no fim, sem a hierarquia e as ligações do desenho.",
       "evidencia": {
@@ -109,7 +109,7 @@
     },
     {
       "path": "estaduais/AC/leis-ordinarias/1994/lei-ordinaria-1131-1994-id605.md",
-      "sha256_md": "e34753651949b0a55c421c8787d6d386cd7fe04ba3e7e1dd45c9f16d1236e652",
+      "sha256_md": "e79849d3afc99ed78cf257d56adf2d4334640cec120a6f85e3f242d094c22c5d",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O .doc da fonte traz os organogramas dos anexos em formas e caixas de texto: o arquivo traz as palavras das caixas, no fim, sem a hierarquia e as ligações do desenho.",
       "evidencia": {
@@ -139,7 +139,7 @@
     },
     {
       "path": "estaduais/AC/leis-ordinarias/1994/lei-ordinaria-1146-1994-id620.md",
-      "sha256_md": "e51c1f771dc425f7384aaff1b6c75dd7804cdc7ade6ff2f233f196d18746a8e1",
+      "sha256_md": "88537218b8ea7ded0c3ccbf301f2c62926c138e359aa99403e49198ff25cb885",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O .doc da fonte traz o organograma do anexo em formas e caixas de texto: o arquivo traz as palavras das caixas, no fim, sem a hierarquia e as ligações do desenho.",
       "evidencia": {
@@ -169,7 +169,7 @@
     },
     {
       "path": "estaduais/AC/leis-ordinarias/1997/lei-ordinaria-1224-1997-id288.md",
-      "sha256_md": "390f75bf8fc778a53dc9aa9eff7353ac36490da4e33c58f09c0a71ea2c3f5504",
+      "sha256_md": "9a8d31736ca579275e2dcfd1346a1b2cb0379026addfeb9248ad873ea11fb187",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O .doc da fonte traz o organograma do anexo em formas e caixas de texto: o arquivo traz as palavras das caixas, no fim, sem a hierarquia e as ligações do desenho.",
       "evidencia": {
@@ -184,7 +184,7 @@
     },
     {
       "path": "estaduais/AC/leis-ordinarias/2005/lei-ordinaria-1695-2005-id1893.md",
-      "sha256_md": "1680eb6de4f75c6209511a00a86715df6e64b39b33cd1bd14827a7d2612c5881",
+      "sha256_md": "f95cebfd428770589c92266d6bba375cbbb502e1c616410f047e7f08ad339535",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O .doc da fonte traz o organograma do anexo em formas e caixas de texto: o arquivo traz as palavras das caixas, no fim, sem a hierarquia e as ligações do desenho.",
       "evidencia": {
@@ -195,6 +195,1035 @@
         "trecho": {
           "motivo_do_conversor": "caixa de texto do Word, que o textutil põe no fim do texto; conferir o documento"
         }
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-ordinarias/2022/l-3975-2022-legis5292.md",
+      "sha256_md": "630b5adada72aa6a42ba47c5bbca1286aed8e1f4fd5b69e00625f130ac0db544",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: Lei 3.785 e anexos.pdf (imagens nas páginas 8, 9, 10, 11, 12, 13, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 30, 39).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/5292",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "Lei 3.785 e anexos.pdf",
+            "url": "https://legis.ac.gov.br/anexos/5292/14ca7ec431682789174ff8eabed5fd6d_0.pdf",
+            "sha256": "45d130c8552b4b9ccbbf0e50a2a737a96de0165085770f8e8d47de78bb3c8dc1"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-ordinarias/2022/l-4075-2022-legis5476.md",
+      "sha256_md": "e544b04b354739c4e90e34c6fc308c6226c7fd649284484d805154fb49616b9f",
+      "estado": "pagina_em_imagem_sem_transcricao",
+      "motivo": "O PDF do anexo tem página só em imagem, que a transcrição não traz: ANEXO_I_compressed_compressed.pdf (imagens nas páginas 1, 2, 3, 20, 21, 22, 23, 24, 25, 26, 27, 28, 30, 31, 32, 33, 34, 35, 36, 37 e outras); ANEXO_II_compressed.pdf (imagens nas páginas 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 e outras); ANEXO_III_compressed_compressed.pdf (imagens nas páginas 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 e outras); PLOA_OCAD_2023_ANEXO_IV_compactado_compressed.pdf (imagens nas páginas 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 e outras).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/5476",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "ANEXO_I_compressed_compressed.pdf",
+            "url": "https://legis.ac.gov.br/anexos/5476/67df4fab33c641f58fa5721d320b45da_0.pdf",
+            "sha256": "e679718a8fe10bbe8c1062713dab119d7a3925b457c7bb405d811dde885ca61e"
+          },
+          {
+            "nome": "ANEXO_II_compressed.pdf",
+            "url": "https://legis.ac.gov.br/anexos/5476/724b96bcfbc834b7fd9d4561e08f86d8_0.pdf",
+            "sha256": "d81b59f9e60d4d4843adf9404393c8edbb26e0204a68901104f3a1b8dfd6e46b"
+          },
+          {
+            "nome": "ANEXO_III_compressed_compressed.pdf",
+            "url": "https://legis.ac.gov.br/anexos/5476/0551be7b4de8f71f00c10bb683eb4163_0.pdf",
+            "sha256": "8a5ed746208bf7d23cf808ff1730efa7dd3bbb14415f70b5af6af6b02d2e51d8"
+          },
+          {
+            "nome": "PLOA_OCAD_2023_ANEXO_IV_compactado_compressed.pdf",
+            "url": "https://legis.ac.gov.br/anexos/5476/b81c60002fff57c0fddfa67192e12ddf_0.pdf",
+            "sha256": "c0e64fcae6ff7e15fed5280ad3ccf4512c34cd019c2e5fdb6e4cd8dd9dd4e4e8"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-ordinarias/2025/l-4627-2025-legis6528.md",
+      "sha256_md": "3f51333d48f941144a36ab9458dceff11eac4e7984d05c1c574a9afef5d03b61",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: Lei 4.627 e anexos.pdf (imagens nas páginas 1).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/6528",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "Lei 4.627 e anexos.pdf",
+            "url": "https://legis.ac.gov.br/anexos/6528/48a70844e618f846d4d911e8e5d40f08_0.pdf",
+            "sha256": "f92cbf414b73ff27e800074cf6d7973c2896f26632a79300ebdba8933536545c"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-ordinarias/2025/l-4746-2025-legis6631.md",
+      "sha256_md": "2322bc96c6e3862536293d45741535958529377d8832fe75a5713d9dd89a86ba",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "O texto do ato está completo, e o anexo está num arquivo sem transcrição fiel: Lei 4.746.pdf (camada textual sem mapa de caracteres).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/6631",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "Lei 4.746.pdf",
+            "url": "https://legis.ac.gov.br/anexos/6631/19f10ee03713de75d9d5ea5b943fa6bd_0.pdf",
+            "sha256": "d2f9fb534ac7b5e61cbffca61cb48a1d3eca73a780e00a991565a639220c7ebc"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-ordinarias/2025/l-4753-2025-legis6698.md",
+      "sha256_md": "b09d0dbb458d79cdf8c8cce28622026a26a695b252ab04e3f1ec80373784f77f",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "O texto do ato está completo, e o anexo está num arquivo sem transcrição fiel: Lei 4.753-2025.pdf (camada textual sem mapa de caracteres).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/6698",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "Lei 4.753-2025.pdf",
+            "url": "https://legis.ac.gov.br/anexos/6698/9cc4ad267419380235c1a9d5df4fa6ba_0.pdf",
+            "sha256": "f040116280e3f6fe08931a746d8b726182efa3bc19b76487bfd6103e2a494414"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-ordinarias/2024/l-4511-2024-legis6301.md",
+      "sha256_md": "bbf5717e0ae1b7f3d6630ad1771fd439eb576604668a48d99a8748b06c4f7a79",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: Lei nº 4.511-2024.pdf (imagens nas páginas 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 e outras).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/6301",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "Lei nº 4.511-2024.pdf",
+            "url": "https://legis.ac.gov.br/anexos/6301/e3fdfcc0043fea6b2067697cd4379dfb_0.pdf",
+            "sha256": "1475b17bba3e934deff02464b1cc032f8a044d04b1a83fa0a777fc4ea3401bdf"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-ordinarias/2023/l-4144-2023-legis5699.md",
+      "sha256_md": "ede2452e7dbf97a7c726df7d737455507cfc6cd36700eb8fe6955f97de6bd0b1",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "O texto do ato está completo, e o anexo está num arquivo sem transcrição fiel: Lei 4.144 e anexos.pdf (camada textual sem mapa de caracteres).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/5699",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "Lei 4.144 e anexos.pdf",
+            "url": "https://legis.ac.gov.br/anexos/5699/47590fdc0399a9b4d76a56bcc53c7ae5_0.pdf",
+            "sha256": "22b54a3fb509de3591831c5d8f21241a7369c0657c3d52650c5086d0b6d2f67b"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-ordinarias/2023/l-4281-2023-legis5971.md",
+      "sha256_md": "484c202acbe7ba945a48726b199a6ffdf9e9308a083faca54d4c82feb2189380",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: Lei 4.281.pdf (imagens nas páginas 1, 2, 18, 23, 24, 25, 26, 29, 137, 357, 366, 367, 368, 369, 370, 371, 372, 378, 384, 421 e outras).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/5971",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "Lei 4.281.pdf",
+            "url": "https://legis.ac.gov.br/anexos/5971/751804c2e1d1e3a707b9e44eb632cbf5_0.pdf",
+            "sha256": "8a3440dc2527927fb005017b9cbee6031128f34feaea693acd437b6990af88b4"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-ordinarias/2023/l-4282-2023-legis5972.md",
+      "sha256_md": "9aed3ac0ad20f352db65b4f53cb5c830ebddb0952e7be9ff2f2d9f03bb61243c",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: Lei 4.282.pdf (imagens nas páginas 1, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26 e outras).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/5972",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "Lei 4.282.pdf",
+            "url": "https://legis.ac.gov.br/anexos/5972/df644cf5d7fdc31638c0f9a428074870_0.pdf",
+            "sha256": "b2cec8047f826089639e53c53209b7d3626ed5db9ff9a293ae4cb4a530329269"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-ordinarias/2015/l-2958-2015-legis1295.md",
+      "sha256_md": "8aeae3be9520b75c56291683f9a514038bacc86725e072797e66235ba9fa8a02",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: Lei 2.958 - pl14 - DESAFETA+ç+âO - IM+ôVEL - CIEPS.pdf (imagens nas páginas 2, 3).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/1295",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "Lei 2.958 - pl14 - DESAFETA+ç+âO - IM+ôVEL - CIEPS.pdf",
+            "url": "https://legis.ac.gov.br/anexos/1295/6ce3c83bf6a9aa846c5b6f44fde062db_0.pdf",
+            "sha256": "ca1085c3307868ec10b96b392e4c3eebbd6c80b086921c62ab8085fa93233213"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-ordinarias/2015/l-2965-2015-legis1303.md",
+      "sha256_md": "2e118b7288d77d29acfd58d97b3cc00fff41345bb60fef90cca005bb448cbf3e",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: Lei 2.965 - pl21 - Plano Estadual de Educa+º+úo.pdf (imagens nas páginas 32, 45, 46, 54, 61, 66, 73, 82, 84, 92, 93, 94, 97, 113, 118, 119).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/1303",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "Lei 2.965 - pl21 - Plano Estadual de Educa+º+úo.pdf",
+            "url": "https://legis.ac.gov.br/anexos/1303/1bd1f32c33cff7f371426c9d37c69107_0.pdf",
+            "sha256": "9e9925a4d3de5f27dd8b66c3b925816dfd2efc5516de6f3f84bf3b546c937c17"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-ordinarias/2007/lei-ordinaria-1904-2007-id3304.md",
+      "sha256_md": "a4c8116c714288d441384fb06e1dcd7ad0fc2fe5c3f975277a044a9d20b54a84",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "O texto do ato está completo, e o anexo está num arquivo sem transcrição fiel: Lei 1.904-2007 - Anexo.pdf (imagens nas páginas 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 e outras); ZEE FASE II - 1ª EDIÇÃO.pdf (camada textual sem mapa de caracteres); ZEE FASE II - 2ª EDIÇÃO.pdf (camada textual sem mapa de caracteres); ZEE FASE III - 1ª EDIÇÃO.pdf (imagens nas páginas 1, 5, 6, 7, 15, 16, 17, 19, 20, 21, 24, 25, 26, 29, 30, 31, 32, 33, 38, 44 e outras).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/3414",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "Lei 1.904-2007 - Anexo.pdf",
+            "url": "https://legis.ac.gov.br/anexos/3414/02cf3d63ac96412262214cc3d779ab9d_0.pdf",
+            "sha256": "f989b61d1bb2b25fadd23ee326d8d8a49464c2a949b737fbdf20dc290ed5b2b0"
+          },
+          {
+            "nome": "ZEE FASE II - 1ª EDIÇÃO.pdf",
+            "url": "https://legis.ac.gov.br/anexos/3414/c4d0ffde1615b4bef223f57cb41f7b58_0.pdf",
+            "sha256": "91f34c8aae98f496f9b30d55aea79b559051b0e8943772695233e9e5b2c7593b"
+          },
+          {
+            "nome": "ZEE FASE II - 2ª EDIÇÃO.pdf",
+            "url": "https://legis.ac.gov.br/anexos/3414/22fa1a26cc3422392d37df0a5ea5ce42_0.pdf",
+            "sha256": "6ef63a7d5f5878dccc35dd32ccb23f23e746c5c9f15ce2ac7b14145301d18f08"
+          },
+          {
+            "nome": "ZEE FASE III - 1ª EDIÇÃO.pdf",
+            "url": "https://legis.ac.gov.br/anexos/3414/3497a1180ae55e5f25e6d5f38032a256_0.pdf",
+            "sha256": "66d9bc4ed2e8bdfc5c2ba583f71fecac22b5448f41828eef2f367e926bf29745"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-ordinarias/2026/l-4858-2026-legis6909.md",
+      "sha256_md": "e7f5a06c7f35c6f0395dee967bc087599955bcb60bd7576d7862e7352167c8f8",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: Lei 4.858-2026.pdf (imagens nas páginas 1, 24, 31, 32, 34, 35, 37, 38, 51, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66 e outras).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/6909",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "Lei 4.858-2026.pdf",
+            "url": "https://legis.ac.gov.br/anexos/6909/a33d56e81c1572ffc4b00435be69256e_0.pdf",
+            "sha256": "d31ab1a9cd2e22ea21898e661961df8c9fd97b2628c5f3b91af0575e60ed78b4"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-ordinarias/2019/l-3488-2019-legis2255.md",
+      "sha256_md": "fe4156fd396e3f52aec02e4a5c3243d4ce2ad81456c7b51a0ad479d7f68b8e4e",
+      "estado": "pagina_em_imagem_sem_transcricao",
+      "motivo": "O PDF do anexo tem página só em imagem, que a transcrição não traz: Anexos I e II - Lei 3.488.pdf (imagens nas páginas 1, 2, 3, 4).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/2255",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "Anexos I e II - Lei 3.488.pdf",
+            "url": "https://legis.ac.gov.br/anexos/2255/edc865f23f45a6327026c17fd77c41b6_0.pdf",
+            "sha256": "caae18178ddbba07ba1943f8a4bb6390b677efa9bbf19f693b97b6f77e781ea4"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-ordinarias/2019/l-3520-2019-legis2305.md",
+      "sha256_md": "d99a09cd318068f1fc47f89e9b516409834383ccc54afd2461f32c8fc42a9d79",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: 3.520 - Anexos 1 - 7.pdf (imagens nas páginas 1, 2, 3, 4, 5, 6).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/2305",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "3.520 - Anexos 1 - 7.pdf",
+            "url": "https://legis.ac.gov.br/anexos/2305/802715cb263a0a4977de29959111bf8f_0.pdf",
+            "sha256": "ad0fb9cc96126c6e6c9dd41c40b94a6c645f0aaabbd21975600732670413854c"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-ordinarias/2019/l-3588-2019-legis2565.md",
+      "sha256_md": "90b779cf5497386e27e2788ed70f6e33c79ccea9fd719487bb44345a189874bc",
+      "estado": "pagina_em_imagem_sem_transcricao",
+      "motivo": "O PDF do anexo tem página só em imagem, que a transcrição não traz: Anexo Volume I.pdf (imagens nas páginas 1, 20, 21, 209); Anexo Volume II.pdf (imagens nas páginas 1, 261); Anexo Volume III.pdf (imagens nas páginas 1, 203, 259).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/2565",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "Anexo Volume I.pdf",
+            "url": "https://legis.ac.gov.br/anexos/2565/414a39bb4a376a2db44aa290b02976ed_0.pdf",
+            "sha256": "934b0011a26d4459aebf682096160e2862eb6cf1898d859ba470337a808ef930"
+          },
+          {
+            "nome": "Anexo Volume II.pdf",
+            "url": "https://legis.ac.gov.br/anexos/2565/dcd1977f2af2a05e72590db52a0e3f6c_0.pdf",
+            "sha256": "3e2cdf1578f3067f751de982ebcb26b522b13879a305d701cdda58ca653d6766"
+          },
+          {
+            "nome": "Anexo Volume III.pdf",
+            "url": "https://legis.ac.gov.br/anexos/2565/9027e9b100e477ce51be7dc1a9eaabd4_0.pdf",
+            "sha256": "f049c8b32b50e01f06e3943cf1093b1059b0f7b6444926a47c97ca1cce47c441"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-ordinarias/2021/l-3715-2021-legis4314.md",
+      "sha256_md": "31b81786c1936aff3b873f07b9b7236d89e27c13e44fb86cfa0221635e6cf94c",
+      "estado": "pagina_em_imagem_sem_transcricao",
+      "motivo": "O PDF do anexo tem página só em imagem, que a transcrição não traz: Lei nº 3.715 - Volume 1.pdf (imagens nas páginas 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 e outras); Lei nº 3.715 - Volume 2.pdf (imagens nas páginas 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 e outras); Lei nº 3.715 - Volume 3.pdf (imagens nas páginas 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 e outras).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/4314",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "Lei nº 3.715 - Volume 1.pdf",
+            "url": "https://legis.ac.gov.br/anexos/4314/846b2e6a69a2b253b7b85fca2f8987ea_2.pdf",
+            "sha256": "19a169b7d933836c3feb94ef7f649b1b2374a9c3b85dbcd01039c9e0a85f8f90"
+          },
+          {
+            "nome": "Lei nº 3.715 - Volume 2.pdf",
+            "url": "https://legis.ac.gov.br/anexos/4314/c517676f4c2013ee1790cddf2193f43b_0.pdf",
+            "sha256": "c8a725d87cf952499d40f36a3219e0cccb6479023e7d8c903e18dceaba2b80e9"
+          },
+          {
+            "nome": "Lei nº 3.715 - Volume 3.pdf",
+            "url": "https://legis.ac.gov.br/anexos/4314/8e5ae1ca0c60468b0309e7cbf260644c_0.pdf",
+            "sha256": "7836312d21a1f44c2305f5bb4b4faac6b212476f2dec7e6d9e57ac0fb815cf9d"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-ordinarias/2021/l-3763-2021-legis4707.md",
+      "sha256_md": "3f1b9a3effbe739229a1533aa5682ec39da519ab0e1f65b14c0ff51e5cef730a",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "O texto do ato está completo, e o anexo está num arquivo sem transcrição fiel: Anexos I, II e III - Lei Ordinária 3.763-21.pdf (camada textual sem mapa de caracteres).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/4707",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "Anexos I, II e III - Lei Ordinária 3.763-21.pdf",
+            "url": "https://legis.ac.gov.br/anexos/4707/955930e68a0ebe98ca39c4456245a872_0.pdf",
+            "sha256": "6ee7a08e3e3999a51042da0d49c0757db40513d6e812a4ecb0e75a988180f5ef"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-ordinarias/2021/l-3891-2021-legis5042.md",
+      "sha256_md": "fdf4669c4f99f8588dec71e4e09c5124960f2ea883d94f0098380e262baff797",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: Lei nº 3.891-2021.pdf (imagens nas páginas 1, 2, 3, 15, 20, 21, 22, 130, 289, 297, 298, 299, 300, 301, 302, 303, 304, 305, 311, 317 e outras).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/5042",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "Lei nº 3.891-2021.pdf",
+            "url": "https://legis.ac.gov.br/anexos/5042/d4d74da63d49de113f6aab323079f59b_0.pdf",
+            "sha256": "c94dd8d3322d52d40d355a1f84df57621c200c1bcb46f73f5dd0ffaa92a105ad"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-ordinarias/2020/l-3646-2020-legis4082.md",
+      "sha256_md": "88064b1bb0d5c986f39326f7ec18ffbf3ada1f1940a8881f1f42e5c506aa39b3",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: Acórdão - Medida Cautelar - ADI nº 1001751-06.2020.8.01.0000.pdf (imagens nas páginas 1).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/4082",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "Acórdão - Medida Cautelar - ADI nº 1001751-06.2020.8.01.0000.pdf",
+            "url": "https://legis.ac.gov.br/anexos/4082/5d7ac33d36b33a91ad90d7f2f1999714_0.pdf",
+            "sha256": "56e3423b904cbe47f086cc2361d1fc56758bac982ec8a9bfe93384955add55d8"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-ordinarias/2020/l-3679-2020-legis4193.md",
+      "sha256_md": "77599642822abdc6a10af441bda4b757fdc9783db0958957cd751a6af95f2297",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: Acórdão 1001676-30.2021.8.01.0000.pdf (imagens nas páginas 1, 8).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/4193",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "Acórdão 1001676-30.2021.8.01.0000.pdf",
+            "url": "https://legis.ac.gov.br/anexos/4193/2e881f40ad75b3b0fb4da6bb5a7dfd98_0.pdf",
+            "sha256": "8bfb8efb4031d7a5c603bfecb27c9fc22aa4efbc8c29afe61d36abe82709e05a"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-complementares/2013/lc-257-2013-legis3945.md",
+      "sha256_md": "843fad3b3bafc8822b0994b55804d37305fe62fd515138ef23c57466f0fc34c5",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: LC257 - Anexos I-III.pdf (imagens nas páginas 1, 2).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/3945",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "LC257 - Anexos I-III.pdf",
+            "url": "https://legis.ac.gov.br/anexos/3945/0b2d08dbf3fbe3cc93b67c10371af518_0.pdf",
+            "sha256": "248dbd6544658cec196121464a111085a5cff33dc62e5a45988eb7e1e2d84a1c"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-complementares/2014/lc-291-2014-legis3978.md",
+      "sha256_md": "0670a784ffae43d382b174a0463438c7b7a50ef2700f6eb266cfcf751f3003c8",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: corpo do ato (1 imagem).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/3978",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "corpo do ato",
+            "url": "http://www.legis.ac.gov.br/uploads/7a647ca695128ef02fc428b32f730eae_0.jpg",
+            "sha256": ""
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-complementares/2024/lc-462-2024-legis6028.md",
+      "sha256_md": "d21218569155483ef8b77b4ca650661551f84fe1dcd0fc895ce398bb53faa740",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: corpo do ato (1 imagem).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/6028",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "corpo do ato",
+            "url": "https://legis.ac.gov.br/uploads/ccfedf9a7912e7169d6fdedf21e2f10c_0.jpg",
+            "sha256": ""
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-complementares/2023/lc-442-2023-legis5690.md",
+      "sha256_md": "cfa299f6c336923ea605e5bf174f0fdcfa256e8e8718f3305fba02e57783ccfe",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: corpo do ato (1 imagem).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/5690",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "corpo do ato",
+            "url": "http://www.legis.ac.gov.br/uploads/5f9dab828ecc863f2585fbcc5e383354_0.jpg",
+            "sha256": ""
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/leis-complementares/2010/lc-221-2010-legis3910.md",
+      "sha256_md": "d9c47c37dde83ad6f131491475abc49c44c6e2c1633958d00bc6ec87bd9a3068",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: corpo do ato (4 imagens).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/3910",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "corpo do ato",
+            "url": "http://www.legis.ac.gov.br/uploads/041557c9d749f7637a06438fbc71cb70_0.jpg, http://www.legis.ac.gov.br/uploads/041557c9d749f7637a06438fbc71cb70_1.jpg, http://www.legis.ac.gov.br/uploads/5f9dab828ecc863f2585fbcc5e383354_0.jpg, https://legis.ac.gov.br/uploads/ccfedf9a7912e7169d6fdedf21e2f10c_0.jpg",
+            "sha256": ""
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/decretos/2022/dec-11061-2022-legis5226.md",
+      "sha256_md": "87109617b3553d32ebfe371e54c0d5de8a069f8da0ae6a052d9665a4b4f62b42",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: corpo do ato (3 imagens).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/5226",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "corpo do ato",
+            "url": "http://www.legis.ac.gov.br/uploads/9390d56eaab3d50f5a5f3e973ccdb48a_0.jpg, http://www.legis.ac.gov.br/uploads/c09e72c39149483c8ea584b2d322a94c_0.jpg, https://legis.ac.gov.br/uploads/614e3ef26c787a4c19cf4351f21c6b8b_0.jpg",
+            "sha256": ""
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/decretos/2022/dec-11066-2022-legis5235.md",
+      "sha256_md": "dbb18b584b624782ee27aed3919495168335c28a57cf1b439e2a8d5a183214fb",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: corpo do ato (3 imagens).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/5235",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "corpo do ato",
+            "url": "http://www.legis.ac.gov.br/uploads/ed45971622de63f73b20d14fabc4f003_0.jpg, http://www.legis.ac.gov.br/uploads/ed45971622de63f73b20d14fabc4f003_1.jpg, http://www.legis.ac.gov.br/uploads/ed45971622de63f73b20d14fabc4f003_2.jpg",
+            "sha256": ""
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/decretos/2022/dec-11074-2022-legis5236.md",
+      "sha256_md": "5d4acbbf6df849b64e17a6a12d28cb6234e48754d6a38680082a24e3fd686e98",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: Anexo Único - Manual de Gestão de Bens Móveis do Estado do Acre.pdf (imagens nas páginas 1, 14, 15, 16, 17).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/5236",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "Anexo Único - Manual de Gestão de Bens Móveis do Estado do Acre.pdf",
+            "url": "https://legis.ac.gov.br/anexos/5236/a14c97b0a8eab52085801009c703e1d6_0.pdf",
+            "sha256": "c64f0a085f320a78dde933da4c0c718158f6679477767b827a00b0abca1f8dc7"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/decretos/2022/dec-11099-2022-legis5311.md",
+      "sha256_md": "735d2c95ec0d941b898c78e4b2a9ea91a7645dd062a70dc62f34338ff1539b0d",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: corpo do ato (1 imagem).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/5311",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "corpo do ato",
+            "url": "http://www.legis.ac.gov.br/uploads/6539a07a51173c775680562b94ae3300_0.jpg",
+            "sha256": ""
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/decretos/2025/dec-11771-2025-legis6580.md",
+      "sha256_md": "2734a0ba60bff9700c47225f12235bb2d18fe2b5b73aeb54d01f136272735c8f",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: Decreto 11.771 - Anexo Único.pdf (imagens nas páginas 3, 5).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/6580",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "Decreto 11.771 - Anexo Único.pdf",
+            "url": "https://legis.ac.gov.br/anexos/6580/1d0c46b981a53a35d900541d9b40d30d_0.pdf",
+            "sha256": "307bf9978786da266addb0f3cab177f1efc2f3838af5caec1f057e1a12d7dcd3"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/decretos/2025/dec-11818-2025-legis6697.md",
+      "sha256_md": "5501805e4a48bc411f5aca4eb5e0b8b627e33c1c40a163c343ad2241dc19a932",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: Decreto 11.818 Anexo Único (imagens nas páginas 28, 38, 84, 89, 91, 93, 95, 97, 98, 99, 101, 102, 105, 107, 108, 110, 112, 113, 115, 117 e outras).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/6697",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "Decreto 11.818 Anexo Único",
+            "url": "https://legis.ac.gov.br/anexos/6697/e9b95cdd93a75b88012994b97c715f43_0.pdf",
+            "sha256": "ef77fd03949e2790aa122eabf0cbb775bb53c59f41670df447d6dbcf824aa19f"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/decretos/2024/dec-11393-2024-legis5933.md",
+      "sha256_md": "40c9f03c65d5e7bb165711131e7c64aa82b318bbe29c05f82cb05bef375f87ae",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: corpo do ato (1 imagem).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/5933",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "corpo do ato",
+            "url": "http://legis.ac.gov.br/uploads/18d7ef94a424fb14e2390a5929ed9acc_0.jpg",
+            "sha256": ""
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/decretos/2024/dec-11584-2024-legis6215.md",
+      "sha256_md": "eb8dd082bd65a489649b6d943d3cd83bce5ede0723ad12517e11dd389ec8df14",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: corpo do ato (1 imagem).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/6215",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "corpo do ato",
+            "url": "https://legis.ac.gov.br/uploads/b115f91d8c614e5554d94147292d1f5d_0.jpg",
+            "sha256": ""
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/decretos/2023/dec-11199-2023-legis5531.md",
+      "sha256_md": "da9d655fa22c8b8d40b35226f55941fe4c99b81c6ade3622fb9dc0c4a3becf55",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: corpo do ato (3 imagens).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/5531",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "corpo do ato",
+            "url": "http://www.legis.ac.gov.br/uploads/d12173eb913c9641b160cdc49b638a2c_0.jpg, http://www.legis.ac.gov.br/uploads/3aebd54b34a649db866056abedb46ce0_0.jpg, http://www.legis.ac.gov.br/uploads/429a52ea3e70e0140635fa14776aae75_0.jpg",
+            "sha256": ""
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/decretos/2023/dec-11241-2023-legis5600.md",
+      "sha256_md": "33bb82db9142cab6a5fa355d0cd6740924c23957739944f345782cb8e7658c19",
+      "estado": "pagina_em_imagem_sem_transcricao",
+      "motivo": "O PDF do anexo tem página só em imagem, que a transcrição não traz: Decreto 11.334 - Anexo Único (imagens nas páginas 1, 3, 4, 6, 15, 18, 20, 21, 22, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34 e outras); Decreto 11.241 - Anexo I (imagens nas páginas 15, 21, 24, 26, 27, 28, 29, 31, 32, 33, 35, 36, 37, 38, 39, 40).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/5600",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "Decreto 11.334 - Anexo Único",
+            "url": "https://legis.ac.gov.br/anexos/5600/f6645c1fe682e6a5ffcf07d0b490c4ef_0.pdf",
+            "sha256": "2ca598ca07909b5fdc0f9dd28c53c2f7d416cb6a1fa2bb991f2a6140d0b475e3"
+          },
+          {
+            "nome": "Decreto 11.241 - Anexo I",
+            "url": "https://legis.ac.gov.br/anexos/5600/f5545c1fe682e6a5ffcf07d0b490c4ef_0.pdf",
+            "sha256": "2f0648a36bed98317a64bff23eb74b90af60ff0b15ebd1e4158221fcf0f04738"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/decretos/2023/dec-11291-2023-legis5670.md",
+      "sha256_md": "768568512847ccff3500162b2d0e15e54e164d2a0a73e006ff98613745d625bf",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: Decreto 11291-2023 - Anexo I.pdf (imagens nas páginas 77).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/5670",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "Decreto 11291-2023 - Anexo I.pdf",
+            "url": "https://legis.ac.gov.br/anexos/5670/af86f1ede27866acc42393ff0a84e138_0.pdf",
+            "sha256": "a5da8a4ca023b1e5bec6c4c44a30c25c3ac74f0b654bb8b4125cc391c1d3df16"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/decretos/2023/dec-11306-2023-legis5719.md",
+      "sha256_md": "0bf1cf20adca91bbed7386c66610cec132d87cba929729dc03e74fa6280dd47d",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: corpo do ato (1 imagem).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/5719",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "corpo do ato",
+            "url": "http://www.legis.ac.gov.br/uploads/9d4c215f9343d9adbede42b1b1c3fddf_0.jpg",
+            "sha256": ""
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/decretos/2023/dec-11334-2023-legis5752.md",
+      "sha256_md": "13d7628f677a7a6b5d8d66a199f9cedd3d767fa2be0433da6c11461756ec9324",
+      "estado": "pagina_em_imagem_sem_transcricao",
+      "motivo": "O PDF do anexo tem página só em imagem, que a transcrição não traz: Decreto 11.334 - Anexo Único (imagens nas páginas 1, 3, 4, 6, 15, 18, 20, 21, 22, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34 e outras).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/5752",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "Decreto 11.334 - Anexo Único",
+            "url": "https://legis.ac.gov.br/anexos/5752/f6645c1fe682e6a5ffcf07d0b490c4ef_0.pdf",
+            "sha256": "2ca598ca07909b5fdc0f9dd28c53c2f7d416cb6a1fa2bb991f2a6140d0b475e3"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/decretos/2023/dec-11346-2023-legis5771.md",
+      "sha256_md": "728de015adaf53308854f7250a3d3290916ce9422f140fe03a66571142bb6bc6",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: corpo do ato (1 imagem).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/5771",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "corpo do ato",
+            "url": "http://www.legis.ac.gov.br/uploads/222d3c837c90ff2d5119ee170604381c_0.jpg",
+            "sha256": ""
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/decretos/2023/dec-11358-2023-legis5794.md",
+      "sha256_md": "cc59ec5cdd2e0d15ed9416626a21be2f9bc7ba449176bcfc5aaf27f58581c327",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: Decreto (2023) 11.358 - Anexos.pdf (imagens nas páginas 3, 5, 9, 12).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/5794",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "Decreto (2023) 11.358 - Anexos.pdf",
+            "url": "https://legis.ac.gov.br/anexos/5794/2cad0241b0943b03a53446a911025623_0.pdf",
+            "sha256": "bf28465a3a3addc53fb7c559b091b02a9aac2929df94be6187e67fd01ab49eeb"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/decretos/2023/dec-11368-2023-legis5809.md",
+      "sha256_md": "1db5393afc4874cfb7a9308c2881eeb13e39458f235a66fb80784dd4d69858bc",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: corpo do ato (1 imagem).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/5809",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "corpo do ato",
+            "url": "http://www.legis.ac.gov.br/uploads/3615e93d2180b42cefbb0f38c1d9de70_0.jpg",
+            "sha256": ""
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/decretos/2015/dec-1851-2015-legis4614.md",
+      "sha256_md": "ece298abd0e177fc0ab2969656ab0f77e36625f9cd5c6dc4a3686feae753a7cd",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: Anexo Único - Decreto 1.851-15.pdf (imagens nas páginas 1).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/4614",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "Anexo Único - Decreto 1.851-15.pdf",
+            "url": "https://legis.ac.gov.br/anexos/4614/fc2d4efcb97486b31d6384366e011da6_0.pdf",
+            "sha256": "1af44f80de7b1f51b6d330e5f78d87ef9c2347b07d2f15527e8ba4e50b09d0c5"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/decretos/2017/dec-6808-2017-legis5245.md",
+      "sha256_md": "99233a574d0383b24b0767b0d67df057763501ce6b36f7e97f9b0cdba4a0576b",
+      "estado": "pagina_em_imagem_sem_transcricao",
+      "motivo": "O PDF do anexo tem página só em imagem, que a transcrição não traz: Anexos I e II - Decreto 6.608 de 15-05-2017.pdf (imagens nas páginas 24).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/5245",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "Anexos I e II - Decreto 6.608 de 15-05-2017.pdf",
+            "url": "https://legis.ac.gov.br/anexos/5245/ebc25d9a6f50a569fb6b2263bb72b552_0.pdf",
+            "sha256": "f11d0eb2d1bbfb104361e16ad349be0b18b9075a29688f5c0898e5a713be6a99"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/decretos/2026/dec-11833-2026-legis6737.md",
+      "sha256_md": "c9eb9369f268c2077eb15330490bfdcf5dc9ce57a7681344b1325b475affa1cf",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: corpo do ato (1 imagem).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/6737",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "corpo do ato",
+            "url": "https://legis.ac.gov.br/uploads/444867b0fde5bf0a6a9ac661b5473262_0.jpg",
+            "sha256": ""
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/decretos/2026/dec-11850-2026-legis6755.md",
+      "sha256_md": "8aef9970e736312a1ae5b385c9b2b27e805a56980a99a445b8954b1dc45e6278",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: corpo do ato (1 imagem).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/6755",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "corpo do ato",
+            "url": "https://legis.ac.gov.br/uploads/614e3ef26c787a4c19cf4351f21c6b8b_0.jpg",
+            "sha256": ""
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/decretos/2026/dec-11911-2026-legis6844.md",
+      "sha256_md": "71b685adf39b8525b32e2273e52a5115892abdb48e372ca56ccd030dbf2978ab",
+      "estado": "pagina_em_imagem_sem_transcricao",
+      "motivo": "O PDF do anexo tem página só em imagem, que a transcrição não traz: ANEXO - 11911.pdf (imagens nas páginas 1, 3, 14, 16, 19, 20, 21, 22, 23, 33, 37, 38, 41, 42, 44, 46, 47, 49, 51, 52 e outras).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/6844",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "ANEXO - 11911.pdf",
+            "url": "https://legis.ac.gov.br/anexos/6844/ace625e64fa8ec7218801722c022c3c1_0.pdf",
+            "sha256": "fcec711f44b3bd2d2bb4afae9a39c4a1603f42f484ebdfcd74139944083c1704"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/decretos/2019/dec-4696-2019-legis4515.md",
+      "sha256_md": "1c172fcb646ba23874074311e620d316c42cf8c7fd6f2da0bde91ef36d388e8a",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: Anexo único - Decreto 4.696-19.pdf (imagens nas páginas 1, 2, 3, 4, 5, 6, 7).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/4515",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "Anexo único - Decreto 4.696-19.pdf",
+            "url": "https://legis.ac.gov.br/anexos/4515/65ed8161ea29de482962411ee2d57495_0.pdf",
+            "sha256": "f48421ad201f2cffbc0ce8b7853450f9771e30491fee139db8bf9935fe8203c6"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/decretos/2019/dec-4749-2019-legis4369.md",
+      "sha256_md": "4c6ac9672896a95a067966eb32e3a4775f7367d0190d7ed379cd2f605f670723",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: Anexo único - Decreto nº 4.749.pdf (imagens nas páginas 1).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/4369",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "Anexo único - Decreto nº 4.749.pdf",
+            "url": "https://legis.ac.gov.br/anexos/4369/cd6b45d2fa585799a45abc80f70fcc7f_0.pdf",
+            "sha256": "db94ed7012dab3079da8a51434489ada7b00f3d41940ec6bcb0259bc196bc740"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/decretos/2021/dec-10242-2021-legis4818.md",
+      "sha256_md": "1c662e8a0435980d62bdd84a62f5d37e81e855f9a62c5b22d464c524ada2f822",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: corpo do ato (1 imagem).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/4818",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "corpo do ato",
+            "url": "http://www.legis.ac.gov.br/uploads/5b2eed323994400e7cfd79e97d33d527_0.jpg",
+            "sha256": ""
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/decretos/2021/dec-10448-2021-legis4910.md",
+      "sha256_md": "eed6f4ea5c187ff0c1f24c232190df4e3977c231b0f5cbdbf791999320377b2e",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: Regulação de Identidade Visual 2021 PMAC.pdf (imagens nas páginas 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 e outras).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/4910",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "Regulação de Identidade Visual 2021 PMAC.pdf",
+            "url": "https://legis.ac.gov.br/anexos/4910/b1781b5aee73429f55f5ae3182a3269b_0.pdf",
+            "sha256": "cb15ce9237d3bdb9393fcf2b455d715e737996d7b00541d95c416fd8b72e37f4"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/decretos/2021/dec-8123-2021-legis4326.md",
+      "sha256_md": "0d8c9273d42297b21cea249efe0fb9c057c62ef10036e3085bff2192e86e2914",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: Anexo único - 8123 - COMITÊ CONSULTIVO DO PDSA - FASE II - SEPLAG.pdf (imagens nas páginas 2).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/4326",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "Anexo único - 8123 - COMITÊ CONSULTIVO DO PDSA - FASE II - SEPLAG.pdf",
+            "url": "https://legis.ac.gov.br/anexos/4326/8fec1e7844fd9fb4eec377b406f67ca1_0.pdf",
+            "sha256": "eac3552d51a8e4d462bc81cedd3ed12a28e5f3c74830242034ea06b56a981b7c"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/decretos/2021/dec-9254-2021-legis4689.md",
+      "sha256_md": "f53575e2286c1733c7eec26aa77f1d364e141ec6b8ab8fda0404e917b7cb34f4",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "O texto do ato está completo, e o anexo está num arquivo sem transcrição fiel: Anexo Único - Decreto 9.254-21.pdf (camada textual insuficiente).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/4689",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "Anexo Único - Decreto 9.254-21.pdf",
+            "url": "https://legis.ac.gov.br/anexos/4689/28b8164a87bb9da0a9c568af9fbafb88_0.pdf",
+            "sha256": "3660bf791485b35fef6bfe015fddedf204eddbba1c35997a760b6c3e541fb64c"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/decretos/2020/dec-5626-2020-legis4372.md",
+      "sha256_md": "c2b36ffb340ba229597b73dff75e4eeda80e176e7ec1689e38b218ecf6811979",
+      "estado": "anexo_em_arquivo_sem_transcricao",
+      "motivo": "O texto do ato está completo, e o anexo está num arquivo sem transcrição fiel: Anexo único - Decreto nº 5.626.pdf (camada textual insuficiente).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/4372",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "Anexo único - Decreto nº 5.626.pdf",
+            "url": "https://legis.ac.gov.br/anexos/4372/81531ca40838a03df1d3f5c9a981972b_0.pdf",
+            "sha256": "b5866e1fdbf19184e10c39d0e220e4ff86fbb139b79956ec44a674ffef994656"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/decretos/2020/dec-5903-2020-legis11.md",
+      "sha256_md": "8708e7420c2f5a96c79889d8ac412057dc3f1645323966f3e8f55735c4b0580e",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: ANEXO UNICO - DECRETO 5903.pdf (imagens nas páginas 1); corpo do ato (1 imagem).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/11",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "ANEXO UNICO - DECRETO 5903.pdf",
+            "url": "https://legis.ac.gov.br/anexos/11/693d67857e847222d7fbc26e5c5b40cc_0.pdf",
+            "sha256": "204400fac77e4105684a59b5ef00967fd1c532a7184f177b24cb7891e02f5249"
+          },
+          {
+            "nome": "corpo do ato",
+            "url": "http://www.legis.ac.gov.br/uploads/6539a07a51173c775680562b94ae3300_0.jpg",
+            "sha256": ""
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/decretos/2020/dec-6659-2020-legis4054.md",
+      "sha256_md": "29396abd3dbe7ee8e2904e88b61390ee25a6cf5575e5fad9c4a810f147421e8d",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: 6659 - ANEXO - ESTRUTURA GABINETE GOVERNADOR.pdf (imagens nas páginas 1).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/4054",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "6659 - ANEXO - ESTRUTURA GABINETE GOVERNADOR.pdf",
+            "url": "https://legis.ac.gov.br/anexos/4054/d05e9d335f68f97387e358e0c75c6dad_0.pdf",
+            "sha256": "1c8e8091487ba6bc313034d9908c94703a98e9a47f6d4ecd86aa3a89bf9c0d0e"
+          }
+        ]
+      }
+    },
+    {
+      "path": "estaduais/AC/decretos/2002/dec-6853-2002-legis5081.md",
+      "sha256_md": "74399375702d8f09cf477be5cbe45d92aeb6d7ffd4157b5663e4b33e9db3e4f3",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O ato ou o PDF do anexo tem imagens que a transcrição não traz: Anexos I, II, III e IV - Decreto 6.853-02.pdf (imagens nas páginas 1, 2, 3, 4).",
+      "evidencia": {
+        "fonte": "https://legis.ac.gov.br/detalhar/5081",
+        "regra": "scripts/estados/ac.py: com_anexos",
+        "anexos": [
+          {
+            "nome": "Anexos I, II, III e IV - Decreto 6.853-02.pdf",
+            "url": "https://legis.ac.gov.br/anexos/5081/020a07bf84bf829a79e4b994b2986cd6_0.pdf",
+            "sha256": "73a0794854102b3663ab234128f417f564e80931592a8559690ef31e05fa469f"
+          }
+        ]
       }
     }
   ]

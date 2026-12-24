@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "45"
 data: 1994-07-26
 ementa: "\"DISPÕE SOBRE A LEI ORGÂNICA DA PROCURADORIA GERAL DO ESTADO E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Modificada pela Lei nº 1.341, de 19 de Julho de 2000 e Leis Complementares nº 71, de 05 de Julho de 1999; 95, de 29 de Junho de 2001; 130, de 22 de Janeiro de 2004; 148, de 14 de Julho de 2005; 171, de 31 de Agosto de 2007; 200, de 23 de Julho de 2009; 212, de 21 de Maio de 2010; 219, de 22 de Dezembro de 2010; 267, de 27 de Setembro de 2013; 273, de 09 de Janeiro de 2014; 311, de 29 de Dezembro de 2015; 318, de 13 de Junho de 2016; 325, de 26 de Dezembro de 2016; 332, de 15 de Março de 2017; 389, de 09 de Agosto de 2021; 398, de 01 de Abril de 2022; 427, de 16 de Fevereiro de 2023; 471, de 11 de Julho de 2024; 480, de 17 de Dezembro de 2024; 522, de 09 de Junho de 2026."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/183"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1769"

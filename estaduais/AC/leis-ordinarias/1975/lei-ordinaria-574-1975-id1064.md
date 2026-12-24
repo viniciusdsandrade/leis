@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "574"
 data: 1975-12-04
 ementa: "“FIXA OS VENCIMENTOS DOS CARGOS DO GRUPO DIREÇÃO E ASSESSORAMENTO SUPERIORES - DAS DO SERVIÇO PÚBLICO ESTADUAL E CONCEDE AUMENTO DE VENCIMENTOS AOS SERVIDORES ESTADUAIS E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 715, de 12 de Novembro de 1980."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3382"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1064"

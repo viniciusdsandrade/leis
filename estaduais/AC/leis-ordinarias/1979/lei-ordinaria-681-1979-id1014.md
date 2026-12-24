@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "681"
 data: 1979-09-26
 ementa: "“ALTERA A LEI N. 531, DE 24 DE MAIO DE 1974, QUE DISPÕE SOBRE O EFETIVO DA POLÍCIA MILITAR E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 803, de 03 de Dezembro de 1984. Revogada pela Lei Complementar nº 182, de 31 de Março de 2008."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3672"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1014"

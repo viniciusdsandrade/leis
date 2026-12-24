@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1028"
 data: 1992-04-28
 ementa: "\"CRIA O MUNICÍPIO DE SANTA ROSA, DESMEMBRADO DO MUNICÍPIO DE MANOEL URBANO E FIXA SEUS LIMITES.\""
+situacao: "Modificada pelas Leis nº 1.063, de 09 de Dezembro de 1992; 1.544, de 29 de Janeiro de 2004; 1.583, de 04 de Agosto de 2004."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/2670"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/464"

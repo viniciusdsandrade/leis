@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "387"
 data: 1970-11-09
 ementa: "“AUTORIZA A ABERTURA DE CRÉDITOS SUPLEMENTARES NA SECRETARIA DE SAÚDE E SERVIÇO SOCIAL, NO MONTANTE DE CR$205.770,12 E FIXA ANULAÇÕES DE DOTAÇÕES ORÇAMENTÁRIAS.”"
+situacao: "Modificada pela Lei nº 416, de 29 de Dezembro de 1970."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1605"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1385"

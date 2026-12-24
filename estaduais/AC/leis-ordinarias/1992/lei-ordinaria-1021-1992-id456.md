@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1021"
 data: 1992-01-21
 ementa: "\"DEFINE MICROEMPRESA PARA EFEITO FISCAL PREVISTO NA LEI COMPLEMENTAR N. 48, DE 1984 E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Revogada pela Lei nº 1.340, de 19 de Julho de 2000."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/2663"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/456"

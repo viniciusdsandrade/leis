@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1383"
 data: 2001-03-13
 ementa: "“DISPÕE SOBRE AS TERRAS PÚBLICAS DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 1.419, de 01 de Novembro de 2001."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1800"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/185"

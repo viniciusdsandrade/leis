@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "538"
 data: 1974-09-05
 ementa: "“INTRODUZ ALTERAÇÕES NA LEI N. 526, DE 23 DE ABRIL DE 1974 E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 1.236, de 12 de Agosto de 1997."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3332"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1568"

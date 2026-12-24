@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "119"
 data: 1967-10-27
 ementa: "“AUTORIZA O GOVERNADOR DO ESTADO A CONTRAIR EMPRÉSTIMOS INTERNOS.”"
+situacao: "Modificada pela Lei nº 151, de 30 de Novembro de 1967."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/775"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/777"

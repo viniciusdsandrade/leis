@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1600"
 data: 2004-12-27
 ementa: "“CRIA O CONSELHO ESTADUAL DA JUVENTUDE DO ACRE – CEJAC E DISPÕE SOBRE A CONFERÊNCIA ESTADUAL DE JUVENTUDE.”"
+situacao: "Modificada pela Lei nº 2.144, de 27 de Agosto de 2009."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1517"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/445"

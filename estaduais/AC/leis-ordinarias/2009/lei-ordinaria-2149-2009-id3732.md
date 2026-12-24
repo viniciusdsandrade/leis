@@ -1,88 +1,117 @@
 ---
-titulo: "Lei Ordinária nº 2.149, de 30 de setembro de 2009"
+titulo: "Lei nº 2.149, de 30/09/2009"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "2149"
 data: 2009-09-30
-ementa: "\"DISCIPLINA O COMÉRCIO DE ARTIGOS DE CONVENIÊNCIA EM FARMÁCIAS E DROGARIAS, AO CONSUMIDOR.\""
-versao_texto: "original (arquivo anexado ao SAPL)"
-publicacao: ""
-fonte: "https://sapl.al.ac.leg.br/norma/3732"
-arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2009/3732/3732_texto_integral.pdf"
-baixado_em: 2026-10-13
+ementa: "Disciplina o comércio de artigos de conveniência em farmácias e drogarias ao consumidor."
+situacao: "Modificada pela Lei nº 3.905, de 19 de Janeiro de 2022."
+revogada: null
+publicacao: "DOE de 07/10/2009"
+versao_texto: "LEGIS/AC, modo Padrão"
+fonte: "https://legis.ac.gov.br/detalhar/301"
+id_fonte: "LEGIS-AC:301"
+observacao_fonte: "A Assembleia tem o ato escaneado: https://sapl.al.ac.leg.br/norma/3732"
+baixado_em: 2026-12-24
 ---
-# Lei Ordinária nº 2.149, de 30 de setembro de 2009
+# Lei nº 2.149, de 30/09/2009
 
-> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+**LEI Nº 2.149, DE 30 DE SETEMBRO DE 2009**
 
-LEI N. 2.149, DE 30 DE SETEMBRO DE 2009 "Disciplina o comércio de artigos de conveniência em farmácias e drogarias ao consumidor."
+Disciplina o comércio de artigos de conveniência em farmácias e drogarias ao consumidor.
 
-O PRESIDENTE DO PODER LEGISLATIVO DO ESTAOD DO ACRE, com fulcro no art. 58, §§ 3° e 8° da Constituição Estadual c/c o art. 15, § 1°, X do Regimento Interno da Assembléia Legislativa do Estado do Acre, promulga o seguinte:
+**O PRESIDENTE DO PODER LEGISLATIVO DO ESTAOD DO ACRE**, com fulcro no art. 58, §§ 3º e 8º da Constituição Estadual c/c o art. 15, § 1º, X do Regimento Interno da Assembleia Legislativa do Estado do Acre, promulga o seguinte: (Vide Ação Direta de Inconstitucionalidade nº 4.954, pela qual o Supremo Tribunal Federal declarou a constitucionalidade desta Lei)
 
-**Art. 1°** Fica autorizado o comércio de artigos de conveniência em farmácias e drogarias observados os critérios de segurança, higiene, acessibilidade e embalagem individual, de modo a proporcionar melhorias qualitativas à sociedade.
+**Art. 1º** Fica autorizado o comércio de artigos de conveniência em farmácias e drogarias observados os critérios de segurança, higiene, acessibilidade e embalagem individual, de modo a proporcionar melhorias qualitativas à sociedade.
 
-**Parágrafo único.** Consideram-se artigos de conveniência, dentre outros, para os fins desta lei: 1 - filmes fotográficos, pilhas, carregadores, cartão de memória para máquina digital, câmeras digitais, filmadora, colas rápidas e isqueiros;
+**Parágrafo único.** Consideram-se artigos de conveniência, dentre outros, para os fins desta lei:
 
-II - leite em pó e farináceos;
+**I -** filmes fotográficos, pilhas, carregadores, cartão de memória para máquina digital, câmeras digitais, filmadora, colas rápidas e isqueiros;
 
-III - meias elásticas e compressivas;
+**II -** leite em pó e farináceos;
 
-IV - cartões telefônicos e recarga para celular;
+**III -** meias elásticas e compressivas;
 
-V - perfumes e cosméticos;
+**IV -** cartões telefônicos e recarga para celular;
 
-VI - produtos de higiene pessoal;
+**V –** perfumes e cosméticos;
 
-VII - bebidas lácteas;
+**VI -** produtos de higiene pessoal;
 
-VIII - produtos dietéticos e light;
+**VII -** bebidas lácteas;
 
-IX - repelentes, inclusive elétricos;
+**VIII -** produtos dietéticos e **light**;
 
-X - cereais tais como: barras, farinha láctea, flocos e fibras em qualquer apresentação;
+**IX –** repelentes, inclusive elétricos;
 
-XI - mel;
+**X -** cereais tais como: barras, farinha láctea, flocos e fibras em qualquer apresentação;
 
-XII - produtos ortopédicos;
+**XI -** mel;
 
-XIII - artigos para bebê;
+**XII -** produtos ortopédicos;
 
-XIV - produtos de higienização de ambientes;
+**XIII -** artigos para bebê;
 
-XV - produtos para diabéticos;
+**XIV -** produtos de higienização de ambientes;
 
-XVI - produtos de suplementação alimentar destinados a desportistas e atletas;
+**XV –** produtos para diabéticos;
 
-XVII - produtos para dieta e nutrição integral;
+**XVI –** produtos de suplementação alimentar destinados a desportistas e atletas;
 
-XVIII - chocolates e achocolatados;
+**XVII –** produtos para dieta e nutrição integral;
 
-XIX - sorvetes, doces, salgados e picolés nas suas embalagens originais;
+**XVIII –** chocolates e achocolatados;
 
-XX - bebidas não alcoólicas como: água mineral, refrigerantes, sucos industrializados, iogurtes, chás, lácteos e energéticos;
+**XIX –** sorvetes, doces, salgados e picolés nas suas embalagens originais;
 
-XXI - biscoitos e bolachas todos em embalagens originais;
+**XX –** bebidas não alcoólicas como: água mineral, refrigerantes, sucos industrializados, iogurtes, chás, lácteos e energéticos;
 
-XXII - produtos eletrônicos condicionados a cosméticos, tais como: secadores, prancha, escovas elétricas, aparelhos de barbear e assemelhados;
+**XXI –** biscoitos e bolachas todos em embalagens originais;
 
-XXIII - lentes de contato colorida;
+**XXII –** produtos eletrônicos condicionados a cosméticos, tais como: secadores, prancha, escovas elétricas, aparelhos de barbear e assemelhados;
 
-XXIV - alimentos para lactentes substitutos do leite materno; e
+**XXIII –** lentes de contato colorida;
 
-XXV - leites infantis modificados.
+**XXIV –** alimentos para lactentes substitutos do leite materno;
 
-**§ 1°** Fica permitida a prestação de serviços de utilidade pública, tais como: fotocópia, recebimento de contas de água, luz, telefone e boletos bancários;
+**XXV –** leites infantis modificados;
+
+**XXVI -** aparelhos, celulares, **chips** e fones de ouvidos; (Incluído pela Lei nº 3.905, de 19/01/2022)
+
+**XXVII -** brinquedos educativos; (Incluído pela Lei nº 3.905, de 19/01/2022)
+
+**XXVIII -** sandálias de borracha; (Incluído pela Lei nº 3.905, de 19/01/2022)
+
+**XXIX -** flutuadores para atividades aquáticas. (Incluído pela Lei nº 3.905, de 19/01/2022)
+
+**XXX -** teclados, **mouse**, eletrônicos; (Incluído pela Lei nº 3.905, de 19/01/2022)
+
+**XXXI -** caixas de som, relógios inteligentes, **smartwatch**; (Incluído pela Lei nº 3.905, de 19/01/2022)
+
+**XXXII -** fraldas **pets**, brinquedos, coleiras, perfumes, camas, objetos acessórios de comida e água para **pets**.” (Incluído pela Lei nº 3.905, de 19/01/2022)
+
+**§ 1º** Fica permitida a prestação de serviços de utilidade pública, tais como: fotocópia, recebimento de contas de água, luz, telefone e boletos bancários;
 
 **§ 2º** Fica permitida a instalação de caixa de auto-atendimento bancário nas dependências das farmácias e drogarias;
 
-**Art. 2°** As farmácias e drogarias obrigam-se às seguintes providências: 1 - dispor, adequadamente, os artigos de conveniência em balcões, estantes, gôndolas e displays, com separações e de forma compatível com seus volumes, natureza, características quimicas e cuidados específicos;
+**Art. 2º** As farmácias e drogarias obrigam-se às seguintes providências:
 
-II - cumprir todas as normas técnicas e os preceitos legais específicos à comercialização de cada produto, especialmente o Código de Defesa do Consumidor, Lei n. 8.078, de 11 de setembro de 1990; e
+**I -** dispor, adequadamente, os artigos de conveniência em balcões, estantes, gôndolas e **displays**, com separações e de forma compatível com seus volumes, natureza, características químicas e cuidados específicos;
 
-III - expor os artigos de conveniência de modo a guardar distância e separação dos medicamentos.
+**II -** cumprir todas as normas técnicas e os preceitos legais específicos à comercialização de cada produto, especialmente o Código de Defesa do Consumidor, Lei n. 8.078, de 11 de setembro de 1990; e
+
+**III -** expor os artigos de conveniência de modo a guardar distância e separação dos medicamentos.
 
 **Art. 3º** Os artigos de conveniência comercializados em farmácias e drogarias devem ser inócuos em relação aos gêneros farmacêuticos.
 
-**Parágrafo único.** E proibido manter em estoque, expor e comercializar produtos perigosos ou potencialmente nocivos à saúde do consumidor, tais como veneno, soda cáustica e outros que a estes se assemelhem.
+**Parágrafo único.** É proibido manter em estoque, expor e comercializar produtos perigosos ou potencialmente nocivos à saúde do consumidor, tais como veneno, soda cáustica e outros que a estes se assemelhem.
 
-**Art. 4°** Esta lei entra em vigor na data de sua publicação. Rio Branco, 30 de setembro de 2009, 121° da República, 107° do Tratado de Petrópolis e 48° do Estado do Acre. eputado EDVALDO MAGALHAE Presidente da Assembléia Legislativa do Estado do Acre
+**Art. 4º** Esta Lei entra em vigor na data de sua publicação.
+
+Rio Branco, 30 de setembro de 2009, 121º da República, 107º do Tratado de Petrópolis e 48º do Estado do Acre.
+
+**Deputado EDVALDO MAGALHÃES**
+
+Presidente da Assembleia Legislativa do Estado do Acre
+
+Este texto não substitui o publicado no DOE de 07/10/2009.

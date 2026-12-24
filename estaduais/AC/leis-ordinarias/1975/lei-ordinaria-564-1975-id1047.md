@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "564"
 data: 1975-09-26
 ementa: "“AUTORIZA A CONSTITUIÇÃO DA COMPANHIA DE ARMAZÉNS GERAIS E ENTREPOSTOS DO ESTADO DO ACRE – CAGEACRE.”"
+situacao: "Modificada pelas Leis nº 582, de 12 de Abril de 1976; 890, de 30 de Junho de 1988."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3366"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1047"

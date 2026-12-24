@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "77"
 data: 1999-09-30
 ementa: "“FIXA OS VENCIMENTOS DOS MEMBROS DO MINISTÉRIO PÚBLICO DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis Complementares nº 83, de 15 de Fevereiro de 2000; 103, de 04 de Janeiro de 2002; 140, de 20 de Dezembro de 2004; 251, de 27 de Setembro de 2012; 283, de 17 de Fevereiro de 2014."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/493"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1795"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "964"
 data: 1990-12-05
 ementa: "“DISPÕE SOBRE A CONCESSÃO DA LICENÇA PRÊMIO AOS SERVIDORES PÚBLICOS ESTADUAIS E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 974, de 04 de Janeiro de 1991. Revogada pela Lei Complementar nº 39, de 29 de Dezembro de 1993."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1694"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/561"

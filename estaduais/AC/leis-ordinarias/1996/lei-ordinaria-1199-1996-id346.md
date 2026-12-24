@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1199"
 data: 1996-07-12
 ementa: "“REGULAMENTA O ART. 75 DA LEI COMPLEMENTAR N. 39, DE 29 DE DEZEMBRO DE 1993 - RJU, ESTABELECENDO OS PERCENTUAIS RELATIVOS AOS ADICIONAIS DE INSALUBRIDADE, PERICULOSIDADE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 4.367, de 11 de Julho de 2024."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3275"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/346"

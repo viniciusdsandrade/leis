@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1329"
 data: 2000-02-28
 ementa: "“TODOS OS ÓRGÃOS DE COMUNICAÇÃO PERTENCENTES AO GOVERNO DO ESTADO DO ACRE ABRIRÃO ESPAÇO AOS DEPUTADOS ESTADUAIS, MEMBROS DO PODER LEGISLATIVO ACREANO, QUANDO SE FIZER NECESSÁRIO.”"
+situacao: "Revogada pela Lei nº 1.493, de 26 de Maio de 2003."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/989"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/238"

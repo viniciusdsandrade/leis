@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "657"
 data: 1978-12-05
 ementa: "“DISPÕE SOBRE O CONSELHO DE JUSTIFICAÇÃO NA POLÍCIA MILITAR DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei Complementar nº 164, de 03 de Julho de 2006."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3648"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/990"

@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "78"
 data: 1999-10-14
 ementa: "\"DÁ NOVA REDAÇÃO AOS ARTS. 144 E 147 DA LEI COMPLEMENTAR N. 47, DE 22 DE NOVEMBRO DE 1995, DENTRE OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei Complementar nº 122, de 18 de Dezembro de 2003."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/494"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1796"

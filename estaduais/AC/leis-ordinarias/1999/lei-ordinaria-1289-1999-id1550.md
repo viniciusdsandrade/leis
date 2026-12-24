@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1289"
 data: 1999-07-07
 ementa: "“DISPÕE SOBRE A INSPEÇÃO E FISCALIZAÇÃO SANITÁRIA E INDUSTRIAL DOS PRODUTOS DE ORIGEM ANIMAL NO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 3.731, de 20 de Abril de 2021."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/893"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1550"

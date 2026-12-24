@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "34"
 data: 1991-12-18
 ementa: "“DISPÕE SOBRE A ORGANIZAÇÃO BÁSICA DO CORPO DE BOMBEIROS MILITAR DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 2.004, de 09 de Junho de 2008. Revogada pela Lei nº 2.009, de 02 de Julho de 2008."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/105"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1820"

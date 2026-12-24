@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1185"
 data: 1996-06-26
 ementa: "“DÁ NOVA REDAÇÃO AO ART. 8º DA LEI N. 845, DE 12 DE DEZEMBRO DE 1985.”"
+situacao: "Revogada pela Lei Complementar nº 114, de 30 de Dezembro de 2002."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3261"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/333"

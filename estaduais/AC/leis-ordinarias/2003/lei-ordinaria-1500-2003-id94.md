@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1500"
 data: 2003-07-15
 ementa: "“INSTITUI A POLÍTICA ESTADUAL DE RECURSOS HÍDRICOS, CRIA O SISTEMA ESTADUAL DE GERENCIAMENTO DE RECURSOS HÍDRICOS DO ESTADO DO ACRE, DISPÕE SOBRE INFRAÇÕES E PENALIDADES APLICÁVEIS E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 1.596, de 27 de Dezembro de 2004."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3820"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/94"

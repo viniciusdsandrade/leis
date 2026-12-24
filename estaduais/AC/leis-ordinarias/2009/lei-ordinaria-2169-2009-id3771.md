@@ -1,24 +1,36 @@
 ---
-titulo: "Lei Ordinária nº 2.169, de 07 de dezembro de 2009"
+titulo: "Lei nº 2.169, de 07/12/2009"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "2169"
 data: 2009-12-07
-ementa: "\"CONCEDE O TITULO DE CIDADÃO ACREANO AO SR. MIGUEL ANGEL SUAREZ ORTIZ.\""
-versao_texto: "original (arquivo anexado ao SAPL)"
-publicacao: ""
-fonte: "https://sapl.al.ac.leg.br/norma/3771"
-arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2009/3771/3771_texto_integral.pdf"
-baixado_em: 2026-10-13
+ementa: "Concede o Título de Cidadão Acreano ao Sr. Miguel Angel Suárez Ortiz."
+revogada: null
+publicacao: "DOE de 09/12/2009"
+versao_texto: "LEGIS/AC, modo Padrão"
+fonte: "https://legis.ac.gov.br/detalhar/321"
+id_fonte: "LEGIS-AC:321"
+observacao_fonte: "A Assembleia tem o ato escaneado: https://sapl.al.ac.leg.br/norma/3771"
+baixado_em: 2026-12-24
 ---
-# Lei Ordinária nº 2.169, de 07 de dezembro de 2009
+# Lei nº 2.169, de 07/12/2009
 
-> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+**LEI Nº 2.169, DE 07 DE DEZEMBRO DE 2009**
 
-Palácio Rio Branco, em + de duzembro da República (07 do Tratado de Petrópolis ASSEMBLÉIA LEGISLATIVA DO ESTADO DO ACRE SUBSECRETARIA DE ATIVIDADES LEGISLATIVAS Governador "Concede o Título de Cidadão Acreano ao Sr. Miguel Angel Suárez OrtizỊạ
+Concede o Título de Cidadão Acreano ao Sr. Miguel Angel Suárez Ortiz.
 
-O GOVERNADOR DO ESTADO DO ACRE FAÇO SABER que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
+**O GOVERNADOR DO ESTADO DO ACRE**
 
-**Art. 1°** Fica concedido o Título de Cidadão Acreano ao Sr. Miguel Angel Suárez Ortiz.
+**FAÇO SABER** que a Assembleia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicação. Sala das Sessões "Deputado Francisco Cartaxo", 3 de dezembro de 2009 Deputado EDVALDO MAGALHÃES Presidente Deputado ELSON SANTIAGO Deputado TAUMATORGO LIMA 2° Secretário 1° Sedretario
+**Art. 1º** Fica concedido o Título de Cidadão Acreano ao Sr. Miguel Angel Suárez Ortiz.
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+Rio Branco, 7 de dezembro de 2009, 121º da República, 107º do Tratado de Petrópolis e 48º do Estado do Acre.
+
+**ARNÓBIO MARQUES DE ALMEIDA JÚNIOR**
+
+Governador do Estado do Acre
+
+Este texto não substitui o publicado no DOE de 09/12/2009.

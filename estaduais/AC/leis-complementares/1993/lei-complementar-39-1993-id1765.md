@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "39"
 data: 1993-12-29
 ementa: "\"DISPÕE SOBRE O ESTATUTO DOS SERVIDORES PÚBLICOS CIVIS DO ESTADO DO ACRE, DAS AUTARQUIAS E DAS FUNDAÇÕES PÚBLICAS, INSTITUÍDAS E MANTIDAS PELO PODER PÚBLICO.\""
+situacao: "Modificada pelas Leis Complementares nº 51, de 19 de Setembro de 1996; 52, de 24 de Outubro de 1996; 54, de 27 de Junho de 1997; 62, de 13 de Janeiro de 1999; 79, de 17 de Dezembro de 1999; 82, de 01 de Fevereiro de 2000; 93, de 01 de Março de 2001; 98, de 24 de Outubro de 2001; 99, de 17 de Dezembro de 2001; 106, de 21 de Janeiro de 2002; 138, de 08 de Novembro de 2004; 154, de 08 de Dezembro de 2005; 165, de 04 de Dezembro de 2006; 166, de 20 de Março de 2007; 239, de 26 de Dezembro de 2011; 261, de 10 de Maio de 2013; 319, de 13 de Junho de 2016; 342, de 14 de Dezembro de 2017; 350, de 31 de Julho de 2018; 357, de 10 de Maio de 2019; 362, de 25 de Setembro de 2019; 370, de 17 de Junho de 2020; 377, de 31 de Dezembro de 2020; 387, de 02 de Julho de 2021; 400, de 01 de Abril de 2022; 416, de 07 de Dezembro de 2022; 525, de 20 de Julho de 2026."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/110"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1765"

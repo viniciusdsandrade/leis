@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1004"
 data: 1991-11-07
 ementa: "\"CONCEDE AOS ESTUDANTES DO ESTADO DO ACRE, ABATIMENTO DE CINQUENTA POR CENTO NOS ESTABELECIMENTOS EXIBIDORES CINEMATOGRÁFICOS DE TEATRO, ESPORTE, ESPETÁCULOS MUSICAIS E CIRCENSES.\""
+situacao: "Modificada pelas Leis nº 1.202, de 06 de Setembro de 1996; 1.310, de 29 de Dezembro de 1999."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/2582"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1656"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1038"
 data: 1992-01-21
 ementa: "\"DISPÕE SOBRE A CRIAÇÃO DE INCENTIVO AOS PROFISSIONAIS MÉDICOS E DEMAIS PROFISSIONAIS DE NÍVEL SUPERIOR DA ÁREA DE SAÚDE PELA SESACRE E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Revogada pela Lei nº 1.268, de 17 de Julho de 1998."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/2690"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/474"

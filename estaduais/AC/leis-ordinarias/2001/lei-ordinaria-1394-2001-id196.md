@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1394"
 data: 2001-06-28
 ementa: "“INSTITUI O PLANO DE CARGOS, CARREIRA E REMUNERAÇÃO DA ADMINISTRAÇÃO DIRETA DO PODER EXECUTIVO DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 1.465, de 04 de Julho de 2002; 2.000, de 25 de Março de 2008 e Leis Complementares nº 118, de 09 de Julho de 2003; 199, de 23 de Julho de 2009."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1811"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/196"

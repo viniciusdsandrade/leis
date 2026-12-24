@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "793"
 data: 1984-07-18
 ementa: "“DÁ NOVA REDAÇÃO À LEI N. 500, DE 3 DE SETEMBRO DE 1973.”"
+situacao: "Revogada pela Lei nº 854, de 24 de Outubro de 1986."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1173"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1310"

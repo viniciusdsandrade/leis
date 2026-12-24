@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1155"
 data: 1995-07-07
 ementa: "“DISPÕE SOBRE AS OUTRAS SITUAÇÕES DE URGÊNCIA DE QUE TRATA O ART. 2º, INCISO VI, DA LEI COMPLEMENTAR N. 43, DE 23 MAIO DE 1994, E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei Complementar nº 50, de 12 de Julho de 1996."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3192"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/408"

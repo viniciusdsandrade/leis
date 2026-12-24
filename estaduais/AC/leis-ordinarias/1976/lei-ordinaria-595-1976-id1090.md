@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "595"
 data: 1976-07-16
 ementa: "“DISPÕE SOBRE O FUNDO DE REAPARELHAMENTO POLICIAL.”"
+situacao: "Modificada pelas Leis nº 1.204, de 19 de Setembro de 1996; 2.573, de 13 de Julho de 2012; 2.714, de 23 de Julho de 2013."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3584"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1090"

@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "17"
 data: 1988-12-09
 ementa: "“DÁ NOVA REDAÇÃO AOS ARTIGOS QUE MENCIONA, ENTRE OUTRAS PROVIDÊNCIAS, DA LEI COMPLEMENTAR N. 03, DE 12.01.1981, ALTERADA PELA LEI COMPLEMENTAR N. 13, DE 08.12.1987, QUE DISPÕEM SOBRE A ORGANIZAÇÃO E DIVISÃO JUDICIÁRIA.”"
+situacao: "Revogada pela Lei Complementar nº 47, de 22 de Novembro de 1995."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/37"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1756"

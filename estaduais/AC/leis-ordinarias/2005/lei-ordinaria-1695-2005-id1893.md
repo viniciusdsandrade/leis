@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1695"
 data: 2005-12-21
 ementa: "“CRIA O INSTITUTO ESTADUAL DE DESENVOLVIMENTO DA EDUCAÇÃO PROFISSIONAL DOM MOACIR GRECHI E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 2.563, de 13 de Junho de 2012; 3.605, de 09 de Janeiro de 2020 e Lei Complementar nº 428, de 16 de Fevereiro de 2023."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1733"
 versao_texto: "original (arquivo anexado ao SAPL)"
 imagens_nao_transcritas: "organograma do anexo do .doc da fonte, desenhado com formas e caixas de texto: as palavras das caixas estão no fim deste arquivo, sem o desenho"
 publicacao: ""

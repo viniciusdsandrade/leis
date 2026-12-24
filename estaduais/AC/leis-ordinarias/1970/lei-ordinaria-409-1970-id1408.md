@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "409"
 data: 1970-12-14
 ementa: "“INCORPORA AO PATRIMÔNIO DA FUNDAÇÃO DO BEM ESTAR SOCIAL DO ACRE, ÁREA DE TERRENO DE PROPRIEDADE DO ESTADO.”"
+situacao: "Modificada pela Lei nº 554, de 06 de Maio de 1975."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1628"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1408"

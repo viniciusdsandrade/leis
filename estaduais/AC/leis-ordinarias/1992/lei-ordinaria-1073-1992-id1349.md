@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1073"
 data: 1992-12-30
 ementa: "\"ALTERA O ART. 7º DA LEI N. 851, DE 23 DE OUTUBRO DE 1986 E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Revogada pela Lei Complementar nº 70, de 05 de Julho de 1999."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/2785"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1349"

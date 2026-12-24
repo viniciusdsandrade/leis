@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "375"
 data: 1970-09-29
 ementa: "“FIXA NOVOS PRAZOS PARA RECOLHIMENTO DO ICM E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 461, de 07 de Dezembro de 1971. Revogada pela Lei nº 527, de 24 de Abril de 1974."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1564"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/982"

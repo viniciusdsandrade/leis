@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1168"
 data: 1995-11-24
 ementa: "“DISPÕE SOBRE A CRIAÇÃO E FUNCIONAMENTO DOS JUIZADOS ESPECIAIS CÍVEIS E CRIMINAIS NO ÂMBITO DO PODER JUDICIÁRIO DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 1.348, de 27 de Dezembro de 2000 e Lei Complementar nº 90, de 07 de Fevereiro de 2001. Revogada pela Lei Complementar nº 221, de 30 de Dezembro de 2010."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3233"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/428"

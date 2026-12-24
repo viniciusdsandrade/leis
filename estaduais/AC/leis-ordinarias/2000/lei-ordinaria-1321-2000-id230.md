@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1321"
 data: 2000-02-17
 ementa: "“CRIA A JORNADA ESPECIAL DE TRABALHO DE QUATRO HORAS DIÁRIAS PARA OS SERVIDORES DO ESTADO QUE POSSUEM, SOB SUA GUARDA, PESSOA DEFICIENTE FÍSICA, MENTAL OU AUDIOVISUAL E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 3.351, de 18 de Dezembro de 2017."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1038"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/230"

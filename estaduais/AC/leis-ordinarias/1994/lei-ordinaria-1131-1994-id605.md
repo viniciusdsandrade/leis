@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1131"
 data: 1994-07-11
 ementa: "\"DISPÕE SOBRE O ESTATUTO DA FUNDAÇÃO ESCOLA DO SERVIÇO PÚBLICO DO ESTADO DO ACRE - FESPAC, E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Modificada pela Lei Complementar nº 151, de 06 de Outubro de 2005. Revogada pela Lei nº 2.575, de 13 de Julho de 2012."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3062"
 versao_texto: "original (arquivo anexado ao SAPL)"
 imagens_nao_transcritas: "organogramas dos anexos do .doc da fonte, desenhados com formas e caixas de texto: as palavras das caixas estão no fim deste arquivo, sem o desenho"
 publicacao: ""

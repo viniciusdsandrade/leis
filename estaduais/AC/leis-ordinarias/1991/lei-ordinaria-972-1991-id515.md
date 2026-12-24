@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "972"
 data: 1991-01-04
 ementa: "\"DISPÕE SOBRE ALTERAÇÃO DA LEI N. 947, DE 2 DE JULHO DE 1990, QUE DESDOBRA ESTRUTURA BÁSICA DA SECRETARIA DE ESTADO DE ADMINISTRAÇÃO E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Revogada pela Lei nº 1.132, de 11 de Julho de 1994."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/139"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/515"

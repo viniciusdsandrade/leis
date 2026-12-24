@@ -1,108 +1,124 @@
 ---
-titulo: "Lei Ordinária nº 2.028, de 28 de outubro de 2008"
+titulo: "Lei nº 2.028, de 31/10/2008"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "2028"
-data: 2008-10-28
-ementa: "\"ALTERA A LEI N. 1474, DE 10 DE JANEIRO DE 2003.\""
-versao_texto: "original (arquivo anexado ao SAPL)"
-publicacao: ""
-fonte: "https://sapl.al.ac.leg.br/norma/3559"
-arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2008/3559/3559_texto_integral.pdf"
-baixado_em: 2026-10-13
+data: 2008-10-31
+ementa: "Altera a Lei n. 1.474, de 10 de janeiro de 2003."
+revogada: null
+publicacao: "DOE de 25/11/2008"
+versao_texto: "LEGIS/AC, modo Padrão"
+fonte: "https://legis.ac.gov.br/detalhar/3540"
+id_fonte: "LEGIS-AC:3540"
+observacao_fonte: "A Assembleia tem o ato escaneado: https://sapl.al.ac.leg.br/norma/3559"
+baixado_em: 2026-12-24
 ---
-# Lei Ordinária nº 2.028, de 28 de outubro de 2008
+# Lei nº 2.028, de 31/10/2008
 
-> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+**LEI Nº 2.028, DE 31 DE OUTUBRO DE 2008**
 
-Palácio Rio Branco, em 31 de Outubro de 2000, 1 20 da República 10C do Tratado de Petrópolis • 47 do pra no .. ASSEMBLEIA LEGISLATIVA DO ESTADO DO ACRE SUBSECRETARIA DE ATIVIDADES LEGISLATIVAS Governador "Altera a Lei n. 1.474, de 10 de janeiro de 2003."
+Altera a Lei n. 1.474, de 10 de janeiro de 2003.
 
-O GOVERNADOR DO ESTADO DO ACRE FAÇO SABER que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
+**O GOVERNADOR DO ESTADO DO ACRE**
 
-**Art. 1°** A Lei n. 1.474, de 10 de janeiro de 2003, passa a vigorar com as seguintes alterações: "Art. 1°...
+**FAÇO SABER** que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
+
+**Art. 1º** A Lei n. 1.474, de 10 de janeiro de 2003, passa a vigorar com as seguintes alterações:
+
+**“Art. 1º...**
 
 **§ 1º** O Sistema Penitenciário do Estado do Acre é composto de:
 
-a) cadeias publicas;
+**a)** cadeias publicas;
 
-b) unidades penitenciárias em regime fechado;
+**b)** unidades penitenciárias em regime fechado;
 
-c) unidades penitenciárias em regime semi-aberto;
+**c)** unidades penitenciárias em regime semi-aberto;
 
-d) colônia penal;
+**d)** colônia penal;
 
-e) casa de albergado;
+**e)** casa de albergado;
 
-f) casa de custódia;
+**f)** casa de custódia;
 
-g) patronatos; e
+**g)** patronatos; e
 
-h) penas e medidas alternativas.
+**h)** penas e medidas alternativas.
 
-**§ 2°** Em municípios onde houver instaladas unidades prisionais com população prisional média anual igual ou superior a quinhentos sentenciados pela justiça criminal, serão instaladas Seccionais do Conselho Penitenciário do Estado do Acre.
+**§ 2º** Em municípios onde houver instaladas unidades prisionais com população prisional média anual igual ou superior a quinhentos sentenciados pela justiça criminal, serão instaladas Seccionais do Conselho Penitenciário do Estado do Acre.
 
-ASSEMBLÉIA LEGISLATIVA
+**Art. 2º...**
 
-Art. 2°... 1 - opinar sobre os pedidos de indulto e comutação de penas, nos feitos de competência das justiças comum, militar, federal e eleitoral no Estado do Acre, excetuada a hipótese de pedido de indulto com base no estado de saúde do preso;
+**I** - opinar sobre os pedidos de indulto e comutação de penas, nos feitos de competência das justiças comum, militar, federal e eleitoral no Estado do Acre, excetuada a hipótese de pedido de indulto com base no estado de saúde do preso;
 
-II - receber o pedido de indulto provado por petição do condenado, por iniciativa do Ministério Público, da autoridade administrativa ou do Conselho Penitenciário e dirigi-lo ao Presidente da República através do Ministério da Justiça;
+**II** - receber o pedido de indulto provado por petição do condenado, por iniciativa do Ministério Público, da autoridade administrativa ou do Conselho Penitenciário e dirigi-lo ao Presidente da República através do Ministério da Justiça;
 
-IV - emitir parecer sobre o mérito dos pedidos de graça e indulto, esclarecendo qualquer formalidade ou circunstâncias omitidas na petição e encaminhando-os ao Ministério da Justiça para ser submetido a despacho do Presidente da República;
+...
 
-V - fiscalizar a execução da pena com o objetivo de suscitar o incidente de excesso ou desvio de execução sempre que algum ato for praticado além dos limites fixados na sentença, em normas legais ou regulamentares;
+**IV** - emitir parecer sobre o mérito dos pedidos de graça e indulto, esclarecendo qualquer formalidade ou circunstâncias omitidas na petição e encaminhando-os ao Ministério da Justiça para ser submetido a despacho do Presidente da República;
 
-VI - representar à autoridade competente sobre irregularidades verificadas no Sistema Penitenciário, propondo de imediato às medidas necessárias e pertinentes ao caso;
+**V -** fiscalizar a execução da pena com o objetivo de suscitar o incidente de excesso ou desvio de execução sempre que algum ato for praticado além dos limites fixados na sentença, em normas legais ou regulamentares;
 
-IX - requerer à autoridade judiciária competente a extinção da pena privativa de liberdade;
+**VI** - representar à autoridade competente sobre irregularidades verificadas no Sistema Penitenciário, propondo de imediato às medidas necessárias e pertinentes ao caso;
 
-X - inspecionar patronato oficial e particular, os estabelecimentos destinados aos albergados e os serviços de assistência aos egressos das unidades penitenciárias;
+...
 
-XI - inspecionar os estabelecimentos prisionais sediados no Estado e serviços penais, com o objetivo de assegurar condições carcerárias compatíveis com a dignidade humana, sem prejuizo da atuação do Ministério Público e das outras autoridades;
+**IX** - requerer à autoridade judiciária competente a extinção da pena privativa de liberdade;
 
-XII - representar à autoridade competente sobre irregularidades verificadas nos estabelecimentos prisionais sediados no Estado e serviços penais, propondo, de imediato, as medidas adequadas; Ваштів
+**X -** inspecionar patronato oficial e particular, os estabelecimentos destinados aos albergados e os serviços de assistência aos egressos das unidades penitenciárias;
 
-ASSEMBLEIA LEGISLATIVA
+**XI -** inspecionar os estabelecimentos prisionais sediados no Estado e serviços penais, com o objetivo de assegurar condições carcerárias compatíveis com a dignidade humana, sem prejuízo da atuação do Ministério Público e das outras autoridades;
 
-XVIII - propor ao secretário de Estado responsável pela área de Justiça na aplicação das normas gerais do regime penitenciário editadas pela União e Estado, objetivando aperfeiçoar a execução penal;
+**XII** - representar à autoridade competente sobre irregularidades verificadas nos estabelecimentos prisionais sediados no Estado e serviços penais, propondo, de imediato, as medidas adequadas;
 
-XIX - informar ao Conselho Nacional de Política Criminal e Penitenciária acerca do desenvolvimento da execução pena no Estado do Acre, propondo medidas necessárias ao seu aprimoramento;
+...
 
-XX - apresentar no primeiro trimestre de cada ano, ao Conselho Nacional de Politica Criminal e Penitenciária, relatório dos trabalhos efetuados no exercício anterior;
+**XVIII** - propor ao secretário de Estado responsável pela área de Justiça na aplicação das normas gerais do regime penitenciário editadas pela União e Estado, objetivando aperfeiçoar a execução penal;
 
-XXI - contribuir na elaboração da política criminal e penitenciária estadual; e
+**XIX** - informar ao Conselho Nacional de Política Criminal e Penitenciária acerca do desenvolvimento da execução pena no Estado do Acre, propondo medidas necessárias ao seu aprimoramento;
 
-XXII - executar outras atividades que lhe sejam cometidas por lei, regulamento ou regimento.
+**XX** - apresentar no primeiro trimestre de cada ano, ao Conselho Nacional de Política Criminal e Penitenciária, relatório dos trabalhos efetuados no exercício anterior;
 
-**Art. 3°** O Conselho Penitenciário do Estado do Acre é composto de doze membros, sendo:
+**XXI** - contribuir na elaboração da política criminal e penitenciária estadual; e
 
-I - um representante do Ministério Público Federal;
+**XXII** - executar outras atividades que lhe sejam cometidas por lei, regulamento ou regimento.
 
-II - um representante do Ministério Público Estadual;
+**Art. 3º** O Conselho Penitenciário do Estado do Acre é composto de doze membros, sendo:
 
-III - um representante da Defensoria Pública do Estado;
+**I** - um representante do Ministério Público Federal;
 
-IV - um representante do Sistema Penitenciário;
+**II** - um representante do Ministério Público Estadual;
 
-V - um advogado representante da Ordem dos Advogados do Brasil - Seccional do Estado do Acre-OAB/AC;
+**III** - um representante da Defensoria Pública do Estado;
 
-VI - um representante da Assembléia Legislativa do Estado, pertencente à Comissão de Direitos Humanos e Cidadania;
+**IV** - um representante do Sistema Penitenciário;
 
-VII - um professor integrante do corpo docente de instituição federal de nível superior localizada no Estado, com notável saber em Direito Penal, Processo Penal, Penitenciário ou Ciência Correlata;
+**V** - um advogado representante da Ordem dos Advogados do Brasil - Seccional do Estado do Acre-OAB/AC;
 
-ViII - um representante da Secretaria de Estado de Justiça e Direitos Humanos - SEJUDH;
+**VI -** um representante da Assembléia Legislativa do Estado, pertencente à Comissão de Direitos Humanos e Cidadania;
 
-IX - um representante da Secretaria de Estado de Segurança Pública - SESP;
+**VII** - um professor integrante do corpo docente de instituição federal de nível superior localizada no Estado, com notável saber em Direito Penal, Processo Penal, Penitenciário ou Ciência Correlata;
 
-X - um representante da Secretaria de Estado de Educação - SEE;
+**VIII** - um representante da Secretaria de Estado de Justiça e Direitos Humanos - SEJUDH;
 
-XI - um representante da Secretaria de Estado de Saúde - SESACRE, profissional da área médica, preferencialmente com atuação em saúde mental; e / з
+**IX** - um representante da Secretaria de Estado de Segurança Pública - SESP;
 
-ASSEMBLEIA LEGISLATIVA
+**X** - um representante da Secretaria de Estado de Educação - SEE;
 
-XII - um representante das Organizações Não-Governamentais - ONG's ligadas à defesa dos direitos humanos, com reconhecida atuação na área, por um período não inferior a três anos.
+**XI** - um representante da Secretaria de Estado de Saúde - SESACRE, profissional da área médica, preferencialmente com atuação em saúde mental; e
 
-**§ 1º** Cada membro efetivo do conselho terá um suplente, que o substituirá em suas taltas ou impedimentos, devendo ser indicado com a observância dos mesmos critérios para a escolha do membro efetivo.
+**XII** - um representante das Organizações Não-Governamentais - ONG’s ligadas à defesa dos direitos humanos, com reconhecida atuação na área, por um período não inferior a três anos.
 
-**§ 2°** As Seccionais do Conselho Penitenciário do Estado do Acre, quando instaladas, tuncionarão com a composição mínima de sete membros, escolhidos entre os segmentos jurídico-sociais representados, sendo de representação obrigatória as entidades previstas nos incisos II, III, IV e V, do mesmo dispositivoỊNR)
+**§ 1º** Cada membro efetivo do conselho terá um suplente, que o substituirá em suas faltas ou impedimentos, devendo ser indicado com a observância dos mesmos critérios para a escolha do membro efetivo.
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicação. Sala das Sessões \*Deputado Francisco Cartaxo\*, 28 de outubro de 2008 Peputado EDVALDO MAGALHÃES Presidente тить Deputado JUAREZ LEITÃO Deputado ELSON SANTIAGO 1° Secretário 2° Secretário
+**§ 2º** As Seccionais do Conselho Penitenciário do Estado do Acre, quando instaladas, funcionarão com a composição mínima de sete membros, escolhidos entre os segmentos jurídico-sociais representados, sendo de representação obrigatória as entidades previstas nos incisos II, III, IV e V, do mesmo dispositivo.” **(NR)**
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+Rio Branco, 31 de outubro de 2008, 120º da República, 106º do Tratado de Petrópolis e 47º do Estado do Acre.
+
+**ARNÓBIO MARQUES DE ALMEIDA JÚNIOR**
+
+Governador do Estado do Acre
+
+Este texto não substitui o publicado no DOE de 25/11/2008.

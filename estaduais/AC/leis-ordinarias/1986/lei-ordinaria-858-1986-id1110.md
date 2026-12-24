@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "858"
 data: 1986-12-05
 ementa: "“CONCEDE ABONO DE EMERGÊNCIA.”"
+situacao: "Modificada pela Lei nº 862, de 08 de Maio de 1987."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1381"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1110"

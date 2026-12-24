@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1632"
 data: 2005-03-07
 ementa: "“ASSEGURA AOS PROFESSORES DA REDE ESTADUAL DE ENSINO QUE TENHAM CUMPRIDO O TEMPO MÍNIMO DE EXERCÍCIO NO MAGISTÉRIO PARA FINS DE APOSENTADORIA A OPÇÃO DE EXERCER ATIVIDADES FORA DA SALA DE AULA.”"
+situacao: "Modificada pela Lei nº 3.115, de 29 de Dezembro de 2015."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1632"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1641"

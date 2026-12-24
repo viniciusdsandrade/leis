@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "533"
 data: 1974-06-19
 ementa: "“DISPÕE SOBRE OS CRITÉRIOS E AS CONDIÇÕES QUE ASSEGURAM AOS OFICIAIS DA ATIVA DA PM DO ESTADO DO ACRE O ACESSO NA HIERARQUIA POLICIAL-MILITAR, MEDIANTE PROMOÇÃO, DE FORMA SELETIVA, GRADUAL E SUCESSIVA E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 1.648, de 14 de Julho de 2005; 2.733, de 28 de Agosto de 2013; 3.678, de 31 de Dezembro de 2020 e Lei Complementar nº 164, de 03 de Julho de 2006."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3323"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1563"

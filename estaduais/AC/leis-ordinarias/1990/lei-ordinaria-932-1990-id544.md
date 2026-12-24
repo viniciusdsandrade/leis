@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "932"
 data: 1990-01-17
 ementa: "“DISPÕE SOBRE A REGULAMENTAÇÃO DAS ATIVIDADES DOS DESPACHANTES JUNTO AO DETRAN-AC, DA SECRETARIA DE SEGURANÇA PÚBLICA DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 1.203, de 16 de Setembro de 1996; 1.233, de 30 de Junho de 1997."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1582"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/544"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "803"
 data: 1984-12-03
 ementa: "“ALTERA A LEI N. 681, DE 26 DE SETEMBRO DE 1979, QUE DISPÕE SOBRE O EFETIVO DA POLICIA MILITAR E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 852, de 24 de Outubro de 1986. Revogada pela Lei Complementar nº 182, de 31 de Março de 2008."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1163"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1325"

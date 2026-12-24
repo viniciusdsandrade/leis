@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "116"
 data: 2003-07-07
 ementa: "“DISPÕE SOBRE A ESTRUTURA ORGANIZACIONAL BÁSICA DO INSTITUTO DE MEIO AMBIENTE DO ACRE - IMAC E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei Complementar nº 151, de 06 de Outubro de 2005. Revogada pela Lei nº 1.911, de 31 de Julho de 2007."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/625"
 versao_texto: "original (arquivo anexado ao SAPL)"
 imagens_nao_transcritas: "organograma do anexo do .doc da fonte, desenhado com formas e caixas de texto: as palavras das caixas estão no fim deste arquivo, sem o desenho"
 publicacao: ""

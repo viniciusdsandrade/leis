@@ -1,26 +1,36 @@
 ---
-titulo: "Lei Ordinária nº 1.932, de 24 de outubro de 2007"
+titulo: "Lei nº 1.932, de 24/10/2007"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1932"
 data: 2007-10-24
-ementa: "\"DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DOS HIPERTENSOS,DIABÉTICOS E IDOSOS DO ESTADO DO ACRE.\""
-versao_texto: "original (arquivo anexado ao SAPL)"
-publicacao: ""
-fonte: "https://sapl.al.ac.leg.br/norma/3389"
-arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2007/3389/3389_texto_integral.pdf"
-baixado_em: 2026-10-13
+ementa: "Declara de Utilidade Pública a Associação dos Hipertensos, Diabéticos e Idosos do Estado do Acre."
+revogada: null
+publicacao: "DOE de 26/10/2007"
+versao_texto: "LEGIS/AC, modo Padrão"
+fonte: "https://legis.ac.gov.br/detalhar/3446"
+id_fonte: "LEGIS-AC:3446"
+observacao_fonte: "A Assembleia tem o ato escaneado: https://sapl.al.ac.leg.br/norma/3389"
+baixado_em: 2026-12-24
 ---
-# Lei Ordinária nº 1.932, de 24 de outubro de 2007
+# Lei nº 1.932, de 24/10/2007
 
-> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+**LEI Nº 1.932, DE 24 DE OUTUBRO DE 2007**
 
-ESTADO DO ACRE
+Declara de Utilidade Pública a Associação dos Hipertensos, Diabéticos e Idosos do Estado do Acre.
 
-LEI N° 1932 DE 24 DE Qutubro DE 2007 "Declara de Utilidade Pública a Associação dos Hipertensos, Diabéticos e Idosos do Estado do Acre."
+**O GOVERNADOR DO ESTADO DO ACRE**
 
-O GOVERNADOR DO ESTADO DO ACRE FAÇO SABER que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
+**FAÇO SABER** que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** Fica declarada de Utilidade Pública a Associação dos Hipertensos, Diabéticos e Idosos do Estado do Acre.
+**Art. 1º** Declara de Utilidade Pública a Associação dos Hipertensos, Diabéticos e Idosos do Estado do Acre.
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicação. Rio Branco-Acre, 24 de utubro de 2007, 119° da República, 105° do Tratado de Petrópolis e 46° do Estado do Acre. Mins. Arnóbio Marques de Almeida Júnior Governador do Estado do Acre
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+Rio Branco, 24 de outubro de 2007, 119º da República, 105º do Tratado de Petrópolis e 46º do Estado do Acre.
+
+**ARNÓBIO MARQUES DE ALMEIDA JÚNIOR**
+
+Governador do Estado do Acre
+
+Este texto não substitui o publicado no DOE de 26/10/2007.

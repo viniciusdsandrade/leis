@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "991"
 data: 1991-07-17
 ementa: "\"DISPÕE SOBRE A CRIAÇÃO DE CARGOS PARA FUNCIONAMENTO DAS CÂMARAS CÍVEL E CRIMINAL DO TRIBUNAL DE JUSTIÇA DO ESTADO DO ACRE.\""
+situacao: "Revogada pela Lei Complementar nº 47, de 22 de Novembro de 1995."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/2492"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/534"

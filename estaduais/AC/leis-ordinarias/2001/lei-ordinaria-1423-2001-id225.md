@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1423"
 data: 2001-12-20
 ementa: "“REAJUSTA A REMUNERAÇÃO DOS SERVIDORES DA FUNDAÇÃO DE TECNOLOGIA DO ESTADO DO ACRE – FUNTAC E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 1.637, de 08 de Abril de 2005. Revogada pela Lei nº 2.248, de 21 de Dezembro de 2009."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3771"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/225"

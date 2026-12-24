@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1474"
 data: 2003-01-10
 ementa: "“INSTITUI O CONSELHO PENITENCIÁRIO DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 2.028, de 31 de Outubro de 2008; 2.311, de 25 de Outubro de 2010; 4.179, de 11 de Outubro de 2023."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3775"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/48"

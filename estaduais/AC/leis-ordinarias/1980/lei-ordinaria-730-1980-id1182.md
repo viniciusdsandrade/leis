@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "730"
 data: 1980-12-30
 ementa: "“ALTERA O § 2º DO ART. 62, DA LEI N. 526, DE 23 DE ABRIL DE 1974.”"
+situacao: "Revogada pela Lei nº 1.236, de 12 de Agosto de 1997."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/571"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1182"

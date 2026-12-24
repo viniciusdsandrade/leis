@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1477"
 data: 2003-01-15
 ementa: "“CRIA O DEPARTAMENTO ESTADUAL DE DESENVOLVIMENTO DAS CIDADES E HABITAÇÃO.”"
+situacao: "Revogada pela Lei Complementar nº 171, de 31 de Agosto de 2007."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3782"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/71"

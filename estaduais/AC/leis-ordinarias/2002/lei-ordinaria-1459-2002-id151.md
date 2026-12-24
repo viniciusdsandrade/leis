@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1459"
 data: 2002-05-03
 ementa: "“INSTITUI O PROGRAMA DE PROMOÇÃO DE NEGÓCIOS E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 1.958, de 04 de Dezembro de 2007."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3845"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/151"

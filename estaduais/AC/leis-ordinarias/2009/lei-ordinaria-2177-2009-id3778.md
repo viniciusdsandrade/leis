@@ -1,24 +1,36 @@
 ---
-titulo: "Lei Ordinária nº 2.177, de 08 de dezembro de 2009"
+titulo: "Lei nº 2.177, de 08/12/2009"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "2177"
 data: 2009-12-08
-ementa: "\"DECLARA DE UTILIDADE PÚBLICA A FUNDAÇÃO EBENÉZER E DÁ OUTRAS PROVIDÊNCIAS.\""
-versao_texto: "original (arquivo anexado ao SAPL)"
-publicacao: ""
-fonte: "https://sapl.al.ac.leg.br/norma/3778"
-arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2009/3778/3778_texto_integral.pdf"
-baixado_em: 2026-10-13
+ementa: "Declara de Utilidade Pública a Fundação Ebenézer e dá outras providências."
+revogada: null
+publicacao: "DOE de 10/12/2009"
+versao_texto: "LEGIS/AC, modo Padrão"
+fonte: "https://legis.ac.gov.br/detalhar/329"
+id_fonte: "LEGIS-AC:329"
+observacao_fonte: "A Assembleia tem o ato escaneado: https://sapl.al.ac.leg.br/norma/3778"
+baixado_em: 2026-12-24
 ---
-# Lei Ordinária nº 2.177, de 08 de dezembro de 2009
+# Lei nº 2.177, de 08/12/2009
 
-> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+**LEI Nº 2.177, DE 08 DE DEZEMBRO DE 2009**
 
-8 do dezembro Palácio Rio Branco, em de 2009, 42l° da República 107 do Tratado de Petrópolis: ASSEMBLÉIA LEGISLATIVA DO ESTADO DO ACRE e 48° do Estado do Acre SUBSECRETARIA DE ATIVIDADES LEGISLATIVAS Governador "Declara de Utilidade Pública a Fundação Ebenézer e dá outras providências."
+Declara de Utilidade Pública a Fundação Ebenézer e dá outras providências.
 
-O GOVERNADOR DO ESTADO DO ACRE FAÇO SABER que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
+**O GOVERNADOR DO ESTADO DO ACRE**
 
-**Art. 1°** Fica declarada de Utilidade Pública a Fundação Ebenézer, entidade civil, comunitária e sem fins lucrativos.
+**FAÇO SABER** que a Assembleia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
 
-**Art. 2°** Esta lei entra em vigor na data de sua publicação. Sala das Sessões "Deputado Francisco Cartaxo", 2 de dezembro de 2009 Deputado EPVALDO MAGALHÃES Presidente бами Deputado ELSON SANTIAGO 2° Secretário
+**Art. 1º** Fica declarada de Utilidade Pública a Fundação Ebenézer, entidade civil, comunitária e se fins lucrativos.
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+Rio Branco, 8 de dezembro de 2009, 121º da República, 107º do Tratado de Petrópolis e 48º do Estado do Acre.
+
+**ARNÓBIO MARQUES DE ALMEIDA JÚNIOR**
+
+Governador do Estado do Acre
+
+Este texto não substitui o publicado no DOE de 10/12/2009.

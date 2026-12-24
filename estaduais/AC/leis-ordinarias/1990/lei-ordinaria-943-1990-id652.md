@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "943"
 data: 1990-06-27
 ementa: "“DISPÕE SOBRE AS DIRETRIZES ORÇAMENTÁRIAS PARA O ANO DE 1991 E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 977, de 19 de Fevereiro de 1991."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1661"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/652"

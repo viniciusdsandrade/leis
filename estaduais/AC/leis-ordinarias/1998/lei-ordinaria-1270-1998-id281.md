@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1270"
 data: 1998-07-17
 ementa: "“INSTITUI A RETRIBUIÇÃO DE INCENTIVO À FISCALIZAÇÃO E ARRECADAÇÃO - RIFA E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 1.383, de 13 de Março de 2001."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/726"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/281"

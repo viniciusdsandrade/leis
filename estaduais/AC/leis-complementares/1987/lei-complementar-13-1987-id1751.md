@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "13"
 data: 1987-12-08
 ementa: "“DÁ NOVA REDAÇÃO AOS ARTIGOS QUE MENCIONA, ENTRE OUTRAS PROVIDÊNCIAS, DA LEI COMPLEMENTAR N. 03, DE 12 DE JANEIRO DE 1981, QUE DISPÕE SOBRE A ORGANIZAÇÃO E DIVISÃO JUDICIÁRIAS.”"
+situacao: "Revogada pela Lei Complementar nº 47, de 22 de Novembro de 1995."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/33"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1751"

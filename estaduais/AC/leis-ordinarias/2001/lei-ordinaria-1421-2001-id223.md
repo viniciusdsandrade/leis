@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1421"
 data: 2001-12-18
 ementa: "“AUTORIZA O PODER EXECUTIVO A ALIENAR, PARA PARTICULARES, TERRAS PÚBLICAS LOCALIZADAS EM ÁREAS URBANAS, A TÍTULO ONEROSO, PARA FINS DE HABITAÇÃO DE CARÁTER POPULAR E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 1.579, de 30 de Julho de 2004."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3764"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/223"

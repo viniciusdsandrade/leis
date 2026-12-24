@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1504"
 data: 2003-08-11
 ementa: "“DISPÕE SOBRE AS DIRETRIZES ORÇAMENTÁRIAS PARA O EXERCÍCIO FINANCEIRO DE 2004 E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 1.567, de 15 de Julho de 2004."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3830"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/98"

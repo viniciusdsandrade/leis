@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1401"
 data: 2001-08-20
 ementa: "“DISPÕE SOBRE A ADEQUADA DESTINAÇÃO A SER DADA AOS MEDICAMENTOS COM PRAZO DE VALIDADE VENCIDO, NO ÂMBITO DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 4.326, de 05 de Janeiro de 2024."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1818"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/203"

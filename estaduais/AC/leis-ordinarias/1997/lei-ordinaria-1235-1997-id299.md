@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1235"
 data: 1997-07-09
 ementa: "”DISPÕE SOBRE OS INSTRUMENTOS DE CONTROLE DO ACESSO AOS RECURSOS GENÉTICOS DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 1.238, de 22 de Agosto de 1997."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3337"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/299"

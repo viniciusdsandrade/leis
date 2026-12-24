@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "50"
 data: 1996-07-12
 ementa: "“DISPÕE SOBRE A CONTRATAÇÃO DE PESSOAL POR TEMPO LIMITADO PARA ATENDER À NECESSIDADE TEMPORÁRIA DE EXCEPCIONAL INTERESSE PÚBLICO, NOS TERMOS DO INCISO X DO ART. 27 DA CONSTITUIÇÃO ESTADUAL.”"
+situacao: "Revogada pela Lei Complementar nº 58, de 17 de Julho de 1998."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/188"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1811"

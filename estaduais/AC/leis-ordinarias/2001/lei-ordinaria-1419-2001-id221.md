@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1419"
 data: 2001-11-01
 ementa: "“INSTITUI O PLANO DE CARGOS, CARREIRA E REMUNERAÇÃO DOS SERVIDORES DA SECRETARIA DE ESTADO DA FAZENDA.”"
+situacao: "Modificada pelas Leis nº 1.465, de 04 de Julho de 2002; 1.955, de 04 de Dezembro de 2007 e Leis Complementares nº 99, de 17 de Dezembro de 2001; 118, de 09 de Julho de 2003. Revogada pela Lei nº 2.265, de 31 de Março de 2010."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1836"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/221"

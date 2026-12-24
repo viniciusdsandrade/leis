@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "955"
 data: 1990-11-07
 ementa: "“DISPÕE SOBRE O DESDOBRAMENTO DA ESTRUTURA BÁSICA DA SECRETARIA DE ESTADO DE JUSTIÇA E SEGURANÇA PÚBLICA E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 1.237, de 12 de Agosto de 1997."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1683"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/555"

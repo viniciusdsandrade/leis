@@ -1,6 +1,7 @@
 """Transcrição conservadora da camada textual: sem exclusão de números ou repetições."""
-import os
+import collections
 import hashlib
+import os
 import re
 import shutil
 import subprocess
@@ -92,15 +93,28 @@ def imagens_alem_de(bruto, conhecidas):
         with open(caminho, 'wb') as arquivo:
             arquivo.write(bruto)
         lista = subprocess.run([binario, '-list', caminho], capture_output=True, timeout=120)
-        extracao = subprocess.run([binario, '-png', caminho, os.path.join(pasta, 'imagem')], capture_output=True, timeout=300)
         linhas = [ln.split() for ln in lista.stdout.decode('utf8').splitlines()[2:]]
-        nomes = sorted(n for n in os.listdir(pasta) if n.startswith('imagem-'))
-        if lista.returncode or extracao.returncode or len(nomes) != len(linhas):
+        if lista.returncode:
             raise ValueError('inventário das imagens do PDF inconclusivo')
+        # o objeto que se repete, como o brasão em cada página, só é decodificado na primeira vez
+        por_pagina, hashes = collections.defaultdict(list), {}
+        for n, colunas in enumerate(linhas):
+            objeto = (colunas[2], colunas[10]) if colunas[10].isdigit() else n
+            por_pagina[colunas[0]].append((n, objeto))
+        for pagina, imagens in por_pagina.items():
+            if all(objeto in hashes for _, objeto in imagens):
+                continue
+            extracao = subprocess.run([binario, '-png', '-f', pagina, '-l', pagina, caminho, os.path.join(pasta, 'imagem')], capture_output=True, timeout=300)
+            nomes = sorted(n for n in os.listdir(pasta) if n.startswith('imagem-'))
+            if extracao.returncode or len(nomes) != len(imagens):
+                raise ValueError('inventário das imagens do PDF inconclusivo')
+            for nome, (_, objeto) in zip(nomes, imagens):
+                with open(os.path.join(pasta, nome), 'rb') as arquivo:
+                    hashes[objeto] = hashlib.sha256(arquivo.read()).hexdigest()
+                os.remove(os.path.join(pasta, nome))
         achadas, anterior = [], False
-        for colunas, nome in zip(linhas, nomes):
-            with open(os.path.join(pasta, nome), 'rb') as arquivo:
-                nova = hashlib.sha256(arquivo.read()).hexdigest() not in conhecidas
+        for colunas, (_, objeto) in zip(linhas, (x for imagens in por_pagina.values() for x in imagens)):
+            nova = hashes[objeto] not in conhecidas
             if nova and not (anterior and colunas[2] in ('mask', 'smask')):  # a máscara vem logo depois da imagem dela
                 achadas.append((int(colunas[0]), f'{colunas[3]}x{colunas[4]}'))
             anterior = nova

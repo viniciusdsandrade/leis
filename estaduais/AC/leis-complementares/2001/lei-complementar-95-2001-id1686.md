@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "95"
 data: 2001-06-29
 ementa: "“ALTERA E ACRESCE DISPOSITIVOS ÀS LEIS COMPLEMENTARES N. 45, DE 26 DE JULHO DE 1994 E N. 71, DE 5 DE JULHO DE 1999 E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis Complementares nº 171, de 31 de Agosto de 2007; 191, de 31 de Dezembro de 2008."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/523"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1686"

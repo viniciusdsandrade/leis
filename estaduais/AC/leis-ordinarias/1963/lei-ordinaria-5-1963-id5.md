@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "5"
 data: 1963-12-04
 ementa: "“INSTITUI O TÍTULO DE CIDADÃO ACREANO.”"
+situacao: "Modificada pelas Leis nº 1.177, de 02 de Maio de 1996; 1.782, de 03 de Julho de 2006; 3.089, de 23 de Dezembro de 2015; 3.253, de 29 de Maio de 2017. Revogada pela Lei nº 4.200, de 22 de Novembro de 2023."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/609"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/5"

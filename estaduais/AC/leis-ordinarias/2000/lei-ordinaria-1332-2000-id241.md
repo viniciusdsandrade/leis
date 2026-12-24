@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1332"
 data: 2000-05-17
 ementa: "“AS INSCRIÇÕES E AS PROVAS DE TODOS OS CONCURSOS PÚBLICOS ESTADUAIS DEVERÃO SER REALIZADAS NA CAPITAL E EM TODOS OS MUNICÍPIOS ACREANOS.”"
+situacao: "Modificada pela Lei nº 3.251, de 18 de Maio de 2017. Revogada pela Lei Complementar nº 345, de 15 de Março de 2018."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/577"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/241"

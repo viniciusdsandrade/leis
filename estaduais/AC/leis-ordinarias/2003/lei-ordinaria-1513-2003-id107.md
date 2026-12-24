@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1513"
 data: 2003-11-11
 ementa: "“DISPÕE SOBRE A GESTÃO DEMOCRÁTICA DO SISTEMA DE ENSINO PÚBLICO DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 1.518, de 12 de Dezembro de 2003; 1.794, de 04 de Dezembro de 2006; 1.898, de 03 de Maio de 2007; 1.924, de 24 de Setembro de 2007; 2.529, de 29 de Dezembro de 2011. Revogada pela Lei nº 3.141, de 22 de Julho de 2016."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1051"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/107"

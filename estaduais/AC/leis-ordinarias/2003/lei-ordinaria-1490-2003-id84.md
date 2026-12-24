@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1490"
 data: 2003-01-24
 ementa: "“ALTERA O ART. 43 DA LEI N. 842, DE 5 DE DEZEMBRO DE 1985, ACRESCENTANDO-LHE O § 3º, NA FORMA QUE MENCIONA.”"
+situacao: "Revogada pela Lei nº 2.731, de 23 de Agosto de 2013."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/4046"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/84"

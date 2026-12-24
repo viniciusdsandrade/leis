@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1272"
 data: 1998-09-01
 ementa: "“DÁ NOVA REDAÇÃO AO INCISO II DO PARÁGRAFO ÚNICO DO ART. 12, DA LEI N. 1.269, DE 17 DE JULHO DE 1998 E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 1.275, de 13 de Janeiro de 1999."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/863"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/283"

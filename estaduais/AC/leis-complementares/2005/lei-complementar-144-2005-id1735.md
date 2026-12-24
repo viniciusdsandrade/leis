@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "144"
 data: 2005-03-04
 ementa: "“INSTITUI A NOVA ESTRUTURA DE VENCIMENTOS DOS PROFISSIONAIS DO ENSINO PÚBLICO ESTADUAL E ALTERA DISPOSITIVOS DA LEI COMPLEMENTAR N. 67, DE 29 DE JUNHO DE 1999.”"
+situacao: "Modificada pelas Leis Complementares nº 156, de 26 de Janeiro de 2006; 174, de 24 de Setembro de 2007."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1497"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1735"

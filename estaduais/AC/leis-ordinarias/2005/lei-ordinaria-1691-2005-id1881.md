@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1691"
 data: 2005-12-21
 ementa: "“INSTITUI O PLANO DE PERMANÊNCIA VOLUNTÁRIA – PPV PARA SERVIDORES PÚBLICOS ESTADUAIS PARTICIPANTES DO REGIME PRÓPRIO DE PREVIDÊNCIA SOCIAL DO ESTADO DO ACRE - RPPS.”"
+situacao: "Revogada pela Lei Complementar nº 280, de 14 de Janeiro de 2014."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1729"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1881"

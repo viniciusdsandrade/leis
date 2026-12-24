@@ -1,24 +1,36 @@
 ---
-titulo: "Lei Ordinária nº 1.828, de 20 de março de 2007"
+titulo: "Lei nº 1.828, de 20/03/2007"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1828"
 data: 2007-03-20
-ementa: "\"CONCEDE TÍTULO DE CIDADÃO ACREANO AO SR. JOSÉ CARLOS BRONCA.\""
-versao_texto: "original (arquivo anexado ao SAPL)"
-publicacao: ""
-fonte: "https://sapl.al.ac.leg.br/norma/3235"
-arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2007/3235/3235_texto_integral.pdf"
-baixado_em: 2026-10-13
+ementa: "Concede Título de Cidadão Acreano ao Sr. José Carlos Bronca."
+revogada: null
+publicacao: "DOE de 02/04/2007"
+versao_texto: "LEGIS/AC, modo Padrão"
+fonte: "https://legis.ac.gov.br/detalhar/84"
+id_fonte: "LEGIS-AC:84"
+observacao_fonte: "A Assembleia tem o ato escaneado: https://sapl.al.ac.leg.br/norma/3235"
+baixado_em: 2026-12-24
 ---
-# Lei Ordinária nº 1.828, de 20 de março de 2007
+# Lei nº 1.828, de 20/03/2007
 
-> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+**LEI Nº 1.828, DE 20 DE MARÇO DE 2007**
 
-ESTADO DO ACRE DE 2007 LEIN° 1.828 DE 20 DE marco Concede Título de Cidadão Acreano ao Sr. José Carlos Bronca.
+Concede Título de Cidadão Acreano ao Sr. José Carlos Bronca.
 
-O GOVERNADOR DO ESTADO DO ACRE FAÇO SABER que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
+**O GOVERNADOR DO ESTADO DO ACRE**
 
-**Art. 1°** Fica concedido Titulo de Cidadão Acreano ao Sr. José Carlos Bronca.
+**FAÇO SABER** que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicação. de moro de 2007, 119º da República, 105° do Tratado de Rio Branco - Acre, 20 Petrópolis, 46° do Estado do Acre. rüis ARNÓBIO MARQUES DE ALMEIDA JUNIOR Governador do Estado do Acre
+**Art. 1º** Fica concedido Título de Cidadão Acreano ao Sr. José Carlos Bronca.
+
+**Art. 2º** Esta Lei entrará em vigor na data de sua publicação.
+
+**Rio Branco, 20 de março de 2007, 119º da República, 105º do Tratado de Petrópolis e 46º do Estado do Acre.**
+
+**ARNÓBIO MARQUES DE ALMEIDA JÚNIOR**
+
+Governador do Estado do Acre
+
+Este texto não substitui o publicado no DOE de 02/04/2007.

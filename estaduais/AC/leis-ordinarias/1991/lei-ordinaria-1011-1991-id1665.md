@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1011"
 data: 1991-12-18
 ementa: "\"DISPÕE SOBRE A CRIAÇÃO E REGULAMENTAÇÃO DO CONSELHO ESTADUAL DOS DIREITOS DA CRIANÇA E DO ADOLESCENTE.\""
+situacao: "Modificada pela Lei nº 2.967, de 22 de Julho de 2015."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/2616"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1665"

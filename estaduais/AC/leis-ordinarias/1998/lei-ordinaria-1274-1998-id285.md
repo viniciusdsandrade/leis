@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1274"
 data: 1998-10-15
 ementa: "“ALTERA A LEI N. 1.146, DE 16 DE DEZEMBRO DE 1994 E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 1.429, de 04 de Janeiro de 2002."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/866"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/285"

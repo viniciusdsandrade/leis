@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "461"
 data: 1971-12-07
 ementa: "“DÁ NOVA REDAÇÃO AO PARÁGRAFO ÚNICO DA LEI N. 375 DE 1970.”"
+situacao: "Modificada pela Lei nº 527, de 24 de Abril de 1974."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/2415"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1470"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1346"
 data: 2000-12-20
 ementa: "“DISPÕE SOBRE AS DIRETRIZES ORÇAMENTÁRIAS PARA O EXERCÍCIO FINANCEIRO DE 2001 E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 1.399, de 30 de Julho de 2001."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1763"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/255"

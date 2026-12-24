@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1462"
 data: 2002-05-03
 ementa: "\"AUTORIZA O PODER EXECUTIVO A CRIAR O PROGRAMA DE MICROCRÉDITO PARA MICRO E PEQUENOS EMPREENDEDORES COM INVESTIMENTOS NO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Modificada pelas Leis nº 2.128, de 01 de Julho de 2009; 2.716, de 24 de Julho de 2013."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3848"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/154"

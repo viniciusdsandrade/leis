@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1030"
 data: 1992-04-28
 ementa: "\"CRIA O MUNICÍPIO DE PORTO ACRE, DESMEMBRADO DO MUNICÍPIO DE RIO BRANCO E FIXA SEUS LIMITES.\""
+situacao: "Modificada pelas Leis nº 1.065, de 09 de Dezembro de 1992; 1.545, de 29 de Janeiro de 2004; 1.570, de 19 de Julho de 2004."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3743"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/466"

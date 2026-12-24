@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1312"
 data: 1999-12-29
 ementa: "“INSTITUI O SISTEMA ESTADUAL DE HABITAÇÃO DE INTERESSE SOCIAL DO ACRE – SEHAC, CRIA O FUNDO ESTADUAL DE HABITAÇÃO E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 1.579, de 30 de Julho de 2004; 1.968, de 04 de Dezembro de 2007; 2.115, de 05 de Março de 2009; 2.146, de 31 de Agosto de 2009; 2.309, de 25 de Outubro de 2010; 2.839, de 08 de Janeiro de 2014; 3.344, de 14 de Dezembro de 2017; 3.768, de 09 de Agosto de 2021; 4.173, de 14 de Setembro de 2023; 4.290, de 27 de Dezembro de 2023."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/927"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1603"

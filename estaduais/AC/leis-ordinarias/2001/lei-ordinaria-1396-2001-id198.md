@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1396"
 data: 2001-07-11
 ementa: "“CRIA O CONSELHO ESTADUAL DOS DIREITOS DA MULHER – CEDIM, REVOGA A LEI N. 857, DE 5 DE DEZEMBRO DE 1986 E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 1.377, de 05 de Março de 2001; 1.505, de 11 de Agosto de 2003; 1.644, de 05 de Maio de 2005; 1.777, de 10 de Maio de 2006; 2.405, de 22 de Dezembro de 2010. Revogada pela Lei nº 2.431, de 21 de Julho de 2011."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1813"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/198"

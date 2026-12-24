@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "105"
 data: 2002-01-17
 ementa: "“INSTITUI O PLANO DE CARREIRAS, CARGOS E REMUNERAÇÃO DOS SERVIDORES DO PODER JUDICIÁRIO DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis Complementares nº 108, de 07 de Março de 2002; 134, de 31 de Maio de 2004; 153, de 01 de Dezembro de 2005; 181, de 12 de Março de 2008; 203, de 30 de Dezembro de 2009; 205, de 07 de Janeiro de 2010; 242, de 29 de Dezembro de 2011; 243, de 29 de Dezembro de 2011; 252, de 28 de Novembro de 2012. Revogada pela Lei Complementar nº 258, de 29 de Janeiro de 2013."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/532"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1696"

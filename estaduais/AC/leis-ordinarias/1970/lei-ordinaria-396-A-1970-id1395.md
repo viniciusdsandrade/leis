@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "396-A"
 data: 1970-11-27
 ementa: "Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 1971."
+situacao: "Modificada pelas Leis nº 427, de 24 de Fevereiro de 1971; 434, de 24 de Fevereiro de 1971; 436, de 18 de Maio de 1971."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1615"
 versao_texto: "original (arquivo anexado ao SAPL); o ato recortado do arquivo, que traz também outro ato"
 observacao_fonte: "O SAPL publica este ato no arquivo da Lei nº 396, de 27 de novembro de 1970."
 fonte: "https://sapl.al.ac.leg.br/norma/1395"

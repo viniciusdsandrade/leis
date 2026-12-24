@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "128"
 data: 1967-11-22
 ementa: "“DÁ NOVA REDAÇÃO AO ART. 5º DA LEI N. 65, DE 24 DE DEZEMBRO DE 1965.”"
+situacao: "Modificada pela Lei nº 473, de 21 de Junho de 1972. Revogada pela Lei nº 552, de 10 de Dezembro de 1974."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/784"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/829"

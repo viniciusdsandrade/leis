@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "33"
 data: 1991-07-19
 ementa: "“DISPÕE SOBRE A CONTRATAÇÃO TEMPORÁRIA DE PESSOAL POR TEMPO LIMITADO, NOS TERMOS DO INCISO X DO ART. 27 DA CONSTITUIÇÃO ESTADUAL.”"
+situacao: "Modificada pela Lei Complementar nº 43, de 23 de Maio de 1994. Revogada pela Lei Complementar nº 50, de 12 de Julho de 1996."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/104"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1819"

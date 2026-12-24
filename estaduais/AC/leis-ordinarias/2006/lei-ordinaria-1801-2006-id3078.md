@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1801"
 data: 2006-12-05
 ementa: "\"ALTERA O ART. 43 DA LEI N. 842, DE 5 DE DEZEMBRO DE 1985\"."
+situacao: "Revogada pela Lei nº 2.731, de 23 de Agosto de 2013."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3749"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/3078"

@@ -1,184 +1,350 @@
 ---
-titulo: "Lei Complementar nº 201, de 04 de setembro de 2009"
+titulo: "Lei Complementar nº 201, de 04/09/2009"
 uf: "AC"
 tipo: "Lei Complementar"
 numero: "201"
 data: 2009-09-04
-ementa: "\"ALTERA AS LEIS NS. 1384, DE 24 DE MAIO DE 2001; 1.633, DE 18 DE MARÇO DE 2005; 2.010, DE 2 DE JULHO DE 2008; LEIS COMPLEMENTARES NS 67, DE 29 DE JUNHO DE 1999; 164, DE 3 DE JULHO DE 2006; 182, DE 31 DE MARÇO DE 2008 E 197, DE 23 DE JULHO DE 2009.\""
-versao_texto: "original (arquivo anexado ao SAPL)"
-publicacao: ""
-fonte: "https://sapl.al.ac.leg.br/norma/3744"
-arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2009/3744/3744_texto_integral.pdf"
-baixado_em: 2026-10-13
+ementa: "Altera as Leis ns. 1.384, de 24 de maio de 2001; 1.633, de 18 de março de 2005; 2.010, de 2 de julho de 2008; Leis Complementares ns. 67, de 29 de junho de 1999; 164, de 3 de julho de 2006; 182, de 31 de março de 2008 e 197, de 23 de julho de 2009."
+revogada: null
+publicacao: "DOE de 15/09/2009, republicada em 30/09/2009"
+versao_texto: "LEGIS/AC, modo Padrão"
+fonte: "https://legis.ac.gov.br/detalhar/3890"
+id_fonte: "LEGIS-AC:3890"
+observacao_fonte: "A Assembleia tem o ato escaneado: https://sapl.al.ac.leg.br/norma/3744"
+baixado_em: 2026-12-24
 ---
-# Lei Complementar nº 201, de 04 de setembro de 2009
+# Lei Complementar nº 201, de 04/09/2009
 
-> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+**LEI COMPLEMENTAR Nº 201, DE 04 DE SETEMBRO DE 2009**
 
-Palácio Rio Branco, em 4 de Altemere de 200 4, 121" da República 101 do Tratado de Petrópolis ASSEMBLÉIA LEGISLATIVA DO ESTADO DO ACRE e 48º do Estado do Acre SUBSECRETARIA DE ATIVIDADES LEGISLATIVAS Govemador "Altera as Leis ns. 1.384, de 24 de maio de 2001; 1.633, de 18 de março de 2005; 2.010, de 2 de julho de 2008; Leis Complementares ns. 67, de 29 de junho de 1999; 164, de 3 de julho de 2006; 182, de 31 de março de 2008 e 197, de 23 de julho de 2009Ạạ
+Altera as Leis ns. 1.384, de 24 de maio de 2001; 1.633, de 18 de março de 2005; 2.010, de 2 de julho de 2008; Leis Complementares ns. 67, de 29 de junho de 1999; 164, de 3 de julho de 2006; 182, de 31 de março de 2008 e 197, de 23 de julho de 2009.
 
-O GOVERNADOR DO ESTADO DO ACRE FAÇO SABER que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
+**O GOVERNADOR DO ESTADO DO ACRE**
 
-**Art. 1°** O art. 39-B, Capítulo IX do Título Il da Lei n. 1.384, de 24 de maio de 2001, que institui o Plano de Cargos, Carreiras e Remuneração da Polícia Civil do Estado do Acre, passa vigorar com a seguinte redação: "Art. 39-B. Fica criado o Prêmio Anual de Valorização da Atividade Policial - VAP, pago em duas parcelas, nos meses de junho e dezembro, para os servidores de nível médio do Quadro de Pessoal da Polícia Civil a que se refere o inciso Il do art. 6° desta lei, calculado a partir de metas gerais e por unidade de trabalho, no valor de até R$ 1.500,00 (mil e quinhentos reais), na forma e de acordo com critérios definidos em decreto do Poder ExecutivoạỊạ(NR)
+**FAÇO SABER** que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei Complementar:
 
-**Art. 2°** Fica alterado o Anexo XII da Lei n. 1.384, de 24 de maio de 2001, na forma a seguir indicada: "ANEXO XII ADICIONAL DE REPRESENTAÇÃO - DELEGADO A PARTIR DE JUNHO DE 2009 - R$ 5.080,32 4.515,84 4.798,08ł 4.233,60ł 3.951,36ą 3.669,12 2.822,40 3.104,64
+**Art. 1º** O art. 39-B, Capítulo IX do Título II da Lei nº 1.384, de 24 de maio de 2001, que institui o Plano de Cargos, Carreiras e Remuneração da Polícia Civil do Estado do Acre, passa vigorar com a seguinte redação:
 
-ADICIONAL DE REPRESENTAÇÃO - PERITO CRIMINAL E PERITO MÉDICO-LEGAL A PARTIR DE JUNHO DE 2009 - R$
+“**Art. 39-B.** Fica criado o Prêmio Anual de Valorização da Atividade Policial – VAP, pago em duas parcelas, nos meses de junho e dezembro, para os servidores de nível médio do Quadro de Pessoal da Polícia Civil a que se refere o inciso II do art. 6º desta lei, calculado a partir de metas gerais e por unidade de trabalho, no valor de até R$ 1.500,00 (mil e quinhentos reais), na forma e de acordo com critérios definidos em decreto do Poder Executivo.” **(NR)**
 
-REF.
+**Art. 2º** Fica alterado o Anexo XII da Lei nº 1.384, de 24 de maio de 2001, na forma a seguir indicada:
 
-2.145,54ł 1.345,6źł 1.642,5ęł 1.802,5śźł 1.825,57 1.505,6łł Adicional 784,00 936,80 1.185,6ął 860,40 ẠỊNR)
+“**ANEXO XII**
 
-**Art. 3°** A Lei n. 1.633, de 18 de março de 2005, passa a vigorar com as seguintes alterações: "Art. 2° As referências salariais constituem a linha de progressão da carreira e serão designadas pelos números 1,2,3,4,5,6,7,8,9 e 10, com o respectivo período de duração, consoante
+ADICIONAL DE REPRESENTAÇÃO – DELEGADO
 
-Anexo I desta lei."
+A PARTIR DE JUNHO DE 2009 – R$
 
-**Art. 4°** Os Anexos I, Il e III da Lei n. 1.633, de 2005, passam a vigorar com a seguinte redação: ẠỊANEXO I NOVO VENCIMENTO BÁSICO PARA NÍVEL SUPERIOR A PARTIR DE JUNHO DE 2009
+| REF | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| VALOR | 2.822,40 | 3.104,64 | 3.386,88 | 3.669,12 | 3.951,36 | 4.233,60 | 4.515,84 | 4.798,08 | 5.080,32 | 5.362,56 |
 
-2.979,20 2.665,60 2.822,4ł 2.352,00 1.724,80 2.508,80 2.038,40 1.881,60 2.195,20ł 1.568,00
+ADICIONAL DE REPRESENTAÇÃO – PERITO CRIMINAL E PERITO MÉDICO-LEGAL
 
-ANEXO II TABELA DE ENQUADRAMENTO PARA DELEGADO DE POLÍCIA CIVIL A PARTIR DE JUNHO DE 2009
+A PARTIR DE JUNHO DE 2009 – R$
 
-REFERÊNCIA Enquadramento G A B c /Referência Salário Base 2.822,40 2.979,20 2.665,60 2.508,80 1.881,60 2.195,20 2.038,40 2.352,00 1.568,00 1.724,8ł R$
+| REF | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Adicional | 784,00 | 860,40 | 936,80 | 1.185,64 | 1.345,62 | 1.505,61 | 1.642,59 | 1.825,57 | 1.802,55 | 2.145,54 |
 
-ANEXO III TABELA DE ENQUADRAMENTO PARA PERITO CRIMINAL E PERITO MÉDICO-LEGAL A PARTIR DE JUNHO DE 2009
+”**(NR)**
 
-REFERÊNCIA
+**Art. 3º** A Lei nº 1.633, de 18 de março de 2005, passa a vigorar com as seguintes alterações:
 
-H Enquadramento/R Fr E • D eferência 2.979,20 2.665,60 2.822,40 Salário Base R$ 2.352,00 2.508,80 2.038,40ł 1.568,00 1.724,80 1.881,60 2.195,2ąłz \(NR)
+“**Art. 2º** As referências salariais constituem a linha de progressão da carreira e serão designadas pelos números 1, 2, 3, 4, 5, 6, 7, 8, 9 e 10, com o respectivo período de duração, consoante Anexo I desta lei.”
 
-**Art. 5°** Os servidores ocupantes do cargo de delegado de polícia atualmente integrantes do nível ®C serão enquadrados no nível 4 da nova estrutura vencimental estabelecida por esta lei complementar, a partir de junho de 2009.
+**Art. 4º** Os Anexos I, II e III da Lei nº 1.633, de 2005, passam a vigorar com a seguinte redação:
 
-**Art. 6°** Os servidores ocupantes dos cargos de perito criminal e perito médico-legal atualmente integrantes do nível "B" serão enquadrados no nível 3 e os integrantes do nível "C" serão enquadrados no nível 4, considerando-se a nova estrutura vencimental estabelecida por esta lei complementar, a partir de junho de 2009.
+“**ANEXO I**
 
-**Art. 7°** Fica assegurado aos servidores enquadrados nos termos desta lei complementar, para as promoções futuras, o cômputo do tempo de serviço já decorrido para promoção na carreira.
+NOVO VENCIMENTO BÁSICO PARA NÍVEL SUPERIOR
 
-**Art. 8°** O caput do art. 23-A, Subseção Il da Seção VII do Capítulo Il da Lei Complementar n. 67, de 29 de junho de 1999, passa vigorar com a seguinte redação: ồArt. 23-A. Os professores do Quadro de Pessoal da SEE, que estejam em efetiva regência, terão direito ao Prêmio Anual de Valorização e Desenvolvimento Profissional - VDP, respeitados os valores máximos estabelecidos no Anexo IViỊiỊ
+A PARTIR DE JUNHO DE 2009
 
-**Art. 9°** Os arts. 2° e 4° da Lei Complementar n. 197, de 23 de julho de 2009, passam a vigorar com as seguintes redações: "Art. 2° ...
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1.568,00 | 1.724,80 | 1.881,60 | 2.038,40 | 2.195,20 | 2.352,00 | 2.508,80 | 2.665,60 | 2.822,40 | 2.979,20 |
 
-a) o ocupante da graduação de soldado, em atividade na data de publicação desta lei complementar, será enquadrado na graduação soldado, Nível II;
+## ANEXO II — TABELA DE ENQUADRAMENTO PARA DELEGADO DE POLÍCIA CIVIL
 
-b) o ocupante da graduação de 3° sargento, em atividade na data de publicação desta lei complementar, cuja promoção ocorreu até 31 de dezembro de 2007, será enquadrado na graduação 3° sargento, Nível II;
+A PARTIR DE JUNHO DE 2009
 
-c) o ocupante da graduação de 3° sargento, em atividade na data de publicação desta lei
+| REFERÊNCIA | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Enquadramento/Referência | A | B | C | D | E | F | G | H | I | J |
+| Salário Base R$ | 1.568,00 | 1.724,80 | 1.881,60 | 2.038,40 | 2.195,20 | 2.352,00 | 2.508,80 | 2.665,60 | 2.822,40 | 2.979,20 |
 
-complementar, cuja promoção ocorreu após 31 de dezembro de 2007, será enquadrado na graduação 3° sargento, Nivel 1 e será progredido para a graduação de 3° sargento, Nivel II, a partir de 1° de janeiro de 2010; (NR)
+## ANEXO III — TABELA DE ENQUADRAMENTO PARA PERITO CRIMINAL E PERITO MÉDICO-LEGAL
 
-**Art. 4°** Fica criado o Prêmio Anual de Valorização da Atividade Militar - VAM, pago em duas parcelas, nos meses de junho e dezembro, para os policiais e bombeiros militares, calculado a partir de metas gerais e por unidade de trabalho, no valor de até R$ 1.500,00 (mil e quinhentos reais), na forma e de acordo com critérios definidos em decreto do Poder ExecutivoỊNR)
+A PARTIR DE JUNHO DE 2009
 
-**Art. 10.** Os arts. 6°, 11 e 13 da Lei Complementar n. 164, de 3 de julho de 2006, passam a vigorar com a seguinte redação: "Art. 6° ...
+| REFERÊNCIA | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Enquadramento/Referência | A | B | C | DD | E | F | G | H | I | J |
+| Salário Base R$ | 1.568,00 | 1.724,80 | 1.881,60 | 2.038,40 | 2.195,20 | 2.352,00 | 2.508,80 | 2.665,60 | 2.822,40 | 2.979,20 |
 
-**§ 1º** Os quadros de organização das instituições militares, a serem regulados por lei específica, encontram-se assim definidos: 1 - Quadro de Oficiais Militares Estaduais Combatentes - QOMEC;
+**(NR)**
 
-II - Quadro de Oficiais Policiais Militares de Saúde - QOPMS;
+**Art. 5º** Os servidores ocupantes do cargo de delegado de polícia atualmente integrantes do nível “C” serão enquadrados no nível 4 da nova estrutura vencimental estabelecida por esta lei complementar, a partir de junho de 2009.
 
-III - Quadro de Oficiais de Administração da Polícia Militar - QOAPM;
+**Art. 6º** Os servidores ocupantes dos cargos de perito criminal e perito médico-legal atualmente integrantes do nível “B” serão enquadrados no nível 3 e os integrantes do nível “C” serão enquadrados no nível 4, considerando-se a nova estrutura vencimental estabelecida por esta lei complementar, a partir de junho de 2009.
 
-IV - Quadro de Oficiais Músicos da Polícia Militar do Estado do Acre - QOPMM;
+**Art. 7º** Fica assegurado aos servidores enquadrados nos termos desta lei complementar, para as promoções futuras, o cômputo do tempo de serviço já decorrido para promoção na carreira.
 
-V - Quadro de Oficiais Policiais Militares Auxiliares de Saúde - QOPMAS;
+**Art. 8º** O **caput** do art. 23-A, Subseção II da Seção VII do Capítulo II da Lei Complementar nº 67, de 29 de junho de 1999, passa vigorar com a seguinte redação:
 
-VI - Quadro de Oficiais Bombeiros Militares Estaduais Combatentes - QOBMEC;
+“**Art. 23-A.** Os professores do Quadro de Pessoal da SEE, que estejam em efetiva regência, terão direito ao Prêmio Anual de Valorização e Desenvolvimento Profissional – VDP, respeitados os valores máximos estabelecidos no Anexo IV.” **(NR)**
 
-VII - Quadro de Oficiais Bombeiros Militares de Saúde - QOBMS;
+**Art. 9º** Os arts. 2º e 4º da Lei Complementar nº 197, de 23 de julho de 2009, passam a vigorar com as seguintes redações:
 
-VIII - Quadro de Oficiais de Administração do Corpo de Bombeiros Militar do Estado do Acre - QOABM;
+“**Art. 2º** ...
 
-IX - Quadro de Praças Militares Estaduais Combatentes - QPMEC;
+**a)** o ocupante da graduação de soldado, em atividade na data de publicação desta lei complementar, será enquadrado na graduação soldado, Nível II;
 
-X - Quadro de Praças Policiais Militares Músicos da Polícia Militar do Estado do Acre - QPPMM;
+**b)** o ocupante da graduação de 3º sargento, em atividade na data de publicação desta lei complementar, cuja promoção ocorreu até 31 de dezembro de 2007, será enquadrado na graduação 3º sargento, Nível II;
 
-XI - Quadro de Praças Policiais Militares de Saúde - QPPMS;
+**c)** o ocupante da graduação de 3º sargento, em atividade na data de publicação desta lei complementar, cuja promoção ocorreu após 31 de dezembro de 2007, será enquadrado na graduação 3º sargento, Nível I e será progredido para a graduação de 3º sargento, Nível II, a partir de 1º de janeiro de 2010;
 
-XII - Quadro de Praças Bombeiros Militares Estaduais Combatentes - QPBMEC; e
+...
 
-XIII - Quadro de Praças Bombeiros Militares de Saúde - QPBMS.
+**Art. 4º** Fica criado o Prêmio Anual de Valorização da Atividade Militar – VAM, pago em duas parcelas, nos meses de junho e dezembro, para os policiais e bombeiros militares, calculado a partir de metas gerais e por unidade de trabalho, no valor de até R$ 1.500,00 (mil e quinhentos reais), na forma e de acordo com critérios definidos em decreto do Poder Executivo.” **(NR)**
+
+**Art. 10.** Os arts. 6º, 11 e 13 da Lei Complementar nº 164, de 3 de julho de 2006, passam a vigorar com a seguinte redação:
+
+“**Art. 6º** ...
+
+...
+
+**§ 1º** Os quadros de organização das instituições militares, a serem regulados por lei específica, encontram-se assim definidos:
+
+**I -** Quadro de Oficiais Militares Estaduais Combatentes - QOMEC;
+
+**II -** Quadro de Oficiais Policiais Militares de Saúde - QOPMS;
+
+**III -** Quadro de Oficiais de Administração da Polícia Militar - QOAPM;
+
+**IV -** Quadro de Oficiais Músicos da Polícia Militar do Estado do Acre - QOPMM;
+
+**V -** Quadro de Oficiais Policiais Militares Auxiliares de Saúde - QOPMAS;
+
+**VI -** Quadro de Oficiais Bombeiros Militares Estaduais Combatentes - QOBMEC;
+
+**VII -** Quadro de Oficiais Bombeiros Militares de Saúde - QOBMS;
+
+**VIII -** Quadro de Oficiais de Administração do Corpo de Bombeiros Militar do Estado do Acre - QOABM;
+
+**IX -** Quadro de Praças Militares Estaduais Combatentes - QPMEC;
+
+**X -** Quadro de Praças Policiais Militares Músicos da Polícia Militar do Estado do Acre - QPPMM;
+
+**XI -** Quadro de Praças Policiais Militares de Saúde - QPPMS;
+
+**XII -** Quadro de Praças Bombeiros Militares Estaduais Combatentes - QPBMEC; e
+
+**XIII -** Quadro de Praças Bombeiros Militares de Saúde - QPBMS.
 
 **Art. 11.** ...
 
-**§ 5º** A progressão é a passagem do militar de um nível para outro, imediatamente superior, dentro das graduações de soldado e de 3° sargento, observado o interstício mínimo de trinta e seis meses de efetivo serviço prestado exclusivamente à Corporação Militar do Estado, conforme regulamentação específica. (NR)
+...
+
+**§ 5º** A progressão é a passagem do militar de um nível para outro, imediatamente superior, dentro das graduações de soldado e de 3º sargento, observado o interstício mínimo de trinta e seis meses de efetivo serviço prestado exclusivamente à Corporação Militar do Estado, conforme regulamentação específica.
+
+...
 
 **Art. 13.** ...
 
-I - ..
+**I –** ...
 
-b) para fins de promoção a graduação de 3° sargento PM/BM, Nível I, o cabo PM/BM será matriculado no curso de formação de sargento, com duração minima de cento e vinte dias, após completar três anos de ingresso nesta graduação, contados a partir da vigência desta lei complementar, ou após completar cinco anos de efetivo serviço prestado exclusivamente à Corporação Militar do Estado, na graduação de cabo." (NR).
+...
 
-**Art. 11.** Os Anexos | e IV da Lei Complementar n. 164, 3 de julho de 2006, passam a vigorar com a seguinte redação:
+**b)** para fins de promoção a graduação de 3º sargento PM/BM, Nível I, o cabo PM/BM será matriculado no curso de formação de sargento, com duração mínima de cento e vinte dias, após completar três anos de ingresso nesta graduação, contados a partir da vigência desta lei complementar, ou após completar cinco anos de efetivo serviço prestado exclusivamente à Corporação Militar do Estado, na graduação de cabo.” **(NR)**
 
-Ạ¿ANEXO I TABELA DE SOLDO A PARTIR DE JUNHO DE 2009 SOLDO R$ POSTO/GRADUAÇÃO Coronel 2.407,06 Tenente Coronel 2.188,2ą Major 2.119,9łł Capitão 1.695,9łż 1° Tenente 1.378,84 2° Tenente 1.288,65 1.064,00 Aluno Oficial 1.028,26ł Subtenente 1° Sargento 901,98 2° Sargento 704,67 Nivel V Nivel IV 658,58 Nivel III 3° Sargento Nível II Nível 1 603,70 Aluno Sargento 548,82 Cabo 530,85 Aluno Cabo Nivel II 512,91 Soldado Nível I 448,00 Aluno Soldado
+**Art. 11.** Os Anexos I e V da Lei Complementar nº 164, 3 de julho de 2006, passam a vigorar com a seguinte redação:
 
-ANEXO IV GRATIFICAÇÃO ADICIONAL DE FORMAÇÃO POLICIAL MILITAR A PARTIR DE JUNHO DE 2009 POSTO/GRADUAÇÃO Coronel 4.088,1zł Tenente Coronel 2.982,17 1.818,54 Major 1.706,16śł Capitão 1° Tenente 1.564,76 2° Tenente 1.407,88 Aluno Oficial Subtenente 832,13 1° Sargento 878,53 2° Sargento 1.146,27 Nível V 1.165,66 980,3zźł Nível IV 3° Sargento Nível III 807,1 Nível II 645,21 Nível 1 493,92 Aluno Sargento 543,10 Cabo 543,10 Aluno Cabo 511,74 Nivel II 511,74 Soldado Nivel 1 384,90 Aluno Soldado
+“**ANEXO I**
 
-GRATIFICAÇÃO ADICIONAL DE FORMAÇÃO POLICIAL MILITAR A PARTIR DE DEZEMBRO DE 2009 POSTO/GRADUAÇÃO R$ Coronel 4.088,15 Tenente Coronel 2.982,17 1.818,54 Major Capitão 1.706,1€ł 1° Tenente 1.564,76 2° Tenente 1.407,8łł Aluno Oficial Subtenente 832,13 1° Sargento 878,53 2° Sargento 1.146,2łł Nível V 1.165,6ęł Nivel IV 980,32 Nivel III 3° Sargento 807,1 Nivel II 645,21 Nível I 493,92 543,10 Aluno Sargento Cabo 543,10 Aluno Cabo 511,74 Nivel II 511,74 Soldado Nivel 1 436,91 Aluno Soldado
+TABELA DE SOLDO
 
-GRATIFICAÇÃO ADICIONAL DE FORMAÇÃO POLICIAL MILITAR A PARTIR DE JANEIRO DE 2010 POSTO/GRADUAÇÃO R$ 4.088,15 Coronel 2.982,17 Tenente Coronel 1.818,54 Major Capitão 1.706,16 1.564,7€ł 1° Tenente 1.407,8ł 2° Tenente Aluno Oficial 932,13 Subtenente 878,53 1° Sargento 2° Sargento 1.146,27 Nivel V 1.165,66 Nivel IV 980,32 Nivel III 3° Sargento 807,1 Nivel II 645,21 Nivel I 493,92 Aluno Sargento 543,10 Cabo 543,10 Aluno Cabo 511,74 Nivel II 511,74 Soldado 436,91 Nivel I Aluno Soldado ẠỊNR)
+A PARTIR DE JUNHO DE 2009
 
-**Art. 12.** O Anexo Único da Lei Complementar n. 182, de 31 de março de 2008, que dispõe acerca da fixação do efetivo da Policia Militar do Estado, passa a vigorar conforme Anexo I desta lei complementar.
+<table>
+<tr><td colspan="2">POSTO/GRADUAÇÃO</td><td>SOLDO R$</td></tr>
+<tr><td colspan="2">Coronel</td><td>2.407,06</td></tr>
+<tr><td colspan="2">Tenente Coronel</td><td>2.188,23</td></tr>
+<tr><td colspan="2">Major</td><td>2.119,98</td></tr>
+<tr><td colspan="2">Capitão</td><td>1.695,98</td></tr>
+<tr><td colspan="2">1º Tenente</td><td>1.378,84</td></tr>
+<tr><td colspan="2">2º Tenente</td><td>1.288,65</td></tr>
+<tr><td colspan="2">Aluno Oficial</td><td>1.064,00</td></tr>
+<tr><td colspan="2">Subtenente</td><td>1.028,26</td></tr>
+<tr><td colspan="2">1º Sargento</td><td>901,98</td></tr>
+<tr><td colspan="2">2º Sargento</td><td>704,67</td></tr>
+<tr><td rowspan="5">3º Sargento</td><td>Nível V</td><td rowspan="5">658,58</td></tr>
+<tr><td>Nível IV</td></tr>
+<tr><td>Nível III</td></tr>
+<tr><td>Nível II</td></tr>
+<tr><td>Nível I</td></tr>
+<tr><td colspan="2">Aluno Sargento</td><td>603,70</td></tr>
+<tr><td colspan="2">Cabo</td><td>548,82</td></tr>
+<tr><td colspan="2">Aluno Cabo</td><td>530,85</td></tr>
+<tr><td rowspan="2">Soldado</td><td>Nível II</td><td rowspan="2">512,91</td></tr>
+<tr><td>Nível I</td></tr>
+<tr><td colspan="2">Aluno Soldado</td><td>448,00</td></tr>
+</table>
 
-**Art. 13.** O Anexo Único da Lei n. 2.010, de 2 de julho de 2008, que dispõe acerca da fixação do efetivo do Corpo de Bombeiros Militar do Estado, passa a vigorar conforme Anexo Il desta
+## ANEXO V — GRATIFICAÇÃO ADICIONAL DE FORMAÇÃO POLICIAL MILITAR
 
-lei complementar.
+A PARTIR DE JUNHO DE 2009
 
-**Art. 14** Esta Lei Complementar entra em vigor na data da sua publicação, com efeitos a contar de 1° de junho de 2009. Sala das Comissões "Deputado Ilson Ribeiro", 3 de setembro de 2009 Deputado EDVALDO MAGALHÃES Presidente Deputado ELSON SANTIAGO Deputado TAUMATURGO LIMA 2° Secretário 1° Secretário
+<table>
+<tr><td colspan="2">POSTO/GRADUAÇÃO</td><td>R$</td></tr>
+<tr><td colspan="2">Coronel</td><td>4.088,15</td></tr>
+<tr><td colspan="2">Tenente Coronel</td><td>2.982,17</td></tr>
+<tr><td colspan="2">Major</td><td>1.818,54</td></tr>
+<tr><td colspan="2">Capitão</td><td>1.706,16</td></tr>
+<tr><td colspan="2">1º Tenente</td><td>1.564,76</td></tr>
+<tr><td colspan="2">2º Tenente</td><td>1.407,88</td></tr>
+<tr><td colspan="2">Aluno Oficial</td><td>-</td></tr>
+<tr><td colspan="2">Subtenente</td><td>832,13</td></tr>
+<tr><td colspan="2">1º Sargento</td><td>878,53</td></tr>
+<tr><td colspan="2">2º Sargento</td><td>1.146,27</td></tr>
+<tr><td rowspan="5">3º Sargento</td><td>Nível V</td><td>1.165,66</td></tr>
+<tr><td>Nível IV</td><td>980,32</td></tr>
+<tr><td>Nível III</td><td>807,10</td></tr>
+<tr><td>Nível II</td><td>645,21</td></tr>
+<tr><td>Nível I</td><td>493,92</td></tr>
+<tr><td colspan="2">Aluno Sargento</td><td>543,10</td></tr>
+<tr><td colspan="2">Cabo</td><td>543,10</td></tr>
+<tr><td colspan="2">Aluno Cabo</td><td>511,74</td></tr>
+<tr><td rowspan="2">Soldado</td><td>Nível II</td><td>511,74</td></tr>
+<tr><td>Nível I</td><td>384,90</td></tr>
+<tr><td colspan="2">Aluno Soldado</td><td>-</td></tr>
+</table>
 
-ANEXO I (Alteração do Anexo Unico da Lei Complementar n. 182, de 31 de março de 2008) "ANEXO ÚNICO QUADRO GLOBAL DE EFETIVO DA POLÍCIA MILITAR DO ESTADO DO ACRE POSTO OU QUADROS GRADUAÇÃO QOMEC QOPMS QOAPM QOPMM QOPMAS QPMEC QPPMS TOTAL QPPMM CORONEL PM
+GRATIFICAÇÃO ADICIONAL DE FORMAÇÃO POLICIAL MILITAR
 
-TENENTE
+A PARTIR DE DEZEMBRO DE 2009
 
-CORONEL PM
+<table>
+<tr><td colspan="2">POSTO/GRADUAÇÃO</td><td>R$</td></tr>
+<tr><td colspan="2">Coronel</td><td>4.088,15</td></tr>
+<tr><td colspan="2">Tenente Coronel</td><td>2.982,17</td></tr>
+<tr><td colspan="2">Major</td><td>1.818,54</td></tr>
+<tr><td colspan="2">Capitão</td><td>1.706,16</td></tr>
+<tr><td colspan="2">1º Tenente</td><td>1.564,76</td></tr>
+<tr><td colspan="2">2º Tenente</td><td>1.407,88</td></tr>
+<tr><td colspan="2">Aluno Oficial</td><td>-</td></tr>
+<tr><td colspan="2">Subtenente</td><td>832,13</td></tr>
+<tr><td colspan="2">1º Sargento</td><td>878,53</td></tr>
+<tr><td colspan="2">2º Sargento</td><td>1.146,27</td></tr>
+<tr><td rowspan="5">3º Sargento</td><td>Nível V</td><td>1.165,66</td></tr>
+<tr><td>Nível IV</td><td>980,32</td></tr>
+<tr><td>Nível III</td><td>807,10</td></tr>
+<tr><td>Nível II</td><td>645,21</td></tr>
+<tr><td>Nível I</td><td>493,92</td></tr>
+<tr><td colspan="2">Aluno Sargento</td><td>543,10</td></tr>
+<tr><td colspan="2">Cabo</td><td>543,10</td></tr>
+<tr><td colspan="2">Aluno Cabo</td><td>511,74</td></tr>
+<tr><td rowspan="2">Soldado</td><td>Nível II</td><td>511,74</td></tr>
+<tr><td>Nível I</td><td>436,91</td></tr>
+<tr><td colspan="2">Aluno Soldado</td><td>-</td></tr>
+</table>
 
-MAJOR PM
+GRATIFICAÇÃO ADICIONAL DE FORMAÇÃO POLICIAL MILITAR
 
-CAPITÃO PM
+A PARTIR DE JANEIRO DE 2010
 
-PRIMEIRO
+<table>
+<tr><td colspan="2">POSTO/GRADUAÇÃO</td><td>R$</td></tr>
+<tr><td colspan="2">Coronel</td><td>4.088,15</td></tr>
+<tr><td colspan="2">Tenente Coronel</td><td>2.982,17</td></tr>
+<tr><td colspan="2">Major</td><td>1.818,54</td></tr>
+<tr><td colspan="2">Capitão</td><td>1.706,16</td></tr>
+<tr><td colspan="2">1º Tenente</td><td>1.564,76</td></tr>
+<tr><td colspan="2">2º Tenente</td><td>1.564,76</td></tr>
+<tr><td colspan="2">Aluno Oficial</td><td>-</td></tr>
+<tr><td colspan="2">Subtenente</td><td>932,13</td></tr>
+<tr><td colspan="2">1º Sargento</td><td>878,53</td></tr>
+<tr><td colspan="2">2º Sargento</td><td>1.146,27</td></tr>
+<tr><td rowspan="5">3º Sargento</td><td>Nível V</td><td>1.165,66</td></tr>
+<tr><td>Nível IV</td><td>980,32</td></tr>
+<tr><td>Nível III</td><td>807,10</td></tr>
+<tr><td>Nível II</td><td>645,21</td></tr>
+<tr><td>Nível I</td><td>493,92</td></tr>
+<tr><td colspan="2">Aluno Sargento</td><td>543,10</td></tr>
+<tr><td colspan="2">Cabo</td><td>543,10</td></tr>
+<tr><td colspan="2">Aluno Cabo</td><td>511,74</td></tr>
+<tr><td rowspan="2">Soldado</td><td>Nível II</td><td>511,74</td></tr>
+<tr><td>Nível I</td><td>436,91</td></tr>
+<tr><td colspan="2">Aluno Soldado</td><td>-</td></tr>
+</table>
 
-TENENTE PM
+”**(NR)**
 
-SEGUNDO
+**Art. 12.** O Anexo Único da Lei Complementar nº 182, de 31 de março de 2008, que dispõe acerca da fixação do efetivo da Policia Militar do Estado, passa a vigorar conforme Anexo I desta lei complementar.
 
-TENENTE PM
+**Art. 13.** O Anexo Único da Lei nº 2.010, de 2 de julho de 2008, que dispõe acerca da fixação do efetivo do Corpo de Bombeiros Militar do Estado, passa a vigorar conforme Anexo II desta Lei Complementar.
 
-SUBTENENTE
+**Art. 14.** Esta Lei Complementar entra em vigor na data da sua publicação, com efeitos a contar de 1º de junho de 2009.
 
-PM
+Rio Branco-Acre, 4 de setembro de 2009, 121º da República, 107º do Tratado de Petrópolis e 48º do Estado do Acre.
 
-PRIMEIRO
+**César Messias**
 
-SARGENTO
+Governador do Estado do Acre, em exercício
 
-PM SEGUNDO
+## ANEXO I
 
-SARGENTO
+(Alteração do Anexo Único da Lei Complementar nº 182, de 31 de março de 2008)
 
-PM TERCEIRO SARGENTO PM 3.711
+“**ANEXO ÚNICO**
 
-3.866 CABO PM SOLDADO PM TOTAL
+<table>
+<tr><td colspan="10">QUADRO GLOBAL DE EFETIVO DA POLÍCIA MILITAR DO ESTADO DO ACRE</td></tr>
+<tr><td rowspan="2">POSTO OU GRADUAÇÃO</td><td colspan="9">QUADROS</td></tr>
+<tr><td>QOMEC</td><td>QOPMS</td><td>QOAPM</td><td>QOPMM</td><td>QOPMAS</td><td>QPMEC</td><td>QPPMM</td><td>QPPMS</td><td>TOTAL</td></tr>
+<tr><td>CORONEL PM</td><td>4</td><td>1</td><td>-</td><td>-</td><td>-</td><td></td><td>-</td><td>-</td><td>5</td></tr>
+<tr><td>TENENTE CORONEL PM</td><td>13</td><td>2</td><td>-</td><td>-</td><td>-</td><td></td><td>-</td><td>-</td><td>15</td></tr>
+<tr><td>MAJOR PM</td><td>21</td><td>4</td><td>6</td><td>-</td><td>-</td><td></td><td>-</td><td>-</td><td>31</td></tr>
+<tr><td>CAPITÃO PM</td><td>41</td><td>5</td><td>12</td><td>1</td><td>1</td><td></td><td>-</td><td>-</td><td>60</td></tr>
+<tr><td>PRIMEIRO TENENTE PM</td><td>46</td><td>6</td><td>14</td><td>2</td><td>2</td><td></td><td>-</td><td>-</td><td>70</td></tr>
+<tr><td>SEGUNDO TENENTE PM</td><td>62</td><td>9</td><td>19</td><td>3</td><td>3</td><td></td><td>-</td><td>-</td><td>96</td></tr>
+<tr><td>SUBTENENTE PM</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>80</td><td>4</td><td>3</td><td>87</td></tr>
+<tr><td>PRIMEIRO SARGENTO PM</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>134</td><td>11</td><td>2</td><td>147</td></tr>
+<tr><td>SEGUNDO SARGENTO PM</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>213</td><td>16</td><td>10</td><td>239</td></tr>
+<tr><td>TERCEIRO SARGENTO PM</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td rowspan="3">3.711</td><td rowspan="3">64</td><td rowspan="3">91</td><td rowspan="3">3.866</td></tr>
+<tr><td>CABO PM</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>SOLDADO PM</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>TOTAL</td><td>187</td><td>27</td><td>51</td><td>6</td><td>6</td><td>4.138</td><td>95</td><td>106</td><td>4.616</td></tr>
+<tr><td colspan="9">TOTAL GERAL</td><td>4.616</td></tr>
+</table>
 
-4.138
+## ANEXO II
 
-4.616 TOTAL GERAL 4.616 ẠỊNR)
+(Alteração do Anexo Único da Lei nº 2.010, de 2 de julho de 2008)
 
-ANEXO II (Alteração do Anexo Único da Lei n. 2.010, de 2 de julho de 2008) \*ANEXO ÚNICO QUADRO GLOBAL DE EFETIVO DO CORPO DE BOMBEIROS MILITAR DO ESTADO DO ACRE QUADROS POSTO OU GRADUAÇÃO BM QOBMS QOBMEC QPBMEC QPBMS TOTAL QOABM
+**ANEXO ÚNICO**
 
-CORONEL
+<table>
+<tr><td colspan="7">QUADRO GLOBAL DE EFETIVO DO CORPO DE BOMBEIROS MILITAR DO ESTADO DO ACRE</td></tr>
+<tr><td rowspan="2">POSTO OU GRADUAÇÃO BM</td><td colspan="6">QUADROS</td></tr>
+<tr><td>QOBMEC</td><td>QOBMS</td><td>QOABM</td><td>QPBMEC</td><td>QPBMS</td><td>TOTAL</td></tr>
+<tr><td>CORONEL</td><td>2</td><td></td><td>-</td><td>-</td><td>-</td><td>2</td></tr>
+<tr><td>TENENTE CORONEL</td><td>6</td><td>1</td><td>-</td><td>-</td><td>-</td><td>7</td></tr>
+<tr><td>MAJOR</td><td>12</td><td>3</td><td>4</td><td>-</td><td>-</td><td>19</td></tr>
+<tr><td>CAPITÃO</td><td>15</td><td>3</td><td>5</td><td>-</td><td>-</td><td>23</td></tr>
+<tr><td>PRIMEIRO TENENTE</td><td>19</td><td>3</td><td>6</td><td>-</td><td>-</td><td>28</td></tr>
+<tr><td>SEGUNDO TENENTE</td><td>25</td><td>3</td><td>8</td><td>-</td><td>-</td><td>36</td></tr>
+<tr><td>SUBTENENTE</td><td>-</td><td>-</td><td>-</td><td>30</td><td>-</td><td>30</td></tr>
+<tr><td>PRIMEIRO SARGENTO</td><td>-</td><td>-</td><td>-</td><td>56</td><td>-</td><td>56</td></tr>
+<tr><td>SEGUNDO SARGENTO</td><td>-</td><td>-</td><td>-</td><td>96</td><td>-</td><td>96</td></tr>
+<tr><td>TERCEIRO SARGENTO</td><td>-</td><td>-</td><td>-</td><td rowspan="3">1.448</td><td rowspan="3"></td><td rowspan="3">1.448</td></tr>
+<tr><td>CABO</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>SOLDADO</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>TOTAL</td><td>79</td><td>13</td><td>23</td><td>1.630</td><td></td><td>1.745</td></tr>
+<tr><td>TOTAL GERAL</td><td colspan="6">1.745</td></tr>
+</table>
 
-TENENTE CORONEL
+**(NR)**
 
-MAJOR
-
-CAPITÃO
-
-PRIMEIRO TENENTE
-
-SEGUNDO TENENTE
-
-SUBTENENTE
-
-PRIMEIRO SARGENTO SEGUNDO SARGENTO
-
-TERCEIRO SARGENTO 1.448 1.448 CABO SOLDADO TOTAL
-
-1745 1630 1.745 TOTAL GERAL ẠỊNR)
+Este texto não substitui o publicado no DOE de 15/09/2009, republicado em 30/09/2009.

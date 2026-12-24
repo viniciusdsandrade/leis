@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "377"
 data: 1970-10-22
 ementa: "“DISPÕE SOBRE A APLICAÇÃO DA TAXA RODOVIÁRIA ÚNICA INSTITUÍDA PELO DECRETO LEI N. 999, DE 21 DE OUTUBRO DE 1969.”"
+situacao: "Modificada pela Lei nº 444, de 20 de Agosto de 1971."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1573"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1369"

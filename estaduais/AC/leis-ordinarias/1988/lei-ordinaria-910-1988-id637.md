@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "910"
 data: 1988-12-02
 ementa: "“AUTORIZA O PODER EXECUTIVO A CONTRATAR EMPRÉSTIMO JUNTO À CAIXA ECONÔMICA FEDERAL E DÁ OUTRAS PROVIDÊNCIAS CORRELATAS.”"
+situacao: "Modificada pela Lei nº 913, de 12 de Dezembro de 1988."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1539"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/637"

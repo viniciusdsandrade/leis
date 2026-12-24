@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "931"
 data: 1990-01-17
 ementa: "“CRIA O CONSELHO ESTADUAL DE DEFESA DO CONSUMIDOR E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 1.532, de 22 de Janeiro de 2004."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1580"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/543"

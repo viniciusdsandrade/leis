@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "145"
 data: 2005-03-18
 ementa: "“ALTERA A LEI COMPLEMENTAR N. 84, DE 28 DE FEVEREIRO DE 2000.”"
+situacao: "Modificada pela Lei Complementar nº 173, de 24 de Setembro de 2007."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1498"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1737"

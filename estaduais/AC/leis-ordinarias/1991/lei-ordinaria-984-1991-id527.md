@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "984"
 data: 1991-07-04
 ementa: "\"INTRODUZ ALTERAÇÕES NA LEI N. 822, DE 24 DE JUNHO DE 1985 E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Revogada pela Lei nº 4.428, de 29 de Outubro de 2024."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/2460"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/527"

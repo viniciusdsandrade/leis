@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1351"
 data: 2000-12-29
 ementa: "“AUTORIZA A CRIAÇÃO DA AGÊNCIA DE NEGÓCIOS DO ESTADO DO ACRE S.A. E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 1.557, de 29 de Janeiro de 2004; 2.136, de 23 de Julho de 2009; 2.154, de 23 de Novembro de 2009; 2.415, de 12 de Maio de 2011; 2.544, de 04 de Janeiro de 2012; 2.700, de 21 de Março de 2013; 2.701, de 21 de Março de 2013; 2.702, de 26 de Março de 2013; 2.703, de 26 de Março de 2013; 3.147, de 26 de Julho de 2016; 3.390, de 12 de Julho de 2018; 3.412, de 14 de Novembro de 2018."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1768"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/260"

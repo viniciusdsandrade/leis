@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "29"
 data: 1964-12-16
 ementa: "“AUTORIZA O PODER EXECUTIVO A PERMUTAR IMÓVEL COM O CLUBE ATLÉTICO ACREANO DA CIDADE DE RIO BRANCO.”"
+situacao: "Modificada pela Lei nº 304, de 01 de Dezembro de 1969."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/652"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/817"

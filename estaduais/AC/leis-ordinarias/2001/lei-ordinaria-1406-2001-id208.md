@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1406"
 data: 2001-08-20
 ementa: "“TORNA OBRIGATÓRIA A HABILITAÇÃO DE POLICIAIS CIVIS E MILITARES E BOMBEIROS MILITARES PARA A CONDUÇÃO DE VEÍCULOS AUTOMOTORES E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 1.448, de 07 de Março de 2002."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1823"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/208"

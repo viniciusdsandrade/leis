@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "947"
 data: 1990-07-02
 ementa: "“DISPÕE SOBRE O DESDOBRAMENTO DA ESTRUTURA BÁSICA DA SECRETARIA DE ESTADO DE ADMINISTRAÇÃO E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 972, de 04 de Janeiro de 1991. Revogada pela Lei nº 1.132, de 11 de Julho de 1994."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1667"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/655"

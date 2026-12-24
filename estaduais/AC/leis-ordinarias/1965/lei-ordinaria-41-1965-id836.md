@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "41"
 data: 1965-11-18
 ementa: "“CRIA O SERVIÇO DE LOTERIA DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 992, de 27 de Agosto de 1991. Revogada pela Lei nº 4.771, de 19 de Janeiro de 2026."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/663"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/836"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "679"
 data: 1979-09-11
 ementa: "“DISPÕE SOBRE A CRIAÇÃO, COMPOSIÇÃO E FUNCIONAMENTO DO CONSELHO DE CONTRIBUINTES DO ESTADO DO ACRE, COM A CONSEQÜENTE MODIFICAÇÃO DA REDAÇÃO DO ART. 14, DA LEI N. 4, DE 26 DE JULHO DE 1963.”"
+situacao: "Modificada pela Lei nº 831, de 12 de Julho de 1985."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3670"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1012"

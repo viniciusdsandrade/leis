@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1009"
 data: 1991-12-11
 ementa: "\"DISPÕE SOBRE A ATUALIZAÇÃO DAS GRATIFICAÇÕES DE SERVIÇO ATIVO E RISCO DE VIDA; E DA INDENIZAÇÃO DE MORADIA DOS INTEGRANTES DA POLÍCIA MILITAR DO ESTADO.\""
+situacao: "Revogada pela Lei nº 1.236, de 12 de Agosto de 1997."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/2608"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1663"

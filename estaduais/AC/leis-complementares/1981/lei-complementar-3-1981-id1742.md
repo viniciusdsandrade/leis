@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "3"
 data: 1981-01-12
 ementa: "\"DISPÕE SOBRE A ORGANIZAÇÃO E DIVISÃO JUDICIÁRIA, CRIA CARGOS NO PODER JUDICIÁRIO E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Modificada pelas Leis Complementares nº 13, de 08 de Dezembro de 1987; 17, de 09 de Dezembro de 1988; 36, de 07 de Julho de 1992; 42, de 29 de Abril de 1994; 44, de 13 de Julho de 1994. Revogada pela Lei Complementar nº 47, de 22 de Novembro de 1995."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/6"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1742"

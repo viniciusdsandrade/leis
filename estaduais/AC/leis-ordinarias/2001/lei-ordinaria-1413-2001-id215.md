@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1413"
 data: 2001-09-19
 ementa: "“INSTITUI O PLANO DE CARGOS, CARREIRA E REMUNERAÇÃO - PCCR DO DEPARTAMENTO DE ESTRADAS DE RODAGENS DO ACRE – DERACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 1.465, de 04 de Julho de 2002; 1.642, de 11 de Abril de 2005; 1.928, de 05 de Outubro de 2007; 2.000, de 25 de Março de 2008; 2.147, de 04 de Setembro de 2009; 2.455, de 18 de Novembro de 2011 e Leis Complementares nº 99, de 17 de Dezembro de 2001; 118, de 09 de Julho de 2003; 170, de 31 de Julho de 2007."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1830"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/215"

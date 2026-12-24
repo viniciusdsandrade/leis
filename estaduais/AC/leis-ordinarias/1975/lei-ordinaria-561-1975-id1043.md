@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "561"
 data: 1975-07-10
 ementa: "“ESTABELECE DIRETRIZES PARA A CLASSIFICAÇÃO DE CARGOS DA ADMINISTRAÇÃO PÚBLICA ESTADUAL.”"
+situacao: "Modificada pela Lei Complementar nº 5, de 16 de Dezembro de 1981."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3363"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1043"

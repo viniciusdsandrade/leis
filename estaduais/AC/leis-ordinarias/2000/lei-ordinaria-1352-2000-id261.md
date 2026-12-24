@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1352"
 data: 2000-12-29
 ementa: "“DISPÕE SOBRE A ASSISTÊNCIA RELIGIOSA, COM LIBERDADE DE CULTO AO ENFERMO, AO IDOSO, AO MILITAR, À CRIANÇA, AO ADOLESCENTE E A QUALQUER PESSOA QUE SE ENCONTRE EM ESTABELECIMENTO DE INTERNAÇÃO COLETIVA.”"
+situacao: "Modificada pela Lei nº 1.447, de 07 de Março de 2002."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1769"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/261"

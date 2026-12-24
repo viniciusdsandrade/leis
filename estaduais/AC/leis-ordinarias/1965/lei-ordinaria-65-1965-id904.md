@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "65"
 data: 1965-12-24
 ementa: "“ESTABELECE PRÊMIOS AOS QUE AUXILIAREM A FISCALIZAÇÃO DE IMPOSTO SOBRE VENDAS E CONSIGNAÇÕES.”"
+situacao: "Modificada pelas Leis nº 128, de 22 de Novembro de 1967; 223, de 19 de Novembro de 1968. Revogada pela Lei nº 552, de 10 de Dezembro de 1974."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/704"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/904"

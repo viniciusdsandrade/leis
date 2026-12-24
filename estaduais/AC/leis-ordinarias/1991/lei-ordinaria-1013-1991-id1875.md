@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1013"
 data: 1991-12-19
 ementa: "\"FIXA O EFETIVO DO CORPO DE BOMBEIROS MILITAR DO ESTADO DO ACRE.”"
+situacao: "Modificada pelas Leis nº 1.356, de 29 de Dezembro de 2000; 1.437, de 28 de Janeiro de 2002; 1.466, de 04 de Julho de 2002; 1.776, de 09 de Maio de 2006. Revogada pela Lei nº 2.010, de 02 de Julho de 2008."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/2625"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1875"

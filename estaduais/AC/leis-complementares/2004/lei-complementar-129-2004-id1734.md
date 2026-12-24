@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "129"
 data: 2004-01-22
 ementa: "“INSTITUI A LEI ORGÂNICA DA POLÍCIA CIVIL E O ESTATUTO DOS POLICIAIS CIVIS DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 2.004, de 09 de Junho de 2008 e Leis Complementares nº 137, de 30 de Julho de 2004; 183, de 09 de Junho de 2008; 208, de 31 de Março de 2010; 241, de 29 de Dezembro de 2011; 249, de 04 de Abril de 2012; 279, de 14 de Janeiro de 2014; 293, de 30 de Dezembro de 2014; 326, de 26 de Dezembro de 2016; 496, de 31 de Julho de 2025; 526, de 23 de Julho de 2026."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/674"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1734"

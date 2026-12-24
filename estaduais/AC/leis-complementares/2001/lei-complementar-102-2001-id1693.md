@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "102"
 data: 2001-12-26
 ementa: "“INSTITUI O PLANO DE CARGOS, CARREIRA E REMUNERAÇÃO – PCCR DOS SERVIDORES DA PROCURADORIA GERAL DO ESTADO E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 1.907, de 24 de Julho de 2007; 2.000, de 25 de Março de 2008 e Leis Complementares nº 118, de 09 de Julho de 2003; 199, de 23 de Julho de 2009. Revogada pela Lei Complementar nº 275, de 09 de Janeiro de 2014."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/529"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1693"

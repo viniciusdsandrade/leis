@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1574"
 data: 2004-07-26
 ementa: "“DISPÕE SOBRE O SERVIÇO DE TRANSPORTE COMPLEMENTAR ENTRE O MUNICÍPIO DE RIO BRANCO E A VILA DO V, EM PORTO ACRE.”"
+situacao: "Revogada pela Lei nº 2.731, de 23 de Agosto de 2013."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1362"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/396"

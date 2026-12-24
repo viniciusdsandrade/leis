@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1473"
 data: 2003-01-10
 ementa: "“TRANSFORMA O SISTEMA PENITENCIÁRIO DO ACRE EM AUTARQUIA E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei Complementar nº 151, de 06 de Outubro de 2005. Revogada pela Lei nº 1.908, de 31 de Julho de 2007."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3772"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/47"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1046"
 data: 1992-07-07
 ementa: "\"ATRIBUI GRATIFICAÇÃO DE INCENTIVO A FISCALIZAÇÃO E ARRECADAÇÃO - GIFA, AOS INTEGRANTES DO GRUPO OCUPACIONAL TRIBUTAÇÃO E FISCO.\""
+situacao: "Revogada pela Lei nº 1.270, de 17 de Julho de 1998."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/2713"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/482"

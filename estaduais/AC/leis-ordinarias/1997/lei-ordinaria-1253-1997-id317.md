@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1253"
 data: 1997-12-22
 ementa: "“CRIA O CONSELHO ESTADUAL DE ACOMPANHAMENTO E CONTROLE SOCIAL DO FUNDO DE MANUTENÇÃO E DESENVOLVIMENTO DO ENSINO FUNDAMENTAL E DE VALORIZAÇÃO DO MAGISTÉRIO.”"
+situacao: "Modificada pelas Leis nº 1.291, de 20 de Julho de 1999; 1.669, de 22 de Agosto de 2005. Revogada pela Lei nº 1.899, de 03 de Maio de 2007."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/703"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/317"

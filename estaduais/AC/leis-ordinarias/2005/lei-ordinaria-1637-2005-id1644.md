@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1637"
 data: 2005-04-08
 ementa: "“ALTERA DISPOSITIVOS DA LEI N. 1.423, DE 20 DE DEZEMBRO DE 2001 E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 2.248, de 21 de Dezembro de 2009."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1643"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1644"

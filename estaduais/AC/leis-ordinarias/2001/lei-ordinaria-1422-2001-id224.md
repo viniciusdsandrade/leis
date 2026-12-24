@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1422"
 data: 2001-12-18
 ementa: "“DISPÕE SOBRE O REGIMENTO DE CUSTAS DO PODER JUDICIÁRIO DO ESTADO DO ACRE, AMPLIA O ACESSO À JUSTIÇA E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 1.805, de 26 de Dezembro de 2006; 2.129, de 01 de Julho de 2009; 2.533, de 29 de Dezembro de 2011; 3.487, de 02 de Julho de 2019; 3.517, de 23 de Setembro de 2019; 3.640, de 21 de Julho de 2020; 4.018, de 07 de Dezembro de 2022; 4.276, de 18 de Dezembro de 2023; 4.789, de 01 de Abril de 2026; 4.810, de 09 de Junho de 2026; 4.811, de 09 de Junho de 2026; 4.812, de 09 de Junho de 2026; 4.814, de 09 de Junho de 2026; 4.925, de 10 de Dezembro de 2026."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3765"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/224"

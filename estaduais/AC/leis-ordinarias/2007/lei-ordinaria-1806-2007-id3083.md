@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1806"
 data: 2007-01-04
 ementa: "\"FIXA OS SUBSIDOS DO GOVERNADOR, DO VICE GOVERNADOR E DOS SECRETÁRIOS DE ESTADO PARA O EXERCÍCIO DE 2007\"."
+situacao: "Modificada pela Lei nº 1.900, de 03 de Maio de 2007. Revogada pela Lei nº 1.973, de 03 de Dezembro de 2007."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/60"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E"
 fonte: "https://sapl.al.ac.leg.br/norma/3083"

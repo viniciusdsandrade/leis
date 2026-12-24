@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "43-A"
 data: 1994-06-23
 ementa: "Modifica dispositivos da Lei Complementar n. 40, de 29 de dezembro de 1993."
+situacao: "Revogada pela Lei Complementar nº 63, de 13 de Janeiro de 1999."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/147"
 versao_texto: "original (arquivo anexado ao SAPL); o ato recortado do arquivo, que traz também outro ato"
 observacao_fonte: "O SAPL publica este ato no arquivo da Lei Complementar nº 43, de 23 de maio de 1994."
 fonte: "https://sapl.al.ac.leg.br/norma/1808"

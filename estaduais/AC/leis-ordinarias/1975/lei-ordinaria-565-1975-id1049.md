@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "565"
 data: 1975-09-30
 ementa: "“CRIA O FUNDO DE DESENVOLVIMENTO ESTADUAL – FDE E DISPÕE SOBRE A APLICAÇÃO DE SEUS RECURSOS EM ÁREAS PRIORITÁRIAS PARA O DESENVOLVIMENTO.”"
+situacao: "Revogada pela Lei nº 3.217, de 29 de Dezembro de 2016."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3367"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1049"

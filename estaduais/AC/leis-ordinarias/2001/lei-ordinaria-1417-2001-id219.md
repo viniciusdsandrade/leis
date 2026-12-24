@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1417"
 data: 2001-10-24
 ementa: "“INSTITUI O PLANO DE CARGOS, CARREIRA E REMUNERAÇÃO DOS SERVIDORES DA FUNDAÇÃO DO BEM-ESTAR SOCIAL DO ACRE - FUNBESA.”"
+situacao: "Modificada pelas Leis nº 1.465, de 04 de Julho de 2002; 2.000, de 25 de Março de 2008; 2.147, de 04 de Setembro de 2009 e Leis Complementares nº 99, de 17 de Dezembro de 2001; 118, de 09 de Julho de 2003."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1834"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/219"

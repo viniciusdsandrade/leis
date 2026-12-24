@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "2010"
 data: 2008-07-02
 ementa: "\"FIXA O EFETIVO DO CORPO DE BOMBEIROS MILITAR DO ESTADO DO ACRE - CBMAC.\""
+situacao: "Modificada pelas Leis nº 2.439, de 22 de Julho de 2011; 2.706, de 10 de Maio de 2013; 3.105, de 29 de Dezembro de 2015 e Lei Complementar nº 201, de 04 de Setembro de 2009."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3522"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/3520"

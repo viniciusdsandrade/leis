@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "41"
 data: 1993-12-30
 ementa: "“INSTITUI E REGULAMENTA O CONSELHO ESTADUAL DE SAÚDE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei Complementar nº 263, de 21 de Junho de 2013."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/144"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1767"

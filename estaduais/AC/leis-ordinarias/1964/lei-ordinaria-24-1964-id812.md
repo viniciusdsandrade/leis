@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "24"
 data: 1964-12-11
 ementa: "“INSTITUI O FUNDO ESTADUAL DE ELETRIFICAÇÃO E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 94, de 13 de Dezembro de 1966."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/647"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/812"

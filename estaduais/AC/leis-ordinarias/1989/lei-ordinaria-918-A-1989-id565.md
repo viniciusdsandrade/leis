@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "918-A"
 data: 1989-09-14
 ementa: "Dispõe sobre as condições de ingresso na Polícia Militar do Estado do Acre."
+situacao: "Revogada pela Lei Complementar nº 164, de 03 de Julho de 2006."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1549"
 versao_texto: "original (arquivo anexado ao SAPL); o ato recortado do arquivo, que traz também outro ato"
 observacao_fonte: "O SAPL publica este ato no arquivo da Lei nº 918, de 14 de setembro de 1989."
 fonte: "https://sapl.al.ac.leg.br/norma/565"

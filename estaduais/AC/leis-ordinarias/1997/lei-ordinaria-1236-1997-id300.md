@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1236"
 data: 1997-08-12
 ementa: "“DISPÕE SOBRE A REMUNERAÇÃO DO PESSOAL DA POLÍCIA MILITAR DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 1.327, de 28 de Fevereiro de 2000; 1.432, de 17 de Janeiro de 2002; 1.699, de 16 de Janeiro de 2006; 2.016, de 07 de Agosto de 2008; 3.923, de 01 de Abril de 2022 e Leis Complementares nº 94, de 28 de Junho de 2001; 164, de 03 de Julho de 2006; 230, de 20 de Julho de 2011; 331, de 06 de Março de 2017."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3338"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/300"

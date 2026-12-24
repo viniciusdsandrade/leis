@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "432"
 data: 1971-02-24
 ementa: "“AUTORIZA A ABERTURA DE CRÉDITO ESPECIAL DE CR$ 250.000,00 PARA OBRAS DE INFRA-ESTRUTURA DO CONJUNTO RESIDENCIAL DA COHAB-ACRE. ”"
+situacao: "Revogada pela Lei nº 436, de 18 de Maio de 1971."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1963"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1431"

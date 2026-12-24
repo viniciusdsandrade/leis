@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "951"
 data: 1990-07-11
 ementa: "“DISPÕE SOBRE O QUADRO PERMANENTE DO PESSOAL DO TRIBUNAL DE CONTAS DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 970, de 04 de Janeiro de 1991. Revogada pela Lei nº 1.781, de 03 de Julho de 2006."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1674"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/552"

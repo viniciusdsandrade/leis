@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1146"
 data: 1994-12-16
 ementa: "\"INSTITUI O QUADRO DOS SERVIDORES DOS SERVIÇOS AUXILIARES DO MINISTÉRIO PÚBLICO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Modificada pela Lei nº 1.274, de 15 de Outubro de 1998. Revogada pela Lei nº 1.429, de 04 de Janeiro de 2002."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3171"
 versao_texto: "original (arquivo anexado ao SAPL)"
 imagens_nao_transcritas: "organograma do anexo do .doc da fonte, desenhado com formas e caixas de texto: as palavras das caixas estão no fim deste arquivo, sem o desenho"
 publicacao: ""

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1384"
 data: 2001-05-24
 ementa: "“INSTITUI O PLANO DE CARGOS, CARREIRA E REMUNERAÇÃO DA POLÍCIA CIVIL DO ESTADO DO ACRE.”"
+situacao: "Modificada pelas Leis nº 1.907, de 24 de Julho de 2007; 2.000, de 25 de Março de 2008; 2.015, de 07 de Agosto de 2008; 2.150, de 05 de Novembro de 2009 e Leis Complementares nº 99, de 17 de Dezembro de 2001; 118, de 09 de Julho de 2003; 199, de 23 de Julho de 2009; 201, de 04 de Setembro de 2009. Revogada pela Lei nº 2.250, de 21 de Dezembro de 2009."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1801"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/186"

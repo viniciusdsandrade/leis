@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "63"
 data: 1999-01-13
 ementa: "\"DISPÕE SOBRE A REORGANIZAÇÃO DA ADMINISTRAÇÃO PÚBLICA E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Modificada pelas Leis Complementares nº 72, de 05 de Julho de 1999; 85, de 03 de Julho de 2000; 92, de 01 de Março de 2001; 97, de 24 de Outubro de 2001; 115, de 31 de Dezembro de 2002; 117, de 07 de Julho de 2003; 120, de 10 de Julho de 2003; 124, de 29 de Dezembro de 2003; 125, de 29 de Dezembro de 2003; 126, de 29 de Dezembro de 2003; 149, de 15 de Agosto de 2005; 151, de 06 de Outubro de 2005. Revogada pela Lei Complementar nº 171, de 31 de Agosto de 2007."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/334"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1781"

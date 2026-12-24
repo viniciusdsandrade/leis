@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "69"
 data: 1966-07-08
 ementa: "“TRANSFERE O SERVIÇO DE ASSISTÊNCIA AOS MUNICÍPIOS - SAMU, DA SECRETARIA DE JUSTIÇA, INTERIOR E SEGURANÇA PARA A ASSESSORIA DE PLANEJAMENTO.”"
+situacao: "Revogada pela Lei nº 279, de 13 de Agosto de 1969."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/714"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/930"

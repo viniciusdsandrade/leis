@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1356"
 data: 2000-12-29
 ementa: "“ALTERA E DÁ NOVA REDAÇÃO AO INCISO III DO ART. 2º DA LEI N. 1.013, DE 19 DE DEZEMBRO DE 1991, QUE CRIOU O EFETIVO DO CORPO DE BOMBEIROS MILITAR DO ESTADO DO ACRE.”"
+situacao: "Revogada pela Lei nº 2.010, de 02 de Julho de 2008."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1773"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/265"

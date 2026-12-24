@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "500"
 data: 1973-09-03
 ementa: "“REESTRUTURA O CONSELHO ESTADUAL DE EDUCAÇÃO E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 793, de 18 de Julho de 1984. Revogada pela Lei nº 854, de 24 de Outubro de 1986."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3002"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1511"

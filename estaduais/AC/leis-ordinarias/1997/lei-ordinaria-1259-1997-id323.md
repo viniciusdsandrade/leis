@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1259"
 data: 1997-12-30
 ementa: "“DISPÕE SOBRE A CRIAÇÃO DA AGÊNCIA DE FOMENTO DO ACRE S/A, E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei Complementar nº 171, de 31 de Agosto de 2007."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/710"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/323"

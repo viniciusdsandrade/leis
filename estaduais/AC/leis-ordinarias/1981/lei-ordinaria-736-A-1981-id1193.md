@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "736-A"
 data: 1981-07-13
 ementa: "Altera a Tabela F da Lei n. 727, de 19 de dezembro de 1980."
+situacao: "Revogada pela Lei Complementar nº 56, de 10 de Julho de 1997."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/585"
 versao_texto: "original (arquivo anexado ao SAPL); o ato recortado do arquivo, que traz também outro ato"
 observacao_fonte: "O SAPL publica este ato no arquivo da Lei nº 736, de 01 de junho de 1981."
 fonte: "https://sapl.al.ac.leg.br/norma/1193"

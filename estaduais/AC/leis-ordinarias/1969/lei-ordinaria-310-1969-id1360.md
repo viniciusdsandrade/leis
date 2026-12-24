@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "310"
 data: 1969-12-05
 ementa: "“ALTERA A REDAÇÃO DO ART. 14 DA LEI N. 4, DE 26 DE JULHO DE 1963.”"
+situacao: "Revogada pela Lei nº 679, de 11 de Setembro de 1979."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1135"
 versao_texto: "original (arquivo anexado ao SAPL); o ato recortado do arquivo, que traz também outro ato"
 publicacao: ""
 observacao_fonte: "O arquivo da fonte traz também a Lei nº 310-A, de 05 de dezembro de 1969."

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1051"
 data: 1992-09-24
 ementa: "\"REGULAMENTA O ART. 27, INCISO XII, E ART. 30, § 1º DA CONSTITUIÇÃO ESTADUAL E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Modificada pela Lei nº 1.059, de 03 de Dezembro de 1992."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/2724"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/487"

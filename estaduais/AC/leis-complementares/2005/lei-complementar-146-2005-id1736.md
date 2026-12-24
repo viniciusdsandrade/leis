@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "146"
 data: 2005-04-19
 ementa: "“INSTITUI A NOVA ESTRUTURA DE VENCIMENTOS DOS PROFISSIONAIS DO ENSINO PÚBLICO ESTADUAL E ALTERA DISPOSITIVOS DA LEI COMPLEMENTAR N. 67, DE 29 DE JUNHO DE 1999.”"
+situacao: "Modificada pela Lei Complementar nº 160, de 09 de Maio de 2006."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3702"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1736"

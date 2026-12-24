@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "316"
 data: 1969-12-11
 ementa: "“CONCEDE ISENÇÕES FISCAIS A EMPRESAS INDUSTRIAIS CONSIDERADAS ESSENCIAIS AO DESENVOLVIMENTO ECONÔMICO DO ESTADO.”"
+situacao: "Revogada pela Lei nº 683, de 28 de Setembro de 1979."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1234"
 versao_texto: "original (arquivo anexado ao SAPL); o ato recortado do arquivo, que traz também outro ato"
 publicacao: ""
 observacao_fonte: "O arquivo da fonte traz também a Lei nº 316-A, de 11 de dezembro de 1969."

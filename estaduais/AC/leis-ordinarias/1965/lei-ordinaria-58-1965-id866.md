@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "58"
 data: 1965-12-14
 ementa: "“CONCEDE FAVORES A DOADORES DE SANGUE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 2.974, de 22 de Julho de 2015."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/689"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/866"

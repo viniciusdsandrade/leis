@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "999"
 data: 1991-10-02
 ementa: "\"REAJUSTA OS SALÁRIOS DOS SECRETÁRIOS DE ESTADO, CHEFE DO GABINETE CIVIL, CHEFE DO GABINETE MILITAR, ASSESSOR-CHEFE DE COMUNICAÇÃO SOCIAL, PROCURADOR GERAL DO ESTADO E PROCURADOR GERAL DE JUSTIÇA E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Revogada pela Lei nº 1.040, de 12 de Maio de 1992."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/2527"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/542"

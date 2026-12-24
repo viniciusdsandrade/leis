@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "935"
 data: 1990-03-09
 ementa: "“REAJUSTA OS SALÁRIOS DOS OCUPANTES DE CARGOS DOS GRUPOS I,II,III,V E V DA ESTRUTURA SALARIAL DA ADMINISTRAÇÃO DIRETA DO ESTADO, GRUPO MAGISTÉRIO E O SOLDO DO POLICIAL MILITAR E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 1.038, de 21 de Janeiro de 1992."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1587"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/547"

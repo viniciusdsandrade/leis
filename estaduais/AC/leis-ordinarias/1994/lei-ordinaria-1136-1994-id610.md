@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1136"
 data: 1994-07-29
 ementa: "\"ALTERA E DÁ NOVA REDAÇÃO AOS ARTS. 1º, 2º, 3º E 5º DA LEI N. 927, DE 14 DE DEZEMBRO DE 1989, QUE CRIOU O QUADRO DE OFICIAIS DE ADMINISTRAÇÃO DA POLÍCIA MILITAR DO ESTADO DO ACRE (QOAPM).\""
+situacao: "Revogada pela Lei Complementar nº 182, de 31 de Março de 2008."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3071"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/610"

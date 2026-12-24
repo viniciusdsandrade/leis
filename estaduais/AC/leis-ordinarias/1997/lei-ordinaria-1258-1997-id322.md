@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1258"
 data: 1997-12-30
 ementa: "“DISPÕE SOBRE O QUINQUÊNIO DE INCENTIVO FISCAL ÀS INDÚSTRIAS INSTALADAS NO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 1.358, de 29 de Dezembro de 2000."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/709"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/322"

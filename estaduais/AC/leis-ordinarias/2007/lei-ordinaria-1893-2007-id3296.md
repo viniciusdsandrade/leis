@@ -1,24 +1,36 @@
 ---
-titulo: "Lei Ordinária nº 1.893, de 23 de março de 2007"
+titulo: "Lei nº 1.893, de 23/03/2007"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1893"
 data: 2007-03-23
-ementa: "\"CONCEDE TITULO DE CIDADÃO ACREANO AO SR. ROGÉRIO CAVALCANTE SILVA.\""
-versao_texto: "original (arquivo anexado ao SAPL)"
-publicacao: ""
-fonte: "https://sapl.al.ac.leg.br/norma/3296"
-arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2007/3296/3296_texto_integral.pdf"
-baixado_em: 2026-10-13
+ementa: "Concede o Título de Cidadão Acreano ao Sr. Rogério Cavalcante Silva"
+revogada: null
+publicacao: "DOE de 10/04/2007"
+versao_texto: "LEGIS/AC, modo Padrão"
+fonte: "https://legis.ac.gov.br/detalhar/3407"
+id_fonte: "LEGIS-AC:3407"
+observacao_fonte: "A Assembleia tem o ato escaneado: https://sapl.al.ac.leg.br/norma/3296"
+baixado_em: 2026-12-24
 ---
-# Lei Ordinária nº 1.893, de 23 de março de 2007
+# Lei nº 1.893, de 23/03/2007
 
-> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+**LEI Nº 1.893, DE 23 DE MARÇO DE 2007**
 
-ESTADO DO ACRE LEIN° 1.893 DE 93 DE março DE 2007 "Concede Titulo de Cidadão Acreano ao Sr. Rogério Cavalcante Silva"
+Concede o Título de Cidadão Acreano ao Sr. Rogério Cavalcante Silva
 
-O GOVERNADOR DO ESTADO DO ACRE FAÇO SABER que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
+**O GOVERNADOR DO ESTADO DO ACRE**
 
-**Art. 1°** Fica concedido Título de Cidadão Acreano ao Sr. Rogério Cavalcante Silva.
+**FAÇO SABER** que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicação. Rio Branco - Acre, 33 de março de 2007, 119° da República, 105° do Tratado de Petrópolis, 46° do Estado do Acre. ris. ARNÓBIO MARQUES DE ALMEIDA JÚNIOR Governador do Estado do Acre
+**Art. 1º** Fica concedido Título de Cidadão Acreano ao Sr. Rogério Cavalcante Silva.
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+**Rio Branco, 23 de março de 2007, 119º da República, 105º do Tratado de Petrópolis e 46º do Estado do Acre.**
+
+**ARNÓBIO MARQUES DE ALMEIDA JÚNIOR**
+
+Governador do Estado do Acre
+
+Este texto não substitui o publicado no DOE de 10/04/2007.

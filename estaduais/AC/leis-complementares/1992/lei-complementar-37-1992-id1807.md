@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "37"
 data: 1992-12-30
 ementa: "“ALTERA ALÍQUOTA DO ICMS.”"
+situacao: "Revogada pela Lei Complementar nº 55, de 09 de Julho de 1997."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/108"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1807"

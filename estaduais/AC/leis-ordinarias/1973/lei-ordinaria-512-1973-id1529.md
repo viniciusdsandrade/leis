@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "512"
 data: 1973-11-21
 ementa: "“AUTORIZA O PODER EXECUTIVO A DOAR AO 7º BEC OS TERRENOS QUE ESPECIFICA E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 570, de 26 de Novembro de 1975."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3249"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1529"

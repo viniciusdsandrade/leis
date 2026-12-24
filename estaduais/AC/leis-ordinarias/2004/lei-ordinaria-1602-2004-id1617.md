@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1602"
 data: 2004-12-27
 ementa: "“DISPÕE SOBRE A ALIENAÇÃO DE BENS MÓVEIS PELA MODALIDADE LEILÃO.”"
+situacao: "Revogada pela Lei nº 2.950, de 30 de Dezembro de 2014."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1519"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1617"

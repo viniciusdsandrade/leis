@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "8"
 data: 1983-07-18
 ementa: "“ESTABELECE A ORGANIZAÇÃO DO MINISTÉRIO PÚBLICO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis Complementares nº 31, de 16 de Julho de 1991; 46, de 29 de Julho de 1994; 88, de 04 de Dezembro de 2000; 89, de 29 de Dezembro de 2000; 103, de 04 de Janeiro de 2002; 131, de 27 de Janeiro de 2004; 140, de 20 de Dezembro de 2004; 154, de 08 de Dezembro de 2005; 159, de 27 de Março de 2006; 176, de 23 de Novembro de 2007; 193, de 31 de Dezembro de 2008; 198, de 23 de Julho de 2009; 202, de 22 de Setembro de 2009; 218, de 22 de Dezembro de 2010; 225, de 11 de Julho de 2011; 251, de 27 de Setembro de 2012; 282, de 17 de Fevereiro de 2014; 284, de 03 de Abril de 2014. Revogada pela Lei Complementar nº 291, de 29 de Dezembro de 2014."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/28"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1746"

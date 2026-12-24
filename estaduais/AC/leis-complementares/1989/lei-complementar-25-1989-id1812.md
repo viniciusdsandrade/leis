@@ -6,6 +6,9 @@ numero: "25"
 data: 1989-09-14
 data_da_ficha: 1989-09-25
 ementa: "“DISPÕE SOBRE A ORGANIZAÇÃO DO TRIBUNAL DE CONTAS DO ESTADO E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei Complementar nº 38, de 27 de Dezembro de 1993."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/54"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1812"

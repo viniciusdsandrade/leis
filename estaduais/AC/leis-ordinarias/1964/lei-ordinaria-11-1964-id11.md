@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "11"
 data: 1964-03-20
 ementa: "“DISPÕE SOBRE A ORGANIZAÇÃO JUDICIÁRIA DO ESTADO DO ACRE.”"
+situacao: "Modificada pelas Leis nº 34, de 22 de Outubro de 1965; 199, de 13 de Setembro de 1968; 1.348, de 27 de Dezembro de 2000."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/615"
 versao_texto: "original (arquivo anexado ao SAPL); o ato recortado do arquivo, que traz também outro ato"
 publicacao: ""
 observacao_fonte: "O arquivo da fonte traz também a Lei nº 11-A, de 20 de março de 1964."

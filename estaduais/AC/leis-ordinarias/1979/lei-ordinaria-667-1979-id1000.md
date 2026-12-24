@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "667"
 data: 1979-05-23
 ementa: "“AUTORIZA O PODER EXECUTIVO A INSTITUIR A FUNDAÇÃO DE DESENVOLVIMENTO DE RECURSOS HUMANOS, DA CULTURA E DO DESPORTO E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 826, de 09 de Julho de 1985."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3658"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1000"

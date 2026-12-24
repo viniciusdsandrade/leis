@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "94"
 data: 1966-12-13
 ementa: "“INSTITUI O NOVO SISTEMA TRIBUTÁRIO DO ESTADO DO ACRE.”"
+situacao: "Modificada pelas Leis nº 465, de 25 de Maio de 1972; 489, de 04 de Dezembro de 1972; 495, de 29 de Dezembro de 1972; 688, de 28 de Novembro de 1979; 727, de 19 de Dezembro de 1980; 728, de 30 de Dezembro de 1980; 1.348, de 27 de Dezembro de 2000 e Lei Complementar nº 7, de 30 de Dezembro de 1982."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/751"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1060"

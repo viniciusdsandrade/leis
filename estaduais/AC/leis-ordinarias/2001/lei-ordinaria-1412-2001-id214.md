@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1412"
 data: 2001-09-14
 ementa: "“DISPÕE SOBRE AS FORMAS DE AFIXAÇÃO DE PREÇOS E SERVIÇOS, PARA CONHECIMENTO PELO CONSUMIDOR E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 1.509, de 28 de Agosto de 2003."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1829"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/214"

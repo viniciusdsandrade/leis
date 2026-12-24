@@ -1,48 +1,64 @@
 ---
-titulo: "Lei Ordinária nº 2.100, de 17 de dezembro de 2008"
+titulo: "Lei nº 2.100, de 17/12/2008"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "2100"
 data: 2008-12-17
-ementa: "\"INSTITUI A POLÍTICA ESTADUAL DE INCENTIVO À PRODUÇÃO E AO CONSUMO DE MANDIOCA E SEUS DERIVADOS.\""
-versao_texto: "original (arquivo anexado ao SAPL)"
-publicacao: ""
-fonte: "https://sapl.al.ac.leg.br/norma/3641"
-arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2008/3641/3641_texto_integral.pdf"
-baixado_em: 2026-10-13
+ementa: "Institui a política estadual de incentivo à produção e ao consumo de mandioca e seus derivados."
+revogada: null
+publicacao: "DOE de 19/12/2008"
+versao_texto: "LEGIS/AC, modo Padrão"
+fonte: "https://legis.ac.gov.br/detalhar/232"
+id_fonte: "LEGIS-AC:232"
+observacao_fonte: "A Assembleia tem o ato escaneado: https://sapl.al.ac.leg.br/norma/3641"
+baixado_em: 2026-12-24
 ---
-# Lei Ordinária nº 2.100, de 17 de dezembro de 2008
+# Lei nº 2.100, de 17/12/2008
 
-> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+**LEI Nº 2.100, DE 17 DE DEZEMBRO DE 2008**
 
-Palácio Rio Branco, em 17 de dezembro ASSEMBLEIA LEGISLATIVA DO ESTADO DO ACRE de 2000, 120 da República 10% da Tratado de Petrópolis SUBSECRETARIA DE ATIVIDADES LEGISLATIVAS 47° do Estadodo ficre Goverador "Institui a política estadual de incentivo à produção e ao consumo de mandioca e seus derivados."
+Institui a política estadual de incentivo à produção e ao consumo de mandioca e seus derivados.
 
-O GOVERNADOR DO ESTADO DO ACRE FAÇO SABER que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
+**O GOVERNADOR DO ESTADO DO ACRE**
 
-**Art. 1°** Fica instituída a política estadual de incentivo à produção e ao consumo de mandioca e seus derivados.
+**FAÇO SABER** que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
+
+**Art. 1º** Fica instituída a política estadual de incentivo à produção e ao consumo de mandioca e seus derivados.
 
 **Parágrafo único.** São considerados derivados da mandioca, para os efeitos da política instituída por esta lei, a farinha, a fécula ou polvilho e produtos industrializados que contenham na sua composição a mandioca, a farinha ou a fécula.
 
-**Art. 2º** Para implementação da política de que trata esta lei, compete ao Estado: 1 - identificar e delimitar áreas propícias e adequadas à produção de mandioca;
+**Art. 2º** Para implementação da política de que trata esta lei, compete ao Estado:
 
-II - garantir a qualidade da mandioca e de seus derivados; II I - incentivar a comercialização e o consumo da mandioca e de seus derivados; IV • incentivar projetos de pesquisa e desenvolvimento nas áreas de produção, processamento e industrialização da mandioca;
+**I -** identificar e delimitar áreas propícias e adequadas à produção de mandioca;
 
-V - promover o desenvolvimento sustentável da cadeia produtiva da mandioca, com ênfase no respeito às normas ambientais, no equilíbrio econômico e na distribuição de renda;
+**II -** garantir a qualidade da mandioca e de seus derivados;
 
-VI - registrar e fiscalizar as unidades de produção agrícola, agroindustriais e industriais;
+**II I -** incentivar a comercialização e o consumo da mandioca e de seus derivados;
 
-VII - promover a formação de arranjos produtivos locais e regionais, por meio de parcerias como: associações, sindicatos de classe, órgãos governamentais, instituições de crédito, pesquisa e ensino e de outras ações; e
+**IV -** incentivar projetos de pesquisa e desenvolvimento nas áreas de produção, processamento e industrialização da mandioca;
 
-ESTADO DO ACRE ASSEMBLÉIA LEGISLATIVA
+**V –** promover o desenvolvimento sustentável da cadeia produtiva da mandioca, com ênfase no respeito às normas ambientais, no equilíbrio econômico e na distribuição de renda;
 
-VIII - pesquisar e promover os aspectos culturais e folclóricos relacionados com a produção e o consumo da mandioca.
+**VI -** registrar e fiscalizar as unidades de produção agrícola, agroindustriais e industriais;
 
-**Art. 3°** Na implementação da política de que trata esta lei:
+**VII –** promover a formação de arranjos produtivos locais e regionais, por meio de parcerias como: associações, sindicatos de classe, órgãos governamentais, instituições de crédito, pesquisa e ensino e de outras ações; e
 
-I - será dada prioridade à agricultura familiar; e
+**VIII –** pesquisar e promover os aspectos culturais e folclóricos relacionados com a produção e o consumo da mandioca.
 
-II - será garantida a participação de representantes dos diversos setores econômicos e sociais envolvidos.
+**Art. 3º** Na implementação da política de que trata esta lei:
 
-**Art. 4°** O Estado incluirá, na composição de cestas básicas distribuídas em situações emergenciais e pelos programas sociais de sua responsabilidade ou de que participe, a farinha ou a fécula da mandioca.
+**I –** será dada prioridade à agricultura familiar; e
 
-**Art. 5°** Esta Lei entra em vigor na data de sua publicação. Sala das Sessões \*Deputado Francisco Cartaxo", 18 de novembro de 2008 Deputado EDVALDO MAGALHÃES Presidente Deputado ELSON SANTIAGO Deputado JUAREZ LEITÃO 1° Secretário 2° Secretário
+**II –** será garantida a participação de representantes dos diversos setores econômicos e sociais envolvidos.
+
+**Art. 4º** O Estado incluirá, na composição de cestas básicas distribuídas em situações emergenciais e pelos programas sociais de sua responsabilidade ou de que participe, a farinha ou a fécula da mandioca.
+
+**Art. 5º** Esta Lei entra em vigor na data de sua publicação.
+
+Rio Branco, 17 de dezembro de 2008, 120º da República, 106º do Tratado de Petrópolis e 47º do Estado do Acre.
+
+**ARNÓBIO MARQUES DE ALMEIDA JÚNIOR**
+
+Governador do Estado do Acre
+
+Este texto não substitui o publicado no DOE de 19/12/2008.

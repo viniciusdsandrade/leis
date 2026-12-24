@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "94"
 data: 2001-06-28
 ementa: "“ALTERA E ACRESCE DISPOSITIVOS À LEI COMPLEMENTAR N. 4, DE 16 DE DEZEMBRO DE 1981 E À LEI N. 1.236, DE 12 DE AGOSTO DE 1997 E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis Complementares nº 164, de 03 de Julho de 2006; 179, de 04 de Dezembro de 2007."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/522"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1685"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "299"
 data: 1969-11-14
 ementa: "“DESMEMBRA A FACULDADE DE EDUCAÇÃO DO INSTITUTO DE EDUCAÇÃO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 318-A, de 03 de Março de 1970."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1024"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1317"

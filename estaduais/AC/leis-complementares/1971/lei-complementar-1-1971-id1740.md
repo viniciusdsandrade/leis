@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "1"
 data: 1971-07-05
 ementa: "“DISPÕE SOBRE A ORGANIZAÇÃO DOS MUNICÍPIOS.”"
+situacao: "Modificada pelas Leis nº 578, de 22 de Dezembro de 1975; 884, de 30 de Junho de 1988 e Leis Complementares nº 9, de 18 de Julho de 1983; 16, de 30 de Junho de 1988."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/2"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1740"

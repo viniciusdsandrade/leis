@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1437"
 data: 2002-01-28
 ementa: "“REESTRUTURA O QUADRO DE OFICIAIS BOMBEIROS MILITAR DE SAÚDE – QOBMS, DO CORPO DE BOMBEIROS MILITAR DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 2.010, de 02 de Julho de 2008."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3796"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/129"

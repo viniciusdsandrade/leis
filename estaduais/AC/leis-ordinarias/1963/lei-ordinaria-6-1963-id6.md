@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "6"
 data: 1963-12-04
 ementa: "“CONCEDE TÍTULO DE CIDADÃO ACREANO AOS DOUTORES JOÃO BELCHIOR MARQUES GOULART, ALIOMAR BALEEIRO, PEDRO CAVALCANTI D’ALBUQUERQUE NETO E MÁRIO MARQUES DA COSTA.”"
+situacao: "Modificada pela Lei nº 12, de 16 de Junho de 1964."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/610"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/6"

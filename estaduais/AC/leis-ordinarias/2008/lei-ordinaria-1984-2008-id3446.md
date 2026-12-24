@@ -1,24 +1,36 @@
 ---
-titulo: "Lei Ordinária nº 1.984, de 02 de janeiro de 2008"
+titulo: "Lei nº 1.984, de 02/01/2008"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1984"
 data: 2008-01-02
-ementa: "\"DECLARA PATRIMÔNIO CULTURAL IMATERIAL DO ESTADO DO ACRE O OFÍCIO DAS TACACAZEIRAS.\""
-versao_texto: "original (arquivo anexado ao SAPL)"
-publicacao: ""
-fonte: "https://sapl.al.ac.leg.br/norma/3446"
-arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2008/3446/3446_texto_integral.pdf"
-baixado_em: 2026-10-13
+ementa: "Declara Patrimônio Cultural Imaterial do Estado do Acre o ofício das tacacazeiras."
+revogada: null
+publicacao: "DOE de 11/01/2008"
+versao_texto: "LEGIS/AC, modo Padrão"
+fonte: "https://legis.ac.gov.br/detalhar/3496"
+id_fonte: "LEGIS-AC:3496"
+observacao_fonte: "A Assembleia tem o ato escaneado: https://sapl.al.ac.leg.br/norma/3446"
+baixado_em: 2026-12-24
 ---
-# Lei Ordinária nº 1.984, de 02 de janeiro de 2008
+# Lei nº 1.984, de 02/01/2008
 
-> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+**LEI Nº 1.984, DE 02 DE JANEIRO DE 2008**
 
-ESTADO DO ACRE LEIN° 1.914 DE 2 DE januno DE 2008 "Declara Patrimônio Cultural Imaterial do Estado do Acre o ofício das tacacazeiras."
+Declara Patrimônio Cultural Imaterial do Estado do Acre o ofício das tacacazeiras.
 
-O GOVERNADOR DO ESTADO DO ACRE FAÇO SABER que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
+**O GOVERNADOR DO ESTADO DO ACRE**
 
-**Art. 1°** Fica declarado Patrimônio Cultural Imaterial do Estado do Acre o ofício das tacacazeiras.
+**FAÇO SABER** que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicação. 2 de jamuro de 2008, 120° da Rio Branco-Acre, República, 106° do Tratado de Petrópolis e 47° do Estado do Acre. Arnóbio Marques de Almeida Júnior Governador do Estado do Acre
+**Art. 1º** Fica declarado Patrimônio Cultural Imaterial do Estado do Acre o ofício das tacacazeiras.
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+Rio Branco, 2 de janeiro de 2008, 120º da República, 106º do Tratado de Petrópolis e 47º do Estado do Acre.
+
+**ARNÓBIO MARQUES DE ALMEIDA JÚNIOR**
+
+Governador do Estado do Acre
+
+Este texto não substitui o publicado no DOE de 11/01/2008.

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1536"
 data: 2004-01-27
 ementa: "“ALTERA A LEI N. 1.025, DE 28 DE ABRIL DE 1992, QUE CRIOU O MUNICÍPIO DE ACRELÂNDIA.”"
+situacao: "Revogada pela Lei nº 1.568, de 19 de Julho de 2004. Revogada pela Lei nº 1.580, de 04 de Agosto de 2004."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1085"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/28"

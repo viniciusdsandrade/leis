@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "384"
 data: 1970-11-06
 ementa: "“AUTORIZA O PODER EXECUTIVO A ADQUIRIR ÁREA DE TERRA EM CRUZEIRO DO SUL, PARA DOAR AO CONVÍVIO NÓS POR NÓS E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 410, de 16 de Dezembro de 1970."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1594"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1379"

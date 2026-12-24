@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "839"
 data: 1985-12-05
 ementa: "“AUTORIZA O PODER EXECUTIVO A DOAR AO CLUBE DOS OFICIAIS DA PMAC E À POLÍCIA MILITAR DO ESTADO AS ÁREAS DE TERRA QUE ESPECIFICA E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 865, de 15 de Setembro de 1987."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/18"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1469"

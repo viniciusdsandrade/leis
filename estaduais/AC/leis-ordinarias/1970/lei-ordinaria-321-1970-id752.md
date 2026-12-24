@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "321"
 data: 1970-04-01
 ementa: "“AUTORIZA O PODER EXECUTIVO A DOAR A FIRMA MOLLER S/A COMÉRCIO E REPRESENTAÇÃO, UMA ÁREA DE TERRA NO 2º DISTRITO DE RIO BRANCO.”"
+situacao: "Modificada pela Lei nº 521, de 29 de Março de 1974."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1259"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/752"

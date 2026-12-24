@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1663"
 data: 2005-08-19
 ementa: "“ALTERA O § 2º DO ART. 15 DA LEI N. 1.566, DE 4 DE JUNHO DE 2004.”"
+situacao: "Revogada pela Lei nº 1.901, de 16 de Maio de 2007."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1701"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1851"

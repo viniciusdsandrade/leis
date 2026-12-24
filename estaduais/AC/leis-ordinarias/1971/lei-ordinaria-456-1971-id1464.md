@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "456"
 data: 1971-10-25
 ementa: "“AUTORIZA O PODER EXECUTIVO A DOAR AO INPS A ÁREA DE TERRA QUE ESPECIFICA E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 467, de 09 de Junho de 1972. Revogada pela Lei nº 470, de 21 de Junho de 1972. Revogada pela Lei nº 497, de 01 de Junho de 1973."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/2410"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1464"

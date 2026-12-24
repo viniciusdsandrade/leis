@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1361"
 data: 2000-12-29
 ementa: "“DISPÕE SOBRE A POLÍTICA DE INCENTIVO ÀS ATIVIDADES INDUSTRIAIS NO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 2.550, de 04 de Abril de 2012; 2.872, de 17 de Julho de 2014 e Lei Complementar nº 222, de 28 de Fevereiro de 2011."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1778"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/270"

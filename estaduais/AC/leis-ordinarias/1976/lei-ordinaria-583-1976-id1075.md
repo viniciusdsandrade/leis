@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "583"
 data: 1976-04-12
 ementa: "“INSTITUI A TAXA ESCOLAR E DISPÕE SOBRE O SEU LANÇAMENTO E ARRECADAÇÃO.”"
+situacao: "Modificada pela Lei nº 616, de 10 de Junho de 1977. Revogada pela Lei Complementar nº 7, de 30 de Dezembro de 1982."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3572"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1075"

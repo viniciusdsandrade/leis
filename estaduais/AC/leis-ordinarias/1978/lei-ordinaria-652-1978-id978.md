@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "652"
 data: 1978-10-24
 ementa: "“AUTORIZA O PODER EXECUTIVO A INSTITUIR A FUNDAÇÃO ACREANA DE ARTES, CIÊNCIA E CULTURA.”"
+situacao: "Revogada pela Lei nº 667, de 23 de Maio de 1979. Revogada pela Lei nº 826, de 09 de Julho de 1985."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3643"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/978"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "660"
 data: 1978-12-06
 ementa: "“INSTITUI EM TODO O ESTADO O PROGRAMA DE COMBATE À FEBRE AFTOSA, À BRUCELOSE E À RAIVA DE HERBÍVOROS.”"
+situacao: "Revogada pela Lei nº 1.282, de 25 de Janeiro de 1999."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3651"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/993"

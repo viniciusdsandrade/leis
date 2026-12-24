@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1644"
 data: 2005-05-05
 ementa: "“ALTERA O ART. 3º DA LEI N. 1.396, DE 11 DE JULHO DE 2001.”"
+situacao: "Revogada pela Lei nº 2.431, de 21 de Julho de 2011."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1651"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1658"

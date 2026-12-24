@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1436"
 data: 2002-01-28
 ementa: "“DISPÕE SOBRE A DEFESA SANITÁRIA VEGETAL NO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 1.963, de 04 de Dezembro de 2007."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3793"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/128"

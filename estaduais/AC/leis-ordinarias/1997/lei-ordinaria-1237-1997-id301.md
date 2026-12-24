@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1237"
 data: 1997-08-12
 ementa: "“DISPÕE SOBRE MODIFICAÇÕES NO DESDOBRAMENTO DA ESTRUTURA ORGANIZACIONAL BÁSICA DA SECRETARIA DE ESTADO DE JUSTIÇA E SEGURANÇA PÚBLICA, ALTERA O PERCENTUAL DA GRATIFICAÇÃO DE RISCO DE VIDA NO ÂMBITO DA POLÍCIA CIVIL DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 1.384, de 24 de Maio de 2001."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3339"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/301"

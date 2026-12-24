@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "124"
 data: 2003-12-29
 ementa: "“ESTABELECE A NOVA ESTRUTURA ORGANIZACIONAL DA FUNDAÇÃO DE TECNOLOGIA DO ESTADO DO ACRE - FUNTAC E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis Complementares nº 151, de 06 de Outubro de 2005; 177, de 04 de Dezembro de 2007; 238, de 26 de Dezembro de 2011; 428, de 16 de Fevereiro de 2023."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/633"
 versao_texto: "original (arquivo anexado ao SAPL)"
 imagens_nao_transcritas: "organograma do anexo do .doc da fonte, desenhado com formas e caixas de texto: as palavras das caixas estão no fim deste arquivo, sem o desenho"
 publicacao: ""

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1530"
 data: 2004-01-22
 ementa: "“INSTITUI O ICMS VERDE, DESTINANDO CINCO POR CENTO DA ARRECADAÇÃO DESTE TRIBUTO PARA OS MUNICÍPIOS COM UNIDADES DE CONSERVAÇÃO AMBIENTAL.”"
+situacao: "Revogada pela Lei nº 3.532, de 30 de Outubro de 2019."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1079"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/23"

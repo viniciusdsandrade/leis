@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1357"
 data: 2000-12-29
 ementa: "“AUTORIZA O PODER EXECUTIVO A DOAR AO TRIBUNAL DE JUSTIÇA DO ESTADO DO ACRE UM IMÓVEL QUE ESPECIFICA E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 1.496, de 27 de Junho de 2003."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1774"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/266"

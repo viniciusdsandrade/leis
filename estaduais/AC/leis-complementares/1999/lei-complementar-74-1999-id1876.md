@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "74"
 data: 1999-07-07
 ementa: "\"DISPÕE SOBRE A ESTRUTURA ORGANIZACIONAL BÁSICA, OS CARGOS EM COMISSÃO E FUNÇÕES GRATIFICADAS DA FUNDAÇÃO DE CULTURA E COMUNICAÇÃO ELIAS MANSOUR, FIXA-LHE A REMUNERAÇÃO CORRESPON-DENTE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei Complementar nº 169, de 31 de Julho de 2007."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/346"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1876"

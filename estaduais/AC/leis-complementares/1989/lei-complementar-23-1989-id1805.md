@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "23"
 data: 1989-07-06
 ementa: "“ESTABELECE OS REQUISITOS MÍNIMOS DE POPULAÇÃO E RENDA PÚBLICA E A FORMA DE CONSULTA PRÉVIA ÀS POPULAÇÕES LOCAIS PARA CRIAÇÃO DE NOVOS MUNICÍPIOS.”"
+situacao: "Modificada pelas Leis Complementares nº 26, de 17 de Janeiro de 1990; 28, de 18 de Junho de 1990. Revogada pela Lei Complementar nº 35, de 18 de Dezembro de 1991."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/52"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1805"

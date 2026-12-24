@@ -1,24 +1,36 @@
 ---
-titulo: "Lei Ordinária nº 1.888, de 23 de março de 2007"
+titulo: "Lei nº 1.888, de 23/03/2007"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1888"
 data: 2007-03-23
-ementa: "\"CONCEDE TÍTULO DE CIDADÃ ACREANA A SRA.CÉLIA PEDRINA RODRIGUES ALVES.\""
-versao_texto: "original (arquivo anexado ao SAPL)"
-publicacao: ""
-fonte: "https://sapl.al.ac.leg.br/norma/3291"
-arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2007/3291/3291_texto_integral.pdf"
-baixado_em: 2026-10-13
+ementa: "Concede o Título de Cidadã Acreana à Sra. Célia Pedrina Rodrigues Alves"
+revogada: null
+publicacao: "DOE de 10/04/2007"
+versao_texto: "LEGIS/AC, modo Padrão"
+fonte: "https://legis.ac.gov.br/detalhar/3402"
+id_fonte: "LEGIS-AC:3402"
+observacao_fonte: "A Assembleia tem o ato escaneado: https://sapl.al.ac.leg.br/norma/3291"
+baixado_em: 2026-12-24
 ---
-# Lei Ordinária nº 1.888, de 23 de março de 2007
+# Lei nº 1.888, de 23/03/2007
 
-> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+**LEI Nº 1.888, DE 23 DE MARÇO DE 2007**
 
-ESTADO DO ACRE LEIN° 1.888 DE 23 DE Março DE 2007 \*Concede Titulo de Cidadã Acreana à Sra. Célia Pedrina Rodrigues Alves.
+Concede o Título de Cidadã Acreana à Sra. Célia Pedrina Rodrigues Alves
 
-O GOVERNADOR DO ESTADO DO ACRE FAÇO SABER que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
+**O GOVERNADOR DO ESTADO DO ACRE**
 
-**Art. 1°** Fica concedido Título de Cidadã Acreana à Sra. Célia Pedrina Rodrigues Alves.
+**FAÇO SABER** que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicação. Rio Branco - Acre, 23 de março de 2007, 119° da República, 105° do Tratado de Petrópolis, 46° do Estado do Acre. ARNÓBIO MARQUES DE ALMEIDA JÚNIOR Governador do Estado do Acre
+**Art. 1º** Fica concedido Título de Cidadã Acreana a Sra. Célia Pedrina Rodrigues Alves.
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+**Rio Branco, 23 de março de 2007, 119º da República, 105º do Tratado de Petrópolis e 46º do Estado do Acre.**
+
+**ARNÓBIO MARQUES DE ALMEIDA JÚNIOR**
+
+Governador do Estado do Acre
+
+Este texto não substitui o publicado no DOE de 10/04/2007.

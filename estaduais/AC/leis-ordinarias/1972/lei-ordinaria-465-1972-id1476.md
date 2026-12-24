@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "465"
 data: 1972-05-25
 ementa: "\"DÁ NOVA REDAÇÃO AO ART. 87 DA LEI N. 94, DE 13 DE DEZEMBRO DE 1966.\""
+situacao: "Revogada pela Lei nº 1.348, de 27 de Dezembro de 2000."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/2419"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1476"

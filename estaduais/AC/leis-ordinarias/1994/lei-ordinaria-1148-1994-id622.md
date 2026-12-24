@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1148"
 data: 1994-12-16
 ementa: "\"DISPÕE SOBRE A OBRIGATORIEDADE DE EXAMES MÉDICOS E ACOMPANHAMENTO PERMANENTE DE PROFISSIONAIS DE EDUCAÇÃO FÍSICA NOS LOCAIS QUE MENCIONA E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Modificada pela Lei nº 1.159, de 19 de Julho de 1995."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3176"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/622"

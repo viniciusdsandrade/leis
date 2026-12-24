@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1431"
 data: 2002-01-07
 ementa: "“CRIA A GRATIFICAÇÃO DE PRECEPTORIA NO ÂMBITO DA SECRETARIA DE ESTADO DE SAÚDE E SANEAMENTO – SESACRE E DA FUNDAÇÃO HOSPITAL ESTADUAL DO ACRE – FUNDHACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei Complementar nº 235, de 19 de Dezembro de 2011."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3785"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/123"

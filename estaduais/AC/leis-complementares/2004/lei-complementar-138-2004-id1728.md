@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "138"
 data: 2004-11-08
 ementa: "“ALTERA OS ARTS. 269 E 270 DA LEI COMPLEMENTAR N. 39, DE 29 DE DEZEMBRO DE 1993, ESTABELECENDO COMO FONTE DE RECEITA PARA CUSTEIO DO REGIME PRÓPRIO DE PREVIDÊNCIA SOCIAL DO SERVIDOR PÚBLICO DO ESTADO DO ACRE A CONTRIBUIÇÃO DO ESTADO.”"
+situacao: "Revogada pela Lei Complementar nº 154, de 08 de Dezembro de 2005."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/127"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1728"

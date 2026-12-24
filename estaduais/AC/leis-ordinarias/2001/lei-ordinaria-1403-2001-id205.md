@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1403"
 data: 2001-08-20
 ementa: "“ALTERA A LEI N. 842, DE 5 DE DEZEMBRO DE 1985.”"
+situacao: "Revogada pela Lei nº 2.731, de 23 de Agosto de 2013."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1820"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/205"

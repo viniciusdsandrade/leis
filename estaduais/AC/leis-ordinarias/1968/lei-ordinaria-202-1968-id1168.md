@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "202"
 data: 1968-09-27
 ementa: "“REESTRUTURA O DEPARTAMENTO DE ESTRADAS DE RODAGEM DO ESTADO DO ACRE - DERACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei Complementar nº 76, de 07 de Julho de 1999."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/855"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1168"

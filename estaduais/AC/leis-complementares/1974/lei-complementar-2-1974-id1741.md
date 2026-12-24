@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "2"
 data: 1974-04-04
 ementa: "“DISPÕE SOBRE A ORGANIZAÇÃO BÁSICA DA POLÍCIA MILITAR DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei Complementar nº 15, de 10 de Dezembro de 1987."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/4"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1741"

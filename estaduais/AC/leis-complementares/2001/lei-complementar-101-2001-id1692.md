@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "101"
 data: 2001-12-20
 ementa: "“ALTERA A LETRA “F” DA TABELA “F” DA LEI COMPLEMENTAR N. 64, DE 19 DE JANEIRO DE 1999.”"
+situacao: "Revogada pela Lei Complementar nº 376, de 31 de Dezembro de 2020."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/528"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1692"

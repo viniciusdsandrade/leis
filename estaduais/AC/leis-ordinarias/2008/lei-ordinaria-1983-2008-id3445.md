@@ -1,38 +1,48 @@
 ---
-titulo: "Lei Ordinária nº 1.983, de 02 de janeiro de 2008"
+titulo: "Lei nº 1.983, de 02/01/2008"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1983"
 data: 2008-01-02
-ementa: "\"DISPÕE SOBRE A INSTALAÇÃO DE EQUIPAMENTOS DE LAZER E RECREAÇÃO PARA CRIANÇAS CADEIRANTES.\""
-versao_texto: "original (arquivo anexado ao SAPL)"
-publicacao: ""
-fonte: "https://sapl.al.ac.leg.br/norma/3445"
-arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2008/3445/3445_texto_integral.pdf"
-baixado_em: 2026-10-13
+ementa: "Dispõe sobre a instalação de equipamentos de lazer e recreação para crianças cadeirantes."
+revogada: null
+publicacao: "DOE de 11/01/2008"
+versao_texto: "LEGIS/AC, modo Padrão"
+fonte: "https://legis.ac.gov.br/detalhar/3495"
+id_fonte: "LEGIS-AC:3495"
+observacao_fonte: "A Assembleia tem o ato escaneado: https://sapl.al.ac.leg.br/norma/3445"
+baixado_em: 2026-12-24
 ---
-# Lei Ordinária nº 1.983, de 02 de janeiro de 2008
+# Lei nº 1.983, de 02/01/2008
 
-> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+**LEI Nº 1.983, DE 02 DE JANEIRO DE 2008**
 
-LEIN° J. 983 DE 2 DE jamuno DE 2008 "Dispõe sobre a instalação de equipamentos de lazer e recreação para crianças cadeirantes." 0 00S12 1e1
+Dispõe sobre a instalação de equipamentos de lazer e recreação para crianças cadeirantes.
 
-O GOVERNADOR DO ESTADO DO ACRE FAÇO SABER que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
+**O GOVERNADOR DO ESTADO DO ACRE**
 
-**Art. 1°** Fica o Poder Executivo autorizado a instalar nas praças e parques estaduais, equipamentos especialmente desenvolvidos, para lazer e recreação de "crianças cadeirantes", visando sua integração com as outras crianças.
+**FAÇO SABER** que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
 
-**Art. 2°** Para os efeitos dessa lei, considera-se "criança cadeirante\* aquela que em razão de necessidade especial da qual seja portadora, necessite fazer uso, permanentemente, da cadeira de rodas.
+**Art. 1º** Fica o Poder Executivo autorizado a instalar nas praças e parques estaduais, equipamentos especialmente desenvolvidos, para lazer e recreação de “crianças cadeirantes”, visando sua integração com as outras crianças.
 
-**Art. 3°** Na instalação dos equipamentos referidos no art. 1°, o Poder Executivo priorizará as praças e parques que possibilitem o acesso e atendimento ao maior número de "crianças cadeirantes".
+**Art. 2º** Para os efeitos dessa lei, considera-se “criança cadeirante” aquela que em razão de necessidade especial da qual seja portadora, necessite fazer uso, permanentemente, da cadeira de rodas.
 
-**Art. 4°** Observado o disposto no art. 3°, os equipamentos serão instalados gradativamente nas praças e parques estaduais de acordo com as disponibilidades financeiras do Estado.
+**Art. 3º** Na instalação dos equipamentos referidos no art. 1º, o Poder Executivo priorizará as praças e parques que possibilitem o acesso e atendimento ao maior número de “crianças cadeirantes”.
 
-**Art. 5°** As praças e parques onde sejam instalados os equipamentos deverão ter acesso até o brinquedo.
+**Art. 4º** Observado o disposto no art. 3º, os equipamentos serão instalados gradativamente nas praças e parques estaduais de acordo com as disponibilidades financeiras do Estado.
 
-LEIN° | 983 DE 2 DE janeiro DE 2008
+**Art. 5º** As praças e parques onde sejam instalados os equipamentos deverão ter acesso até o brinquedo.
 
-**Parágrafo único.** Nas praças e parques a que se refere o caput, deverão ser afixadas placas indicativas, com a seguinte informação: "Parque Infantil adaptado para integração de crianças cadeiranteiằ
+**Parágrafo único.** Nas praças e parques a que se refere o *caput*, deverão ser afixadas placas indicativas, com a seguinte informação: “Parque Infantil adaptado para integração de crianças cadeirantes.”
 
-**Art. 6°** As despesas decorrentes da execução desta lei correrão à conta de dotações orçamentárias próprias suplementares, se necessário.
+**Art. 6º** As despesas decorrentes da execução desta lei correrão à conta de dotações orçamentárias próprias suplementares, se necessário.
 
-**Art. 7°** Esta lei entra em vigor na data de sua publicação. Rio Branco-Acre, 120° da de januro de 2008, República, 106° do Tratado de Petrópolis e 47° do Estado do Acre. Arnóbio Marques de Almeida Júnior Governador do Estado do Acre 00000 1O OT podera
+**Art. 7º** Esta Lei entra em vigor na data de sua publicação.
+
+Rio Branco, 2 de janeiro de 2008, 120º da República, 106º do Tratado de Petrópolis e 47º do Estado do Acre.
+
+**ARNÓBIO MARQUES DE ALMEIDA JÚNIOR**
+
+Governador do Estado do Acre
+
+Este texto não substitui o publicado no DOE de 11/01/2008.

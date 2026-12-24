@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1248"
 data: 1997-12-04
 ementa: "“CRIA O DEPARTAMENTO ESTADUAL DE ÁGUA E SANEAMENTO - DEAS E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 1.965, de 04 de Dezembro de 2007; 2.413, de 10 de Março de 2011; 2.546, de 17 de Fevereiro de 2012; 3.000, de 03 de Novembro de 2015; 3.637, de 02 de Julho de 2020 e Leis Complementares nº 355, de 28 de Dezembro de 2018; 359, de 24 de Maio de 2019; 395, de 29 de Março de 2022; 428, de 16 de Fevereiro de 2023."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/600"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/312"

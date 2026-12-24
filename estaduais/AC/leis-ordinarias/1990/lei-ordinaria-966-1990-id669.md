@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "966"
 data: 1990-12-19
 ementa: "“DISPÕE SOBRE O ESTRUTURA ORGANIZACIONAL DA ASSESSORIA PARLAMENTAR DO ACRE EM BRASÍLIA E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 995, de 24 de Setembro de 1991."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1696"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/669"

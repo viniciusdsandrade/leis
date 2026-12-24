@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "426"
 data: 1971-02-24
 ementa: "“AUTORIZA O PODER EXECUTIVO A ADQUIRIR IMÓVEL DA COMPANHIA AGRÍCOLA E DE ABASTECIMENTO DO ACRE - CIACRE.”"
+situacao: "Modificada pela Lei nº 436, de 18 de Maio de 1971."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1947"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1425"

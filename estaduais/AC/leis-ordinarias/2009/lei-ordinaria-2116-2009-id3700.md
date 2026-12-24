@@ -1,126 +1,295 @@
 ---
-titulo: "Lei Ordinária nº 2.116, de 16 de março de 2009"
+titulo: "Lei nº 2.116, de 16/03/2009"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "2116"
 data: 2009-03-16
-ementa: "\"DISPÕE SOBRE A INSTITUIÇÃO DO PROGRAMA BOLSA MORADIA TRANSITÓRIA.\""
-versao_texto: "original (arquivo anexado ao SAPL)"
-publicacao: ""
-fonte: "https://sapl.al.ac.leg.br/norma/3700"
-arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2009/3700/3700_texto_integral.pdf"
-baixado_em: 2026-10-13
+ementa: "Dispõe sobre a instituição do Programa Bolsa Moradia Transitória."
+situacao: "Modificada pelas Leis nº 2.275, de 27 de Abril de 2010; 2.434, de 21 de Julho de 2011; 2.832, de 30 de Dezembro de 2013."
+revogada: null
+publicacao: "DOE de 20/03/2009"
+versao_texto: "LEGIS/AC, modo Padrão"
+fonte: "https://legis.ac.gov.br/detalhar/260"
+id_fonte: "LEGIS-AC:260"
+observacao_fonte: "A Assembleia tem o ato escaneado: https://sapl.al.ac.leg.br/norma/3700"
+baixado_em: 2026-12-24
 ---
-# Lei Ordinária nº 2.116, de 16 de março de 2009
+# Lei nº 2.116, de 16/03/2009
 
-> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+**LEI Nº 2.116, DE 16 DE MARÇO DE 2009**
 
-Palácio Rio Branco, em 5 de Março de 20091, 12l da Repúpica / 07 do Tratado de Petrópolis ASSEMBLÉIA LEGISLATIVA DO ESTADO DO ACRE e 48° do Estado do Acre SUBSECRETARIA DE ATIVIDADES LEGISLATIVAS Governador "Autoriza o Poder Executivo receber, através de doação, áreas de terra de propriedade do Instituto Nacional de Colonização e Reforma Agrária - INCRA, para fins de regularização fundiária."
+Dispõe sobre a instituição do Programa Bolsa Moradia Transitória.
 
-O GOVERNADOR DO ESTADO DO ACRE FAÇO SABER que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
+**O GOVERNADOR DO ESTADO DO ACRE**
 
-**Art. 1°** Fica o Poder Executivo Estadual autorizado a receber, através de doação, áreas de terras de propriedade do Instituto Nacional de Colonização e Reforma Agrária - INCRA, para fins de regularização fundiária, constantes do Anexo Unico desta lei.
+**FAÇO SABER** que a Assembleia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
 
-**Parágrafo único.** O Poder Executivo adotará todos os procedimentos necessários objetivando o cumprimento do estabelecido no caput deste artigo.
+### TÍTULO I — Do Objetivo
 
-**Art. 2°** Esta Lei entra em vigor na data da sua publicação. Sala das SessõesiDeputado Francisco Cartaxo", 4 de março de 2009 Deputado ED VALDO MACALHÃES Presidente Deputado TAMATORGO LIM Deputado ELSON SANTIAGO 1° Secret 2° Secretário
+**Art. 1º** Fica criado o Programa Bolsa Moradia Transitória, que consiste na concessão, pela Administração Pública, de benefício financeiro exclusivamente destinado a subsidiar o pagamento de aluguel de imóvel às pessoas ou famílias que se encontram em situação de pobreza, visando o resgate da cidadania e da dignidade humana.
 
-ANEXO ÚNICO IMÓVEL - I
+**Parágrafo único.** Para efeito deste Programa, considera-se como família o núcleo de pessoas formado pelo menos por um dos pais ou responsável legal e um filho ou dependente que esteja sob guarda ou tutela, devidamente formalizada pelo Juízo competente.
 
-Escola Estadual Edmundo Pinto de Almeida Neto ¡ Urbano
+~~**Art. 2º**~~ ~~O benefício consistirá na concessão de no máximo R$ 300,00 (trezentos reais) mensais, conforme o efetivo valor do aluguel, sendo observados os moldes estabelecidos nos arts. 3º e 4º.~~
 
-Instituto Nacional de Colonização e Reforma Agrária - INCRA PROPRIETÁRIO
+**Art. 2º** Observados os requisitos dos arts. 3º e 4º, o benefício será concedido na forma abaixo: (Redação dada pela Lei nº 2.434, de 21/07/2011)
 
-7.566,63 m 378,80 m
+**I –** para famílias de até quatro integrantes, no valor máximo de R$ 300,00 (trezentos reais); (Incluído pela Lei nº 2.434, de 21/07/2011)
 
-Porto Acre
+**II –** para famílias de cinco até oito integrantes, no valor máximo de R$ 400,00 (quatrocentos reais); e (Incluído pela Lei nº 2.434, de 21/07/2011)
 
-Rua das Margaridas n. 260 - Vila do INCRA
+**III –** para famílias com mais de oito integrantes, no valor máximo de R$ 500,00 (quinhentos reais). (Incluído pela Lei nº 2.434, de 21/07/2011)
 
-Maria Gomes do Nascimento e Telma Maria S. S. Nascimento e Rua das Palmeiras
+**Parágrafo único.** O valor a que se refere o *caput* será atualizado anualmente com base no Índice Nacional da Construção Civil - INCC.
 
-Maria Gomes do Nascimento e Telma Maria S. S. Nascimento e Rua das Margaridas
+**Art. 3º** Os beneficiários do Programa Bolsa Moradia Transitória serão aquelas pessoas ou famílias residentes nos municípios do Estado do Acre que:
 
-Rua das Margaridas e Rua Ipê Branco
+**I -** estejam em áreas de intervenção de obras públicas assim consideradas:
 
-Rua Ipê Branco e Rua das Palmeiras DESTE DESCRIÇÃO DO PERIMETRO Partindo do marco P-01, definido pela coordenada geográfica 9°43'42,92060" Sul e 67°42'00,21435" Oeste, Datum SAD-69 e pela coordenada plana UTM 8.924.318,32700 m Norte e 642.596,39900 m Leste, referida ao meridiano central 69° WGr, localizado ao norte do Imóvel, deste, segue confrontando com Maria Gomes do Nascimento, com azimute plano de 126°20'44 e distância de 28,45 m até o marco P-02; deste, segue confrontando com Telma Maria S. S. Nascimento, com azimute plano de 126°20'44 e distância de 28,45 m até o marco P-03; deste, segue confrontando com Rua das Margaridas, com azimute plano de 215°29'56" e distância de 131,43 m até o marco P-04 ; deste, segue confrontando com Rua Ipê Branco, com azimute plano de 304°56'54" e distância de 57,64 m até o marco P-05; deste, segue confrontando com Rua das Palmeiras, com azimute plano de 35°49'17" e distância de 132,83 m até o marco P-01; ponto inicial da descrição deste perímetro.
+**a)** para urbanização de favelas ou assentamentos precários;
 
-IMÓVEL - II
+**b)** para melhorias do sistema viário e vias de acesso;
 
-Area destinada à construção de Escola
+**c)** de implantação de pontes, viadutos e passarelas;
 
-Urbano PROPRIETÁRIO Instituto Nacional de Colonização e Reforma Agrária - INCRA
+**d)** de redes de infra-estrutura urbana e saneamento básico;
 
-583,05 m 21.183,36 m\*
+**e)** de redes de transmissão de energia elétrica;
 
-Porto Acre
+**f)** de redes lógicas;
 
-Rua Ipê Amarelo - Vila do INCRA
+**g)** de equipamentos sociais;
 
-Rua Ipê Amarelo e Rua das Hortênsias Rua Ipê Amarelo e Rua das Palmeiras
+**h)** destinadas à recuperação ambiental; e
 
-Rua das Palmeiras e Rua Ipê Branco
+**i)** demais obras que impliquem na necessidade urgente da desocupação de imóveis e benfeitorias.
 
-Rua Ipê Branco e Rua das Hortênsias
+**II -** residam em assentamento subnormal e que devam ser removidas da área de risco iminente e não passível de adequação urbanística;
 
-Partindo do marco P-01, definido pela coordenada geográfica 9°43'39,63898" Sul e 67°42'04,09443 Oeste, Datum SAD-69 e pela coordenada plana UTM 8.924.419,58900 m Norte e 642.478,53700 m Leste, referida ao meridiano central 69° WGr, localizado ao norte do Imóvel, deste, segue confrontando com Rua Ipê Amarelo, com azimute plano de 124°14'33" e distância de 140,75 m até o marco P-02; deste, segue confrontando com Rua das Palmeiras, com azimute plano de 216°50'50" e distância de 153,58 m até o marco P-03; deste, segue confrontando com Rua Ipê Branco, com azimute plano de 304°38'28" e distância de 136,23 m até o marco P-04; deste, segue confrontando com Rua das Hortênsias, com azimute plano de 35°10°03" e distância de 152,49 m até o marco P-01; ponto inicial da descrição deste perímetro.
+**III -** tenham sido vítimas de incêndio, deslizamento, desmoronamento ou enchente, cuja residência tenha sido soterrada ou totalmente interditada pela Coordenadoria de Defesa Civil; e
 
-IMÓVEL - III
+**IV -** encontre-se em situação de risco pessoal e social.
 
-Rural
+**§ 1º** Para os fins desta Lei considera-se:
 
-Escola Estadual Raimundo Herminio de Melo II PROPRIETÁRIO Instituto Nacional de Colonização e Reforma Agrária - INCRA
+**I -** urbanização, a intervenção pontual em determinada região, com o objetivo de reordenação de moradias e finalidade de criar vias de acesso, reduzir a concentração excessiva de famílias e implantar redes de infra-estrutura urbana e saneamento básico;
 
-3.682,90 m\* 243,39 m
+**II -** vulnerabilidade social, a condição objetiva da situação de exclusão e que aumenta a probabilidade de um evento ocorrer, sendo identificadas por processos sociais e situações que produzem fragilidade, discriminação, desvantagem e exclusão social, econômica e cultural, sendo elas:
 
-Senador Guiomard
+**a)** condições de vulnerabilidade próprias do ciclo de vida;
 
-DEFINIÇÃO Parte do lote 39, Gleba 04, PC - Pedro Peixoto LOCALIZAÇÃO Ramal Boa União, Km 26, próximo do Ramal Nova Aldeia
+**b)** condições de desvantagem pessoal resultante de deficiências, que representa qualquer perda ou anormalidade da estrutura ou função psicológica, fisiológica ou anatômica, ou de incapacidade, que corresponde a qualquer redução ou falta de capacidade para exercer uma atividade de forma, ou dentro dos limites considerados normais para o ser humano, que limitam ou impedem o indivíduo no desempenho de uma atividade considerada normal para sua idade e sexo, face ao contexto sócio-cultural no qual se insere.
 
-Lote 39, Gleba 04, PC - Pedro Peixoto (Irineu Schons) Lote 39, Gleba 04, PC - Pedro Peixoto (rineu Schons) e Ramal Boa União
+**III -** situações de risco, a dimensão subjetiva nas quais os indivíduos contrabalançam as condições de vulnerabilidade e as suas possibilidades e capacidades de enfrentá-las, onde diante de uma mesma situação objetiva de vulnerabilidade, os indivíduos correm maiores ou menores riscos diante de suas capacidades subjetivas de agir, se aplicado a grupos e coletividade, sendo que, nesses casos, as capacidades seriam não apenas a soma daquelas individuais, mas incluem todos os recursos coletivos, como solidariedade e experiências em ações coletivas. Nestas condições a população está sujeita à violação de direitos pela negligência, violência, abandono e outras formas, o que exigem ações de prevenção, proteção especial, promoção e inserção social. São elas:
 
-Ramal Boa União e lote 39, Gleba 04, PC - Pedro Peixoto (Maria Edilia / Maria Inês)
+**a)** situações circunstanciais ou conjunturais, tais como abuso e exploração comercial e sexual e trabalho infanto-juvenil;
 
-Lote 39 Gleba 04, PC - Pedro Peixoto (Irineu Schons) e (Maria Edilia / Maria Inês)
+**b)** pessoas em situação de rua e migrantes;
 
-Partindo do marco P-01, definido pela coordenada geográfica de Latitude 10°11'30,76791" Sul e Longitude 66°32'48,78332" Oeste, Datum SAD-69 e pela coordenada plana UTM 8.873.011,357 m Norte e 659.177,319 m Leste, referida ao meridiano central 69° WGr; localizado ao norte do Imóvel, deste, segue confrontando com o Lote 39, Gleba 04, PAD Peixoto (Irineu Schons), com azimute plano de 166°18'42" e distância de 61,26 m até o marco P-02; deste, segue confrontando com o Ramal Boa União, com azimute plano de 260°22'30" e distância de 66,57 m até o marco P- 03; deste, segue confrontando com o Lote 39, Gleba 04, PAD Peixoto (Maria Edilia / Maria Inês), com azimute plano de 352°14'48" e distância de 54,78 m até o marco P-04; deste, segue confrontando com o Lote 39, Gleba 04, PAD Peixoto (Irineu Schons), com azimute plano de 74°22'37" e distância de 60,77 m até o marco P-01; ponto inicial da descrição deste perímetro.
+**c)** dependentes do uso e vítimas da exploração comercial de substâncias psicoativas e vítimas de abandono e desagregação familiar; e
 
-IMÓVEL - IV
+**d)** vítimas de maus tratos e das diversas formas de violência e, adolescentes em conflito com a lei.
 
-Escola Estadual Flávia Barros Pimentel Rural PROPRIETÁRIO Instituto Nacional de Colonização e Reforma Agrária - INCRA
+**IV -** eventos de risco, as ocorrências de efeitos indesejados e inesperados, tais como moradias destruídas ou interditadas em função de deslizamentos, inundações, incêndios, insalubridade habitacional ou outras condições que impeçam o uso seguro da moradia, a serem definidas por laudo dos técnicos da Secretaria de Estado de Habitação de Interesse Social - SEHAB em conjunto com a Defesa Civil.
 
-PERIMETRO 4.233,26 m 269,56 m
+**§ 2º** Com base em avaliação técnica, devidamente fundamentada, a indicação das pessoas ou famílias a serem beneficiadas ficará sob a responsabilidade dos seguintes órgãos operadores:
 
-MUNICÍPIO Plácido de Castro
+**I -** Secretaria de Estado de Habitação de Interesse Social - SEHAB, nos casos previstos nos incisos I e II do *caput*; e
 
-Rodovia AC-40, PA Triunfo
+**II -** Secretaria de Estado de Desenvolvimento para a Segurança Social - SEDSS, nos casos previstos nos incisos III e IV do *caput*.
 
-Estrada de acesso ao PA Triunfo
+**§ 3º** Sempre que necessário, os órgãos operadores poderão requisitar parecer de outros órgãos da administração pública.
 
-Associação Esperança dos Produtores do PA Triunfo Associação Esperança dos Produtores do PA Triunfo
+**§ 4º** Caberá à SEHAB regulamentar através de portaria, quais serão as áreas de intervenção cujos ocupantes serão beneficiados pelo Programa, devendo tal indicação especificar o perímetro abrangido, o número de pessoas ou famílias que ocupam a área, bem como outros dados que auxiliem na identificação da área e dos beneficiários e no planejamento das ações do Programa.
 
-Associação Esperança dos Produtores do PA Triunfo
+**Art. 4º** Para habilitar-se no Programa, os beneficiários além de preencher os requisitos específicos previstos nesta lei deverão:
 
-Partindo do marco P-01, definido pela coordenada geográfica 10°19'04,38713" Sul e 67°21'55,81738" Oeste, Datum SAD-69 e pela coordenada plana UTM 8.858.979,378 m Norte e 678.980,002 m Leste, referida ao meridiano central 69° WGr; localizado ao norte do Imóvel, deste, segue confrontando com a Associação Esperança dos Produtores do PA Triunfo; com os seguintes azimutes e distâncias: com azimute plano de 158°16'32" e distância de 84,94 m até o marco P-02; de coordenada plana UTM 8.858.900,473 m Norte e 679.011,441 m Leste; com azimute plano de 247°46'58" e distância de 49,84 m até o marco P-03; de coordenada plana UTM 8.858.881,627 m Norte e 678.965,300 m Leste; com azimute plano de 338°16"32 e distância de 84,94 m até o marco P-04; de coordenada plana UTM 8.858.960,532 m Norte e 678.933,861 m Leste; com azimute plano de 67°46'58" e distância de 49,84 m até o marco P-01; ponto inicial da descrição deste perímetro.
+~~**I -**~~ ~~pertencer à família cuja renda seja igual ou inferior a três salários mínimos; e~~
 
-IMÓVEL - V
+**I –** pertencer a família cuja renda seja de, no máximo, três salários mínimos, admitindo-se renda familiar superior desde que os beneficiados encontrem-se em área ou situação de risco devidamente reconhecida pelo Poder Público, através de órgão competente; (Redação dada pela Lei nº 2.434, de 21/07/2011)
 
-Posto Fiscal Tucandeira
+**II -** não possuir imóvel próprio, no município ou fora dele.
 
-Rural PROPRIETÁRIO Instituto Nacional de Colonização e Reforma Agrária - INCRA
+**§ 1º** Será vedada a concessão do benefício às pessoas ou famílias que:
 
-18.183,84 m2 AREA 575,57 m
+**I -** tenham sido contempladas com moradia provisória, fornecida pela Administração Pública;
 
-Acrelândia
+**II -** tenham dentre seus membros pessoas que possua imóvel no município cujo benefício fora concedido anteriormente.
 
-Rodovia BR-364 km 115
+**§ 2º** Na composição da renda familiar deverá ser levada em consideração a totalidade do rendimento bruto dos membros da família.
 
-Lote 06 e 04 do PA São João do Balanceio
+~~**Art. 5º**~~ ~~O benefício do Programa Bolsa Moradia Transitória terá validade de seis meses, podendo ser prorrogado uma única vez por igual período, mediante avaliação a ser realizada pelos técnicos da SEHAB e da SEDSS, cada um em seu âmbito de competência.~~
 
-Lote 04 do PA São João do Balanceio e BR 364
+~~**Art. 5º**~~ ~~O benefício do Programa Bolsa Moradia Transitória terá validade de um ano, podendo ser prorrogado uma única vez, por igual período, mediante avaliação a ser realizada pelos técnicos da Secretaria de Estado de Habitação de Interesse Social - SEHAB e da Secretaria de Estado de Desenvolvimento para a Segurança Social - SEDSS, cada um em seu âmbito de competência. (Redação dada pela Lei nº 2.275, de 27/04/2010)~~
 
-BR 364 e Lote 06 do PA São João do Balanceio
+~~**Art. 5º**~~ ~~O benefício do Programa Bolsa Moradia Transitória terá validade de dois anos, podendo ser prorrogado uma única vez, por igual período, mediante avaliação a ser realizada pelos técnicos da Secretaria de Estado de Habitação de Interesse Social - SEHAB e da Secretaria de Estado de Desenvolvimento Social - SEDSS, cada um em seu âmbito de competência. (Redação dada pela Lei nº 2.434, de 21/07/2011)~~
 
-Lote 06 do PA São João do Balanceio
+**Art. 5º** O benefício do Programa Bolsa Moradia Transitória terá validade de três anos, podendo ser prorrogado uma única vez, por igual período, mediante avaliação a ser realizada pelos técnicos da Secretaria de Estado de Habitação de Interesse Social – SEHAB e da Secretaria de Estado de Desenvolvimento para a Segurança Social – SEDSS, cada um em seu âmbito de competência. (Redação dada pela Lei nº 2.832, de 30/12/2013)
 
-Partindo do marco M-60A, definido pela coordenada geográfica, de Latitude 9°49'17,35282i Sul e Longitude 66°52'34,99817" Oeste, e pela coordenada plana UTM 8.913.584,160 m Norte e 732.915,610 m Leste, localizado ao norte do Imóvel, deste, segue confrontando com o Lote 04 do PA São João do Balanceio, com azimute plano de 142°35'43" e distância de 152,96 m até o marco M-60; deste, segue confrontando com a BR 364, com azimute plano de 231°13'00" e distância de 144,24 m até o marco M-60E; deste, segue confrontando com o lote 06 do PA São João do Balanceio, com os seguintes azimutes e distâncias, com azimute plano de 332°05'56" e distância de 39,29,00 m até o marco M-60D; com azimute plano de 56°54'36" e distância de 17,93 m até o marco M-60C; com azimute plano de 330°03'48" e distância de 116,37 m até o marco M-60B; com azimute plano de 50°36'03 e distância de 104,77 m até o marco M-60A, ponto inicial da descrição deste perímetro. Todas as coordenadas aqui descritas estão georreferenciadas ao Sistema Geodésico Brasileiro, a partir da estação ativa da Rede Geodésica do Estado do Acre Sat-91.267 de Senador Guiomard, de coordenadas E 733.008,5253 e N 8913460,6545, encontram-se representadas no Sistema UTM, referenciadas ao Meridiano Central n. 69 WGr, tendo como datum o SAD-69. Todos os azimutes e distâncias, área e perímetro foram calculados no plano de projeção UTM.
+**Parágrafo único.** O benefício será pago até a entrega da unidade habitacional, quando for o caso daquelas famílias que se encontram em áreas de intervenção de obras públicas ou que residam em assentamento subnormal e que devam ser removidas de área de risco iminente e não passível de adequação urbanística, de forma a se caracterizar como de intervenção por parte da SEHAB, conforme incisos I e II do art. 3º, desta lei. (Incluído pela Lei nº 2.832, de 30/12/2013)
+
+### TÍTULO II — Das Diretrizes de Operacionalidade
+
+#### CAPÍTULO I — Dos Órgãos Operadores do Programa
+
+**Art. 6º** O Programa Bolsa Moradia Transitória será gerido pelos seguintes órgãos:
+
+**I -** com relação às pessoas ou famílias em áreas que se enquadrem nos incisos I e II do *caput* do art. 3º, o Programa será gerido administrativa e financeiramente pela SEHAB;
+
+**II -** com relação às pessoas ou famílias que se enquadrem nos incisos III e IV do *caput* do art. 3º, o Programa será gerido administrativamente e financeiramente pela SEDSS.
+
+**Parágrafo único.** Cada órgão operador do Programa terá as seguintes atribuições:
+
+**I -** elaboração e avaliação periódica do cadastro das pessoas ou famílias beneficiadas pelo Programa;
+
+**II -** desenvolvimento dos sistemas de processamento de dados;
+
+**III -** organização e operação da logística de pagamento dos benefícios;
+
+**IV -** elaboração dos relatórios necessários ao acompanhamento, à avaliação e à auditoria da execução do Programa;
+
+**V -** acompanhamento, avaliação e execução do Programa; e
+
+**VI -** elaboração da prestação de contas dos recursos recebidos e repassados aos beneficiários.
+
+**Art. 7º** As atribuições estabelecidas no art. 6º poderão ser executadas indiretamente, mediante delegação ou terceirização.
+
+#### CAPÍTULO II — Da Operacionalidade do Programa
+
+**Art. 8º** O cadastramento dos interessados em aderir ao Programa terá início com um atendimento inicial, que terá por objetivos:
+
+**I -** orientação sobre o funcionamento do Programa, os valores dos benefícios e demais informações relevantes;
+
+**II -** entrega ao beneficiário de um Certificado de Adesão ao Programa, contendo ao menos as seguintes informações:
+
+**a)** validade;
+
+**b)** sua caracterização como individual e intransferível; e
+
+**c)** valor definido do benefício.
+
+**Art. 9º** Os órgãos operadores do Programa deverão proceder à orientação aos beneficiários quanto ao seguinte:
+
+**I -** busca de imóveis para a locação;
+
+**II -** formas de locação;
+
+**III -** condições de habitabilidade do imóvel;
+
+**IV -** declaração a ser assinada pelo proprietário e futuro beneficiário sobre as condições do imóvel;
+
+**V -** valores máximos dos benefícios e da locação;
+
+**VI -** forma de recebimento e utilização do benefício; e
+
+**VII -** obrigatoriedade de assinatura do Certificado de Adesão ao Programa e procedimentos relativos ao retorno para a concessão do benefício.
+
+**Parágrafo único.** A localização do imóvel, negociação de valores, contratação da locação e pagamento mensal aos locadores será responsabilidade dos beneficiários, cabendo aos órgãos operadores prestar a eles, as demais orientações a que se refere o *caput* e o apoio que considerar necessário para viabilizar a correta utilização do benefício.
+
+**Art. 10.** Somente poderão ser objeto de locação, para os efeitos do Programa criado por esta lei, os imóveis localizados nos municípios onde forem concedidos os respectivos benefícios.
+
+#### CAPÍTULO III — Do Controle das Despesas do Programa
+
+**Art. 11.** O Conselho Estadual de Assistência Social e o Conselho Estadual de Habitação, cada qual no âmbito de suas respectivas atribuições, deverão ter acesso a todos os documentos e informações necessárias ao seguinte:
+
+**I -** acompanhamento e avaliação da execução das ações definidas na forma desta lei;
+
+**II -** homologação da relação de pessoas cadastradas pelos órgãos operadores como beneficiárias do Programa;
+
+**III -** aprovação dos relatórios, nos termos previstos nesta lei;
+
+**IV -** estimular a participação comunitária no controle da execução do Programa; e
+
+**V -** deliberar em casos omissos não constantes desta lei e seu regulamento.
+
+### TÍTULO III — Das Disposições Finais
+
+**Art. 12.** Será excluído do Programa o beneficiário que prestar declaração falsa ou usar de outros meios ilícitos para obtenção de vantagens, sendo-lhe aplicadas sanções administrativas, cíveis e penais cabíveis e multa nunca inferior ao dobro dos benefícios ilegalmente concedidos, corrigidos monetariamente.
+
+**Parágrafo único.** A mesma penalidade aplica-se ao agente público que concorra para o ilícito, inserindo ou fazendo inserir declaração falsa em documento que deva produzir efeitos a título de recebimento de benefício previsto nesta lei.
+
+**Art. 13.** A concessão do benefício mensal do Programa Bolsa Moradia Transitória dependerá de declaração do órgão operador do Programa, informando que o beneficiário se enquadra nos termos do art. 3º, bem como de declaração do proprietário do imóvel informando que locará o mesmo ao beneficiário do subsídio.
+
+**§ 1º** O beneficiário deverá apresentar o comprovante referente ao pagamento do aluguel do mês anterior, sob pena de suspensão até a devida comprovação.
+
+**§ 2º** A não-comprovação do pagamento do aluguel no prazo de até sessenta dias do seu vencimento importará na exclusão do beneficiário do Programa.
+
+**Art. 14.** Os órgãos operadores poderão determinar, a qualquer tempo, visita de técnico à residência ou requerer apresentação de documentação adicional para comprovação de condições que deram origem ao benefício, ou ainda, encaminhar quaisquer outras providências necessárias à correta aplicação dos recursos utilizados pelas pessoas ou famílias beneficiárias.
+
+**Art. 15.** As despesas decorrentes da execução desta lei correrão por conta de dotações orçamentárias da SEHAB, consignadas no orçamento vigente e suplementadas, se necessário.
+
+**Art. 16.** Fica o Poder Executivo autorizado a abrir crédito adicional especial no valor de R$ 150.000,00 (cento e cinquenta mil reais), conforme classificação abaixo:
+
+**722.000.00.000.0000.0000.0000 – SECRETARIA DE ESTADO DE DESENVOLVIMENTO PARA SEGURANÇA SOCIAL - SEDSS**
+
+722.001.00.000.0000.0000.0000 – GABINETE DO SECRETÁRIO
+
+722.001.08.000.0000.0000.0000 – ASSISTÊNCIA SOCIAL..........722.001.08.244.0000.0000.0000 – ASSISTÊNCIA COMUNITÁRIA
+
+722.001.08.244.1020.0000.0000 – PROGRAMA DE ASSISTÊNCIA SOCIAL PARA POPULAÇÃO EM SITUAÇÃO DE VULNERABILIDADE.
+
+**722.001.08.244.1020.1572.0000 – PROGRAMA BOLSA MORADIA TRANSITÓRIA**
+
+3.0.00.00.00 – DESPESAS CORRENTES
+
+3.3.00.00.00 – OUTRAS DESPESAS CORRENTES
+
+3.3.90.00.00 – Aplicações Diretas
+
+3.3.90.36.00 – Outros Serviços de Terceiros – Pessoa Física – RP (100)..........R$20.000,00
+
+3.3.90.39.00 – Outros Serviços de Terceiros – Pessoa Jurídica – RP (100)..........R$20.000,00
+
+3.3.90.48.00 – Outros Auxílios Financeiros a Pessoas Físicas – RP (100)..........R$ 20.000,00
+
+**756.000.00.000.0000.0000.0000 – SECRETARIA DE ESTADO DE HABITAÇÃO DE INTERESSE SOCIAL – SEHAB**
+
+756.001.00.000.0000.0000.0000 – GABINETE DO SECRETÁRIO
+
+756.001.08.000.0000.0000.0000 – ASSISTÊNCIA SOCIAL
+
+756.001.08.244.0000.0000.0000 – ASSISTÊNCIA COMUNITÁRIA
+
+756.001.08.244.1020.0000.0000 – PROGRAMA DE ASSISTÊNCIA SOCIAL PARA POPULAÇÃO EM SITUAÇÃO DE VULNERABILIDADE
+
+**756.001.08.244.1020.1573.0000 – PROGRAMA BOLSA MORADIA TRANSITÓRIA**
+
+3.0.00.00.00 – DESPESAS CORRENTES
+
+3.3.00.00.00 – OUTRAS DESPESAS CORRENTES
+
+3.3.90.00.00 – Aplicações Diretas
+
+3.3.90.36.00 – Outros Serviços de Terceiros – Pessoa Física – RP (100)..........R$ 30.000,00
+
+3.3.90.39.00 – Outros Serviços de Terceiros – Pessoa Jurídica – RP (100)..........R$ 30.000,00
+
+3.3.90.48.00 – Outros Auxílios Financeiros a Pessoas Físicas – RP (100)..........R$ 30.000,00
+
+**Art. 17.** Os recursos necessários à execução do crédito adicional especial provirão da anulação de dotação orçamentária do próprio Orçamento, nos termos dispostos no inciso III do § 1º do art. 43 da Lei Federal n. 4.320, de 17 de março de 1964, que estatui normas gerais de direito financeiro, conforme apresentado a seguir:
+
+713 – SECRETARIA DE ESTADO DE PLANEJAMENTO
+
+713.009 – RESERVA DE CONTINGÊNCIA
+
+713.009.99.999.9999.9999.0000 – RESERVA DE CONTINGÊNCIA.
+
+99.99.99.99 – RESERVA DE CONTINGÊNCIA
+
+99.99.99.99 – RESERVA DE CONTINGÊNCIA
+
+99.99.99.99 – Reserva de Contingência
+
+99.99.99.99 – Reserva de Contingência – RP (100)..........R$ 150.000,00
+
+**Art. 18.** O desenvolvimento do Programa, a aferição da renda familiar, as inscrições dos beneficiários e sua renovação, a forma de concessão do benefício e outros procedimentos de operacionalização observarão os princípios constitucionais que regem a Administração Pública.
+
+**Art. 19.** Esta Lei entra em vigor na data de sua publicação.
+
+Rio Branco, 20 de março de 2009, 121º da República, 107º do Tratado de Petrópolis e 48º do Estado do Acre.
+
+**ARNÓBIO MARQUES DE ALMEIDA JÚNIOR**
+
+Governador do Estado do Acre
+
+Este texto não substitui o publicado no DOE de 20/03/2009.

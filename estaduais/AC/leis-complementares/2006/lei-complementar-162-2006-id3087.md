@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "162"
 data: 2006-06-20
 ementa: "\"INSTITUI E ORGANIZA, NO ÂMBITO DO ESTADO DO ACRE, O SISTEMA ESTADUAL DE ENSINO E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Modificada pela Lei nº 4.783, de 01 de Abril de 2026 e Lei Complementar nº 211, de 27 de Abril de 2010."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3853"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E"
 fonte: "https://sapl.al.ac.leg.br/norma/3087"

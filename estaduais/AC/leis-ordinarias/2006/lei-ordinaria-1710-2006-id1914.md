@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1710"
 data: 2006-01-27
 ementa: "“CRIA O PROGRAMA VIDA NOVA À MULHER MASTECTOMIZADA.”"
+situacao: "Modificada pela Lei nº 4.175, de 05 de Outubro de 2023."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1956"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1914"

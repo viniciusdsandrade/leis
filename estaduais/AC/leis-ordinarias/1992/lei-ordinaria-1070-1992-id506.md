@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1070"
 data: 1992-12-14
 ementa: "\"DISPÕE SOBRE O CONTROLE DE ENTRADA, NORMAS DE COMERCIALIZAÇÃO E FISCALIZAÇÃO DO PRODUTO DENOMINADO \"COLA DE SAPATEIRO\" E DÁ OUTRAS PROVIDÊNCIAS.\""
+situacao: "Modificada pela Lei nº 1.339, de 11 de Julho de 2000."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/2777"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/506"

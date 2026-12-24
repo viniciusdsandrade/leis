@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "2014"
 data: 2008-07-25
 ementa: "\"DISPÕE SOBRE AS DIRETRIZES ORÇAMENTÁRIAS PARA O EXERCÍCIO FINANCEIRO DE 2009.\""
+situacao: "Revogada pela Lei nº 2.142, de 23 de Julho de 2009."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3526"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/3527"

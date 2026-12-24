@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "107"
 data: 2002-03-04
 ementa: "“REGULAMENTA O ART. 208 DA CONSTITUIÇÃO ESTADUAL E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei Complementar nº 128, de 29 de Dezembro de 2003."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/533"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1698"

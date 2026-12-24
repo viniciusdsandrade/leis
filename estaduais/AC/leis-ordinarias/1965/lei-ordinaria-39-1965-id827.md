@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "39"
 data: 1965-11-10
 ementa: "“DISPÕE SOBRE A TRANSFERÊNCIA DE DIREITOS DE POSSE DAS TERRAS DO ESTADO.”"
+situacao: "Modificada pela Lei nº 137, de 30 de Novembro de 1967."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/661"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/827"

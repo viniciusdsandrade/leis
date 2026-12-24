@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "2013"
 data: 2008-07-18
 ementa: "\"DISPÕE SOBRE A COMPENSAÇÃO DE DÉBITOS TRIBUTÁRIOS COM CRÉDITOS DECORRENTES DE PRECATÓRIOS JUDICIAIS A QUE SE REFERE O ART. 78 DO ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS DA CONSTITUIÇÃO FEDERAL, NO ÂMBITO DO ESTADO DO ACRE.\""
+situacao: "Revogada pela Lei nº 3.374, de 20 de Fevereiro de 2018."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3525"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/3526"

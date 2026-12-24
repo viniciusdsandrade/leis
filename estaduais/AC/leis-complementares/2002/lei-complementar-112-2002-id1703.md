@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "112"
 data: 2002-12-30
 ementa: "“DISPÕE ACERCA DO IMPOSTO SOBRE A TRANSMISSÃO CAUSA MORTIS E DOAÇÃO DE BENS OU DIREITOS.”"
+situacao: "Revogada pela Lei Complementar nº 270, de 27 de Dezembro de 2013."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/621"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1703"

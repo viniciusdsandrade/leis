@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1787"
 data: 2006-07-03
 ementa: "AUTORIZA O PODER EXECUTIVO, ATRAVÉS DO INSTITUTO DE TERRAS DO ACRE – ITERACRE, A OUTORGAR, SOB CONDIÇÃO RESOLUTIVA, CONCESSÃO DE DIREITO REAL DE USO NAS ÁREAS DAS FLORESTAS PÚBLICAS ESTADUAIS DO RIO GREGÓRIO, DO RIO LIBERDADE, DO MOGNO E DO ANTIMARY, PARA EFEITO DE REGULARIZAÇÃO FUNDIÁRIA"
+situacao: "Modificada pela Lei nº 4.396, de 19 de Agosto de 2024."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/24"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E"
 fonte: "https://sapl.al.ac.leg.br/norma/3066"

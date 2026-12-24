@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "2005"
 data: 2008-06-09
 ementa: "\"CRIA O SISTEMA INTEGRADO DE SEGURANÇA PÚBLICA E AUTORIZA A INSTITUIÇÃO DE SUAS REGIONAIS.\""
+situacao: "Modificada pela Lei nº 3.210, de 26 de Dezembro de 2016."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3517"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/3516"

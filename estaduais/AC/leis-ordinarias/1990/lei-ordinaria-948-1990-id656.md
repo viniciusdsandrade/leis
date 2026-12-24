@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "948"
 data: 1990-07-02
 ementa: "“DISPÕE SOBRE ALTERAÇÃO NA ESTRUTURA BÁSICA DO DEPARTAMENTO DE ESTRADAS DE RODAGEM DO ESTADO DO ACRE - DERACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei Complementar nº 76, de 07 de Julho de 1999."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1669"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/656"

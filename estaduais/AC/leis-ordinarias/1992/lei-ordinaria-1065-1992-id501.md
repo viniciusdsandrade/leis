@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1065"
 data: 1992-12-09
 ementa: "\"ALTERA A REDAÇÃO DO ART. 1º DA LEI N. 1.030, DE 28 DE ABRIL DE 1992.\""
+situacao: "Revogada pela Lei nº 1.545, de 29 de Janeiro de 2004."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/2766"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/501"

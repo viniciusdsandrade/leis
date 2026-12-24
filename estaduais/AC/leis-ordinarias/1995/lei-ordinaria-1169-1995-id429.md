@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1169"
 data: 1995-12-13
 ementa: "“TRANSFORMA O DEPARTAMENTO DE TRÂNSITO EM AUTARQUIA E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pelas Leis nº 1.483, de 17 de Janeiro de 2003; 1.499, de 10 de Julho de 2003; 1.599, de 27 de Dezembro de 2004; 2.105, de 29 de Dezembro de 2008; 2.528, de 29 de Dezembro de 2011; 3.116, de 29 de Dezembro de 2015; 3.921, de 01 de Abril de 2022; 4.090, de 20 de Março de 2023; 4.651, de 22 de Setembro de 2025 e Lei Complementar nº 428, de 16 de Fevereiro de 2023."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3235"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/429"

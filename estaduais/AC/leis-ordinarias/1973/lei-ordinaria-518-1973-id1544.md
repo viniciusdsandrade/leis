@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "518"
 data: 1973-12-10
 ementa: "“DISPÕE SOBRE A EXECUÇÃO, NO ESTADO, DO PLANO NACIONAL DE HABITAÇÃO POPULAR - PLANHAP E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 589, de 30 de Junho de 1976."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3290"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1544"

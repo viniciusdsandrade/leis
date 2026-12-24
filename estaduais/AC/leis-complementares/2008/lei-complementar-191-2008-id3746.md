@@ -1,45 +1,52 @@
 ---
-titulo: "Lei Complementar nº 191, de 31 de dezembro de 2008"
+titulo: "Lei Complementar nº 191, de 31/12/2008"
 uf: "AC"
 tipo: "Lei Complementar"
 numero: "191"
 data: 2008-12-31
-ementa: "\"DISPÕE SOBRE A ESTRUTURA ADMINISTRATIVA DO PODER EXECUTIVO DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.\""
-versao_texto: "original (arquivo anexado ao SAPL)"
-publicacao: ""
-fonte: "https://sapl.al.ac.leg.br/norma/3746"
-arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2008/3746/3746_texto_integral.pdf"
-baixado_em: 2026-10-13
+ementa: "Dispõe sobre a estrutura administrativa do Poder Executivo do Estado do Acre e dá outras providências."
+situacao: "Modificada pelas Leis Complementares nº 194, de 05 de Março de 2009; 214, de 18 de Junho de 2010; 222, de 28 de Fevereiro de 2011; 224, de 12 de Maio de 2011. Revogada pela Lei Complementar nº 247, de 17 de Fevereiro de 2012."
+revogada: true
+publicacao: "DOE de 29/01/2009"
+versao_texto: "LEGIS/AC, modo Padrão"
+fonte: "https://legis.ac.gov.br/detalhar/3880"
+id_fonte: "LEGIS-AC:3880"
+observacao_fonte: "A Assembleia tem o ato escaneado: https://sapl.al.ac.leg.br/norma/3746"
+baixado_em: 2026-12-24
 ---
-# Lei Complementar nº 191, de 31 de dezembro de 2008
+# Lei Complementar nº 191, de 31/12/2008
 
-> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+**LEI COMPLEMENTAR Nº 191, DE 31 DE DEZEMBRO DE 2008**
 
-Palácio Rio Branco, em de de 200 . ASSEMBLÉIA LEGISLATIVA DO ESTADO DO ACRE da República do Tratado de Petrópolis SUBSECRETARIA DE ATIVIDADES LEGISLATIVAS do Estado do Acre • Governador "Dispõe sobre a estrutura administrativa do Poder Executivo do Estado do Acre e dá outras providências."
+Dispõe sobre a estrutura administrativa do Poder Executivo do Estado do Acre e dá outras providências.
 
-O GOVERNADOR DO ESTADO DO ACRE FAÇO SABER que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei Complementar: CAPITULO I Princípios Gerais e Fundamentais
+**O GOVERNADOR DO ESTADO DO ACRE**
 
-**Art. 1°** Esta lei complementar dispõe sobre a estrutura administrativa do Poder Executivo, compreendendo os órgãos e entidades que compõem a esfera de sua atuação, orientada pelos princípios constitucionais e voltada para o estabelecimento de políticas que proporcionem o desenvolvimento sócio-econômico sustentável do Estado, a redução das desigualdades regionais e a melhoria dos indicadores sociais.
+**FAÇO SABER** que a Assembleia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei Complementar:
 
-**Art. 2°** São fundamentos político-institucionais da administração pública estadual: 1 - integração de ações estruturantes de forma multisetorial e estratégica;
+#### CAPÍTULO I — Princípios Gerais e Fundamentais
 
-II - universalização de oportunidades e eficiência para acessibilidade a direitos;
+**Art. 1º** Esta lei complementar dispõe sobre a estrutura administrativa do Poder Executivo, compreendendo os órgãos e entidades que compõem a esfera de sua atuação, orientada pelos princípios constitucionais e voltada para o estabelecimento de políticas que proporcionem o desenvolvimento sócio-econômico sustentável do Estado, a redução das desigualdades regionais e a melhoria dos indicadores sociais.
 
-III - alinhamento de planejamento, gestão e controle;
+**Art. 2º** São fundamentos político-institucionais da administração pública estadual:
 
-IV - modemização de procedimentos;
+**I -** integração de ações estruturantes de forma multisetorial e estratégica;
 
-V - flexibilização estrutural; e
+**II -** universalização de oportunidades e eficiência para acessibilidade a direitos;
 
-VI - ênfase nos processos informacionais e de interlocução.
+**III -** alinhamento de planejamento, gestão e controle;
 
-ASSEMBLEIA LEGISLATIVA
+**IV -** modernização de procedimentos;
 
-**Art. 3°** Constituem a estrutura administrativa do Poder Executivo a Govemadoria, os órgãos essenciais à Justiça, os órgãos militares, a Polícia Civil do Estado do Acre, a Controladoria Geral do Estado, a Ouvidoria do Estado, as Secretarias de Estado e a Administração Indireta.
+**V -** flexibilização estrutural; e
+
+**VI -** ênfase nos processos informacionais e de interlocução.
+
+**Art. 3º** Constituem a estrutura administrativa do Poder Executivo a Governadoria, os órgãos essenciais à Justiça, os órgãos militares, a Polícia Civil do Estado do Acre, a Controladoria Geral do Estado, a Ouvidoria do Estado, as Secretarias de Estado e a Administração Indireta.
 
 **Parágrafo único.** As entidades da administração indireta compreendem as autarquias, fundações, empresas públicas e sociedades de economia mista e vinculam-se à Secretaria de Estado em cuja área de atuação estiver enquadrada sua principal atividade.
 
-**Art. 4º** A administração pública estadual rege-se pelos princípios gerais previstos nas Constituições Federal e Estadual, e tem como instrumentos precipuos o planejamento, a coordenação, a delegação de competência, a descentralização, a cooperação, o controle, a supervisão e a gestão por resultado.
+**Art. 4º** A administração pública estadual rege-se pelos princípios gerais previstos nas Constituições Federal e Estadual, e tem como instrumentos precípuos o planejamento, a coordenação, a delegação de competência, a descentralização, a cooperação, o controle, a supervisão e a gestão por resultado.
 
 **§ 1º** A delegação de competência será utilizada como instrumento de desconcentração administrativa, com o objetivo de assegurar maior eficiência e eficácia às diretrizes governamentais.
 
@@ -51,595 +58,625 @@ ASSEMBLEIA LEGISLATIVA
 
 **§ 5º** Para a realização de serviços, obras e outras atividades de sua competência, a administração procurará realizar as tarefas executivas, recorrendo, sempre que possível, à execução indireta.
 
-ASSEMBLÉIA LEGISLATIVA
-
-**§ 6º** A execução de programas descentralizados será garantida por meio de mecanismos que assegurem a capacitação administrativa e a utilização dos recursos materiais locais ou regionais, visando reduzir os niveis de disparidade regional.
+**§ 6º** A execução de programas descentralizados será garantida por meio de mecanismos que assegurem a capacitação administrativa e a utilização dos recursos materiais locais ou regionais, visando reduzir os níveis de disparidade regional.
 
 **§ 7º** Todos os órgãos e entidades da administração estadual estão sujeitos à supervisão e controle de execução e de resultado do respectivo titular e atuarão, na prática dos atos de gestão, de forma articulada com os demais órgãos, entidades e programas estruturantes do governo.
 
-**§ 8º** O Secretário de Estado é responsável perante o Goverador pela supervisão do órgão e das entidades vinculadas à sua área de atuação, exceto os submetidos à supervisão direta do Chefe do Poder Executivo.
+**§ 8º** O Secretário de Estado é responsável perante o Governador pela supervisão do órgão e das entidades vinculadas à sua área de atuação, exceto os submetidos à supervisão direta do Chefe do Poder Executivo.
 
-**§ 9º** A administração voltada para gestão de resultado abrange um conjunto de metodologias, estratégias e ações funcionais para a efetividade e eficácia das políticas públicas, com enfase na redução das desigualdades regionais e sociais e no desenvolvimento emancipatório. CAPITULO II Da Administração Pública Estadual
+**§ 9º** A administração voltada para gestão de resultado abrange um conjunto de metodologias, estratégias e ações funcionais para a efetividade e eficácia das políticas públicas, com ênfase na redução das desigualdades regionais e sociais e no desenvolvimento emancipatório.
 
-**Art. 5°** A administração tem a seguinte estrutura organizacional básica:
+#### CAPÍTULO II — Da Administração Pública Estadual
 
-I - Governadoria do Estado:
+**Art. 5º** A administração tem a seguinte estrutura organizacional básica:
 
-a) Gabinete do Governador;
+**I -** Governadoria do Estado:
 
-b) Gabinete do Vice-Govemador; e
+**a)** Gabinete do Governador;
 
-c) Ouvidoria.
+**b)** Gabinete do Vice-Governador; e
 
-II - órgãos essenciais à Justiça:
+**c)** Ouvidoria.
 
-a) Ministério Público Estadual - MPE;
+**II -** órgãos essenciais à Justiça:
 
-b) Procuradoria Geral do Estado - PGE; e
+**a)** Ministério Público Estadual - MPE;
 
-c) Defensoria Pública do Estado do Acre.
+**b)** Procuradoria Geral do Estado - PGE; e
 
-III - órgãos militares:
+**c)** Defensoria Pública do Estado do Acre.
 
-a) Polícia Militar - PM; e
+**III -** órgãos militares:
 
-ASSEMBLÉIA LEGISLATIVA
+**a)** Polícia Militar - PM; e
 
-b) Corpo de Bombeiros Militar - CBM.
+**b)** Corpo de Bombeiros Militar - CBM.
 
-IV - Secretarias de Estado:
+**IV -** Secretarias de Estado:
 
-a) Secretaria de Estado de Articulação Institucional - SAI;
+**a)** Secretaria de Estado de Articulação Institucional - SAI;
 
-b) Secretaria de Estado de Planejamento - SEPLAN;
+**b)** Secretaria de Estado de Planejamento - SEPLAN;
 
-c) Secretaria de Estado da Gestão Administrativa - SGA;
+**c)** Secretaria de Estado da Gestão Administrativa - SGA;
 
-d) Secretaria de Estado da Fazenda - SEFAZ;
+**d)** Secretaria de Estado da Fazenda - SEFAZ;
 
-e) Secretaria de Estado de Segurança Pública - SESP; 1) Policia Civil do Estado do Acre;
+**e)** Secretaria de Estado de Segurança Pública - SESP;
 
-g) Secretaria de Estado de Educação - SEE;
+**f)** Polícia Civil do Estado do Acre;
 
-h) Secretaria de Estado de Saúde - SESACRE;
+**g)** Secretaria de Estado de Educação - SEE;
 
-i) Secretaria de Estado de Esporte, Turismo e Lazer - SETUL;
+**h)** Secretaria de Estado de Saúde - SESACRE;
 
-j) Secretaria de Estado de Desenvolvimento, Ciência e Tecnologia - SDCT; 1) Secretaria de Estado de Meio Ambiente - SEMA;
+**i)** Secretaria de Estado de Esporte, Turismo e Lazer - SETUL;
 
-m) Secretaria de Estado de Floresta - SEF;
+**j)** Secretaria de Estado de Desenvolvimento, Ciência e Tecnologia - SDCT;
 
-n) Secretaria de Estado de Extensão Agroflorestal e Produção Familiar - SEAPROF;
+**l)** Secretaria de Estado de Meio Ambiente - SEMA;
 
-o) Secretaria de Estado de Agropecuária - SEAP;
+**m)** Secretaria de Estado de Floresta - SEF;
 
-p) Secretaria de Estado de Infra-Estrutura e Obras Públicas - SEOP;
+**n)** Secretaria de Estado de Extensão Agroflorestal e Produção Familiar - SEAPROF;
 
-q) Secretaria de Estado de Habitação de Interesse Social - SEHAB
+**o)** Secretaria de Estado de Agropecuária - SEAP;
 
-r) Secretaria de Estado de Justiça e Direitos Humanos - SEJUDH;
+**p)** Secretaria de Estado de Infra-Estrutura e Obras Públicas – SEOP;
 
-s) Secretaria de Estado de Desenvolvimento para Segurança Social - SEDSS; e
+**q)** Secretaria de Estado de Habitação de Interesse Social - SEHAB
 
-t) Secretaria de Estado de Comunicação - SECOM.
+**r)** Secretaria de Estado de Justiça e Direitos Humanos - SEJUDH;
 
-**Art. 6°** Integram a estrutura do gabinete do Governador:
+**s)** Secretaria de Estado de Desenvolvimento para Segurança Social - SEDSS; e
 
-I - Secretaria de Governo;
+**t)** Secretaria de Estado de Comunicação - SECOM.
 
-I - Gabinete Civil;
+**Art. 6º** Integram a estrutura do gabinete do Governador:
 
-III - Gabinete Militar;
+**I -** Secretaria de Governo;
 
-IV - Controladoria Geral;
+**II -** Gabinete Civil;
 
-ASSEMBLÉIA LEGISLATIVA
+**III -** Gabinete Militar;
 
-**Art. 7°** Os órgãos de que trata esta lei complementar poderão conter na sua estrutura organizacional: 1 - Secretaria Adjunta;
+**IV -** Controladoria Geral;
 
-II - Diretoria;
+**V -** Assessoria de Imprensa;
 
-III - Departamento; e
+**VI -** Assessoria da Mulher;
 
-IV - Divisão.
+**VII -** Assessoria de Assuntos Indígenas; e
 
-**§ 1º** O Poder Executivo disporá sobre o desdobramento, a denominação e a especificação das unidades componentes da estrutura dos órgãos da administração direta de que trata esta lei complementar, atendendo a necessidade, conveniência e especificidade de cada órgão.
+**VIII -** Assessoria da Juventude;
 
-**§ 2º** O disposto neste artigo não se aplica aos órgãos de assessoramento constantes do
+**Art. 7º** Os órgãos de que trata esta lei complementar poderão conter na sua estrutura organizacional:
 
-art. 6°.
+**I -** Secretaria Adjunta;
 
-**Art. 8°** Os órgãos a que se refere esta lei complementar têm sua composição estabelecida mediante: 1 - criação de:
+**II -** Diretoria;
 
-a) Gabinete Civil;
+**III -** Departamento; e
 
-b) Secretaria de Estado de Desenvolvimento, Ciência e Tecnologia - SDCT;
+**IV -** Divisão.
 
-c) Secretaria de Estado de Justiça e Direitos Humanos - SEJUDH;
+**§ 1º** O Poder Executivo disporá sobre o desdobramento, a denominação e a especificação das unidades componentes da estrutura dos órgãos da administração direta de que trata esta lei complementar, atendendo à necessidade, conveniência e especificidade de cada órgão.
 
-d) Controladoria Geral do Estado; e
+**§ 2º** O disposto neste artigo não se aplica aos órgãos de assessoramento constantes do art. 6º.
 
-e) Ouvidoria do Estado.
+**Art. 8º** Os órgãos a que se refere esta lei complementar têm sua composição estabelecida mediante:
 
-II - transformação da Secretaria Extraordinária de Relações Institucionais para Secretaria de Estado de Articulação Institucional - SAI;
+**I -** criação de:
 
-II - desmembramento de competência e alteração de denominação da Secretaria de Estado de Planejamento e Desenvolvimento Econômico-Sustentável para Secretaria de Estado de Planejamento - SEPLAN;
+**a)** Gabinete Civil;
 
-IV - fusão das Secretarias de Estado da Gestão Administrativa e de Modernização e Tecnologia de Informação, mantida a denominação de Secretaria de Estado da Gestão Administrativa - SGA; aney
+**b)** Secretaria de Estado de Desenvolvimento, Ciência e Tecnologia - SDCT;
 
-ASSEMBLEIA LEGISLATIVA
+**c)** Secretaria de Estado de Justiça e Direitos Humanos - SEJUDH;
 
-V - alteração da denominação da Secretaria de Estado da Fazenda e Gestão Pública para Secretaria de Estado da Fazenda - SEFAZ;
+**d)** Controladoria Geral do Estado; e
 
-VI - desmembramento das competências referentes à justiça e à segurança pública para órgãos distintos denominados, respectivamente, Secretaria de Estado de Segurança Pública e Secretaria de Estado de Justiça e Direitos Humanos - SEJUDH;
+**e)** Ouvidoria do Estado.
 
-VII - fusão e transformação da Secretaria Extraordinária de Esporte e da Secretaria de Turismo em órgão único, com alteração da denominação para Secretaria de Estado de Esporte, Turismo e Lazer - SETUL;
+**II -** transformação da Secretaria Extraordinária de Relações Institucionais para Secretaria de Estado de Articulação Institucional - SAI;
 
-VIII - alteração da denominação da Secretaria de Meio Ambiente e Recursos Naturais para Secretaria de Estado de Meio Ambiente - SEMA;
+**III -** desmembramento de competência e alteração de denominação da Secretaria de Estado de Planejamento e Desenvolvimento Econômico-Sustentável para Secretaria de Estado de Planejamento - SEPLAN;
 
-IX - alteração da denominação de Secretaria de Floresta para Secretaria de Estado de Foresta - SEF;
+**IV -** fusão das Secretarias de Estado da Gestão Administrativa e de Modernização e Tecnologia de Informação, mantida a denominação de Secretaria de Estado da Gestão Administrativa - SGA;
 
-X - fusão da Secretaria de Extrativismo e Produção Familiar e da Secretaria de Assistência Técnica e Extensão Agroflorestal em um órgão único, para atendimento das respectivas competências, com alteração da denominação para Secretaria de Estado de Extensão Agroflorestal e Produção Familiar - SEAPROF;
+**V -** alteração da denominação da Secretaria de Estado da Fazenda e Gestão Pública para Secretaria de Estado da Fazenda - SEFAZ;
 
-XI - alteração da denominação de Secretaria de Agropecuária para Secretaria de Estado de Agropecuária - SEAP;
+**VI -** desmembramento das competências referentes à justiça e à segurança pública para órgãos distintos denominados, respectivamente, Secretaria de Estado de Segurança Pública e Secretaria de Estado de Justiça e Direitos Humanos - SEJUDH;
 
-XII - fusão e transformação da Secretaria de Infra-Estrutura e Integração, da Secretaria de Obras Públicas e Secretaria Extraordinária das Cidades e Habitação em um órgão único para atendimento das respectivas competências, com alteração da denominação para Secretaria de Estado de Infra-Estrutura, Obras Públicas e Habitação - SEOPH;
+**VII -** fusão e transformação da Secretaria Extraordinária de Esporte e da Secretaria de Turismo em órgão único, com alteração da denominação para Secretaria de Estado de Esporte, Turismo e Lazer - SETUL;
 
-XIII - alteração da denominação de Secretaria de Estado de Cidadania e Secretaria de Assistência Social para Secretaria de Estado de Desenvolvimento para Segurança Social - SEDSS;
+**VIII -** alteração da denominação da Secretaria de Meio Ambiente e Recursos Naturais para Secretaria de Estado de Meio Ambiente - SEMA;
 
-XIV - extinção da Secretaria Extraordinária de Gestão Governamental e desmembramento de suas competências para a Secretaria de Governo e Gabinete Civil;
+**IX -** alteração da denominação de Secretaria de Floresta para Secretaria de Estado de Floresta - SEF;
 
-XV - extinção das Secretarias Extraordinárias da Mulher, da Juventude e dos Povos Indígenas.
+**X -** fusão da Secretaria de Extrativismo e Produção Familiar e da Secretaria de Assistência Técnica e Extensão Agroflorestal em um órgão único, para atendimento das respectivas competências, com alteração da denominação para Secretaria de Estado de Extensão Agroflorestal e Produção Familiar - SEAPROF;
 
-XVI - desmembramento de competências da Secretaria de Estado de Infra-Estrutura, Obras Públicas e Habitação - SEOPH, para órgãos distintos, denominados, respectivamente, Secretaria de Estado de Infra-Estrutura e Obras Públicas - SEOP e Secretaria de Estado de Habitação de Interesse Social - SEHAB; e
+**XI -** alteração da denominação de Secretaria de Agropecuária para Secretaria de Estado de Agropecuária - SEAP;
 
-ASSEMBLEIA LEGISLATIVA
+**XII -** fusão e transformação da Secretaria de Infra-Estrutura e Integração, da Secretaria de Obras Públicas e Secretaria Extraordinária das Cidades e Habitação em um órgão único para atendimento das respectivas competências, com alteração da denominação para Secretaria de Estado de Infra-Estrutura, Obras Públicas e Habitação - SEOPH;
 
-XVII - alteração da denominação de Secretaria de Estado de Assistência Social para Secretaria de Estado de Desenvolvimento para Segurança Social - SEDSS.
+**XIII -** alteração da denominação de Secretaria de Estado de Cidadania e Secretaria de Assistência Social para Secretaria de Estado de Desenvolvimento para Segurança Social - SEDSS;
 
-**Parágrafo único.** O Chefe do Poder Executivo disporá sobre a utilização do Cadastro Nacional de Pessoas Jurídicas - CNPJ, dos órgãos resultantes deste artigo. CAPITULO III Da Administração Indireta
+**XIV -** extinção da Secretaria Extraordinária de Gestão Governamental e desmembramento de suas competências para a Secretaria de Governo e Gabinete Civil;
 
-**Art. 9°** A descentralização da administração consistirá na transferência de atividades e serviços da administração direta para a administração indireta, de acordo com a legislação específica.
+**XV -** extinção das Secretarias Extraordinárias da Mulher, da Juventude e dos Povos Indígenas.
 
-**Art. 10.** A supervisão do Secretário de Estado às entidades da administração indireta dar-se-á através de orientação, coordenação e controle das atividades vinculadas e, em especial, ao seguinte: 1 - monitoramento da realização dos objetivos legais da entidade supervisionada, bem como da harmonia de suas atividades com a programação do governo;
+**XVI -** desmembramento de competências da Secretaria de Estado de Infra-Estrutura, Obras Públicas e Habitação – SEOPH, para órgãos distintos, denominados, respectivamente, Secretaria de Estado de Infra-Estrutura e Obras Públicas - SEOP e Secretaria de Estado de Habitação de Interesse Social - SEHAB; e
 
-II - acompanhamento da eficiência administrativa;
+**XVII -** alteração da denominação de Secretaria de Estado de Assistência Social para Secretaria de Estado de Desenvolvimento para Segurança Social – SEDSS.
 
-III - aprovação da proposta orçamentária anual e a programação financeira da entidade;
+**Parágrafo único.** O Chefe do Poder Executivo disporá sobre a utilização do Cadastro Nacional de Pessoas Jurídicas – CNPJ, dos órgãos resultantes deste artigo.
 
-IV - fixação, em nível compatível com os critérios de operação econômica, as despesas com pessoal e outros custeios;
+#### CAPÍTULO III — Da Administração Indireta
 
-V - realização de auditoria e avaliação periódica de rendimento e produtividade; e
+**Art. 9º** A descentralização da administração consistirá na transferência de atividades e serviços da administração direta para a administração indireta, de acordo com a legislação específica.
 
-VI - intervenção, por motivo de interesse público.
+**Art. 10.** A supervisão do Secretário de Estado às entidades da administração indireta dar-se-á através de orientação, coordenação e controle das atividades vinculadas e, em especial, ao seguinte:
 
-**Art. 11.** São vinculados à Secretaria de Estado de Desenvolvimento, Ciência e Tecnologia- SDCT: 1 - Fundação de Tecnologia do Estado do Acre - FUNTAC;
+**I -** monitoramento da realização dos objetivos legais da entidade supervisionada, bem como da harmonia de suas atividades com a programação do governo;
 
-II - Instituto de Defesa Agropecuária e Florestal do Estado do Acre - IDAF;
+**II -** acompanhamento da eficiência administrativa;
 
-III - Companhia Industrial de Laticínios do Acre - CILA;
+**III -** aprovação da proposta orçamentária anual e a programação financeira da entidade;
 
-IV - Companhia de Desenvolvimento Industrial do Estado do Acre - CODISACRE
+**IV -** fixação, em nível compatível com os critérios de operação econômica, as despesas com pessoal e outros custeios;
 
-V - Fundação de Apoio ao Desenvolvimento Econômico e Social - FADES;
+**V -** realização de auditoria e avaliação periódica de rendimento e produtividade; e
 
-ASSEMBLÉIA LEGISLATIVA
+**VI -** intervenção, por motivo de interesse público.
 
-VI - Agência de Negócios do Estado do Acre S.A. - ANAC; e
+**Art. 11.** São vinculados à Secretaria de Estado de Desenvolvimento, Ciência e Tecnologia- SDCT:
 
-VII - Junta Comercial do Estado do Acre - JUCEAC.
+**I -** Fundação de Tecnologia do Estado do Acre - FUNTAC;
 
-**Art. 12.** São vinculados à Secretaria de Estado da Fazenda - SEFAZ: 1 - Banco do Estado do Acre S.A. - BANACRE;
+**II -** Instituto de Defesa Agropecuária e Florestal do Estado do Acre – IDAF;
 
-II - Companhia de Colonização do Acre - COLONACRE; e
+**III -** Companhia Industrial de Laticínios do Acre - CILA;
 
-III - Instituto de Previdência do Estado do Acre - ACREPREVIDÊNCIA.
+**IV -** Companhia de Desenvolvimento Industrial do Estado do Acre - CODISACRE;
 
-**Art. 13.** São vinculados à Secretaria de Estado de Infra-Estrutura e Obras Públicas - SEOP: 1 - Departamento de Estradas de Rodagem, Infra-Estrutura Hidroviária e Aeroportuária do Acre - DERACRE;
+**V –** Fundação de Apoio ao Desenvolvimento Econômico e Social - FADES;
 
-II - Agência Reguladora dos Serviços Públicos do Estado do Acre - AGEAC;
+**VI -** Agência de Negócios do Estado do Acre S.A. - ANAC; e
 
-III - Departamento Estadual de Agua e Saneamento - DEAS; e
+**VII -** Junta Comercial do Estado do Acre - JUCEAC.
 
-IV - Companhia de Saneamento do Acre - SANACRE;
+**Art. 12.** São vinculados à Secretaria de Estado da Fazenda - SEFAZ:
 
-**Art. 14.** São vinculadas à Secretaria de Estado de Educação - SEE: 1 - Fundação de Cultura e Comunicação Elias Mansour - FEM;
+**I -** Banco do Estado do Acre S.A. - BANACRE;
 
-II - Fundação de Desenvolvimento de Recursos Humanos, da Cultura e do Desporto do Estado do Acre - FDRHCD; e HI - Instituto Dom Moacir Grecchi - IDM.
+**II -** Companhia de Colonização do Acre - COLONACRE; e
 
-**Art. 15.** São vinculados à Secretaria de Estado de Meio Ambiente - SEMA: 1 - Instituto de Meio Ambiente do Acre - IMAC; e
+**III -** Instituto de Previdência do Estado do Acre - ACREPREVIDÊNCIA.
 
-II - Instituto de Terras do Acre - ITERACRE.
+**Art. 13.** São vinculados à Secretaria de Estado de Infra-Estrutura e Obras Públicas - SEOP:
 
-**Art. 16.** São vinculadas à Secretaria de Estado de Extensão Agroflorestal e Produção Familiar - SEAPROF: 1 - Companhia de Armazéns Gerais e Entrepostos do Acre - CAGEACRE; e
+**I -** Departamento de Estradas de Rodagem, Infra-Estrutura Hidroviária e Aeroportuária do Acre - DERACRE;
 
-II - Empresa de Assistência Técnica e Extensão Rural do Estado do Acre - EMATER.
+**II -** Agência Reguladora dos Serviços Públicos do Estado do Acre - AGEAC;
 
-ASSEMBLÉIA LEGISLATIVA
+**III -** Departamento Estadual de Água e Saneamento - DEAS; e
 
-**Art. 17.** São vinculadas à Secretaria de Estado de Gestão Administrativa - SGA: 1 - Fundação Escola do Servidor Público do Estado do Acre - FESPAC; e
+**IV -** Companhia de Saneamento do Acre - SANACRE;
 
-II - Empresa de Processamento de Dados do Acre - ACREDATA.
+**Art. 14.** São vinculadas à Secretaria de Estado de Educação - SEE:
 
-**Art. 18.** É vinculado à Secretaria de Estado de Segurança Pública - SESP, o Departamento Estadual de Trânsito - DETRAN.
+**I -** Fundação de Cultura e Comunicação Elias Mansour - FEM;
 
-**Art. 19.** É vinculada à Secretaria de Estado de Saúde - SESACRE, a Fundação Hospital Estadual do Acre - FUNDHACRE.
+**II -** Fundação de Desenvolvimento de Recursos Humanos, da Cultura e do Desporto do Estado do Acre – FDRHCD; e
 
-**Art. 20.** É vinculada à Secretaria de Estado de Habitação de Interesse Social - SEHAB, a Companhia de Habitação do Acre - COHAB.
+**III –** Instituto Dom Moacir Grecchi - IDM.
 
-**Art. 21.** São vinculados à Secretaria de Estado de Desenvolvimento para Segurança Social - SEDSS: 1 - Instituto de Administração Penitenciária - IAPEN;
+**Art. 15.** São vinculados à Secretaria de Estado de Meio Ambiente - SEMA:
 
-II - Instituto Sócio-Educativo do Estado do Acre - ISE; e
+**I -** Instituto de Meio Ambiente do Acre - IMAC; e
 
-III - Fundação do Bem-Estar Social do Acre - FUNBESA
+**II -** Instituto de Terras do Acre - ITERACRE.
 
-#### CAPÍTULO IV Das Competências dos Órgãos da Administração Direta
+**Art. 16.** São vinculadas à Secretaria de Estado de Extensão Agroflorestal e Produção Familiar - SEAPROF:
 
-**Art. 22.** Aos órgãos integrantes da Governadoria e às Secretarias de Estado, dentre outras atribuições, compete: 1 - Secretaria de Governo:
+**I -** Companhia de Armazéns Gerais e Entrepostos do Acre - CAGEACRE; e
 
-a) articular a coordenação e integração das ações de governo;
+**II -** Empresa de Assistência Técnica e Extensão Rural do Estado do Acre - EMATER.
 
-b) prestar assistência e assessoramento direto ao Goverador em assuntos de seu expediente particular; e
+**Art. 17.** São vinculadas à Secretaria de Estado de Gestão Administrativa - SGA:
 
-c) coordenar e supervisionar as atividades administrativas do gabinete do Governador.
+**I -** Fundação Escola do Servidor Público do Estado do Acre - FESPAC; e
 
-II - Gabinete Civil do Govemador:
+**II -** Empresa de Processamento de Dados do Acre - ACREDATA.
 
-ASSEMBLÉIA LEGISLATIVA
+**Art. 18.** É vinculado à Secretaria de Estado de Segurança Pública – SESP, o Departamento Estadual de Trânsito - DETRAN.
 
-a) exercer as funções de representação politica do Governador com os demais poderes, autoridades civis e militares;
+**Art. 19.** É vinculada à Secretaria de Estado de Saúde – SESACRE, a Fundação Hospital Estadual do Acre - FUNDHACRE.
 
-b) coordenar a elaboração da mensagem anual do Governador à Assembléia Legislativa e de projetos de lei;
+**Art. 20.** É vinculada à Secretaria de Estado de Habitação de Interesse Social – SEHAB, a Companhia de Habitação do Acre - COHAB.
 
-c) verificar, previamente, a constitucionalidade e a legalidade dos atos governamentais, a análise do mérito da oportunidade e da compatibilidade das propostas, com as diretrizes governamentais;
+**Art. 21.** São vinculados à Secretaria de Estado de Desenvolvimento para Segurança Social - SEDSS:
 
-d) promover a elaboração e publicação dos atos oficiais; e
+**I -** Instituto de Administração Penitenciária - IAPEN;
 
-e) realizar os contratos de publicidade e comunicação do Estado.
+**II -** Instituto Sócio-Educativo do Estado do Acre - ISE; e
 
-III - Gabinete Militar:
+**III -** Fundação do Bem-Estar Social do Acre – FUNBESA
 
-a) prestar assessoramento ao Governador no trato e apreciação de assuntos militares de natureza protocolar;
+#### CAPÍTULO IV — Das Competências dos Órgãos da Administração Direta
 
-b) coordenar a execução dos serviços de segurança pessoal do Governador, do vice- Governador, de seus familiares e das autoridades em visita oficial ao Estado; e
+**Art. 22.** Aos órgãos integrantes da Governadoria e às Secretarias de Estado, dentre outras atribuições, compete:
 
-c) apoiar as ações de segurança pessoal de autoridades federais ou estrangeiras, em visita ao Estado, caso requisitado.
+**I -** Secretaria de Governo:
 
-IV - Assessoria de Imprensa:
+**a)** articular a coordenação e integração das ações de governo;
 
-a) preparar a expedição de notas oficiais e comunicados para os meios de comunicação;
+**b)** prestar assistência e assessoramento direto ao Governador em assuntos de seu expediente particular; e
 
-b) coordenar a divulgação dos atos do Governo veiculados pelos meios de comunicação e outros serviços de terceiros; e
+**c)** coordenar e supervisionar as atividades administrativas do gabinete do Governador.
 
-c) coordenar as relações do governo com os meios de comunicação.
+**II -** Gabinete Civil do Governador:
 
-V - Assessoria da Mulher:
+**a)** exercer as funções de representação política do Governador com os demais poderes, autoridades civis e militares;
 
-a) propor ações voltadas à redução das desigualdades de gênero no âmbito das políticas públicas; e
+**b)** coordenar a elaboração da mensagem anual do Governador à Assembléia Legislativa e de projetos de lei;
 
-b) propor a incorporação da questão de gênero nos planos, programas, projetos e atividades de órgãos e entidades do governo.
+**c)** verificar, previamente, a constitucionalidade e a legalidade dos atos governamentais, a análise do mérito da oportunidade e da compatibilidade das propostas, com as diretrizes governamentais;
 
-VI - Assessoria de Assuntos Indigenas:
+**d)** promover a elaboração e publicação dos atos oficiais; e
 
-a) propor ações para a proteção e promoção da cultura dos povos indígenas; e
+**e)** realizar os contratos de publicidade e comunicação do Estado.
 
-ASSEMBLÉIA LEGISLATIVA
+**III -** Gabinete Militar:
 
-b) propor ações voltadas à análise de impactos na comunidade indígena dos planos, programas, projetos e atividades de órgãos e entidades do governo.
+**a)** prestar assessoramento ao Governador no trato e apreciação de assuntos militares de natureza protocolar;
 
-VII - Assessoria da Juventude:
+**b)** coordenar a execução dos serviços de segurança pessoal do Governador, do vice-Governador, de seus familiares e das autoridades em visita oficial ao Estado; e
 
-a) propor ações voltadas à política da juventude nos planos, programas, projetos e atividades de órgãos e entidades do governo; e
+**c)** apoiar as ações de segurança pessoal de autoridades federais ou estrangeiras, em visita ao Estado, caso requisitado.
 
-b) propor a cooperação com organismos nacionais, públicos e privados, voltada à implementação de políticas de juventude.
+**IV -** Assessoria de Imprensa:
 
-VIII - Controladoria Geral do Estado:
+**a)** preparar a expedição de notas oficiais e comunicados para os meios de comunicação;
 
-a) planejar, coordenar e executar as funções de controle e correição administrativa nos órgãos e nas entidades da administração pública do Poder Executivo;
+**b)** coordenar a divulgação dos atos do Governo veiculados pelos meios de comunicação e outros serviços de terceiros; e
 
-b) zelar para que a gestão orçamentária, financeira, contábil e patrimonial da receita e da despesa pública ocorra segundo os principios da administração pública; e
+**c)** coordenar as relações do governo com os meios de comunicação.
 
-c) acompanhar a gestão contábil, financeira, orçamentária, operacional e patrimonial do Estado e das entidades da administração indireta.
+**V -** Assessoria da Mulher:
 
-IX - Gabinete do Vice-Governador:
+**a)** propor ações voltadas à redução das desigualdades de gênero no âmbito das políticas públicas; e
 
-a) prestar assistência direta e imediata ao vice-Governador nas suas relações políticas e sociais;
+**b)** propor a incorporação da questão de gênero nos planos, programas, projetos e atividades de órgãos e entidades do governo.
 
-b) encaminhar, monitorar e recepcionar os expedientes encaminhados ao vice- Governador e dar cumprimento às ordens e determinações dele emanadas; e
+**VI -** Assessoria de Assuntos Indígenas:
 
-c) promover os atos administrativos necessários ao funcionamento da vice-Governadoria.
+**a)** propor ações para a proteção e promoção da cultura dos povos indígenas; e
 
-X - Ouvidoria do Estado:
+**b)** propor ações voltadas à análise de impactos na comunidade indígena dos planos, programas, projetos e atividades de órgãos e entidades do governo.
 
-a) receber denúncias e reclamações relacionadas a atos da administração pública estadual e dar o devido encaminhamento; e
+**VII -** Assessoria da Juventude:
 
-b) intermediar a relação entre o cidadão e a administração pública, permitindo o registro ou publicidade de sugestões, denúncias ou reclamações contra os agentes públicos.
+**a)** propor ações voltadas à política da juventude nos planos, programas, projetos e atividades de órgãos e entidades do governo; e
 
-XI - Secretaria de Estado de Articulação Institucional - SAI:
+**b)** propor a cooperação com organismos nacionais, públicos e privados, voltada à implementação de políticas de juventude.
 
-a) assistir diretamente ao Governador na coordenação política do govemo;
+**VIII –** Controladoria Geral do Estado:
 
-ASSEMBLEIA LEGISLATIVA
+**a)** planejar, coordenar e executar as funções de controle e correição administrativa nos órgãos e nas entidades da administração pública do Poder Executivo;
 
-b) assegurar o relacionamento do governo com os poderes políticos, com os órgãos governamentais e a sociedade civil;
+**b)** zelar para que a gestão orçamentária, financeira, contábil e patrimonial da receita e da despesa pública ocorra segundo os princípios da administração pública; e
 
-c) assegurar o relacionamento entre os órgãos e entidades da administração e destes com outras instituições governamentais, poderes e sociedade civil; e
+**c)** acompanhar a gestão contábil, financeira, orçamentária, operacional e patrimonial do Estado e das entidades da administração indireta.
 
-d) organizar eventos que permitam a interlocução com os diferentes atores e interesses sociais, de modo a permitir a realização de projetos coletivos de interesse da sociedade acreana.
+**IX -** Gabinete do Vice-Governador:
 
-XII - Secretaria de Estado de Planejamento - SEPLAN:
+**a)** prestar assistência direta e imediata ao vice-Governador nas suas relações políticas e sociais;
 
-a) coordenar a elaboração do plano de governo;
+**b)** encaminhar, monitorar e recepcionar os expedientes encaminhados ao vice-Governador e dar cumprimento às ordens e determinações dele emanadas; e
 
-b) coordenar a elaboração da Lei de Diretrizes Orçamentárias, do Plano Plurianual, do Plano Operativo Anual e do Orçamento do Estado;
+**c)** promover os atos administrativos necessários ao funcionamento da vice-Governadoria.
 
-c) coordenar as atividades do escritorio de apoio em Brasilia, unidade orçamentária com autonomia administrativa e financeira, competindo-lhe, dentre outras, as seguintes atribuições: 1. representar o Governador e demais autoridades estaduais, quando para isso for designado; 2. acompanhar a liberação de recursos e projetos de interesse do Estado; e 3. prestar assistência técnica, administrativa e financeira para as áreas e ações do Estado.
+**X -** Ouvidoria do Estado:
 
-d) coordenar e apoiar o zoneamento ecológico-econômico do território estadual;
+**a)** receber denúncias e reclamações relacionadas a atos da administração pública estadual e dar o devido encaminhamento; e
 
-e) monitorar o cumprimento dos objetivos e metas das áreas estratégicas e dos programas e projetos prioritários; 1) monitorar e avaliar os resultados das politicas implementadas pela administração estadual; e,
+**b)** intermediar a relação entre o cidadão e a administração pública, permitindo o registro ou publicidade de sugestões, denúncias ou reclamações contra os agentes públicos.
 
-g) promover e coordenar a cooperação interinstitucional técnica, financeira e administrativa visando o fortalecimento das ações do Estado e a captação de recursos nacionais e internacionais.
+**XI -** Secretaria de Estado de Articulação Institucional - SAI:
 
-XIII - Secretaria de Estado da Gestão Administrativa - SGA:
+**a)** assistir diretamente ao Governador na coordenação política do governo;
 
-a) planejar, normatizar, gerenciar, controlar e orientar: 1. a política estratégica de gestão de pessoas do Poder Executivo; 2. os processos administrativos e gerenciais dos órgãos do Poder Executivo;
+**b)** assegurar o relacionamento do governo com os poderes políticos, com os órgãos governamentais e a sociedade civil;
 
-ASSEMBLÉIA LEGISLATIVA 3. a gestão do patrimônio mobiliário do Poder Executivo; e 4. a gestão de arquivo do Poder Executivo.
+**c)** assegurar o relacionamento entre os órgãos e entidades da administração e destes com outras instituições governamentais, poderes e sociedade civil; e
 
-b) definir a politica de tecnologia da informação e fixar as diretrizes gerais para a informatização do governo estadual, inclusive das entidades da administração indireta;
+**d)** organizar eventos que permitam a interlocução com os diferentes atores e interesses sociais, de modo a permitir a realização de projetos coletivos de interesse da sociedade acreana.
 
-c) coordenar a formulação, a implementação e a supervisão das políticas públicas de governo eletrônico do Poder Executivo; e
+**XII -** Secretaria de Estado de Planejamento - SEPLAN:
 
-d) estabelecer e coordenar a política estratégica de compras do Poder Executivo.
+**a)** coordenar a elaboração do plano de governo;
 
-XIV - Secretaria de Estado da Fazenda - SEFAZ:
+**b)** coordenar a elaboração da Lei de Diretrizes Orçamentárias, do Plano Plurianual, do Plano Operativo Anual e do Orçamento do Estado;
 
-a) formular e executar as politicas de administração tributária, econômica e financeira do Estado;
+**c)** coordenar as atividades do escritório de apoio em Brasília, unidade orçamentária com autonomia administrativa e financeira, competindo-lhe, dentre outras, as seguintes atribuições:
 
-b) gerenciar a administração financeira e o controle de gastos do Poder Executivo;
+**1.** representar o Governador e demais autoridades estaduais, quando para isso for designado;
 
-c) coordenar a gestão previdenciária; e
+**2.** acompanhar a liberação de recursos e projetos de interesse do Estado; e
 
-d) normatizar, coordenar, orientar e controlar a administração financeira e contábil das empresas públicas, sociedades de economia mista, fundações e autarquias instituídas e mantidas pelo Poder Executivo.
+**3.** prestar assistência técnica, administrativa e financeira para as áreas e ações do Estado.
 
-XV - Secretaria de Estado de Segurança Pública - SESP:
+**d)** coordenar e apoiar o zoneamento ecológico-econômico do território estadual;
 
-a) planejar, formular e executar a politica e diretrizes de segurança pública, coordenando e integrando as atividades da Polícia Civil, Polícia Militar e Corpo de Bombeiros Militar;
+**e)** monitorar o cumprimento dos objetivos e metas das áreas estratégicas e dos programas e projetos prioritários;
 
-b) promover campanhas educacionais relativas à sua área de atuação em parceria com as secretarias e demais instituições goveramentais e não-governamentais; e
+**f)** monitorar e avaliar os resultados das políticas implementadas pela administração estadual; e,
 
-c) gerenciar o serviço de inteligência do sistema de segurança pública do Estado do Acre.
+**g)** promover e coordenar a cooperação interinstitucional técnica, financeira e administrativa visando o fortalecimento das ações do Estado e a captação de recursos nacionais e internacionais.
 
-XVI - Polícia Civil do Estado do Acre:
+**XIII -** Secretaria de Estado da Gestão Administrativa - SGA:
 
-a) exercer as funções de polícia judiciária para apuração de infrações penais em todo o território do Estado do Acre, exceto as militares;
+**a)** planejar, normatizar, gerenciar, controlar e orientar:
 
-b) executar políticas públicas ligadas ao Sistema Integrado de Segurança Pública do Estado do Acre; e
+**1.** a política estratégica de gestão de pessoas do Poder Executivo;
 
-c) atuar visando à preservação da inviolabilidade do direito à vida, à igualdade, à segurança e à propriedade das pessoas.
+**2.** os processos administrativos e gerenciais dos órgãos do Poder Executivo;
 
-ASSEMBLÉIA LEGISLATIVA
+**3.** a gestão do patrimônio mobiliário do Poder Executivo; e
 
-XVII - Secretaria de Estado de Educação - SEE:
+**4.** a gestão de arquivo do Poder Executivo.
 
-a) planejar, executar, supervisionar e controlar as politicas públicas relativas à educação;
+**b)** definir a política de tecnologia da informação e fixar as diretrizes gerais para a informatização do governo estadual, inclusive das entidades da administração indireta;
 
-b) elaborar e executar políticas e planos educacionais, em consonância com as diretrizes e planos nacionais de educação, integrando e coordenando as ações no Estado e nos Municipios;
+**c)** coordenar a formulação, a implementação e a supervisão das políticas públicas de governo eletrônico do Poder Executivo; e
 
-c) autorizar, reconhecer e fiscalizar o funcionamento dos estabelecimentos de ensino fundamental e médio da rede pública e particular;
+**d)** estabelecer e coordenar a política estratégica de compras do Poder Executivo.
 
-d) propor politica de expansão do ensino superior no Estado, por meio de parceria com outras instituições públicas; e
+**XIV -** Secretaria de Estado da Fazenda - SEFAZ:
 
-e) promover a autonomia das escolas através de programas de transferências de recursos e responsabilidades.
+**a)** formular e executar as políticas de administração tributária, econômica e financeira do Estado;
 
-XVIII - Secretaria de Estado de Saúde - SESACRE:
+**b)** gerenciar a administração financeira e o controle de gastos do Poder Executivo;
 
-a) formular, coordenar e executar a politica de saúde, de acordo com as diretrizes básicas do Sistema Único de Saúde - SUS, aprovadas pelo Conselho Estadual de Saúde, através de medidas de promoção, prevenção, proteção e recuperação da saúde da população;
+**c)** coordenar a gestão previdenciária; e
 
-b) executar ações de vigilância epidemiológica, sanitária e ambiental;
+**d)** normatizar, coordenar, orientar e controlar a administração financeira e contábil das empresas públicas, sociedades de economia mista, fundações e autarquias instituídas e mantidas pelo Poder Executivo.
 
-c) organizar e coordenar o sistema de informações em saúde, especialmente os de natureza epidemiológica e promover as ações indispensáveis à adoção das medidas corretivas;
+**XV -** Secretaria de Estado de Segurança Pública - SESP:
 
-d) apoiar os municípios na implantação e execução de ações básicas de saúde;
+**a)** planejar, formular e executar a política e diretrizes de segurança pública, coordenando e integrando as atividades da Polícia Civil, Polícia Militar e Corpo de Bombeiros Militar;
 
-e) promover a gestão democrática com descentralização da gestão dos recursos e das ações de saúde; e
+**b)** promover campanhas educacionais relativas à sua área de atuação em parceria com as secretarias e demais instituições governamentais e não-governamentais; e
 
-f) regular a rede de serviços de saúde.
+**c)** gerenciar o serviço de inteligência do sistema de segurança pública do Estado do Acre.
 
-XIX - Secretaria de Estado de Esporte, Turismo e Lazer - SETUL:
+**XVI -** Polícia Civil do Estado do Acre:
 
-a) planejar, coordenar, executar, supervisionar e avaliar planos e programas de incentivo ao esporte, turismo e lazer no Estado;
+**a)** exercer as funções de polícia judiciária para apuração de infrações penais em todo o território do Estado do Acre, exceto as militares;
 
-b) promover e executar o esporte e o lazer comunitário;
+**b)** executar políticas públicas ligadas ao Sistema Integrado de Segurança Pública do Estado do Acre; e
 
-c) estimular as iniciativas públicas e privadas destinadas ao desenvolvimento de atividades desportivas e de lazer que colaborem para a formação do cidadão;
+**c)** atuar visando à preservação da inviolabilidade do direito à vida, à igualdade, à segurança e à propriedade das pessoas.
 
-ASSEMBLÉIA LEGISLATIVA
+**XVII -** Secretaria de Estado de Educação - SEE:
 
-d) estimular as iniciativas públicas e privadas voltadas ao desenvolvimento do turismo no Estado; e
+**a)** planejar, executar, supervisionar e controlar as políticas públicas relativas à educação;
 
-e) estimular as iniciativas destinadas a preservar o ambiente natural e a fisionomia social e cultural dos locais turísticos e das populações afetadas pelo seu desenvolvimento, em articulação com os demais órgãos e entidades competentes.
+**b)** elaborar e executar políticas e planos educacionais, em consonância com as diretrizes e planos nacionais de educação, integrando e coordenando as ações no Estado e nos Municípios;
 
-XX - Secretaria de Estado de Desenvolvimento, Ciência e Tecnologia - SDCT:
+**c)** autorizar, reconhecer e fiscalizar o funcionamento dos estabelecimentos de ensino fundamental e médio da rede pública e particular;
 
-a) formular e promover a execução de políticas de desenvolvimento da indústria, do comércio, dos serviços e de incentivos industriais;
+**d)** propor política de expansão do ensino superior no Estado, por meio de parceria com outras instituições públicas; e
 
-b) promover e coordenar a execução das atividades relacionadas à metrologia legal, controle e qualidade de bens e serviços;
+**e)** promover a autonomia das escolas através de programas de transferências de recursos e responsabilidades.
 
-c) promover, coordenar e supervisionar a política e o plano estadual de ciência e tecnologia de acordo com as diretrizes do sistema nacional de ciência e tecnologia;
+**XVIII -** Secretaria de Estado de Saúde - SESACRE:
 
-d) promover a articulação entre o setor público e o setor produtivo, visando o desenvolvimento de programas e projetos, bem como a transferência de tecnologias, para o desenvolvimento sustentável do Estado;
+**a)** formular, coordenar e executar a política de saúde, de acordo com as diretrizes básicas do Sistema Único de Saúde - SUS, aprovadas pelo Conselho Estadual de Saúde, através de medidas de promoção, prevenção, proteção e recuperação da saúde da população;
 
-e) promover e apoiar a modernização do sistema de informações cartográficas e sócio-econômicas do Estado e realizar sua difusão;
+**b)** executar ações de vigilância epidemiológica, sanitária e ambiental;
 
-f) estabelecer diretrizes e coordenar as ações voltadas à qualificação profissional, geração de emprego e renda; e,
+**c)** organizar e coordenar o sistema de informações em saúde, especialmente os de natureza epidemiológica e promover as ações indispensáveis à adoção das medidas corretivas;
 
-g) promover e supervisionar a politica estabelecida para o Fundo de Desenvolvimento Científico e Tecnológico - FDCT.
+**d)** apoiar os municípios na implantação e execução de ações básicas de saúde;
 
-XXI - Secretaria de Estado de Meio Ambiente - SEMA:
+**e)** promover a gestão democrática com descentralização da gestão dos recursos e das ações de saúde; e
 
-a) elaborar, coordenar e supervisionar a política estadual de meio ambiente, biodiversidade, serviços ambientais e unidades de conservação, de acordo com as diretrizes do Sistema Nacional de Meio Ambiente - SISNAMA;
+**f)** regular a rede de serviços de saúde.
 
-b) planejar, coordenar e supervisionar o desenvolvimento das atividades de acesso aos recursos genéticos do Estado do Acre;
+**XIX -** Secretaria de Estado de Esporte, Turismo e Lazer - SETUL:
 
-c) elaborar, monitorar e orientar o zoneamento ecológico-econômico do território estadual;
+**a)** planejar, coordenar, executar, supervisionar e avaliar planos e programas de incentivo ao esporte, turismo e lazer no Estado;
 
-ASSEMBLEIA LEGISLATIVA
+**b)** promover e executar o esporte e o lazer comunitário;
 
-d) propor as politicas de controle, monitoramento, fiscalização, licenciamento e educação ambiental, bem como de ordenamento e reordenamento territorial do Estado do Acre.
+**c)** estimular as iniciativas públicas e privadas destinadas ao desenvolvimento de atividades desportivas e de lazer que colaborem para a formação do cidadão;
 
-XXII - Secretaria de Estado de Floresta - SEF:
+**d)** estimular as iniciativas públicas e privadas voltadas ao desenvolvimento do turismo no Estado; e
 
-a) elaborar, coordenar e supervisionar a execução de políticas públicas referentes à produção florestal madeireira e não madeireira e às florestas públicas estaduais;
+**e)** estimular as iniciativas destinadas a preservar o ambiente natural e a fisionomia social e cultural dos locais turísticos e das populações afetadas pelo seu desenvolvimento, em articulação com os demais órgãos e entidades competentes.
 
-b) elaborar, promover e coordenar a execução de programas de desenvolvimento florestal sustentável;
+**XX -** Secretaria de Estado de Desenvolvimento, Ciência e Tecnologia - SDCT:
 
-c) promover e coordenar o processo de produção, beneficiamento, industrialização e comercialização de produtos florestais; e
+**a)** formular e promover a execução de políticas de desenvolvimento da indústria, do comércio, dos serviços e de incentivos industriais;
 
-d) administrar, direta ou indiretamente, as florestas públicas estaduais.
+**b)** promover e coordenar a execução das atividades relacionadas à metrologia legal, controle e qualidade de bens e serviços;
 
-XXIII - Secretaria de Estado de Extensão Agroflorestal e Produção Familiar - SEAPROF:
+**c)** promover, coordenar e supervisionar a política e o plano estadual de ciência e tecnologia de acordo com as diretrizes do sistema nacional de ciência e tecnologia;
 
-a) elaborar, coordenar e supervisionar a execução de políticas públicas para as atividades de produção familiar, em consonância com as políticas de meio ambiente, recursos florestais e produção agropecuária;
+**d)** promover a articulação entre o setor público e o setor produtivo, visando o desenvolvimento de programas e projetos, bem como a transferência de tecnologias, para o desenvolvimento sustentável do Estado;
 
-b) planejar, coordenar e executar o programa estadual de assistência técnica e extensão rural-florestal, em consonância com a política nacional de assistência técnica e extensão rural;
+**e)** promover e apoiar a modernização do sistema de informações cartográficas e sócio-econômicas do Estado e realizar sua difusão;
 
-c) promover a construção do desenvolvimento rural-florestal com base nos principios da agroecologia e do manejo florestal;
+**f)** estabelecer diretrizes e coordenar as ações voltadas à qualificação profissional, geração de emprego e renda; e,
 
-d) promover ações de segurança alimentar na área de agricultura de subsistência; e
+**g)** promover e supervisionar a política estabelecida para o Fundo de Desenvolvimento Científico e Tecnológico - FDCT.
 
-e) planejar e executar a política de extensão, assistência técnica e armazenamento.
+**XXI -** Secretaria de Estado de Meio Ambiente - SEMA:
 
-XXIV - Secretaria de Estado de Agropecuária - SEAP:
+**a)** elaborar, coordenar e supervisionar a política estadual de meio ambiente, biodiversidade, serviços ambientais e unidades de conservação, de acordo com as diretrizes do Sistema Nacional de Meio Ambiente – SISNAMA;
 
-a) elaborar, coordenar e supervisionar a execução de políticas públicas para o setor agropecuário;
+**b)** planejar, coordenar e supervisionar o desenvolvimento das atividades de acesso aos recursos genéticos do Estado do Acre;
 
-b) promover e coordenar o processo de produção, criação, beneficiamento, industrialização e comercialização dos produtos agropecuários; e
+**c)** elaborar, monitorar e orientar o zoneamento ecológico-econômico do território estadual; e
 
-c) fomentar e promover técnicas de proteção, conservação e manejo do solo.
+**d)** propor as políticas de controle, monitoramento, fiscalização, licenciamento e educação ambiental, bem como de ordenamento e reordenamento territorial do Estado do Acre.
 
-XXV - Secretaria de Estado de Infra-Estrutura, Obras Públicas - SEOP:
+**XXII -** Secretaria de Estado de Floresta - SEF:
 
-ASSEMBLÉIA LEGISLATIVA
+**a)** elaborar, coordenar e supervisionar a execução de políticas públicas referentes à produção florestal madeireira e não madeireira e às florestas públicas estaduais;
 
-a) prover subsídios para a formulação e execução das políticas governamentais estratégicas nas áreas de transporte, energia, saneamento, recursos hídricos e obras públicas;
+**b)** elaborar, promover e coordenar a execução de programas de desenvolvimento florestal sustentável;
 
-b) realizar o planejamento e estabelecer a logística necessária ao desenvolvimento de ações em infra-estrutura;
+**c)** promover e coordenar o processo de produção, beneficiamento, industrialização e comercialização de produtos florestais; e
 
-c) planejar, elaborar e coordenar projetos técnicos de obras públicas do Estado, a partir de planejamentos setoriais; e,
+**d)** administrar, direta ou indiretamente, as florestas públicas estaduais.
 
-d) estabelecer interface, com os órgãos afins, necessária ao desenvolvimento de ações em infra-estrutura.
+**XXIII -** Secretaria de Estado de Extensão Agroflorestal e Produção Familiar - SEAPROF:
 
-XXVI - Secretaria de Estado de Justiça e Direitos Humanos - SEJUDH:
+**a)** elaborar, coordenar e supervisionar a execução de políticas públicas para as atividades de produção familiar, em consonância com as políticas de meio ambiente, recursos florestais e produção agropecuária;
 
-a) promover e executar a política estadual de defesa da cidadania e dos direitos humanos;
+**b)** planejar, coordenar e executar o programa estadual de assistência técnica e extensão rural-florestal, em consonância com a política nacional de assistência técnica e extensão rural;
 
-b) coordenar e supervisionar a execução das políticas e programas que garantam plena cidadania às vítimas e testemunhas ameaçadas; e
+**c)** promover a construção do desenvolvimento rural-florestal com base nos princípios da agroecologia e do manejo florestal;
 
-c) planejar, elaborar, coordenar e executar a política do sistema estadual de proteção, orientação, defesa e educação do consumidor.
+**d)** promover ações de segurança alimentar na área de agricultura de subsistência; e
 
-XXVII - Secretaria de Estado de Desenvolvimento e Segurança Social - SEDSS:
+**e)** planejar e executar a política de extensão, assistência técnica e armazenamento.
 
-a) propor e coordenar a política de enfrentamento às situações de vulnerabilidade social e pobreza;
+**XXIV -** Secretaria de Estado de Agropecuária - SEAP:
 
-b) estabelecer diretrizes e coordenar as políticas estaduais de assistência e proteção social à criança, adolescente e suas familias;
+**a)** elaborar, coordenar e supervisionar a execução de políticas públicas para o setor agropecuário;
 
-c) coordenar e fortalecer as redes sócio-educativas e assistenciais e de garantia dos direitos da criança e dos adolescentes;
+**b)** promover e coordenar o processo de produção, criação, beneficiamento, industrialização e comercialização dos produtos agropecuários; e
 
-d) zelar pelo cumprimento das diretrizes, normas e procedimentos referentes ao Sistema Único de Assistência Social - SUAS e ao Sistema Nacional de Atendimento Sócio- Educativo - SINASE, na área de atuação do Estado;
+**c)** fomentar e promover técnicas de proteção, conservação e manejo do solo.
 
-e) assessorar, monitorar e avaliar as politicas de assistência, proteção e inclusão social;
+**XXV -** Secretaria de Estado de Infra-Estrutura, Obras Públicas - SEOP:
 
-f) promover a inclusão social produtiva das famílias em vulnerabilidade social e econômica visando a sua emancipação e autonomia sócio-financeira;
+**a)** prover subsídios para a formulação e execução das políticas governamentais estratégicas nas áreas de transporte, energia, saneamento, recursos hídricos e obras públicas;
 
-ASSEMBLÉIA LEGISLATIVA
+**b)** realizar o planejamento e estabelecer a logística necessária ao desenvolvimento de ações em infra-estrutura;
 
-g) desenvolver e fortalecer as competências familiares para que com o apoio da comunidade e do governo, sejam responsáveis pela vida e desenvolvimento sócio-familiar e comunitário das crianças e dos adolescentes;
+**c)** planejar, elaborar e coordenar projetos técnicos de obras públicas do Estado, a partir de planejamentos setoriais; e,
 
-h) planejar e avaliar a aplicação de políticas de atenção às pessoas que cumprem medidas restritivas e privativas de liberdade, bem como de atenção aos egressos e seus familiares; 1) desenvolver ações sócio-educativas de prevenção da incidência e da reincidência de prática de delitos, bem como da delinqüência juvenil;
+**d)** estabelecer interface, com os órgãos afins, necessária ao desenvolvimento de ações em infra-estrutura.
 
-j) planejar e avaliar programas, projetos e ações de ressocialização e reinserção social de adolescentes e jovens envolvidos na práticas de infrações e crimes.
+**XXVI -** Secretaria de Estado de Justiça e Direitos Humanos - SEJUDH:
 
-XXVIII - Secretaria de Estado de Comunicação - SECOM:
+**a)** promover e executar a política estadual de defesa da cidadania e dos direitos humanos;
 
-a) elaborar e executar a política oficial de comunicação do governo;
+**b)** coordenar e supervisionar a execução das políticas e programas que garantam plena cidadania às vítimas e testemunhas ameaçadas; e
 
-b) elaborar, executar e gerenciar a política de comunicação do Estado através do sistema público de radiodifusão e televisão;
+**c)** planejar, elaborar, coordenar e executar a política do sistema estadual de proteção, orientação, defesa e educação do consumidor.
 
-c) elaborar e alimentar o portal do Governo do Estado do Acre na internet; e
+**XXVII -** Secretaria de Estado de Desenvolvimento e Segurança Social - SEDSS:
 
-d) coordenar as informações oriundas dos órgãos e entidades da administração pública a serem disponibilizadas via web.
+**a)** propor e coordenar a política de enfrentamento às situações de vulnerabilidade social e pobreza;
 
-XXIX - Secretaria de Estado de Habitação de Interesse Social - SEHAB:
+**b)** estabelecer diretrizes e coordenar as políticas estaduais de assistência e proteção social à criança, adolescente e suas famílias;
 
-a) planejar, executar e coordenar a política habitacional estadual;
+**c)** coordenar e fortalecer as redes sócio-educativas e assistenciais e de garantia dos direitos da criança e dos adolescentes;
 
-b) representar o Estado junto às instituições financeiras públicas na operacionalização de programas de habitação de interesse social e desenvolvimento urbano; e
+**d)** zelar pelo cumprimento das diretrizes, normas e procedimentos referentes ao Sistema Único de Assistência Social – SUAS e ao Sistema Nacional de Atendimento Sócio-Educativo – SINASE, na área de atuação do Estado;
 
-c) congregar esforços dos diversos segmentos sociais, para adoção de políticas eficientes e solidárias, visando o desenvolvimento urbano e habitacional popular. CAPITULO V Dos Cargos e Funções
+**e)** assessorar, monitorar e avaliar as políticas de assistência, proteção e inclusão social;
 
-**Art. 23.** Para atender a estrutura da administração direta ficam criados os seguintes cargos, de livre nomeação e exoneração: - dezessete cargos de Secretário de Estado;
+**f)** promover a inclusão social produtiva das famílias em vulnerabilidade social e econômica visando a sua emancipação e autonomia sócio-financeira;
 
-II - dois cargos de Secretário de Estado extraordinário;
+**g)** desenvolver e fortalecer as competências familiares para que com o apoio da comunidade e do governo, sejam responsáveis pela vida e desenvolvimento sócio-familiar e comunitário das crianças e dos adolescentes;
 
-ASSEMBLEIA LEGISLATIVA
+**h)** planejar e avaliar a aplicação de políticas de atenção às pessoas que cumprem medidas restritivas e privativas de liberdade, bem como de atenção aos egressos e seus familiares;
 
-III - dezesseis cargos de Secretário adjunto;
+**i)** desenvolver ações sócio-educativas de prevenção da incidência e da reincidência de prática de delitos, bem como da delinqüência juvenil;
 
-IV - um cargo de Secretário de Governo;
+**j)** planejar e avaliar programas, projetos e ações de ressocialização e reinserção social de adolescentes e jovens envolvidos na práticas de infrações e crimes.
 
-V - um cargo de Chefe do Gabinete Civil;
+**XXVIII -** Secretaria de Estado de Comunicação – SECOM:
 
-VI - um cargo de Chefe do Gabinete Militar;
+**a)** elaborar e executar a política oficial de comunicação do governo;
 
-VII - um cargo de Controlador-Geral do Estado;
+**b)** elaborar, executar e gerenciar a política de comunicação do Estado através do sistema público de radiodifusão e televisão;
 
-VIII - um cargo de Ouvidor do Estado;
+**c)** elaborar e alimentar o portal do Governo do Estado do Acre na internet; e
 
-IX - quatorze cargos de Assessor Especial; e
+**d)** coordenar as informações oriundas dos órgãos e entidades da administração pública a serem disponibilizadas via web.
 
-X - vinte e um cargos de Diretor.
+**XXIX -** Secretaria de Estado de Habitação de Interesse Social - SEHAB:
+
+**a)** planejar, executar e coordenar a política habitacional estadual;
+
+**b)** representar o Estado junto às instituições financeiras públicas na operacionalização de programas de habitação de interesse social e desenvolvimento urbano; e
+
+**c)** congregar esforços dos diversos segmentos sociais, para adoção de políticas eficientes e solidárias, visando o desenvolvimento urbano e habitacional popular.
+
+#### CAPÍTULO V — Dos Cargos e Funções
+
+**Art. 23.** Para atender a estrutura da administração direta ficam criados os seguintes cargos, de livre nomeação e exoneração:
+
+**I -** dezessete cargos de Secretário de Estado;
+
+**II -** dois cargos de Secretário de Estado extraordinário;
+
+**III -** dezesseis cargos de Secretário adjunto;
+
+**IV -** um cargo de Secretário de Governo;
+
+**V -** um cargo de Chefe do Gabinete Civil;
+
+**VI -** um cargo de Chefe do Gabinete Militar;
+
+**VII -** um cargo de Controlador-Geral do Estado;
+
+**VIII -** um cargo de Ouvidor do Estado;
+
+**IX -** quatorze cargos de Assessor Especial; e
+
+**X -** vinte e um cargos de Diretor.
 
 **Parágrafo único.** Os cargos de Secretário de Estado e de Secretário Extraordinário de Estado correspondem em nomenclatura às respectivas secretarias.
 
 **Art. 24.** O Secretário de Governo, Secretário Extraordinário, Procurador-Geral do Estado, Defensor Público-Geral, Controlador-Geral, Chefe do Gabinete Civil, Chefe do Gabinete Militar, Comandantes da Polícia Militar e do Corpo de Bombeiros Militar, e o Delegado-Geral da Polícia Civil terão as mesmas prerrogativas, garantias, direitos e remuneração de Secretário de Estado.
 
-**Art. 25.** Os cargos abaixo relacionados terão a seguinte remuneração: 1 - Secretário Adjunto e Assessor Especial, equivalente a noventa por cento da remuneração de Secretário de Estado; e
+**Art. 25.** Os cargos abaixo relacionados terão a seguinte remuneração:
 
-II - Ouvidor do Estado e Diretor, equivalente a oitenta por cento da remuneração de Secretário de Estado.
+**I -** Secretário Adjunto e Assessor Especial, equivalente a noventa por cento da remuneração de Secretário de Estado; e
+
+**II -** Ouvidor do Estado e Diretor, equivalente a oitenta por cento da remuneração de Secretário de Estado.
 
 **Art. 26.** Ficam criados quinhentos e sessenta cargos em comissão, que poderão ser escalonados pelo Poder Executivo em simbologia CEC-1, CEC-2, CEC-3, CEC-4 e CEC-5, com remuneração respectivamente de R$ 1.680,00 (um mil, seiscentos e oitenta reais); R$ 2.240,00 (dois mil, duzentos e quarenta reais); R$ 3.360,00 (três mil, trezentos e sessenta reais); R$ 4.480,00 (quatro mil, quatrocentos e oitenta reais) e R$ 5.600,00 (cinco mil e seiscentos reais).
 
-**§ 1°** A instalação e preenchimento dos cargos criados no caput deste artigo terá o valor referencial mensal de R$ 1.535.884,00 (um milhão, quinhentos e trinta e cinco mil, oitocentos e oitenta e quatro reais), não incluídos os encargos sociais e previdenciários correspondentes.
+**§ 1º** A instalação e preenchimento dos cargos criados no *caput* deste artigo terá o valor referencial mensal de R$ 1.535.884,00 (um milhão, quinhentos e trinta e cinco mil, oitocentos e oitenta e quatro reais), não incluídos os encargos sociais e previdenciários correspondentes.
 
-ASSEMBLEIA LEGISLATIVA
-
-**§ 2°** Fica o Chefe do Poder Executivo autorizado a acrescer o número limite de cargos em comissão estabelecidos no caput em até trinta por cento, atendidos os princípios da conveniência e oportunidade.
+**§ 2º** Fica o Chefe do Poder Executivo autorizado a acrescer o número limite de cargos em comissão estabelecidos no caput em até trinta por cento, atendidos os princípios da conveniência e oportunidade.
 
 **Art. 27.** O servidor remunerado pelo exercício de cargo em comissão não poderá perceber quaisquer outras vantagens, sob qualquer título, além da remuneração estabelecida em lei para esse cargo.
 
 **Art. 28.** Ficam criadas funções de confiança, que serão exercidas, exclusivamente, por servidores ocupantes de cargo efetivo da administração direta e indireta, escalonadas em dez níveis, nas simbologias FC-1, FC-2, FC-3, FC-4, FC-5, FC-6, FC-7, FC-8, FC-9 e FC-10 com as remunerações, respectivamente, de R$ 100,00 (cem reais), R$ 200,00 (duzentos reais), R$ 300,00 (trezentos reais), R$ 400,00 (quatrocentos reais), R$ 500,00 (quinhentos reais), R$ 600,00 (seiscentos reais), R$ 700,00 (setecentos reais), R$ 800,00 (oitocentos reais), R$ 900,00 (novecentos reais) e R$ 1.000,00 (mil reais).
 
-**Art. 29.** Ficam transformados os quarenta e oito Cargos de Representação Comissionado - CRC em Cargos em Comissão Intermediários, na simbologia - CCI, com remuneração de R$ 750,00 (setecentos e cinquenta reais).
+**Art. 29.** Ficam transformados os quarenta e oito Cargos de Representação Comissionado - CRC em Cargos em Comissão Intermediários, na simbologia - CCI, com remuneração de R$ 750,00 (setecentos e cinqüenta reais).
 
 **Parágrafo único.** Os CCI destinam-se à garantia da efetiva prestação dos serviços públicos estaduais nos municípios do interior do Estado do Acre.
 
-**Art. 30.** A remuneração do cargo do dirigente máximo das entidades da administração indireta observará ao seguinte: 1 - do DERACRE e FUNDHACRE corresponderá a cem por cento da remuneração de Secretário de Estado;
+**Art. 30.** A remuneração do cargo do dirigente máximo das entidades da administração indireta observará ao seguinte:
 
-II - do ACREPREVIDÊNCIA, DEAS, DETRAN, FEM, FUNTAC, IDAF, IDM, IMAC, ITERACRE, IAPEN, ISE e JUCEAC corresponderá a noventa por cento da remuneração de Secretário de Estado; e
+**I -** do DERACRE e FUNDHACRE corresponderá a cem por cento da remuneração de Secretário de Estado;
 
-III - da AGEAC, FADES, FESPAC, FUNBESA e FDRHCD corresponderá a oitenta por cento da remuneração do Secretário de Estado.
+**II -** do ACREPREVIDÊNCIA, DEAS, DETRAN, FEM, FUNTAC, IDAF, IDM, IMAC, ITERACRE, IAPEN, ISE e JUCEAC corresponderá a noventa por cento da remuneração de Secretário de Estado; e
 
-ASSEMBLEIA LEGISLATIVA
+**III -** da AGEAC, FADES, FESPAC, FUNBESA e FDRHCD corresponderá a oitenta por cento da remuneração do Secretário de Estado.
 
-**§ 1º** A remuneração dos demais diretores das entidades constantes dos incisos | e Il corresponderá a oitenta por cento da remuneração do Secretário de Estado.
+**§ 1º** A remuneração dos demais diretores das entidades constantes dos incisos I e II corresponderá a oitenta por cento da remuneração do Secretário de Estado.
 
 **§ 2º** A remuneração dos demais diretores das entidades constantes do inciso III corresponderá a setenta por cento da remuneração do Secretário de Estado.
 
 **§ 3º** A remuneração do Vice-Presidente, Secretário-Geral e Assessor Técnico da JUCEAC, corresponderá a oitenta por cento da remuneração de Secretário de Estado.
 
-**Art. 31.** Os cargos de Chefe do Gabinete Militar do Governador e de Comandante-Geral da Polícia Militar poderão ser exercidos por oficiais superiores da reserva remunerada da Polícia Militar do Estado do Acre. CAPITULO VI Das Disposições Gerais e Finais
+**Art. 31.** Os cargos de Chefe do Gabinete Militar do Governador e de Comandante-Geral da Polícia Militar poderão ser exercidos por oficiais superiores da reserva remunerada da Polícia Militar do Estado do Acre.
+
+#### CAPÍTULO VI — Das Disposições Gerais e Finais
 
 **Art. 32.** O Poder Executivo disporá sobre alteração, desdobramento e criação de competências e atribuições dos órgãos da administração direta de que trata a presente lei complementar.
 
@@ -647,21 +684,21 @@ ASSEMBLEIA LEGISLATIVA
 
 **Art. 34.** Os conselhos, fundos, programas, contratos, convênios e outros acordos, sob a responsabilidade do órgão e unidades, transformado fica, automaticamente, transferidos aos órgãos e unidades que lhes sucederam, ou a outros, de acordo com o interesse e a necessidade da administração, por ato do chefe do Poder Executivo.
 
-ASSEMBLEIA LEGISLATIVA
-
 **Art. 35.** Os servidores dos órgãos extintos, transferidos, desmembrados, incorporados, fundidos, transformados, alterados ou criados por força da vigência da Lei Complementar n. 171, de 2007, serão lotados de acordo com suas atribuições, por ato da administração.
 
-**Art. 36.** Fica o Poder Executivo autorizado a dissolver, extinguir ou privatizar as entidades abaixo relacionadas: 1 - Fundação de Apoio ao Desenvolvimento Econômico e Social do Estado do Acre - FADES;
+**Art. 36.** Fica o Poder Executivo autorizado a dissolver, extinguir ou privatizar as entidades abaixo relacionadas:
 
-II - Companhia Industrial de Laticínios do Acre - CILA;
+**I -** Fundação de Apoio ao Desenvolvimento Econômico e Social do Estado do Acre - FADES;
 
-III - Companhia de Desenvolvimento Industrial do Acre - CODISACRE;
+**II -** Companhia Industrial de Laticínios do Acre - CILA;
 
-IV - Companhia de Armazéns Gerais do Acre - CAGEACRE;
+**III -** Companhia de Desenvolvimento Industrial do Acre - CODISACRE;
 
-V - Empresa de Assistência Técnica e Extensão Rural - EMATER; e
+**IV -** Companhia de Armazéns Gerais do Acre - CAGEACRE;
 
-VI - Empresa de Processamento de Dados do Acre - ACREDATA.
+**V -** Empresa de Assistência Técnica e Extensão Rural - EMATER; e
+
+**VI -** Empresa de Processamento de Dados do Acre - ACREDATA.
 
 **Art. 37.** O Poder Executivo disporá sobre a vinculação das entidades em processo de extinção, de acordo com o interesse e a necessidade da administração.
 
@@ -669,9 +706,7 @@ VI - Empresa de Processamento de Dados do Acre - ACREDATA.
 
 **Art. 39.** Fica o Poder Executivo autorizado a instalar, em caráter especial, até duas Secretarias de Estado de natureza extraordinária para a condução de assuntos ou programas estratégicos de interesse público.
 
-**Art. 40.** Fica o Poder Executivo autorizado a criar, nos termos da lei, as autarquias denominadas \*Agência de Assistência Técnica" e \*Agência Estadual de Florestas" com definição de sua estrutura, organização e competência, podendo qualificá-la como agência executiva.
-
-ASSEMBLEIA LEGISLATIVA
+**Art. 40.** Fica o Poder Executivo autorizado a criar, nos termos da lei, as autarquias denominadas “Agência de Assistência Técnica” e “Agência Estadual de Florestas” com definição de sua estrutura, organização e competência, podendo qualificá-la como agência executiva.
 
 **Art. 41.** Fica o Poder Executivo autorizado a abrir créditos adicionais especiais e suplementares, especificamente para dispor a implantação, regulamentação e execução da SEDSS.
 
@@ -681,19 +716,15 @@ ASSEMBLEIA LEGISLATIVA
 
 **§ 1º** A gratificação será concedida pelo respectivo Secretário de Estado ou dirigente de entidade da administração indireta, após autorização do Chefe do Poder Executivo.
 
-**§ 2°** Não farão jus à gratificação os cargos de natureza política.
+**§ 2º** Não farão jus à gratificação os cargos de natureza política.
 
-**Art. 44.** Poderá o chefe do Poder Executivo reestruturar a Comissão Permanente de Licitação - CPL e instalar Comissões Especiais de Licitações, que procederão as licitações da administração direta e indireta.
+**Art. 44.** Poderá o chefe do Poder Executivo reestruturar a Comissão Permanente de Licitação – CPL e instalar Comissões Especiais de Licitações, que procederão as licitações da administração direta e indireta.
 
-**Art. 45.** Os servidores estaduais integrantes dos grupos magistério, saúde, polícia civil, tributação e fisco não poderão ser lotados, transferidos ou colocados à disposição de outros órgãos da administração pública estadual, ressalvados os casos de nomeação para cargos em comissão, os casos previstos em leis específicas, ou por interesse e conveniência da administração, mediante
-
-decreto governamental.
+**Art. 45.** Os servidores estaduais integrantes dos grupos magistério, saúde, polícia civil, tributação e fisco não poderão ser lotados, transferidos ou colocados à disposição de outros órgãos da administração pública estadual, ressalvados os casos de nomeação para cargos em comissão, os casos previstos em leis específicas, ou por interesse e conveniência da administração, mediante decreto governamental.
 
 **Art. 46.** As minutas de projetos de lei e de decretos regulamentares serão previamente examinadas pela Procuradoria Geral do Estado do Acre.
 
-**Art. 47.** No âmbito da administração direta os editais de licitação relativos às modalidades Tomada de Preços e Concorrência, bem como os editais de pregão e as minutas de contratos, atas de registro de preços, convênios e demais ajustes e seus respectivos aditivos, cujos valores estejam
-
-ASSEMBLÉIA LEGISLATIVA compreendidos nos limites daquelas modalidades, serão submetidos à orientação da Procuradoria Geral do Estado do Acre.
+**Art. 47.** No âmbito da administração direta os editais de licitação relativos às modalidades Tomada de Preços e Concorrência, bem como os editais de pregão e as minutas de contratos, atas de registro de preços, convênios e demais ajustes e seus respectivos aditivos, cujos valores estejam compreendidos nos limites daquelas modalidades, serão submetidos à orientação da Procuradoria Geral do Estado do Acre.
 
 **Art. 48.** Os estatutos, regulamentos e regimentos internos dos órgãos da administração direta, autarquias e fundações serão aprovados mediante decreto governamental, após apreciação técnica da SGA, ouvida a Procuradoria Geral do Estado do Acre.
 
@@ -701,68 +732,110 @@ ASSEMBLÉIA LEGISLATIVA compreendidos nos limites daquelas modalidades, serão s
 
 **Art. 50.** Nenhuma elevação de capital das empresas públicas ou sociedades de economia mista poderá ser aprovada em conselho ou assembléia geral, sem que os recursos estejam previstos no orçamento do Estado ou em outros instrumentos financeiros regularmente instituídos.
 
-**Art. 51.** Os atos do chefe do Poder Executivo de nomeação dos atuais cargos em comissão denominados Gerência ficam transformados em Cargos em Comissão - CEC, mantidos o mesmo escalonamento e remuneração
+**Art. 51.** Os atos do chefe do Poder Executivo de nomeação dos atuais cargos em comissão denominados Gerência ficam transformados em Cargos em Comissão – CEC, mantidos o mesmo escalonamento e remuneração.
 
-**Art. 52.** A Lei n. 1.341, de 19 de julho de 2000, que cria o Sistema de Defesa do Consumidor do Estado do Acre, passa a vigorar com as seguintes alterações: ồiArt. 1° Fica criado o Sistema de Proteção e Defesa do Consumidor do Estado do Acre - SIDCEAC, órgão integrante do Sistema Nacional de Defesa do Consumidor - SNDC, nos termos do que preceituam os arts. 5°, inciso XXXII e 170, inciso V da Constituição Federal e art. 12 das Disposições Constitucionais e Gerais da Constituição Estadual, observando-se as normas gerais estabelecidas pela Lei n. 8.078, de 11 de setembro de 1990, e o Decreto Federal n. 2.181, de 20 de marco de 1997.
+**Art. 52.** A Lei n. 1.341, de 19 de julho de 2000, que cria o Sistema de Defesa do Consumidor do Estado do Acre, passa a vigorar com as seguintes alterações:
 
-**Art. 4°** O PROCON Estadual integra a estrutura da SEJUDH
+**“Art. 1º** Fica criado o Sistema de Proteção e Defesa do Consumidor do Estado do Acre - SIDCEAC, órgão integrante do Sistema Nacional de Defesa do Consumidor - SNDC, nos termos do que preceituam os arts. 5º, inciso XXXII e 170, inciso V da Constituição Federal e art. 12 das Disposições Constitucionais e Gerais da Constituição Estadual, observando-se as normas gerais estabelecidas pela Lei n. 8.078, de 11 de setembro de 1990, e o Decreto Federal n. 2.181, de 20 de marco de 1997.
 
-ASSEMBLEIA LEGISLATIVA
+...
 
-**Art. 9°** A direção do PROCON será exercida por um diretor executivo, nomeado pelo Governador do Estado.
+**Art. 4º** O PROCON Estadual integra a estrutura da SEJUDH.
 
-Art. 12....
+...
 
-II - um representante do Ministério Público do Estado do Acre;
+**Art. 9º** A direção do PROCON será exercida por um diretor executivo, nomeado pelo Governador do Estado.
 
-VIII - um representante da Fundação de Cultura Elias Mansour;
+...
 
-XV - um representante da Procuradoria Geral do Estado do Acre;
+**Art. 12.** ...
 
-XVI - um representante da Defensoria Pública do Estado do Acre;
+...
 
-XVII - um representante da Vigilância Sanitária; e
+**II -** um representante do Ministério Público do Estado do Acre;
 
-XVIII - um representante da Agência Reguladora dos Serviços Públicos do Estado do Acre;
+...
 
-**§ 7º** Fica facultada a indicação de outra entidade civil de direitos humanos ou de direitos sociais nos casos de inexistência de associações que preencham os requisitos das alineas a e b, do inciso V, da Lei n. 7.347, de 24 de julho de 1985.
+**VIII -** um representante da Fundação de Cultura Elias Mansour;
 
-**Art. 24.** O Secretário da SEJUDH, editará instruções normativas, bem como poderá celebrar contratos, convênios e ajustes objetivando a consecução dos fins desta lei e o
+...
 
-ASSEMBLEIA LEGISLATIVA desenvolvimento das ações a cargo do Departamento Estadual de Proteção e Defesa do Consumidor - DEPDC. ạỊẠỊ(NR)
+**XV -** um representante da Procuradoria Geral do Estado do Acre;
 
-**Art. 53.** A Lei Complementar n. 128, de 29 de dezembro de 2003, que cria o Fundo de Desenvolvimento Científico e Tecnológico - FDCT, passa a vigorar com as seguintes alterações: "Art. 2º O FDCT, está vinculado à SDCT.
+**XVI -** um representante da Defensoria Pública do Estado do Acre;
 
-**Art. 5°** O CSF é composto por um membro titular e um suplente, indicados por cada um dos seguintes órgãos: 1 - Secretaria de Desenvolvimento, Ciência e Tecnologia - SDCT;
+**XVII -** um representante da Vigilância Sanitária; e
 
-II - Fundação de Tecnologia do Acre - FUNTAC;
+**XVIII -** um representante da Agência Reguladora dos Serviços Públicos do Estado do Acre;
 
-III - Secretaria de Estado de Planejamento - SEPLAN;
+...
 
-IV - Secretaria de Estado de Meio Ambiente - SEMA;
+**§ 7º** Fica facultada a indicação de outra entidade civil de direitos humanos ou de direitos sociais nos casos de inexistência de associações que preencham os requisitos das alíneas a e b, do inciso V, da Lei n. 7.347, de 24 de julho de 1985.
 
-V - Universidade Federal do Acre - UFAC;
+...
 
-VI - Federação das Indústrias do Estado do Acre - FIEAC;
+**Art. 24.** O Secretário da SEJUDH, editará instruções normativas, bem como poderá celebrar contratos, convênios e ajustes objetivando a consecução dos fins desta lei e o desenvolvimento das ações a cargo do Departamento Estadual de Proteção e Defesa do Consumidor - DEPDC.
 
-VII - Federação da Agricultura do Estado do Acre - FAEAC;
+...” **(NR)**
 
-VIII - Empresa Brasileira de Pesquisa Agropecuária - EMBRAPA; e
+**Art. 53.** A Lei Complementar n. 128, de 29 de dezembro de 2003, que cria o Fundo de Desenvolvimento Científico e Tecnológico - FDCT, passa a vigorar com as seguintes alterações:
 
-IX - Assembléia Legislativa do Estado do Acre - ALEAC.
+**“Art. 2º** O FDCT, está vinculado à SDCT.
+
+...
+
+**Art. 5º** O CSF é composto por um membro titular e um suplente, indicados por cada um dos seguintes órgãos:
+
+**I -** Secretaria de Desenvolvimento, Ciência e Tecnologia - SDCT;
+
+**II -** Fundação de Tecnologia do Acre - FUNTAC;
+
+**III -** Secretaria de Estado de Planejamento - SEPLAN;
+
+**IV -** Secretaria de Estado de Meio Ambiente - SEMA;
+
+**V -** Universidade Federal do Acre - UFAC;
+
+**VI -** Federação das Indústrias do Estado do Acre - FIEAC;
+
+**VII -** Federação da Agricultura do Estado do Acre - FAEAC;
+
+**VIII -** Empresa Brasileira de Pesquisa Agropecuária - EMBRAPA; e
+
+**IX -** Assembléia Legislativa do Estado do Acre - ALEAC.
+
+...
 
 **§ 2º** A presidência do CSF, será exercida pelo Secretário da SDCT.
 
-**Art. 8°** A câmara técnica-administrativa do FDCT, é composta por três membros, que serão indicados pelo CSF e nomeados pelo Governador do Estado, para mandato de três anos. ..." (NR)
+...
 
-ASSEMBLEIA LEGISLATIVA
+**Art. 8º** A câmara técnica-administrativa do FDCT, é composta por três membros, que serão indicados pelo CSF e nomeados pelo Governador do Estado, para mandato de três anos.
 
-**Art. 54.** O caput do art. 10 da Lei n. 944, de 27 de julho de 1990, que autarquiza a Junta Comercial do Estado Acre - JUCEAC, passa a vigorar com a seguinte redação: "Art. 10. A Assessoria Técnica da JUCEAC, é órgão preparador e relator dos documentos a serem submetidos à deliberação da JuntaiỊNR)
+...” **(NR)**
 
-**Art. 55.** O inciso VII, do art. 19F, da Lei Complementar n. 95, de 29 de junho de 2001, que dispõe sobre a Lei Orgânica da Procuradoria Geral do Estado do Acre, passa a vigorar com a seguinte redação: "Art. 19F... ...
+**Art. 54.** O *caput* do art. 10 da Lei n. 944, de 27 de julho de 1990, que autarquiza a Junta Comercial do Estado Acre – JUCEAC, passa a vigorar com a seguinte redação:
 
-VII - a aquisição ou locação de material permanente e de consumo, prestação de serviços e a realização de obras destinadas a atender às finalidades da Procuradoria Geral do Estado do Acre e de seu Centro de Estudos Jurídicos. iỊẠỊNR)
+**“Art. 10.** A Assessoria Técnica da JUCEAC, é órgão preparador e relator dos documentos a serem submetidos à deliberação da Junta.” **(NR)**
+
+**Art. 55.** O inciso VII, do art. 19F, da Lei Complementar n. 95, de 29 de junho de 2001, que dispõe sobre a Lei Orgânica da Procuradoria Geral do Estado do Acre, passa a vigorar com a seguinte redação:
+
+**“Art. 19F**...
+
+...
+
+**VII -** a aquisição ou locação de material permanente e de consumo, prestação de serviços e a realização de obras destinadas a atender às finalidades da Procuradoria Geral do Estado do Acre e de seu Centro de Estudos Jurídicos.
+
+...” **NR)**
 
 **Art. 56.** Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 57.** Fica revogada a Lei Complementar n 171, de 31 de agosto de 2007 e suas alterações posteriores. Sala das Sessões \*Deputado Francisco Cartaxo", 11 de dezembro de 2008 DeputadO EVALDO MAGALHÃES Presidente Deputado JUAREZ LEITÃO Deputado ELSON SANTIAGO 1° Secretário 2° Secretário
+**Art. 57.** Fica revogada a Lei Complementar n 171, de 31 de agosto de 2007 e suas alterações posteriores.
+
+Rio Branco, 31 de dezembro de 2008, 120º da República, 106º do Tratado de Petrópolis e 47º do Estado do Acre.
+
+**ARNÓBIO MARQUES DE ALMEIDA JÚNIOR**
+
+Governador do Estado do Acre
+
+Este texto não substitui o publicado no DOE de 29/01/2009.

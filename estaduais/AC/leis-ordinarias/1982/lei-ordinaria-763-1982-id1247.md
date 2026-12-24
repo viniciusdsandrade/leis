@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "763"
 data: 1982-11-30
 ementa: "“ESTIMA A RECEITA E FIXA A DESPESA DO ESTADO PARA O EXERCÍCIO FINANCEIRO DE 1983.”"
+situacao: "Modificada pela Lei nº 777, de 28 de Novembro de 1983."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1208"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1247"

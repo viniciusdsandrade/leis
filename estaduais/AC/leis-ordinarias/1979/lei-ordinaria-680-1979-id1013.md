@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "680"
 data: 1979-09-11
 ementa: "“ACRESCENTA OS §§ 4º, 5º E 6º AO ART. 119 DA LEI N. 528, DE 13 DE MAIO DE 1974.”"
+situacao: "Modificada pela Lei nº 686, de 22 de Novembro de 1979."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/3671"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1013"

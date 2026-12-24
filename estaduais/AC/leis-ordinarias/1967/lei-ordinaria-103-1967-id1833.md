@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "103"
 data: 1967-05-24
 ementa: "“DISPÕE SOBRE PENSÃO ESPECIAL PARA A VIÚVA E FILHOS DO DESEMBARGADOR JOSÉ BENTO VIEIRA FERREIRA E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 762, de 29 de Outubro de 1982."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/759"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1833"

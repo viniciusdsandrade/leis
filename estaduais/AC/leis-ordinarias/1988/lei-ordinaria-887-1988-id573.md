@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "887"
 data: 1988-06-30
 ementa: "“ALTERA A REDAÇÃO DO ANEXO IV DA LEI N. 734/81.”"
+situacao: "Modificada pela Lei nº 1.383, de 13 de Março de 2001. Revogada pela Lei nº 1.419, de 01 de Novembro de 2001."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1421"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/573"

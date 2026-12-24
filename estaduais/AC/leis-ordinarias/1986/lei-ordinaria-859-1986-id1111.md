@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "859"
 data: 1986-12-05
 ementa: "“CONCEDE AOS SECRETÁRIOS DE ESTADO, PROCURADOR GERAL DO ESTADO E AOS CHEFES DO GABINETE CIVIL E MILITAR DO GOVERNADOR, AS VANTAGENS QUE ESPECIFICA E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 1.059, de 03 de Dezembro de 1992."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1382"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1111"

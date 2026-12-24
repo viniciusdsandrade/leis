@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "10"
 data: 1985-12-04
 ementa: "“DÁ NOVA REDAÇÃO AOS ARTS. 35, 36, 37, 38 E 39 DA LEI COMPLEMENTAR N. 05, DE 16 DE DEZEMBRO DE 1981.”"
+situacao: "Revogada pela Lei Complementar nº 24, de 10 de Julho de 1989."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/30"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1748"

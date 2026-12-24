@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "871"
 data: 1987-09-24
 ementa: "“CRIA A FUNDAÇÃO DE TECNOLOGIA DO ESTADO DO ACRE - FUNTAC E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei Complementar nº 124, de 29 de Dezembro de 2003."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1401"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/713"

@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "823"
 data: 1985-07-05
 ementa: "“DEFINE MICROEMPRESA PARA EFEITO FISCAL PREVISTO NA LEI COMPLEMENTAR N. 48/84, E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei nº 1.021, de 21 de Janeiro de 1992."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1143"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1345"

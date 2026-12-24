@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1415"
 data: 2001-09-24
 ementa: "“AUTORIZA O PODER EXECUTIVO A CONTRATAR OPERAÇÕES DE CRÉDITO E A ABRIR CRÉDITOS ADICIONAIS PARA OS PROGRAMAS DE DESENVOLVIMENTO URBANO E SOCIAL E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 1.461, de 03 de Maio de 2002."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1832"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/217"

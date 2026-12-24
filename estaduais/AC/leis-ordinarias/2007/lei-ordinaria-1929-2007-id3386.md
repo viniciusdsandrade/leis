@@ -1,24 +1,36 @@
 ---
-titulo: "Lei Ordinária nº 1.929, de 24 de outubro de 2007"
+titulo: "Lei nº 1.929, de 24/10/2007"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1929"
 data: 2007-10-24
-ementa: "\"CONCEDER O TITULO DE CIDADÃO ACREANO AO SR. CLOVES AUGUSTO ALVES CABRAL FERREIRA.\""
-versao_texto: "original (arquivo anexado ao SAPL)"
-publicacao: ""
-fonte: "https://sapl.al.ac.leg.br/norma/3386"
-arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2007/3386/3386_texto_integral.pdf"
-baixado_em: 2026-10-13
+ementa: "Concede o Título de Cidadão Acreano ao Sr. Cloves Augusto Alves Cabral Ferreira."
+revogada: null
+publicacao: "DOE de 26/10/2007"
+versao_texto: "LEGIS/AC, modo Padrão"
+fonte: "https://legis.ac.gov.br/detalhar/3443"
+id_fonte: "LEGIS-AC:3443"
+observacao_fonte: "A Assembleia tem o ato escaneado: https://sapl.al.ac.leg.br/norma/3386"
+baixado_em: 2026-12-24
 ---
-# Lei Ordinária nº 1.929, de 24 de outubro de 2007
+# Lei nº 1.929, de 24/10/2007
 
-> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+**LEI Nº 1.929, DE 24 DE OUTUBRO DE 2007**
 
-ESTADO DO ACRE LEIN° 1929 DE 24 DE lutubro DE 2007 "Concede o Título de Cidadão Acreano ao Sr. Cloves Augusto Alves Cabral Ferreiraiại
+Concede o Título de Cidadão Acreano ao Sr. Cloves Augusto Alves Cabral Ferreira.
 
-O GOVERNADOR DO ESTADO DO ACRE FAÇO SABER que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
+**O GOVERNADOR DO ESTADO DO ACRE**
 
-**Art. 1°** Fica concedido Título de Cidadão Acreano ao Sr. Cloves Augusto Alves Cabral Ferreira.
+**FAÇO SABER** que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicação. de Outubro de 2007, 119° da Rio Branco-Acre, 24 República, 105° do Tratado de Petrópolis e 46° do Estado do Acre. Arnóbio Marques de Almeida Júnior Governador do Estado do Acre
+**Art. 1º** Fica concedido o Título de Cidadão Acreano ao Sr. Cloves Augusto Alves de Melo Cabral Ferreira.
+
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+Rio Branco, 24 de outubro de 2007, 119º da República, 105º do Tratado de Petrópolis e 46º do Estado do Acre.
+
+**ARNÓBIO MARQUES DE ALMEIDA JÚNIOR**
+
+Governador do Estado do Acre
+
+Este texto não substitui o publicado no DOE de 26/10/2007.

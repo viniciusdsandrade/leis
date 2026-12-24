@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1693"
 data: 2005-12-21
 ementa: "\"CRIA OS PROGRAMAS DE PÓLOS AGROFLORESTAIS E QUINTAIS AGROFLORESTAIS - PQA E AUTORIZA O PODER EXECUTIVO A OUTORGAR, SOB CONDIÇÃO RESOLUTIVA, CONCESSÃO DE DIREITO REAL DE USO DE TERRAS PÚBLICAS RURAIS LOCALIZADAS NOS PÓLOS AGROFLORESTAIS, PARA IMPLEMENTAÇÃO DA POLÍTICA DE DESENVOLVIMENTO SUSTENTÁVEL DO ESTADO DO ACRE.”"
+situacao: "Modificada pelas Leis nº 2.141, de 23 de Julho de 2009; 3.145, de 26 de Julho de 2016; 3.207, de 26 de Dezembro de 2016; 3.278, de 20 de Julho de 2017; 3.404, de 30 de Julho de 2018; 4.587, de 24 de Março de 2025."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1731"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1883"

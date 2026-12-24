@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1181"
 data: 1996-05-09
 ementa: "“CRIA O CONSELHO ESTADUAL DE ASSISTÊNCIA SOCIAL - CEAS E O FUNDO ESTADUAL DE ASSISTÊNCIA SOCIAL - FEAS E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 1.395, de 28 de Junho de 2001. Revogada pela Lei nº 3.634, de 04 de Junho de 2020."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3257"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/329"

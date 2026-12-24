@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "65"
 data: 1999-01-19
 ementa: "“ALTERA DISPOSITIVOS DA LEI COMPLEMENTAR N. 7, DE 30 DE DEZEMBRO DE 1982 E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Revogada pela Lei Complementar nº 376, de 31 de Dezembro de 2020."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/336"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1783"

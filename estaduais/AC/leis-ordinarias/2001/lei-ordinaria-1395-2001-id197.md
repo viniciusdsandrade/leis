@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1395"
 data: 2001-06-28
 ementa: "“ALTERA E REVOGA DISPOSITIVOS DA LEI N. 1.181, DE 9 DE MAIO DE 1996.”"
+situacao: "Revogada pela Lei nº 3.634, de 04 de Junho de 2020."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/1812"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/197"

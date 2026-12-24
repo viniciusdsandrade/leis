@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1224"
 data: 1997-06-10
 ementa: "“CRIA O SISTEMA PENITENCIÁRIO DO ESTADO NO DESDOBRAMENTO DA ESTRUTURA BÁSICA DA SECRETARIA DE ESTADO DE JUSTIÇA E SEGURANÇA PÚBLICA, CRIA OS CARGOS QUE O INTEGRAM E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 1.384, de 24 de Maio de 2001. Revogada pela Lei nº 1.473, de 10 de Janeiro de 2003."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3318"
 versao_texto: "original (arquivo anexado ao SAPL)"
 imagens_nao_transcritas: "organograma do anexo do .doc da fonte, desenhado com formas e caixas de texto: as palavras das caixas estão no fim deste arquivo, sem o desenho"
 publicacao: ""

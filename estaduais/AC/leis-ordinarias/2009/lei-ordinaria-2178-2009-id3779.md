@@ -1,36 +1,50 @@
 ---
-titulo: "Lei Ordinária nº 2.178, de 09 de dezembro de 2009"
+titulo: "Lei nº 2.178, de 09/12/2009"
 uf: "AC"
 tipo: "Lei Ordinária"
 numero: "2178"
 data: 2009-12-09
-ementa: "\"ALTERA DISPOSITIVOS DA LEI N. 2009, DE 2 DE JULHO DE 2008, QUE DISPÕE SOBRE A ORGANIZAÇÃO BÁSICA DO CORPO DE BOMBEIROS MILITAR DO ESTADO DO ACRE - CBMAC, E DÁ OUTRAS PROVIDÊNCIAS."
-versao_texto: "original (arquivo anexado ao SAPL)"
-publicacao: ""
-fonte: "https://sapl.al.ac.leg.br/norma/3779"
-arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2009/3779/3779_texto_integral.pdf"
-baixado_em: 2026-10-13
+ementa: "Altera dispositivos da Lei n. 2.009, de 2 de julho de 2008, que dispõe sobre a Organização Básica do Corpo de Bombeiros Militar do Estado do Acre – CBMAC, e dá outras providências."
+revogada: null
+publicacao: "DOE de 11/12/2009"
+versao_texto: "LEGIS/AC, modo Padrão"
+fonte: "https://legis.ac.gov.br/detalhar/330"
+id_fonte: "LEGIS-AC:330"
+observacao_fonte: "A Assembleia tem o ato escaneado: https://sapl.al.ac.leg.br/norma/3779"
+baixado_em: 2026-12-24
 ---
-# Lei Ordinária nº 2.178, de 09 de dezembro de 2009
+# Lei nº 2.178, de 09/12/2009
 
-> Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
+**LEI Nº 2.178, DE 09 DE DEZEMBRO DE 2009**
 
-Palácio Rio Branco, em 9 de dezembro de 2009, 121 ° da República / 07 do Tratado de Petrópolis ASSEMBLÉIA LEGISLATIVA DO ESTADO DO ACRE SUBSECRETARIA DE ATIVIDADES LEGISLATIVAS Governador "Altera dispositivos da Lei n. 2.009, de 2 de julho de 2008, que dispõe sobre a Organização Básica do Corpo de Bombeiros Militar do Estado do Acre - CBMAC, e dá outras providênciasạẠạỊi
+Altera dispositivos da Lei n. 2.009, de 2 de julho de 2008, que dispõe sobre a Organização Básica do Corpo de Bombeiros Militar do Estado do Acre – CBMAC, e dá outras providências.
 
-O GOVERNADOR DO ESTADO DO ACRE FAÇO SABER que a Assembléia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
+**O GOVERNADOR DO ESTADO DO ACRE**
 
-**Art. 1º** O Parágrafo único do art. 5° e o § 1° do art. 6° da Lei n. 2.009, de 2 de julho de 2008, passam a vigorar com a seguinte redação: "Art. 5° ...
+**FAÇO SABER** que a Assembleia Legislativa do Estado do Acre decreta e eu sanciono a seguinte Lei:
+
+**Art. 1º** O Parágrafo único do art. 5º e o § 1º do art. 6º da Lei n. 2.009, de 2 de julho de 2008, passam a vigorar com a seguinte redação:
+
+“**Art. 5º ...**
 
 **Parágrafo único.** Na hipótese em que a escolha do comandante-geral não recair sobre o oficial mais antigo do último posto, o oficial nomeado terá precedência funcional e hierárquica sobre os demais oficiais.
 
-**Art. 6°** ...
+**Art. 6º ...**
 
-**§1°** O subcomandante-geral é o substituto eventual do comandante-geral nos impedimentos deste, e será escolhido pelo governador do Estado dentre os oficiais superiores bombeiros militares combatentes da ativa, do mais alto posto, que estejam exercendo funções exclusivas do Quadro de Organização Básica da Corporação, e terá precedência funcional e hierárquica sobre os demais. ." (NR)
+**§ 1º** O subcomandante-geral é o substituto eventual do comandante-geral nos impedimentos deste, e será escolhido pelo governador do Estado dentre os oficiais superiores bombeiros militares combatentes da ativa, do mais alto posto, que estejam exercendo funções exclusivas do Quadro de Organização Básica da Corporação, e terá precedência funcional e hierárquica sobre os demais.
 
-ESTADO DO ACRE ASSEMBLEIA LEGISLATIVA
+... ”**(NR)**
 
-**Art. 2°** Fica criado o cargo de coordenador estadual de Defesa Civil, de livre nomeação e exoneração pelo governador.
+**Art. 2º** Fica criado o cargo de coordenador estadual de Defesa Civil, de livre nomeação e exoneração pelo governador.
 
-**Parágrafo único.** O ocupante do cargo a que alude o caput perceberá uma gratificação correspondente a setenta por cento do soldo de coronel.
+**Parágrafo único.** O ocupante do cargo a que alude o *caput* perceberá uma gratificação correspondente a setenta por cento do soldo de coronel.
 
-**Art. 3°** Esta Lei entra em vigor na data de sua publicação, com efeitos a contar de 9 de novembro de 2009. Sala das Sessões "Deputado Francisco Cartaxo", 3 de dezembro 2009 Deputado TAUMATURGO LIMA Deputado ELSON SANTIAGO 1° Secretario 2° Secretário
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação, com efeitos a contar de 9 de novembro de 2009.
+
+Rio Branco, 9 de dezembro de 2009, 121º da República, 107º do Tratado de Petrópolis e 48º do Estado do Acre.
+
+**ARNÓBIO MARQUES DE ALMEIDA JÚNIOR**
+
+Governador do Estado do Acre
+
+Este texto não substitui o publicado no DOE de 11/12/2009.

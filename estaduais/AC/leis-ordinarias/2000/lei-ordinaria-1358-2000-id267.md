@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1358"
 data: 2000-12-29
 ementa: "“INSTITUI O PROGRAMA DE INCENTIVO TRIBUTÁRIO PARA EMPRESAS, COOPERATIVAS E ASSOCIAÇÕES DE PRODUTORES DOS SETORES INDUSTRIAL, AGROINDUSTRIAL, FLORESTAL, INDUSTRIAL EXTRATIVO VEGETAL E INDÚSTRIA TURÍSTICA DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 2.956, de 09 de Abril de 2015."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/1775"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/267"

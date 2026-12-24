@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "34"
 data: 1965-10-22
 ementa: "“FIXA OS NOVOS VENCIMENTOS DA MAGISTRATURA E SERVIDORES DA JUSTIÇA DO ESTADO, ALTERA DISPOSIÇÕES DA LEI N. 11, DE 20 DE MARÇO DE 1964, E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei nº 246, de 04 de Dezembro de 1968."
+revogada: null
+situacao_url: "https://legis.ac.gov.br/detalhar/656"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/822"

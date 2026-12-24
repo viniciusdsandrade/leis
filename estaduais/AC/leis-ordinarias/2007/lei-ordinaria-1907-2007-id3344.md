@@ -5,6 +5,9 @@ tipo: "Lei Ordinária"
 numero: "1907"
 data: 2007-07-24
 ementa: "“INSTITUI E ALTERA ESTRUTURAS DE VENCIMENTO DOS INTEGRANTES DA POLÍCIA CIVIL DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei Complementar nº 199, de 23 de Julho de 2009. Revogada pela Lei nº 2.250, de 21 de Dezembro de 2009."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/3421"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/3344"

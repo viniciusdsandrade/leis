@@ -5,6 +5,9 @@ tipo: "Lei Complementar"
 numero: "96"
 data: 2001-07-24
 ementa: "“DISPÕE SOBRE A LEI ORGÂNICA DA DEFENSORIA PÚBLICA DO ESTADO DO ACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
+situacao: "Modificada pela Lei Complementar nº 141, de 27 de Dezembro de 2004. Revogada pela Lei Complementar nº 158, de 03 de Fevereiro de 2006."
+revogada: true
+situacao_url: "https://legis.ac.gov.br/detalhar/524"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1687"
