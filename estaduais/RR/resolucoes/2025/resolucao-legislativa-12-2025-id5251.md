@@ -67,8 +67,6 @@ h) apresentar, à Mesa Diretora, proposições legislativas para a defesa dos di
 
 **§ 2°** O Presidente e o Vice-Presidente, da Comissão prevista no caput, serão eleitos, dentre os membros nomeados, para mandato de 2 (dois) anos.
 
-Praça do Centro Cívico N° 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima 1 Assernbleia Legislativa O Pacer da Pos FIS. 26
 
 **§ 3°** Cabe ao Presidente da Comissão conduzir os trabalhos, dar encaminhamento às notícias de fato que envolvam violação de Aind direitos institucionais ou prerrogativas do mandato parlamentar acu e encaminhar à Mesa Diretora e à Corregedoria-Geral as deliberações do colegiado, para as providências que se fizerem necessárias.
@@ -104,7 +102,5 @@ Palácio Antônio Martins, 22 de dezembro de 2025.
 Deputado TOLDADO SAMPAIO
 
 Presidente da Assemblria Legislativa do Estado de Roraima.
-
-Praça do Centro Cívico N° 202 - Bairro - Centro • Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623
 
 CED• 6C 30N.0ON - Boa Vista - Roraima - Brasil - ALE-RR na internet: www.al.rr.gov.br

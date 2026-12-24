@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazõnia: Património dos Brasileiros"
-
 LEI N' \;XX;;\ DE 2JR DE DEZEMBRO DE 2019
 
 Dispõe sobre a Criação da Semana de Prevenção e Combate ao Diabetes nas Escolas Públicas Estaduais e dá outras providências.
@@ -40,5 +38,3 @@ Art. 6' Esta Lei entra em vigor na data de sua publicação
 Palácio Senador Hélio Campos, 2sLÀdcdezembro de 2019
 
 Governador do Estado de Ro;cima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR -- Brasil Pane/Fax:(95) 21217930/21217932

@@ -543,8 +543,6 @@ Documento assinadoeletronicamente por Antonio Denarium, Governador do Estado de 
 
 A autenticidade do documento pode ser conferida no endereço !W}29;Z/ê!:!:ni:ge!:blZil111g111jÊa informando o código verificador 1667217 e o código CRC F28AI ED9.
 
-13101.0000321/2021.04 1667217v14
-
 https://sei.rr.gov.br/sei/controlador.php?acao:documento.imprimi r.web&acao.origem=a rvore.visualiza r&iddocumento=1 899809&infrasistema= l 16/1i
 
 31/03/2021 SEI/GRR - 1667276 - Anexo
@@ -611,8 +609,6 @@ REF. REF. QUANT. CARGO CLASSE INICIAL FINAL \%GAS A l 4 B l 4 Assistente Adminis
 
 Documento assinadoeletronicamentepor Antonio Denarium, Governador do Estado de Roraima, em 3 1/03/2021,às 14:29, confonne Art. 5', Xlll, "b", do Decreto N' 27.971-E/2019.
 
-13101.0000321/2021.04 1667276v5
-
 https://sei.rr.gov. br/seí/controlado r. php?acao=documento.imprimir.web&acao.origem=a rvore.visualizar&iddocu mento=1 899872&infrasistema=1 00 3/
 
 31/03/2021 SEI/GRR - 1667280 - Anexo
@@ -668,8 +664,6 @@ KnQulsiVOS+AR)illVeKKSSO ESCOLARIDADE Educação Superior. CURSOESPECIFICO Bach8
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 31/03/2021, às 14:29, conforme Art. 5' XIII. 'b'', do Decreto N
 
 A autenticidadedo documentopode scr conferidano endereço!Utl8;Z/$gi.iLgQ)c:bliZí!!!!g!!!iSa informandoo código verificador 1667280e o código CRC 65978708
-
-13101.0000321/2021.04 1667280v6
 
 https://sei.rr.gov. br/sei/controlador.php?acao=documento.imprimir-web&acao.origem=arvore.visualizar&iddocumento=1 899876&infra.sistema=1 00 4/
 

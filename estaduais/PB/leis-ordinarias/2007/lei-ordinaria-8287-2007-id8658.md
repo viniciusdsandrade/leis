@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-C ,rtitico . para os devidos fins, c;:;e I<.Sfr-.
-
-LEI foi publicada no DOE, nesta Data 02 101: IO r o fbc... Gerência Executiva de Registro de Atos L C"·~I ~~.!',, -I " Casa Civil do Govemad,:
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.287 ,DE 06 DE JULHO DE 2007
+LEI Nº 8.287, DE 06 DE JULHO DE 2007.
 
 I nstitui o Dia do Motociclista no Estado da Paraíba.
 

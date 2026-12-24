@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
---\*Aco para os devidos lins. pen ente
-
-S1 Q600 DOE, nesta Data Aersa tricia sa erência Executiva de Registro de Atos e ..d.e de Casa inego overnado
-
-ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI Nº9:164 , DE 16 DE JUNHO DE 2010.
+LEI Nº 9.164, DE 16 DE JUNHO DE 2010.
 
 AUTORIA: DO PODER EXECUTIVO
 

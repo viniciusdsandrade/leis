@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. püra os devidos fms. , qUt" t~st
+LEI Nº 9.185, DE 09 DE JULHO DE 2010.
 
-LEI foi publica0'" 110 DOE, nesta Dal"
-
-~t;f~\ :te;\-? S:~\_\_ GerCr1f: la EXE;,'cutivô dEi Regi!::tfO do Á t .~ ::. E L e~ I ~!ação ela Ca s8 Civil (la Go\'(:; ~1~t1(~'
-
-LEI W 9.185 , DE 09 DE JULHO DE 2010 AUTORIA: DEPUTADO RANIERY PAULINO
+AUTORIA: DEPUTADO RANIERY PAULINO
 
 Dispõe sobre a obrigação dos fabricantes de aparelhos e equipamentos eletrônicos a implantarem no Estado da Paraíba, aterro ou área de reciclagem adequada e separada dos detritos tóxicos, dos produtos que comercializam.
 

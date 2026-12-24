@@ -13,8 +13,6 @@ baixado_em: 2026-10-15
 ---
 # Decreto Legislativo nº 153, de 22 de dezembro de 2025
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
-
 DECRETO LEGISLATIVO N. 153/2025
 
 Dispõe sobre a prestação de contas do governo do estado de Roraima, referente ao exercício de 2012.

@@ -135,8 +135,6 @@ XLIII - produção: processo de natureza química, física ou biológica para ob
 
 XLIV - produto de degradação: substância ou produto resultante de processos Çde degradação de um agrotoxico, componentes ou afins; rx ^y
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil Fone/Fax: 0\*\*(95) 21217926 / 21217930
-
 DATLACasa Civil - datI.casacivil.rr(5)bol.coni.br
 
 XLV - produto formulado: agrotoxico ou afim obtido a partir do produto técnico ou de pré- mistura, por processo físico, ou diretamente de matérias-primas por processos físicos, químicos ou biológicos;
@@ -347,8 +345,6 @@ IV - entidades legalmente constituídas para defesa dos interesses difusos relac
 
 § 2o A petição deverá ser instruída com laudo técnico, firmado, no mínimo, por 02 (do^) profissionais habilitados na área de biociências, e devidamente publicada em Diário Oficial do Estado.
 
-Praça do Centro Cívico s/n° • CEP: 69.301 -380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926 / 21217930
-
 DATL\Casa Civil - datl.casacivil.rr@bol.com.br
 
 § 3o A publicação a que se refere o parágrafo anterior caberá a ADERR, assim que o Conselho Estadual de Agrotóxicos emitir parecer conclusivo.
@@ -481,8 +477,6 @@ CAPITULO VI DO ARMAZENAMENTO E TRANSPORTE
 
 **Art. 36.** Para a aquisição de agrotóxicos em outros estados, os usuários deverão solicitar à ADERR autorização de aquisição, e informar, na chegada, ao posto de fiscalização de entrada eAfu^ao escritório local da ADERR, os produtos e quantidades recebidas.
 
-Praça do Centro Cívico s/n° • CEP: 69.301 -380 • Boa Vista-RR - Brasil
-
 Leandro.Bastos - 20/12/2012 13:57:36 DATIACasa Civil - datl.casacivil.rríS)bol.coin.br
 
 § Io Os documentos exigidos para o trânsito de agrotóxicos e afins são:
@@ -512,8 +506,6 @@ V - relação detalhada, a ser entregue no Posto fiscal e/ou ULSAV do município
 **Art. 38.** É proibido o transporte de agrotóxicos e afins:
 
 I -juntamente com pessoas e animais;
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR-Brasil Fone/Fax: 0\*\*(95) 21217926/ 21217930
 
 DATLACasaCivil - datl.casacivil.rr@bol.com.br
 
@@ -953,8 +945,6 @@ XI - recomposição da flora e/ou da fauna, com obrigações ou custos por conta
 
 § 3o Condenação do produto é a ação punitiva que implica na proibição da comercialização e uso de agrotóxicos e afins, quando estes não atenderem às condições e especificações do seu registro e cadastro, efetivada pela lavratura do auto de apreensão.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR-Brasil
-
 Lcandro.Bastos - 20/12/2012 13:59:09 DATLACasa Civil - datl.casacivil.rr{S)bol.com.br
 
 § 4o A inutilização do produto será aplicada nos casos de produto sem registro ou naqueles em que fique constatada a impossibilidade de lhe ser dada outra destinação ou reaproveitamento.
@@ -982,8 +972,6 @@ Lcandro.Bastos - 20/12/2012 13:59:09 DATLACasa Civil - datl.casacivil.rr{S)bol.c
 **Art. 73.** Para a imposição de pena e sua gradação, a autoridade competente observa^
 
 I - as circunstâncias atenuantes e agravantes;
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil
 
 Lcandro.Bastos - 20/12/2012 13:59:09 DATL\Casa Civil - datl.casacivil.rr(S;bol.com.br
 
@@ -1063,8 +1051,6 @@ IV - falta de cadastro do produto no Estado de Roraima - 16 UFERRs;
 
 V - utilização de equipamentos de proteção e de aplicação de agrotóxicos e afins sei manutenção, ou de forma inadequada ou não utilização dos mesmos - 17,5 UFERRs;
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil
-
 Lcandro.Bastos - 20/12/2012 13:59:09 DATL\Casa Civil - datl.casacivil.rr@bol.com.br
 
 VI - receita de agrotoxico e afim em desacordo com as especificações do produto, a legislação e as normas vigentes - 18 UFERRs;
@@ -1143,8 +1129,6 @@ c) Infrações gravíssimas - até 100 UFERRs, ou a que vier a substituí-la.
 
 I - a regulamentação para a imposição de pena e sua gradação será feita conforme estabelecido nesta Lei.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil Fone/Fax: 0\*\*(95) 21217926 / 21217930 Lcandro.Bastos - 20/12/2012 13:59:09 DATLACasa Civil - datl.casacivil.rr@bol.coni.br
-
 § Io A multa será aplicada em dobro nos casos de reincidência.
 
 § 2o As multas serão agravadas até o grau máximo em casos de artifício ardil, simulação ou embaraço da ação fiscalizadora.
@@ -1208,8 +1192,6 @@ II -judicialmente.
 **Art. 85.** Deve ser executada por via administrativa a pena:
 
 I - de advertência;
-
-Praça do Centro Cívico s/n° • CEP: 69.301 -380 • Boa Vista-RR - Brasil
 
 Lcandro.Bastos - 20/12/2012 13:59:09 DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
@@ -1336,8 +1318,6 @@ II - não possuir inscrição, cadastro, registro, autorização, licença ou cr
 III - deixar de comunicar alterações cadastrais no prazo de 30 (trinta) dias, a contar da dal, da ocorrência, ou no prazo previsto em normas específicas;
 
 IV - não comunicar a ocorrência de pragas de notificação obrigatória;
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil Fone/Fax: 0\*\*(95) 21217926 / 21217930 Lcandro.Bastos - 20/12/2012 13:59:09 DATLACasa Civil - datl.casaciviI.rr(õíbol.com.br
 
 V - não cumprir as determinações legais;
 

@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico,para os devidos fins, que esta
+LEI Nº 9.559, DE 06 DE DEZEMBRO DE 2011.
 
-LEI fOI publicada no DOE, N.sta!oat~ • .J.íJ:.L..11\_. 1J.oi"d~ Gerê I :i -~ \_':'.rzC\_ 10 .... . nc a xeculiva dú F:.eglsiro de Atose legislação da Casa Civil do GovernadO!"
-
-ESTADO DA PARAíBA
-
-LEI N° 9.559 • DE 06 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO ASSIS QUINTANS
+AUTORIA: DEPUTADO ASSIS QUINTANS
 
 Institui O Dia Estadual da Caatinga e dá outras providências.
 

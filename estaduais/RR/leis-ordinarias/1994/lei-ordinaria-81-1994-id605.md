@@ -57,9 +57,9 @@ GOVERNO DO ESTADO DE RORAIMA
 
 III - 2 (dois) membros de livre indicação do Secre tário de Estado de Educação, Cultura e Desportos.
 
-**§ 12** - Em qualquer dos casos serão exigidos, como condições básicas para nomeação de membros do Con selho Estadual de Educação, a formação acadêmica mínima de nível superior na área de educação e a residência no Estado há mais de 3 (três) anos.
+**§ 1º** - Em qualquer dos casos serão exigidos, como condições básicas para nomeação de membros do Con selho Estadual de Educação, a formação acadêmica mínima de nível superior na área de educação e a residência no Estado há mais de 3 (três) anos.
 
-**§ 22** - Para efeito de alternância de mandatos na composição do Conselho, o primeiro corpo de conse lheiros terá, no ato de designação, 4 (quatro) de seus membros nomeados para um mandato de apenas 2 (dois) anos".
+**§ 2º** - Para efeito de alternância de mandatos na composição do Conselho, o primeiro corpo de conse lheiros terá, no ato de designação, 4 (quatro) de seus membros nomeados para um mandato de apenas 2 (dois) anos".
 
 **Art. 22** - Esta Lei entrará em vigor na data de sua publicação,
 

@@ -77,8 +77,6 @@ XIII - outros recursos que lhe forem destinados.
 
 § 2o As receitas de créditos assegurados ao FMTCE/RR serão recolhidos em conta/ especial mantida em instituição financeira oficial na cidade de Boa Vista, Estado de Roraima.
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico -Centro - Boa Vista - Roraima - Brasil - CEP 09/301-380 «wiunMnnvsnaauu t.x. . iron\ ts>t iaai/ai? 1070/<t\* Min e ira^ ao-) oam
-
 **Art. 4o** O FMTCE/RR será dotado de personalidade jurídica, terá orçamento e escrituração contábil próprios, atendida à legislação específica, sendo o Presidente do Tribunal de Contas o ordenador de despesas e seu representante legal.
 
 **Parágrafo único.** Aplica-se à administração financeira do FMTCE/RR, no que couber, disposto na Lei Federal n° 4.320, de 17 de março de 1964, e na legislação pertinente, bem como as normas e instruções baixadas pelo Tribunal de Contas do Estado de Roraima.

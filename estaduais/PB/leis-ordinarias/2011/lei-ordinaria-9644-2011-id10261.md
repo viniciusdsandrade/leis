@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins. que esta
+LEI Nº 9.644, DE 29 DE DEZEMBRO DE 2011.
 
-LEI foi public:ada no DOE. NN·'" "0:,' r..~-{\_,LL.JJo!L;j \_ lJ....t.\.\_\_~~ ...8!lQ,..\_\_\_\_ '\ .,,:\_,:O\"-- ~,.
-
-Gerênci 2 t ;;O "";:': ul". a d'i: I ~ !'!; i::.: ,,) deAtas e Legislação da C .. :.a Ci ', il elo Gv'/ornador
-
-ESTADO DA PARAlsA
-
-LEI N° 9.644 , DE 29 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO ASSIS QUINTANS
+AUTORIA: DEPUTADO ASSIS QUINTANS
 
 Institui a Política de Fomento à utilização de madeira certificada no Estado da Paraíba.
 

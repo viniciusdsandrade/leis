@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA
-
 EiMENDA CONSTITUCIONAL Nü 007 DE 22 DE SETEMBRO DE 1999
 
 A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO

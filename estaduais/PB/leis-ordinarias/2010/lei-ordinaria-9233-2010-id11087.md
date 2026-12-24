@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins. ...: s.
-
-LEI fo: publicada no DOE. nesta Dei: 22 10. Leira Juviassa Gerência Executiva de Registro de Ato: Legislação da Casa Civa do Govemador
-
-LEI N° 9.233 , DE 21 DE SETEMBRO DE 2010
+LEI Nº 9.233, DE 21 DE SETEMBRO DE 2010.
 
 AUTORIA: DEPUTADO TRÓCOLLI JÚNIOR
 

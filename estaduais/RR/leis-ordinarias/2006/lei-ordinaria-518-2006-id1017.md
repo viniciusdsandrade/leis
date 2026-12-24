@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 LEI N° 518 DE 13 DE JANEIRO DE 2006. s i
 
 <x
@@ -45,13 +43,9 @@ Palácio Senador Hélio Campos/RR, 13 de Janeiro de 2006.
 
 OTTOMAR DE SOUSA PINTO Governador do Estado de Roraima
 
-Praça do Centro Cívico s/n° • CEP: 69.301-2(80 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623É2344/623-9945
-
 V
 
 rÀ-^^
-
-'Amazônia: Patrimônio dos Brasileiros'
 
 ANEXO DA LEI N° 518 DE 13 DE JANEIRO DE 2006.
 
@@ -66,5 +60,3 @@ CNESÜI Chefe de Gabinete 5 R$ 2.000,00 R$LÔ.000,00
 CNES III Assessor Especializado 15 R$ 3.000,05) R145.000,00
 
 TOTAL 28 )m$ 62.807,59
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945

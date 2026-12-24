@@ -10,14 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/9826"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/9826/9826_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.138, de 05 de janeiro de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OACIAL NESTA DATA EM:•..•} \_\_} \_\_ Qj\_lfl.l:--~ ,~ \_ l/J/1 e>. i kÍ CN?x ""' -v '3( .·.·i., E.xecuttva da Registro da Atos e ESTADO DA PARAÍBA l ·,·1ç.ã.,d'.'!'!Ca~CMidoGtN~
-
-LEIN• s.l3B , DE os DE JANEIRO DE 2007
+LEI Nº 8.138, DE 05 DE JANEIRO DE 2007.
 
 Concede Titulo de Cidadã Paraibana ~ s~nhora Maria Berenice Ribeiro ::ou r nho Paulo Neto e dá outras pro v :dências.
 

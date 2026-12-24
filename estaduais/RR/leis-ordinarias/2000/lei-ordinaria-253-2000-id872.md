@@ -100,5 +100,3 @@ RESERVA DE CONTINGÊNCIA 000 1.019.064 1.019.064
 TOTAL 1.019.064 1.019.064
 
 tmGOVERNO
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP DE RORAIMA 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410

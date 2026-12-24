@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 GOVERNO DE RORAIMA -
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 REBUBLICAÇÃO DA LEI N° 449, DE 1° DE JULHO DE 2004, PUBLICADA NO DIÁRIO OFICIAL DO ESTADO N° 121, DE 1° DE JULHO DE 2004, POR FALHA TÉCNICA NA IMPRESSÃO.
 
 Abre ao Orçamento Fiscal do Estado, em favor do Fundo Estadual de Infra-Estrutura de Transportes - FEIT e Secretaria de Estado da Fazenda, crédito especial no valor global de R$ 12.476,400,00 (doze milhões, quatrocentos e setenta e seis mil e quatrocentos reais), para os fins que especifica.
@@ -101,8 +99,6 @@ Legislação: Portaria 78, de 10-02-2004, STN, D.O.U. 12-02-04 -
 
 GOVERNO DE RORAIMA
 
-"AMAZÔNIA: PATRIMÓNIO DOS BRASILEIROS"
-
 LEINº449 DE 01 DE JULHO DE 2004.
 
 Abre ao Orçamento Fiscal do Estado, em favor do Fundo Estadual de Infra-Estrutura de Transportes - FEIT e Secretaria de Estado da Fazenda, crédito especial no valor global de R$ 12.476.400,00 (doze milhões, quatrocentos e setenta e seis mil e quatrocentos reais), para os fins que especifica.
@@ -126,8 +122,6 @@ FRANCISCO FLAMARION PORTELA
 Governador do Estado de Roraima
 
 GABINETE DO GOVERNADOR DOVERNO DE RORALIRA Tob.: 095) 623-1663/ 623-1979/ 623-1410 - fac(095) 623-2410 forneno de eado
-
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 ## ANEXO I
 
@@ -158,8 +152,6 @@ EXERCÍCIO: 2004
 
 GABINETE DO GOVERNADOR Palácio Senador Hélio Campos • Praço do Centro Civico - Contro • Boa Vista - Roraima - Bresil - CEP 89.301.380 GOVERNO DE RORAIME tobi 25) 623-163/ 623-1979/ 623-1410-Pox: 095) 6232110 Insegmer et mando
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 ## ANEXO I
 
 21000 - SECRETARIA DE ESTADO DE INFRA-ESTRUTURA
@@ -184,8 +176,6 @@ GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 GABINETE DO GOVERNADOR alócio Senodor Mélio Campos - Praça do Centro Cívico - Contro - Boa Vista - Roraima - Brasil - CEP 69.301.38 DOVERNO DE RORAIMA db. 0951 623-1663/ 623-1979/ 623-1410- Far: (095) 623-2416
 
 -
-
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 ## ANEXO II
 

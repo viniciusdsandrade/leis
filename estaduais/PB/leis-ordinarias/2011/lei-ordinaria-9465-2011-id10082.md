@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-CertifiCO, para os devidos fins, que esta
+LEI Nº 9.465, DE 11 DE OUTUBRO DE 2011.
 
-LEI foi publicada no DOE,
-
-~ • lO 1:)01.1 ., '~.- .·.·····,4 Nest a Oata. a.-L. , \_.- \_\_\_ C/-Z10 J.-cl V0 ~c<\ -- Gerência Executiva de Registro de A~s~e Legislaçlo da Casa Civil do Governa o.
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.465 • DE 11 DE OUTUBRO DE 2011 AUTORIA: DEPUTADO DODA DE TIÃO
+AUTORIA: DEPUTADO DODA DE TIÃO
 
 Denomina de Rodovia Clovis Chaves da Costa o trecho da Rodovia PB-121 que liga o Município de Pocinhos à BR-230,
 

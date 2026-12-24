@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.074, DE 16 DE DEZEMBRO DE 2024.
 
 Cria a Política Estadual de Segurança em Hospitais da Rede Pública do Estado de Roraima e dá outras providências.
@@ -47,8 +43,6 @@ VI - o desenvolvimento de programas específicos de formação na área de Segur
 
 VII - o planejamento e a execução simulada de reações a emergências que possam ocorrer nas unidades de saúde, identificando as possíveis situações de risco a integridade fisica dos profissionais de saúde, do público e do próprio paciente;
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17207697&infra\_sistem... 1/2
-
 VIII - o acompanhamento de experiências e de modelos de programas e ações de segurança em hospitais em execução em outros entes da Federação e no exterior;
 
 IX - intensificação dos serviços de clínicos oferecidos nas unidades hospitalares do estado de Roraima;
@@ -68,9 +62,3 @@ Palácio Senador Hélio Campos/RR, 16 de dezembro de 2024.
 Governador do Estado de Roraima
 
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura eletrônica Roraima, em 16/12/2024, às 10:19, conforme Art. 5º, XIII, "'", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 15619286 e o código CRC 9587B8AC.
-
-13101.0002979/2024.95 15654637v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17207697&intra\_sistem.... 2/2

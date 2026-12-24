@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para 0$ devidos fins, que esta
+LEI Nº 9.695, DE 04 DE MAIO DE 2012.
 
-tO
-
-LEI foi publicada no DOF, No••• p.t •. ~8 L/ =Se"1 2,.,J...,;9ptJ. ""\_r- ~C,3....:-' ~ C:~ ... \_"\_ Gerência Executiva de Registro de A~ci,; o Legislação da Casa CIvil do GovernéHJor
-
-ESTADO DA PARAiBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pess(Ja
-
-LEI N" 9.695, DE 04 DE MAIO DE 2012 AUTORIA: DEPUTADO JANDUHY CARNEffiO
+AUTORIA: DEPUTADO JANDUHY CARNEffiO
 
 Dispõe sobre o apoio institucional às entidades filantrópicas por parte de órgãos de Segurança Pública.
 

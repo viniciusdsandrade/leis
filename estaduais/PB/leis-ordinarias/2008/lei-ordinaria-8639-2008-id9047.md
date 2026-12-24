@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-<.;;?r\ifico, pF~ra os devidos fins. que esta
-
-LEI foi publicada no DOE, nesto Data
-
-~~itt.4 5< GerP.ncia Executiva de R~gistro de Atos e LC'C'JI~I~1ç<1o oa Cas~ Civil do Governador
-
-LEI No 8.639 'DE 19 DE AGOSTO DE 2008
+LEI Nº 8.639, DE 19 DE AGOSTO DE 2008.
 
 Define a Estrutura Organizacional da Escola de Administração Tributária- ESAT, ~riada pela Lei no 8.427 de 10 de dezembro de 2007, e dá outras providências.
 

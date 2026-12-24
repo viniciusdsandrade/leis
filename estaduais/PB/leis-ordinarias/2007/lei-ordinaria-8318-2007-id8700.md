@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
--Certifico, para oo devido~ fin~, q~~ ~;;;~;,r L4 puM \* foi
-
-..... - = J ~ ooe, rtQ§t4 C'ltet .1/2 . • ~·-!'!?> r
-
-~~=~~~~ezu;wade\_~~~ó,~· ~:~~§ 0 .1,.) .:'"·"~·"'·· \_.z .,..as,a:(\:!1';!1011\t!,.;,,.;Jd!''< ..-.~Q'f
-
-• ESTADO DA PARAiBA LEIN° 8.318 ,DE 03 DE SETEMBRO DE2007
+LEI Nº 8.318, DE 03 DE SETEMBRO DE 2007.
 
 Institui programa de estágios curriculares no Poder Judiciário.
 

@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Roraima
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Assembleia Legislativa
 
 DECRETO LEGISLATIVO N. 007/2025
@@ -71,8 +69,6 @@ XXI - Abílio Otílio Bezerra Filho;
 
 XXII - Waldenildo Moitinho Bentes;
 
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
-
 ASSEMBLELA LECILAIVA DO RSTADO DE RORAIMA FI Roaima
 
 XXIII - Flamarion Tavares de Vasconcelos (in memoriam);
@@ -90,5 +86,3 @@ Palácio Antônio Augusto Martins, 08 de abril de 2025.
 AI SOLDADO SAMPAIO
 
 Deputado Estad
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

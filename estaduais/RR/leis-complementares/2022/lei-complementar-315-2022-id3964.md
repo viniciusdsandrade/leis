@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI COMPLEMENTAR Nº 315, DE 17 DE MAIO DE 2022.
 
 Dispõe sobre a criação da licença compensação por acervo processual.
@@ -44,9 +40,5 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio
 
 Denarium, Governador do Estado de Roraima, em 17/05/2022, às assinatura eletrônica 20:04, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código ¿ verificador 4958763 e o código CRC 61E53A7E.
-
-13101.0002040/2022.69 4985492v2
 
 Iramnomanda PARA CMDATA ERIC ATIVO 4096400 ¢ 104 7 0

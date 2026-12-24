@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 LEI N° 725 DE 6 DE JULHO DE 2009.
 
 "Altera dispositivos da Lei n° 581, de 16 (jg janeiro de 2007, e da Lei n° 605, de 10 de julho <§ 2007, que dispõem sobre o Plano de Cargojtj Carreiras e Remunerações da Universidade Estadual de Roraima - UERR, e os anexos qfê menciona e dá outras providências". ~ 0 GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -212,8 +210,6 @@ Doutor 2.924,51 3.070,73 3.224,27 3.385,47
 Doutor Sênior 3.554,75 3.732,49 3.919,12 4.115,07
 
 Titular 4.320,83 í
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 **Art. 3o** O Anexo V, Tabela Única, da Lei n° 605/07 passa a vigorar com as seguintes alterações:
 

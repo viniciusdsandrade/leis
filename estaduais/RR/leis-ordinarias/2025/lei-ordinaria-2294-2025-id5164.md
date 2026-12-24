@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazânia: património dos brasileiros
-
 LEI NQ 2.294, DE 17 DE DEZEMBRO DE 2025
 
 Altera dispositivosda Lei Ordinárian. 39'0,de 14 de agosto de 2003. para dispor sobre o número de reuniões remuneradas e a estrutura de apoio técnico nos Conselhos de Deliberação Coletiva da administraçlão direta e indireta do estado de Roraima.
@@ -38,5 +36,3 @@ PalácioSenador HélioCampos/RR,17 de dezembro de 2025
 @ Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 17/].2/2025 as ].6:01, conforme Art. 5e, Xlll, "b'', do Decreto Ne 27.971-E/2019.
 
 A autenticidadedo documento pode ser conferida no endereço httDS ://sei.rr.gov.br/autenticar informando o código verificador 20448180 e o código CRCC4979981.
-
-13101.0003284/2025.10 20567618v2

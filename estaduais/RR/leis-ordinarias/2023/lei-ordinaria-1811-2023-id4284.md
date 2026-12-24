@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 00107
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.811, DE 11 DE ABRIL DE 2023.
 
 Altera a Lei n° 1.612, de 06 de janeiro de 2022, que
@@ -49,8 +45,6 @@ Governador do Estado de Roraima
 
 ANEXO ÚNICO
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 8333039 SE: 13101.0001080/2023.74/ pg. 1
-
 TABELA DE SUBSÍDIO - A CONTAR DE 19/04/2023
 
 | Cargo | Subsídio mensal |
@@ -74,6 +68,6 @@ TABELA DE SUBSÍDIO - A CONTAR DE 19/04/2023
 | eletrônica | 20:19, conforme Art. 5º, XIII, "'b", do Decreto Nº 27.971-E/2019. |
 |  | A autenticidade do documento pode ser conferida no |
 |  | endereço https://sei.rr.gov.br/autenticar informando o código |
-| verificador 8332025 e o código CRC 58F76FCE. |  |
+| |  |
 | 13101.0001080/2023.74 | 8333039v2 |
 | Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 8333039 | SE: 13101.0001080/2023.74/ pg.2 |

@@ -10,14 +10,15 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/13220"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2018/13220/13220_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 151, de 27 de agosto de 2018
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-G~rencio E ' ~cul i vo d~ RegIstro de Ale ESTADO DA PARAÍBA e Legls' I aço" " ~ ·".... r'... . ... , ~, , ,, I " ( n ,: I .
+LEI COMPLEMENTAR Nº 151, DE 27 DE AGOSTO DE 2018.
 
-LEI COMPLEMENTAR N° 1.51 DE ~.~ DE AGOSTO DE 2018. AUTORIA: MINISTÉRIO PÚBLICO DO ESTADO
+AUTORIA: MINISTÉRIO PÚBLICO DO ESTADO
 
 Modifica e acrescenta dispositivos à
 

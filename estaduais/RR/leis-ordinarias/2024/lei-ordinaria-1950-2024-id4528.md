@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.950, DE 8 DE MARÇO DE 2024.
 
 Regulamenta a oferta de serviços do tipo couvert artístico no Estado de Roraima e dá outras providências.
@@ -64,9 +60,5 @@ Governador do Estado de Roraima
 Documento assinado eletronicamente por Antonio sei! a
 
 Denarium, Governador do Estado de Roraima, em 08/03/2024, as assinatura eletrônica 16:48, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 11872754 e o código CRC 2618D577.
-
-13101.0000375/2024.12 12002114v2
 
 lai Minória PACA PALMATA FOISI ATIVO 12002144 CEI 12101 0000275/9021 126e3

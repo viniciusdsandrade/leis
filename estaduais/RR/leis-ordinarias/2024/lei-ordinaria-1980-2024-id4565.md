@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEIN° 1.980, DE 25 DE ABRIL DE 2024.
 
 Altera dispositivos da Lei n° 153, de 1º de outubro de 1996; dispõe sobre a reestruturação do Quadro de Pessoal, do Plano de Carreira e de Cargos dos Servidores do Ministério Público do Estado de Roraima; Altera os dispositivos da Lei n° 977/2014 e dá outras providências

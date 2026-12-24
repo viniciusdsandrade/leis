@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.868, DE 2 DE OUTUBRO DE 2023.
 
 Institui o Dia de Internet Segura nas escolas do estado de Roraima.
@@ -43,8 +39,6 @@ V - desenvolver atividades dinâmicas que visem fomentar o debate sobre a temát
 
 VI - incentivar o uso seguro da tecnologia digital, com observância e alertas dos perigos existentes com enfoque nas crianças e adolescentes.
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 10293395 SEI 13101.0002819/2023.65 / pg. 1
-
 **Parágrafo único.** Sempre que possível as atividades desenvolvidas terão acompanhamento de psicólogos e psicopedagogos.
 
 **Art. 4º** Esta Lei entra em vigor após sua publicação oficial.
@@ -58,9 +52,3 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 02/10/2023, às eletrónica
 
 18:49, conforme Art. 5º, XIII, "'b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar. informando o código verificador 10106810 e o código CRC 71E484D8.
-
-13101.0002819/2023.65 10293395v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 10293395 SEI 13101.0002819/2023.65 / pg. 2

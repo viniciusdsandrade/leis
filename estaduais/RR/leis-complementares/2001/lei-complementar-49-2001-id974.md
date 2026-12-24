@@ -31,10 +31,6 @@ I - seis membros titulares e dois suplentes escolhidos, uns e outros, entre pess
 
 II - os Diretores do Instituto Superior de Educação de Roraima, do Instituto Superior de Segurança e Cidadania de Roraima e de outros que a Fundação venha a criar, durante o tempo em que se mantiverem nessa posição.
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Lanna nda ramos cuidar de mact Mcp 30/9/2002 11:37:11 •
-
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 **§ 1º** O Conselho Diretor elegerá, dentre os membros de que trata o inciso I do caput deste artigo, o seu Presidente.
 
 3 2° Os Diretores dos Institutos não poderão exercer qualquer função, além de Conselheiro, no Conselho Diretor.
@@ -55,8 +51,6 @@ GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 **Art. 10.** Os cursos e programas do Instituto Superior de Educação de Roraima, do Instituto Superior de Segurança e Cidadania, e de outros que a Fundação venha a criar observarão, na formação de seus alunos: По
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Aguna ás namis cuidar de mel Мср 30/9/2002 11:37:11
-
 I - a articulação entre teoria e prática;
 
 Il - a articulação entre áreas do conhecimento ou disciplinas;
@@ -76,8 +70,6 @@ Palácio Senador Hélio Campos - RR, de de 2002.
 FRANCISCO FLAMARION PORTELA
 
 Governador do Estado de Roraima
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Agrina nós noutos cuidar de encé 30/9/2002 11:37:11
 
 LEI COMPLEMENTAR N° 049 de 19 de DEZEMBRO de 2001.
 

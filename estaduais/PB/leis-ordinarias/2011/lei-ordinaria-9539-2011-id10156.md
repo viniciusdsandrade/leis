@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, q\;~..~2!f.\
+LEI Nº 9.539, DE 30 DE NOVEMBRO DE 2011.
 
-LEI foi pubiicfJda no L. ...)t.::~. "":]"'f " .11 Ne"a( Da~ ·Q-I"t7-L,~"J::"",;; Iq I. --,:-:t.::':'/-.::& ;(".0-.!id.I4.0---",.-,eL..- Gerência EXOC\JtjYd d::: f-,',IO'l)'I::.tro Q(l Atos e Legislação da Casa Ci','1I do Govornador
-
-ESTADO DA PARAíBA
-
-LEI N° 9.539 ,DE 30 DE NOVEMBRO DE 2011 AUTORIA: DEPUTADO VITURlANO DE ABREU
+AUTORIA: DEPUTADO VITURlANO DE ABREU
 
 Torna obrigatória a divulgação dos contratos da administração direta, indireta e autárquica do Estado da Paraíba nos seus respectivos sites oficiais.
 

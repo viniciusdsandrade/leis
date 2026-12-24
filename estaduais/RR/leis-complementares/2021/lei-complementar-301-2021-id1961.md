@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 \* 27/07/2021
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI COMPLEMENTAR N° 301, DE 23 DE JULHO DE 2021 Altera dispositivos da Lei Complementar n° 54, de 31 de dezembro de 2001, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei Complementar:
@@ -37,7 +35,7 @@ VI - de R$ 19.000,01 (dezenove mil reais e um centavo) até R$ 35.000,00 (trinta
 
 VII - acima de R$ 35.000,00 (trinta e cinco mil reais), 14% (quatorze por cento).
 
-**§3°** Até que possa ser regularmente exigida a contribuição de que trata o caput, 90 (noventa) dias decorridos da data de publicação desta lei complementar, nos termos do art. 195, § 6º da Constituição Federal, permanece a alíquota previdenciária estabelecida por meio da Lei Complementar n° 079, de 18 de outubro de 2004. (NR) https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2796099&infra\_sistema... 1/2
+**§3°** Até que possa ser regularmente exigida a contribuição de que trata o caput, 90 (noventa) dias decorridos da data de publicação desta lei complementar, nos termos do art. 195, § 6º da Constituição Federal, permanece a alíquota previdenciária estabelecida por meio da Lei Complementar n° 079, de 18 de outubro de 2004. (NR)
 
 127/07/2u21
 
@@ -53,4 +51,4 @@ art. 201, da Constituição Federal de 1988. (AC)
 
 **Art. 127-C.** A alíquota de contribuição de todos os Poderes do Estado, Autarquias, Fundações e demais Entidades sob seu controle direto ou indireto corresponderá a 14,5% (quatorze e meio por cento) da totalidade da remuneração de contribuição dos participantes." (NR)
 
-**Art. 2°** Esta Lei Complementar entra em vigor na data de sua publicação, revogando-se as disposições em contrário. Palácio Senador Hélio Campos, 23 de julho de 2021. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 23/07/2021, às 17:56, conforme Art. 5°, XIII, b®, do Decreto N° 27.971-E/2019. assinatura eletrônica A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 2470932 e o código CRC ACA4DD46. 2470932v13 15301.002366/2020.58 https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2796099&infra\_sistema….. 2/2
+**Art. 2°** Esta Lei Complementar entra em vigor na data de sua publicação, revogando-se as disposições em contrário. Palácio Senador Hélio Campos, 23 de julho de 2021. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 23/07/2021, às 17:56, conforme Art. 5°, XIII, b®, do Decreto N° 27.971-E/2019. assinatura eletrônica 2470932v13 15301.002366/2020.58

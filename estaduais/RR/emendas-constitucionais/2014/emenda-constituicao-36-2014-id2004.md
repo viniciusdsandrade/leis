@@ -33,8 +33,6 @@ A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o P
 
 **§3°** Nos casos que a deficiência for confirmadamente irreversível, a concessão que se trata este artigo será definitiva, devendo o servidor comprovar anualmente, apenas a dependência econômica.
 
-Praça do Centro Civico, 202 • Cenho • PABX: (95) 4009-5500 ■ CEP: 59.301-380 - Boa Vista • Roraima • Brasil • Site: vvow.alsr.gov.br
-
 "Amazónia: Pairimónio dos Brasileiros •SSOIBLIZIA LEGIMATIVA
 
 **Art. 2°** Esta Emenda Constitucional entra em vigor na data de sua publicação.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RORAIMA
-
 LEIN0 094 DE 16 DE OUTUBRO ©E 1995.
 
 "Altera a redação do Art. 16 da Lei n° 30, de 26 de dezembro de 1992".

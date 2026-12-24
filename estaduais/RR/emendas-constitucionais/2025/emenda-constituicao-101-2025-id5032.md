@@ -38,5 +38,3 @@ Deputado Presidente da
 I' Secretário da
 
 2'
-
-Praça do Centro Cívico, 202 -- Centro -- Fine (95) 3623-1395 Telefax Boa Vista-- Roraima Btasil ALE na Internet:

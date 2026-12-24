@@ -19,8 +19,6 @@ s
 
 I s
 
-GOVERNO DE RORAIMA - -AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS" ^
-
 LEI N.2 377 DE 26 DE JUNHO DE 2003. I
 
 "Institui o Selo Verde no Estado de p Roraima e dá outras providências". g

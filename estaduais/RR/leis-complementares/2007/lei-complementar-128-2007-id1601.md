@@ -39,8 +39,4 @@ Art. 3® As alterações e os efeitos desta Lei Complementar passarão a contar 
 
 Palácio Senador Hélio Campos/RR, de Dezembro de 2007.
 
-JOSÉ DE^CHIETA JÚNIOR Governado ^do Estad) de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP; 69.301-380 • Boà Vista-RRBrasil PABX: 0"(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930
-
-i w:.) {JífC,
+JOSÉ DE^CHIETA JÚNIOR Governado ^do Estad) de Roraima i w:.) {JífC,

@@ -57,7 +57,7 @@ III - Procuradoria Geral do Estado - PGE.
 
 **Art. 7°** Esta Lei será regulamentada pelo Poder Executivo no prazo de 60 (sessenta) dias, a contar de sua publicação.
 
-**Art. 8°** Esta Lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário. Palácio Senador Hélio Campos, 9 de outubro de 2020. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima ser! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 09/10/2020, às 19:50, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrônica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 0719262 e o código CRC 2C9B9E1C. 15101.005726/2020.20 0719262v10
+**Art. 8°** Esta Lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário. Palácio Senador Hélio Campos, 9 de outubro de 2020. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima ser! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 09/10/2020, às 19:50, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrônica 15101.005726/2020.20 0719262v10
 
 ASSEMBLEIA LEGISLATIVA DE RORAIMA TRABALHO O TEMPO TODO CONSIDERANDO que o veto parcial aposto à Lei n. 1.436, de 9 de outubro de 2020, foi rejeitado na sessão ordinária remota de 24 de novembro de 2020, PUBLIQUEM-SE os dispositivos vetados, omitidos na publicação da referida lei.
 

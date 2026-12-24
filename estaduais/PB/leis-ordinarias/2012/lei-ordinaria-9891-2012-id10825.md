@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10825"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/10825/10825_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.891, de 27 de setembro de 2012
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, Nesta Data, 2X1 24 :20/R xe. Lúcia vi Gerencie Executiva co Magistro de rio. e Legislação de Casa Ciyil do Guramador
-
-ESTADO DA PARAÍBA
-
-LEI N° , DE 27 DE SETEMBRO DE 2012
+LEI Nº 9.891, DE 27 DE SETEMBRO DE 2012.
 
 AUTORIA: DEPUTADO TIÃO GOMES
 

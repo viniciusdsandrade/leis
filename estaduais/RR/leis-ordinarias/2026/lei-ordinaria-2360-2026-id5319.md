@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.360, DE 31 DE MARÇO DE 2026.
 
 Institui a Política Estadual de Proteção? Saúde Bucal da Pessoa com Deficiência.
@@ -59,8 +55,6 @@ V - respeitar a autonomia do paciente e a vontade de seus representantes legais,
 
 Palácio Senador Hélio Campos/RR, 31 de março de 2026.
 
-(assinatura eletrônica)
-
 EDILSON DAMIÃO LIMA
 
 Governador do Estado de Roraima
@@ -68,7 +62,5 @@ Governador do Estado de Roraima
 Documento assinado eletronicamente por Edilson Damião sei! Lima, Governador do Estado de Roraima, em 31/03/2026, às assinatura eletronica 11:57, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-
 
 E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o Fal código verificador 21657501 e o código CRC C547AABA.
 
 13101. 0000635/2026.11 21831882V2

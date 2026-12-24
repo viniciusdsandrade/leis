@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1228 DE 17 DE JANEIRO DE 2018.
 
 Institui o Dia Estadual da Prematuridade e dispõe sobre a realização anual de ações relacionadas ao enfrentamento do parto prematuro durante o mês de novembro.
@@ -42,5 +40,3 @@ IV - realização de eventos.
 Palácio Senador Hélio Campos, 17 de janeiro de 2018.
 
 ‘LiELY CAMPOS Governadora do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete efigabgov.rugov.br Fone/Fax: (95) 21217930/2t217932

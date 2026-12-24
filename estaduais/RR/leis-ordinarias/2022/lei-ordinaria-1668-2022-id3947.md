@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.668, DE 25 DE ABRIL DE 2022.
 
 Dispõe sobre o parcelamento dos débitos das faturas de energia elétrica, água e esgoto contraídos pelos consumidores durante o período da pandemia do coronavírus (COVID-19).
@@ -44,7 +40,3 @@ Palácio Senador Hélio Campos/RR, 25 de abril de 2022.
 Governador do Estado de Roraima
 
 sei! Documento assinado eletronicamente por Antonio assinaran | Denarium, Governador do Estado de Roraima, em 25/04/2022, às Eletronica J 18:41, conforme Art. 5º, XIII, "b" ', do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 4661653 e o código CRC 9EABDC65.
-
-13101.0001244/2022.82 4750951v2

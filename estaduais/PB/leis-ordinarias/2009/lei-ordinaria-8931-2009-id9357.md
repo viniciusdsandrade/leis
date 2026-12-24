@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, pa ra os devidos fins, que f;,j·
+LEI Nº 8.931, DE 27 DE OUTUBRO DE 2009.
 
-{ :...EI fOI publicada no ODE, nesta Date; -: ~.Ja oCl \_ \_ 2. ,1:{:'- ;~\_;:,;( GNi!:~::ra ExeC1Jtiv8 de Regislro de A.!os ,. Lf''l,SI;J(:;'i.'l.-lfl CaBôJ CIvil do Governarl("
-
-LEI N' 8.931 • DE 27 DE OUTUBRO DE 2009 AUTORIA: DEPUTADO ZENÓBIO TOSCANO
+AUTORIA: DEPUTADO ZENÓBIO TOSCANO
 
 Concede o título de Cidadã Paraibana à Senadora Maria Osmarina Marina Silva de Lima.
 

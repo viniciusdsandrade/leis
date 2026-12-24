@@ -10,20 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/13894"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2020/13894/13894_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 163, de 21 de dezembro de 2020
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cer1ifico,paro os devidos tins, que .~sto
+LEI COMPLEMENTAR Nº 163, DE 21 DE DEZEMBRO DE 2020.
 
-LEI COMPLEM.,E~.!AR foi publicalf1Ddcino DOE,Nes~to~11)\_ I \* (/;?){ ()\:;;- °' . Gerência Executiva de Registrçi de 'Atos . &
-
-. . e Legislação e:: ,. ····1 Civil do Go v· e. r n o d o
-
-• ESTADO DA PARAÍBA
-
-LEI COMPLEMENTARNº 1G3 DE /j{, 1 DE DEZEMBRO DE 2020. AUTORIA: DO PODER JUDICIÁRIO
+AUTORIA: DO PODER JUDICIÁRIO
 
 Readequa o percentual m1mmo de cargos comissionados, no Tribunal de Justiça da Paraíba, destinados aos servidores efetivos e dá outras providências.
 

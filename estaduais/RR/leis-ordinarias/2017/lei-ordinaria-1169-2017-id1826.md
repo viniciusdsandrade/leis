@@ -179,8 +179,6 @@ Palácio Senador Hélio Campos, 23 de março de 2017.
 
 -51JELY CAM Governadora do Estado/de Roraima
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR— Brasil E-mail.:gabinete ggabgov.rr.gov.br
-
 GOVERNO DE àORAIMA
 
 ANEXO I QUADRO DOS CARGOS DE PROVIMENTO EFETIVO, DESCRIÇÃO DOS CARGOS MULTIDISCIPLINARES, DAS CLASSES, DOS CARGOS ISOLADOS, AMPLITUDE VENCIMENTAL, DISCIPLINAS DE ATUAÇÃO E QUANTITATIVO.
@@ -287,8 +285,6 @@ DAS VENCIMENTO
 
 E-mail.:gabinete (gabgov.rr.gov.br
 
-"Amazónia: Patrimônio dos Brasileiros"
-
 ANEXO VIII DESCRIÇÃO E ATRIBUIÇÕES DOS CARGOS DE PROVIMENTO EFETIVO CARGO. ANALISTA TÉCNICO — ADMINISTRADOR
 
 PADRÃO E REFERÊNCIA INICIAIS: 1-A.
@@ -301,11 +297,7 @@ DESCRICÃO DAS ATIVIDADES:
 
 • Formular planos, programas e projetos administrativos em geral, pesquisando e analisando a realidade administrativa e operacional do Serviço Público no DETRAN, nos níveis macro e microeconômicos e propondo medidas para correção de desvios; realizar estudos sobre organização, sistemas e métodos, objetivando a racionalização e simplificação do trabalho; desenvolver e aprimorar estudos específicos nas áreas de recursos humanos, de material e patrimônio, financeira e orçamentária e de administração geral, formulando estratégias de ação adequadas a cada área; • Exercer funções gerenciais e de assessoramento nas áreas de atuação específica da profissão; • Supervisionar e controlar a política de recursos humanos, avaliando planos, programas e normas, propondo políticas, estratégias e base teórica para definição de legislação referente à administração de recursos humanos; • Coordenar os trabalhos de levantamento de cargo e remuneração da instituição, comparando dados e avaliando resultados para propor a elaboração de planos de classificação e reclassificação de cargos; • Elaborar planos de classificação e reclassificação de cargos, propondo políticas e diretrizes referentes à avaliação de desempenho dos servidores da instituição; • Avaliar resultados de programas na área de recursos humanos, identificando os desvios registrados, para estabelecer ou propor as correções necessárias; • Estudar e propor diretrizes para registro e controle de lotação, desenvolvimento, métodos e técnicas de criação, alteração, fusão e supressão de cargos e funções; • Propor políticas, estratégias e base teórica para elaboração de normas e instruções referentes à administração de material e patrimônio, a fim de assegurar a eficiência do serviço;
 
-Praça do Centro Cívico s/d - CEP: 69.301-380 -Boa Vista-RR— Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930/ 21217932
-
 • Organizar e controlar as atividades de órgão de material e patrimônio, orientando os trabalhos específicos e supervisionando o desempenho do pessoal, para assegurar o desenvolvimento normal do trabalho; • Supervisionar os serviços relativos à compra, recebimento, estocagem, distribuição, registro e inventário de materiais, observando as normas pertinentes, para obter o rendimento e a eficácia necessária; • Supervisionar e acompanhar o trabalho de recebimento, distribuição, movimentação e alienação de bens patrimoniais, coordenando o tombamento e registro de bens permanentes, a fim de manter atualizado o cadastro de patrimônio; • Promover e coordenar estudos referentes aos sistemas financeiro e orçamentário, formulando estratégias de ação adequadas a cada sistema; colaborar no planejamento dos serviços relacionados à previsão orçamentária, receita e despesa, baseando-se na situação financeira da instituição e nos objetivos, visando, para definir prioridades, rotinas e sistemas relacionados a esses serviços; • Analisar as características da instituição, colhendo informações de pessoas e documentos, para avaliar, estabelecer ou alterar práticas administrativas; • Fazer cumprir normas e ordens de serviço, organizando, distribuindo e orientando os trabalhos a serem executados, para assegurar a regularidade dos serviços; • Estudar e propor métodos e rotinas de simplificação e racionalização dos serviços, utilizando organogramas, fluxogramas e outros recursos, para operacionalizar e agilizar os referidos serviços; • Analisar os resultados da implantação de novos métodos, efetuando comparações entre as metas programadas e os resultados alcançados, para corrigir distorções, avaliar desempenhos e planejar o serviço; • Orientar, no desenvolvimento de atividades inerentes e operacionalização de políticas, estratégias e normas e a aplicação da legislação vigente; • Estabelecer padrões de desempenho para o cumprimento de prazos e qualidade dos trabalhos desenvolvidos; • Elaborar relatórios periódicos, fazendo as exposições necessárias, para informar sobre o andamento do serviço; • Executar outras tarefas correlatas.
-
-Praça do Centro Cívico sin° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete (Mgabgov.mgov.br Fone/Fax: (95) 21217930/ 21217932
 
 CARGO — ANALISTA TÉCNICO - ADVOGADO PADRÃO E REFERÊNCIA INICIAIS: 1-A.
 
@@ -379,8 +371,6 @@ DESCRIÇÃO DAS ATRIBUIÇÕES: • dirigir, orientar e fiscalizar a execução d
 
 E-mail.:gabinete (Mgabgov.mgov.br Fone/Fax: (95) 21217930/ 21217932
 
-"Amazônia: Patrimõnio dos Brasileiros"
-
 calculada, pressões de águas, resistência aos ventos e mudanças de temperatura, para apurar a natureza dos materiais que deverão ser utilizados na construção; •analisar, planejar, coordenar e prover condições satisfatórias para o desempenho técnico-educacional de trânsito, bem como, para o desenvolvimento das atividades que permitam o desencadeamento do processo educativo; •assistir e orientar profissionais técnicos de trânsito, dentro de sua área de competência e de interesse do órgão; • propor as metas e programas anuais de trabalho relativos à engenharia de trânsito; • propor procedimentos a serem adotados em relação à engenharia de trânsito; • fornecer subsídios em matérias relacionadas à execução de programas e projetos de engenharia de trânsito; • estudar os projetos de edificações quanto a impactos à circulação de veículos e pedestres; • estudar locais de acidentes de trânsito e propor alternativas de engenharia para minimizar os acidentes; • elaborar projetos e programas de engenharia relativos aos bens imóveis da Autarquia; • estudar, elaborar e acompanhar a execução de projetos de engenharia de trânsito; • executar outras tarefas correlatas.
 
 CARGO ANALISTA TÉCNICO — ESTATÍSTICO
@@ -400,10 +390,6 @@ E-mail.:gabinete ggabgov.rr.gov.br
 CARGO - ANALISTA TÉCNICO — MÉDICO
 
 PADRÃO E REFERÊNCIA INICIAIS: 1-A. NÍVEL DE ESCOLARIDADE: Superior Completo, com certificado reconhecido pelo MEC. PRÉ-REQUISITO ESPECÍFICO: Curso superior completo em Medicina e registro profissional. DESCRICÃO DAS ATRIBUICÕES:
-
-Praça do Centro Cívico s/d - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete l&gabgov.rr.gov.br
-
-"Amazônia: Património dos Brasileiros"
 
 • aplicar os conhecimentos de medicina na prevenção, diagnóstico e tratamento das doenças do corpo humano; • efetuar exames médicos, fazer diagnóstico, prescrever e ministrar tratamento para diversas doenças, perturbações e lesões do organismo humano e aplicar os métodos da medicina preventiva; • aplicar as leis e regulamentos de saúde pública, para salvaguardar e promover a saúde da coletividade; • realizar perícias, auditorias e sindicâncias médicas; • realizar pesquisas sobre natureza, causas e desenvolvimento de enfermidades; • executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional.
 
@@ -469,8 +455,6 @@ E-mail.:gabinete ggabgovir.gov.br
 
 • colaborar nas atividades administrativas de apoio e controle referentes à sua área de atuação; redigir correspondência oficial, atas de reuniões e outros documentos oficiais, submetendo-os à apreciação superior; • operar microcomputador, digitando documentos, utilizando programas básicos e aplicativos; • manter registro das atividades desenvolvidas, colaborando na preparação e elaboração de relatórios parciais e anuais; • participar de estudos para a racionalização de rotinas técnicas ou administrativas, bem como, para a elaboração de manuais de serviço e de normas de procedimentos; • realizar, quando solicitado, estudos, pesquisas e levantamento de dados, apresentando-os em forma de mapas demonstrativos, gráficos e textos; • atender usuários dos serviços do DETRAN e seus servidores, prestando informações, anotando recados e indicando locais de atendimento; • zelar pela manutenção e conservação do material, dos equipamentos e do espaço fisico onde exerce suas atividades; • realizar outras atribuições de nível de complexidade compatíveis com sua qualificação; • supervisionar os trabalhos administrativos desenvolvidos por equipamentos; • orientar e proceder à tramitação de processos, orçamentos, contratos e demais assuntos administrativos, consultando documentos em arquivos e fichários, levantando dados, efetuando cálculos e prestando informações, quando necessário; • elaborar, redigir, revisar, encaminhar e digitar cartas, oficios, circulares, tabelas, gráficos, instruções, normas, memorandos e outros; • elaborar, analisar e atualizar quadros demonstrativos, tabelas, gráficos, efetuando cálculos, conversão de medidas, ajustamento, porcentagens e outros para efeitos comparativos; • participar de estudos e projetos a serem elaborados e desenvolvidos por técnicos na área administrativa; • elaborar relatórios de atividades, com base em informações de arquivos, fichários e outros; • aplicar sob supervisão e orientação, leis, regulamentos e as referentes a administração geral e específica, em assuntos de pequena complexidade; • estudar processo de complexidade média relacionada com assuntos de caráter geral ou específicos da repartição, preparando expedientes que se fizerem necessários, sob orientação superior;
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa vista-RR — Brasil E-mail.:gabinete ggabgovirr.gov.br
-
 • acompanhar a legislação geral ou específica e a jurisprudência administrativa ou judiciária que se relacionam com o desempenho das atividades; • efetuar serviços de controle de pessoal, tais como: preparo de documentação para administração e demissão, registro de empregados, registro de progressões, transferência, férias, acidentes de trabalho, etc.; • preparar os informes para a confecção da folha de pagamento, procedendo os cálculos de desconto; • supervisionar, setorialmente, uso e estado do material permanente; • examinar e providenciar o atendimento dos pedidos de material e respectiva documentação; • determinar e aprovar a previsão do estoque de material permanente e de consumo e promover, quando autorizado, a cessão, a troca ou a venda de material em desuso, atendidas as exigências legais; • orientar e prestar informações sobre especificações e padronização de material; • realizar quaisquer outras atividades que lhe sejam solicitadas e devidamente autorizadas pelo chefe imediato, desde que compatíveis com suas habilidades e conhecimentos; • executar outras tarefas correlatas.
 
 CARGO— TÉCNICO EM ATIVIDADE ADMINISTRA — PROGRAMADOR DE COMPUTADOR
@@ -486,8 +470,6 @@ DESCRIÇÃO DAS ATRIBUIÇÕES:
 • desenvolver e executar programas e sistemas de informática, estabelecendo diferentes processos operacionais, de modo a permitir o tratamento automático de dados; • instalar e aplicar programas específicos do DETRAN; • orientar e controlar projetos de sistema de programação, envolvendo conversão de planos de trabalho em fluxogramas e comando de instruções para operações de computadores;
 
 E-mail.:gabinete ggabgovngov.br
-
-"Amazônia: Património dos Brasileiros"
 
 • auxiliar em estudos de novos métodos de trabalho, desenvolvendo conhecimentos e aplicações dos conceitos mais avançados em programação; • estudar os objetivos de programas, analisando as especificações e instruções recebidas, para verificar a natureza e a fonte dos dados de entrada a serem tratados; • elaborar diagrama de bloco dos programas e efetuar codificações em linguagem para computador; • converter os fluxogramas em linguagem de máquina, utilizando formulário de codificação, para possibilitar sua compilação; • dirigir e efetuar a transcrição do programa em forma codificada, utilizando simbologia e simplificando rotinas, para obter instruções de processamento apropriadas ao tipo de computador empregado; • operar computadores, elaborando e digitando textos, planilhas, designers, plantas e outros, nos diversos ambientes e sistemas computacionais; • operar redes intranet e internei; • desempenhar atividades correlatas.
 
@@ -589,10 +571,6 @@ CARGO— CONSULTOR JURÍDICO
 
 NÍVEL DE ESCOLARIDADE: Superior Completo em Direito, com certificado reconhecido pelo MEC e registro profissional na Ordem dos Advogados do Brasil - OAB. DESCRICÃO DAS ATIVIDADES:
 
-Praça do Centro Cívico siri° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete ügabgov.rr.gov.br
-
-"Amazônia: Património dos Brasileiros"
-
 • exercer as funções de Consultoria Jurídica do DETRAN/RR; zelando pela manutenção do estado de direito e pela obediência aos ditames da Constituição Federal, Leis Federais, Constituição Estadual e Leis Estaduais; •preparar as informações e peças processuais a serem prestadas pelo DETRAN/RR, nas medidas judiciais impugnadoras de ato ou omissão de diretores, relativas às funções do seu cargo, preservando o interesse público; • preparar, privativamente, as peças processuais de interesse do DETRAN/RR, nas ações judiciais, tanto no polo passivo como no polo ativo da relação jurídico-processual; • representar, judicial e extrajudicialmente, os direitos e interesses do DETRAN/RR, promovendo a execução da divida ativa, excetuadas as hipóteses relacionadas à dívida ativa do Estado de Roraima; • promover, dentre outras, ações para a proteção do patrimônio público e social do DETRAN/RR e de outros interesses pertinentes; ações de improbidade administrativa; habilitação do DETRAN/RR como litisconsorte, assistente ou interveniente de qualquer ação de interesse do DETRAN/RR; ações de reparação de danos causados ao patrimônio público da Entidade; privativamente, a inscrição e cobrança judicial da dívida ativa do DETRAN/RR, excetuadas as hipóteses relacionadas à dívida ativa do Estado de Roraima; ações regressivas de ressarcimento do patrimônio do DETRAN/RR; • analisar, quando solicitado, a legalidade e constitucionalidade dos projetos de leis, decretos, resoluções ou de quaisquer outros atos normativos de interesse do DETRAN/RR; • analisar, quando solicitado, minutas de contratos, convênios, termos ou qualquer outro ato ou negócio jurídico a ser celebrado em nome do DETRAN/RR; • exercer outras funções compatíveis com a natureza e finalidade institucional, bem como, as expressamente delegadas.
 
 CARGO — PRESIDENTE DA CPL
@@ -655,8 +633,6 @@ DESCRIÇÃO DAS ATRIBUIÇÕES:
 
 E-mail.:gabinete gabgov.mgov.br
 
-"Amazónia: Património dos Brasileiros"
-
 • coordenar e centralizar todas as informações e solicitações emanadas dos diversos Estados da Federação, relativas ao sistema RENAVAM; • solicitar ao Departamento Nacional de Trânsito — DENATRAN, os documentos de segurança e realizar o seu controle; • acompanhar e cadastrar no sistema a marca e o modelo dos novos veículos; • receber, cadastrar e controlar as informações relativas à Tabela de Código Financeiro; • informar às diversas unidades do DETRAN as orientações do DENATRAN; • manter intercâmbio com os Coordenadores do RENAVAM dos demais Estados; • prestar informações, quando solicitadas, na sua área de competência; • executar outras atividades que lhes sejam inerentes.
 
 CARGO — COORDENADOR DO RENACH
@@ -685,8 +661,6 @@ DESCRICÃO DAS ATRIBUICÕES:
 
 • coordenar e centralizar todas as informações e solicitações emanadas das CIRETRANS instalados no Estado de Roraima, relativas às atividades fins do DETRAN/RR; • controlar e cadastrar, sistematicamente, os servidores das CIRETRANS que possuem acesso aos sistemas de gestão de veículos e registro de condutores; • receber, cadastrar e organizar as informações relativas às atividades das CIRETRANS;
 
-Praça do Centro Cívico s/n° - CEP: 69301-380 -Boa Vista-RR — Brasil E-mail.:gabinete ggabgov.rt.gov.br
-
 • informar às CIRETRANS as orientações do DETRAN/RR; • manter intercâmbio com os Coordenadores dos sistemas RENAVAM, RENACH e RENAINF do DETRAN/RR; • prestar informações, quando solicitadas, na sua área de competência; • executar outras atividades, inerentes ao cargo, determinadas pelo Diretor Presidente.
 
 CARGO-PRESIDENTE DA COMISSÃO DE ORGANIZAÇÃO E EXECUÇÃO DE LEILÕES
@@ -702,8 +676,6 @@ CARGO — ASSESSOR ESPECIAL
 NÍVEL DE ESCOLARIDADE: Superior Completo em qualquer área, com certificado reconhecido pelo MEC.
 
 DESCRIÇÃO DAS ATRIBUIÇÕES:
-
-Praça do Centro Cívico s/d - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete ggabgov.rr. gov .br
 
 • assessorar tecnicamente o diretor presidente, sob forma de estudos, pesquisas, pareceres, exposição de motivos, análises, interpretação de atos normativos; • executar outras atividades determinadas pelo Diretor Presidente.
 
@@ -761,11 +733,7 @@ DESCRIÇÃO DAS ATRIBUIÇÕES:
 
 • realizar a fiscalização orçamentária, financeira, patrimonial e operacional do DETRAN quanto à legalidade, legitimidade, economicidade, moralidade e publicidade, exercida em todos os níveis, inclusive pelo acompanhamento da execução de projetos e atividades e da movimentação de recursos; • prestar informações solicitadas sobre fiscalização contábil, financeira, orçamentária, operacional e patrimonial resultante de auditorias e inspeções realizadas nos exercícios
 
-E-mail:gabinete ggabgov.mgov.br
-
-"Amazônia: Patrimõnio dos Brasileiros"
-
-financeiros de sua gestão ou de gestões anteriores, com a finalidade de atender diligência do Tribunal de Contas do Estado de Roraima — TCE/RR; • estabelecer prazo para que o setor auditado ou inspecionado adote as providências necessárias ao exato cumprimento da lei, se verificada a ilegalidade, propondo a sustação da execução da despesa, se não atendido o relatado pelo Controle Interno; • avaliar o cumprimento das metas previstas no Plano Plurianual, a execução dos programas de trabalho e do orçamento do DETRAN; • comprovar a legalidade e avaliar os resultados, quanto à eficácia e eficiência, da gestão orçamentária, financeira e patrimonial da administração, bem como, da aplicação de recursos públicos; • realizar a fiscalização da aplicação de quaisquer recursos repassados ao Estado ou repassado pela União, mediante convênio, acordo, ajuste ou outros instrumentos congêneres; • emitir pareceres e relatórios; • controlar o cumprimento dos prazos constitucionais para apresentação ao TCE das prestações de contas anuais e mensais do ordenador de despesa do DETRAN, arquivando, para controle, os protocolos de entrega e número de autuação processual do TCE; • acompanhar e controlar o cumprimento das determinações expedidas pelo Tribunal de Contas, nos acórdãos das prestações de contas anuais; • alertar, formalmente, a Diretoria para que instaure tomadas de contas especiais, sempre que houver conhecimento de qualquer das ocorrências: de desfalque, pagamento indevido ou desvio de dinheiro, bens ou valores públicos, da prática de qualquer ato ilegal, ilegítimo ou antieconômico de que resulte dano ao erário e omissão no dever de prestar contas, da não comprovação da aplicação dos recursos repassados pela União ou repassado ao Estado, mediante convênio, acordo, ajuste ou outros instrumentos congêneres; • examinar as contas dos administradores e demais responsáveis por dinheiro, bens e valores públicos e as contas daqueles que derem causa a perda, extravio ou outra irregularidade que resulte prejuízo ao erário público; • comunicar, tempestivamente, a Diretoria sobre toda e qualquer irregularidade ou ilegalidade que vier ao conhecimento desse controle para que, junto ao TCE, tome as providências que julgar necessárias;
+E-mail:gabinete ggabgov.mgov.br financeiros de sua gestão ou de gestões anteriores, com a finalidade de atender diligência do Tribunal de Contas do Estado de Roraima — TCE/RR; • estabelecer prazo para que o setor auditado ou inspecionado adote as providências necessárias ao exato cumprimento da lei, se verificada a ilegalidade, propondo a sustação da execução da despesa, se não atendido o relatado pelo Controle Interno; • avaliar o cumprimento das metas previstas no Plano Plurianual, a execução dos programas de trabalho e do orçamento do DETRAN; • comprovar a legalidade e avaliar os resultados, quanto à eficácia e eficiência, da gestão orçamentária, financeira e patrimonial da administração, bem como, da aplicação de recursos públicos; • realizar a fiscalização da aplicação de quaisquer recursos repassados ao Estado ou repassado pela União, mediante convênio, acordo, ajuste ou outros instrumentos congêneres; • emitir pareceres e relatórios; • controlar o cumprimento dos prazos constitucionais para apresentação ao TCE das prestações de contas anuais e mensais do ordenador de despesa do DETRAN, arquivando, para controle, os protocolos de entrega e número de autuação processual do TCE; • acompanhar e controlar o cumprimento das determinações expedidas pelo Tribunal de Contas, nos acórdãos das prestações de contas anuais; • alertar, formalmente, a Diretoria para que instaure tomadas de contas especiais, sempre que houver conhecimento de qualquer das ocorrências: de desfalque, pagamento indevido ou desvio de dinheiro, bens ou valores públicos, da prática de qualquer ato ilegal, ilegítimo ou antieconômico de que resulte dano ao erário e omissão no dever de prestar contas, da não comprovação da aplicação dos recursos repassados pela União ou repassado ao Estado, mediante convênio, acordo, ajuste ou outros instrumentos congêneres; • examinar as contas dos administradores e demais responsáveis por dinheiro, bens e valores públicos e as contas daqueles que derem causa a perda, extravio ou outra irregularidade que resulte prejuízo ao erário público; • comunicar, tempestivamente, a Diretoria sobre toda e qualquer irregularidade ou ilegalidade que vier ao conhecimento desse controle para que, junto ao TCE, tome as providências que julgar necessárias;
 
 E-mail.:gabinete ggabgov.mgov.br
 
@@ -813,8 +781,6 @@ Art. 1" Os dispositivos normativos constantes do art. 50 e 54 da Lei n° 828, al
 
 **Parágrafo único.** A gratificação a que se refere o caput deste artigo será concedida mensalmente tendo como base o vencimento inicial do cargo de Técnico em Atividade de Trânsito — Agente de Fiscalização de Trânsito do DETRAN/RR. (AC)
 
-Praça do Centro Cívico n° 202 — Centro — Fone (95) 3623-1395 — Telefax (95) 3224-7777 — CEP 69.309-380 Boa Vista — Roraima — Brasil — ALE na Internet: www.al.rr.leg.br
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazôma Patrimônio dos Brasileiros"' I) ASFSFMRI FIA LEGISLATIVA DE RORMMA
 
 Arts. 51 a 53 [\_I
@@ -837,8 +803,6 @@ III - 20% (vinte por cento) incidente sobre o vencimento básico para os servido
 
 **§2°.** Os efeitos pecuniários do Adicional de Interiorização cessarão quando o servidor for removido para a Capital do Estado.
 
-Praça do Centro Cívico n° 202 — Centro — Fone (95) 3623-1395 — Telefax (95) 3224-7777 — CEP 69.309-380 Boa Vista — Roraima — Brasil — ALE na Internet: www.al.mleg.br
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA " ‘111aZÓI1E1 Paif1111Ó1110 tios Brasileei asdairox" ♦ rASSFMR1 FIA LEGISLATIVA DE RORAIMA
 
 **§3°.** Nas hipóteses de nomeação para cargo em Comissão ou designação para função de confiança, ou em caso de remoção, a extinção da vantagem deve ser automática, devendo o servidor efetuar novo requerimento para usufruir do benefício na nova lotação.
@@ -850,5 +814,3 @@ Arts. 21 a 25 [ ]
 Palácio gus o Martins, 05 de abril de 2017.
 
 Iffen Deputado JALSE ' PADILHA Presidente da Assembleia Dégis ai a do Estado de Roraima
-
-Praça do Centro Cívico n° 202 — Centro — Fone (95) 3623-1395 — Telefax (95) 3224-7777 — CEP 69.309-380 Boa Vista — Roraima — Brasil — ALE na Internet: www.alsr.leg,br

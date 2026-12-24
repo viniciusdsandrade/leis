@@ -19,8 +19,6 @@ baixado_em: 2026-10-13
 
 "• fiSSEfSLEIQ LESISLflTIUfl / RORAIMA 1&-JUN-2814 8S:36 691244 1/2
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 974 DE 10 DE JUNHO DE 2014.
 
 "Fixa o índice de revisão geral anual, preceituada no art. 37, X, da CF/88, exercício 2014, para as remunerações, proventos e pensões dos servidores, ativos, inativos e pensionistas da Defensoria Pública do Estado de Roraima."
@@ -36,5 +34,3 @@ Art. Io Fixa o índice de revisão geral anual, exercício 2014, prevista no art
 Palácio Senador Hélio Campos/RR, 10 de junho de 2014.
 
 5# y FRANCISCO DE ASSIS RODRIGUES Governador do Estado de Ro/aima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil RORAIMA Fone/Fax: 0\*\*(95) 21217926 / 21217930 uuooviANowLRATOoos Leandro.Bastos -03/06/2014 17:26:05 DATLACasa Civil - datl.casaciviI.rr@bol.com.br

@@ -49,6 +49,4 @@ sei! 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Es
 
 eletrônica
 
-4 autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 0160607 e o código CRC A4A6456C.
-
-13101.002248/2020.71 0160607v5
+4 autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o

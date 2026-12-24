@@ -10,18 +10,13 @@ publicacao: "Diario Oficial"
 fonte: "https://sapl.al.pb.leg.br/norma/7923"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/7923/7923_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.774, de 23 de junho de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, q L.f: . u
-
-~'Gºi publicada no DOE, nesta Data 106105- ~ -
-
-Gcróncla Executiva de Registro de Atos e L eg1sl:iç:".~ d~ C3s3 Civil do '3ovemador
-
-LEJN• 7.774 , DE 23 DE Junho DE 2005
+LEI Nº 7.774, DE 23 DE JUNHO DE 2005.
 
 Dispõe sobre a entrada gratuita de ex-jogadores de futebol profissionais do Estado da Parafba nas praças de esportes localizadas no Estado da Paraíba e dá outras providências.
 

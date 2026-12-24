@@ -67,8 +67,6 @@ XX - Raimunda Melo Peres;
 
 XXI - Neudes Carvalho de Oliveira - Major PM;
 
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 1 Roraima Assembleia Legislativ
 
 XXIII - João Bosco de Oliveira;
@@ -137,8 +135,6 @@ LIII - Abidias de Oliveira Lira;
 
 LIV - Maria do Perpetuo Socorro Leal;
 
-Praça do Centro Cívico, 202 — Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501.
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA ASSEMBLEIA LECISLATIVA DO ESTADO DE Roraima Roraima Assembleia Legislativ
 
 LV - Leonidas Alves de Souza;
@@ -172,5 +168,3 @@ Palácio Antônio Augusto Martins, 05 de agosto de 2025.
 Deputado Es lual SOLDADO SAMPAIO
 
 Presidente da Ass bleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501.

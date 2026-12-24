@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Roraima
-
 EMENDA À CONSTITUIÇÃO N. 078, DE 27 DE OUTUBRO DE 2021 Altera, revoga e restabelece os dispositivos que menciona da Constituição do Estado de Roraima. A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:
 
 **Art. 1°** O art. 47-A e seus parágrafos da Constituição Estadual passam a vigorar com a seguinte redação:

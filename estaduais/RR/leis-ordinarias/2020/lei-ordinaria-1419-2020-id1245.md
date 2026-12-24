@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 08/07/2020 SEI/GRR - 0273143 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.419, DE 7 DE JULHO DE 2020
 
 Dispõe sobre alteração na Lei n° 1370, de 15 de janeiro de 2020, que dispõe sobre o Plano Plurianual - PPA para o Quadriênio 2020 - 2023.
@@ -48,7 +44,3 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, assinatura em 07/07/2020, às 22:26, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
 
 eletrónica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 0273143 e o código CRC 1CF2CDB2.
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=320877&infra\_sistema=... 1/2

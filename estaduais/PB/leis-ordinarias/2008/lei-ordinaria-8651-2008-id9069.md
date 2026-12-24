@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esi
-
-Lei loi publicada no DOE, nesia Date 09/09/04
-
-Gerência Executiva de Regisiro 42 At05 € Eno stacilo da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.651 , DE 08 DE SETEMBRO DE 2008
+LEI Nº 8.651, DE 08 DE SETEMBRO DE 2008.
 
 Concede Título de Cidadã Paraibana a Ministra Chefe da Casa Civil da Presidência da República, Dilma Vana Rousseff.
 

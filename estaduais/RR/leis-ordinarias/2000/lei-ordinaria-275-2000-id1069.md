@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 275 DE 17 DE OUTUBRO DE 2000
 
 "Assegura aos servidores militares da Polícia Militar do Estado de Roraima livre acesso a
@@ -40,5 +36,3 @@ Art. 3" Esta Lei entra em vigor na data de sua publicação.
 Palácio Antônio Martins, 17 de outubro de 2000.
 
 Deputado EDIO VIEIRA LOPES Presidente
-
-Palácio Antônio Martins - Praça do Centro CMco, 202 - PABX (95) 623-1616 - Telerax (95) 623-1420 CEP:69.301-380 - Boa Vista - Roraima- Brasil

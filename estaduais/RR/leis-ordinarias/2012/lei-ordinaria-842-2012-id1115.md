@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 842 DE 18 DE JANEIRO DE 2012. pB •X PÜ Cp JB
 
 "Aprova a prorrogação do prazo de duração H da Secretaria de Estado Extraordinária de £ Apoio a Gestão Integrada - SEAGI." «
@@ -36,5 +34,3 @@ Lei n° 499. de 19 de julho de 2005, e regulamentada por força do Decreto n° 1
 Palácio Senador Hélio Campos/RR. 18 de janeiro de 2012.
 
 FRANCISCO DE ASSIS RODRIGUES Governador do Estado de Roraima, em exercício
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 DATL/Casa Civil

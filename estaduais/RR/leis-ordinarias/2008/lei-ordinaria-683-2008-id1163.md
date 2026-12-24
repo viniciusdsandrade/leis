@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 6 8 3 DE 25 DE SETEMBRO DE 2008.
 
 "Institui em Roraima a Semana Estadual da Mulher."
@@ -40,8 +38,6 @@ Art. T Esta Lei entra em vigor na data de sua publicação.
 Palácio Senador Hélio Campos/RR, 25 de setembro de 2008.
 
 JOSÉ DE ^NCfflEffA JÚNIOR Governadorldo Estaqo de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930
 
 \*L'r3r.«!\*r;i.
 

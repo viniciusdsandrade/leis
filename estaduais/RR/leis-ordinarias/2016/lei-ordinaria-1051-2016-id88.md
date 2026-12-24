@@ -43,8 +43,6 @@ Art. Io Fica autorizada a criação do Programa Estadual de Saúde Móvel do Cor
 
 -."•• --••
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Visla-RR - Brasil E-mail.: gahinelc @gabgov.rr.gov.br Fone/Fax: (95) 21217930/21217932
-
 **Art. 6o** Revogam-se as disposições em contrário.
 
 Art. 7" Esta Lei entra em vigor na data de sua publicação.
@@ -54,5 +52,3 @@ Palácio Senador Hélio Campos/RR, 23 de maio de 2016.
 \? S^ELY CAMPOS
 
 Governadora do Estado dc/Roraima
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.: gabinete (rrgabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932

@@ -47,8 +47,6 @@ Palácio Antônio Martins, 28 de março de 2005.
 
 Deputado MECIAS-PE-JÉSUS Presidente
 
-Palácio Antônio Martins -Praça do Centro Cívico, 202 -PABX: (95) 621-4000 -Telefax: (95) 623-0033 /623-9409 CEP: 69301-380 - Boa Vista - Roraima - Brasil - ALE-RR na Internet: www.al.rr.gov.br
-
 LEI N° 475 DE 26 DE JANEIRO DE 2005.
 
 "Dispõe sobre o Prêmio 'Policial Padrão' e dá outras providências".
@@ -87,8 +85,6 @@ I-VETADO
 
 H - VETADO, m - VETADÍ
 
-Praça do Centro Cívicos/n° •CEP:69.301-380• BoaVista-RR- Brasil PABX:0"(95) 623-1410 • Fax: 0"(95) 623-2344/623-9945
-
 **Art. 4o** Os servidores agraciados com a condecoração terão seus nomes publicados no Diário Oficial do Estado, com registro em seus assentamentos individuais, para aproveitamento nas promoções ou progressões por merecimento.
 
 **Art. 5o** O Poder Executivo regulamentará a presente Lei até 60 (sessenta) dias após sua publicação.
@@ -100,5 +96,3 @@ Praça do Centro Cívicos/n° •CEP:69.301-380• BoaVista-RR- Brasil PABX:0"(9
 Palácio Senador Hélio Campos/RR, 26 de Janeiro de 2005.
 
 OTTOMAR DE SOUSA Governador do Estado de
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX:0"(95) 623-1410 • Fax:0"(9S) 623-2344/623-9945

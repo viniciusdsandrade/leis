@@ -51,6 +51,4 @@ XII - as contribuições e as doações recebidas de pessoas fisicas ou jurídic
 
 Palácio Senador Hélio Campos/RR, 3L de dezembro de 2025.
 
-(assinatura eletrônica)
-
 ANTONIO DENARIUM' / Governador do Estado de Roraima

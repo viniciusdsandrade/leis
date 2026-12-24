@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 LEI COMPLEMENTAR N.º 246/16, DE 30 DE JUNHO DE 2016. Altera o caput do Art. 86 da Lei Complementar n° 053, de 31 de dezembro de 2001, e assegura ao Servidor o Direito à Licença com Remuneração para Desempenho de Mandato Classista.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA, no uso de suas atribuições legais, faz saber que o Plenário aprovou e ele, Deputado Jalser Renier Padilha, nos termos do §8° do art. 43 da Constituição Estadual, promulga a seguinte Lei Complementar:
@@ -36,7 +34,5 @@ III - 03 (três) dirigentes para entidades com mais de quatrocentos e até seisc
 IV - 04 (quatro) dirigentes para entidades com mais de seiscentos e até oitocentos associados: e
 
 V - 05 (cinco) dirigentes, caso a entidade exceda 800 associados.
-
-"Amazonia: Patrimônio dos Brasileiros"
 
 **Art. 2°.** Esta lei entra em vigor na data de sua publicação. Palácio Antônio Martins, 30 de junho de 2016. Deputado JALSER RENIER Presidente da Assembleia Legislativa do Estado de Roraima

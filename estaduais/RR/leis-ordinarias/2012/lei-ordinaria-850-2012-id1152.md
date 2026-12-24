@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 850 DE 25 DE MAIO DE 2012.
 
 "Fixa o índice de Revisão Geral Anual, exercício 2012, preceituada no art. 37, inciso X, da CF/88 e

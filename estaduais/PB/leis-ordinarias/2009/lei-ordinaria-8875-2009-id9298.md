@@ -15,17 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-C$rtifico. para os devidos fins, que esta
+LEI Nº 8.875, DE 25 DE AGOSTO DE 2009.
 
-LEI foi publicada no DOE, neste Data
-
-~ ~/-Et' ;=~.53/ Gerência Execultva de Registro de Atos e
-
-\* . " Lrq,SI[Içâo da Casa Civil do Govern8dcr
-
-• '
-
-LEI N° 8 · 875 , DE 25 DE AGOSTO DE 2009. AUTORIÂ: DEPUTADO JOÃO GONÇALVES
+AUTORIÂ: DEPUTADO JOÃO GONÇALVES
 
 Concede o Título de Cidadão Paraibano ao Doutor Altemir Gregolin, Ministro da Aquicultura e Pesca.
 

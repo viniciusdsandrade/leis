@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 16/09/2024.20:15 SEI/GRR - 14478613 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEIN° 2.055, DE 16 DE SETEMBRO DE 2024.
 
 Dispõe sobre o reconhecimento das línguas indígenas faladas no estado de Roraima como patrimônio cultural imaterial, e estabelece a cooficializaçăc de línguas indígenas e institui a Política Estadual de Proteção às Língua Indígenas do estado de Roraima.
@@ -57,8 +53,6 @@ VIII - Taurepang (Pemón);
 
 IX - Waiwai;
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15937940&infra\_sistem.. 1/3
-
 X - Wapixana;
 
 XI - Yanomami;
@@ -93,8 +87,6 @@ V - a garantia e a valorização da participação social e do direito de consul
 
 **§ 2°** No desenvolvimento de projetos educacionais de implementação de políticas linguísticas, na aldeia ou no universo urbano, deverá sempre ser considerada a relação língua e território.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15937940&infra\_sistem... 2/3
-
 **Art. 7°** Fica autorizado às instituições e órgãos públicos estaduais fomentar um cadastro de intérpretes indígenas bilíngues para serem acionados, quando necessário ao atendimento de indigenas que não dominam a língua portuguesa.
 
 **§ 1°** Sempre que solicitado, serão garantidos intérpretes das línguas indígenas da região nos eventos oficiais da administração pública direta ou indireta.
@@ -114,9 +106,3 @@ Governador do Estado de Roraima
 sei! EO Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de
 
 Roraima, em 16/09/2024, às 19:56, conforme Art. 5°, XIII, "'", do Decreto N° 27.971- assinatura eletrónica E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 14424680 e o código CRC E944CSC9.
-
-13101.0002204/2024.10 14478613v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15937940&infra\_sistem... 3/3

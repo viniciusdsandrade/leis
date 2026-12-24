@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico,.para os devidos fins, que esta
+LEI Nº 9.520, DE 24 DE NOVEMBRO DE 2011.
 
-LEI fOI publicada no DOE ~ - Nesla.Dala.~....LJJ. . .JdD1..1 . ( <: \ ~ ,('k;"1Q \_.~.~' º,-, \_\_ ::\_ r GerênCia Executl','a de R",','''- "-,- lJ ,0,~ L . I ':}'-'" '-' t; ''''' ",> !;J egls ação da Casa Civil do GO\'úrnador
-
-LEI N° 9.520 ,DE 24 DE NOVEMBRO DE 2011 AUTOR1A:PODEREXEctn1VO
+AUTOR1A:PODEREXEctn1VO
 
 Unifonniza O procedimento administrativo para constitnição de crédito não tributário do Estado da Paraíba, não disciplinado em legislação específica, e dá outras providências.
 

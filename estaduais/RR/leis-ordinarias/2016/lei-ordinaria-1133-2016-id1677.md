@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Amazônia: Património dos Brasileiros”
-
 LEI N° 1133 DE 6 DE DEZEMBRO DE 2016
 
 Autoriza o Poder Executivo a abrir ao Orçamcnto Fiscal do Estado, em favor do Fundo Estadual de Saúde, Crédito Suplementar, no valor global de RS 141.339,08 (cento c quarenta e um mil, trezentos e trinta e nove reais e oito centavos), para reforço de dotações constantes da
@@ -40,8 +38,6 @@ Palácio Senador Hélio
 Governadora do
 
 Palácio Senador Hélio Campos I’raça do Centro Cívico s/n” CEP: 69.301-380 -Boa Vista-RR - — Brasil E-mail.:gabinete c7jgnhgov.rr.gov.br FonefFax: (95) 212t7930 / 2fl17932
-
-“Amazõnia: Património dos Brasileiros”
 
 ANEXO ÚNICO
 

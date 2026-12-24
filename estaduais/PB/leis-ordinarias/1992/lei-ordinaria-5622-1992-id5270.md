@@ -15,17 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devida fins, que esta
-
-LEI foi "DE, 07 92
-
-NODd DAd. lúcia Eis
-
-Gerencie Executiva 02 Ad
-
-GOVÊRNO DA PARAIBA Legislação da Casa Curto Governador
-
-LEI N.° 5.622 , de 06 de julho de 1992
+LEI Nº 5.622, DE 06 DE JULHO DE 1992.
 
 Altera a estrutura organizacional básica da Secretaria de Educação e Cultura e dá outras providências.
 

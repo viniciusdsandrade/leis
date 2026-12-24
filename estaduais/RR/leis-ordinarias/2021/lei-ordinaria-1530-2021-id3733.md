@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.530, DE 21 DE OUTUBRO DE 2021 sobre a implantação de terminais autoatendimento especialmente adaptados ao acesso e uso por pessoas com deficiência, especialmente as com nanismo e usuárias de cadeira de rodas, nos termos do
 
 Decreto da Presidência da República n° 5.296, de 2 de dezembro de 2004.
@@ -79,4 +77,4 @@ II - aplicadas em relação a cada estabelecimento, ou local referido no artigo 
 
 **§ 4º** Os valores oriundos das multas aplicadas em razão de descumprimento(s) serão revertidos ao Fundo Estadual para Pessoa com Deficiência, criado pela Lei Ordinária n° 1.184, de 18 de maio de 2017.
 
-**Art. 5º** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos, 21 de outubro de 2021. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 21/10/2021, às assinatura 22:01, conforme Art. 5º, XIII, b®, do Decreto Nº 27.971-E/2019. eletrônica : A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3165237 e o código CRC AA8152E1. 13101.0003933/2021.41 3201961v3 1e ЛИВА РАСА СПЛ ПАТІ ЛЕСІСІ АТ0 22010R1
+**Art. 5º** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos, 21 de outubro de 2021. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 21/10/2021, às assinatura 22:01, conforme Art. 5º, XIII, b®, do Decreto Nº 27.971-E/2019. eletrônica 13101.0003933/2021.41 3201961v3 1e ЛИВА РАСА СПЛ ПАТІ ЛЕСІСІ АТ0 22010R1

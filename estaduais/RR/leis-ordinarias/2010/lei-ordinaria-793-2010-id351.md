@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 793 DE 6 DE DEZEMBRO DE 2010.
 
 "Acrescenta dispositivos à Lei n°. 611 de 22 deg agosto \*-\* de 2007, que cria o Centro Estadual des ter Formação dos Profissionais da Educação deg Roraima - CEFORR." s

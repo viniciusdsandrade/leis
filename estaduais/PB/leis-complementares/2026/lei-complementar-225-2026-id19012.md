@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Gertiíito, para os dçvídos fins, que este
+LEI COMPLEMENTAR Nº 225, DE 26 DE JUNHO DE 2026.
 
-LEI COMPLEMENTAR torçfcf 00E ^Nesta natg^ / Q'f f (S&]a. 0UjCçac\ Gerência Executiva de Registro de Atos Legislação da Casa Civil cio Govgjjnadoi ESTADO DA PARAÍBA fePUBÜCÀÇAC
-
-LEI COMPLEMENTAR N° 225 DE 26 DE JIJNHO DE 2026. AUTORIA: TRIBUNAL DE JUSTIÇA DO ESTADO DA PARAÍBA
+AUTORIA: TRIBUNAL DE JUSTIÇA DO ESTADO DA PARAÍBA
 
 Dispõe sobre a organização judiciária, a divisão judiciária, a magistratura, os órgãos do Tribunal de Justiça e os serviços auxiliares do Poder Judiciário do Estado da Paraíba.
 

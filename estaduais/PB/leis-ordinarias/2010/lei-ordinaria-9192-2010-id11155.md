@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-c .,:'t,·:..;(,.: , para os Ut:VIUV~ I"'~, 'r"'''' '. ' >- \_",I foi oublicada no - . . ali. nesta DS\8
+LEI Nº 9.192, DE 09 DE JULHO DE 2010.
 
-,crência Executiva de Registro de Atos ~ I f'ql~lac~('I r18 Casa Clv~ dO GO'Jern?c10'
-
-LEI N" 9.192 ,DE 09 DE JULHO DE 2010 AUTORIA: DEPUTADO JEOVÁ CAMPOS
+AUTORIA: DEPUTADO JEOVÁ CAMPOS
 
 Dcnomina de Chico Aristides a Rodovia 394 que liga a BR 230 ao Distrito de Boqueirão de Piranhas no Município de Cajazeiras, nestc Estado.
 

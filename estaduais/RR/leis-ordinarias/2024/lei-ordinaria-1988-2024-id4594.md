@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.988, DE 20 DE MAIO DE 2024.
 
 Dispõe sobre o Dia Estadual da Jovem Advocacia no Estado de Roraima e dá outras providências.
@@ -47,10 +43,4 @@ Documento assinado eletronicamente por Antonio sei.
 
 Denarium, Governador do Estado de Roraima, em 20/05/2024, às assinatura eletrônica 10:17, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 12916615 SEI 13101.0001055/2024.71/pg. 1 Me li verificador 12851640 e o código CRC 9DA52036.
-
-13101.0001055/2024.71 12916615v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 12916615 SEI 13101.0001055/2024.71/ pg. 2
+Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 12916615 SEI 13101.0001055/2024.71/pg. 1 Me li

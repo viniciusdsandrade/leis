@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 1052 DE 23 DE mato DE 2016.
 
 Dispõe sobre o reconhecimento, como manifestação cultural, da música e dos eventos gospel no Estado de Roraima e dá outras providências.
@@ -40,5 +38,3 @@ Palácio Senador Hélio Campos/RR, 23 de niaio de 2016.
 :ly campos Governadora do Estapo de Roraima S
 
 C-J •!-
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- CEP: 69.301-380 -Boa Vista-RR - Brasil governo E-mail.:gabineie @gabgov.rr.gov.br "S3R Fone/Fax: (95) 21217930 / 21217932

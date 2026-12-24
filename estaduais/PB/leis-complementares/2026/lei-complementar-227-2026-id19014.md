@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins que est2
+LEI COMPLEMENTAR Nº 227, DE 26 DE JUNHO DE 2026.
 
-LEI COMPLEMENTAR foi publicada no est Data .i'::f- f 00 ! cU)% 'ma\_ JZ DOt N2 ----· ~eg ~ 1 ✓°'- ,,,.--;:-
-
-EsTADo DA PARAÍBA Gerência Ex2c:Jtiva de Rf~1stro ~ie /\'.os e ! caislacão da Casa Civil cl:J Go 1,1erna~Jn,
-
-LEI COMPLEMENTAR Nº 227 DE 26 DE JUNHO DE 2026. AUTORIA: TRIBUNAL DE JUSTIÇA DO ESTADO DA PARAÍBA
+AUTORIA: TRIBUNAL DE JUSTIÇA DO ESTADO DA PARAÍBA
 
 Dispõe sobre a reestruturação das Funções Comissionadas no âmbito do 1º Grau de Jurisdição do Poder Judiciário do Estado da Paraíba.
 

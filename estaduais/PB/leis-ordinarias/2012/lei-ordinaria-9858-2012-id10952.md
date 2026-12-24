@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10952"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/10952/10952_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.858, de 13 de julho de 2012
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins , quo esta
+LEI Nº 9.858, DE 13 DE JULHO DE 2012.
 
-LEI fo i publi c ada n o D O"' . Nesta Data, -ÍlLX?.:+\_.L.2:~ 12- ~ C/Cn0\ ç}~~...6 ')0\ ... . ~. Gerênci a Executiva de Registro de Ato" e Leglala<;l!o da C asa Civil do Gove mador
-
-• ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA Casa de Epilacio Pessoa
-
-LEI N° 9.858 DEli3 DE JULHO DE 2012 AUTORIA: DEPUTADA FRANCISCA MOTTA
+AUTORIA: DEPUTADA FRANCISCA MOTTA
 
 Dispõe sobre penalidades às escolas públicas e privadas do Estado da Paraíba quando verificada a prática do bullying, e dá outras providências.
 

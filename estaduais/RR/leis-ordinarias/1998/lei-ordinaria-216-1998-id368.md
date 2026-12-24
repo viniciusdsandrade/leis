@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GABINETE DO GOVERNADOR
-
 LEI N° 216 de 17 de dezembro de 1998.
 
 "Autoriza o Poder Executivo a contratar empréstimo junto à Caixa Econômica Federal e dá outras providências."
@@ -32,8 +30,6 @@ Art 3o Esta Lei entra em vigor na data de sua publicação, revogadas as disposi
 Palácio Senador Hélio Campos - RR, 17 de dezembro de 1998.
 
 IPOS Governador do£stado de Roraima
-
-Governo do Estado de Roraima - Palácio Senador Hélio Campos Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970 Tels.: (095) 623 1663 / 623 1979 / 623 1410 - Fax: (095) 623 2440
 
 ESTADO DE RORAIMA
 

@@ -10,16 +10,15 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9273"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2009/9273/9273_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.849, de 25 de junho de 2009
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cert1flco. para os devidos fins, que esta DOE neste Data LEl foi publicada n,o , •' • 11·-'·· ·~'' ·r~ ·I· - - } .- \/; ,. . \_L,~,\- i!.(cL/CI\_ . •' -~-~jl)"~ : •t~rf'nC\<'\ ExecuC \_, d A.tose ti va dP Regis\ro e C"v+1 do Governado~ -
+LEI Nº 8.849, DE 25 DE JUNHO DE 2009.
 
-·f • !.~>-·~. 1 ,n,:o:J:lç~nrl<\ asa 1 , •!i---'!Y;;;..\_'t' -·
-
-LEI V. 8. 849 I> E ?" DE JUNHO DE 2009 AliTORIA: I'OI>ER EXECUTIVO
+AliTORIA: I'OI>ER EXECUTIVO
 
 Institui o Programa Estadual de Parcerias e Subsídios par.t Acesso à Moradia (CASA f: CIDADANIA) e dá outras providências.
 

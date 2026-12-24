@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins. que esta -al joi publicada no DOS, nesta Dat 1 1.00 лом dezana Gerência Executiva do Registro de Atos t Lep slacio da Casa Civii de Governado•
-
-LEI N° 9.149 , DE 10 DE JUNHO DE 2010
+LEI Nº 9.149, DE 10 DE JUNHO DE 2010.
 
 AUTORIA: DO DEPUTADO AGUINALDO RIBEIRO
 

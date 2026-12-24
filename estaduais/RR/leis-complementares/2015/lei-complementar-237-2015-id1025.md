@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 237 DE 13 DE FEVEREIRO DE 2015.
 
 "Dispõe sobre a revisão dos vencimentos e proventos dos servidores públicos, ativos e inativos, do Poder Judiciário do Estado de Roraima, e dá outras providências."

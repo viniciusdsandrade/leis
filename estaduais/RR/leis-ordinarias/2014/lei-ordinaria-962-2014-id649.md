@@ -31,8 +31,6 @@ Art. 1" Fica instituído, nos termos desta Lei. o Regime de Previdência Complem
 
 **Parágrafo único.** Para efeitos desta Lei. consideram-se: I Participantes: as pessoas que aderirem ao Plano de Benefícios na forma do Regulamento: II Assistidos: Participantes e dependentes cm gozo de beneficio pre\ idenciário de prestação continuada: III Dependentes: pessoas naturais indicadas pelo Participante, em conformidade com o regulamento do Plano de Benefícios. IV Patrocinadora: a Assembléia Legislativa do Estado de Roraima: V Plano de Benefícios: conjunto de direitos e obrigações reunidos em um Regulamento com o objetivo de pagar benefícios pre\ idenciários aos seus participantes e assistidos, mediante a formação de poupança advinda das contribuições de patrocinadores e participantes e da rentabilidade dos investimentos:
 
-Praça do Centro Cívico. 202 - Centro PABX (9!>) 4009-5500 CEP 69 301-380 - Boa Vista - Roraima - Brasil Site www ai ri yov br
-
 V.SSLMBLL1A Li GISLATIVA DO ESTADO DL RORAIMA ; |'.itn :u>r.:»i >:••• ííí,;-ií.
 
 V ' .;.^--—- AFor(adai •
@@ -53,8 +51,6 @@ III - cada Piano de Benefícios administrado e executado pelo LEGISPREV possuir�
 
 ^
 
-Praça do Centro Cívico. 202 - Centro - PABX (95) 4009-5500 CEP 69 301-380 - Boa Vista - Roraima - Brasil - Site wwwal.rr qov br
-
 •r ASSL.V1BLI IA I.LGISL. ATIVA DO 1.SI A DO Dl RORAIMA
 
 IV não haverá solidariedade entre Patrocinadores com relação aos respectivos planos, sendo necessariamente respeitados o custeio próprio, as especificidades do grupo e a independência patrimonial de cada Plano de Benefícios: V além da estrutura organizacional composta de Conselho Deliberativo. Conselho fiscal e Diretoria-Executiva. conforme disposto na Lei Complementar federal nü 108. de 2001. o LEGISPREV poderá ler uma estrutura de governança específica por plano de benefícios, bem como poderá criar comitês de assessoramento para. dentre outras, as áreas de investimento, conselho de ética, benefícios e auditoria:
@@ -68,8 +64,6 @@ VII à Assembléia Legislativa do Estado de Roraima incumbe supervisionar e fisc
 Art. 3" fica instituído o Plano de Benefícios de previdência complementar para os Deputados Estaduais e servidores não eletivos da Assembléia Legislativa do Estado de Roraima, em conformidade com o disposto no art. 202 da Constituição federal e nas Leis Complementares federais nos 108 e 109. de 29 de maio de 2001.
 
 Art. 4" O Plano de Benefícios, instituído por esta Lei. será da modalidade contribuição definida e terá por objeto a concessão e a manutenção de benefícios previdenciários mediante contribuições de seus Participantes. Assistidos e Patrocinadora, conforme disciplinado no Regulamento e mediante alíquotas de contribuições ordinárias, facultativas e extraordinárias, definidas no respectivo plano de custeio. /~^^==' c^\_
-
-Praça do Centro Cívico. 202 Centro - PABX (95) -1009-5500 CEP 69 301-380 - Boa Vista - Roraima - Brasil Site www ai rr qov br
 
 ASSEMBLÉIA LEGISLAI! VA DO ESTADO Dl RORAIMA Vi |'.ll '•.... |I
 
@@ -87,8 +81,6 @@ Art. 9" Sem prejuízo do disposto no §3° do art. 1<S da Lei Complementar feder
 
 **Art. 11.** As alíquotas de contribuição para custeio das despesas administrativas serão\_ definidas no plano de custeio.
 
-Praça do Centro Cívico. 202 - Centro - PABX (95) -1009-5500 CF.P 69 301-380 Boa Vista - Roraima Brasil Site www ai rr qov br
-
 ASSLMBLI IA LEGISLAI l\.\ D(' ESL\D<) Dl KOK UMA ii i • Bl.i-lii.: I 1
 
 #### CAPÍTULO IV DAS DISPOSIÇÕES FINAIS
@@ -102,5 +94,3 @@ ASSLMBLI IA LEGISLAI l\.\ D(' ESL\D<) Dl KOK UMA ii i • Bl.i-lii.: I 1
 Palácio Antônio Martins. 14 de fevereiro de 2014.
 
 Deputada AURELINA MEDEIROS Vice-Presiddite da Assembléia Leuislativa do Estado de Roraima
-
-Praça do Centro Cívico. 202 Centro - PABX (95) -1009-5500 CEP 69 301-380 - Boa Vista Roraima - Brasil - Site www ai rr qov br

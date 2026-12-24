@@ -79,8 +79,6 @@ XXVI - Leonardo Morais;
 
 XXVII - Cristina Silva de Araújo Macedo;
 
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA E Roraima
 
 XXVIII - Carime Lima dos Santos;
@@ -142,5 +140,3 @@ LIII - Valdirene Machado Amorim.
 Palácio Antônio Augusto Martins, 09 de junho de 2026.
 
 tadual JORGE EVERTON Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

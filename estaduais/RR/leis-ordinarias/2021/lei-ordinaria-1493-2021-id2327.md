@@ -39,7 +39,7 @@ VII - subsidiar a aquisição de insumos e embalagens;
 
 VIII - incentivar a prática da agricultura orgânica;
 
-IX - incentivar a aplicação de boas práticas agrícolas. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2923460&infra\_sistema... 1/2
+IX - incentivar a aplicação de boas práticas agrícolas.
 
 Parágrato único. Para se atingirem os objetivos previstos neste artigo, poderão ser realizadas parcerias com a iniciativa privada, Governo Federal e Estadual visando à adoção das seguintes medidas, entre outras: 1 - criação de canal de comunicação para troca de informações agrícolas e qualificação do trabalhador rural;
 
@@ -57,4 +57,4 @@ VI - criação de incentivos fiscais para as empresas adquirirem produtos do agr
 
 **Art. 3º** As despesas decorrentes da execução desta Lei ocorrerão por conta das dotações orçamentárias próprias, suplementadas se necessário.
 
-**Art. 4°** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos, 4 de agosto de 2021. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 04/08/2021, às 19:42, conforme Art. 5°, XIII, b®, do Decreto N° 27.971-E/2019. assinatura eletrônica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 2574404 e o código CRC 090A0E9B. 2585760v5 13101.0002919/2021.20 https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2923460&infra\_sistema... 2/2
+**Art. 4°** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos, 4 de agosto de 2021. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 04/08/2021, às 19:42, conforme Art. 5°, XIII, b®, do Decreto N° 27.971-E/2019. assinatura eletrônica 2585760v5 13101.0002919/2021.20

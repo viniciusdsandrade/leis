@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazõnia; Património dos Brasileiros
-
 LEI COMPLEMENTAR N' LqS DE Zâ DE DEZEMBRO DE 2019
 
 Altera dispositivos da Lei Complementar n' 164, de 19 de maio de 2010, que dispõe sobre a Lei Orgânica da Defensoria Pública do Estado de Roraima e dá outras providências.
@@ -36,5 +34,3 @@ Art. 4' Esta Lei entra em vigor na data de sua publicação, com efeitos finance
 Palácio Senador Hélio Campo:!,l2r.8 !2êÍii6Ía© 2019
 
 ANTONIO DENARIUM Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR Brasil cone/Fax:(95)21217930/ 21217932

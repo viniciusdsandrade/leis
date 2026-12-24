@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, Nesta Data, O tu 10 12012 Lera lúcio Sá Gerência Executiva da Registro Rogistro ce Atos Alos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.895 , DE 05 DE OUTUBRO DE 2012
+LEI Nº 9.895, DE 05 DE OUTUBRO DE 2012.
 
 AUTORIA: DEPUTADO TIÃO GOMES
 

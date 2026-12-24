@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEI DELEGADA N° 12 DE 16 DE JANEIRO DE 2003.
 
 Dispõe sobre a definição das Carreiras Típicas de Estado, e dá outras providências.
@@ -56,5 +54,3 @@ XII - Carreira de Analista de Controle Interno.
 Palácio Senador Hélio Campos - RR, 16 de janeiro de 2003.
 
 FRANCISCO PORTELA Governador, do o d Roraima
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima Brasil - CEP 69.301-380 Tais.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 GOVERNO MI ROMPIA Godafido de ~é

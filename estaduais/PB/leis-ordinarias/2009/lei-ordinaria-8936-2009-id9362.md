@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins , (', :f- E-SI,
+LEI Nº 8.936, DE 27 DE OUTUBRO DE 2009.
 
-LEI foi publictlda no DOE, nesta Dalêi
-
--Uji:~~ q g('
-
-LEI N" 8.936 , DE 27 DE OUTUBRO DE 2009 AUTORIA: DEPUTADO JOÃO GONÇALVES
+AUTORIA: DEPUTADO JOÃO GONÇALVES
 
 Reconhece de Utilidade Pública a Associação dos Inativos e Pensionistas E1etricitários da Paraíba (ASIPEP), localizada no Município de João Pessoa, neste Estado.
 

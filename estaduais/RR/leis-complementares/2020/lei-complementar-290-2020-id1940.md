@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-19/03/2020 SEI/GRR - 0090339 - Lei Complementar
-
 =:( :É,Fl:: Estado de Roraima 'Amazâitia: património dos brasileiros"
 
 LEI COMPLEMENTAR N' 290DE 19DE MARÇO DE 2020

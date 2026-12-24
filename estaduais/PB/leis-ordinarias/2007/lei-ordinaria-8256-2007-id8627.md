@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8627"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8627/8627_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.256, de 25 de junho de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
--Certifico. para os devidos t111~. :.\ :.:
-
-LEI foi publicada no DOE, nesta Data , rJt I o6 I o ::r ~6 '3erênc'tá'ÊX8cutiva de Registro de Atr" · ·~·~1~':'?>~ ~~Casa Civi! de G·~~·.:Grnt:íou:
-
-ESTADO DA PARAÍBA
-
-LEI No a. 256 , DE 25 DE JUNHO DE 2007
+LEI Nº 8.256, DE 25 DE JUNHO DE 2007.
 
 Reconhece de Utilidade Pública Estadual a Associação Ministerial Aliança para uma Vida Melhor, no Município de Mari, neste Estado, e dá outras providências.
 

@@ -43,8 +43,6 @@ Art 29, [...]
 
 §2°As atribuições e os requisitos de escolaridade dos cargos de provimento efetivo^stão descritos no anexo H desta Lei.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • BoaVista-RR- Brasil Fone/Fax:0\*\*(95) 21217926/21217930 leandro.bastos - 09/01/201312:34:58 DATLACasa Civil - datI.casacivil.rr@bol.com.br
-
 \*\—-^^-^/Lf\*,!
 
 Art 20. [...] §l°As atribuições e requisitos deprovimento dos cargos em comissão são os constantes no anexo I."
@@ -63,11 +61,7 @@ Art. 4oOs anexos I, II, III, IV, V, VI e VII da Lei Complementar 142, de 29 de d
 
 Palácio Senador Hélio Campos/RR, 23 Nde j aneiro de 2013.
 
-JOSÉ DE jANCHIETA JÚNIOR Governador do Estaüo de Roraima
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • BoaVista-RR - Brasil
-
-leandro.bastos - 09/01/2013 12:34:58 DATLVCasa Civil - datl.casacivil.rr@bol.com.br
+JOSÉ DE jANCHIETA JÚNIOR Governador do Estaüo de Roraima leandro.bastos - 09/01/2013 12:34:58 DATLVCasa Civil - datl.casacivil.rr@bol.com.br
 
 LEI COMPLEMENTARN° 204 DE 23 DE JANEIRO DE 2013.
 
@@ -99,8 +93,6 @@ Praçado Centro Cívico s/n° • CEP: 69.301-380 • BoaVista-RR - Brasil Fone/
 
 DATUCasa Civil - datl.casacivil.rr@bol.com.br
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 ANEXO F
 
 TJ/DCA-1 Secretário Geral 13.841,89 13.841,89 TJ/DCA-2 Secretário 12.303,90 61.519,50 TJ/DCA-3 Coordenador de Núcleo 8.323,73 24.971,19 TJ/DCA-3 Assessor Jurídico I 43 8.323,73 357.920,39 TJ/DCA-3 Gerente de Projetos de TIC 8.323,73 24.971,19 TJ/DCA-4 Presidente de Comissão Permanente 7.084,01 14.168,02 TJ/DCA-4 Diretor de Secretaria 7.084,01 21.252,03 TJ/DCA-5 Assessor Jurídico II 52 6.198,52 322.323,04 TJ/DCA-6 Assessor de Cerimonial 5.844,31 5.844,31 TJ/DCA-6 Assessor de Comunicação Social 5.844,31 5.844,31 TJ/DCA-6 Assessor Estatístico 5.844,31 11.688,62 TJ/DCA-6 Assessor Militar 5.844,31 5.844,31 TJ/DCA-6 Chefe de Divisão 15 5.844,31 87.664,65 TJ/DCA-7 Assessor Especial I 10 5.490,11 54.901,10 TJ/DCA-7 Chefe de Serviços Gerais do Fórum 5.490,11 5.490,11 TJ/DCA-7 Chefe de Gabinete de Desembargador 13 5.490,11 71.371,43 TJ/DCA-8 Chefe de Seção 40 4.781,71 191.268,40 TJ/DCA-8 Coordenador 14 4.781,71 66.943,94 TJ/DCA-9 Assessor Especial II 33 3.896,21 128.574,93 TJ/DCA-10 Chefe de Seção Judiciária 13 3.116,97 40.520,61 TJ/DCA-11 Chefe de Gabinete de Juiz 32 2.656,51 85.008,32 TJ/DCA-11 Chefe de Gabinete Administrativo 11 2.656,51 29.221,61 TJ/DCA-12 Assessor Militar Adjunto 2.302,29 2.302,29 TJ/DCA-12 Membro de Comissão Permanente 2.302,29 13.813,74 Chefe de Segurançae Transporte de 13 2.302,29 29.929,77 TJ/DCA-12 Gabinete
@@ -108,8 +100,6 @@ TJ/DCA-1 Secretário Geral 13.841,89 13.841,89 TJ/DCA-2 Secretário 12.303,90 61
 Praça doCentro Cívico s/n° • CEP: 69.301-380 • BoaVista-RR - Brasil
 
 DATLACasa Civil - datl.casacivil.rr@bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 ANEXO H DESCRIÇÃO DOSCARGOS EFETIVOS NÍVEL SUPERIOR
 
@@ -165,8 +155,6 @@ Praça doCentro Cívico s/n°• CEP:69.301-380 • BoaVista-RR - Brasil
 
 leandro.bastos - 09/01/201312:36:03 DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Atividades relacionas com trabalhos técnicos visando o planejamento, organização e controle de serviços de execução de projetos, fiscalização e vistorias de obras do Poder Judiciário.
 
 1. Estudar a viabilidade técnica; elaborar, fiscalizar e coordenar a execução de projetos e construções, ampliações e/ou reformas de prédios; 2. Executar vistorias técnicas em edificações e outros imóveis destinados ao uso do Poder Judiciário; 3. Fiscalizar o cumprimento dos contratos administrativos, em seus aspectos técnicos, firmados pela instituição na área de engenharia civil; 4. Inspecionar a execução dos serviços técnicos e das obras do Poder Judiciário, apresentando relatórios sobre o andamento dos mesmos; 5. Emitir parecerestécnicos sobre projetos, obras e serviços, no âmbito da engenharia civil; 6. Realizar inspeções nas estruturas prediais do Poder Judiciário; 7. Executar atividades correlatas. REQUISITOS: Diploma, devidamente registrado, de conclusão de curso de graduação de nível superior em Engenharia Civil, emitido por instituição oficial de ensino reconhecida pelo MEC, e registro no órgão de classe correspondente. LOTAÇÃO: Secretarias, Divisões, Núcleos, Comissões e Seções.
@@ -178,8 +166,6 @@ descrS^l^^ visando o planejamento, organização e controle na elaboração de p
 Praçado CentroCívicos/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil
 
 leandro.bastos - 09/01/201312:36:03 DATLACasa Civil - datl.casacivil.rr@bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Planejar^ coordenar, supervisionar e executar atividades cartorárias.
 
@@ -193,8 +179,6 @@ Praça doCentro Cívico s/n° • CEP: 69.301-380 • BoaVista-RR - Brasil Fone/
 
 DATlACasa Civil - datLcasacivil.rr@bol.com.br
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Fazer cumprir as ordens da Justiça de Ia e 2a Instâncias da capital e do interior.
 
 1. Cumprir, na forma da lei, citações, ultimações, prisões, penhoras, buscas, apreensões e outras diligências próprias do seu ofício, certificando no mandado o ocorrido; 2. Estar presente às audiências e sessões do Tribunal do Júri, apregoando as partes; 3. Lavrar certidões por fé; 4. Executar atividades correlatas; 5. Realizar hasta pública referente a processos judiciais e administrativos sob sua responsabilidade. REQUISITOS: Diploma, devidamente registrado, de conclusão de curso de graduação de nível superiorem Direito, emitido por instituição oficial de ensino reconhecida pelo MEC. LOTAÇÃO: Secretaria da Câmara Única, da Corregedoria Geral de Justiça e do Tribunal Pleno, Varas Cíveis e Criminais, Juizados Especiais, Vara da Infância e da Juventude, Vara da Justiça Itirierante, Juizado Especializado de Violência Doméstica e Familiar contra a Mulher, Turma Recursal, Central de Mandados, Comarcas do interior, Cartório Distribuidor ou Central de Atendimento, Conciliação e Distribuição dos Juizados Especiais.
@@ -207,13 +191,9 @@ Praça doCentro Cívico s/n° • CEP: 69.301-380 • BoaVista-RR-Brasil
 
 DATLVCasa Civil - datl.casacivil.rr@bol.com.br
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Assessorar a Justiça na área da Infância e da Juventude e de Execução Penal, em assuntos da áreacível e sócio-educativa, no diagnóstico, avaliação e execução de ações relacionadas com o comportamento humano e a dinâmica da personalidade e, ainda, prestar esclarecimentos dos aspectos técnicos da psicologia.
 
 1. Realizar aconselhamento psicológico, orientação e encaminhamento de indivíduos ou de grupo familiar, tendo em vista a garantia de seus direitos, sob imediata subordinação à autoridade judiciária, assegurada a livre manifestação do ponto de vista técnico, visando o fiel cumprimento do Estatuto da Criança e do Adolescente; 2. Realizar atendimento psicológico, com avaliação de características da personalidade de crianças, adolescentes e suas famílias - vitimados, abandonados, em conflito com a lei, institucionalizados ou não - através de aplicação de métodos e técnicas psicológicas ou de psicometria, com elaboração de pareceres técnicos ou laudos periciais em conexão com os processos jurídicos, subsidiando o Juiz na tomada de decisão; 3. Participar de audiências para prestar esclarecimentos de aspectos técnicos em psicologia, assessorando a autoridade judiciária; 4. Atuar como mediador em conflito existente entre as partes envolvidas no processo judicial; 5. Planejar, coordenar, executar e avaliar pesquisas e projetos que visem à construção e ampliação do conhecimento psicológico aplicado ao campo do direito, bem como, à preservação da saúde mental - no quese refere às crianças e adolescentes sob custódia da Justiça da Infância; 6. Fiscalizar a execução administrativa das Medidas Sócio-Educativas, através de inspeção in loco e pesquisas documentais; 7. Desenvolver trabalhos de aconselhamento, orientação e encaminhamento de servidores, assessorando as atividades da Corregedoria Geral de Justiça e da Secretaria de Desenvolvimento e Gestão de Pessoas; 8. Executar atividades correlatas. REQUISITOS: Diploma, devidamente registrado, de conclusão de curso de graduação de nível superior em Psicologia, emitido por instituição oficial de ensino reconhecida pelo MEC e registro no órgão de classe correspondente. LOTAÇÃO: Divisão Interprofissional de Acompanhamento de Penas e Medidas Alternativas, Comarcas do interior, Vara da Infância e da Juventude, Varas de Família, Vara da Justiça Itinerante, Juizado Especializado de Violência Doméstica e Familiar contra a Mulher e Secretaria de Desenvolvimento e Gestão de Pessoas.
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
 
 DATL\Casa Civil - datl.casacivil.rr@bol.com.br
 
@@ -231,8 +211,6 @@ DESCRIÇÃO SUMARIA DAS ATIVIDADES: executar atividades de nível médio relacio
 
 1. Atender ao público interno e externo, prestando informações sobre os autos;
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil
-
 DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
 2. Auxiliar nas audiências; 3. Supervisionare executar atividades de protocolo e arquivo de documentos em seu local de trabalho; 4. Elaborar e digitar pautas de publicação, entre outras atividades administrativas e cartorárias de mesma natureza e grau de complexidade que lhe forem cometidas; 5. Receber, expedir e controlar correspondências, processos e expedientes, preenchendo guias e outros documentos cartorários; 6. Elaborar certidões e relatórios; 7. Manter a seqüência e o controle de documentos; 8. Proceder à movimentação de processos internos, conforme determinação; 9. Executar atividades correlatas. REQUISITOS: Certificado de conclusão do ensino médio. LOTAÇÃO: Todas as unidades administrativas ejudiciárias do Poder Judiciário Estadual.
@@ -245,11 +223,7 @@ DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Promover a execução das leis referente à
 
 1. Efetuar diligências relativas aos beneficiários, reeducandos e seus familiares com o objetivo de auxiliar no acompanhamento e monitoramento das penas restritivas de direitos e medidas alternativas; 2. Realizar atividades de fiscalização junto aos beneficiários e reeducandos nos respectivos locais de cumprimento das penas restritivas de direitos e medidas alternativas; 3. Elaborar relatórios de fiscalização; 4. Executar atividades correlatas. REQUISITOS: Certificado de conclusão do ensino médio. LOTAÇÃO: Divisão Interprofissional de Acompanhamento dePenas e Medidas Alternativas^ Comarcas do interior
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR-Brasil
-
 DATLACasa Civil - datl.casacivil.rr@bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 NÍVEL FUNDAMENTAL
 
@@ -261,8 +235,6 @@ DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Dirigir veículos do Poder Judiciário.
 
 1. Dirigir veículos atendendo à necessidade do transporte dos membros do Tribunal de Justiça, juizes e servidores em serviço, bem como, de material de trabalho; 2. Manter o veículo que esteja sob sua responsabilidade em perfeito estado de conservação e limpeza, mantendo-o convenientemente abastecido, bem como, informar ao setor competente sobre dados de consumo de combustíveis e lubrificantes do veículo, comunicando-lhe a ocorrência de fatos e avarias; 3. Executar atividades correlatas. REQUISITOS: Certificado de conclusão do ensino fundamental. Carteira Nacional de Habilitação, Categoria "A e D ou superior". LOTAÇÃO: Seção de Transporte, Diretorias dos Fóruns, Vara da Infância e da Juventude, Juizado Especializado de Violência Doméstica e Familiar contra a Mulher, Vara da Justiça Itinerante Ç\ Comarcas do interior.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 leandro.bastos - 09/01/201312:36:03 DATIACasa Civil - datl.casacivil.rr@bol.com.br
 
 ANEXO I DESCRIÇÃO DOS CARGOS COMISSIONADOS
@@ -273,11 +245,7 @@ DESCRIÇÃO SUMARIA DAS ATIVIDADES: Supervisionar, coordenar e dirigir todas as 
 
 DESCRIÇÃO SUMARIA DAS ATIVIDADES: Coordenar as atividades de Gestão de Pessoal do Tribunal de Justiça do Estado de Roraima. DESCRIÇÃO DASTAREFAS: 1. Coordenar e supervisionar as atividades das Divisões e Seções subordinadas à Secretaria, assessorar a Secretaria Geral do Tribunal de Justiça do Estado de Roraima, em assuntos relacionados à sua pasta; 2. Deliberar quanto a pedidos de férias, licenças, afastamentos, folgas compensatórias, auxílio natalidade e horário especial ao servidor estudante; 3. Controlar folhas de pagamento,consignações, convênios, contratos e encargos; 4. Controlar a emissão anual da RAIS, DIRF e comprovante de rendimentos; 5. Controlar mensalmente a emissão das relações de contribuição previdenciária; 6. Coordenar a organização dos registros e assentamentos funcionais dos magistrados e servidores, ativos, inativos e pensionistas; 7. Coordenar as atividades de posse como: cadastramento de funcionários, confecção de crachás e identidades funcionais, bem como encaminhar informações ao Tribunal de Contas do Estado de Roraima sobre atos de admissão; 8. Controlar o treinamento e aperfeiçoamento de pessoal, observando as respectivas prioridades e as normas específicas; 9. Acompanhar o quadro de servidores efetivos, comissionados, cedidos, estagiários, ativos, inativos e pensionistas, quanto à substituição, remoção, averbação de tempo de serviço; 10. Coordenar a publicação de atos, portarias de nomeação, exoneração, designação, dispensa, lotação, remoção e outros; 11. Organizar, anualmente, o Quadro de Antigüidade e Tempo de Serviço dos Magistrados; 12. Executar outras atividades correlatas. REQUISITOS: Certificado de nível superior em Administração, Ciências Contábeis, Direií
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 DATLACasa Civil - datl.casacivil.rr@bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 Psicologia ou Gestão Pública, expedido por instituição de ensino reconhecida pelo MEC. LOTAÇÃO: Secretaria de Desenvolvimento e Gestão de Pessoas. VINCULAÇÃO ADMINISTRATIVA: Secretaria Geral.
 
@@ -289,8 +257,6 @@ DESCRIÇÃOSUMÁRIA DAS ATT^AJ)E^?l^ar,orgamzàr9 orientar econtrolar as atiyida
 
 1. Prover todas as unidades do Poder Judiciário de materiais permanentes e de consumo necessários ao seu funcionamento; 2. Acompanhar a execução de projetos de construção, adaptação ou ampliação dos imóveis do Poder Judiciário; 3. Garantir a prestação dos serviços essenciais básicos de infraestrutura (limpeza e conservação dos edifícios, fornecimento de energia, água e serviço de telefonia, serviço de correspondência e transporte) na Ia e 2a Instâncias; 4. Promover a manutenção preventivae corretivade todos edifíciosutilizados pelo Poder Judiciário; 5. Coordenar as atividades das Divisões sob sua responsabilidade; 6. Assessorar a direção superior do Poder Judiciário em assuntos relacionados à sua pasta; e 7. Executar outras atividades correlatas. REQUISITOS: Certificado de nível superior em Administração, Ciências Contábeis, Direito, Engenharia ou Gestão Pública, expedido por instituição oficial de ensino reconhecida pelo MEC ou nós- graduação em área afim. LOTAÇÃO: Secretaria de Infraestrutura e Logística. VINCULAÇÃO ADMINISTRATIVA: Secretaria Geral.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 DATlACasa Civil-datl.casacivil.rr@bol.com.br
 
 DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Coordenar, orientar e controlar as atividades na área de planejamento e finanças do Poder Judiciário, bem como consolidar as diretrizes da programação orçamentária e financeira.
@@ -300,8 +266,6 @@ DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Coordenar, orientar e controlar as atividad
 DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Plan^arTliderar, organizar e coordenar projetos de tecnologia da informação, relevantes ao exercício das atividades do Poder Judiciário do Estado de Roraima.
 
 1. Planejar e coordenar projetos de modernização administrativa, através do processamento eletrônico de informações; 2. Coordenar a aquisição de recursos tecnológicos, regulando os investimentos aos legítimos objetivos do Poder Judiciário do Estado de Roraima; 3. Estabelecer as diretrizes da Secretaria, orientando e acompanhando o cumprimento destas; 4. Coordenar as atividades relativas ao processo de informatização do Poder Judiciário do Estado de Roraima; 5. Assessorar a direção superior do Tribunal de Justiça do Estado de Roraima em assuntos relacionados à sua pasta; 6. Executar outras atividades correlatas. REQUISITOS: Certificado de nível superior na área de Informática, Direito, Administração ou Ge Pública, expedido por instituição oficial de ensino reconhecida pelo MEC. LOTAÇÃO: Secretaria de Tecnologia da Informação. VINCULAÇÃO ADMINISTRATIVA: Secretaria Geral.
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
 
 leandro.bastos-09/01/2013 12:36:03 DATIACasa Civil - datl.casacivil.rr@bol.com.br
 
@@ -327,8 +291,6 @@ DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Prestar assessoria jurídica, pesquisando a
 
 1. Fazer pesquisas para fundamentar a elaboração de Projetos de Lei, regulamentos e outros atos da Administração de interesse do Poder Judiciário do Estado de Roraima; 2. Acompanhar a tramitação dos Projetos de Lei de interesse do Poder Judiciário do Estado ae Roraima, examinando os problemas suscitados nas discussões, sugerindo as providências cabíveis; 3. Colher elementos informativos e referenciais paraas atividades administrativas e judiciárias; 4. Incumbir-se do exame de assuntos de caráter jurídico, administrativo e econômico-financeiro de interesse da Administração, bem como, emitir parecer nos processos que lhe forem submetidos à apreciação, quando for o caso, para as providências cabíveis;
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR-Brasil
-
 leandro.bastos - 09/01/201312:36:03 DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
 5. Colaborar na elaboração da proposta orçamentária de relatórios gerais e específicos das atividades do Tribunal de Justiça e de seus dirigentes, fornecendo as informações solicitadas e orientando a coleta de dados; 6. Elaborar minutas de contratos, convênios e outros atos do interesse da Administração, quando solicitado; 7. Analisar, rever e emitir parecer, quando for o caso, sobre contratos e convênios celebrados pelo Tribunal de Justiça; 8. Emitir parecer sobre requisitórios, na forma prevista no Regimento Interno; 9. Prestar assessoramento em sindicância ou processos disciplinares contra magistrado ou serventuário e proceder à correiçâo em serventia do foro extrajudicial, quando designado; 10. Executar outras atividades correlatas. REQUISITOS: Certificado de conclusão de curso de graduação de nível superior em Direito, emitido por instituição oficial de ensino reconhecida pelo MEC. LOTAÇÃO: Presidência, Vice-Presidência, Corregedoria Geral de Justiça e Gabinete de Desembargadores. VINCULAÇÃO ADMINISTRATIVA: Presidência, Vice-Presidência, Corregedoria Geral de Justiça e Gabinete dos Desembargadores.
@@ -340,8 +302,6 @@ DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Gerenciar, organizar, fiscalizar e dar supo
 DESCRIÇÃO SUMARIA DAS ATIVIDADES: Dirigir e coordenar os trabalhos da Cómis Permanente de Licitação.
 
 1. Presidir as reuniões da Comissão Permanente de Licitação;
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
 
 DATIACasa Civil - datl.casacivil.rr@bol.com.br
 
@@ -405,8 +365,6 @@ DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Coordenar as atividades de segurança físi
 
 1. Planejar, organizar e implementar o esquema de segurança física das instalações do Tribunal de Justiça e demais órgãos subordinados, inclusive da residência dos desembargadores, bem como, proporcionar segurança pessoal ao Presidente, aos magistrados e aos visitantes; 2. Estabelecer relações do Presidente do Tribunal de Justiça com as autoridades militares e policiais; 3. Receber e encaminhar ao Presidente do Tribunal de Justiça toda documentação oriunda da Polícia Militar, Forças Armadas, Superintendência daPolícia Federal e órgãos vinculados ao Gabinete MílitaK. 4. Planejar ecoordenar medidas de prevenção ecombate a incêndio nos prédios do Poder Judiciárict \ 5. Planejar ecoordenar o sistema de segurança da Justiça Especial Volante; 1/ 6. Desincumbir-se da representação militar do Presidente do Tribunal de Justiça; A
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 DATIACasa Civil-datl.casacivil.rr@boI.com.br
 
 7. Planejar e coordenar a execução dos programas de instrução, qualificação e treinamento dos policiais militares integrantes de seu contingente; 8. Expedir, receber e arquivar documentos de sua alçada; e 9. Executar outras atividades correlatas. REQUISITOS: Oficial da Polícia Militar com certificado de nível superior expedido por instituição oficial de ensino reconhecida pelo MEC. LOTAÇÃO: Assessoria Militar. VINCULAÇÃO ADMINISTRATIVA: Presidência.
@@ -417,13 +375,7 @@ DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Coordenar as atividades relativas aos conv�
 
 DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Acompanhar os programas de treinamento, estabilidade e desenvolvimento do pessoal, além de implantar programas de segurança e qualidade de vida no trabalho aos servidores e magistrados do Poder Judiciário do Estado de Roraima, bem como assessorar o Secretário de Desenvolvimento e Gestão de Pessoas nos assuntos relacionados à sua área.
 
-1. Coordenar as atividades das seções vinculadas à Divisão; 2. Assessorar o Secretário de Desenvolvimento e Gestão de Pessoas em assuntos relacionados à sua pasta; 3. Acompanharas atividades de admissão de magistradose servidores; 4. Acompanhar os procedimentos adotados quanto à homologação de estágio probatório e desenvolvimento na carreira dos servidores; 5. Elaborar minutas de projetos de lei, resoluções, portarias e atos referentes à gestão de pessoas; 6. Implementar programas de segurança e qualidade de vida no trabalho; 7. Coordenar programas motivacionais; 8. Mensurar o clima organizacional do TJRR; 9. Desempenhar atividades correlatas. REQUISITOS: Certificado de nível superior em Administração, Direito, Gestão Pública, Pedagogia ou
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
-leandro.bastos - 09/01/201312:36:03 DATLACasa Civil - datl.casacivil.rr@bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros'
+1. Coordenar as atividades das seções vinculadas à Divisão; 2. Assessorar o Secretário de Desenvolvimento e Gestão de Pessoas em assuntos relacionados à sua pasta; 3. Acompanharas atividades de admissão de magistradose servidores; 4. Acompanhar os procedimentos adotados quanto à homologação de estágio probatório e desenvolvimento na carreira dos servidores; 5. Elaborar minutas de projetos de lei, resoluções, portarias e atos referentes à gestão de pessoas; 6. Implementar programas de segurança e qualidade de vida no trabalho; 7. Coordenar programas motivacionais; 8. Mensurar o clima organizacional do TJRR; 9. Desempenhar atividades correlatas. REQUISITOS: Certificado de nível superior em Administração, Direito, Gestão Pública, Pedagogia ou leandro.bastos - 09/01/201312:36:03 DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
 Psicologia, expedido por instituição oficial de ensino reconhecida pelo MEC. LOTAÇÃO: Divisão de Desenvolvimento de Pessoal. VINCULAÇÃO ADMINISTRATIVA: Secretaria de Desenvolvimento e Gestão de Pessoas.
 
@@ -434,8 +386,6 @@ DESCRIÇÃO SUMARIA DAS ATIVIDADES: Coordenar as atividades relativas aos regist
 DESCRIÇÃO SUMARIA DAS ATIVIDADES: Planejar e coordenar as ações voltadas para a captação, preservação organização disseminação e disponibilização da informação e dos documentos produzidos no âmbito do poder judiciário para subsidiar as atividades relacionadas à prestação jurisdicional.
 
 1. Assessorar a Secretária de gestão Administrativanos assuntos relacionados à sua área; 2. Planejar, coordenar e supervisionar as atividades das Seções a ela subordinadas; 3. Gerir as atividades relacionadas à gestão dos acervos arquivísticos, bibliográficos e jurisprudenciais; 4. Gerenciar o cumprimento de contratos e convênios celebrados com bancos de dados e revistas jurídicas especializadas que visem ao fornecimento de material a compor o acervo de jurisprudências do Poder Judiciário do Estado de Roraima; 5. Supervisionar ações que conduzam à institucionalização e implementação efetiva de instrumentos de apoio ao gerenciamento arquivístico de documentos, físicos, digitais e/ou eletrônicos. 6. Supervisionar o processode digitalização dos documentos, processos administrativos e judiciais; 7. Supervisionar a disponibilização dos atos normativos do Poder Judiciário imediatamente após a sua publicação. 8. Interagircom a Secretaria de Tecnologia de Informação para desenvolver ferramentas tecnológic
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil
 
 DATlACasa Civil - datl.casacivil.rr@bol.com.br
 
@@ -449,8 +399,6 @@ DESCRIÇÃO SUMARIA DAS ATIVIDADES: Planejar, organizar, orientar e controlar as
 
 1. Planejar,coordenar e supervisionar as atividades das Seções a ela subordinadas; 2. Coordenar a elaboração de todos os Projetos Executivos para subsidiar os procedimentos de execução de obras e serviços de engenharia; 3. Acompanhar a instrução de todos os procedimentos inerentesa obras de engenharia; 4. Elaborar demonstrativos de acompanhamento de todas as ações administrativas da gestão inerentes a obras de engenharia; 5. Auxiliar a Comissão Permanente de Licitação quando solicitado. 6. Atuar como gestor de todos os projetos que envolvam serviços e obras de engenharia; 7. Supervisionar a manutenção (preventiva e corretiva) das instalações físicas de todos os edifícios utilizados pelo Poder Judiciário; 8. Compor a Comissão de Planejamento de Obras.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
 9. Executar outras atividades correlatas. REQUISITOS: Certificado de nível superior em Arquitetura, Engenharia Civil ou Engenharia Elétrica, expedido por instituição oficial de ensino reconhecida pelo MEC. LOTAÇÃO: Divisão de Arquitetura e Engenharia. VINCULAÇÃO ADMINISTRATIVA: Secretaria de Infraestrutura e Logística.
@@ -462,8 +410,6 @@ DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Planejar, organizar, orientar e controlar a
 DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Planejar, organizar, orientar e controlar as atividades inerentes à gestão dos bens móveis, imóveis e material de consumo do Poder Judiciário e assessorar o Secretário de Infraestrutura e Logística nos assuntos relacionados à sua área.
 
 1. Planejar, coordenar e supervisionar as atividades das Seções a ela subordinadas; 2. Supervisionar atendimento das necessidades de materiais permanentes e de consumo de todas as unidades do Poder Judiciário; 3. Emitir relatórios mensais compilados sobre a movimentação de bens móveis, imóveise materiais de consumo ocorrida; 4. Subsidiar a programação de compras desenvolvida pela Secretaria de Gestão Administrativa; 5. Controlar e fiscalizar os contratos relativos aos serviços de manutenção preventiva de materiais permanentes (exceto os equipamentos da área de informática), atestando os respectivos serviços pf efeito de pagamento; 6. Presidir a Comissão de Recebimento e Avaliação de Materiais;
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil
 
 DATIACasa Civil - datI.casacivil.rr@boI.com.br
 
@@ -477,8 +423,6 @@ DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Acompanhar e coordenar o processamento dos 
 
 1. Acompanhar e analisar os registros das operações da execução orçamentária, financeira, patrimonial e operacional, mantendo controle metódico e registro cronológico, sistemático e individualizado, de modo a demonstrar os resultados da gestão, por meio de balancetes mensais e balanço anual; 2. Verificar a exata observância dos limites das cotas orçamentárias atribuídas ao Tribunal de Justiça do Estado de Roraima e do Fundo Especial do Poder Judiciário do Estado de Roraima, dentro do sistema que for instituído para esse fim. r\ 3. Conferir, em conjunto com a Divisão de Finanças, e encaminhar os processos para liquidação\e) posterior pagamento, mediante documentação exigida pela legislação econtratos/convênios. ^/
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 DATIACasa Civil - datl.casacivil.rr@bol.com.br
 
 4. Evidenciar, perante a Fazenda Pública, da situação de todos quantos, de qualquer modo, arrecadem receitas, efetuemdespesas, administrem ou guardem bens a ela pertencentes ou confiados. 5. Acompanhare analisar as liquidações das despesas e receitas efetuadas; 6. Acompanhar criteriosamente a composiçãopatrimonial; 7. Levantaros balanços gerais, a análise e a interpretação dos resultados econômicos e financeiros; 8. Elaborar mensalmente relatórios gerenciais; 9. Elaborar Relatório de Gestão Fiscal - RGR, e Relatório Resumido de Execução Orçamentária - RREO; 10. Elaborar anualmente a prestação de contasdo Tribunal de Justiça do Estado de Roraimae do Fundo Especial do PoderJudiciário do Estado de Roraima, dentro dos prazos estabelecidos; 11. Exigir, dentro do prazo de 60 (sessenta dias), contados do encerramento do exercício, as tomadas de contas dos ordenadores, agentes recebedores ou pagadores; 12. Executar outras atividades correlatas. REQUISITOS: Certificado de nível superiorem Ciências Contábeis, emitido por instituição oficial de ensino reconhecida pelo MEC, devidamente registrado no Conselho de Classe correspondente. LOTAÇÃO: Divisão de Contabilidade. VINCULAÇÃO ADMINISTRATIVA: Secretaria de Orçamento e Finanças.
@@ -488,8 +432,6 @@ DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Coordenar, orientar e controlar as atividad
 1. Acompanhar o fluxo de caixa do Poder Judiciário e do Fundo Especial do Poder Judiciário - FUNDEJURR; 2. Manter o registro atualizado das contasbancárias do PoderJudiciário do Estado de Roraima; 3. Conferir, em conjunto com a Divisão de Contabilidade, e encaminhar os processos para liquidação e posteriorpagamento, mediante documentação exigida pela Legislaçãoe Contratos; 4. Conferir a movimentação financeira diária, enviando-a a Divisão de Contabilidade, para a escrituração necessária; 5. Coordenar a elaboração dos relatórios de Gestão Fiscal e do Relatório Resumido da Execução Orçamentária, e as Prestações de Contasdo PoderJudiciário e do Fundo Especial do Poder Judiciário - FUNDEJURR; 6. Coordenar as atividades das Seções sob sua responsabilidade; 7. Assessorar o Secretário de Orçamento e Finanças em assuntos relacionados à sua pasta; 8. Executar outras atividades correlatas. REQUISITOS: Certificado de nível superior em Administração, Ciências Contábeis, Direito, Economia ou Gestão Pública, expedido por instituição oficial de ensino reconhecida pelo MEC. LOTAÇÃO: Divisão de Finanças. VINCULAÇÃO ADMINISTRATIVA: Secretaria de Orçamento e Finanças.
 
 DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Analisar, definir e implementar projetos que promovam a conectividade e comunicação de dados em todas as instâncias do Poder Judiciário do Estado de Roraima e assessorar o Secretário de Tecnologia de Informação nos assuntos relacionados^à sua área.
-
-Praça do Centro Cívico s/n° ♦ CEP: 69.301-380 • Boa Vista-RR - Brasil
 
 DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
@@ -503,8 +445,6 @@ DESCRIÇÃO SUMÁRIA DAS ín\TO^ES: Planejar, coordenar e executar atividades qu
 
 1. Acompanhar a performance e disponibilidade dos equipamentos de Informática;
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 DATL\Casa Civil - datl.casacivil.rr@bol.com.br
 
 2. Promover, periodicamente, procedimentos de manutenção preventiva e, quando necessário, de manutenção corretiva nos equipamentos do parque computacional do Poder Judiciário do Estado de Roraima; 3. Planejar procedimentos de instalação de programas aplicativos nos microcomputadores adquiridos, para disponibilização aos usuários; 4. Organizar e manter manuais técnicos de equipamentos, periféricos e de softwares; 5. Controlar e disciplinar a boa utilização de microcomputadores e softwares, visando à conservação, segurança e legalidade do uso; 6. Coordenar as atividades das seções subordinadas; 7. Assessorar a Secretaria de Tecnologia da Informação em assuntos relacionados à sua pasta; 8. Executar outras atividades correlatas. REQUISITOS: Certificado de nível superiorna área de Informática, expedido por instituiçãooficial de ensino reconhecida pelo MEC. LOTAÇÃO: Divisão de Suporte e Manutenção. VINCULAÇÃO ADMINISTRATIVA: Secretaria deTecnologia da Informação.
@@ -514,8 +454,6 @@ DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Analisar, sugerir e coordenar os processos 
 1. Gerir as atividades relativas a projeto de modernização do uso de recursos de TIC, observando as diretrizes da Secretaria de Tecnologia da Informação; 2. Identificar, levantar e propor procedimentos e soluções para melhorar a eficiência do uso dos recursos e de governança de TIC; 3. Propor atos normativos e ações complementares aos projetos de TIC e de governança que visem consubstanciar a viabilidade operacional dos mesmos; 4. Coordenar as atividades das seções subordinadas; 5. Assessorar a Secretariade Tecnologiada Informação em assuntosrelacionadosà sua pasta; 6. Executar outras atividades correlatas. REQUISITOS: Certificado de nível superior na áreade Informática, expedido por instituição oficial de ensino reconhecida pelo MEC. LOTAÇÃO: Divisão de Modernização e Governança deTIC. VINCULAÇÃO ADMINISTRATIVA: Secretaria deTecnologia da Informação.
 
 DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Prestar assessoramento à Presidência, Vice- Presidência, Corregedoria e Gabinete dos Desembargadores nas áreas técnicae administrativa. DESCRIÇÃODAS TAREFAS: 1. Prestar assessoramento direto ao Presidente, Vice-Presidente, Corregedor e aos Desembargadores, K elaborando pareceres, pesquisas, estudos eexecutando trabalhos que lhe forem solicitados, de natur^zaxV técnica e administrativa; \ \\* \ 2. Acompanhar os programas executados pelo Poder Judiciário do Estado de Roraima; j^/ \ 3. Executar outras atividades correlatas.
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
 
 DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
@@ -533,8 +471,6 @@ DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Coordenar as atividades relativas à elabor
 
 1. Elaborar, emitir e controlar as folhas de pagamento mensal, de férias (antecipação salarial), indenização, de gratificação natalina e suplementares;
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 leandro.bastos-09/01/2013 12:36:03 DATLACasa Civil - datl.casacivil.rr@boI.com.br
 
 2. Elaborar a DIRF, GFIP, IPER, PRESSEM e outros relatórios de Institutos de Previdência para encaminhar aos órgãos competentes; 3. Elaborar mensalmente os comprovantes de rendimentos das respectivas folhas de pagamento, bem como o envio aos servidores e magistrados inativos; 4. Encaminhar as informações das folhas de pagamento ao Tribunal de Contas do Estado de Roraima; 5. Elaborar e emitir a Cédula-C dos servidores e magistrados; 6. Efetuar o controle das consignações facultativas e compulsórias; 7. Prestar sempre que solicitado informações ao Tribunal de Contas Estadual e aos demais órgãos de controle; 8. Controlar o teto remuneratório dos servidores e magistrados; 9. Elaborar certidões e declarações quanto à remuneração, a incidência de pensão alimentícia, o quantitativo de dependentes para fins de Imposto de Renda e relativa a descontos. 10. Executar outras atividades. REQUISITOS: Certificado de nível superior em Administração, Ciências Contábeis, Direito, Economia ou Gestão Pública, expedido por instituição oficial de ensino reconhecida pelo MEC. LOTAÇÃO: Seção de Administração de Folha de Pagamento. VINCULAÇÃO ADMINISTRATIVA: Divisão de Cálculos e Pagamentos.
@@ -544,8 +480,6 @@ DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Coordenar as atividades relativas à elabor
 1. Analisar e elaborar os demonstrativos de cálculos referentes aos subsídios, vencimentos, auxílios, gratificações e indenizaçõesinerentes aos magistrados e servidores; 2. Analisar e elaborar demonstrativos de cálculos necessários ao planejamento financeiro e orçamentário; 3. Analisar e elaborar os demonstrativos de cálculos de diárias, bem como emitir os respectivos relatórios; 4. Analisar e elaborar os demonstrativos de cálculos das diferenças de substituições e vencimentos de cargo comissionado; 5. Analisar e elaborar os demonstrativos de cálculos de serviço extraordinário, verbas indenizatórias, ajuda de custo, gratificação de produtividade, anuênios, atualização de quintos e diferença do adicional de férias; 6. Executar outras atividades correlatas. REQUISITOS: Certificado de mvel superiorem Administração, Ciências Contábeis, Economia, Gestão Financeira, Gestão Pública ou Matemática, expedido por instituição oficial de ensino reconhecida pelo MEC. LOTAÇÃO: Seção de Demonstrativos de Cálculos. VINCULAÇÃO ADMINISTRATIVA: Divisão de Cálculos e Pagamentos.
 
 DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Coordenar e acompanhar os contratos, convênios acordos, cuja fiscalização lhe for atribuída.
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
 
 DATIACasa Civil - datl.casacivil.rr@bol.com.br
 
@@ -559,11 +493,7 @@ DESCJU<^ eControlar as licenças eafastamentos de servidores e magistrados do Po
 
 1. Acompanhar e controlar a programação deférias e derecesso dos magistrados e servidores; 2. Acompanhar e atualizar o Quadro de Magistrados quanto às férias, recesso, licenças e substituições; 3. Emitir certidões referentes às férias e recessos de magistrados e servidores; 4. Instruir procedimentos administrativos relativos a férias, recesso, folga compensatória, licenças para tratamento de saúde, falecimento, paternidade, doação de sangue, à gestante, à adotante, por motivo de doença em pessoa da família, por motivo de afastamento do cônjuge ou companheiro, para o serviço militar, para atividade política, para tratar de interesses particulares, para desempenho de man^ classista e afastamento para exercício de mandato eletivo; 5. Executar outras atividades correlatas. REQUISITOS: Certificado de conclusão de ensino médio. LOTAÇÃO: Seção de Licenças e Afastamentos. VINCULAÇÃO ADMINISTRATIVA: Divisão de Gestão de Pessoal.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 ♦ Boa Vista-RR- Brasil
-
 DATLACasa Civil - datl.casacivil.rr@bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 DESCRIÇÃO SUMARIA DAS ATIVIDADES: Controlar o quadro de magistrados e servidores do Poder Judiciário do Estado de Roraima.
 
@@ -603,11 +533,7 @@ DESCRIÇÃO^UMÁRIA DAS^ ATI\WADES: Gerir o acervo arquivístico gerado no âmbi
 
 1. Planejamento, orientação e direção das atividades de identificação das espécies documentais e participação no planejamento de novos documentos; 2. Definir, implementar, acompanhar e controlar programas, projetos e ações que visem à normatização e à racionalização de procedimentos, sistemas e instrumentos, para análise, classificação, organização, arquivamento, retenção, transferênciaou eliminação de documentos; 3. Coordenar os trabalhos de pesquisa cientificaou técnico-administrativa; 4. Planejamento, organização e direção de serviços de conservação e preservação do acervo arquivístico; 5. Planejamento da automação aplicada aos arquivos; 6. Avaliação e seleção de documentos para fins de preservação; 7. Elaboração de pareceres e trabalhos de complexidade sobre assuntos arquivísticos; 8. Desenvolvimento de estudos sobre documentos culturalmente importantes; 9. Planejamento quanto ao tratamento técnico dos documentos; 10. Executar outras atividades correlatas. REQUISITOS: Certificado de conclusão de nível superior em Administração, Arquivologia, Direito, Gestão Pública, História, Economia ou Biblioteconomia, expedido por instituição oficial de ensino reconhecido pelo MEC. LOTAÇÃO: Seção de Arquivo. VINCULAÇÃO ADMINISTRATIVA: Divisão de Gestão do Conhecimento.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 DATLACasa Civil - datl.casacivil.rr@bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Acompanhar todos os procedimentos de compras formalizados pelo Poder Judiciário mediante cotação de preços, a distribuição de notas de empenho aos fornecedores e acompanhamento da vigência/saldo das aquisições mediante o sistema de Registro de Preços.
 
@@ -617,11 +543,7 @@ DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Supervisionar a fiscalização da execuçã
 
 1. Redigir contrato em 04 (quatro) vias, conforme minuta pré-aprovada e colher assinaturas no contrato; 2. Proceder o encaminhamento de cada via do contrato após assinatura; 3. Manter arquivo atualizado e individualizado de cada contrato contendo: Projeto Básico eventuais Termos Aditivos e de Apostilamento, além das cópias de notas de empenho emitidas, extratos de publicação e demais documentos pertinentes ao acompanhamento; 4. Manter controle atualizado dos Relatórios de Acompanhamento de Contrato (RACs), em ordem cronológica, observando seas despesas executadas estão deacordo com as cláusulas contratuais. 5. Distribuir as notas de empenho referentes à aquisição de bens e serviços (exceto as provenientes de serviçomediante contrato) aos respectivos fornecedores. 6. Supervisionar o controle do cumprimento do prazo de entrega dos materiais e/ou conclusão serviços; 7. Instruir procedimentos administrativos quanto à alteração, prorrogação ou rescisão contratual; 8. Manter controle atualizado dos Relatórios de Acompanhamento de Contrato (RACs), em ordení cronológica, observando se as despesas executadas estão de acordo com as cláusulas contratuais. 9. Controlar o prazo de vigência e o saldo de cada contrato; 10. Emitir correspondência de notificação pelo descumprimento de prazo de qualquer cláusula contratual;
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926/21217930
-
 DATIACasa Civil - datl.casacivil.rr@bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 11. Executar outras atividades correlatas. REQUISITOS: Certificado de conclusão do ensino médio. LOTAÇÃO: Seção deAcompanhamento deContratos. VINCULAÇÃO ADMINISTRATIVA: Divisão deAcompanhamento e Gestão de Contratos.
 
@@ -636,8 +558,6 @@ DESCRIÇÃO SUMARIA DAS ATIVIDADES: Acompanhar todos os procedimentos formalizad
 Praçado Centro Cívicos/n°• CEP:69.301-380 • Boa Vista-RR - Brasil
 
 DATLACasa Civil - datl.casacivil.rr@bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 DESCRIÇÃO SUMARIA DAS ATIVIDADES: Elaborar projetos de arquitetura e engenharia de interesse do Poder Judiciário.
 
@@ -655,15 +575,11 @@ Praçado CentroCívicos/n°• CEP: 69.301-380 • Boa Vista-RR- Brasil
 
 DATIACasa Civil - datl.casacivil.rr@bol.com.br
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 DESCM^O ^ como, zeíaT pela guarda e conservação dos veículos. DESCRIÇÃO DASTAREFAS: 1. Guardar, conservar e controlar os veículos automotores do Poder Judiciário; 2. Coordenar o abastecimento dos veículos oficiais, bem como, a execução das manutenções necessárias, encaminhando à Secretaria de Infraestrutura e Logística demonstrativo mensal que evidencie o custo por órgão e por veículo; 3. Propor o recolhimento e alienação dos veículos antieconômicos ou inservíveis; 4. Atestar a substituição de peças, acessórios e ferramentas para efeito de pagamento; 5. Elaborar a escala de serviço e plantões e controlar a movimentação de motoristas, agendando viagens de serviço; 6. Escolhermotorista e veículo para condução de outros servidores, material ou documentos; 7. Manter atualizada a documentação dos veículos do Poder Judiciário; 8. Requisitar veículos de outros setoresquando da falta destes na Seção de Transporte; 9. Sugerir especificações para aquisição de novos veículos pelo Tribunal; 10. Prestar informações ao DETRAN no quetange a identificação de condutor de veículo multado; 11. Executar outras atividades correlatas. REQUISITOS: Certificado de conclusão de ensino médio. LOTAÇÃO: Seção deTransporte. VINCULAÇÃO ADMINISTRATIVA: Divisão de Serviços Gerais.
 
 DESCRIÇÃO SUMARIA DAS ATIVIDADES: Controlar, organizar e distribuir o material de consumo utilizado portodas as unidades que integram o Poder Judiciário.
 
 1. Receber e conferir o material de consumo adquirido, atestando seu recebimento e efetuando o registro de entrada; 2. Organizar o material em estoque de forma adequada, em local apropriado e seguro, com a devida identificação; 3. Organizar e manter atualizado o registro físico e financeiro do material emestoque; 4. Controlar osníveis deestoque máximo, deressuprimento e mínimo, comunicando a necessidade de reposição à Divisão de Gestão Patrimonial; 5. Distribuir o material em estoque, de acordo com a média de consumo do setor solicitante, efetuando o devido registro de saída; 6. Elaborar o demonstrativo físico e financeiro de entrada e saída de material, emitindo relatórios mensais, semestrais e anuais; 7. Realizar inventários físicos eventuais periodicamente (respeitando as orientações contidas no método de classificação ABC); 8. Acompanhar a execução (quantidades/prazos/vigência) das Atas de Registros de Preços celebradas pelo Poder Judiciário de materiais de consumo destinados ao abastecimento do estoque da Seção ^e Almoxarifado; 9. Executar outras atividades correlatas. REQUISITOS: Certificado de conclusão de ensino médio e conhecimento em técnicas de almoxarifado.
-
-Praça do Centro Cívico s/n° ♦ CEP: 69.301-380 • BoaVista-RR - Brasil
 
 leandro.bastos - 09/01/201312:36:03 DATlACasa Civil - datl.casacivil.rr@bol.com.br
 
@@ -680,8 +596,6 @@ Manter o registro dosbensimóveis devidamente regularizados; Fiscalizar a execu�
 Praçado Centro Cívico s/n° ♦ CEP: 69.301-380 • BoaVista-RR - Brasil
 
 DATIACasa Civil-datl.casacivil.rr@bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 DESCRIÇÃO SUMARIA DAS ATIVIDADES: Desenvolver as atividades de programação, acompanhamento, controle e avaliação orçamentária do Poder Judiciário do Estado de Roraima, de acordo com as Diretrizes Orçamentárias e a legislação vigente.
 
@@ -704,8 +618,6 @@ DESCIUÇÃO SIMÁRIA DAS.ATfvTOADES: Processar os registros contábeis, exercend
 DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Organizar o fluxo de caixa e registrar os recursos financeiros do Poder Judiciário do Estado de Roraima.
 
 1. Organizar o fluxo de caixa do Poder Judiciário do Estado de Roraima e do Fundo Especial do Poder Judiciário do Estado de Roraima - FUNDEJURR; 2. Manter o registro dos recursos financeiros destinados à execução orçamentária do Poder Judiciário do Estado de Roraima e do Fundo Especial do Poder Judiciário do Estado de Roraima - FUNDEJURR;
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • BoaVista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926/21217930
 
 DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
@@ -749,8 +661,6 @@ Praçado Centro Cívicos/n°• CEP:69.301-380 • BoaVista-RR - Brasil
 
 DATlACasa Civil-datl.casacivil.rr@bol.com.br
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 DESCRIÇÃO SUMARIA DAS ATIVIDADES? Planejar, coordenar e implementar as atividades relativas à administração dos sistemas e ao suporte técnico operacional dos sistemas sob a responsabilidade da Secretaria de Tecnologia da Informação.
 
 1. Planejar, coordenar e executar as atividades relativas à administração e implantação dos sistemas sob a responsabilidade da Secretaria de Tecnologia da Informação; 2. Promover o treinamento dos usuários dos sistemas administrados para a sua correta utilização; 3. Receber e registrar todos os chamados referentes aos sistemas administrados, orientando-os e primando sempre pela qualidade no atendimento; 4. Acompanhar o andamento do atendimento dos chamados até o seu encerramento; 5. Planejar, coordenar e registrar as atividades relativas à manutenção corretiva e evolutiva dos sistemas administrados; 6. Proceder à alimentação de dados de competência do Administrador do Sistema; 7. Planejar e elaborar manutenções nas bases de dados do sistema, com a finalidade restabelecer condiçõesoperacionais; 8. Elaborar, quando necessários, e divulgar manuais ou guias de utilização dos sistemas sob a responsabilidade da Secretariade Tecnologia da Informação; 9. Executar outras atividades correlatas. REQUISITOS: Certificado de conclusão de ensino médio. Conhecimentos em Informática. LOTAÇÃO: Seção de Administração de Sistemas. VINCULAÇÃO ADMINISTRATIVA: Divisão de Sistemas.
@@ -759,11 +669,7 @@ DESCRIÇÃO SUMÁIUA DAS ATIVIDADES:: Gerir as atividades de recebimento, distri
 
 1. Gerenciar o recebimento e o registro de todos os chamados de suporte aos usuários de informática do Tribunal de Justiça do Estado de Roraima e prestar-lhes informação e orientação, primando sempre pela qualidade no atendimento; 2. Gerenciar a distribuição dos chamados recebidos para o setor competente, observando o grau de prioridade de cada chamado; 3. Gerenciar o acompanhamento e o registro o andamento do atendimento dos chamados até o encerramento; 4. Gerenciar o retorno ao usuário certificando da conclusão do serviço e registrando o grau de satisfação do usuário; 5. Identificar e relatar à chefia da Divisão de Suporte e Manutenção as necessidades de melhorias no atendimento aousuário de informática do Tribunal deJustiça do Estado de Roraima; "" 6. Gerenciar a orientação aos usuários quanto à manipulação dos equipamentos e adoção procedimentos operacionais na área de informática; 7. Executar outras atividades correlatas. REQUISITOS: Certificado de conclusão de ensino médio. Conhecimento em Informática.
 
-Praça do Centro Cívico s/n°• CEP:69.301-380 • BoaVista-RR - Brasil Fone/Fax: 0»\*(95) 21217926/21217930
-
 DATIACasa Civil - datl.casacivil.rr@bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 LOTAÇÃO: Seção de Service Desk. VINCULAÇÃO ADMINISTRATIVA: Divisão de Suporte e Manutenção.
 
@@ -803,8 +709,6 @@ DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Coordenar as ações inerentes à elaboraç
 
 1. Assessorar na elaboração, gestão e atualização periódica do planejamento estratégico do Tribunal de Justiça; 2. Padronizar roteiro de planejamento e acompanhamento de projetos; 3. Participar do processo de elaboração do Plano Plurianual e da Proposta Orçamentária e orien sobre as prioridades do planejamento estratégico; 4. Manter portfólio de projetos estratégicos visando fornecer informações rápidas sobn iniciativas estratégicas em curso supervisionando a gestão destas iniciativas; 5. Promover ações de sensibilização para o planejamento estratégico;
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR-Brasil
-
 leandro.bastos - 09/01/201312:36:03 DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
 6. Coordenar, em conjunto com a área de Gestão de Pessoas, programa de capacitação contínua de Magistrados e Servidores para permitir a operacionalização do planejamento estratégico e a gestão dos projetos; 7. Incentivar o reconhecimento institucional das melhores práticas e inovações organizacionais; 8. Manter intercâmbio com outros Tribunais em assuntos relacionados ao planejamento estratégico para troca de experiência e compartilhamento das melhores práticas; 9. Informar o Departamento de Gestão Estratégica do CNJ as iniciativas de administração bem sucedidas que podem ser compartilhadas com outros Tribunais; 10. Executar outras atividades correlatas. REQUISITOS: Certificado de nível superior em Administração, Ciências Contábeis, Direito, Economia ou Gestão Pública, expedido por instituição oficial de ensino reconhecida pelo MEC. LOTAÇÃO: Coordenação de Planejamento Estratégico. VINCULAÇÃO ADMINISTRATIVA: Núcleo deEstatística e Gestão Estratégica.
@@ -817,8 +721,6 @@ DESCRIÇÃO SUMARIA DAS ATIVIDADES: Assessorar a alta administração em relaç�
 
 1. Consolidar e publicar informações sobre o desempenho dos projetos; 2. Participar de reuniões da alta administração com os gestores de projetos e demais partes envolvi com o trabalho; 3. Prestar apoio e assessoramento técnico às equipes de projeto;
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 ♦ Boa Vista-RR - Brasil
-
 leandro.bastos - 09/01/201312:36:03 DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
 4. Orientar na elaboração de documentos necessários à formalização do projeto (roteiros, planos, relatórios de situação e de encerramento); 5. Acompanhar o andamento dos projetos e as requisições de mudanças; 6. Participar das avaliações de desempenho de projetos; 7. Manter atualizada a metodologia utilizada pelo Conselho Nacional de Justiça; 8. Padronizarprocedimentos, documentos e ritos relativos à gestão de projeto; 9. Orientar na escolha de ferramentas e atualização dos sistemas corporativos que sejam impactados com a gestão de projeto; 10. Definir treinamento relativo à metodologia de gestão de projeto; 11. Apoiar na realização dos eventos de capacitação; 12. Organizar, coordenar e atualizar repositório de lições aprendidas e de melhores práticas de gerenciamento de projetos; 13. Estabelecer meios de registro e disseminação de informações históricasde outros projetos; 14. Gerenciar e adotar medidas para manter atualizadas as bases de informação sobre projetos; 15. Realizarpesquisas sobre inovações na área de gestão de projeto; 16. Realizar intercâmbio e benchmarking com organizações privadas e públicas de sucesso na área de gestão de projeto; 17. Executar outras atividades correlatas. REQUISITOS: Certificado de nível superior em Administração, Ciências Contábeis, Direito, Economia ou Gestão Pública, expedido por instituição oficial de ensino reconhecida pelo MEC. LOTAÇÃO: Coordenação de Gerenciamento de Projetos. VINCULAÇÃO ADMINISTRATIVA: Núcleo deEstatística e Gestão Estratégica.
@@ -826,8 +728,6 @@ leandro.bastos - 09/01/201312:36:03 DATLACasa Civil - datl.casacivil.rr@bol.com.
 DESCRIÇÃO SUMARIA DAS ATIVIDADES: Certificar a regularidade das contas, verificar a execução dos contratos, convênios, acordos ou ajustes, a probidade na aplicação dos recursos e na guarda ou administração de valores e outros bens.
 
 1. Elaborar planos/programas de trabalho de auditoria para as unidades administrativas do Poder Judiciário; 2. Examinar a documentação comprobatória dos atos e fatos administrativos; 3. Verificar a existência física de bens e outros valores; 4. Verificar a eficiência dos sistemas de controles administrativo e contábil; 5. Certificar a existência e propriedade dos procedimentos e mecanismos de salvaguarda dos recursos humanos, financeiros e materiais, assim como o devido uso e funcionamento dos mesmos; 6. Comprovar se os procedimentos estabelecidos asseguram o cumprimento das diretrizes estabelecidas pela Administração, das leis, regulamentos, normas e outras disposições de observância obrigatória; 7. Executar outras atividades correlatas. REQUISITOS: Certificado de nível superior em Administração, Ciências Contábeis ou Gestão Pública emitido por instituição oficial de ensino reconhecida pelo MEC ou com especialização (pós-graduaç^Q) em auditoria, controladoria, gestão de pessoas ou área correlata. LOTAÇÃO: Coordenação de Auditoria. VINCULAÇÃO ADMINISTRATIVA: Núcleo de Controle Interno.
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
 
 DATlACasa Civil - datl.casacivil.rr@bol.com.br
 
@@ -839,11 +739,7 @@ DESCRIÇÃO SUMARIA DAS ATIVIDADES: Avaliar o desempenho das atividades relativa
 
 1. Verificar o desempenho das atividades relativas à gestão de pessoas com base nas normas e nas rotinas, métodos e procedimentos estabelecidos pela administração, segundo os princípios da economicidade, eficiência e efetividade. 2. Analisar a exatidão, a legalidade e a suficiência dos atos de admissão ou desligamento de pessoal, a qualquer título, e dos atos de concessão de aposentadoria e de pensão. 3. Analisar os procedimentos adotados na elaboração e pagamento de folhas de pagamento os pagamentos de benefícios, as consignações, convênios, contratos e o recolhimento de encargos. 4. Auxiliar nas atividades de auditoria desenvolvidas pelo NUCI. 5. Assessorar a Coordenação do NUCI em assuntos relacionados à sua área de atuação. 6. Executar outras atividades correlatas. REQUISITOS: Certificado de nível superior em Administração, Ciências Contábeis, Di Economia ou Gestão Pública, emitido por instituição oficial de ensino reconhecida pelo MEC ou especialização (pós-graduação) em auditora, controladoria, gestão de pessoas ou área correlata. LOTAÇÃO: Coordenação de Acompanhamento de Gestão de Pessoal VINCULAÇÃO ADMINISTRATIVA: Núcleo de Controle Interno.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 leandro.bastos - 09/01/201312:36:03 DATLACasa Civil - datl.casacivil.rr@bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 DESCRIÇÃO SUMÁRIA DAS ATrVTDADES: Coordenaraiinplementação detodas as~atividades desenvolvidaspela Escola do Judiciário, em seus aspectos pedagógicos e de extensão.
 
@@ -854,8 +750,6 @@ DESCRIÇÃOi SUMÁR^D^^ATIVlbADÉS: Coordenar as atividades de registros dos" tr
 DESCWÇÃOSUMÁRIA DAS ATm^DEsT^o^lenãr e Supervisionar as atividades da Ouvidoria.
 
 1. Receber as reclamações e/ou denúncias e encaminhá-las ao Corregedor-Geral para vistas e correições e, quando cabível, para instauração de sindicâncias ou processos administrativos disciplinares; 2. Sugerir a implementação e medidas de aprimoramento da prestação de serviços jurisdicionais e administrativos, com base nas reclamações, denúncias e sugestões recebidas, visando a garantir que os problemas detectados não se tornem objeto derepetições contínuas; ^\ 3. Garantir a todos quantos procurarem a Ouvidoria, o retorno das providências adotadas a partir oe y sua intervenção edos resultados alcançados; y(
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
 
 DATIACasa Civil - datl.casacivil.rr@bol.com.br
 
@@ -869,19 +763,13 @@ DESCRIÇÃO SUMARIA DAS ATIVIDADES: Coordenar as atividades da Divisão de Prote
 
 1. Coordenar as atividades de todos os agentes de proteção (concursados e voluntários); 2. Organizar os serviços realizados na sede, rodoviária e aeroporto, planejando escalas mensais, que deverão ser efetivamente cumpridas; 3. Fiscalizar os serviços realizados pelos agentes, visando o bom andamento dos feitos inerentes ao cargo (cumprimento de mandados, diligências, carga horária diária); 4. Executar outras atividades correlatas. REQUISITOS: Certificado de nível superior em Direito, Pedagogia, Administração, Psicologia\>ú Assistência Social, emitido por instituição oficial de ensino reconhecida pelo MEC. LOTAÇÃO: Divisão de Proteção da Infância e da Juventude. VINCULAÇÃO ADMINISTRATIVA: Varada Infância e da Juventude.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 DATLACasa Civil - datl.casacivil.rr@bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 DESCRIÇÃO SUMARIA DAS ATIVIDADES: Coordenar as atividades da Divisão Interprofissional de Acompanhamento de Penas e Medidas Alternativas.
 
 1. Planejar, coordenar e supervisionar as atividades administrativas da Divisão Interprofissional de Acompanhamento de Penas e Medidas Alternativas, mantendo o Juiz do Io Juizado Especial Criminal informado acerca do desenvolvimento dos trabalhos; 2. Cumprir e fazer cumprir as determinações e instruções do Juiz e as disposições legais pertinentes à execução das penas restritivas de direitos e medidas alternativas, além das atividades estabelecidas no plano de ação da DIAPEMA; 3. Dirigir os trabalhos de análise, pré-seleção, cadastro e credenciamento de entidades públicas, privadas e organizações não governamentais nacionais, com vistas à manutenção da rede de atendimento; 4. Acompanhar as atividades inerentes ao trabalho de intervenção e acompanhamento técnico junto aos beneficiários e reeducandos que tenham recebido pena ou medida alternativa; 5. Encaminhar relatórios, pareceres técnicos, sumários sociais e outros documentos de conteúdo técnico ou administrativo a quem se faça necessário; 6. Proceder o encaminhamento de beneficiários e reeducandos para os locais de cumprimento de penas e medidas alternativas; 7. Supervisionar as atividades de fiscalização junto aos beneficiários ou reeducandos em cumprimento de penas e medidas alternativas e às entidades que compõem a rede de atendimento; 8. Promover ações voltadas para a conscientização da sociedade quanto à importância da manutenção de parcerias que busquem contribuir no processo de ressocialização dos cumpridores de penas e medidas alternativas; 9. Fomentar ações que visem contribuir para a elaboração da política criminal voltada para a prevenção da delinqüência, sob a supervisão do Juiz do IoJuizado Especial Criminal; 10. Emitir recibos e declarações de comparecimento; 11. Executar outras atividades correlatas. REQUISITOS: Certificado de nível superior em Direito, Administração, Pedagogia, Psicologia ou Serviço Social, expedido por instituição oficial de ensino reconhecida pelo MEC. LOTAÇÃO Divisão Interprofissional de Acompanhamento de Penas e Medidas Alternativas. VINCULAÇÃO ADMINISTRATIVA: Io Juizado Especial Criminal.
 
 DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Coordenar e Supervisionar as Atividades Desenvolvidas na Unidade Móvel da Vara da Justiça Itinerante e nos Programas de Acesso ao Judiciário (Justiça no Trânsito, Programa Itinerante de Registro e Núcleo de Atendimento e ConciliaçãS^X Resolução TP n° 040/06, art. 7o). \ ) DESCRIÇÃO DAS TAREFAS: X 1. Coordenar e supervisionar as atividades desenvolvidas nas Unidades de Atendimento e ConciliaçãoX vinculadas à Vara da Justiça Itinerante; 2. Orientar e supervisionar as atividades dos conciliadores; 3. Manter atualizado o cadastro de conciliadores para os fins do §1°, do art. 5o da Resolução TP n° 34/06;
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
 
 DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
@@ -895,11 +783,7 @@ DESCMÇAOSUMÁRIA DAS AT^dSSeS:íteaíizar a tramitação e o acompanhamento dos
 
 1. Controlar a movimentação de processos judiciais do gabinete; 2. Zelar pelo cumprimento dos prazos legais pertinentes aos documentos e processos judiciais s responsabilidade do gabinete; 3. Executar outras atividades correlatas. REQUISITOS: Certificado de conclusão do ensino médio. LOTAÇÃO: Seção Judiciária. VINCULAÇÃO ADMINISTRATIVA: Presidência, Vice-Presidência, Corregedoria Geral de Justiça e Gabinete dos Desembargadores.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 DATIACasa Civil - datl.casacivil.rr@boI.com.br
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 DESCRIÇÃO SUMARIA DAS ATIVIDADES: Coordenar e desenvolver as atividades do gabinete do Magistrado de Ia Instância.
 
@@ -917,8 +801,6 @@ DESCRIÇÃO SUMARIA DAS ATIVIDADES: Coordenar as atividades do Núcleo de Segura
 
 DESCRIÇÃO SUMARIA DAS ATIVIDADES: Auxiliar nas atividades desenvolvidas pela Comissão de Sindicância/Processo Administrativo Disciplinar
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
 DESCRIÇÃODAS TAREFAS: 1. Realizar diligências por determinação do Presidente da comissão; 2. Participar e auxiliar nas audiências; 3. Subscrever relatório conclusivo em feitos disciplinares em conjunto com os demais membros; 4. Executar atividades de protocolo e arquivo de documentos; 5. Receber, expedir e controlar o recebimento de correspondências e expedientes em geral; 6. Manter a seqüência e o controle de documentos; 7. Executar atividades correlatas. REQUISITOS: Certificado de conclusão do ensino médio. LOTAÇÃO: Comissão Permanente de Sindicância e de Processo Administrativo Disciplinar VINCULAÇÃO ADMINISTRATIVA: Corregedoria Geral de Justiça.
@@ -930,8 +812,6 @@ DESCRIÇÃO SUMARIA DAS ATIVIDADES: Auxiliar nas atividades desenvolvidas pela C
 DESCRIÇÃOSUMÁRIA DAS ATIVIDADES: Coordenar a condução de veículo automotor, zelando pela integridade física do Desembargador, bem como pela segurança dos documentos e processos administrativos e judiciais sob a responsabilidade do gabinete.
 
 1. Coordenar o transporteoficial do Desembargador; 2. Viabilizar a segurança da integridade física pessoal doDesembargador; 3. Manter o veículo sob suaresponsabilidade em perfeito estado de conservação e limpeza; 4. Zelar pela a guarda e o transporte de todos os documentos e processos administrativos e judiciais que estejam sob a responsabilidade do Gabinete doDesembargador. 5. Outras atividades correlatas. REQUISITOS: Certificado de conclusão do ensinomédio. LOTAÇÃO: Presidência, Vice-Presidência, Corregedoria e Gabinete dos Desembargadores
-
-Praça do Centro Cívico s/n° • CEP:69.301-380 • BoaVista-RR - Brasil
 
 DATLACasa Civil - datl.casacivil.rr@bol.com.br
 

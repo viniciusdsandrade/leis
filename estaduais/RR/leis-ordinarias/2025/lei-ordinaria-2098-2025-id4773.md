@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.098, de 14 de janeiro de 2025
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.098, DE 14 DE JANEIRO DE 2025.
 
 Institui o Dia Estadual da Advocacia e dá outras providências.
@@ -34,9 +32,3 @@ Palácio Senador Hélio Campos/RR, 14 de janeiro de 2025.
 (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 14/01/2025, às 21:58, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 15862485 e o código CRC 260FC15A.
-
-13101.0003216/2024.61 15940099v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 15940099 SEI 13101.0003216/2024.61 / pg. 1

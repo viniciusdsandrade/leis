@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N.° 1.185 DE 25 DE MAIO DE 2017.
 
 "Revoga a Lei n° 900, de 06 de abril de 2013, que regulamenta a vaquejada como prática desportiva e cultural no Estado de Roraima e dá outras providências."
@@ -30,5 +28,3 @@ Artigo 2° Esta lei entra em vigor na data de sua publicação.
 Palácio Senador Hélio Campos, 25 de maio de 2017.
 
 ELY CAMPÓS Governadora do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete ggabgov.mgov.br Fone/Fax: (95) 21217930 / 21217932

@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certos: pora os devidos 115, 2: 12 a publicada no DOE, nesta Data 1/0-
-
-Gerência Executiva de Registro de Atos e Legislação da Casa Civii do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.707 , DE 27 DE NOVEMBRO DE 2008
+LEI Nº 8.707, DE 27 DE NOVEMBRO DE 2008.
 
 Altera o Art. 3° da Lei n" 6.275, de 09 de maio de 1996.
 

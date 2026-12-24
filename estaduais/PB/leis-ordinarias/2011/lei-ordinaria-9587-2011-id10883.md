@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certífico, para os-devidos fins, q.ue,':-:.:Fl
+LEI Nº 9.587, DE 14 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no I.)(.J·.:.• I êJ:.,11 Nesta Data, \_\_ ,....\_~\_.~-1+ , " (--- ~. . x../1 (fi / (l\)I, ~, c---6 Gerência Executiva da Registro de Atos e L.eOiaIaç.lo da Casa Civil do Governador
-
-LE I N° 9.587 , DE 14 DE DEZEMBRO DE 2011 A UrORIA: PODER JUDICIÁRIO
+A UrORIA: PODER JUDICIÁRIO
 
 Fixa vencimento de cargo do Poder Jndiciário e dá outras providências.
 

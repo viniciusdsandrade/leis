@@ -15,9 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DA PARAÍBA Gnrência Executiva de Regis!ro de P.l íl~; (. LrQ 1 sl;J(::)n (la Casa C ivil da Gí)\I~r rq(: ..)! ASSEMBLÉIA LEGISLATIVA Casa de Epirácio Pessoa
+LEI Nº 8.903, DE 22 DE SETEMBRO DE 2009.
 
-LEI N" 8.903, DE 22 DE SETEMBRO DE 2009. AUTORIA: DO DEPUTAnO NIVALDO MANOEL
+AUTORIA: DO DEPUTAnO NIVALDO MANOEL
 
 Reconhece de Utilidade Pública a Fundação Pastor Firmino Silva - FUNPAFIS, localizada no Município de João Pessoa, neste Estado.
 

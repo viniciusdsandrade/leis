@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta 01 120 no DOE, nesta Data ou 09
-
-Gerênal agr ya de Registro de Atos a Legisiep e de Cose Civit do Governador
-
-ESTADO DA PARAIBA
-
-LEI N° 8.761 DE 15 DE ABRIL DE 2009.
+LEI Nº 8.761, DE 15 DE ABRIL DE 2009.
 
 Concede o Título de Cidadão Paraibano ao Dr. Gilberto Alfredo Pucca Júnior.
 

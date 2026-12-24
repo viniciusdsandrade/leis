@@ -10,16 +10,13 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9528"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/9528/9528_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.078, de 15 de abril de 2010
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devIdos fins, que esta
-
-LEI foi pub icada no DOE. neste Data ~ 01.· r ESTADO DA PARAIBA \_.\_ ::..lU.'1..Ql.....:..~.l.L!~~'-- ASSEMBLÉIA LEGISLATIVA Gerência E.lI.'2.(;!j~jVt'l rj'3 Registro de Atos e Casa de Epitácio Pessoa L eo'sl:l{~:~C da Cas8 Civii do Governadc'
-
-LEI N' 9. OV8 ,DE 15 DE ABRIL DE 2010.
+LEI Nº 9.078, DE 15 DE ABRIL DE 2010.
 
 Dispõe sobre a revisão dos proventos dos servidores inativos e revisão do piso salarial do Estado da Paraíba, e dá outras providências.
 

@@ -44,5 +44,3 @@ I - de 1/3, no mínimo, dos membros da Assembléia Legislativa; (NR) 0\
 Art 40. As Leis Complementares serão aprovadas pelo voto favorável da maioriaabsoluta dos membros da Assembléia Legislativa, em dois turnosde votação, observados os demais termos da votação das Leis Ordinárias. (NR)
 
 Art 41. A iniciativa das Leis Complementares e Ordinárias cabe a qualquer membro ou comissão da Assembléia Legislativa, ao Governador do Estado, ao Presidente do Tribunal de Justiça, ao Presidente Tribunal de Contas, ao Procurador-Geral de Justiça, ao Defensor Público Geral e aos cidadãos, naforma e nos casos previstos no artól da^Constituição da República enesta Constituição. (NR) / ! / <Z? '""\*"
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX (95) 3621-4000 Telefax:(95) 3623-0033/3623-9409 CEP: 69.301-380 - Boa Vista - Roraima - Brasil ALE-RR na internet: www.al.rr.gov.br

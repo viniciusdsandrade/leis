@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 ^•V\_«rí^S\_\*//..-1
 
-ESTADO DE RORAIMA 'Amazônia: Patrimônio dos Brasileiros'
-
 LEIN° 989 DE 31 DE i^arço DE 2015.
 
 Dispõe sobre a revisão geral dos vencimentos dos servidores públicos, ativos do Tribunal de Contas do Estado de Roraima e dá outras providências.
@@ -38,5 +36,3 @@ Palácio Senador Hélio Campos/RR, 31 de irarco de 2015.
 C SUELY CAMPOS Governadora do Estado de Roraima S; ê cg ao SI • •••
 
 ^
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: (95) 2121-7926 / 2121-7930 DATL/Casa Civil - datl.casacivil.rr@bol.com.br

@@ -10,14 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8789"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8789/8789_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.402, de 27 de novembro de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-;.:~ice, para os devidos fins, que 65~..:. 1.• Li .Wi puqltçada nQ DOE, nesta Data ...&t?Ll ~~ 110-:t\_ Gerência Executiva de Registro de Atos e Lcgls!ac'-lo da Casa Civil do Governador
-
-LEI N° s .402 , DE 21 DE NOVEMBRO DE 2007
+LEI Nº 8.402, DE 27 DE NOVEMBRO DE 2007.
 
 Autoriza a utilização de prêmios de créditos de milhagem oferecidos pelas companhias de transportes aéreos, quando as passagens forem adquiridas com recursos do erário público, e dá outras providências.
 

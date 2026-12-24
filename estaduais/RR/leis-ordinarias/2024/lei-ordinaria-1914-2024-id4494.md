@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.914, de 18 de janeiro de 2024
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.914, DE 18 DE JANEIRO DE 2024.
 
 Dispõe sobre o Plano Plurianual – PPA para o Quadriênio 2024 – 2027.
@@ -38,8 +36,6 @@ IV - Anexo IV – Atributos de Programas.
 **Art. 3º** Para efeito desta Lei, entende-se por:
 
 I - Programa: instrumento de organização da ação governamental que articula um conjunto de ações visando à concretização do objetivo nele estabelecido, podendo ser classificado como:
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11439313 SEI 16101.000066/2024.87 / pg. 1
 
 a) Programa Finalístico: aquele em que, pela sua implementação, são ofertados bens e serviços diretamente à sociedade e que geram resultados passíveis de aferição por indicadores;
 
@@ -65,11 +61,7 @@ b) Não Orçamentárias
 
 **Art. 4º** Os Programas, no âmbito da Administração Pública Estadual, como instrumento de organização das ações de Governo, ficam restritos àqueles integrantes do Plano Plurianual.
 
-**Art. 5º** Os programas e ações deste Plano serão observados nas Leis
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11439313 SEI 16101.000066/2024.87 / pg. 2
-
-de Diretrizes Orçamentárias, nas Leis Orçamentárias e nas Leis que os modifiquem.
+**Art. 5º** Os programas e ações deste Plano serão observados nas Leis de Diretrizes Orçamentárias, nas Leis Orçamentárias e nas Leis que os modifiquem.
 
 Parágrafo Único. Os Projetos da Lei de Diretrizes Orçamentárias e do Orçamento serão elaborados, a cada ano, de forma compatível com a Lei do Plano Plurianual e suas revisões.
 
@@ -97,8 +89,6 @@ Parágrafo Único. A Secretaria de Estado do Planejamento e Orçamento, em funç
 
 I - alterar o órgão responsável por programas;
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11439313 SEI 16101.000066/2024.87 / pg. 3
-
 II - modificar a unidade executora de ações.
 
 **Art. 10.** Nas hipóteses dos arts. 8º e 9º desta Lei, a Secretaria de Estado do Planejamento e Orçamento dará publicidade ao Plano atualizado, pelo menos uma vez em cada um dos anos subsequentes à aprovação.
@@ -118,12 +108,6 @@ Palácio Senador Hélio Campos/RR, 18 de janeiro de 2024.
 (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 18/01/2024, às 10:05, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 11414111 e o código CRC 7C1F7974.
-
-16101.000066/2024.87 11439313v3
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11439313 SEI 16101.000066/2024.87 / pg. 4
 
 VOLUME I
 

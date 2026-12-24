@@ -19,10 +19,6 @@ D 0 0 143
 
 02/08/05
 
-GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 86 DE 1° DE AGOSTO DE 2005.
 
 "Institui o Programa de Bolsa de Estudo, nos termos do parágrafo único do art. 151 da Constituição do Estado de Roraima, e dá outras providências."
@@ -43,11 +39,7 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembléia Legislativa apr
 
 **Art. 4º** O candidato beneficiado com a Bolsa de Estudo responsabilizar-se-á pela veracidade dos dados informados no ato, da inscrição.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil RORAIMA PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945 GORANG SOLIDAND
-
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **Parágrafo único.** Qualquer divergência entre as informações apresentadas acarretará na desclassificação do candidato.
 
@@ -69,13 +61,9 @@ Paragrafo único. A concessão de Bolsa de Estudo será renovada automaticamente
 
 **Art. 12.** O requerimento de concessão de Bolsa de Estudo será apresentado nos termos e prazos estipulados e amplamente divulgados pelo órgão competente da Secretaria de Educação, Cultura e Desportos - SER /
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil RORAIMA PABX: 0\*\*(95) 623-1410 - Fax: 0\*\*(95) 623-2344/623-9945
-
 и ножни
 
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 13.** Instruído o requerimento de concessão da Bolsa de Estudo, deverão constar obrigatoriamente os seguintes comprovantes:
 
@@ -121,11 +109,7 @@ c) a pedido do candidato;
 
 d) quando da não apresentação, dentro dos prazos estabelecidos, do comprovante de aproveitamento e frequência no semestre 1
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil RORAIMA PABX: 0\*\*(95) 623-1410 - Fax: 0\*\*(95) 623-2344/623-9945
-
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 e) quando da conclusão do curso.
 
@@ -150,7 +134,5 @@ e) quando da conclusão do curso.
 Palácio Senador Hélio Campos/RR, 1° de agosto de 2005.
 
 OTTOMAR DE SOUSA PINTO Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil ПЛОЛІНА PARX: \*\*(95)623-1410• Fax 0\*\*(95) 623-2344/623-9945
 
 PUBLICADO NO DIÁRIO OFICIAL Nº 142 de 122/ 08105

@@ -44,7 +44,3 @@ Palácio Senador Hélio Campos/RR, 1° de julho de 2026.
 Documento assinado eletronicamente por Francisco dos Santos Sampaio, Governador do sei!
 
 Estado de Roraima, em 01/07/2026, às 17:54, conforme Art. 5°, XIII, "b", do Decreto N° assinatura eletrônica 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 23092588 e o código CRC 32557AC6.
-
-13101.0001752/2026.94 23126967v3

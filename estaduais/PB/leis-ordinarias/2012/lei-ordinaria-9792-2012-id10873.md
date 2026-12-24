@@ -15,19 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Cortifico, para os devidos fins, que esta
-
-LEI foi publicada no D0\*. No Di 16/ 02: 2012
-
-Saroncla Exacutiva de Registro 0u -. Legislação da Casa Civll do Guvornador
-
-ESTADO DA PARAIBA
-
-ASSEMBLEIA LEGISLATIVA
-
-Casa do Epitácio Possoa
-
-LEI N° 9.792, DE 14 DE JUNHO DE 2012
+LEI Nº 9.792, DE 14 DE JUNHO DE 2012.
 
 AUTORIA: DEPUTADO JANDUHY CARNEIRO
 

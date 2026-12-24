@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cortlfico, para os devidos fins, que esta L.EI foi publicada no DOE, nesta Data
-
-="'0'., Xv>" pt !~
-
-ESTADO DA PARAioA
-
-:,: (3 ASSEMBLÉIA LEGISLAT IVA (,\l'fllocia Executiva de Registro de Atos '! "Casa de Epitácio Pessoa" r 1,"· ~ ·~I.~.r.i' () da Casa Civil do Governador
-
-LEI N" 8, 294 , DE 16 DE AGOSTO DE 2007
+LEI Nº 8.294, DE 16 DE AGOSTO DE 2007.
 
 Altera disposi tivos da Lei n" 7.983, de 10 de abril de 2006, e dá outras providências .
 

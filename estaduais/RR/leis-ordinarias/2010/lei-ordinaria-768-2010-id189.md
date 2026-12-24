@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
-
 LEIN° 768 DE 30 DE MARÇO DE 2010. I «S
 
 «o
@@ -36,8 +34,6 @@ Art. Io Fica aprovada a prorrogação do prazo de duração da Secretaria de Est
 Palácio Senador Hélio Campos/RR, 30 de mãPÇô de 2010.
 
 JOSÉ DE ^CHIETJA JÚNIOR Governadorpo Estada de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívicos/n°- Centro - CEP: 69.301-380 - Boa Vista-RR - Brasil Fone/Fax: (95) 2121-7926 / 2121-7930 RBS-
 
 ':W..
 

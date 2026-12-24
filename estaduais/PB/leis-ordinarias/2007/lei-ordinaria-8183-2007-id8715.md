@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8715"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8715/8715_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.183, de 08 de março de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-C8rtlftco, para OS deVi(IOS fins,'-,...... -
-
-LEI foi publlcada no OOE, nesta Data
-
-Ger la Executiva de Registro de Atos ~ Leaislacao da Casa Civil do Governador
-
-LEI No 8• u ..o3 ,DE 08 DE IIARÇO DE 2007
+LEI Nº 8.183, DE 08 DE MARÇO DE 2007.
 
 Institui o Brasão de Armas do Poder Judiciário do Estado da Paraiba e dá outras providências.
 

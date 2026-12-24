@@ -38,5 +38,3 @@ art.43 da Constituição Estadual, promulgo a seguinte Lei:
 Palácio Antônio Aug 4, o Martins, 29 de novembro de 2018. / ■ Áller ■••■■•■••■■•■
 
 D --- Deputado Estadual ER Presidente da Assembleia Le lativ. do E ado de Roraima
-
-Praça do Centro Cívico N° 202 - Bairro - Centro - Fone (95) 3623 — 1395 - Telefax: (95) 3623-3623 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE-RR na internet: www.al.rr.gov.br

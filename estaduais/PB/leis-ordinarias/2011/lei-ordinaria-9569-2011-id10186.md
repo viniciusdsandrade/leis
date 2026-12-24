@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para 03 devidos fins, qUê ,,,'tH
+LEI Nº 9.569, DE 06 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no r',~,"\_,"···, Nesta Data. . 3...Lj..~ ... J .2 Oi ;I (/'on,·" / G';;'orê::itoo~ia"'E-:'lxec::::'lUI';êiv.:l.l:'de~R~":-:g~lst~'j~tt;; ü- Leglslaçllo da Casa Civil do Governador
-
-ESTADO DA PARAíBA
-
-LEI N° 9.569 , DE 06 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO ASSIS QUINTANS
+AUTORIA: DEPUTADO ASSIS QUINTANS
 
 Considera o Bioma Caatinga como Patrimônio do Estado da Paraiba
 

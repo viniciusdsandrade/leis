@@ -39,8 +39,6 @@ Il - a alteração do regime de pagamento de recursos garantidores por amortizar
 
 "Art. 8º Os percentuais de contribuição ordinária serão estabelecidos mediante prévio estudo técnico-atuarial, devendo observar o tratamento isonômico entre grupos de participantes e beneficiários, GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Civico - Centro - Boa Vista - RR - Brasil - CEP 69.301-38 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 CONO PORR Ciadando de cont Mcp 07/05/03 10:44:14
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 consideradas as características dos respectivos grupos, quanto a idade, sexo, família, remuneração, expectativa de vida e demais componentes necessários aos cálculos correspondentes.
 
 **Parágrafo único.** Somente serão admitidos percentuais de contribuições ordinárias diferenciados entre os grupos de participantes ativos e inativos e respectivos beneficiários, se demonstradas, prévia e atuarialmente, distinções e consequências significativas para o custeio dos planos de benefícios." (NR)
@@ -59,11 +57,7 @@ III - enteado: certidão de casamento do participante e de nascimento do depende
 
 "Art. 64. Os proventos de aposentadoria, por ocasião da sua concessão, serão calculados com base na remuneração ou no subsidio do servidor no cargo efetivo em que se der a aposentadoria, devendo corresponder, conforme o caso, integral ou proporcionalmente ao tempo de contribuição, à totalidade das verbas de caráter ordinário integrantes da remuneração ou do subsídio." (NR)
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - RR - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA Cuidando de poca Mcp: 07/05/03 10:44:14 ..".
-
 GOVERNO DE RORAIMA
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 "Art. 65. Os proventos de aposentadoria e as pensões, por ocasião de sua concessão, não poderão exceder a remuneração ou o subsídio do respectivo servidor, no cargo efetivo em que se deu a aposentadoria ou que serviu de referência para a concessão da pensão, ressalvados os direitos adquiridos." (NR)
 
@@ -76,5 +70,3 @@ Palácio Senador Hélio Campos-RR, 08 de Maio de 2003.
 FRANCISCO FLAMARIN PORTELA ARION PORTELA
 
 Governador do Estado de Roraima
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico • Centro - Boa Vista - RR - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Cuidando de você Mcp 07/05/03 10:44:14

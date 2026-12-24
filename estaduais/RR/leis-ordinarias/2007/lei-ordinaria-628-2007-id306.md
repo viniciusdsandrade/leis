@@ -37,10 +37,6 @@ Palácio Senador Hélio Campos/RR, 28 de Dezembro de 2007.
 
 JOSÉ DE ^NCH^TaTuNIOR Governadoi/do Estado deRoraima
 
-Praça do Centro Cívico s/n° • CER 69.301-380 • Boa Vista-RR - Brasil PABX; 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 -28/12/200713:02:52
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 ANEXO ÚNICO DA LEI N°628 DE 28 DÍezemblí3E 2007. Quadro de Cargos Comissionados e Funções de Confiança
 
 CÓD. PADRÃO CÍARGOS QTD. VALOR R$ TOTAL

@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 30/12/25, 19:15 SEI/GRR - 20702898 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEIN 2317, DE 31 DE DEZEMBRO DE 2025.
 
 Altera os anexos I, Il e III da Lei n° 1.252, de 19 de fevereiro de 2018. acrescenta dispositivos e dá outras providências.
@@ -91,12 +87,6 @@ TABELA DE PREÇOS DOS SERVIÇOS REFERENTES AO PROCESSO DE REGULARIZAÇÃO FUNDI�
 
 Palácio Senador Hélio Campos/RR 34 de dezembro de 2025.
 
-(assinatura eletrônica)
-
 ANTONIO DENARIUM
 
-Governador do Estado de Roraima
-
-18301.009286/2025.26 20702898v3
-
-https://ssisov.brisei/controlador phoPacao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22648529@infra\_sistem.
+Governador do Estado de Roraima https://ssisov.brisei/controlador phoPacao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22648529@infra\_sistem.

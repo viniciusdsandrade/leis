@@ -66,5 +66,3 @@ Art 9o Os contribuintes incentivados ficarão sujeitos à fiscalização de suas
 Palácio Senador Hélio Campos - RR, 11 de setembro de 1998.
 
 Governadorilo Estado de Roraima
-
-Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970

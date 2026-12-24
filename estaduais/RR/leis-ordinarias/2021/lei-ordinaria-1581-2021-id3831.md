@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazõnia: património dos brasileiros"
-
 LEI Ne 1.581, DE 13 DE DEZEMBRO DE 2021
 
 Institui e inclui, no calendário oficial do Estado de Roraima. o Setembro Verde - mês de valorização à inclusão social da pessoa com deficiência.

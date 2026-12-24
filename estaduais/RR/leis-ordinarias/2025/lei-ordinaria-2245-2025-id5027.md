@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.245, DE 1º DE SETEMBRO DE 2025.
 
 Altera a Lei nº 1.666, de 8 de abril de 2022, que dispõe Sobre a extinção da Companhia Energética de Roraima
@@ -42,9 +40,5 @@ Palácio Senador Hélio Campos/RR, 1º de setembro de 2025.
 Denarium, Governador do Estado de Roraima, em 01/09/2025, às assinatura eletronica
 
 12:27, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 19047841 e o código CRC FAD38A6C.
-
-13101.0003235/2024.98 19055746v2
 
 ano de se 1

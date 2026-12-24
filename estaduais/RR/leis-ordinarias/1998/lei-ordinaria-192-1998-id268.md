@@ -31,8 +31,6 @@ ADOIWt^^ítlÉLLI Chefe do Gabinete Civil-Adjunto
 
 limo. Sr. MURILO BEZERRA DE MENEZES MD. Diretor do Departamento de Imprensa Oficial. NESTA/
 
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970 Tels.: (095)623 1663 / 623 1979 / 623 1410- Fax: (095) 623 2440
-
 LEIN0 191 de 12 de Março de 1998.
 
 'Torna obrigatória a realização gratuita de exames que especifica."
@@ -48,5 +46,3 @@ Art. Io - Os estabelecimentos de saúde, mantidos pelo Governo do Estado de Rora
 Palácio Senador Hélio Campos-RR, 12 de Março de 1998.
 
 OS Roraima
-
-Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970 Tels.: (095) 623 1663 / 623 1979 / 623 1410 - Fax: (095) 623 2440

@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 06/05/25, 19:18 SEI/GRR - 17357073 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEIN" 2.192, DE 6 DE MAIO DE 2025.
 
 Revoga a Lei n° 1.187, de 20 de junho de 2017, que dispõe sobre parcelamento de Tributos Estaduais, e altera a Lei n° 059, de 28 de dezembro de 1993.
@@ -48,9 +44,3 @@ Palácio Senador Hélio Campos/RR, 6 de maio de 2025.
 Governador do Estado de Roraima
 
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura eletrónica Roraima, em 06/05/2025, às 11:12, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 17073897 e o código CRC 77B1C815.
-
-22101.014216/2024.32 17357073v3
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19054532&infra\_sistem... 1/1

@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 L
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS'
-
 LEIN°348 DE 08 DE OUTUBRO DE 2002.
 
 "Autoriza o Poder Executivo a utilizar títulos, de propriedade do Estado de Roraima, para a quitação de débitos referentes a contratos de financiamentos para aquisição de imóveis residenciais de famílias de baixa renda, e a eu
@@ -36,10 +34,6 @@ Art. Io Fica o Poder Executivo autorizado a utilizar títulos de propriedade do 
 **Art. 2o** Fica o Poder Executivo autorizado a conceder remissão de débitos relativos à prestações vencidas e vincendas e aos encargos de qualquer natureza aos adquirentes dos imóveis comercializados pelo extinto Banco de Roraima e pela CODESAIMA, inclusive aqueles financiados pelos programas FICAM, RECOM e PROEMP.
 
 § Io Para os créditos que tenham cobertura do FCVS - Fundo de Compensação de Variações Salariais, e para viabilizar a habilitação do saldo devedor remanescente junto ao referido fundo, os beneficiários se obrigam a apresentar a documentação exigida em conformidade com aLei Federal 10.150, de 21.12.2000. <-/ii
-
-Palácio Senador HélioCampos - Praça do Centro Cívico- Centro - Boa Vista - Roraimo - Brasil - CEP69.301 -380 «WWMM»»\* Tels.: (095) 623-1663/623-1979/623-1410-Fax: (095) 623-2410
-
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 **§ 2°** Incluem-se no beneficio da remissão disposta na presente Lei os saldos devedores existentes que, eventualmente, não sejam aceitos para fins de habilitação ao FCVS - Fundo de Compensação de Variações Salariais, ou que não contem com a cobertura do referido fundo.
 

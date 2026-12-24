@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° / 438 DE 08 DE DEZEMBRO DE 2020. "Altera a Lei n° 017, de 25 de junho de 1992 e Lei n° 079, de 12 de setembro de 1994, que dispõe sobre a composição, organização do Conselho Estadual de Saúde - CES/RR e dá outras providências."
 
 O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
@@ -49,7 +47,7 @@ III - Secretaria Executiva." (NR)
 
 **§ 2º** Cada Membro terá direito a 1 (um) voto.
 
-**§ 3º** O Presidente do Conselho Estadual de Saúde- CES/RR terá direito ao voto comum e, em caso de empate, também ao de qualidade. (NR) https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1193971&infra\_sistema.…. 1/2
+**§ 3º** O Presidente do Conselho Estadual de Saúde- CES/RR terá direito ao voto comum e, em caso de empate, também ao de qualidade. (NR)
 
 **Art. 5º** O artigo 1°, da Lei n° 079, de 12 de setembro de 1994, será acrescido dos dispositivos abaixo:
 
@@ -87,4 +85,4 @@ d) - Secretário Adjunto.
 
 **§ 6º** Ressalvado a qualidade de Conselheiros de Saúde, fica vedado ao Secretário de Estado da Saúde e/ou seus Adjuntos a elegibilidade aos cargos de composição da Mesa Diretora do Conselho Estadual de Saúde- CES/RR. (AC)
 
-**Art. 6º** Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio Senador Hélio Campos/RR, 08 de dezembro de 2020. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 08/12/2020, às 11:45, conforme Art. 5°, XIII, b®, do Decreto N° 27.971-E/2019. assinatura eletrônica A autenticidade do documento pode ser conferida no endereço https://sei.rr. gov.br/autenticar informando o código verificador 1041848 e o código CRC BD2FF82E. 20101.026760/2020.78 1041848v7 https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1193971&infra\_sistema... 2/2
+**Art. 6º** Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio Senador Hélio Campos/RR, 08 de dezembro de 2020. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 08/12/2020, às 11:45, conforme Art. 5°, XIII, b®, do Decreto N° 27.971-E/2019. assinatura eletrônica 20101.026760/2020.78 1041848v7

@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para Oi devidos fins, que esta
+LEI Nº 9.692, DE 04 DE MAIO DE 2012.
 
-LEI foi publicada no DOE., Nuta Oat~, \_('.<5~ ~\_ . ·\_5\_ 1. \_\_ .... (;;O~') ' u. f ,.: ,r . , ,/ / I .' ,$.il g v---!2L-""4- .... \_ Gerênçla Executiva lJe RoglstrQ ae Awl' I:) legl&laçAo da Cose Civil do Governador
-
-ESTADO DA PARAíBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI N° 9.692, DE 04 DE MAIO DE 2012 AUTORIA: DEPUTADO RANIERY PAULINO
+AUTORIA: DEPUTADO RANIERY PAULINO
 
 Dispõe sobre critério para pagamento de gratificações e outros beneficios que são acrescidos aos salários dos servidores públicos do Estado da Paraíba.
 

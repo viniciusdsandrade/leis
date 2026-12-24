@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que es!.
+LEI Nº 9.612, DE 27 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DO,:,:,
-
-NO"r D~.,?? li !!-~?Ij . ~.>0í (1\' ( q "-~ \_\_ • Gerência Executiva de Registro de Atos e l.egiIIaçio da Casa eMI do Governador
-
-ESTADO DA PARAíBA
-
-LEI N" 9.612 , DE 27 DE DEZEMBRO DE 2011 AI'TORIA: DEPUTADO ANÍSIO MAIA
+AI'TORIA: DEPUTADO ANÍSIO MAIA
 
 Reconhece de Utilidade Pública o Centro de Apoio às Atividades Populares - CAAP, localizado no Município de João Pessoa, neste Estado.
 

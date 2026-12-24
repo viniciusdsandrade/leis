@@ -10,18 +10,13 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/12805"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/1991/12805/12805_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 12, de 21 de novembro de 1991
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, pata os devidos fI(\s que esta
-
-LEI COMPlEMEN1~.R lOI plJblicad~ 1\0
-
-i ~t~~~1 ~~~ ;:,1~ , ~ f,;~ DOE.N: ESTADO DA PARA1FlA Gerência EX~:UÜYR d.e Re~is~o d~r~~Jo~ LeoislcC50 da Casa '-IVII co ov
-
-E:E:I COMPLEMENTAR N9 12, de 21 de novembro de 1991
+LEI COMPLEMENTAR Nº 12, DE 21 DE NOVEMBRO DE 1991.
 
 Modifica dispositivos da Lei orgânica do Ministério Público e dá outras providências.
 

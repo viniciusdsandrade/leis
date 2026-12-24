@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cer1ifico , para os devidos tini, 4~:8 e~•tr:
+LEI Nº 8.904, DE 23 DE SETEMBRO DE 2009.
 
-LEI foi publicada no DOE, neste Data
-
-2±~áf\_J0 :;se \_\_\_\_ Gerência Executiva de Reqistrc• de A~ ··;; t.:: I "'q :-:: 1:•-::~o .;,,, Casa C1v!l ~io Gnvc:rnado!· ESTADODAPARAÍBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI No 8.904, DE 23 DE SETEMBRO DE 2009. AUTORIA: DO DEPUTADO AGUINALDO RIBEIRO
+AUTORIA: DO DEPUTADO AGUINALDO RIBEIRO
 
 Concede o Título de Cidadão Paraibano ao Superintendente da Polícia Federal do Estado da Paraíba, Delegado Sinomar Maria Neto.
 

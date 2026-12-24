@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.876, DE 30 DE OUTUBRO DE 2023.
 
 Institui no Calendário Oficial do Estado de Roraima o Dia Estadual das Filhas de Jó.
@@ -40,7 +36,3 @@ Governador do Estado de Roraima
 Documento assinado eletronicamente por Antonio sei!
 
 Denarium, Governador do Estado de Roraima, em 30/10/2023, às assinatura eletrónica 11:54, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 10430234 e o código CRC B60A6F5F.
-
-13101.0003057/2023.14 10588002V3

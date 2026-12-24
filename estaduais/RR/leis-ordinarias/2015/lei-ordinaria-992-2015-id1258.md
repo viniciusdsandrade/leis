@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 992 DE 14 DE MAIO DE 2015.
 
 "Institui o Dia do Caburaí."
@@ -36,5 +34,3 @@ Art. 4°A presente lei entra em vigor na data de sua publicação.
 Palácio Senador Hélio Campos/RR, 14 de maio de 2015.
 
 SUELY CAMfOS^ Governadora do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/tf • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926/ 21217930 jose.Iessa- 14/05/2015 17:02:59 DATLACasa Civil —datl.casacivil.rr@bol.coin.br

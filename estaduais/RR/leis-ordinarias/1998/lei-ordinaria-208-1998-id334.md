@@ -43,8 +43,6 @@ b) valor original do tributo e da atualização monetária;
 
 c) valor da multa e dos juros de mora;
 
-Praça do Centro Crvico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
-
 d) valor total do crédito tributário;
 
 e) quantidade de UFIR correspondente.
@@ -56,5 +54,3 @@ e) quantidade de UFIR correspondente.
 Palácio Senador Hélio Campos - RR, 03 de julho de 1998.
 
 NEUDOMEJBQCAMPOS Uovernador^o Estado de Roraima
-
-Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970

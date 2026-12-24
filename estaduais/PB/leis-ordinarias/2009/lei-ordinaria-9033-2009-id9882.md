@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos ins. que voto
-
-LEI foi publicada no DOE, resia Data 3L12 12001
-
-Gerência Excom a Chibautro de Atrio Lessacaoda Can: Civis Eromatt:
-
-ESTADO DA PARAÍBA
-
-LEIN. 9.033 DE, 30 DE DEZEMBRO DE 2009
+LEI Nº 9.033, DE 30 DE DEZEMBRO DE 2009.
 
 AUTORIA: DEPUTADO DR. VERISSINHO
 

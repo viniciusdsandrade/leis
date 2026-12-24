@@ -215,9 +215,9 @@ DA ESTRUTURA DO SISTEMA
 
 **Art. 10** - Fica criado o Sistema Estadual do Meio Ambiente para gerir os recursos ambientais, assegurar a preservação do meio ambiente e coordenar a integração dos diversos níveis de Governo, garantida a participação da comunidade e das associações ambientalistas.
 
-**§ 19** - Constituirão o Sistema Estadual do Meio Ambiente os órgãos e entidades da administração direta e indireta do Estado e dos Municípios responsáveis pela gestão dos recursos naturais
+**§ 1º** - Constituirão o Sistema Estadual do Meio Ambiente os órgãos e entidades da administração direta e indireta do Estado e dos Municípios responsáveis pela gestão dos recursos naturais
 
-**§ 29** - O Sistema Estadual do Meio Ambiente funcionará com base nos princípios da descentralização, do planejamento integrado, da coordenação intersetorial e da participação representativa da comunidade.
+**§ 2º** - O Sistema Estadual do Meio Ambiente funcionará com base nos princípios da descentralização, do planejamento integrado, da coordenação intersetorial e da participação representativa da comunidade.
 
 **Art. 11** - O Sistema Estadual do Meio Ambiente será coordenado por órgão da administração direta para assuntos do meio ambiente e integrados por:
 
@@ -365,13 +365,13 @@ DAS MEDIDAS DIRETIVAS
 
 **Art. 16** - As normas diretivas, relacionadas com o meio ambiente, estabelecidas pelo CEMAT, não poderão contrariar as disposições regulamentares fixadas por Decreto do Poder Executivo para a fiel execução das leis estaduais.
 
-**§ 19** - A competência do CEMAT, para estabelecer diretivas relativas à matéria ambiental, não exclui a competência normativa complementar dos demais órgãos executivos do Sistema Estadual do Meio Ambiente, desde que com aquela não seja conflitante.
+**§ 1º** - A competência do CEMAT, para estabelecer diretivas relativas à matéria ambiental, não exclui a competência normativa complementar dos demais órgãos executivos do Sistema Estadual do Meio Ambiente, desde que com aquela não seja conflitante.
 
-**§ 29** - O conflito entre normas ou medidas diretivas, estabelecidas pelo Conselho Estadual de Meio Ambiente, Ciência e Tecnologia, será decidido pelo mesmo.
+**§ 2º** - O conflito entre normas ou medidas diretivas, estabelecidas pelo Conselho Estadual de Meio Ambiente, Ciência e Tecnologia, será decidido pelo mesmo.
 
-**§ 39** - Os órgãos executivos do Sistema Estadual do Meio Ambiente, sem representação direta no CEMAT, poderão propor, através do titular da Secretaria de Estado do Meio Ambiente, Interior e Justiça projetos e medidas diretivas, relacionadas com o meio ambiente.
+**§ 3º** - Os órgãos executivos do Sistema Estadual do Meio Ambiente, sem representação direta no CEMAT, poderão propor, através do titular da Secretaria de Estado do Meio Ambiente, Interior e Justiça projetos e medidas diretivas, relacionadas com o meio ambiente.
 
-**§ 49** - Para efeito deste artigo, consideram-se medidas diretivas os padrões, parâmetros ou critérios mencionados no inciso I do art. 15.
+**§ 4º** - Para efeito deste artigo, consideram-se medidas diretivas os padrões, parâmetros ou critérios mencionados no inciso I do art. 15.
 
 CAPITULO III
 
@@ -431,7 +431,7 @@ DAS ÁREAS DE PROTEÇÃO ESPECIAL
 
 **Art. 19** - Sempre que necessário, os Poderes Executivos, Estadual e Municipais, poderão declarar áreas do território do Estado ou Município, como de interesse para proteção ambiental, a fim de conservar ou melhorar as condições ecológicas locais.
 
-**§ 19** - São consideradas áreas de proteção especial:
+**§ 1º** - São consideradas áreas de proteção especial:
 
 I - os locais adjacentes a:
 
@@ -447,7 +447,7 @@ III - as áreas de formações vegetais de encostas e de ambientes de grande cir
 
 IV - os mananciais de água e as nascentes de rios; e ✓ - os sítios de interesse recreativo, cultural e científico.
 
-**§ 29** - Para efeito desta Lei, considera-se:
+**§ 2º** - Para efeito desta Lei, considera-se:
 
 I - BEM TOMBADO, área delimitada para proteger monumento;
 
@@ -457,7 +457,7 @@ III - ÁREAS DE FORMAÇÃO VEGETAL, encostas e de ambientes de grande circulaç�
 
 IV - MANANCIAL DE ÁGUA - bacia hidrográfica, entre as nascentes e as lagoas de abastecimento; e ✓ - SÍTIOS COM ATRIBUTOS AMBIENTAIS RELEVANTES, aqueles capazes de propiciar atividades de recreação, desenvolvimento de pesquisas científicas e aprimoramento cultural.
 
-**§ 39** - São considerados locais adjacentes, para eito de proteção:
+**§ 3º** - São considerados locais adjacentes, para eito de proteção:
 
 I - a faixa de terras de 500 (quinhentos) metr s d largura em torno:
 
@@ -625,15 +625,15 @@ AMBIENTAL - RIMA
 
 **Art. 35** - O Estudo de Impacto Ambiental - EIA, é um instrumento de análise de toda ação antrópica que possa causar poluição ou degradação ambiental, servindo também para análise de programas e projetos, visando fazer a adequação dos mesmos à preservação, conservação, proteção e melhoria do meio ambiente.
 
-**§ 19** - O órgão ambiental definirá as condições e critérios técnicos para a elaboração do EIA/RIMA, fixados normativamente pelo CEMAT.
+**§ 1º** - O órgão ambiental definirá as condições e critérios técnicos para a elaboração do EIA/RIMA, fixados normativamente pelo CEMAT.
 
-**§ 22** - Os critérios técnicos, para elaboração do EIA/RIMA, poderão ser específicos ou agrupados, quando as atividades forem assemelhadas ou conexas.
+**§ 2º** - Os critérios técnicos, para elaboração do EIA/RIMA, poderão ser específicos ou agrupados, quando as atividades forem assemelhadas ou conexas.
 
-**§ 32** - O EIA/RIMA deverá abranger toda a área do possível impacto ambiental, inclusive a bacia hidrográfica afetada.
+**§ 3º** - O EIA/RIMA deverá abranger toda a área do possível impacto ambiental, inclusive a bacia hidrográfica afetada.
 
-**§ 49.** - A caracterização da obra, como causadora de degradação ambiental, dependerá de critérios a serem definidos pelo órgão ambiental, e fixados normativamente pelo CEMAT que determinará, após avaliação preliminar, a necessidade ou não da elaboração do EIA/RIMA.
+**§ 4º.** - A caracterização da obra, como causadora de degradação ambiental, dependerá de critérios a serem definidos pelo órgão ambiental, e fixados normativamente pelo CEMAT que determinará, após avaliação preliminar, a necessidade ou não da elaboração do EIA/RIMA.
 
-**§ 59** - A não exigência do EIA/RIMA não exime a apresentação do Plano de Controle Ambiental, contendo no mínimo:
+**§ 5º** - A não exigência do EIA/RIMA não exime a apresentação do Plano de Controle Ambiental, contendo no mínimo:
 
 a) descrição geral do empreendimento;
 
@@ -645,9 +645,9 @@ d) plano de monitoramento ambiental; e
 
 e) plano de recuperação de áreas degradadas (se for o caso).
 
-**§ 62** - Os critérios mencionados no . -rafo anterior deverão considerar as peculiaridades de cada obra ou a ivida , levando em conta a natureza e a dimensão dos empreendimentos, o e tágio e que se encontrarem, e as condições ambientais da região.
+**§ 6º** - Os critérios mencionados no . -rafo anterior deverão considerar as peculiaridades de cada obra ou a ivida , levando em conta a natureza e a dimensão dos empreendimentos, o e tágio e que se encontrarem, e as condições ambientais da região.
 
-**§ 79** - O órgão ambiental poderá esta elecer um rol de obras ou atividades, para as quais exigirá o EIA/RIMA, sem ejuízo da apresentação do estudo preliminar referido no caput deste artigo.
+**§ 7º** - O órgão ambiental poderá esta elecer um rol de obras ou atividades, para as quais exigirá o EIA/RIMA, sem ejuízo da apresentação do estudo preliminar referido no caput deste artigo.
 
 - 12 -
 
@@ -729,19 +729,19 @@ III - LICENÇA DE OPERAÇÃO - LO, que autoriza o início do empreendimento com 
 
 IV - LICENÇA DE AMPLIAÇÃO-LA, é expedida, com base no projeto aprovado pelo órgão ambiental, nos casos de expansão de empreendimento e acumulação de tecnologia ou de equipamento.
 
-**§ 12** - As Licenças Ambientais, referidas nos incisos I, II, III e IV, serão outorgadas por prazo determinado, podendo ser renovadas desde que cumpridas as exigências e corrigidas eventuais distorções, conforme dispõe esta Lei.
+**§ 1º** - As Licenças Ambientais, referidas nos incisos I, II, III e IV, serão outorgadas por prazo determinado, podendo ser renovadas desde que cumpridas as exigências e corrigidas eventuais distorções, conforme dispõe esta Lei.
 
-**§ 22** - O não cumprimento das exigências, estabelecidas no EIA/RIMA, pode implicar na declaração de desconformidade do empreendimento, ensejando as correções cabíveis.
+**§ 2º** - O não cumprimento das exigências, estabelecidas no EIA/RIMA, pode implicar na declaração de desconformidade do empreendimento, ensejando as correções cabíveis.
 
-**§ 32** - Na declaração de desconformidade, enquanto não forem adotadas medidas corretivas, não poderão ser autorizadas licenças para ampliação ou alteração do empreendimento em questão.
+**§ 3º** - Na declaração de desconformidade, enquanto não forem adotadas medidas corretivas, não poderão ser autorizadas licenças para ampliação ou alteração do empreendimento em questão.
 
-**§ 42** - Comprovadas alterações ambientais consideráveis e não previstas, aos responsáveis pelos empreendimentos serão exigidas as correções necessárias.
+**§ 4º** - Comprovadas alterações ambientais consideráveis e não previstas, aos responsáveis pelos empreendimentos serão exigidas as correções necessárias.
 
-**§ 52** - O indeferimento da solicitação de licença ambiental será devidamente instruído com o parecer técnico do órgão competente, pelo qual se dará conhecimento do motivo do indeferimento.
+**§ 5º** - O indeferimento da solicitação de licença ambiental será devidamente instruído com o parecer técnico do órgão competente, pelo qual se dará conhecimento do motivo do indeferimento.
 
-**§ 62** - Ao interessado, cuja solicitação de licença ambiental tenha sido indeferida, será dado, nos termos do regulamento, prazo para interposição de recurso a ser julgado pela autoridade competente.
+**§ 6º** - Ao interessado, cuja solicitação de licença ambiental tenha sido indeferida, será dado, nos termos do regulamento, prazo para interposição de recurso a ser julgado pela autoridade competente.
 
-**§ 72** - A licença de grandes áreas, para exploração e utilização dos recursos naturais, levará em conta as normas de zoneamento ambiental incidente, devendo adequar-se às diretrizes e critérios fixados neste zoneamento.
+**§ 7º** - A licença de grandes áreas, para exploração e utilização dos recursos naturais, levará em conta as normas de zoneamento ambiental incidente, devendo adequar-se às diretrizes e critérios fixados neste zoneamento.
 
 § 8e - Iniciada a implantação do empreendimento, antes da expedição das respectivas licenças, o órgão fiscalizador comunicará o fato às eventuais entidades financiadoras, sem prejuízo das penalidades, previstas nesta Lei.
 
@@ -773,9 +773,9 @@ DAS ATIVIDADES INDUSTRIAIS
 
 **Art. 55** - As atividades industriais serão enquadradas de acordo com o porte do empreendimento e o potencial poluidor.
 
-**§ 19** - Quanto ao porte, as atividades industriais serão enquadradas como pequeno, médio, grande porte e de porte excepcional.
+**§ 1º** - Quanto ao porte, as atividades industriais serão enquadradas como pequeno, médio, grande porte e de porte excepcional.
 
-**§ 29** - Quanto ao potencial poluidor, as atividades industriais serão classificadas em desprezível, baixo, médio e alto potencial poluidor.
+**§ 2º** - Quanto ao potencial poluidor, as atividades industriais serão classificadas em desprezível, baixo, médio e alto potencial poluidor.
 
 ##### SEÇÃO V
 
@@ -783,9 +783,9 @@ DOS CRITÉRIOS DE ENQUADRAMENTO DE ATIVIDADES NÃO INDUSTRIAIS
 
 **Art. 56** - As atividades não industriais são enquadradas de acordo com o porte e o grau de impacto ao meio ambiente.
 
-**§ 19** - Quanto ao porte o enquadramento, será classificado como: mínimo, pequeno, médio e grande porte, respectivamente.
+**§ 1º** - Quanto ao porte o enquadramento, será classificado como: mínimo, pequeno, médio e grande porte, respectivamente.
 
-**§ 29** - Quanto ao grau de impacto no meio ambiente, o enquadramento, será classificado como: pequeno, médio e de grande grau de impacto, respectivamente.
+**§ 2º** - Quanto ao grau de impacto no meio ambiente, o enquadramento, será classificado como: pequeno, médio e de grande grau de impacto, respectivamente.
 
 CAPITULO VII
 
@@ -795,9 +795,9 @@ DAS FONTES POLUIDORAS E/OU DEGRADADORAS DO MEIO AMBIENTE
 
 **Art. 57** - O Sistema Estadual do Meio Ambiente manterá atualizado banco de dados, registros e cadastros das atividades efetivas ou potencialmente degradadoras, das ocorrências de interesse ambiental, de estudos e análises de natureza técnica, dos usuários de recursos naturais e de produtores, transportadores e consumidores de produtos tóxicos.
 
-**§ 19** - A pedido do interessado, o órgão compete te ex d rá certidão negativa de obrigação ambiental, o que não o insentar' de ou as obrigações posteriormente apuradas.
+**§ 1º** - A pedido do interessado, o órgão compete te ex d rá certidão negativa de obrigação ambiental, o que não o insentar' de ou as obrigações posteriormente apuradas.
 
-**§ 29** - O acesso às informações técnicas de inte se a biental está disponível a qualquer pessoa sob condições de ressa c nto dos custos incorridos, quando houver.
+**§ 2º** - O acesso às informações técnicas de inte se a biental está disponível a qualquer pessoa sob condições de ressa c nto dos custos incorridos, quando houver.
 
 - 16 -
 
@@ -1029,19 +1029,19 @@ DO PROCESSO ADMINISTRATIVO
 
 **Art. 87** - Constatada a irregularidade, será lavrado o auto de infração, contendo todos os elementos que caracterizam a obra e o infrator, definidos em resolução apresentada pelo órgão competente e aprovada pelo CEMAT.
 
-**§ 19** - O Auto de Infração é o documento hábil para aplicação das penalidades de que trata o art. 71.
+**§ 1º** - O Auto de Infração é o documento hábil para aplicação das penalidades de que trata o art. 71.
 
-**§ 29** - Em caso de infração leve, o agente deverá apenas advertir o infrator, lavrando o Auto de Notificação, concedendo prazo para regularizar-se, conforme o disposto no art. 72.
+**§ 2º** - Em caso de infração leve, o agente deverá apenas advertir o infrator, lavrando o Auto de Notificação, concedendo prazo para regularizar-se, conforme o disposto no art. 72.
 
-**§ 39** - Decorrido o prazo que trata o parágrafo or e verificado o não cumprimento da determinação perante o órgão competente, o agente lavrará o Auto de Infração com as penalidades cabíveis.
+**§ 3º** - Decorrido o prazo que trata o parágrafo or e verificado o não cumprimento da determinação perante o órgão competente, o agente lavrará o Auto de Infração com as penalidades cabíveis.
 
-**§ 49** - O prazo concedido poderá ser dilatado, aten o requerimento fundamentado pelo infrator, antes de vencido o prazo ante e estipulado.
+**§ 4º** - O prazo concedido poderá ser dilatado, aten o requerimento fundamentado pelo infrator, antes de vencido o prazo ante e estipulado.
 
 - 21 -
 
 GOVERNO DO ESTADO DE ROBAIMA
 
-**§ 59** - Das decisões que concedem ou neguem prorrogação de prazo, será dada ciência por escrito ao infrator.
+**§ 5º** - Das decisões que concedem ou neguem prorrogação de prazo, será dada ciência por escrito ao infrator.
 
 **Art. 88** - As omissões e erros nas lavraturas dos autos de infração e notificação não implicam na nulidade da pena, desde que os processos contenham elementos que caracterizem a infração e o infrator.
 
@@ -1055,9 +1055,9 @@ II - pelo correio ou via postal; e
 
 III - por edital, se estiver em lugar incerto ou não sabido.
 
-**§ 19** - Se pessoalmente, houver recusa da ciência do delito, o fato será mencionado expressamente pelo agente que efetuou a notificação.
+**§ 1º** - Se pessoalmente, houver recusa da ciência do delito, o fato será mencionado expressamente pelo agente que efetuou a notificação.
 
-**§ 29** - Se por edital, este deverá ser publicado na imprensa oficial ou jornal de grande circulação, ficando efetivada a notificação 05 (cinco) dias após a data da publicação.
+**§ 2º** - Se por edital, este deverá ser publicado na imprensa oficial ou jornal de grande circulação, ficando efetivada a notificação 05 (cinco) dias após a data da publicação.
 
 ##### SEÇÃO XI
 
@@ -1067,9 +1067,9 @@ DA DEFESA E DOS RECURSOS
 
 **Art. 92** - A critério do órgão ambiental, a defesa deverá apresentar justificativa por escrito, anexando documentos de suas alegações até prazo máximo de 10 (dez) dias, contados da ciência do ato.
 
-**§ 19** - A defesa deverá ser dirigida e protocolada ao titular do órgão Ambiental, que julgará em 05 (cinco) dias, comunicando ao infrator sua decisão em 72 (setenta e duas) horas.
+**§ 1º** - A defesa deverá ser dirigida e protocolada ao titular do órgão Ambiental, que julgará em 05 (cinco) dias, comunicando ao infrator sua decisão em 72 (setenta e duas) horas.
 
-**§ 29** - Caso a defesa não seja acatada, a penalidade será imposta, cabendo ao infrator recurso, sem efeito suspensivo, devidamente protocolado ao órgão Colegiado do Sistema, com documento que comprove o pagamento da multa imposta.
+**§ 2º** - Caso a defesa não seja acatada, a penalidade será imposta, cabendo ao infrator recurso, sem efeito suspensivo, devidamente protocolado ao órgão Colegiado do Sistema, com documento que comprove o pagamento da multa imposta.
 
 Art., 93 - O CEMAT terá o prazo máximo de 45 (quarenta e cinco) dias para o julgamento dos recursos.
 
@@ -1083,15 +1083,15 @@ DA COBRANÇA E DO RECOLHIMENTO DAS
 
 - 22 -
 
-**§ 19** - Interposta a defesa administrativa, o Auto de Infração acompanhará o processo administrativo, ficando suspenso o prazo para o pagamento da multa até decisão final.
+**§ 1º** - Interposta a defesa administrativa, o Auto de Infração acompanhará o processo administrativo, ficando suspenso o prazo para o pagamento da multa até decisão final.
 
-**§ 29** - Entrando com recurso para o órgão Colegiado do Sistema, o autuado deverá apresentar prova do pagamento da multa, sem o que, seu recurso não terá validade.
+**§ 2º** - Entrando com recurso para o órgão Colegiado do Sistema, o autuado deverá apresentar prova do pagamento da multa, sem o que, seu recurso não terá validade.
 
-**§ 39** - Findo o prazo para a defesa administrativa, o autuado passa a ser revel, perdendo o direito de defender-se perante o órgão Colegiado do Sistema.
+**§ 3º** - Findo o prazo para a defesa administrativa, o autuado passa a ser revel, perdendo o direito de defender-se perante o órgão Colegiado do Sistema.
 
-**§ 49** - Julgado o recurso favorável ao infrator, as multas serão restituídas a este, em valores corrigidos, conforme índice oficial.
+**§ 4º** - Julgado o recurso favorável ao infrator, as multas serão restituídas a este, em valores corrigidos, conforme índice oficial.
 
-**§ 59** - A restituição constante, do parágrafo anterior, deverá ser requerida por escrito ao titular do órgão ambiental através de petição.
+**§ 5º** - A restituição constante, do parágrafo anterior, deverá ser requerida por escrito ao titular do órgão ambiental através de petição.
 
 **Art. 96** - A arrecadação das multas decorrentes das infrações previstas nesta Lei constituirá o Fundo Estadual de Meio Ambiente - FEMA gerido pelo órgão Ambiental.
 
@@ -1107,7 +1107,7 @@ I - por via administrativa; e
 
 II - judicial;
 
-**§ 19** - Será por via administrativa:
+**§ 1º** - Será por via administrativa:
 
 I - a notificação à parte infratora, com a devida inscrição no registro cadastral;
 
@@ -1121,9 +1121,9 @@ V - o embargo, através de notificação, determinando a paralisação da ativid
 
 VI - a demolição, através de notificação, determinando a demolição da atividade, com lavratura de termo de demolição no local.
 
-**§ 29** - Não atendida a notificação, a autoridade a strativa poderá requisitar força policial para que a pena de interd de embargo ou demolição seja executada.
+**§ 2º** - Não atendida a notificação, a autoridade a strativa poderá requisitar força policial para que a pena de interd de embargo ou demolição seja executada.
 
-**§ 39** - será executada por via judicial, a pena de ta, após a sua inscrição na dívida ativa.
+**§ 3º** - será executada por via judicial, a pena de ta, após a sua inscrição na dívida ativa.
 
 - 23 -
 
@@ -1133,11 +1133,11 @@ DOS ESTÍMULOS E INCENTIVOS
 
 **Art. 99** - O Governo Estadual incentivará ações, atividades, procedimentos e empreendimentos, que visem a proteção, manutenção e recuperação do meio ambiente e a utilização auto-sustentada dos recursos ambientais, com apoio financeiro, técnico, científico e operacional, além de outros mecanismos compensatórios, de acordo com o que dispõe esta Lei.
 
-**§ 19** - Na concessão de estímulos e incentivos, o Governo dará prioridade as atividades de recuperação, proteção e manutenção de recursos ambientais, e as de educação e de pesquisa, dedicadas ao desenvolvimento da consciência ecológica e de tecnologias para manejo sustentado de espécies e ecossistemas.
+**§ 1º** - Na concessão de estímulos e incentivos, o Governo dará prioridade as atividades de recuperação, proteção e manutenção de recursos ambientais, e as de educação e de pesquisa, dedicadas ao desenvolvimento da consciência ecológica e de tecnologias para manejo sustentado de espécies e ecossistemas.
 
 § 2Q - O Governo somente concederá os incentivos e benefícios, mencionados neste artigo, mediante comprovação da atividade a ser incentivada, de acordo com as prescrições da legislação ambiental.
 
-**§ 39** - Os estímulos, incentivos e demais benefícios concedidos, nos termos deste artigo, serão sustados quando forem descumpridas as exigências da legislação ambiental.
+**§ 3º** - Os estímulos, incentivos e demais benefícios concedidos, nos termos deste artigo, serão sustados quando forem descumpridas as exigências da legislação ambiental.
 
 CAPITULO XI
 
@@ -1249,7 +1249,7 @@ DA FAUNA SILVESTRE
 
 **Art. 113** - Os animais que vivem naturalmente fora do cativeiro, constituindo a fauna silvestre e seus nichos, abrigos e criadouros naturais, são propriedades do Estado, sendo proibida a sua perseguição, mutilação, destruição, caça ou apanha.
 
-**§ 12** - Só será permitida a instalação de criadouros, m te autorização do órgão estadual competente.
+**§ 1º** - Só será permitida a instalação de criadouros, m te autorização do órgão estadual competente.
 
 § 2ó - Para a instalação e manutenção de criadouro á permitida a apanha de animais da fauna silvestre, dentro de rigoroso àle e segundo critérios estabelecidos pelo órgão estadual competente, atra de regulamento próprio.
 
@@ -1297,9 +1297,9 @@ DO USO E CONSERVAÇÃO.
 
 **Art. 122** - A utilização do solo, para quaisquer fins, deve ser feita através de técnicas que visem sua conservação e melhoria, observadas as características geomorfológicas, ambientais e destinação sócio-econômica.
 
-**§ 19** - O Poder Público estabelecerá normas de utilização do solo, cujo descumprimento caracterizará degradação ambiental, sujeitando os infratores às penalidades previstas nesta Lei, sem prejuízo da responsabilidade e da adoção de medidas necessárias à recuperação da área degradada.
+**§ 1º** - O Poder Público estabelecerá normas de utilização do solo, cujo descumprimento caracterizará degradação ambiental, sujeitando os infratores às penalidades previstas nesta Lei, sem prejuízo da responsabilidade e da adoção de medidas necessárias à recuperação da área degradada.
 
-**§ 29** - A utilização do solo implica na sua manipulação mecânica, tratamento químico, cultivo, parcelamento ou ocupação.
+**§ 2º** - A utilização do solo implica na sua manipulação mecânica, tratamento químico, cultivo, parcelamento ou ocupação.
 
 **Art. 123** - A utilização do solo deverá atender às seguintes disposições:
 
@@ -1373,7 +1373,7 @@ II - apresentar perigo imediato ou potencial à saúde pública ou ao ambiente. 
 
 **Art. 132** - O órgão ambiental publicará normas técnicas necessárias identificação da periculosidad e de um resíduo e a relação dos resíduos com características poluentes con hecidas.
 
-**§ 19** - O órgão ambiental estabelecerá também normas relativas ao registro, transporte, estocagem, tratamento e disposição final dos resíduos perigosos.
+**§ 1º** - O órgão ambiental estabelecerá também normas relativas ao registro, transporte, estocagem, tratamento e disposição final dos resíduos perigosos.
 
 § 2Q - Não são considerados resíduos perigosos, quando tratados, manuseados e submetidos à disposição final:
 
@@ -1413,7 +1413,7 @@ DOS RECURSOS MINERAIS
 
 § 1P - A pesquisa de recursos minerais, mesmo autorizada pelo órgão federal competente, dependerá de licença prévia do órgão ambiental, que aplicará os critérios previstos no zoneamento ambiental estadual.
 
-**§ 29** - A extração de bens minerais dependerá de prévio licenciamento do órgão ambiental, devendo ser precedida de estudo de impacto ambiental e do plano de recuperação da área a ser degradada, nos termos desta Lei.
+**§ 2º** - A extração de bens minerais dependerá de prévio licenciamento do órgão ambiental, devendo ser precedida de estudo de impacto ambiental e do plano de recuperação da área a ser degradada, nos termos desta Lei.
 
 **§ 39** - O disposto no parágrafo anterior será aplicado no caso da pesquisa mineral, quando houver a lavra experimental autorizada pelo órgão federal competente.
 
@@ -1423,9 +1423,9 @@ DOS RECURSOS MINERAIS
 
 **Art. 141** - O titular de pesquisa, de decreto de lavra ou de qualquer outro título minerário, responderá pelos danos causados ao meio ambiente, sem prejuízo das cominações legais pertinentes.
 
-**§ 19** - O órgão competente exigirá o monitoramento das atividades de pesquisa e lavra de recursos minerais, nos termos da programação aprovada.
+**§ 1º** - O órgão competente exigirá o monitoramento das atividades de pesquisa e lavra de recursos minerais, nos termos da programação aprovada.
 
-**§ 29** - Constatadas irregularidades na pesquisa ou exploração, contrariando as normas estabelecidas pelo órgão ambiental, será aplicado o disposto nesta Lei sem prejuízo das demais cominações legais.
+**§ 2º** - Constatadas irregularidades na pesquisa ou exploração, contrariando as normas estabelecidas pelo órgão ambiental, será aplicado o disposto nesta Lei sem prejuízo das demais cominações legais.
 
 **Art. 142** - A extração ilegal de substâncias minerais sujeitará o responsável à ação penal cabível, sem prejuízo das cominações administrativas e da obrigação de recuperar o meio ambiente degradado.
 
@@ -1893,7 +1893,7 @@ DOS CRITÉRIOS E PADRÕES DE EMISSÃO DE EFLUENTES LÍQUIDOS
 
 § 1Q - O lançamento desses efluentes só será permitido após a determinação da toxidade e definição das concentrações máximas permissíveis
 
-**§ 22** - O teste biológico será realizado segundo normas periodicamente atualizadas, estabelecidas pelo órgão ambiental.
+**§ 2º** - O teste biológico será realizado segundo normas periodicamente atualizadas, estabelecidas pelo órgão ambiental.
 
 **Art. 209** - Os efluentes industriais líquidos deverão ser col tad s através de sistemas próprios, independentes, conforme sua origem e atur za, assim determinados:
 
@@ -1955,15 +1955,15 @@ DA FAUNA
 
 **Art. 221** - Dentro de critérios técnicos, será concedida autorização especial a instituições científicas nacionais, para a coleta de material zoológico e fitotécnico destinado ã pesquisa científica.
 
-**§ 12** - Em se tratando de estrangeiros, o pedido será feito através de instituição oficial brasileira, observada a Legislação Federal pertinente.
+**§ 1º** - Em se tratando de estrangeiros, o pedido será feito através de instituição oficial brasileira, observada a Legislação Federal pertinente.
 
-**§ 22** - As autorizações, referidas, neste artigo não poderão ser utilizadas para fins comerciais ou esportivos.
+**§ 2º** - As autorizações, referidas, neste artigo não poderão ser utilizadas para fins comerciais ou esportivos.
 
 **Art. 222** - A posse de animais da fauna silvestre nacional deve ter origem comprovada, sendo terminantemente proibida a sua venda.
 
-**§ 12** - Os possuidores de animais silvestres domesticados devem ter cativeiro adequado, caso contrário, os animais serão apreendidos e destinados a local apropriado, conforme dispuser o regulamento.
+**§ 1º** - Os possuidores de animais silvestres domesticados devem ter cativeiro adequado, caso contrário, os animais serão apreendidos e destinados a local apropriado, conforme dispuser o regulamento.
 
-**§ 22** - Os animais, considerados em extinção, serão apreendidos e entaminhados às entidades que possam mantê-los adequadamente, visando a reprodução e reintegração da espécie ao seu "habitat" original.
+**§ 2º** - Os animais, considerados em extinção, serão apreendidos e entaminhados às entidades que possam mantê-los adequadamente, visando a reprodução e reintegração da espécie ao seu "habitat" original.
 
 **Art. 223** - Os zoológicos deverão ser licenciados pelo órgão ambiental, conforme o regulamento.
 
@@ -1979,9 +1979,9 @@ DA FAUNA E DA FLORA AQUÁTICA
 
 **Art. 227** - Independente de Lei Federal, a pesca será objeto icença estadual.
 
-**§ 12** - Ficam dispensados da licença, os pescadores qu linha de mão e caniço, ou instrumentos similares.
+**§ 1º** - Ficam dispensados da licença, os pescadores qu linha de mão e caniço, ou instrumentos similares.
 
-**§ 22** - As instituições, que necessitem coletar material a fins científicos, serão concedidas licenças especiais.
+**§ 2º** - As instituições, que necessitem coletar material a fins científicos, serão concedidas licenças especiais.
 
 **Art. 228** - Fica proibido pescar:
 
@@ -2075,9 +2075,9 @@ XII - resultante de doações, contribuições em dinheiro, valores, bens móvei
 
 XIII - de outras receitas eventuais.
 
-**§ 19** - As pessoas físicas ou jurídicas que fizerem doações ao FEMA poderão gozar de benefícios fiscais estaduais, conforme previsto em Lei,
+**§ 1º** - As pessoas físicas ou jurídicas que fizerem doações ao FEMA poderão gozar de benefícios fiscais estaduais, conforme previsto em Lei,
 
-**§ 29** - Os recursos previstos neste artigo serão depositados ein Banco oficial a crédito do FEMA.
+**§ 2º** - Os recursos previstos neste artigo serão depositados ein Banco oficial a crédito do FEMA.
 
 **Art. 240** - Os recursos do FEMA poderão ser aplicados emnfinanciamentos, aprovados pelo CEMAT, conforme regulamentação.
 

@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 12/05/2022, 21:58 SEI/GRR - 4936107 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1678, DE 12 DE MAIO DE 2022.
 
 Determina que a realização de exames médico-periciais de natureza criminal em mulheres seja feita por médicos legistas do sexo feminino e dá outras providências.
@@ -51,14 +47,8 @@ Governador do Estado de Roraima
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 12/05/2022, às 16:26, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=5522361&infra\_sistema=100000100.. 1/2 12/05/2022,21:58 SEI/GRR - 4936107 - Lei Ordinária
+1/2 12/05/2022,21:58 SEI/GRR - 4936107 - Lei Ordinária
 
 E/2019.
 
 sei! & assinatura eletrônica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 4851877 e o código CRC 8D16B483.
-
-13101.0001588/2022.91 4936107v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=5522361&infra\_sistema=100000100... 2/2

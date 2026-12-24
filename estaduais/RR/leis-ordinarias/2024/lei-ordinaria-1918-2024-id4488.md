@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.918, de 18 de janeiro de 2024
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.918, DE 18 DE JANEIRO DE 2024.
 
 Dispõe sobre a obrigatoriedade das empresas de centrais de atendimento telefônico – Call Center, serviço de atendimento ao cliente – SAC e congêneres a disponibilizarem método de atendimento de chamada de vídeo, ou outros similares, para pessoas surdas, no âmbito do estado de Roraima.
@@ -37,8 +35,6 @@ II - multa entre 40 e 170 UFIR, que deverá ser revertida para o Fundo Estadual 
 
 **Art. 3º** A fiscalização do cumprimento desta Lei, bem como a aplicação das sanções previstas no artigo anterior serão feitas por órgão ou entidade estadual.
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11444448 SEI 13101.0003827/2023.29 / pg. 1
-
 **Art. 4º** Esta Lei entra em vigor no prazo de 1 (um) ano a partir da sua publicação.
 
 Palácio Senador Hélio Campos/RR, 18 de janeiro de 2024.
@@ -46,9 +42,3 @@ Palácio Senador Hélio Campos/RR, 18 de janeiro de 2024.
 (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 18/01/2024, às 12:13, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 11373667 e o código CRC 5AC59E94.
-
-13101.0003827/2023.29 11444448v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11444448 SEI 13101.0003827/2023.29 / pg. 2

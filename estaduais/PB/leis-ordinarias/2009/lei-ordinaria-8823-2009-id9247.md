@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta LEl foi publicada no DOE, nesla Data 14106109 Cara dicia sá Gerência Executiva de Registro de Alos a Legislação da Casa Civi do Guvernador
-
-LEI N° 8.823 , DE 12 DE JUNHO DE 2009
+LEI Nº 8.823, DE 12 DE JUNHO DE 2009.
 
 AUTORIA: DEPUTADO DUNGA JUNIOR
 

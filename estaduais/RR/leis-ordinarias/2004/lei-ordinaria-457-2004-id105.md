@@ -43,8 +43,6 @@ Art 5o Os empregados serão regidos pelos dispositivos estabelecidos e aprovados
 
 I- CARGO - é o papel ocupacional, formalmente especificado no âmbito organizacional, encerrando prescrições, comportamentais, tarefas e responsabilidades; f +~è\* GABINETE DO GOVERNADOR <!r"rw PalácioSenadorHélio Campos- Praçado CentroCívico - Centro - BoaVista - Roraima - Brasil - CEP 69.301-380 GOVIRNOOS RORAIMA Teb" (095) 623-1663/623-1979/623-1410 - Fax: (095) 623-2410 Mcp I-16/07/2004 13:02:59
 
-"AMAZÔNIA\* PATRIMÔNIO DOS BRASILEIROS"
-
 II- PAPEL OCUPACIONAL - é a manifestação legítima dos valores éticos, econômicos, organizacionais e tecnológicos no exercício do trabalho; m - GRUPO OCUPACIONAL - é o conjunto de cargos identificados pela similaridade de área de atuação e determinado em função da sua relação com o produto final da AFERR;
 
 IV- CARREIRA - linha de progressão estabelecida para acessos de cargos hierarquicamente dispostos ou perfis profissionais, de acordo com o grau de complexidade de atribuições e níveis de responsabilidades caracterizando-se como um conjunto de oportunidades racionalizadas;
@@ -70,8 +68,6 @@ I- CARGOS ADMINISTRATIVOS E DE SERVIÇOS - denomina-se Cargos Administrativos e 
 II - CARGOS PROFISSIONAIS - denomina-se Cargos Administrativos e de Serviços aqueles que encerram em seu desempenho maior parcela de iniciativa, criatividadee tecnologia especifica, onde as ações transcendem ao conteúdo descritivo do cargo, sendo a maturidade do ocupante a determinante pela eficácia.
 
 Art 7o Os Cargos Administrativos e de Serviços são estruturados pelo método de Graus Pré-Determinados, onde os salários são hierarquizados pelo valor do cargo para a AFERR, sendo que todos os ocupantes do mesmo cargo percebem o salário atribuído ao cargo.
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico- Centro - Boa Vota - Roraima - Brasil - CEP69.301-380 GOVBNO o\*bobahba Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Mep I - 16/07/2004 13:02:59 C aragém ar mudar
 
 Art 8o Os Cargos Profissionais são regidos pelos princípios da CURVA DE MATURIDADE, onde a hierarquização do salário é feita pelos perfis dos ocupantes dos cargos.
 
@@ -175,8 +171,6 @@ Palácio Senador Hélio Campos-RR, 19 de JDLHO de 2004.
 
 FRANCISCO FLAMÁRI0N PORTELA Governador! do Estado de Roraima
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico • Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 OOVWNO os RORAIMA Teti-: l095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 • -,- t aragem de mudar Mcp 1-16/07/2004 13:02:59
-
 ANEXO IDA LEIN°457
 
 TABELA SALARIAL - CARGOS ADMINISTRATIVOS E DE SERVIÇOS
@@ -199,17 +193,11 @@ Aux. de Serviços Gerais RS 400,00 RS 448,00 RS 501,76 RS 561,97 R$ 629,41 RS 70
 
 Períodode Promoção INICIAL 03 ANOS 06 ANOS 09 ANOS 12 ANOS 15 ANOS 18 ANOS 21 ANOS 24 ANOS 27 ANOS 30 ANOS
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraimo - Brasil - CEP 69.301-380 aovumootRoraima T8ls- l095) 623-1663/623-1979/623-1410-Fax: (095) 623-2410 ---•\_, Coragem de mudar Lebb I - 15/07/2004 18:33:23
-
-"AMAZÔNIA! PATRIMÔNIO DOS BRASILEIROS"
-
 ANEXO n DA LEI N° 457
 
 TABELA DE GRATIFICAÇÕES DE FUNÇÕES
 
 PADRÃO FUNÇÃO ; N° DE FUNÇÕES , VALORES: § T Art. 9o GRAITFICADÀS GERENTE DE SUPORTE R$ 3.000,00 GERENTE DE CONTROLE DE CRÉDITOS R$ 3.000,00 I GERENTE DE NEG. E COOPERAÇÃO EMPRESARIAL R$ 3.000,00 GERENTE DE INVESTIMENTOS R$ 3.000,00 50% sobre o Salário-Base CONTROLE INTERNO R$ 3.000,00 ASSESSOR DA DIRETORA R$ 1.500,00 II ASSESSOR TÉCNICO 2 R$ 3.000,00 50% sobre o Salário-Base m SECRETARIA DE DIRETORA 3 R$ 1.000,00 50% sobre o Salário-Base IV MOTORISTA 1 R$ 800,00 30% sobre o Salário-Base
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 «OViitNODt RORAIMA Tols" I095) 623-1663/ 623-1979/623-1410- Fax: (095) 623-2410 Lebbl- 15/07/2004 18:33:23 Coragemdr mudar
 
 ANEXO ffl DA LEI N° 457
 
@@ -263,10 +251,6 @@ CARGO TÉCNICO AGROPECUÁRIO PADRÃO II NÍVEL CNT REQUISITOS PARA INGRESSO Ensi
 
 NTVEL CNT REQUISITOS PÁRA INGRESSO Ensino Médio ESCOLARIDADE Completo CURSO ESPECIFICO Curso Técnico ou profissionalizante em Programação ATRIBUIÇÕES GENÉRICAS Executar, ouauxiliar a execução detarefas e trabalhos relacionados comas atividades-meio e as atividades-fim do órgão delotação, nas áreas de Informática e Computação, incluídas asatividades de desenvolvimento de programas, digitação, identificação defalhas nos sistemas, de verificação das condições deoperação dos computadores, respeitados as normas técnicas e os regulamentos do Serviço.
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 OOVERNO M ROBAIMA Tels.: (095) 623-1663/ 623-1979/623-1410- Fox: (095) 623-2410 Mcp I - 16/07/2004 09:06:57 Coragem Je mudar
-
-"AMAZÔNIAs PATRIMÔNIO DOS BRASILEIROS"
-
 ANEXO DA LEI N457
 
 REQUISITOS DE INVESTIDURA E ATRIBUIÇÕES GENÉRICAS DOS CARGOS DO QUADRO GERAL DE PESSOAL
@@ -274,10 +258,6 @@ REQUISITOS DE INVESTIDURA E ATRIBUIÇÕES GENÉRICAS DOS CARGOS DO QUADRO GERAL 
 TABELA HI - CARGOS DE NÍVEL MÉDIO
 
 ASSISTENTE CARGO ADMINISTRATIVO PADRÃO III NTVEL CNM REQUISITOS PARA INGRESSO Ensino Médio ESCOLARIDADE Completo Operação ou digitaçãode CURSO ESPECÍFICO computadores ATRIBUIÇÕES GENÉRICAS Executar, ou auxiliar aexecução de tarefas relacionadas com as atividades-meio e atividades-fim do órgão de lotação, incluídas as atividades que exijam datilografia ou digitação, [respeitados osregulamentos do serviço.
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Oi BOBAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Mcp I - 16/07/2004 08:26:04 Coragem de madar
-
-"AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
 
 ANEXO DA LEI N° 457
 
@@ -296,8 +276,6 @@ AUXILIAR DE SERVIÇOS CARGO GERAIS PADRÃO rv
 NÍVEL CNB
 
 REQUISITOS PARA INGRESSO ESCOLARIDADE Alfabetizada REQUISITOS BÁSICOS ATRIBUIÇÕES ServiçosGerais internos e externos de limpeza c conservação
-
-Palácio SenadorHélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 COVBMO OS ROBAIMA Tels.: (095)623-1663/ 623-1979/ 623-1410 - Fax (095) 623-2410 Mcp I - 16/07/2004 08:26:04 Coragem de mudae
 
 \*\^-M,
 

@@ -53,8 +53,4 @@ Governador do Estado de Roraima, em 11/11/2022, às 10:15, assinatura eletronica
 
 conforme Art. 59, XIII, "b", do Decreto Nº 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 6784362 e o código CRC 169A74D2.
-
-13101.0003947/2022.45 6846374V3
-
 08: 18101 8009043500218:00

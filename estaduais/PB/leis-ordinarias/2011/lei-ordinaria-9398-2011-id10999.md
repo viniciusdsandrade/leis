@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, qU& esta
+LEI Nº 9.398, DE 12 DE JULHO DE 2011.
 
-LEI foi publicada no DOE, J.ª- I a~~\_\_ Nesta Data. \_\_ i. Ui- . ",.: .... - ~ ........ /"' ~.~-~ -~ -G":.•.. "...,1;<#3J..,':fk;;a -':..rt1.. ,,~ ••• ,........ • F(;fij~·U'::i dO' ;".~Ü$ .;õ(:: II . r" ,····.. - ....·or D ., ". \_\_ lo,'··"",,'Ci'll' üO'.:fI/\''''''·;:;.J lt:rgjS;s<Ç4~", ...'U ." .,~.
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.398 ,D~ 12 DE julho DE 2011 AUTORIA: DEPUTADO HERVAZIO BEZERRA
+AUTORIA: DEPUTADO HERVAZIO BEZERRA
 
 Reconhece de Utilidade Pública a Academia Paraibana de Música APBM, localizada no Municipio de João Pessoa, neste Estado.
 

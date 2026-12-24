@@ -67,8 +67,6 @@ g I' Para a liberação dos recursos da conta corrente vinculada -- bloqueada pa
 
 **Art. 13.** O órgão contratante entenderá como aceitação tácita da quitação de:todos os direitos
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 BoaVista--Roraima Brasil. Fine (ÇP5)4009-5500/5501 ALE-RR na internet: hüos://al.rr.lea.br/.
-
 á.
 
 Roraima % ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIM:A AssembleiaLegislativa
@@ -80,5 +78,3 @@ trabalhistas quando o sindicato não se manifestar no prazo de cinco dias a cont
 **Art. 15.** Esta lei entra em vigor na data de sua publicação.
 
 FRANcts8dácio..Aolâúl!:â:ugusto Martins, 0(; de maio de 2025 DOS SANTOS 1111ãE::!Z: HgS SAMPAI0:68371 Enm::111:::1:1gÍ""'"' 764200 :« gã:Jgi:H:.?.:,:?!f:T. . DeputadoEstadualSOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 -- Centro - CEP 69301-380 -- Boa Vista -- Roraima Brasil. Fine (95) 4009-5500/5501 ALE-RR na internet: httn$t//êl:rl:lça:bt/

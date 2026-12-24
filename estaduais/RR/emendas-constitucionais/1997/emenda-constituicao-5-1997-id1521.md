@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA
-
 EMENDA À CONSTITUIÇÃO N" 005/97
 
 A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA, faz saber que o Plenário aprovou e ela nos termos do Art. 39, § 3o da Constituição Estadual, promulga a seguinte
@@ -30,5 +28,3 @@ transformar o Banco do Estado de Roraima S/A -
 BANER em Agência de Fomento, a ser regulamentada em Lei."
 
 **Art. 2o.** Esta Emenda Constitucional entra em vigor na data de sua publicação.
-
-Palácio Antônio Martins - Praça do Centro Cívico, 2(12 - PABX (095) 623-1516 - Tclcfai (095) 623-1420 m CEP: 69.301-380 - Boa Vista - Roraima - Brasil

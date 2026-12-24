@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GABINETE DO GOVERNADOR
-
 LEIN° 181 de 10 de outubro de 1997.
 
 "Autoriza o Poder Executivo a abrir, aos Orçamentos Fiscal e da Seguridade Social, crédito suplementar no valor global de RS 27.415.860,00, para os fins que especifica."
@@ -38,8 +36,6 @@ Art. 43, § Io, da Lei n° 4.320, de 17 de março de 1964.
 Palácio SenadorHeíio Campos -^RR, 10 de outubro de 1997.
 
 Governador d/ Estado de Roraima
-
-Governo do Estado de Roraima - Palácio Senador Hélio Campos Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP: 69.301-970 Tels.: (095) 623 1663 / 623 1979 / 623 1410 - Fax: (095)623 2440
 
 CREDITO SUPLEMENTAR RECURSOS DO TESOURO FONTE 001 - Fundo de Participação dos Estados
 
@@ -80,8 +76,6 @@ FUNDO DE PARTICIPAÇÃO DOS ESTADOS
 ## ANEXO II
 
 I^SMIMINACÃO VALOREM R$1,00 1. Valor Arrecadado até 31.08.97 160.233.860 2. Previsão de Arrecadação de Set/Dez 97.000.000 3. Arrecadação Prevista para 1997 257.233.860 4. (-) Valor já Previsto 229.818.000 5. Excesso de Arrecadação 27.415.860
-
-Governo do Estado de Roraima - Palácio Senador Hélio Campos Praça do Centro Cívico- Centro - BoaVista - Roraima - Brasil - CEP: 69.301-970 Tels.: (095) 623 1663 / 623 1979 / 623 1410 - Fax: (095)623 2440
 
 M
 

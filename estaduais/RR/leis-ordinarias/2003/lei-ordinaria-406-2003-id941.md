@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 406 DE 18 DE NOVEMBRO DE 2003.
 
 Dispõe sobre a inclusão da disciplina Educação para o Trânsito no Currículo Escolar do Ensino Fundamental e Médio e dá outras providências.
@@ -42,5 +40,3 @@ Art 8o Revogam-se as disposições cm contrário.
 Palácio Antônio Martins, 18 de novembro de 2003.
 
 Dep. Presidente
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX: (95) 621-4000 - Telefax: (95) 623-1420 CEP: 69301-380 Boa Vista Roraima Brasil ALE-RR na internet: mwv.al.rr.íiov.br

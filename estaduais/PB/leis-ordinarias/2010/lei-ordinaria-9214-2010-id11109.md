@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, aua esta
-
-LEI foi publicada n: Nesta 0:2 24/08 10
-
-Gerencia Exacutiva de Registro desd. 0 Legislação da Casa Civil do Governador
-
-LEIN° 9.214 , DE 23 DE AGOSTO DE 2010
+LEI Nº 9.214, DE 23 DE AGOSTO DE 2010.
 
 AUTORIA: DEPUTADO RODRIGO SOARES
 

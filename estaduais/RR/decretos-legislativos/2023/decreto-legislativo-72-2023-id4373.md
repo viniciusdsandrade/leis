@@ -33,5 +33,3 @@ Art. 2' Este decreto legislativo entra em vigor na data de sua publicação
 Palácio Antânio Augusto Martins, 27 de junho de 2023
 
 SAMPAIO Estado de Roraüna
-
-Praça do Centro Cívico, 202 Centro - CEP 69301-380 -- Boa Vista Roraima -- Brasil. Fonc (95) 4009-5500/5501 ALE-RR na internet: https://al.rr.lea.br/.

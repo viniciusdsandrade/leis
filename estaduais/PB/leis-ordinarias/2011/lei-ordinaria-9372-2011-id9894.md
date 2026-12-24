@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/9894"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2011/9894/9894_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.372, de 03 de junho de 2011
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-bermieo, ~ra os devidos rins, Que esta
+LEI Nº 9.372, DE 03 DE JUNHO DE 2011.
 
-LEI foi publicada no DOE, No.t. Data, O SI", 6 t2r::Jj r h10 L c; c,,"o- -::; Gerlncia Exacutiva de Registro de Atos e ESTADO DA PARAÍBA Legislaçâo da Casa Civil do Governador
-
-LEI N" 9.372 ,DE ')3 DE JUNHO DE 2011 AUTORIA: DEPUTADO ASSIS QUINTANS
+AUTORIA: DEPUTADO ASSIS QUINTANS
 
 Institui a Campanha de Incentivo aos Grêmios Estudantis nas Unidades Escolares da Rede Estadual de Ensino, e dá outras providências.
 

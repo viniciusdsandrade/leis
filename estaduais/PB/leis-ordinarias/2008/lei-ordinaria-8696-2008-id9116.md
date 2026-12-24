@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Gerência Executiva de Regis:ro de Atos e Loq1sl<Jç:lo da Casa Civil do Governador
-
-ESTADO DA PARAiBA ASSEMBLÉIA LEGISLATIVA "Casa de Epitácio Pessoa"
-
-LEI Nº 8. 696 , DE 18 DE NOVEMBRO DE 2008
+LEI Nº 8.696, DE 18 DE NOVEMBRO DE 2008.
 
 Altera dispositivo da Lei nº 8.236, de 31 de maio de 2007, que dispõe sobre a dispensa ou redução de .juros e multas mediante parcelamento de débitos fiscais relacionados com o ICM e o ICMS, e dá outras providências.
 

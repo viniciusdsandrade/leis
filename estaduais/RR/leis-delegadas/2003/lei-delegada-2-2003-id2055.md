@@ -39,8 +39,6 @@ IV - difundir as potencialidades do Estado de Roraima junto a grupos empresariai
 
 **Art. 3°** A estrutura organizacional básica da Secretaria de Estado Especial de RelficaeS Institucionais compreende:
 
-Palacio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil • CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVIIIINO PI ROItIl/AA
-
 Gsdando de wd
 
 I - nível de Direção Superior, representado pelo Secretário de Estado, com funções relativas à liderança e articulação institucional ampla do setor de atividades polarizadas pela Secretaria, inclusive a representação e as relações intersecretárias e intergovernamentais.
@@ -103,17 +101,11 @@ Palácio Senador Hélio Campos - RR, 16 de Janeiro de 2003.
 
 FRANCISCO ON PORTELA Governador o de Roraima
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Cenho - Boa Vista - Roraima - Brasil - CEP 69.301-380 Telt: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 GOVUND 11011MMA de ~I
-
-"AMAZÔNIA, PATRIMÔNIO DOS BRASILEIROS"
-
 ## ANEXO I
 
 QUADRO DE CARGOS COMISSIONADOS DA SECRETARIA DE ESTADO ESPECIAL DE RELAÇÕES INSTITUCIONAIS
 
 Secrettio 01 7.80759 7.807 59 • •e e isto 01 6246 07 6.2.07 Dreier de 111; e : r: te 03 3.00000 9.000 03 zi:t I Assessor ....- : •.e - e s\*" , GOV. 05 3.0:0 00 15.003 03 Chefe de Gabinete 01 200000 200000 I. 4:z-111 Assessor 01 2000 00 200000 rt i Chefe de Controle Interno 01 200000 2.00000 CIES-111 it"=.~1. 01 2000 00 200000 CDS-1 Chefe de Dvisão 01 1.50000 1.50000 CD1-1 Assessor Técnico os 1.00000 6.030 W FA1-1 Seenstária de Gatinete 02 415 75 831 50 FAI411 01 300 37 300 37 •
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tais.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO dl tona\* Goamd. d raca
 
 SECRETÁRIO DE EST o o SECRETARIO ADJUNTO
 

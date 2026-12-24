@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-C(~rti11"::C para os devidos !Jn~.~: .c
-
-LEI fOi put>~ii~ada nq..Ç>OE. nesta Data 1ll.»J.\_~\_.l.ax ,\_ " (&Q. ~ "'~:;::'?)~-- GerênCia Executiva de Registro de Atos E l rq,slaçilo da Casa Civil do GovemadQ'
-
-LEIN° 8.612 ,DE 30 DE JUNHO DE 2008
+LEI Nº 8.612, DE 30 DE JUNHO DE 2008.
 
 Altera dispositivos da Lei n° 8.322, de lO de setembro de 2007, que institui o Plano de Cargos, Carreira e Remuneração dos servidores efetivos do Quadro de Pessoal da FUNDAC, e dá outras providências.
 

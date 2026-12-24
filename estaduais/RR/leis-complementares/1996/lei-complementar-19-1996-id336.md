@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
-
 LEI COMPLEMENTAR N° 019 DE 11 DE OUTUBRO DE 1996
 
 Parte vetada pelo Governador e derrubada pela Assembléia Legislativa do Estado de Roraima no Projeto de Lei Complementar n° 003/96. que "Dispõe sobre as Diretrizes para a elaboração da Lei Orçamentária Estadual para o Exercício Financeiro de 1997, e dá outras providências".

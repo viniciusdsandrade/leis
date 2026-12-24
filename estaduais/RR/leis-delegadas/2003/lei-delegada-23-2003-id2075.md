@@ -73,8 +73,6 @@ b) Divisão de Elaboração de Convênios, Contratos e Acordos". (NR)
 
 a) Divisão de Marketing e Comunicação; 15) Divisão de Relações Institucionais:
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - aima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-19791623.1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
-
 mwo ttr\_t--", t).j
 
 ti) )1( Pd Hl', rr I
@@ -100,8 +98,6 @@ Art. 4" Revogam-se as disposições em contrário.
 Palácio Senador I kilo Campos — 12I2\_ 13de F ereiro de 2001
 
 FRANCISCO FLAM • RIO lI FrORTELA iovernado do Est ido de Roraima
-
-Palácio Senador Hélio Campos - Praça do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 deis.: (095)623-1663 623-1979 623-1410 Fax: (095)623-2410 GOVERNO DF RORAIMA
 
 ## ANEXO I
 

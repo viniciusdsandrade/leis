@@ -34,5 +34,3 @@ Art. 2" Esta Lei entra em vigor na data de sua publicação.
 Palácio Antônio Martins. 14 de fevereiro de 2014.
 
 Dept-rt^da\_ALLREl ANX MVAW. IROS Ia Vice-Presidente da Assembléia Leuislativa do Estado de Roraima
-
-PALÁCIO ANTÔNIO AUGUSTO MARTINS Praça do Centro Cívico 202 - Centro - PABX (95) -1009-5500 CEP 69 301-380 - Boa Vista Roraima - Brasil Site www ai rr gov br

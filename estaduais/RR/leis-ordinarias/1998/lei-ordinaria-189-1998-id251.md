@@ -35,8 +35,6 @@ II - o Orçamento da Seguridade Social, abrangendo todas as entidades e órgãos
 
 III - o Orçamento de investimento das empresas em que o Estado, direta ou indiretamente, detém a maioria do capital com direito a voto.
 
-Governo do Estado de Roraima - Palácio Senador Hélio Campos Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP: 69.301-970 Tels.: (095) 623 1663/ 623 1979/ 623 1410- Fax: (095) 623 2440
-
 -y
 
 •» .
@@ -89,8 +87,6 @@ TOTAL 386.109.907 j
 
 **Parágrafo único** - A Receita Orçamentária poderá ser alterada até ?o nível de swbfonte, de acordo com a necessidade de adequá-la à realidade <i« «rrz-cadaçite.
 
-Governo do Estado de Roraima - Palácio Senador HélioCampos Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP: 69.301-970 Tels.: (095)623 1663 / 623 1979 / 623 1410- Fax:(095)623 2440
-
 i:! . ." í •';i J. .•
 
 ;,p ;>.':;•;;.•••;:,,.•/:.'•.! r-Jj .';j:;^:;ij:w/;;í í<:. ,.J,.- ; ...... i .'/.'; ,
@@ -140,8 +136,6 @@ rsi,oo ESPECIFICAÇÃO VALOR
 1. Recursos Ordinários 1.654.745 2. Quota-Parte do Fundo de Participação dos Estados 6.617.0C0 3. Recursos Diretamente Arrecadados - Adm. Indireta 21.700.000
 
 TOTAL 29.971.745
-
-Governo do Estado de Roraima - Palácio Senador Hélio Campos Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP: 69.301-970 Tels.: (095) 623 1663 / 623 1979 / 623 1410 - Fax: (095) 623 2440
 
 i ' ! i •;.-. \*
 

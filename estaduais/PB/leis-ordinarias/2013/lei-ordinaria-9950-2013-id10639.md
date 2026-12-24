@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10639"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2013/10639/10639_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.950, de 07 de janeiro de 2013
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devIdos fins, qU!\ es t~ L E I foi publicau<l no D O E, ./ 1 f);:"'f(3 Nest~ a Da!,.) QJ~L.LQ.~ .... -- - ....- ,Q
+LEI Nº 9.950, DE 07 DE JANEIRO DE 2013.
 
-, , \_ \_ 00 •• ' J;:; \ .-. r· ..2J:1.lZ!..\_oooo."...oo. \_Q..~.:...-'f c;!,...\_. ESTADO DA PARAíBA Glnt) l1cia EX\'~ tuti\ja da Heglstl'o {, ~ Al ü~) CLegislação da Casa Civil do Govem2uor. ASSEMBLEIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI N° 9.9.So, DE 01 DE JANEIRO DE 2013 AUTORIA: DEPUTADO ASSIS QUINTANS
+AUTORIA: DEPUTADO ASSIS QUINTANS
 
 Institui a Política Estadual de Combate à Desertificação e Mitigação dos Efeitos da Seca, e dá outras providências.
 

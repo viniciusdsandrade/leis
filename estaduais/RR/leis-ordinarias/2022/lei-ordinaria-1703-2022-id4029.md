@@ -30,5 +30,3 @@ Art. 2' Os hospitais, clínicas e laboratórios terão prazo de 180 (cento e oit
 Art. 3' Esta lei entra em vigor na data de suapublicação
 
 Palácio Antânio Martins, 14 dejulho de 2022
-
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista Roraima Brasil. Fode(95) 4009-5500/5501 ALE-RR na internet: !HDs;//al.rr.leg.br/.

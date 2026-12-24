@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 749 DE 20 DE NOVEMBRO DE2009. g cs s "Estabelece a obrigatoriedade da realização de | exames de identificação de catarata congênita nos | recém-nascidos." § GE
 
 s
@@ -42,8 +40,6 @@ Parágrafo Único. O exame a que se refere este artigo será realizado sob a S r
 Palácio Senador Hélio Campos/RR, 2(f\ de novembro de 2009.
 
 JOSÉ DÉ ANCHlETA JÚNIOR Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cfvico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930
 
 i-;.i-^te---^í£u.\*i.-".
 

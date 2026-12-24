@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.363, DE 1º DE JUNHO DE 2011.
 
-LEI foi publicada no DOE ,
-
-NO'C&1(",- /: O\_~ I eG--!r;AA t1v..c"\ CÀ ...... c;( Ger~lIcia Executiva de Rog;;u::;--~·,;~;.-l·~-;;·;] legislação da Casa Civil do Governador
-
-LEI N° 9.363 , DE 01 DE JUNHO DE 2011 AUTORIA: DEPUTADA DANIELLA RIBEIRO
+AUTORIA: DEPUTADA DANIELLA RIBEIRO
 
 Dispõe sobre o cadastro para hospedagem de crianças e adolescentes em hoteis, pousadas, pensões e estabelecimentos congêneres no Estado da Paraíba e dá outras providências.
 

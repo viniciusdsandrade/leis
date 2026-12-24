@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 1-083 DE 2 DE AGOSTO DE 2016.
 
 Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor da Secretaria de Estado da Infraestrutura, Crédito Suplementar no valor global de RS 2.500.000,00 (dois milhões e quinhentos mil reais), para reforço de dotações constantes da Lei Orçamentária vigente.
@@ -40,8 +38,6 @@ Palácio Senador Hélio Campos/RR, 2 de agosto de 2016.
 Palácio Senador Hélio Campos g Praça do Centro Cívico s/n"- CEP: 69.301-380 -Boa Visla-RR - Brasil u E-mail.:gabinctc (ft.gabgov.rr.gov.br Fone/Fax: (95) 21217930/21217932
 
 i-^^A
-
-'Amazônia: Patrimônio dos Brasileiros"
 
 ## ANEXO I
 
@@ -82,5 +78,3 @@ Total 2.500.000,00
 "V,
 
 '.:•
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinele (agabgov.rr.gov.br § Fone/Fax: (95) 21217930 / 21217932

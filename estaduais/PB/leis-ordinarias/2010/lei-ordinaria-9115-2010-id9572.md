@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-, · 'I' .d f'Ins , que est~ para o~ devIas Celil I c e , ' " D t , DOE nesta a a
+LEI Nº 9.115, DE 07 DE MAIO DE 2010.
 
-LEI foi publicada no '
-
-=Q1ig; ~;~~(j"'\,('S" GerênCl8 E.xecutl ~", d "-':wernad0' l (,C;'~\*'1Ç3Q dl3 CaS(ll-lVII o...,~ -
-
-LEI N° 9.115 ,DE 07 DE MAIO DE 2010 AUTORIA: DEPUTADO QUINTO DE SANTA RITA
+AUTORIA: DEPUTADO QUINTO DE SANTA RITA
 
 Concede Passe Livre aos Portadores de Câncer nos ônib!ls no Sistema de Transporte Coletivo Intermunicipal no Estado da Paraíba.
 

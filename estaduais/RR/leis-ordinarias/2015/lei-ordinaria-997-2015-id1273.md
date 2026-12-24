@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN0 997 DE 12 DE JUNHO DE 2015.
 
 Institui o Dia do Conselheiro Tutelar no âmbito do Estado de Roraima.
@@ -38,5 +36,3 @@ Palácio Senador Hélio Campos/RR, 12 de junho de 2015.
 Xt-CAMPOS Governadora do Estado de Roraima (9
 
 cn
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil Fone/Fax: 0\*\*(95) 21217926 / 21217930 jose.lessa - 01/06/2015 11:47:32 DATLACasa Civil - datl.casacivil.rr@bol.com.br

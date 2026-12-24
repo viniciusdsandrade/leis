@@ -70,5 +70,3 @@ Nome CPF
 Documentoassinadoeletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 27/02/2025, às 11:06, confonne Art. 5', X]]], ''b'', do Decreto N' 27.971-E/20]9
 
 A autenticidade do documento pode ser conferida no endereço!HllS;ZZscj:Jz:ga)(:1lrZa111e1111cal infomaando o código veriHicador 16486054 e o código CRCEID3DFBB. '
-
-13101.0000325/2025.16 16510364v3

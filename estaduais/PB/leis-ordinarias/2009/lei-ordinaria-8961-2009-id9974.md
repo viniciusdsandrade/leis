@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-\_I·h esl ' 'doC., j '\11':', ('\''''' a ra OS deVI .'-' CertificO, pa nesta Data I' ' (
+LEI Nº 8.961, DE 30 DE OUTUBRO DE 2009.
 
-. de Reg\stro de Atos e erência ExecutIVa c"- i\ do GovernadC ! G, ' I ....;;,.0 d8 Casa .AV lf~Qls <Iv.'
-
-LEIN° 8.961 ,DE 30 DE OUTUBRO DE 2009 AUTORIA: DEPUTADO JOÃO GONÇALVES
+AUTORIA: DEPUTADO JOÃO GONÇALVES
 
 Concede o Título de Cidadão Paraibano ao General-de-Exército Marios Teixeira Neto.
 

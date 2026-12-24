@@ -71,8 +71,6 @@ II - de 40 (quarenta) horas semanais, sendo 08 (oito) horas diárias, com interv
 
 JOSÉ DE CITAUNIOR Governad r do Es do de Roraima
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-38b • Boa V sta-RR — Brasil
-
 LEI COMPLEMENTAR N° 155 , de 30 de Dez . de 200 9 .
 
 ANEXO A

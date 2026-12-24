@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, Que OS~D
+LEI Nº 9.803, DE 14 DE JUNHO DE 2012.
 
-LEI foi publicada no DOE. Ne"to~t". ~06r ~L~.q;, I \ ~.-
-
-\_8!1.f:\..,. ..\_S1....0 ".? '?-\.. - Ga r'êncl ... t: :<~ r.\ ; ~j v ü tll) Hegl:-.t. ': 7 ; ; I :~ o Logisloçõo da Cl;tsP. Civil do G(j·/ G·H',sc1 ..:"
-
-'\* ESTADO DA PARAlsA ASSEMBLÉIA LEGISLATIVA Casa da Epltáclo Pessoa
-
-LEI N° 9.803, DE 14 DE JUNHO DE 2012 AUTORIA: DEPUTADA FRANCISCA MOTTA
+AUTORIA: DEPUTADA FRANCISCA MOTTA
 
 Institui no âmbito da Administração Pública do Estado da Parafba Campanhas de Combate às Drogns e dú outrns providências.
 

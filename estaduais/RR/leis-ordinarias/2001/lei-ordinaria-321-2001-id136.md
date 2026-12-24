@@ -173,8 +173,6 @@ m\* GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro -
 
 ê
 
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS\*
-
 §7o Asoma dos fatores para promoção do integrante da Carreira do Magistério Público Estadual será de no mínimo setenta pontos.
 
 § 8o Caberá à Secretaria de Estado da Educação e Cultura ofertar os cursos necessários para a qualificação dos professores, caso não sejam ofertados os cursos, os pontos referentes a este criténo de promoção serão creditados automaticamente.
@@ -589,8 +587,6 @@ Educação Infantil - 1"a 4a série 20h 5h
 
 MM GOVERNO Paládo Senador Hélio Campos - Praça do Centro Cívico- Centro • Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels-: <095> 623-1663/623-1979/623-1410- Fax:(095) 623-2410 DE RORAIMA ^
 
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEIN° 321 de 31 de dezembro de 2001.
 
 ## ANEXO IV
@@ -640,8 +636,6 @@ CONTRATO 40 h SALA DE AULA HORA ATIVIDADE
 5a a 8asérie 25h 15
 
 MM GOVERNO Paládo SenadorHélio Campos - Praça do CentroCívico - Centre - BoaVista - Roraima • Brasil - CEP69.301 -380 Teb-: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA «\*
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS\*
 
 LEI N° 321 de 31 de Dezembro de 2001.
 

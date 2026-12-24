@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.771, DE 16 DE JANEIRO DE 2023. Altera dispositivos na Lei n° 892, de 25 de janeiro de 2013, que dispõe sobre o Plano de Cargos, Carreiras e Remunerações dos Servidores da Educação Básica do Estado de Roraima (PCCREB), e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -49,4 +47,4 @@ escola rural localizada na área geográfica por território municipal para a qu
 
 CURSO ESPECIFICO Fundamental ou Licenciatura em Educação do Campo, com habilitação de acordo com a área do conhecimento. ATRIBUIÇOES Profissional com habilidades para ministrar os dias letivos e as horas-aula estabelecidas na legislação vigente; participar da proposta pedagógica da escola; participar da elaboração e cumprir o plano de trabalho segundo a proposta pedagógica das escolas; aplicar a mediação de aprendizagem nas aulas; zelar pela aprendizagem dos alunos, estabelecendo e implementando estratégias de recuperação paralela ou de reforço de aprendizagem, para os alunos de menor rendimento; são atribuições do professor em função de magistério a direção escolar, a administração, a avaliação, o planejamento, a pesquisa, a orientação, a supervisão, a inspeção, coordenação e assessoramento em assuntos educacionais.
 
-**Art. 3º** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 16 de janeiro de 2023. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 16/01/2023, às assinatura 14:49, conforme Art. 59, XIII, ibi, do Decreto Nº 27.971-E/2019. eletrônica A autenticidade do documento pode ser conferida no endereço https://sei,rr.gov.br/autenticar informando o código verificador 7294577 e o código CRC 06DB7190. 7438122v4 17101.014427/2022.73 SEI 17101 014427/2022 73 / pg 2
+**Art. 3º** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 16 de janeiro de 2023. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 16/01/2023, às assinatura 14:49, conforme Art. 59, XIII, ibi, do Decreto Nº 27.971-E/2019. eletrônica 7438122v4 17101.014427/2022.73 SEI 17101 014427/2022 73 / pg 2

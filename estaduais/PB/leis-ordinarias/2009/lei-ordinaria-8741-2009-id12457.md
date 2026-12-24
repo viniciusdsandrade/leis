@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins Cu€ t:5\a L EI foi publt(da no DOE, nesl.!l Data
-
-fU'd~~ Q '&Cc Ç, ç; C" Gerência Executiva de Registro de Atos e Lp.Cj'slação da CaGa Civil do Governadc'
-
-LEI N° 8.741 ,DE 26 DE MAUÇO DE 2009
+LEI Nº 8.741, DE 26 DE MARÇO DE 2009.
 
 Dispõe sobre a criação do Programa de Estímulo à Cidadania Fiscal do Estado da Paraíba e dá outras providências.
 

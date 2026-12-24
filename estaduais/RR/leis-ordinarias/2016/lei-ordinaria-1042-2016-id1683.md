@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1042 DE 13 DE MAIO DE 2016.
 
 "Autoriza o Poder Executivo a abrir ao Orçamento Fiscale da Seguridade Social do Estado, Crédito Adicional Suplementar, em favor de órgão(s) do Estado de Roraima, no valor global de RS 36.067.530,00 (trinta e seis milhões, sessenta e sete mil, quinhentos e trinta reais), para os fins que especifica."

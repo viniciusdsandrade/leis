@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 672 DE 11 DE JUNHO DE 2008.
 
 "Altera dispositivo da Lei n° 630, de 28 de | dezembro de 2007". I
@@ -40,5 +38,3 @@ I - com redutor de 20% (vinte por cento) se liquidado em parcela única, no praz
 Palácio Senador Hélio Campos/RR, 11 de junho de 2008.
 
 JOSÉ DE ÁNCHIEfTA JÚNIOR Governador/do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa vlsta-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926 / 2121 - 7930 -6/6/200812:03:17

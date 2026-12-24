@@ -41,8 +41,6 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembléia Legislativa apr
 
 5. \_\_.! "Art. 75. A licença prevista no inciso I do artigo anterior será deferida, a pedido ou oficio, observadas as seguintes condições: (NR)
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil PABX: 0\*\*(95) 623-1410 Fax: 0\*\*(95) 2121-792612121-7930
-
 854 f r ©g
 
 1- na hipótese de ser concedida pelo prazo de até 30 (trinta) dias poderá ser homologada pelo médico oficial, e, havendo requerimento de prorrogação, deverá ser homologada por junta médica oficial; (NR)
@@ -76,5 +74,3 @@ c) 10 (dez) cargos de Promotor de Justiça Substituto." (NR)
 Palácio Senador Hélio Campos/RR, 26 de JUNHO de 2008.
 
 JOSÉ DE AN HIET JUNIOR Governador d Estado e Roraima
-
-Praça do Centro Cívico siri° • CEP: 69.301-380. Boa Vista- R — Bras I PABX: 0\*\*(95) 623-1410. Fax: 0\*\*(95) 2121-7926 12121-79 0

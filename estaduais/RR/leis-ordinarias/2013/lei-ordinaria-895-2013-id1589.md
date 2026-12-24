@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 assoreia LKisura / mm 3&-JHÍ-2013 nm 0000991/3
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 895 DE 25 DE JANEIRO DE 2013.
 
 "Dispõe sobre o reconhecimento, no Estado de Roraima, de diplomas de pós-graduação strictu sensu expedidos em outros países, e dá outras providências."
@@ -43,13 +41,9 @@ IV - igual tratamento aos profissionais que obtenham titulação equivalente no 
 
 **Art. 4o** São nulas de pleno direito as exigências de revalidação para a concessão dos benefícios aos detentores de títulos de pós-graduação strictu sensu obtidos em instituições de ensino superior sediadas em outros países, em face da titulação equivalentes àqueles obtidos no Brasil, para docência, pesquisa, progressão funcional ou seleção para ingresso na respectiva carreira, no âmbito^da Administração Pública Estadual direta e indireta.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 DATL/Casa Civil - datl.casacivil.rr@bol.com.br
 
 ^X^fts^^Á^u
-
-'Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 5o** As instituições de ensino superior público sediadas no Estado de Roraima, poderão celebrar acordos de cooperação técnica ou convênios com objetivo de permitir a revalidação de
 
@@ -60,7 +54,5 @@ títulos, após o ingresso no Território Nacional, para fins de seleção, apro
 Palácio Senador Hélio Campos/RR, 25 de janeiro de 2013.
 
 JOSÉ DE/ANCHIÍETA JÚNIOR E DE/ANCHlíEr Governador do Estado de Roraima
-
-Praça do Centro Cívico s/n° • CEP: 69.301 -380 • Boa Vista-RR - Brasil
 
 DATL/Casa Civil - datl.casacivil.rr@boI.com.br

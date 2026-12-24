@@ -15,9 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-· . d Registro de Atos e -;e r~nci<l Executiva ~ . \I cto Govetn:::.r1o' l p.(,.S'3C~r. (i~ Casi3 ... 1'1 .
+LEI Nº 9.190, DE 09 DE JULHO DE 2010.
 
-LEI N" 9.190 , DE 09 DE JULHO DE 2010 AUTORIA: DEPUTADO TRÓCOLLI .JÚNIOR
+AUTORIA: DEPUTADO TRÓCOLLI .JÚNIOR
 
 Institui () Dia do Agente de Combate às Endemias.
 

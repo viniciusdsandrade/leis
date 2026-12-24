@@ -95,8 +95,6 @@ Chefiar todas as atívidades desenvolvidas na instituição de ensino. Coordenar
 
 CNEED-lV GESTOR DE ESCOLA 1.562,7] Chefiar todas as atividades desenvolvidas na
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista-- Roraima Brasil. cone (95) 4009-5500/5501 ALE-RR na íntemet: htlns://al.rr. leg.br/.
-
 O Poder do Povo
 
 instituição de ensino. Coordenar a elaboração da propostapedagógicae do plano de trabalhoanual. DEPEQUENOPORTE Administrar a utilização dos recursos próprios da unidade. Exercer os demais atos inerentes à gestão da unidade escolar de pequeno porte, conforme disposto em regulamento.

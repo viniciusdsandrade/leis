@@ -57,8 +57,6 @@ XXXI - cargos de Membro da Comissão Permanente de Concurso e Vestibular - CPCV 
 
 XXXII-cargos de Membro da Comissão Permanente de Disciplina e Ética-CPDE (CDSf (AC)"
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926/21217930 jose.lessa -12/09/2013 17:14:18 DATLACasa Civil - datI.casacivil.rr@bol.com.br
-
 "Art. 10. [...]
 
 **Parágrafo único.** Investido no cargo, o servidor efetivo que comprovar titulação superior à exigida no concurso, a qualquer tempo, pode requererprogressão vertical, obedecida a carreira de classes respectiva ao cargo e em consonância com os critérios de progressão, sempre para o nível salarial inicial da classe, gerando efeitosfinanceiros a partir da data de apresentação do requerimento administrativo. (NR)"
@@ -112,10 +110,6 @@ LEIN° DE DE DE 2013
 QUADRO DE CARGOS DE PROVIMENTO EFETIVO
 
 TABELA I (NR) CARGOS DE NÍVEL MÉDIO - CLASSE - PADRÃO - REFERÊNCIA - QUANTITATIVOS CARGO CLASSE PADRÃO / REFERÊNCIA QUANTIDADE INICIAL FINAL I 1B 2A Assistente II 2B 3A 150 Administrativo III 3B 4A IV 4B 5A I 1E 2D Programador II 2E 3D 02 de Sistemas III 3E 4D IV 4E 5D I 1E 2D Técnico em II 2E 3D 10 Informática III 3E 4D IV 4E 5D I 1E 2D Técnico em II 2E 3D 08 Laboratório III 3E 4D IV 4E 5D
-
-Praça do Centro Cívicos/n°• CEP: 69.301-380 • BoaVista-RR- Brasil Fone/Fax: 0\*\*(95) 21217926/21217930 josclessa -12/09/2013 17:14:18 DATL\Casa Civil - datl.casacivil.rr@boI.com.br
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 LEIN° DE DE DE 2013
 
@@ -173,8 +167,6 @@ Praça doCentro Cívico s/n° • CEP: 69.301-380 • BoaVista-RR - Brasil
 
 jose.lessa -12/09/2013 17:14:18 DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 REITOR. Coordenar e supervisionar as respectivas áreas de atuação, respeitando as políticas e diretrizes emanadas do Conselho Universitário, sob a coordenação geral do Reitor e Diretores de Campus, conforme disposto no artigo 26 do Estatuto da Universidade, aprovado pelo Decreto n° 14.444-E de 15 de agosto de 2012.
 
 CARGO PROCURADOR-GERAL CODIGO/PADRAO CNES II REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado com registro profissional CURSO Direito ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Coordenar os serviços administrativos da assessoria e jurídicos da UERR, representando a fundação emqualquer juízo ou instância de caráter civil, fiscal, tributário, trabalhista, de acidente de trabalho, falimentar ou especial, nas ações em que a mesma for parte, autor, réu, assistente ou oponente, além de outras atribuições, a serem definidas no Regimento Interno.
@@ -182,8 +174,6 @@ CARGO PROCURADOR-GERAL CODIGO/PADRAO CNES II REQUISITOS PARA INGRESSO ESCOLARIDA
 CARGO 3WBJSKP£g|^M^Sgg8 CÓDIGO/PADRÃO 1CNES III REQUISITOS PARA INGRESSO ESCOLARIDADE | Nível Superior ATRIBUIÇÕES GENÉRICAS Gerir as atividades acadêmicas e administrativas do Campus; coordenar a elaboração da proposta orçamentária e do plano de aplicação do orçamento no âmbito do Campus; executar e fazer executar as deliberações; representar o Campus junto aos Órgãos Superiores da Universidade e à comunidade; cumprir e fazer cumprir a legislação relativa à disciplina, no âmbito do Campus; tomar as providências necessárias para garantir a representação docente, técnico-administrativo e discente nos órgãos colegiados; apresentar à Reitoria Relatório Anual das Atividades do Campus; exercer as demais atribuições inerentes ao cargo; tomar decisões, em caso de urgência, "ad referendum" da Reitoria;
 
 CARGO ;OttSFl&W il^B^^MM CODIGO/PADRÃO CNES IV liinpEÊfc REQUISITOS PARA INGRESSO ESCOLARIDADE Nível Superior ATRIBUIÇÕES GENÉRICAS Planejar, organizar e supervisionar a execução dos trabalhos a cargo do setor; propor as medidas necessárias e relacionadas a recursos humanos e materiais indispensáveis ao funcionamento da Chefia; assessorar o reitor em assuntos de sua competência; autorizar despesas, de acordo com o orçamento destinado ao setor, segundo a conveniência dos serviços e devidamente autorizado pelo reitor; promover e controlar a distribuição do material requisitado pelo setor; colaborar na preparação de relatórios de responsabilidade da Administração Superior da Universidade; fazer cumprir as ordens emanadas do reitor.
-
-Praça do Centro Cívico s/n°• CEP:69.301-380 • BoaVista-RR - Brasil
 
 josclessa -12/09/2013 17:14:18 DATLVCasa Civil - datl.casacivil.rr@bol.com.br
 
@@ -199,8 +189,6 @@ U Praçado Centro Cívicos/n° • CEP:69.301-380 • BoaVista-RR - Brasil
 
 josclessa -12/09/2013 17:14:18 DATLVCasa Civil - datl.casacivil.rr@bol.com.br
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 etapa/atividade do certame, mesmo aqueles que sejam executados por subcomissões (comissões específicas para cada etapa); Encaminhar e/ou ordenar as publicações devidas, bem como a manutenção dos dados no sistema de informação do Vestibular; Realizar o contato para contratação dos colaboradores de apoio e cooperação que atuarão em cada certame, enviando posteriormente a folha de pagamento à Reitoria para autorização do pagamento desses profissionais de acordo com a legislação vigente; Analisar e referendar todos os editais do concurso (certame) principalmente em relação à homologação, das inscrições e da(s) lista(s) de aprovados na Classificação final de cada etapa do Vestibular e/ou concursos públicos para provimento de cargos da UERR; Realizar logística e providenciar aquisição de materiais necessários à realização do certame; Providenciar as correções das provas de cada concurso (certame); Prestar entrevistas de divulgação e/ou informação sobre o certame; Informar ao financeiro a entrada de recursos dos pagamentos de boletos e solicitar os retornos para baixas dos pagamentos das inscrições no sistema do concurso; Providenciar a solicitação de contratação de pessoas (jurídicas e/ou físicas) para elaboração, revisão, diagramação das provas e outros serviços inerentes ao certame; Solicitar a contratação de empresa de segurança para guarda e transporte de material sigiloso; Realizar treinamento dos colaboradores que atuarão na execução do certame; Apreciar, decidir e executar outras questões inerentes ao concurso; Executar outras funções que, por sua natureza, lhe estejamafetas ou lhe tenham sido atribuídas.
 
 CARGO ÍSQSSÊSSSSS^-^ü 'fe:\4B&; CODIGO/PADRAO CNES III
@@ -211,8 +199,6 @@ Praça doCentro Cívico s/n° •CEP: 69.301-380 • Boa Vista-RR - Brasil
 
 josclessa- 12/09/2013 17:14:18 DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 CARGO CÓDIGO/PADRÃO CNES III
 
 REQUISITOS PARA INGRESSO ESCOLARIDADE Nível Superior CURSO Direito ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Colocar para apreciação todas as comunicações recebidas para deliberação da Comissão; dirigir os trabalhos da Comissão; Monitorar os resultados das comunicações recebidas; Manter os registros sobre a conduta ética dos servidores públicos; Instaurar de ofício a Comissão de Ética para apurar denúncia fundamentada formulada por autoridade, servidor público, qualquer cidadão que se identifique ou quaisquer entidades associativas regularmente constituídas; Julgar, em conjunto com os demais membros, a sanção a ser aplicada ao servidor em conduta antiética que desrespeite o determinado na Lei Complementar n. 053/2001; Planejar e estabelecer metas anuais para o desenvolvimento dos trabalhos; Convocar o suplente em caso de vacância, mesmo que temporária; representar a Comissão; Praticar todos os atos de gestão necessários ao funcionamento da Comissão de Ética; Votar decidindo em caso de empate navotação.
@@ -220,8 +206,6 @@ REQUISITOS PARA INGRESSO ESCOLARIDADE Nível Superior CURSO Direito ESPECÍFICO 
 CARGO CÓDIGO/PADRÃO CNESIV jj^MMMiMKJKBgRE^j REQUISITOS PARA INGRESSO ESCOLARIDADE Nível Superior ATRIBUIÇÕES GENÉRICAS Verificar a existência do número legal de membros para início da sessão, anotando em ata os presentes e ausentes; redigir e assinar atas das sessões; contar os votos nas deliberações do Conselho Superior e fazer a listadas votações nominais, anotando as declarações de voto.
 
 CARGO fgÊBjÊJPJil^ CÓDIGO/PADRÃO | CNES IV REQUISITOS PARA INGRESSO ESCOLARIDADE Nível Superior ATRIBUIÇÕES GENÉRICAS Coordenar, acompanhar e avaliar as atividades acadêmicas do curso; Participar das atividades de capacitação e de atualização desenvolvidas na instituição de ensino; Participar de grupos de trabalho para o desenvolvimento de metodologia, elaboração de materiais didáticos para a modalidade a distância e sistema de avaliação do aluno; Verificar "in loco" o andamento dos cursos; Presidir o Colegiado do curso, sem direito ao voto de qualidade.
-
-Praça do Centro Cívico s/n°• CEP:69.301-380 • BoaVista-RR - Brasil
 
 jose.lessa -12/09/2013 17:14:18 DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
@@ -251,11 +235,7 @@ VI- Coordenar a distribuição e liberação de bolsas de demanda social e auxí
 
 VII- Desempenhar as funções definidas no Regimento Interno do Programa de Pós-graduação que coordena.
 
-Praça do Centro Cívico s/n°• CEP:69.301-380 • BoaVista-RR - Brasil
-
 jose.lessa-12/09/2013 17:14:18 DATLACasa Civil - datl.casacivil.rr@bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 REQUISITOS PARA INGRESSO ESCOLARIDADE Nível Superior CURSO Administração, Contabilidade, Direito ou Economia ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Exercer o controle interno, com a colaboração da Reitoria, Pró-Reitorias, PROJUR e os demais setores; Orientar, coordenar e articular as atividades de controle interno nos diversos setores da UERR; Verificar a legalidade, eficiência, eficácia e efetividade dos atos da gestão contábil, orçamentária, patrimonial, administrativa e financeira, avaliando controles, registros, demonstrações, apurações e relatórios, além de outras atividades de controle interno previstas em legislação vigente, em todos os níveis da UERR; Realizar inspeções junto aos setores, visando à salvaguarda dos bens, à execução do orçamento, à verificação, exatidão e regularidade das contas; Averiguar a regularidade da receita e despesa; Avaliar os resultados alcançados pelos administradores e verificar a execução dos contratos; Examinar a regularidade dos atos que resultem em criação ou extinção de direitos e obrigações, na esfera da Universidade; Criar condições propícias ao desenvolvimento das atividades de auditagens e inspeções; Baixar normas internas sobre a execução das atividades de auditagem e inspeções. Auxiliar a autoridade administrativa para aplicação das medidas cabíveis sobre irregularidades que verificar, no exercício da fiscalização das atividades de administração .financeira, patrimonial, execução orçamentária e contabilidade; Prestar assessoramento, quando necessário, aos setores auditados, visando à eficiência dos atos, de modo a assegurar progressiva racionalização de seus programas, projetos e atividades; Verificar, na execução direta das atividades de auditoria: a) a exatidão dos balanços, balancetes e outras demonstrações contábeis, em face dos documentos que lhes derem origem; b) o exame das prestações e das tomadas de contas dos agentes, exatores, ordenadores de despesas, administradores e responsáveis, de direito e de fato, por bens, numerários e valores da UERR ou a este confiados; c) a exatidão dos controles financeiros, patrimoniais, orçamentários e contábeis, examinando se o registro da execução dos programas obedece às disposições legais e às normas de contabilidade estabelecidas para o Serviço Público Estadual; Exercer outras atividades correlatas. Parágrafo único. Os exames, fiscalizações e avaliações realizadas por meio de auditorias, de que trata este artigo, obedecerão aos princípios da legalidade, legitimidade, economicidade, moralidade, impessoalidade, razoabilidade, eficiência, eficácia na aplicação de subvenções e renúncias de receita. . \_
 
@@ -264,8 +244,6 @@ CARGO CODIGO/PADRÃO CNES IV §§MlI REQUISITOS PARA INGRESSO ESCOLARIDADE | Ní
 Praça doCentro Cívico s/n° •CEP: 69.301-380 • Boa Vista-RR - Brasil
 
 josclessa -12/09/2013 17:14:18 DATLACasa Civil - datl.casacivil.rr@bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 CARGO m m: CÓDIGO/PADRÃO CDSI REQUISITOS PARA INGRESSO ESCOLARIDADE | Nível Superior ATRIBUIÇÕES GENÉRICAS Dirigir e coordenar os trabalhos e tarefas confiados à sua chefia; Distribuir os serviços ao pessoal lotado na divisão, providenciando sua rápida execução e verificando o seu andamento; Apresentar e discutir com o chefe imediato, na época própria, o programa de trabalho da divisão sob sua chefia; Encaminhar ao seu superior imediato, nos períodos determinados, relatórios das atividades da divisão que dirige; Promover, por todos os meios ao seu alcance, o aperfeiçoamento dos serviços e tarefas do pessoal sob sua chefia; Manter a disciplina do pessoal; Executar outras atribuições afins.
 
@@ -283,13 +261,7 @@ CARGO ^HEffilBli CÓDIGO/PADRÃO I CDI I REQUISITOS PARA INGRESSO ESCOLARIDADE N
 
 CARGO WÊÊ^!BÈM$gÈIÊ& CÓDIGO/PADRÃO | CDIII REQUISITOS PARA INGRESSO ESCOLARIDADE Nível Médio ATRIBUIÇÕES GENÉRICAS Assessorar a Reitoria em relação aos projetos estratégicos existentes e em desenvolvimento
 
-"ANEXO III RETRIBUIÇÕES DOS CARGOS DO QUADRO GERAL DE PESSOAL
-
-Praça do Centro Cívico s/n° •CEP: 69.301-380 •Boa Vista-RR - Brasil
-
-jose.lessa-12/09/2013 17:14:18 DATUCasa Civil - datl.casacivil.rr@bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros'
+"ANEXO III RETRIBUIÇÕES DOS CARGOS DO QUADRO GERAL DE PESSOAL jose.lessa-12/09/2013 17:14:18 DATUCasa Civil - datl.casacivil.rr@bol.com.br
 
 TABELA I (NR) TABELA FINANCEIRA COMPOSTA PELOS VENCIMENTOS DOS CARGOS DAS CARREIRAS DE TÉCNICO-ADMINISTRATIVOS
 
@@ -304,8 +276,6 @@ TABELA II (NR)
 TABELA FINANCEIRA COMPOSTA PELOS VENCIMENTOS DOS CARGOS DAS CARREIRAS DEPROFESSOR DEEDUCAÇÃO SUPERIOR 40 HORAS SEMANAIS
 
 NÍVEL R$ 1,00 CLASSE V I II III IV Especialista 5.229,96 5.491,49 5.752,99 6.014,47 6.275,99 Mestre 6.798,97 7.138,92 7.478,88 7.818,82 8.158,77 Doutor 8.837,20 9.279,07 9.720,91 10.162,78 10.604,64 Titular 11.488,34
-
-Praça do Centro Cívico s/n° •CEP: 69.301-380 •Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926/21217930 jose.lessa -12/09/2013 17:14:18 DATL\Casa Civil - datl.casacivil.rr@bol.com.br
 
 TABELA III (NR)
 

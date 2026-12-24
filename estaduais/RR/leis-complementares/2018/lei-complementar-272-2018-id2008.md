@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 272 DE 03 DE AIGOSTO DE 2018.
 
 Institui nos termos do art. 111, da Constituição do Estado e Roraima, o Programa Especial de Recond ção das Despesas com Pessoal do Poder Legis ativo.
@@ -33,8 +31,6 @@ II — A partir do ano de 2019, a diferença de 1,50 % ( m vírgula cinco por ce
 
 III — Se a despesa total com pessoal exceder a 95% (n enta e cinco por cento) dos limitã estabelecidos nos incisos I e II deste artigo, o Poder Legislativo, i cluído o Tribunal de Contas, ficará sujeito às vedações previstas nos incisos I a III e V do Pa ágrafo Único do art. 22 da Lei Complementar Federal n° 101, de 4 de maio de 2000.
 
-Praça do Centro Cívico s/n"- CEP: 69.301-380 - Boa Vi a-RR — Brasil 1
-
 "Amazônia: Patrimônio dos BraOleiros"
 
 **Art. 3°** Para efeito do cumprimento das metas de que trata o art. 2° desta Lei Complementar, do Programa Especial de Recondução das Despes s com Pessoal do Poder Legislativo, as despesas com pessoal do Poder Legislativo, incluindo-se o Tribunal de Contas, assim como a repartição do percentual do limite entre a Assembleia Legislativa e o Tribunal de Contas observarão o disposto no art. 20, II, 'a', e §§ 1° e 4°, da Lei Complementar Fed ral n° 101, de 4 de maio de 2000.
@@ -46,5 +42,3 @@ Parágrafo Único. A verificação do cumprimento dos limites intermediários, c
 Palácio Senador Hélio Campos/RR, 03 de agosto 2
 
 dm"; llà 4111a - ELY CAMPO Governadora do Estado d orai a
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR — Brasil 2

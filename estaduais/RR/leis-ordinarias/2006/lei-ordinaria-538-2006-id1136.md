@@ -55,8 +55,6 @@ III - subordinação dos empregados da contratada à admimstraçâtrda contratan
 
 **Art. 4o** Para os efeitos do disposto no § 2o, do art. Io desta lei são declarados extintos os cargos de auxiliar de serviços gerais, cozinheiro, garçom, merenctéiro, motorista, operador de máquinas e operador de usina de asfalto e pista, previstqs/no Ajrexo I, da Lei n°
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR-^"ferasi PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945 30/3/2006 -17:09:53
-
 392, de 14 de agosto de 2003, passando os seus ocupantes a integrar Quadro em Extinção, assegurando-se todos os direitos e vantagens estabelecidos, inclusive promoção.
 
 **Art. 5o** Esta Lei entra em vigor na data de sua publicação.

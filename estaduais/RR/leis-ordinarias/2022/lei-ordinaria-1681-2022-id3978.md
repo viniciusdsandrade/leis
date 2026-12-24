@@ -44,5 +44,3 @@ Art. 5' O Poder Executivo regulamentará esta lei no prazo de 120 (cento e vinte
 Art. 6' Esta lei entra em vigor na data de sua publicação
 
 Palácio Antânio Augusto Martins, 03 de junho de 2022
-
-Praça do Centro Cívico, 202 Centro -- CEP 6930 1-380 -- Boa Vista Roraima Brasil. Fone (95) 4009-5500/5501 ALE-RR na internet: hüDs://al.rr: lçg:b!/.

@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.612, DE 06 DE JANEIRO DE 2022
 
 Regulamenta o Art. 37, inciso XI, da Constituição da República e o Art. 20-D da Constituição Estadual no tocante aos subsídios dos cargos dos membros da Procuradoria-Geral da Assembleia Legislativa.
@@ -54,7 +50,5 @@ Denarium, Governador do Estado de Roraima, em 06/01/2022, às assinatura eletron
 18:49, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
 
 A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3798942 e o código CRC ВЗЗАОСАВ.
-
-13101.0000019/2022.29 3807378V3
 
 ladro CACA OMIUDATITECEIATINENZEZO

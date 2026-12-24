@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.137, DE 8 DE MARÇO DE 2025.
 
 Institui a Semana Estadual de Enfrentamento à Violência Psicológica entre Mulheres, conhecido como wollying, e dá outras providências.
@@ -43,8 +39,6 @@ IV - realizar palestras e debates em unidades escolares, órgãos do poder públ
 
 V - incentivar a capacitação de educadores e gestores públicos para identificar a prática da violência psicológica entre mulheres, tanto na sua forma ativa quanto passiva, e os riscos emocionais e psicológicos dela decorrentes.
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16597596 SEI 13101.0000129/2025.78/pg. 1
-
 **Art. 3º** Fica o Poder Executivo autorizado a firmar convênios e parcerias com entidades sem fins lucrativos, assim como parcerias público-privadas, para consecução dos objetivos de que trata esta Lei.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
@@ -60,9 +54,3 @@ sei! Documento assinado eletronicamente por Antonio
 Denarium, Governador do Estado de Roraima, em 08/03/2025, às assinatura eletrônica
 
 00:50, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16554040 e o código CRC D58D4965.
-
-13101.0000428/2025.78 16597596v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16597596 SEl 13101.0000428/2025.78 / pg.2

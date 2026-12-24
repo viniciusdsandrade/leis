@@ -52,5 +52,3 @@ II - multa.
 Palácio Senador Hélio Campos - RR,25de Novembro de 2003.
 
 FRANCISCO FIAMARION PORTELA Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico- Centro - Boa Visto - Roraima - Brasil - CEP69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 OOVHKODi?oluu\*,A Idrv - 19/11/03 10:30:09 CuiJanJu de woei

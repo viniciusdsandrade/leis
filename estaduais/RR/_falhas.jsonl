@@ -2194,3 +2194,4 @@
 {"id": 4183, "url": "https://sapl.al.rr.leg.br/media/sapl/public/normajuridica/1991/4183/resolucao_no_041-1991_altera_reso1ucao_n_08-91_nos_art..pdf", "http": 403, "status": "sem_texto"}
 {"id": 4182, "url": "https://sapl.al.rr.leg.br/media/sapl/public/normajuridica/1991/4182/resolucao_no_009-1991_estabelece_a_composico_do_pessoal.pdf", "http": 403, "status": "sem_texto"}
 {"id": 4181, "url": "https://sapl.al.rr.leg.br/media/sapl/public/normajuridica/1991/4181/resolucao_no_008-1991_cria_cargos_em_cornisso_e_gratificacao.pdf", "http": 403, "status": "sem_texto"}
+{"norma": "Lei Ordinária nº 2.423, de 30 de novembro de 2026", "fonte": "https://sapl.al.rr.leg.br/norma/5471", "motivo": "os dois leitores do OCR só concordam em 66% das palavras; conferir na imagem", "status": "sem_texto"}

@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.989, DE 20 DE MAIO DE 2024.
 
 Institui, no Calendário Oficial de Eventos do Estado de Roraima, o Dia da Policial Militar Feminina, a ser comemorado anualmente, no dia 24 de abril.
@@ -40,9 +36,3 @@ Governador do Estado de Roraima
 Documento assinado eletronicamente por Antonio sei!
 
 Denarium, Governador do Estado de Roraima, em 20/05/2024, às eletrônica 10:17, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 12858220 e o código CRC 28664B66.
-
-13101.0001054/2024.27 12916767v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 12916767 SEI 13101.0001054/2024.27 / pg. 1

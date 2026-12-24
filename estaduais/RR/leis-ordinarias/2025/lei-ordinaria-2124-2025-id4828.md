@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.124, DE 7 DE MARÇO DE 2025.
 
 Dispõe sobre a inclusão no Calendário Oficial de Eventos do Estado de Roraima da Semana Estadual de Enfrentamento às Apostas e jogos de Azar e dá outras providências.
@@ -49,12 +45,6 @@ Denarium, Governador do Estado de Roraima, em 07/03/2025, às assinatura eletron
 
 16:48, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16583309 SEI 13101.0000363/2025.61/pg. 1
-
-: A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16423495 e o código CRC F2BC1980.
-
-13101.0000363/2025.61 16583809v2
-
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16583809 SEI 13101.0000363/2025.61/ pq. 2
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 17 Roraima ssembleia Legislativ
@@ -76,5 +66,3 @@ Palácio Antônio Augusto Martins, 28 de abril de 2025.
 Deputado Esta MAI SOLDADO SAMPAIO
 
 Presidente da Asser pleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

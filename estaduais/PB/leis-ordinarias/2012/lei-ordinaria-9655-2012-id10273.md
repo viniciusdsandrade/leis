@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que .~a
+LEI Nº 9.655, DE 05 DE JANEIRO DE 2012.
 
-LEI foi publicada no DO:.:, Ne •• apa.a, ~:rl1LL?Q~\_2\_ n \ -g 0\ :!6J <'.J c~ .,,~í..!\- Gerência Executiva de Registro de Ato" e ESTADO DA PARAíBA Legislação da Casa Civil do Go .... ernador ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI N' 9.655, DE 05 DE JANEIRO DE 2012 AUTORIA: DO DEPUTADO JANDUHY CARNEIRO
+AUTORIA: DO DEPUTADO JANDUHY CARNEIRO
 
 Determina a divulgação autorizada da relação de inscritos na Companhia Estadual de Habitação Popular - CEHAP e dá outras providências.
 

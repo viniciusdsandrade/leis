@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 \
 
-Estado de Roraima Amazânia: património dos brasileiros
-
 LEI Ne 1.548, DE 22 DE NOVEMBRO DE 2021
 
 Dispõe sobre a criação do Selo "Sangue Amigo" para as Universidades, Centros Universitários e Faculdades que estimularem o trote solidário com o objetivo de incentivar a doação de sangue no âmbito do Estado de Roraima e dá outras providências.
@@ -43,6 +41,6 @@ Art. 5e As Instituições de Ensino Superior, bem como suas Agremiações Estuda
 
 ?"\r/{;m"ár Í'' /h (:A ?"'':'i./!; jÍ"}/\"l"} /Í {=Í'l:i€1:Ê /\ 'Í"Ív: q
 
-gl#iliili;: verificador 3400471 e o código CRC DD2EFDCA. 13101.0004256/2021.88 3436348v3
+gl#iliili;: 13101.0004256/2021.88 3436348v3
 
 :,; r"'\,,4;«,$,«;,» {""ÃqÃ e"'''i\J'Í{ ,ír"lA.'F} /} cr"".$Q} A"r"iví"'% 'i,'i'tG'2.4R qKI ' 'Q ?n4

@@ -83,8 +83,6 @@ IV— Não comparecer para a realização da prova de aptidão física. (AC)
 
 **Art. 4°** O § 3° do art. 6° da Lei Complementar n° 166, de 16 de julho de 2010, pas a vigorar com a seguinte redação:
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR — Brasil
-
 Lebb - 06/07/2011 20:10.32 DATLJCasa Civil
 
 "Art. 6'

@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-C8ltlfico. para 08 devidos fins. QlIê esta
+LEI Nº 9.714, DE 28 DE MAIO DE 2012.
 
-LEI foi publicada no uni::, No••• D.t. :2 '...,/..;:9...fi... J . :R~1d. =~~~~ JV"Ja, tJ..M \_\_\_.\_\_a C1) 0"0\r Gerência Executiva de Registro 0.1", i·L'; Legislaçlo da CaBa Civil do GovernadDI
-
-ESTADO DA PARAiBA
-
-LEI N" 9.714 ,DE 28 DE MAIO DE 2012 AUTORIA: MINISTtRIO PÚBLICO DO ESTADO
+AUTORIA: MINISTtRIO PÚBLICO DO ESTADO
 
 Cria C8I'gOS comissionados no quadro de serviços auxiliares do Ministério Público, e dá outras providências.
 

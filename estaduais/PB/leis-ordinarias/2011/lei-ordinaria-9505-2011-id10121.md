@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-CertifiCO, para os devidos fins, que esta
+LEI Nº 9.505, DE 14 DE NOVEMBRO DE 2011.
 
-LEI foi publicada no DOE, Ne.ta Data, ..1!i.\_, fi 1;J(,11. (i<.nQ, dM,jC') Cd\_\_ Gerêoela Executiva de Ragistro de Atos o Leglalaçlo da Casa Civil do Go... ernador
-
-LEI N° 9.505 , DE 14 DE NOVEMBRO DE 2011 AUTORIA: DEPUTADO DOMICIANO CABRAL
+AUTORIA: DEPUTADO DOMICIANO CABRAL
 
 Dispõe sobre o uso de sacolas plásticas biodegradáveis para acondicionamento de produtos e mercadorias a serem utilizados nos estabelecimentos comerciais em todo o território paraibano.
 

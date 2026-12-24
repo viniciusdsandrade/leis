@@ -35,8 +35,6 @@ Art 2° O programa constante da presente Lei tem por objetivo proporcionar condi
 
 Ari. 5o Caberá ainda à Secretaria a seleção, lotação, coordenação e controle dos estagiários, cu/o período de duração será de até 12 (doze) meses. farágrafo único. Os estagiários serão selecionados dentre alunos das escolas públkas estaduais, observado o critério de preferência pelos estudantes oriundos de famílias de baixWenda.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Visla-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax 0"(95) 623-2344/623-9945 .«•«o \*ouoA«0
-
 «• S»
 
 **Art. 6o** As despesas decorrentes da aplicação desta lei correrão à conta da dotação orçamentária da Secretariareferida no Artigo 3o.

@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.995, DE 1º DE JULHO DE 2024.
 
 Dispõe sobre a transparência acerca da quantidade de nitrato presente na água potável ofertada à população de Roraima, e dá outras providências.
@@ -48,9 +44,3 @@ Denarium, Governador do Estado de Roraima, em 01/07/2024, às assinatura eletron
 20:17, conforme Art. 5º, XIII, "'", do Decreto N° 27.971-E/2019.
 
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 13478073 SEI 13101.0001460/2024,90/ pg. 1
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código i verificador 13374245 e o código CRC B47C0ECO.
-
-13101.0001460/2024.90 13478073v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 13478073 SEI 13101.0001460/2024.90/ pg.2

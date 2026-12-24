@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazonia: Patrimonio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 065
 
 N A0 HOUVE PUBLICAcA0 COM ESSE NuMERO Palacio Antonio Martins - Praca do dentro civico, 202 - PABX: (95) 621-4000 - Telefax: (95) 623-0033 / 623-9409 CEP: 69301-380 - Boa Vista - Roraima - Brasil - ALE-RR na Internet: www.al.rr.gov.br

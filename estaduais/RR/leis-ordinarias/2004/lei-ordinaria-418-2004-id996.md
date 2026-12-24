@@ -91,8 +91,6 @@ IV - prestar as informações que lhe forem solicitadas e colaborar para o escla
 
 Palácio Senador Hélio Campos - Praçado Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax:(095) 623-2410 governo os RORAIMA Mcp ji. 15/1/2004 16:05:58 Cuidando de coei
 
-"AMAZÔNIA. PATRIMÔNIO DOS BRASILEIROS"
-
 #### CAPÍTULO IV DO INÍCIO DO PROCESSO
 
 **Art. 5o** O processo administrativo pode iniciar-se de ofício ou a pedido de interessado.
@@ -158,8 +156,6 @@ III - as matérias de competência exclusiva do órgão ou autoridade.
 **Art. 16.** Os órgãos e entidades administrativas divulgarão publicamente os locais das respectivas sedes e, quando conveniente, a unidade fundacional competente em matéria de interesse especial.
 
 **Art. 17.** Inexistindo competência legal específica, o processo administrativo deverá ser iniciado perante a autoridade de menor grau hierárquico para decidir. jl
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima • Brasil - CEP 69.301-380 P.&- Tcls.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 OOVERNO DE RORAIMA Mcp n . u/j/2004 16:05:58 Cuidando tte tocê
 
 #### CAPÍTULO VII DOS IMPEDIMENTOS E DA SUSPEIÇÃO
 
@@ -285,8 +281,6 @@ PalácioSenador Hélio Campos - Praçado Centro Cívico - Centro - Boa Vista - R
 
 l-\.^^~^A--]
 
-•AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 **Art. 43.** Quando por disposição de ato normativo devam ser previamente obtidos laudos técnicos de órgãos administrativos e estes não cumprirem o encargo no prazo assinalado, o órgão responsável pela instrução deverá solicitar laudo técnico de outro órgão dotado de qualificação e capacidade técnica equivalentes.
 
 **Art. 44.** Encerrada a instrução, o interessado terá o direito de manifestar-se no prazo máximo de dez dias, salvo se outro prazo for legalmente fixado.
@@ -346,8 +340,6 @@ CAPÍTULO xrv DA ANULAÇÃO, REVOGAÇÃO E CONVALIDAÇÃO
 **Art. 54.** O direito da Administração de anular os atos administrativos de que decorram efeitos favoráveis para os destinatários decai em cinco anos, contados da data em que foram praticados, salvo comprovada má-fé. § Io No caso de efeitos patrimoniais contínuos, o prazo de decadência contar-se-á da percepção do primeiro pagamento.
 
 § 2o Considera-se exercício do direito de anular qualquer medida de autoridade administrativa que importe impugnação à validade do ato.
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 oovebnooc roraima Mcp u. 15/1/2004 16:05:58 Cuidando de rttcê
 
 **Art. 55.** Em decisão na qual se evidencie não acarretarem lesão ao interesse público nem prejuízo a terceiros, os atos que apresentarem defeitos sanàveis poderão ser convalidados pela própria Administração.
 
@@ -428,5 +420,3 @@ capítulo xvni DAS DISPOSIÇÕES FINAIS
 Palácio Senador Hélio Campos-RR, 15 de janeiro de 2004.
 
 FRANCISCO FLÂMÁRION PORTELA Governador do Estado de Roraima
-
-Palácio SenadorHélio Campos - Praça do CentroCívico - Centro - Boa Vista - Roraima- Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 OOVERNO DE RORAIMA Mcp 1|. JJ/1/2004 16:05.58 CuúianJo ac coei

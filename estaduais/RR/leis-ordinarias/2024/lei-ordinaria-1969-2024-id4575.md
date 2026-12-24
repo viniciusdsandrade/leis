@@ -41,8 +41,6 @@ IV - capacitação permanente dos profissionais da rede pública de saúde para 
 
 V - articulação entre os setores de educação, segurança, saúde e medicina do trabalho, entre outros, para a elaboração de estudos e políticas que contribuam para a prevenção, o diagnóstico e o tratamento da síndrome de esgotamento profissional;
 
-Praça do Centro Cívico, 202 — Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501.
-
 ASSEMBLEIA LEGISLATIVA
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA / Roraima
@@ -58,5 +56,3 @@ Palácio Antônio Augusto Martins, 15 de abril de 2024.
 Deputado Estadual SOLDADO SAMPAIO
 
 Presidente da Asemifia Legislativa do Tratado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 — Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501.

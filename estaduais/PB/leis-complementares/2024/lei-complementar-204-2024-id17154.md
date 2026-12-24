@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos rins que esL
+LEI COMPLEMENTAR Nº 204, DE 30 DE OUTUBRO DE 2024.
 
-LEI COMPLEMENTAR foi publicada no DOE. Nesta Data 3 1 / 10 íM H
-
-Gerência Executiva de Registro de Atos e leaislacão da Casa Civil do Governador
-
-LEI COMPLEMENTAR N° 204 DE 30 DE OUTUBRO DE 2024. AUTORIA: TRIBUNAL DE JUSTIÇA DO ESTADO DA PARAÍBA
+AUTORIA: TRIBUNAL DE JUSTIÇA DO ESTADO DA PARAÍBA
 
 Revoga dispositivo da Lei Complementar n° 96, de 03 de dezembro de 2010.
 

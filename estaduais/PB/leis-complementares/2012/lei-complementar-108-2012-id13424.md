@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para c"s devidos fins, que Hsta li"
+LEI COMPLEMENTAR Nº 108, DE 08 DE JUNHO DE 2012.
 
-LEI COMPLEMENTAR foi publiod'l3 DO!",
-
-ESTADO DA PARAíBA
-
-LEI COMPLEMENTAR N° 108 , DE 08 DE JUNHO DE 2012 AUTORIA: PODER JUDICIÁRIO
+AUTORIA: PODER JUDICIÁRIO
 
 Dá nova redação ao art. 15 do Livro IH da Lei Complementar nO 96, de 3 de dezembro de 2010 e dá ontras providências.
 

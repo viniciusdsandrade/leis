@@ -89,8 +89,6 @@ f) de procurações, públicas-formas, traslados, certidões, fotocópias e trad
 
 **§1°** Consideram-se despesas judicias os encargos a que se obrigam as partes para obterem o A) pronunciamento judicial e nos registros de fatos ou atos jurídicos, asseguradores de sua atividade. \ò
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 - Boa Vista-RR - Brasil Fone/Fax: (95) 2121-7926 / 2121-7930
-
 **§2°** Para inclusão na conta, as despesas deverão ser comprovadas pelo servidor e ou pela parte que as houver satisfeito.
 
 **§3°** Nos casos das alíneas "c" e "d" do inciso III deste artigo, as despesas deverão ser previamente aprovadas pelo Juiz, ouvida a parte interessada na diligência.
@@ -316,8 +314,6 @@ ITEM DISCRIMINAÇÃO TABELIÃO (R$) 4 Expedição de guia para pagamento de titu
 7 Processamento eletrônico de dados, por título 3,50
 
 Nota: 1) O Tabelião de protesto, quando adotar o serviço de prestação de conta aoapresentante, por meio de cheque próprio ou outro meio eletrônico, utilizando o serviço bancário por meio de movimentação financeira, cobrarão do devedor ainda despesas, CPMF, outro tributo ou contribuição, que incida sobre essa modalidade de movimentação financeira; \_ 2)Certidóes de Protestos e Cancelamentos em forma de relatório fornecido por meio de transmissão via modem, internet e disquete, cobrar oestabelecido na\ letra "d", número 6, mais aimportância do rateio nas despesas com aaquisição de disquete, ligação telefônica emais assinatura com provedor de internet \) 3) Intimação quanto àdiligência naZona Rural, ovalor da letra"A" do item 3, mais rateio das despesas com transportes edeslocamento de funcionária. \^ 4) por edital, além do valor da letra "A", item 3, mais aimportância do rateio nas despesas de publicação. x
-
-Praça do Centro Civico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: (95) 2121-7926 / 2121-7930
 
 ANEXO XII DA LEI N° 7 5 2 DE 2 3 DE DEZEMBRO DE 2009.
 

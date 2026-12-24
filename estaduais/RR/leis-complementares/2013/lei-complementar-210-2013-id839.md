@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 +91-2815 12:40 001256 1/3
 
-GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 210 DE 29 DE MAIO DE 2013.
 
 "Dispõe sobre a revisão dos vencimentos e proventos dos servidores públicos, ativos e
@@ -48,8 +44,6 @@ Praio Sento ico Sh CEP: 69.301-380 - Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2
 i
 
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 LEI COMPLEMENTAR N° 210 DE 29 DE MAIO DE 2013.
 
@@ -103,11 +97,7 @@ Vencimentos Iniciais dos Cargos Efetivos " Vencimento
 | TJ/NM - 1 | 2.789,37 |
 | TJ/NF - 1 | 1.597,52 |
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926 / 21217930 Leandro. Bastos - 28/05/2013 10:20:02 DATLICasa Civil -dati.casacivil.rr@bol.com.br
-
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ANEXO E
 
@@ -137,8 +127,6 @@ Contador, Engenheiro Civil, Engenheiro Eletricista, Escrivão, Médico, Oficial 
 •
 
 Palácio Senador Hélio Campo raça do Centro Cívico s/n° . CEP: 69.301-380 • Boa Vista-RR - Bras Fone/Fax: 0\*4(95) 21217926 / 21217930 Leandro.Bastos - 28/05/2013 10:21:18
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 ANEXO F
 
@@ -185,5 +173,3 @@ Resumo do Quadro de Pessoal
 | Comissionados | 319 |  |
 |  |  | 1.761.059,69 |
 |  | 1042 | 4193.120,97 |
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926 / 21217930 Leandro.Bastos - 28/05/2013 10:20:02 DATLICasa Civil - datl.casacivil.rr@bol.comjbr j

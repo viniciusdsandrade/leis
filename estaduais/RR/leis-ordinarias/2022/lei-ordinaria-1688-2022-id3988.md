@@ -113,6 +113,4 @@ sei! Documento assinado eletronicamente por Antonio assinatura Denarium, Governa
 
 12:47, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 5224658 e o código CRC CC2E5B53.
-
 C210201 26047:0006 2010a 2

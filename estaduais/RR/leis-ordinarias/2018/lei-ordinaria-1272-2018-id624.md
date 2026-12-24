@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1272 DE 11 DE JULHO DE 2018
 
 Torna dispensável a exigência, pelo Poder Público Estadual, de autenticação de cópia, em cartório, de documentos pessoais e adota outras providências.
@@ -36,5 +34,3 @@ A GOVERNADORA DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa apro
 CO Palácio Senador Hélio Campos, 11 de julho de 201. cgp
 
 SUELY CAMP S w Governadora do Estado e Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR — Brasil Fone/Fax: (95) 21217930 / 21217932'

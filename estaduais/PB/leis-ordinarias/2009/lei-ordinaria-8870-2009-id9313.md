@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que est
-
-LEI foi publicada no DOE, nesta Data 11/08109 era duícia sa Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-LEIN° 8.870 DE 10 DE AGOSTO DE 2009
+LEI Nº 8.870, DE 10 DE AGOSTO DE 2009.
 
 AUTORIA: MINISTÉRIO PÚBLICO DO ESTADO
 

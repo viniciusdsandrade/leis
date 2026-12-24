@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins, que esta
-
-LEI foi publicada no DOE, nesta Data 22107 109 Vera dicia 5o
-
-ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Gerência Executiva de Registro de Atos e
-
-Casa de Epitácio Pessoa Legislação da Casa Civil de Governader
-
-LEI N° 8.862, DE 21 DE JULHO DE 2009
+LEI Nº 8.862, DE 21 DE JULHO DE 2009.
 
 Redefine os limites do município de Cachoeira dos Índios - PB e dá outras providências.
 

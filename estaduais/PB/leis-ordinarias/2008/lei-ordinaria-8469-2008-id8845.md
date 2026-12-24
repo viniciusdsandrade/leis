@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-» \* .o Certifico, para os devidos fins, que esta·
-
-LE~~ublrt no DOE, nesta Data oc~ ot:! s:or Gerência Executiva de Registro dr;! P.•a"' r., • LNJt Sii-lç~':' ctrn Casa Civil de; Govemador ESTADO DA PARAÍBA ..
-
-LEI N° 8.469 ,DE 08 DE JANEIRO DE 2008
+LEI Nº 8.469, DE 08 DE JANEIRO DE 2008.
 
 Denomina de Prefeito Antônio Leite Loureiro a PB-312, que liga Emas ao entroncamento da BR-361.
 

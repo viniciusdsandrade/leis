@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins, que i~st€
+LEI Nº 9.381, DE 13 DE JUNHO DE 2011.
 
-DECRETO foi ,,,publicado "'0 DOE, 'li Ç?6 "í.!;70Li Gerência txeeuthm da I~Qgistro de Ates e Loglslacl!trd::; Casa Ch!1I do Governador
-
-LEI N° 9.381 ,DE 13 DE JUNHO DE 2011 AUTORIA: DEPUTADA FRANCISCA MOTA
+AUTORIA: DEPUTADA FRANCISCA MOTA
 
 Dispõe sobre a obrigatoriedade das Universidades Públicas e Privadas do Estado da Paraíba difundirem alerta sobre o trote nas suas dependências.
 

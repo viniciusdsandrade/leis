@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN°751 DE 21 DE DEZEMBRO DE 2009.
 
 "Aprova a prorrogação do prazo de duração da s Secretaria de Estado Extraordinária para S Assuntos Internacionais - SEAL" s I \*

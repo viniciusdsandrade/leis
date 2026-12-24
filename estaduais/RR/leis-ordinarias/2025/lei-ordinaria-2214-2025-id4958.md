@@ -42,5 +42,3 @@ O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos termos
 Palácio Antônio Martins, 6 de junho de 2025.
 
 Qual SOLDADO SAMPAIO leia Legislativa do Estado de Roraima
-
-Palácio Antônio Martins - Praça do Centro Civico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://ai.rr.leg.br

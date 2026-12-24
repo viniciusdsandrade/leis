@@ -53,7 +53,7 @@ c) que nao dispõe dos recursos próprios \ suficientes à manutenção ou ampli
 
 d) que prestam serviços não remunerados a pei oas ou famílias necessitadas com real utilidade.
 
-**§ 12** - As alterações estatutárias, dos regulamentos ou compromissos serão comunicadas, com a remessa dos respectivos atos autenticados, à Secretaria do Trabalho e Bem-Estar Social.
+**§ 1º** - As alterações estatutárias, dos regulamentos ou compromissos serão comunicadas, com a remessa dos respectivos atos autenticados, à Secretaria do Trabalho e Bem-Estar Social.
 
 § 2S - Cumpridas as exigências supra, expedirfse-á o respectivo certificado de registro. !
 

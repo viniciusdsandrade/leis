@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.408, de 27 de julho de 2026
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.408, DE 27 DE JULHO DE 2026.
 
 Institui o Abril Verde e Amarelo, mês dedicado a ações de conscientização sobre a importância e a legitimidade da defesa da posse e da propriedade rural.
@@ -44,7 +42,3 @@ VI - a criação de uma delegacia especializada em crimes rurais, voltada para a
 Palácio Senador Hélio Campos/RR, 27 de julho de 2026.
 
 (assinatura eletrônica) FRANCISCO DOS SANTOS SAMPAIO Governador do Estado de Roraima - Interino Documento assinado eletronicamente por Francisco dos Santos Sampaio, Governador do Estado de Roraima, em 27/07/2026, às 18:33, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 23260082 e o código CRC D34523D3.
-
-13101.0002101/2026.11 23461122v2

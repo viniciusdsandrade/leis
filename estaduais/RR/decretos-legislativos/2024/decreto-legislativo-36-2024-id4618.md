@@ -29,5 +29,3 @@ A ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROliAIMA faz saber que o Plenário aprovou
 Art. 2' A Mesa Diretora adotará as providências necessárias à realização de Sessão para entrega da Comenda constante do presente instrumento normativo . Art. 3' Este Decreto Legislativo entra em vigor na data de sua publicação.
 
 Palácio Antânio Augusto Martins, 12 de junho de 2024
-
-Praça do Centro Cívico, 202Centro - CEP 69301-380 Boa Vista Roraima -- Brasil. Fone (95) 4009-5500/5501 ALE-RR na intemet: httos://al.rr.leq.br/.

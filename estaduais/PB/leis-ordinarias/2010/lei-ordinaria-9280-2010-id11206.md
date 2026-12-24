@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que 6RIF LE) foi publicada no DOE, nesta Data 18/12 ... Gerencia Fixucutiva de Registro de Alos o Legislação da Caso Civii do Govemado"
-
-LEI N° 9.280 , DE 17 DE dezembro DE 2010
+LEI Nº 9.280, DE 17 DE DEZEMBRO DE 2010.
 
 AUTORIA: DEPUTADA OLENKA MARANHÃO
 

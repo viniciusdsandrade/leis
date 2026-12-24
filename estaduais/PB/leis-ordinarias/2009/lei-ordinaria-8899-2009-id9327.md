@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que este
+LEI Nº 8.899, DE 23 DE SETEMBRO DE 2009.
 
-LEI f9i pu blicada no DOE, nesta Data !)Cd:.:t.l.Qj • ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa o ~~-~~~- c~ :; 5\ GruAncia EXt':)•.:u!tva de Regi<;;l.ro de .c~·)!; 1: , .\_
-
-1 •"\n~.:;;:-,(".:'· ~ d~~ Ca~:é.1 Cht\~ O-') ~;ov~rn:.:v~c~ oouo
-
-LEI No 8.899, DE 23 DE SETEMBRO DE 2009. AUTORIA: DO DEPUTADO JOÃO GONÇALVES
+AUTORIA: DO DEPUTADO JOÃO GONÇALVES
 
 Concede o Título de Cidadã Paraibana à Dra. Ana Cláudia Baptista Alcantellado Moreno.
 

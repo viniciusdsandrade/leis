@@ -15,19 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins. que era 1. El foi publicada no DO E Nesta Data, 22/01/2:13 -
-
-sucia se
-
-o Legislação de Cesa Civil do Gaene Als
-
-ESTADO DA PARAÍBA
-
-ASSEMBLÉIA LEGISLATIVA
-
-Casa de Epitácio Pessoa
-
-LEI N° 9.962, DE 21 DE JANEIRO DE 2013.
+LEI Nº 9.962, DE 21 DE JANEIRO DE 2013.
 
 AUTORIA: DEPUTADO RANIERY PAULINO
 

@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 -6
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS\*
-
 LEI N° 317 de 31 de Dezembro de 2001.
 
 "Dispõe sobre a criação da Secretaria de Estado da Justiça e da Cidadania e dá outras providências."
@@ -150,8 +148,6 @@ CAPITULO VI DAS DISPOSIÇÕES FINAIS
 **Art. 10.** As dotações orçamentárias do Sistema Penitenciário alocadas no orçamento da Secretaria de Estado da Segurança Pública passam a integrar o orçamento da Secretaria de Justiça e da Cidadania.
 
 GABINETE DO GOVERNADOR nn GOVERNO PalácioSenador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista • Roraima - Brasil - CEP 69.301-380 Teb-:í095)623-1663/ 623-1979/ 623-1410 - Fax: (09S)623-2410 DE RORAIMA Idrv
-
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 **Art. 11.** Ficam alocados na Secretaria de Estado da Justiça e da Cidadania os bens móveis pertencentes ao Departamento do Sistema Penitenciário que se encontram na Secretaria de Estado da Segurança Pública.
 

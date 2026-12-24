@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fir El to publicada no 00Er 2511140
-
-LEIN". 8.975 DE 24 DE NOVEMBRO DE 2009 Serencia Executivo de Fisgrti
+LEI Nº 8.975, DE 24 DE NOVEMBRO DE 2009.
 
 AUTORIA: DEPUTADO RODRIGO SOARES
 

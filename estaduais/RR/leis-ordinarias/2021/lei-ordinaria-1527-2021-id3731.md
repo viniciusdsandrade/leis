@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros
-
 LEI N° 1.527, DE 21 DE OUTUBRO DE 2021 Obriga as operadoras de planos de saúde que atuem no âmbito do Estado de Roraima a notificar os usuários, de forma prévia e individual, sobre o descredenciamento de hospitais, clinicas, laboratórios, médicos e assemelhados, como os novos credenciados, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
@@ -37,4 +35,4 @@ II - multa no valor de R$ 1.000,00 (mil reais) a R$ 5.000,00 (cinco mil reais), 
 
 **Art. 3º** Esta Lei entra em vigor 60 (sessenta) dias após a publicação oficial. Palácio Senador Hélio Campos/RR, 21 de outubro de 2021. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima sei! Documento assinado eletronicamente por Antonio
 
-Denarium, Governador do Estado de Roraima, em 21/10/2021, às assinatura eletrônica 21:29, conforme Art. 5°, XIII, 'bi, do Decreto Nº 27.971-E/2019. ; A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3142223 e o código CRC 0E4AB633. 13101.0003937/2021.29 3201944v3 CE) 12101 0003097/0021 90 7AN 2
+Denarium, Governador do Estado de Roraima, em 21/10/2021, às assinatura eletrônica 21:29, conforme Art. 5°, XIII, 'bi, do Decreto Nº 27.971-E/2019. 13101.0003937/2021.29 3201944v3 CE) 12101 0003097/0021 90 7AN 2

@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/9805"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/9805/9805_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.222, de 14 de maio de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-!!f Certifico. para os devidos fins. que esta
-
-LEI fol'/ubllcada 111' DOE. nesta Data 12 !i 107- ;qq\_
-
-• ..... V-{!.1A. ~"'-Se". ESTADO DA pARAtB"Aeren01a t:~ccuuvc uO' "~-oe-Aros e zr~IS!açao da casa Civil do Governador
-
-LEI N" e.222 ,DE 14 DE MAIO DE2007
+LEI Nº 8.222, DE 14 DE MAIO DE 2007.
 
 Disciplina procedimentos na Assembléia Legislativa da Paraíba para execução orçamentária em obediência à Lei Complementar n• 101, de 2000, e dá outras providências.
 

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 834 DE 30 DE DEZEMBRO DE 2011.
 
 "Aprova prorrogação do prazo de duração das Secretaria de Estado Extraordinária de^ Articulação Institucional e Promoção de§§ Investimentos - SEAPL" g \*—\*
@@ -36,5 +34,3 @@ Art. Io Fica aprovada a prorrogação do prazo de duração da Secretaria de Est
 Palácio Senador Hélio Campos/RR, 30 de dezembro de 2011.
 
 JOSÉ DE ÀNCHIÉTA JÚNIOR Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 DATL/Casa Civil

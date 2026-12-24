@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/11058"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/11058/11058_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.852, de 06 de julho de 2012
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os deviOos fins, (; 1I~' ':f.t:',
+LEI Nº 9.852, DE 06 DE JULHO DE 2012.
 
-LEI foi pUblic,:;d n 1\:': [1: Naslo Dal •. \_ O~Lºl :lO f u t /,' ~ < L~ \_ \_~~~V>'0.,,';;'P\ Gerência Exscutiva de Regis tro uu '~'. '.':':; . .: Legislaç.âo da Casa Civil do GovernAdor
-
-]~EI N°g. 852 , DE 06 DE JULHO DE 2012 AUTORIA: DEPUTADO VITURIANO DE ABREU
+AUTORIA: DEPUTADO VITURIANO DE ABREU
 
 Institui a Semana Estadual de Prevenção às Doenças Renais Crônicas, e dá outras providências.
 

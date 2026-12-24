@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 b(:y/0<a IoÍj
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N" 102 DE 05 DE JUNHO 2006.
 
 ^^Díspõe sobre a criação de cargos para o Grupo Tributação, Fiscalização e Arrecadação - TAF e altera o artigo 3° da Lei Complementar n° 008, de 30 de dezembro de 1994, que dispõe sobre a Organização da Carreira do Fisco Estadual - Grupo CO
@@ -66,8 +64,6 @@ c) Níve 3 -pO cargos; e
 d) Nível Eroecial - 60 cargos.
 
 ^5# Palácio Senador Hélio Campos Praça do Centrü Cívico s/n° • CEP; 69.301-380 • Boa Vista-RR - Brasil
-
-'Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 3°** Permanecem inalterados e em vigor todas as demais disposições da Lei Complementar n" 008, de 30 de dezembro de 1994.
 

@@ -35,9 +35,7 @@ Lei n° 991, de 6 de maio de 2015, que alterou a Lei n° 153, de 1° de outubro 
 
 a °, XIII, "b", do Decreto N° 27.971-E/2019. 04/01/2021, às 20:14, conforme Art. 5°,
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 1202158 e o código CRC E3F20CDB.
-
-1202158vîŘŚęŘ https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1373816&infra\_sistema.…. 1/1
+1202158vîŘŚęŘ
 
 SEI/GRR - 1202185 - Anexo
 
@@ -67,9 +65,7 @@ PSICOLOGO MP/NS-1 8.265,51 16.531,02
 
 04/01/2021, às 20:14, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 1202185 e o código CRC 08A746B0.
-
-1202185vźłć https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_webåacao\_origem=arvore\_visualizar&id\_documento=1373845&infra\_sistema... 1/1
+1202185vźłć
 
 SEI/GRR - 1202349 - Anexo
 
@@ -91,9 +87,9 @@ OFICIAL DE PROMOTORIA DO MP/NM-1
 
 04/01/2021, às 20:14, conforme Art. 5°, XIII, bỗ®, do Decreto N° 27.971-E/2019.
 
-eletronica A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 1202349 e o código CRC OACEF9BC.
+eletronica
 
-1202349v2 https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1374043&infra\_sistema.…. 1/1
+1202349v2
 
 SEI/GRR - 1202360 - Anexo
 
@@ -113,9 +109,9 @@ EFETIVOS
 
 04/01/2021, às 20:14, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
 
-eletronica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 1202360 e o código CRC AF875A39.
+eletronica
 
-1202360v3 https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1374057&infra\_sistema... 1/1
+1202360v3
 
 SEI/GRR - 1202408 - Anexo
 
@@ -123,7 +119,7 @@ ANEXO IV PROGRESSÃO FUNCIONAL Vencimento (R$) Cód. MP/NS-1 Cód. MP/NB-1 Cód.
 
 04/01/2021, às 20:14, conforme Art. 5°, XIII, b®, do Decreto N° 27.971-E/2019.
 
-eletronica A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 1202408 e o código CRC D93406D6.
+eletronica
 
 1202408v2 https://sei.rr.gov.br/sei/controlador php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1374114&infra\_sistema... 1/1
 
@@ -165,9 +161,7 @@ INICIAL DIRETOR GERAL MP/DAS-1 21.533,98
 
 04/01/2021, às 20:14, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 1202424 e o código CRC DCB00465.
-
-1202424v4 https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1374134&infra\_sistema... 1/1
+1202424v4
 
 SEI/GRR - 1202453 - Anexo
 
@@ -175,9 +169,7 @@ ANEXO VI TABELA DE VENCIMENTO INICIAL DOS CARGOS DE PROVIMENTO EFETIVO CÓDIGO V
 
 04/01/2021, às 20:14, conforme Art. 5°, XIII, tb®, do Decreto N° 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr. gov.br/autenticar informando o código verificador 1202453 e o código CRC 494D4592.
-
-1202453v3 https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1374166&infra\_sistema…. 1/1
+1202453v3
 
 SEI/GRR - 1202460 - Anexo
 
@@ -197,6 +189,4 @@ SUBTOTAL MP.FC.II
 
 04/01/2021, às 20:14, conforme Art. 5°, XIII, tb, do Decreto N° 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.r: gov.br/autenticar informando o código verificador 1202460 e o código CRC AB5CAAB1.
-
-1202460v3 https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1374173&infra\_sistema... 1/1
+1202460v3

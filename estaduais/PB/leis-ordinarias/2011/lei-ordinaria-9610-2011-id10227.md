@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.610, DE 27 DE DEZEMBRO DE 2011.
 
-LEI foi pUblicada no DOE, Ne... Data?dS 'JiLIt)Pli (, ~,n L!\' lA C\ .:; c\ Gerência Executiva de Ra~istl'o de A"t.: l1 legislaÇlO da Casa Civil do Governadot
-
-ESTADO DA PARAíBA
-
-LEI N° 9.610 ,DE 27 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO JOÃO GONÇALVES
+AUTORIA: DEPUTADO JOÃO GONÇALVES
 
 Denomina de Prefeito Severino Ramos da Silva, a Ponte Antiga de Itabaiana sobre a Rodovia PB-054, localizada na Avenida Adauto Pereira de Lima, neste Estado.
 

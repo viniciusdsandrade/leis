@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 12/01/2026. 18:36 SEI/GRR - 20785232 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.323, DE 12 DE JANEIRO DE 2026.
 
 Institui a Política Estadual de Estímulo ao Empreendedorismo do Jovem do Campo, e dá outras providências.
@@ -111,13 +107,7 @@ sei! Documento assinado eletronicamente por Edilson Damião Lima, Governador do 
 
 Roraima em Exercício, em 12/01/2026, às 18:02, conforme Art. 5°, XIII, "b", do Decreto N° assinatura eletrônica 27.971-E/2019.
 
-12/01/2026, 18:36 SEI/GRR - 20785232 - Lei Ordinária
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rı.gov.br/autenticar informando o código verificador 20767183 e o código CRC AE383023.
-
-13101.0003462/2025.02 20785232v3
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento imnrimir wahlacan ninem=aniara
+12/01/2026, 18:36 SEI/GRR - 20785232 - Lei Ordinária https://sei.rr.gov.br/sei/controlador.php?acao=documento imnrimir wahlacan ninem=aniara
 
 Mall
 
@@ -154,5 +144,3 @@ SAMPAIO:683717642 Dados: 202604.08 12:25:43 00
 Deputado Estadual SOLDADO SAMPAIO
 
 Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEIN° 1•425 DE 29 DE JULHO DE 2020
 
 Cria a Comissão Setorial de Licitação - CSL no âmbito da Secretaria de Estado da Segurança Pública - SESP, e dá outras providências.
@@ -39,8 +35,6 @@ Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanci
 
 **Art. 3°** As funções inerentes às atividades da Comissão Setorial de Licitação - CSL no âmbito da Secretaria de Estado da Segurança Pública de Roraima são de relevante interesse público e sem ônus para a Administração.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=483082&infra\_sistema=... 1/2
-
 **Art. 4°** O desempenho das funções inerentes às atividades da Comissão Setorial de Licitação - CSL, no âmbito da Secretaria de Estado da Segurança Pública de Roraima, serão desempenhadas por policiais civis, policiais penais, policiais militares e bombeiros militares; e suas obrigações e deveres serão cumpridos como encargo, missão, incumbência, serviço ou ativıdade finalística, sendo consideradas como de natureza e no exercício da função fim.
 
 **Art. 5°** A Secretaria de Estado da Segurança Pública - SESP poderá requisitar servidores da Administração Direta e Indireta do Poder Executivo Estadual para compor a Comissão Setorial de Licitação - CSL.
@@ -58,9 +52,3 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, assinatura em 29/07/2020, às 20:46, conforme Art. 5°, XIII, "'", do Decreto N° 27.971-E/2019.
 
 eletrónica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 0414697 e o código CRC 383EFBC9.
-
-13101.003330/2020.12 0414697v7
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=483082&infra\_sistema=... 2/2

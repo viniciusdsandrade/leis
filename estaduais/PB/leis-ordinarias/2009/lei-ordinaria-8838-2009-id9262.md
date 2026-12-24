@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para oa devida fina, que esta
-
-LEi foi publicado no D0E, nesta Data H106101
-
-Gerêncie Executiva e Registro de Atos e Legislação da Casa Civil do Govemador
-
-LEI N" 8.838 , DE 12 DE JUNHO DE 2009
+LEI Nº 8.838, DE 12 DE JUNHO DE 2009.
 
 AUTORIA: DEPUTADO GUILHERME ALMEIDA
 

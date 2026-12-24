@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, pari! 06 devidos flnliõ, qUt: estâ
+LEI Nº 8.885, DE 25 DE AGOSTO DE 2009.
 
-LEI foi publicada no OOE. neste Data
-
-~~;!t::"lb~-K.=('\_/\ GerênCia Executiva de Reo.;lis\ro de Mos e \_ I f'nl~l;Jc:ln da Casa Clvi\ do G."),'~rr;.3:i0r
-
-LEI N" 8.885 DE 25 DE AGOSTO DE 2009. AUTORIA: MINISTI:RIO PÚBLICO DO ESTADO
+AUTORIA: MINISTI:RIO PÚBLICO DO ESTADO
 
 Modilica dispositivo da Lei 866212008.
 

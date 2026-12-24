@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.213, DE 22 DE MAIO DE 2025.
 
 Altera a Lei Estadual n° 256, de 16 de maio de 2000, que institui o Fundo Especial do Ministério Público do Estado de Roraima - Fuemp/RR, e dá outras providências.
@@ -44,9 +40,5 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 22/05/2025, às eletrônica
 
 11:25, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 17367540 e o código CRC 99642B78.
-
-13101.0001323/2025.36 17608234v3
 
 l ai Ordinária MAGA:

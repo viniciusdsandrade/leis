@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-• ESTADO DA PARAÍBA
-
-,DE Gor6nc/a Executiva de Registro de Atos '" L~Il 's1(lÇIl~ da Cssa Chllldo Govemador"
-
-LEI N° 8.531 07 DE MAIO DE 2008
+LEI Nº 8.531, DE 07 DE MAIO DE 2008.
 
 Reconhece de Utilidade Pública Estadual a Fundação Alzira Alves de Brito, com sede na cidade de São Bento, neste Estado e dá outras providências.
 

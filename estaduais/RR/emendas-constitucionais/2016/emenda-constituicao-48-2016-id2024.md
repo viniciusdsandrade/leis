@@ -38,5 +38,3 @@ c RENIE Deputado Estadual J Presidente da Assembleia Leg. do Estado de Roraima
 Deputado Estadual NALDUDA LOTERIA 1° Secretário
 
 Deputado Estadual MARCELiD CABRAL 2° Secretário
-
-Praça do Centro Cívico n9 202 — Centro — Fone (95) 4009-5500 — CEP 69.309-380 Boa Vista — Roraima — Brasil — ALE na Internet: www.al.rr.leg.br

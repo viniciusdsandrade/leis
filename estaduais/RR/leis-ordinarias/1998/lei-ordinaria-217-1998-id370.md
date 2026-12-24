@@ -87,11 +87,7 @@ CAPITULO IV DO QUADRO DE PESSOAL
 
 I - Cargo - o conjunto de atividades e responsabilidades exercidas e remuneradas segundo o conteúdo ocupacional inerente, com denominação própria e quantidade definida.
 
-II - Grupo - o conjunto de categorias ligadas por correlação entre
-
-Praça do Centro Cívico - Centro - Boa Vista - Roraima- Brasil- CEP:69.301-970 Tels.:(095)623 1663/623 1979/623 1410-Fax: (095)623 2440
-
-suas atividades, natureza ou grau de conhecimentos necessários ao desempenho das funções.
+II - Grupo - o conjunto de categorias ligadas por correlação entre suas atividades, natureza ou grau de conhecimentos necessários ao desempenho das funções.
 
 III - Nível - referência que define a evolução horizontal do servidor no seu respectivo cargo de carreira, dentro de uma mesma classe.
 
@@ -149,8 +145,6 @@ II - Avaliação de Desempenho;
 
 III - Progressão, Promoção e Acesso.
 
-Praça do Centro Cívico - Centro - Boa Vista - Roraima- Brasil- CEP: 69.301-970 Tels.: (095) 623 1663 /623 1979/ 623 1410-Fax: (095) 623 2440
-
 ##### SEÇÃO I Da Qualificação Profissional
 
 **Art. 16.** A qualificação profissional terá como diretriz a valorização do servidor, organizada em programas de especialização, atualização e aperfeiçoamento e será planejadade forma interativa com os demaisprocessosde desenvolvimento na carreira.
@@ -177,8 +171,6 @@ c) pela eficiência demonstrada em razão da complexidade das atividades exercid
 
 § Io O processo envolverá a avaliação recíproca do titular e dos servidores de cada área e abrangerá o desempenho individual.
 
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP: 69.301 -970
-
 § 2o A avaliação terá periodicidade anual e seus procedimentos terão orientação técnica e acompanhamento do Departamento de Desenvolvimento de Recursos Humanos.
 
 ##### SEÇÃO III Da Progressão, Promoção e Acesso
@@ -200,8 +192,6 @@ CAPITULO VI DOS VENCIMENTOS E DA REMUNERAÇÃO
 **Art. 25.** É facultado ao servidor do Quadro de Provimento Efetivo, investido em Cargo em Comissão, optar pelo vencimento de maior valor.
 
 **Art. 26.** O Analista de Controle Externo, no efetivo exercício do cargo, fará jus à
-
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP: 69.301-970
 
 Gratificação Especial de Atividade (GEA) de 82% (oitenta e dois por cento) sobre o vencimento da Classe A, Nível I, da tabela constante do Anexo I.
 
@@ -263,8 +253,6 @@ A 930,00 1.023,00 1.125,00 1.238,00 1.362,00 TC/NM-2 B 1.498,00 1.648,00 1.812,0
 
 A 420,00 462,00 508,00 559,00 614,00 TC/NB-2 B 676,00 744,00 818,00 900,00 990,00 C 1.089,00 1.198,00 1.318,00 1.450,00 1.595,00 A 320,00 352,00 387,00 426,00 469,00 TC/NB-1 B 515,00 567,00 624,00 686,00 755,00 C 830,00 913,00 1.004,00 1.105,00 1.215,00
 
-Praça do Centro Cívico- Centro - BoaVista- Roraima - Brasil - CEP: 69.301 -970 Tels.: (095) 623 1663 / 623 1979 / 623 1410- Fax: (095) 623 2440
-
 ## ANEXO I
 
 GRUPO DE ATIVIDADE ANALISTA DE CONTROLE EXTERNO
@@ -307,8 +295,6 @@ TC/CAI-1 SECRETARIA ADMINISTRATIVA 600,00 06
 
 TOTAL 87
 
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP: 69.301 -970
-
 ## ANEXO III
 
 CARGOS DE PROVIMENTO EFETIVO
@@ -332,8 +318,6 @@ ASSISTENTE ADMINISTRATIVO 29 TÉCNICO EM CONTABILIDADE 04 TC/NM-2 OFICIAL DE MAN
 GRUPO DE ATIVIDADE DE NÍVEL BÁSICO
 
 TC/NB-2 MOTORISTA 10 TC/NB-1 AUXILIAR DE SERVIÇOS GERAIS 30 TOTAL 40
-
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP: 69.301-970
 
 ## ANEXO IV
 
@@ -419,8 +403,6 @@ REQUISITOS PARA PROVIMENTO
 
 ESCOLARIDADE: Nível Superior em Ciências Jurídicas, ou Contábeis, ou Econômicas ou Ciência da Administração.
 
-Governo do Estado de Roraima - Palácio SenadorHélio Campos Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP: 69.301-970 Tels.: (095) 623 1663 / 623 1979/ 623 1410 - Fax: (095) 623 2440
-
 ## ANEXO VI
 
 SÍNTESE DAS ATIVIDADES
@@ -439,8 +421,6 @@ REQUISITOS PARA PROVIMENTO
 
 ESCOLARIDADE: Nível Superior.
 
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP: 69.301-971
-
 ## ANEXO VI
 
 ISRlíPBiEÍE^ AilVlDÂDÉíDÉ ÁDMINISlRADiR NÍVEL ' -TG/NS- SüPÉRIÍR'
@@ -452,8 +432,6 @@ Desenvolvimento de atividades de nível superior, referentes a planejamento, an�
 DESCRIÇÃO DAS TAREFAS
 
 1. Elaborar estudos para a determinação de princípios, diretrizes, normas e métodos de trabalho do Tribunal; 2. Desempenhar funções administrativas, supervisionando serviços, setores e grupos de trabalho; 3. Assessorar o superior hierárquico, emitindo pareceres, elaborando relatórios, participando de etapas de treinamentos, avaliação de desempenho e qualificação profissional; 4. Assessorar os órgãos do TCE sobre assuntos de natureza administrativa; 5. Pesquisar, analisar e propor métodos e rotinas de simplificação e racionalização dos procedimentos técnicos-administrativos, e seus respectivos planos de implantação; 6. Tomar as medidas necessárias no que tange ao cumprimento de regulamentos, normas e padrões de caráter interno; 7. Analisar o funcionamento das diversas rotinas, efetuando estudos e emitindo parecer técnico e soluções de melhoria; 8. Acompanhar o desenvolvimento da estrutura administrativa do TCE;
-
-Praça do Centro Cívico- Centro - BoaVista- Roraima - Brasil - CEP: 69.301 -970 Tels.: (095) 623 1663/ 623 1979/ 623 1410- Fax: (095) 623 2440
 
 \
 
@@ -493,17 +471,11 @@ Atividades referentes à pesquisa, estudos e registros bibliográficos de docume
 
 DESCRIÇÃO DAS TAREFAS
 
-1. Planejar sistemas de bibliotecas, centros ou serviços de documentação e de informação; 2. Promover intercâmbio e colaboração técnica com bibliotecas, centros culturais e demais entidades afins; 3. Zelar, recuperar, catalogar e controlar documentos diversos; 4. Manter atualizadas as assinaturas de revistas, periódicos e diários oficiais; 5. Realizar estudos administrativos para o dimensionamento de equipamentos, recursos humanos e "layout" das diversas unidades da área da biblioteca; 6. Orientar, coordenar e supervisionar trabalhos de catalogação, classificação e recuperação do acervo bibliográfico; 7. Planejar e executar serviços de disseminação de informações, incluindo a elaboração de perfis de interesse dos usuários; 8. Estabelecer, coordenar e executar a política de seleção e aferição do material integrante das coleções de acervo, estabelecendo propriedades para aquisição dos bens patrimoniais; 9. Elaborar relatórios técnicos e emitir pareceres em sua área de
-
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP: 69.301-970
-
-competência; 10. Executar outras atividades correlatas, inerentes ao exercício profissional.
+1. Planejar sistemas de bibliotecas, centros ou serviços de documentação e de informação; 2. Promover intercâmbio e colaboração técnica com bibliotecas, centros culturais e demais entidades afins; 3. Zelar, recuperar, catalogar e controlar documentos diversos; 4. Manter atualizadas as assinaturas de revistas, periódicos e diários oficiais; 5. Realizar estudos administrativos para o dimensionamento de equipamentos, recursos humanos e "layout" das diversas unidades da área da biblioteca; 6. Orientar, coordenar e supervisionar trabalhos de catalogação, classificação e recuperação do acervo bibliográfico; 7. Planejar e executar serviços de disseminação de informações, incluindo a elaboração de perfis de interesse dos usuários; 8. Estabelecer, coordenar e executar a política de seleção e aferição do material integrante das coleções de acervo, estabelecendo propriedades para aquisição dos bens patrimoniais; 9. Elaborar relatórios técnicos e emitir pareceres em sua área de competência; 10. Executar outras atividades correlatas, inerentes ao exercício profissional.
 
 REQUISITOS PARA PROVIMENTO
 
 ESCOLARIDADE: Nível Superior em Biblioteconomia.
-
-Praça do Centro Cívico - Centro- Boa Vista - Roraima- Brasil- CEP: 69.301-970 Tels.: (095) 623 1663 / 623 1979 / 623 1410- Fax: (095) 623 2440
 
 ## ANEXO VI
 
@@ -533,8 +505,6 @@ DESCRIÇÃO DAS TAREFAS
 
 1. Levantar, analisar, complementar, prestar informações e outras orientações, emitindo pareceres jurídicos sobre expedientes, procedimentos e decisões administrativas e operacionais; 2. Examinar processos e emitir pareceres sobre assuntos vinculados à Área de Controle Externo e Interno, orientando quanto a procedimentos cabíveis; 3. Elaborar estudos e redigir minutas de contratos, convênios e outros documentos de interesse do TCE; 4. Orientar e acompanhar as atividades internas e externas quanto ao cumprimento dos princípios e normas vigentes para a Administração Pública; 5. Participar, quando indicado, de comissões de trabalho da área organizacional e jurídica, podendo integrar sindicâncias administrativas e disciplinares; 6. Sistematizar e manter atualizado arquivo de normas e procedimentos legais de interesse do TCE; 7. Executar outras atividades correlatas, inerentes ao exercício profissional.
 
-Praça do Centro Cívico - Centro - Boa Vista - Roraima- Brasil- CEP: 69.301-970
-
 REQUISITOS PARA PROVIMENTO
 
 ESCOLARIDADE: Nível Superior em Ciências Jurídicas.
@@ -561,8 +531,6 @@ REQUISITOS PARA PROVIMENTO
 
 ESCOLARIDADE: Nível Superior em Ciências Econômicas.
 
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP: 69.301-970 Tels.: (095) 623 1663 / 623 1979 / 623 1410 - Fax:(095) 623 2440
-
 ## ANEXO VI
 
 snwpü psicólogo .itMíns-
@@ -574,8 +542,6 @@ Adaptar as habilidades de comportamento aos requisitos das atividades existentes
 DESCRIÇÃO DAS TAREFAS
 
 1. Elaborar, analisar e operacionalisar os processos de recrutamento e seleção, administração, acompanhamento, controle e motivação de recursos humanos; 2. Identificar os perfis dos recursos pessoais e profissionais da entidade com o desenvolvimento das demais unidades; 3. Propor, coordenar e operacionalizar as políticas de diretrizes para treinamento e desenvolvimento dos recursos humanos da entidade; 4. Promover adaptação das diretrizes políticas da entidade, visando maior eficiência, como também maior segurança e produtividade do servidor; 5. Prestar assistência à entidade quando da adoção de metodologias na área específica de recursos humanos; 6. Coordenar, supervisionar e participar da execução do processo de avaliação de desempenho de pessoal; 7. Estudar e sugerir, em caso de conflito, lotação de servidor, de acordo com as características pessoais e necessidades do Tribunal; 8. Executar outras atividades correlatas, inerentes ao exercício profissional.
-
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP: 69.301-970
 
 REQUISITOS PARA PROVIMENTO
 
@@ -591,17 +557,11 @@ Atividades de nível superior cuja competência se volta para trabalhos de Rela�
 
 DESCRIÇÃO DAS TAREFAS
 
-1. Organizar métodos e processos de trabalho relacionados com a técnica de divulgação e comunicação; 2. Promover contatos com a imprensa e outros veículos de publicação e difusão, visando divulgar assuntos de interesse do Tribunal; 3. Selecionar matérias divulgadas que devam ser objeto de conhecimento e estudos do Tribunal; 4. Estabelecer contatos externos, quando autorizado pela Presidência, prestando e colhendo informações sobre assuntos de interesse do Tribunal; 5. Executar e coordenar atividades na área de sua especialidade, redigindo e revisando matérias de interesse do Tribunal que se destinem à divulgação através dos meios de comunicação; 6. Editar boletins, jornais e outras publicações internas e externas; 7. Elaborar relatórios que consubstanciem o desempenho de suas funções; 8. Executar outras atividades correlatas, inerentes ao exercício
-
-Praça do Centro Cívico - Centro- BoaVista - Roraima - Brasil - CEP: 69.301-970 Tels.: (095) 623 1663 / 623 1979 / 623 1410- Fax: (095) 623 2440
-
-profissional.
+1. Organizar métodos e processos de trabalho relacionados com a técnica de divulgação e comunicação; 2. Promover contatos com a imprensa e outros veículos de publicação e difusão, visando divulgar assuntos de interesse do Tribunal; 3. Selecionar matérias divulgadas que devam ser objeto de conhecimento e estudos do Tribunal; 4. Estabelecer contatos externos, quando autorizado pela Presidência, prestando e colhendo informações sobre assuntos de interesse do Tribunal; 5. Executar e coordenar atividades na área de sua especialidade, redigindo e revisando matérias de interesse do Tribunal que se destinem à divulgação através dos meios de comunicação; 6. Editar boletins, jornais e outras publicações internas e externas; 7. Elaborar relatórios que consubstanciem o desempenho de suas funções; 8. Executar outras atividades correlatas, inerentes ao exercício profissional.
 
 REQUISITOS PARA PROVIMENTO
 
 ESCOLARIDADE: Nível Superior em Comunicação Social.
-
-Praça do Centro Cívico- Centro - BoaVista- Roraima - Brasil - CEP: 69.301 -970 Tels.: (095) 623 1663/ 623 1979/ 623 1410- Fax: (095) 623 2440
 
 ## ANEXO VI
 
@@ -655,8 +615,6 @@ DESCRIÇÃO DAS TAREFAS
 
 REQUISITOS PARA PROVIMENTO
 
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP: 69.301-970
-
 ESCOLARIDADE: 2o Grau Completo - Técnico em Contabilidade.
 
 Governo do Estado de Roraima - PalácioSenador Hélio Campos Praça do Centro Cívico - Centro - Boa Vista - Roraima- Brasil- CEP: 69.301-970
@@ -674,10 +632,6 @@ DESCRIÇÃO DAS TAREFAS
 REQUISITOS PARA PROVIMENTO
 
 ESCOLARIDADE: 2o Grau Completo.
-
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil- CEP:69.301-970
-
-Praça do Centro Cívico- Centro - BoaVista- Roraima- Brasil - CEP: 69.301-970 Tels.: (095) 623 1663/ 623 1979/ 623 1410- Fax: (095) 623 2440
 
 ## ANEXO VI
 
@@ -705,17 +659,11 @@ Atividades técnicas qualificadas que visam a elaboração de programas de compu
 
 DESCRIÇÃO DAS TAREFAS
 
-Elaborar fluxogramas lógicos e detalhados, estabelecendo a seqüência dos trabalhos e preparação dos dados a tratar e as operações do computador, levando em consideração as verificações internas e outras comprovações necessárias, para atender às necessidades estabelecidas; Converter os fluxogramas em linguagem de máquina, utilizando formulários de codificação, para possibilitar sua compilação; Realizar experiências, empregando dados de amostra do programa desenvolvido para testar a validade do mesmo e efetuar as modificações oportunas; Preparar manuais, instruções de operação e descrição dos serviços, listagens, gabaritos de entrada e saída e outros informes necessários sobre o programa, redigindo e ordenando os assuntos e documentos pertinentes, para instruir operadores e pessoal de computador e solucionar possíveis dúvidas; Modificar programas quando solicitado, alterando o processamento,
-
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP: 69.301-970
-
-a codificação e demais elementos, para aperfeiçoá-los, corrigir falhas e atender a alteração de sistema ou necessidades novas; Dar apoio aos demais órgãos do Tribunal, instruindo-os tecnicamente na utilização adequada do sistema de informatização; Executar outras atividades correlatas.
+Elaborar fluxogramas lógicos e detalhados, estabelecendo a seqüência dos trabalhos e preparação dos dados a tratar e as operações do computador, levando em consideração as verificações internas e outras comprovações necessárias, para atender às necessidades estabelecidas; Converter os fluxogramas em linguagem de máquina, utilizando formulários de codificação, para possibilitar sua compilação; Realizar experiências, empregando dados de amostra do programa desenvolvido para testar a validade do mesmo e efetuar as modificações oportunas; Preparar manuais, instruções de operação e descrição dos serviços, listagens, gabaritos de entrada e saída e outros informes necessários sobre o programa, redigindo e ordenando os assuntos e documentos pertinentes, para instruir operadores e pessoal de computador e solucionar possíveis dúvidas; Modificar programas quando solicitado, alterando o processamento, a codificação e demais elementos, para aperfeiçoá-los, corrigir falhas e atender a alteração de sistema ou necessidades novas; Dar apoio aos demais órgãos do Tribunal, instruindo-os tecnicamente na utilização adequada do sistema de informatização; Executar outras atividades correlatas.
 
 REQUISITOS PARA PROVIMENTO
 
 ESCOLARIDADE: 2o Grau Completo OUTROS: Curso em Programação.
-
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP: 69.301-970 Tels.:(095)623 1663/623 1979/623 1410-Fax: (095)623 2440
 
 ## ANEXO VI
 
@@ -773,8 +721,6 @@ DESCRIÇÃO DAS TAREFAS
 
 1. Redigir correspondências simples; 2. Efetuar cálculos elementares; 3. Fazer lançamentos em fichas; 4. Preencher guias e formulários; 5. Anotar recados, prestando informações e outros esclarecimentos; 6. Guardar, conservar e distribuir materiais; 7. Conferir e atender requisições de materiais; 8. Receber, registrar, colecionar e arquivar processos e documentos; 9. Atender ao público em assuntos ligados ao Tribunal; 10. Controlar a freqüência de servidores; 11. Executar trabalhos de datilografia; 12. Datilografar em stencil; 13. Operar máquinas elétricas, eletrônicas e aparelhos de fax; 14. Zelar pela conservação e funcionamento dos móveis e equipamentos; 15. Operar, quando necessário, o sistema telefônico do Tribunal; 16. Executar outras atividades correlatas.
 
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP: 69.301-970 , . Tels.: (095) 623 1663 / 623 1979 /623 1410 - Fax: (095) 623 2440 / /'
-
 REQUISITOS PARA PROVIMENTO
 
 ESCOLARIDADE: 2o Grau Completo
@@ -791,11 +737,7 @@ Atividades que se destinam a dirigir e cuidar da limpeza e manutenção dos veí
 
 DESCRIÇÃO DAS TAREFAS
 
-1. Dirigir os veículos empregados no transporte oficial de passageiros, inclusive em viagens para outras localidades, quando determinados; 2. Fazer as verificações rotineiras no veículo, para o seu perfeito funcionamento, informando à chefia as irregularidades constatadas; 3. Transportar funcionários que necessitem de veículo, a partir de solicitação efetuada em impressos próprios, autorizado pela chefia; 4. Transportar visitantes, quando devidamente autorizado; 5. Solicitar vistoria periódica do veículo ao ser atingida a quilometragem estabelecida; 6. Comunicar à chefia as falhas verificadas ou, se for o caso, recuperar pequenos defeitos; 7. Comunicar a ocorrência de fatos e avarias relacionadas com a viatura sob sua responsabilidade, para que sejam tomadas as devidas providências; 8. Recolher o veículo após a jornada de trabalho em local previamente definido; 9. Registrar na ficha do veículo sob sua responsabilidade, todas as ocorrências, tais como: saída, retorno, quilômetros rodados, motivo
-
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP: 69.301-970
-
-de saída, abastecimento, etc; 10. Manter o veículo sob sua responsabilidade em bom estado de conservação, zelando pela aparência interna e externa, providenciando a sua limpeza geral, quando necessário; 11. Executar outras atividades correlatas.
+1. Dirigir os veículos empregados no transporte oficial de passageiros, inclusive em viagens para outras localidades, quando determinados; 2. Fazer as verificações rotineiras no veículo, para o seu perfeito funcionamento, informando à chefia as irregularidades constatadas; 3. Transportar funcionários que necessitem de veículo, a partir de solicitação efetuada em impressos próprios, autorizado pela chefia; 4. Transportar visitantes, quando devidamente autorizado; 5. Solicitar vistoria periódica do veículo ao ser atingida a quilometragem estabelecida; 6. Comunicar à chefia as falhas verificadas ou, se for o caso, recuperar pequenos defeitos; 7. Comunicar a ocorrência de fatos e avarias relacionadas com a viatura sob sua responsabilidade, para que sejam tomadas as devidas providências; 8. Recolher o veículo após a jornada de trabalho em local previamente definido; 9. Registrar na ficha do veículo sob sua responsabilidade, todas as ocorrências, tais como: saída, retorno, quilômetros rodados, motivo de saída, abastecimento, etc; 10. Manter o veículo sob sua responsabilidade em bom estado de conservação, zelando pela aparência interna e externa, providenciando a sua limpeza geral, quando necessário; 11. Executar outras atividades correlatas.
 
 REQUISITOS PARA PROVIMENTO
 
@@ -815,15 +757,11 @@ DESCRIÇÃO DAS TAREFAS
 
 1. Executar diariamente serviços de limpeza no prédio do Tribunal, incluindo escritórios, salas de reuniões, gabinetes, mobiliários em geral, máquinas, equipamentos, portas, janelas, vidraças, pisos, etc; 2. Executar diariamente serviços de limpeza em instalações sanitárias, provendo os toaletes de papel higiênico, sabonetes e toalhas, obedecendo normas internas; 3. Fazer serviços de deslocamento de mobiliários, bem como transporte de material do almoxarifado para as unidades solicitantes; 4. Varrer, lavar e/ou encerar pisos para manter a boa imagem de higiene do ambiente de trabalho; 5. Executar diariamente serviços relativos à copa e cozinha, tais como: preparar café, chá, suco, providenciando o abastecimento das garrafas térmicas e de água; 6. Lavar xícaras, copos, garrafas térmicas, mantendo-os em condições de uso imediato; 7. Proceder a limpeza e conservação de móveis, equipamentos e
 
-Praça do Centro Cívico - Centro - Boa Vista - Roraima- Brasil- CEP: 69.301-970
-
 utensílios da copa, mantendo-os em condições de higiene constante; 8. Ajardinar as áreas circulantes do prédio, observando a época e condições climáticas, propícias ao plantio e podagem das árvores; 9. Efetuar, eventualmente, remoção de entulhos das áreas internas e externas ou circulantes do prédio do Tribunal; 10. Zelar pela conservação e guarda do material de serviço; 11. Usar e zelar pelo equipamento de proteção individual; 12. Executar outras atividades correlatas.
 
 REQUISITOS PARA PROVIMENTO
 
 ESCOLARIDADE: 1o Grau Completo
-
-Praça do Centro Cívico - Centro - Boa Vista- Roraima- Brasil - CEP: 69.301-970
 
 ## ANEXO VII
 
@@ -841,13 +779,9 @@ das ações desenvolvidas pelos órgãos que lhes são subordinados.
 
 SECRETÁRIO Assessoramento e apoio aos ESCOLARIDADE: GERAL Conselheiros, Auditores e - 3o Grau DAS representante do Ministério Público, Completo SESSÕES bem como registro e (Bacharel em (TC/DAS-3) encaminhamento das decisões Direito) deliberadas. Coordenação, INSPETOR assessoramento, direção, avaliação ESCOLARIDADE: CHEFE e execução de tarefas inerentes a - 3o Grau (TC/DAS-2) Inspeções e Auditorias. Completo Tem a competência de realizar CONSULTOR a sistematização atualizada das leis ESCOLARIDADE: TÉCNICO editadas para utilização pelos - 3o Grau (TC/DAS-2) jurisdicionados, de elaborar normas Completo regimentais e, essencialmente, fornecer subsídios às discussões nas fases decisivas dos julgamentos em Plenário. Administração das atividades CHEFE inerentes ao funcionamento do ESCOLARIDADE: DE gabinete, incluindo os serviços de - 3o Grau GABINETE agenda, despachos, redação de Completo (TC/DAS-2) correspondências oficiais, relatórios e outros expedientes de natureza administrativa que envolvam maior complexidade, bem como relacionamento com o público.
 
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP: 69.301-970
-
 ## ANEXO VII
 
 Planejamento, coordenação e ASSESSOR execução das atividades relativas ESCOLARIDADE: DE ao sistema de comunicação interna - 3o Grau COMUNICAÇÃO e externa do Tribunal, redação, Completo (TC/DAS-1) revisão de textos e divulgação de (Comunicação matérias de interesse do órgão, bem Social) como desenvolver as atividades pertinentes ao cerimonial do Tribunal. Assessoramento Técnico dos ASSESSOR Conselheiros, Auditores e unidades ESCOLARIDADE: TÉCNICO técnicas, elaboração, análise e - 3o Grau (TC/DAS-1) avaliação de relatórios, planos, Completo programas e projetos, pareceres, despachos e documentos diversos. Gerenciamento das atividades SECRETÁRIO de funcionamento do Plenário, ESCOLARIDADE: DO incluindo o planejamento das - 3o Grau PLENÁRIO sessões, serviços cartoriais, controle Completo (TC/DAI-3) de processos e outras atividades correlatas. Gerenciamento das atividades SECRETÁRIO de funcionamento das Câmaras, ESCOLARIDADE: DAS incluindo o planejamento das - 3o Grau CÂMARAS sessões, serviços cartoriais, controle Completo (TC/DAI-3) de processos e outras atividades correlatas.
-
-Praça do Centro Cívico - Centro - Boa Vista - Roraima- Brasil- CEP: 69.301-970
 
 ## ANEXO VII
 
@@ -866,5 +800,3 @@ DIRETOR Planejamento, organização e ESCOLARIDADE: DE supervisão dos trabalhos
 PRESIDENTE Direção dos trabalhos relativos ESCOLARIDADE: DA a Processos Licitatórios, observando - 3o Grau CPL a correta aplicabilidade da Completo (TC/DAI-2) Legislação vigente.
 
 COORDENADOR Organização, registro e ESCOLARIDADE: DA publicação das súmulas de - 3o Grau CPJ jurisprudência do Tribunal, nos Completo (TC/DAI-2) termos do inciso IV da Lei (DIREITO) Complementar n° 006/94 e Art. 61 do Regimento Interno deste Tribunal.
-
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP: 69.301-970

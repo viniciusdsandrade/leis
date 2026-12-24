@@ -71,10 +71,6 @@ Denarium, Governador do Estado de Roraima, em 21/02/2022, às assinatura eletró
 
 22:26, conforme Art. 5°, XIII, "b", do Decreto Nº 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código 2 verificador 4182371 e o código CRC 2941A3C2.
-
-18301.006434/2021.27 4182816V2
-
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 4182816 SEI 18301.006434/2021.27 / po. 2
 
 Roraima Assembleia Legislativa
@@ -92,8 +88,6 @@ Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA manteve, e eu, SOL
 **Art. 39.** Serão regularizadas, através de doação, sem encargos, as terras públicas estaduais, até o limite máximo de 4 (quatro) módulos fiscais, às pessoas físicas que comprovem a ocupação mansa e pacífica anterior a 17 de junho de 2009, às quais o ocupante tenha tornado produtivas com seu trabalho e de sua família, nos termos desta Lei e do Regulamento, devendo observar os procedimentos de regularização previstos para a alienação. (NR)"
 
 "Art. 3º Revogam-se os §§1° e 2º do art. 39 da Lei n° 976, de 14 de julho de 2014."
-
-Praça do Centro Cívico, 202 - Centro - 69309-380 - Boa Vista - Roraima - Brasil - Fone (95) 3623-1395 Site: www.al.rr.leg.br.
 
 .: Roraima Assembleia Legislativa
 
@@ -114,5 +108,3 @@ Palácio Antônio Augusto Martins, 31 de março de 2022.
 Deputado Estadual CEDADO SAMPAIO
 
 presidente da Assinbies egislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - 69309-380 - Boa Vista - Roraima - Brasil - Fone (95) 3623-1395 Site: www.al.rr.leg.br

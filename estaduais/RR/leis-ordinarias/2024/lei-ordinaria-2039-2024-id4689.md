@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.039, DE 2 DE SETEMBRO DE 2024.
 
 Institui a Política Estadual de Apoio e Incentivo à mulher no esporte e dá outras providências.
@@ -47,8 +43,6 @@ I1 - ampliação da representatividade feminina nos cargos técnicos e diretivos
 
 III - promoção de ações de prevenção e combate à violência contra mulheres e meninas atletas;
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14297927 SEI 13101.0002088/2024.39 / pg. 1
-
 IV - realização de campanha permanente de enfrentamento ao assédio e a violência sexual contra mulheres que frequentam os eventos esportivos no estado;
 
 V - planejamento de um sistema de infraestrutura desportiva que permita o acesso igualitário à prática desportiva;
@@ -74,7 +68,5 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 02/09/2024, às eletronica
 
 23:16, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 14160252 e o código CRC 684F4926.
 
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14297927 SEI 13101.0002088/2024.39/ / 0g. 2

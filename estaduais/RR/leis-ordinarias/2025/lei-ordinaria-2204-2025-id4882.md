@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 12/05/25, 16:41 SEI/GRR - 17422615 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.204, DE 9 DE MAIO DE 2025.
 
 Aprova a prorrogação do prazo de duração das Secretarias de Estado Extraordinárias que especifica.
@@ -49,6 +45,4 @@ sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Esta
 
 A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 17367458 e o código 9 CRC 594DC56A.
 
-13101.0000321/2024.49 17422615v3
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao origem=arvore visualizar&id documento=1912507fRinfra sistom 1/1
+origem=arvore visualizar&id documento=1912507fRinfra sistom 1/1

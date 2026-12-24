@@ -99,17 +99,17 @@ I) 2(D0IS) REPRESENTANTES DE ENTIDADES jREPRESENTA- TIVAS DE PORTADORES DE PATOL
 
 § 4ô - As funções de membro do Conselho Estadual de Saúde não serão remuneradas, sendo seu exercício considerado de relê VÂNCIA pública.
 
-**§52** - OS MEMBROS DO CONSELHO ESTADUAL|DE SAÚDE SERÃO INVESTIDOS NA FUNÇÃO COM MANDATO DE 2(DOIS) ANOS, PODENDO SER RE CONDUZIDOS POR IGUAL PERÍODO.
+**§5º** - OS MEMBROS DO CONSELHO ESTADUAL|DE SAÚDE SERÃO INVESTIDOS NA FUNÇÃO COM MANDATO DE 2(DOIS) ANOS, PODENDO SER RE CONDUZIDOS POR IGUAL PERÍODO.
 
 GOVERNO DO ESTADO DE RORAIMA
 
-**§ 62** - 0 Secretário de Estado da Saúde instalará o Conselho Estadual de Saúde no prazo de 10 (dez) dias após a nomeação de seus membros.
+**§ 6º** - 0 Secretário de Estado da Saúde instalará o Conselho Estadual de Saúde no prazo de 10 (dez) dias após a nomeação de seus membros.
 
-**§ 79** - A Secretaria Estadual de Saúde proporcionará condições adequadas para instalação do Conselho e meios Suficientes para o seu regular funcionamento.
+**§ 7º** - A Secretaria Estadual de Saúde proporcionará condições adequadas para instalação do Conselho e meios Suficientes para o seu regular funcionamento.
 
 **Art. 59** - A Secretaria Executiva é unidade de apoio ao funcionamento do Conselho Estadual de Saúde e instrumento divulgador de suas deliberações, mantendo intercâmbio constante entre as unidades do Sistema único de Saúde e articulando os entendimentos necessários ao aprimoramento do mesmo.
 
-**§ 12** - Sua composição implicará na existência de um Corpo Técnico, com Assessores e Assistentes Técnicos, bem como de nível Administrativo, (liberados para esse fim).
+**§ 1º** - Sua composição implicará na existência de um Corpo Técnico, com Assessores e Assistentes Técnicos, bem como de nível Administrativo, (liberados para esse fim).
 
 § 2e - A Secretaria Executiva contará com urn Secre tário Geral, nomeado pelo Presidente do Conselho Estadual de Saúde, ao qual incubirá secretariar as reuniões do Conselho, podendo ser substi tuído nos impedimentos por qualquer dos membros do Corpo Técnico.
 
@@ -117,9 +117,9 @@ GOVERNO DO ESTADO DE RORAIMA
 
 **Art. 72** - 0 Conselho Estadual de Saúde reúnir-se-a ordinariamente uma vez por mês e, extraordinariamente, quando convocado pelo Presidente ou a requerimento da maioria de seus membros.
 
-**§ 12** - As Sessões Plenárias do Conselho Estadual de Saúde instalar-se-ão com a presença da maioria de seus membros,]que deli berarão por maioria de votos dos presentes.
+**§ 1º** - As Sessões Plenárias do Conselho Estadual de Saúde instalar-se-ão com a presença da maioria de seus membros,]que deli berarão por maioria de votos dos presentes.
 
-**§ 29** - Cada membro terá direito a Kum) voto.
+**§ 2º** - Cada membro terá direito a Kum) voto.
 
 >y>
 

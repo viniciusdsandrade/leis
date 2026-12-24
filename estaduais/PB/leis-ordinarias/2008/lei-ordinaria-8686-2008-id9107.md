@@ -15,17 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-¿ :\*ac. para os devidos fina, yue esta
-
-LEi Joi publicada no DOE, nesta Data
-
-110000
-
-Gerência Executiva de Registro de Atos 8 Legislação do Casa Civil de Goverador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.686 , DE 13 DE NOVEMBRO DE 2008
+LEI Nº 8.686, DE 13 DE NOVEMBRO DE 2008.
 
 Reconhece de Utilidade Pública Estadual o Movimento Internacional pela Paz e Não Violência de João Pessoa - MOVPAZ, localizada na cidade de João Pessoa, neste Estado.
 

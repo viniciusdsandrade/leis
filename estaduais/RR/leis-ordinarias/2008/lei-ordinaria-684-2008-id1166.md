@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 684 DE 1Q DE OUTUBRO DE 2008
 
 Autoriza o Poder Executivo a contratar operação de crédito junto ao Banco Interamericano de Desenvolvimento - BID, e dá outras providências.
@@ -40,8 +38,6 @@ Art. 4oEsta Lei entra em vigor a partir da data de sua publicação.
 Palácio Senador Hélio Campos/RR, 1Q de outubro de 2008.
 
 JOSÉ DE ANCfflEfTA JÚNIOR Governado» do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa vlsta-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930
 
 /•r/l \*/•.>!( »>i ;l(\ uM\? .'{),.)
 

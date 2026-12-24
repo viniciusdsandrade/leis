@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI COMPLEMENTAR Nº 313, DE 30 DE MARÇO DE 2022.
 
 Fixa o valor da Indenização de Risco de Vida (IRV) de que trata a Lei Complementar n° 309, de 25 de janeiro de 2022 para o exercício atual.
@@ -42,7 +38,3 @@ sei! Documento assinado eletronicamente por Antonio
 Denarium, Governador do Estado de Roraima, em 30/03/2022, às assinatura eletrônica
 
 12:52, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código 2 verificador 4505753 e o código CRC 96A3F54F.
-
-13101.0003828/2021.10 4530996v3

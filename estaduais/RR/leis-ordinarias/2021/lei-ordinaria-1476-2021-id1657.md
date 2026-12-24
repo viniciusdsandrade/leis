@@ -23,4 +23,4 @@ O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do E
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário. Palácio Senador Hélio Campos/RR, 2 4 de maio de 2021. LEGISLATIVO/RR (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima OTOCOLO sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em
 
-24/05/2021, às 21:04, conforme Art. 5°, XIII, 'b'®, do Decreto N° 27.971-E/2019. assinatura eletrônica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 2003043 e o código CRC 97E98525. 15101.002364/2021.04 2003043v7 https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2275234&infra\_sistema=100…. 1
+24/05/2021, às 21:04, conforme Art. 5°, XIII, 'b'®, do Decreto N° 27.971-E/2019. assinatura eletrônica 15101.002364/2021.04 2003043v7 1

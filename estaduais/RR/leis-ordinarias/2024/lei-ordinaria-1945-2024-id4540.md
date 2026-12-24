@@ -36,5 +36,3 @@ Palácio Antônio Martins, 1° de março de 2024.
 Deputado Estadual BOT DADO SAMPAIO
 
 Presidente da Assembleia peislaiva do Estado de Roraima
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br

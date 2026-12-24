@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.470, DE 5 DE MAIO DE 2021.
 
 Dispõe sobre a obrigatoriedade de divulgação das rotas do transporte escolar pelo Poder Executivo Estadual.
@@ -50,11 +46,3 @@ Palácio Senador Hélio Campos/RR, 5 de maio de 2021.
 Governador do Estado de Roraima
 
 sei. Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, assinatura em 05/05/2021, às 20:05, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrônica
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2140705&infra\_sistema... 1/2
-
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 1882657 e o código CRC D5F53CA5.
-
-13101.0001622/2021.47 1882657v10
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2140705&infra\_sistema... 2/2

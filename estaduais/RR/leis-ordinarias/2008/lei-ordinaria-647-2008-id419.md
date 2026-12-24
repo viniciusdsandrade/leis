@@ -41,21 +41,15 @@ II - quando o vencimento do cargo em comissão ou da função gratificada for ig
 
 PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 212-7926/2121-7930
 
-"Amazônia: Patrimônio dos Brasileiros\*
-
 **Art. 7°** As despesas decorrentes da aplicação desta Lei correrão à conta de dotação orçamentária da Fundação Estadual de Meio Ambiente, Ciência e Tecnologia de Roraima.
 
 **Art. 8°** Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 9°** Revogam-se as disposições em contrário. Palácio Senador Hélio Campos/RR, 8 de abril de 2008.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 - Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 212-7926/2121-7930
-
 ANEXO I ESTRUTURA DO PLANO DE CARREIRA DOS CARGOS EFETIVOS DA FEMACT/RR PADRÃO GRUPO CLASSE CARGO OCUPACIONAL VI VII VII IV (…) (..) (..) (...) (..) (...) (...) (.) (..•) (...) 3.630,87 3.322,76 3.525,12 3.422,44 3.225,98 3.739,7ął 3.851,99 3.967,55 ANALISTA
 
 III -NÍVEL 4.465,51 4.599,48 5.025,97 4.737,46 4.879,58 B 4.209,17 4.086,57 4.335,45 SUPERIOR AMBIENTAL 5.332,05 5.492,02 5.176,75 C 5.826,4łął 6.001,27 6.181,31 6.366,75 5.656,78 7.602,2ął 6.957,12 6.557,75 7.165,83 6.754,49 D 8.065,21 7.380,81 7.830,30 (..) (-) (-) (..) (..) (..) (…) (-) (...) (-) (...)
-
-Praça do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 212-7926/2121-7930 ..
 
 ANEXO II QUANTITATIVO DOS CARGOS EM COMISSÃO DA FEMACT/RR ESPECIFICAÇÃO DOS CARGOS QUANTIDADE SÍMBOLO Presidente Subsídio Diretor CAS - 1 Procurador-Chefe CAS - II Assessor Especial CAS - II Presidente da CPL CAS - III Chefe do Controle Interno CAA-I Chefe de Gabinete CAA - II Chefe de Divisão Chefe do Centro de Informações Ambientais Científicas e CAA - II CAA - II Coordenador da Câmara de Assessoramento Técnico e Científico CAA - III Membros da CPL Assessor Técnico CAA - IV FGA - I Secretária de Gabinete FGA - II Secretária de Diretor FGA - III Secretária de Divisão FGA - III Assistente de Gabinete TOTAL
 

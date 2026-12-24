@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 13/05/25, 18:52 SEI/GRR - 17475863 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.211, DE 13 DE MAIO DE 2025.
 
 Institui calendário de visitas diferenciado para portadores de Transtorno do Espectro Autista (TEA) nos estabelecimentos prisionais no âmbito do Estado de Roraima, e dá outras providências.
@@ -47,12 +43,6 @@ Governador do Estado de Roraima
 
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de asinatur Roraima, em 13/05/2025, às 18:21, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletronte
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 17409836 e o código CRC 19F643DF
-
-13101.0001172/2025.16 17475863v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19182383&infra\_sistem... 1/1
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mal Roraima Assembleia Legislativa
 
 CONSIDERANDO que o veto parcial aposto à Lei n. 2.211, de 13 de maio de 2025, foi rejeitado na sessão ordinária de 10 de junho de 2025, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, § 8°, da Constituição Estadual de Roraima.
@@ -70,5 +60,3 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do § 8�
 Palácio Antônio Augusto Martins, 30 de junho de 2025.
 
 Deputado #tadual SOLDADO SAMPAIO mbleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

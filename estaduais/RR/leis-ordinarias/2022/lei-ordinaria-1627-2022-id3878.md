@@ -158,7 +158,3 @@ TABELA FINANCEIRA DE ESCALONAMENTO NÍVEL MÉDIO II-C - 2018
 | assinațura |  | Roraima, em 14/01/2022, às 16:18, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. |  |  |  |  |
 
 eletrônica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3828912 e o código CRC FD44065A
-
-13101.0004151/2021.29 3873747v6

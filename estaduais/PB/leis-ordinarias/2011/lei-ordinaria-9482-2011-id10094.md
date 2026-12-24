@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico,.para os dovldos fins, Que asto
+LEI Nº 9.482, DE 27 DE OUTUBRO DE 2011.
 
-LEI fOI publicada no DOE, Nesta ata, / J!J.. I ) r,---'-'-'- /0.,..., .- ..- A../ I 7\ v' 0\ v Gerência Executiva de Registro de Atos 6 LeglslaçAo da Casa Civil do Governador
-
-ESTADO DA PARAisA LEl N° 9.482 , DE 27 DE OUTUBRO DE 2011 AVTORIA: DEPUTADO CAIO ROBERTO
+AVTORIA: DEPUTADO CAIO ROBERTO
 
 Dispõe sobre a afixação de placas informativas em áreas de grande potencial turístico e de circulação de pessoas, contendo a mensagem: "NÃO DOE MOEDAS NOS SINAIS DE TRÂNSITO, NÃO ESTIMULEM O TRABALHO INFANTIL".
 

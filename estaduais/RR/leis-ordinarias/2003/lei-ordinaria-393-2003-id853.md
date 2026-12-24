@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 o£ ^ lÀ.---^
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASIIEIROS"
-
 LEI N" 393 ' de 28 de Agosto de 2003.
 
 Abre no Orçamento Fiscal do Estado, em favor da Companhia de Desenvolvimento de Roraima, crédito especial no valor global de RS 4.699.479,00 (quatro milhões sciscentos e noventa e nove mil, quatrocentos e setenta e nove reais), para os Fins que especifica. Lei: (

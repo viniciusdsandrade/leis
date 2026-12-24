@@ -51,6 +51,4 @@ Palácio Senador Hélio Campos - RR, 17 de setembro de 1999.
 
 Goreno do Estado de Roraima - Palácio Sciador Hélio Campos
 
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
-
 Tels: (095) 623 1663/623 1979/623 1410- Fax: (095) 6232140

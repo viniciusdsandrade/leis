@@ -41,8 +41,6 @@ suelVcamtos Governadora do Estadp de Roraima •
 
 , (--X\_--'~ M- -•
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 ## ANEXO I
 
 18 SECRETARIA DE ESTADO DA AGRICULTURA, PECUÁRIA E ABASTECIMENTO 18101 SECRETARIA DE ESTADO DA AGRICULTURA, PECUÁRIA E ABASTECIMENTO FONTE: 102 - IMPOSTO DE RENDA RETIDO NAS FONTES SOBRE OS RENDIMENTOS DO TRABALHO - IRRF RS 1,00
@@ -72,8 +70,6 @@ TOTAL - 4.769.141,71 4.757.157,97
 •.'-•-'. :
 
 :-• Si
-
-Praça do Centro Cívico s/n°- CEP: 69.301-380 -Boa Visia-RR - Brasil -
 
 E-mail.:gabincie @gabgov.rr.gov.br Fone/Fax: (95) 21217930/21217932
 

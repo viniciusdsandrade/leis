@@ -667,11 +667,7 @@ Documentoassinadoeletronicamentepor Antonio Denarium, Governador do Estado de Ro
 
 A autenticidade do docutncnto pode ser conferida no endereço 1l!!izã;Zzjggj:U:ggX:biljaillg!!!jgar infomlando o código veríüicador 2617927 e o código CRC 668AA614.
 
-13101.0002978/2021.06 2617927v2
-
 https://sei.rr.gov.br/sei/controlador.php?acao=documento.imprimir.web&acao.origem=arvore.visualizar&iddocumento=2959095&infrasiste 21/21
-
-GOVERNODE RORAIMA ''Amazõnia: Património dos Brasileiros"
 
 ESTADO DE RORAIMA
 
@@ -997,8 +993,6 @@ P v)
 
 Q
 
-GOVERNODERORAIMA "Amazânia: Património dos Brasileiros"
-
 ESTADO DE RORAIMA
 
 LEI DE DIRETRIZES ORÇAMENTARIAS
@@ -1029,11 +1023,7 @@ que conseguiu organizar as finanças do Govemo Estadual após uma intervenção 
 
 Apesar desse quadro mais favorável existem grandes desafios a serem enfrentados
 
-dentre eles está a elevada taxa de desemprego,que finalizou o ano de 2020 em 14,3%, !jl::lido
-
-GOVERNODE RORAIMA "Amazânia: Património dos Brasileiros"
-
-média da Região Norte (12,4%) e do Brasil (13,9%). Um fluxo migratório internacional ainda muito intenso, que fez a nossa população crescer mais de 20% em apenas3 anos, sobrecarregandoos serviços
+dentre eles está a elevada taxa de desemprego,que finalizou o ano de 2020 em 14,3%, !jl::lido média da Região Norte (12,4%) e do Brasil (13,9%). Um fluxo migratório internacional ainda muito intenso, que fez a nossa população crescer mais de 20% em apenas3 anos, sobrecarregandoos serviços
 
 públicos, e aumentandoa necessidadede ampliação dos gastos públicos para atender a essa crescente demanda, além de aumentar o número de pessoasvivendo em condições de extrema pobreza, que já somam mais de 163 mil habitante, cerca de 26% da população do Estado. Paralelamente estamos convivendo com a pandemia de COVID-19, que se estende pelo
 
@@ -1059,11 +1049,7 @@ seguir alguns dados que corroboram ou justificam a adoção dos parâmetros que 
 
 2022 2.3% 'Í 't 18,8 i02s r
 
-Oz-
-
-GOVERNODE RORAIMA "Amazânia: Património dos Brasileiros"
-
-e estimativa da população de Roraima para os anos de 2018, 2019, 2020, 2021, 2022 e 2023
+Oze estimativa da população de Roraima para os anos de 2018, 2019, 2020, 2021, 2022 e 2023
 
 2018 576.568
 
@@ -1111,8 +1097,6 @@ r'F Acréscimo Anual [Acumulado
 
 sua participação na arrecadação tributária do Estado.
 
-GOVERNODE RORAIMA "Amazânia: Património dos Brasileiros'
-
 As 5 atividades económicas, que segundo os dados do PIB mais cresceram nos últimos 5 anos foram
 
 [ Eletricidade,águae esgoto Informação e comunicação IAgropecuária r Comércio e reparação de veículos automotoras e motocicletas IEducação e saúde privada
@@ -1139,8 +1123,6 @@ rendimentos dolniciliares (em termos nominais) e o total dos moradores. Nesse c�
 
 domésticos
 
-GOVERNODE RORAIMA "Amazânia: Património dos Brasileiros
-
 Os valores são obtidos a partir dos rendimentosbrutos de trabalho e de outras fontes,
 
 efetivamente recebidos no mês de referência da pesquisa, acumulando as informações das quintas visitas da PNAD Contínua feitas no 1', 2', 3' e 4' trimestres que compõem o ano de 2020. nraima dos anosde ra] Segueabaixo quadro e gráfico da evolução da RDPC do Brasil e R
@@ -1164,8 +1146,6 @@ para o exercício do ano de 2022 contra 3,481594% em 2021, aumentando assim 5,9%
 Domiciliar Per Capita (RDPC) de R$ R$ 1.044,00 (apurado em 2019 para o exercício 2021) para R$ 983,00 (apurado em 2020 para o exercício 2022) oderá ser maior e por consequência mais Cabe ressaltar que essaredução da RDPC P -:.:.i .-- «Amit. ,t.nvé. da I' VARA benéfica para Roraima, dado que existe uma obrigação FEDE UAI. DA SECÃ0 JUDICIÁRIA DO ESTADO
 
 og'
-
-GOVERNO DE RORAIMA "Amazõnia: Património dos Brasileiros
 
 89.2020.4.01.4200 (Mandado de Segurança), em desfavor do IBGE, fruto de embates técnicos, administrativose jurídicos junto ao IBGE e TCU atravésda ProcuradoriaGeral do Estado (PGE) e SEPLAN/CGEES a Hlmde provar que a PNAD Contínua (basepara o cálculo do rendimento domiciliar
 
@@ -1191,8 +1171,6 @@ locantins C
 
 liÕÕ:Õ00000o%o 1100,000000o%o TOTAL EES/SEPLAN.
 
-GOVERNODE RORAIMA "Amazânia: Património dos Brasileiros"
-
 2.3 EXPORTAÇÕES DE RORAIMA Estudo feito pela Coordenadoria Geral de Estudos Económicos e Sociais (CGEES) da SEPLAN, com base nos dados do Portal Comex Stat, do Ministério da Economia, mostra que no I' trimestre de 2021 as exportaçõesforam de US$ 54,9 milhões, sendo o melhor resultadoem toda a série histórica.
 
 Gráfico 1 -- Exportaçõesde Roraima por trimestre (US$ milhões)
@@ -1209,8 +1187,6 @@ Gráfico 1 -- Exportaçõesde Roraima por trimestre (US$ milhões)
 
 Fonte: Comex Stat / Ministério da Economia;Elaboração:CGEES/SEPLAN-RR.
 
-GOVERNODE RORAIMA "Amazõnia: Património dos Brasileiros"
-
 O principal destino das mercadoriasroraimensesnestetrimestre foi a Venezuelaque adquiriu 95% dos itens exportados-- US$$ 52,4 milhões. Logo em seguida,aparecenosso outro país vizinho, a Guiana com US$ 2,2 milhões e além destespaíses,houve vendastambém o para Suriname US$ 148 mil e BangladeshUS$ 66,2 mil. Conforme o Diretor do Departamento de Comercio Exterior (DECOEX), Eduardo
 
 Oestreicher, "Diante dessesnúmeros, focando na relação com a Guina c dentro da perspectiva de aumento dos negócios em razão do crescimento do PIB guianense, observa-se que o país vizinho vem
@@ -1225,8 +1201,6 @@ Gráfico 3 -- Principais itens dasImportações Roraima no I' trimestre de 2021(
 
 Fonte: Comex Stat / Ministério da Economia; Elaboração: CGEES/SEPLAN-RR
 
-GOVERNODERORAIMA "Amazânia: Património dos Brasileiros"
-
 Novamente o saldo da balança comercial de Roraima ficou superavitário neste trimestre
 
 em US$ 46,9 milhões, maior i'dor em toda a série histórica, e apresentandouma alta de 221% em relação
@@ -1238,8 +1212,6 @@ ao mesmo período do ano passado.
 Gráfico 1: Variação da taxa de desemprego no 49 trim. 2020/ 3g trim. 2020 RR 22,7% sc .19,7% MS .19,1% RS 18,4% MA .14,8% TO .13,9% SE 11,3% RN ,l0,4% PB ,10,1% r:, AC -9,4% Variação DF 9,0% 4,0% MG -8,3% AM -6,6% PI .6,3% GO 6,1% PR .3,9% ES 3,6% BA 3,4% 22,7% SP .3,3% PA -0,9% RO 0,9% AL o,o% PE 1,1% RJ 1,6% CE 2,1% Da plataforma Bin8 AP 3,9% © GeoNan\es. Micíosoft, Toro\ToM MT 4.0%
 
 fonte: PNAD Contínua/ IBGE; Elaboração: CGEES/SEPLAN-RR
-
-GOVERNO DE RORAIMA "Amazânia: Património dos Brasileiros"
 
 Também houve retração da taxa de desemprego na comparação com o mesmo períododo
 
@@ -1276,8 +1248,6 @@ l) l lts D!
 R.]
 
 /'0
-
-GOVERNODERORAIMA "Amazõnía: Património dos Brasileiros"
 
 Houve também um incremento no total de empresasativas no Estado, conforme mostram os dados da Junta Comercial de Roraima, em 2020 foram criadas 1.247 novas empresas,o que representa um aumento de 15,2% em relação a 2019. Por outro lado, houve a extinção de 656 empresasno mesmo período, o que gerou um saldo positivo de 591 empresas-
 
@@ -2967,8 +2937,6 @@ Tmnsferéncias G:lrrentes 2.996 3.490 CotaúParte do fPl:; 1.82Q 2.212 2.289 Cot
 
 B
 
-GOVERNODERORAIMA 'Amazânia:Património dos Brasileiros"
-
 ESTADO DE RORAIMA
 
 LEI DE DIRETNZES ORÇAMENTARIAS
@@ -2984,8 +2952,6 @@ Nacional deÊlneos Riscos Fiscais da seguinte forma: Riscos Fiscais podem ser co
 provenientes das obrigações financeiras do governo
 
 Além da definição de risco fiscal o MDF evidenciaa cl; financeiras do govemo, conforme demonstrado abaixo: > Quanto à transparência: Explícitas - estabelecidas por lei ou contrato;
-
-GOVERNODERORAIMA "Amazõnia: Património dos Brasileiros"
 
 Implícitas -- obrigaçãomoral ou esperadado governo,devidoa expectativasdo público, pressãopolítica ou à histórica intervenção do Estado na economia. > Quanto à possibilidade de ocorrência: Direta -- de ocorrência certa, previsíveis e baseadasem algum fator bem conhecido;
 
@@ -3007,8 +2973,6 @@ probabilidade de pagamento pelo Estado é baixa, ou porque o valor da obrigaçã
 
 Contudo, a estimativa dos passivos contingentes depende r tornamdo de difícil precisão a sua mensuração
 
-GOVERNODE RORAIMA "Amazânia: Património dos Brasileiros"
-
 Os exemplos mais comuns de passivos contingentes são: demandasjudiciais contra a atividade reguladora do Estado; demandas judiciais contra empresas estatais dependentes; demandasjudiciais contra a administração do Estado; demandastrabalhistas contra o Estado e
 
 órgãos de sua administração indireta; dívidas em processo de reconhecimento pelo Estado e sob sua responsabilidade; e avais e garantias concedidas pelo Estado e entidades públicas
@@ -3028,8 +2992,6 @@ Especificação?;:il1- 2021:l:àl :: 2022$1i 2023 [ 2024 IPCA 4,86% 3,60% 2,50%1
 Desta forma, atendendo às projeções acima, as Receitas Primárias do Estado para o exercício de 2022, devematingir o valor de R$ 5,139 bilhões e as DespesasPrimáriasR$ 4,178 bilhões. O Resultado Primário Estimado, proveniente da diferença entre a Receita menos a Despesa, será superavitário no montante de R$ 836 milhões.
 
 Destaque-se que a ReceitaProjetadapara 2021, Receitasdo Tesouroe Administração Indireta de R$ 4,324 bilhões, projeta-se ainda uma Receita Previdenciária -- IPER de aproximadamente R$ 491 milhões. Deduzidos os valores para Fomlagêg..go
-
-GOVERNODERORAIMA 'Amazânia: Património dos Brasileiros"
 
 FUNDEB de R$ 683 milhões, bem como, as Deduções das Transferências Constitucionais aos Municípiosde R$ 357 milhões,totalizandoo montantede aproximadamente R$ 4,324 6\R\ões. (Fonte: LOA/2020 - LEIN' 1.451, de 18 dejclneiro de 2021).
 
@@ -3059,8 +3021,6 @@ em programas e serviços públicos essenciais prestados > DOSRISCOS
 
 o4
 
-GOVERNODERORAIMA 'Amazânía: Património dos Brasileiros"
-
 > DIVIDA Os riscos da Dívida Pública Estadual são deconentes de variações das taxas de juros e de câmbio,afetandoo volumede recursosnecessários ao pagamento do serviçoe do estoqueda Dívida, podendo gerar ou não despesaprimária. Os riscos da Dívida são especialmente relevantes porque afetam a relação entre Dívida e PIB, que é considerada o indicador mais importante de solvência do setor público.
 
 O esforço para atingir o equilíbrio financeiro é influenciado pela conjuntura
@@ -3085,11 +3045,7 @@ percentual abaixo do estabelecidona Resolução n' 40/2001 do SenadoFederal.
 
 As Receitas do Estado, projetadas com base nas estimativas da ST'N, do Tesouro Estadual e a composição inflacionária para os anos de 2022 -- 2024, poderão sofrer impactos
 
-de mudançasde acordocom o cenário económiconacionale,
-
-GOVERNODE RORAIMA "Amazõnia: Património dos Brasileiros"
-
-excesso de arrecadação. No caso de frustração, as metas deverão ser reavaliadas e o Estado
+de mudançasde acordocom o cenário económiconacionale, excesso de arrecadação. No caso de frustração, as metas deverão ser reavaliadas e o Estado
 
 adotará as medidas necessáriasem termos de aumento de outras receitas e/ou diminuição de
 
@@ -3111,11 +3067,7 @@ Mesmo com o planejainentoe controle do Departamentode Receita / SEFAZ, especific
 
 . IntensiHlcar a fiscalização de estabelecimentos através do monitoramento das operações
 
-realizadas pelos contribuintes, por setor económico, com base nas infomtações extraídas do banco de dados existentes na REFAZ em confronto com
-
-GOVERNODERORAIMA "Amazânia: Património dos Brasileiros"
-
-contribuintes, visando o incremento da arrecadaçãotributária espontânea,bem como a repressão à sonegação fiscal; . Intensificar a cobrançade débitos fiscais seja declaradopelo contribuinte ou lançado de
+realizadas pelos contribuintes, por setor económico, com base nas infomtações extraídas do banco de dados existentes na REFAZ em confronto com contribuintes, visando o incremento da arrecadaçãotributária espontânea,bem como a repressão à sonegação fiscal; . Intensificar a cobrançade débitos fiscais seja declaradopelo contribuinte ou lançado de
 
 ofício, mediantea expediçãode aviso de débito, as omissõesde apresentação da Guia de Informação Mensal do ICMS - GIM, devidas pelos contribuintes obrigados a apresentação; . Reestruturaçãodos postos fiscais, em especial o Posto Fiscal do Jundiá, realizando melhorias nas instalações e equipamento existentes, visando proporcionar melhores condições
 
@@ -3126,8 +3078,6 @@ ao desenvolvimento das atividades de fiscalização realizadas naqueles órgãos
 . Em elaboração prometode alteração de margem de valor agregado de produtos sujeitos ã substituição tributária, com previsão de aumento de arrecadaçãopara essa modalidade de tributação. Em suma, as metas 6lscais podem ser afetadaspor vários fatores e no momento evidenciam-se as mais coerentes. As metas fixadas confirmam o comprometimento do GovernoEstadualcom a responsabilidade fiscal, contribuindopara a estabilidadee transparência das contas públicas, com o objetivo de assegurarum atendimento adequadodas a. 'l,. rnn irões necessárias Para o c11g$çlpento demandas da população, propicia do a criaç l
 
 sustentado com inclusão social .
-
-GOVERNODE RORAIMA "Amazânía: Património dos Brasileiros"
 
 1- Dados consolidados no Anexo 111foram obtidos dos expedientes enviados pelas
 
@@ -3162,8 +3112,6 @@ subsidiária nos contratos de terceirização de serviço público. E, de acordo
 : iJ: :ilHH3$WiR HIEÜll'MHili=Hli H: : tempo não foi possível realizar tal tarefa.
 
 8X %iigEE :n,:::::m v;E.ilHRX IÜ1:2H1:3ã seiscentos e vinte e sete reais e um centavo)
-
-GOVERNODERORAIMA Amazânia: Património dos Brasileiros"
 
 Quanto aos processosjudiciais das entidades da Administração Indireta do Estado, pudemos extrair dos autos do Processo SEI n' 16101.0001 1:3/2021,40as seguintes informações:
 

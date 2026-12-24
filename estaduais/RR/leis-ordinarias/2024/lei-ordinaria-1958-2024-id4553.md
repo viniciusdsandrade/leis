@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazõnia: património dos brasileiros"
-
 LEI N9 1.958, DE 9 DE ABRIL DE 2024.
 
 Institui a Política Estadual de Promoção da transparência na Administração Pública Estadual.
@@ -74,7 +72,5 @@ M Documento assinado eletronicamente por Antonio Denarium, Governador do Estado 
 Lel Ordinária CASA CIVIL/DAT[./LEGISLA,T]VÜ { 23$)q${ 4 $E1 13101.Cl000641.'2024.07/ l)g. 2
 
 W A autenticidade do documento pode ser conferida no endereço informando o código verificador 12189034 e o código CRC1333AFB5.
-
-13101.0000641/2024.07 12391514v2
 
 Le[ C[rdinária C,q$.Q CIVIL/DÂTL/LEGISLATIVO ] 231)] $] $E1 '13]01 .Q000B41/2{)24,Ü7/ pü. 3

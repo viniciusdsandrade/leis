@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-~~'~co, pera 08 devidos fins que I oi republIcada n~ DO
+LEI Nº 9.331, DE 12 DE JANEIRO DE 2011.
 
-l.gi.iã~ d. SUPLEMENTO\_ c.". Cl' ESTADO DA PARAÍBA
-
-LEI N° 9.331 DE 12 DE JANEIRO DE 2011 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Estima a Receita e fixa a Despesa do Estado para o Exercido Financeiro de 2011 e dá outras providências.
 

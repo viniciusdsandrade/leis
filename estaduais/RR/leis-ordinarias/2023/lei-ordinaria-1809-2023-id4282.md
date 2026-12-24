@@ -17,12 +17,6 @@ baixado_em: 2026-10-13
 
 08015
 
--
-
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.809, DE 11 DE ABRIL DE 2023.
 
 Fixa o índice de revisão geral anual, preceituado no artigo 37, X, da CF/88, exercício de 2023, para as remunerações, proventos e pensões dos servidores ativos, inativos e pensionistas da Defensoria Pública do Estado de Roraima
@@ -51,8 +45,4 @@ Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 8333021 SEI 13101.0001081/2023.19/ po
 
 A autenticidade do documento pode ser conferida no
 
-7 endereço https://sei.rr.gov.br/autenticar informando o código verificador 8330034 e o código CRC 82DFDB6F.
-
-13101.0001081/2023.19 8333021v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 8333021 SEI 13101.0001081/2023.19/ pg.2
+7 endereço https://sei.rr.gov.br/autenticar informando o

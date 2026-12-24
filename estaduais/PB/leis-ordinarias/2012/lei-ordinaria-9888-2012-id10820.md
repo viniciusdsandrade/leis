@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOr Nesta Data, 284 s! 1/872 2 14a Gerencia Exocutiva do Registro du • Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.888 27 DE SETEMBRO DE 2012
+LEI Nº 9.888, DE 27 DE SETEMBRO DE 2012.
 
 AUTORIA: DEPUTADO TIÃO GOMES
 

@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins cue os ¡El foi publicada no DOE, nesse Def \_121 11/ 20/0
-
-Geróncio Execut i paigachada Cacete
-
-LEI N° 9.251 , DE 11 DE NOVEMBRO DE 2010
+LEI Nº 9.251, DE 11 DE NOVEMBRO DE 2010.
 
 AUTORIA: DEPUTADO GERVÁSIO MALA
 

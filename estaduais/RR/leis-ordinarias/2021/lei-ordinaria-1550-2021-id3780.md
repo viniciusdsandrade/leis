@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.550, DE 22 DE NOVEMBRO DE 2021
 
 Institui o Dia Estadual de Combate e Prevenção da Violência contra a Pessoa Idosa, o Mês do Junho Violeta e dispõe sobre a realização anual de ações relacionadas à conscientização da violência contra o Idoso.
@@ -46,7 +42,3 @@ sei! Documento assinado eletronicamente por Antonio assinatura Denarium, Governa
 11:09, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
 
 242666A
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3357665 e o código CRC 01B8E0E2.
-
-13101.0004224/2021.82 3436654v2

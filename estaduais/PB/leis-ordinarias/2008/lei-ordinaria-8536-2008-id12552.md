@@ -10,14 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/12552"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/12552/12552_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.536, de 07 de maio de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Gerência Executiva de Reaisl':> de AIos e Legislaçêoda Casa Civil dó Governador
-
-LEI N° 8.5:'16 , DE 07 DE MAIO DE 2008
+LEI Nº 8.536, DE 07 DE MAIO DE 2008.
 
 Altera a Lei nO 8.427, de 10 de deze mbro de 2007, que institui o Plano de Cargos, Carreiras e Remu neração - PCCR do Grupo Ocupacional de Servidores Fiscais Tributários - SFT do Estado da Paraíba, e dá outras providências.
 

@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 16/12/24, 19:10 SEI/GRR - 15659786 - Lei Ordinária
 
-Estado de Roraima
-
 L.BINº2022, DE 1 DE DEZEMBRO DE. 2024.
 
 Prioriza a aquisição de mel e seus derivados produzidos por apicultores, pela agricultura familiar, economia popular solidária e por empreendimentos familiares rurais para a merenda escolar na rede estadual de ensino.
@@ -39,8 +37,4 @@ Governador do Estado de Roraima
 
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 16/12/2024, às 10:19, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019. eletrônica
 
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 15565234 e o código CRC F24CCEOF.
-
 13101.0002989/2024.21 1565978622
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17213202&infra\_sistem.. 1/1

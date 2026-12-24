@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 666 DE 22 DE ABRIL DE 2008.
 
 "Dispõe sobre a denominação do Hospita|| Regional do Município de Rorainópolis". g §
@@ -30,5 +28,3 @@ Art. 2oEsta Lei entra em vigor na data de sua publicação
 Palácio Senador Hélio Campos/RR, 22 de ABRIL de 2008.
 
 JOSÉ DE ANCHIETA JÚNIOR Governador áo Estadp de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vlsta-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930

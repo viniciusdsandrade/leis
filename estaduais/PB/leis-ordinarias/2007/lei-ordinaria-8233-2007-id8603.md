@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8603"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8603/8603_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.233, de 31 de maio de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certlflco, para os devidos fins, que esta ~ foi P~blr"a norE, nesta Data :r:á~ ~ /tr~~~c( Gerê\_ncfa Executiva de Registro de Atos e leg•slaçao da Casa Civil do Governador
-
-ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA •eaaa de Eplticlo Pessoa"
-
-LEI~ a.2aa,DE 31 DE MAIO DE 2007
+LEI Nº 8.233, DE 31 DE MAIO DE 2007.
 
 Altera o art. 4° da. Lei 8.107, de OS de dezembro de 2006, e dá outras providências.
 

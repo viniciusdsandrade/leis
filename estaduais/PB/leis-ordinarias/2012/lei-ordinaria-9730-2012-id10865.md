@@ -15,19 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada ne Doe, Nesta Data, D61 06 120x liciais.
-
-Geróncia Exocutiva da Regisrs aNtE Legislação da Caca Civil do Governador
-
-ESTADO DA PARAÍBA
-
-ASSEMBLÉIA LEGISLATIVA
-
-Casa de Epitácio Pessoa
-
-LEI N° 9.730, DE 04 DE JUNHO DE 2012
+LEI Nº 9.730, DE 04 DE JUNHO DE 2012.
 
 AUTORIA: DEPUTADO VITURIANO DE ABREU
 

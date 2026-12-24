@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10577"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/10577/10577_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.077, de 14 de abril de 2010
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins; que esta
-
-ESTADO DA PARAIBA LEl to pubicada no DOE, nesta Data ASSEMBLÉIA LEGISLATIVA 15/.04.1002 Casa de Epitácio Pessoa Laradiviará\_ Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governade:
-
-LEIN° A.077 , DE 14 DE ABRIL DE 2010.
+LEI Nº 9.077, DE 14 DE ABRIL DE 2010.
 
 Cris a Secretaria Especial de Estado de Políticas Públicas para as Mulheres - SEPM, com alteração de dispositivos da Lei n° 8.186, de 16 de março de 2007; Dispõe sobre o Conselho Estadual dos Direitos da Mulher - CEDM; Altera dispositivos da Lei n° 5.432, de 19 de agosto de 1991, que dispõe sobre a criação de abrigos para acolhimento provisório de mulheres e crianças vítimas de violência; Revoga a Lei n° 7.930, de 04 de janeiro de 2006, e dá outras providências correlatas.
 

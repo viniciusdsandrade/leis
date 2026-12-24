@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA 'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEI N.° 308 de 19 de DEZEMBRO de 2001.
 
 "Dá nova redação ao Art 5o da Lei n° 285, de 11 de abril de 2001, que altera dispositivos da Lei n° 001, de 26 de janeiro de 1991, que dispõe sobre a organização da estrutura básica do Poder Executivo no Sistema de Administração Pública do Estado de Roraima, e dá outras providências".

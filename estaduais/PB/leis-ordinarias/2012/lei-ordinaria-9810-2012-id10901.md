@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devies fins, que esta 1. El foi publicada no DOE. Nestai 22/ CE12C12 era cúcia ia Borência Erecutiva de
-
-ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA e Legistapas de Casa Civide an.ieo
-
-Casa de Epitácio Pessoa
-
-LEI N° 9.810, DE 20 DE JUNHO DE 2012
+LEI Nº 9.810, DE 20 DE JUNHO DE 2012.
 
 AUTORIA: PODER EXECUTIVO
 

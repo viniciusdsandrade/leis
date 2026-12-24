@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RORAIMA
-
 LEI N° 116/95 de 14 de dezembro de 1995.
 
 "Dá a denominação de Rodovia José Queiroz, para a Estrada Estadual - RR 319 (trezentos!e dezenove)".

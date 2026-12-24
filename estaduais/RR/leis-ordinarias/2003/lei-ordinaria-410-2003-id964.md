@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 410 DE 18 DE DEZEMBRO DE 2003
 
 Dispõe sobre o controle da Febre Aftosa e expedição de Certificado pela Secretaria de Estado da Agricultura e Abastecimento e dá outras providências.
@@ -44,5 +42,3 @@ Art. T Revogam-se as disposições em contrário.
 Palácio Antônio Martins, 18 de dezembro de 2003.
 
 Deputado MECIAS DE JESUS Presidente
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX: (95) 621-4000 - Telefax: (95) 623-1420 CEP: 69301-380 Boa Vista Roraima Brasil ALE-RR na internet: www.al.rr.gov.br

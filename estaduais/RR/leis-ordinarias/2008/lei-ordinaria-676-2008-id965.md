@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N°676 DE 7 DE JULHO DE 2008.
 
 "Altera dispositivos da Lei n° 630, de 28 de dezembro de 2007, que estabelece parâmetros para negociação de dívidas resultantes de operações de crédito contratadas pelo extinto Banco do Estado de Roraima S/A - BANER - e dá outras providências."

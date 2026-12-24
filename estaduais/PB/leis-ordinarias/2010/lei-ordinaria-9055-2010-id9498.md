@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins, Que clste.
+LEI Nº 9.055, DE 19 DE MARÇO DE 2010.
 
-LEI foi publicada no DOE. nesta Data ",j7il;~ C ~';1'9:. 50\ , Gerência Executiva de Registro dt;~ Ak'!' ~ l eQ'SI;lç.iio da Casa Civil dI':> GO't/emadco'
-
-LEI N". 9.055 DE 19 DE MARÇO DE 2010 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 EstaduaUza a Escola Municipal de Ensino Fundamental Indígena José Ferreira PadUba, da Aldeia Vai, no Municfpio de Marcação e dá outras providências.
 

@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 1 fbSBSLEIfl LEGISUmUfi / RORfilIfl 13-H0U-2812 88:54 800886 1/3
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 869 DE 13 DE NOVEMBRO DE 2012.
 
 "Altera dispositivos normativos da
@@ -38,5 +36,3 @@ Art. Io O art. Io, da Lei n° 431/2004 passa a vigorar com a seguinte redação:
 Palácio Senador Hélio Campos/RR, 13 de novembro de 2012.
 
 JOSÉ DE7 ANCHIETA JÚNIOR Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Ronilson-9/11/2012 18:12:48 DATL/Casa Civil - datl.casacivil.rr@bol.com.br

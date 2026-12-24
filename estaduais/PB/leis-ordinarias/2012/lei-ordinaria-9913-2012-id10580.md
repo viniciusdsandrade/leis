@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOr, Nesta Data, 441 1' 2012 Lara Gerência Exacutiva de Registro do Atuu e
-
-ESTADO DA PARAÍBA legislação da Casa Civil do Governador
-
-LEI N° 9.913 , DE 01 DE NOVEMBRO DE 2012
+LEI Nº 9.913, DE 1º DE NOVEMBRO DE 2012.
 
 AUTORIA: PODER EXECUTIVO
 

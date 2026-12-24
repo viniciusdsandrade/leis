@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 •\
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 12 3 DE 17 DE JULHO DE 2007. 1 s <9
 
 Altera a Lei Complementar Estadual n\*" g 071, de 18 de dezembro de 2003, que ^ instituí a Lei Orgânica da Procuradoria- ^ Geral do Estado de Roraima, dispõe g sobre o Regime Jurídico da carreira de g Procurador do Estado e dá outras ^ providências." csn
@@ -46,5 +44,3 @@ Art 74, Os honorários advocatíciosfixados em favor da Procuradoria-Geral do Es
 Palácio Senador Héliq£ampQs/RR, 17 de julho de 2007.
 
 OTTOMAR DE SOUSA PWTO Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n® • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 -13/7/200708:10:12

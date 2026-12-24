@@ -59,9 +59,9 @@ b) Promotores de Justiça Substitutos
 
 Art. 62-0 ingresso nos cargos de Promotor de Justiça Substituto dar-se-á através de Concurso Público de provas e 1 Títulos realizado com a participação da ordem dos Advogados do Brasil, Seccio nal Roraima.
 
-**§ 12** - A primeira promoção na carreira far-se-á após o cumprimento do requisito constitucional da vitaliciedade, sem prejuí. zo das substituições por designação do Procurador Geral de Justiça.
+**§ 1º** - A primeira promoção na carreira far-se-á após o cumprimento do requisito constitucional da vitaliciedade, sem prejuí. zo das substituições por designação do Procurador Geral de Justiça.
 
-**§ 22** - As promoções subsequentes observarão o mtersti
+**§ 2º** - As promoções subsequentes observarão o mtersti
 
 cio de 06 (seis) meses, no mínimo em cada entrância.
 

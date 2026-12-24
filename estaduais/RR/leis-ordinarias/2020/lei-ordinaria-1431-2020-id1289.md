@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 SEI/GRR - 0570985 - Lei Ordinária
 
-Estado de Roraima
-
 LEI N° 1.431 DE 17 DE SETEMBRO DE 2020. "Dispõe sobre a alteração da Lei n° 1.370, de 15 de janeiro de 2020, sobre o Plano Plurianual - PPA, para o Quadriênio 2020-2023."
 
 O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte lei:
@@ -31,14 +29,10 @@ I - Ficam alteradas as Funções Programáticas de todas as Ações do Programa 
 
 **Art. 3°** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 17 de setembro de 2020. (assinatura eletrônica) ATIVOVAR ANTONIO DENARIUM Governador do Estado de Roraima sei! às 12:59, conforme Art. 5°, XIII, tb, do Decreto N° 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 0570985 e o código CRC 29ACF519.
-
-0570985v8 https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=660428&infra\_sistema=... 1/1
+0570985v8
 
 SEI/GRR - 0570996 - Anexo Governo do Estado de Roraima Casa Civil do Estado de Roraima
 
 ANEXO I - ALTERAÇÃO DA FUNÇÃO PROGRAMÁTICA DAS AÇÕES DO PROGRAMA 30 PROGRAMA: 30 - DESENVOLVIMENTO DO DESPORTO E DO LAZER AÇAO: 2275 - APOIO A EVENTOS DESPORTIVOS E DE LAZER COMUNITÁRIO ALTERAÇÃO DA FUNÇÃO: DE: 12 - EDUCAÇÃO PARA: 27 - DESPORTO E LAZER AÇÃO: 2277 - MANUTENÇÃO E IMPLEMENTAÇÃO DAS UNIDADES DESPORTIVAS ALTERAÇÃO DA FUNÇÃO: DE: 12 - EDUCAÇÃO PARA: 27 - DESPORTO E LAZER AÇÃO: 2253 - FORTALECIMENTO DO DESPORTO ESCOLAR ALTERAÇÃO DA FUNÇÃO: DE: 12 - EDUCAÇÃO PARA: 27 - DESPORTO E LAZER AÇÃO: 2363 - REFORMA DE UNIDADES DESPORTIVAS ALTERAÇÃO DA FUNÇÃO: DE: 12 - EDUCAÇÃO PARA: 27 - DESPORTO E LAZER Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 17/09/2020, sel! às 12:59, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 0570996 e o código CRC AB7DD0B9.
-
-0570996v6 https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=660439&infra\_sistema=…. 1/1
+0570996v6

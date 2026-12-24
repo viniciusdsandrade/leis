@@ -41,8 +41,6 @@ Art 4o - A parcela a cargo do órgão de lotação não constitui vencimento do 
 
 **Parágrafo único** - Excluem-se do disposto neste artigo os serviços de transporte seletivo e especial.
 
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP: 69 301-970
-
 **Art. 6o** - A inclusão do servidor no regime desta Lei depende de declaração escrita por ele, assinada junto ao órgão de lotação, segundo modelo definido em regulamento.
 
 § Io - A exclusão, quando não resultar de pedido expresso do interessado, pode ser determinada pelo órgão de lotação, sempre que ele:
@@ -68,5 +66,3 @@ c) prestar declaração falsa para gozar dos benefícios desta Lei ou omitir fat
 Palácio Senador Hélio Campos-RR, 30 de dezembro de 1997.
 
 AIRTeN^íTONIOSOLIGO Governador do Estado de Roraima em Exercício
-
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP: 69.301-970

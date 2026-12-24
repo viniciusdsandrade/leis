@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 774 DE 5 DEMAIO DE 2010.
 
 "Altera anexos c dispositivos da Lei n° 153, de 01 de outubro de 1996, c dá outras providencias".
@@ -42,5 +40,3 @@ Palácio Senador Hélio Campos/RR, 5 de maio de 2010.
 sí
 
 JOSE DE ANCHIETA .JÚNIOR n. Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: (95) 2121-7926 / 2121-7930 Lebb-08/04/2010 12:45

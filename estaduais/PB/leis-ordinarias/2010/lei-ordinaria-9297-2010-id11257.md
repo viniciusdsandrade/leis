@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Confie para es devicos fas, que esta na to esticada no DOE, nesta Data 2 2010
-
-Serência Exectava de Roppi atearos e Legislação da Casa Civil ao Guvameso
-
-LEI N° 9.297 , DE 29 DE DEZEMBRO DE 2010
+LEI Nº 9.297, DE 29 DE DEZEMBRO DE 2010.
 
 AUTORIA: DEPUTADO AGUINALDO RIBEIRO
 

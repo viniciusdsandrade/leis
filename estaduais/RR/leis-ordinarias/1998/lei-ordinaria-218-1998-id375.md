@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GABINETE DO GOVERNADOR
-
 LEIN0 218 de 30 de Dezembro de 1998.
 
 "Altera dispositivos da Lei n° 072, de 30 de setembro de 1994, que regula o Contencioso Administrativo Fiscal."
@@ -40,5 +38,3 @@ Art 3o Revogam-se as disposições em contrário.
 Palácio Senador Hélio Campos\_j=. 0 de Dezembro de 1998.
 
 Governador da Estado de Roraima
-
-Governo do Estado de Roraima - Palácio Senador Hélio Campos Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970 Tels.: (095) 623 1663 / 623 1979 / 623 1410 - Fax: (095) 623 2440

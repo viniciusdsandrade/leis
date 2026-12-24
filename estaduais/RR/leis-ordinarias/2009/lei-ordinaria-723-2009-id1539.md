@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA = "Amazônia: Patrimônio dos Brasileiros" ^
-
 LEI N° 723 DE 6 DE JULHO DE 2009. g CS3 CO
 
 "Revoga a Lei n° 610, de 22 de agosto de 2007". csd
@@ -32,5 +30,3 @@ Art. Io Fica revogada a Lei n° 610, de 22 de agosto de 2007, publicada no Diár
 Palácio Senador Hélio Campos/RR, de de 2009.
 
 JOSÉ DE ANCHIETA JÚNIOR Governado]/do Estádio de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930

@@ -59,8 +59,6 @@ CAPITULO II DA POLÍTICA DE PREVENÇÃO E MANEJO
 
 **Art. 6º** Para o controle e prevenção das doenças aviárias. o criador deverá:
 
-Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.r.leg.br/.
-
 ASSEMBLELA LEGISLATIVA DO ESTADO DE RORAIMA
 
 "Amazóma. Patrimomo dos Besileiro" DE HORAIMA
@@ -109,8 +107,6 @@ III - Guia de Trânsito Animal - GTA.
 
 $ 4º No trânsito de aves entre paises, é necessária a emissão de documento pela autoridade veterinária do pais de origem, o qual, por sua vez, deverá ser aceito pelo país de destino, a quem caberá atestar as condições e o histórico de saúde do animal, bem como o atendimento às exigências sanitárias do país de destino.
 
-Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
 •Amazonia Patrimonin dos Brasileiros\* ASCEMUL EN LECIELATNA DE RORAIMA
@@ -144,5 +140,3 @@ Palácio Antônio Augusto Martins, 3 de outubro de 2019.
 Deputado Estadual JA SER RENIER-
 
 Presidente da Assembleia Leg/slativa do Estado de Roraima
-
-Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

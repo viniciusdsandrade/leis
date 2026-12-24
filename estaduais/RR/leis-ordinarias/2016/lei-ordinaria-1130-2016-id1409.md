@@ -49,8 +49,6 @@ Fon: Fax: 05 2 1917930 21617933
 
 ESTADO DE RORAIMA
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 ## ANEXO I
 
 20 SECRETARIA DE ESTADO DA SAÚDE 20601 FUNDO ESTADUAL DE SAÚDE
@@ -85,8 +83,6 @@ raça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasi
 
 mail. gabinete @gabgov.rr.gov. -mail. gubinete @gabgov.e.gov. ex (95) 21217930 / 212179.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 ## ANEXO II
 
 20 SECRETARIA DE ESTADO DA SAÚDE 20601 FUNDO ESTADUAL DE SAÚDE
@@ -105,5 +101,3 @@ FONTE: 100 - RECURSOS ORDINÁRIOS
 |  | Total | 2.943.000,00 |
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380-Boa Vista-RR — Bras E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 21217932

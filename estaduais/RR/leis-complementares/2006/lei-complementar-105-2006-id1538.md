@@ -73,8 +73,6 @@ TJ/NM-2 Agente de Proteção 15 1.430.00 21y<^00 TJ/NM-3 Operador de Som 2 1.210
 
 TJ/NM-3 Telefonista 3 1.210.00 3[630J 00 TOTAL \_ 377 - 569/W,00
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax; 0"(95) 623-2344/623-9945
-
 ANEXO ra DA LEI COMPLEMENTAR N° 105 DE 14 DE JUNHO DE 2006. CARGOS EFETIVOS DE NÍVEL FUNDAMENTAL
 
 Vencimento Subtotal Código Cargo Quant. Inicial (R$) (R$) TJ/NF-1 Auxiliar Administrativo 20 880.00 17.600.00
@@ -126,8 +124,6 @@ TJ/DAS-407 Chefe de Gabinete 10 34.100,00 3.410,00 TJ/DAS-407 Assessor Especial 
 TJ/DAS-409 Sea-etário de Gabinete 10 2.420,00 24.200,0^ ^ TJ/DAS-410 Digitador de Gabinete 10 1.650,00 16.50({00 / TJ/DAS-410 Secretário 50 82. mm 1.650,00
 
 TJ/DAS-411 Agente de Segurança/Motorísta 10 1.430,00 \y J2(6,00 TOTAL 185 ^4^,00 Palácio Senador Hélio Campos f Praça do Centro Cívico s/n® • CEP; 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9946
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 ANEXO vn LEI COMPLEMENTAR N" 105 DE 14 DE JUNHO DE 2006 RESUMO DO QUADRO DE PESSOAL
 

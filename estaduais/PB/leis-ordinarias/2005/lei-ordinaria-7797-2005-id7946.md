@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifica, para os devidos fins, que esta
-
-LEI foi publicada no TE, nesta Data 07109/05 bena.
-
-Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 7.797 , DE 06 DE SETEMBRO DE 2005
+LEI Nº 7.797, DE 06 DE SETEMBRO DE 2005.
 
 Denomina de Engenheiro Raimundo Adolfo a Rodovia PB/79 (Anel do Brejo) e dá outras providências.
 

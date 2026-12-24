@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-Esta ducia 5- Gerência Executiva de Registro de Atos e Lepslação da Casa Civil do Governado:
-
-LEI N° 8.750 , DE 02 DE ABRIL. DE 2009
+LEI Nº 8.750, DE 02 DE ABRIL DE 2009.
 
 Dispõe sobre o Dia do Taxista e inclui no Calendário Oficial de Eventos no Estado da Paraíba.
 

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.232, DE 2 DE JULHO DE 2025. Institui o Dia da Agricultura Irrigada no Calendário Oficial do Estado de Roraima.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -25,4 +23,4 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apro
 
 **Art. 2º** O Dia Estadual da Agricultura Irrigada também será destinado ao incentivo para a realização de seminários, palestras, debates, concursos culturais, exposições e outros eventos relacionados ao tema, visando à conscientização da população sobre a importância da agricultura irrigada para o desenvolvimento sustentável do estado de Roraima.
 
-**Art. 3°** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 2 de julho de 2025. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 02/07/2025, às assinatura 17:56, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019. eletrónica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 18091537 e o código CRC 3C7DOF2D. 18194903v2 13101.0001705/2025.60
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 2 de julho de 2025. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 02/07/2025, às assinatura 17:56, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019. eletrónica 18194903v2 13101.0001705/2025.60

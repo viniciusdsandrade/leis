@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA -AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS'
-
 LEIN° 364 DE 14 DE Janeiro DE 2003.
 
 "Proíbe a utilização de alimentos geneticamente modificados na merenda escolar de escolas públicas no Estado de Roraima e dá outras providências ".

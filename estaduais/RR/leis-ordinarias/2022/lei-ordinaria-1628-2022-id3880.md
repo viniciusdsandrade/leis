@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.628, DE 18 DE JANEIRO DE 2022.
 
 Dispõe sobre a criação de Funções Gratificadas para atender o funcionamento da Estrutura Organizacional da Militar da Governadoria; a extinção de cargos comissionados previstos na Lei n° 852, de 14 de junho de 2012; a extinção de cargos comissionados previstos na Lei Delegada n° 17, de 14 de fevereiro de 2003; a revogação da Lei n° 852, de 14 de junho de 2012, e dá outras providências.
@@ -246,7 +242,3 @@ diretor (a) do departamento a que estiverem subordinados na sua aérea de atuaç
 sei. Documento assinado eletronicamente por Antonio
 
 Denarium, Governador do Estado de Roraima, em 18/01/2022, às assinatura eletrôniez 21:32, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3780414 e o código CRC 7F744C27.
-
-13103.001122/2021.40 3891320v2

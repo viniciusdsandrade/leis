@@ -41,8 +41,6 @@ Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei C
 
 GABINETE DO GOVERNADOR Pels: 095) 623-1663/ 623-1979/ 623-1410 - Boa Vasta - Roraima - Brasil - CEP 69. 301-380 GOVERNO DE RORAIMA Cuidando de coed
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 **Art. 5°** Esta Lei Complementar entra em vigor na data de sua publicação, com efeitos financeiros a contar de 01 de janeiro de 2003.
 
 **Art. 6°** Revogam-se as disposições em contrário.
@@ -52,5 +50,3 @@ Palácio Senador Hélio Campos - RR, 24 de Fevereiro de 2003.
 Ap
 
 FRANCISCO FLAMARION PORTELA Governador do Estado de Roraima
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA Cuidando de cocê

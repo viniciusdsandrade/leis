@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.543, DE 9 DE NOVEMBRO DE 2021 Inclui no Calendário Oficial do Estado de Roraima a Semana Estadual de Incentivo à Participação da Mulher no Processo Eleitoral.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: que a Assembleia Legislativa do Estado de Faço saber Roraima aprovou e eu sanciono a seguinte Lei:
@@ -31,4 +29,4 @@ O GOVERNADOR DO ESTADO DE RORAIMA: que a Assembleia Legislativa do Estado de Fa�
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 9 de novembro de 2021. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima CEl 19101 0004005/2021 22 132 N/I /ATI / ECICI ATRA 9226R02
 
-Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 09/11/2021, às 19:01, conforme Art. 5°, XIII, b, do Decreto N° 27.971-E/2019. assinatura eletronica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3293744 e o código CRC 5532246C. 3326302v3 13101.0004095/2021.22 CEl 12101 0004005/2021 22 /24 2 I ei Ordinário PARA CR/I NATI /ECIRI ATRO 2326RN2
+Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 09/11/2021, às 19:01, conforme Art. 5°, XIII, b, do Decreto N° 27.971-E/2019. assinatura eletronica 3326302v3 13101.0004095/2021.22 CEl 12101 0004005/2021 22 /24 2 I ei Ordinário PARA CR/I NATI /ECIRI ATRO 2326RN2

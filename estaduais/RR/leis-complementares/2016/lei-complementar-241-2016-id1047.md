@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-" Amazônia: Património dos Brasileiros"
-
 LEI COMPLEMENTAR N.° 241 DE 15 DE ABRIL DE 2016. Amplia o número de vagas em cargos de provimento efetivo e comissionado, altera os anexos C, F e G e acrescenta o anexo H à Lei Complementar n° 227, de 4 de agosto de 2014, que dispõe sobre a Organização do Quadro de Pessoal e o Plano de Carreira dos Servidores do Poder Judiciário do Estado de Roraima, e dá outras providências.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA, no uso de suas atribuições legais, faz saber que o Plenário aprovou e ele, Deputado Jalser Remier Padilha, nos termos do §4° do art. 43 da Constituição Estadual, promulga a seguinte Lei Complementar:
@@ -116,8 +114,6 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA, no uso de suas atribuições legais, faz
 **Art. 7º** As despesas decorrentes da execução desta Lei correrão por conta dos recursos orçamentários consignados ao Poder Judiciário do Estado de Roraima.
 
 **Art. 8°** Esta Lei Complementar entra em vigor na data de sua publicação. Palácio Angusto Antônio Martins, 15 de abril de 2016. Deputado JALSER RENIER Presidente da Assembleia Legislativa do Estado de Roraima
-
-Amazônia: Património dos Brasileiros"
 
 ANEXOS A LEI COMPLEMENTAR N° 241 DE 15 DE ABRIL DE 2016
 

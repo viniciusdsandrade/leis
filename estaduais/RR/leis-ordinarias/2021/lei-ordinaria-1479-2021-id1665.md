@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Roraima Assembleia Legislativa
-
 LEI N. 1.479, DE 31 DE MAIO DE 2021 Concede à pessoa com deficiência auditiva gestante o direito a um intérprete da Língua Brasileira de Sinais - Libras, para acompanhar a consulta de pré-natal e o trabalho de parto.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:

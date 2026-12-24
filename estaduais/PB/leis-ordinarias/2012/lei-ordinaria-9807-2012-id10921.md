@@ -15,19 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta LE! foi publicada no !" 16,06:202
-
-Nesta Data, Nesta al ela dícia sa Gororicia Execuliva de Registro de Alus e Legislação da Casa Civil do Governador
-
-гераста
-
-ESTADO DA PARAÍBA
-
-ASSEMBLÉIA LEGISLATIVA
-
-Casa de Epitácio Pessoa
-
-LEI N° 9.807, DE 14 DE JUNHO DE 2012
+LEI Nº 9.807, DE 14 DE JUNHO DE 2012.
 
 AUTORIA: DEPUTADO CATO ROBERTO
 

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.607, DE 29 DE DEZEMBRO DE 2021 Autoriza o Poder Executivo a abrir o Orçamento Fiscal do Estado, Fundo do Manutenção em favor de Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação - FUNDEB, a fim de liberar Crédito Especial por Anulação, no valor global de R$ 30.000,00 (trinta mil reais), para os fins que especifica.
 
 O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -43,4 +41,4 @@ ANEXO II 17 SECRETARIA DE ESTADO DA EDUCAÇÃO E DESPORTO 17601 FUNDO DE MANUTEN
 
 ANEXO II CRÉDITO ESPECIAL PROGRAMA DE TRABALHO - (ANULAÇÃO) CÓDIGO ESPECIFICAÇÃO PROJETO TOTAL ATIVIDADE FTE EDUCAÇÃO 30.000,00 30.000,00 ENSINO FUNDAMENTAL 30.000,00 30.000,00 DESENVOLVIMENTO DA EDUCAÇÃO BÁSICA 30.000,00 30.000.00 DESENVOLVER E FORTALECER O ENSINO COM CONDIÇÕES DE QUALIDADE NOS DIVERSOS NÍVEIS E MODALIDADES. REMUNERAÇÃO DOS PROFISSIONAIS DO MAGISTÉRIO DE ENSINO FUNDAMENTAL - 60% 12.361.080.4448 DESPESAS CORRENTE 0,00
 
-30.000,00 30.000,00 3190.11 30.000.00 30.000,00 30.000,00 30.000,00 TOTAL Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 29/12/2021, às assinatura 18:08, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019. A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3749489 e o código CRC 477E6BD8. 1 ei ninário CACA OB/ /ПАТІ # ECIC ATRA 3752100 QE1 16104 000
+30.000,00 30.000,00 3190.11 30.000.00 30.000,00 30.000,00 30.000,00 TOTAL Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 29/12/2021, às assinatura 18:08, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019. 1 ei ninário CACA OB/ /ПАТІ # ECIC ATRA 3752100 QE1 16104 000

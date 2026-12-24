@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certii:Go, para os devídos fins, Que esta
+LEI Nº 9.579, DE 09 DE DEZEMBRO DE 2011.
 
-. ,,'. /'
-
-LEI foi publicada no DOF.::' • i"·lli~ Nesta Dala, ,.:.w.L\_ ' " \_.l ::Jõ7 0 '0"'11 .... \_1d.-... \_: .>;;;t-.1;.I~ \_h(2L.".!?\.. \_\_ ~ \_\_
-
-Gerênçr.l EXBcutiva de Regi-3tro J~ Atos e .. Legislação da Casa Civil do GOl/ernador ESTADO DA PARAIBA
-
-LEI N° 9.579 ,DE 09 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO GERV ÁS 10 MAIA
+AUTORIA: DEPUTADO GERV ÁS 10 MAIA
 
 Dispõe sobre a obrigatoriedade de bancos e agências bancárias instalarem e oferecerem banheiros sanitários para os seus clientes em atendimento e dá outras providências.
 

@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/9005"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/9005/9005_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.610, de 30 de junho de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-.\_;IJt1itiCO, para OS 1..iPVIdOS nns ';' 8S\ó
-
-LEI fo publicadn ncrOE, nesta Data n j [j]j-\_L º-- r (/~...,Q)..-~..Ca 'e :- sn., \_ \_ . Gerêr ~ta Exe.;..uhva de Regtstro de Atos e LP.C)I'>Iat;.ão da Casa Civil do Governaoor
-
-LEI N° a. 610 , DE 30 DE JUNHO DE 2008
+LEI Nº 8.610, DE 30 DE JUNHO DE 2008.
 
 Altera dispositivo na Lei n° 8.481, de 10 de janeiro de 2008.
 

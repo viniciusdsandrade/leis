@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta L. Ei foi patificada no DO E Nesta Das 12/0//2013 Lera diciosá Gerencia Executiva do Registro do Alos
-
-ESTADO DA PARAÍBA e Legislação en Casa Civil do Governador
-
-LEIN° 9.956 , DE 11 DE JANEIRO DE 2013
+LEI Nº 9.956, DE 11 DE JANEIRO DE 2013.
 
 AUTORIA: DEPUTADA LEA TOSCANO
 

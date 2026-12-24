@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.861, DE 22 DE SETEMBRO DE 2023. Institui a Política Estadual pela Primeira Infância do Estado de Roraima.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
@@ -239,4 +237,4 @@ VIII - monitoramento contínuo do processo, incluindo os elementos que compõem 
 
 **Art. 16.** As despesas decorrentes da execução do disposto nesta lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.
 
-**Art. 17.** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 22 de setembro de 2023. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 22/09/2023, às assinatura eletrônica 16:03, conforme Art. 5º, XIII, 'b", do Decreto N° 27.971-E/2019. : A autenticidade do documento pode ser conferida no endereço https://sei.rr, gov.br/autenticar informando o código verificador 10100751 e o código CRC DBBB12CC. 13101.0002790/2023.11 10178928v2 1 ai Ordinária CASA PI/! /NATI / ERIRI ATH/O 1017002o 0P1 19101 0A00900iA0A0 11 1
+**Art. 17.** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 22 de setembro de 2023. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 22/09/2023, às assinatura eletrônica 16:03, conforme Art. 5º, XIII, 'b", do Decreto N° 27.971-E/2019. 13101.0002790/2023.11 10178928v2 1 ai Ordinária CASA PI/! /NATI / ERIRI ATH/O 1017002o 0P1 19101 0A00900iA0A0 11 1

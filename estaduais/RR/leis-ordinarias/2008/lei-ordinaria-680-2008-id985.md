@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 680 DE 29 DE AGOSTO DE 2008.
 
 g "Determina aos estabelecimentos bancários situfgios no Estado de Roraima a disponibilização de ass^gtos especiais para gestantes, portadores de necessidades especiais e pessoas acima de sessenta anos, fgdá outras providências." se HS
@@ -38,8 +36,6 @@ Façosaberque a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei: §
 Palácio Senador Hélio Campos/RR, 29 de agosto de 2008.
 
 JOSE DE ÂNCHIETAljunh JÚNIOR Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930
 
 \:\*iA>'íf'!>; u< úí^íIjí ;(\:
 

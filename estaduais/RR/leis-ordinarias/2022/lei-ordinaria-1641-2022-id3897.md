@@ -47,8 +47,6 @@ VI - promover e participar de iniciativas e de programas voltados para o desenvo
 
 Vll - promover estudos sobre a situação geral da pesquisa cientí6lca no estado de Roraima, visando à identiÊlcação dos campos para os quais deve ser, prioritariamente, dirigida a atuação da FAPERR;
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista- Roraima Brasil. Fonc (95) 4009-5500/5501 ALE-RR na intemet: https://al.rr.lea.br/.
-
 O Poda'rdo Pwc>
 
 Vlll - promover ou apoiar a publicação dos resultados daspesquisas;
@@ -294,5 +292,3 @@ ATRIBUIÇOESGENERICAS
 Levantar, sistematizar, cadastrar dados e informações necessáriasao desenvolvimento do trabaho específicos auxiliar na execução de projetos, programas e planos; assessorara Diretoria Executiva e a chefia imediata sempre que necessário; executar outras tarefas do mesmo grau de complexidade e responsabilidade a critério da chefia imediata.
 
 ANEX©ll QRGAN©GRAI IAFÀFERR
-
-Praça do Centro Cívico, 202 -- Centro CEP 69301-380 -- Boa Vista Roraima Brasil. Forte (95) 4009-5500/5501 ALE-RR na internet: !!!!tls;Z/êLE:leg:br/.

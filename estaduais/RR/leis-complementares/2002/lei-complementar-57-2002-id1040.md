@@ -67,8 +67,6 @@ I- um terco pelo Governador do Estado, com aprovacao da Assembleia Legislativa, 
 
 "Art. 87. Os Auditores, em numero de 07 (sete), serao nomeados pelo Presidente do Tribunal de Contas, mediante concurso publico de provas e provas e titulos, observada a ordem de classificacao, dentre cidadaos com graduacao em curso su erior de Ciencias Contaveis, Ciencias Juridicas, Ciencias Economicas ou da Administracao.
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380
-
 •4,41,0 CaMOS CUiritIr IN7C. Ldrv 7/12/02 10:53
 
 aAMAZONIA: PATRIMONIO DOS BRASILEIROS"
@@ -101,8 +99,6 @@ Palacio Senador Halio Campos - Praca do Centro avico - Centro - Boa Vista - Rora
 
 <„, 1„ 00#0,0
 
-"AMAZoNIA: PATRIMONIO DOS BRASILEIROS"
-
 II - comparecer as sessOes do Tribunal e dizer de direito, verbalmente ou por escrito, em todos os assuntos sujeitos a decisao do Tribunal, sendo obrigatoria sua audiencia nos processos de Tomada e Prestacao de Contas e nos concernentes aos atos de admissao de pessoal e de concessOes de aposentadorias, reformas, pensoes, consultas e denuncias;
 
 IV - promover a cobranca judicial dos debitos imputados pelo Tribunal, nos termos do art. 192 do Regimento Interno do Tribunal de Contas do Estado de Roraima;
@@ -128,8 +124,6 @@ VI - interpor os recursos permitidos em Lei.
 "Art. 123
 
 **§ 3°** Nenhuma sessao extraordinaria de carater reservado podera ser realizada sem a presenca obrigatoria do Procurador-Geral de Contas ou seu substituto."
-
-Palacio Senador Helio Campos - Praca do Centro CMco - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORA1MA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 eth, ranin, cuidar dc. Ldry 7/12/02 10:53
 
 **Art. 13.** Nos dispositivos da Lei Complementar n° 006, de 24 de junho de 1994, onde se le "Ministerio Publico junto ao Tribunal", entenda-se "Ministerio Publico Especial junto ao Tribunal de Contas".
 

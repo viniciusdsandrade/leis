@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-•ertifico, para os devidos fins, que esta -El foi publicada no DOE, nesta Data 30/07/09 Cara dicià sá Gerência Executiva de Registro de Atos e 1 paislação da Casa Civil do Governador
-
-LEI N° 8.865 , DE 29 DE JULHO DE 2009
+LEI Nº 8.865, DE 29 DE JULHO DE 2009.
 
 AUTORIA: DEPUTADO JOÃO GONÇALVES
 

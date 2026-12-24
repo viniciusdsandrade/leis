@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 715 DE 22 DE MAIO DE 2009.
 
 "Autoriza o Poder Executivo a formalizar parcelamento de débito junto ao fundo de Garantia do Trabalhador - FGTS, com pagamento diretamente pelo Fundo de Participação do Estado - FPE e dá outras providências."
@@ -34,5 +32,3 @@ Palácio Senador Hélio Campos/RR, 22 de maio de 2009.
 JOSÉ DE ANCfflEtA JÚNIOR Governador áo Estado de Roraima £
 
 P;
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vlsta-RR - Brasil Fone/Fax: (95) 2121-7926 / 2121-7930

@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certlfico, para os devidos fins, que esta
-
-LEI I publicada no DOE, nesta Data o ~erência Executiva de Registro de Atos r LC'~ '"!C:f..;- ........ Ca.:: ~ ••. ..
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.480 ,DE 08 DE JANEIRO DE 2008
+LEI Nº 8.480, DE 08 DE JANEIRO DE 2008.
 
 Reconhece de Utilidade Pública Estadual a Associação dos Filhos e Amigos de Alhandra - AFAAL, localizada na cidade de Alhandra, neste Estado, e dá outras providências.
 

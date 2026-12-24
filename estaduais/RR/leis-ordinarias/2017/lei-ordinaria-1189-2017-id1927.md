@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N.° 1189 DE 20 DE JUNHO DE 2017.
 
 Altera a Lei n° 1.038, de 01 de abril de 2016, que estabelece parâmetros para remissão, negociação e parcelamento de dívidas resultantes de operações de créditos contratados junto ao etinto Banco do Estado de Roraima S/A — BAN R, e dá outras providências.
@@ -34,5 +32,3 @@ A GOVERNADORA DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa apr
 Palácio Senador Hélio Campos, 20 de junho de 2017.
 
 Ult • CAM Governadora do Estada de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete @gabgov.rr.gov.tr Fone/Fax: (95) 21217930 / 21217932

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazõnia: património dos brasileiros"
-
 LEI Ne 2.365, DE lg DE ABRIL DE 2026
 
 Dispõe sobre a revisão geral anual dos vehcímentos e proventos dos servidores públi.cos da Defensoria Pública do Estado de Roraimae dá outras providênci.as.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.819, DE 27 DE ABRIL DE 2023. Institui e inclui no Calendário Oficial de Eventos do Estado de Roraima o Dia do Pet Herói Doador.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono, a seguinte Lei: 000•
@@ -25,4 +23,4 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apro
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 3°** Revogam-se as disposições em contrário. Palácio Senador Hélio Campos/RR, 27 de abril de 2023. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio Denarium, Governador sei! do Estado de Roraima, em 27/04/2023, às 20:31, conforme Art. 59, XIII, 'b", assinatura do Decreto Nº 27.971-E/2019. eletrônica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 8368998 e o código CRC CDAA413C. 13101.0001044/2023.19 8368998v3 I ai Ordinário CARA PAI /ATI # E2RI ATRO 2292008 CEl 12101 000104413032 10
+**Art. 3°** Revogam-se as disposições em contrário. Palácio Senador Hélio Campos/RR, 27 de abril de 2023. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio Denarium, Governador sei! do Estado de Roraima, em 27/04/2023, às 20:31, conforme Art. 59, XIII, 'b", assinatura do Decreto Nº 27.971-E/2019. eletrônica 13101.0001044/2023.19 8368998v3 I ai Ordinário CARA PAI /ATI # E2RI ATRO 2292008 CEl 12101 000104413032 10

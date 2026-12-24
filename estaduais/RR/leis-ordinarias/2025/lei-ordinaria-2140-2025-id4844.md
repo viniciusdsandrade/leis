@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.140, DE 8 DE MARÇO DE 2025.
 
 Dispõe sobre a obrigatoriedade de as concessionárias de energia elétrica desenvolverem política de conscientização sobre as medidas de segurança apropriadas em caso de acidentes relacionados à rede elétrica envolvendo eventos climáticos.
@@ -66,9 +62,3 @@ sei! Documento assinado eletronicamente por Antonio assinatura Denarium, Governa
 00:50, conforme Art. 5º, XIII, "'", do Decreto N° 27.971-E/2019.
 
 41-
-
-: A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16395775 e o código CRC 5BB56037.
-
-13101.0000434/2025.25 16598731V2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16598731 SEI 13101.0000434/2025.25 / pg.2

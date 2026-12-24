@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta LEl foi publicada no DOE, necta Data 14/06109
-
-Gerência Executiva de Registro de Atos e Legislação da Casa Civii du Governador
-
-LEI N° 8.840 , DE 12 DE JUNHO DE 2009
+LEI Nº 8.840, DE 12 DE JUNHO DE 2009.
 
 AUTORIA: DEPUTADO LINDOLFO PIRES
 

@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Assembleia Legislativa
-
 DECRETO LEGISLATIVO N. 017/2025
 
 Concede a Comenda Orgulho de Roraima às pessoas que indica e dá outras providências.
@@ -72,5 +70,3 @@ Palácio Antônio Augusto Martins, 29 de abril de 2025.
 Deputado Estabual SOLDADO SAMPAIO
 
 Presidente da Assem. aleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

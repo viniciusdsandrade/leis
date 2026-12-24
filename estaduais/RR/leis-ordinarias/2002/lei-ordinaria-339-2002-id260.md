@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 [.. i.
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEIN° 339 de 17 de Julho de2002.
 
 "Dispõe sobre as diretrizes para a elaboração da
@@ -53,10 +51,6 @@ VIII - as disposições finais.
 
 I - promoção do desenvolvimento social e da cidadania, mediante ações geradoras de emprego e melhoria da renda, com enfoque para o reforço de programas como os destinados a qualificação e requalificação da mão-de-obra, o Programa Nacional de Geração de Emprego e Renda - PRONAGER, o Emprego Urgente, Meu Primeiro Emprego, Balcão de Ferramentas, Pró-,
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - BoaVista - Roraima - Brasil - CEP 69.301-J ...?^.^.!\*5S55!?\*?... Tels.: (095)623-1663/ 623-1979/623-1410 - Fax: (095)623-2410 ,v^.»L«-.-«u«jl,.rf Ldrv 7/16/02 2:16
-
-'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS'
-
 Custeio - incentivo financeiro e assistência técnica a pequenos produtores; a eliminação sistemática das barreiras ao acesso da população mais carente aos bens e serviços públicos; o atendimento a necessidades sociais básicas a pessoas em situação de vulnerabilidade social, com resgate da sua cidadania, privilegiando projetos como Médico Em Sua Casa, Alô Mamãe, Vale Alimentação, Escola Integral, Bolsa Escola; o desenvolvimento de práticas e manifestações sócio-culturais; o fortalecimento das organizações sociais e comunitárias e a expansão da capacidade de participação dos cidadãos na atuação do Estado.
 
 II - fomento à expansão e à diversificação da economia estadual, mediante investimentos orientados para a formação e complementariedade de pólos produtivos, sobretudo: Grãos, Fruticultura, Ecoturismo, Piscicultura e Amido de Mandioca; o aproveitamento das potencialidades locais com ações de fortalecimento de cadeias produtivas e investimentos para o desenvolvimento científico e tecnológico; a expansão da infra-estrutura básica de apoio às atividades produtivas; energia elétrica, água, programas de desenvolvimento agropecuário nas comunidades indígenas e a maximização das vantagens comparativas regionais com intensificação das relações com os países limítrofes; e ainda, pela implementação de ações de fomento que viabilizem crescentes investimentos no setor produtivo.
@@ -70,10 +64,6 @@ CAPITULO n DA ORGANIZAÇÃO E ESTRUTURA DOS ORÇAMENTOS
 Art. 3oPara efeito desta Lei, entende-se por:
 
 I - Programa, o instrumento de organização da ação governamental visando à concretização dos objetivos pretendidos, sendo mensurados por indicadores estabelecidos no plano plurianual;
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 OOVIBNODEaOttAIMA Tels.: (095) 623-1663/ 623-1979/623-1410 - Fax (095)623-2410 A0~\*\*iii\*ma,\*»iLrj,mt Ldrv 7/16/02 2:16
-
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS\*
 
 II - Atividade, um instrumento de programação para alcançar o objetivo de um programa, envolvendo um conjunto de operações que se realizam de modo contínuo e permanente, das quais resulta um produto necessário à manutenção da ação de governo;
 
@@ -100,8 +90,6 @@ III - pagamento de empréstimos e financiamentos concedidos.
 Art. S° Os orçamentos fiscal e da seguridade social discriminarão a despesa por unidade orçamentária, detalhada por categoria de programação em seu menor nível, com suas respectivas dotações, especificando a esfera orçamentária, a modalidade de aplicação, a fonte de recurso e/os grupos de despesa, conforme a seguir discriminados:
 
 Palácio Senador Hélio Campos - Praçado CentroCívico - Centro- BoaVista - Roraima - Brasil - CEP69Í301-380 6a?ta'mn\*Ç!\*?u\*tl Tels.: (095) 623-1663/ 623-1979/623-1410 - Fax (095) 623-2410 •v—»•"»-.. «ti'Jí>«w Ldrv 7/16/02 2:16
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS'
 
 **Art. 6o** A alocação dos créditos orçamentários será feita diretamente à unidade orçamentária responsável pela execução das ações correspondentes, ficando proibida a consignação de recursos a título de transferência para unidades integrantes dos orçamentosfiscal e da seguridade social.
 
@@ -131,8 +119,6 @@ III - resumo da receita dos orçamentos fiscal e da seguridade social, por categ
 
 PalácioSenador Hélio Campos - Praça do Centro Cívico - Centro- Boa Vista- Roraima- Brasil - CÇP/&9.301-380 OOVBmODEaOttMMA Tels.: (095) 623-1663/623-1979/623-1410 - Fax: (095) 623-2410 V>".i"~~>".^-'.<L»M Ldrv 7/16/02 2:16
 
-•AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS'
-
 IV - resumo das despesas dos orçamentos fiscal e da seguridade social; por categoria econômica e origem dos recursos;
 
 V - receita e despesa dos orçamentos fiscal e da seguridade social, conforme Anexo I da
@@ -159,8 +145,6 @@ capitulo ra DAS DIRETRIZES PARA A ELABORAÇÃO DOS ORÇAMENTOS DO ESTADO E SUAS 
 
 PalácioSenador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista- Roraima- Brasil - CEP 69.301-380 OOV1BNOP8BOBAIMA Tels.: (095) 623-1663/623-1979/623-1410 - Fax: (095) 623-2410 v~-<-~~>«ti.'A—^ Ldrv 7/16/02 2:16
 
-'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS'
-
 **Art. 10.** A elaboração do projeto, a aprovação e execução da lei orçamentária de 2003 deverão ser realizadas de modo a evidenciar a transparência da gestão fiscal, observando-se o princípio da publicidade e permitindo-se amplo acesso da sociedade a todas as informações relativas a cada uma dessas etapas.
 
 **Art. 11.** No projeto de lei orçamentária para o exercício de 2003, as receitas e despesas serão orçadas a preços de junho de 2002.
@@ -180,8 +164,6 @@ PalácioSenador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista- R
 **Art. 15.** As propostas de emendas ao projeto de lei orçamentária serão apresentadas em conformidade com o disposto no art. 113, § Io, incisos I, II e III da Constituição Estadual, na forma e com o detalhamento estabelecidos na lei orçamentária e nesta Lei.
 
 PalácioSenador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista- Roraima- Brasil - CEP 69.301-380 e?vt?NOm'&?uí?... Tels.: (095) 623-1663/623-1979/623-1410 - Fax: (095) 623-2410 .Vn~b«»u\*<»i^i<.&««4 Ldrv 7/16/02 2:16
-
-'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS'
 
 **Parágrafo único.** É vedada a inclusão de emendas ao projeto de lei e à lei orçamentária, bem como em suas alterações que anulem dotações provenientes:
 
@@ -219,8 +201,6 @@ Palácio Senador Hélio Campos - Praça do CentroCívico - Centro- BoaVista- Ror
 
 TfSÊ
 
-'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS'
-
 III - incluídas despesas a título de investimento - Regime de Execução Especial, ressalvados os casos de calamidade pública, formalmente reconhecidos, e projetos relevantes, não se permitindo, nessa hipótese, despesas com pessoal e encargos.
 
 **Art. 18.** Na alocação de recursos para obras da administração pública direta e indireta, será observado o seguinte:
@@ -249,8 +229,6 @@ II - sejam vinculadas a organismos internacionais de natureza filantrópica, ins
 
 Palácio Senador Hélio Campos - Praça doCentro Cívico • Centro • Boa Vista - Roraima - Brasil - CEP^§9.3Ó1-380 GOVIBHOPER08A1MA Tels.: (095) 623-1663/623-1979/623-1410 - Fax: (095) 623-2410 w-i.~—«ü.'i.-ví Ldrv 7/16/02 2:16
 
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS'
-
 **Art. 21.** É vedada a inclusão, na lei orçamentária anual e em seus créditos adicionais, de dotações para atender despesas com pagamento, a qualquer título, a servidor da administração pública estadual, direta ou indireta, por serviços de consultoria ou assistência técnica custeados com recursos provenientes de convênios ou outros instrumentos congêneres, firmados pelos órgãos ou entidades a que pertencer o servidor ou por aquele em que estiver eventualmente em exercício.
 
 **Parágrafo único.** Não se aplica o disposto neste artigo a pesquisadores de instituições de pesquisas e a instrutores de programas de treinamento de recursos humanos.
@@ -272,10 +250,6 @@ SUBSEÇÃO ni Das Disposições sobre Precatórios
 § 3o Os recursos destinados ao pagamento de precatórios judiciários derivados de órgãos da administração indireta serão alocados nas unidades orçamentárias responsáveis pelo débito.
 
 **Art. 24.** O Poder Judiciário, sem prejuízo do envio das relações dos dados cadastrais dos precatórios aos órgãos ou entidades devedoras, encaminhará à Secretaria de Estado do Planejamento, Indústria e Comércio a relação dos débitos constantes de precatórios judiciário^ a
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69/30/-380 OOvtaNOPEBQgAiMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 .1..™\*.!. ro«rc<.iJ\*.J>OTj Ldrv 7/16/02 2:16
-
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS'
 
 serem incluídos na proposta orçamentária de 2003, conforme determina o art. 100, § 1°, da Constituição Federal, discriminada por órgão da administração direta, autarquias e fundações, e por grupo de despesas, conforme detalhamento constante do art. 4odesta Lei, especificando:
 
@@ -303,10 +277,6 @@ II - certidão de que não tenham sido opostos embargos ou qualquer impugnação
 
 **Art. 25.** As transferências voluntárias de recursos do Estado, consignadas na lei orçamentária e em seus créditos adicionais para Municípios, a titulo de cooperação, auxílios ou assistência financeira, dependerão da comprovação, por parte da unidade beneficiada, no ato da assinatura do instrumento original, de que:
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 OOvraNODEUOgAlMA Tels.: (095) 623-1663/ 623-1979/623-1410 - Fax: (095) 623-2410 .W^"-—".'^•!>«.\* Ldrv 7/16/022:16
-
-'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 I - instituiu, regulamentou e arrecada todos os tributos previstos no art. 156 da Constituição Federal, ressalvado o inciso IIL com a redação dada pela Emenda Constitucional n° 3, de 17 de março de 1993, quando comprovada a ausência do fato gerador;
 
 II - atende ao disposto no art. 25 da Lei Complementar n° 101, de 2000; e
@@ -332,8 +302,6 @@ I - das contribuições dos servidores, utilizadas para atender despesas com enc
 II - do orçamento fiscal;
 
 PalácioSenador HélioCampos - Praçado Centro Cívico- Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 .??!f!!!^9!°ÍSSS^!^... Tels.: (095)623-1663/ 623-1979/623-1410- Fax: (095)623-2410 X~<-\*u»—-<•>!•>£—\* Ldrv 7/16/022:16
-
-•AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 III - das transferências da União para esse fim;
 
@@ -363,10 +331,6 @@ IV - oriundos de operações de crédito;
 
 V - de outras fontes.
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico• Centro • Boa Vista - Roraima- Brasil - CEP69.301-380 OOVtBNOMItOaAlMA Tels.: (095) 623-1663/ 623-1979/623-1410 - Fax: (095) 623-2410 ij—.a«—„ü,i.»\* Ldrv 7/16/022:16
-
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS'
-
 **§ 4°** As empresas cuja programação conste integralmente no orçamento fiscal ou no orçamento da seguridade social, de acordo com o disposto no art. 4o desta Lei, não integrarão o orçamento de investimento das estatais.
 
 ##### SEÇÃO IV Das Alterações da Lei Orçamentária
@@ -388,10 +352,6 @@ Palácio Senador Hélio Campos - Praça do Centro Cívico• Centro • Boa Vist
 § 2o Cada projeto de lei deverá restringir-se a um único tipo de crédito adicional, conforme definido no art. 41, incisos I e II, da Lei n° 4.320, de 1964.
 
 **§ 3°** Os créditos adicionais aprovados pela Assembléia Legislativa serão considerados automaticamente abertos com a sanção e publicação da respectiva lei.
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 POVIRNOMBOBAIMA Tels.: (095)623-1663/623-1979/623-1410-Fax: (095)623-2410 V» •<•••••<•• "tí»-.^™\* Ldrv 7/16/02 2:16
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS'
 
 **Art. 34.** A reabertura de créditos especiais e extraordinários, conforme disposto no art. 167,
 
@@ -423,8 +383,6 @@ IV - for observado o limite previsto no art. 37 desta Lei.
 
 Palácio Senador Hélio Campos - Praçado CentroCívico - Centro- BoaVista - Roraima - Brás]- CEP 69.301-380 OOMEBHOPEBOBAMA Tels.: (095)623-1663/623-1979/623-1410- Fax: (095)623-2410 "a^^UíL«ti.,A'^ Ldrv 7/22/0212:21
 
-•AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS'
-
 **Art. 40.** Ficam autorizadas as concessões de quaisquer vantagens, aumentos de remuneração, criação de cargos, empregos e funções, alterações de estrutura de carreiras, realização de concursos públicos, bem como admissões ou contratações de pessoal a qualquer título, observado o disposto no art. 71 da Lei Complementar n° 101, de 2000.
 
 **Art. 41.** Fica autorizada a revisão geral das remunerações, subsídios, proventos e pensões dos servidores ativos e inativos dos Poderes: Executivo, Legislativo, Judiciário e do Ministério Público do Estado, das autarquias e fundações públicas estaduais, cujo percentual está definido na
@@ -448,10 +406,6 @@ V - o incentivo à agroindústria, agricultura irrigada e à produção de insum
 VI - o estímulo à pesquisa tecnológica, aplicada à agropecuária;
 
 VII - o apoio a empreendimentos culturais e turísticos.
-
-Palácio Senador Hélio Campos - Praça do Centro Cfvico- Centro - Boa Vista - Roraima - Brasil- CEP 69.301-380 OW«WODE«jO«UUMft Tels.: (095) 623-1663/623-1979/623-1410- Fax: (095) 623-2410 .w-t»— «.o.,a.\*j Ldrv 7/16/02 2:16
-
-'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS'
 
 CAPITULO vn DAS DISPOSIÇÕES SOBRE ALTERAÇÕES NA LEGISLAÇÃO TRD3UTÁRIA
 
@@ -479,8 +433,6 @@ CAPÍTULO vni DAS DISPOSIÇÕES FINAIS
 
 PalácioSenador HélioCampos - Praçado Centro Cívico - Centro - Boa Vista - Roraima- Brasil - CEP 69.301-380 OOVKMODEWOBAlMA Tels.: (095)623-1663/623-1979/623-1410-Fax: (095)623-2410 •W-\*.—«-\*\*».!.— Ldrv 7/16/02 2:16
 
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS'
-
 **Art. 47.** As unidades responsáveis pela execução dos créditos orçamentários e adicionais aprovados processarão o empenho da despesa, observados os limites fixados para cada categoria de programação e respectivos grupos de natureza da despesa, fontes de recursos, modalidades de aplicação, especificando o elemento de despesa.
 
 **Art. 48.** Caso seja necessária a limitação do empenho das dotações orçamentárias e da movimentação financeira para atingir a meta de resultado primário prevista no art. 12 desta Lei, conforme determinado pelo art. 9° da Lei n° 1001, de 2000, será fixado separadamente, percentual de limitação para o conjunto de "projetos" e de "atividades"e "operações especiais", calculado de forma proporcional à participação dos Poderes e do Ministério Público do Estado no total das dotações iniciais constantes da lei orçamentária de 2003, em cada um dos dois conjuntos, excluídas:
@@ -500,10 +452,6 @@ II - as dotações constantes da proposta orçamentária destinada às ações v
 lei orçamentária de 2003, cronograma anual de desembolso mensal, por órgão do Poder Executivo, observando, em relação às despesas constantes desse cronograma, a abrangência necessária à obtenção das metas fiscais.
 
 **Parágrafo único.** O desembolso dos recursos financeiros, correspondentes aos créditos orçamentários e adicionais consignados aos Poderes Legislativo e Judiciário e ao Ministério público do Estado, será feito até o dia 20 de cada mês, sob a forma de duodécimos.
-
-Palácio Senador Hélio Campos - Praça do CentroCívico - Centro- BoaVista - Roraima - Brasil ^-CEP 69.301-380 OOvtBNODEROaAtMA Tels.: (095)623-1663/623-1979/623-1410-Fax: (095)623-2410 w-i.~—™ti,i«»j Ldrv 7/16/02 2:16
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 **Art. 50.** Se o projeto de lei orçamentária anual não for sancionado até o dia 31 de dezembro de 2002, a programação dele constante poderá ser executada para atendimento das seguintes despesas:
 
@@ -535,11 +483,7 @@ Palácio Senador Hélio Campos-RR, 17 . de Julho de 2002.
 
 FRANCISCO FLAMARIpN PORTELA Governador do Estado de Roraima
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 ...PÍÍÜIÍ^.PlSSSfil!\*?... Tels.: (095) 623-1663/ 623-1979/623-1410 - Fax: (095) 623-2410 •t,m~Unum».nUa,J\*m«\* LdfV 7/16/02 2:16
-
 • 9 .1
-
-•AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 ANEXO DE METAS FISCAIS (Art. 4o, § Io, inciso IL da Lei Complementar n° 101, de 2000) METAS E PROJEÇÕES FISCAIS A preços Correntes ^R^OO^ Discriminação Valor Valor Valor
 
@@ -576,8 +520,6 @@ AMlA/rüí} 30 0Hr»a\.'O.'7 Í.O>ll3.!ií3.sHS 300 CiMÓ.V.IÍií V- ,\*;•
 í«í ^A^\*"'( <r'\"t .ríf
 
 « J»
-
-'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS'
 
 ANEXO DE METAS FISCAIS (Art. 4o, § Io, inciso II, da Lei Complementar n° 101, de 2000)
 

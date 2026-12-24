@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fiM. que esta
+LEI Nº 9.392, DE 28 DE JUNHO DE 2011.
 
-LEI foi publicada no DOro'.
-
-N•• t.%!~!.~;!í r. sC...\_\_ \_ Gerência Executiva de Registro de Atos \3 LegislaçAo da Cus CivIl do GOlo'urn.ador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.392 ,DE 28 DE JUNHO DE 2011 AUTORIA: DEPUTADO JANDHUY CARNEIRO
+AUTORIA: DEPUTADO JANDHUY CARNEIRO
 
 Dispõe sobre a instituição do Dia do Cortador e da Cortadora de Cana-de-Açúcar do Estado da Paraiba do e dá outras providências.
 

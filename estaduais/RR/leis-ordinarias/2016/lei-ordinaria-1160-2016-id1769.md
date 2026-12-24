@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
-
 LEI N° 1.160 DE 29 DE DEZEMBRO DE 2016.
 
 Dispõe sobre o Quadro de Pessoal e o Plano de Cargos, Carreiras e Remunerações da Assembleia Legislativa do Estado de Roraima e dá outras providências.
@@ -43,13 +41,7 @@ CAPÍTULO 1 DOS PRINCÍPIOS BASILARES
 
 **Art. 2°** As Carreiras da ALE-RR têm como princípios basilares: — adoção de sistema permanente de treinamento e capacitação; II reconhecimento do mérito ifincional, tempo de serviço, e participação em —
 
-programas e projetos de capacitação e educação continuada, com foco na gestão por competências como instrumento de desenvolvimento organizacional, profissional e pessoal, levando-se em conta
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- CEP: 69.301-380 -Boa Vista-Rk—Brasil E-mail.:gabinete gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
-gislativo éia 1 e rsembsltado d Rorama do E jQs m fjjÇ Protocolo e J. 26 mm JÇ hs J £ G•) t’ li/A
-
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
+programas e projetos de capacitação e educação continuada, com foco na gestão por competências como instrumento de desenvolvimento organizacional, profissional e pessoal, levando-se em conta gislativo éia 1 e rsembsltado d Rorama do E jQs m fjjÇ Protocolo e J. 26 mm JÇ hs J £ G•) t’ li/A
 
 as necessidades estratégicas da ALE-RR e os legítimos interesses do servidor efetivo; III desenvolvimento profissional na respectiva carreira, com base no principio da —
 
@@ -71,11 +63,7 @@ de serviços e atividades diretamente relacionadas às funções de legislar e e
 
 **Art. 50** O Quadro de Pessoal está organizado conforme os seguintes Grupos de Atividades: 1— Grupo de Apoio e Assessoramento Técnico-Legislativo; II — Grupo de Apoio e Assessoramento Técnico-Jurídico; III — Grupo de Assessoramento Técnico-Administrativo e Social; IV — Grupo de Apoio e Assessoramento à Representação Político-Parlamentar; V — Grupo de Apoio Administrativo;
 
-Palácio Senador Hélio Campos Praça do Centro Civico s/n° CEI’: 69.301-380 -boa Vista-kk - — brasil E-mail.:gabinete gabgov.rr.gov.br Fone/Fa,ç. (95) 21217930/ 21217932
-
 do Estado \ protOCO\° er hs. ,214\_m \
-
-GOVERNO DE RORAIMA “Amazônia: Património dos Brasileiros”
 
 VI — Grupo de Apoio e Assessoramento às Atividades de Segurança.
 
@@ -93,8 +81,6 @@ E-maiI.:gabinete :gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 Assembléia Leaislativo do EstadQ dc R7’rna Protoco)o em .{g h n6 mm’
 
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
-
 VI gestão e controle de instalações, equipamentos, ocupação e ambientação de espaço —
 
 fisico, transportes e serviços gerais; VII — gestão das atividades de assessoramento externo e atendimentos de ordem social; VIII — outras atividades correlatas.
@@ -111,11 +97,7 @@ Municipal, bem como dos atendimentos de ordem social realizados pelos órgãos d
 
 **Art. 11.** O Grupo de Apoio e Assessoramento às atividades de segurança compreende as atividades de polícia legislativa e de segurança orgânica, das instalações, da Mesa Diretora e dos Parlamentares, conforme legislação própria que disponha sobre a estrutura administrativa da ALE RR.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/nD\_CEP: 69.301-380 -Boa visLa-RR—Brasil E-mail.:gabinete gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 r Assembléia legislafivo do Estadu ú RorRima Protocg!u em29\_112190/é As fÇ hs. 9,6 mm
-
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
 
 #### CAPÍTULO v DOS CONCEITOS
 
@@ -145,13 +127,9 @@ XII— avaliação de desempenho: processo que consiste em aferir o grau de aten
 
 XIII— quadro de pessoal: conjunto de carreiras e cargos agrupados segundo sua natureza e complexidade, nos termos do Art. 37, inciso II, da Constituição da República;
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° CEP: 69.301-380 -Boa Vista-RR - — Brasil E-mail,:gabinete gahgov.rr.gov.hr FonefFax: (95)21217930/21217932
-
 AssembIéj,9 1 egisIaj do Estado de Roraima Colo emjfQ, mm
 
 OÇc
-
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
 
 XIV plano de cargos, carreiras e remunerações: conjunto de normas que disciplinam o —
 
@@ -176,8 +154,6 @@ títulos, com validade de 2 (dois) anos, pronogável uma única vez por igual pe
 Parágrafo único, O provimento observará a ordem de classificação, sendo que somente poderão ser nomeados os aprovados em novo concurso público quando convocados todos os aprovados em processo anterior idêntico, ressalvados a expiração do prazo de validade.
 
 **Art. 15.** O concurso público de provas ou de provas e títulos, acessível àqueles que atendam aos requisitos legais, será realizado de uma só vez ou em etapas, de acordo com as normas fixadas em edital e as exigências de conhecimentos específicos, quando necessários, para a ocupação do cargo.
-
-Palácio Senador Hélio Campos Praça do Centro Civico sfn° CEP: 69.301-380 -Boa Vista-RR - — Brasil E-mail.:gabinete agabgov.rr.gov.br Pone/Fax: (95)21217930)21217932
 
 Assembléia Legislativo do Estado de Roraima Protocolo emfj4j3 As /2 hs Q mm 4tÁ D?OD
 
@@ -207,11 +183,7 @@ Ad. 20. A CAD terá caráter deliberativo, consultivo e regulamentador com atrib
 
 **Art. 21.** A CAD terá ainda as seguintes atribuições específicas: — gerenciar todo o processo referente às avaliações especiais e periódicas de
 
-Palácio Senador Hélio Campos Praça do Centro Cívico sin° CEP: 69.301-380 -Boa Vista-RR - — Brasil E-mail.:gabinete gabgov.rr.gov.br Fone/Fax: (95)21217930/21217932
-
 IÜQ üe r ‘OtQcoI0 &orajnj em,Q
-
-GOVERNO DE RORAIMA “Amazõnia: Patrimônio dos Brasileiros”
 
 desempenho e às progressões funcionais, adotando procedimentos simples, objetivos e de rápida resolutividade; II acompanhar o desempenho do servidor durante todo o período de efetivo exercício, —
 
@@ -233,15 +205,7 @@ do servidor contra a avaliação da chefia imediata e mediata, se for o caso; XI
 
 desempenho e para o desenvolvimento profissional; V — zelar pelo caráter confidencial de todos os dados e informações; VI — executar outras atribuições correlatas.
 
-**Art. 23.** São atribuições da chefia imediata: — acompanhar e orientar sistematicamente o servidor no desempenho de suas
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° CEP: 69.301-380 -Boa Vista-RR - — Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
-tio Estaúo de em
-
-GOVERNO DE RORAIMA “Amazônia: Patrimãnio dos Brasileiros”
-
-atribuições; II avaliar o servidor, atribuindo notas aos quesitos das avaliações de desempenho, —
+**Art. 23.** São atribuições da chefia imediata: — acompanhar e orientar sistematicamente o servidor no desempenho de suas tio Estaúo de em atribuições; II avaliar o servidor, atribuindo notas aos quesitos das avaliações de desempenho, —
 
 conforme instruções estabelecidas na ficha; III — responsabilizar-se pelo caráter fidedigno das informações prestadas à CAD; IV encaminhar à CAD as fichas de avaliação de desempenho devidamente —
 
@@ -266,8 +230,6 @@ todas as fases do processo; IV — executar outras atribuições correlatas.
 **§ 1°** Na elaboração das razões do recurso, o servidor deverá ater-se aos quesitos componentes da ficha de avaliação de desempenho, indicando aqueles que forem objeto de contestação e as eventuais irregularidades constatadas na apuração dos resultados.
 
 **§ 2°** A CAD receberá o recurso e o enviará à chefia imediata do servidor para que, no prazo de até 15 (quinze) dias corridos, contados da data de recebimento do documento, analise a possibilidade de retratação ou justificação em relação à nota atribuida ao avaliado.
-
-Palácio Senador Hélio Campos Praça do Centro Cívico sIW’ CEP: 69.301-380 -Boa vista-RR— Brasil -
 
 E-mail.:gabinetc gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
@@ -305,11 +267,7 @@ Palãcio Senador Hélio Campos Praça do Centro Civico s/n’ CEP: 69.301-380 -B
 
 E-maiI.:gabinete gabgov.rr.gov.br Pone/Fax:(95)21217930/21217932
 
-do Estado u Roraíri9a Protocolo emQP\_ií2j&DJL ?ASA1S\_\_hs.Q.j mm
-
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
-
-tempo de serviço, habilitação para a progressão por qualificação e aquisição de estabilidade no serviço público.
+do Estado u Roraíri9a Protocolo emQP\_ií2j&DJL ?ASA1S\_\_hs.Q.j mm tempo de serviço, habilitação para a progressão por qualificação e aquisição de estabilidade no serviço público.
 
 **Parágrafo único.** Durante os 3 (três) anos que compreendem o estágio probatório, o servidor nomeado para cargo de provimento efetivo será submetido a 6 (seis) AED, que ocorrerão em etapas autônomas entre si a cada 6 (seis) meses, contadas do mês do efetivo exercício do servidor.
 
@@ -341,11 +299,7 @@ Parágrafo único: Não será avaliado o servidor efetivo durante ausências e a
 
 Palácio Senodor Hélio Campos Praça do Centro Cívico s/n°-CEP: 69.301-360-Boa Vista-RR—Rrasil E-mau, gabinete gabgov.rr.gov.br Fone/Fax: (95)21217930/21217932
 
-Assembléia 1 ecsativu do Estade Rr’Eima Protocolo em9 12 hs. z)< min
-
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
-
-desempenho.
+Assembléia 1 ecsativu do Estade Rr’Eima Protocolo em9 12 hs. z)< min desempenho.
 
 **Parágrafo único.** Caso o servidor se recuse a assinar a referida avaliação devido à discordância em relação à nota atribuida, caberá à chefia avaliadora registrar o fato em documento assinado, e caberá ao servidor a interposição de recurso, conforme disposto nesta Lei.
 
@@ -375,8 +329,6 @@ Palúcio Senador Hélio Campos Praça do CcnLro Cívico s/o° CEP: 69.301-380 -B
 
 e-
 
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
-
 b) capacidade de iniciativa, voltada ao aprimoramento da execução das tarefas individuais,
 
 c) resultados obtidos nos cursos promovidos para o aperfeiçoamento piofissional. IV — responsabilidade, assiduidade, pontualidade e disciplina;
@@ -401,11 +353,7 @@ no Diário da ALE-RR.
 
 aposentadoria, excetuada a licença para tratamento de saúde; IV — sofrer prisão decorrente de decisãojudicial transitada em julgado.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n’ CEP: 69.301-380 -Boa Vista-RR - — Brasil E-mail.:gabinete gabgov.rr.gov.br Fone/Fax: (95)21217930/21217932
-
 Assefflbiél3 1 rislatV0 do Estado de Roraima PrOtOCO em 2J-’
-
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
 
 **Parágrafo único.** A perda do direito à progressão ocorrerá mesmo que a penalidade disciplinar tenha sido convertida em multa.
 
@@ -435,13 +383,7 @@ especialização com carga horária mínima de 360h; mais um padrão quando conc
 
 **§ 4°** As progressões por qualificação de que tratam o inciso III do capul deste artigo são
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- CLP: 69.301-360 -Boa vista-Rg— Brasil E-mail.:gabineLe t!gabgov.rr.gov.br Fone/Fax: (95)21217930/21217932
-
-doEsfatr C: ‘.rofrjcojo
-
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
-
-cumulativas.
+doEsfatr C: ‘.rofrjcojo cumulativas.
 
 **§ 5°** Os efeitos financeiros das progressões de que trata este artigo serão computados a partir da data do protocolo do requerimento, devidamente instruído com a apresentação dos documentos originais ou cópias autenticadas que comprovem o titulo.
 
@@ -473,8 +415,6 @@ Palócio Senador Hélio Campos Praça do Centro Cívico s/n CEP: 69.301-380 -Boa
 
 •‘ÀssembIia Legislativo ‘do Estado de Ramima Protocolo em9?\_112j20/1 1S’ lis. fl miii 1 Siaô gh
 
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
-
 RR, afastar-se do exercício do cargo efetivo com a respectiva remuneração, por 3 (três) meses, para participar de curso de capacitação profissional, nos termos da Lei Complementar n° 053, de 31 de dezembro de 2001.
 
 **Parágrafo único.** Os períodos de licença de que trata o capu! não são acumuláveis.
@@ -499,13 +439,9 @@ RR, afastar-se do exercício do cargo efetivo com a respectiva remuneração, po
 
 **Art. 53.** O cargo em comissão integra o quadro de pessoal da ALE-RR, de provimento em caráter provisório, sendo de livre nomeação e exoneração pela Mesa Diretora.
 
-Palácio Senador Hélio Campos Praça do Centro Civico s/n° CEP: 69.301-380 -Boa Vista-RR - — Brasil E-mail:gabinete :gabgov.rr.gov.br FonelFax: (95)21217930/21217932
-
 Àssemb;ja Ler isIafhj do Estado de Roraima Protocoio em
 
 16&
-
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
 
 **§ 1°** A denominação dos cargos, seus quantitativos e vencimentos constam na Resolução Legislativa n° 009/11, de 22 de julho de 2011, que dispõe sobre a Reorganização da Estrutura Administrativa da Assembleia Legislativa do Estado de Roraima e dá outras providências e suas alterações.
 
@@ -537,8 +473,6 @@ Palácio 5enador Hélio Campos Praça do Centro Cívico s/n° CLI’: 69.301-380
 
 Assembléia Ieojsiaiivo do Esteio ce kra:ma Protoco!o As f’ hs. mm
 
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
-
 Art, 57. Para os fins desta Lei consideram-se: atividade insalubre: aquela em que o servidor sofre agressão de agentes fisicos ou —
 
 químicos acima dos níveis de tolerância em razão da natureza e da intensidade do agente e do tempo de exposição aos seus efeitos; II atividade perigosa: aquela que, por sua natureza ou método de trabalho, implique o —
@@ -567,11 +501,7 @@ insaLubridade nos graus mínimo, médio e máximo, respectivamente; II — 10% (
 
 **Art. 60.** A caracterização das atividades insalubres, perigosas ou penosas. com a
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° CEP: 69.301-380 -Boa Vista-Rk - — Brasil E-mail. gabinete gabgov.rr.gov.br Fone/Fax: (95)21217930 / 21217932
-
 Assembléia 1. egi&ativo do Estado re Roraima Protocob emg9Jl hs.
-
-GOVERNO DE RORAIMA “Amazónia: Patrimônio dos Brasileiros”
 
 finalidade de concessão desses adicionais, será definida mediante laudo médico-pericial, expedido por profissionais habilitados nos órgãos competentes, observadas as situações previamente estabelecidas em legislação específica, em regulamentos e em normas regulamentadoras.
 
@@ -596,8 +526,6 @@ SUBSEÇÃO 11 Do Adicional de Férias
 **Parágrafo único.** No caso de o servidor exercer função de direção. chefia ou assessoramento, ou ocupar cargo em comissão, a respectiva vantagem será considerada no cálculo do adicional de que trata este artigo.
 
 **Art. 61.** O servidor ocupante de cargo efetivo fará jus a 30 (trinta) dias consecutivos de férias a cada exercício, podendo ser gozadas parceladamente em até 3 (três) etapas, sem prejuízo da respectiva remuneração.
-
-Palácio Senador Hélio Campos Praça do Centro Civico s/n’-C[P: 69.301-380 -Boa Vista-RR—Brasil E-mau. gabinete gabgov.rr.gov.br Fone/Fas: (95)21217930/21217932
 
 AssemW3 1 sIativo do Estado C.; Çjairna Protocolo em As :Ç’ lis. ? IJ9JO /6 ) T mhi
 
@@ -633,8 +561,6 @@ E-mail.:gubinete ïgabgov.rr.gov.br FonefFax: (95) 21217930 / 21217932
 
 ÃssembJéj3 1 egislauvo do Estado de Roraima Protocolo
 
-GOVERNO DE RORAIMA ‘Amazõnia: Patrimônio dos Brasileiros”
-
 **Parágrafo único.** Os ocupantes dos cargos em extinção manterão as progressões e os direitos adquiridos, conforme o disposto nesta Lei.
 
 **Art. 74.** Ficam preservados os direitos adquiridos do servidor do quadro de pessoal efetivo da ALE-RR.
@@ -659,11 +585,7 @@ GOVERNO DE RORAIMA ‘Amazõnia: Patrimônio dos Brasileiros”
 
 **Art. 81.** Esta Lei entra em vigor na data da sua publicação, com efeitos financeiros a partir de 1°de janeiro de 2017.
 
-Palácio Senador Hélio Campos Praça do Centro Civico s/n° CEP: 69.301-380 -Boa vista-RR - — Brasil E-mail.:gabinete gabgov.rngov.br Fone/Fax: (95) 21217930 / 21217932
-
 AssembIé - 1atwo do Estado üt foraima Protocolo ern2\_Ij\_WOk flin
-
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
 
 Palácio Senador Hélio Campos, de dezembro de 2016.
 
@@ -675,8 +597,6 @@ hora,ma
 
 ai
 
-GOVERNO DE RORAIMA “Amazônia: Património dos Brasileiros”
-
 ## ANEXO 1
 
 CARGOS E VAGAS DE NÍVEL SUPERIOR DO QUADRO DE PESSOAL EFETIVO
@@ -686,8 +606,6 @@ VAGA NÍVEL CARGO ALE/NS Administrador ALE/NS Administrador Legislativo ALE/NS A
 Palácio Senador Hélio Campas [‘raça do Centro Cívico sin° CEP: 69.30 1-380 -Boa Vsta-RR - — brasil E-maiI.:gahinetc ‘ggabgov.rr.gov.br Fonc/Fax: (95)21217930121217932
 
 MsernbV 1 s1ati’a o Estado d korama iProbcoIo em lMA12\_\_hs. QA mm /1 iits
-
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
 
 ANEXO II - CARGOS E VAGAS DE NÍVEL MÉDIO DO QUADRO DE PESSOAL EFETIVO
 
@@ -705,8 +623,6 @@ Pal1cio Senador Hélio Campos Praça do Centro Cívico s/n° CEP: 69.301-380 -Bo
 
 r Assembleia 1 egisa”0 1 Roraima 1 \ do Estado d ProtOcolO ern&JiWj lis.O min
 
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
-
 ANEXO V - RESUMO DO QUADRO DE PESSOAL EFETIVO
 
 NÍVEL VAGA PROVIDA VAGA DESPROVIDA VAGA EXTINTA ALE/NS 39 16 00 ALE/NM 21 33 00 ALE/NF 18 00 07 TOTAL 78 49 07
@@ -719,11 +635,7 @@ ANEXO VII - DESCRIÇÃO DOS CARGOS DE NÍVEL SUPERIOR DO QUADRO DE PESSOAL EFETI
 
 CARGO: ADMINISTRADOR NIVEL: ALE/NS CLASSE: A PADRÃO: 1 DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Planejar, coordenar e executar ações relativas a planejamento estratégico, gestão de pessoas, gestão do conhecimento, gestão de organização, sistemas e métodos, gestão da informação e documentação, gestão orçamentária, gestão financeira, gestão de material e patrimônio e gestão de serviços gerais, no âmbito daALE-RR ou do interesse desta; elaborar textos, assessorar e executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional. REQUISITOS PARA O PROVIMENTO: Diploma devidamente registrado de curso de graduação de nível superior em Administração de Empresas fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação e comprovação de registro no órgão
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° CEP: 69.301-380 -Boa Vista-RR - — Brasil E-mail.:gabinete gabgov.rr.gov.br Fone/Fax: (95)21217930/21217932
-
 Assembléia Legislativo do Estado de Roraima ProtoIO em9Q ç.. ç hs..QLmIFI’l
-
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
 
 fiscalizador do exercício profissional.
 
@@ -735,11 +647,7 @@ CARGO: ANALISTA AMBIENTAL NÍVEL: ALEÍNS CLASSE: A PADRÃO: 1 DESCRIÇÃO SUMAR
 
 CARGO: ANALISTA DE SISTEMAS NÍVEL: ALE/NS CLASSE: A PADRÃO: 1
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/W’ CEP: 69.301-380 -Boa Vista-Rk - — Brasil E-mail.:gabinete abgov.r.gov.br FonclPax: (95) 21217930 / 21217932
-
 Assembléia Legislativo do Estado de Roraima Protocolo em,9? ‘11/21) ,Z Q4 (Ç hs, DL mm
-
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
 
 DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Planejar, coordenar e executar trabalhos de implantação e alteração de sistemas de processamento de dados, programação, desenvolvimento de software e aplicativos, suporte, administração e gerência de redes locais e banco de dados no âmbito da ALE-RR ou do interesse desta. REQUISITO PARA O PROVIMENTO: Diploma devidamente registrado de conclusão do curso de Análise de Sistemas ou habilitação legal equivalente fornecido por instituição de ensino superior reconhecida pelo Conselho Estadual de Educação, pelo Ministério da Educação ou pelos seus respectivos Sistemas de Ensino, e comprovação de registro no órgão fiscalizador do exercício profissional.
 
@@ -753,11 +661,7 @@ CARGO: CONTADOR NÍVEL: ALE/NS CLASSE: A PADRÃO: 1 DESCRIÇÃO SUMARIA DAS ATIV
 
 Pabicio Senador Hélio Campos Praça do Centro Cívico s/n° CEP: 69.301-380 -Boa Vista-RR - — ilrasil E-mail.:gabineLe gabgov.rr.gov.br Fone/Fax: (95)21217930/21217932
 
-E Assemjjléja Legislativo do Estado & Roraima 1 1 Protocj em £9jujia 1 £1Cmin
-
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
-
-financeira, contábil e patrimonial; fazer análise, pareceres e recomendações necessários à instrução dos processos de prestação de contas mensais e anuais dos ordenadores de despesas; examinar o plano de contas e registro dos fatos da gestão orçamentária, financeira e patrimonial da instituição; prestar assessoramento na elaboração da proposta orçamentária no âmbito da ALE-RR ou do interesse desta. REQUISITO PARA O PROVIMENTO: Diploma devidamente registrado de curso de graduação de nível superior em Ciências Contábeis fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação e comprovação de registro no órgão fiscalizador do exercício profissional.
+E Assemjjléja Legislativo do Estado & Roraima 1 1 Protocj em £9jujia 1 £1Cmin financeira, contábil e patrimonial; fazer análise, pareceres e recomendações necessários à instrução dos processos de prestação de contas mensais e anuais dos ordenadores de despesas; examinar o plano de contas e registro dos fatos da gestão orçamentária, financeira e patrimonial da instituição; prestar assessoramento na elaboração da proposta orçamentária no âmbito da ALE-RR ou do interesse desta. REQUISITO PARA O PROVIMENTO: Diploma devidamente registrado de curso de graduação de nível superior em Ciências Contábeis fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação e comprovação de registro no órgão fiscalizador do exercício profissional.
 
 CARGO: ECONOMISTA NÍVEL: ALEÍNS CLASSE: A PADRÃO: 1 DESCRIÇÃO SUMARIA DAS ATIVIDADES: Planejar, coordenar e executar ações relativas a estudos e análises, incluindo elaboração de relatórios de natureza econômica, financeira e administrativa; prestar assessoramento na elaboração de editais de licitação sobre assuntos referentes à sua área de atuação na ALE-RR. REQUISITO PARA O PROVIMENTO: Diploma devidamente registrado de curso de graduação de nível superior em Ciências Econômicas fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação e comprovação de registro no órgão fiscalizador do exercício profissional.
 
@@ -771,23 +675,15 @@ Palúcio Senador Hélio Campos Praça do Centro Cívico s/n° CLI’: 69.301-380
 
 E-mail.:gabinete gahgov.rr.gov.br Fone/Fix: (95) 21217930/21217932
 
-Assembléia Lecislativo do Estado d Roraima Protocolo em 2 ÜLi9Üii
-
-GOVERNO DE RORAIMA “Amazônia: Património dos Brasileiros”
-
-executando testes e ensaios; planejar, projetar e especificar sistemas e equipamentos elétricos, eletrônicos e de telecomunicações e elaborar sua documentação técnica; coordenar empreendimentos e estudar processos elétricos, eletrônicos e de telecomunicações; elaborar relatórios, pareceres, laudos periciais, planilha de detalhamento de serviços, orçamentos e memoriais descritivos de obras e outros serviços que requeiram conhecimentos especializados na área de engenharia elétrica; proceder à análise e prestar esclarecimentos técnicos na elaboração de editais e contratos referentes a serviços de engenharia elétrica no âmbito da ALE-RR e executar outras atividades conelatas ao cargo. REQUISITO PARA O PROVIMENTO: Diploma devidamente registrado de curso de graduação de nível superior em Engenharia Elétrica fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação e comprovação de registro no órgão fiscalizador do exercício profissional.
+Assembléia Lecislativo do Estado d Roraima Protocolo em 2 ÜLi9Üii executando testes e ensaios; planejar, projetar e especificar sistemas e equipamentos elétricos, eletrônicos e de telecomunicações e elaborar sua documentação técnica; coordenar empreendimentos e estudar processos elétricos, eletrônicos e de telecomunicações; elaborar relatórios, pareceres, laudos periciais, planilha de detalhamento de serviços, orçamentos e memoriais descritivos de obras e outros serviços que requeiram conhecimentos especializados na área de engenharia elétrica; proceder à análise e prestar esclarecimentos técnicos na elaboração de editais e contratos referentes a serviços de engenharia elétrica no âmbito da ALE-RR e executar outras atividades conelatas ao cargo. REQUISITO PARA O PROVIMENTO: Diploma devidamente registrado de curso de graduação de nível superior em Engenharia Elétrica fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação e comprovação de registro no órgão fiscalizador do exercício profissional.
 
 CARGO: GESTOR PÚBLICO NÍVEL: ALE/NS CLASSE: A PADRÃO: 1 DESCRIÇÃO SUMARIA DAS ATIVIDADES: Executar as atividades de diagnóstico, formulação, planejamento, implementação e avaliação de políticas públicas no âmbito da ALE-RR ou do interesse desta; prestar assessoramento na elaboração de projetos que contemplem estratégias eficazes de administração, propondo alternativas e dimensionando riscos para otimização de resultados; conhecer e utilizar teorias contábeis, financeiras e orçamentáHas, de modo a assessorar os diversos órgãos da ALE-RR, buscando a minimização de riscos econômicos e promoção do desenvolvimento; fornecer laudos técnicos e pareceres no assessoramento ao planejamento e gerenciamento públicos; executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional. REQUISITO PARA O PROVIMENTO: Diploma devidamente registrado de curso de graduação de nível superior em Gestão Pública fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação e comprovação de registro no órgão fiscalizador do exercício profissional.
 
 CARGO: JORNALISTA NÍVEL: ALE/NS CLASSE: A PADRÃO: 1 DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Realizar as atividades de comunicação social da instituição, fazendo cumprir os recursos e técnicas de comunicação e divulgação de informações de caráter interno e institucional, de acordo com as políticas e diretrizes previamente elaboradas no planejamento estratégico da área de comunicação; assessorar nas atividades de comunicação, de acordo com as estratégias e políticas definidas pela instituição; projetar e promover a imagem institucional para o público externo e interno; efetuar o tratamento das informações institucionais, planejando e elaborando junto com os publicitários e com as agências de publicidade as campanhas publicitárias; recolher, redigir, registrar mediante imagens e sons, interpretar e organizar informações e notícias a serem difundidas, expondo, analisando e comentando os acontecimentos; selecionar, preparar e revisar as matérias jornalísticas a serem divulgadas nos meios de comunicação; organizar e coordenar entrevistas; apresentar programas de rádio e televisão; ancorar os programas, noticiar fatos, ler textos e entrevistar pessoas; assessorar as diretorias, coordenadorias e demais setores nos assuntos inerentes às suas atribuições; prestar assessoria de imprensa em todos as atividades de comunicação institucional no tocante ao conteúdo editorial e de plasticidade das produções exibido pela TV ALE e veiculado pela Rádio e Web; atuar na divulgação dos eventos, na gravação, transmissão e exibição de sessões, reuniões, audiências públicas e outras atividades legislativas, institucionais ou de interesse público à divulgação
 
-Palácio Senador Hélio Campos Praça do Centro Cívico sin’ CEP: 69.301-380 -Boa Vista-RR - — Brasil E-mail.:gabinete gabgov.rr.gov.br Pone/Fax: (95) 21217930 / 21217932
-
 Assembléia Lecjsjatjvo do Estado C Proto colo emjgjg
 
 a
-
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
 
 jornalística; promover a manutenção da comunicação atualizada no Portal da ALE-RR; atuar na manutenção e atualização de banco de dados com imagens e fotos de interesse institucional; elaborar textos e executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional. REQUISITO PARA O PROVIMENTO: Diploma devidamente registrado de curso de graduação de nível superior em Comunicação Social, com habilitação em Jornalismo, fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação e comprovação de registro no órgão fiscalizador do exercício profissional.
 
@@ -799,11 +695,7 @@ CARGO: PEDAGOGO NÍVEL: ALEÍNS CLASSE: A PADRÃO: 1 DESCRIÇÃO SUMÁRIA DAS AT
 
 CARGO: PSICÓLOGO NÍVEL: ALE/NS CLASSE: A PADRÃO: 1 DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Planejar, coordenar e executar ações relacionadas à perícia psicológica, assistência psicológica e à saúde ocupacional; elaborar textos e executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional. REQUISITO PARA O PROVIMENTO: Diploma devidamente registrado de curso de graduação de nível superior em Psicologia fornecido por instituição de ensino superior reconhecida pelo
 
-Palácio Senador Hélio Campos Praça do Centro Civico s/n° CEP: 69.301-380 -Boa vista-RR - — Brasil E-mail.:gabinete gabgov.rr.gov.br Pone/Fax: (95)21217930/21217932
-
 AssembIéa Legislativo do Estado de Roraima Protocoio emJjf2tQD/S hs O4 mm £%
-
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
 
 Ministério da Educação e comprovação de registro no árgão fiscalizador do exercício profissional.
 
@@ -817,11 +709,7 @@ CARGO: SECRETÁRIO EXECUTIVO BILINGUE (ESPANHOL) NÍVEL: ALE/NS CLASSE: A PADRÃ
 
 Poluem Senador Hélio Campos Praça do CenLro Civico s/n’ CEP: 69.301-380 -Boa Vista-RR - — Brasil E-mail:gabineÉc gabgovn.gov.br Fone/Fwc (95) 21217930) 21217932
 
-Assembléia E egislativo do Estado de Roraima Protocolo
-
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
-
-anotação, redação, digitação e organização de documentos, procedendo de acordo com normas especificas para assegurar e facilitar o fluxo de trabalhos administrativos; atuar na tradução de textos em língua espanhola; elaborar textos e executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional. REQUISITO PARA O PROVIMENTO: Diploma devidamente registrado de curso de graduação de nível superior em Secretariado Executivo, com habilitação em Espanhol, fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação e comprovação de registro no órgão fiscalizador do exercício profissional.
+Assembléia E egislativo do Estado de Roraima Protocolo anotação, redação, digitação e organização de documentos, procedendo de acordo com normas especificas para assegurar e facilitar o fluxo de trabalhos administrativos; atuar na tradução de textos em língua espanhola; elaborar textos e executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional. REQUISITO PARA O PROVIMENTO: Diploma devidamente registrado de curso de graduação de nível superior em Secretariado Executivo, com habilitação em Espanhol, fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação e comprovação de registro no órgão fiscalizador do exercício profissional.
 
 CARGO: SECRETÁRIO EXECUTIVO BILÍNGUE (INGLÊS) NÍVEL: ALE/NS CLASSE: A PADRÃO: 1 DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Executar tarefas e atividades relativas à anotação, redação, digitação e organização de documentos, procedendo de acordo com normas específicas para assegurar e facilitar o fluxo de trabalhos administrativos; atuar na tradução de textos em língua inglesa; elaborar textos e executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional. REQUISITO PARA O PROVIMENTO: Diploma devidamente registrado de curso de graduação de nível superior em Secretariado Executivo, com habilitação em Inglês, fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação e comprovação de registro no órgão fiscalizador do exercício profissional.
 
@@ -833,11 +721,7 @@ CARGO: TRADUTOR (INGLÊS) NÍVEL: ALEÍNS CLASSE: A PADRÃO: 1 DESCRIÇÃO SUMÁ
 
 Palúcio 5enador hélio Campos Praça do Centro Civico s/n° CEP: 69.30 1-380 -Boa Vista-RR - — Brasil E-mail.:gabincic gabgov.rr.gov.br Fonc/Fax: (95)2121793012l217932
 
-Assembléia Legislati vo do Estada de Roraim Protooob em&9\_ a iJiQJ4 k t.to f? hs. fté
-
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
-
-intérprete em visitas oficiais ou em qualquer ocasião, no âmbito da ALE-RR ou do interesse desta; elaborar textos e executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional. REQUISITO PARA O PROVIMENTO: Diploma devidamente registrado de curso de graduação de nível superior em Letras, com habilitação em Inglês, fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação.
+Assembléia Legislati vo do Estada de Roraim Protooob em&9\_ a iJiQJ4 k t.to f? hs. fté intérprete em visitas oficiais ou em qualquer ocasião, no âmbito da ALE-RR ou do interesse desta; elaborar textos e executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional. REQUISITO PARA O PROVIMENTO: Diploma devidamente registrado de curso de graduação de nível superior em Letras, com habilitação em Inglês, fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação.
 
 ANEXO VIII - DESCRIÇÃO DOS CARGOS DE NÍVEL MÉDIO DO QUADRO DE PESSOAL EFETIVO CARGO: ASSISTENTE LEGISLATIVO NÍVEL: ALE/NM CLASSE: A PADRÃO: 1 DESCRIÇAO SUMARIA DAS ATIVIDADES: Executar tarefas e atividades relativas à anotação, redação, digitação e organização de documentos e arquivos diversos, procedendo de acordo com normas específicas para assegurar e facilitar o fluxo de trabalhos da Superintendência Legislativa, das Comissões Permanentes, Especiais e Temporárias, lideranças de partido, blocos partidários, Mesa Diretora e demais unidades organizacionais da ALE-RR ou do interesse desta; executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional. REQUISITO PARA O PROVIMENTO: Certificado devidamente registrado de conclusão do ensino médio.
 
@@ -845,11 +729,7 @@ CARGO: DIGITADOR NÍVEL: ALE/NM CLASSE: A PADRÃO: 1 DESCRIÇÃO SUMÁRIA DAS AT
 
 CARGO: PROGRAMADOR NÍVEL: ALE/NM CLASSE: A PADRÃO: 1 DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Projetar, sob supervisão e orientação, os procedimentos para desenvolvimento de programas e aplicações; preparar e desenvolver todas as rotinas para codificação e execução dos programas; preparar e organizar, sob orientação, os programas e analisar sua “performance”; instalar e configurar os programas nos equipamentos; preparar documentação e material de treinamento para os usuários; treinar usuários e prestar assistência permanente; executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional. REQUISITO PARA O PROVIMENTO: Certificado devidamente registrado de conclusão do ensino médio profissionalizante na respectiva área ou médio completo acrescido de certificado devidamente reconhecido de conclusão de curso técnico em Programação.
 
-Palácio Senador hélio Campos Praça do Centro Clvico s/n° CEP: 69.301-380 -Boa vista-luz - — Brasil E-maiI.:gahinele gabgov.rr.gov,br Fone/Fax: (95)21217930/21217932
-
 Assembléia Leo!slativo do Estado de Roraima Protocolo em 29 i3i.2D,ti 1? hs. Oh mm #?Mno 6%rnJ
-
-GOVERNO DE RORAIMA “Amazónia: Patrimônio dos Brasileiros”
 
 CARGO: REPÓRTER CINEMATOGRÁFICO NÍVEL: ALEINM CLASSE: A PADRÃO: 1 DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Realizar atividades de operador de câmera, gravações em vídeos para diferentes gêneros, tais como: jornalismo, ficção, videoclipes e documentários em ambientes de estúdio ou em externas, utilizando câmeras de diferentes formatos, no âmbito da ALE-RR ou do interesse desta; executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional. REQUISITO PARA O PROVIMENTO: Certificado devidamente registrado de conclusão do ensino médio profissionalizante na respectiva área ou de conclusão do ensino médio acrescido de certificado devidamente reconhecido de conclusão de curso de Repórter Cinematográfico e comprovação de registro no órgão fiscalizador do exercício profissional.
 
@@ -861,13 +741,7 @@ CARGO: TAQUIGRAFO NÍVEL: ALELNM CLASSE: A PADRÃO: 1 DESCRIÇÃO SUMARIA DAS AT
 
 CARGO: TÉCNICO EM CONTABILIDADE NÍVEL: ALE/NM CLASSE: A PADRÃO: 1 DESCRIÇÃO SUMÁRLA DAS ATIVIDADES: Executar, sob supervisão, tarefas relativas à
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n’ CEP: 69.301-380 -Boa vista-RR - — Brasil E-mail.:gabinete gabgov.rr.gov.br Fonc/Fa’c: (95)21217930/21217932
-
-[embléa Legislativo do Estado de Roraima Protocdo em29\_(jjig)üÇ
-
-GOVERNO DE RORAIMA “Amazónia: Patrimônio dos Brasileiros”
-
-contabilidade, para apurar os elementos necessários ao controle e à apresentação da situação patrimonial, orçamentária, financeira e contábil; executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional. REQUISITO PARA O PROVIMENTO: Certificado devidamente registrado de conclusão do ensino médio profissionalizante na respectiva área ou de conclusão do ensino médio acrescido de certificado devjdamente reconhecido de conclusão de curso técnico em Contabilidade e comprovação de registro no órgão fiscalizador do exercício profissional.
+[embléa Legislativo do Estado de Roraima Protocdo em29\_(jjig)üÇ contabilidade, para apurar os elementos necessários ao controle e à apresentação da situação patrimonial, orçamentária, financeira e contábil; executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional. REQUISITO PARA O PROVIMENTO: Certificado devidamente registrado de conclusão do ensino médio profissionalizante na respectiva área ou de conclusão do ensino médio acrescido de certificado devjdamente reconhecido de conclusão de curso técnico em Contabilidade e comprovação de registro no órgão fiscalizador do exercício profissional.
 
 CARGO: TÉCNICO EM EDIFICAÇÕES NÍVEL: ALEINM CLASSE: A PADRÃO: 1 DESCRIÇÃO SUMARIA DAS ATIVIDADES: Realizar levantamentos topográficos e planialtimétricos; desenvolver e legalizar projetos de edificações sob supervisão de um Engenheiro Civil; planejar a execução de projetos; orçar suprimentos e supervisionar a execução de obras e serviços; treinar mão de obra e realizar o controle tecnológico de materiais e do solo; executar outras atividades de natureza conelata e mesmo grau de complexidade, no âmbito da ALE-RR ou do interesse desta. REQUISITO PARA O PROVIMENTO: Certificado devidamente registrado de conclusão do ensino médio e certificado devidamente reconhecido de conclusão de curso técnico em Edificações e comprovação do registro no órgão fiscalizador do exercício profissional.
 
@@ -885,8 +759,6 @@ o Assembléia 1 egislativ do Estado de Roraima k Protocolo em,?\_Ij jIYo 04 mm
 
 ?&b&;vs £gÃDhQ\_
 
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
-
 circuitos elétricos e redes elétricas; fazer iiistalações elétricas de linhas aéreas e subterrâneas; reparar e instalar disjuntores e “relays”; consertar circuitos de exaustores, resistências, magnetos, painéis e microfones; executar reparos na instalação de redes telefônicas e mesas de ligação, instalar e reparar as linhas de alimentação; executar serviços de instalação, ampliação e manutenção de equipamentos, máquinas, e aparelhos elétricos; executar tecnicamente os projetos de equipamentos elétricos da instituição; colaborar na assistência técnica de equipamentos elétricos da entidade; registrar o desempenho dos equipamentos e instalações elétricas; avaLiar a eficiência da utilização dos equipamentos elétricos; registrar, em fichas próprias, os serviços de reparos executados; executar reparos em equipamentos hidráulicos e serviços de reparos em pintura e carpintaria; executar outras atividades conelatas no âmbito da ALE-RR ou do interesse desta. REQUISITO PARA O PROVIMENTO: Certificado. devidamente registrado de conclusão do ensino médio e certificado devidamente registrado de conclusão de curso técnico em Eletrotécnica.
 
 CARGO: TÉCNICO EM SEGURANÇA DO TRABALHO NÍVEL: ALEfNII CLASSE: A PADRÃO: 1 DESCRIÇÃO SUMARIA DAS ATIVIDADES: Orientar e coordenar os procedimentos de segurança do trabalho. investigando riscos e causas de acidentes; anaLisar esquemas de prevenção para garantir a integridade do pessoal e dos bens da ALE-RR; exercer outras atividades correlatas do interesse desta. REQUISITO PARA O PROVIMENTO: Certificado devidamente registrado de conclusão do ensino médio profissionalizante em Segurança do Trabalho ou de conclusão do ensino médio acrescido de certificado de curso técnico em Segurança do Trabalho e comprovação de registro no órgüo fiscalizador do exercício profissional.
@@ -897,11 +769,7 @@ ANEXO IX - DESCRIÇÃO DOS CARGOS DE NíVEL FUNDAMENTAL DO QUADRO DE PESSOAL EFE
 
 CARGO: AUXILIAR DE SERVIÇOS GERAIS NÍVEL: ALEINF CLASSE: A PADRÃO: 1 DESCRIÇÃO SUMARIA DAS ATIVIDADES: Executar. sob supervisão e orientação, atividades de natureza administrativa e operacional, envolvendo controle, recebimento e entrega de materiais e documentos, serviços de reprografia, encadernação, arquivo, armazenamento de materiais, operação com produtos de higiene e limpeza, serviço de limpeza de instalações em geral, poda e capina de grama, plantas e árvores em geral, manejar e dirigir ascensores e portões automáticos no âmbito da ALE-RR.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico 5/a0 CEP: 69.301-380 -Boa Vista-RR - — Brasil E-mail.:gahinete gabgovsr.gov.br Fnne/Fax: (95) 21217930 / 21217932
-
 do Estado de ForaIm8 Protoooio em
-
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
 
 REQUISITO PARA O PROVIMENTO: Certificado de conclusão do ensino fundamental.
 
@@ -917,14 +785,10 @@ Palácio 5enador Hélio Campos Praça do Centro Cívico s/n° CEP: 69.301-380 -B
 
 ‘ Assembia çrjativo do Estado ç Roraima Protocolo era2jjJ2JQ&&
 
-GOVERNO DE RORAIMA “Amazônia: Património dos Brasileiros”
-
 REQUISITO PARA O PROVIMENTO: Certificado de conclusão do ensino fundamental e Carteira Nacional de Habilitação, categoria AD.
 
 CARGO: OPERADOR DE AUDIO NÍVEL: ALEJNF CLASSE: A PADRÃO: 1 DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Executar ações relativas â operação de equipamentos de áudio e sistemas para recepção e transmissão em geral, verificando egualização e modulação de níveis de som, no âmbito da ALE-RR ou do interesse desta. REQUISITO PARA Õ PROVIMENTO: Certificado de conclusão do ensino ftmdamental.
 
 CARGO; TELEFONISTA NíVEL: ALE/NF — CLASSE: A PADRÃO: 1 DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Atender a chamados telefônicos internos e externos, operando equipamentos de telefonia; efetuar ligações telefônicas; preencher formulários de controle de ligações telefônicas; receber e transmitir mensagens telefônicas; executar outras tarefas corelatas no âmbito da ALE-RR ou do interesse desta. REQUISITO PARA O PROVIMENTO: Certificado de conclusão do ensino ffindamental.
-
-Palácio Senador hélio Campos Praça do Centro Cívico s/n° CLI’: 69.301-380 -boa Vista-kR - — brasil E-mail:gabinete gabgov.rr.gov.br Fone/Fax: (95) 21217930) 21217932
 
 Assembléia Legislativo do Estado de Roraima Protocolo em2g\_IjL/2O mm ;( 1t2jJ’.nA L inhOa S’s’

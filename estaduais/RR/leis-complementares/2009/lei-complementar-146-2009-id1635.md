@@ -43,8 +43,6 @@ redação: "Art. 15. O ingresso na Carreira dar-se-á no cargo efetivo de Procur
 
 **Art. 4°** O art. 31, caput, redação:
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil
-
 "Art. 31. A remuneração dos Procuradores do Estado será feita por meio de subsídio e corresponderá à categoria em que o Procurador do Estado ocupar na carreira." (NR)
 
 **Art. 5°** Fica acrescentado à Lei Complementar estadual n°. 71/2003 o artigo 31-A com a seguinte redação: "Art. 31-A O valor do subsídio mensal do Procurador de Estado Substituto, a partir 1° de abril de 2009, será de R$ 10.250,00 (dez mil duzentos e cinquenta reais) e 11.000,00 (onze mil reais) a partir de 1° de outubro de 2009. (AC)
@@ -72,5 +70,3 @@ Procurador do Estado Substituto
 Palácio Senador Hélio Campos/RR, 30 de junho de 2009.
 
 JOSÉ DE NCHIE A JUIOR Governad r do Estad de Roraima
-
-Praça do Centro Cívico sin°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil

@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/11094"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/11094/11094_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.224, de 21 de setembro de 2010
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos lins, que ds..
-
-LEI foi publicada no DOE, nesta Data 2i 102 120k Viza lucia Já -.. Gerência Executiva de Registro do Atos e Legislação da Casa Civil do Governade
-
-LEIN° 9.224 , DE 2. DE SETEMBRO DE 2010
+LEI Nº 9.224, DE 21 DE SETEMBRO DE 2010.
 
 AUTORIA:DEPUTADO RODRIGO SOARES
 

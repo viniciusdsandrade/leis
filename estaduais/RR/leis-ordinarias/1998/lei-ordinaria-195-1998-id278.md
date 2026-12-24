@@ -31,8 +31,6 @@ Parágrafo Único - Em caso de inadimplemento, a União fica autorizada a sacar 
 
 / V
 
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
-
 **Art. 4o** - O Poder Executivo, durante o prazo do Acordo de Parcelamento, consignará nos Orçamentos Anual e Plurianual dotações suficientes ao atendimento das prestações mensais.
 
 **Art. 5o** - Esta Lei entra em vigor na data de sua publicação.
@@ -42,5 +40,3 @@ Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
 Palácio Senador HélioCampos - RR, 23 de Março ^e 1998.
 
 NEUDCyUBEIRQ^CAMPOS Governador do Estado de Roraima
-
-Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970

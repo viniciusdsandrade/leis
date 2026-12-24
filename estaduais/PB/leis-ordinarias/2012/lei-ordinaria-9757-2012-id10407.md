@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins, que esta
+LEI Nº 9.757, DE 08 DE JUNHO DE 2012.
 
-LEI foi publicada no 00', Nes'. 9ata9/]L~ . ,1 o /({ =",.(L.:~J0,Ç10 -::ci: Gem"cid ~:~,;:;, "-,\':':
-
-LEI N° 9.757 , DE 08 DE JUNHO DE 2012 AUTORIA: DEPUTADO ARNALDO MONTEIRO
+AUTORIA: DEPUTADO ARNALDO MONTEIRO
 
 Estabelece prioridades na tramitação dos processos administrativos e dá outras providências.
 

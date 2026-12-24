@@ -39,8 +39,6 @@ Palácio Antônio Martins, 03 de agosto de 2000.
 
 CEP: 69.3DI-3BD BOA VISTA RORAIMA BRASIL
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 269 DE 03 DE AGOSTO DE 2000
 
 "Dispõe sobre a denominação de Bem Público e dá outras providências.1'

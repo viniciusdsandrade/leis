@@ -33,8 +33,6 @@ Art 3® A Gratificação de Interiorização, prevista na alínea "c" do inciso 
 
 **§ 1°** 15% (quinze por cento) do valor referente ao soldo do poJto ou da graduação, conforme o caso, para os policiais militares que estej^^ seryindo em Unidades localizadas a até 100 (cem) quilômetros do município de Boi
 
-Praça do Centro Cívico s/n® • CEP; 69.301-380 • Boa Vista-RR - Brasil PABX; 0\*\*(95) 623-1410 • Fax: 0^(95) 623-2344/623-9945
-
 **§ 2°** 25% (vinte e cinco por cento) do valor referente ao soldo do posto ou da graduação, conforme o caso, para os policiais militares que estejam servindo em Unidades localizadas a distâncias superiores a 100 (cem) quilômetros e inferiores ou iguais a 250 (duzentos e cinqüenta) quilômetros do município de Boa Vista;
 
 **§ 3°** 35% (trinta e cinco por cento) do valor referente ao soldo do posto ou da graduação, conforme o caso, para os policiais militares que estejam servindo em Unidades localizadas a distâncias superiores a 250 (duzentos e cinqüenta) quilômetros do município de Boa Vista;
@@ -50,5 +48,3 @@ Art. T Revogam-se as disposições em contrário.
 Palácio Senador Hélio Campos /RR, 09 de março de 2006.
 
 OTTOMAR DE SOUSi PINTO Governador do Estado Roraima
-
-Praça do Centro Cívk» s/n° • CEP; 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0"(95) 623-2344/623-9945

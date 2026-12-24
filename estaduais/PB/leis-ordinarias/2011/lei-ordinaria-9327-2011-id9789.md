@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cenifico,.para os devidos fins, que esla
+LEI Nº 9.327, DE 11 DE JANEIRO DE 2011.
 
-LEI fOI publicada no DO'" , '\_."
-
-~o;;~~, ~' Governador ·.'-
-
-LEI N° 9.327 ,DE 11 DE JANEIRO DE 2011 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Dispile sobre a revisão do Plano Plurianual 2008 - 2011 e dá outras providências.
 

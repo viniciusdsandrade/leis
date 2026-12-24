@@ -41,8 +41,6 @@ L.]
 
 **Parágrafo único.** Para atendimento ao disposto no caput deste artigo, as empresas deverão disponibilizar atendentes qualificados em Libras, além de canal de atendimento exclusivo para pessoas surdas." (NR
 
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/
-
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mil Roraima
 
 **Art. 2°** Esta Lei entra em vigor após 180 dias de sua publicação.
@@ -50,5 +48,3 @@ A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mil Roraima
 Palácio Antônio Augusto Martins, 24 de abril de 2025.
 
 Lual SOLDADO SAMPAIO Leia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

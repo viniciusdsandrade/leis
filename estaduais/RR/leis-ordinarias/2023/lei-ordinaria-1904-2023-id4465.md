@@ -39,12 +39,4 @@ sei! Documento assinado eletronicamente por Antonio
 
 Denarium, Governador do Estado de Roraima, em 22/12/2023, às assinatura eletrónica 08:10, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11204572 SEI 22101.004569/2023.43/ pg. 1
-
-endereço https://sei.rr.gov.br/autenticar informando o código verificador 11145873 e o código CRC C24BF3DB.
-
-22101.004569/2023.43 11204572v3
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11204572 SEI 22101.004569/2023.43 / pg. 2
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o

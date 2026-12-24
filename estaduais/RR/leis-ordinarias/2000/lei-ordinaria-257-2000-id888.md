@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 Assembléia Legislativo do Estado de Roraima Protocolado em 06 I 06 100 Aa ib hs. 3ó" min.
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS\*
-
 LEIN0 257 de 14 de abril de 2000.
 
 "Autoriza o Poder Executivo Estadual criar Programa Habitacional aos Servidores Públicos Civis e Militares do Estado de Roraima."

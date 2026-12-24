@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 C PA
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 1•362 DE 17 DE DEZEMBRO DE 2019.
 
 Institui o selo Empresa Sustentável no âmbito do Estado de Roraima e dá outras providências.
@@ -59,8 +57,6 @@ IX - a educação ambiental aos colaboradores da empresa.
 
 GOVERNO DE RORAIMA
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 **Art. 5°** VETADO.
 
 **Art. 6°** O órgão estadual competente encarregado da concessão do Selo e os critérios para tal concessão serão determinados em regulamento.
@@ -76,7 +72,5 @@ ANTONIO DENARIUM
 Governador do Estado de Roraima
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 Fone/Fax: (95) 21217930 / 21217932

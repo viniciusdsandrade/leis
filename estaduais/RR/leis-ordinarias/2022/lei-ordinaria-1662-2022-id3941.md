@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.662, DE 1º DE ABRIL DE 2022.
 
 Altera o Quadro 2 do Anexo | e o Quadro 2 do Anexo II da Lei nº 892, de 25 de janeiro de 2013, que dispõe sobre o Plano de Cargos, Carreiras e Remunerações dos Servidores da Educação Básica do Estado de Roraima, e dá outras providências.
@@ -168,9 +164,5 @@ sei! Documento assinado eletronicamente por Antonio
 Denarium, Governador do Estado de Roraima, em 01/04/2022, às assinatura eletronica
 
 22:59, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
-
-: A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 4559238 e o código CRC B81D193C.
-
-00012.000134/2022.13 4565008v4
 
 em nome aonded gang 19

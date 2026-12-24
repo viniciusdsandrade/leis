@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GABINETE DO GOVERNADOR
-
 LEIN0 184 de 29 de dezembro de 1997.
 
 "Permite o acesso de religiosos aos Hospitais Públicos quando em visita a pacientes em tratamento e dá outras providências."

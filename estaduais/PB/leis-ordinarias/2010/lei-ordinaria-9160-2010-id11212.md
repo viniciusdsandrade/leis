@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certitico, para os devidos fins, - esta \_El foi publicada no DOE, nesta Data 1110E 20110
-
-Gerência Executiva de Registre de Atos r 1 egistação da Casa Civil do Governado
-
-LEI N° 9.160 , DE 10 DE JUNHO DE 2010
+LEI Nº 9.160, DE 10 DE JUNHO DE 2010.
 
 AUTORIA: DEPUTADO RODRIGO SOARES
 

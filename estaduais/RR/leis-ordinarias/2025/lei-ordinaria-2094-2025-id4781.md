@@ -50,5 +50,3 @@ Palácio Antânio Augusto Martins, 27 de dezembro de 2024
 FRANCISCO DOS l Assinado deforma SANTOS digital por FRANCISCO SAMPAI0:68371 76420 DOS SANTOS
 
 Del:atado Estadual SOilyyBIWÕSg:il$Wl&lO Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 -- Centro -- CEP 69301-380 -- Boa Vista -- Roraima -- Brasil. Pane (95) 4009-5500/5501 ALE-RR na internet: https://al.rr.IQg.br/

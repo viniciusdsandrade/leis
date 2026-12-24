@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOs, Nesta Data,. 08110 '8o!! xica Gerencla Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEIN° 9.447 ,DE 07 DE OUTUBRO DE 2011
+LEI Nº 9.447, DE 07 DE OUTUBRO DE 2011.
 
 AUTORIA: DEPUTADO GENIVAL MATIAS
 

@@ -36,5 +36,3 @@ Palácio Antônio Augusto Martins, 0.5 de agosto de 2025.
 Sedat SOLDADO SAMPAIO
 
 Presidente da Assembreia Legislativa do Estado de Roraima
-
-Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

@@ -81,8 +81,6 @@ Assemblái3 1 eqislati”a do Estadü Pcrama protocoir,emLÇ1Jd—J i 1 RL hs. D
 
 Á
 
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
-
 ## ANEXO II
 
 13 GOVERNADORIA 4
@@ -96,8 +94,6 @@ FONTE: 150- RECURSOS PRÓPRIOS DA ENTIDADE
 CÓDIGO ESPECIFICAÇÃO VALOR (R$ 1,00)
 
 1900.00.00 Outras Receitas Correntes 146.900,00 1990.00.00 Receitas Diversas 146.900,00 1990.02.00 Receita de Ônus de Sucumbência - Recursos Destinados ao FUNDEPRO 146.900,00 Total 146.900,00
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° CEP: 69.301-380 -Boa Vista-kR - — Brasil E-mail.:gabinete gabgov.rr.gov.br Pone/Fax: (95) 21217930 / 21217932
 
 Assembléia Legislativo do Estado de Roraima Protocolo em 14s Ihs. cj..min
 

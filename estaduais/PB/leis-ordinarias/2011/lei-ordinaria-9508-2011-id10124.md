@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-l,;ertiloco, pare os devidos fins, que e"a
+LEI Nº 9.508, DE 14 DE NOVEMBRO DE 2011.
 
-LEI foi publicada no DOc .. , Ne.t. Dat.. {51 l il. ..lRPJL ( ,,- I.' ~ '....-" X·r/CALa (O 'J-'L-..... \_ Gertncla Executiva de Registro de Atos e legiII8çAo da Casa Civil do Governador
-
-ESTADO DA PARAisA
-
-LEI N° 9.508 , DE 14 DE NOVEMBRO DE 2011 AUTORIA: DEPUTADO ANÍSIO MAIA
+AUTORIA: DEPUTADO ANÍSIO MAIA
 
 Institui o Programa Merenda Cidadã, que promove a educação alimentar nas escolas e prioriza a aquisição de alimentos da agricultura familiar e de pescados para a merenda escolar da rede oficial do Estado da Paraíba.
 

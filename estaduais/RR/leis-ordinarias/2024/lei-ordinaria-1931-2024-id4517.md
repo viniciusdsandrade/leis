@@ -85,8 +85,4 @@ Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de
 
 A autenticidade do documento pode ser conferida no
 
-endereço 5FOA6 ga)í:brZa111iÊ!!!!çar infomaando o código verificador 1179936] e o código
-
-13101.0000301/2024.78 11875312v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao:documento.imprimir.web&acao.origem=arvore.visualizar&iddocumento=1311 9663&infra sistem. 2/2
+endereço 5FOA6 ga)í:brZa111iÊ!!!!çar infomaando o código verificador 1179936] e o código https://sei.rr.gov.br/sei/controlador.php?acao:documento.imprimir.web&acao.origem=arvore.visualizar&iddocumento=1311 9663&infra sistem. 2/2

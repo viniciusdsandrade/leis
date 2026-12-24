@@ -51,13 +51,9 @@ Governadora do Estado de Roraima
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail.:gabinete@gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 ESTADO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ANEXO ÚNICO
 
@@ -83,7 +79,5 @@ FONTE: 303 - COTA-PARTE DO IMPOSTO SOBRE PRODUTOS INDUSTRIALIZADOS - EXERCÍCIOS
 TOTAL 199.859,92 199.859,92
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 -mail.:gabinete @gabgov.rr.gov.b onc/Fax: (95) 2121 7930 / 2121793

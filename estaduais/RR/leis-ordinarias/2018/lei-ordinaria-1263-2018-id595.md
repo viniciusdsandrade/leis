@@ -317,8 +317,6 @@ REFERÊNCIA R$ 1,00 PADRÃO A B C D 1 4.538,71 4.820,11 5.118,96 5.436,33 2 5.97
 
 Fone/Fax: (95) 21217930 / 21217932 12
 
-"Amazônia: Patrimõnio dos Brasileiros"
-
 ANEXO III REQUISITOS DE INVESTIDURA E ATRIBUIÇÕES DOS CARGOS DO QUADRO GERAL DE PESSOAL
 
 TABELA I CARGOS DE NÍVEL MÉDIO ADMINISTRATIVO
@@ -340,8 +338,6 @@ TABELA III CARGOS DE NÍVEL SUPERIOR ADMINISTRATIVO
 CARGO ADMINISTRADOR CÓDIGO/PADRÃO 1A REQUISITOS PARA INGRESSO ESCOLARIDADE Nível Superior Completo CURSO ESPECÍFICO Administraçãoe registro no respectivo conselho profissional, se houver. ATRIBUIÇÕES GENÉRICAS Interpretar, selecionar e aplicar os instrumentos do processo de constituição, estruturação e extinção organizacional, bem como planejar, organizar, controlar e aplicar metodologias que facilitem a programação e a operacionalização das atividades de pessoal, material, orçamento, organização, sistemas, métodos, análise econômico-financeira e outras atividades compatíveis com o cargo, a formação, a legislação profissional e o regimento interno do IPER.
 
 CARGO ANALISTA EM COMUNICAÇÃO CÓDIGO/PADRÃO lA SOCIAL REQUISITOS PARA INGRESSO ESCOLARIDADE Nível Superior Completo CURSO ESPECÍFICO Comunicação Social ou Jornalismo ATRIBUIÇÕES GENÉRICAS Executar atividades correspondentes à divulgação das ações institucionais, relativas às políticas e diretrizes corporativas e as atividades das áreas acadêmica, artística, plástica, científica e literária, propiciando a integração do IPER com a sociedade e outras atividades compatíveis com o cargo, a formação, a legislação profissional e o regimento interno do IPER.
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Bo Vista-RR — Brasil E-mail.:gabinete @gabgov.rr.gov. r Fone/Fax: (95)21217930 / 21217 32 14
 
 CARGO ANALISTA DE SISTEMAS CÓDIGO/PADRÃO lA REQUISITOS PARA INGRESSO ESCOLARIDADE Nível Superior Completo CURSO ESPECÍFICO Ciências da Computação ou Análise de Sistemas ATRIBUIÇÕES GENÉRICAS Criar, planejar, executar e acompanhar os projetos de sistemas que envolvam o processamento de dados ou a utilização de recursos de informática e automação, configuração de servidores web, e-mail, banco de dados, firewall, rede de computadores, redes de comunicaço de dados (Frame Relay) e sistema operacional AIX, desenvolver aplicações em ZIM/ZIMWEB manter o parque de computadores e impressoras em funcionamento, além de elaborar orçamentos específicos e outras atividades compatíveis com o cargo, a formação, a legislação profissional e o regimento interno do IPER.
 
@@ -376,8 +372,6 @@ E-mail.:gabinete agabgov.mgov.br Fone/Fax: (95) 21217930 / 21217932 17
 TABELA VI CARGOS DE MÉDICO-PERITO PREVIDENCIÁRIO
 
 CARGO MÉDICO-PERITO PREVIDENCIÁRIO CÓDIGO/PADRÃO lA REQUISITOS PARA INGRESSO ESCOLARIDADE Nível Superior Completo CURSO ESPECÍFICO Medicinacom especialização em perícia médica e registro no respectivo conselho profissional, se houver. ATRIBUIÇÕES GENÉRICAS Desenvolver as atribuições do cargo de acordo com a form ção profissional; revisar e executar trabalhos relacionados com a defesa e proteção da saúde dos servidores estaduais e dependentes; realizar perícias médicas administrativas e previdenciária ; presidir e fazer parte de juntas médicas; examinar os beneficiários do regime para efeitos de licença, fornecendo pareceres técnicos; examinar e emitir laudos para fins previdenciários e assistenciais e outras atividades compatíveis com o cargo, a formação, a legislação profissiona\_ e o regimento interno do IPER.
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Bo. Vista-RR — Brasil
 
 Fone/Fax: (95) 21217930 / 21217932 18
 

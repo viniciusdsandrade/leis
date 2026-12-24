@@ -39,8 +39,6 @@ III — determinar qual o modelo do selo que será desenvolvido.
 
 **Parágrafo único.** O Selo apenas será conferido às pessoas físicas ou jurídicas que expressamente o requererem junto ao Órgão competente do Poder Executivo e desde que atendidos os critérios a serem estabelecidos para sua habilitação.
 
-Praça do Centro Cívico s/re' - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete @sabgov.mgov.br
-
 **Art. 5°** O prazo de validade do Selo será de 1 (um) ano, podendo ser renovado, anualmente, a critério do órgão competente pela sua concessão.
 
 **Art. 6°** As empresas que forem agraciadas com o Selo Amigo da Água poderão, dentro do prazo do art. 5", fazer uso publicitário do mesmo e da chancela oficial nas veiculações publicitárias que promova e/ou em seus produtos, sob a forma de selo impresso.
@@ -54,5 +52,3 @@ Praça do Centro Cívico s/re' - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail
 Palácio Senador Hélio Campos, 17 de janeiro de 2018.
 
 alf -SUELY CAM OS Governadora do Estad de Roraima
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete (r7.gabgov.rr.gov.br

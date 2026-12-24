@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 •Estado de Roraima
 
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.004, DE 2 DE JULHO DE 2024.
 
 Estabelece prioridade no atendimento de pessoas que realizam o tratamento de quimioterapia, radioterapia, hemodiálise ou utilizar bolsa le colostomia e dá providências correlata
@@ -47,15 +45,7 @@ Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de
 
 Roraima, em 02/07/2024, às 22:08, conforme Art. 5º, XIII, "b", do Decreto N° 27.971- assinatura eletrônica E/2019.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento:=14875141&infra\_sistem... 1/2
-
 DanE ·HD
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 13272759 e o código CRC AA72FF01.
-
-13101.0001494/2024.84 13496871v3
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14875141&infra\_sistem... 2/2
 
 Roraima Assembleia Legislativa
 
@@ -84,5 +74,3 @@ Palácio Antônio Augusto Martins, 15 de outubro de 2024.
 Deputado Estado SOLDADO SAMPAIO
 
 Presidente da Assembkola Legislativa do Estado de Roraima
-
-Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

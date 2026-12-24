@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 849 DE 4 DE MAIO DE 2012.
 
 "Corrige em 5% (cinco por cento) os valores constantes dos anexos I a VII da Lei n° 153, 01 de outubro de 1996, e suas alterações, que dispõe sobre os vencimentos dos servidores do Ministério Público do Estado de Roraima."
@@ -59,10 +57,6 @@ MP/NM-1 ASSISTENTE ADMINISTRATIVO 50 2.657.90 132.895.00 MP/NM-1 OFICIAL DE DILI
 
 MP/NM-1 OPERADOR DE SOM 2 2.657.90 5.315.80 TOTAL 107 284.395.30
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR - Brasil
-
-'Amazônia: Patrimônio dos Brasileiros'
-
 LEI N°849 DE 4 DE MAIO DE 2012.
 
 ## Anexo
@@ -75,10 +69,6 @@ MP/NB-1 AUXILIAR DE MANUTENÇÃO 10 1.521.45 15.214.50 MP/NB-1 MOTORISTA 20 1.52
 
 fl> p
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 849 DE 4 DE MAIO DE 2012.
 
 ## Anexo IV
@@ -88,8 +78,6 @@ PROGRESSÃO FUNCIONAL NÍVEIS DEVENCIMENTO CÓDIGO CARGO I II III IV V VI VII VI
 MP/NS-1 Administrador, Analista Ambiental, Analista de Banco de 5.315,77 5.714,45 6.143,03 6.603,76 7.099,04 7.631,47 8.203,83 8.819,12 9.480,55 10.191,59 10.955,96 11.777,66 12.660,98 13.610,55 14.631,34 Dados, Analista de Redes, Analista deSistemas, Analista em Saúde, Analista Jurídico, Arquiteto, Assistente Social, Biblioteconomista, Contador, Engenheiro Civil, Estatístico, Médico, Pedagogo, Psicólogo. MP/NM-1 Assistente Administrativo, Oficial de Diligência, Oficial de 2.657,90 2.857,24 3.071,53 3.301,89 3.549,53 3.815,74 4.101,92 4.409,56 4.740,28 5.095,80 5.477,99 5.888,84 6.330,50 6.805,29 7.315,69 Promotoria, Técnico deInformática, Atendente (Telefonista/Recepcionista), Operador de Som. MP/NB-1 Auxiliar deManutenção, Motorista. 1.521,45 1.635,56 1.758,23 1.890,10 2.031,86 2.184,25 2.348,07 2.524,18 2.713,49 2.917.001 3.135,78 3.370,96 3.623,78 3.895,56 4.187,73
 
 MP/NB-2 Auxiliar deLimpeza e Copa. 1.063,16, 1.142,90 1.228,62 1.320,77 1.419,83 1.526,32 1.640,79 1.763,85 1.896,14 2.038,35 2.191,23 2.355,57 2.532,24 2.722,16 2.926,32
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil
 
 'Amazônia: Patrimônio dos Brasileiros' LEIN° 849 DE 4 DE MAIO DE 2012.
 
@@ -107,10 +95,6 @@ MP/CCA-1 ,CHEFE DE DIVISÃO 7 5.847,36 40.931,52 MP/CCA-2 (CHEFE DE GABINETE DE 
 
 TOTAL 150 844.419,8»
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR - Brasil
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 849 DE 4 DE MAIO DE 2012.
 
 ## Anexo VI
@@ -126,5 +110,3 @@ MP/NS-1 5.315,77 MP/NM-1 2.657,90 MP/NB-1 1.521,45 MP/NB-2 1.063,16
 QUADRO DE FUNÇÕES DE CONFIANÇA DO MPE/RR
 
 CÓDIGO QUANT. VALOR SUB TOTAL MP.FC.I 5 4.600,02 23.000,10 MP.FC.II 5 3.066,67 15.333,35 MP.FC.III 15 1.533,35 23.000,25 TfYTAI 61.333,70
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR - Brasil

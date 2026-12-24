@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Assembleia Legislativa
-
 DECRETO LEGISLATIVO N. 064/2025
 
 Concede a Comenda Orgulho de Roraima às pessoas que indica, e dá outras providências.
@@ -75,8 +73,6 @@ XXIV - Adm. Keity Missu Rodrigues Eda;
 
 XXV - Adm.ª Kelly Sindeaux de Magalhães;
 
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.r.leg.br/
-
 ASSEMELEIA LEGISLATIVA DO ESTADO DE RORAIMA - Roraima Assembleia Legislativa
 
 XXVI - Adm. Leonardo José Macedo;
@@ -130,5 +126,3 @@ XLVII - Danilo de Lima Dedonno.
 Palácio Antônio Augusto Martins, 12 de agosto de 2025.
 
 Deputado Esta da I SOLDADO SAMPAIO ela Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

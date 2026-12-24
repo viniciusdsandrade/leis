@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 CO V\*
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 LEIN°541 DE 28 DE Abril DE 2006.
 
 "Dispõe sobre a tributação do ICMS g CO
@@ -40,8 +38,6 @@ IV- até R$ 1.000.000,00 (um milhão de reais), para as empresas com tempo de co
 Art 2o O disposto nesta Le/ não autoriza a restituição de importâncias já recolhidas, nem dispensa opagamento da dij^rença de alíquotas quando da entrada das mercadorias no Estado.
 
 v Palácio Senador Hélio Campos y \_• f \_\_ Praça do Centro Cívico s/n°• CEP: 69.301-380 • BoaVista-RR - Brasil
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 Art 3o Fica o Poder Executivo autorizado a expedir os atos necessários ao cumprimento desta Lei.
 

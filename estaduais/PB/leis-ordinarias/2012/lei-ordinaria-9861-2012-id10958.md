@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10958"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/10958/10958_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.861, de 13 de julho de 2012
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-CerlifiGo, para os devidos fins , ali e ,'. , ' 1 LE I fo i publicadn n (, l N~ ' til D ."!;,....,,1.J:..L ... 9 f ~Q 1J... r -:G ...J.,C- .\_V»-!.Q...\_ . .--,J\r \_\_\_~4-~i: Gcrêi!c:la Executiva de Re9i!.,1ro \.: Legislação da Casa Civil do Governador
+LEI Nº 9.861, DE 13 DE JULHO DE 2012.
 
-'\* ESTADO DA PARAfBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI N° 9.861 DE la DE JULHO DE 2012 AUTORIA: DEPUTADO GENIVAL MATIAS
+AUTORIA: DEPUTADO GENIVAL MATIAS
 
 Dispõe sobre o prazo maxlmo de atendimento aos clientes nas serventias notariais e de registros públicos e dá outras providências.
 

@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 24/10/2025, 16:36 SEI/GRR - 19847561 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.272, DE 24 DE OUTUBRO DE 2025.
 
 Confere ao município de Caroebe o título de Capital Roraimense da Festa da Banana.
@@ -40,7 +36,3 @@ Governador do Estado de Roraima
 sei! 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 24/10/2025, às 09:01, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrônica
 
 : A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 19828934 e o código 2 CRC 368F3A15.
-
-13101.0002924/2025.66 19847561v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21731437&infra\_sistem... 1/1

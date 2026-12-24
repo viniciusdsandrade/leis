@@ -250,17 +250,34 @@ REDACAO = re.compile(r"(?:passam?\s+a\s+(?:vigorar|viger|vig[êe]r|ter)|(?:fica|
 FICA = re.compile(r"(?:ficam?|s[ãa]o|[ée])\s+(?:(?P<acrescenta>acrescentad|acrescid|inclu[íi]d|adicionad|inserid)|(?P<altera>alterad|modificad|introduzid|procedid|promovid))[oa]s?\b|(?:(?P<acrescenta2>acrescentam?|acrescem?|incluem?|inclua|acresça)|alteram?|modificam?)(?:m?-se)\b", re.I)
 
 
+# o OCR põe aspas no lugar do "º": 'Art. 1" O Conselho', '§ 2" Nos locais', 'a Lei n" 8.691'. A aspa que fecha uma citação vem antes de pontuação ou de "(NR)"
+VIGOR = re.compile(r"(?i)\best[ae] (?:lei|decreto|resolu[çc][ãa]o|portaria|emenda|ato)\b[^.;\n]{0,40}\bentrar?[áa]? em vigor")
+NUMERO_DO_ARTIGO = re.compile(r"(?i)([ \t>*_#]*|[^\n]*?[\"“]\s*)art(?:igo)?\b\s?\.?\s*(\d{1,3}|[úu]nico)")
+ORDINAL_DO_OCR = re.compile(r"(?i)(?:\bart(?:igo)?\.?|§|^[ \t>*_#]*ar.{0,3}?\.?)\s*\d{1,3}\s?[\"”](?=\**\s+[\w-])|\bn\s?[\"”](?=\s*\d)")
+
+
 def paragrafos(corpo):
-    """Os parágrafos do corpo fora de aspas. O texto novo da norma alterada vem entre aspas, e o que ele revoga não é esta norma que revoga."""
-    aberta = False
+    """Os parágrafos do corpo fora de aspas. O texto novo da norma alterada vem entre aspas, e o que ele revoga não é esta norma que revoga.
+
+    O OCR perde e inventa aspas. Por isso o artigo que continua a numeração desta norma, e não a do texto citado, é dela mesmo com a citação aberta."""
+    aberta, proprio, citado = False, 0, None
     for p in re.split(r"\n[ \t]*\n", re.sub(r"~~.*?~~", "", corpo, flags=re.S)):
+        a = NUMERO_DO_ARTIGO.match(p)
+        numero = (int(a[2]) if a[2].isdigit() else 1) if a else None
+        na_frente = bool(a) and not a[1].strip(" \t>*_#")
+        if aberta and na_frente and (proprio < numero <= proprio + 2 and (citado is None or numero != citado + 1) or numero > proprio and VIGOR.search(p[:160])):
+            aberta = False
         estava = aberta
-        abre, fecha, retas = p.count("“"), p.count("”"), p.count('"')
+        contadas = ORDINAL_DO_OCR.sub(" ", p)
+        abre, fecha, retas = contadas.count("“"), contadas.count("”"), contadas.count('"')
         aberta = abre > fecha or aberta and fecha <= abre if abre or fecha else aberta != bool(retas % 2)
+        if na_frente and not estava:
+            proprio, citado = max(proprio, numero), None
+        if aberta:  # o último artigo do texto citado: 'a seguinte redação: "Art. 5º ...'
+            dentro = re.findall(r"(?i)[\"“]\s*art(?:igo)?\b\s?\.?\s*(\d{1,3})", p)
+            citado = numero if estava and na_frente else int(dentro[-1]) if dentro else citado
         if not estava and not re.match(r"[ \t>*_#]*[\"“'‘]", p):
             yield p
-        elif estava and not aberta:
-            continue
 
 
 def do_corpo(corpo):

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Amazânia: património dos brasileiros"
-
 LEI N' 2.275,DE 24 DE OUTUBRO DE 2025
 
 Altera a Lei n' 1.912, de 28 de dezembro de 2023, que institui o regime jurídico da carreira de consultor legislativo do quadro de pessoal efetllvo do Poder Legislativa do estado de Roraima e dá auras providências.
@@ -72,9 +70,5 @@ ANEXOUNICO CARGOS E \alGAS DE NÍVEL SUPERIOR DO QUADRO DE PESSOAL EFETIVO DE (:
 CODIGO CARGO \HGASPROVIDAS \AGASNAOPROVl:DAS TOT:AL ALE/CL coNSUITORLEGisLATrvo 5 5 10
 
 Documentoassinadoeletronicamente por Antonio Denarium, Governador do listado de Roraima, em 24/10/2025, às 16:12, confonne Art. 5', Xlll, "b", do Decreto N' 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço !!111z$;#$e!:Kgex:bdalllÊ1111gz informando o código veriÊlcador 19837621Ze o código CRC D4667741.
-
-13101.0002959/2025.03 19857884v2
 
 https://sei.rr.gov.br/sei/controlador.php?acao=documento.imprimir. web&acao.origem=arvore.visualizar&iddocumento=21 742425&infrasistem . 2/2

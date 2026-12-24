@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-· ,\_\_ , para os devidos íir.s." ... ; .12 '::1 foi publicada no DOE , nesta Data O::r O::r S erência e ecutiva de Registro de Atos :: ~ NI.sla~o da Casa Civil de Governador
-
-ESTADO DA PARAíBA
-
-LEI N° 8.27 1 ,DE 06 DE JULHO DE 2007
+LEI Nº 8.271, DE 06 DE JULHO DE 2007.
 
 Denomina de Engenheiro Ernany Moura o Núcleo de Piscicultura do Estado da Paraíba, instalado no Município de Riachão, neste Estado, e dá outras providências.
 

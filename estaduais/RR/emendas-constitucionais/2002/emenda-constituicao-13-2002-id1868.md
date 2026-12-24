@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 EMENDA CONSTITUCIONAL N° 013 DE 12 DE DEZEMBRO DE 2002
 
 Altera dispositivos da Constituição do Estado de Roraima.
@@ -40,5 +38,3 @@ VI - autorizar, previamente, alienação e cessão a titulo oneroso ou não, de 
 **Art. 4o.** Adite-se art. 41 -A com a seguinte redação:
 
 **Art. 41-A.** As leis delegadas serão elaboradas pelo Governador do Estado, que deverá solicitar a delegação à Assembléia Legislativa. \_ § Io Não podem constituir objeto de delegação os atos de competência privativa da Assembléia Legislativa, amatéria reservada aLei Complementar e a legislação sobre: / - organização do Poder Judiciário, do Ministério Publico e áo Tribunal de Contas, a carreira e a garantia de seus membros, bem assim a carreira e a remuneração dosservidores de suas Secretarias; U instituir Planos Plurianuais, Diretrizes Orçamentarias e Orçamentos.
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX: (95) 621-4000 ^Telefax: (95) 623-1420 CEP: 69301-380 Boa Vista Roraima Brasil

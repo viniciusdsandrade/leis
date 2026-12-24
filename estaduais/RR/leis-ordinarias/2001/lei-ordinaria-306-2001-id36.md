@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA 'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEIN° 306 de 10 de DEZEMBRO de 2001.
 
 "Altera dispositivos da Lei n° 287, de 17 de maio de 2001, e dá outras providências".

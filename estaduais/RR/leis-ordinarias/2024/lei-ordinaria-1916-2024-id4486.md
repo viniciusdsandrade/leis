@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.916, de 18 de janeiro de 2024
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.916, DE 18 DE JANEIRO DE 2024.
 
 Dispõe sobre a devolução do valor da matrícula nos estabelecimentos de ensino superior, nas situações que especifica.
@@ -34,11 +32,3 @@ Palácio Senador Hélio Campos/RR, 18 de janeiro de 2024.
 (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 18/01/2024, às 12:14, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 11354582 e o código CRC 97644268.
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11444216 SEI 13101.0003824/2023.95 / pg. 1
-
-13101.0003824/2023.95 11444216v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11444216 SEI 13101.0003824/2023.95 / pg. 2

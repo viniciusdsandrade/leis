@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.542, DE 06 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DOE, ~, , 1.~i!::.1 \_\_\_~/.U> Nesta Data...... :~.tr 11"11 k;Y1 Q., •. (' W CÁ, v.CL.\_\_ Gerência Executiva de Registro de Atos e Legislaçio da Casa Civil do Governador
-
-ESTADO DA PARAiBA
-
-LEI N° 9.542 , DE 06 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO JOÃO HENRIQUE
+AUTORIA: DEPUTADO JOÃO HENRIQUE
 
 Dispõe que os responsáveis pelas farmácias e drogarias estabelecidas no Estado da Paralba deverão afixar placa, em local visível ao público, contendo nome e número de inscrição no Conselbo Regional de Farmácia - CRF do seu farmadutico responsável, bem como seu horário de trabalho.
 

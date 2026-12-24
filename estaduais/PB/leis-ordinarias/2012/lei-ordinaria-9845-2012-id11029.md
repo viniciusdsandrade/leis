@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devicos rins. que esta
-
-LEI foi publicada no DOB. Nesta Data, 08: 07 2012 (Soa lúcia sá Gerancia Exseta da Berne do Logisiação da Casa Civii en Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.845 , DE 06 DE JULHO DE 2012
+LEI Nº 9.845, DE 06 DE JULHO DE 2012.
 
 AUTORIA: DEPUTADA OLENKA MARANHÃO
 

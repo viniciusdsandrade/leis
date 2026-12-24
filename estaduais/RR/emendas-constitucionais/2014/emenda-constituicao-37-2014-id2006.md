@@ -46,5 +46,3 @@ Palácio Antônio Martins, 25 de novembro de 2014.
 Dep IROS Presidente em e islativa de Roraima \_iffew • NIM Dep /• •
 
 De
-
-PALÁCIO ANTONIO AUGUSTO MARTINS Praça do Centro Cívico, 202 - Centro - PABX: (95) 4009-5500 CEP: 69.301-380 • Boa Vista - Roraima - Brasil - Site: www.al.rr.gov.br

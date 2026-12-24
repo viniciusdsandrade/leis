@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, qu~ esta-r-
+LEI Nº 9.336, DE 31 DE JANEIRO DE 2011.
 
-LEI foi publicada no DOE,'
-
-LEI N° 9.336 ,DE 31 DE JANEIRO DE 2011 AUTORIA: DEPUTADO RUY CARNEIRO
+AUTORIA: DEPUTADO RUY CARNEIRO
 
 Institui a Política Estadual de Mudanças Clímáticas - PEMC
 

@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-certifico, para os devidos fins, que esta
+LEI Nº 9.462, DE 11 DE OUTUBRO DE 2011.
 
-LEI foi publicada no DOE, (; Ne.te oatar O I<-e . ..:l\_iL. LJS2..\_rJi..,1/' C/JiRC? M,~ cp., C>eL\_ Gerência Executiva de RegIstro de AIOS e Leglslaçlo da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.462 ,DE 11 DE OUTUBRO DE 2011 AUTORIA: DEPUTADA LEA TOSCANO
+AUTORIA: DEPUTADA LEA TOSCANO
 
 Denomina de Dinamérico Wanderley de Souza o Centro de Oncologia da Cidade de Patos, neste Estado.
 

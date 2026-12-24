@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros" ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA
 
-A Força do Povo
-
 LEI N° 659, DE 16 DE ABRIL DE 2008.
 
 Dispõe sobre a realização de consultas médicas e exames de saúde, na rede pública estadual, no prazo máximo de 07 (sete) dias úteis, quando o paciente tiver idade igual ou superior a 60 (sessenta) anos, e dá outras providências.
@@ -38,5 +36,3 @@ Art. 5oRevogam-se as disposições em contrário.
 Palácio Antônio Martins, 16 de abril de 2008.
 
 -Deputado MECIAS/DE JESUS Presidente
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX (95) 3621-4000 - Telefax: (95) 3623 -0033 / 3623 -9409 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - ALE-RR na internet www.al.rr.gov.br

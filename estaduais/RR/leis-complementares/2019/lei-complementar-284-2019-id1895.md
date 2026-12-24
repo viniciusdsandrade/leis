@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazõnia: Património dos Brasileiras
-
 LEI COMPLEMENTARN' Z \q DE \À DEDEZEMBRO DE 2019
 
 Dispõe sobre a criação de microrregião de interesse comum no distrito Santa Cecília, Município de Canta e limítrofe de Boa Vista, e dá outras providências.

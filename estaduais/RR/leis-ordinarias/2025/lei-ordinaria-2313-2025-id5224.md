@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEIN° 2313 ,DE 31 DE DEZEMBRO DE 2025.
 
 Altera artigos da Lei n° 323, de 31 de dezembro de 2001, acrescenta dispositivos e dá outras providências.

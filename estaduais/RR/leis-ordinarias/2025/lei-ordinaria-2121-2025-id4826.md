@@ -38,5 +38,3 @@ Palácio Senador Hélio Campos/RR, 27 de fevereiro de 2025. '«
 Documento assinadoeletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 27/02/2025, às 11:06, confom)e Art. 5', Xlll, ''b", do Decreto N' 27.971-E/2019
 
 A autenticidade do documento pode ser conferida no endereço1lU12$;#sc!:u:gaX:blilja131c1111car informando o código veriÊlcador l (i411518 e o código CRC095E17AB.
-
-13101.0000324/2025.63 16510262v2

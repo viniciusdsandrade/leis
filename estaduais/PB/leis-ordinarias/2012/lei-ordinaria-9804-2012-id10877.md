@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, quo esta
+LEI Nº 9.804, DE 14 DE JUNHO DE 2012.
 
-LEI foi publicada no DOE, ~,,-,-,~...L.@~ .-r r,...'\_r ~=I::«"--:F"~~-'- V1 !2-...\_\? 0\ Gor~n ta ExeCJ, : Uv.'l d~ nl:\.li~~((I ·., ·: ".1') 5 9 Lo{)isIO~i) dôl CasiJ Civil ÚO ü C"':.. . .10r,o r
-
-ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA Casa de Epitáclo Pessoa
-
-LEI N" 9.804, DE 14 DE JUNHO DE 2012 AUTORIA: DEPUTADO DOUTOR ANÍBAL
+AUTORIA: DEPUTADO DOUTOR ANÍBAL
 
 Dispõe sobre a veiculação de imagens de pessoas desaparecidas no final dos telejoroais locais do Estado da Paraíba.
 

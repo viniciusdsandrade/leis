@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 439 DE 08 DE DEZEMBRO DE 2020. Institui o Modelo de Gestão Integrada, meritocracia e produtividade de serviços de saúde no âmbito da Secretaria de Estado da Saúde de Roraima- SESAU e autoriza o Poder Executivo Estadual a terceirizar parcialmente os serviços de saúde, qualificar Entidades sem Fins Lucrativos como Organizações Sociais, no âmbito da saúde, mediante contrato de gestão e outorgar concessão de Unidade de Saúde Pública e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
@@ -39,7 +37,7 @@ Lei e o modelo de gestão de execução indireta será efetuado através das hip
 
 ##### SEÇÃO I DO PAGAMENTO DE FUNÇÕES, GRATIFICAÇÕES E PRODUTIVIDADE NOS SERVIÇOS DE SAÚDE
 
-**Art. 2°** Fica instituído o pagamento de funções, gratificações e produtividade de serviços de saúde para os servidores no âmbito da Secretaria de Estado da Saúde. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1193974&infra\_sistem... 1/13
+**Art. 2°** Fica instituído o pagamento de funções, gratificações e produtividade de serviços de saúde para os servidores no âmbito da Secretaria de Estado da Saúde.
 
 I - A Produtividade de Serviços na Saúde - PSS será remunerada em contrapartida à prestação de serviços de saúde, acompanhando-se a produtividade, o atingimento de metas, o desempenho e a eficácia dos serviços prestados, nos termos e condições fixados nesta Lei, regulamentada por ato específico do Poder Executivo, quanto aos critérios, nomenclatura, métrica, valor, período e detalhamento, atendendo a necessidade existente.
 
@@ -59,7 +57,7 @@ III - A Função Comissionada Técnica - FCT, será percebida como retribuição
 
 **Art. 6º** Os servidores que farão jus ao recebimento de produtividade previsto nesta Lei, não poderão receber cumulativamente valores pagos por carga horária e a referida produtividade, que em caso positivo deverá ser priorizado o cumprimento de carga horária antes da realização de serviços em regime de produtividade.
 
-**Art. 7º** Para efeito de limite de percepção mensal aos servidores da Secretaria de Estado da Saúde, incluindo os valores pagos à título de funções, gratificações, produtividade e demais verbas remuneratórias, será considerado o teto constitucional obrigatório, conforme preceitua o art. 20-D da Constituição Estadual de Roraima. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1193974&infra\_sistem.…. 2/13
+**Art. 7º** Para efeito de limite de percepção mensal aos servidores da Secretaria de Estado da Saúde, incluindo os valores pagos à título de funções, gratificações, produtividade e demais verbas remuneratórias, será considerado o teto constitucional obrigatório, conforme preceitua o art. 20-D da Constituição Estadual de Roraima.
 
 **Art. 8º** Para fins de percepção dos valores à título de funções, gratificações e produtividade instituídos por esta Lei, os servidores com exercício na Rede Pública Estadual de Saúde ficam assim classificados:
 
@@ -87,7 +85,7 @@ III - Grupo de Apoio II - os auxiliares de serviços gerais e demais categorias 
 
 **§ 3º** Farão jus à referida compensação de carga horária, somente servidores estatutários e/ou seletivados da Secretaria de Estado da Saúde.
 
-**§ 4º** As formas e condições para compensação de carga horária por pontos de que trata este artigo será fixado por ato do Poder Executivo ou em ato de delegação ao Secretário de Estado da Saúde. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1193974&infra\_sistem... 3/13
+**§ 4º** As formas e condições para compensação de carga horária por pontos de que trata este artigo será fixado por ato do Poder Executivo ou em ato de delegação ao Secretário de Estado da Saúde.
 
 CAPITULO II DO MODELO DE GESTÃO DE EXECUÇÃO INDIRETA DOS SERVIÇOS DE SAÚDE POR MEIO DE AGENTES EXTERNOS
 
@@ -117,7 +115,7 @@ II - Finalidade não-lucrativa, com a obrigatoriedade de investimento de seus ex
 
 III - Previsão expressa de a entidade ter, como órgãos de deliberação superior e de direção, um Conselho de Administração e uma Diretoria Executiva, definidos nos termos do Estatuto, assegurando àquela composição e atribuições normativas e de controles básicos previstos nesta Lei;
 
-IV - Obrigatoriedade de publicação anual de síntese do relatório do balanço no Diário Oficial do Estado; https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1193974&infra\_sistem... 4/13
+IV - Obrigatoriedade de publicação anual de síntese do relatório do balanço no Diário Oficial do Estado;
 
 V - No caso de Associação Civil, a aceitação de novos associados, na forma do estatuto;
 
@@ -147,7 +145,7 @@ I - Atendimento exclusivo aos usuários do Sistema Unico de Saúde -SUS;
 
 II - Especificação do programa de trabalho proposto pela Organização Social, estipulação das metas a serem atingidas e respectivos prazos de execução, bem como previsão expressa dos critérios objetivos de avaliação de desempenho a serem utilizados, mediante indicadores de qualidade e produtividade;
 
-III - A contratação de pessoal, em regime celetista deverá ser precedida de seleção pública, com critérios objetivos de escolha, garantindo o princípio da impessoalidade, ressalvados os casos de gestão, ou seja, chefias, coordenações, supervisões, assessoramentos e direções; https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1193974&infra\_sistem... 5/13
+III - A contratação de pessoal, em regime celetista deverá ser precedida de seleção pública, com critérios objetivos de escolha, garantindo o princípio da impessoalidade, ressalvados os casos de gestão, ou seja, chefias, coordenações, supervisões, assessoramentos e direções;
 
 IV - Obrigatoriedade de constar, como parte integrante do instrumento, a proposta de trabalho, o orçamento, o prazo do contrato e as fontes de receita para sua execução;
 
@@ -193,7 +191,7 @@ VI - Minuta do Contrato de Gestão.
 
 I - Especificação do programa de trabalho proposto;
 
-II - Especificação do orçamento e das fontes de receita; https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1193974&infra\_sistem….. 6/13
+II - Especificação do orçamento e das fontes de receita;
 
 III - Comprovação da regularidade jurídico-fiscal e da situação econômico-financeira da Entidade;
 
@@ -219,7 +217,7 @@ V - Estipulação da política de preços a ser praticada.
 
 **Art. 27.** O acompanhamento e a fiscalização da execução do Contrato de Gestão, sem prejuízo da ação institucional dos Órgãos de Controle Interno e Externo do Estado, serão efetuados pela Secretaria de Estado de Saúde e Conselho Estadual de Saúde, Órgãos Supervisores.
 
-**Art. 28.** Os resultados e metas alcançados com a execução dos Contratos de Gestão celebrados pela Secretaria de Estado da Saúde, serão analisados, periodicamente, por uma Comissão de Avaliação, nomeada pelo Secretário de Estado de Saúde. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1193974&infra\_sistem….. 7/13
+**Art. 28.** Os resultados e metas alcançados com a execução dos Contratos de Gestão celebrados pela Secretaria de Estado da Saúde, serão analisados, periodicamente, por uma Comissão de Avaliação, nomeada pelo Secretário de Estado de Saúde.
 
 **Art. 29.** A Organização Social deverá apresentar, ao final de cada exercício financeiro ou a qualquer tempo, quando solicitado pela Secretaria de Estado da Saúde, relatório de execução do Contrato de Gestão, apresentando comparativo específico das metas propostas e resultados alcançados, acompanhado dos respectivos demonstrativos financeiros, inclusive as certidões negativas de débitos do Instituto Nacional do Seguro Social-INSS e do Fundo de Garantia do Tempo de Serviço- FGTS, além de outras informações consideradas necessárias, e fazer publicar no Diário Oficial do Estado.
 
@@ -245,7 +243,7 @@ V - Estipulação da política de preços a ser praticada.
 
 **Art. 32.** Os dirigentes da Organização Social responderão, individual e solidariamente, pelos danos ou prejuízos causados em decorrência de sua ação ou omissão. SUB-SEÇÃO IV DO FOMENTO ÀS ATIVIDADES SOCIAIS
 
-**Art. 33.** As Entidades qualificadas como Organizações Sociais são declaradas como Entidades de Interesse Social e Utilidade Pública desde que comprovem a sua existência por mais de três anos (Decreto Federal n° 50.517, de 2 de maio de 1961 com alterações do Decreto Federal n° 60.931, de 4 https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1193974&infra\_sistem.….
+**Art. 33.** As Entidades qualificadas como Organizações Sociais são declaradas como Entidades de Interesse Social e Utilidade Pública desde que comprovem a sua existência por mais de três anos (Decreto Federal n° 50.517, de 2 de maio de 1961 com alterações do Decreto Federal n° 60.931, de 4
 
 de julho de 1967), para todos os efeitos legais, em especial os tributários, enquanto viger o Contrato de Gestão.
 
@@ -269,7 +267,7 @@ de julho de 1967), para todos os efeitos legais, em especial os tributários, en
 
 **Art. 38.** O ato de disposição do servidor público pressupõe o interesse do Poder Público e da Organização Social e a aquiescência do servidor, mantido seu vínculo com o Poder Público, nos termos da legislação em vigor, computando-se o tempo de serviço prestado para todos os efeitos legais, inclusive as promoções, progressões e aposentadorias, estarão vinculadas ao desconto previdenciário próprio dos servidores públicos do Estado.
 
-**§1°** Aos servidores colocados à disposição da Organização Social serão assegurados todos os direitos e vantagens decorrentes do respectivo cargo ou emprego, inclusive os reajustes gerais concedidos ao Poder Executivo. 9/13 https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1193974&infra\_sistem.….
+**§1°** Aos servidores colocados à disposição da Organização Social serão assegurados todos os direitos e vantagens decorrentes do respectivo cargo ou emprego, inclusive os reajustes gerais concedidos ao Poder Executivo. 9/13
 
 **§2°** Durante o período da disposição, o servidor público observará as normas internas da Organização Social, cujas diretrizes estarão consignadas no Contrato de Gestão.
 
@@ -321,7 +319,7 @@ II - Devolvido ao Órgão de Origem.
 
 **Art. 48.** Para remuneração do concessionário, serão consideradas as receitas provenientes da Dotação Orçamentária a nível de recurso Federal, Estadual, desde que especificamente seja destinada ao custeio e manutenção da referida Unidade de Saúde, tais como: Sistema Único de Saúde - SUS, Ações e Programas de Saúde por iniciativa do Estado, incluindo todas as dotações existentes no orçamento anual da Secretaria de Estado da Saúde, desde que não possuam destinações específicas para outro tipo de realização de despesa.
 
-**Art. 49.** Incumbe à Concessionária a execução do serviço concedido, cabendo-lhe responder por todos os prejuízos causados ao Estado, aos usuários ou a terceiros, sem que a fiscalização exercida pelo Orgão competente exclua ou atenue essa responsabilidade. 11/13 https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1193974&infra\_siste...
+**Art. 49.** Incumbe à Concessionária a execução do serviço concedido, cabendo-lhe responder por todos os prejuízos causados ao Estado, aos usuários ou a terceiros, sem que a fiscalização exercida pelo Orgão competente exclua ou atenue essa responsabilidade. 11/13
 
 **§ 1°** Sem prejuízo da responsabilidade a que se refere este artigo, a Concessionária poderá contratar com terceiros o desenvolvimento de atividades acessórias ou complementares ao serviço concedido, bem como a implementação de projetos associados.
 
@@ -365,7 +363,7 @@ VI - Zelar pela integridade dos bens vinculados a prestação do serviço, bem c
 
 VII - Captar, aplicar e gerir recursos financeiros necessários a prestação do serviço.
 
-**Parágrafo único.** As contratações, inclusive de mão de obra, feitas pela Concessionária serão regidas pelas disposições de direito privado e pela legislação trabalhista em vigor, não se estabelecendo qualquer relação entre os terceiros e contratados pela Concessionária e o Estado. 12/13 https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1193974&infra\_siste...
+**Parágrafo único.** As contratações, inclusive de mão de obra, feitas pela Concessionária serão regidas pelas disposições de direito privado e pela legislação trabalhista em vigor, não se estabelecendo qualquer relação entre os terceiros e contratados pela Concessionária e o Estado. 12/13
 
 **Art. 54.** O Estado poderá intervir na concessão, com o fim de assegurar a adequação da prestação de serviço, bem como o fiel cumprimento das normas contratuais, regulamentares e legais pertinentes.
 
@@ -383,4 +381,4 @@ VII - Captar, aplicar e gerir recursos financeiros necessários a prestação do
 
 **Art. 58.** Esta Lei entra em vigor na data sua publicação.
 
-**Art. 59.** Revogam-se as disposições em contrário. Palácio Senador Hélio Campos, 08 de dezembro de 2020. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 08/12/2020, às 11:46, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. assinatura eletronica A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 1041851 e o código CRC 126F2762. 1041851v7 20101.025855/2020.74 https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1193974&infra\_siste.. 13/13
+**Art. 59.** Revogam-se as disposições em contrário. Palácio Senador Hélio Campos, 08 de dezembro de 2020. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 08/12/2020, às 11:46, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. assinatura eletronica 1041851v7 20101.025855/2020.74

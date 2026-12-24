@@ -58,5 +58,3 @@ Art. 3' Este decreto legislativo entra em vigor na data de sua publicação
 P$1ácioAntânio Augusto Mastins, 12 de novembro de 2024
 
 DeputadoEst4UPálSOLDADO SAMPAIO Presidente da Asse]))jleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 Centro CEP 6g301-380 -- Boa Vista -- Roraima Brasil. Fine (951) 4009-5500/5501 ALE-RR na intemct: btto$1//al,rr.lea,br/.

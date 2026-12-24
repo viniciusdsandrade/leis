@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-~8Ertifico •. para os .devidos fins. que esta I fOI publicada no DOE • No.t. .ta l CC' \_...L!ik!L1 .~i1' í\_", <r G ré Ci '-'1.7 l8 I nola Executiva de RegIstre. da Atos o eg SlSçAo da Casa CIvil do Go,'ornador
+LEI Nº 9.441, DE 14 DE SETEMBRO DE 2011.
 
-ESTADO DA PARAÍBA
-
-LEI N° 9.441 , DE 14 DE SETEMBRO DE 2011 AUTORIA: DEPUTADA EVA GOUVEIA
+AUTORIA: DEPUTADA EVA GOUVEIA
 
 Denomina de Denomina de Ronaldo Eutiqui Aguiar Loureiro o Restauraute Popular de Campiua Grande, neste Estado.
 

@@ -1718,5 +1718,3 @@ ANEXO VI – PRIORIDADES E METAS PARA FORTALECIMENTO DAS POLÍTICAS PÚBLICAS PA
 I – priorizar a instalação e fortalecimento do Departamento Estadual de Educação Indígena.
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 29/07/2022, às 13:23, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 5673506 e o código CRC 5AFBEBD2.

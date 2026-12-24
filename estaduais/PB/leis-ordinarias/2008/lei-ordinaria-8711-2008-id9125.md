@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, Resto Date 04 1 K 102
-
-Gerênsia Executiva de Registro de Atos e Legislação da Casa Civil do Governado:
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.711 , DE 03 DE DEZEMBRO DE 2008
+LEI Nº 8.711, DE 03 DE DEZEMBRO DE 2008.
 
 Institui o Dia Estadual do Padeiro e dá outras providências.
 

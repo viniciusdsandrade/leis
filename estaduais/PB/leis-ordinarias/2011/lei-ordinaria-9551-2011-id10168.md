@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.551, DE 06 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DOE, ~11-' Nesta Data, -lj~\_n\_~u\_~ \_\_ '.lO11 ( (,/ r .. i\.] r: \_~,~.Q\..- Gerência Executiva de rwgistro de Atos e Legi~ação da Casa Civil do Governador
-
-ESTADO DA PARAiBA
-
-LEI N° 9.551 • DE 06 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO GERVÁSIO MAIA
+AUTORIA: DEPUTADO GERVÁSIO MAIA
 
 Denomina de Antônio Soares Brasileiro, a bifurcação da estrada PB-364, que dá acesso até à cidade de Igaracy, neste Estado.
 

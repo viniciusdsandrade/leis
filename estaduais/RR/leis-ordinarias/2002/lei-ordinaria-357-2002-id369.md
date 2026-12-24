@@ -41,8 +41,6 @@ Parágrafo único: O Secretário-Adjunto perceberá subsidio equivalente a 80% (
 
 .> t
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 **Art. 5o** Os valores dos subsídios do Governador, do Vice-Governador e dos Secretários de Estado serão reajustados no mesmo percentual fixado para os Deputados Estaduais.
 
 **Art. 6o** Os efeitos financeiros desta Lei vigoram a partir de Io de janeiro de 2003.

@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros" ASSEMBLÉIA LEGISLATIVA 00
 
-ESTADO DE RORAIMA
-
 LEI N° 590, DE 25 DE ABRIL DE 2007.
 
 Institui o Dia do Cliente no Calendário Oficial do Estado de Roraima.
@@ -38,5 +36,3 @@ Art. Io Fica instituído o Dia do Cliente no Calendário Oficial do Estado de Ro
 ácio Antônio Martins, 25 de abril de 2007.
 
 Deputãõ\*írME€IAS Presidente
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX (95) 3621-4000 Telefax: (95) 3623-0033 / 3623-9409 CEP: 69.301-380 - Boa Vista - Roraima - Brasil ALE-RR na internet: www.al.rr.gov.br

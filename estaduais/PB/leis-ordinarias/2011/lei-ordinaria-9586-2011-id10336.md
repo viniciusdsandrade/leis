@@ -10,20 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10336"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2011/10336/10336_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.586, de 14 de dezembro de 2011
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que éti
-
-LEI foi publicada no DOE, Nesta Data, 151 12 301 Lira Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-Ir%
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.586 , DE 11 DE DEZEMBRO DE 2011
+LEI Nº 9.586, DE 14 DE DEZEMBRO DE 2011.
 
 AUTORIA: PODER JUDICIÁRIO
 

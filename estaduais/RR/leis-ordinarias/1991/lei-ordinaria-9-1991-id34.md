@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA
-
 LEI N2 009 DE 05 DE SETEMBRO DE 1991.
 
 Dispõe sobre a denominação do Pala cio Sede do Governo do Estado de

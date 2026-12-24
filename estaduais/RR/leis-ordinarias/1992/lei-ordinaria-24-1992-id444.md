@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RORAIMA
-
 LEI Nº 24 DE 21 DE DEZEMBRO DE 1992.
 
 "CONCEDE REMISSÃO FISCAL À ASSOCIAÇÃO DOS OLEIROS AUTONOMOS DE BOA VISTA - RR".

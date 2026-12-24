@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 •V..,.A
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 958 DE 23 DE JANEIRO DE 2014
 
 "Institui a Semana de Alfabetização e Conscientização Ambiental nas escolas públicas, e dá outras providências."
@@ -38,5 +36,3 @@ Art. Io Fica instituída a "Semana de Alfabetização e Conscientização Ambien
 Palácio Senador Hélio Campos/RR, 23 de janeiro de 2014.
 
 A JOSÉ DE ÁNCHIETA JÚNIOR | Governador do Estado/de Roraima 2
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926/21217930 DATLACasa Civil - datl.casacivil.rr@bol.com.br

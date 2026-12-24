@@ -401,8 +401,6 @@ III - certidões criminais do Escrevente.
 
 **Art. 58.** Os Servidores da Justiça terão as atribuições consignadas em lei, regulamento oqi regimento.
 
-Praça do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 #### CAPÍTULO IV DA ORGANIZAÇÃO E DAS ATRIBUIÇÕES DO FORO EXTRAJUDICIAL
 
 ##### SEÇÃO I Da Organização
@@ -480,8 +478,6 @@ III - se superveniente à posse de ambos, o que houver dado causa ao impedimento
 **Parágrafo único.** No Tribunal de Justiça a disciplina da distribuição competirá k Presidência. N. f\*
 
 Fone / Fax: 0"(95) 2121-7926/2121-7930
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 CAPITULO III DAS AUDIÊNCIAS
 

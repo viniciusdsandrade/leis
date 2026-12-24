@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros "
-
 LEI N° 1033 DE 22 DE MARÇO DE 2016.
 
 "Institui o Sistema Estadual de Cultura do Estado de Roraima e dá outras providências."
@@ -60,8 +58,6 @@ I - fomentar a produção, difusão, circulação e fruição de conhecimentos, 
 II - formular, implantar, acompanhar e avaliar as políticas públicas de cultura pactuadas entre o poder público estadual e a sociedade civil;
 
 III - estimular a formação de redes colaborativas de trabalho socioculturais; C~
-
-Palácio Senador HélioCampos Praça do Centro Cívico s/n"- CEP: 69.301-380 -Boa Vista-RR - Brasi doBOVO E-mail.:gabincte @gabgov.rr.gov.br - p£?j!~ Fone/Fax: (95) 21217930 / 21217932 jose.Iessa - 22/03/2016 09:13:46
 
 IV - articular e implementar políticas públicas que promovam a interação da cultura com as demais áreas sociais, destacando seu papel estralégico no processo de desenvolvimento;
 

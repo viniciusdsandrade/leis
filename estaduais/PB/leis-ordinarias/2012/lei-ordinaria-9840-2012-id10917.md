@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fire, y seria
-
-LEI foi publicada 08 : 07. 2012 Neste Date, Lera Lúcia sá Cerdicar dos Legislação da Casa
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.840 , DE 06 DE JULHO DE 2012
+LEI Nº 9.840, DE 06 DE JULHO DE 2012.
 
 AUTORIA DEPUTADO JANDUHY CARNEIRO
 

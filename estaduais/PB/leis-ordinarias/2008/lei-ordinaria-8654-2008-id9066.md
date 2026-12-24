@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no JOE, nesta Data 09/0910
-
-Gerência Executiva de Registro de Ator a Leg slação da Casa Civil de Govemador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.654 , DE 08 DE SETEMBRO DE 2008
+LEI Nº 8.654, DE 08 DE SETEMBRO DE 2008.
 
 Reconhece de Utilidade Pública Estadual a Associação de Cabos e Soldados da Policia Militar - ACSPMPB, localizada na cidade de João Pessoa, neste Estado.
 

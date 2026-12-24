@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-C ~rtl'! co, para os devidos fins, Q!,;& asw ~I foi pubtbja no QOE, nesta Data hl 0 oS . ab+ Gerência Executiva de Registro de Atos e · L ,.~ · r.1-.~-. · ·'a Casa Civil do GovemadC1r
-
-LEIN• 7.773 ,DE 23 DE junho DE2005
+LEI Nº 7.773, DE 23 DE JUNHO DE 2005.
 
 Obriga os estabelecimentos comerciais que trabalham com desmonte de veiculos automotores a obterem registro junto ao Departamento Estadual de Trinsito e à Delegacia de Roubos e Furtos de Veiculos.
 

@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.665, DE 08 DE ABRIL DE 2022.
 
 Autoriza o Poder Executivo a alienar mediante venda ou permuta, os imóveis que especifica.
@@ -56,9 +52,5 @@ sei! Documento assinado eletronicamente por Antonio
 Denarium, Governador do Estado de Roraima, em 08/04/2022, às assinatura eletronica
 
 19:23, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 4559132 e o código CRC BO13E62E
-
-13101.0000839/2022.11 4630451V2
 
 Le Ordinana CARA CIVIUDATULEGISLATIVO 4630451 SF: 13101.0000039/2022.111 00.2

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.789, DE 17 DE JANEIRO DE 2023. Dispõe sobre os subsídios mensais dos membros da Assembleia Legislativa, do Governador, do Vice-Governador e dos Secretários de Estado e equivalentes, nos termos do
 
 **§ 8º** do artigo 30 e inciso XIX do art. 33 da Constituição Estadual, e dá outras providências.
@@ -43,6 +41,4 @@ Lei Ordinaria CASA CIVIL/DATL/LEGISLATIVO 7438777 SEI 13101 0004450/2022.44 / pg
 
 **Art. 6º** As despesas resultantes da aplicação desta lei correrão à conta das dotações orçamentárias próprias, nos termos da Lei Complementar n° 101, de 4 de maio de 2000.
 
-**Art. 7º** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 17 de janeiro de 2023. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 17/01/2023, às assinatura eletrônica 11:06, conforme Art. 5°, XIII, 'bi, do Decreto Nº 27.971-E/2019. A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 7296728 e o código CRC E1CFBDOA. 13101.0004450/2022.44 7438777v6
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 7438777 SEl 13101.0004450/2022.44 / pg. 2
+**Art. 7º** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 17 de janeiro de 2023. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 17/01/2023, às assinatura eletrônica 11:06, conforme Art. 5°, XIII, 'bi, do Decreto Nº 27.971-E/2019. 13101.0004450/2022.44 7438777v6

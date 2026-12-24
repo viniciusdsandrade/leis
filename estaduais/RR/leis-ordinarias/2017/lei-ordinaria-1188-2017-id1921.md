@@ -36,7 +36,3 @@ Palácio Antônio Augusto Martins, 21 de junho de 2017.
 Deputado Estadual JATSER/RENIER
 
 Presidente da Assembleia legislativa plo Estado de Roraima
-
-Praça do Centro Cívico n° 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69.309-380
-
-Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br

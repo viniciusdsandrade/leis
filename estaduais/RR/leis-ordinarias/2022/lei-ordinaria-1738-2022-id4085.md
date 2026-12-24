@@ -15,12 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
--
-
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.738, DE 24 DE NOVEMBRO DE 2022.
 
 atoriza o Poder Executivo a abrir ao Orçamento Fiscal tado, em favor da Fundação de Amparo à Pesquisa Estado de Roraima - FAPERR, Crédito Especial por Anulação de Dotações Orçamentárias no 400.000,00 (quatrocentos mil reais), para os fins que especifica.
@@ -103,8 +97,6 @@ sei! a Documento assinado eletronicamente por Antonio Denarium,
 Governador do Estado de Roraima, em 24/11/2022, às 12:48 eletrónica
 
 conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https:l/sei.rr.gov.br/autenticar informando o código verificador 6959148 e • código CRC FFB58F2A.
 
 Lei Arinaro PACA PUNATIA COOL ATINA 607991A 16101.001669/2022.34 6972314V2
 

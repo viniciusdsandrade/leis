@@ -43,8 +43,6 @@ sei! Documento assinado eletronicamente por Francisco dos Santos Sampaio, Govern
 
 eletronica
 
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 22559827 e o código CRC 8AZAAFAC.
-
 ANEXO A
 
 CARGOS EFETIVOS
@@ -123,5 +121,3 @@ FUNÇÕES DE CONFIANÇA
 | TJ/FC-6 | 54 | 2.566,46 | 138.588.84 |
 | TJ/FC-7 | 10 | 1.283,21 | 12.832,10 |
 | Total | 267 |  | 1.743.926,81 |
-
-13101.0001502/2026.54 22580803v2

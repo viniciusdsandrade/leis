@@ -33,8 +33,6 @@ Art. Io Fica instituído no Estado de Roraima o Programa de Financiamento ao Edu
 
 **Art. 5o** Todo aluno matriculado em estabelecimento autorizado ou reconhecido pela autoridade competente, comprovada as condições exigidas pelo Arts. Io e 2o desta Lei, tem direito a requerer o financiamento.
 
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX (95) 623-1516 - Tetefax (95) 623-1420 lã CEP: 69.301-380 . BoaVista - Roraima- Brasil
-
 **Art. 6o** O PROFER terá Sede e Servidores Públicos necessários ao desempenho de suas tarefas, a critério da autoridade competente.
 
 Art 7o Todas as normas e os dispositivos regulamentares, relativos ao Programa, inclusive o sistema de reembolso do beneficio, com vistas a seu efetivo funcionamento, serão estabelecidos por Decreto Executivo, no prazo de 90 (noventa) dias a contar da data de publicação desta Lei.

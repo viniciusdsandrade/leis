@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 ,iA—--'--^£"1,
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEI N° 465 DE 10 DE NOVEMBRO DE 2004. | •\*»
 
 "Desafeta bem de uso especial e autoriza o s Poder Executivo a doar o imóvel que menciona g para fins que especifica e dá outras ta providências." § g CO

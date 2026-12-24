@@ -115,8 +115,6 @@ Palácio Senador Hélio Campos - RR, 03 de janeiro de 2003.
 
 FRANCISCO FLAMARION PORTELA Governador do Estado de Roraima
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boo Vista - Roraima - Brasil - CEP 69.301-380 oovbwomborawia jeb.: (095) 623-1663/623-1979/ 623-1410- Fax: (095) 623-2410 • .viJLtr J\*- r\*àA
-
 ANEXO DA LEI 361 DE 03 DE JANEIRO DE 2003.
 
 QUADRO I RECEITA ORÇAMENTÁRIA
@@ -132,8 +130,6 @@ R$1,00 ESPECIFICAÇÃO VALOR
 2. RECEITAS DE OUTRAS FONTES DE ENTIDADES DA ADMINISTRAÇÃO 19.478.200 PÚBLICA ESTADUAL INDIRETA, INCLUSIVE FUNDOS E FUNDAÇÕES 2.1 Receitas Correntes 4.592.343 2.2 Receitas de Capital 14.885.857
 
 Total 711.001.681
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro • Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE aOBAIMA Tels.: (095) 623-1663/623-1979/623-1410- Fax: (095) 623-2410
 
 4-^X
 

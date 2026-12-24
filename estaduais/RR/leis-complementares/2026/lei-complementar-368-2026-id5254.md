@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI COMPLEMENTAR N° 368, DE 14 DE JANEIRO DE 2026.
 
 Altera dispositivos da Lei Complementar n° 334, de 10 de abril de 2023, para redefinir o percentual da gratificação de representação devida ao Procurador-Geral de Contas, ao Procurador-Corregedor e ao Procurador-Ouvidor do Ministério Público de Contas do Estado de Roraima.
@@ -56,7 +52,3 @@ Governador do Estado de Roraima - em exercício
 Documento assinado eletronicamente por Edilson Damião Lima, Governador do Estado de sei!
 
 Roraima em Exercício, em 14/01/2026, às 20:46, conforme Art. 5°, XIII, "b", do Decreto N° assinatura eletrónica 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 20653150 e o código CRC 5C152115.
-
-13101.0003496/2025.99 20815111v3

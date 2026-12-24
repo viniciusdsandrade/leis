@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. pata os devidos fins . que eSI
+LEI Nº 8.912, DE 06 DE OUTUBRO DE 2009.
 
-LEI foi publicada no DOE. mista Data 0"+ 4 O 0<
-
-~rênci8 Executiva da Registro de AIOS E LeçllSl"çào da Case CIvil dO Governacto'
-
-LEI N°, 8,912 DE 06 DE OUTUBRO DE 2009 AUTORIA: DEPUTADO RANlliRY PAULINO
+AUTORIA: DEPUTADO RANlliRY PAULINO
 
 Dispõe sobre a assistência técnica pública e gratuita para o projeto e a construção de habitação de inter'esse social para as famílias de baixa renda no Estado da Paraíba e dá outras providências,
 

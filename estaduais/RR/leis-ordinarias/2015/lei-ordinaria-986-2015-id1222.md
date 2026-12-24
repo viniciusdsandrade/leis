@@ -69,8 +69,6 @@ XV - Floresta secundária: floresta secundária ou em regeneração é aquela re
 
 XVI - Ciclo de colheita: período de tempo, em anos, entre sucessivas explorações de produtos florestais madeireiros ou não-madeireiros numa mesma área;
 
-Praça do Centro Civico. 202 -Centro - PABX: (95) 4009-5500 / CEP: 69.301-380 -Boa Vista -Roraima -Brasil -Site: www.al.rr.gov.br <~ f—
-
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros fl£ .'.:.'.! PCM IA I U.lsi Allvi
 
 XVII - Colheita florestal: atividade composta pelas ações de derrubada ou corte de árvores, desgalhamento, traçamento ou toragem, arraste e transporte, processamento (descascamento ou desdobro); carregamento ou descarregamento, utilizado nesta resolução em substituição ao termo "exploração florestal\*' por estar condizente com os atuais conceitos do manejo florestal sustentável;
@@ -90,8 +88,6 @@ XXIII - APAT: Autorização Prévia a Análise Técnica de Plano de Manejo Flore
 XXIV - Licença de Operação: licencia a operação dos empreendimentos, atividades e serviços de impacto local, por competência direta ou através de poderes delegados, após verificação do efetivo cumprimento das exigências constantes nas licenças anteriores com validade de 24 meses, com ônus;
 
 XXV - CAR: Cadastro Ambiental Rural;
-
-Praça do Centro Civico. 202 - Centro - PABX: (95) 4009-5500 CEP: 69.301-380 - Boa Vista - Roraima - Brasil- Site: www.al.rr.gov.br
 
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros A5SIK51HA UGlíi AlJtfA
 
@@ -113,8 +109,6 @@ XXXIII - PMFS individual: é o Plano de Manejo Florestal Sustentável cujo deten
 
 XXXIV - Produtividade anual da floresta manejada: estimativa do crescimento anual do volume de madeira da floresta, definida em estudos disponíveis na literatura técnico-
 
-Praça do CentroCívico, 202- Centro - PABX: (95)4009-5500 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: www.al.rr.gov.br
-
 V //. ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA •"Ain.i/óm.i: Patrimônio lios Brasileiros íis .. i , i. i ••: \' I •- I
 
 científica ou em nota técnica com base em parcelas permanentes na Unidade de Manejo Florestal - UMF;
@@ -134,8 +128,6 @@ XL - Unidade de Produção Anual - UPA: subdivisão da Unidade de Manejo Florest
 XLII - Vistoria Técnica: é a avaliação de campo para subsidiar a análise, acompanhar e controlar rotineiramente as operações e atividades envolvidas na AMF, realizada pelos analistas ambientais da FEMARH ou por profissionais devidamente habilitados e credenciados no órgão ambiental por meio de convênios ou contratos registrados.
 
 #### CAPÍTULO II LICENCIAMENTO AMBIENTAL DE PMFS COM PROPÓSITO COMERCIAL
-
-Praça do CentroCivico, 202- Centro - PABX: (95)4009-5500 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: www al.rr.gov.br
 
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DL RORAIMA
 
@@ -165,8 +157,6 @@ I - anuência do Órgão gestor, se a área estiver situada em faixa ou zona de 
 
 II - Anuência da Fundação Nacional do índio - FUNAI, se a área estiver situada em uma faixa de dez quilômetros no entorno de terra indígena demarcada, exceto no caso da pequena propriedade rural ou posse rural familiar.
 
-Praça do Centro Cívico. 202 - Centro - PABX: (95) 4009-5500 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: www.al.rr.gov.br
-
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio »!(».•> Brasileiros fl£ : -i.:',:.••
 
 **§6°** AFEMARH solicitará aos Gestores de Unidade Conservação e FUNAI a relação das atividades dispensadas de anuências ou que já tenham anuência prévia definida. § T Decorrido o prazo de sessenta (60) dias após o protocolo das solicitações para Carta de Anuência da Unidade de Conservação ou do Atestado Administrativo da FUNAI, a FEMARH formalizará a abertura dos processos de licenciamento mediante documento autenticado do protocolo das solicitações.
@@ -182,8 +172,6 @@ ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio »!(».•>
 **Art. 6°** Para os PMFS com propósito comercial, a licença de operação somente autoriza a exploração florestal sendo vedado o desdobro, processamento e beneficiamento de toras na AMF.
 
 **Parágrafo único.** Para o beneficiamento de madeira na AMF deverá ser formalizado estudo específico para instalação de unidade beneficiadora acompanhada de respectivo responsável técnico.
-
-Praça do CentroCivico. 202- Centro - PABX: (95)4009-5500 CEP. 69.301-380 - Boa Vista - Roraima - Brasil - Site: www.al.rr.gov.br
 
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros AS5.EM6U (\*. UCISI \*T1V\*
 
@@ -255,8 +243,6 @@ c) comunitário.
 
 III - quanto aos produtos decorrentes do manejo:
 
-Praça do Centro Cívico. 202- Centro - PABX: (95)4009-5500 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: www.al.rr.gov.br
-
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros ÍÊ i «riva
 
 a) produtos madeireiros;
@@ -293,8 +279,6 @@ c) em florestas plantadas nativas ou exóticas.
 
 **Art. 13.** A intensidade de colheita proposta no PMFS será definida de forma a propiciar aregulação da produção florestal, visando alcançar os objetivos do manejo florestal sustentável e levará em consideração os seguintes aspectos técnicos:
 
-Praça do Centro Cívico. 202- Centro - PABX: (95) 4009-5500 CEP: 69.301-330 - Boa Vista - Roraima - Brasil - Site: www.al.rr.gov.br
-
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros (Ê fcSSfHW.fi\*(«61
 
 I - o ciclo de colheita será definido em função da intensidade de colheita planejada e da produtividade anual da floresta, conforme a seguinte relação: ciclo de colheita (anos) = intensidade de colheita (m3/ha)/produtividade (mVha/ano);
@@ -318,8 +302,6 @@ c) os parâmetros que determinam a manutenção de árvores por espécie, estabe
 **Parágrafo único.** Poderá ser estabelecido um DMC diferente previsto nesse caput, por espécie manejada, mediante estudos que observem as diretrizes técnicas disponíveis na literatura ou estudos definidos na AMF, considerando conjuntamente os aspectos seguintes:
 
 I - distribuição diamétrica do número de árvores a partir de 10 cm de Diâmetro à Altura do Peito (DAP), obtida em inventário florestal amostrai realizado em cada UPA. com limite de erro de até 10% da média e probabilidade de 95%;
-
-Praça do Centro Cívico,202 - Centro - PABX: (95) 4009-5500 CEP 69.301-380 - Boa Vista - Roraima - Brasil - Site: www.al.rr.gov.br
 
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio ilos Brasileiros íg
 
@@ -351,8 +333,6 @@ d) árvores comerciais remanescentes - DAP menor que o DMC. § Io A identificaç
 
 <f
 
-Praça do Centro Civico,202 - Centro - PABX. (95) 4009-5500 CEP. 69.301-380 - Boa Vista - Roraima - Brasil - Site: www.al.rr.gov.br
-
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos lírasilcrros P ASStMBlU.-. ItfilS: AIJVA
 
 elaborada por seu responsável técnico, que comprove aobservância do disposto nos incisos I a IX, do Art. 8o.
@@ -372,8 +352,6 @@ Lei Federal n° 9.605/98, acrescido pela Lei Federal n° 11.284/06, os responsá
 ##### SEÇÃO II Do Plano de Manejo Florestal Sustentável Individual - PMFS Individual
 
 **Art. 18.** O Plano de Manejo Florestal Individual será realizado por pessoas físicas, proprietários ou legítimos possuidores de glebas rurais, observando-se as normas estabelecidas no anexo III.
-
-Praça do Centro Cívico. 202- Centro - PABX: (95)4009-5500 CEP 69.301-380 - Boa Vista - Roraima - Brasil - Site: www al.rr.gov br
 
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amuzónia; Patrimôniodos Brasileiros IP ISIAIIVA
 
@@ -395,8 +373,6 @@ ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amuzónia; Patrimôniodos Brasilei
 
 **Art. 23.** O Plano de Manejo Florestal Sustentável Comunitário - PMFS Comunitário terá como detentor e executor associações ou cooperativas de legítimos possuidores ou concessionários de glebas rurais.
 
-Praça do CentroCivico. 202 - Centro - PABX: (95) 4009-5500 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: www.al.rr.gov.br
-
 ASSEMBLÉIA LEGISLATIVA DO ESTADO ÜE RORAIMA "Amazônia: Patrimônio dos Brasileiros IP
 
 **Art. 24.** Os Planos de Manejo Florestal Sustentável Comunitário - PMFS Comunitário deverão ser apresentados considerando o anexo V.
@@ -417,8 +393,6 @@ II - em papel impresso: todos os itens citados no inciso anterior, com exceção
 
 § 2o Nos casos dos projetos de assentamento em que, no plano de uso ou instrumento similar, já houver previsão de manejo florestal sustentável, não há necessidade de solicitação
 
-Praça do CentroCívico. 202- Centro - PABX: (95)4009-5500 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: www.al.rr.gov.br
-
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Ama/órna: Patrimônio dos Brasileiros ÍP•
 
 de anuência do INCRA. cabendo à FEMARH comunicar à referida Instituição, e enviar, se solicitado, cópias dos PMFS impresso ou em meio digital.
@@ -437,8 +411,6 @@ de anuência do INCRA. cabendo à FEMARH comunicar à referida Instituição, e 
 
 § 5o A obstrução parcial das picadas do IF 100% não implicará no adiamento, suspensão ou cancelamento da vistoria técnica, desde que os interessados disponibilizem pessoal de apoio para auxiliar nos trabalhos técnicos da FEMARH.
 
-Praça do Centro Civico.202 - Centro - PABX: (95) 4009-5500 CEP 69.301-380- Boa Vista- Roraima - Brasil - Site: www.al.rr.gov.br
-
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimôniodos Brasileiros •
 
 **Art. 29.** A indicação de pendências, solicitação de esclarecimentos ou complementações pela FEMARH, deverá ocorrer após aanálise técnica completa, efetuada no prazo de até 90 dias da sua protocolização, podendo haver areiteração da mesma solicitação, caso os esclarecimentos ecomplementações não tenham sido satisfatórios em até 60 dias após a análise do processo do PMFS ou POA para sua aprovação.
@@ -456,8 +428,6 @@ ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimôniodos Brasilei
 ##### SEÇÃO VIII Da responsabilidade Técnica pelo Plano de Manejo Florestal Sustentável - PMFS
 
 **Art. 32.** O proponente ou o detentor de PMFS, conforme o caso, deverá apresentar Anotação de Responsabilidade Técnica - ART registrada junto ao respectivo Conselho
-
-Praça do CentroCívico, 202- Centro - PABX: (95)4009-5500 CEP:69.301-380 - BoaVista - Roraima - Brasil - Site:wvAv.al.rr.gov.br
 
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros I ~-+É fia KGlSiAiiva
 
@@ -549,8 +519,6 @@ XI - volume de resíduos para o aproveitamento, na forma de lenha, estacas ou ou
 
 § 2o Para a emissão da autorização para o transporte de madeira em toras em esplanada, o detentor deverá apresentar o relatório técnico contendo a relação das espécies e respectiva volumetria, agrupadas por esplanada ou pátios existentes na área do plano com pontos de coordenadas geográficas.
 
-Praça do Centro Cívico,202 - Centro - PABX: (95) 4009-5500 CEP: 69.301-380- Boa Vista - Roraima- Brasil - Site: www.al.rr.gov.br
-
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Ama/ònui: 1'aliiinõnio il.» Ur.MleiiiiN
 
 - íis
@@ -583,8 +551,6 @@ VI - Área de Preservação Permanente - APP. § Io Para cada área existente na
 
 § 2o Nos casos de propriedade com mais de uma matrícula, deverá ser apresentada uma tabela por matrícula, da mesma forma citada no caput desse artigo. As coordenadas dos
 
-Praça do Centro Civico. 202 - Centro - PABX. (95) 4009-5500 CEP: 69.301-330 - Boa Vista - Roraima - Brasil - Site: www.al.rr.gov.br
-
 \ ./. ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros • ÍÊ
 
 vértices de todos os polígonos (áreas) deverão estar fechadas geometricamente e perfeitamente conectadas.
@@ -600,8 +566,6 @@ vértices de todos os polígonos (áreas) deverão estar fechadas geometricament
 § 3o Os arquivos contendo dados raster (imagens georreferenciadas) deverão ser apresentados com extensão GEOT1F ou IMG, os quais deverão ser utilizados para o processo de complementação dos dados cartográficos, imageamento com datas recentes de no máximo 6 meses.
 
 § 4o Os arquivos contendo a relação de pontos de GPS deverão contemplar os limites da propriedade, área de manejo e unidades trabalho, reserva legal, área convertida e coordenadas das árvores inventariadas (caso do georreferenciamento do inventário 100% realizado com GPS, deverão ser apresentadas na extensão GTM).
-
-Praça do Centro Cívico. 202 - Centro - PABX: (95) 4009-5500 CEP: 69,301-380 - Boa Vista - Roraima - Brasil - Site: vAvw.al.rr.gov.br
 
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amu/õnia: Patrimônio das Brasileiros IP .-:•...
 
@@ -620,8 +584,6 @@ ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amu/õnia: Patrimônio das Brasile
 #### CAPÍTULO VI DA EXPLORAÇÃO DE PRODUTOS FLORESTAIS NÃO-MADEIREIROS, JUNTAMENTE COM A EXECUÇÃO DE PMFS MADEIREIRO
 
 **Art. 46.** Para a exploração dos produtos não-madeireiros que não necessitam de autorização de transporte, conforme regulamentação específica, o proprietário ou possuidor rural apenas informará a FEMARH, por meio de relatórios anuais, as atividades realizadas, inclusive espécies, produtos e quantidades extraídas, até a edição de regulamentação específica para o seu manejo.
-
-Praça do Centro Cívico. 202 - Centro - PABX: (95) 4009-5500 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: www.al.rr.gov.br
 
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amu/ôlliit: 1'uumiõnioili» Brasileiros ÍIS ASSÍMCUI\* Iffil
 
@@ -642,8 +604,6 @@ ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amu/ôlliit: 1'uumiõnioili» Bras
 **Parágrafo único.** Para parcelas permanentes poderão ser empregadas, total ou parcialmente, a mesma estrutura amostrai do inventário diagnóstico.
 
 ##### SEÇÃO II
-
-Praça do CentroCívico. 202- Centro - PABX: (95)4009-5500 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site. www.al.rr.gov.br
 
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA fíZ^ "Amazônia: Patrimônio das Brasileiros 1^\*4
 
@@ -671,8 +631,6 @@ a) reincidência em conduta já sancionada com advertência,"no período de dois
 
 b) executar a exploração sem possuir a necessária AUTEX e LO-
 
-Praça do Centro Civico, 202 - Centro - PABX: (95) 4009-5500 CEP 69.301-380 -Boa Vista -Roraima -Brasil - Site: www.al.rr.gov.br
-
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Ain.i/oiu.i: Patrimôniodos Brasileiros
 
 •;.m:v;
@@ -698,8 +656,6 @@ c) utilizar a AUTEX para explorar recursos florestais fora da AMF ou da UPA.
 **Art. 52.** Nos casos de advertência, a FEMARH estabelecerá medidas corretivas e prazos para suas execuções, sem determinar a interrupção na execução do PMFS.
 
 **Art. 53.** A aplicação de suspensão interrompe a execução das atividades na área de manejo florestal - AMF e suas respectivas unidades de produção anuais - UPAs, inclusive a exploração de recursos florestais e o transporte de produto florestal, até o cumprimento de condicionantes estabelecidas no ato de suspensão. § Io Findo o prazo da suspensão, sem o devido cumprimento das condicionantes ou a apresentação de justificativa no prazo estabelecido, deverão ser iniciados os procedimentos para o embargo do AMF.
-
-Praça do CentroCivico, 202- Centro - PABX: (95)4009-5500 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: www.al.rr.gov.br
 
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA
 

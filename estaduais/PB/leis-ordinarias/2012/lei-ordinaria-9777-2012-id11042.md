@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/11042"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/11042/11042_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.777, de 08 de junho de 2012
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins . q:" " .; !~
+LEI Nº 9.777, DE 08 DE JUNHO DE 2012.
 
-LEI foi public8d ~.i no ;.JU · . Nesta r;aI3.J29..L\\_,?Cí.. ... :;Jp!,i} .",..-:->-(<-L~'1c:t> .c... \_ . " -' ~ Gerr:ncl3 E Y,.') ,',':.>> -:.':, ~.'\ ~.. ' . , , ,0\ . ' ':.- . • \_ r w C', ..
-
-Lo gi s l:J.ç ?: .:. t': .~ C ',' . ::.' , , , ... , . .... ..,, ;j .
-
-LEI N° 9,77'7 ,DE Oli DE JUNHO DE 2012 AUTORIA: DEPUTADO JOÃO HENRIQUE
+AUTORIA: DEPUTADO JOÃO HENRIQUE
 
 Dispõe sobre a obrigação das casas de shows a utilizarem detectores de metal nos acessos do público ao estabelecimento e dá providências,
 

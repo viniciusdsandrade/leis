@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.684, DE 20 DE ABRIL DE 2012.
 
-LEI foi PUbliCi3cJ8JO [Y"". " C) ~! (, 'I' " ch Nesta [la!a, ~;.>~. \_\_ .".-, ' v ' '-'"
-
-J;:,\' .,-:""(",,.c:,:-;l<nQ\çAO\ .,5...d:.. \_\_ Gerên;,:ia Executiva de r(efJl'stro de Atos (: Legislação da Casa Civil do Governador
-
-ESTADO DA PARAiBA
-
-LEI N° 9,684 , DE 20 DE ABRIL DE 2012 AUTORIA: DEPUTADO EDMILSON SOARES
+AUTORIA: DEPUTADO EDMILSON SOARES
 
 Reconhece de Utilidade Pública a ONG - PSIQUÊ DA ALEGRIA, localizada no Município de João Pessoa, neste Estado.
 

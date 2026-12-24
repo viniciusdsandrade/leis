@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ra os devidos nns . '1~~....:::~ cortlf1co. pa DOE nesta'· . \ LE~ foi publICada no.. ". \_ ...
-
-. ~~dNadeRegistrO~~
-
-'\* ~~i - ~• .n ~GQ\~ I ~~odàcesa"" " , \l..egI5~ .-
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.449 ,DE 04 DE JANEIRO DE 2008
+LEI Nº 8.449, DE 04 DE JANEIRO DE 2008.
 
 Concede Titulo de Cidadã Paraibana à Presidente da Caixa Econômica Federal, Senhora Maria Fernanda Ramos Coelho.
 

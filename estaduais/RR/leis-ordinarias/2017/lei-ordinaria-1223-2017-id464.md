@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.223, de 11 de dezembro de 2017
 
-GOVERNO DE RORAIMA "Amazônia: Património dos Brasileiros"
-
 CONSIDERANDO o expediente oriundo a Assembleia Legislativa de Roraima. sob o número Oficio n° 107/201 7/S.L/PRES.. datado de 29 de dezembro de 2017, republique-se por erro material a seguinte Lei.
 
 LEI N' 1223 DE II DE DEZEMBRO DE 2017.
@@ -48,5 +46,3 @@ contrário.
 Palácio Senador Hélio Campos/RR. 11 de, embro de 2017.
 
 Governadora do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Clvico sia° - CEP: 69301-380 -Boa Vista-RR — Brasil E-mail sabinete @gabgov.rtgov.br Fone'Fax: (95)21217930 / 21217932

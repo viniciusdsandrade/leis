@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certilico.,para Os devidos fins. que esta
+LEI Nº 9.615, DE 27 DE DEZEMBRO DE 2011.
 
-LEI fOI publicada no DOE
-
-Na.toDo'):dF1fJL {.%ot{ (:<"lcÃ, í}O::J 61 0 :: ~\_\_ G6r~nCla Execullva de Registro de Atos e legislação da Casa Civil do Governador
-
-LEI N° 9'.615 , DE 27 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADA OLENKA MARANHÃO
+AUTORIA: DEPUTADA OLENKA MARANHÃO
 
 Institui a Semana de Combate e Prevenção à Obesidade Infantil.
 

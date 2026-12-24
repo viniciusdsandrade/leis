@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
--
-
-GOVERNO DO ESTADO DE RORAIMA
-
 • IBI N° 049 DE 18 DE Outubro DE 1993. OLO GERAL
 
 LIDO NA SESSÃO DO

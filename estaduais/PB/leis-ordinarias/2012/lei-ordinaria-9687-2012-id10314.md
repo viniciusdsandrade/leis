@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os ~evidos lins, ~e(~~ta.
+LEI Nº 9.687, DE 24 DE ABRIL DE 2012.
 
-LEI foi publlca~a. no, :( , ') ,~ , (,.1 e ,{ ,- Nesta~"""- --~ (~dâ'Weg~r~Jê'Aiõs"o . GerêncIa Ex&Cut C' 11 do GOl/ernado r ESTADO DA PARAIBA Leg;slação da Casa IV ASSEMBLÉIA LEGISLATIVA Casa de Epltacio Pessoa
-
-LEI N° 9.687, DE 24 DE ABRIL DE 2012 AUTORIA: DEPUTADO JOÃO HENRIQUE
+AUTORIA: DEPUTADO JOÃO HENRIQUE
 
 Dispõe sobre o acesso aos locais de fiscalização da policia aos integrantes do qnadro efetivo de Agente de Segurança Penitenciário-Grnpo de Apoio Judiciário - GAJ-1700.
 

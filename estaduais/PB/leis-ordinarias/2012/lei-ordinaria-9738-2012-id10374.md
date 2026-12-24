@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins, que e~a
+LEI Nº 9.738, DE 04 DE JUNHO DE 2012.
 
-LEI foi publicada no DOte, /! OR' dfÕJcJ Nesta pata v ..Q'~""d!0"'''?'''' "... ~ ~A', ' ,<, '" "''',',~.1.0..-, .:i..n. Q,,",. .. ~..'?\ - .',. ' .. ' ., .. " Gorência E)Ii",Ç'.I~ I','.) C'\) r',';'í~l,,:.fU ,.."., ~ Legislação da Casa C!vi! do Govemnaor
-
-ESTADO DA PARAiBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI N" 9.738' DE 04 DE JUNHO DE 2012 AUTORIA: DEPUTADO JOÃO HENRIQUE
+AUTORIA: DEPUTADO JOÃO HENRIQUE
 
 Estabelece percentual para pagamento de cacbê aos artistas paraibanos quando da realização de eventos patrocinados com recursos públicos.
 

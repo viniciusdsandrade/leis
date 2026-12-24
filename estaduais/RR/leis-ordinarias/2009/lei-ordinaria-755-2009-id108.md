@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 755 DE 28 DE DEZEMBRO DE 2009.
 
 "Dispõe sobre a desafetação e autorização d<g alienação em hasta pública do bem mencionado."!

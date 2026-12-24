@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.670, DE 26 DE ABRIL DE 2022.
 
 Dispõe sobre o reconhecimento do risco da atividade e a efetiva necessidade do porte de armas de fogo ao atirador desportivo integrante de entidade de desporto legalmente constituída, nos termos do inciso IX do artigo 6º da Lei Federal n. 10.826, de 2003.
@@ -42,9 +38,5 @@ el: Documento assinado eletronicamente por Antonio
 Denarium, Governador do Estado de Roraima, em 26/04/2022, às assinatura eletrônica
 
 16:23, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 4750695 e o código CRC 681A7969.
-
-13101.0001245/2022.27 4765715v2
 
 CAPITANES ANRA70571E C 1911000 503 2x 1

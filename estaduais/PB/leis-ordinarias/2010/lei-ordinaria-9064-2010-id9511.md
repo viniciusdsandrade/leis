@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico , para os devidos fins, que eSl é.
+LEI Nº 9.064, DE 19 DE MARÇO DE 2010.
 
-·m
-
-LEI foi publicada no DOE. neste D.t\ta
-
-~J ê::~ src/ Gf.'renCICl Executiva de Registro ele Atos t' t ('qlslaç.àc da Casfl Civil do Govemdl!ry
-
-LEI N". 9.064 DE 19 DE MARÇO DE 2010 AUTORIA: DEPUTADO JOÃO HENRIQUE
+AUTORIA: DEPUTADO JOÃO HENRIQUE
 
 Inclui no Calendário de Eventos Turísticos do Estado, a Festa da Padroeira de Nossa Senhora das Dores do Município de Monteiro, neste Estudo.
 

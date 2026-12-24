@@ -238,5 +238,3 @@ mutilações, acréscimos, desmontes ou quaisquer outras intervenções, de car�
 Palácio Senador Hélio Campos/RR, 6 de julho de 2009.
 
 JOSÉ DÊlNCHltíTA JüJíIOR Governador do Estado de Roraima
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vlsta-RR - Brasil

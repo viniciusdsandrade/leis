@@ -39,8 +39,6 @@ Palácio Senador Hélio Campos, 17 de de 2016.
 
 Governadora do Estado
 
-Praça do Centro Cívico s/n° CEP: 69.301-380 Boa - - Vista-RR — Brasil E-mau.: gabinete gabgov.n.gov.br FondFax: (95) 21217930/ 21217932
-
 .Jí
 
 “imazóniu: Património dos Brasileiros’
@@ -66,7 +64,5 @@ OPERAÇÕES ESPECiAIS - 4.000.000,00 4.000.000,00 AMORTIZAR ENCARGOS DAS DÍVIDA
 28.843.061.2073 AMORTIZAÇÃO DE ENCARGOS DE FINANCIAMENTO DA DÍVIDA INTERNA OUTRAS DESPESAS CORRENTES 317 - 4.000.000,00 4.000.000,00 3290.21 - JUROS SOBRE A DÍVIDA POR CONTRATO 317 - 4.000.000,00 4.000.000,00 OUTRAS DESPESAS CAPITAL 317 - - -
 
 TOTAL 4.000.000,00 4.000.000,00
-
-Praça do Centro Clvico sln° CEP: 69.301-380 Boa Vista-RR Brasil - - -
 
 E-mali.: gabinete gabgov.rr.gov.br FonelFax: (95)2l2I7930/21217932

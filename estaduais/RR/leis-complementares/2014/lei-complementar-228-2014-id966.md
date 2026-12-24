@@ -51,8 +51,6 @@ XI - o Magistrado de primeira instância, convocado para substituir membro do Tr
 
 **Parágrafo único.** As diárias e as demais vantagens jpecuniárias poderão ser reguladas conforme dispuser a Lei, normas do Tribunal de^fíjgpic^ de Roraima e a Resolução do Conselho Nacional de Justiça.
 
-Praça do Centro Cívicos/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil
-
 **Art. 2o** Altera o art. 84, da Lei Complementar n° 221/14, que passa a ter a seguinte redação:
 
 **Art. 84.** Conceder-se-á licença ou afastamento:
@@ -105,10 +103,6 @@ Caracaraí; ///? y^\
 
 VII - oimóvel, residência oficial de r/a^&ádo, jsituado na Avenida Doutor Zany, n° 1463, Caracaraí;
 
-Praça do CentroCívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone / Fax: 0\*\*(95)2121-7926/2121-7930 DATUCasa Civil - datl.casacivil.rr@bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros'
-
 VIII - sete imóveis, residências oficiais de magistrados, situados na Avenida Ville Roy com a Avenida Santos Dumont.
 
 **Art. 4o** Esta Lei Complementar entra em vigor na data de sua publicação.
@@ -116,5 +110,3 @@ VIII - sete imóveis, residências oficiais de magistrados, situados na Avenida 
 Palácio Senador Hélio Campos/RR, 3 de. dezembro de 2014.
 
 FRANCISCO DE ASSIS RODRIGUES Governador do Estado de Roraima
-
-Praça do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil

@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, q'J8 esta
+LEI Nº 9.798, DE 14 DE JUNHO DE 2012.
 
-LEI foi publicada rôo DOE , ftL.Q..6... i fi.q,(J.. Nesla Oála , (A)-,(Ã (Ã U\_ • .\_9.~("~ \ /'---- Gorência Exocutiva de RefJk.:!:"u :.!i'i Ato:,; o
-
-\* Legi81oçJlo da- Cosa Civil do Govornador
-
-ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA Casa de Epiléclo Pessoa
-
-LEI N" 9.798, DE 14 DE JUNHO DE 2012 AUTORIA: DEPUTADO RANIERY PAULINO
+AUTORIA: DEPUTADO RANIERY PAULINO
 
 Obriga a instalação de saídas de emergência em casas de festas e similares no âmbito do Estado da Paraíba.
 

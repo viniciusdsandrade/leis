@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA 'Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 1.020 DE 20 DE NOVEMBRO DE 2015.
 
 Considera o Conjunto Arquitetônico e a Encenação da Paixão de Cristo, Patrimônio Cultural Material e Imaterial do Estado de Roraima.
@@ -38,5 +36,3 @@ Palácio Senador Hélio Campos/RR. 20 de novembro de 2015.
 :ly campos / JLv Governadora do Estado Jc Roraima
 
 Oi -J
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete CAgabgov.rr.gov.br do POVO Fone/Fax: (95) 21217930 / 21217932 — RCRAiMA —

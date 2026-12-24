@@ -43,8 +43,6 @@ Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA aprovou, o Governa
 
 III - Acompanhante: pessoa maior de 18 anos designada pelo beneficiário para acompanhá-lo durante a viagem.
 
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA | Roraima Assembleia Legislativa
 
 **Art. 5º** Para usufruir do benefício, o usuário deverá apresentar um documento oficial com foto, número do CPF e qualquer documento ou laudo médico que comprove a deficiência, no ato de embarque.
@@ -82,5 +80,3 @@ SANTOS SANTOS SAMPAIO:68371 SAMPAIO:68371764200 Dados: 2025.11.26
 Deputado Estadual SOLDADO SAMPAIO
 
 Presidente da Assembleia Legislativa do Estado de Roraima
-
-Palácio Antônio Martins - Praça do Centro Civico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br

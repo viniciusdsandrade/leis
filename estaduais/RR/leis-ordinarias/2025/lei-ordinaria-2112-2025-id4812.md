@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.112, DE 24 DE FEVEREIRO DE 2025.
 
 Altera a Lei nº 1.540, de 1º de novembro de 2021, que dispõe sobre a proibição da pesca do Peixe Tucunaré da Amazônia e sobre a pesca esportiva nos Rios Água Boa do Univini, Itapará, Xeruini, e Jufari e dá outras providências.
@@ -44,8 +40,6 @@ legislativa, salvo se for renovação das licenças já existentes.
 **§ 2º** A FEMARH terá o prazo de 12 (doze) meses, rorrogável por igual período, para elaboração do estudo le viabilidade e capacidade técnica dos rios, os qual deverão indicar as áreas pesquisadas de cada rio, mediante metodologia específica.
 
 I.I
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16459227 SEI 13101.0004220/2021.02 / pg. 1
 
 **Art. 52** (...] I..] $ 3º A FEMARH terá o prazo de 12 (doze) meses, a contar da data de publicação desta Lei, para definir o local estratégico e estudos necessários, para implantação e funcionamento de base de fiscalização, monitoramento e controle ambiental na região do Baixo Rio Branco.
 
@@ -78,11 +72,3 @@ sei! 8 Documento assinado eletronicamente por Antonio
 Denarium, Governador do Estado de Roraima, em 24/02/2025, às assinatura eletrónica
 
 20:17, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16459227 SEI 13101.0004220/2021.021 pg. 2
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16437646 e o código CRC C04F6156.
-
-13101.0004220/2021.02 16459227v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16459227 SEI 13101.0004220/2021.02 / pg. 3

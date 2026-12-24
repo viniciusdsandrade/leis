@@ -41,8 +41,6 @@ V - demais diretrizes do Sistema Único de Saúde Nacional.
 
 **Parágrafo único.** A adaptação a que se refere o "caput" deste artigo será realizada dentro do prazo não superior a 12 (doze) meses, contados da data da entrada em vigor da presente Lei.
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 **Art. 4°** Fica autorizado o Poder Executivo, após período transitório de um ano de funcionamento dos ambulatórios e enfermarias, a tomar as medidas necessárias para que os médicos, odontólogos e respectivo corpo de enfermagem sejam de um quadro específico definidos em lei.
 
 **Art. 5º** As despesas decorrentes da execução desta Lei correrão por conta de dotações financeiras próprias, consignadas no orçamento vigente, suplementadas se necessárias.
@@ -50,5 +48,3 @@ Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
 **Art. 6º** Decreto posterior definirá o regulamento para o cumprimento da presente Lei.
 
 **Art. 7°** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos, 10 de abril de 2018. ampos SULLY CAMPOS Governadora do Estado de Roraima
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR - Brasil

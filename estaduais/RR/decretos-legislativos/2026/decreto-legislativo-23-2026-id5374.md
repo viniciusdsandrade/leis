@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 Roraima Assembiria Legislativa
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
-
 DECRETO LEGISLATIVO N. 023/2026
 
 Declara de utilidade pública a Associação Roraimense de Pilotos de Arrancada - A.R.P.A.
@@ -38,5 +36,3 @@ Palácio Antônio Augusto Martins, 09 de junho de 2026.
 putado Estadual JORGE EVERTON
 
 Presidente em Exercício da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

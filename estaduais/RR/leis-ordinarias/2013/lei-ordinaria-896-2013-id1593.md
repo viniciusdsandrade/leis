@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 iSS2ft£IA LEGISLPTIUH / RDBfllKfl 81-FEU-2813 15:45 889129 2/3
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 896 DE Io DE FEVEREIRO DE 2013.
 
 "Dispõe sobre a conciliação, transação nos processos da competência dos juizados especiais da fazenda pública, confere poderes aos procuradores do Estado de Roraima para atuarem no âmbito daquele juizado e dá outras providências."
@@ -44,8 +42,6 @@ III - o litígio envolva matéria aprovada em Súmula Administrativa deliberada 
 § 3o Os acordos judiciais ou extrajudiciais conterão obrigatoriamente cláifsula de renúncia a eventuais direitos decorrentes do(s) mesmo(s) fato(s) ou fundamento(s) jurídico(s\
 
 Fone/Fax: 0\*\*(95) 21217926/ 21217930 01/02/2013 14:53:11 DATlACasa Civil- datl.casacivil.rr@bol.com.br
-
-'Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 3o** Não serão objeto de acordo pelas pessoas jurídicas mencionadas no §1° do artigo anterior:
 

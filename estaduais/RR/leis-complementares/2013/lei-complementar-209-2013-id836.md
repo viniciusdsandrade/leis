@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 LEBISLATIUfl / RDRAIffl 89-fflR-28l3 87:56 800585 1/3
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTARN° 209 DE 5 DE ABRIL DE 2013.
 
 "Dispõe sobre o subsídio da Magistratura Estadual referido no art. 96, inciso II, alínea "b", da Constituição Federal e dá outras providências".
@@ -52,7 +50,5 @@ III - R$ 22.614,52 (vinte e dois mil, seiscentos e quatorze reais e cinqüenta e
 **Art. 6o** Esta Lei Complementar entra em vigor na data de sua publicação, com efeitos financeiros a partir de Io de janeiro de 2013. Art. T Revogam-se as disposições em contrário, em especial as Leis Complementares noS 88, de 29 de setembro de 2005 e 151, de 13 de novembro de 2009. Palácio Senador Hélio Campos/RR, 5 dfy abril de 2013.
 
 á.A CHIEflAJUfalOR Estatio de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°• CEP: 69.301-380 • BoaVista-$R - Brasil
 
 i-RR-Bn Fone/Fax: 0\*\*(95) 21217926 / 21217930 DyuskcRodrigues - 25/03/2013 18:54:34 DATlACasa Civil - datl.casacivil.rr@bol.com.br

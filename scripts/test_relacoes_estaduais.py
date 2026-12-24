@@ -124,6 +124,22 @@ class NoCorpo(unittest.TestCase):
                                   "Art. 2º Fica revogada a Lei nº 7, de 1980."), [("altera", "lei", "1234", ["Art. 5"]), ("revoga", "lei", "7", [""])])
         self.assertEqual(self.ler("~~Art. 2º Fica revogada a Lei nº 7, de 1980.~~"), [])
 
+    def test_a_aspa_que_o_ocr_poe_no_lugar_do_ordinal_nao_abre_citacao(self):
+        corpo = ('LEI foi publicada "no DOE\n\n**Art. 1"** O Conselho é órgão colegiado.\n\n§ 2" Nos locais de espera, conforme a Lei n" 8.691.\n\n'
+                 "**Art. 17.** Revoga-se a Lei 7.387, de 08 de setembro de 2003.\n")
+        self.assertEqual([(x[0], x[2], x[5]) for x in r.do_corpo(corpo)], [("revoga", "7387", [""])])
+        novo = '**Art. 1º** O art. 9º da Lei nº 5, de 1990, passa a vigorar:\n\n"Art. 9º Nos termos do art. 5" (NR)\n\n**Art. 2º** Revoga-se a Lei nº 6, de 1991.\n'
+        self.assertEqual([(x[0], x[2]) for x in r.do_corpo(novo)], [("altera", "5"), ("revoga", "6")])
+
+    def test_o_artigo_que_continua_a_numeracao_e_desta_norma_mesmo_sem_a_aspa_que_fecha(self):
+        corpo = ('**Art. 1º** O art. 9º da Lei nº 5, de 1990, passa a vigorar com a seguinte redação:\n\n"Art. 9º O órgão terá sede na capital\n\n'
+                 "**Art. 10.** Revoga-se a Lei nº 4, de 1980.\n\n**Art. 2º** Revoga-se a Lei nº 6, de 1991.\n")
+        self.assertEqual([(x[0], x[2]) for x in r.do_corpo(corpo)], [("altera", "5"), ("revoga", "6")])
+        # o texto citado traz os arts. 1º e 2º da outra: a revogação do art. 2º é dela
+        corpo = ('**Art. 1º** A Lei nº 5, de 1990, passa a vigorar com a seguinte redação:\n\n"Art. 1º O órgão terá sede na capital.\n\n'
+                 'Art. 2º Revoga-se a Lei nº 4, de 1980."\n\n**Art. 2º** Revoga-se a Lei nº 6, de 1991.\n')
+        self.assertEqual([(x[0], x[2]) for x in r.do_corpo(corpo)], [("altera", "5"), ("revoga", "6")])
+
     def test_a_letra_entre_aspas_nao_e_citacao(self):
         self.assertEqual(r.da_frase("Altera a alínea “e” do inciso II do art. 14B da Lei nº 19.173, de 18 de outubro de 2017, que dispõe sobre a política da criança"),
                          r.da_frase("Altera a alínea e do inciso II do art. 14B da Lei nº 19.173, de 18 de outubro de 2017, que dispõe sobre a política da criança"))

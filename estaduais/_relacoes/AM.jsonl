@@ -42,7 +42,7 @@
 {"norma":"AM/emendas-constitucionais/1998/emenda-a-ce-33-1998-id9555","altera":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":["Art. 108, § 1"]}}
 {"norma":"AM/emendas-constitucionais/1998/emenda-a-ce-34-1998-id9556","altera":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":[]}}
 {"norma":"AM/emendas-constitucionais/1998/emenda-a-ce-35-1998-id9557","altera":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":["Art. 142, Inciso IV","Art. 192, Caput","Art. 109, § 6","Art. 111"]}}
-{"norma":"AM/emendas-constitucionais/1999/emenda-a-ce-36-1999-id9558","altera":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":["Art. 28","Art. 43, § 3","Art. 64","Art. 71, Inciso II","Art. 90","Art. 100","Art. 107, § 2","Art. 113, § 10","Art. 124","Art. 134, § 7","Art. 272"]}}
+{"norma":"AM/emendas-constitucionais/1999/emenda-a-ce-36-1999-id9558","altera":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":["Art. 28","Art. 29, § 6","Art. 39, Parágrafo Único","Art. 43, § 3","Art. 49","Art. 57","Art. 64","Art. 65, Inciso III","Art. 71, Inciso II","Art. 90","Art. 100","Art. 107, § 2","Art. 113, § 10","Art. 124","Art. 134, § 7","Art. 272"]},"revoga":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":["Art. 56, § 3"]}}
 {"norma":"AM/emendas-constitucionais/2000/emenda-a-ce-37-2000-id9559","altera":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":["Art. 29, § 4","Art. 52, § 1"]}}
 {"norma":"AM/emendas-constitucionais/2002/emenda-a-ce-39-2002-id9561","altera":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":["Art. 102, Inciso II"]}}
 {"norma":"AM/emendas-constitucionais/2002/emenda-a-ce-40-2002-id9562","altera":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":["Art. 28","Art. 105","Art. 153","Art. 217","Art. 28, Inciso XVIII","Art. 220"]},"acrescenta":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":["Art. 288"]}}
@@ -145,6 +145,10 @@
 {"norma":"AM/emendas-constitucionais/2025/emenda-a-ce-142-2025-id14663","altera":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":["Art. 72"]}}
 {"norma":"AM/emendas-constitucionais/2026/emenda-a-ce-143-2026-id15065","altera":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":["Art. 11"]}}
 {"norma":"AM/emendas-constitucionais/2026/emenda-a-ce-144-2026-id15066","altera":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":["Art. 134, § 5"]}}
+{"norma":"AM/emendas-constitucionais/2026/emenda-a-ce-145-2026-id15290","altera":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":[]}}
+{"norma":"AM/emendas-constitucionais/2026/emenda-a-ce-146-2026-id15327","altera":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":["Art. 4","Art. 18","Art. 49","Art. 88","Art. 145","Art. 244","Art. 245","Art. 246"]}}
+{"norma":"AM/emendas-constitucionais/2026/emenda-a-ce-147-2026-id15328","acrescenta":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":["Art. 245, Inciso VI"]}}
+{"norma":"AM/emendas-constitucionais/2026/emenda-a-ce-148-2026-id15329","revoga":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":["Art. 75, § 1"]}}
 {"norma":"AM/leis-complementares/1988/lei-complementar-3-1988-id792","altera":{"AM/leis-complementares/1983/lei-complementar-2-1983-id791":[]}}
 {"norma":"AM/leis-complementares/1989/lei-complementar-1-1989-id793","altera":{"AM/leis-complementares/1983/lei-complementar-2-1983-id791":[]}}
 {"norma":"AM/leis-complementares/1989/lei-complementar-4-1989-id794","altera":{"AM/leis-complementares/1983/lei-complementar-2-1983-id791":["Art. 249"]},"revoga":{"AM/leis-ordinarias/1982/lei-ordinaria-1583-1982-id6033":[""]}}
@@ -152,7 +156,7 @@
 {"norma":"AM/leis-complementares/1990/lei-complementar-1-1990-id796","altera":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":[]}}
 {"norma":"AM/leis-complementares/1992/lei-complementar-9-1992-id800","altera":{"AM/leis-complementares/1992/lei-complementar-8-1992-id799":["Art. 2, § 2","Art. 7"]}}
 {"norma":"AM/leis-complementares/1994/lei-complementar-13-1994-id804","altera":{"AM/leis-complementares/1993/lei-complementar-11-1993-id802":["Art. 22"]}}
-{"norma":"AM/leis-complementares/1995/lei-complementar-14-1995-id805","altera":{"AM/leis-complementares/1990/lei-complementar-1-1990-id796":["Art. 53"]}}
+{"norma":"AM/leis-complementares/1995/lei-complementar-14-1995-id805","altera":{"AM/leis-complementares/1990/lei-complementar-1-1990-id796":["Art. 53","Art. 72, Inciso IV","Art. 95"]}}
 {"norma":"AM/leis-complementares/1995/lei-complementar-15-1995-id806","revoga":{"AM/leis-complementares/1991/lei-complementar-6-1991-id797":["Art. 23","Art. 24"]}}
 {"norma":"AM/leis-complementares/1997/lei-complementar-18-1997-id809","altera":{"AM/leis-complementares/1993/lei-complementar-11-1993-id802":["Art. 201"]}}
 {"norma":"AM/leis-complementares/1997/lei-complementar-19-1997-id810","revoga":{"AM/leis-ordinarias/1996/lei-ordinaria-2430-1996-id6885":["Art. 1","Art. 5","Art. 6"]}}
@@ -161,11 +165,11 @@
 {"norma":"AM/leis-complementares/2000/lei-complementar-23-2000-id814","altera":{"AM/leis-complementares/1997/lei-complementar-19-1997-id810":[]}}
 {"norma":"AM/leis-complementares/2000/lei-complementar-24-2000-id815","altera":{"AM/leis-complementares/1991/lei-complementar-6-1991-id797":["Art. 15"]}}
 {"norma":"AM/leis-complementares/2000/lei-complementar-25-2000-id816","revoga":{"AM/leis-complementares/1993/lei-complementar-11-1993-id802":["Art. 119, Inciso VIII"]}}
-{"norma":"AM/leis-complementares/2000/lei-complementar-26-2000-id817","altera":{"AM/leis-complementares/1997/lei-complementar-19-1997-id810":[]}}
+{"norma":"AM/leis-complementares/2000/lei-complementar-26-2000-id817","altera":{"AM/leis-complementares/1997/lei-complementar-19-1997-id810":["Art. 47, § 7","Art. 54, § 4","Art. 236, Inciso II"]}}
 {"norma":"AM/leis-complementares/2001/lei-complementar-27-2001-id818","revoga":{"AM/leis-complementares/1999/lei-complementar-22-1999-id813":["Art. 2"]}}
 {"norma":"AM/leis-complementares/2001/lei-complementar-29-2001-id820","altera":{"AM/leis-ordinarias/1983/lei-ordinaria-1639-1983-id6089":[]}}
 {"norma":"AM/leis-complementares/2001/lei-complementar-30-2001-id821","altera":{"AM/leis-complementares/1993/lei-complementar-11-1993-id802":["Art. 7, Inciso IX","Art. 293"]},"revoga":{"AM/leis-ordinarias/1982/lei-ordinaria-1543-1982-id5993":[""],"AM/leis-ordinarias/1985/lei-ordinaria-1705-1985-id6155":[""],"AM/leis-ordinarias/1991/lei-ordinaria-2017-1991-id6470":[""],"AM/leis-ordinarias/1999/lei-ordinaria-2537-1999-id6992":[""],"AM/leis-ordinarias/1983/lei-ordinaria-1639-1983-id6089":["Art. 129"],"AM/leis-ordinarias/1986/lei-ordinaria-1762-1986-id6213":["Art. 151","Art. 71","Art. 73","Art. 109","Art. 111","Art. 112","Art. 131"],"AM/leis-ordinarias/1987/lei-ordinaria-1778-1987-id6229":["Art. 132"],"AM/leis-ordinarias/1999/lei-ordinaria-2531-1999-id6986":["Art. 25"],"AM/leis-ordinarias/1999/lei-ordinaria-2543-1999-id6998":["Art. 2"],"AM/leis-ordinarias/2001/lei-ordinaria-2633-2001-id7088":[""],"AM/leis-ordinarias/2000/lei-ordinaria-2600-2000-id7055":["Art. 4, Parágrafo Único"]}}
-{"norma":"AM/leis-complementares/2001/lei-complementar-31-2001-id822","altera":{"AM/leis-complementares/1990/lei-complementar-1-1990-id796":["Art. 7, Inciso III","Art. 61","Art. 67","Art. 69","Art. 81, § 2","Art. 96, Inciso V","Art. 12"],"AM/leis-complementares/1995/lei-complementar-14-1995-id805":["Art. 4"],"AM/leis-complementares/1998/lei-complementar-20-1998-id811":["Art. 4"],"AM/leis-complementares/1999/lei-complementar-22-1999-id813":["Art. 3"]}}
+{"norma":"AM/leis-complementares/2001/lei-complementar-31-2001-id822","altera":{"AM/leis-complementares/1990/lei-complementar-1-1990-id796":["Art. 7, Inciso III","Art. 61","Art. 67","Art. 69","Art. 79, § 3","Art. 81, § 2","Art. 96, Inciso V","Art. 12"],"AM/leis-complementares/1995/lei-complementar-14-1995-id805":["Art. 4"],"AM/leis-complementares/1998/lei-complementar-20-1998-id811":["Art. 4"],"AM/leis-complementares/1999/lei-complementar-22-1999-id813":["Art. 3"]}}
 {"norma":"AM/leis-complementares/2004/lei-complementar-33-2004-id824","altera":{"AM/leis-complementares/1997/lei-complementar-19-1997-id810":[]}}
 {"norma":"AM/leis-complementares/2004/lei-complementar-34-2004-id825","altera":{"AM/leis-ordinarias/1983/lei-ordinaria-1639-1983-id6089":[]}}
 {"norma":"AM/leis-complementares/2004/lei-complementar-35-2004-id826","altera":{"AM/leis-complementares/1997/lei-complementar-17-1997-id10079":["Art. 70, Inciso XIV","Art. 253, § 1"]},"acrescenta":{"AM/leis-complementares/1997/lei-complementar-17-1997-id10079":["Art. 143, Parágrafo Único"]}}
@@ -186,7 +190,7 @@
 {"norma":"AM/leis-complementares/2007/lei-complementar-51-2007-id842","altera":{"AM/leis-complementares/2001/lei-complementar-30-2001-id821":[]}}
 {"norma":"AM/leis-complementares/2007/lei-complementar-53-2007-id844","regulamenta":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":["Art. 230, Inciso V","Art. 231, § 1"]}}
 {"norma":"AM/leis-complementares/2007/lei-complementar-54-2007-id845","altera":{"AM/leis-complementares/1993/lei-complementar-11-1993-id802":["Art. 17, Inciso III","Art. 17","Art. 279, Inciso III","Art. 280","Art. 20","Art. 25","Art. 26","Art. 29","Art. 33","Art. 35","Art. 36","Art. 37","Art. 38","Art. 40","Art. 93","Art. 110","Art. 219","Art. 240","Art. 281","Art. 284","Art. 290"],"AM/leis-complementares/2006/lei-complementar-49-2006-id840":["Art. 4","Art. 5","Art. 7","Art. 8","Art. 9"]}}
-{"norma":"AM/leis-complementares/2007/lei-complementar-55-2007-id846","altera":{"AM/leis-complementares/1997/lei-complementar-17-1997-id10079":["Art. 148","Art. 154","Art. 152, Inciso II","Art. 161, Inciso III"]}}
+{"norma":"AM/leis-complementares/2007/lei-complementar-55-2007-id846","altera":{"AM/leis-complementares/1997/lei-complementar-17-1997-id10079":["Art. 148","Art. 127","Art. 128","Art. 154","Art. 152, Inciso II","Art. 161, Inciso III"]}}
 {"norma":"AM/leis-complementares/2007/lei-complementar-56-2007-id847","altera":{"AM/leis-complementares/2001/lei-complementar-30-2001-id821":["Art. 80"]}}
 {"norma":"AM/leis-complementares/2007/lei-complementar-57-2007-id848","altera":{"AM/leis-complementares/2007/lei-complementar-53-2007-id844":["Art. 49, § 1"]}}
 {"norma":"AM/leis-complementares/2007/lei-complementar-58-2007-id849","altera":{"AM/leis-complementares/1997/lei-complementar-17-1997-id10079":[]}}
@@ -280,7 +284,7 @@
 {"norma":"AM/leis-complementares/2017/lei-complementar-181-2017-id9967","altera":{"AM/leis-complementares/2001/lei-complementar-30-2001-id821":[],"AM/leis-ordinarias/2017/lei-ordinaria-4455-2017-id9756":[]}}
 {"norma":"AM/leis-complementares/2017/lei-complementar-184-2017-id10008","altera":{"AM/leis-complementares/1993/lei-complementar-11-1993-id802":["Anexo I"]}}
 {"norma":"AM/leis-complementares/2017/lei-complementar-185-2017-id10009","altera":{"AM/leis-complementares/1993/lei-complementar-11-1993-id802":["Art. 247"]}}
-{"norma":"AM/leis-complementares/2017/lei-complementar-186-2017-id10010","altera":{"AM/leis-complementares/1993/lei-complementar-11-1993-id802":["Art. 17, § 3","Art. 31, Caput","Art. 41, Caput","Art. 43","Art. 139, § 3","Art. 139","Art. 123","Art. 236, § 1","Art. 236","Art. 237","Art. 238, Caput","Art. 238","Art. 239","Art. 240, Caput","Art. 291"]},"acrescenta":{"AM/leis-complementares/1993/lei-complementar-11-1993-id802":["Art. 126-A"]},"revoga":{"AM/leis-complementares/1993/lei-complementar-11-1993-id802":["Art. 22, Parágrafo Único"]}}
+{"norma":"AM/leis-complementares/2017/lei-complementar-186-2017-id10010","altera":{"AM/leis-complementares/1993/lei-complementar-11-1993-id802":["Art. 17, § 3","Art. 31, Caput","Art. 41, Caput","Art. 43","Art. 93, Caput","Art. 139","Art. 139, § 3","Art. 123","Art. 236, § 1","Art. 236","Art. 237","Art. 238, Caput","Art. 238","Art. 239","Art. 240, Caput","Art. 291"]},"acrescenta":{"AM/leis-complementares/1993/lei-complementar-11-1993-id802":["Art. 126-A"]},"revoga":{"AM/leis-complementares/1993/lei-complementar-11-1993-id802":["Art. 22, Parágrafo Único"]}}
 {"norma":"AM/leis-complementares/2018/lei-complementar-188-2018-id10097","altera":{"AM/leis-complementares/1997/lei-complementar-17-1997-id10079":["Art. 66"]},"revoga":{"AM/leis-complementares/1997/lei-complementar-17-1997-id10079":["Art. 420-H"]}}
 {"norma":"AM/leis-complementares/2018/lei-complementar-189-2018-id10117","altera":{"AM/leis-complementares/2017/lei-complementar-184-2017-id10008":["Art. 1"]}}
 {"norma":"AM/leis-complementares/2018/lei-complementar-190-2018-id10180","altera":{"AM/leis-complementares/1997/lei-complementar-17-1997-id10079":["Art. 18","Art. 19","Art. 27","Art. 152","Art. 154, Inciso V","Art. 154-A, Parágrafo Único","Art. 158","Art. 160","Art. 152-A","Art. 160-A, Inciso I"],"AM/leis-complementares/2010/lei-complementar-76-2010-id867":["Art. 3","Art. 5, Inciso II","Art. 8","Art. 9, Caput"]},"acrescenta":{"AM/leis-complementares/1997/lei-complementar-17-1997-id10079":["Art. 156-A"]},"revoga":{"AM/leis-complementares/2017/lei-complementar-178-2017-id9879":["Art. 20","Art. 16, § 2"]}}
@@ -313,7 +317,7 @@
 {"norma":"AM/leis-complementares/2021/lei-complementar-222-2021-id11637","altera":{"AM/leis-complementares/1997/lei-complementar-17-1997-id10079":["Art. 127"]},"revoga":{"AM/leis-complementares/1997/lei-complementar-17-1997-id10079":["Art. 161-G"]}}
 {"norma":"AM/leis-complementares/2021/lei-complementar-223-2021-id11667","revoga":{"AM/leis-ordinarias/2011/lei-ordinaria-3698-2011-id8153":["Art. 3, Inciso III"]}}
 {"norma":"AM/leis-complementares/2022/lei-complementar-226-2022-id11781","altera":{"AM/leis-complementares/1997/lei-complementar-17-1997-id10079":["Art. 70, Inciso XLIV"]}}
-{"norma":"AM/leis-complementares/2022/lei-complementar-227-2022-id11797","altera":{"AM/leis-complementares/1993/lei-complementar-11-1993-id802":["Art. 33","Art. 43"]}}
+{"norma":"AM/leis-complementares/2022/lei-complementar-227-2022-id11797","altera":{"AM/leis-complementares/1993/lei-complementar-11-1993-id802":["Art. 33","Art. 43","Art. 139"]}}
 {"norma":"AM/leis-complementares/2022/lei-complementar-228-2022-id11829","altera":{"AM/leis-complementares/1997/lei-complementar-17-1997-id10079":["Art. 67","Art. 433-A, Caput"]}}
 {"norma":"AM/leis-complementares/2022/lei-complementar-229-2022-id11858","altera":{"AM/leis-complementares/2021/lei-complementar-213-2021-id11337":[]}}
 {"norma":"AM/leis-complementares/2022/lei-complementar-230-2022-id11953","altera":{"AM/leis-complementares/2021/lei-complementar-216-2021-id11480":["Art. 4, § 4","Art. 4"]}}
@@ -324,7 +328,7 @@
 {"norma":"AM/leis-complementares/2022/lei-complementar-235-2022-id12178","altera":{"AM/leis-complementares/1997/lei-complementar-17-1997-id10079":["Art. 71"]},"revoga":{"AM/leis-complementares/1997/lei-complementar-17-1997-id10079":["Art. 70, Inciso XXXI"]}}
 {"norma":"AM/leis-complementares/2022/lei-complementar-238-2022-id12252","altera":{"AM/leis-complementares/1997/lei-complementar-17-1997-id10079":["Art. 70, Inciso LVII"]}}
 {"norma":"AM/leis-complementares/2022/lei-complementar-239-2022-id12253","altera":{"AM/leis-complementares/2021/lei-complementar-222-2021-id11637":[]}}
-{"norma":"AM/leis-complementares/2022/lei-complementar-241-2022-id12255","altera":{"AM/leis-complementares/1990/lei-complementar-1-1990-id796":["Art. 3","Art. 5, § 2","Art. 7","Art. 9","Art. 19, § 1","Art. 20, Parágrafo Único","Art. 25","Art. 26","Art. 27","Art. 28","Art. 29","Art. 30","Art. 31","Art. 32","Art. 34, Inciso XIII","Art. 48","Art. 73, Parágrafo Único"]},"acrescenta":{"AM/leis-complementares/1990/lei-complementar-1-1990-id796":["Art. 73, Inciso VII"]},"revoga":{"AM/leis-complementares/1990/lei-complementar-1-1990-id796":["Art. 23"]}}
+{"norma":"AM/leis-complementares/2022/lei-complementar-241-2022-id12255","altera":{"AM/leis-complementares/1990/lei-complementar-1-1990-id796":["Art. 3","Art. 5, § 2","Art. 7","Art. 9, Inciso XXVI","Art. 9","Art. 19, § 1","Art. 20, Parágrafo Único","Art. 25","Art. 26","Art. 27","Art. 28","Art. 29","Art. 30","Art. 31","Art. 32","Art. 34, Inciso XIII","Art. 48","Art. 73, Parágrafo Único"]},"acrescenta":{"AM/leis-complementares/1990/lei-complementar-1-1990-id796":["Art. 73, Inciso VII"]},"revoga":{"AM/leis-complementares/1990/lei-complementar-1-1990-id796":["Art. 23"]}}
 {"norma":"AM/leis-complementares/2022/lei-complementar-242-2022-id12256","altera":{"AM/leis-complementares/1997/lei-complementar-19-1997-id810":[]}}
 {"norma":"AM/leis-complementares/2023/lei-complementar-244-2023-id12404","altera":{"AM/leis-complementares/1997/lei-complementar-19-1997-id810":[]}}
 {"norma":"AM/leis-complementares/2023/lei-complementar-245-2023-id12418","altera":{"AM/leis-complementares/1997/lei-complementar-17-1997-id10079":["Art. 30","Art. 31","Art. 62","Art. 65","Art. 70","Art. 72","Art. 74","Art. 84","Art. 89","Art. 102","Art. 160","Art. 161-C","Art. 173","Art. 187","Art. 188","Art. 197, Parágrafo Único","Art. 213","Art. 225","Art. 227","Art. 314","Art. 322","Art. 330","Art. 345","Art. 348","Art. 350","Art. 351","Art. 375","Art. 404"]},"revoga":{"AM/leis-complementares/1997/lei-complementar-17-1997-id10079":["Art. 71, Inciso IV","Art. 91","Art. 340, Inciso III","Art. 363","Art. 372","Art. 127, § 11"]}}
@@ -346,7 +350,7 @@
 {"norma":"AM/leis-complementares/2024/lei-complementar-263-2024-id13284","altera":{"AM/leis-complementares/2023/lei-complementar-261-2023-id12942":[]}}
 {"norma":"AM/leis-complementares/2024/lei-complementar-264-2024-id13369","altera":{"AM/leis-complementares/2011/lei-complementar-87-2011-id878":["Anexo Único"]}}
 {"norma":"AM/leis-complementares/2024/lei-complementar-265-2024-id13520","altera":{"AM/leis-ordinarias/1996/lei-ordinaria-2423-1996-id6878":["Art. 99"]}}
-{"norma":"AM/leis-complementares/2024/lei-complementar-267-2024-id13626","altera":{"AM/leis-complementares/1990/lei-complementar-1-1990-id796":["Art. 7","Art. 9","Art. 10","Art. 11","Art. 20, Parágrafo Único","Art. 72, § 4"]}}
+{"norma":"AM/leis-complementares/2024/lei-complementar-267-2024-id13626","altera":{"AM/leis-complementares/1990/lei-complementar-1-1990-id796":["Art. 7","Art. 9","Art. 10","Art. 11","Art. 20, Parágrafo Único","Art. 72, § 4","Anexo V"]}}
 {"norma":"AM/leis-complementares/2024/lei-complementar-268-2024-id13655","altera":{"AM/leis-complementares/1997/lei-complementar-19-1997-id810":[]}}
 {"norma":"AM/leis-complementares/2024/lei-complementar-269-2024-id13656","altera":{"AM/leis-complementares/1997/lei-complementar-19-1997-id810":[]}}
 {"norma":"AM/leis-complementares/2025/lei-complementar-270-2025-id13697","altera":{"AM/leis-ordinarias/1983/lei-ordinaria-1639-1983-id6089":["Art. 4","Art. 6","Art. 7","Art. 8"]},"revoga":{"AM/leis-ordinarias/1983/lei-ordinaria-1639-1983-id6089":["Art. 2, § 8"]}}
@@ -355,6 +359,7 @@
 {"norma":"AM/leis-complementares/2025/lei-complementar-274-2025-id13951","altera":{"AM/leis-complementares/2023/lei-complementar-261-2023-id12942":["Art. 73","Art. 73, Caput"]}}
 {"norma":"AM/leis-complementares/2025/lei-complementar-275-2025-id13952","altera":{"AM/leis-complementares/2023/lei-complementar-261-2023-id12942":["Art. 95, Inciso I"]}}
 {"norma":"AM/leis-complementares/2025/lei-complementar-276-2025-id14251","altera":{"AM/leis-complementares/2001/lei-complementar-30-2001-id821":["Art. 47"]}}
+{"norma":"AM/leis-complementares/2025/lei-complementar-278-2025-id14253","altera":{"AM/leis-complementares/2001/lei-complementar-30-2001-id821":["Art. 47"]}}
 {"norma":"AM/leis-complementares/2025/lei-complementar-280-2025-id14384","altera":{"AM/leis-complementares/1997/lei-complementar-19-1997-id810":[]}}
 {"norma":"AM/leis-complementares/2025/lei-complementar-281-2025-id14522","altera":{"AM/leis-complementares/1997/lei-complementar-19-1997-id810":[]}}
 {"norma":"AM/leis-complementares/2026/lei-complementar-284-2026-id14763","altera":{"AM/leis-complementares/1993/lei-complementar-11-1993-id802":["Art. 17"]},"acrescenta":{"AM/leis-complementares/1993/lei-complementar-11-1993-id802":["Art. 17, § 15"]}}
@@ -365,6 +370,8 @@
 {"norma":"AM/leis-complementares/2026/lei-complementar-291-2026-id15169","acrescenta":{"AM/leis-complementares/2023/lei-complementar-261-2023-id12942":["Art. 49, Inciso XXVII"]}}
 {"norma":"AM/leis-complementares/2026/lei-complementar-292-2026-id15170","altera":{"AM/leis-complementares/2023/lei-complementar-261-2023-id12942":[]}}
 {"norma":"AM/leis-complementares/2026/lei-complementar-293-2026-id15171","altera":{"AM/leis-complementares/2023/lei-complementar-261-2023-id12942":[]}}
+{"norma":"AM/leis-complementares/2026/lei-complementar-294-2026-id15309","altera":{"AM/leis-complementares/1997/lei-complementar-19-1997-id810":[]}}
+{"norma":"AM/leis-complementares/2026/lei-complementar-295-2026-id15313","altera":{"AM/leis-complementares/2023/lei-complementar-261-2023-id12942":[]}}
 {"norma":"AM/leis-ordinarias/1980/lei-ordinaria-1417-1980-id5867","altera":{"AM/leis-ordinarias/1979/lei-ordinaria-1335-1979-id5784":[]}}
 {"norma":"AM/leis-ordinarias/1980/lei-ordinaria-1430-1980-id5880","altera":{"AM/leis-ordinarias/1980/lei-ordinaria-1374-1980-id5824":[]}}
 {"norma":"AM/leis-ordinarias/1981/lei-ordinaria-1447-1981-id5897","altera":{"AM/leis-ordinarias/1980/lei-ordinaria-1385-1980-id5835":[]}}
@@ -463,7 +470,7 @@
 {"norma":"AM/leis-ordinarias/1988/lei-ordinaria-1875-1988-id6326","altera":{"AM/leis-ordinarias/1987/lei-ordinaria-1778-1987-id6229":["Art. 32"]}}
 {"norma":"AM/leis-ordinarias/1988/lei-ordinaria-1877-1988-id6328","altera":{"AM/leis-ordinarias/1985/lei-ordinaria-1680-1985-id6130":["Art. 6"]}}
 {"norma":"AM/leis-ordinarias/1988/lei-ordinaria-1882-1988-id6333","altera":{"AM/leis-ordinarias/1988/lei-ordinaria-1853-1988-id6304":["Anexo I"]}}
-{"norma":"AM/leis-ordinarias/1988/lei-ordinaria-1893-1988-id6344","revoga":{"AM/leis-ordinarias/1985/lei-ordinaria-1683-1985-id6133":[""]}}
+{"norma":"AM/leis-ordinarias/1988/lei-ordinaria-1893-1988-id6344","altera":{"AM/leis-ordinarias/1985/lei-ordinaria-1743-1985-id6194":["Art. 1"]},"revoga":{"AM/leis-ordinarias/1985/lei-ordinaria-1683-1985-id6133":[""]}}
 {"norma":"AM/leis-ordinarias/1988/lei-ordinaria-1894-1988-id6345","altera":{"AM/leis-ordinarias/1982/lei-ordinaria-1543-1982-id5993":["Art. 66, Inciso I"],"AM/leis-ordinarias/1988/lei-ordinaria-1870-1988-id6321":["Art. 5"]}}
 {"norma":"AM/leis-ordinarias/1989/lei-ordinaria-1897-1989-id6348","altera":{"AM/leis-ordinarias/1986/lei-ordinaria-1762-1986-id6213":["Art. 62","Art. 63, § 2"]},"revoga":{"AM/leis-ordinarias/1982/lei-ordinaria-1550-1982-id6000":[""],"AM/leis-ordinarias/1983/lei-ordinaria-1589-1983-id6039":[""],"AM/leis-ordinarias/1985/lei-ordinaria-1728-1985-id6179":["Art. 9"]}}
 {"norma":"AM/leis-ordinarias/1989/lei-ordinaria-1898-1989-id6349","revoga":{"AM/leis-ordinarias/1985/lei-ordinaria-1734-1985-id6185":["Art. 8"]}}
@@ -479,7 +486,7 @@
 {"norma":"AM/leis-ordinarias/1990/lei-ordinaria-1959-1990-id6411","altera":{"AM/leis-ordinarias/1989/lei-ordinaria-1910-1989-id6361":[]}}
 {"norma":"AM/leis-ordinarias/1990/lei-ordinaria-1965-1990-id6417","altera":{"AM/leis-ordinarias/1989/lei-ordinaria-1940-1989-id6392":["Art. 4, Inciso III"],"AM/leis-ordinarias/1990/lei-ordinaria-1945-1990-id6397":["Art. 4"]},"revoga":{"AM/leis-ordinarias/1990/lei-ordinaria-1945-1990-id6397":["Art. 4, Parágrafo Único"]}}
 {"norma":"AM/leis-ordinarias/1990/lei-ordinaria-1973-1990-id6425","altera":{"AM/leis-ordinarias/1990/lei-ordinaria-1946-1990-id6398":[]}}
-{"norma":"AM/leis-ordinarias/1990/lei-ordinaria-1977-1990-id6429","altera":{"AM/leis-ordinarias/1988/lei-ordinaria-1881-1988-id6332":["Art. 3","Art. 5","Art. 17, § 4"]}}
+{"norma":"AM/leis-ordinarias/1990/lei-ordinaria-1977-1990-id6429","altera":{"AM/leis-ordinarias/1988/lei-ordinaria-1881-1988-id6332":["Art. 3","Art. 5","Art. 17, § 4"]},"revoga":{"AM/leis-ordinarias/1988/lei-ordinaria-1881-1988-id6332":["Art. 17, § 5"]}}
 {"norma":"AM/leis-ordinarias/1990/lei-ordinaria-1978-1990-id6430","revoga":{"AM/leis-ordinarias/1984/lei-ordinaria-1642-1984-id6092":[""]}}
 {"norma":"AM/leis-ordinarias/1990/lei-ordinaria-2005-1990-id6458","altera":{"AM/leis-ordinarias/1981/lei-ordinaria-1503-1981-id5953":[]}}
 {"norma":"AM/leis-ordinarias/1991/lei-ordinaria-2017-1991-id6470","altera":{"AM/leis-ordinarias/1982/lei-ordinaria-1543-1982-id5993":[]}}
@@ -491,6 +498,7 @@
 {"norma":"AM/leis-ordinarias/1992/lei-ordinaria-2164-1992-id6617","altera":{"AM/leis-ordinarias/1989/lei-ordinaria-1939-1989-id6391":["Art. 33, Parágrafo Único"]}}
 {"norma":"AM/leis-ordinarias/1992/lei-ordinaria-2167-1992-id6620","altera":{"AM/leis-ordinarias/1987/lei-ordinaria-1829-1987-id6280":["Art. 18"]}}
 {"norma":"AM/leis-ordinarias/1992/lei-ordinaria-2169-1992-id6622","altera":{"AM/leis-promulgadas/1992/lei-promulgada-34-1992-id8936":[]}}
+{"norma":"AM/leis-ordinarias/1992/lei-ordinaria-2171-1992-id6624","altera":{"AM/leis-ordinarias/1992/lei-ordinaria-2130-1992-id6583":["Art. 2, Inciso II"]}}
 {"norma":"AM/leis-ordinarias/1993/lei-ordinaria-2186-1993-id6640","altera":{"AM/leis-ordinarias/1989/lei-ordinaria-1923-1989-id6375":[]}}
 {"norma":"AM/leis-ordinarias/1993/lei-ordinaria-2204-1993-id6658","altera":{"AM/leis-ordinarias/1990/lei-ordinaria-1975-1990-id6427":[]}}
 {"norma":"AM/leis-ordinarias/1993/lei-ordinaria-2206-1993-id6660","altera":{"AM/leis-ordinarias/1990/lei-ordinaria-1978-1990-id6430":["Art. 2"]}}
@@ -523,7 +531,7 @@
 {"norma":"AM/leis-ordinarias/1996/lei-ordinaria-2425-1996-id6880","altera":{"AM/leis-ordinarias/1996/lei-ordinaria-2412-1996-id6867":["Art. 37"]}}
 {"norma":"AM/leis-ordinarias/1996/lei-ordinaria-2428-1996-id6883","altera":{"AM/leis-ordinarias/1996/lei-ordinaria-2412-1996-id6867":["Art. 39"]}}
 {"norma":"AM/leis-ordinarias/1996/lei-ordinaria-2434-1996-id6889","altera":{"AM/leis-ordinarias/1996/lei-ordinaria-2393-1996-id6848":["Art. 1"]}}
-{"norma":"AM/leis-ordinarias/1997/lei-ordinaria-2437-1997-id6892","altera":{"AM/leis-ordinarias/1997/lei-ordinaria-2435-1997-id6890":[]},"revoga":{"AM/leis-promulgadas/1997/lei-promulgada-42-1997-id8952":[""]}}
+{"norma":"AM/leis-ordinarias/1997/lei-ordinaria-2437-1997-id6892","altera":{"AM/leis-ordinarias/1997/lei-ordinaria-2435-1997-id6890":["Art. 3, Parágrafo Único","Art. 4"]},"revoga":{"AM/leis-promulgadas/1997/lei-promulgada-42-1997-id8952":[""]}}
 {"norma":"AM/leis-ordinarias/1997/lei-ordinaria-2457-1997-id6912","altera":{"AM/leis-ordinarias/1997/lei-ordinaria-2436-1997-id6891":["Art. 1"]}}
 {"norma":"AM/leis-ordinarias/1997/lei-ordinaria-2461-1997-id6916","altera":{"AM/leis-ordinarias/1983/lei-ordinaria-1639-1983-id6089":["Art. 24"]}}
 {"norma":"AM/leis-ordinarias/1997/lei-ordinaria-2466-1997-id6921","altera":{"AM/leis-ordinarias/1997/lei-ordinaria-2439-1997-id6894":["Art. 1"]}}
@@ -536,14 +544,14 @@
 {"norma":"AM/leis-ordinarias/1997/lei-ordinaria-43-1997-id2326","altera":{"AM/leis-ordinarias/1996/lei-ordinaria-2429-1996-id6884":[]}}
 {"norma":"AM/leis-ordinarias/1998/lei-ordinaria-2489-1998-id6944","revoga":{"AM/leis-ordinarias/1980/lei-ordinaria-1402-1980-id5852":[""]}}
 {"norma":"AM/leis-ordinarias/1998/lei-ordinaria-2506-1998-id6961","altera":{"AM/leis-ordinarias/1998/lei-ordinaria-2505-1998-id6960":["Art. 1","Art. 3, Caput"]}}
-{"norma":"AM/leis-ordinarias/1998/lei-ordinaria-2507-1998-id6962","altera":{"AM/leis-ordinarias/1996/lei-ordinaria-2423-1996-id6878":["Art. 111"]}}
+{"norma":"AM/leis-ordinarias/1998/lei-ordinaria-2507-1998-id6962","altera":{"AM/leis-ordinarias/1996/lei-ordinaria-2423-1996-id6878":["Art. 111","Art. 111, § 2","Art. 112, § 1"]}}
 {"norma":"AM/leis-ordinarias/1998/lei-ordinaria-2518-1998-id6973","acrescenta":{"AM/leis-ordinarias/1998/lei-ordinaria-2504-1998-id6959":["Art. 1, Parágrafo Único"]}}
 {"norma":"AM/leis-ordinarias/1998/lei-ordinaria-2520-1998-id6975","altera":{"AM/leis-ordinarias/1996/lei-ordinaria-2390-1996-id6845":[]}}
 {"norma":"AM/leis-ordinarias/1998/lei-ordinaria-2522-1998-id6977","altera":{"AM/leis-ordinarias/1982/lei-ordinaria-1543-1982-id5993":["Art. 9"]}}
 {"norma":"AM/leis-ordinarias/1998/lei-ordinaria-2527-1998-id6982","altera":{"AM/leis-ordinarias/1998/lei-ordinaria-2519-1998-id6974":["Art. 5"]}}
 {"norma":"AM/leis-ordinarias/1998/lei-ordinaria-45-1998-id2356","altera":{"AM/leis-ordinarias/1986/lei-ordinaria-1762-1986-id6213":["Art. 86"]}}
 {"norma":"AM/leis-ordinarias/1999/lei-ordinaria-2530-1999-id6985","altera":{"AM/leis-ordinarias/1998/lei-ordinaria-2500-1998-id6955":["Art. 18"]}}
-{"norma":"AM/leis-ordinarias/1999/lei-ordinaria-2531-1999-id6986","altera":{"AM/leis-ordinarias/1986/lei-ordinaria-1762-1986-id6213":["Art. 30","Art. 31","Art. 32","Art. 42","Art. 47","Art. 48","Art. 49","Art. 50","Art. 51","Art. 75","Art. 80","Art. 81","Art. 88","Art. 132"],"AM/leis-ordinarias/1983/lei-ordinaria-1639-1983-id6089":["Art. 61"],"AM/leis-ordinarias/1996/lei-ordinaria-2377-1996-id6832":["Art. 30, Inciso III"]}}
+{"norma":"AM/leis-ordinarias/1999/lei-ordinaria-2531-1999-id6986","altera":{"AM/leis-ordinarias/1986/lei-ordinaria-1762-1986-id6213":["Art. 30","Art. 31","Art. 32","Art. 42","Art. 47","Art. 48","Art. 49","Art. 50","Art. 51","Art. 75","Art. 80","Art. 81","Art. 88","Art. 132"],"AM/leis-ordinarias/1997/lei-ordinaria-2461-1997-id6916":["Art. 1, Inciso III","Art. 5","Art. 9"],"AM/leis-ordinarias/1983/lei-ordinaria-1639-1983-id6089":["Art. 61"],"AM/leis-ordinarias/1996/lei-ordinaria-2377-1996-id6832":["Art. 30, Inciso III"]}}
 {"norma":"AM/leis-ordinarias/1999/lei-ordinaria-2544-1999-id6999","altera":{"AM/leis-ordinarias/1998/lei-ordinaria-2528-1998-id6983":[]},"revoga":{"AM/leis-ordinarias/1998/lei-ordinaria-2528-1998-id6983":["Art. 8, § 2"]}}
 {"norma":"AM/leis-ordinarias/1999/lei-ordinaria-2547-1999-id7002","altera":{"AM/leis-ordinarias/1996/lei-ordinaria-2379-1996-id6834":[]}}
 {"norma":"AM/leis-ordinarias/1999/lei-ordinaria-2558-1999-id7013","altera":{"AM/leis-ordinarias/1997/lei-ordinaria-2446-1997-id6901":["Art. 1"]}}
@@ -572,7 +580,7 @@
 {"norma":"AM/leis-ordinarias/2001/lei-ordinaria-2701-2001-id7156","revoga":{"AM/leis-ordinarias/1996/lei-ordinaria-2389-1996-id6844":[""],"AM/leis-ordinarias/2001/lei-ordinaria-2638-2001-id7093":["Art. 1","Art. 2"]}}
 {"norma":"AM/leis-ordinarias/2001/lei-ordinaria-2714-2001-id7169","altera":{"AM/leis-ordinarias/1996/lei-ordinaria-2390-1996-id6845":[],"AM/leis-ordinarias/1989/lei-ordinaria-1939-1989-id6391":[]},"revoga":{"AM/leis-ordinarias/1996/lei-ordinaria-2390-1996-id6845":["Art. 10"]}}
 {"norma":"AM/leis-ordinarias/2002/lei-ordinaria-2715-2002-id7170","altera":{"AM/leis-ordinarias/1999/lei-ordinaria-2568-1999-id7023":["Art. 2, § 1","Art. 4","Art. 7","Art. 13","Art. 39","Anexo I"]}}
-{"norma":"AM/leis-ordinarias/2002/lei-ordinaria-2721-2002-id7176","altera":{"AM/leis-ordinarias/1989/lei-ordinaria-1939-1989-id6391":[],"AM/leis-ordinarias/1996/lei-ordinaria-2390-1996-id6845":[]}}
+{"norma":"AM/leis-ordinarias/2002/lei-ordinaria-2721-2002-id7176","altera":{"AM/leis-ordinarias/1989/lei-ordinaria-1939-1989-id6391":["Art. 11","Art. 14"],"AM/leis-ordinarias/1996/lei-ordinaria-2390-1996-id6845":["Art. 4","Art. 7"]},"revoga":{"AM/leis-ordinarias/2001/lei-ordinaria-2714-2001-id7169":[""]}}
 {"norma":"AM/leis-ordinarias/2002/lei-ordinaria-2728-2002-id7183","altera":{"AM/leis-ordinarias/1998/lei-ordinaria-2491-1998-id6946":["Art. 1","Art. 2"]}}
 {"norma":"AM/leis-ordinarias/2002/lei-ordinaria-2741-2002-id7196","altera":{"AM/leis-ordinarias/2001/lei-ordinaria-2708-2001-id7163":["Anexo IX","Art. 73, § 1"]},"acrescenta":{"AM/leis-ordinarias/2001/lei-ordinaria-2708-2001-id7163":["Art. 62, Parágrafo Único"]},"revoga":{"AM/leis-ordinarias/1993/lei-ordinaria-2256-1993-id6710":["Art. 3"]}}
 {"norma":"AM/leis-ordinarias/2002/lei-ordinaria-2744-2002-id7199","altera":{"AM/leis-ordinarias/1996/lei-ordinaria-2390-1996-id6845":[],"AM/leis-ordinarias/1989/lei-ordinaria-1939-1989-id6391":[],"AM/leis-ordinarias/2002/lei-ordinaria-2721-2002-id7176":["Art. 5"],"AM/leis-ordinarias/2002/lei-ordinaria-2723-2002-id7178":["Art. 2"]},"revoga":{"AM/leis-ordinarias/1996/lei-ordinaria-2390-1996-id6845":["Art. 10"]}}
@@ -616,7 +624,7 @@
 {"norma":"AM/leis-ordinarias/2005/lei-ordinaria-2969-2005-id7424","altera":{"AM/leis-ordinarias/2004/lei-ordinaria-2871-2004-id7326":["Anexo II"]}}
 {"norma":"AM/leis-ordinarias/2005/lei-ordinaria-2982-2005-id7437","altera":{"AM/leis-ordinarias/1994/lei-ordinaria-2289-1994-id6743":["Art. 4"]}}
 {"norma":"AM/leis-ordinarias/2005/lei-ordinaria-2984-2005-id7439","altera":{"AM/leis-ordinarias/1982/lei-ordinaria-1532-1982-id5982":[]}}
-{"norma":"AM/leis-ordinarias/2005/lei-ordinaria-2985-2005-id7440","regulamenta":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":["Art. 220"]}}
+{"norma":"AM/leis-ordinarias/2005/lei-ordinaria-2985-2005-id7440","revoga":{"AM/leis-ordinarias/2001/lei-ordinaria-2712-2001-id7167":["Art. 64","Art. 65"]},"regulamenta":{"AM/constituicao/2018/constituicao-do-estado-1-2018-id10048":["Art. 220"]}}
 {"norma":"AM/leis-ordinarias/2005/lei-ordinaria-2987-2005-id7442","altera":{"AM/leis-ordinarias/2004/lei-ordinaria-2875-2004-id7330":[]}}
 {"norma":"AM/leis-ordinarias/2005/lei-ordinaria-2990-2005-id7445","altera":{"AM/leis-ordinarias/1998/lei-ordinaria-2489-1998-id6944":["Art. 2"]}}
 {"norma":"AM/leis-ordinarias/2005/lei-ordinaria-3002-2005-id7457","altera":{"AM/leis-ordinarias/2005/lei-ordinaria-2954-2005-id7409":["Art. 2, Parágrafo Único","Art. 3"]}}
@@ -636,7 +644,7 @@
 {"norma":"AM/leis-ordinarias/2007/lei-ordinaria-3123-2007-id7578","altera":{"AM/leis-ordinarias/2000/lei-ordinaria-2620-2000-id7075":["Art. 2"]},"acrescenta":{"AM/leis-ordinarias/2000/lei-ordinaria-2620-2000-id7075":["Art. 2, Inciso V"]}}
 {"norma":"AM/leis-ordinarias/2007/lei-ordinaria-3124-2007-id7579","altera":{"AM/leis-ordinarias/2002/lei-ordinaria-2759-2002-id7214":["Art. 10"]},"acrescenta":{"AM/leis-ordinarias/2002/lei-ordinaria-2759-2002-id7214":["Art. 10, Inciso VI"]}}
 {"norma":"AM/leis-ordinarias/2007/lei-ordinaria-3127-2007-id7582","altera":{"AM/leis-ordinarias/2000/lei-ordinaria-2610-2000-id7065":["Art. 4"]},"revoga":{"AM/leis-ordinarias/1996/lei-ordinaria-2389-1996-id6844":[""],"AM/leis-ordinarias/2001/lei-ordinaria-2701-2001-id7156":[""],"AM/leis-ordinarias/2003/lei-ordinaria-2786-2003-id7241":[""],"AM/leis-ordinarias/2003/lei-ordinaria-2828-2003-id7283":[""]}}
-{"norma":"AM/leis-ordinarias/2007/lei-ordinaria-3136-2007-id7591","altera":{"AM/leis-ordinarias/1994/lei-ordinaria-2289-1994-id6743":["Art. 6"]}}
+{"norma":"AM/leis-ordinarias/2007/lei-ordinaria-3136-2007-id7591","altera":{"AM/leis-ordinarias/1994/lei-ordinaria-2289-1994-id6743":["Art. 6"]},"acrescenta":{"AM/leis-ordinarias/1994/lei-ordinaria-2289-1994-id6743":["Art. 7, Inciso III"]}}
 {"norma":"AM/leis-ordinarias/2007/lei-ordinaria-3137-2007-id7592","altera":{"AM/leis-ordinarias/2005/lei-ordinaria-3013-2005-id7468":["Anexo II"]}}
 {"norma":"AM/leis-ordinarias/2007/lei-ordinaria-3138-2007-id7593","altera":{"AM/leis-ordinarias/1996/lei-ordinaria-2423-1996-id6878":["Art. 99","Art. 112, Parágrafo Único","Art. 131, Parágrafo Único"]}}
 {"norma":"AM/leis-ordinarias/2007/lei-ordinaria-3147-2007-id7602","altera":{"AM/leis-ordinarias/2001/lei-ordinaria-2708-2001-id7163":["Art. 62","Art. 61, § 5","Art. 64, § 3","Art. 72, Parágrafo Único","Art. 73, § 2"]},"revoga":{"AM/leis-ordinarias/2002/lei-ordinaria-2741-2002-id7196":["Art. 4"],"AM/leis-ordinarias/2003/lei-ordinaria-2831-2003-id7286":[""]}}
@@ -670,6 +678,7 @@
 {"norma":"AM/leis-ordinarias/2008/lei-ordinaria-3304-2008-id7759","altera":{"AM/leis-ordinarias/2002/lei-ordinaria-2754-2002-id7209":["Art. 17"]}}
 {"norma":"AM/leis-ordinarias/2008/lei-ordinaria-3305-2008-id7760","altera":{"AM/leis-ordinarias/2007/lei-ordinaria-3205-2007-id7660":["Art. 5, Caput"]}}
 {"norma":"AM/leis-ordinarias/2008/lei-ordinaria-3306-2008-id7761","altera":{"AM/leis-delegadas/2007/lei-delegada-99-2007-id11517":["Art. 3"]}}
+{"norma":"AM/leis-ordinarias/2008/lei-ordinaria-3318-2008-id7773","altera":{"AM/leis-ordinarias/1994/lei-ordinaria-2271-1994-id6725":["Art. 13","Art. 14"]}}
 {"norma":"AM/leis-ordinarias/2008/lei-ordinaria-3321-2008-id7776","altera":{"AM/leis-ordinarias/2003/lei-ordinaria-2826-2003-id7281":["Art. 14","Art. 17","Art. 19","Art. 24","Art. 28, Inciso VI","Art. 31","Art. 32, Inciso II","Art. 33","Art. 43","Art. 18, § 1","Art. 24, § 2"],"AM/leis-ordinarias/2007/lei-ordinaria-3151-2007-id7606":["Art. 14, Caput"]},"revoga":{"AM/leis-ordinarias/2007/lei-ordinaria-3151-2007-id7606":["Art. 12"]}}
 {"norma":"AM/leis-ordinarias/2008/lei-ordinaria-3323-2008-id7778","altera":{"AM/leis-ordinarias/2007/lei-ordinaria-3114-2007-id7569":["Anexo I"]}}
 {"norma":"AM/leis-ordinarias/2008/lei-ordinaria-3324-2008-id7779","altera":{"AM/leis-ordinarias/2006/lei-ordinaria-3098-2006-id7553":["Art. 1","Art. 2"]}}
@@ -681,7 +690,7 @@
 {"norma":"AM/leis-ordinarias/2008/lei-ordinaria-3361-2008-id7816","altera":{"AM/leis-ordinarias/2003/lei-ordinaria-2826-2003-id7281":["Art. 17","Art. 18"]}}
 {"norma":"AM/leis-ordinarias/2009/lei-ordinaria-3367-2009-id7822","altera":{"AM/leis-ordinarias/2008/lei-ordinaria-3330-2008-id7785":["Anexo II"]}}
 {"norma":"AM/leis-ordinarias/2009/lei-ordinaria-3370-2009-id7825","altera":{"AM/leis-ordinarias/2004/lei-ordinaria-2875-2004-id7330":["Anexo III"]}}
-{"norma":"AM/leis-ordinarias/2009/lei-ordinaria-3374-2009-id7829","altera":{"AM/leis-ordinarias/2008/lei-ordinaria-3278-2008-id7733":["Art. 1, Caput","Art. 7","Art. 8","Art. 9","Art. 10","Art. 17, § 3","Art. 25, Caput","Art. 29, Caput","Art. 31, Caput","Art. 39","Art. 41, Parágrafo Único","Art. 46, Caput","Art. 47","Art. 48","Art. 51","Art. 53, Caput","Art. 54, Caput","Art. 59, Parágrafo Único","Art. 60","Art. 63, Caput","Art. 67, § 5","Art. 74","Art. 82","Art. 86","Art. 92","Art. 98, § 3","Art. 100","Art. 102","Art. 104","Art. 105","Art. 109","Art. 114","Art. 125, § 1","Art. 152, Caput","Art. 157, Caput"]}}
+{"norma":"AM/leis-ordinarias/2009/lei-ordinaria-3374-2009-id7829","altera":{"AM/leis-ordinarias/2008/lei-ordinaria-3278-2008-id7733":["Art. 1, Caput","Art. 7","Art. 8","Art. 9","Art. 10","Art. 11","Art. 17, § 3","Art. 25, Caput","Art. 29, Caput","Art. 31, Caput","Art. 39","Art. 41, Parágrafo Único","Art. 46, Caput","Art. 47","Art. 48","Art. 51","Art. 53, Caput","Art. 54, Caput","Art. 59, Parágrafo Único","Art. 60","Art. 63, Caput","Art. 67, § 5","Art. 74","Art. 82","Art. 86","Art. 92","Art. 98, § 3","Art. 100","Art. 102","Art. 104","Art. 105","Art. 109","Art. 114","Art. 125, § 1","Art. 152, Caput","Art. 157, Caput"]}}
 {"norma":"AM/leis-ordinarias/2009/lei-ordinaria-3375-2009-id7830","altera":{"AM/leis-ordinarias/1999/lei-ordinaria-2557-1999-id7012":["Art. 2"]}}
 {"norma":"AM/leis-ordinarias/2009/lei-ordinaria-3380-2009-id7835","altera":{"AM/leis-ordinarias/2007/lei-ordinaria-3185-2007-id7640":["Art. 1","Art. 6"]}}
 {"norma":"AM/leis-ordinarias/2009/lei-ordinaria-3383-2009-id7838","altera":{"AM/leis-ordinarias/2004/lei-ordinaria-2875-2004-id7330":["Anexo II"]}}
@@ -708,7 +717,7 @@
 {"norma":"AM/leis-ordinarias/2010/lei-ordinaria-3547-2010-id8002","altera":{"AM/leis-ordinarias/2004/lei-ordinaria-2938-2004-id7393":["Art. 3"]}}
 {"norma":"AM/leis-ordinarias/2010/lei-ordinaria-3556-2010-id8011","altera":{"AM/leis-ordinarias/2010/lei-ordinaria-3501-2010-id7956":["Art. 1","Art. 2"]}}
 {"norma":"AM/leis-ordinarias/2010/lei-ordinaria-3557-2010-id8012","altera":{"AM/leis-ordinarias/2004/lei-ordinaria-2885-2004-id7340":["Art. 1","Art. 2, Caput","Art. 3","Art. 4"]}}
-{"norma":"AM/leis-ordinarias/2010/lei-ordinaria-3566-2010-id8021","altera":{"AM/leis-ordinarias/2004/lei-ordinaria-2871-2004-id7326":["Art. 5, Inciso XIII"]}}
+{"norma":"AM/leis-ordinarias/2010/lei-ordinaria-3566-2010-id8021","altera":{"AM/leis-ordinarias/2004/lei-ordinaria-2871-2004-id7326":["Art. 5, Inciso XIII","Anexo III"]},"revoga":{"AM/leis-ordinarias/2004/lei-ordinaria-2871-2004-id7326":["Art. 5, Parágrafo Único"]}}
 {"norma":"AM/leis-ordinarias/2010/lei-ordinaria-3570-2010-id8025","altera":{"AM/leis-ordinarias/2003/lei-ordinaria-2826-2003-id7281":["Art. 4, § 4","Art. 20, § 2"],"AM/leis-ordinarias/2010/lei-ordinaria-3494-2010-id7949":["Art. 4"]}}
 {"norma":"AM/leis-ordinarias/2010/lei-ordinaria-3584-2010-id8039","revoga":{"AM/leis-ordinarias/2003/lei-ordinaria-2784-2003-id7239":[""]}}
 {"norma":"AM/leis-ordinarias/2011/lei-ordinaria-3586-2011-id8041","altera":{"AM/leis-ordinarias/2010/lei-ordinaria-3510-2010-id7965":["Art. 13, § 7"]}}
@@ -731,6 +740,7 @@
 {"norma":"AM/leis-ordinarias/2012/lei-ordinaria-3717-2012-id8172","acrescenta":{"AM/leis-ordinarias/2001/lei-ordinaria-2708-2001-id7163":["Art. 33-A","Art. 83-A"]}}
 {"norma":"AM/leis-ordinarias/2012/lei-ordinaria-3718-2012-id8173","altera":{"AM/leis-ordinarias/2007/lei-ordinaria-3147-2007-id7602":["Art. 1"]}}
 {"norma":"AM/leis-ordinarias/2012/lei-ordinaria-3721-2012-id8176","altera":{"AM/leis-ordinarias/1994/lei-ordinaria-2271-1994-id6725":[]}}
+{"norma":"AM/leis-ordinarias/2012/lei-ordinaria-3722-2012-id8177","altera":{"AM/leis-ordinarias/2004/lei-ordinaria-2875-2004-id7330":[]}}
 {"norma":"AM/leis-ordinarias/2012/lei-ordinaria-3723-2012-id8178","altera":{"AM/leis-delegadas/2007/lei-delegada-87-2007-id11029":[]}}
 {"norma":"AM/leis-ordinarias/2012/lei-ordinaria-3724-2012-id8179","altera":{"AM/leis-ordinarias/2009/lei-ordinaria-3469-2009-id7924":["Art. 14, § 2"],"AM/leis-promulgadas/2009/lei-promulgada-70-2009-id9008":[]}}
 {"norma":"AM/leis-ordinarias/2012/lei-ordinaria-3726-2012-id8181","altera":{"AM/leis-ordinarias/1985/lei-ordinaria-1735-1985-id6186":[]}}
@@ -745,7 +755,7 @@
 {"norma":"AM/leis-ordinarias/2012/lei-ordinaria-3803-2012-id8258","revoga":{"AM/leis-ordinarias/1986/lei-ordinaria-1745-1986-id6196":[""]}}
 {"norma":"AM/leis-ordinarias/2012/lei-ordinaria-3804-2012-id8259","altera":{"AM/leis-ordinarias/2002/lei-ordinaria-2754-2002-id7209":["Art. 18, Caput"]},"revoga":{"AM/leis-ordinarias/2002/lei-ordinaria-2754-2002-id7209":["Art. 25","Art. 27","Art. 46","Art. 61","Art. 62","Art. 63","Art. 64","Art. 65","Art. 66","Art. 67","Art. 68","Art. 69","Art. 70"]}}
 {"norma":"AM/leis-ordinarias/2012/lei-ordinaria-3807-2012-id8262","altera":{"AM/leis-ordinarias/2012/lei-ordinaria-3740-2012-id8195":[]}}
-{"norma":"AM/leis-ordinarias/2012/lei-ordinaria-3812-2012-id8267","altera":{"AM/leis-ordinarias/2009/lei-ordinaria-3432-2009-id7887":["Art. 4, Caput","Art. 9","Art. 10, Parágrafo Único","Art. 11","Art. 14","Art. 15","Art. 17, Caput","Art. 27, § 1","Art. 28, Inciso VI","Art. 30","Art. 4","Art. 17","Art. 23"]}}
+{"norma":"AM/leis-ordinarias/2012/lei-ordinaria-3812-2012-id8267","altera":{"AM/leis-ordinarias/2009/lei-ordinaria-3432-2009-id7887":["Art. 4, Caput","Art. 9","Art. 10, Parágrafo Único","Art. 11","Art. 14","Art. 15","Art. 17, Caput","Art. 19","Art. 20","Art. 25","Art. 27, § 1","Art. 28, Inciso VI","Art. 30","Art. 4","Art. 17","Art. 23"]}}
 {"norma":"AM/leis-ordinarias/2012/lei-ordinaria-3817-2012-id8272","altera":{"AM/leis-ordinarias/2010/lei-ordinaria-3510-2010-id7965":[]}}
 {"norma":"AM/leis-ordinarias/2012/lei-ordinaria-3827-2012-id8282","altera":{"AM/leis-promulgadas/2009/lei-promulgada-70-2009-id9008":[]}}
 {"norma":"AM/leis-ordinarias/2012/lei-ordinaria-3830-2012-id8285","acrescenta":{"AM/leis-ordinarias/2003/lei-ordinaria-2826-2003-id7281":["Art. 19, § 13"]}}
@@ -758,8 +768,8 @@
 {"norma":"AM/leis-ordinarias/2012/lei-ordinaria-3846-2012-id8301","altera":{"AM/leis-ordinarias/2011/lei-ordinaria-3698-2011-id8153":["Art. 3","Art. 3, Inciso III"],"AM/leis-ordinarias/2008/lei-ordinaria-3257-2008-id7712":["Art. 3"]}}
 {"norma":"AM/leis-ordinarias/2012/lei-ordinaria-3848-2012-id8303","altera":{"AM/leis-ordinarias/1994/lei-ordinaria-2271-1994-id6725":["Art. 201"],"AM/leis-delegadas/2007/lei-delegada-87-2007-id11029":["Anexo II"]}}
 {"norma":"AM/leis-ordinarias/2012/lei-ordinaria-3849-2012-id8304","altera":{"AM/leis-ordinarias/2011/lei-ordinaria-3685-2011-id8140":["Art. 4"]}}
-{"norma":"AM/leis-ordinarias/2012/lei-ordinaria-3850-2012-id8305","altera":{"AM/leis-ordinarias/2012/lei-ordinaria-3828-2012-id8283":["Art. 4","Art. 5","Anexo Único"]}}
-{"norma":"AM/leis-ordinarias/2013/lei-ordinaria-3857-2013-id8312","altera":{"AM/leis-ordinarias/2011/lei-ordinaria-3627-2011-id8082":["Art. 2","Art. 6","Art. 13","Art. 27"]}}
+{"norma":"AM/leis-ordinarias/2012/lei-ordinaria-3850-2012-id8305","altera":{"AM/leis-ordinarias/2012/lei-ordinaria-3828-2012-id8283":["Art. 3","Art. 4","Art. 5","Anexo Único"]}}
+{"norma":"AM/leis-ordinarias/2013/lei-ordinaria-3857-2013-id8312","altera":{"AM/leis-ordinarias/2011/lei-ordinaria-3627-2011-id8082":["Art. 2","Art. 6","Art. 13","Art. 27","Anexo I","Anexo V","Anexo VI"]}}
 {"norma":"AM/leis-ordinarias/2013/lei-ordinaria-3860-2013-id8315","altera":{"AM/leis-ordinarias/2007/lei-ordinaria-3147-2007-id7602":["Anexo VIII"]}}
 {"norma":"AM/leis-ordinarias/2013/lei-ordinaria-3863-2013-id8318","altera":{"AM/leis-ordinarias/2004/lei-ordinaria-2887-2004-id7342":["Art. 5"]}}
 {"norma":"AM/leis-ordinarias/2013/lei-ordinaria-3867-2013-id8322","altera":{"AM/leis-ordinarias/2012/lei-ordinaria-3780-2012-id8235":["Art. 1"]}}
@@ -780,6 +790,7 @@
 {"norma":"AM/leis-ordinarias/2013/lei-ordinaria-3951-2013-id8406","revoga":{"AM/leis-ordinarias/2004/lei-ordinaria-2871-2004-id7326":[""],"AM/leis-ordinarias/2010/lei-ordinaria-3566-2010-id8021":[""]}}
 {"norma":"AM/leis-ordinarias/2013/lei-ordinaria-3953-2013-id8408","altera":{"AM/leis-ordinarias/2013/lei-ordinaria-3890-2013-id8345":["Art. 7"]}}
 {"norma":"AM/leis-ordinarias/2013/lei-ordinaria-3954-2013-id8409","altera":{"AM/leis-ordinarias/1995/lei-ordinaria-2371-1995-id6826":["Art. 3, Caput","Art. 3","Art. 4, § 2"]}}
+{"norma":"AM/leis-ordinarias/2013/lei-ordinaria-3961-2013-id8416","altera":{"AM/leis-ordinarias/2012/lei-ordinaria-3719-2012-id8174":["Art. 7, § 3"]}}
 {"norma":"AM/leis-ordinarias/2013/lei-ordinaria-3963-2013-id8418","altera":{"AM/leis-ordinarias/2013/lei-ordinaria-3938-2013-id8393":["Art. 1, Parágrafo Único"]}}
 {"norma":"AM/leis-ordinarias/2013/lei-ordinaria-3964-2013-id8419","altera":{"AM/leis-ordinarias/2009/lei-ordinaria-3430-2009-id7885":["Art. 1, Caput"]},"acrescenta":{"AM/leis-ordinarias/2009/lei-ordinaria-3430-2009-id7885":["Art. 1, § 2"]}}
 {"norma":"AM/leis-ordinarias/2013/lei-ordinaria-3971-2013-id8426","altera":{"AM/leis-ordinarias/2003/lei-ordinaria-2826-2003-id7281":[],"AM/leis-ordinarias/2012/lei-ordinaria-3830-2012-id8285":["Art. 1","Art. 3"]},"revoga":{"AM/leis-ordinarias/2003/lei-ordinaria-2826-2003-id7281":["Art. 47, § 3"]}}
@@ -788,6 +799,7 @@
 {"norma":"AM/leis-ordinarias/2013/lei-ordinaria-3976-2013-id8431","altera":{"AM/leis-ordinarias/2009/lei-ordinaria-3430-2009-id7885":[]},"acrescenta":{"AM/leis-ordinarias/2009/lei-ordinaria-3430-2009-id7885":["Art. 1, § 3"]}}
 {"norma":"AM/leis-ordinarias/2014/lei-ordinaria-4001-2014-id8456","altera":{"AM/leis-ordinarias/2013/lei-ordinaria-3952-2013-id8407":["Art. 1","Art. 2","Art. 3","Art. 4"]},"revoga":{"AM/leis-ordinarias/2013/lei-ordinaria-3952-2013-id8407":["Art. 2, Parágrafo Único"]}}
 {"norma":"AM/leis-ordinarias/2014/lei-ordinaria-4002-2014-id8457","altera":{"AM/leis-ordinarias/2010/lei-ordinaria-3510-2010-id7965":["Anexo I"]}}
+{"norma":"AM/leis-ordinarias/2014/lei-ordinaria-4003-2014-id8458","altera":{"AM/leis-ordinarias/2013/lei-ordinaria-3946-2013-id8401":["Art. 4, Parágrafo Único"]}}
 {"norma":"AM/leis-ordinarias/2014/lei-ordinaria-4004-2014-id8459","altera":{"AM/leis-promulgadas/2013/lei-promulgada-174-2013-id9181":["Art. 1"]},"revoga":{"AM/leis-promulgadas/2013/lei-promulgada-174-2013-id9181":["Art. 3","Art. 4"]}}
 {"norma":"AM/leis-ordinarias/2014/lei-ordinaria-4005-2014-id8460","altera":{"AM/leis-ordinarias/2013/lei-ordinaria-3975-2013-id8430":["Art. 4"]}}
 {"norma":"AM/leis-ordinarias/2014/lei-ordinaria-4007-2014-id8462","altera":{"AM/leis-ordinarias/2013/lei-ordinaria-3978-2013-id8433":[]}}
@@ -878,7 +890,7 @@
 {"norma":"AM/leis-ordinarias/2017/lei-ordinaria-4490-2017-id9825","altera":{"AM/leis-ordinarias/1995/lei-ordinaria-2368-C-1995-id10331":[]}}
 {"norma":"AM/leis-ordinarias/2017/lei-ordinaria-4500-2017-id9865","altera":{"AM/leis-ordinarias/2008/lei-ordinaria-3226-2008-id7681":["Art. 26"]}}
 {"norma":"AM/leis-ordinarias/2017/lei-ordinaria-4501-2017-id9866","altera":{"AM/leis-ordinarias/1996/lei-ordinaria-2386-1996-id6841":["Art. 1","Art. 2","Art. 3","Art. 4"]},"revoga":{"AM/leis-ordinarias/1996/lei-ordinaria-2386-1996-id6841":["Art. 5","Art. 12"]}}
-{"norma":"AM/leis-ordinarias/2017/lei-ordinaria-4502-2017-id9867","altera":{"AM/leis-ordinarias/2014/lei-ordinaria-4062-2014-id8516":["Art. 3","Art. 4"]},"acrescenta":{"AM/leis-ordinarias/2014/lei-ordinaria-4107-2014-id8561":["Art. 5-A","Art. 5-B"]}}
+{"norma":"AM/leis-ordinarias/2017/lei-ordinaria-4502-2017-id9867","altera":{"AM/leis-ordinarias/2014/lei-ordinaria-4062-2014-id8516":["Art. 3","Art. 4"]},"acrescenta":{"AM/leis-ordinarias/2014/lei-ordinaria-4107-2014-id8561":["Art. 5-A","Art. 5-B"]},"revoga":{"AM/leis-ordinarias/2008/lei-ordinaria-3226-2008-id7681":["Art. 7, § 1"]}}
 {"norma":"AM/leis-ordinarias/2017/lei-ordinaria-4503-2017-id9868","altera":{"AM/leis-ordinarias/2005/lei-ordinaria-3005-2005-id7460":["Art. 2","Art. 14"],"AM/leis-ordinarias/2002/lei-ordinaria-2751-2002-id7206":["Art. 3, § 2"]},"revoga":{"AM/leis-ordinarias/2013/lei-ordinaria-3929-2013-id8384":[""]}}
 {"norma":"AM/leis-ordinarias/2017/lei-ordinaria-4504-2017-id9872","altera":{"AM/leis-ordinarias/2008/lei-ordinaria-3226-2008-id7681":["Art. 8, § 1"]}}
 {"norma":"AM/leis-ordinarias/2017/lei-ordinaria-4507-2017-id9918","altera":{"AM/leis-ordinarias/2003/lei-ordinaria-2826-2003-id7281":[]},"revoga":{"AM/leis-ordinarias/2005/lei-ordinaria-3022-2005-id7477":["Art. 6"]}}
@@ -893,7 +905,7 @@
 {"norma":"AM/leis-ordinarias/2018/lei-ordinaria-4549-2018-id10040","altera":{"AM/leis-ordinarias/2004/lei-ordinaria-2875-2004-id7330":["Anexo II"]}}
 {"norma":"AM/leis-ordinarias/2018/lei-ordinaria-4569-2018-id10044","altera":{"AM/leis-promulgadas/2013/lei-promulgada-139-2013-id9113":["Art. 1"]}}
 {"norma":"AM/leis-ordinarias/2018/lei-ordinaria-4573-2018-id10053","altera":{"AM/leis-ordinarias/2011/lei-ordinaria-3656-2011-id8111":["Art. 6","Art. 9","Art. 54","Anexo IV"]}}
-{"norma":"AM/leis-ordinarias/2018/lei-ordinaria-4575-2018-id10055","altera":{"AM/leis-ordinarias/2010/lei-ordinaria-3503-2010-id7958":[]}}
+{"norma":"AM/leis-ordinarias/2018/lei-ordinaria-4575-2018-id10055","altera":{"AM/leis-ordinarias/2010/lei-ordinaria-3503-2010-id7958":["Anexo I","Anexo II"],"AM/leis-ordinarias/2014/lei-ordinaria-4029-2014-id8483":[]}}
 {"norma":"AM/leis-ordinarias/2018/lei-ordinaria-4576-2018-id12607","altera":{"AM/leis-ordinarias/2004/lei-ordinaria-2875-2004-id7330":[]}}
 {"norma":"AM/leis-ordinarias/2018/lei-ordinaria-4581-2018-id10066","revoga":{"AM/leis-promulgadas/2015/lei-promulgada-259-2015-id9351":[""]}}
 {"norma":"AM/leis-ordinarias/2018/lei-ordinaria-4597-2018-id10088","altera":{"AM/leis-ordinarias/2014/lei-ordinaria-4077-2014-id8531":["Anexo V","Art. 31"]}}
@@ -908,7 +920,7 @@
 {"norma":"AM/leis-ordinarias/2018/lei-ordinaria-4656-2018-id10161","revoga":{"AM/leis-promulgadas/2017/lei-promulgada-392-2017-id9875":[""]}}
 {"norma":"AM/leis-ordinarias/2018/lei-ordinaria-4678-2018-id10212","altera":{"AM/leis-ordinarias/2017/lei-ordinaria-4521-2017-id9968":[]}}
 {"norma":"AM/leis-ordinarias/2018/lei-ordinaria-4689-2018-id10227","altera":{"AM/leis-ordinarias/2010/lei-ordinaria-3503-2010-id7958":["Anexo I"]}}
-{"norma":"AM/leis-ordinarias/2018/lei-ordinaria-4695-2018-id10233","altera":{"AM/leis-ordinarias/2003/lei-ordinaria-2826-2003-id7281":[]}}
+{"norma":"AM/leis-ordinarias/2018/lei-ordinaria-4695-2018-id10233","altera":{"AM/leis-ordinarias/2003/lei-ordinaria-2826-2003-id7281":["Art. 43-A"]}}
 {"norma":"AM/leis-ordinarias/2018/lei-ordinaria-4705-2018-id10263","altera":{"AM/leis-ordinarias/2018/lei-ordinaria-4579-2018-id10059":[]},"acrescenta":{"AM/leis-ordinarias/2018/lei-ordinaria-4579-2018-id10059":["Art. 1, Parágrafo Único"]}}
 {"norma":"AM/leis-ordinarias/2018/lei-ordinaria-4706-2018-id10247","altera":{"AM/leis-ordinarias/2018/lei-ordinaria-4576-2018-id12607":["Art. 8, Inciso II"]}}
 {"norma":"AM/leis-ordinarias/2018/lei-ordinaria-4715-2018-id10299","altera":{"AM/leis-ordinarias/2017/lei-ordinaria-4426-2017-id9698":["Art. 1"]}}
@@ -917,10 +929,12 @@
 {"norma":"AM/leis-ordinarias/2018/lei-ordinaria-4727-2018-id10284","altera":{"AM/leis-ordinarias/2014/lei-ordinaria-4011-2014-id8466":["Art. 11","Anexo VII"]},"revoga":{"AM/leis-ordinarias/2014/lei-ordinaria-4011-2014-id8466":["Art. 11, § 3"]}}
 {"norma":"AM/leis-ordinarias/2018/lei-ordinaria-4728-2018-id10301","altera":{"AM/leis-ordinarias/2018/lei-ordinaria-4579-2018-id10059":["Art. 1, Parágrafo Único"]}}
 {"norma":"AM/leis-ordinarias/2018/lei-ordinaria-4732-2018-id10304","altera":{"AM/leis-ordinarias/2016/lei-ordinaria-4375-2016-id8796":[]},"revoga":{"AM/leis-ordinarias/2016/lei-ordinaria-4375-2016-id8796":["Art. 2, § 4"],"AM/leis-ordinarias/2017/lei-ordinaria-4437-2017-id9709":["Art. 2"]}}
+{"norma":"AM/leis-ordinarias/2019/lei-ordinaria-4756-2019-id10329","altera":{"AM/leis-ordinarias/2007/lei-ordinaria-3206-2007-id7661":["Art. 7, Caput"]}}
 {"norma":"AM/leis-ordinarias/2019/lei-ordinaria-4758-2019-id10335","altera":{"AM/leis-ordinarias/1995/lei-ordinaria-2368-C-1995-id10331":["Art. 3, Inciso I"]}}
 {"norma":"AM/leis-ordinarias/2019/lei-ordinaria-4768-2019-id10345","revoga":{"AM/leis-ordinarias/2009/lei-ordinaria-3438-2009-id7893":[""]}}
 {"norma":"AM/leis-ordinarias/2019/lei-ordinaria-4791-2019-id10367","altera":{"AM/leis-ordinarias/2003/lei-ordinaria-2826-2003-id7281":[]}}
 {"norma":"AM/leis-ordinarias/2019/lei-ordinaria-4802-2019-id10395","altera":{"AM/leis-ordinarias/2011/lei-ordinaria-3633-2011-id8088":["Art. 1","Art. 5"]}}
+{"norma":"AM/leis-ordinarias/2019/lei-ordinaria-4803-2019-id10396","altera":{"AM/leis-ordinarias/2017/lei-ordinaria-4540-2017-id10005":["Art. 2","Anexo XI"]}}
 {"norma":"AM/leis-ordinarias/2019/lei-ordinaria-4816-2019-id10409","altera":{"AM/leis-ordinarias/2009/lei-ordinaria-3453-2009-id7908":[]}}
 {"norma":"AM/leis-ordinarias/2019/lei-ordinaria-4822-2019-id10415","altera":{"AM/leis-ordinarias/2010/lei-ordinaria-3503-2010-id7958":["Anexo II"]}}
 {"norma":"AM/leis-ordinarias/2019/lei-ordinaria-4830-2019-id10429","altera":{"AM/leis-ordinarias/2017/lei-ordinaria-4444-2017-id9732":["Art. 1, Caput"]}}
@@ -947,7 +961,7 @@
 {"norma":"AM/leis-ordinarias/2019/lei-ordinaria-5035-2019-id10707","altera":{"AM/leis-ordinarias/2015/lei-ordinaria-4278-2015-id8732":["Art. 1","Art. 3, Inciso IV","Art. 4, Inciso VII","Art. 5","Art. 8","Art. 3"]}}
 {"norma":"AM/leis-ordinarias/2019/lei-ordinaria-5036-2019-id10696","altera":{"AM/leis-ordinarias/2001/lei-ordinaria-2711-2001-id7166":["Art. 48","Art. 48, § 1"]},"revoga":{"AM/leis-ordinarias/2001/lei-ordinaria-2711-2001-id7166":["Art. 48, § 1"]}}
 {"norma":"AM/leis-ordinarias/2019/lei-ordinaria-5045-2019-id10709","altera":{"AM/leis-ordinarias/2000/lei-ordinaria-2607-2000-id7062":[]}}
-{"norma":"AM/leis-ordinarias/2019/lei-ordinaria-5053-2019-id10752","altera":{"AM/leis-ordinarias/2018/lei-ordinaria-4743-2018-id10315":["Art. 7","Art. 26"]}}
+{"norma":"AM/leis-ordinarias/2019/lei-ordinaria-5053-2019-id10752","altera":{"AM/leis-ordinarias/2018/lei-ordinaria-4743-2018-id10315":["Art. 7","Art. 8","Art. 26","Anexo VIII"]}}
 {"norma":"AM/leis-ordinarias/2019/lei-ordinaria-5060-2019-id10759","altera":{"AM/leis-ordinarias/2015/lei-ordinaria-4163-2015-id8617":["Anexo I"]},"revoga":{"AM/leis-ordinarias/1999/lei-ordinaria-2568-1999-id7023":[""],"AM/leis-ordinarias/2000/lei-ordinaria-2597-2000-id7052":[""],"AM/leis-ordinarias/2002/lei-ordinaria-2715-2002-id7170":[""]}}
 {"norma":"AM/leis-ordinarias/2019/lei-ordinaria-5063-2019-id10762","altera":{"AM/leis-ordinarias/2014/lei-ordinaria-3995-2014-id8450":["Art. 3"]}}
 {"norma":"AM/leis-ordinarias/2020/lei-ordinaria-5097-2020-id10797","revoga":{"AM/leis-ordinarias/2005/lei-ordinaria-2990-2005-id7445":[""]}}
@@ -1042,6 +1056,7 @@
 {"norma":"AM/leis-ordinarias/2021/lei-ordinaria-5751-2021-id12088","altera":{"AM/leis-ordinarias/2012/lei-ordinaria-3735-2012-id8190":["Art. 3, Caput","Art. 7"]},"revoga":{"AM/leis-ordinarias/2012/lei-ordinaria-3735-2012-id8190":["Art. 3, Parágrafo Único"]}}
 {"norma":"AM/leis-ordinarias/2021/lei-ordinaria-5752-2021-id12091","altera":{"AM/leis-ordinarias/2012/lei-ordinaria-3785-2012-id8240":[]},"acrescenta":{"AM/leis-ordinarias/2012/lei-ordinaria-3785-2012-id8240":["Art. 15-A"]}}
 {"norma":"AM/leis-ordinarias/2021/lei-ordinaria-5755-2021-id11716","revoga":{"AM/leis-ordinarias/2010/lei-ordinaria-3525-2010-id7980":[""]}}
+{"norma":"AM/leis-ordinarias/2022/lei-ordinaria-5759-2022-id11720","altera":{"AM/leis-ordinarias/2010/lei-ordinaria-3510-2010-id7965":["Anexo II"]}}
 {"norma":"AM/leis-ordinarias/2022/lei-ordinaria-5760-2022-id11721","revoga":{"AM/leis-ordinarias/2021/lei-ordinaria-5389-2021-id11201":["Art. 4","Art. 7"]}}
 {"norma":"AM/leis-ordinarias/2022/lei-ordinaria-5767-2022-id11728","acrescenta":{"AM/leis-ordinarias/2019/lei-ordinaria-4769-2019-id10346":["Art. 1, § 1"]}}
 {"norma":"AM/leis-ordinarias/2022/lei-ordinaria-5768-2022-id11729","altera":{"AM/leis-ordinarias/2021/lei-ordinaria-5481-2021-id11327":[]},"acrescenta":{"AM/leis-ordinarias/2021/lei-ordinaria-5481-2021-id11327":["Art. 1, § 2"]}}
@@ -1059,7 +1074,7 @@
 {"norma":"AM/leis-ordinarias/2022/lei-ordinaria-5862-2022-id11859","altera":{"AM/leis-ordinarias/2014/lei-ordinaria-4077-2014-id8531":["Anexo I","Anexo II","Anexo V","Anexo X","Anexo XI"]}}
 {"norma":"AM/leis-ordinarias/2022/lei-ordinaria-5864-2022-id11861","altera":{"AM/leis-ordinarias/2021/lei-ordinaria-5547-2021-id11418":["Art. 1, Caput"]}}
 {"norma":"AM/leis-ordinarias/2022/lei-ordinaria-5866-2022-id11863","altera":{"AM/leis-ordinarias/2008/lei-ordinaria-3226-2008-id7681":[]}}
-{"norma":"AM/leis-ordinarias/2022/lei-ordinaria-5883-2022-id11898","altera":{"AM/leis-ordinarias/2010/lei-ordinaria-3582-2010-id8037":["Art. 2","Art. 6","Art. 7","Art. 12"]}}
+{"norma":"AM/leis-ordinarias/2022/lei-ordinaria-5883-2022-id11898","altera":{"AM/leis-ordinarias/2010/lei-ordinaria-3582-2010-id8037":["Art. 2","Art. 6","Art. 7","Art. 11, § 2","Art. 11","Art. 12","Art. 15"]}}
 {"norma":"AM/leis-ordinarias/2022/lei-ordinaria-5896-2022-id11921","revoga":{"AM/leis-ordinarias/2022/lei-ordinaria-5785-2022-id11746":[""]}}
 {"norma":"AM/leis-ordinarias/2022/lei-ordinaria-5898-2022-id11923","altera":{"AM/leis-ordinarias/2021/lei-ordinaria-5393-2021-id11207":[]}}
 {"norma":"AM/leis-ordinarias/2022/lei-ordinaria-5907-2022-id11936","altera":{"AM/leis-ordinarias/2021/lei-ordinaria-5633-2021-id11515":["Art. 5, Caput"]}}
@@ -1071,7 +1086,7 @@
 {"norma":"AM/leis-ordinarias/2022/lei-ordinaria-5941-2022-id11984","revoga":{"AM/leis-promulgadas/2016/lei-promulgada-358-2016-id9673":[""]}}
 {"norma":"AM/leis-ordinarias/2022/lei-ordinaria-5942-2022-id11985","revoga":{"AM/leis-promulgadas/2013/lei-promulgada-179-2013-id9191":[""]}}
 {"norma":"AM/leis-ordinarias/2022/lei-ordinaria-5944-2022-id11987","altera":{"AM/leis-ordinarias/2021/lei-ordinaria-5408-2021-id11236":[]}}
-{"norma":"AM/leis-ordinarias/2022/lei-ordinaria-5958-2022-id12017","altera":{"AM/leis-ordinarias/2016/lei-ordinaria-4326-2016-id8777":["Art. 3"]}}
+{"norma":"AM/leis-ordinarias/2022/lei-ordinaria-5958-2022-id12017","altera":{"AM/leis-ordinarias/2016/lei-ordinaria-4326-2016-id8777":["Art. 3, § 1","Art. 3"]},"revoga":{"AM/leis-ordinarias/2016/lei-ordinaria-4326-2016-id8777":["Art. 3, Inciso VIII"]}}
 {"norma":"AM/leis-ordinarias/2022/lei-ordinaria-5966-2022-id12024","revoga":{"AM/leis-promulgadas/2014/lei-promulgada-212-2014-id9258":[""]}}
 {"norma":"AM/leis-ordinarias/2022/lei-ordinaria-5991-2022-id12048","altera":{"AM/leis-ordinarias/2021/lei-ordinaria-5747-2021-id11708":["Art. 1, § 2"]}}
 {"norma":"AM/leis-ordinarias/2022/lei-ordinaria-5992-2022-id12049","altera":{"AM/leis-ordinarias/2021/lei-ordinaria-5754-2021-id11715":["Art. 2"]}}
@@ -1081,6 +1096,7 @@
 {"norma":"AM/leis-ordinarias/2022/lei-ordinaria-6010-2022-id12077","revoga":{"AM/leis-promulgadas/2017/lei-promulgada-390-2017-id9863":[""]}}
 {"norma":"AM/leis-ordinarias/2022/lei-ordinaria-6030-2022-id12114","altera":{"AM/leis-ordinarias/2021/lei-ordinaria-5617-2021-id11524":["Art. 3"]}}
 {"norma":"AM/leis-ordinarias/2022/lei-ordinaria-6031-2022-id12109","altera":{"AM/leis-ordinarias/2009/lei-ordinaria-3430-2009-id7885":["Art. 1"]}}
+{"norma":"AM/leis-ordinarias/2022/lei-ordinaria-6032-2022-id12110","altera":{"AM/leis-ordinarias/2003/lei-ordinaria-2812-2003-id7267":["Art. 2, § 7"]}}
 {"norma":"AM/leis-ordinarias/2022/lei-ordinaria-6035-2022-id12113","altera":{"AM/leis-ordinarias/2002/lei-ordinaria-2749-2002-id7204":["Art. 1, Inciso II"]},"acrescenta":{"AM/leis-ordinarias/2002/lei-ordinaria-2749-2002-id7204":["Art. 1, Inciso II"]}}
 {"norma":"AM/leis-ordinarias/2022/lei-ordinaria-6037-2022-id12134","altera":{"AM/leis-ordinarias/2007/lei-ordinaria-3147-2007-id7602":["Anexo XII"],"AM/leis-ordinarias/2021/lei-ordinaria-5718-2021-id11632":[]}}
 {"norma":"AM/leis-ordinarias/2022/lei-ordinaria-6067-2022-id12164","altera":{"AM/leis-promulgadas/2011/lei-promulgada-100-2011-id9044":["Art. 1","Art. 2, § 1","Art. 5"]}}
@@ -1088,7 +1104,7 @@
 {"norma":"AM/leis-ordinarias/2022/lei-ordinaria-6073-2022-id12170","altera":{"AM/leis-ordinarias/2008/lei-ordinaria-3226-2008-id7681":["Anexo"]}}
 {"norma":"AM/leis-ordinarias/2022/lei-ordinaria-6094-2022-id12245","altera":{"AM/leis-ordinarias/2020/lei-ordinaria-5107-2020-id11374":["Art. 1"]}}
 {"norma":"AM/leis-ordinarias/2022/lei-ordinaria-6103-2022-id12259","revoga":{"AM/leis-ordinarias/2021/lei-ordinaria-5743-2021-id12090":[""]}}
-{"norma":"AM/leis-ordinarias/2022/lei-ordinaria-6104-2022-id12260","altera":{"AM/leis-ordinarias/2016/lei-ordinaria-4415-2016-id9686":["Art. 61"],"AM/leis-ordinarias/2019/lei-ordinaria-5054-2019-id10753":["Art. 2","Art. 2, Parágrafo Único"]}}
+{"norma":"AM/leis-ordinarias/2022/lei-ordinaria-6104-2022-id12260","altera":{"AM/leis-ordinarias/2016/lei-ordinaria-4415-2016-id9686":["Art. 61"],"AM/leis-ordinarias/2019/lei-ordinaria-5054-2019-id10753":["Art. 2, Caput","Art. 2","Art. 2, Parágrafo Único"]}}
 {"norma":"AM/leis-ordinarias/2022/lei-ordinaria-6106-2022-id12262","altera":{"AM/leis-ordinarias/2022/lei-ordinaria-6019-2022-id12093":["Art. 59, Caput"]}}
 {"norma":"AM/leis-ordinarias/2022/lei-ordinaria-6110-2022-id12266","altera":{"AM/leis-ordinarias/2021/lei-ordinaria-5633-2021-id11515":["Art. 22"]}}
 {"norma":"AM/leis-ordinarias/2022/lei-ordinaria-6121-2022-id12277","revoga":{"AM/leis-ordinarias/2020/lei-ordinaria-5290-2020-id11072":[""]}}
@@ -1114,7 +1130,7 @@
 {"norma":"AM/leis-ordinarias/2023/lei-ordinaria-6261-2023-id12456","altera":{"AM/leis-ordinarias/2013/lei-ordinaria-3951-2013-id8406":["Art. 4, § 1"]}}
 {"norma":"AM/leis-ordinarias/2023/lei-ordinaria-6265-2023-id12460","altera":{"AM/leis-ordinarias/2020/lei-ordinaria-5297-2020-id11081":["Art. 2, § 1"]},"acrescenta":{"AM/leis-ordinarias/2020/lei-ordinaria-5297-2020-id11081":["Art. 2-A","Art. 2-B"]}}
 {"norma":"AM/leis-ordinarias/2023/lei-ordinaria-6267-2023-id12462","altera":{"AM/leis-ordinarias/2009/lei-ordinaria-3432-2009-id7887":["Art. 6"]}}
-{"norma":"AM/leis-ordinarias/2023/lei-ordinaria-6270-2023-id12468","altera":{"AM/leis-ordinarias/2018/lei-ordinaria-4743-2018-id10315":["Art. 5","Art. 7","Anexo III"],"AM/leis-ordinarias/2022/lei-ordinaria-5803-2022-id11762":["Art. 5","Art. 5, Inciso IX"]},"acrescenta":{"AM/leis-ordinarias/2018/lei-ordinaria-4743-2018-id10315":["Art. 6, § 4","Anexo XII","Art. 23, Inciso III"]}}
+{"norma":"AM/leis-ordinarias/2023/lei-ordinaria-6270-2023-id12468","altera":{"AM/leis-ordinarias/2018/lei-ordinaria-4743-2018-id10315":["Art. 5","Art. 6, § 1","Art. 7","Anexo III"],"AM/leis-ordinarias/2022/lei-ordinaria-5803-2022-id11762":["Art. 5","Art. 5, Inciso IX"]},"acrescenta":{"AM/leis-ordinarias/2018/lei-ordinaria-4743-2018-id10315":["Art. 6, § 4","Anexo XII","Art. 23, Inciso III"]}}
 {"norma":"AM/leis-ordinarias/2023/lei-ordinaria-6271-2023-id12469","altera":{"AM/leis-ordinarias/2009/lei-ordinaria-3430-2009-id7885":[]}}
 {"norma":"AM/leis-ordinarias/2023/lei-ordinaria-6277-2023-id12475","revoga":{"AM/leis-ordinarias/2012/lei-ordinaria-3702-2012-id8157":[""]}}
 {"norma":"AM/leis-ordinarias/2023/lei-ordinaria-6293-2023-id12491","altera":{"AM/leis-ordinarias/2020/lei-ordinaria-5197-2020-id10956":["Art. 1","Art. 4"]}}
@@ -1143,7 +1159,7 @@
 {"norma":"AM/leis-ordinarias/2023/lei-ordinaria-6503-2023-id12748","altera":{"AM/leis-promulgadas/2017/lei-promulgada-424-2017-id9927":["Art. 1","Art. 2","Art. 4"]}}
 {"norma":"AM/leis-ordinarias/2023/lei-ordinaria-6505-2023-id12750","altera":{"AM/leis-promulgadas/2015/lei-promulgada-241-2015-id9317":[]},"acrescenta":{"AM/leis-promulgadas/2015/lei-promulgada-241-2015-id9317":["Art. 108-A"]}}
 {"norma":"AM/leis-ordinarias/2023/lei-ordinaria-6520-2023-id12765","altera":{"AM/leis-ordinarias/2011/lei-ordinaria-3684-2011-id8139":["Art. 1"],"AM/leis-ordinarias/2013/lei-ordinaria-3968-2013-id8423":["Art. 1, Inciso III"]}}
-{"norma":"AM/leis-ordinarias/2023/lei-ordinaria-6521-2023-id12766","altera":{"AM/leis-ordinarias/2021/lei-ordinaria-5420-2021-id11264":["Art. 13, Inciso XXXVI"]}}
+{"norma":"AM/leis-ordinarias/2023/lei-ordinaria-6521-2023-id12766","altera":{"AM/leis-ordinarias/2021/lei-ordinaria-5420-2021-id11264":["Art. 13, Inciso XXXVI"],"AM/leis-delegadas/2019/lei-delegada-122-2019-id11516":[]}}
 {"norma":"AM/leis-ordinarias/2023/lei-ordinaria-6533-2023-id12779","altera":{"AM/leis-ordinarias/2018/lei-ordinaria-4605-2018-id10104":["Art. 24, Caput"]}}
 {"norma":"AM/leis-ordinarias/2023/lei-ordinaria-6534-2023-id12780","altera":{"AM/leis-ordinarias/2023/lei-ordinaria-5484-2023-id12824":["Art. 2","Art. 3","Art. 5"]},"acrescenta":{"AM/leis-ordinarias/2023/lei-ordinaria-5484-2023-id12824":["Art. 5-A","Art. 5-B"]},"revoga":{"AM/leis-ordinarias/2023/lei-ordinaria-5484-2023-id12824":["Art. 3, Parágrafo Único"]}}
 {"norma":"AM/leis-ordinarias/2023/lei-ordinaria-6537-2023-id12784","revoga":{"AM/leis-promulgadas/2013/lei-promulgada-149-2013-id9133":[""],"AM/leis-promulgadas/2017/lei-promulgada-371-2017-id9784":[""],"AM/leis-ordinarias/2019/lei-ordinaria-4915-2019-id10561":[""],"AM/leis-ordinarias/2020/lei-ordinaria-5099-2020-id10799":[""],"AM/leis-ordinarias/2021/lei-ordinaria-5652-2021-id11558":[""],"AM/leis-ordinarias/2022/lei-ordinaria-6021-2022-id12095":[""]}}
@@ -1193,7 +1209,7 @@
 {"norma":"AM/leis-ordinarias/2024/lei-ordinaria-6891-2024-id13229","acrescenta":{"AM/leis-ordinarias/2023/lei-ordinaria-6458-2023-id12686":["Art. 65-A"]}}
 {"norma":"AM/leis-ordinarias/2024/lei-ordinaria-6893-2024-id13231","altera":{"AM/leis-ordinarias/2020/lei-ordinaria-5139-2020-id10884":["Art. 1"]}}
 {"norma":"AM/leis-ordinarias/2024/lei-ordinaria-6896-2024-id13234","altera":{"AM/leis-ordinarias/2019/lei-ordinaria-4774-2019-id10351":["Art. 7"]}}
-{"norma":"AM/leis-ordinarias/2024/lei-ordinaria-6897-2024-id13235","altera":{"AM/leis-ordinarias/2008/lei-ordinaria-3226-2008-id7681":[]},"acrescenta":{"AM/leis-ordinarias/2008/lei-ordinaria-3226-2008-id7681":["Art. 26, § 5"]}}
+{"norma":"AM/leis-ordinarias/2024/lei-ordinaria-6897-2024-id13235","altera":{"AM/leis-ordinarias/2008/lei-ordinaria-3226-2008-id7681":[]},"acrescenta":{"AM/leis-ordinarias/2008/lei-ordinaria-3226-2008-id7681":["Art. 26, § 5","Art. 32, § 6"]}}
 {"norma":"AM/leis-ordinarias/2024/lei-ordinaria-6917-2024-id13253","revoga":{"AM/leis-ordinarias/2024/lei-ordinaria-6784-2024-id13081":[""]}}
 {"norma":"AM/leis-ordinarias/2024/lei-ordinaria-6919-2024-id13255","altera":{"AM/leis-ordinarias/2021/lei-ordinaria-5373-2021-id11185":[]}}
 {"norma":"AM/leis-ordinarias/2024/lei-ordinaria-6922-2024-id13258","altera":{"AM/leis-ordinarias/2019/lei-ordinaria-5039-2019-id10701":[]},"acrescenta":{"AM/leis-ordinarias/2019/lei-ordinaria-5039-2019-id10701":["Art. 1-A","Art. 2-A","Art. 3-A","Art. 3-B","Art. 3-C","Art. 3-D"]}}
@@ -1222,6 +1238,7 @@
 {"norma":"AM/leis-ordinarias/2024/lei-ordinaria-7057-2024-id13422","altera":{"AM/leis-ordinarias/2018/lei-ordinaria-4588-2018-id10073":["Art. 1"]}}
 {"norma":"AM/leis-ordinarias/2024/lei-ordinaria-7065-2024-id13430","altera":{"AM/leis-ordinarias/2008/lei-ordinaria-3226-2008-id7681":["Art. 32"]}}
 {"norma":"AM/leis-ordinarias/2024/lei-ordinaria-7072-2024-id13444","altera":{"AM/leis-promulgadas/2015/lei-promulgada-241-2015-id9317":[]}}
+{"norma":"AM/leis-ordinarias/2024/lei-ordinaria-7073-2024-id13445","altera":{"AM/leis-promulgadas/2015/lei-promulgada-241-2015-id9317":["Art. 5"]}}
 {"norma":"AM/leis-ordinarias/2024/lei-ordinaria-7076-2024-id13448","altera":{"AM/leis-promulgadas/2015/lei-promulgada-268-2015-id9369":["Art. 1","Art. 2","Art. 2, Parágrafo Único","Art. 3"]}}
 {"norma":"AM/leis-ordinarias/2024/lei-ordinaria-7078-2024-id13450","altera":{"AM/leis-ordinarias/2020/lei-ordinaria-5287-2020-id11069":["Art. 2"]}}
 {"norma":"AM/leis-ordinarias/2024/lei-ordinaria-7085-2024-id13457","acrescenta":{"AM/leis-ordinarias/2023/lei-ordinaria-6458-2023-id12686":["Art. 58-A"]}}
@@ -1291,7 +1308,7 @@
 {"norma":"AM/leis-ordinarias/2025/lei-ordinaria-7427-2025-id13885","acrescenta":{"AM/leis-ordinarias/2020/lei-ordinaria-5121-2020-id10822":["Art. 1-A","Art. 1-B"]}}
 {"norma":"AM/leis-ordinarias/2025/lei-ordinaria-7429-2025-id13908","altera":{"AM/leis-ordinarias/2021/lei-ordinaria-5617-2021-id11524":["Art. 1, Parágrafo Único"]}}
 {"norma":"AM/leis-ordinarias/2025/lei-ordinaria-7431-2025-id13893","altera":{"AM/leis-ordinarias/2002/lei-ordinaria-2749-2002-id7204":["Art. 1, Inciso II"]}}
-{"norma":"AM/leis-ordinarias/2025/lei-ordinaria-7434-2025-id13896","altera":{"AM/leis-ordinarias/2021/lei-ordinaria-5422-2021-id11266":["Art. 1"]}}
+{"norma":"AM/leis-ordinarias/2025/lei-ordinaria-7434-2025-id13896","altera":{"AM/leis-ordinarias/2021/lei-ordinaria-5422-2021-id11266":["Art. 1","Art. 4"]}}
 {"norma":"AM/leis-ordinarias/2025/lei-ordinaria-7436-2025-id13898","altera":{"AM/leis-ordinarias/2008/lei-ordinaria-3226-2008-id7681":[]}}
 {"norma":"AM/leis-ordinarias/2025/lei-ordinaria-7439-2025-id13911","altera":{"AM/leis-ordinarias/2018/lei-ordinaria-4704-2018-id10244":["Art. 1"]}}
 {"norma":"AM/leis-ordinarias/2025/lei-ordinaria-7444-2025-id13901","altera":{"AM/leis-delegadas/2019/lei-delegada-122-2019-id11516":[]}}
@@ -1322,6 +1339,7 @@
 {"norma":"AM/leis-ordinarias/2025/lei-ordinaria-7605-2025-id14088","altera":{"AM/leis-ordinarias/2024/lei-ordinaria-6781-2024-id13078":["Art. 1, Caput"]}}
 {"norma":"AM/leis-ordinarias/2025/lei-ordinaria-7606-2025-id14089","altera":{"AM/leis-ordinarias/2021/lei-ordinaria-5745-2021-id11706":["Art. 24"]}}
 {"norma":"AM/leis-ordinarias/2025/lei-ordinaria-7610-2025-id14093","altera":{"AM/leis-ordinarias/2025/lei-ordinaria-7299-2025-id13812":["Art. 1"]}}
+{"norma":"AM/leis-ordinarias/2025/lei-ordinaria-7613-2025-id14096","revoga":{"AM/leis-ordinarias/2003/lei-ordinaria-2826-2003-id7281":["Art. 56-C, Parágrafo Único"]}}
 {"norma":"AM/leis-ordinarias/2025/lei-ordinaria-7623-2025-id14106","altera":{"AM/leis-ordinarias/2009/lei-ordinaria-3432-2009-id7887":["Art. 9","Art. 10, Parágrafo Único","Art. 15"]}}
 {"norma":"AM/leis-ordinarias/2025/lei-ordinaria-7631-2025-id14114","altera":{"AM/leis-ordinarias/2025/lei-ordinaria-7288-2025-id13801":["Art. 1, Parágrafo Único"]}}
 {"norma":"AM/leis-ordinarias/2025/lei-ordinaria-7637-2025-id14120","altera":{"AM/leis-ordinarias/2007/lei-ordinaria-3147-2007-id7602":[],"AM/leis-ordinarias/2024/lei-ordinaria-7272-2024-id13688":[]}}
@@ -1337,7 +1355,7 @@
 {"norma":"AM/leis-ordinarias/2025/lei-ordinaria-7697-2025-id14180","revoga":{"AM/leis-ordinarias/2022/lei-ordinaria-6116-2022-id12272":[""]}}
 {"norma":"AM/leis-ordinarias/2025/lei-ordinaria-7706-2025-id14189","altera":{"AM/leis-ordinarias/2022/lei-ordinaria-6005-2022-id12072":["Art. 1"]}}
 {"norma":"AM/leis-ordinarias/2025/lei-ordinaria-7708-2025-id14191","altera":{"AM/leis-ordinarias/2018/lei-ordinaria-4605-2018-id10104":[]},"revoga":{"AM/leis-ordinarias/2006/lei-ordinaria-3088-2006-id7543":[""]}}
-{"norma":"AM/leis-ordinarias/2025/lei-ordinaria-7710-2025-id14193","altera":{"AM/leis-ordinarias/2024/lei-ordinaria-6884-2024-id13222":["Art. 2"]}}
+{"norma":"AM/leis-ordinarias/2025/lei-ordinaria-7710-2025-id14193","altera":{"AM/leis-ordinarias/2024/lei-ordinaria-6884-2024-id13222":["Art. 2","Art. 3"]}}
 {"norma":"AM/leis-ordinarias/2025/lei-ordinaria-7713-2025-id14196","altera":{"AM/leis-promulgadas/2016/lei-promulgada-321-2016-id9475":[]}}
 {"norma":"AM/leis-ordinarias/2025/lei-ordinaria-7718-2025-id14201","altera":{"AM/leis-ordinarias/2019/lei-ordinaria-4883-2019-id10507":[]}}
 {"norma":"AM/leis-ordinarias/2025/lei-ordinaria-7720-2025-id14203","altera":{"AM/leis-ordinarias/2021/lei-ordinaria-5489-2021-id11336":["Art. 7"]}}
@@ -1457,8 +1475,9 @@
 {"norma":"AM/leis-ordinarias/2026/lei-ordinaria-8444-2026-id15057","altera":{"AM/leis-ordinarias/2013/lei-ordinaria-3951-2013-id8406":[]}}
 {"norma":"AM/leis-ordinarias/2026/lei-ordinaria-8449-2026-id15062","altera":{"AM/leis-ordinarias/2017/lei-ordinaria-4505-2017-id9873":[]}}
 {"norma":"AM/leis-ordinarias/2026/lei-ordinaria-8452-2026-id15068","altera":{"AM/leis-ordinarias/2013/lei-ordinaria-3872-2013-id8327":["Art. 1"]}}
+{"norma":"AM/leis-ordinarias/2026/lei-ordinaria-8460-2026-id15076","revoga":{"AM/leis-ordinarias/2024/lei-ordinaria-6914-2024-id13250":[""]}}
 {"norma":"AM/leis-ordinarias/2026/lei-ordinaria-8466-2026-id15082","altera":{"AM/leis-ordinarias/2023/lei-ordinaria-6458-2023-id12686":["Art. 29"]}}
-{"norma":"AM/leis-ordinarias/2026/lei-ordinaria-8469-2026-id15085","altera":{"AM/leis-ordinarias/1982/lei-ordinaria-1513-1982-id5963":["Art. 7"]}}
+{"norma":"AM/leis-ordinarias/2026/lei-ordinaria-8469-2026-id15085","altera":{"AM/leis-ordinarias/1982/lei-ordinaria-1513-1982-id5963":["Art. 7","Anexo I"]},"revoga":{"AM/leis-ordinarias/1982/lei-ordinaria-1513-1982-id5963":["Anexo II"]}}
 {"norma":"AM/leis-ordinarias/2026/lei-ordinaria-8472-2026-id15088","acrescenta":{"AM/leis-ordinarias/2025/lei-ordinaria-7895-2025-id14439":["Art. 2, Inciso IV"]}}
 {"norma":"AM/leis-ordinarias/2026/lei-ordinaria-8474-2026-id15090","altera":{"AM/leis-ordinarias/2018/lei-ordinaria-4679-2018-id10213":[]}}
 {"norma":"AM/leis-ordinarias/2026/lei-ordinaria-8478-2026-id15094","acrescenta":{"AM/leis-ordinarias/2024/lei-ordinaria-7192-2024-id13573":["Art. 2-A"]}}
@@ -1473,8 +1492,22 @@
 {"norma":"AM/leis-ordinarias/2026/lei-ordinaria-8511-2026-id15129","altera":{"AM/leis-ordinarias/2007/lei-ordinaria-3147-2007-id7602":[],"AM/leis-ordinarias/2025/lei-ordinaria-7637-2025-id14120":[],"AM/leis-ordinarias/2026/lei-ordinaria-8194-2026-id14766":["Anexo IX"]}}
 {"norma":"AM/leis-ordinarias/2026/lei-ordinaria-8527-2026-id15153","altera":{"AM/leis-ordinarias/2023/lei-ordinaria-6458-2023-id12686":[]}}
 {"norma":"AM/leis-ordinarias/2026/lei-ordinaria-8528-2026-id15154","altera":{"AM/leis-ordinarias/2024/lei-ordinaria-7037-2024-id13394":["Art. 1"]},"acrescenta":{"AM/leis-ordinarias/2024/lei-ordinaria-7037-2024-id13394":["Art. 2, § 3","Art. 3-A"]}}
+{"norma":"AM/leis-ordinarias/2026/lei-ordinaria-8530-2026-id15156","altera":{"AM/leis-promulgadas/2015/lei-promulgada-241-2015-id9317":[]}}
 {"norma":"AM/leis-ordinarias/2026/lei-ordinaria-8538-2026-id15172","altera":{"AM/leis-ordinarias/2008/lei-ordinaria-3226-2008-id7681":["Anexo"]}}
 {"norma":"AM/leis-ordinarias/2026/lei-ordinaria-8546-2026-id15180","altera":{"AM/leis-ordinarias/2020/lei-ordinaria-5149-2020-id10894":[]},"acrescenta":{"AM/leis-ordinarias/2020/lei-ordinaria-5149-2020-id10894":["Art. 2-A","Art. 2-B","Art. 2-C","Art. 2-D"]}}
+{"norma":"AM/leis-ordinarias/2026/lei-ordinaria-8553-2026-id15198","altera":{"AM/leis-ordinarias/2023/lei-ordinaria-6458-2023-id12686":[]}}
+{"norma":"AM/leis-ordinarias/2026/lei-ordinaria-8554-2026-id15189","altera":{"AM/leis-ordinarias/2024/lei-ordinaria-7128-2024-id13501":["Art. 1"]},"acrescenta":{"AM/leis-ordinarias/2024/lei-ordinaria-7128-2024-id13501":["Art. 32-A"]}}
+{"norma":"AM/leis-ordinarias/2026/lei-ordinaria-8556-2026-id15191","altera":{"AM/leis-promulgadas/2015/lei-promulgada-241-2015-id9317":["Art. 5"]}}
+{"norma":"AM/leis-ordinarias/2026/lei-ordinaria-8583-2026-id15230","acrescenta":{"AM/leis-ordinarias/2002/lei-ordinaria-2751-2002-id7206":["Art. 2-A"]}}
+{"norma":"AM/leis-ordinarias/2026/lei-ordinaria-8585-2026-id15232","altera":{"AM/leis-promulgadas/2015/lei-promulgada-241-2015-id9317":[]}}
+{"norma":"AM/leis-ordinarias/2026/lei-ordinaria-8586-2026-id15233","altera":{"AM/leis-ordinarias/2019/lei-ordinaria-4893-2019-id10517":["Art. 1"]}}
+{"norma":"AM/leis-ordinarias/2026/lei-ordinaria-8613-2026-id15256","altera":{"AM/leis-ordinarias/2023/lei-ordinaria-6179-2023-id12335":["Art. 1, Inciso II"]}}
+{"norma":"AM/leis-ordinarias/2026/lei-ordinaria-8614-2026-id15258","altera":{"AM/leis-ordinarias/2023/lei-ordinaria-6670-2023-id13076":[]},"revoga":{"AM/leis-ordinarias/2021/lei-ordinaria-5411-2021-id11239":[""],"AM/leis-ordinarias/2023/lei-ordinaria-6581-2023-id12834":[""],"AM/leis-ordinarias/2021/lei-ordinaria-5410-2021-id11238":[""]}}
+{"norma":"AM/leis-ordinarias/2026/lei-ordinaria-8616-2026-id15260","altera":{"AM/leis-ordinarias/2023/lei-ordinaria-6670-2023-id13076":[]}}
+{"norma":"AM/leis-ordinarias/2026/lei-ordinaria-8634-2026-id15278","acrescenta":{"AM/leis-ordinarias/2025/lei-ordinaria-7883-2025-id14427":["Art. 3-A"]}}
+{"norma":"AM/leis-ordinarias/2026/lei-ordinaria-8650-2026-id15314","altera":{"AM/leis-ordinarias/2002/lei-ordinaria-2751-2002-id7206":[],"AM/leis-ordinarias/2023/lei-ordinaria-6636-2023-id12904":[],"AM/leis-ordinarias/2024/lei-ordinaria-7268-2024-id13684":[],"AM/leis-ordinarias/2025/lei-ordinaria-7500-2025-id13975":[],"AM/leis-ordinarias/2026/lei-ordinaria-8212-2026-id14798":[]}}
+{"norma":"AM/leis-ordinarias/2026/lei-ordinaria-8652-2026-id15316","acrescenta":{"AM/leis-ordinarias/2018/lei-ordinaria-4679-2018-id10213":["Art. 12-A"]}}
+{"norma":"AM/leis-ordinarias/2026/lei-ordinaria-8654-2026-id15318","acrescenta":{"AM/leis-ordinarias/2003/lei-ordinaria-2826-2003-id7281":["Art. 34-A, § 9"]}}
 {"norma":"AM/leis-promulgadas/1966/lei-promulgada-15-1966-id12394","altera":{"AM/leis-ordinarias/1963/lei-ordinaria-86-1963-id2906":["Art. 1","Art. 5"]}}
 {"norma":"AM/leis-promulgadas/1993/lei-promulgada-38-1993-id8944","altera":{"AM/leis-ordinarias/1992/lei-ordinaria-34-1992-id2182":["Anexo IV"]}}
 {"norma":"AM/leis-promulgadas/1997/lei-promulgada-42-1997-id8952","altera":{"AM/leis-ordinarias/1996/lei-ordinaria-2412-1996-id6867":["Art. 37"]}}

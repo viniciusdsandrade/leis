@@ -67,8 +67,6 @@ presentes.
 
 da Poder Legislativo Estadual.
 
-PALÁCIO ANTONIO AUGUSTO MARTINS Praça do Centro Civiep 202- Centro - PABX: (95) 4009-5500 CEP: 59.301-300 Boa Vista. Roraima- Brasil - Site: www.al.e.gov.er
-
 ASSLMBLLIA LEGISLATIVA UO ES IAD() DE RORAIMA
 
 ■ A rosto de Prvb ,

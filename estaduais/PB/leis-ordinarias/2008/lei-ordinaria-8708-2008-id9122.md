@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-xocutivo deRegistro deAtos e ~ ~J( .a Casa Civil doGovernJctor - u".Ç'lt<;I\_Tr() ua
-
-ESTADO DA PARAÍBA
-
-LEI N° 8 . 708 ' DE 02 DE DEZEMBRO DE 2008
+LEI Nº 8.708, DE 02 DE DEZEMBRO DE 2008.
 
 Estima a Receita e fixa a Despesa do Estado da Paraíba para o Exer·cício Financeiro de 2009 e dá outras providências.
 

@@ -59,8 +59,6 @@ III - promover a segurança pública com justiça social;
 
 IV - promover a modernização do Estado.
 
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
-
 CAPÍTULO n DA ORGANIZAÇÃO E ESTRUTURA DOS ORÇAMENTOS
 
 Art. 3aPara a elaboração e execução dos orçamentos do Estado, a partir do exercício financeiro do ano 2000, serão observadas as normas estabelecidas no Decreto Presidencial n° 2.829 de 29 de outubro de 1998 e das Portarias Ministeriais n- 42, de 14 de abril de 1999 e n° 5 de 20 de maio de 1999.
@@ -127,8 +125,6 @@ Art 6º No projeto de lei orçamentária para o exercício financeiro do ano 200
 
 § l2 Os valores, expressos na forma deste artigo, poderão ser corrigidos, antes do início da execução orçamentária ou no seu decorrer, com base na variação do índice Geral de Preços - Disponibilidade Interna, da Fundação Getúlio Vargas, apurada no período depois de 30 de junho de 1999 e antes de Io de janeiro de 2000.
 
-Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
-
 **§ 22** Para efeito do disposto no parágrafo anterior, a correção dos referidos valores fica limitada à atualização monetária e ao crescimento positivo da receita no mesmo período.
 
 § 3r A lei orçamentária para o exercício de 2000 estabelecerá, se necessário, os critérios de ajustamento nos orçamentos fiscal e da seguridade social, do incremento das receitas e despesas de que trata o § l2 deste artigo.
@@ -155,8 +151,6 @@ b) a custa de anulação de dotações destinadas a projetos em andamento
 
 Art 9a As receitas vinculadas e as diretamente arrecadadas por órgãos, fundos, autarquias e fundações instituídas e mantidas pelo PoderPúblico Estadual, empresas públicas e sociedades de economia mista e demais empresas em que o Estado, direta ou indiretamente, detenha a maioria do capital com direito a voto, respeitadas as disposições previstas em legislação específica, somente poderão ser programadas para investimentos e inversões financeiras depois de atendidas! integralmente as necessidades relativas aos custeios administrativo e operacional, inclusive,' pessoal e encargos sociais, bem como ao pagamento de amortização, juros e encargos da dívida e a contrapartida de operações de crédito.
 
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
-
 Art 10. Os recursos para compor a contrapartida de empréstimos internos e externos e para o pagamento de sinal, amortização, juros e outros encargos, observados os cronogramas financeiros das respectivas operações, não poderão ter destinação diversa das referidas finalidades, exceto se comprovado documentalmente erro na fixação desses recursos.
 
 **Parágrafo único.** Excetua-se do disposto neste artigo a destinação, mediante a abertura de crédito adicional com prévia autorização legislativa, de recursos de contrapartida para a cobertura de despesas com pessoal e encargos sociais, sempre que for evidenciado a impossibilidade da sua aplicação original.
@@ -176,8 +170,6 @@ I - atende ao disposto no Art. 212 da Constituição Federal;
 II - instituiu e regulamentou todos os tributos de sua competência previstos na Constituição Federal e Estadual;
 
 III - não se encontra inadimplente com o Estado em relação à prestação de contas de recursos anteriormente recebidos.
-
-Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
 
 § l2 Para efeito do disposto no inciso IL ficam ressalvados os impostos a que se refere o
 
@@ -202,8 +194,6 @@ II - serviços da dívida;
 III - transferências tributárias constitucionais.
 
 Art 18. Será constituída reserva de contingência, oriunda dos orçamentos fiscal e daseguridade social, alocada em dotação global sem destinação específica a órgão, unidade orçamentária, programas, categoria de programação ou grupo de despesa, para ser utilizada como fonte compensatória à abertura de créditos adicionais
-
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
 
 \
 
@@ -259,8 +249,6 @@ CAPITULO V DAS DISPOSIÇÕES RELATIVAS ÀS DESPESAS DO ESTADO COM PESSOAL E ENCA
 
 Art 27. No exercício financeiro do ano 2000, as despesas com pessoal e encargos sociais, do Poder Executivo, observará o limite estabelecido na Lei Complementar Federal n2 96 de 31 de maio de 1999.
 
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - BrasilCEP: 69.301-970 Tels.: (095) 623 1663/ 623 1979/ 623 1410- Fax: (095) 623 2440
-
 Art 28. A lei orçamentária consignará recursos necessários à implementação dos planos de carreiras dos servidores do Estado e de outros encargos deles decorrentes, conforme o disposto no Art. 27, da Constituição Estadual.
 
 § l2 A concessão de qualquer vantagem ou aumento de remuneração, a criação de cargos, empregos e funções ou alteração de estruturade carreiras, bem como admissão ou contratação de pessoal, a qualquer título, pelos órgãos e entidades da Administração Direta ou Indireta, inclusive, Fundações instituídas e mantidas pelo PoderPúblico, só poderão ser feitas:
@@ -284,8 +272,6 @@ I - a defesa e preservação do meio ambiente;
 II - o atendimento aos mini, pequenos e médios produtores agropecuários e suas cooperativas, e associações comunitárias nas áreas urbanas e rurais;
 
 III - o estímulo à criação de emprego e ampliação da oferta de produtos de consumo popular, mediante o apoio à expansão e ao desenvolvimento das micro, pequenas e médias
-
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
 
 \
 
@@ -321,8 +307,6 @@ capítulo vm DAS DISPOSIÇÕES FINAIS
 
 **Art. 34.** São vedados quaisquer procedimentos pelos ordenadores de despesa no âmbito dos sistemas de orçamento, programação financeira e contabilidade, que viabilizem a execução de despesas sem comprovada e suficiente disponibilidade de dotação orçamentária.
 
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
-
 Art 35. As propostas parciais dos Poderes Legislativo, Executivo e Judiciário, bem como do Ministério Público e Tribunal de Contas do Estado, para fins de elaboração do projeto de lei orçamentária para o exercício financeiro do ano 2000, serão enviados à Secretaria de Planejamento, Indústria e Comércio, até o dia 31 de julho de 1999.
 
 Art 36. Se o projeto de lei orçamentária anual não for aprovado até o dia 31 de dezembro de 1999, a programação dele constante, poderá ser executada, durante os três primeiros meses do exercício do ano 2000, em cada mês, até o limite de um doze avós do total das dotações, na forma da propostaenviadaà Assembléia Legislativa do Estado de Roraima.
@@ -347,15 +331,13 @@ VII - as operações oficiais de créditos até o limite das despesas de capital
 
 § 3a Os eventuais saldos negativos apurados serão ajustados, após a sanção do Governador do Estado, mediante a abertura de créditos adicionais, por meio de remanejamento de dotações, sem prejuízos dos limites autorizados na lei orçamentária.
 
-**§ 42** O Poder Executivo será autorizado a abrir créditos adicionais suplementares até o valor correspondente a 25% (vinte e cinco por cento) da receita inicialmente estimada, excluindo-se deste limite o previsto no § 2° deste artigo.
+**§ 4º** O Poder Executivo será autorizado a abrir créditos adicionais suplementares até o valor correspondente a 25% (vinte e cinco por cento) da receita inicialmente estimada, excluindo-se deste limite o previsto no § 2° deste artigo.
 
 Art 37. A lei orçamentária conterá dispositivos, autorizando operações de créditos por antecipação de receita e para refinanciamento da dívida.
 
 **Parágrafo único.** Fica o Poder executivo autorizado a realizar operações de crédito , por antecipação de receita orçamentária, até o valor correspondente a 10% (dez por cento) das receitas, obedecidos os termos da Lei n2 4.320/64 e a Legislação Federal vigente.
 
 Art 38. Todosos órgãos da Administração Pública Estadual, direta ou indireta, estão obrigados a colaborar e prestar qualquer informação que seja necessária à elaboração da proposta orçamentária sob a coordenação da Secretaria de Estado do Planejamento, Indústriae Comércio.
-
-Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
 
 Art 39. Esta Lei entra em vigor na data de sua publicação.
 
@@ -364,5 +346,3 @@ Art 39. Esta Lei entra em vigor na data de sua publicação.
 Palácio Senador Hélio Campos - RR, 28 de julho de 1999.
 
 Governador do/Estado de Roraima
-
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970

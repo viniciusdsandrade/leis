@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-eertlllco, pare os devidos fins, Que esta
+LEI Nº 9.071, DE 30 DE MARÇO DE 2010.
 
-LEI foi publicada nO DOE. ~ C,' ...1 :.(/0 . ' :.. ') I, ...".;,;',. ...:a: '. -" .,. '. ~ ......-.:' ' N".la .Data" .:> i /':x. . ' C '?\ .' ~- .;. \_\_ ... ,,~\_ q í..'I · éÁ - , ~ <.:1 Ger6ncLI executiVa de Regl61ro de Atos ~ ESTADO DA PARAÍBA Legtataçlo da Casa eMI do Governaoor ASSEMBLÉIA LEGISLATIVA Casa de Epilácio Pessoa
-
-LEI N' 9.071, DE 30 DE MARÇO DE 2010. AUTORIA: DEPUTADO ROMERO RODRIGUES
+AUTORIA: DEPUTADO ROMERO RODRIGUES
 
 Dispõe sobre a destinação de S% (cinco por cento) do total das casas dos próximos conjuntos habitacionais a serem construídos na Paraíba para os integrantes da Polícia Militar e do Corpo de Bombeiros e dá outras providências.
 

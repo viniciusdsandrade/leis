@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA
-
 LEI N° 1045 DE 13 DE MAIO DE 2016.
 
 "Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor da Secretaria de Estado da Infraestrutura, Crédito Suplementar por Superávit Financeiro, no valor global de RS 9.198.773,89 (nove milhões, cento e noventa e oito mil, setecentos e setenta e três reais e oitenta e nove centavos), para os fins que especifica."

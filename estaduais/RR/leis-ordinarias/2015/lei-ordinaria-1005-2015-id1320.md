@@ -21,8 +21,6 @@ Lei de Diretrizes Orçamentárias 2016
 
 27-J1L-2015 17:35 0019Ü2 2/2
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1005 DE 27 DE JULHO DE 2015.
 
 "Dispõe sobre as Diretrizes Orçamentárias para o exercício de 2016, e dá outras providências."
@@ -52,8 +50,6 @@ VIII - Anexos de Metas Fiscais e de Riscos Fiscais, conforme definidos na Lei Co
 #### CAPÍTULO I DAS PRIORIDADES, METAS E RESULTADOS FISCAIS DA ADMINISTRAÇÃO PÚBLICA ESTADUAL
 
 **Art. 2°** As metas e prioridades da Administração Pública Estadual para o exercício de 2016, atendidas as despesas que não sejam objeto de limitação de empenho, por constituírem obrigações constitucionais ou legais e as de funcionamento dos órgãos e das entidades que integram os Orçamentos Fiscal e da Seguridade Social e, a implementação de ações estabelecidas no Programa de Reestruturação e Ajuste Fiscal firmado entre a União/Secretaria do Tesouro Nacional
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR — Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br DO POVO Fone/Fax: (95) 21217930 / 21217932 - RORA - jose.lessa - 27/07/2015 09:27:13
 
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Crasileiros" e o Estado de Roraima, serão estabelecidas na Lei do Plano Plurianual 2016-2019, cujo projeto será encaminhado à Assembleia Legislativa até o dia 30 de setembro de 2015.
 
@@ -87,8 +83,6 @@ III - da despesa, segundo as classificações institucional e funcional, por pro
 
 IV - da despesa dos orçamentos fiscal e da seguridade social, segundo os programas de governo estabelecidos na Lei do Plano Plurianual relativo ao período 2016/2019, cujo projeto será encaminhado à Assembleia Legislativa até o dia 30 de setembro de 2015, com seus objetivos detalhados por atividades, projetos e operações especiais, identificando, quando pertinente, as metas e unidades executoras;
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/d' - CEP: 69.301-380 - Boa Vista-RR— Brasil E-mail.: gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932 jose.lessa - 27/07/2015 09:27:13
-
 GOVERNO DE RORAIMA "Amazónia: Património dos. israsPelros"
 
 V - da programação referente à manutenção e desenvolvimento do ensino, de modo a dar cumprimento ao disposto no art. 212, da Constituição Federal;
@@ -117,10 +111,6 @@ VI - descrição sucinta das principais finalidades dos órgãos e entidades da 
 
 **Art. 6°** Para fins de integração do planejamento e orçamento, assim como, de elaboração e execução dos orçamentos e dos seus créditos adicionais, a despesa orçamentária será especificada mediante a identificação do tipo de orçamento, das classificações institucional e funcional, da natureza da despesa, da estrutura programática discriminada em programa e projeto, atividade ou operação especial, de forma a dar transparência aos recursos alocados e aplicados para consecução dos objetivos e das metas governamentais correspondentes.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR — Brasil E-mail.: gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932 jose.lessa - 27/07/2015 09:27:13
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 **Art. 7°** Considera-se unidade orçamentária o órgão, entidade ou fundo da Administração Pública Estadual, direta e indireta, a que serão consignadas dotações na Lei Orçamentária Anual ou em seus créditos adicionais, para a execução das ações integrantes do Programa de Trabalho aprovado pelos referidos atos.
 
 **Parágrafo único.** As dotações destinadas ao atendimento de despesas ou encargos da Administração Pública Estadual que não sejam específicos de determinado órgão ou secretaria ou cuja gestão e controle centralizados interessam à Administração, com vistas à sua melhor gestão financeira e patrimonial, serão alocadas na Unidade Orçamentária 22102 - Operações Especiais, sob gestão da Secretaria de Estado da Fazenda.
@@ -144,8 +134,6 @@ VI - Operação Especial, instrumento que engloba despesas que não contribuem p
 **§2°** Os programas da Administração Pública Estadual, com sua identificação e composição em objetivos, ações, metas e recursos financeiros serão instituídos no Plano Plurianual ou mediante lei que autorize a inclusão de novos programas.
 
 **Art. 9°** Na Lei Orçamentária, a classificação da despesa, segundo sua natureza, observará o detalhamento constante na Portaria Interministerial n° 163, de 04 de maio de 2001, dos Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR — Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br Do POVO Fone/Fax: (95) 21217930 / 21217932 - RORAIMA - jose.lessa - 27/07/2015 09:27:13
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 Ministérios da Fazenda e do Planejamento, Orçamento e Gestão e do Manual de Despesa Nacional, com suas alterações posteriores, compondo-se, no mínimo, por categoria econômica, grupo de despesa e modalidade de aplicação.
 
@@ -185,10 +173,6 @@ VIII - Transferências a Instituições Privadas sem fins lucrativos - 50;
 
 IX - Transferências a Instituições Privadas com fins lucrativos - 60;
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR — Brasil E-mail.: gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932 jose.lessa - 27/07/2015 09:27:13
-
-GOVERNO DE RORAIMA "Amazónia: Patrimônio dos Brasileiros"
-
 X - Execução de Contrato de Parceria Público-Privada — PPP — 67;
 
 XI - Aporte de Recursos pelo Parceiro Público em Favor do Parceiro Privado Decorrente de Contrato de Parceria Público-Privada — PPP - 82
@@ -219,10 +203,6 @@ XX - a definir - 99.
 
 **§7°** Para os fins de registro, avaliação e controle da execução orçamentária e financeira da despesa pública, é facultado o desdobramento suplementar dos elementos de despesa pelos órgãos centrais de planejamento e de contabilidade do Estado.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR — Brasil E-mail.: gabinete @gabgov.rr.gov.br GOYffit410 DO POVO Fone/Fax: (95) 21217930 / 21217932 - RORAW4A - jose.lessa - 27/07/2015 09:27:13
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileà-os"
-
 #### CAPÍTULO III DAS DIRETRIZES, ORIENTAÇÕES E CRITÉRIOS PARA A ELABORAÇÃO E EXECUÇÃO DOS ORÇAMENTOS FISCAL, DA SEGURIDADE SOCIAL E DE INVESTIMENTO DAS ESTATAIS
 
 ##### SEÇÃO I Das Diretrizes Gerais
@@ -249,10 +229,6 @@ II - diretamente à unidade orçamentária responsável pela execução do proje
 
 I - transferências e aplicações vinculadas, previstas em dispositivos constitucionais e legais;
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR — Brasil E-mail.: gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932 jose.lessa - 27/07/2015 09:27:13
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 II - pessoal e encargos sociais, observados os limites previstos na Lei Complementar n° 101/00;
 
 III - juros, encargos e amortizações das dívidas interna e externa;
@@ -276,10 +252,6 @@ III - os recursos alocados deverão ser suficientes para a conclusão de uma ou 
 **§2°** Os investimentos em obras públicas serão discriminados por região ou município, observada a regionalização estabelecida no Plano Plurianual.
 
 **Art. 14.** As receitas próprias das autarquias, fundações instituídas e mantidas pelo Poder Público e empresas estatais dependentes, respeitadas as normas legais específicas, deverão ser alocadas de forma suficiente para atender, em ordem de prioridade, ao seguinte:
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil b1( E-mail.: gabinete @gabgov.rr.gov.br GOVERNO DO POVO Fone/Fax: (95) 21217930 / 21217932 - RoRAimA- jose.lessa - 27/07/2015 09:27:13
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 I - pessoal e encargos sociais;
 
@@ -313,13 +285,7 @@ III - gastos com propaganda, promoção e divulgação institucional, excetuando
 
 IV - sentenças judiciais transitadas em julgado, constantes de precatórios judiciários, conforme dispõe o art. 100, da Constituição Federal, e de outros débitos judiciais periódicos vincendos.
 
-**Art. 17.** No Projeto de Lei Orçamentária de 2016, somente poderão ser incluídas dotações relativas às operações de crédito contratadas ou cujo pedido de autorização para a sua
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR — Brasil E-mail.: gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932 jose.lessa - 27/07/2015 09:27:13
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
-realização tenha sido encaminhado, até 30 de agosto do mesmo exercício em que o referido projeto seja elaborado, ao Poder Legislativo, ressalvadas aquelas relacionadas com as operações a serem contratadas junto aos organismos multilaterais de crédito destinadas a apoiar programas de ajustes setoriais.
+**Art. 17.** No Projeto de Lei Orçamentária de 2016, somente poderão ser incluídas dotações relativas às operações de crédito contratadas ou cujo pedido de autorização para a sua realização tenha sido encaminhado, até 30 de agosto do mesmo exercício em que o referido projeto seja elaborado, ao Poder Legislativo, ressalvadas aquelas relacionadas com as operações a serem contratadas junto aos organismos multilaterais de crédito destinadas a apoiar programas de ajustes setoriais.
 
 **Art. 18.** Na elaboração, aprovação e execução da Lei Orçamentária de 2016, deverão ser consideradas as previsões das receitas e das despesas e a obtenção de superávit primário, discriminadas nos anexos de metas fiscais que integram esta Lei e as metas e compromissos acordados no Programa de Reestruturação e Ajuste Fiscal do Estado de Roraima, com base nos seguintes parâmetros macroeconômicos utilizados no PLDO da União:
 
@@ -338,8 +304,6 @@ realização tenha sido encaminhado, até 30 de agosto do mesmo exercício em qu
 **Art. 19.** Para fins de consolidação e encaminhamento da Proposta Orçamentária do Estado à Assembleia Legislativa, observadas as disposições desta Lei, os Poderes Executivo, Legislativo e Judiciário, o Ministério Público, a Defensoria Pública e o Ministério Público de Contas, deverão:
 
 I - adotar os procedimentos de elaboração dos orçamentos estabelecidos para a Administração Pública Estadual pelo Órgão Central de Planejamento Estadual; e
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR — Brasil E-mail.: gabinete @gabgov.rr.gov.br GOVERNO DO POVO Fone/Fax: (95) 21217930 / 21217932 - RORAIMA - jose.lessa - 27/07/2015 09:27:13
 
 GOVERNO DE RORAIMA "Amazónia: Patrimônio dos E3rasileíros •
 
@@ -366,8 +330,6 @@ a) dotações para pessoal e seus encargos;
 b) serviço da dívida; e
 
 c) transferências tributárias constitucionais aos Municípios.
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR— Brasil E-mail.: gabinete @gabgov.rr.gov.br GOVERNO DO POVO Fone/Fax: (95) 21217930 / 21217932 - RORAIMA - jose.lessa - 27/07/2015 09:27:13
 
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos &asneiros"
 
@@ -403,8 +365,6 @@ III - clubes e associações de servidores ou quaisquer outras entidades congên
 
 IV - compra de títulos públicos por parte de órgãos da administração indireta estadual, exceto para atividades legalmente atribuídas ao órgão; e
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR — Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br DO POVO Fone/Fax: (95) 21217930 / 21217932 - RORAIMA - jose.lessa - 27/07/2015 09:27:13
-
 GOVERNO DE RORAIMA "Amazônia: Património dos Srasileiros"
 
 V - celebração, renovação e prorrogação do contrato de locação e arrendamento de quaisquer veículos para representação pessoal, exceto para atividades legalmente atribuídas ao órgão.
@@ -439,11 +399,7 @@ III - não-afetação das metas fiscais, conforme estabelece o § 2° do art. 17
 
 I - sejam de atendimento direto ao público, de forma gratuita, nas áreas de assistência social, saúde ou educação, esporte, cultura e lazer, e estejam registradas como Entidades de
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR — Brasil E-mail.: gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932 jose.lessa - 27/07/2015 09:27:13
-
 • •
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 Utilidade Pública Estadual, Organizações da Sociedade Civil de Interesse Público ou no Conselho Nacional de Assistência Social - CNAS; e
 
@@ -473,8 +429,6 @@ II - sejam vinculadas a organismos internacionais de natureza filantrópica, ins
 
 Palácio Senador Hélio Campos A Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR — Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.bi- DOPOVO Fone/Fax: (95) 21217930 / 21217932 - RORAIMA - jose.lessa - 27/07/2015 09:27:13
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 Das Disposições sobre Precatórios
 
 **Art. 33.** As despesas com o pagamento de precatórios judiciários correrão à conta de dotações consignadas com esta finalidade e serão identificadas corno operações especiais específicas.
@@ -501,8 +455,6 @@ V - valor do precatório a ser pago, atualizado até 1° de julho de 2015.
 
 **§1°** Os órgãos e entidades devedores, referidos no caput deste artigo, comunicarão à Secretaria de Estado de Planejamento e Desenvolvimento, no prazo máximo de 05 (cinco) dias, contados do recebimento da relação dos débitos eventuais, divergências verificadas entre a relação e os processos que originaram os precatórios recebidos.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR — BrasiJ 11( E-mail.: gabinete @gabgov.rr.gov.br GOVERNO Do POVO Fone/Fax: (95) 21217930 / 21217932 - RORAIMA - jose.lessa - 27/07/2015 09:27:13
-
 GOVERNO DE RORAIMA "Amazónia: Patrirridnio dos Brasileiros"
 
 **§2°** A relação dos débitos de que trata o caput deste artigo somente incluirá precatórios cujos processos contenham certidão de trânsito em julgado da decisão exequenda e atendam a, pelo menos, uma das seguintes condições:
@@ -528,8 +480,6 @@ III - será incluída a parcela a ser paga em 2016, decorrente do valor parcelad
 IV - os juros legais, à taxa de 6% a.a. (seis por cento ao ano), serão acrescidos aos precatórios objeto de parcelamento, a partir da segunda parcela, tendo como termo inicial o mês de janeiro do ano em que é devida a segunda parcela.
 
 ###### SUBSEÇÃO IV Das Transferências Voluntárias
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR — Brasil E-mail.: gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932 jose.lessa - 27/07/2015 09:27:13
 
 GOVERNO DE RORAIMA "Atna2ônia: Património dos Brasileiros"
 
@@ -559,10 +509,6 @@ III - acompanhar e controlar a execução das ações desenvolvidas com os recur
 
 Lei Orçamentária e em seus créditos adicionais, somente será feita se destinadas a entidades privadas sem fins lucrativos e que preencham uma das seguintes condições:
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR — Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br DO POVO Fone/Fax: (95) 21217930 / 21217932 - RORAIMA - jose.lessa - 27/07/2015 09:27:13
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 I - sejam de atendimento direto ao público, nas áreas de assistência social, saúde, educação ou cultura;
 
 II - atendam ao disposto no art. 204, da Constituição Federal, no caso de prestação de assistência social, e no art. 61 do seu Ato das Disposições Constitucionais Transitórias, no caso de entidades educacionais;
@@ -584,8 +530,6 @@ III - subvenções sociais: despesas orçamentárias para cobertura de despesas 
 **§3°** Aos órgãos ou entidades responsáveis pela concessão de subvenções sociais, contribuições ou auxílios, conforme previsto no caput deste artigo, competirá verificar, quando da assinatura de convênio, contrato de gestão ou outros ajustes, o cumprimento das exigências, inclusive da prévia autorização por lei específica, constantes do art. , da Lei Complementar n° 101/00.
 
 ##### SEÇÃO II Das Diretrizes dos Orçamentos Fiscal e da Seguridade Social
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR — Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br Do POVO Fone/Fax: (95) 21217930 / 21217932 - ROR...NA - jose.lessa - 27/07/2015 09:27:13
 
 O uj
 
@@ -627,8 +571,6 @@ II - DESPESAS FISCAIS ca E LL (.0 (1) o LL Cn o\_ c) (,) (1) Cn CN -0 C.) Cn —
 
 NOTA EXPLICATIVA: t o c‘3 O C C/) LL a\_ • CD > a) , Cn o a) o C/) U o CU u\_ o a) O Q.) o N ,--, E — W cri Rf o LI o "C3 W a) Uo CL -03 cr, 5 6 + o L\_ o O a o\_
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 **Art. 39.** Os orçamentos, fiscal e da seguridade social compreenderão as receitas e as despesas dos Poderes, do Ministério Público do Estado, da Defensoria Pública e do Ministério Público de Contas, seus órgãos, fundos, autarquias e fundações, instituídas e mantidas pelo Poder Público, bem como das empresas públicas, das sociedades de economia mista e das demais entidades em que o Estado, direta ou indiretamente, detenha a maioria do capital social, com direito a voto, e que dele recebam recursos do Tesouro Estadual.
 
 **§1°** Para fins desta Lei e nos termos do art. 2°, inciso III, da Lei Complementar 101/00, serão consideradas empresas estatais dependentes, as empresas controladas referidas no capuz deste artigo, cujos recursos recebidos do Tesouro Estadual sejam destinados ao pagamento de despesas com pessoal ou de custeio cm geral ou de capital, devendo a respectiva execução orçamentária e financeira do total das receitas e despesas ser registrada no Sistema Integrado de Planejamento, Contabilidade e Finanças — FIPLAN.
@@ -648,8 +590,6 @@ III integração de recursos financeiros a fundo de investimento gerido por agê
 **Parágrafo único.** A proposta do orçamento da seguridade social contemplará também os recursos necessários à aplicação mínima em ações e serviços públicos de saúde, para cumprimento do disposto na Emenda Constitucional n° 29, de 13 de setembro de 2000.
 
 ##### SEÇÃO III Das Diretrizes do Orçamento de Investimento das Empresas
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR — Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br 0o POVO Fone/Fax: (95) 21217930 / 21217932 RORA■MA - jose.lessa - 27/07/2015 09:27:13
 
 GOVERNO DE RORAIMA "Amezônia: Patrimônio dos Brasileiros"
 
@@ -675,11 +615,7 @@ GOVERNO DE RORAIMA "Amezônia: Patrimônio dos Brasileiros"
 
 I - definição, em separado, do percentual de limitação para o conjunto de projetos, atividades finalísticas, atividades de manutenção e operações especiais, calculado de forma proporcional à participação dos Poderes, do Ministério Público, da Defensoria Pública e do Ministério Público de Contas, no total das dotações fixadas inicialmente na Lei Orçamentária de 2016, em cada categoria de programação indicada, excluídas as dotações destinadas à execução de obrigações constitucionais e legais e ao pagamento de serviço da dívida;
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR— Brasil E-mail.: gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932 jose.lessa - 27/07/2015 09:27:13
-
 b.
-
-GOVERNO DE RORAIMA "Amazónia: Patrimônio dos brasileiros"
 
 TI - o Poder Executivo comunicará aos demais Poderes, ao Ministério Público, à Defensoria Pública e ao Ministério Público de Contas, até o 20° (vigésimo) dia do mês subsequente ao final do bimestre, o montante que caberá a cada um, na limitação de empenho e movimentação financeira, informando os parâmetros utilizados e a reestimativa de receitas e despesas;
 
@@ -715,8 +651,6 @@ Lei Orçamentária.
 
 **Art. 47.** Os projetos de lei relativos a créditos adicionais apresentados à Assembleia Legislativa e os decretos de créditos suplementares editados pelo Poder Executivo obedecerão, sob pena de nulidade, à forma e aos detalhamentos estabelecidos na Lei Orçamentária Anual.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR — Brasil E-mail.: gabinete @gabgov.rtgov.br Fone/Fax: (95) 21217930 / 21217932 - RORAIMA - jose.lessa - 27/07/2015 09:27:13
-
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Srasiteiros"
 
 **§1°** Acompanharão os projetos de lei relativos a créditos adicionais exposições de motivos circunstanciadas que os justifiquem.
@@ -751,8 +685,6 @@ II - transpor, remanejar ou transferir recursos de uma categoria de programaçã
 
 **Art. 51.** Ficam autorizadas a revisão geral das remunerações, subsídios, proventos e pensões dos servidores ativos, inativos e pensionistas dos Poderes Executivo, Legislativo e Judiciário, do Ministério Público, da Defensoria Pública e do Ministério Público de Contas, cujo percentual será definido em lei específica.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR — Brasil E-mail.: gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932 jose.lessa - 27/07/2015 09:27:13
-
 c
 
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dós Srasileiros"
@@ -767,7 +699,7 @@ II - houver dotação orçamentária suficiente para atender as despesas corresp
 
 **Art. 53.** As despesas decorrentes de contratos de terceirização de mão de obra que se referem à substituição de servidores e empregados, de acordo com o § 10 do art. 18, da Lei Complementar n° 101/00, e aquelas referentes a ressarcimento de despesa de pessoal requisitado serão classificadas em dotação específica e computadas no cálculo do limite da despesa total com pessoal.
 
-**§10** Não se considera como substituição de servidores e empregados públicos, para efeito do caput deste artigo, os contratos de terceirização que tenham por objeto a execução indireta de atividades que, não representando relação direta de emprego, preencham simultaneamente as seguintes condições:
+**§1º** Não se considera como substituição de servidores e empregados públicos, para efeito do caput deste artigo, os contratos de terceirização que tenham por objeto a execução indireta de atividades que, não representando relação direta de emprego, preencham simultaneamente as seguintes condições:
 
 I - sejam acessórias, instrumentais ou complementares aos assuntos que constituem área de competência legal e regulamentar do órgão ou entidade;
 
@@ -813,8 +745,6 @@ Parágrafo Único — Os projetos e empreendimentos apoiados pela Agência de Fo
 
 Palácio Senador Hélio Campos WA-AP GOVERNO DO POVO Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR — Brasil E-mail.: gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932 — RoRmmA — jose.lessa - 27/07/2015 09:27:13
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônfo dos Brasileiros"
-
 DAS DISPOSIÇÕES SOBRE ALTERAÇÕES NA LEGISLAÇÃO TRIBUTÁRIA DO ESTADO E MEDIDAS PARA INCREMENTO DA RECEITA
 
 **Art. 55.** Em caso de necessidade, o Poder Executivo encaminhará à Assembleia Legislativa projeto de lei dispondo sobre alterações na legislação tributária estadual e incremento da receita ou emitirá orientações e procedimentos específicos sobre:
@@ -843,8 +773,6 @@ I - contraída a obrigação no momento da formalização do contrato administra
 
 II - compromissadas, no caso de despesas relativas à prestação de serviços já existentes e destinados à manutenção da administração pública, apenas as prestações cujo pagamento deva se verificar no exercício financeiro, observado o cronograma pactuado.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR — Brasil GovERN0 E-mail.: gabinete @gabgov.rr.gov.br Do POVO Fone/Fax: (95) 21217930 / 21217932 - RORAIMA - jose.lessa - 27/07/2015 09:27:13
-
 GOVERNO DE RORAIMA "Amatôná: Patrimônio dos Brasileiros"
 
 **Art. 58.** Caso o Projeto de Lei Orçamentária de 2016 não seja aprovado, até 31 de dezembro de 2015, a programação dele constante poderá ser executada até a edição da respectiva
@@ -856,8 +784,6 @@ Lei Orçamentária, na forma do Orçamento realizado, do exercício anterior.
 Palácio Senador Hélio Campos/RR, 27 de j ulho de 2015.
 
 • Governadora do Estado de 'Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR — Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br Do POVO Fone/Fax: (95) 21217930 / 21217932 - RoRAImA - jose.lessa - 27/07/2015 09:27:13
 
 PEMCAIXA Prerídinda ouro Estudos e Muniopiaç CAIXA 4. Parecer Atuarial
 

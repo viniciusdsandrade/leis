@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE,
-
-Nesta D 24/ 08:10
-
-Gerencia Executiva de Registro de Alos 0" Legiclação da Casa Civil do Governador
-
-LEI N° 9.210 ,DE 23 DE AGOSTO DE 2010
+LEI Nº 9.210, DE 23 DE AGOSTO DE 2010.
 
 AUTORIA: DEPUTADO BRANCO MENDES
 

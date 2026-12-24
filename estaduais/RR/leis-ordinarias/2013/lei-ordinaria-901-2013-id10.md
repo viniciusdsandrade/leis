@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 SDSLElfi LEGISlítTIUfi / RGRfilNí) BWÍII-2B13 18:84 08891\* 2/3
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN0 901 DE 06 DE MAIO 2013.
 
 "Dispõe sobre a realização de eventos culturais, esportivos, sociais, folclóricos e de danças, no Estado de Roraima e dá outras providências."
@@ -42,5 +40,3 @@ Art. T Esta Lei entra em vigor na data de sua publicação.
 Palácio Senador Hélio Campos/RR, 06 de maio de 2013.
 
 JOSÉ DE kNCHFETA JÚNIOR Governador do Esiado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926 / 21217930 02/05/2013 10:49:59 DATLACasa Civil - datl.casacivil.rr@bol.com.br

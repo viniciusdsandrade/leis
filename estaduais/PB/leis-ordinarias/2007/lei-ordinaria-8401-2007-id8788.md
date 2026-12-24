@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-C:!ftlfico, para os devidos fins, que estê-1 :.ra\_t1J"J"on}DOE, nesta Data
-
-~"""(;erência Executiva de Registro de Atos e ~Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI No 8.401 , DE 27 DE NOVEMBRO DE 2007
+LEI Nº 8.401, DE 27 DE NOVEMBRO DE 2007.
 
 Inclui, no Roteiro Turístico do Estado da Paraíba, o Cristo Redentor de Itaporanga.
 

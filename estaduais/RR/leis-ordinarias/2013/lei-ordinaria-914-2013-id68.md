@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 fiSSEHBLEIA L£6I&^jfip3Sp 24-JUN-2813 69:51 891436 2/3
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN0 914 DE 21 DE JUNHO DE 2013.
 
 "Aprova a prorrogação do prazo- de duração da Secretaria de Estado Extraordinária de Apoio a Gestão Integrada - SEAGI."
@@ -38,5 +36,3 @@ Lei n°499, de 19 de julho de 2005, e regulamentada por força do Decreto n° 12
 Palácio Senador Hélio Campos/RR, 21 de junho de 2013.
 
 JOSÉ DE/ANCHII/rA JÚNIOR Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 DATL/Casa Civil

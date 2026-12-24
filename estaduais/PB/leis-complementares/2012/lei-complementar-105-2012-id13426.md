@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cel1lf1co, para 08 dellldo6 fins, que ••ta
+LEI COMPLEMENTAR Nº 105, DE 28 DE MAIO DE 2012.
 
-LEI foi PUblic.ada 110 DOE, N.... D.t.A'1..L".Q.~ !',/fJt:?f:l.
-
-G rtC4t-z0. -~~"";í.s;;,Ç 8 llela xecutiva da Regilltro do /\\(.'" .~'~ legtstaçAo da Casa Civil do GQ ....srnfldof
-
-LEI COMPLEMENTAR N" 105 ,DE 28 DE MAIO DE 2012 AUTORIA: MINISTÉRIO PÚBLICO DO ESTADO
+AUTORIA: MINISTÉRIO PÚBLICO DO ESTADO
 
 Modifica a redação de dispositivos que menciona da
 

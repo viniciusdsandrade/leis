@@ -37,8 +37,6 @@ I - através do sistema Brcülle; (5) -J cn
 
 II - com auxílio de ledor: (j^
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.: gabinete (agabgov.rr.gov.hr Fone/Fax: (95) 21217930/21217932
-
 •\^M
 
 III - com auxílio de computador;
@@ -192,5 +190,3 @@ Palácio Senador Hélio Campos/RR, 30 de março de 2016.
 ÁMIOí
 
 Governadora do Estado dé Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete (í/^gabgov.rr.gov.br do POVO Fone/Fax: (95) 21217930 / 21217932 - RORAIMA

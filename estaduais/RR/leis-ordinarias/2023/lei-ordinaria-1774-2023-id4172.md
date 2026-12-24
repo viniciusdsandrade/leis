@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.774, DE 16 DE JANEIRO DE 2023. Exige a disponibilização de banheiros químicos adaptados para atenderem pessoas com deficiência ou mobilidade reduzida, em todos os eventos públicos do estado de Roraima, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -25,6 +23,6 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apro
 
 **Parágrafo único.** A quantidade de banheiros químicos adaptados deverá respeitar o mínimo de 10% (dez por cento) da quantidade de banheiros instalados, não podendo a quantidade disponível ser inferior a 1 (um) banheiro adaptado para o sexo masculino e 1 (um) banheiro adaptado para o sexo feminino.
 
-**Art. 2°** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 16 de janeiro de 2023. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio seil a Denarium, Governador do Estado de Roraima, em 16/01/2023, às assinatura 14:49, conforme Art. 5°, XIII, 'b", do Decreto Nº 27.971-E/2019. eletrônica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov,br/autenticar informando o código verificador 7415296 e o código CRC 49DC8B24. SEI 13101 0000040/2023 13 / pg 1 Lel Ordinaria CASA CIVIL/DATL/LEGISLATIVO 7438310
+**Art. 2°** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 16 de janeiro de 2023. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio seil a Denarium, Governador do Estado de Roraima, em 16/01/2023, às assinatura 14:49, conforme Art. 5°, XIII, 'b", do Decreto Nº 27.971-E/2019. eletrônica SEI 13101 0000040/2023 13 / pg 1 Lel Ordinaria CASA CIVIL/DATL/LEGISLATIVO 7438310
 
 7438310v5 13101.0000040/2023.13 SEl 13101 0000040/2023 13 / pg. 2 Lel Ordinara CASA CIVIL/DATL/LEGISLATIVO 7438310

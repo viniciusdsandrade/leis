@@ -33,8 +33,6 @@ Palácio Antônio Martins, 09 de outubro de 2007.
 
 Deputado MECIAS DE JESUS Presidente
 
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX (95) 3621-4000 - Telefax: (95) 3623 -0033 / 3623 -9409 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - ALE-RR na internet: www.al.rr.gov.br
-
 Institui, no âmbito Estadual, o Dia do Mestiço, reconhecido como grupo racial-étnico- cultural, na forma que especifica.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA, no uso de suas atribuições legais, faz saber que o Plenário aprovou e ele, Deputado Mecias de Jesus, nos termos do § 4o do art. 43 da Constituição Estadual, promulga a seguinte Lei:

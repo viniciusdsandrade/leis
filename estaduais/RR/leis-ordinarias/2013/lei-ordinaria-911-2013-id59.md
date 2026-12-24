@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN0 911 DE 7 DE JUNHO DE 2013.
 
 "Estabelece normas referentes às práticas comerciais e bancárias que envolvam negativa i de outorga de crédito ao consumidor". '
@@ -50,5 +48,3 @@ Art. 5oEsta Lei entra em vigor 180 (cento e oitenta) dias após sua publicação
 Palácio Senador Hélio Campos/RR, 7 fi& junho de 2013.
 
 JOSÉ DE píCHIETA JÚNIOR Governadc r do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 DATL/Casa Civil

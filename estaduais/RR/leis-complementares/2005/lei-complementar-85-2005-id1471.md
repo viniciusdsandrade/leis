@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 . =. D. 0 → 142 01/08/05
 
-GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 085 DE 27 DE JULHO DE 2005.
 
 "Altera dispositivos da Lei Complementar n° 018, de 05 de julho de 1996, e dá outras
@@ -77,10 +73,6 @@ XIII - Comissão Permanente de Arquitetura e Engenharia.
 
 **Art. 9°** Carreira é o agrupamento de cargos de provimento efetivo com a mesma complexidade e vencimentos, organizados em níveis de acordo com a escolaridade.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil RORAIMA PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945 •
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 **Art. 12.** As carreiras são compostas de cargos de provimento efetivo, organizados em 03 (três) grupos de escolaridade:
 
 I - Nível Superior - NS;
@@ -113,13 +105,9 @@ $ 1° É vedada a progressão funcional durante o estágio probatório.
 
 **Art. 23.** As denominações, os quantitativos e os vencimentos básicos dos cargos de provimento em comissão são os constantes do anexo VI.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil RORAIMA PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 JA
 
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **§ 1°** As atribuições e os requisitos de provimento dos cargos em comissão serão descritos em Resolução do Tribunal Pleno.
 
@@ -145,13 +133,9 @@ $ 3° O servidor de carreira ou cedido, investido em cargo comissionado poderá 
 
 **Art. 9°** Conceder-se-á auxílio-alimentação ao ocupante de cargo efetivo ou comissionado, conforme critérios estabeleeidos em Resolução do Tribunal Pleno, no limite de até 40% (quarenta por cento) do vencimento básico do cargo TJ/NM-1, Nível 1.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 - Boa Vista-RR - Brasil RORAIMA PABX: 0\*\*(95) 623-1410 - Fax: 0\*\*(95) 623-2344/623-9945
-
 E MORALI
 
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 10.** Poderá ser concedida gratificação de atividade judicial (GAJ) ao ocupante de cargo efetivo ou comissionado, conforme critérios estabelecidos em Resolução do Tribunal Pleno, no limite de até 30% (trinta por cento) do vencimento básico do cargo de TJ/NM - 1. Nível 1.
 
@@ -176,10 +160,6 @@ Palácio Senador Hélio Campos/RR, 27 de JULHO de 2005.
 2 DE SOUSA PINTO
 
 Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil RORAIMA PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 ## ANEXO 1
 
@@ -244,11 +224,7 @@ CARGOS EFETIVOS DE NÍVEL FUNDAMENTAL
 
 TJ/NF-2
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil RORAIMA PABX: 0\*\*(95) 623-1410 - Fax: 0\*\*(95) 623-2344/623-9945
-
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ## ANEXO V
 
@@ -283,13 +259,9 @@ Judiciário
 | TJ/NF-2 Motorista |  | 600,00 630,00 / 661,50/ 694,58 729,30 765,77 804,06 844,26 886,47 930,80 977,34 1.026, 1.077,5 1.131, 1.187,9 |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  | 20 |  |  |  |
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP. 69301-380 - Boa Vista-R - Brasil
-
 RORAIMA PABX: 0\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ## ANEXO VI
 

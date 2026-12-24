@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/14073"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2021/14073/14073_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 167, de 20 de maio de 2021
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico,para os devidos fins que esta
+LEI COMPLEMENTAR Nº 167, DE 20 DE MAIO DE 2021.
 
-LEI COMPLEMENTAR foi publicada no . OE NestaData ~~ I o51:203=:1 D -' ~ Z?- C/010\ =~ VQ\. Gerênci~ Executiva d~ ~egistro de Atos : Leaislacao da Casa C1v1I do Governado
-
-LEI COMPLEMENTAR Nº 1\_6i- DE %{) DE MAIO DE 2021. AUTORIA: MINISTÉRIO PÚBLICO DA PARAÍBA
+AUTORIA: MINISTÉRIO PÚBLICO DA PARAÍBA
 
 Acrescenta e modifica dispositivos da
 

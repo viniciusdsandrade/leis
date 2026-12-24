@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 263 DE 17 DE JANEIRO DE 2018.
 
 Altera o artigo 4°, inciso II da Lei n° 1.109, de 4 de outubro de 2016.
@@ -38,5 +36,3 @@ co Palácio Senador Hélio Campos, 17 deélio— e 2018.
 co
 
 ç--81:1"ELY CAMPOS Governadora do Estado de .oraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n"- CEP: 69.301-380 -Boa Vista-RR — Brasil Fone/Fax: (95) 21217930 / 21217932

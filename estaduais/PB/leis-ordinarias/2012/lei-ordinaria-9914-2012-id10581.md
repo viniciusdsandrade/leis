@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, qué esta
-
-LEI foi publicada no DOE, Naela Dala, (4 1 11 12012
-
-Gerência Executiva da Registro de /.u» # Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.914 , DE 01 DE NOVEMBRO DE 2012
+LEI Nº 9.914, DE 1º DE NOVEMBRO DE 2012.
 
 AUTORIA: PODER EXECUTIVO
 

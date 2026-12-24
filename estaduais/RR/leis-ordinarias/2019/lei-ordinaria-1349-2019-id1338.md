@@ -67,8 +67,6 @@ Il - a percentagem de que trata o caput deste artigo deve ser garantida pelo per
 
 **Art. 7°** O Poder Executivo regulamentará a presente Lei, no que couber, no prazo máximo de 90 (noventa) dias, contados da data de sua publicação, podendo firmar parcerias
 
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.mr.leg.br/.
-
 "Amazónia Património dos Brasileiros" ASSEMBLEIA LEGISLATIVA DE RORAIMA
 
 com entidades públicas e privadas. objetivando a consecução dos objetivos previstos neste

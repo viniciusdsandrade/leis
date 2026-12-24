@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEI N° 404 DE 24 DE OUTUBRO DE 2003.
 
 Abre o Orçamento Fiscal do Estado, em favor do Fundo de Modernização do Tribunal de Contas do Estado de Roraima - FMTCE/RR, crédito especial no valor global de R$ 247.427,00 (duzentos e quarenta e sete mil, quatrocentos e vinte e sete reais), para fins que especifica.

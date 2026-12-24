@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10093"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2011/10093/10093_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.481, de 27 de outubro de 2011
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, qUê esí:
+LEI Nº 9.481, DE 27 DE OUTUBRO DE 2011.
 
-LEI foi publicada no DOE, Nesta pata '<lI ..,;1'f .. I , {/ Z . Q, C7\ ' ' :::\.í<,ÇZ' ~ r 'vO! Gerência Executiva de Registro de AtOl> (I legislação da Casa Civil do Governador
-
-ESTADO DA PARAiBA
-
-l.EI N° 9.481 ,DE 27 DE OUTUBRO DE 2011 AUTORIA: DEPTUADO BRANCO MENDES
+AUTORIA: DEPTUADO BRANCO MENDES
 
 Dispõe sobre a criação de Programa de Combate e Prevenção ao Câncer de Pele junto aos pescadores, nas comunidades paraibanas, onde baja a pesca profissional.
 

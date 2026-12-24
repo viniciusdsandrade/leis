@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifina a020s devidos fins, que esta 1.51 061 305/0800E, necla Data crania.
-
-ESTADO DA PARAIBA
-
-LEI N° 8.788 DE 05 DE MAIO DE 2009.
+LEI Nº 8.788, DE 05 DE MAIO DE 2009.
 
 Denomina de Domício Rodrigues de Holanda o edifício Sede da 9ª Gerência Regional de Saúde do Estado da Paraíba, localizado no Município de Cajazeiras, neste Estado.
 

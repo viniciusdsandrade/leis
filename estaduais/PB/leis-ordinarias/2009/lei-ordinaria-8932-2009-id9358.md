@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, nesta Data 28 / 10 109 Cara sícia sa Gerência Executiva de Registro de Atos e Legislacão da Casa Civil de Goverador
-
-LEI N° 8.932 , DE 27 DE OUTUBRO DE 2009
+LEI Nº 8.932, DE 27 DE OUTUBRO DE 2009.
 
 AUTORIA: DEPUTADO JOÃO GONÇALVES
 

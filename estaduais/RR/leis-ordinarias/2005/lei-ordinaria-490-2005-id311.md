@@ -55,8 +55,6 @@ III - sobre os encargos financeiros de que tratam o inciso I, alíneas "a", "b" 
 
 \_A \J
 
-Palácio Antônio Martins -Praça do Centro Cívico, 202 \*fff6xT(95) 621-4000 -Telefax: (95) 623-0033 /623-9409 CEP: 69301-380 - Boa Vista • Roraima - Brasil • ALE-RR naInternet: www.al.rr.gov.br
-
 Art 3° Os contratos de negociação de dívidas formalizadas sob a égide desta Lei conterão cláusula estabelecendo que os encargos financeiros serão revistos sempre que a Taxa de Juros de Longo Prazo - TJLP, apresentar variação acumulada superior a 30% (trinta por cento), para mais ou para menos.
 
 Art 4° No caso de atraso no pagamento de uma ou mais parcelas superiores a 60 (sessenta) dias, o mutuárioperderá, sem prejuízo das medidasjudiciais cabiveis, inclusive de natureza executória, todo e qualquer beneficio concedido por esta Lei.

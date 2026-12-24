@@ -65,8 +65,6 @@ XIX - Lucas Vieira de Oliveira;
 
 XX - Marcelo Moreira de Oliveira;
 
-Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.n.leg.br/
-
 LRGSLATIVA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA (E Roraima Assembleia Legislativa
 
 XXI - Marcelo Vasconcelos Siqueira;
@@ -108,5 +106,3 @@ Palácio Antônio Augusto Martins, 19 de maio de 2026.
 Estadual JORGE EVERTON
 
 Presidente em exereici Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.mr.leg.br/.

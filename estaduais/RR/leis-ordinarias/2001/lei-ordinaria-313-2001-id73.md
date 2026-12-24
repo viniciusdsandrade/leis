@@ -59,8 +59,6 @@ VI - quando os criatórios estiverem localizados nas áreas urbanas, os propriet
 
 **Parágrafo único.** A norma deste artigo será aplicada integralmente em haras, hípicas, clubes do laço, parques de vaquejada, exposições e feiras agropecuárias, estabelecimentos confinadores de animais, viveiros, tattersal de leilões de animais, canis, ranários, cejftrais de coleta GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro • Boa Vista • Roraima \Brastl • CEP 69.301 -380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Idrv 20/05/02 15:43:03
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 **Art. 13.** Sem prejuízo de outras penalidades, os estabelecimentos, empresas e entidades aos quais se referem os artigos 8o e 9o que, em sucessivas reincidências, infringirem os dispositivos desta Lei, de acordo com o que constar de parecer emitido por Comissão Técnica da SEAAB, constituída de Médicos Veterinários e de um ou mais advogados, poderão ter os seus credenciamentos cassados.
 
 **Art. 14.** É instituída a Taxa de Defesa Sanitária Animal - TDSA -, que se destina à indenização dos serviços executados pela Administração Estadual, a serem especificados no
@@ -94,8 +92,6 @@ c) os que receberem vacinas em desacordo com o parágrafo 3odo artigo 10;
 III - de 4 (quatro) Unidades Fiscais do Estado de Roraima (UFER's):
 
 a) os que se recusarem a cumprir a exigência do parágrafo3o do artigo 6° "m^Bp^ GABINETE DO GOVERNADOR O/tOMIUÂ Palácio Senador Hélio Campos • Praça do Centro Cívico - Centro - Boa Vista • Roralmo/Brasil - CEP 69.301 -360 ggjgggjjjg Teb.: (095) 623-1663/ 623-1979/ 623-1410 - Fcoc (095) 623-2410 Idrv 20/05/02 15:43:03
-
-"Amazônia: Patrimônio dos Brasileiros\*
 
 **§ 13.** As normas do "copw/" deste artigo e de seus parágrafos 10 e 11 aplicam-se às exposições e feiras agropecuárias, rodeios, centrais de coleta de sêmen e embriões e outras concentrações de animais.
 
@@ -139,10 +135,6 @@ a) os que se recusarem a cumprir a exigência do parágrafo3o do artigo 6° "m^B
 
 **§ 12.** Aos leiloeiros é vedada a realização de pregões de animais que estejam desacompanhados dos documentos zoossanitários e de outros previstos pela Defesa Sanitária Animal ou que estejam acompanhados de documentos com os prazos de suas validades expirados.
 
-GABINETE DO GOVERNADOR Palácio Senador HélioCampos - Praça do CentroCívico - Centro - BoaVista - Roraima -'Brasil - CEP 69.301-380 Tela.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Idrv 20/05/02 15:43:03
-
-"Amazônia: Patrimônio dos Brasileiros\*\*
-
 § 2o Será feito retornar à sua origem o veículo transportador de animais cujos condutores resistirem ao cumprimento das disposições desta Lei, sem prejuízo de outras penalidades e conseqüências legais para o transportador e para o condutor.
 
 § 3o Após cada transporte de animais, o transportador fica obrigado a submeter o seu veículo à limpeza e desinfecção, com a utilização, inclusive, dos produtos indicados pela Secretaria de Estado de Agricultura e Abastecimento - SEAAB.
@@ -185,8 +177,6 @@ de sêmen e embriões, abatedouros e demais estabelecimentos de cria, permanênc
 
 GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praçado Centro Cívico - Centro - Boa Vista - Roraima - Brasil- CEP 69.301 -360 «gWgWW Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Idrv 20/05/02 15:43:03
 
-"Amazônia: Patrimônio dos Brasileiros\*\*
-
 b) os que promoverem o comércio ambulante de produtos para uso pecuário;
 
 IV - de 8 (oito) Unidades Fiscais do Estado de Roraima (UFER's):
@@ -223,8 +213,6 @@ b) os que, a qualquer título, promovem o abate de animais, a realização de le
 
 ^PF^ GABINETE DO GOVERNADOR PalácioSenador Hélio Campos - Praça do Centro Cívico - Centro - BoaVista - Roraima- Brasil - CEP 69.301-380 Telo.: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 Idrv 20/05/02 15:43:03
 
-"Amazônia: Patrimônio dos Brasileiros\*\*
-
 c) os que, aqualquer título, opuserem obstáculos ao cumprimento das medidas constantes do parágrafo único do artigo 20;
 
 d) oMédico Veterinário que descumprir odisposto no parágrafo único do artigo 22;
@@ -250,8 +238,6 @@ VI - interdição definitiva da atividade ou propriedade rural. §Io Apenalidade
 § 2o As penalidades constantes deste artigo serão aplicadas por ato Administrativo do Diretor do Departamento de Defesa Agropecuária - DEDAG -, cabendo recurso no prazo de 30 (trinta) dias, ao titular da Secretaria de Estado de Agricultura e Abastecimento - SEAAB -, que decidirá, à vista de parecer emitido por Comissão Técnica do órgão, constituída de Médicos Veterinários ede um ou mais Advogados, pela manutenção ou pela improcedênda da penalidade.
 
 ^tfP\* GABINETE DO GOVERNADOR n ,. «i./io\*i«n Palácio Senador Hélio Campos - Praça doCentro Cfvfco - Centro - Boa Visto - Roralmo - Brasil -CEP 69.301-3BO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Idrv 20/05/02 15:43:03
-
-"Amazônia: Patrimônio dos Brasileiros\*\*
 
 **Art. 17.** O funcionário designado para as atividades de Defesa Sanitária Animal, que encontrar embaraços à execução das medidas constantes desta Lei e de seu regulamento, poderá requisitar das autoridades competentes o necessário apoio para o cumprimento de sua missão.
 
@@ -305,8 +291,6 @@ mí". «•?;•"?..•/'.•.; vwi.' '.::•:;:;'•:••••'..;.•.
 
 ; i ;.!-.>:..
 
-"Amazônia: Patrimônio dos Brasileiros\*\*
-
 § 3o A composição, as competências e o funcionamento do Conselho Estadual de Saúde Animal e de Inspeção e Defesa Agropecuária serão especificadas no regulamento desta Lei e no seu Regimento Interno a ser aprovado por ato do títular da Secretaria de Estado de Agricultura e Abastecimento - SEAAB.
 
 **Art. 28.** Portaria do Titular da Secretaria de Estado da Agricultura e Abastecimento - SEAAB, elencará as doenças que serão controladas, os produtos de uso proibido na agropecuária, bem como os estabelecimentos considerados congêneres aos latícinistas a serem fiscalizados ou controlados nos termos da presente Lei.
@@ -325,8 +309,6 @@ FRANCISCO FLAMARION PORTELA Governador do Estado de Roraima
 
 GABINETE DO GOVERNADOR Palácio Senador Hélio Campos • Praça do Centro Cfvlco • Centro • Boa Vista • Roraima • Brasil • CEP69.301-380 gggggjgj^ Tels.: (095) 623-1663/ 623-1979/623-1410 - Fax: (095) 623-2410 Idrv 20/05/02 15:43:03
 
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEIN0 313 de 19 de DEZEMBRO de 2001, «Dispõe sobre aDefesa Sanitária Animal, institui aTaxa de Defesa Sanitária Animal - TDSA -, sobre a competência normativa da Secretaria de Estado de Agricultura e Abastecimento - SEAAB -, cria o Conselho Estadual de Saúde Animal e de Inspeção e Defesa Agropecuária e da outras providências".
 
 OGOVERNADOR DO ESTADO DE RORAIMA, faço saber que aAssembléia Legislativa ' aprovou eeu sanciono aseguinte Lei: Ar, !• Sío adotadas no Estado de Roraima, medidas de Defesa Sanitária Animal indispensáveis ao colte, aol£5t?i Reação das doenças mf^o-contagiosas, infecetosas eparasttanas, de notificação obrigatória, que acometem os animais domésneos es.lvestres.
@@ -338,8 +320,6 @@ OGOVERNADOR DO ESTADO DE RORAIMA, faço saber que aAssembléia Legislativa ' apr
 Art 3» Os proprietários possuidores, detentores ou transportadores de ammais suscetíveis de contraírem as doenças aque se referem oartigo 1' ficam obngados a: / /
 
 MROIUUMA Tel».: (D95) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 O /ÊZTZP Idrv 18/12/01 16:45:55
-
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 I - submetê-los às medidas indicadas pela Defesa Sanitária Animal para prevenção, combate, controle e erradicação, nos prazos e condições fixados pela Secretaria de Estado de Agricultura e Abastecimento - SEAAB;
 
@@ -361,8 +341,6 @@ Art 5o Otrânsito ea movimentação dos animais, no território do Estado de Ror
 
 AAÀ jL GABINETE DO GOVERNADOR fiCWKNO Potóô» S«nodor Hífio Campe. Praça da Centao Cívico -Omito -Boa V«to -Roraima -Bra.it •CEP 69J301-380 KRORAIMA TeU.: (095)623-1663/623-1979/623-1410-Fax: (095)623-2410 0&Bnré~f\* Idrv 18/12/0116:29:42
 
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 § 2o Os transportadores e condutores de animais e os transportadores de produtos e subprodutos de origem animal e materiais biológicos, que não estejam de posse dos documentos exigidos neste artigo, sem prejuízos de outras penalidades, serão obrigados a retornar à origem e não terão direito a quaisquer ressarcimentos de despesas ou indenizações por eventuais danos causados por esta medida.
 
 § 3o Para a realização, no território estadual, do transporte ou da movimentação de animais ou de produtos e subprodutos de origem animal e de materiais biológicos, o transportador ou condutor é obrigado a exigir do proprietário, detentor ou possuidor, a documentação zoossanitária e todos os demais documentos previstos na legislação vigente.
@@ -382,8 +360,6 @@ AAÀ jL GABINETE DO GOVERNADOR fiCWKNO Potóô» S«nodor Hífio Campe. Praça d
 § 4o O disposto no caput deste artigo em seus parágrafos Io, 2o e 3o, aplica-se, integralmente, ao transporte de animais por meio de embarcações fluviais.
 
 **Art. 7°** Os adquirentes de animais das espécies bovina e outras sujeitas a controle sanitário oficial são obrigados a exigir dos vendedores os documentos zoosanitários e outros previstos no regulamento, com prazo de validade não expirado, correspondente aos animais comercializados. AAAA GABINETE DO GOVERNADOR GOVERNO PalácioSenador HélioCampos • Praça do Centro Cívico • Centro- BoaVisto - Roraima • Brasil • CEP69.301 -380 DE RORAIMA Teb.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 O&au-é^u Idrv 18/12/0116:29:42
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 **Parágrafo único.** Para a realização de leilões, as firmas leiloeiras serão consideradas detentoras de animais e, nos termos deste artigo, ficam obrigadas a exigir dos vendedores os documentos zoosanitários e outros previstos pela Defesa Sanitária Animal, com prazos de suas validades não vencidos, correspondentes aos animais que serão comercializados no pregão.
 
@@ -406,8 +382,6 @@ AAÀ jL GABINETE DO GOVERNADOR fiCWKNO Potóô» S«nodor Hífio Campe. Praça d
 § 6o O disposto nos parágrafos 2o e 5o deste artigo aplica-se aos frigoríficos, matadouros de animais, estabelecimentos latícinistas e congêneres, com abates inspecionados pelo Serviço de Inspeçã^ Federal -
 
 KhKh GABINETE DO GOVERNADOR GOVERNO Polãoio Senador Hélio Campos - Praçado CentroCívico - Centro- BoaVista - Roraima - Brasil - CEP69.301 -380 DE RORAIMA Teti.: (095)623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 OAOarfavu Idrv 18/12/0116:29:42
-
-'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 SIF -, Serviço de Inspeção Estadual - SIE - e pelo Serviço de Inspeção Municipal, e atinge a todos os estabelecimentos pertencentes à iniciativa privada e municipais, terceirizadas ou não.
 
@@ -433,8 +407,6 @@ J
 
 § Io Compete à Secretaria de Estado de Agricultura e Abastecimento - SEAAB -, a fiscalização das condições de estocagem, comercialização de vacinas, bem como de outros produtos veterináriosj de AAÀA GABINETE DO GOVERNADOR GOVERNO Pelado SenadorHélio Campos - Praça do CentroCívico - Centro- BoaVista - Roraimo - Brasil - CEP 69.301-380 DERORAIMA Tels.: (095)623-1663/623-1979/623-1410-Fax: (095)623-2410 OAm\*,lttv\* Idrv 18/12/0116:29:42
 
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 uso na pecuária, comercializados no Estado, inclusive quando já em poder de consumidores para ultilização imediata, sendo obrigatória a apreensão de produtos com os prazos de suas validades expirados, fraudados, encontrados em mal estado de conservação e quando se apresentarem impróprios ao uso indicado, que serão encaminhados ao órgão próprio do Ministério da Agricultura, para fins ciência, análise e inutilização.
 
 § 2o A conservação de produtos biológicos obedecerá às normas expedidas pelo Ministério da Agricultura.
@@ -456,8 +428,6 @@ uso na pecuária, comercializados no Estado, inclusive quando já em poder de co
 § Io Os valores dos serviços dos quais trata este artigo serão fixados por Decreto do Poder Executivo e poderão ser ajustados anualmente, para vigência no exercício seguinte.
 
 XÁÀft GOVERNO GABINETE DO GOVERNADOR Palácio Senador Hélio Campos • Praça do Centro Cívico - Centro - Boa Vista - Roroimo - Brasil - CEP 69.301-360 DE RORAIMA Tels.: (095) 623-1663/ 623-1979/623-1410 - Fax:(095) 623-2410 OAtkvréapa Idrv 18/12/0116:29:42
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 § 2o O produto da arrecadação da Taxa de Defesa Sanitária Animal - TDSA - será recolhido na conta própria do Tesouro Estadual, por meio de Documento de Arrecadação de Receitas Estaduais - DARE -, com codificação especifica, para os fins previstos no artigo 28.
 
@@ -499,8 +469,6 @@ d) osque resistirem às normas do parágrafo 4o do art. 5o e do parágrafo Io do
 
 AftÀÀ GOVERNO GABINETE DO GOVERNADOR Paládo Senador Hélio Campos - Preço do Centro Cívico -Centro - Boa Visto - Roraima • Brasil -CEP 69.301 -380 DERORAIMA Teb.:(Q9S) 623.1663/ 623-1979/ 623-1410 - Fax: (095)623-2410 OAie~-t^i. Idrv 18/12/01 16:29:42
 
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 e) os quedeixarem de cumprir o disposto no parágrafo 5o do artigo 5o;
 
 f) os que deixarem de atender ao disposto no caput do artigo 6o, no transporte de animais em veículos rodoviários ou embarcações fluviais;
@@ -535,8 +503,6 @@ I - advertência;
 
 AAAA GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos • Praça do Centro Cívico • Centro - Boa Vista - Roraima • Brasil. CEP 69.301 -380 DE RORAIMA Tels.: (095)623-1663/ 623-19 79/ 623-1410 - Fax: (095)623-2410 OOau-é^u Idrv 18/12/0116:29:42
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 II - proibição do comércio de animais, seus produtos e subprodutos;
 
 m - proibição do comércio de produtos para uso na pecuária;
@@ -561,8 +527,6 @@ V - interdição temporária da propriedade rural;
 
 **Art. 21.** Na fiscalização de trânsito de animais, a Secretaria de Estado de Agricultura e Abastecimento - SEAAB - contará com a efetiva participação da Secretaria de Estado da Fazenda, por seu órgão de arrecadação efiscalização, edas policias civil emilitar do Estado de Roraima, /j XaÀA GABINETE DO GOVERNADOR / / GOVERNO Pclócio Senador Hélio Campos -Praça do Centro Cívico- Centro -Boa Vista -Roraima -Brasil -CEP 69.301-380 / âf DE RORAIMA Tels.: (095)623-1663/623-1979/623-1410-Fox: (095)623-2410 / ' Ofybntmr\* Idrv 18/12/0116:29:42 ( ^
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 **Parágrafo único.** Na emissão de Nota Fiscal Avulsa para o trânsito de animais, a Secretaria de Estado da Fazenda exigirá daquele que vai promover o trânsito os documentos zoossanitários não vencidos, expedidos pela Secretaria de Estado de Agricultura e Abastecimento - SEAAB -, relativos aos animais.
 
 **Art. 22.** A Secretaria de Estado de Agricultura e Abastecimento - SEAAB - poderá credenciar profissionais liberais da área de Medicina Veterinária, na forma estabelecida em regulamento, para emitir os documentos zoossanitários e realizar diagnósticos laboratoriais na forma do estabelecido pela Defesa Sanitária animal.
@@ -580,8 +544,6 @@ V - interdição temporária da propriedade rural;
 **Art. 26.** O controle e o combate aos endo é ectoparasitas e a outros agentes causadores das doenças que acometem os animais domésticos e selvagens, com a utilização de substâncias proibidas ou nocivas à saúde humana, especificadas em regulamento, implicarão, obrigatoriamente, no sacrificio dos animais contaminados e os seus proprietários, sem prejuízos das sanções civis e penais cabíveis, não terão direito a indenizações de quaisquer espécies.
 
 **Art. 27.** É criado o Conselho Estadual de Saúde Animal e de Inspeção e Defesa Agropecuária, que terá atribuições de órgão consultivo da Polícia de Defesa Sanitária Animal, em todo o território estadual, vinculado à Secretaria de Estado de Agricultura e Abastecimento - SEAAB. AaÀA GOVERNO GABINETE DO GOVERNADOR Palácio SenadorHélio Campos - Praçado Centro Chico - Centro - BoaVista - Roraima • Brasil - CEP 69.301-380 DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 O&Buurtm,\*. Idrv 18/12/01 16:29:42
-
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS'
 
 § Io O Conselho de que trata este artigo será composto por representantes da Secretaria de Estado de Agricultura e Abastecimento - SEAAB -, do Ministério da Agricultura, do Conselho Regional de Medicina Veterinária, da Secretaria de Estado de Saúde, da Secretaria de Estado da Fazenda, da Federação de Agricultura de Roraima e da Associação dos Pecuaristas de Roraima, sob a presidência do titular da pasta da Secretaria de Estado de Agriculturae Abastecimento.
 

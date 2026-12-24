@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins. que asla
+LEI Nº 9.809, DE 20 DE JUNHO DE 2012.
 
-LEI foi publicada no DOr.' I O f "):2. i f)p1CJ N061a D~~~.>~ \_\_.,\_ . \_..1 oL C')()'JOj ~(2L~!":{" Gerêocia Exc,cullva dfj Rogl slt u dI.! h ::;" E.,<ir,\DQ nA l'AK}\fOA Legisla~o d~ Cosa Civil do Go ... ernn dcv ASSF.MBUIA I.I!:CISLAllVA Clrlll dI! /:'pil6cJo Pa,spa
-
-LEI N" 9.809, DE 20 DE JUNHO DE 2012 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Institui a Habilitação Social, programa social de formação, qualificnção c habilitação profissional de condutores de veículos automotores, e dá outras providências.
 

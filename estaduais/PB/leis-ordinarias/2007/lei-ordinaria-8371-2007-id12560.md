@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-í. 'rtlfico. para os devidos fins. que esta L::: I foi publicada no DOE. nesta Data .Lo I .H Irit Gerên c'3 Executiva de Registro de Atos e Leg.slação da Ca:x: Civil do Govemador
-
-ESTADO DA PARAíBA
-
-LEI N° 8 . 3 71 ,DE 09 DE NOVEMBRO DE 2007
+LEI Nº 8.371, DE 09 DE NOVEMBRO DE 2007.
 
 Denomina de Doutor Romeu Abrantes a Penitenciária Modelo de João Pessoa-PBl, localizada na comunidade de J acarapé, nesta Capital, e dá outras providências.
 

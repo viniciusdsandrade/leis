@@ -50,5 +50,3 @@ Art 6o Revogam-se as disposições em contrário, especialmente a Lei n° 199 de
 Palácio Camftòs-RR, 26 de agosto de 1998.
 
 Governadoryaò Estado de Roraima
-
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970 Tels.: (095) 623 1663/623 1979/623 1410 - Fax: (095) 623 2440

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEIN°323 de 31 de Dezembro de 2001.
 
 "Dispõe sobre a contratação de pessoal por tempo determinado, para atender à necessidade temporária de excepcional interesse público, nos termos do inciso K do
@@ -45,8 +43,6 @@ VI - atividades de vigilância e inspeção, relacionadas à defesa agropecuári
 
 m^m GABINETE DO GOVERNADOR ^ Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 GOVERNO Teb" t095)623-1663/ 623-1979/ 623-1410 - Fax: (095)623-2410 DE RORAIMA íhds
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 **§ 1°** A contratação para atender às necessidades decorrentes da calamidade pública, estado de emergência e de surtos epidêmicos ou de qualquer outra natureza prescindirá de processo seletivo.
 
 § 2o A contratação de pessoal, no caso dos incisos IV, V e VI poderá ser efetivada à vista de notória capacidade técnica ou científica do profissional, mediante análise de curriculum vitae.
@@ -74,8 +70,6 @@ Art. 7oA remuneração do pessoal contratado nos termos desta Lei será fixada:
 I - em importância não superior ao valor do vencimento legalmente estabelecido para servidor em início de carreira, titular de cargo, cujas funções sejam idênticas ou assemelhadas com as que serão desempenhadas pelo contratado;
 
 -&£-â-^ GABINETE DO GOVERNADOR J\ ^ A tt Palácio Senador Hélio Campos - Praça doCentro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301- GOVERNO Teb-:í095)623-1663/ 623-1979/623-1410 - Fax: (095)623-2410 DE RORAIMA íhda O fatufur é- aqui,
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 II - em importância compatível comas ofertas de mercado de trabalho, não existindo cargo com funções idênticas ou semelhantes do Quadro de Pessoal que sirvade paradigma.
 
@@ -110,8 +104,6 @@ IV - por descumprimento de qualquer cláusula contratual pelo contratado.
 **Art. 11.** O pessoal integrante desse regime administrativo de pessoal vincular-se-á ao, Regime Geral de Previdência Social.
 
 ° w v GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Visto - Roraima - Brasil - CEP 69.301-380 GOVERNO Tek" t095)623-1663/ 623-1979/ 623-1410 - Fax: (095)623-2410 DE RORAIMA &\*\*
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS»
 
 **Art. 12.** Para todos os efeitoslegais, o tempo de serviço prestado sob o regime jurídico de direito administrativo de que trata esta Lei será considerado de natureza pública.
 

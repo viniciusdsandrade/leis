@@ -29,8 +29,6 @@ Art. I° O art. I° da Lei Estadual n° 644, de 17 de abril de 2008, passa a vig
 
 **Art. 2°** Acrescente-se o inciso V ao art. 2° da Lei Estadual n° 664, de 17 de abril de 2008, com a seguinte redação:
 
-Praça do Centro Cívico n 202 — Centro — Fone (95) 3623-1395 - Telefax (95) 3224-7777 — CEP 69.309-380 Boa Vista — Roraima — Brasil — ALE na Internet: ww.alsr.leg.br
-
 . •••1 \11■1 I CA I 1.(1■11.%11 V, A11 0 Hl 11/0 !II \ \ Y DE RORAIMA
 
 V — prestação regular de serviços de transporte terrestre coletivo interestadual e internacional de passageiros, desvinculados da exploração da infraestrutura.
@@ -50,5 +48,3 @@ V — prestação regular de serviços de transporte terrestre coletivo interest
 Palácio Antônio Martins, 30 de junho de 2016.
 
 Deputado JALSER RENIER Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico n° 202 — Centro — Fone (95) 3623-1395 — Telefax (95) 3224-7777 — CEP 69.309-380 Boa Vista — Roraima — Brasil — ALE na Internet: www.al.rr.leg.br

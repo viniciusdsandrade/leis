@@ -36,7 +36,3 @@ Deputado Estadual SOLDADO SAMPAIO Presidente da Asser mbleia Legislativa do Esta
 Deputado EstaduaL RENATO SILVA 1° Secretário da Assembleia Legislativa do Estado de Roraima
 
 Deputado RISON BARBOSA 3° Secretário da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380
-
-Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br

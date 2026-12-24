@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-c ..n.o, ICO l>ai d t.ss d(:Vioos rths C:UP esta
-
-'3erência Exe:etJ!JVa Je Registro de At - L"<ftslação da Casa Ci•11l do Govema~~re
-
-LEIN° 8 . 698 ,DE 27 DE NOVEMBRO DE 2008
+LEI Nº 8.698, DE 27 DE NOVEMBRO DE 2008.
 
 Institui o Plano de Cargo, Carreira e Remuneração do Grupo Ocupacional Auditoria e Controle Interno, código ACI - 1800, do Poder Executivo do Estado da Paraíba, e dá outras providências.
 

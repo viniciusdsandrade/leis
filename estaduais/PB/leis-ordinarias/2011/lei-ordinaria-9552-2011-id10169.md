@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.552, DE 06 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DOE, Nesta Data, J i .1...J-1JLi1 ()
-
-G C· -<-10,-..kl. çL:'cC erência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAíBA
-
-LEI N° 9.552 , DE 06 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO BRANCO MENDES
+AUTORIA: DEPUTADO BRANCO MENDES
 
 Denomina de Prefeito José Ferreira Paiva, a Rodovia PB - 053, qne liga o Distrito de Cajá, Município de Caldas Brandão, ao Mnnicípio de Mari.
 

@@ -40,5 +40,3 @@ cri LJJ
 !â, hT— J ::;°1 IL
 
 g
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil Fone/Fax: (95) 21217930/ 21217932

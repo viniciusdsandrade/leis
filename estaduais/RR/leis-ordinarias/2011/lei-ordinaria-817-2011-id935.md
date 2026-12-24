@@ -47,8 +47,6 @@ VIII - Anexos de Metas Fiscais e de Riscos Fiscais, conforme definidos na Lei Co
 
 **Art. 2o** As metas e prioridades da Administração Pública Estadual para o exercício de 2012 serão estabelecidas na Lei do Plano Plurianual relativo ao período 2012/2015, cujo projeto será encaminhado à Assembléia Legislativa até o dia 30 de setembro de 2011; e a implementação de ações, estabelecidas no Programa de Reestruturação e Ajuste Fiscal firmado entre União/Secretaria do Tesouro Nacional e Estado de Roraima.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/ Fax: 0\*\*(95) 2121 -7926/2121 -7930 Lebb 28/07/2011 17:12:44 DATUCasa Civil
-
 X^^JÍ-.
 
 **Parágrafo único.** As Prioridades e Metas de que trata este artigo terão precedência na alocação de recursos nos orçamentos para o exercício de 2012, não constituindo limites à programação das despesas.
@@ -85,8 +83,6 @@ V - da programação referente à manutenção e desenvolvimento do ensino, de m
 
 VI - das aplicações em ações eserviços públicos de saúde, demonstrando ocumprimento do\) disposto na Emenda Constitucional n° 29, de 13 de setembro de 2000; e
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/ Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb 28/07/2011 17:12:44 DATUCasa Civil
-
 'i^Mi
 
 VII - do quadro da dívida fundada e flutuante do Estado, conforme o disposto na Lei Federal n° 4.320/64.
@@ -112,8 +108,6 @@ VI - descrição sucinta das principais finalidades dos órgãos e entidades da 
 **Art. 6o** Para fins de integração do planejamento e orçamento, assim como, de elaboração e execução dos orçamentos e dos seus créditos adicionais, a despesa orçamentária será especificada mediante a identificação do tipo de orçamento, das classificações institucional e funcional, da natureza da despesa, da estrutura programática discriminada em programa e projeto, atividade ou operação especial, de forma a dar transparência aos recursos alocados e aplicados para consecução dos objetivos e das metas governamentais correspondentes.
 
 Art. T Considera-se unidade orçamentária o órgão, entidade ou fundo da administração pública estadual, direta e indireta, a que serão consignadas dotações na Lei Orçamentária Anual, ou em seus^ créditos adicionais, para a execução das ações integrantes do Programa de Trabalho aprovado^elo^ referidos atos.
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° •CEP: 69.301-380 • BoaVista-RR - Brasil Fone/ Fax: 0\*\*(95) 2121 -7926/2121 -7930 Lebb 28/07/2011 17:12:44 DATUCasa Civil
 
 **Parágrafo único.** As dotações destinadas ao atendimento de despesas ou encargos da Administração pública Estadual que não sejam específicos de determinado órgão ou secretaria ou cuja gestão e controle centralizados interessam à administração, com vistas à sua melhor gestão financeira e patrimonial, serão alocadas na Unidade Orçamentária 22102 - Operações Especiais, sob gestão da Secretaria de Estado da Fazenda.
 
@@ -185,8 +179,6 @@ X - a definir - 99.
 
 **§5°** O elemento de despesa tem por finalidade identificar os objetos de gastos, mediante o desdobramento da despesa com pessoal, material, serviços, obras e outros meios utilizados pelaj Administração pública para consecução dos seus fins.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/ Fax: 0\*\*(95) 2121-7926/2121-7930 Lobb 28/07/2011 17:12:44 DATUCasa Civil
-
 **§6°** Para os fins de registro, avaliação e controle da execução orçamentária e financeira da despesa pública, é facultado o desdobramento suplementar dos elementos de despesa pelos órgãos centrais de planejamento e de contabilidade do Estado.
 
 #### CAPÍTULO III DAS DIRETRIZES, ORIENTAÇÕES E CRITÉRIOS PARA A ELABORAÇÃO E EXECUÇÃO DOS ORÇAMENTOS FISCAL, DA SEGURIDADE SOCIAL E DE INVESTIMENTO DAS ESTATAIS
@@ -210,8 +202,6 @@ IV - garantir o atendimento de passivos contingentes e outros riscos fiscais cap
 I - por programa, projeto, atividade e operação especial, observadas as classificações orçamentárias da despesa pública; ou
 
 II - diretamente à unidade orçamentária responsável pela execução do projeto, atividade ou^ operação especial correspondentes, excetuados os créditos que necessitarem de gestão e controleV) centralizados.
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/ Fax: 0\*\*(95) 2121 -7926/2121 -7930 Lebb 28/07/2011 17:12:44 DATUCasa Civil
 
 **Art. 13.** Os recursos ordinários do Tesouro Estadual serão alocados para atender adequadamente, em ordem de prioridade, as seguintes despesas:
 
@@ -240,8 +230,6 @@ III - os recursos alocados deverão ser suficientes para a conclusão de uma ou 
 **§1°** Entende-se como projeto em andamento, para fins do previsto neste artigo, aquela ação, inclusive uma das suas unidades de execução ou etapas de investimento programado, cuja realização física prevista até ofinal do exercício de 2011 seja de, no mínimo, 25% (vinte e cinco por cento) do total programado, independentemente da execução financeira, excluindo-se dessa regra os projetos, inclusive suas ações ou etapas, que sejam atendidos com recursos oriundos de operações de crédito ou convênios.
 
 **§2°** Os investimentos em obras públicas serão discriminados por região ou Município, observada^ a regionalização estabelecida no Plano Plurianual.
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/ Fax: 0\*\*(95) 2121-7926/2121-7930 Lcbb 28/07/2011 17:12:44 DATUCasa Civil
 
 **Art. 15.** As receitas próprias das autarquias, fundações instituídas e mantidas pelo Poder Público e empresas estatais dependentes, respeitadas as normas legais específicas, deverão ser alocadas de forma suficiente para atender, em ordem de prioridade, ao seguinte:
 
@@ -277,8 +265,6 @@ III - gastos com propaganda, promoção e divulgação institucional, excetuando
 
 IV - sentenças judiciais transitadas em julgado, constantes de precatórios judiciários, conforme dispõe o art. 100 da Constituição Federal, e de outros débitos judiciais periódicos vincendos.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/ Fax: 0\*\*(95) 2121-7926/2121-7930 Lcbb 28/07/2011 17:12:44 DATUCasa Civil
-
 r
 
 **Art. 18.** No Projeto de Lei Orçamentária de 2012, somente poderão ser incluídas dotações relativas às operações de crédito contratadas ou cujo pedido de autorização para a sua realização tenha sido encaminhado ao Poder Legislativo, até 31 de agosto do mesmo exercício em que o referido projeto seja elaborado, ressalvadas aquelas relacionadas com as operações a serem contratadas junto aos organismos multilaterais de crédito destinadas a apoiar programas de ajustes setoriais.
@@ -299,8 +285,6 @@ d) demais receitas próprias, conforme índice Nacional de Preço ao Consumidor 
 
 **§2°** Na hipótese de ocorrência do disposto no § Io deste artigo, o Poder Executivo comunicará aos demais Poderes, ao Ministério Público e à Defensoria Pública, até o término do mês subsequente ao bimestre, o montante que caberá a cada um, na limitação de empenho e da movimentação financeira, especificando os parâmetros adotados e as estimativas de receita e de despesa, ficando facultada aos mesmos a distribuição da contenção entre os conjuntos de despesas citados no § Io e, consequentemente, entre os projetos/atividades/operações especiais contidos nas suas programações orçamentárias.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/ Fax: 0\*\*(95) 2121-7926/2121-7930 Lcbb 28I07I20-U 17:12:44 DATUCasa Civil
-
 **§3°** Os Poderes, o Ministério Público e a Defensoria Pública, com base na comunicação de que trata o § 2o deste artigo, publicarão ato próprio, até o final do mês subsequente ao encerramento do respectivo bimestre, promovendo limitação de empenho e movimentação financeira, nos montantes necessários, e estabelecendo os montantes disponíveis para empenho e movimentação financeira em cada um dos conjuntos de despesas mencionados no § 1.° deste artigo.
 
 **§4°** O Poder Executivo encaminhará à Assembléia Legislativa, no prazo estabelecido no caput do art. 9o da Lei Complementar Federal n° 101/2000, relatório contendo a memória de cálculo das novas estimativas de receita e de despesa, revisão das projeções das variáveis de que trata os anexos das Metas Fiscais desta Lei e justificativa da necessidade de limitação de empenho e da movimentação financeira nos percentuais, montantes e critérios estabelecidos nesta Lei.
@@ -316,8 +300,6 @@ I - Tribunal de Justiça do Estado de Roraima - R$ 14.000.000,00, destinados à 
 I - Ministério Público Estadual - R$ 4.000.000,00 - Exercício de 2010 e R$ 2.000.000,00 - Exercício de 2011, destinados a atender necessidades de execução de despesa de exercícios anteriores referentes à Parcela Autônoma de Equivalência (rubrica 3.1.90.92).
 
 **§3°** Será excluída do conjunto de dotações a que se refere o caput deste artigo aquela destinada ao pagamento de precatórios judiciários e sentenças judiciais transitadas em julgado, inclusive as consideradas de pequeno valor.
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/ Fax: 0\*\*(95) 2121-7926/2121-7930 Lcbb 28/07/2011 17:12:44 DATUCasa Civil
 
 fr. y
 
@@ -339,11 +321,7 @@ II - encaminhar, através do Sistema Integrado de Planejamento, Contabilidade e 
 
 **Art. 25.** A Lei Orçamentária conterá dotação global denominada "Reserva de Contingência\*', constituída exclusivamente dos recursos do orçamento fiscal, em montante equivalente a até 3% (três por cento) da sua receita corrente líquida, para atendimento ao disposto no inciso III do art. 5o da Lei Complementar n° 101/2000.
 
-**Art. 26.** Em cumprimento ao art. 4o, I, "e", da Lei Complementar Federal n° 101/2000, a avaliação anual dos programas de governo financiados com recursos do orçamento dos Poderes Executivo, Legislativo, Judiciário, Tribunal de Contas, Ministério Público Estadual e Defensoria Pública,
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Lcbb 28/07/2011 17:12:44 DATUCasa Civil
-
-denominado Relatório da Ação Governamental, será entregue pelo chefe do Poder Executivo à Assembléia Legislativa e ao Tribunal de Contas do Estado, até 15 de abril do ano subsequente.
+**Art. 26.** Em cumprimento ao art. 4o, I, "e", da Lei Complementar Federal n° 101/2000, a avaliação anual dos programas de governo financiados com recursos do orçamento dos Poderes Executivo, Legislativo, Judiciário, Tribunal de Contas, Ministério Público Estadual e Defensoria Pública, denominado Relatório da Ação Governamental, será entregue pelo chefe do Poder Executivo à Assembléia Legislativa e ao Tribunal de Contas do Estado, até 15 de abril do ano subsequente.
 
 ###### SUBSEÇÃO I Das Emendas ao Projeto de Lei Orçamentária
 
@@ -387,8 +365,6 @@ V - celebração, renovação e prorrogação do contrato de locação e arrenda
 
 I - fixadas despesas sem que estejam definidas as respectivas fontes de recursos e legalmente f\ constituídas as unidades executoras;
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/ Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb 28/07/2011 17:12:44 DATUCasa Civil
-
 II - incluídos projetos com a mesma finalidade em mais de uma unidade orçamentária; e
 
 III - incluídas despesas a título de investimento - Regime de Execução Especial, ressalvados os casos de calamidade pública, formalmente reconhecidos, e projetos relevantes, não se permitindo, nessa hipótese, despesas com pessoal e encargos.
@@ -421,8 +397,6 @@ II - sejam vinculadas a organismos internacionais de natureza filantrópica, ins
 
 **§2°** É vedada a celebração de convênio de que trata este artigo com entidade que se encontre inadimplente em relação à prestação de contas referente a recursos recebidos da administração pública estadual.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/ Fax: 0\*\*(95) 2121 -7926/2121 -7930 Lebb 28/07/2011 17:12:44 DATUCasa Civil
-
 Y^^&
 
 **§3°** É vedada, ainda, a inclusão de dotação global a título de subvenções sociais.
@@ -446,8 +420,6 @@ Y^^&
 **§1°** Os recursos destinados a precatórios judiciários, até que sejam extintos, não serão cancelados para abertura de crédito adicional com outra finalidade.
 
 **§2°** Os recursos destinados ao pagamento de precatórios judiciários derivados de órgãos da administração direta do Poder Executivo serão alocados na Unidade Orçamentária 22102 - Opera(çqes| Especiais.
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/ Fax: 0\*\*(95) 2121-7926/2121-7930 Lobb 28/07/2011 17:12:44 DATUCasa Civil
 
 '^^jL,
 
@@ -479,8 +451,6 @@ II - certidão de que não tenham sido apostos embargos ou qualquer impugnação
 
 **§5°** Sem prejuízo do disposto no caput deste artigo, o Procurador Geral do Estado poderá,^ incumbir os órgãos jurídicos das autarquias efundações públicas do exame dos processos pertinentes aosl J precatórios devidos por essas entidades. í\ K
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/ Fax: 0\*\*(95) 2121 -7926/2121 -7930 Lebb 28/07/2011 17:12:44 DATUCasa Civil
-
 .^^4u
 
 **Art. 38.** A inclusão de dotações na Lei Orçamentária de 2012 destinadas ao pagamento de precatórios parcelados, tendo em vista o disposto no art. 78 do Ato das Disposições Constitucionais Transitórias - ADCT, da Constituição Federal (CF) far-se-á de acordo com os seguintes critérios:
@@ -506,8 +476,6 @@ III - existe previsão de contrapartida, que será estabelecida de modo compatí
 **Art. 40.** As transferências voluntárias de recursos para os municípios, consignadas nos orçamentos do Estado e em seus créditos adicionais, a título de cooperação, auxílios, assistência financeira e outros assemelhados, serão realizadas mediante convênio, acordo ou outro ajuste, somente podendo ser concretizadas se, no ato da assinatura dos referidos instrumentos, a unidade beneficiada comprovar a observância do disposto na Lei Complementar n° 101/2000.
 
 **§1°** Ao órgão ou entidade responsável pela transferência de recursos aos municípios caber
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/ Fax: 0\*\*(95) 2121 -7926/2121 -7930 Lobb 28/07/2011 17:12:44 DATUCasa Civil
 
 I - verificar a implementação das condições previstas neste artigo, mediante a apresentação pelo Município de declaração que ateste o cumprimento dessas disposições, acompanhada dos balanços contábeis de 2011, da Lei Orçamentária de 2012 e dos correspondentes documentos comprobatórios;
 
@@ -539,8 +507,6 @@ Lei Federal n° 8.666, de 21 de junho de 1993, com as alterações posteriores, 
 
 **Art. 42.** Os orçamentos fiscal e da seguridade social compreenderão as receitas e as despesas dos Poderes, do Ministério Público do Estado e da Defensoria Pública, seus órgãos, fundos, autarquias
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/ Fax: 0\*\*(95) 2121-7926/2121-7930 Lobb 28/07/2011 17:12:44 DATUCasa Civil
-
 \*x-^f\*>~~M\*
 
 fundações, instituídas e mantidas pelo Poder Público, bem como, das empresas públicas, das sociedades de economia mista e das demais entidades em que o Estado, direta ou indiretamente, detenha a maioria do capital social, com direito a voto, e que dele recebam recursos do Tesouro Estadual.
@@ -563,8 +529,6 @@ III - integração de recursos financeiros a fundo de investimento gerido por ag
 
 ##### SEÇÃO III Das Diretrizes do Orçamento de Investimento das Empresas
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/ Fax: 0\*\*(95) 2121-7926/2121-7930 Lobb 28/07/2011 17:12:44 DATUCasa Civil
-
 **Art. 44.** O orçamento de investimento compreenderá as empresas em que o Estado, direta ou indiretamente, detenha a maioria do capital social, com direito a voto, e que recebam recursos do Tesouro Estadual pelas formas previstas no § 2o do art. 42 desta Lei.
 
 **§1°** O orçamento de investimento detalhará, por empresa, as fontes de financiamento, de modo a evidenciar a origem dos recursos e a despesa, segundo a classificação funcional, as categorias programáticas até seu menor nível, a categoria econômica e o grupo de despesa, nos quais serão aplicados os recursos.
@@ -586,8 +550,6 @@ Lei Orçamentária de 2012, a programação financeira e o cronograma mensal de 
 **Art. 47.** Havendo a necessidade da limitação do empenho das dotações orçamentárias e da movimentação financeira para atingir as metas fiscais previstas no Anexo I desta Lei, adotar-se-ão os seguintes procedimentos:
 
 I - definição, em separado, do percentual de limitação para o conjunto de projetos, atividades finalísticas, atividades de manutenção e operações especiais, calculado de forma proporcional à participação dos Poderes, do Ministério Público e da Defensoria Pública, no total das dotações fixadas inicialmente na Lei Orçamentária de 2012, em cada categoria de programação indicada, excluídas^
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb 28/07/2011 17:12:44 DATUCasa Civil
 
 dotações destinadas à execução de obrigações constitucionais e legais e ao pagamento de serviço da dívida;
 
@@ -616,8 +578,6 @@ c) outras despesas correntes.
 **Art. 49.** Para fins de transposição, remanejamento ou transferência de recursos de uma categoria de programação para outra, ou de um órgão para outro, fica autorizada a abertura de elementos de despesa r^ à Lei Orçamentária Anual, quando se fizer necessário.
 
 ###### SUBSEÇÃO II Dos Créditos Adicionais
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/ Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb 28/07/2011 17:12:44 DATUCasa Civil
 
 **Art. 50.** Os projetos de lei relativos a créditos adicionais apresentados à Assembléia Legislativa e os decretos de créditos suplementares editados pelo Poder Executivo obedecerão, sob pena de nulidade, à forma e aos detalhamentos estabelecidos na Lei Orçamentária Anual.
 
@@ -663,8 +623,6 @@ VIII - superávit apurado em balanço; e
 
 IX - transpor, remanejar ou transferir recursos de uma categoria de programação para outraj)u( de um órgão para outro.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/ Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb 28/07/2011 17:12:44 DATUCasa Civil
-
 À\_^,-X
 
 #### CAPÍTULO IV DAS DISPOSIÇÕES RELATIVAS ÀS DESPESAS DO ESTADO COM PESSOAL E ENCARGOS SOCIAIS
@@ -690,8 +648,6 @@ II - houver dotação orçamentária suficiente para atender às despesas corres
 **Art. 56.** As despesas decorrentes de contratos de terceirização de mão-de-obra que se referem à substituição de servidores e empregados, de acordo com o § Io do art. 18 da Lei Complementar n° 101/2000, e aquelas referentes a ressarcimento de despesa de pessoal requisitado serão classificadas em dotação específica e computadas no cálculo do limite da despesa total com pessoal.
 
 **§1°** Não se considera como substituição de servidores e empregados públicos, para efeito do caput deste artigo, os contratos de terceirização que tenham por objeto a execução indireta de atividades que, não representando relação direta de emprego, preencham simultaneamente as seguintes condiçõe^
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/ Fax: 0\*\*(95) 2121 -7926/2121 -7930 Lobb 28/07/2011 17:12:44 DATUCasa Civil
 
 \^:-J-
 
@@ -722,8 +678,6 @@ VII - apoio financeiro a empreendimentos que desejam se implantar em Roraima, me
 VIII - apoio à aquisição de veículos novos, tipo táxi;
 
 IX - fomento a programas e projetos que visem estimular, em padrões competitivos, o desenvolvimento dos setores agropecuário, agroindustrial e pesqueiro, inclusive visando à interiorização desses empreendimentos;
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/ Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb 28/07/2011 17:12:44 DATUCasa Civil
 
 X - fomento à implantação de empresas do setor moveleiro;
 
@@ -761,8 +715,6 @@ IV - geração de receita própria pelas entidades da administração indireta, 
 
 I - as informações exigidas nos incisos I e II do mencionado artigo da Lei Complementar, integrarão o processo administrativo de que trata o art. 38 da Lei Federal n° 8.666/1993, assim como, os[\ procedimentos relativos à dispensa ou inexigibilidade de licitação e de desapropriação de imóveis urbanos \) a que se refere o § 3o do art. 182 da Constituição Federal; f\ >C
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/ Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb 28/07/2011 17:12:44 DATUCasa Civil
-
 II - entende-se como despesa irrelevante aquela cujo valor não ultrapasse, para bens e serviços, os limites dos incisos I e II do art. 24 da Lei no 8.666, de 1993.
 
 **Art. 61.** Para cumprimento do disposto no art. 42 da Lei Complementar Federal 101/2000, considera-se:
@@ -778,8 +730,6 @@ II - compromissadas, no caso de despesas relativas à prestação de serviços j
 Palácio Senador Hélio Campos/RR, Io de agosto de 2011.
 
 JOSÉ Dfí ANCHlIETA JÚNIOR GovernadDr do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Lobb 28/07/2011 17:12:44 DATUCasa Civil
 
 .• \
 
@@ -856,8 +806,6 @@ ANEXO DE METAS FISCAIS (Art. 4o, § Io da Lei Complementar n° 101/2000) RESULTA
 ( = ) Dívida Fiscal Líquida do Exercício 443.782.496 541.999.432 597.540.824 655.651.669 722.839.574 796.912.559
 
 RESULTADO NOMINAL (B - A) 102.620.603 98.216.936 55.541.392 58.110.845 67.187.905 74.072.985 FONTE: Secretaria do Estado da Fazenda/Balanço Geral do Estado OBS: Para os cálculos do Projoçào 2011. PIBdo 5,5% o IPCA de 4,5%; 2012. PIBdo 5,0% o IPCA de 4.5% e 2013, PIBde 5,5% e IPCA do 4,5% o 2014 considorou-se PIBde 5,5% e IPCAde 4.5%.
-
-'Amazônia: Patrimônio dos Brasileiros'
 
 LEI N° 817 DE Io DE AGOSTO DE 2011.
 
@@ -1441,8 +1389,6 @@ As receitas do Estado, projetadas com base no PIB e IPCA (anexo II) para os anos
 
 O Estado busca uma política de expansão da arrecadação própria por incremento do esforçorx de arrecadação e do crescimento econômico. Com vistas a essa expansão, o Estado pretende implementar!) no período de 2011 a 2012 as seguintes ações: P\ rY
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/ Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb 28/07/2011 17:12:32 DATUCasa Civil
-
 a) Intensificar a fiscalização de estabelecimentos que apresentam distorções entre dados apresentados e os dados existentes no Sistema de Fronteira (Saldo Credor);
 
 b) Intensificar a fiscalização de mercadorias em trânsito através do compartilhamento de informações entre os entes federados e signatários - Portal Fiscal;
@@ -1471,8 +1417,6 @@ n) Interagir nas transferências dos veículos utilitários e passeios com placa
 
 Em suma, as metas fiscais podem ser afetadas por vários fatores e no momento evidenciam-se as mais coerentes. As metas fixadas confirmam o comprometimento do Governo Estadual com a responsabilidade fiscal, contribuindo para a estabilidade e transparência das contas públicas, com o objetivo de assegurar um atendimento adequado das demandas da população, propiciando acriação dasj condições necessárias para ocrescimento sustentado com inclusão social.
 
-Palácio Senador Hélio Campos Praça do CentroCívico s/n° •CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/ Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb 28/07/2011 17:12:32 DATUCasa Civil
-
 LEI N° 817 DE Io DE AGOSTO DE 2011.
 
 ## ANEXO VII
@@ -1495,8 +1439,6 @@ Prevista Realizada
 
 -15 -73 Fonte: Contabilidade SEFAZ
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/ Fax: 0\*\*(95) 2121 -7926/2121 -7930 Lcbb 28/07/2011 17:12:32 DATUCasa Civil
-
 •:\. .-.A
 
 c) Meta 3 - Despesas com Funcionalismo Público Consiste em limitar as despesas com pessoal em 60% da Receita Corrente Líquida (RCL). O Estado cumpriu a meta em 2010, alcançando um resultado de 47,47% do comprometimento da RCL: Despesa com Pessoal / Receita Corrente Líquida em % Prevista Realizada
@@ -1515,8 +1457,6 @@ Em 2010 as outras despesas correntes ficaram acima do projetado em 11,59% em vir
 
 Embora não se tenha constituído uma estrutura técnica-institucional para o acompanhamento, a Secretaria de Planejamento e Secretaria da Fazenda estão presentes, representados pelos Secretários na constituição do Conselho Fiscal da Companhia Energética de Roraima (CERR) e da Companhia de Aguaf e Esgotos de Roraima (CAER). O Estado não cumpriu o compromisso. (Fonte: Contabilidade sefaz)
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 Boa Vista-RR-Brasil Fone/ Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb 28/07/2011 17:12:32 DATUCasa Civil
-
 c. Constituir estrutura técnico-institucional de acompanhamento do Programa, com a participação de integrantes das Secretarias da Fazenda, de Planejamento, de Administração e Controladoria Geral;
 
 Embora não tenha sido constituída uma estrutura técnico-institucional de acompanhamento e avaliação do Programa de Ajuste Fiscal (PAF), foram realizadas algumas reuniões periódicas com os técnicos da Secretaria de Estado da Fazenda (SEFAZ) e Secretaria de Estado de Planejamento (SEPLAN). Além disso, o Estado possui a Comissão de Orçamento, Finanças e Administração (COFA), criada pelo Decreto n° 5.235-E, de 14/04/03, alterada pelo Decreto n.° 5.676-E, de 10/03/04. O Estado cumpriu o compromisso, apesar da Secretaria do Tesouro recomendar maior integração entre as áreas. (Fonte: Contabilidade sefaz) d. Manter atualizado o Sistema de Coleta de Dados Contábeis (SISTN), na Caixa Econômica Federal, de acordo com os normativos vigentes;
@@ -1527,12 +1467,6 @@ f) Meta 6 - Despesas de Investimentos Esta meta consiste em limitar as despesas 
 
 18,27 21,00 Fonte: Contabilidade SEFAZ
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb 28/07/2011 17:12:32 DATUCasa Civil
-
 Á
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 Os esforços aplicados pelo governo para o cumprimento do ajuste fiscal no ano de 2010 não foram suficientemente eficazes diante das demandas da população e necessidades apresentadas pelo Estado, não cumprindo as metas 2 - Resultado Primário, 4 - Receitas de Arrecadação Própria e 6 - Despesas de Investimentos. O Estado entende que o não cumprimento das metas e compromissos acima apontados o sujeitará às sanções previstas em lei, porém ressalva que os demonstrativos apresentados em 2010 não implicam em um desajuste fiscal, mas leva o Estado a um comprometimento mais arrojado com novas metas para o triênio 2011-2013, aperfeiçoando o método de trabalho e reestruturação na área financeira, promovendo maior integração das áreas de planejamento, orçamento, contabilidade e finanças através da implantação dos novos compromissos assumidos perante a Secretaria do Tesouro Nacional. Considerando o acima exposto, o Governo do Estado de Roraima solicita valer-se da regra contida no inciso IV do parágrafo único do Art. 26 da Medida Provisória n° 2.192-70, de 24 de agosto de 2001, que confere ao Ministro de Estado da Fazenda o poder de revisar a avaliação pelo descumprimento de metas compromissos "para todos os efeitos, à vista de justificativa fundamentada pelo Estado". \ f^
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/ Fax: 0\*\*(95) 2121 -7926/2121 -7930 Lebb 28/07/2011 17:12:32 DATUCasa Civil

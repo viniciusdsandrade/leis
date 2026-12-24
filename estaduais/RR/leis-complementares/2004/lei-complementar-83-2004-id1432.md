@@ -19,10 +19,6 @@ D.O 235
 
 21/12/04
 
-GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 83 DE 17 DE DEZEMBRO DE 2004.
 
 "Define as infrações e penalidades a serem aplicadas no caso de descumprimento das normas referentes à segurança contra incêndio e pânico no âmbito do Estado de Roraima e dá outras providências."
@@ -56,8 +52,6 @@ normas vigentes;
 V - comercializar, fabricar ou instalar produtos de segurança contra incêndio e
 
 pânico sem o devido credenciamento junto ao CBMRR;
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 - Fax: 0\*\*(95) 623-2344/623-9945
 
 VI - fabricar equipamentos de segurança contra incêndio e pânico usando produtos
 
@@ -203,8 +197,6 @@ Diretor de Prevenção e Serviços Técnicos do CBMRR; e
 
 GOVERNO DE RORAIMA
 
-'Amazônia: Patrimônio dos Brasileiros'
-
 II - cinco dias úteis, a contar da data de comunicação ao requerente da decisão
 
 sobre o recurso de que trata o inciso anterior.
@@ -224,5 +216,3 @@ sobre o recurso de que trata o inciso anterior.
 Palácio Senador Hélio Campos/RR, 17 de Dezembro de 2004.
 
 OTTOMAR DE SOUSA/PINTO Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 - Boa Vista-RR - Brasil

@@ -37,8 +37,6 @@ Emenda ao Texto Constitucional:
 
 **§ 2º** As Comissões Parlamentares de Inquérito terão poderes de investigação próprios das autoridades judiciais, além de outros previstos no Regimento Interno, serão criadas a requerimento de 1/3 (um terço) dos membros da Assembleia Legislativa para apuração de fato determinado e por prazo certo, sendo suas conclusões, se for o caso, encaminhadas ao Ministério Público ou a outra autoridade
 
-Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380
-
 Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br -
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA al Roraima Assembleia Legislativa
@@ -62,7 +60,5 @@ Deputado Estadual JORGE EVERTON 1° Secretário da Assembleia Legislativa do Est
 Deputada ystadual tea INA MEDEIROS
 
 2ª Secretária da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 — Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380
 
 Boa Vista - Roraima - Brasil — ALE na Internet: www.al.rr.leg.br

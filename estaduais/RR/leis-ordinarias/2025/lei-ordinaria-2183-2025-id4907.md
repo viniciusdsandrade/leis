@@ -67,8 +67,6 @@ V - transporte público intermunicipal e estadual.
 
 **Art. 6°** A CIPD garantirá meia-entrada para a pessoa com deficiência e seu acompanhante em eventos culturais, esportivos e de lazer, realizados em todo o estado de
 
-Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501.
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA (/] Roraima
 
 Roraima.
@@ -90,5 +88,3 @@ Palácio Antônio Augusto Martins, 28 de abril de 2025.
 AI SOLDADO SAMPATO
 
 Deputado Esta Presidente da Assen leia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (9:5) 4009-5500/5501.

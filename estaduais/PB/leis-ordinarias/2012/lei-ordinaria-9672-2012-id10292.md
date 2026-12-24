@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico,.para os devidos fins, que esta
+LEI Nº 9.672, DE 19 DE MARÇO DE 2012.
 
-LEI fOI publicada no DOf' Ne.,. Data . ..2Ql ClL,' y,,;y(;l, í . j;"Tl º. ,Jllc-<.cA ~.;;: Ge~ncla ExocutlllS de Registro de Ato~; ti Legislação da Casa Cil/lI do Governador
-
-ESTADO DA PARAíBA
-
-LEI N° 9 672 ,DE 19 DE MARÇO DE 2012 AUTORIA: DEPUTADO JOSÉ ALDEMIR
+AUTORIA: DEPUTADO JOSÉ ALDEMIR
 
 Reconhece de Utilidade Pública a Fundação José Nello Zerinho Rodrigues Fundação Zerinho, localizada no Município de Cajazeiras, neste Estado.
 

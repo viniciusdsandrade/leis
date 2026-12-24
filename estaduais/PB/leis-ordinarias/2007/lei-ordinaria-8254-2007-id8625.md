@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-. rc~ . paré:l u::. uttv•uv;:, "''.J· .......-.. , LSI foi publicada no DOE, nesta Data .:Jt I o6 I o t ®e> . ~erência iXecutiva de Regtstro de Atof \. ,~·:::,:si;:\C""-" -i":t Casa Civil do Govemadc.
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.254 ,DE 25 DE JUNHO DE 2007
+LEI Nº 8.254, DE 25 DE JUNHO DE 2007.
 
 Concede o Título de Cidadã Paraibana à Senhora Maria Edlene Costa Lins e dá outras providências.
 

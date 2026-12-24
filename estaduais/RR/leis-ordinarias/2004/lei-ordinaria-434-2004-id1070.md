@@ -19,8 +19,6 @@ A.-^
 
 <çet.uõà\* Z/uo
 
-GOVERNO DE RORAIMA "AMAZÔNtA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEI N° 434 DE 19 DE MAIO DE 2004
 
 Dispõe sobre o uso de identidade funcional, nos casos que especifica e dá outras providências.
@@ -38,5 +36,3 @@ Art. Io Nos termos da presente Lei, os membros do Poder Legislativo, do Ministé
 Palácio Senador Hélio Campos - RR, 19 de "a\*0 de 2004.
 
 FRANCISCO FLAMARION PORTELA Governador Üo Estadc >de Roraima
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro • Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/623-1979/623-1410 Fax: (095) 623-2410 Lebb2 • 19/05/04 09:41:05 Conigaitde Atlit/ur

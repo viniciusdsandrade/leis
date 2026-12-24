@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônra: Patrimônio dos Brasileiras"
-
 LEI N° 614 DE 22 DE OUTUBRO DE 2007
 
 "Altera o art 4o e art.6° da Lei n° 600, de 18 de junho de 2007, que autoriza o Executivo a abrir ao Orçamento Fiscal do Estado, em favor do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação, crédito especial no cs»
@@ -34,5 +32,3 @@ Art 3o Esta Lei entraemvigorna datade suapublicação.
 Palácio Senador Hélio Campos/RR, 22 de Outubro de 2007.
 
 OTTOMAR DE SOUSA PINTO Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa vlsta-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945

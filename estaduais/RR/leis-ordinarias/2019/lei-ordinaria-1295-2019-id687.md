@@ -48,5 +48,3 @@ V — VETADO.
 Palácio Senador Hélio Campos, de janeiro de 2019.
 
 ANTONIO DENARIUM Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete cr gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932

@@ -15,17 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-t;ertiflco, para os deVidOS nno, que esta
+LEI Nº 9.467, DE 11 DE OUTUBRO DE 2011.
 
-'fi
-
-LEI foi publicada no 0'·)'-.
-
-7 .i .ii6.-J. ,."\_ • .r' :':"-, Nesta oat '·1 C' . Jl'li' C/ j(jJQ" ( 1..{C-í Q\. ..... c:.\. Gertnda Executiva de Regtstro de Atos v LeglelaçAo da Casa Civil dQ GOlil'etnad-oc
-
-ESTADO DA PARAÍBA
-
-LEI N° 9 \_467 ,DE 11 DE OUTUBRO DE 2011 AUTORIA: DEPUTADO ANTÔNIO MINERAL
+AUTORIA: DEPUTADO ANTÔNIO MINERAL
 
 Denomina de Severino Moura - "O Mourão" o Ginásio de Esportes do Município de São José de Caiana, neste Estado.
 

@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/11184"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/11184/11184_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.254, de 16 de novembro de 2010
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, Nesta Data, 171, 11 1 2010 Lera dúcia ta Gerência Executiva de Registro de Atos u Legislação da Casa Civil do Governador
-
-LEI N° 9.254 9.254 DE NOVEMBRO DE 2010
+LEI Nº 9.254, DE 16 DE NOVEMBRO DE 2010.
 
 AUTORIA PODER EXECUTIVO DE 16
 

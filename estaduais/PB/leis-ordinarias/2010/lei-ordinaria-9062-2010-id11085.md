@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos ms, que mili-
-
-LEi foi publicada no DOE, nesta Data
-
-Geréncia Execuliva de Registro do Atos e Leristação da Casa Civil do Governador
-
-LEI N°. 9.062 DE 19 DE MARÇO DE 2010
+LEI Nº 9.062, DE 19 DE MARÇO DE 2010.
 
 AUTORIA: DEPUTADO JOÃO HENRIQUE
 

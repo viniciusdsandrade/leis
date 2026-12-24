@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.040, DE 2 DE SETEMBRO DE 2024.
 
 Dispõe sobre a criação da Campanha Primeiro Voto nas escolas públicas do estado de Roraima.
@@ -43,16 +39,8 @@ Palácio Senador Hélio Campos/RR, 2 de setembro de 2024.
 
 (assinatura eletrônica) ANTONIO DENARIUM
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14297931 SEI 13101.0002084/2024.51/ pg. 1
-
 Governador do Estado de Roraima
 
 sei! Documento assinado eletronicamente por Antonio
 
 Denarium, Governador do Estado de Roraima, em 02/09/2024, às 23:16, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código ¿ verificador 14092877 e o código CRC 72C04E9D.
-
-13101.0002084/2024.51 14297931v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14297931 SEI 13101.0002084/2024.51/ pg.2

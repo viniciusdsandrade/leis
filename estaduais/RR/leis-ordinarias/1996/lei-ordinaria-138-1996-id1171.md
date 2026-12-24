@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RORAIMA
-
 LEIN° 138 de 04 de julho de 1996.
 
 "Dispõe sobre retenção do Imposto Sobre Serviços na fonte, e dá outras providências".

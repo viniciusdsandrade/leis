@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros" ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA
 
-A Força do Povo
-
 LEI N° 660, DE 16 DE ABRIL DE 2008.
 
 Dispõe sobre a obrigatoriedade de convocar os candidatos aprovados nos concursos públicos no Estado de Roraima, garante a nomeação dos aprovados para as vagas oferecidas no Edital e dá outras providências.
@@ -42,5 +40,3 @@ Art Io É obrigatória a convocação dos candidatos aprovados em concursos púb
 Palácio Antônio Martins, 16 de abril de 2008.
 
 DE JESUS Presidente
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX (95) 3621 -4000 - Teletax: (95) 3623 -0033 / 3623 -9409 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - ALE-RR na internet: www.al.rr.gov.br

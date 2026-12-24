@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-CertIfico, para os devidos fins, que esta
+LEI Nº 9.547, DE 06 DE DEZEMBRO DE 2011.
 
-!t,.
-
-LEI foi publicada no DOE. Nesta Data . -Ü l //" T ,:2\_.L;.L.QJ,~ ,...,...... r- i / ,<.rJ (?\ ' . c::L<:..?L..".Q\\_\_ GerêllGia Executiva de Registro de Atos e LegislaçAo da Casa Civil do Governador
-
-LEI N° 9.547 ,DE 06 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO ANDRÉ GADELHA
+AUTORIA: DEPUTADO ANDRÉ GADELHA
 
 Dispõe sobre a obrigatoriedade de impressão com o código Braille nas Carteiras de Identidade, de pessoas portadoras de deficiências visnais, emitidas no Estado da Paraíba.
 

@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros
-
-ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA
-
 LEI N° 601, DE 20 DE JUNHO DE 2007.
 
 Obriga Hotéis, Motéis, Pousadas, Pensões e Estabelecimentos Congêneres no Estado de Roraima a afixarem, em local visível e de grande circulação, placas informando ser proibida a hospedagem de criança ou adolescente, salvo se autorizado ou acompanhado de seus pais ou responsável, e dá outras providências.
@@ -36,8 +32,6 @@ Art 2o Esta Lei entra em vigor na data de sua publicação.
 Palácio Antônio Martins, 20 de junho de 2007.
 
 Dep. MEC1ASDE JESUS Presidente
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX (95) 3621-4000 - Telefax: (95) 3623 -0033 / 3623 - 9409 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - ALE-RR na internet www.al.rr.gov.br
 
 .'?iííS&ãü Vêt v>T •«.\*, Mi; \*\ ;í»5 J.í',-1
 

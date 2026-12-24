@@ -10,16 +10,13 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9561"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/9561/9561_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.106, de 07 de maio de 2010
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, qum 05le
-
-LEI foi publicada no DOE, nesta Dat 0910s 1200 Cara antia Ja. Gerencia Execuliva de Regisim de Atos e Legislação da Casa Civil do Governador
-
-LEI N° 9.106 9.106 DE MAIO DE 2010
+LEI Nº 9.106, DE 07 DE MAIO DE 2010.
 
 AUTORIA: DEPUTADO ASSIS QUINTANS
 

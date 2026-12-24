@@ -49,10 +49,6 @@ ANEXOIV QUADRO DA CARREIRA DE PROCURADOR DO ESTADO
 
 SUBSIDIO(RS) CARGO QUANTIDADE JANEfRO/DS Procurador do Estado de categoria especial 10 11.495,00 Procurador do Estado de categoria intermediária 12 10.450,00 Procurador do Estado de categoria iniciai 41 9.500,00
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*^(95) 3623-1410 • Fax: 0\*\*{95) 2121-7926/2121-7930
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 Art 4® Fica criado o Anexo V da Lei Complementar Estadual n° 071, de 18 de dezembro de 2003, nos termos seguintes:
 
 ANEXO V QUADRO DEREMUNERAÇÃO DAS FUNÇÕES DE DIREÇÃO E ASSESSORAMENTO SUPERIOR DA PROCURADORIA-GERAL
@@ -66,5 +62,3 @@ Art 5° As despesas desta Lei Complementar correrão por conta de dotações or�
 Palácio Senador Hélio Campos/RR, 8 de abril de 2008.
 
 JOSÉ DE CfflE AJUÍaOR Governador do Estad de Roraima
-
-Praça do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930

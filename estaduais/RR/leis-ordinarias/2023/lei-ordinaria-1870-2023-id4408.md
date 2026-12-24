@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.870, DE 2 DE OUTUBRO DE 2023.
 
 Institui no Calendário Oficial do Estado de Roraima o Dia Estadual do Mototaxista e Motofretista.
@@ -43,8 +39,6 @@ V - homenagear e reconhecer o valoroso serviço prestado pelos mototaxistas;
 
 VI - conscientizar os motoristas sobre a fragilidade dos mototáxis no trânsito;
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 10293407 SEI 13101.0002817/2023.76/ pg. 1
-
 VII - promover a conscientização dos profissionais sobre seus direitos e deveres.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
@@ -60,9 +54,3 @@ sei! Documento assinado eletronicamente por Antonio
 Denarium, Governador do Estado de Roraima, em 02/10/2023, às assinatur eletrónica
 
 18:49, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 10106557 e o código CRC F3E49E2B.
-
-13101.0002817/2023.76 10293407v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 10293407 SEI 13101.0002817/2023.76 / pg. 2

@@ -33,11 +33,7 @@ A GOVERNADORA DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apr
 
 **Art. 3°** Fica criada a Taxa de Registro de Comunicado de Venda e/ou Cancelamento de Comunicado de Venda.
 
-**§ 1°** A Taxa de Registro de Comunicado de Venda e/ou Cancelamento de Comunicado de Venda é cobrada em razão da utilização efetiva do serviço específico e divisível de registro de
-
-Praça do Centro Cívico s/nº - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
-comunicado de venda e/ou cancelamento de comunicado de venda no banco de dados do DETRAN/RR.
+**§ 1°** A Taxa de Registro de Comunicado de Venda e/ou Cancelamento de Comunicado de Venda é cobrada em razão da utilização efetiva do serviço específico e divisível de registro de comunicado de venda e/ou cancelamento de comunicado de venda no banco de dados do DETRAN/RR.
 
 **§ 2º** O contribuinte da Taxa de Registro de Comunicado de Venda e/ou Cancelamento de Comunicado de Venda é o usuário dos serviços do DETRAN/RR, pessoa física, que solicitar a prestação do serviço.
 
@@ -105,8 +101,6 @@ comunicado de venda e/ou cancelamento de comunicado de venda no banco de dados d
 
 **§ 2º** O contribuinte da Taxa de Emissão Rápida de Documentos - Certificado de Registro de Veículos - CRV, Certificado de Registro e Licenciamento de Veículos - CRLV e
 
-Praça do Centro Cívico s/nº - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 Fone/Fax: (95) 21217930 / 21217932Ś
 
 Carteira Nacional de Habilitação - CNH é o usuário dos serviços do DETRAN/RR, pessoa física, que solicitar a prestação do serviço.
@@ -135,8 +129,6 @@ Carteira Nacional de Habilitação - CNH é o usuário dos serviços do DETRAN/R
 
 **§ 2º** O contribuinte da Taxa de Reteste do Exame Prático por Falta do Candidato a condutor é o candidato a condutor junto ao DETRAN/RR, pessoa física, que solicitar a prestação do serviço.
 
-Praça do Centro Cívico s/nº - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 **§ 3º** A taxa a que se refere o caput deste artigo tem por base de cálculo o custo efetivo do serviço e será cobrada de acordo com a alíquota constante no Anexo Unico, Tabela II, desta Lei.
 
 **Art. 15** Fica criada a Taxa de 2ª (segunda) via da Licença para Aprendizagem de Direção Veicular - LADV.
@@ -158,8 +150,6 @@ Praça do Centro Cívico s/nº - CEP: 69.301-380 - Boa Vista-RR - Brasil
 **Art. 17** Fica criada a Taxa de Transferência de Processo de Candidato a Condutor entre Municípios.
 
 **§ 1º** A Taxa de Transferência de Processo de Candidato a Condutor entre Municípios é cobrada em razão da utilização efetiva do serviço específico e divisível de alteração do município no processo de habilitação/reabilitação do candidato a condutor junto ao DETRAN/RR.
-
-"Amazônia: Patrimônio dos Brasileiros\*
 
 **§ 2º** O contribuinte da Taxa de Transferência de Processo de Candidato a Condutor entre Municípios é o candidato a condutor junto ao DETRAN/RR, pessoa física, que solicitar a prestação do serviço.
 
@@ -231,8 +221,6 @@ III - a Taxa de Baixa de Restrição Tributária passará a ser identificada com
 
 IV - a Taxa de Primeira Habilitação - Categoria "A" passará a ser identificada como Primeira Habilitação/Novo Processo de Habilitação - Categoria ACC, A ou B;
 
-Amazônia: Patrimônio dos Brasileiros\*
-
 V - a Taxa de Primeira Habilitação - Categoria "AB" passará a ser identificada como Primeira Habilitação/Novo Processo de Habilitação - Categoria AB;
 
 VI - a Taxa de CNH Internacional passará a ser identificada como Permissão Internacional para Dirigir - PID.
@@ -271,14 +259,10 @@ de Roraima, podendo, ainda, ter os seus nomes incluídos nos Órgãos de Proteç
 
 **Art. 35** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 19 de dezembro de 2016. wwso SUELY CAMPOS Governadora do Estado de Roraima
 
-Praça do Centro Cívico s/nº - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 ANEXO ÚNICO TABELAI VALORES EXPRESSOS EM SERVIÇOS ITEM MOEDA CORRENTE BRASILEIRA - REAL TAXA DE SEGURANÇA REFERENTE AOS SERVIÇOS DO DEPARTAMENTO ESTADUAL DE TRÂNSITO 3. (RS) VEÍCULOS AUTOMOTORES 3.1. 3.1.1. R$ 116,11 Primeiro emplacamento sem alienação R$ 129,94 Primeiro emplacamento com alienação 3.1.2. R$ 74,65 Licenciamento anual 3.1.3. R$ 96,78 3.1.4. Licenciamento anual em atraso R$ 223,5śł Segunda via do CRV-DUT 3.1.5. Segunda via do CRLV-DUAL 3.1.6. R$ 88,49 3.1.7. R$ 88,49 Transferência de propriedade veicular Transferência de jurisdição veicular - UF/MUN R$ 102,31 3.1.8. R$ 120,00 Autorização para fabricação de placas/mudança de 2 para 3 letras 3.1.9. Mudança de categoria de veículo R$ 88,49 3.1.10. 3.1.11. R$ 88,49 Mudança de característica de veículo R$ 201,16 Multa do Art. 123, § 1°, do CTB 3.1.12. R$ 322,73 3.1.13. Mudança de característica sem autorização Certidão Negativa de Registro de Veículos/Multas R$ 24,90 3.1.14. 3.1.15 R$ 51,00 Licença interestadual para Trânsito de Veículos R$ 88,49 Autorização para regravação de chassi 3.1.16. Laudo de vistoria em veículo (BASE LOCAL) R$ 22,00 3.1.17 R$ 45,00 Laudo de vistoria em veículo (OUTRA UF) 3.1.18. R$ 150,00 Laudo de vistoria em veículo (FORA DA BASE DO DETRAN/RR) 3.1.19. 3.1.20. R$ 51,64 Lacre/Reposição de Lacre Veicular R$ 116,11 Placa de experiência (1° registro) 3.1.21. 3.1.22. R$ 116,11 Renovação anual para utilização de placa de experiência R$ 51,60 Registro/Regulamentação de número de motor - Resolução 285/08 - DENATRAN 3.1.23. R$ 88,49 Baixa de restrição tributária com emissão de CRV 3.1.24. R$ 51,64 Inclusão/Exclusão de registro de gravame com emissão de CRV 3.1.25. 3.1.26. Segunda via de CRV R$ 237,37 R$ 88,49 3.1.27. CRLV adicional 3.1.28. R$ 88,49 Baixa definitiva de registro de veículo SERVIÇOS EVENTUAIS/DIVERSOS 3.2. R$ 15,00 Inclusão/Exclusão de Restrição Administrativa 3.2.1. R$ 33,00 Serviço de envio de documentos veiculares (CRV e CRLV) e Carteira Nacional de Habilitação (CNH) 3.2.2. R$ 37,91 Pesquisa em arquivo morto 3.2.3. R$ 189,66 3.2.4. Serviço de guincho de veículo pesado R$ 126,44 3.2.5. Serviço de guincho de veiculo leve de quatro rodas R$ 63,23 Serviço de guincho de veículo leve de duas rodas 3.2.6. Autorização para Confecção de Placa R$ 13,00 3.2.7. Serviços realizados por entidades credenciadas via Sistema de Habilitação e Condutores (por serviço). R$ 5,59 3.2.8. R$ 9,89 3.2.9. Serviços realizados por entidades credenciadas via Sistema de Cadastro e Registro de Veículos (por serviço). R$ 17,00 Requerimento de Ressarcimentos por pagamentos indevidos 3.2.10. Segunda via de borderô R$ 3,50 3.2.11. R$ 47,00 3.2.12. Administração de leilão (por lote)
 
 HABILITAÇÃO 3.3. SERVIÇO (RS) 1° habilitação R$31,07 Exame de legislação R$45,13 1° habilitação/Novo Processo de Habilitação - categorias ACC, A ou B Emissão de LADV 3.3.1. R$33,88 Exame prático R$78,23 R$81,00 emissão da PPD/ACC VALOR TOTAL DO SERVIÇO R$269,31 1° habilitação R$31,07 Exame de legislação R$45,13 1° habilitação/Novo Processo de Habilitação nas categorias AB Emissão de LADV R$33,88 3.3.2. R$78,23 Exame prático ACC ou A Exame prático B R$78,23 emissão da PPD/ACC R$81,00 VALOR TOTAL DO SERVIÇO RS347,54 R$31,07 Abertura processo R$45,13 Exame de legislação Reabilitação nas categorias AB 3.3.3. R$78,23 Exame prático B R$78,23 Exame prático ACC ou A emissão da PPD/ACC R$81,00 VALOR TOTAL DO SERVIÇO R$313,66 1° habilitação R$31,07 R$45,13 Exame de legislação Registro Militar Art. 152 categoria ACC, A ou B 3.3.4. Emissão de LADV R$33,88 R$78,23 Exame prático ACC, A ou B R$81,00 Emissão da PPD/ACC VALOR TOTAL DO SERVIÇO R$269,31 1° habilitação R$31,07 Exame de legislação R$45,13 Emissão de LADV R$33,88 Registro Militar Art. 152 categorias AB 3.3.5. R$78,23 Exame prático B R$78,23 Exame prático ACC ou A R$81,00 emissão da PPD/ACC RS347,54 VALOR TOTAL DO SERVIÇO Renovação de exames CNH/ACC (Base Local e Outra UF) R$101,23 Emissão da CNH 3.3.6. Segunda via/alteração de dados de CNH/ACC (Base local/outra UF) R$117,99 3.3.7. 3.3.8. R$81,00 CNH definitiva (base local e outra UF) Emissão da CNH R$168,62 3.3.9. Registro de Estrangeiro Emissão da CNH R$168,62 3.3.10. Permissão Internacional para Dirigir-PID Emissão do livreto R$33,88 3.3.11. Emissão de nada consta de CNH
 
 3.3.12. Coleta da imagem das digitais, da fotografia e assinatura R$35,00 Adição de categoria R$31,07 R$33,88 Emissão de LADV Adição/mudança de categoria na CNH/ACC 3.3.13. Exame prático R$78,23 emissão da CNH/ACC R$81,00 VALOR TOTAL DO SERVIÇO R$224,18 Adição de categoria R$31,07 Emissão de LADV R$33,88 Mudança de categoria mais adição na CNH/ACC 3.3.14. Exame prático A R$78,23 Exame prático B,C,D,E R$78,23 R$81,00 emissão da CNH/ACC VALOR TOTAL DO SERVIÇO R$302,41 teste prático Reteste de exame prático por reprovação R$101,23 3.3.15. CREDENCIAMENTO 3.4. SERVIÇO (RS) Vistoria para Credenciamento/Recredenciamento/Alteração de R$136,28 Vistoria de Credenciamento 3.4.1. Estabelecimento (por vistoria) Credenciamento R$357,15 Credenciamento anual de Diretor-Geral e de Ensino de CFC 3.4.2. R$ 136,93 Credenciamento 3.4.3. Credenciamento anual de instrutor de C.F.C R$ 143,94 Credenciamento anual de diretor de C.F.C Credenciamento 3.4.4. R$ 500,00 Credenciamento 3.4.5. Credenciamento anual de C.F.C Alteração no registro de centro de formação de condutores, clinicas, Credenciamento R$ 136,93 3.4.6. profissionais, fábricas e oficinas (razão social, endereço e outros) Credenciamento Credenciamento Anual de Clínica R$ 880,00 3.4.7. Credenciamento anual de Médico/Psicólogo R$ 880,00 Credenciamento 3.4.8. R$ 880,00 3.4.9. Credenciamento anual de despachante Credenciamento 3.4.10. R$ 880,00 Credenciamento Credenciamento anual para fabricante de placas Credenciamento anual de oficina para regravação de chassi/oficina para R$ 440,00 3.4.11. Credenciamento desmonte R$ 231,88 Credenciamento anual para transporte escolar 3.4.12. Credenciamento
-
-Praça do Centro Cívico s/nº - CEP: 69.301-380 - Boa Vista-RR - Brasil
 
 VALORES EXPRESSOS EM SERVIÇOS ITEM MOEDA CORRENTE BRASILEIRA - REAL OUTROS SERVIÇOS 4. (RS) REGISTRO DE GRAVAME, CONTRATO DE FINANCIAMENTO E SINIAV 4.1. Registro de Contrato de Financiamento de Veículo - Resolução n°320/2009/CONTRAN 4.1.1. R$ 343,99 Cadastramento/recadastramento de instituição financeira 4.1.2. R$ 1.251,00 4.1.3. Inclusão/baixa de gravame de financiamento de veículo (INSTITUIÇÃO FINANCEIRA) R$ 80,98 4.1.4. Taxa de licenciamento anual do SINIAV R$ 65,00 Taxa de substituição de componente eletrônico do SINIAV 4.1.5. R$ 33,00 TABELA II VALORES EM EXPRESSOS ITEM SERVIÇOS MOEDA CORRENTE BRASILEIRA - REAL TAXAS DE SERVIÇOS DO DETRAN/RR 5. (RS) SERVIÇOS ACRESCENTADOS 5.1. Cancelamento de Gravame após 30 (trinta) dias R$ 108,16 5.1.1. 5.1.2. R$ 13,82 venda/cancelamento de comunicado de venda - Portaria n° Estádia no Pátio - motocicletas/similares (PÁTIO DO DETRAN) R$ 6,00 5.1.3 Estádia no Pátio - Veículo Médios (PATIO DO DETRAN) 5.1.4. R$ 12,00 Estádia no Pátio - Veículos Utilitários/Peruas (PÁTIO DO DETRAN) 5.1.5 R$ 18,00 Estádia no Pátio - Veículos Pesados (PATIO DO DETRAN) 5.1.6. R$ 24,00 Reserva de numeração exclusiva de Placa 5.1.7. R$ 250,00 R$ 88,49 Alteração de Dados do Proprietário no Registro do Veículo 5.1.8. Prevenção contra Incêndio e Salvamento (Bombeiros) R$ 5,00 5.1.9. Emissão Rápida De Documento (CRV/CRLV/CNH) 5.1.10. R$ 65,00 R$45,13 Exame teórico de reciclagem/atualização 5.1.11. 5.1.12. Reteste Exame teórico de reciclagem/atualização R$33,88 Reteste de exame prático por falta 5.1.13. R$31,88 Expedição de 2° via de LADV 5.1.14. R$33,88 Alteração de dados na LADV 5.1.15. R$33,88 5.1.16. Transferência de processos entre municípios R$15,33 Desistência de categoria de CNH 5.1.17. R$33,15 Credenciamento Anual de Veículos de CFC (Categoria A, B e C) 5.1.18. R$ 150,00 Credenciamento Anual de Veículos de CFC (Categoria D e E) 5.1.19. R$550,00 Segunda Via de Autorização para Transporte Escolar 5.1.20. R$33,88 Vistoria nos Veículos de Aprendizagem dos CFC R$22,00 5.1.21. Vistoria nos Veículos de Transporte Escolar R$45,79 5.1.22. R$380,00 5.1.23. Junta Médica para Isenção/Redução de Impostos para Obtenção de Veículos

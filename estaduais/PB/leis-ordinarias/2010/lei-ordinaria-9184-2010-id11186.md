@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico , para 0$ devidos fins , tV.:\: , :~:w
+LEI Nº 9.184, DE 09 DE JULHO DE 2010.
 
-LEI fo i publica0 o no DOE. nesta Da!8
-
-\_ .j~j/ J\_~ ~ !l0\_.~.s:.~C\ ..J o.. ,r ... \_ . GerÓnclr. E:).C~U ti\.'3 d (.; R'.hli~ t m :j~ A10.'; f.' l p.Çl 1S I:1l.: ijO da C3Sn Civil (Ir. Gnvem;)(!c,
-
-LEI N° 9.184 , DE 09 DE JULHO DE 2010 AUTORIA: DEPUTADO ROMERO RODRIGUES
+AUTORIA: DEPUTADO ROMERO RODRIGUES
 
 Autoriza a instituição do Projeto de Proteção às Matas Ciliares no Estado da Paraíba e dá outras providências.
 

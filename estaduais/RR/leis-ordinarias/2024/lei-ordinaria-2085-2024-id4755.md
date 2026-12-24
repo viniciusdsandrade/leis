@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 IVI 12124, 19:73 SEI/GRR - 15662015 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.085, DE 16 DE DEZEMBRO DE 2024.
 
 Dispõe sobre o incentivo à criação de Consórcios Intermunicipais Agropecuários - Parceiro do Agro - no estado de Roraima.
@@ -51,8 +47,6 @@ IV - parceria dos municípios consorciados com o estado de Roraima, visando à s
 
 V - compartilhamento de experiências e responsabilidades para promoção do desenvolvimento sustentável e fortalecimento da pequena e média produção; e
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17215560&infra\_sistem... 1/2
-
 Iu 1c124, 19:13 SEI/GRR - 15662015 - Lei Ordinária
 
 VI - estímulo à formalização das agroindústrias, ao comércio formal municipal e intermunicipal e à ampliação do mercado consumidor dos produtos agrícolas, agroindustriais e agroecológicos do estado de Roraima.
@@ -80,9 +74,3 @@ Palácio Senador Hélio Campos/RR, 16 de dezembro de 2024.
 Governador do Estado de Roraima
 
 sei! 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 16/12/2024, às 10:21, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletronies
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 15587870 e o código CRC 57FB5251.
-
-13101.0003000/2024.04 15662015v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17215560&infra\_sistem... 2/2

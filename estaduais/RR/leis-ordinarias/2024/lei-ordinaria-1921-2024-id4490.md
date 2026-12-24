@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.921, de 18 de janeiro de 2024
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.921, DE 18 DE JANEIRO DE 2024.
 
 Regulamenta a utilização do banheiro familiar e fraldários em locais de circulação, concentração e permanência de grande número de pessoas, no âmbito do Estado de Roraima.
@@ -37,11 +35,7 @@ III - atender às pessoas idosas e/ou com redução de mobilidade, acompanhadas 
 
 **Art. 5º** A sinalização dos banheiros familiares e fraldários deverá conter expressa menção a esta Lei Estadual, com transcrição na íntegra do artigo 2º, 3º e 4°, respectivamente.
 
-**Art. 6º** O descumprimento do disposto no artigo 5º desta Lei sujeitará
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11444701 SEI 13101.0000076/2024.70 / pg. 1
-
-o infrator à pena de advertência por escrito, sendo concedido prazo de 30 (trinta) dias para regularização.
+**Art. 6º** O descumprimento do disposto no artigo 5º desta Lei sujeitará o infrator à pena de advertência por escrito, sendo concedido prazo de 30 (trinta) dias para regularização.
 
 **Art. 7º** O Poder Executivo regulamentará o disposto no que for necessário.
 
@@ -50,9 +44,3 @@ Palácio Senador Hélio Campos/RR, 18 de janeiro de 2024.
 (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 18/01/2024, às 12:13, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 11433581 e o código CRC 163D87AA.
-
-13101.0000076/2024.70 11444701v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11444701 SEI 13101.0000076/2024.70 / pg. 2

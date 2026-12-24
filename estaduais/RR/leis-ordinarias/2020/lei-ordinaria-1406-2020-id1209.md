@@ -42,5 +42,3 @@ Palácio Aptônio Augusto Martins, 9 de maio de 2020.
 Deputado Estadual JALSEI
 
 Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax: (95) 3623-3623 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - ALE-RR na internet: www.al.rr.gov.br

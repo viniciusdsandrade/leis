@@ -46,5 +46,3 @@ V - legislação e recursos assistenciais, governamentais ou não-govemamentais 
 Palácio Senador Hélio Campos/RR, \xf de outubro .de 2006.
 
 OTTOMAR DE SOJ0SA PINTO Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° •CEPyé9.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945

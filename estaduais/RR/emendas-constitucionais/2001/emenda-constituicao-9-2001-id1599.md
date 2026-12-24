@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 s ti . /•...
 
-ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 EMENDA CONSTITUCIONAL N" 009 DE 13 MARÇO DE 2001
 
 A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE
@@ -38,5 +36,3 @@ Art. 3" Revogam-se as disposições em contrário.
 adio Antônio Martins, 13 de março de 2001.
 
 Dep. VE ILVEIRA
-
-Palácio Antônio Martins - Praça do Centro Cívico. 202 - PABX (95) 623-1516 - Teleíax (95) 623-1420 CEP: 69.301-380 - Boa Vista - Roraima - Brasil

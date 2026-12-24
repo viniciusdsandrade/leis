@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certífi~o,.para os devidos fins, que esta
+LEI Nº 9.523, DE 24 DE NOVEMBRO DE 2011.
 
-LEI fOI pub!icada no DOE, Ne"., Data, ~\_2<LjL< <U-o 1.1 «~ Gerê;b:~' . 0,- .~- ~~ç:9C~ \_ .xecu IV:l dp. Heglstro o\; Atu!.ie Leglslaçao da Casa Civil <10 Governador
-
-ESTADO DA PARAisA
-
-LEI N° 9.523 ,DE 24 DE NOVEMBRO DE 2011 AUTORIA: DEPUTADO EDMILSON SOARES
+AUTORIA: DEPUTADO EDMILSON SOARES
 
 Dispõe sobre a obrigatoriedade de afIXação, nas proximidades das piscinas, de placa indicativa de sua profundidade e dos perigos do mergulbo.
 

@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certlfico, para os devidos fi r.c , qtJe esta
-
-LEI foi publicada no DOE, nesta Data 4 '?fi;t 'iM;, \_\_ \* Gerência Executiva dr- •: "'C' o" o o· o· s e legtslaç• .... c!::t Caso Clv•• ~ .:.:..;o~urk.:.1or
-
-LEI N° 8.435 •
-
-,DE 17 DE DEZEMBRO DE 2007
+LEI Nº 8.435, DE 17 DE DEZEMBRO DE 2007.
 
 Altera a denominação do Grupo Ocupacional Ciência, Pesquisa e Tecnologia- CIPES-1100, para Grupo Ocupacional Políticas Públicas e Gestão Governamental- PPGG-1100, institui o seu Plano de Cargos, Carreira e Remuneração e define normas para sua efetivação.
 

@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 h^ ^^JL-
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN°617 DE 1Q DE NOVEMBRO DE 2007.
 
 "Dá nova redação ao art. 8o, da Lei n° 516, de 10 ^ de janeiro de 2006, que dispõe sobre a pesca no Estado de Roraima, estabelecendo medidas de C-J
@@ -36,5 +34,3 @@ Art. Io O art. 8o, da Lei n° 516, de 10 dejaneiro de 2006 passa a vigorar com a
 **Art. 2o** Esta Lei entra em vigor na data de sua publicação.
 
 Palácio Senador Hélio Campos/RR, 1Q de novembro de 2007.
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95)3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945

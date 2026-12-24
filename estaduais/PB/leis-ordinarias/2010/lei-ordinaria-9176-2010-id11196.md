@@ -15,9 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-di~ - ~erê nCjêl Executiva de Registro do Ates (\_ . 1"'r11!'.lélr;..'10 ria Casa Civil do Gnvern;:j(lo'
+LEI Nº 9.176, DE 09 DE JULHO DE 2010.
 
-LEI NU 9.176 ,DE 09 DE JULHO DE 2010 AUTORIA: DEPUTADO TRÓCOLLI JÚNIOR
+AUTORIA: DEPUTADO TRÓCOLLI JÚNIOR
 
 Concede o Título de Cidadão Paraibano ao Ministro das Relações Institucionais Dr. Alexandre Rocha Santos Padilha.
 

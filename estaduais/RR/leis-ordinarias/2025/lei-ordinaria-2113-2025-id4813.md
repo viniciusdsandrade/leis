@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.113, DE 24 DE FEVEREIRO DE 2025.
 
 Assegura às mulheres com mama densa o direito de fazer o exame de ressonância nuclear magnética associada à mamografia nas unidades públicas de saúde ou conveniadas integrantes do Sistema Único de Saúde - SUS, e dá outras providências.
@@ -45,8 +41,4 @@ Denarium, Governador do Estado de Roraima, em 24/02/2025, às assinatura eletrô
 
 20:17, conforme Art. 5º, XIII, "b'", do Decreto Nº 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16372267 e o código CRC E9E1B347.
-
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16459355 SEI 13101.0000327/2025.05 / pg. 1 13101.0000327/2025.05 16459355v2
-
-Lei Ordinária CASA C:V04 LEGIS TIV0 15459355 SEI 13101.0000327/2025.05 / pg. 2

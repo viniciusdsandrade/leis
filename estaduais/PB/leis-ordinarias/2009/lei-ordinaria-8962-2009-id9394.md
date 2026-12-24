@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fi
-
-LEI foi publicada no DOE. 1 01/11/07
-
-Gerência Executiva de Regis Legislação da Casa Civii do•
-
-LEI N° 8.962 ,DE 30 DE OUTUBRO DE 2009
+LEI Nº 8.962, DE 30 DE OUTUBRO DE 2009.
 
 AUTORIA: DEPUTADO JOÃO GONÇALVES
 

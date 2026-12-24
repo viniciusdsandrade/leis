@@ -43,17 +43,11 @@ IV — a implementação de tecnologias, informatizadas ou não, para o controle
 
 V — a coparticipação com entidades científicas, educacionais e culturais, públicas ou privadas, nacionais ou estrangeiras, na promoção de eventos que tenham por fim o oferecimento de capacitação e treinamento, bem como
 
-Palácio Senador Hélio Campos Praça do Centro Cívico sln°- CEP: 69.301-380 -Boa Vista-RR—Brasil E-mail.:gabinete øgabgov.rr.gov.br FonelFax: (95)21217930121217932
-
 —a
 
 tvo
 
-96? OL
-
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
-
-oportunidades para o aperfeiçoamento e à especialização dos magistrados, serventuários e servidores do Poder Judiciário de Roraima; (NR)
+96? OL oportunidades para o aperfeiçoamento e à especialização dos magistrados, serventuários e servidores do Poder Judiciário de Roraima; (NR)
 
 VI — a implementação, aquisição e operacionalização de sistemas informatizados para a fiscalização e acompanhamento dos atosjudiciais, nolariais e registrais (NR);
 
@@ -81,15 +75,11 @@ XII — o produto da venda de materiais e equipamentos considerados inservíveis
 
 XIII — receitas decorrentes da cobrança de cópias reprográficas extraidas por unidades do Poder Judiciário;
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n CEP: 69.301-380 -Boa Vista-RR - — Brasil E-mail:gabinetc ri? gabgov.rr.gov.hr FoneFax:(95)2121793012t2F7932
-
 Assem1D1 t 1 e.osIatJO do Estciic de [.Or2fl1a Protocolo em jd tff A; %,L..hs ZmW
 
 P-6 O
 
 t ,,
-
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
 
 XIV — produto da venda de cópias de editais de licitação;
 
@@ -129,8 +119,6 @@ Assembrt1 r:?1s1311vo do Es’1o • ProtccoIoeiOZ(\_tQI3 Às Ji }is 5% rnu
 
 Y.& o’
 
-GOVERNO DE RORAIMA “Amazónia: Património dos Brasileiros”
-
 **Parágrafo único.** Os demonstrativos financeiros a que se refere o caput serão atualizados mensalmente e divulgados para consulta pública na internet através do portal institucional do TJRR. (NR)
 
 **Art. 7°** O Tribunal de Justiça do Estado de Roraima poderá editar atos normativos complementares necessários ao fiel cumprimento desta Lei. (NR)
@@ -161,13 +149,9 @@ XXIII — 10% (dez por cento) incidentes sobre os emolumentos cobrados pelos car
 
 XXIV — renda excedente ao teto vencimental do Poder Judiciário, dos delegatários dos serviços notariais e de registro, conforme dispõe a Resolução n° 80/2009 do Conselho Nacional de Justiça; (AC)
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- CEP: 69.301-380 -Boa Vista-RR—Brasil E-mail.:gahinete •gabgov.rngov.br Fone/Fax: (95)21217930/21217932
-
 3tIVu rT
 
 ti oM
-
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
 
 XXV — das multas contratuais aplicadas no âmbito do Poder Judiciário; (AC)
 
@@ -188,8 +172,6 @@ Arí. 5° Esta Lei enta em vigor na data de sua publicação.
 Palácio Senador Hélio Campos, 4 deja2jrqde 2017.
 
 SUEL CAMPOS Governadora do Estado de oraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico sfn° CEP: 69.301-380 -Boa Vistn-RR - — Brasil E-mail.:gabinete gabgov.rr.gov.br FonefFnx: (95)21217930121217932
 
 [embia 1 eq½lativo do Estado dEi Poraima Protocolo em D if ;4 4 mUi
 

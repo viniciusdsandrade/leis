@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.528, DE 25 DE NOVEMBRO DE 2011.
 
-LEI foi publicCI(ja no DOE, Nesta, Da~~->-.~ 1./1.\_..~- 9 a/r Cl6-:,~~u71-- --- I[6,/ ,~," CÃ \_. \_ I ,< ~ Lj ~\_ ..".\_.ç,'1\_.... \_ Gerência Executiva de Registro de Ato~ I,) Legislação da Casa Civil do Go.... ernador
-
-LEI N° 9.528 ,DE 25 DE NOVEMBRO DE 2011 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Autoriza o Poder Executivo a abrir ao Orçamento Vigente Crédito Especial no valor que especifica e dá outras providências.
 

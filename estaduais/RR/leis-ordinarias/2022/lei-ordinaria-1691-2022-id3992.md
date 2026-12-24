@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima Amazânia: património dos brasileiros
-
 LEI N9 1.691, DE 21 DEJUNHO DE 2022
 
 Dispõe 'sobre quitação de precatórios por meio de acordo direto com credores e dá outras providências.
@@ -64,7 +62,5 @@ A autenticidadedo documento pode ser conferida no
 W v:brZaiilienElçaE informando o código endereçor5224147 e o código CRC48A255FF.
 
 } ::s; {'''lr;H;nÓ}.;.-3 !"''' À <: A !"''!vi! /Í"'\l\'F: /{ }=fnw!e=} A''FÍ\J'f"'!-:«l;qll'Q')Q'9 QKi4Q4a7 nn40??/0nq0 Q?/
-
-13107.001277/2022.27 5303232v2
 
 f-ÀQÀ ?b:v:Í /}lA'T: /{ $=/=!C! A'Tive'l QK}4Q4n7 nn107?/qnq0 q? /

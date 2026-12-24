@@ -87,8 +87,6 @@ VII - encaminhar ao seu superior relatório mensal de produção do núcleo.
 
 **Art. 6o** O Anexo II, da Lei Complementar n° 71, de 2003, passa a vigorar c<pn as alterações abaixo:
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR-Brasil
-
 Lcandro.Bastos • 01/02/201314:39:56 DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
 ANEXO H DA LEI COMPLEMENTAR N° 71, DE 18 DE DEZEMBRO DE 2003. QUADRO DE CARGOS COMISSIONADOS
@@ -144,5 +142,3 @@ Núcleo de Contabilidade
 Núcleo de Informática
 
 Núcleo de Cálculo Judicial
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax:0\*\*(95) 21217926 / 21217930 Leandro.Bastos-01/02/2013 14:39:56 DATL\Casa Civil - datl.casacivU.rr@boI.com.br

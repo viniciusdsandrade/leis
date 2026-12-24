@@ -69,8 +69,6 @@ b) auxiliar no aprimoramento e fiscalização de políticas públicas para o set
 
 c) monitoras a execução das ações de desenvolvimento rural, avaliar seus resultados e realizar fustes quando necessário.
 
-Praça do Centro Cívico Ng 202 - Bairro - Centro - Fone(951 3623 - 1395 -Telefax: l95) 3623-3623 CEP:69.300-000 - Boa Vista - Roraima -- Brasil - ALE-RRna internet: www:a!:El:gnv:br
-
 © @ ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima
 
 111- Coordenadoria de Segurança Pública:
@@ -115,8 +113,6 @@ c) desenvolver propostas visando à promoção do estado como destino turístico
 
 Vlll - Coordenadoria de Educação
 
-Praça do Centro Cívico N9 202 - Bairro - Centro - Fone(95) 3623 -- 1395 -Telefax:(95) 3623-3623 CEP:69.300-000 - BoaVista - Roraima- Brasil- ALE-RRna internet: www:a!:rr:E9v:br
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima
 
 a) realizar levantamentos, análises e estudos técnicos sobre temas relevantes para a área da educação, fornecendo subsídios para a atuação parlamentar e a formulação de políticas públicas;
@@ -149,13 +145,9 @@ Art. 5' Esta resolução legislativa entra em vigor na data de sua publicação.
 
 Palácio Antõnio Martins. 29 de abril de 2025 FRANCESCO Ê:B# gI:Ig==1."; DOSSANTOS : g:ggllX: SAMPA10:683 1g?!gl $111:g : 71764200 =!:: i:,T.=ZW#;. Deputado SOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima.
 
-Praça do Centro Cívico NQ202 Bairro - Centro - Fine(95) 3623 -- 1395 -Telefax:(95) 3623-3623 CEP: 69.300-000 - Boa Vista - Roraima - Brasil - ALE-RR na internet: wwsx:a!:rE:p:ev:br
-
 @ ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima Auembleia Legislativa
 
 ANEXOUNICO
-
-Praça do Centro Cívico Ng 202 - Bairro - Centro - Fone(95) 3623 -- 1395 -Telefax:(95) :!623-3623 CEP:69.300-000 -- BoaVista - Roraima-- Brasil-- ALE-RRna internet: www:a!:ír:gl2v:br
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima
 
@@ -187,8 +179,6 @@ ASSESSORESPECIALIZADO CODIGO:SEDl-lll ATn IRTTTfoF q . l auxiliar o Superintende
 
 IV -- oferecer assistência direta e imediata ao superintendente na execução de suas atribuições e compromissos oficiais;
 
-Praça do Centro Cívico NP202 - Bairro - Centro - Fone j9SI 3623 - 1395 -Telefax:(95) 3623-3623 CEP:69.300-000 - BoaVista - Roraima-- Brasil- ALE-RRna internet: www:a!:rr:Ê9v:br
-
 © ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima Assemb:eia Legislativa
 
 V - solicitar e acompanhar a divulgação de atou e fatos administrativos da Superintendência.
@@ -202,5 +192,3 @@ ASSISTENTETÉCNICO CODIGO:SEDl-VI ATRIBUIÇOES: 1 - prestar apoio de médio grau
 ASSISTENTE ADMINISTjtATIVO CODIGO:SEDl-Vll ATnTRTTTfnF.q. 1 - receber e enviarcorrespondências e documentos relativosà !;uaáreade competência; 11 - assessorar na manutenção dos arquivos para manter cadastro de informações atualizadas; 111- assessorarnasatividades operacionais administrativas;
 
 IV - executar outras atividades compatíveis com o desempenho.
-
-Praça do Centro Cívico Ne 202 - Bairro - Centro - Fine(951 3623 -- 1395 -Telefax:(95) :3623-3623 CEP:69.300-000 - BoaVista - Roraima- Brasil- ALE-RRna internet: www:a!:rr:gev:br

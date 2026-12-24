@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazânia: património dos brasileiros"
-
 LEI COMPLEMENTAR N9 351, DE 6 DE JANEIRO DE .2025
 
 Institui a Leí Orgânica da Procuradoria-(;eral da Assembleia Legislativa do Estado de Roraima, disf)õe sobre o regime jurídico da carreira de Procurador da Assembleia Legislativa e dá outras providências.

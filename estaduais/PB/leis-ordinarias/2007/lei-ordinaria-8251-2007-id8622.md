@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-r~ ·~i;1-.;v, para os devidos fins, que est::- . ·::1 foi publicada nQ\_DOE, nesta Data f} / I o6 I o -T -· ~ - - ·GerêrltlaêX8cuttva de Registro de Atos A Leç-.·c:""'-~'- "'"C~ Civil do Governador
-
-ESTADO DA PARAíBA LEIN° 8.251 ,DE 20 DE JUNHO DE 2007
+LEI Nº 8.251, DE 20 DE JUNHO DE 2007.
 
 Institui o "Dia Estadual do Espírita", no Calendário Oficial de Eventos da Paraíba, e dá outras providências.
 

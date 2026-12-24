@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que este
-
-LEI foi publicada no DOE, neste Dara 05122100
-
-Gorénda Executiva de Registro de Atos n Lestação do/ Casa Civil do Govemario»
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.710 , DE 03 DE DEZEMBRO DE 2008
+LEI Nº 8.710, DE 03 DE DEZEMBRO DE 2008.
 
 Concede Título de Cidadă Paraibana à Senhora Regina Castelo de Couto.
 

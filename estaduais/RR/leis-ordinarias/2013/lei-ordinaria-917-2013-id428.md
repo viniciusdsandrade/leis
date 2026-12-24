@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 18-101-28131838091624112
 
-GOVERNO DE RORAIMA "Amazónia: Patrimônio dos Brasileiros"
-
 LEIN° 917 DE 8 DE JULHO DE 2013.
 
 "Reajusta em 5% (cinco por cento) os valores constantes dos anexos I a VII da Lei n° 153, de 1° de outubro de 1996, e suas alterações, que dispõe sobre os vencimentos dos servidores do Ministério Público do Estado de Roraima."
@@ -36,10 +34,6 @@ anexos.
 Palácio Senador Hélio Campos/RR, 8 de Julho de 2013.
 
 JOSÉ DE ANCHIETA JUNIOR Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/no . CEP: 69.301-380 - Boa Vista-RR - Brasil Fone/Fax: 0\*4(95) 21217926 / 21217930 Leandro.Bastos - 03/07/2013 10:45:14 DATLICasa Civil - datl.casacivil.rr@bal.com.br
-
-"Amazônia: Património dos Brasileiros"
 
 ANEXO IDA LEIN° 917 DE 8 DE JULHO DE2013
 
@@ -65,10 +59,6 @@ CARGOS DE NIVEL SUPERIOR DE PROVIMENTO EFETIVO
 | MP/NS-1 | PSICÓLOGO | 2 | 5.581,56 | 11.163,12 |
 | TOTAL |  | 27 |  | 150.794,12 |
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926 / 21217930 Leandro.Bastos - 03/07/2013 10:51:50 DATLICasa Civil - datl.casacivli.rr@bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 ANEXO II DA LEIN° 917 DE 8 DE JULHO DE 2013
 
 CARGOS DE NÍVEL MÉDIO, TÉCNICO E ADMINISTRATIVO DE PROVIMENTO EFETIVO
@@ -90,10 +80,6 @@ CARGOS DE NÍVEL MÉDIO, TÉCNICO E ADMINISTRATIVO DE PROVIMENTO EFETIVO
 
 pA.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926 / 21217930 Leandro.Bastos - 03/07/2013 10:51:50 DATLICass Civil-datl.casacivil.rr@bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 ANEXO III DA LEIN° 917 DE 8 DE JULHO DE 2013
 
 CARGOS DE NÍVEL BÁSICO (AUXILIAR) DE PROVIMENTO EFETIVO
@@ -109,8 +95,6 @@ CIME INIC
 COPA
 
 fofi
-
-Palácio Senador Hélio Campos Praça do Centro Civico s/no . CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926 / 21217930 Leandro. Bastos - 03/07/2013 10:51:54 DATLICasa Civil - datl.casaclvil.rr@bol.com.bı
 
 |  | MP/NB-11 |  |  | MP/NS- CÓDIGO |
 |---|---|---|---|---|
@@ -149,8 +133,6 @@ Palácio Senador Hélio Campos Praça do Centro Civico s/no . CEP: 69.301-380 �
 |  |  |  | XV |
 | 3.072,60 | 4,397,08 | 7.681,54 | 15.362,92 |
 
-"Amazônia: Património dos Brasileiros"
-
 ANEXO V DA LEIN° 917 DE 8 DE JULHO DE 2013
 
 CARGOS COMISSIONADOS DE DIREÇÃO, CHEFIA E ASSESSORAMENTO
@@ -188,13 +170,9 @@ CARGOS COMISSIONADOS DE DIREÇÃO, CHEFIA E ASSESSORAMENTO
 | MP/CCA- CHEFE DE SEGURANÇA E TRANSPORTE DE | 10 | 2418,68 | 24.186,80 |
 | 5 GABINETE |  |  |  |
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/no. CEP: 69.301-380 • Boa Vista-RR - Brasi!
-
 Fone/Fax: 0\*\*(95) 21217926 / 21217930 Leandro. Bastos - 03/07/2013 10:51:50 DATLICese Civil-datl.casacivil.rr@bol.com.br •
 
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasilairos"
 
 ANEXO VIDA LEIN° 917 DE 8 DE JULHO DE 2013
 
@@ -207,10 +185,6 @@ TABELA DE VENCIMENTO INICIAL DOS CARGOS DE PROVIMENTO EFETIVO
 | MPNB-1 | 1.597,52 |
 | MP/NB-2 | 1.116,32 |
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° : CEP: 69.301-380 - Boa Vista-RR - Brasil Fone/Fax: 077(95) 21217926/21217930 Leandro. Bastos - 03/07/2013 10:51: ATLICa Civil - datl.casacivil.rr@bol.com.l
-
-"Amazónia: Patrimônio dos Brasileiros"
-
 ANEXO VII DA LEIN° 917 DE 8 DE JULHO DE 2013
 
 QUADRO DE FUNÇÕES DE CONFIANÇA DO MPRR
@@ -219,5 +193,3 @@ QUADRO DE FUNÇÕES DE CONFIANÇA DO MPRR
 |---|---|---|---|
 | MP.FC.I | 5 | 3.220,00 | 16.100,00 |
 | MP.FC.II | 15 | 1.610,02 | 24.150,30 |
-
-Palácio Senador Hélio Campos Praça do Centro Civico s/n°, CEP: 69.301-380 - Boa Vista-RR - Brasil Foac/Fax: 0\*\*(95) 21217926 / 21217930 Leandro. Bastos - 03/07/2013 10:51:51 DATL/Cas Civil -datl.casaciviLrr@bol.com.br

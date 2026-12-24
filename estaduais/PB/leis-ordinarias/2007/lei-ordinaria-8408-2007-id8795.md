@@ -10,20 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8795"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8795/8795_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.408, de 27 de novembro de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-~
-
-\.AHtlficn, para os devidos fins.~~ .J ..... ;,:,u,·.
-
-LEI foi pu~cada no DOE, nesta Data
-
-::v~~ i;~~ :( ci .... ESTADO DA p ARAÍB !3e>ênda Execut;va de. Regl!itrn d<> Aloó" AleÇt•.sfação da- Casa C!Yfl do éov&fladt't
-
-LEI No 8.408 , DE 21 DE NOVEMBRO DE 2007
+LEI Nº 8.408, DE 27 DE NOVEMBRO DE 2007.
 
 Autoriza a criação de um cadastro de compra e venda de cabo de cobre, nos ferros velhos do Estado da Paraíba, e dá outras providências.
 

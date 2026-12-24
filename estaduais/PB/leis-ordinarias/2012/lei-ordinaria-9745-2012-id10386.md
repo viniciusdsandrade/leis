@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que ost"
+LEI Nº 9.745, DE 08 DE JUNHO DE 2012.
 
-LEI foi pUblicada no D():~-.
-
-:~~~tf~~'~:f GarÓ:l,~;ii !::J.:.:,>",.\_, : '-:~,' "i', ';\_ ,.\_, LGgidtl;';~2:" fL~ c,:~~; .. C i.; ," , !.;,:\_\, :j:"':.:,\_. ;;i
-
-ESTADO DA PARAíBA
-
-LEI N° 9.745 ,DE 08 DE JUNHO DE 2012 AUTORIA: DEPUTADO GERVÁSIO MAIA
+AUTORIA: DEPUTADO GERVÁSIO MAIA
 
 Denomina de Agnelo Benício Diniz a estrada que liga os Municípios de Conceição à Santa Inês, neste Estado.
 

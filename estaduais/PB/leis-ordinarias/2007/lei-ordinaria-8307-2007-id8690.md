@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8690"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8690/8690_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.307, de 22 de agosto de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, paro os devidos fins, que :: L~~kt PUbllca.&2~ DOE, ""sta Oc!::
-
-til o. l r8 ":ecenci" Ex"cutlv::: do Registro de Atos ~ . li""" .I.r~" <1;; Casa Civil do Govemaéc-!
-
-ESTAOO DA PARAíBA
-
-LEI N" 8. 30rl .DE 22 DE AGOSTO DE 2007
+LEI Nº 8.307, DE 22 DE AGOSTO DE 2007.
 
 Concede premiaçlo a atletas paraibanvs que obtiveram, dOS Jogos Pao-americanos Rio 2007 ou DOS Jogos Parapan-americanos Rio 2007, o colocaçAo de ..., 2° ou 3° lugares em esportes individuais ou coletivos.
 

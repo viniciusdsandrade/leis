@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
--
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 12 Roraima Assemblela Legislativa - Oportor de m.
 
 LEI N. 1.905, 20 DE DEZEMBRO DE 2023
@@ -100,5 +98,3 @@ FRANCISCO DOS FRANCISCO DOS SANTOS SANTOS SAMPAIO:68371764200 SAMPAIO:6837176420
 Deputado Estadual SOLDADO SAMPAIO
 
 Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

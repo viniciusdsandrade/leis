@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico,.para os devidos fins, que OSl-it
+LEI Nº 9.451, DE 13 DE SETEMBRO DE 2011.
 
-LEI fOI publicada no DJ')r- .... ,
-
-Nesta Data, ,. :~~~ J2c;!( Gtlrên . E - ,- .2:L...;, c?j . era xecutiv." do Hogistro~f0/\(v ,"a- Legislação da Casa Civil do Governado-r ESTADODAPARAIBA ASSl:MBLÉIA LEGISLA TIVAo
-
-C- ,. EpII4do Pe#fIfI
-
-LEI N° 9.451, DE 13 DE SETEMBRO DE 2011 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Concede remissão dos créditos tributários relacionados a Imposto e Taxas Estaduais, nas condições que especifica, dá outras providências.
 

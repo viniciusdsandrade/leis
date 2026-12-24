@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.414, DE 8 DE JUNHO DE 2020 Proíbe, no âmbito do estado de Roraima, a inauguração e a entrega de obras públicas incompletas ou que, embora concluídas, não estejam em condições de atender aos fins a que se destinam ou impossibilitadas de entrar em funcionamento imediato e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:

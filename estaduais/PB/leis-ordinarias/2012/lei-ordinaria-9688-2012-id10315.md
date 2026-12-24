@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifica, para os devidos fins, que esta'
+LEI Nº 9.688, DE 24 DE ABRIL DE 2012.
 
-LEI foi publicada no DOE. ')-~ (- " J,;, <J 1M.\_...I.··- Nesta Data, ...:..-\_\_ ,,") <.\_. . - " l.r\_.~ <\_é' ESTADO DA PARAiBA ASSEMBLÉIA lEGISLATI Casa de Epitácio Pessoa ~ '~~-~:':;- rência Executiva d~ Hegtstrt: de AL,. c , I .... !Io da Casa Civil dQ Governador Legls a...."o
-
-LEI N" 9.688, DE 24 DE ABRIL DE 2012 AUTORIA: DEPUTADO RANIERY PAULINO
+AUTORIA: DEPUTADO RANIERY PAULINO
 
 Dispõe sobre a obrigatoriedade da PBPREV Paraíba Previdência encaminhar aos servidores públicos aposentados e pensionistas do Estado da Paraíba mensalmente em suas residências os respectivos comprovantes de pagamentos.
 

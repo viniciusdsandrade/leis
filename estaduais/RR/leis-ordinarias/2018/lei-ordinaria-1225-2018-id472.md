@@ -37,8 +37,6 @@ e) Atuação em Atividades de Coordenação e Segurança na Casa Militar.
 
 **§ 2°** Os Policiais Militares e Bombeiros Militares ativos só poderão ser indicados para as situações especiais previstas na alínea "a" do parágrafo anterior.
 
-Praça do Centro Cívico sin" - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete (aigabgovir.govEr Fone/Fax: (95) 21217930/ 21217932
-
 § O militar ativo ou inativo, quando nomeado para atuar no Colégio Militar e nos Colégios Militarizados, nos termos da alínea "a",§ 1°, deste Artigo, fará jus à percepção de função gratificada a ser paga pela Corporação Policial Militar ou Bombeiro Militar da qual o servidor seja integrante, conforme Tabela I, constante no Anexo Único desta Lei.
 
 **§ 4°** O militar ativo ou inativo, quando nomeado para atuar nos órgãos, nos termos das alíneas "b" e "c",§ 1°, deste artigo, fará jus à percepção de função gratificada a ser paga pelos mesmos, conforme Tabelas II e IV constantes no Anexo Único desta Lei, podendo ser acrescidas outras vantagens remuneratórias a cargo de cada órgão solicitante.
@@ -61,8 +59,6 @@ Praça do Centro Cívico sin" - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.
 
 **§ 3°** O ingresso do Militar Ativo ou Inativo no Corpo Especial não gera, por si só, quaisquer direitos financeiros distintos dos garantidos nesta Lei.
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR -. Brasil E-mail.:gabinete @gabgov.rr.gov.br
-
 **Art. 3°** O militar nomeado para compor o Corpo Especial não poderá exigir:
 
 I- O regime de folga previsto no Art. 60-A e seus incisos, acrescido pela Lei Complementar n° 260, de 02 de agosto de 2017, na Lei Complementar n° 194, de 13 de fevereiro de 2012, relacionado;
@@ -80,8 +76,6 @@ Parágrafo Único. O Policial Militar ou Bombeiro Militar Ativo nomeado para atu
 **Art. 7°** O militar inativo nomeado para atuar nas situações especiais previstas no § 1°, do art. 1° desta Lei fará jus à Indenização de Fardamento na forma do caput do Art. 31 da Lei Complementar n° 224, de 28 de janeiro de 2014.
 
 **Art. 8°** O militar do Corpo Especial nomeado para atuar nas situações especiais no interior do Estado, cuja localidade não seja a sede de sua residência, fará jus à Indenização de Interiorização na forma do art. 30 e seus incisos, da Lei Complementar n° 224, de 28 de janeiro de 2014.
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete eisabgov.rr.gov.br
 
 **Parágrafo único.** O militar que for indicado para atuar nas situações especiais em Boa Vista não fará jus a Indenização de Interiorização.
 
@@ -101,11 +95,7 @@ Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail
 
 **Art. 13.** O Tribunal de Justiça de Roraima, a Assembleia Legislativa de Roraima, o Ministério Público Estadual, a Secretaria de Justiça e Cidadania e a Casa Militar, deverão solicitar a nomeação de militares ativos e inativos aos respectivos Comandantes da Polícia Militar e do Corpo de Bombeiros Militar para atuarem nas situações especiais previstas para cada órgão.
 
-**Art. 14.** As Organizações Policial Militar, Bombeiro Militar e a Secretaria Estadual de Educação e Desportos deverão criar uma comissão mista para, no prazo de 120 (cento e vinte) dias
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete ggabgov.r.gov.br
-
-após a publicação desta Lei, elaborar proposta do Regimento Geral das Escolas Militarizadas, a fim de padronizar ações administrativas, pedagógicas e aplicação da doutrina militar.
+**Art. 14.** As Organizações Policial Militar, Bombeiro Militar e a Secretaria Estadual de Educação e Desportos deverão criar uma comissão mista para, no prazo de 120 (cento e vinte) dias após a publicação desta Lei, elaborar proposta do Regimento Geral das Escolas Militarizadas, a fim de padronizar ações administrativas, pedagógicas e aplicação da doutrina militar.
 
 **Art. 15.** Esta Lei poderá ser regulamentada pelo Poder Executivo.
 
@@ -116,8 +106,6 @@ após a publicação desta Lei, elaborar proposta do Regimento Geral das Escolas
 Palácio Senador Hélio Campos, 12 de janeiro-ri? 2018.
 
 Governadora do Estado • Roraima
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete @gabgov.rr.gov.br
 
 ANEXO ÚNICO TABELAI Função Gratificada dos Policiais e Bombeiros Militares do Corpo Especial, designados nos termos da alínea "a", § 1°, do Art. 1° desta Lei.
 
@@ -139,8 +127,6 @@ Apoio Administrativo Oficial/Praça 12%
 
 Monitor Oficial 12% Subalterno/Praça
 
-Praça do Centro Cívico sin" - CEP: 69.301-380-Boa Vista-RR — Brasil E-mail:gabinete eisabgov.rr.gov.br
-
 "Amazônia: Património dos Brasileiros" TABELA II
 
 Função Gratificada dos Policiais e Bombeiros Militares do Corpo Especial, designados nos termos da alínea "b" e "d", § P, do art. 10 desta Lei.
@@ -150,8 +136,6 @@ VALOR QUANTIDADE PERCENTUAL
 Que incide sobre o FUNÇÕES PRIVATIVO subsídio de Coronel, previsto na Lei PM CBM Complementar N° 224, de 28 de janeiro de 2014.
 
 Despacho, Oficiais Videomonitoramento 9% Até 10 Até 06 e outras situações similares Praças 8% Até 30 Até 16
-
-Praça do Centro Cívico s/n"- CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete eliigabgov.r.gov.br
 
 TABELA III Quantidade de Funções por Unidade Escolar que adotem a Doutrina Militar.
 
@@ -175,8 +159,6 @@ Apoio Administrativo Até 01 Até 02 Até 05
 
 Monitor de Alunos Até 07 Até 10 Até 15
 
-Praça do Centro Cívico s/n°- CEP: 69.301-380 -Boa Vista-RR — Brasil @gabgov.rr.gov.br
-
 TABELA IV Função Gratificada dos Policiais e Bombeiros Militares do Corpo Especial, designados nos termos da alínea "c", § 1", do art. 1° desta Lei.
 
 VALOR PERCENTUAL
@@ -188,5 +170,3 @@ Que incide sobre o subsídio de Coronel, FUNÇÕES previsto na Lei Complementar 
 12% Motorista Até 12
 
 10% Agente de Segurança Até 34
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete @gabgov.rr.gov.br

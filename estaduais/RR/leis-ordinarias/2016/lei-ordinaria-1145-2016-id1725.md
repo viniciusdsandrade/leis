@@ -49,13 +49,9 @@ Governadora do Estado de/Roraima
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930/ 21217932 Assembléia Legislativo do Estado de Roraima Protocolo eni 28/12/16 As 17 hs. ZD min - Rainda P8 01
 
 ESTADO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ## ANEXO I
 
@@ -86,15 +82,11 @@ ANEXO 1 PROGRAMA DE TRABALIO - (SUPLEMENTAÇÃO)
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR - Brasi
-
 E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932 Assembléia Legislativo do Estado de Roraima Protocolo em 28/12/16 5 17h5. h5.20'
 
 8S 02
 
 ESTADO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ## ANEXO II
 
@@ -117,8 +109,6 @@ FONTE: 101 - COTA-PARTE DO FUNDO DE PARTICIPAÇÃO DOS ESTADOS E DO DISTRITO FED
 |  |  | Total 2.292.424,20 |
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 E-mail.:gabinele@gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932 Assembléia Legislativo do Estado de Roraima Protocolo em 28/12/16
 

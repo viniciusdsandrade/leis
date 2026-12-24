@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico para os devidos Ins, que esta LE) foi publicada no DOE nesta Deta
-
-Gerencia Executiva de Rogato de Argil
-
-LEIN 8.951 , DE 05 DE NOVEMBRO DE 2009
+LEI Nº 8.951, DE 05 DE NOVEMBRO DE 2009.
 
 AUTORIA: PODER JUDICIÁRIO
 

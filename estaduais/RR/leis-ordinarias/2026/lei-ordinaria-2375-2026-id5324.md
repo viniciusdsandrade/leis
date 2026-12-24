@@ -55,8 +55,6 @@ VI - produzir relatórios anuais sobre o impacto das ações realizadas.
 
 Palácio Senador Hélio Campos/RR, 08 de abril de 2026.
 
-(assinatura eletrônica)
-
 EDILSON DAMIÃO LIMA Governador do Estado de Roraima
 
 Documento assinado eletronicamente por Edilson Damião Lima, Governador do Estado de sei! a
@@ -64,8 +62,6 @@ Documento assinado eletronicamente por Edilson Damião Lima, Governador do Estad
 Roraima, em 08/04/2026, às 18:32, conforme Art. 5º, XIII, "'", do Decreto N° 27.971- E/2019.
 
 A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 21707640 e o código 2 CRC A84A9FCB.
-
-13101.0000719/2026.47 21937091v3
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA [-il Roraima Assembleia Legislativa
 
@@ -86,5 +82,3 @@ Palácio Antônio Augusto Martins, 26 de junho de 2026.
 Deputado Estadual JORGE EVERTON
 
 Presidente em exercicio da Assembleia Legıslatıva do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico para os d
+LEI Nº 9.686, DE 24 DE ABRIL DE 2012.
 
-LEI ,di pubr evId os fins, queest. \_'cad,! no DOE Nesta Data, ~') l .\_ /. ' " '\_ ...\ , \_\_\_\_ - - - . ....... L - V-Wq cb:í, ...~ r c;... ~~""ft.\_, Ger,ênCIEl EXBCUtiv legislação da Cas: g'fVI/ ! ~a(lfSrro de Ato'$ ti·- do Governador
-
-ESTADO DA PARAIBA ASSEMBLéiA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI N" 9.686, DE 24 DE ABRIL DE 2012 AUTORIA: DEPUTADO DOUTOR ANmAL
+AUTORIA: DEPUTADO DOUTOR ANmAL
 
 Dispõe sobre a obrigatoriedade das empresas privadas responsáveis pela instalação de radares na Paraíba, a instalarem sinalizações preventivas e educativas verticais e horizontais, nas vias estaduais que estejam inseridas no território do Estado da Paraíba, e dá outras providências.
 

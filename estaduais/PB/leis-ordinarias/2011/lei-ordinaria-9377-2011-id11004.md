@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-I êertlfico, para os devidos fins, que esta
+LEI Nº 9.377, DE 03 DE JUNHO DE 2011.
 
-LEI foi publicada no DOE, No.t. OalJi,- O '!:, '" f!. l!l~ ("",,0. Ih', -- V' . > W f \ Y \ 0 ·.... ~3 G.dtncia Executiva de Registro de Alo:> e LegillaçAo da Casa Civtt do Govlirnador
-
-LEI N° 9.377 ,DE 03 DE JUNHO DE 2011 AUTORIA: DEPUTADO JANDm IY CARNEIRO
+AUTORIA: DEPUTADO JANDm IY CARNEIRO
 
 Cria a Certidão Negativa de Violação 80S Direitos do Consumidor, no âmbito do Estado da Paraíba, e dá outras providencias.
 

@@ -33,8 +33,6 @@ II - em que seja exigida dos licitantes a subcontratação de microempresa ou de
 
 III - em que se estabeleça cota de até 25% (vinte e cinco por cento) do objeto para a contratação de microempresas e de empresas de pequeno porte, em
 
-Praça do Centro Cívico, 202, Centro - CEP: 69301-380 1Boa Vista - Roraima !Telefone: (95) 4009-5500/5501
-
 • ASSEM.P, E!A ASSEMBLEIA LEGISII,XIIVA DO ESTADO DE RORAIMA E,:11SL;\ "AmaziSitia: Patrimônio dos brasáleircW DE RORAIMA
 
 certames para a aquisição de bens e serviços de natureza divisível, ocasião em que poderá:
@@ -77,8 +75,6 @@ Lei federal n° 8.666, de 21 de junho de 1993, para habilitação nos certames l
 
 **§ 1°** Havendo alguma restrição quanto à regularidade fiscal, será assegurado o prazo de 2 (dois) dias úteis, cujo termo inicial corresponderá ao momento em que o proponente for declarado o vencedor do certame, prorrogáveis por igual período, a
 
-Praça do Centro Cívico, 202, Centro - CEP: 69301-3801Boa Vista - Roraima f Telefone: (95) 4009-5500/5501
-
 ASSEMBLEIA LEGISLATIVA 1)0 ESTADO DE RORAIMA 'Amazónia: Patrírnômo dos brasileiros" DE RORAIMA
 
 critério da Administração Pública, para a regularização da documentação, pagamento ou parcelamento do débito, e emissão de eventual certidão negativa ou positiva com efeito negativa.
@@ -94,5 +90,3 @@ Lei federal n° 8.666, de 21 de junho de 1993, sendo facultado à Administraçã
 Palácio A ônio Martins, 10 de novembro de 2015.
 
 ■ 11111111,117
-
-Praça do Centro Cívico, 202, Centro - CEP: 69301-380 Boa Vista - Roraima Telefone: (95) 4009-5500/5501

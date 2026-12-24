@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os àevidos fms. quo eS l2
+LEI Nº 9.768, DE 08 DE JUNHO DE 2012.
 
-LEI foi publ ica d a ri" DOE . Nesta ~"I~~l. L .Q.6....i:'j~7j.:J. \_ \_V'>0'í c .1 r~ , ./---- ~...LCb. \_\_.~ \_qL.\_~.. \_ Gerêncl ~ Executi ...'a ele R0 ~i s t n) di; Ale s .~ Leg lslaçao da Cas a Civil do Go varn ador
-
-LEI N° 9 - 768 , DE 08 DE JUNHO DE 2012 AUTORIA: DEPUTADO DOUTOR ANÍBAL
+AUTORIA: DEPUTADO DOUTOR ANÍBAL
 
 Dispõe sobre as formas de divulgação das promoções de produtos alimentícios com menos de um mês para o término da validade, no Estado da Paraíba.
 

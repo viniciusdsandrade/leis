@@ -41,8 +41,6 @@ Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de
 
 Roraima, em 11/03/2026, às 19:21, conforme Art. 5°, XIII, "b", do Decreto N° 27.971- assinatura eletrónica E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.r. gov.br/autenticar informando o código verificador 21520951 e o código CRC 94732285.
-
 ## ANEXO I
 
 ALTERA AS TABELAS DO ANEXO B DA LEI N° 925/2013 CARGOS DE PROVIMENTO EFETIVO NÍVEL SUPERIOR, NÍVEL MÉDIO TABELA DE VENCIMENTOS VENCIMENTO
@@ -97,5 +95,3 @@ TABELA DE FUNÇÕES GRATIFICADAS
 |---|---|---|---|
 |  | FG - I PRESIDENTE DA COMISSÃO DE LICITAÇÃO | 1 | R$ 1.744,11 |
 | FG - II | COORDENADOR DE OPERAÇÕES | 3 | R$ 1.744,11 |
-
-13101.0000657/2026.73 21523339v2

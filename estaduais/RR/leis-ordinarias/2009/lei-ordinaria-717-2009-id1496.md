@@ -83,8 +83,6 @@ i'y.y\) r--0'\_i;íj: ^<>n \*>ií:\*^ítí?í":rioj:r'•:•
 
 íí; ~ifi - íifi-nJsiV soQ • Oií^-i-n-' :# -O-
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 XI - solicitar aos órgãos competentes o descredenciamento das organizações não-governamentais de apoio e atendimento aos idosos quando as mesmas não estiverem cumprindo as finalidades propostas e pelo uso indevido, comprovado, da aplicação dos recursos repassados; (NR)
 
 XII - atuar na formulação da política de promoção e de defesa dos direitos do idoso, observada a legislação em vigor, atuando no sentido da plena inserção na vida sócio-econômica e político-cultural do Estado de Roraima, objetivando, ainda, a eliminação de preconceitos; (AC)
@@ -104,10 +102,6 @@ XVIII - manter canais permanentes de diálogo e de articulação com o movimento
 XIX - receber, analisar e efetuar denúncias que envolvam fatos e episódios discriminatórios contra a pessoa idosa, encaminhando-as aos órgãos competentes para as providências cabíveis, além de acompanhar os procedimentos pertinentes; (AC)
 
 XX - cumprir e fazer cumprir as normas constitucionais do Estado de Roraima no sentido de tornar efetiva a aplicaçãodos direitos, princípios e diretrizes estabelecidos na Lei Federal n° 8.842, de 04 janeiro de 1994; (AC)
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vlsta-RR - Brasil
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 XXI - incentivar e apoiar as ações dos municípios, das universidades, das entidades civis e dos conselhos municipais para o desenvolvimento de programas de atendimento ao idoso; e (AC)
 
@@ -141,10 +135,6 @@ Art 4o [...]:
 
 I-[...];
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa vlsta-RR - Brasil
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 II - por entidades não-governamentais de defesa dos direitos dos idosos, observado o disposto no art. 3o, dentre aquelas entidades reconhecidas pelo trabalho desenvolvido em defesa dos direitos dos idosos. (NR)
 
 **§1°** A função de membro do Conselho não será remunerada, a qualquer título, sendo seu exercício considerado de relevantes serviços prestados à sociedade. (NR)
@@ -168,8 +158,6 @@ II - por entidades não-governamentais de defesa dos direitos dos idosos, observ
 **Art. 4o** Perderá o mandato o membro do Conselho que, no exercício da titularidade, faltar três reuniões consecutivas ou seis alternadas, salvo se apresentar justificativa aprovada pelo plenário do Conselho. (AC)
 
 **Art. 5o** Os órgãos não-governamentais e as entidades referidas no art. 3o indicarão à SETRABES, em 45 (quarenta e cinco) dias após a publicação desta Lei, os nomes dos representantes! \ titulares e suplentes junto ao Conselho. (AC)
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil
 
 fj •'•\n>r\wxlo .ZOrtÀÁ ?oh wiiúúb ;;:ób VHi:i\fjh :jb ^iLinomiwnovo^-ohíi cj\h;\í\H'<-j ",•; h U\'j •uj!v!'iVí!,-:r3Íi ^í!ii>0:,ti t.:\'ji\ ?i}[y.'SJíU'iü'jV\ ?:ÃHÚj\lt\fj ?.nhi\\)U Vilii'ji. .' l .Mi: <>r; üí;:\'v}<í::, (>\*VI• .«.Odfibi >v.'b "'-;;:.-:il' '.ob i,/-j!--jLj i:>í ''/bilOr .OJU:i] iOlipíliOp fi .Kbf-TJÍílJfíIVI iVirtf ')Êii OfÜO^ÍIü j ' »)": '/irjl i^ítl ;nj OíÍ'Ji!;jí '\*• . ' i'•• O-lí^i .yíjiibyi 'j<V í: '•'ÁjbBTd-yxi '•'ivjvrvj':. ty.nrst .A'r\ t:i> <:bj;rjbi-:íi<>Li <í!ji/:-;/\
 
@@ -197,8 +185,6 @@ p/.) .Oiü^tiu') </?í -«Jiiüi ^..;n--!i-..;- -: ^.••u;!:;:ii
 
 'fBóiâl - .'"l^taíV i-.Oc • OeE-iGí'.'?.£"• S.'3'.) • < :\<^:y •:rír--.r>r.,r. ,• -.rn-:.. or. . ;,: • o^^t-í:!^. \ •:':;•' :' :-: '.:•' • r-/-\•••.:>:,-\
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 **Art. 6o** Os recursos financeiros para implantação e manutenção do CEDIRR serão previstos na
 
 Lei Orçamentária Anual do Estado. (AC)
@@ -212,8 +198,6 @@ Lei Orçamentária Anual do Estado. (AC)
 PalácioSenadorHélio Campos/RR, 2 de junho de 2009.
 
 JOSÉ DE ÁNCfflETA JÚNIOR Governador do Estaqo de Roraima
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil
 
 ftv^-'\* ^•^«^s—:
 

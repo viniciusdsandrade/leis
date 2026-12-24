@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.997, DE 1º DE JULHO DE 2024.
 
 Institui a Política Estadual de Atenção Específica para a População em Situação de Rua no estado de Roraima e cria o Selo Empresa Amiga da População em Situação de Rua e a Semana Estadual de Combate à Vulnerabilidade Social da População em Situação de Rua.
@@ -44,8 +40,6 @@ Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 Il - o respeito à dignidade da pessoa humana;
 
 III - o fortalecimento de vínculos e o direito à convivência familiar e comunitária;
-
-Lei Ordinária CASA CIVIL/DATU/LEGISLATIVO 13478122 SEI 13101.0001466/2024.67 / pg. 1
 
 IV - a valorização e o respeito à vida e à cidadania;
 
@@ -76,8 +70,6 @@ V - participação da sociedade civil na elaboração, no acompanhamento e no mo
 VI - incentivo e apoio à organização da população em situação de rua e à sua participação nas instâncias de formulação, controle social, monitoramento e avaliação das políticas públicas;
 
 VII - implantação e ampliação periódica das ações educativas destinadas à superação do preconceito e à violência contra a população em situação de rua;
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 13478122 SEI 13101.0001466/2024.67 / pg. 2
 
 VIII - respeito às singularidades de cada território e ao aproveitamento das potencialidades e recursos locais e regionais na elaboração, desenvolvimento, acompanhamento e monitoramento das políticas públicas para a população em situação de rua;
 
@@ -137,8 +129,6 @@ DO SELO EMPRESA AMIGA DA POPULAÇÃO EM SITUAÇÃO DE RUA
 
 **Art. 9º** Para pleitear o Selo de que trata esta Lei, é necessária a apresentação de carta de compromisso em favor das pessoas em situação de rua, contendo as seguintes intenções:
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 13478122 SEI 13101.0001466/2024.67 / pg.4
-
 1 - estabelecer a interlocução com as políticas sociais, visando para o acolhimento, orientação e acompanhamento da pessoa em situação de rua a ser contratada;
 
 Il - planejar ações, políticas e/ou programas que visem à promoção dos direitos, assim como o fomento da oferta de cursos de capacitação, qualificação profissional e de emprego para pessoas em situação de rua;
@@ -192,7 +182,3 @@ Palácio Senador Hélio Campos/RR, 1º de julho de 2024.
 (assinatura eletrônica) ANTONIO DENARIUM
 
 Governador do Estado de Roraima
-
-13101.0001466/2024.67 13478122V2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 13478122 SEI 13101.0001466/2024.67 / pg.6

@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.932, DE 28 DE FEVEREIRO DE 2024.
 
 Proíbe a comercialização de fármacos anticoncepcionais hormonais de uso veterinário para caninos e felinos, no Estado de Roraima, e dá outras providências.
@@ -47,10 +43,4 @@ Governador do Estado de Roraima
 
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura eletrônica Roraima, em 28/02/2024, às 20:21, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 11830665 e o código CRC 79D61F41.
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13120225&infra\_siste... 1/2
-
-13101.0000305/2024.56 11875816v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13120225&infra\_siste.. 212
+212

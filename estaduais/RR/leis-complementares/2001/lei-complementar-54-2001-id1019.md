@@ -43,8 +43,6 @@ I - participante: servidor público titular de cargo efetivo do Estado, dos Pode
 
 xixi GABINETE DO GOVERNADOR
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-38 GOVERNO rels.: (095) 623-1663/623-1979/623-1410- Fax: (095) 623-241 DE RORAIMA fhds O fituro e aque
-
 II - beneficiário: pessoa que, na qualidade de dependente de participante, pode exigir o gozo de beneficio especificado nesta Lei Complementar;
 
 III - plano de beneficios: especificação dos beneficios atribuídos por esta Lei Complementar aos seus participantes e beneficiários;
@@ -67,8 +65,6 @@ XI - parcela facultativa de contribuição: parcela da remuneração, do subsíd
 
 XII - percentual de contribuição ordinária: expressão percentual calculada atuarialmente considerada necessária e suficiente ao custeio ordinário do plano de benefícios mediante a sua incidência sobre a parcela ordinária de contribuição;
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA thds O futuro 6 aqui
-
 XIII - percentual de contribuição facultativa: expressão percentual calculada atuarialmente considerada necessária e suficiente ao custeio dos beneficios facultativos mediante a sua incidência sobre a parcela facultativa de contribuição;
 
 XIV - contribuições ordinárias: montante de recursos devidos pelo Estado e pelos participantes do Regime Próprio de Previdência Estadual para o custeio do respectivo plano de benefícios, resultante da aplicação dos percentuais de contribuição ordinária sobre a respectiva parcela de contribuição;
@@ -90,8 +86,6 @@ XIX - equilíbrio atuarial: correspondência técnica entre as exigibilidades de
 **§ 1°** O gozo individual pelo participante, ou por seus beneficiários, do direito de que trata o caput fica condicionado ao implemento de condição suspensiva correspondente à satisfação dos requisitos necessários à percepção dos beneficios estabelecidos nesta Lei Complementar, na legislação supletiva e no regulamento do Regime Próprio de Previdência Estadual.
 
 **§ 2º** A retirada, voluntária ou normativa, do participante do Regime Próprio de Previdência Estadual não atribui direito à parcela ideal dos recursos garantidores, assegurando-se, neste caso, apenas a restituição das contribuições facultativas pessoalmente realizadas.
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 / GOVERNO Tels.: (095) 623-1663/ 623-1979/623-1410-Fax: (095) 623-2410 DE RORAIMA fhds O futeiro 6 aqui
 
 **Art. 5º** É vedado alterar o equilíbrio atuarial do Regime Próprio de Previdência Estadual mediante:
 
@@ -118,8 +112,6 @@ III - a desafetação, total ou parcial, dos recursos garantidores, integralizad
 **Art. 9°** O plano de custeio do Regime Próprio de Previdência Estadual, compreendendo o regime de constituição de reservas por amortizar e de contribuições ordinárias e facultativas, será estabelecido observando-se o equilíbrio atuarial com o plano de beneficios, de acordo com análise técnica que deverá ser realizada anualmente.
 
 GABINETE DO GOVERNADOR xxii
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-38 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA O futuro 6 aqui
 
 **Art. 10.** A gestão econômico-financeira dos recursos garantidores será realizada mediante atos e
 
@@ -187,8 +179,6 @@ III - enteado: certidão de casamento ou de existência de união estável do pa
 
 GABINETE DO GOVERNADOR xii\*
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA O futero e aqui
-
 IV - equiparado a filho: documento de outorga de tutela ao participante e certidão de nascimento do dependente;
 
 V - pais: certidão de nascimento do participante e documentos de identidade de seus progenitores;
@@ -223,11 +213,7 @@ XII - anotação constante de ficha ou livro de registro de participantes;
 
 XIII - apólice de seguro da qual conste o participante como instituidor do seguro e a pessoa interessada como sua beneficiária;
 
-xiii GABINETE DO GOVERNADOR
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
-
-fhds DE RORAIMA futuro é aqui
+xiii GABINETE DO GOVERNADOR fhds DE RORAIMA futuro é aqui
 
 XIV - ficha de tratamento em instituição de assistência médica em que conste o participante como responsável;
 
@@ -252,8 +238,6 @@ XVII - quaisquer outros que possam levar à convicção do fato a comprovar.
 **§ 9°** Deverá ser apresentada declaração de não emancipação, pelo participante, no ato de inscrição de dependente menor de vinte e um anos.
 
 GABINETE DO GOVERNADOR xiii
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/623-1979/623-1410- Fax: (095) 623-2410 DE RORAIMA fhds futuro 6 aque
 
 **§ 10.** Para inscrição dos pais ou irmãos, o participante deverá comprovar a inexistência de dependentes preferenciais, mediante declaração firmada perante o Instituto de Previdência do Estado de Roraima - IPER.
 
@@ -284,8 +268,6 @@ DA PERDA DA QUALIDADE DE PARTICIPANTE OU DEPENDENTE
 I - para o cônjuge:
 
 TA Claso Gois anos GABINETE DO GOVERNADOR
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 O futuro 6 aqui
 
 a) pela separação judicial ou divórcio, quando não lhe for assegurada a prestação de alimentos;
 
@@ -385,8 +367,6 @@ Da Aposentadoria por Invalidez Permanente
 
 GABINETE DO GOVERNADOR xxii
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 1-38Q1
-
 GOVERNO Tels.: (095) 623-1663/623-1979/623-1410 - Fax: (095) 623-2410 DE RORAIMA O futuro 6 aqui
 
 ##### SEÇÃO II Da Aposentadoria Compulsória
@@ -418,8 +398,6 @@ invalidez u u apostada, deple idade quotida ser paciripate da transformação de
 **Art. 29.** O auxilio-doença será devido ao participante que, após cumprida, quando for o caso, a carência exigida, ficar incapacitado para a atividade de seu cargo por mais de quinze dias consecutivos
 
 xiii GABINETE DO GOVERNADOR
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA fhds O futuro 6 aque
 
 **§ 1°** Não será devido auxílio-doença ao participante que se filiar ao Regime Próprio de Previdência Estadual já portador de doença ou lesão invocada como causa para a concessão do benefício, salvo quando a incapacidade sobrevier por motivo de progressão ou agravamento dessa doença ou lesão.
 
@@ -469,8 +447,6 @@ GABINETE DO GOVERNADOR iii\* Palácio Senador Hélio Campos - Praça do Centro C
 
 xiii GABINETE DO GOVERNADOR
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/623-1979/623-1410 - Fax: (095) 623-2410 DE RORAIMA O Futuro 6 aque
-
 **Art. 39.** A invalidez do filho ou equiparado maior de quatorze anos de idade deve ser verificada em exame médico-pericial a cargo do Instituto de Previdência do Estado de Roraima - IPER
 
 **Art. 40.** Ocorrendo divórcio, separação judicial ou de fato dos pais, ou em caso de abandono legalmente caracterizado ou perda do pátrio poder, o salário-família passará a ser pago diretamente àquele a cujo cargo ficar o sustento do menor ou à pessoa indicada em decisão judicial específica.
@@ -496,8 +472,6 @@ III - pela recuperação da capacidade do filho ou equiparado inválido, a conta
 **§ 1°** Para a participante observar-se-ão, no que couber, as situações e condições previstas na legislação trabalhista relativas à proteção à maternidade.
 
 xiii GABINETE DO GOVERNADOR
-
-Palácio Senador Hélio Campos - Praça do Centro Civico - Centro - Boa Vita - Roraima - Brasil - CEP 69.301.384 GOVERNO DE RORAIMA O Futuro E acui
 
 **§ 2º** Em casos excepcionais, os períodos de repouso anterior e posterior ao parto podem ser aumentados de mais duas semanas, mediante atestado fornecido pelo Instituto de Previdência do Estado de Roraima - IPER
 
@@ -526,8 +500,6 @@ Palácio Senador Hélio Campos - Praça do Centro Civico - Centro - Boa Vita - R
 **Art. 51.** A beneficiária aposentada que retornar à atividade fará jus ao recebimento de salário-maternidade, na forma do disposto nesta Seção.
 
 iiii GABINETE DO GOVERNADOR
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA O futuro é aqui
 
 ##### SEÇÃO VII Da Pensão por Morte
 
@@ -621,8 +593,6 @@ IV - pensão por morte: correspondentes aos benefícios que seriam devidos ao pa
 
 xii\* GABINETE DO GOVERNADOR
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels: (095) 623-1663/ 623-1979/623-1410-Fax: (095) 623-2410 DE RORAIMA O Futuro E aqui
-
 I - o acidente ligado ao serviço que, embora não tenha sido a causa única, haja contribuído diretamente para a redução ou perda da sua capacidade para o trabalho, ou produzido lesão que exija atenção médica para a sua recuperação;
 
 Il - o acidente sofrido pelo participante no local e no horário do trabalho, em consequência de:
@@ -654,8 +624,6 @@ d) no percurso da residência para o local de trabalho ou deste para aquela, qua
 **Art. 64.** Os proventos de aposentadoria, por ocasião da sua concessão, serão calculados com base na remuneração ou no subsídio do servidor no cargo efetivo em que se der a aposentadoria, devendo corresponder, conforme o caso, integral ou proporcionalmente ao tempo de serviço ou contribuição, à totalidade das verbas de caráter ordinário integrantes da remuneração ou do subsídio, acrescidas das parcelas resultantes da capitalização, em regime de contribuição definida, das verbas de caráter transitório.
 
 GABINETE DO GOVERNADOR xiii
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - EP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA fhds O Futuro é aqui
 
 **Art. 65.** Os proventos de aposentadoria e as pensões, por ocasião de sua concessão, não poderão exceder a remuneração ou o subsídio do respectivo servidor, no cargo efetivo em que se deu a aposentadoria ou que serviu de referência para a concessão da pensão, ressalvados os direitos adquiridos e os acréscimos das parcelas resultantes da capitalização, em regime de contribuição definida, das verbas de caráter transitório.
 
@@ -705,10 +673,6 @@ II - nome do servidor e seu número de matrícula;
 
 xiii GABINETE DO GOVERNADOR
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/623-1410 - Fax: (095) 623-2410 DE RORAIMA thds O Futuro 6 aqui
-
-"AMAZÔNIA: PATRIMÓNIO DOS BRASILEIROS"
-
 #### CAPÍTULO XI
 
 DA JUSTIFICAÇÃO ADMINISTRATIVA
@@ -734,8 +698,6 @@ DA JUSTIFICAÇÃO ADMINISTRATIVA
 **Art. 90.** Não podem ser testemunhas as pessoas absolutamente incapazes e os ascendentes, descendentes ou colaterais, até o terceiro grau, por consangüinidade ou afinidade.
 
 GABINETE DO GOVERNADOR xiii
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/623-1410-Fax: (095) 623-2410 DE RORAIMA O futuro 6 aqui
 
 III - período de contribuição, de data a data, compreendido na certidão;
 
@@ -767,8 +729,6 @@ Il - o de recebimento de beneficio por incapacidade decorrente de acidente do tr
 
 xxii GABINETE DO GOVERNADOR
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA thds O Futuro 6 aque
-
 I - do respectivo diploma registrado nos órgãos competentes federais e estaduais, ou de qualquer outro documento que comprove a habilitação para o exercício de magistério, na forma de lei específica;
 
 Il - dos registros em Carteira Profissional e/ou Carteira de Trabalho e Previdência Social, complementados, quando for o caso, por declaração do estabelecimento de ensino em que foi exercida a atividade, sempre que necessária essa informação para efeito e caracterização do efetivo exercício da função de magistério.
@@ -794,8 +754,6 @@ DA CARÊNCIA
 I - doze contribuições mensais, nos casos de auxílio-doença;
 
 GABINETE DO GOVERNADOR iii\*
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA O futuro é aque
 
 II - cento e vinte contribuições mensais, nos casos de aposentadoria por idade, tempo de contribuição e especial;
 
@@ -883,8 +841,6 @@ GABINETE DO GOVERNADOR alácio Senador Hélio Campos - Praça do Centro Cívico 
 
 GABINETE DO GOVERNADOR xixi
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA O fútero 6 aqui
-
 **Art. 103.** A impressão digital do beneficiário incapaz de assinar, aposta na presença de servidor do Instituto de Previdência do Estado de Roraima - IPER, vale como assinatura para quitação de pagamento de benefício.
 
 **Art. 104.** O valor não recebido em vida pelo participante somente será pago aos seus dependentes habilitados à pensão por morte ou, na falta deles, aos seus sucessores na forma da lei civil.
@@ -917,8 +873,6 @@ VI - mais de uma pensão deixada por cônjuge e companheiro ou companheira.
 
 xxii GABINETE DO GOVERNADOR
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA fhds O futuro é aqui
-
 **Art. 110.** Quando o participante ou dependente deslocar-se por determinação do Instituto de Previdencia do Estado de Roraima - IPER para submeter-se a exame médico-pericial ou a processo de reabilitação profissional em localidade diversa da de sua residência, deverá a instituição custear o seu transporte e pagar-lhe diária na forma do regulamento, ou promover sua hospedagem mediante contratação de serviços de hotéis, pensões ou similares.
 
 **§1°** Caso o beneficiário, a critério do Instituto de Previdência do Estado de Roraima - IPER, necessite de acompanhante, a viagem deste poderá ser autorizada, aplicando-se o disposto neste artigo.
@@ -942,10 +896,6 @@ Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista -
 **§ 1°** Havendo indício de irregularidade na concessão ou na manutenção de benefício, o Instituto de Previdência do Estado de Roraima - IPER notificará o beneficiário para apresentar defesa, provas ou documentos de que dispuser, no prazo de trinta dias.
 
 xixi GABINETE DO GOVERNADOR
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410-Fax: (095) 623-2410 DE RORAIMA fhds O futuro 6 aqui
-
-"AMAZÔNIA: PATRIMÓNIO DOS BRASILEIROS"
 
 **§ 2º** A notificação a que se refere o parágrafo anterior far-se-á por via postal com aviso de recebimento e, não comparecendo o beneficiário nem apresentando defesa, será suspenso o benefício, com notificação ao beneficiário por edital resumido publicado uma vez em jornal de circulação na localidade.
 
@@ -977,8 +927,6 @@ III - um representante da sociedade civil, escolhido a partir de lista tríplice
 
 GABINETE DO GOVERNADOR xiii
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA fhds O fitiro 6 aqui
-
 IV - um representante da Procuradoria Geral do Estado.
 
 **§ 1°** Os membros do CEP e seus respectivos suplentes, serão nomeados pelo Governador do Estado, com mandato de dois anos, admitida a recondução uma vez.
@@ -1005,11 +953,7 @@ I - estabelecer diretrizes gerais e apreciar as decisões de políticas aplicáv
 
 II - definir, observando a legislação de regência, as diretrizes e regras relativas à aplicação dos recursos econômico-financeiros do Regime Próprio de Previdência Estadual, à política de benefícios e à adequação entre os planos de custeio e de benefícios;
 
-GABINETE DO GOVERNADOR xiii
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/623-1979/ 623-1410-Fax: (095) 623-2410
-
-fhds DE RORAIMA O futuro 6 aqui
+GABINETE DO GOVERNADOR xiii fhds DE RORAIMA O futuro 6 aqui
 
 III - deliberar sobre a alienação ou gravame de bens integrantes do patrimônio imobiliário do Instituto de Previdência do Estado de Roraima - IPER;
 
@@ -1041,8 +985,6 @@ XIII - aprovar o regimento interno do Comitê de Investimentos, que será instal
 
 GABINETE DO GOVERNADOR xiii
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA • Futuro 6 ague
-
 I - deliberar acerca do plano anual de execução da política de investimentos do Regime Próprio Estadual de Previdência, a ser estabelecido em conformidade com o plano plurianual de investimentos e de custeio elaborado pelo CEP, e com as respectivas programações econômico-financeiras e orçamentárias;
 
 II - acompanhar a evolução dos investimentos do Regime Próprio Estadual de Previdência e a compatibilidade de suas características presentes com as que motivaram a sua aprovação, deliberando acerca de alternativas e providências para a sua adequação;
@@ -1066,8 +1008,6 @@ DA ENTIDADE DE PREVIDÊNCIA DO ESTADO
 **Parágrafo único.** Deverão ser cometidas exclusivamente ao IPER as atribuições e competências relativas à operação de quaisquer planos de beneficios previdenciários previstos na legislação aplicável aos servidores e militares do Estado, suas autarquias, fundações e demais entidades sob seu controle direto ou indireto.
 
 GABINETE DO GOVERNADOR xii\*
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA fhds O fiteiro é ague
 
 **Art. 123.** Fica igualmente autorizado o Poder Executivo a transferir para o IPER os recursos, bens e direitos indispensáveis à composição das reservas técnicas necessárias ao custeio, total ou parcial, dos planos de benefícios do Regime Próprio de Previdência Estadual.
 
@@ -1097,8 +1037,6 @@ DAS CONTRIBUIÇÕES DOS PARTICIPANTES E DAS CONTRIBUIÇÕES DO ESTADO E DE SUAS 
 
 xiii GABINETE DO GOVERNADOR
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico • Centro - Boa Vista - Roraima - Brasil - CEP 69.301.386 GOVERNO DE RORAIMA thas O futuro é aque
-
 **Parágrafo único.** A avaliação financeira e atuarial do Regime Próprio deverá ser realizada por profissional ou empresa de atuária regularmente inscritos no Instituto Brasileiro de Atuária.
 
 **Art. 128.** A alíquota de contribuição dos participantes em atividade para o custeio do Regime Próprio de Previdência Estadual corresponderá a 11% (onze por cento), incidentes sobre a parcela ordinária de contribuição de que trata o art. 6° desta Lei Complementar, a ser descontada e recolhida pelo órgão ou entidade a que se vincular o servidor, inclusive em caso de cessão, hipótese em que o respectivo termo deverá estabelecer o regime de transferência dos valores de responsabilidade do servidor e do órgão ou entidade cessionária.
@@ -1125,8 +1063,6 @@ V - de superávits obtidos pelo Regime Próprio de Previdência Estadual, instit
 
 GABINETE DO GOVERNADOR iiii
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 380 GOVERNO Tels.: (095) 623-1663/623-1979/ 623-1410-Fax: (095) 623-2410 DE RORAIMA thds ) ituro é aqu
-
 VI - aportes extraordinários necessários à cobertura de eventual déficit que venha ser apurado, para cobertura dos beneficios de que trata este parágrafo, de acordo com avaliação atuarial a ser realizada anualmente.
 
 **§ 6°** Quando e se admitida constitucionalmente a contribuição de servidores inativos para regimes próprios de previdência, incumbirá ao Poder Executivo encaminhar, no prazo de 60 (sessenta) dias, projeto de lei complementar instituindo-a no âmbito do Regime Próprio de Previdência Estadual de que trata esta Lei Complementar, ocasião em que deverá ser realizado novo cálculo atuarial para apurar nova alíquota de contribuição.
@@ -1150,8 +1086,6 @@ DAS DISPOSIÇÕES TRANSITÓRIAS
 **§ 2°** - Os proventos da aposentadoria a ser concedida aos servidores públicos referidos no caput, em termos integrais ou proporcionais ao tempo de serviço já exercido até a data da publicação da Emenda Constitucional n° 20, de 15 de dezembro de 1998, bem como as pensões de seus dependentes, serão calculados de acordo com a legislação em vigor à época em que foram atendidas as prescrições nela estabelecidas para a concessão destes beneficios ou nas condições da legislação vigente.
 
 GABINETE DO GOVERNADOR xiii
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA O fiterro 6 aque
 
 **Art. 131.** Observado o disposto no artigo anterior e ressalvado o direito de opção à aposentadoria pelas normas estabelecidas nesta Lei Complementar, é assegurado o direito a aposentadoria voluntária, com proventos calculados de acordo com esta Lei Complementar, àquele que tenha ingressado regularmente em cargo efetivo na administração pública, direta, autárquica e fundacional, até a data de publicação da Emenda Constitucional n° 20, de 15 de dezembro de 1998, quando o servidor, cumulativamente:
 
@@ -1179,8 +1113,6 @@ Il - os proventos da aposentadoria proporcional serão equivalentes a setenta po
 
 GABINETE DO GOVERNADOR xiii
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/623-1979/623-1410 - Fax: (095) 623-2410 DE RORAIMA fhds O futuro 6 aque
-
 **§ 3°** - O servidor de que trata este artigo que, após completar as exigências para aposentadoria estabelecidas no caput, permanecer em atividade fará jus à isenção da contribuição previdenciária até completar as exigências para aposentadoria contidas no artigo 20, inciso I, alínea "c", número 1, desta Lei Complementar.
 
 **Art. 132.** São assegurados os mandatos dos atuais membros do Conselho Fiscal do IPER, que somente poderão ser afastados de acordo com o disposto no parágrafo 4º do artigo 118 desta Lei Complementar.
@@ -1203,8 +1135,6 @@ DAS DISPOSIÇÕES FINAIS
 
 GABINETE DO GOVERNADOR Xiii
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/623-1979/623-1410 - Fax: (095) 623-2410 DE RORAIMA fhds O futuro é aqui
-
 **§ 1°** Até que seja instalado o CEP, caberá aos membros que compõem o Conselho de Administração do IPER, de que trata o artigo 38 da Lei Complementar número 30, de 30 de junho de 1999, assumirem as competências estabelecidas no artigo 119 desta Lei Complementar, observando-se o que dispõe o parágrafo 8° do artigo 118.
 
 **§ 2°** O Conselho de Administração do IPER será extinto quando da implantação do CEP.
@@ -1223,8 +1153,6 @@ Governador do Estado de Roraima
 
 GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Proça do Centro Cívico • Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/623-1979/623-1410 - Fax: (095) 623-2410 DE RORAIMA O futuro E aqui
 
-"AMAZÔNIA: PATRIMÓNIO DOS BRASILEIROS"
-
 LEI COMPLEMENTAR N° 054 de 31 de Dezembro de 2001.
 
 ANEXO ÚNICO
@@ -1240,5 +1168,3 @@ ANEXO ÚNICO
 | 2008 | 22% |
 
 iÅX\* GABINETE DO GOVERNADOR
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels : (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA 2 Futuro é aqu

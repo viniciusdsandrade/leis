@@ -2228,6 +2228,7 @@ def escaneado_para_md(paginas, topo, pe, vocabulario, saltos=()):
     `pe`: as frases do timbre e do rodapé do órgão (leiaute_ocr.sem_timbre); `saltos`: os artigos que a lei não tem."""
     paginas = [p for p in paginas if not (p and VERIFICACAO_1DOC.search(" ".join(linha[6] for linha in p["t"])))]
     paginas = leitura_dupla.em_ordem([leitura_dupla.de_pe(p) for p in paginas])
+    paginas = [leitura_dupla.sem_certidao(p) for p in paginas[:1]] + paginas[1:]
     palavras, acordo = leitura_dupla.acordo(paginas)
     if palavras > 500 and acordo < 0.8:
         return None, f"os dois leitores do OCR só concordam em {acordo:.0%} das palavras; conferir na imagem"

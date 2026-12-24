@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8787"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8787/8787_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.400, de 27 de novembro de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, Ndl~' ~~~:~L)..1 ..L.Ql "'·'' . ' --- ' --- \ r. G - •~ ··-"~'~'~"~.~-··-- ·~ . GerfJm:ta f.x<.lCI.rdva (\O Regfstro de Atos 8 Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N" B.4oo , DE 27 DE NOVEMBRO DE 2007
+LEI Nº 8.400, DE 27 DE NOVEMBRO DE 2007.
 
 Dispõe sobre a inclusão da Festa do Peixe do Município de Coremas, no Calendário de Eventos Turísticos do Estado da Paraíba, e dá outras providências.
 

@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-CertifiCO, para C5 de'lido.s finS, Cltle esta \* .,. . 1" ' ))5':)~J/~ :{JA3 ".l"l~t::.c-··\_··.L·7"··i·'·- ~ y
+LEI Nº 9.999, DE 29 DE MAIO DE 2013.
 
-li ESTADO DA PARAIBA , ~<?1·-·~~~e Ã~ ê;'e;~ncia-E xecutjva de Reg;s ..ro Ci .~ e l.egislação da Ca!;a C!ViJ dt> G()vernaClor
-
-ASSEMBLEIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI N° 9.999, DE 29 DE MAIO DE 2013. AUTORIA: DEPUTADA OLENKA MARANHÃO
+AUTORIA: DEPUTADA OLENKA MARANHÃO
 
 Torna obrigatória a fixação de cartazes em todos os estabelecimentos que comercializem passagens aéreas no Estado da Paraíba, com informações de inteiro teor dos artigos 47 e 48\ da Resolução ANAC n° 9, de 05 de junho de 2007, e dá outras providências.
 

@@ -61,8 +61,6 @@ Art 29.
 
 Palácio Senador Hélio Campos • Praça do Centro Cívico - Centro - Boa Visto - Roraima - Brasil • CEP 69.301 -380 govirno oiBOBAtMA Tols-: l095) 623''°63/ °23-1979/ 623-1410 - Fax: (095) 623-2410 <orttgiiti th mudar Mcp 1-10/11/2004 17:59:28
 
-"AMAZÔNIA! PATRIMÔNIO DOS BRASILEIROS"
-
 **Parágrafo único.** O Tribunal de Contas, ouvido o Pleno, poderá conceder Gratificação de Produtividade ao servidor efetivo, até o limite de 30 %(trinta por cento), calculado sobre ovencimento básico do Cargo TC/NM-2-B. (NR)
 
 Art 2o São acrescidos à Lei n° 362 dispositivos normativos com a seguinte redação:
@@ -109,8 +107,6 @@ Art 29 C O servidor que acumule cargo ou emprego na forma da Constituiçãofará
 
 Art 29 D. O valor do auxilio-alimentação será estabelecido anualmente, por Portaria, submetido à apreciação do Pleno do Tribunal, obedecido o limite de até 35% (trinta e cinco por cento) calculado em relação a Cargo TC/NM-2-B. (AQ
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro • Boa Vista - Roraima - Brasil • CEP 69.301 -380 OOVIRNOOEBORAIMA Tels- t095) 623-1663/623-1979/ 623-1410- Fax: (095) 623-2410 J , ( <T<if<\*•» aç mudar Mcpl- 10/11/2004 17:59:28
-
 ,\-\--'--JJ^ti
 
 Art35 A. Fica criado o cargo de nível médio de provimento efetivo denominado Técnicode ControleExterno - TC/TCE. (AQ
@@ -131,8 +127,6 @@ Art 36 A. Oscargos ocupados e vagos TC/NB-1 - Auxiliar de Serviços Gerais, são
 
 Anexos I, n, m, IV, V, VI e VJJ, partes integrantes da presente Lei.
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boo Vista - Roraima - Brasil - CEP 69.301-380 eovtBNO ot roraima Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Mepl- 10/11/2004 17:59:28 <t»rugrnt \*/t"muJar
-
 Art 4° As despesas decorrentes da aplicação desta Lei correrão à conta da dotação orçamentária do Tribunal de Contas do Estado.
 
 **Art. 5o** Esta Lei entra em vigor na data de sua publicação.
@@ -152,8 +146,6 @@ ANEXO I DA LEI N° 467 DE 10 DE NOVEMBRO DE 2004. CARGOS DE PROVIMENTO EFETIVO G
 NÍVEL DE VENCIMENTO CARGO CLASSE I II m rv V A 1.873,20 2.060,52 2.266,57 2.493,22 2.742,54 TC/NSIN B 3.016,79 3.318,47 3.650,31 4.015,34 4.416,88 C 4.858,57 5.344,42 5.878,87 6.466,75 7.113,43 A 1.666,35 1.832,98 2.016,27 2.217,89 2.439,67 TC/NS B 2.683,63 2.951,99 3.247,18 3.571,89 3.929,07 C 4.321,97 4.754,16 5.229,57 5.752,52 6.327,77 A 1.380,00 1.518,00 1.669,80 1.836,78 2.020,45 TC/NMIN-2 B 2.222,49 2.444,73 2.689,20 2.958,12 3.253,93 C 3.579,32 3.937,25 4.330,97 4.764,06 5.243,76 A 1.122,97 1.235,26 1.358,78 1.494,65 1.644,11 TC/NM-2 B 1.808,52 1.989,37 2.188,30 2.407,13 2.647,84 C 2.912,62 3.203,88 3.524,26 3.876,68 4.264,34
 
 A 1.122,97 1.235,26 1.358,79 1.494,67 1.644,14 TC/NMIN-1 B 1.808,55 1.989,40 2.188,35 2.407,18 2.647,90 C 2.912,69 3.203,96 3.524,36 3.876,89 4.264,47 A 738,99 812,88 894,16 983,57 1.081,92 TC/NM-1 B 1.190,11 1.309,12 1.440,03 1.584,03 1.792,43 C 1.916,67 2.108,33 2.319,16 2.551,07 2.806,17 A 507,15 557,86 613,64 675,00 742,50 TC/NB-2 B 816,75 898,42 988,26 1.087,08 1.195,78 C 1.315,35 1.446,88 1.591,56 1.750,71 1.925,78 A 386,40 425,04 467,54 514,29 565,71 TC/NB-1 B 622,28 684,50 752,95 828,24 911,06 C 1.002,16 1.102,37 1.212,60 1.333,86 1.467,24
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro • Boa Vista • Roraima - Brasil - CEP 69.301-380 GOVtftNO D6 RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Mcpl- 10/11/2004 17:59:28 Curífgcu iSc uruJttr
 
 A.-^
 
@@ -183,8 +175,6 @@ ASSESSOR DE COMUNICAÇÃO 01 CHEFE DE GABINETE DE CONSELHEIRO, VICE- 09 TC/DAS-1
 
 Palácio Senador Hélio Campos • Praça do Centro Cívico - Centro • Boa Vista - Roraima - Brasil - CEP 69.301 -380 GOVERNO OC RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 <'twugcm etc mudar Mcp 1-10/11/2004 17:59:28
 
-'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 ANEXO TV DA LEI N° 467 DE 10 DE NOVEMBRO DE 2004. CARGOS DE PROVIMENTO EFETIVO GRUPO DE ATIVIDADE DE NÍVEL ESPECIAL
 
 CARGO DENOMINAÇÃO QUANTITATIVO TC/NE AUDITOR 07 TC/NE PROCURADOR DE CONTAS 04
@@ -202,8 +192,6 @@ TC/ ACE ANALISTA DE CONTROLE EXTERNO 45 TOTAL 72
 GRUPO DE ATIVIDADE DE INFORMÁTICA NÍVEL SUPERIOR E NÍVEL MÉDIO
 
 CARGO DENOMINAÇÃO QUANTITATIVO TC/NSIN ANALISTA DE SISTEMAS 03 TC/NMLN-2 PROGRAMADOR 03 TC/NMLN-1 DIGITADOR n 30 TOTAL 1 /' 36
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Mcp 1-10/11/2004 17:59:28 loruxrw etc mudar
 
 ANEXO V DA LEI N° 467 DE 10 DE NOVEMBRO DE 2004. GRUPO DE ATIVIDADE DE NÍVEL MÉDIO
 

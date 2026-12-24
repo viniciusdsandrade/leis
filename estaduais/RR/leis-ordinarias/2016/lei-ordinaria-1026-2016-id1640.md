@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 1026 DE 12 DE janeiro DE 2016
 
 Altera e acrescenta dispositivos na Lei n" 832, de 29 de dezembro de 2011, que dispõe sobre o Plano de Cargos, Carreiras e Remunerações (PCCR) dos Servidores Públicos do Quadro de Pessoal do Instituto de Previdência do Estado de Roraima - IPER, e dá outras providências.
@@ -79,8 +77,6 @@ Art. 5". A Lei n° 832, de 29 de dezembro de 2011, passa a vigorar acrescida do 
 
 ÍTli Praça do Centro Cívico s/ns - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br POVO Fone/Fax: (95) 21217930 / 21217932 -RO\*\*\*\*- Dennyson.Athan - 06/01/2016 12:43:18
 
-"Amazônia: Patrimônio dos Brasileiros0
-
 'Art. 28-B A gratificação prevista no artigo 28-A será devida nos afastamentos decorrentes de:
 
 I-férias;
@@ -110,8 +106,6 @@ VI - licençapor motivo de acidente em serviço quando acometido de doençaprofi
 §5". O auxílio-alimentação nãoserá em hipótese alguma:
 
 NLa-A^ Palácio Senador Hélio Campos /\|QÍ Praca do Centro Cívico s/n? -CEP: 69.301-380 -Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br c POVO Fone/Fax: (95) 21217930 / 21217932 — HORA MA — Dennyson.Athan - 06/01/2016 12:43:18
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 I - incorporado ao vencimento, remuneração, proventos, pensão ou considerado vantagem para quaisquer efeitos;
 
@@ -189,8 +183,6 @@ Fone/Fax: (95) 21217930 / 21217932 Dennyson.Athan - 06/01/2016 12:43:18
 
 ,v .;,
 
-"Amazônia: Patrimônio dos BrasiMros"
-
 § 2o Para jins de recebimento da gratificação a que se refere este artigo e caso não seja feita opção em contrário, o servidor que detenha mais de um título, diploma ou certificado perceberá sempre do maior para o menor percentual previstos nas hipóteses dos incisos I a IV.
 
 **§3°** Em nenhuma hipótese o servidor perceberá, simultaneamente, mais de um percentual dentre os previstos nos incisos I a IVdeste artigo.
@@ -217,8 +209,6 @@ títulos ou certificados expedidos anteriormente à edição desta Lei. "
 
 GOVERNO E-mail.: gabinete @gabgov.rr.gov.br doPOVO Fone/Fax: (95) 21217930 / 21217932 - roraima - Dennyson.Athan - 06/01/2016 12:43:18
 
-"Amazônia: Patrimônio dos Brasileiros\*'
-
 **Art. 16.** Ficam criados 03 (três) Cargos de Comissionados de Chefe de Divisão, sendo eles: "Chefe de Divisão de Patrimônio". "Chefe de Divisão de Benefícios" e "Chefe de Divisão de Orçamento e Finanças".
 
 **Art. 17.** Ficam acrescentados na estrutura organizacional do Instituto de Previdência do Estado de Roraima os órgãos da "Auditoria", "Gerência de Investimentos", "Divisão de Patrimônio", "Divisão de Benefícios"e "Divisão de Orçamento e Finanças".
@@ -238,8 +228,6 @@ GOVERNO E-mail.: gabinete @gabgov.rr.gov.br doPOVO Fone/Fax: (95) 21217930 / 212
 **Art. 24.** Fica alterado o Código/Padrão do CDS-II, que por força da presente Lei passa a denominar IPER/CDS-II.
 
 **Art. 25.** São partes integrantes desta Lei os Anexos I a V, que alteram as disposições em contrário da Lei n.° 832, de 29 de dezembro de 2011.
-
-Praça do Centro Cívico s/n9 - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br - povo Fone/Fax: (95) 21217930 / 21217932 — RORA MA - Dennyson.Athan - 06/01/2016 12:43:18
 
 ,\ ,/.
 
@@ -335,11 +323,7 @@ IPER/FG-I Chefe de Planejamento
 
 IPER/FG - II Membros da CPL
 
-Praça do Centro Cívico s/ne - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 Fone/Fax: (95) 21217930 / 21217932
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ## ANEXO 111
 
@@ -405,8 +389,6 @@ CARGO I DIRETOR DE FINANÇAS | CODIGQUADRAO [ SUBSIDIO REQUISITOS PARA INGRESSO 
 
 CARGO CONSULTOR JURÍDICO CHEFE I CÓDIGO/PADRÃO I IPER/CNTES-1 REQUISITOS PARA INGRESSO ESCOLARIDADE Bacharelado, com registro profissional. CURSO ESPECIFICO Direito ou Ciências Jurídicas. ATRIBUIÇÕES GENÉRICAS
 
-Praça do Centro Cívico s/n? - CEP:69.301-380 - Boa Vista-RR - Brasil
-
 Fone/Fax: (95) 21217930 / 21217932
 
 "Amazônia: PaUknônio dos Brmsãekos"
@@ -418,8 +400,6 @@ CARGO CONSULTOR JURÍDICO ADJUNTO CODIGO/PADRAO IPER/CNTES - II REQUISITOS PARA 
 Kl GOVERNO Praça do Centro Cívico s/n2 - CEP: 69.301-380 - Boa Vista-RR - Brasil
 
 DO POVO Fone/Fax: (95) 21217930 / 21217932 — ROSAMA —
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 ## ANEXO IV
 
@@ -439,13 +419,9 @@ CARGO CHEFE DE GABINETE DA PRESIDÊNCIA CODIGO/PADRAO IPER/CNES-II REQUISITOS PA
 
 GOVERNO I E-mail.: gabinete @gabgov.rr.gov.br DO POVO Fone/Fax: (95) 21217930 / 21217932 - RORAIMA -
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 CURSO ESPECIFICO Aberto. ATRIBUIÇÕES GENÉRICAS Assistir ao Diretor-Presidente do IPER em sua representação social e política, incumbindo-se do preparo e despacho de seu expediente administrativo e pessoal, planejar, coordenar e supervisionar as atividades de comunicação interna, social e apoio parlamentar e, ainda, publicação, divulgação e acompanhamento das matérias de interesse do IPER, além de outras atribuições a serem definidas no Regimento Interno.
 
 Fone/Fax: (95) 21217930 / 21217932
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 ## ANEXO IV
 
@@ -463,13 +439,9 @@ CURSO ESPECIFICO A ser definido no Regimento Interno, conforme as especificidade
 
 ## ANEXO IV
 
-Praça do Centro Cívico s/ns - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 Fone/Fax: (95) 21217930 / 21217932
 
 \ A
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 DALEIN0 DE DE DE 2016 REQUISITOS DE INVESTIDURA E ATRIBUIÇÕES DAS FUNÇÕES GRATIFICADAS
 
@@ -488,8 +460,6 @@ ANEXO V DA LEI N° DE DF. DE 2016 O
 Fone/Fax: (95) 21217930/21217932
 
 ,V J
-
-'Amazônia: Patrimônio dos Brasileiros"
 
 ESTRUTURA ORGANIZACIONAL ORGANOGRAMA Conselho Estadual de Conselho Fiscal Previdência
 

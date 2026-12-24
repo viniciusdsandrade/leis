@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devldt)[j fins, Que es·ta
+LEI Nº 9.708, DE 25 DE MAIO DE 2012.
 
-LEI fo,' ')U"I·,i.· . :u -.'.. ":~,..J~ J \.\_ f'(' ,~,' .. I·~lr\r· \_.\_ "'.!- ,
-
-Ne.ta Dat" . .d.P.L\_.'?S:..! !f1..o /1 \_\_\_~0...\_~.ÇJ.~0.;;-0\_ Gerélwia El;iirUi:\!H (~O·!~'~0.\;l:\1 ,I" i'.~"',:) legisl2lçElO li;:. Ch$é.\ CivH do G\~v.'C;niJ(:üi'
-
-ESTADO DA PARAiBA
-
-LEI N° 9 .. 708 ,DE 25 DE MAIO DE 2012 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Institui o sistema de bônus aos integrantes das Polícias Civil e Militar que, no exercício de suas funções, encontrem armas sem registro e/ou autorizaçio legal, apreendam-nas e providencie para que seja efetuado o respectivo flagrante e dá outras providências.
 

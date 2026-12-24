@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-'Amazônia: Patrimônio dos Brasileiros'
-
 LEIN° 879 DE 13 DE DEZEMBRO DE 2012.
 
 "Altera a Lei n° 837, de 17 de janeiro de 2012, que dispõe sobre o Plano Plurianual - PPA, para quadriênio 2012-2015."
@@ -42,8 +40,6 @@ to
 DATUCasa Civil - datl.casacivil.rr@bol.com.br
 
 X^JL
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ANEXO I DA LEI N° 87 9 DE 13 DE DEZEMBRO DE 2012
 

@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.028, DE 1° DE AGOSTO DE 2024.
 
 Dispõe sobre Diretrizes para Criação do Programa de Incentivo à Reciclagem e Reuso de Materiais, no âmbito do estado de Roraima.
@@ -53,8 +49,6 @@ IV - incentivo à criação de cooperativas de catadores de materiais recicláve
 
 V - concessão de incentivos fiscais para empresas que utilizem materiais reciclados em seus produtos;
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15288858&infra\_sistem... 1/2
-
 VI - promoção de pesquisas e desenvolvimento de tecnologias para a reciclagem e o reuso de materiais.
 
 **Art. 4°** O poder executivo regulamentará esta lei, no que couber.
@@ -68,9 +62,3 @@ Palácio Senador Hélio Campos/RR, 1° de agosto de 2024.
 Governador do Estado de Roraima
 
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 01/08/2024, às 19:04, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrônica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 13729212 e o código CRC AFCEE57D.
-
-13101.0001805/2024.13 13879093V3
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15288858&infra\_sistem... 2/2

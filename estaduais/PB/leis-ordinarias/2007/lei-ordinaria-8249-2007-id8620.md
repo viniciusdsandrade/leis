@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-in, para os devidos lis, qi: LEl foi publicada no DOE, nesta Data 19 / 06 /2009 Ana :erência Executiva de Registro de Atos :: \*-na da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.249 , DE 18 DE JUNHO DE 2007
+LEI Nº 8.249, DE 18 DE JUNHO DE 2007.
 
 Denomina de Edivardo Toscano o prédio que abriga o Instituto de Previdência do Estado da Paraíba - IPEP e a PBPREV - Paraíba Previdência, na cidade de Guarabira, e dá outras providências.
 

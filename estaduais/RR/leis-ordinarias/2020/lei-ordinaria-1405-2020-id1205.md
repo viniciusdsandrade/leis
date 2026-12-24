@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
-
 "Amazônia: Patrimônio dos Brasileiros" ASSEMBLEI LEGISLATIVA DE RORAIMA A: 20000ux
 
 LEI N° 1.405, DE 9 DE MAIO DE 2020
@@ -42,5 +40,3 @@ Palácio Antônio Augusto Martins, 9 de maio de 2020.
 Deputado Estadual JALȘER RENIER
 
 Presidente da Assembleia Legjslativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax: (95) 3623-3623 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - ALE-RR na internet: www.al.rr.gov.br

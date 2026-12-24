@@ -35,5 +35,3 @@ Art. 2' Este Decreto Legislativo entra em vigor na data de sua publicação
 Art. 3' Revogam-se as disposições em contrário
 
 Palácio Antânio Augusto Martins, 12 de dezembro de 2023
-
-Praça do Centro Cívico, 202Centro CEP 69301-380 Boa Vista Roraima Brasil. Fine(95) 4009-5500/5501 ALE-RR na internet: duos://al.rr.leg.br/.

@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-r: ;Jrtlflco. para os devidos tine , - , o': --
-
-LEI foi publicada no ODE, nesta DóI.
-
-1.Jr!i;:;q, 'i:!~!C, Se{ Ger.:lncia Executiva de Reglatro de Atos e l co,~lilÇ<~() dA C'lsa Civil de Governado'
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.343 ,DE 11 DE OUTUBRO DE 2007
+LEI Nº 8.343, DE 11 DE OUTUBRO DE 2007.
 
 Reconhece de Utilidade Pública Estadual a Associação dos Deficientes do Compartimento da Borborema, localizada na cidade de Campina Grande, neste Estado, e dá outras providên cias.
 

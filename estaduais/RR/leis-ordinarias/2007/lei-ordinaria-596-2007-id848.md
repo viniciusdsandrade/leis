@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros "
-
 LEIN°596 DE 30 DE MAIO DE 2007.
 
 "Altera dispositivos da Lei n° 59, de 28 de | dezembro de 1993, que dispõe sobre o ~ sistema Tributário Estadual e dá outras § co

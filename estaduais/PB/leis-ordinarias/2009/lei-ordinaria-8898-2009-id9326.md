@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devtdos fins, Qút: tJSt<:.
+LEI Nº 8.898, DE 23 DE SETEMBRO DE 2009.
 
-LEI foi publicada no DOE. nl!ste Data
-
-çZ~Z:if50 ::,x \_\_\_ Gerêonc1a Executtv::=t dE:' Rt~gistru ds t. 'í'o·::: t: LNj•stac-;in d~J Cas-8 Clv-;1 t1c GovemaQor ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Casa de Epitàcio Pessoa
-
-LEI N" 8.898, DE 23 DE SETEMBRO DE 2009 AUTORIA: DO DEPUTADO JOÃO GONCALVES
+AUTORIA: DO DEPUTADO JOÃO GONCALVES
 
 Concede o Título de Cidadão Paraibano ao Tenente Coronel do Exército Brasileiro, Cléber de Jesus Oliveira, CMT do 15" Batalhão de Infantaria Motorizado.
 

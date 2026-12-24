@@ -59,8 +59,6 @@ SpT Palácio Senador Hélio Campos - Praça doCentro Cívico - Centro - Boa Vist
 
 OH
 
-"AMAZÔNIA\* PATRIMÔNIO DOS BRASILEIROS"
-
 I - interdição de estabelecimentos públicos ou privados;
 
 II- proibição damovimentação de animais, seus produtos e subprodutos;
@@ -92,8 +90,6 @@ CAPÍTULO ni DASMEDIDAS GERAIS E ESPECÍFICAS DE DEFESA SANITÁRIA ANIMAL
 **Art. 7o** Considera-se Médico Veterinário Oficial, para efeito desta Lei, o profissional integrante dos quadros da SEAAB, mediante concurso público, encarregado da Defesa Sanitária Animal.
 
 **Art. 8o** A Secretaria de Agricultura e Abastecimento, através de seus servidores encarregados da Defesa Sanitária Animal, poderá requisitar força policial para o exercício pleno de suas funções, sempre que julgar necessário.
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico• Centro - Boa Vista - Roraima - Brasil - CEP69.301380 oovknooicoraima Tels.: (095) 623-1663/623-1979/623-1410- Fax: (095) 623-2410 "/• \*J .J 7"\_"T Mcp I -29/7/2004 15:32:08 / versSo II
 
 os
 
@@ -132,8 +128,6 @@ CAPITULO IV DAS MEDD3AS ESPECIAIS DE DEFESA SANITÁRIA ANIMAL
 § Io As vacinações, testes para diagnóstico e tratamentos previstos neste Artigo,
 
 PalácioSenador HélioCampos - Praçado Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301380 GOVItNODI Tels.: (095) 623-1663/623-1979/623-1410-Fax: (095) 623-2410 C«L„J\*M~\* McP \*-\*>nn0M 15:32:08 / versão II
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 serão realizados e custeados pelo proprietário dos animais e sua efetivação será registrada na SEAAB, consoante o disposto no Regulamento desta Lei.
 
@@ -201,8 +195,6 @@ IX - um representante indicado pelaEMBRAPA.
 
 **Parágrafo único.** O Conselho Estadual de Saúde Animal reunir-se-á ordinariamente em datas previstas em regulamento e extraordinariamente, sempre que ocorrer os fatos ocorridos nos incisos VII a IX do art. 26 ou quando a maioria de seus membros entenderem que haja motivo suficiente de ordem pública, para convocação.
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP69.301380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 /• -j i 7' ,, Mcpl -29/7/2004 15:32:08/versSo II
-
 **Art. 21.** Compete ao Conselho Estadual de Saúde Animal- C.E.S.A.:
 
 I - deliberar sobre política de defesa sanitária animal no Estado deRoraima;
@@ -222,8 +214,6 @@ IV - estimular a criação e manutenção dos Conselhos Municipais de Saúde Ani
 § Io O Secretario de Agricultura, na qualidade de presidente do C.E.S.A., indicará o Secretário-Executivo, dentre os servidores da autarquia.
 
 **§ 2°** O presidente do C.E.S.A., em seus impedimentos e ausências eventuais s substituído pelo Coordenador de DefesaSanitária Animal da SEAAB.
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301380 oovhnommmmma Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 C.O.aJoM^ McP <-29/7/2004 15:32:08 / versão II
 
 6)9
 
@@ -257,8 +247,6 @@ XI - cancelamento de registro de pessoas físicas ou jurídicas.
 
 Art 27. Sem prejuízo das penalidades previstas nesta Lei, os infratores estarão sujeitos a participação em programas de educação sanitária estabelecidos por ato normativo do Secretário Executivo de Agricultura, após deliberação do Conselho Estadual de Saúde Animal- C.E.S.A.
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico- Centro - Boa Vista - Roraima - Brasil - CEP 69.301380 oovnNooaMxuiMA Tels.: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 r-j j /"\_\_. Mcp 1-29/7/2004 15:32:08/vers3o II
-
 CAPITULO IX DO PROCESSO ADMINISTRATIVO
 
 **Art. 28.** A infração às disposições desta Lei e sua Regulamentação, será objeto de formalização deprocesso administrativo, que tem como fundamento o Termo deInfração e Multa, constante de uma única peça, lavrada por servidor da SEAAB vinculado aos programas de Defesa SanitáriaAnimal.
@@ -279,11 +267,7 @@ CAPITULO X DOS RECURSOS ADMINISTRATIVOS
 
 § 4o Quando for declarada interdição da propriedade, os recursos porventura interpostos, serão recebidos sem o efeito suspensivo.
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil • CEP 69.301360 oovnNOMMRttMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 r U, J X^\_ Mcp I -29/7/2004 15:32:08 / venâo II
-
 -ü
-
-"AMAZÔNIAs PATRIMÔNIO DOS BRASILEIROS"
 
 CAPITULO XI DAS RECEITAS E SUA APLICAÇÃO
 
@@ -316,8 +300,6 @@ CAPITULO xn DA DEFESA VEGETAL
 Polécio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roroima - Brasil - CEP 69.301380 ooviino m roraima Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 CuU\*nj7T^r Mcp1-29/7/2004 16:14:33/versSo II
 
 J£
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 Art 42. VETADO
 

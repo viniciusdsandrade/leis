@@ -19,10 +19,6 @@ DO =0 184
 
 29/09/05
 
-GOVERNO DE RORAIMA
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEI COMPLEMENTAR N° 89 DE 29 DE SETEMBRO DE 2005.
 
 "Regulamenta o artigo 37, inciso XI, da Constituição Federal, bem como o artigo 61-A, da Lei Complementar Estadual n° 003, de 07 de janeiro de 1994".
@@ -48,7 +44,5 @@ Palácio Senador Hélio Campos/RR, 29 de Setembro de 2005.
 OTTOMAR DE SOUSA PINTO
 
 Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil RORAIMA PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 28/9/2005 - 16:05:39 GOVERNO SOLITÁRIO

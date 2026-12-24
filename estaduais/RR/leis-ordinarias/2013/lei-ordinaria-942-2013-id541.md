@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 ASSEfêLEIA LEGISLflTIUR } 62-JfiH-28i4 18:26 080005 1/2
 
-'Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 942 DE 30 DE DEZEMBRO DE 2013.
 
 "Institui o Programa de Incentivo e Apoio à Produção Agrícola Familiar e Indígena no Estado de Roraima, e dá outras providências."
@@ -52,8 +50,6 @@ IV - declaração que é agricultor familiar ou indígena;
 V- laudo técnico elaborado por um profissional da SEAPA.
 
 Fone/Fax: (95) 2121-7926/ 2121-7930
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 **Art. 4o** Os recursos para aplicação no Programa de Incentivo e Apoio à Produção Agrícola Familiar e Indígena correrão à conta das dotações alocadas na Secretaria de Estado da Agricultura, Pecuária e Abastecimento, constante nos Programas073 e 077, previstos no PPA-2012/2015, na Lei de Diretrizes Orçamentária - LDO e na Lei Orçamentária Anual - LOA, nas FuncionaisProgramáticas 18.101.20.601.073.2278 - Desenvolvimento de Projetos de Irrigação e Drenagem;18.101.20.601.077.2279 -Programa de Incentivo à Agricultura Familiar; e 18.101.20.602.073.2280 - Apoio ao Desenvolvimento da Produção Vegetal - Natureza de Despesa 339032.
 
@@ -96,8 +92,6 @@ q) motosserra;
 r) roçadeira costal.
 
 II - Incentivo à produção, com o fornecimento dos serviços d
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 a) supressão vegetal (destoca);
 

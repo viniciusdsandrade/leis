@@ -10,14 +10,13 @@ publicacao: "Diario Oficial"
 fonte: "https://sapl.al.pb.leg.br/norma/7963"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/7963/7963_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.814, de 16 de setembro de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-1rnrff . - ' rco, para o& devidos fins e.. . ~ foi pubffcade ho OôE ~ D't , 'j.d, os: ' -~ '. ESTADO DA PARAÍBA Civil:=.,. Gerência Executiva de R lenislacãoda Casa . ..
-
-LEIN° 1.a14 t DE 16 DE SETEMBRO DE 2005
+LEI Nº 7.814, DE 16 DE SETEMBRO DE 2005.
 
 Declara de Utilidade Pública Estadual a Fundação Fortaleza de Santa Catarina e dé outras providências.
 

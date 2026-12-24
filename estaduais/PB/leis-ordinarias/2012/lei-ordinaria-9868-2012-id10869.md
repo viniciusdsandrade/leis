@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, Nesta Dara, 04 1 08 \_1.2012
-
-Gerênca Executiva de Registro de Alo: E Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.868 , DE 03 DE AGOSTO DE 2012
+LEI Nº 9.868, DE 03 DE AGOSTO DE 2012.
 
 AUTORIA: DEPUTADO RANIERY PAULINO
 

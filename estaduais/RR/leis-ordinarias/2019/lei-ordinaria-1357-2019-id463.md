@@ -39,11 +39,7 @@ da atuação conjunta, coordenada, sistêmica e integrada dos Órgãos de scgura
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Bon Vista-RR - Brasil
-
 E-mail.:gabinete @gabgov.r.gov.br Fone/Fax: (95) 21217930 / 21217932
-
-"Amazónia: Patrimônio dos Brasileiros"
 
 **Art. 3°** O Sistema de Segurança Pública e Defesa Social do Estado de Roraima (SISPDS/RR), dirigido pelo Secretário de Estado da Segurança Pública, cuja finalidade é a definição e o estabelecimento de políticas, diretrizes e estratégias das atividades na área de segurança pública, destinadas à preservação e manutenção da ordem pública, perícia oficial de natureza criminal, identificação humana civil e criminal, prevenção e combate a incêndios e a situações de pânico, além de busca, resgate e salvamento de pessoas e bens.
 
@@ -79,8 +75,6 @@ V - intercâmbio de conhecimentos técnicos e científicos;
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR — Brasil
-
 E-mail.:gabincte @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 VI - integração das informações e dos dados de segurança pública.
@@ -100,8 +94,6 @@ VI - integração das informações e dos dados de segurança pública.
 **Art. 6°** São Princípios da Política Estadual de Segurança Pública e Defesa Social:
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Civico s/n° - CEP: 69.301-380 - Boa Vista-RR <Ncast
 
 E-mail. gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930/ 21217932
 
@@ -153,8 +145,6 @@ V - coordenação, cooperação e colaboração dos Órgãos e Instituições de
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380-Boa Vista-R- Brasil E-mail.:gabinete @/gabgoy.rr.gov.br Fonc/Fax: (95) 21217930 / 21217932
-
 3000
 
 as respectivas atribuições legais e promovendo-se a racionalização de meios com base nas melhores práticas;
@@ -189,11 +179,7 @@ XIX - distribuição dos efetivos de acordo com critérios técnicos:
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n® - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail. gabincte @-gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
-"Amazônia: Património dos Brasileiros"
 
 XX - deontologia policial e de bombeiros militares comuns, respeitando-se os regimes jurídicos e suas respectivas peculiaridades;
 
@@ -227,11 +213,7 @@ XXXIV - programa de acompanhamento e tratamento psicossocial e de saúde de inte
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail.:gabinete @gabgov.rr.gov.br Fonc/Fax: (95) 21217930 / 21217932 G
-
-"Amazônia: Património dos Brasileiros"
 
 XXXV - promoção e incentivo à pesquisa e elaboração de altos estudos na respectiva área de competência institucional;
 
@@ -266,8 +248,6 @@ XI - fomentar o aperfeiçoamento da aplicação e do cumprimento de medidas rest
 XII - racionalizar e humanizar os sistemas penitenciário e socioeducative;
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 E-mail.:gabincte @@gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
@@ -305,11 +285,7 @@ XXVIII - instituir e prover unidades especializadas nas ações de repressão qu
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail.:gabinete @gabgov.rr.gov.br Fonc/Fax: (95) 21217930/21217932
-
-"Amazônia: Património dos Brasileiros"
 
 XXIX - fortalecer as ações de correição no âmbito das Instituições de Segurança Pública;
 
@@ -344,8 +320,6 @@ VIII - realização das ações por meio de planejamento e estudos técnicos, vi
 IX - garantia da regularidade orçamentária para a execução de planos e programas de segurança pública; e
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 E-mail. gabinete @gabgov.rr.gov.br Fanc/Fax: (95) 21217930/ 21217932
 
@@ -389,8 +363,6 @@ DOS PLANOS DE SEGURANÇA PÚBLICA E DEFESA SOCTAL
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Civico s/n® - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 3000
 
 Seção 1 Do Conceito
@@ -419,8 +391,6 @@ TV - assegurar a produção do conhecimento sobre diagnóstico, a definição de
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Civico s/o\* - CEP: 69.301-380 -Boa Visa-RR - Brasil
-
 E-mail. gabinete@gabgov.rr.gov.br Fone/Fax: (95) 21217930/ 21217932
 
 **Art. 14.** Os indicadores, as ações estratégicas, as metas, as prioridades e as formas de financiamento e gestão das políticas de Segurança Pública e Defesa Social deverão estar contidos nos Planos Estaduais de Segurança Pública e Defesa Social.
@@ -447,11 +417,7 @@ IX - garantir a efetividade dos programas, ações, atividades e projetos das po
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Civico s/o® - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mnail.:gabinete@gabgov.rr.gov.br Fone/Fax: (95) 21217930/ 21217932
-
-"Amazônia: Património dos Brasileiros"
 
 X - promover o monitoramento e a avaliação das políticas de segurança pública e defesa social;
 
@@ -472,8 +438,6 @@ XII - fomentar estudos de planejamento urbano para que medidas de prevenção da
 1 - planejar as metas e eleger as prioridades para execução e financiamento
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Civico s/n\* - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 E-maiL:gabincte @gabgov.rr.gov.br Fone/Fax: (95) 21217930/21217932
 
@@ -499,11 +463,7 @@ I - avaliação das atividades de polícia judiciária e periciais, que serão a
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/\* - CEP: 69.301-380 -Boa Vista-RR — Brasil
-
 E-mail.:gabinete @gabgov.rr.gov.br Fone/Fux: (95) 21217930 / 21217932
-
-"Amazónia: Patrimônio dos Brasileiros"
 
 II - avaliação das atividades de polícia ostensiva e de preservação da ordem pública. que serão aferidas, dentre outros fatores, pela maior ou menor incidência de infrações penais e administrativas por área considerada, pelo número de abordagens de pessoas e veículos, pela quantidade de operações ostensivas, pela quantidade de armas de fogo e entorpecentes apreendidos em ações decorrentes do policiamento ostensivo, pela alimentação dos bancos de dados dos Sistemas Estaduais em vigor, pela redução dos índices de demanda reprimida;
 
@@ -518,8 +478,6 @@ V - avaliação da eficiência do Sistema Estadual de Trânsito, que serão afer
 **Art. 23.** As metas de redução da criminalidade e da violência e da excelência na área de Segurança Pública e Defesa Social deverão estar contidas nos Planos Estaduais, observadas as metas eventualmente fixadas no âmbito do Plano Nacional.
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasi]
 
 E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930/21217932
 
@@ -549,8 +507,6 @@ e) a articulação integrante do SESPDS/RR das políticas.
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/o\* - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail. gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930/ 21217932
 
 **Art. 26.** Compete à Secretaria de Estado da Segurança Pública promover a avaliação dos objetivos e das metas dos Planos Estaduais de Segurança Pública e Defesa Social instituindo comissão permanente composta, no mínimo, por 03 (três) membros, de conhecimento notório na área de segurança pública e defesa social, a ser regulamentado por ato do Chefe do Poder Executivo do Estado.
@@ -570,8 +526,6 @@ E-mail. gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930/ 21217932
 **Art. 29.** Fica instituído o Sistema Estadual de Informações de Segurança Pública, Prisionais, de Material Genético, de Digitais e de Drogas, com a finalidade de armazenar, tentar
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 i-mail..gabinete @gabeov.rr.gov.b Fone/Fax: (95) 21217930 21217932
 
@@ -601,11 +555,7 @@ IV - garantir a interoperabilidade do sistema de dados e informações.
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
-"Amazónia: Patrimônio dos Brasileiros"
 
 #### CAPÍTULO VII DA CAPACITAÇÃO E VALORIZAÇÃO DO PROFISSIONAL DE SEGURANÇA PÚBLICA
 
@@ -637,8 +587,6 @@ IV - Programa Estadual de Qualidade de Vida para os profissionais da segurança 
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Civico s/o\* - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 E-mail.:gabinete @gabgov.rr.gov.br Fonc/Fax: (95) 21217930/21217932
 
 **§ 2º** Os programas de educação deverão estar em consonância com os princípios da matriz curricular nacional.
@@ -665,8 +613,6 @@ VII - incentivar produção técnico-científica que contribua para as atividade
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail. gabincce@gabgov.r.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 ##### Seção II Da Valorização do Profissional
@@ -689,8 +635,6 @@ IV - Centros Integrados de Reabilitação e Readaptação (CIRR). que lhe compet
 
 Palácio Senador Helio Campos
 
-Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail.:gabinere t@gabgov.rr.gov.br Fone/Fax: (95) 21217930/ 21217932
 
 ##### Seção III Da Proteção do Profissional
@@ -710,8 +654,6 @@ CAPITULO VIII DO CONSELHO ESTADUAL DE SEGURANÇA PÚBLICA E DEFESA SOCIAL DO EST
 **Art. 40.** O Conselho de Segurança Pública e Defesa Social tem por atribuição o acompanhamento dos Órgãos e Instituições que compõe o Sistema de Segurança Pública e Defesa
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 E-mail.:gabinete @gahgov.rr.gov.br Fone/Fax: (95) 21217930/ 21217932
 
@@ -741,11 +683,7 @@ IV - fomentar a atuação coordenada e integrada do SISPDS/RR com outros Órgão
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail.:gabinete@gabgov.rr.gov.br Fone/Fax: (95) 21217930/ 21217932
-
-"Amazônia: Património dos Brasileiros"
 
 V - acompanhar a execução do planejamento estratégico do SISPDS/RR, zelando pela adequação dos seus objetivos, ações estratégicas, metas, prioridades, indicadores e formas de financiamento e gestão das políticas nele estabelecidos;
 
@@ -774,8 +712,6 @@ III - o Comandante-Geral do Corpo de Bombeiros Militar;
 IV - o Delegado-Geral da Polícia Civil;
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 E-maiL.:gabincte @cabgov.r.gov.br Fonc/Fax: (95) 21217930 / 21217932
 
@@ -809,11 +745,7 @@ XIII - 01 (um) representante indicado por entidade sindical, com registro no ór
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail.:gahinete @gabgov.r.gov.br Fone/Fax: (95) 21217930 / 21217932
-
-"Amazônia: Património dos Brasileiros"
 
 ##### Seção IV Do funcionamento
 
@@ -839,8 +771,6 @@ E-mail.:gahinete @gabgov.r.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail.:gabinete @gabgov.tr.gov.br Fonc/Fax: (95) 21217930/ 21217932
 
 #### CAPÍTULO IX DAS DISPOSIÇÕES FINAIS
@@ -864,7 +794,5 @@ ANTONIO DENARIUM
 Governador do Estado de Roraima
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 i-mail.:gabinete @gabgov.rr.gov.b Fone/Fax: (95) 21217930 21217932

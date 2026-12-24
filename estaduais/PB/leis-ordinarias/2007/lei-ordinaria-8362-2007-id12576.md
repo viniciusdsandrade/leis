@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-(' .. .:" :."" , para os devidos fins, que estü L ·: l foi pub icada no DOE, nesta Data '<:'1 () Gerénci« Executiva do Registro de At06 e LC''1,sl?çi1C da Ca~ Ci'/il do Govemador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.362 ,DE 09 DE NOVEMBRO DE 2007
+LEI Nº 8.362, DE 09 DE NOVEMBRO DE 2007.
 
 Concede Título de Cidadã Paraibana à Presidente do Conselho Federal de Contabilidade Ma ria Clara Cavalcante Bugarim e dá outras providências.
 

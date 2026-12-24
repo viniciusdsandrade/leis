@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima Amazânia: património dos brasileiros'
-
 LEI Ne 2.008, DE 4 DE JULHO DE 2024
 
 Altera a Leí ne 853, de 27 de junho de 2012, que dispõe sobre o Quadro de Pessoal e o Plano de Cargos e Salários dos Servidores da Defensoria Pública do Estado de Roraima e dá outras providências.

@@ -39,8 +39,6 @@ II - compreende a promoção, dentre outros, dos direitos à assistência social
 
 I - o fortalecimento do Sistema de Garantia dos Direitos da Criança e do Adolescente, por meio dos respectivos órgãos competentes, em seus componentes especializados no atendimento a vítimas de violência, como equipamentos públicos prioritários no atendimento a órfãos do feminicídio e responsáveis legais;
 
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA ASSEABIA LEGISLATIVA DO ESTADO DE RORAIM - Roraima Assembleia Legislativa
 
 1l - al política integrada de assistência e proteção, com atendimento especializado e por equipe multidisciplinar, com prioridade absoluta, considerada a condição peculiar de pessoa em desenvolvimento;
@@ -56,5 +54,3 @@ V - a promoção de campanha permanente e ações de sensibilização sobre os d
 Palácio Antônio Martins, 11 de abril de 2024.
 
 Deputado Estadu SOLDADO SAMPAIO
-
-Palácio Antônio Martins - Praça do Centro Civico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br

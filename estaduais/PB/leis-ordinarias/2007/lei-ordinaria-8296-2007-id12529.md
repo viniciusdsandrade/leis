@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-~' Cortlfico, para os devidos fins, Ql ,. '. ~" ~ '!f "" .~.~ ,, • . 1•• • ,
-
-LEI foi publicada nO,DOE, nesta
-
-:~d 7lí0$"Sc ç:- I,. r: .;. . ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Gerência Executiva de Registro de I l/!'1's la,;;l:) da Casa Civil do Govem "Casa de Epitácio Pessoa"
-
-LEI N° 8.296 ,DE 16 DE AGOSTO DE 2007
+LEI Nº 8.296, DE 16 DE AGOSTO DE 2007.
 
 Disciplina o regime de emprego público do pessoal da Administração Direta, Autárquica e Fundacional do Poder Executivo Estadual e dá outras providências.
 

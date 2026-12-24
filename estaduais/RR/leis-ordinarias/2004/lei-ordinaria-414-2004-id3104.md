@@ -81,8 +81,6 @@ Palácio Senador Hélio Campos - Praça doCentro Cívico - Centro - Boa Vista - 
 
 f-\\_--~-^VÍ'
 
-•AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 § 2o Cada projeto de lei de revisão anual acrescentará, a título de informação, um novo exercício fisico-financeiro à projeção do Plano Plurianual.
 
 § 3o O projeto conterá, no mínimo, na hipótese de:

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 646 DE 8 DE ABRIL DE 2008.
 
 "Altera o Anexo único da Lei n° 577, de 29 de dezembro de 2006, que cria 08 (oito) cargos comissionados para a Academia de Polícia Integrada - API, da Secretaria de Estado da Segurança Pública - SESP, e dá outras providências."
@@ -38,5 +36,3 @@ Art 2o As despesas decorrentes da aplicação da presente Lei correrão à conta
 Palácio Senador Hélio Campos/RR, 8 de abril de 2008.
 
 JOSÉ DE ÀNClriETA JÚNIOR Governador do Estodo de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380• Boa Vlsta-RR - Brasil PABX: 0\*\*(95) 3623-1410• Fax: 0\*\*(95) 2121-7926/2121-7930

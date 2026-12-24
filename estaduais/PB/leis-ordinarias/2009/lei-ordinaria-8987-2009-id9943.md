@@ -10,16 +10,15 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9943"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2009/9943/9943_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.987, de 11 de dezembro de 2009
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certition. para os devidos tra. que esto ¿El for publicada no DOE. nesta Data 13412169
+LEI Nº 8.987, DE 11 DE DEZEMBRO DE 2009.
 
-parência Executiva de Registro de Alos e
-
-LEI N° 8.987 DE II DE DEZEMBRO DE 2009 Crestação da Casa Civil do Governado
+Crestação da Casa Civil do Governado
 
 AUTORIA: DEPUTADO ARIANO FERNANDES
 

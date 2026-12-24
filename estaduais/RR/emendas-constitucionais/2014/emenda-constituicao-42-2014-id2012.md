@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 "Amatónia: Pairimiluo do.s BlaMICIrON
 
-A Força do Povo
-
 EMENDA CONSTITUCIONAL N° 042, DE 18 DE DEZEMBRO DE 2014.
 
 Dá nova redação ao art. 101 e acresce o art. 101-A à Constituição do Estado de Roraima.

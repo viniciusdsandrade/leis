@@ -45,8 +45,6 @@ Art 5o São princípios da educação ambiental:
 
 I. o enfoque holístico, democrático e participativo; II. a concepção do meio ambiente em sua totalidade, considerando a interdependência entre o meio rural, o contexto sócio-econômico e o cultural, sob o enfoque da sustentabilidade; m. o pluralismo de idéias e concepções pedagógicas, tendo como perspectivas a inter, a multi e a transdisciplinaridades; IV. a víncuíação entre a ética, a educação, o trabalho, a democracia participativa e as práticas sociais; V. a garantia de continuidade e permanência no processo educativo; jl
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVTOOKROIUUMA ^ ,, ^ ^ ^ ^ Coragem deMudur
-
 r\\_,~^-
 
 VI. a participação da comunidade; VII. a permanente avaliação crítica do processo educativo; VIU. a abordagem articulada das questões ambientais do ponto de vista local, regional, nacional e global; IX. o reconhecimento, respeito e resgate da pluralidade e diversidade cultural existentes no Estado; e X. o desenvolvimento de ações junto a todos os membros da coletividade, respondendo às necessidades e interesses dos diferentes grupos sociais e faixas etárias.
@@ -64,8 +62,6 @@ Art. T A Política Estadual de Educação Ambiental engloba o conjunto de inicia
 **Art. 9o** As atividades vinculadas à Política Estadual de Educação Ambiental devem ser desenvolvidas nas seguintes linhas deatuação, necessariamente inter-relacionadas:
 
 I. educação ambiental no ensino fundamental; II. educação ambiental não-formal; III. capacitação de recursos humanos; IV. desenvolvimento de estudos, pesquisas e experimentações; V. produção e divulgação de material educativo; VI. mobilização social; VII. gestão de informação ambiental; e VIU. monitoramento, supervisão e avaliação das ações. ^
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Bco Vista - Roraima - Brasil - CEP 69.301-380 Teb.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 eOVONODSBORAtMA ^ ^ Q7M/04W:J?:S2 Coragem deMudtr
 
 t~\\_~^^A-
 
@@ -119,8 +115,6 @@ Art 18. As escolas da rede pública estadual de ensino deverão priorizar em sua
 
 § Io As escolas próximas ao Rio Branco, a Igarapés, e áreas de preservação ambiental deverão incorporar nos seus programas de educação ambiental o conhecimento e o acompanhamento do Programa de Despoluição para as referidas áreas.
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro • Boa Vista - Roraima - Brasil - CEP 69.301 -380 BWimoniHuuiA Teb" l095) 623-1663/623-1979/623-1410 - Fax: (095) 623-2410 ™=^ Ldrv- 2 -07/06/04 15:24:06 tiragem de Mudar
-
 \\^--^A'
 
 § 2o As escolas deverão adotar em seus trabalhos pedagógicos a proteção, a defesa e a recuperação dos recursos hídricos.
@@ -136,8 +130,6 @@ Art 22. São atribuições do Grupo Interdisciplinar de Educação Ambiental: I.
 Art 23. Os Municípios, na esfera de sua competência e nas áreas de sua jurisdição, definirão diretrizes, normas e critérios para a educação ambiental, respeitados os princípios e objetivos da Política Estadual de Educação Ambiental;
 
 **Art. 24.** A seleção de planos, programas e projetos de educação ambiental a serem financiados com recursos públicos deveser feita de acordo com os seguintes critérios: I. conformidade com os objetivos, princípios e diretrizes da Política Estadual de Educação Ambiental; II. prioridade de alocação de recursos para iniciativas e ações dos órgãos integrantes do Sistema Estadual de Educação, do Sistema Estadual de Meio Ambiente e de organizações não-govemamentais; III. coerência do plano, programa ou projeto com as prioridades sócio-ambientais estabelecidas pela Política Estadual de Educação Ambiental; e
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Ldrv - 2 - 07/06/04 09:39:52 Coragem de Mudar
 
 t\^-^A-
 

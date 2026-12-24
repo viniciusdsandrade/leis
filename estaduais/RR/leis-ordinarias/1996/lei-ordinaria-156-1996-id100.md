@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RORAIMA
-
 LEIN° 156 DE 06 DE NOVEMBRO DE 1996.
 
 "Dispõe sobre a denominação de Rodovia Estadual - RR 205 ligando Boa Vista à margem esquerda do Rio Mucajaí e dá outras providências".

@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certlfico, para os devidos fins, qu,- ~ DOE, neste Dali L'V~r:~da no \_=\b~~~~ < " ~l'Iciu Executiva de Rsgistro-de Atos \_.'º'~Ioçâà da Casa Civil do Govemooor
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.453 ,DE 04 DE JANEIRO DE 2008
+LEI Nº 8.453, DE 04 DE JANEIRO DE 2008.
 
 Estadualiza e denomina a Rodovia que liga o Municipio de Desterro até a divisa com o Estado de Pernambuco e dá outras providências.
 

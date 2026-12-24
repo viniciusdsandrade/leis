@@ -45,8 +45,6 @@ V - as associações estudantis legalmente constituídas e em funcionamento há,
 
 GOVERNO DE RORALMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 IdrY - 1/14/03 6:33:18
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 **Parágrafo único.** Para fazer jus ao benefício dos descontos nos transportes coletivos aos sábados é indispensável que as instituições de ensino, coletiva ou separadamente, e a Secretaria de Estado da Educação, Cultura e Desporto divulguem o calendário escolar em jornal de grande circulação no Estado, incluindo o sábado como dia letivo.
 
 **Art. 4°** A responsabilidade pelo controle na expedição da identidade estudantil será daquele que responde pelo órgão expedidor judicial e extrajudicial ou do Diretor do estabelecimento de

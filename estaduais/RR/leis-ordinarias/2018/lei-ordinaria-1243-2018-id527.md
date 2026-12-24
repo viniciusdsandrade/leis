@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1243 DE 23 DE JANEIRO DE 2018.
 
 Autoriza a criação do Programa Estadual de Saúde Vocal e Auditiva aos professores e integrantes do quadro do magistério e do quadro de apoio da rede estadual de ensino do Estado de Roraima e dá outras providências.
@@ -42,5 +40,3 @@ convenientemente preparados. o
 Palácio Senador Hélio Cambos, 23 de.janefrde 2018.
 
 CAMPOS > Governadora do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete llírjgabgovrt.gov.br Fone/Fax: (95) 21217930 / 21217932 1

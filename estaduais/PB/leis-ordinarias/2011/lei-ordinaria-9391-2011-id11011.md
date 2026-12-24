@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos 11M. quê êsta
+LEI Nº 9.391, DE 28 DE JUNHO DE 2011.
 
-LEI foi publicada nO Doe.
-
-Ne••a ~n-';~"~&~Lf ( '" m \_",S3.\_.". Gerência Executiva de Registro ';a j.\<., ." leglsloçAo da CilIl8 Civil do GO'Úlrnador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.391 ,DE 28 DE JUNHO DE 2011 AUTORIA: DEPUTADO ASSIS QUINTANS
+AUTORIA: DEPUTADO ASSIS QUINTANS
 
 Declara o Poeta Repentista e o Repente Patrimônios Cnltnrais e Imateriais do Estado da Paraíba
 

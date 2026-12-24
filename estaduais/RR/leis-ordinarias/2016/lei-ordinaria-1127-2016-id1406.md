@@ -37,8 +37,6 @@ SUE LV Governadora do Eslado de
 
 PnMcio SenndDr HéIiD Campo5 Praça do Centro Cívico sJ&’ CEP: 69.301-380 Boa Vista-REi - - Brasil E-mau.: gabinete gabgov.rr.gov.br
 
-“Amazõnja: Patrimônio dos Brasileiros”
-
 ## ANEXO 1
 
 26 SECRETARIA DE ESTADO DA JUSTIÇA E CIDADANIA 26.101 SECRETARIA DE ESTADO DA JUSTIÇA E CIDADANIA FONTE: 101 COTA-PARTE DO FUNDO DE
@@ -68,8 +66,6 @@ APERFEIÇOAR O MODELO PENITENCIÁRIO E PROMOVER A REINTEGRAÇÃO DO PRESO À SOC
 EXERCÍCIOS ANTERIORES. - 345.816,41 345.816,41
 
 TOTAL GERAL 345.316,41 345.816,31
-
-Palácio Senador hélio Campos Praça do Centro Cívico sfn”- (II’: 69.301-380-Boa Vista-RR—BrasiI E-mali.: gabinete gahgov.rr.gov.br
 
 ## ANEXO II
 

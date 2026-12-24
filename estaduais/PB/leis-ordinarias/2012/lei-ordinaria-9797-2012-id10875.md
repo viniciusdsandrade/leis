@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, q~B ~sl~
+LEI Nº 9.797, DE 14 DE JUNHO DE 2012.
 
-LEI foi publicada no [lC'·~, Noel. Date.. f2.1.,.º;:f-.i.fd..c?(J.. ~ tMAo.'0\ 5"c;(
-
-.. ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA '=G-.,"<"an...lc~la""E·xOCUli'1J-.1din&oT:;i'(;J(~' :;' ;:: ;;:;',; ~ LoglslaçOo tJ~ Casa CIvil do Govornlldvf
-
-Casa de Epltéclo Pessoa
-
-LEI N° 9.797, DE 14 DE JUNHO DE 2012 AUTORIA: DEPUTADO DOUTOR ANÍBAL
+AUTORIA: DEPUTADO DOUTOR ANÍBAL
 
 Dispõe sobre a proibição das instituições de ensino particular inscrever nos órgãos de restrição 00 crédito Serasa e Serviço de Proteção ao Consumidor SPC o nome dos alunos inadimplentes.
 

@@ -37,8 +37,6 @@ Palácio Senador Hélio Campos/RR, 28 de janeiro de 2015.
 
 av-po SUELY CAMPOS Governadora do Estada Roraima
 
-Praça do Centro Cívico sid- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone / Fax: (95)2121-7926 /2121-7930 Leandro.Bastos - 23/01/2015 12:31:20 D.ATL/Casa Civil - datIcasacivil.rreiNml.corn.br
-
 ANEXO ÚNICO
 
 QUADRO DA CARREIRA DO MINISTÉRIO PÚBLICO ESTADUAL
@@ -56,8 +54,6 @@ Cargo Quantidade Valor do Subsídio
 Procurador de Justiça 38 30.471,10
 
 Procurador de Justiça Substituto 10 24.681,59 TOTAL 48
-
-Praça do Centro Cívico s/f- Centro - CEP: 69301-380 • Boa Vista-RR — Brasil Fone / Fax: (95) 2121-7926 / 2121-7930 Leandro.BastJs - 23/01/2015 12:31:20 DATUCaso Civil — datt.casacivil.rruiPhol.com.br
 
 Diário Oficial Estado de Roraima - ano XXVII SUELY CAMPOS - Governadora do Estado O IMPRENSA Boa Vista-RR, (sexta-feira, 06 de fevereiro de 2015) SP. 2460 1044 OFICIAL
 

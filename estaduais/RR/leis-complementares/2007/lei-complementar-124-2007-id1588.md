@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR Nn 2 4 DE 25 DE JULHO DE 2007.
 
 Acresce dispositivos à Lei Complementar n" 051, de 28 de dezembro de 2001, e dá outras providências."
@@ -40,5 +38,3 @@ Palácio Senador HélioCampos/RR, 25 de-, julho de^07 s s i s s
 OTTOMAR DE SOUSA PINTO | Governador do Estado jíe Roraima CSD CSÍ
 
 •«aa-
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n® • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*{95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 -25/7/200710:54:14

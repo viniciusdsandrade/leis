@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-cerm;. . jJara os devidos \tns, q;\_:e e:sta
-
-LEI foi publicada no DQE, nesta Data .tJ. 51 o I;'[ JJwl:: ~ "Jerência Executiva de Re;stroeAtOSe ' , 11 ,st<'lcão da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI No 8.226 ,DE 24 DE MAIO DE 2007
+LEI Nº 8.226, DE 24 DE MAIO DE 2007.
 
 Concede o Título de Cidadão Paraibano ao Odontólogo Ivaldo Medeiros de Morais.
 

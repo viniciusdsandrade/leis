@@ -111,9 +111,7 @@ c) comprovante de endereço com data de vencimento nos últimos três meses;
 
 d) documento em nome do beneficiário que referencie a ocupação do lote para produção;
 
-e) Declaração de Aptidão ao Pronaf (DAP) ou declaração emitida por Secretaria Municipal ou Estadual de Agricultura demonstrando que é produtor rural e indicando o lote no qual https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2540164&infra\_sistema... 3/4
-
-produz;
+e) Declaração de Aptidão ao Pronaf (DAP) ou declaração emitida por Secretaria Municipal ou Estadual de Agricultura demonstrando que é produtor rural e indicando o lote no qual produz;
 
 f) declaração de que não possui participação em outro programa de transferência de renda estadual, sujeita à análise técnica.
 
@@ -133,4 +131,4 @@ f) declaração de que não possui participação em outro programa de transfer�
 
 **Art. 13.** As despesas do programa ocorrerão por conta das dotações orçamentárias próprias do Estado, podendo ser complementadas por outras fontes de recurso.
 
-**Art. 14.** Esta Lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário. de julho de 2021. Palácio Senador Hélio Campos, (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, sei! em 01/07/2021, às 21:24, conforme Art. 5°, XIII, b®, do Decreto N° 27.971-E/2019. assinatura eletrônica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 2241314 e o código CRC E72FCF34. 2241314v7 23101.002895/2021.17 n prinam=arvore visualizar&id documento=2540164&infra\_sistema... 4/4
+**Art. 14.** Esta Lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário. de julho de 2021. Palácio Senador Hélio Campos, (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, sei! em 01/07/2021, às 21:24, conforme Art. 5°, XIII, b®, do Decreto N° 27.971-E/2019. assinatura eletrônica 2241314v7 23101.002895/2021.17 n prinam=arvore visualizar&id documento=2540164&infra\_sistema... 4/4

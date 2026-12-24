@@ -10,22 +10,13 @@ publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/6426"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/1998/6426/6426_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 6.671, de 13 de novembro de 1998
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi put)licada no [10E,
-
-·i!f N•'" ~=;L\_..1L\_lj5..ltf (~rbs;,, ~:2i. ·\_\_,.,--
-
-• 17\ Gerência Executiva de Registro de Atos e legislação d<i Casa Civtl do Governador
-
-ESTADO DA PARAÚIA
-
-LEI N. 0 6.671 , DE 13 DE NOVEMBRO DE 1998
+LEI Nº 6.671, DE 13 DE NOVEMBRO DE 1998.
 
 Institui a Semana Estadual de Mobilização Contra a Seca no Estado da Paraíba.
 

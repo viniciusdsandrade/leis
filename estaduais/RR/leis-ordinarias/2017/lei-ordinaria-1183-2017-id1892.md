@@ -182,5 +182,3 @@ II - serviços especializados, em todas as áreas de atuação, disponíveis nas
 Palácio Senador Hélio Campos, 18 de maio de 2017.
 
 Governadora do Estado e Roraima
-
-Praça do Centro Cívico s/n° - CEP: 69301-380 -Boa Vista-RR — Brasil

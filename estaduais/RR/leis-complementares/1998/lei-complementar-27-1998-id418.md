@@ -239,8 +239,6 @@ III - Companhias, Pelotões ou Grupos de Polícia de Rádio Patrulha (Cia Prp, P
 
 IV - Companhias, Pelotões ou Grupos de Polícia de Trânsito e Polícia Rodoviária (Cia P Tran, Pel P Tran ou Gp P Tran e Cia P Rv, Pel P Rv ou Gp P Rv): unidades que têm a seu encargo as missões de policiamento de Trânsito e de policiamento rodoviário;
 
-Praça do Centro Civico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970 Tels.: (095) 623 1663 / 623 1979 / 623 1410 - Fax: (095) 623 2440
-
 V - Companhias, Pelotões ou Grupos de Policia Florestal e de Polícia Fluvial (Cia P Flo, Pel P Flo ou Gp P Flo e Cia P Flu, Pel P Flu ou Gp P Flu): unidades que têm a seu encargo as missões de policiamento florestal, de mananciais e ao longo dos cursos d'água;
 
 VI - Companhias, Pelotões ou Grupos de Polícia de Guarda (Cia P Gd, Pel P Gd ou Gp P Gd): unidades que têm a seu encargo as missões de guarda e segurança de estabelecimentos e edifícios públicos;
@@ -332,8 +330,6 @@ II - Subseção de Comando e Serviço; e
 III - Subseção de Bombeiros ou de Busca e Salvamento.
 
 **§ 4°.** Quando as Seções de Combate a Incêndios integrarem missões de busca e salvamento deverão ser dotadas de Subseções de Busca e Salvamento.
-
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69301-970 Tels.: (095) 623 1663 / 623 1979 / 623 1410 - Fax (095) 623 2440
 
 ##### SEÇÃO III Das Unidades de Comando Operacional
 

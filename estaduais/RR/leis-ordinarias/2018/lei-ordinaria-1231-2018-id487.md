@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1231 DE 17 DE JANEIRO DE 2018.
 
 Institui o Programa Escolar de Acompanhamento Domiciliar - PEAD.
@@ -44,5 +42,3 @@ IV - apresentar anualmente mapas de evolução do aproveitamento escolar dos alu
 **Art. 5°** Esta Lei entra em vigor na data de sua publicação. W•' Palácio Senador Hélio Campos, 17 de janeiro de 2018.
 
 g f/C/t4-- — 8 LY CAMPOS Governadora do Estado de oraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail:gabinete (iigabgovir.gov.br Fone/Fax: (95) 21217930/ 21217932

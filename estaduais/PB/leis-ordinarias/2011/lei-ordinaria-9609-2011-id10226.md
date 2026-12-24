@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.609, DE 21 DE DEZEMBRO DE 2011.
 
-LEI foi 1'",.blieada no DOE, Na". D,->i,!,1,jJ1...\_\_\_lB! ==~G ..gn0,\_ ..cW\_l.' G ;-cL GerênCia E ...,,'cu!ilia de Regi5tro de AIos H Legislação da Casa Civil do Governador
-
-ESTADO DA PARAlBA ASSEMBLÉIA LEGISLATlVA Casa de Epitáclo Pessoa
-
-LEI N° 9.609 DE 21 DE DEZEMBRO DE 2011 AUTORIA: uEPUTADO CAIO ROBERTO
+AUTORIA: uEPUTADO CAIO ROBERTO
 
 Dispõe sobre a obrigatoriedade da individnalização do medidor de consumo de água em edificações residenciais, comerciais ou mistas no Estado da Paraíba
 

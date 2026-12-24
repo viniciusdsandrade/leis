@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 821 DE 17 DE OUTUBRO DE 2011
 
 "Declara de utilidade pública, nos termos da legislação vigente, a Associação Nipo-Brasileira de Roraima."
@@ -36,5 +34,3 @@ Art. 3" Revogam-se as disposições me contrário.
 Palácio Senador Hélio Campos/RR, 17 de outubro de 2011.
 
 JOSÉ Dfl ANCHIETA JÚNIOR Governad 3r do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone • Fax: (95)2121-7926 / 2121-7930

@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-( .,.,, ... . t.stiCO, · pa· ra os devidos fins, que ~1 :.:-:t<ll
-
-LEI foi publicada no DOE. nesta Data Jl 1 06 I o~ . 4vvo "·, : r..rênci? Executiva de Registro de Ato~ e · ~eglslsç-2 0 da casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI No 8.260 , DE 27 DE JUNHO DE 2007
+LEI Nº 8.260, DE 27 DE JUNHO DE 2007.
 
 Denomina de Professora Beatriz Maria de Abreu a Escola Estadual de Ensino Fundamental e Médio, situada no Município de Casserengue, neste Estado.
 

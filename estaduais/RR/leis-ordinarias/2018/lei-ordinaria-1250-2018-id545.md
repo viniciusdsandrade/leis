@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazónia Património dos Brasileiros"
-
 LEI N" 1250 DE 19 DE FEVEREIRO DE 2018.
 
 Dispõe sobre o Plano de Cargos, Carreiras e Remuneração — PCCR dos Servidores Públicos do Quadro de Pessoal da Junta Comercial do Estado de Roraima JUCERR e dá outras providências.
@@ -34,8 +32,6 @@ Art. 2" O regime jurídico dos integrantes do presente Plano de Cargos, Carreira
 Art. 3" Ao servidor não efetivo e ocupante de cargo de provimento em comissão a:: declarado em lei de livre nomeação e exoneração, de caráter provisório, destinado apenas at atribuições de direção, chefia e assessoramento, aplica-se o Regime Geral de PrevidênciM Social. 1;1 ffi
 
 Art. 4" A jornada de trabalho dos servidores da JUCERR será de até 40 horas semanais, observados os limites mínimo e máximo de seis horas e oito horas diárias, respectivamente.
-
-Praça do Centro Cívico sint' - CEP: 69301-380 -Boa Vista-RR — Brasil E-mail.:gaNnete ,dgabgov.rr.gov.br Fone/1'3+c (95) 21217930 21217932
 
 mazonia Pa trimapro dos Brasileiros'
 
@@ -135,8 +131,6 @@ II — interstício mínimo de doze meses, para a primeira progressão funcional
 
 Praça do Centro CR ico - CEP: 69301-380 -Boa Vista-RR — Brasil E-mail.:gabinete aigabgov. rr.gov.br onetax: (95121217930/21217932
 
-"Amazônia Patrimônio dos Brasileiros
-
 II — Curso Superior completo e devidamente reconhecido para os integrantes do Grupo Funcional II, na forma do Art. 7° da presente Lei, em Administração, Ciências Contábeis e Economia, respectivamente. com registro no órgão fiscalizador da profissão;
 
 III — Curso de Ensino Médio Técnico Profissionalizante na área de Informática, devidamente reconhecido, para os cargos de Técnico de Suporte e Manutenção, Técnico de Gestão Documental e Técnico em Arquivamento e Curso de Ensino Médio Técnico Profissionalizante, na área de Contabilidade, com registro no órgão fiscalizador da profissão, para o cargo de Técnico em Contabilidade, sendo todos os cargos integrantes do Grupo Funcional III, na forma do Art. 7' da presente Lei;
@@ -185,10 +179,6 @@ Seção 1 Da Progressão Funcional Vertical
 
 **Parágrafo único.** Os critérios estabelecidos para Avaliação de Desempenho do servidor serão disciplinados em ato expedido pela Presidência da JUCERR, após ouvido o Plenário.
 
-Praça do Centro Cívico sai" - CEP: 69 301-380 -Boa Vista-RR — Brasil E-mail:gabinete aygangov. iireovibr Fone/Fav (95) 21217930 i 21217932
-
-"Amazónia. Património dos Brasileiros"
-
 ##### Seção II Da Progressão Funcional Horizontal
 
 **Art. 18.** A Progressão Funcional Horizontal ocorrerá após o interstício de 12 (doze) meses de efetivo exercício em cada Nível de Referência.
@@ -208,8 +198,6 @@ I — Analista Técnico:
 II- Analista de Processos:
 
 a) atua diretamente no deferimento ou indeferimento de processos de registro mercantil não colegiado, realizando a checagem de itens para o registro e encaminhamentos devidos.
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mai I.:gabi note eabg.ovrr.govbr Cone/Fax: (95) 21217930/ 21217932
 
 "Arnazonia %fru-nônio dos Brasileiros
 
@@ -237,10 +225,6 @@ a) analisar o ambiente econômico. elaborar e executar projetos de pesquisa econ
 
 h) participar do planejamento estratégico da JUCERR;
 
-Praça do Centro Cívico sin" - CEP: 69.301-380 -Boa Vista-RR — Brasil E-rnail.:gabinete ai gabgov.mgov.br Fone/Fax: (95) 21217930! 21217932
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 c) gerir a programação econômico-financeira e elaborar a proposta de orçamento da JUCERR;
 
 d) atuar no âmbito das atividades administrativas da JUCERR.
@@ -264,8 +248,6 @@ e) efetuar instalação de SO, realizar a instalação de impressoras em rede de
 f) configurar computadores em rede, acompanhar as rotinas de backup e trocas de fitas diárias, realizar a manutenção da estrutura física de computadores, rede de área local de computadores e de sistemas operacionais.
 
 g) apoiar profissionais da JUCERR nas atividades relacionadas à tecnologia em Hardware e Software.
-
-Praça do Centro Cívico sln" - CEP) 69.301-380-Roa Vista-RR — Brasil Urnail.:eahinete .ngabg(6).rr.gov.br Fone/Fax: (95) 21217930 121217932
 
 "Amazónia. Patomomo dos Brasileiros"
 
@@ -293,11 +275,7 @@ f) controlar a entrada de ativos imobilizados; depreciar bens; reavaliar bens; c
 
 g) executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional.
 
-Praça do Centro Cívico - CEP: 69.301-380 -Boa Vista-RR — Brasil
-
 L-mail.:gabinete id:gabgov .rtgov.hr Fone/Fa8: (95) 21217930'21217932
-
-"Amazônia. Patrimônio dos Brasileiros"
 
 ##### Seção IV Do Grupo Funcional IV
 
@@ -329,10 +307,6 @@ j) realizar atividades de copa e cozinha e servir água e café, quando solicita
 
 **Art. 24.** Fica estabelecido o percentual mínimo de 20% (vinte por cento) dos cargos em comissão a serem ocupados por servidores efetivos.
 
-Praça do Centro Civico s/n" - CEP: 69.301-380 -Boa Vista-RR — Brasil (çg.abgov.rr.gov.hr Fone/Fax: (95) 21217930 / 21217932
-
-"Amazônia Patrimônio dos Brasileiros"
-
 **Art. 25.** Para efeitos do artigo anterior, o servidor efetivo da JUCERR, designado para o exercício de cargo em comissão, é assegurada a percepção integral do vencimento ou subsídio do cargo efetivo, acrescido de 90% (noventa por cento) do valor da retribuição do cargo em comissão.
 
 **Art. 26.** O servidor efetivo cedido de órgãos da Administração Pública Direta, Autárquica e Fundacional da União, do Estado de Roraima e Municípios, designado para o exercício de cargo em comissão de assessoramento, chefia ou direção no âmbito da JUCERR, é assegurada a percepção de 90% (noventa por cento) do valor da retribuição do cargo em comissão.
@@ -350,10 +324,6 @@ Lei n° 523, de 22 de fevereiro de 2006, o art. 5° e os anexos 1 e II da Lei De
 Palácio Senador Hélio Campos, 19 de fevereiro de 2018.
 
 JELY CAMP Governadora do Estado de Roraima
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR — Bmsil E-mail.:gabinete egabgov.rr.gov.hr Fone/Fax: (95)21217930 / 21217932
-
-"Amazônia: Património dos Brasileiros"
 
 ANEXO 1 ORGANOGRAMA
 
@@ -374,10 +344,6 @@ DIRETORIA DE REGISTRO DIRETORIA DIRETORIA MERCANTIL ADMINISTRATIVA JURÍDICA E F
 GERENCIA DE GERENCIA DE REGISTRO INTEGRAÇÃO E DIVISÃO MERCANTIL PROJETOS FINANCEIRA E ORÇAMENTÁRIA NÚCLEO DE GERÊNCIA DE DIVISÃO DE AFERIÇÃO DE DIGITALIZAÇÂO ARRECADAÇÃO E TAXAS E CONTABILIDADE ARQUIVAMENTO DIVISÃO DE GERÊNCIA DE NÚCLEO DE RECURSOS AUDITORIA DOCUMENTAÇÃO HUMANOS DIVISÃO DE COORDENADORIA ALMOXARIFADO E DE INFORMÁTICA PATRIMÔNIO
 
 DIVISÃO DE ADMINISTRACAO
-
-Praça do Centro Cívico - CEP: 69.301-380 -Boa Vista-RR — Brasil E-rnail.:gabinete .4:gabgov.rr.gov.hr FoneTax: (95) 21217930 21217932
-
-'Amazônia. Patrimônio dos Brasileiros"
 
 ANEXO II DA COMPETÊNCIA DOS ÓRGÃOS QUE COMPÕEM O ORGANOGRAMA
 
@@ -408,10 +374,6 @@ XII - examinar e aprovar, anualmente, os relatórios de gestão, inclusive a pre
 XIII - aprovar e autorizar propostas de alterações de créditos e financiamentos:
 
 e' I
-
-Praça do Centro Cívico s1n" - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete -t,:{tal)gov.rr.gov.br Fone/Fax: (95121217930; 21217932
-
-"Amazónia: Patrimônio dos Brasileiros"
 
 XIV - conceder licença e férias, bem como aplicar penalidades a seus membros;
 
@@ -447,10 +409,6 @@ VII - designar vogal ou servidor habilitado para proferir decisõessingulare •
 
 s
 
-Praça do Centro Cívico s/ne - CEP: 69.301 -380 -Boa Vista-RR — Brasil F-mail.:gabinete :(6g8hgovrr.govbr Fone/Fax: (95) 21217930 21217932 IS
-
-"Amazônia: Património dos Brasileiros"
-
 VIII - propor ao Plenário a criação de delegacias e escritórios regionais;
 
 IX - encaminhar à Diretoria Jurídica os processos e matérias que tiverem de ser submetidos aos seus exames e pareceres;
@@ -485,10 +443,6 @@ IV - elaborar estudos sobre a tabela de preços dos serviços da JUCERR juntamen
 
 V - representar a JUCERR, quando designado pelo Presidente, em suas atividades e assuntos referentes aos serviços de registro público de empresas mercantis e atividades afins.
 
-Praça do Centro Cívico sin" - CEP: 69301-380 -Boa Vista-RR — Brasil E-mail.:gahinete iigabgov.rr.gox.hr Fone/Fax: (95) 21217930 21217932
-
-"Amazónia: Património dos Brasileiros"
-
 3. Secretaria-Geral À Secretaria-Geral compete:
 
 I - executar todos os atos e determinações pertinentes ao registro mercantil e fiscalização dos agentes auxiliares de comércio; 11 - assinar as certidões expedidas ou designar servidor da JUCERR para esse tini;
@@ -512,10 +466,6 @@ I - gerenciar os processos de recebimento e expedição, a orientação e delibe
 II - o registro e a guarda da documentação referente ao Registro Público de Empresas Mercantis:
 
 III - exercer as demais competências que forem fixadas no Regimento Interno da JUCERR.
-
-Praça do Centro Cívico siri" - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete ,iiEgabgov.rr.gov.hr Fone/Fax: (95) 21217930/21217932
-
-"Amazônia: Património dos Brasileiros"
 
 4.1.1 Núcleo de Aferição de Taxas Ao Núcleo de Aferição de Taxas compete:
 
@@ -547,10 +497,6 @@ I - registrar e preparar os livros mercantis sujeitos à autenticação pela JUC
 
 II - efetuar a devolução de livros autenticados:
 
-Praça do Centro Civico - CEP: 69.30 I -380 -Boa Vista-RR — Brasil E-mail.:gabinete i gabgov.rr gov.hr FoneTax: (95) 21217930 / 21217932
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 III - exercer as demais competências que forem fixadas no Regimento Interno da JUCERR.
 
 4.1.5 Gerência de Auditoria À Gerência de Auditoria compete:
@@ -580,8 +526,6 @@ I - planejar, orientar, coordenar, normatizar e executar as atividades de admini
 III - cumprir o que for estabelecido na legislação pertinente e no Regimento Interno da JUCERR.
 
 Praça do Centro C i vice /n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail,gabinete 4gabgovrr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 5.1 Divisão de Administração À Divisão de Administração compete:
 
@@ -614,8 +558,6 @@ IV - instruir processos referentes a direitos, vantagens, benefícios, regime di
 V - controlar e manter atualizados os registros funcionais e financeiros;
 
 Praça do Centro C i iel) sia)" - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mai I.:gabinete i6gabgov.rr.govbr Fone/Fax: (95) 21217930/ 21217932
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 VI - elaborar e controlar folha de pagamento e frequências, respectivos relatórios dos servidores, bem como o recolhimento dos encargos sociais;
 
@@ -653,8 +595,6 @@ II - emitir e exercer o controle de empenhos e provisões autorizadas pelo orden
 
 Praça do Centro Cívico sai" - 011': 69301-380 -Roa Vista-RR — Brasil E-mail.:gabi note :iitgabgov.rr.gov.br Fone/Fax: (95) 21217930 21217932
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 III - procederá apuração e manter atualizados os saldos orçamentários;
 
 IV - manter atualizados os credenciamentos dos ordenadores de despesas junto aos estabelecimentos bancários:
@@ -691,10 +631,6 @@ IX - emitir os termos de responsabilidade e obter assinatura da autoridade que f
 
 X - conciliar, em conjunto com os setores pertinentes, os registros dos lançamentos e saldos patrimoniais e físicos;
 
-Praça do Centro Cívico siin" - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete !irEgabgov.rr.gov.hr Fone/Fax: (95) 21217930 / 21217932
-
-"Amazônia: Património dos Brasileiros"
-
 XI - solicitar e subsidiar o processo de avaliação de bens;
 
 XII - manter controle de bens deslocados para manutenção e conservação;
@@ -725,10 +661,6 @@ II - incumbir-se do preparo de despacho do expediente pessoal do Presidente da J
 
 III - efetuar o acompanhamento da tramitação dos atos legais de interesse da JUCERR:
 
-Praça do Centro Cívico s/ne - CEP: 69.301-380 -Boa Vista-RR — Br (41:gabgov.rr.gov.br Fonc/Fav (95) 21217930 / 21217932
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 IV - providenciar a publicação e a divulgação de documentos oficiais de interesse da JUCERR;
 
 V - promover o entrosamento das unidades subordinadas, garantindo o desenvolvimento integrado dos trabalhos;
@@ -755,13 +687,7 @@ VI - cumprir o que for fixado no Regimento Interno da JUCERR.
 
 I - efetuar, se conveniente, cotação de preços entre os fornecedores;
 
-II - elaborar e emitir a documentação necessária às licitações para compra de materiais, contratação de obras e serviços profissionais. conforme a Lei n° 8.666/93; 111 - conferir os processos de compra. comunicando imediatamente a seu superior
-
-Praça do Centro Cívico s/n° - C EP: 69.30 I -380 -Boa Vista-RR — Brasil E-rnail:gahinete .iigabgov.iir.gov.br Fone/Fax: (95) 21217930 21217932
-
-"Amazônia' Patrimônio dos Brasileiros"
-
-sempre que constatar irregularidades:
+II - elaborar e emitir a documentação necessária às licitações para compra de materiais, contratação de obras e serviços profissionais. conforme a Lei n° 8.666/93; 111 - conferir os processos de compra. comunicando imediatamente a seu superior sempre que constatar irregularidades:
 
 IV - executar eventuais atribuições correlatas que lhe forem atribuídas pelo Presidente e Diretorias,
 
@@ -791,10 +717,6 @@ III - redigir notícias, reportagens e artigos para fins de divulgação ou publ
 
 IV - organizar as informações coletadas por meio da ouvidoria, com o objetivo de identificar as demandas da sociedade referentes a denúncias, reclamações e sugestões.
 
-Praça do Centro Cívico sai" - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mil.:gabinete a6gabgov.rr.gov.br Fone/Fax: (95) 21217930 ..1 21217932
-
-"Amazónia: Patrimônio dos Brasileiros"
-
 V - cumprir o que for fixado no Regimento Interno da JUCERR.
 
 6. Ouvidoria À Ouvidoria compete: 1 - o acolhimento de reclamações sobre os serviços prestados pela JUCERR; 11 - informar ao cidadão sobre as atividades da JUCERR;
@@ -802,10 +724,6 @@ V - cumprir o que for fixado no Regimento Interno da JUCERR.
 III - assessorar a Presidência e demais Diretorias da Autarquia nas questões de sua competência;
 
 IV - cumprir o que for fixado no Regimento Interno da JUCERR.
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete ,iiEgabgov.mgov.br Fone/Fax: (95) 21217930 / 21217932
-
-"Amazónia: Patrimônio dos Brasileiros"
 
 ANEXO III QUADRO DE QUANTIFICAÇÃO DE CARGOS EFETIVOS E VENCIMENTOS
 
@@ -839,8 +757,6 @@ TOTAL GERAL (MENSAL) 20 73.500,00
 
 Pr. do Centro Cívico siri" - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mai 1.:gabi nete Tirgabgovrr.gov.br Fone/Fax: (95) 21217930/ 21217932
 
-"Amazónia: Patrimônio dos Brasileiros"
-
 ANEXO IV QUADRO DE QUANTIFICAÇÃO E RETRIBUIÇÃO (MENSAL) DOS CARGOS EM COMISSÃO
 
 Presidente GNE — 1001 01 23.175,00 23 175,00 Vice-Presidente GNE - 1002 01 16 222,00 16.222,00 Secretária Geral GNE - 1003 01 11 000,00 11 000,00 Chefia de Gabinete GNE — 1004 01 4.180,25 4.180,25 Presidente CPL GNE — 1005 01 4.000,00 4.000,00 Chefe do Controle Interno GNE — 1006 01 4.000,00 4.000,00 Assessor de Comunicação GNE — 1007 01 3 500,00 3.500,00 Assessoria I GNE — 1008 08 3.000,00 24 000,00 Assessoria II GNE - 1009 07 1 500,00 10.500,00 Ouvidoria GNE — 1010 01 3.000,00 3.000,00 Subtotal 23 103.577,25 GNS — 2000 Diretorias GNS — 2001 03 16.222,00 48 666,00 Coordenadoria GNS — 2002 01 9 000,00 9.000,00 Gerências GNS - 2003 04 4.000,00 16.000,00 Divisões GNS - 2004 05 3.500,00 17.500,00 Subtotal 13 91.166,00 GDI — 3000 Núcleos Subtotal
@@ -850,10 +766,6 @@ TOTAL (MENSAL) GDI — 3001 02
 •II1~ 3 000,00 6.000,00 6.000,00
 
 200.743,25
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete idsabgov.rr.gov.br FoneiTax: (95121217930 /21217932
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ANEXO V TABELA DE PROGRESSÃO
 
@@ -900,5 +812,3 @@ IV C 3.958.3 4. 037,60 4. 118,35 4.20472 4.284,73 4370,43 4.457,84
 D 4.547.00 4 637,94 4 730.70 4.825,31 4.921,82 5 020,26 5.120,66
 
 E 5.223,07 5.327,53 5 43408 5.542,76 5.653.62 5.766,69 5.882.03
-
-Praça do Centro Civico sin° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete ;i6gabgov.rr.gov.br Fonefax: (95)2I217930/21217932

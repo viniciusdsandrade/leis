@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.390, DE 28 DE JUNHO DE 2011.
 
-LEI foi publicada nc DOE, ~1-f-.,,",\_.J5..jjflp(f ( .- ~ " - .. Gerência Executiva de Registro de r\(-y': a Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.390 ,DE 28 DE JUNHO DE 2011 AUTORIA: DEPUTADO ANDRÉ GADELHA
+AUTORIA: DEPUTADO ANDRÉ GADELHA
 
 Considera o Maior São João do Mundo Patrimônio Cultural e Imaterial do Estado da Paraíba.
 

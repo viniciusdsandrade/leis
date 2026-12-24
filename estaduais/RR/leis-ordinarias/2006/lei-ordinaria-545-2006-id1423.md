@@ -46,5 +46,3 @@ Art. 5oEsta Lei entra em vigor na data de sua publicação.
 Palácio Senador Hélio Campos/RR, 13 de Junho de2006.
 
 OTTOMAR DE SOUSA PINTO Governador do Estado^e Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945

@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos lln:s, \.\U"' .... ~- L61 foi publicada no DOE. nesta Data , 'J J Oj I Oj Gerênci xecutiva de Registro de Leg~slação da Casa Civil do Governa cr Atr e
-
-LEI No 8.290 ,DE 11 DE JULHO DE 2007
+LEI Nº 8.290, DE 11 DE JULHO DE 2007.
 
 Dispõe sobre o Plano de Cargos, Carreiras e Remunerações dos Servidores do Tribunal de Contas do Estado da Paraíba e dá outras providências.
 

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.824, DE 28 DE ABRIL DE 2023.
 
 Altera a Lei n° 1.626, de 14 de janeiro de 2022, que "Cria, no Quadro de Pessoal do Estado de Roraima, o Plano de Cargos e Salários da Carreira ent Planejam outras
@@ -48,8 +46,6 @@ a) cargos de Administração Superior ou de Gerência Superior na Administraçã
 **Art. 3º** O art. 10 da Lei n° 1.626, de 14 de janeiro de 2022, passa a viger com a seguinte redação:
 
 **Art. 10.** A movimentação dos servidores da Carreira de Planejamento e Orçamento ocorrerá por ato do Chefe do • Poder Executivo nas seguintes modalidades, respeitado o
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 8445577 SE: 16101.000267/2023.01/ pg. 1
 
 período de estágio probatório: (NR)
 
@@ -98,9 +94,3 @@ fenil « Documento assinado eletronicamente por Antonio Denarium, Governador
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 8445577 SEI 16101.000267/2023.01/ po. 2 PEi d | do Estado de Roraima, em 28/04/2023, às 19:47, conforme Art. 5º, XIII, "'",
 
 do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 8445577 e o código CRC FF7BB501.
-
-16101.000267/2023.01 8445577v10
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 8445577 SEI 16101.000267/2023.01 / pg. 3

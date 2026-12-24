@@ -39,8 +39,6 @@ II - os emolumentos taxados neste Regimento; UJ - as despesas: a)
 
 b) de condução e estada, quando necessários, dos Juizes, representantes do Ministério Público e servidores judiciais, nas diligências que efetuarem; (NR) c)ag)
 
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX: (95) 623-1516 -Teiefax: (95) 623-00 CEP: 69301-380 Boa Vista Roraima Brás
-
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "•Amazônia: Patrimônio dos Brasileiros"
 
 § Io Consideram-se despesas judiciais os encargos a que se obrigam as partes para obterem o pronunciamento judicial e nos registros de fatos ou atos jurídicos asseguradores de sua atividade.(NR)
@@ -156,8 +154,6 @@ b) impugnada. Tabela H, n° 1
 c) retardatária. 80% da Tabela H, n° 1
 
 d) resultante de crédito trabalhista 12 Homologação de acordo em liquidação por acidente de trabalho, excluída aperícia...30% da Tabela H,n°l 13 Perícias para verificação de incapacidade decorrente de acidente do trabalho.30%da Tabela H, n° 14 Processo criminal, por todos os atos praticados, inclusive o processo dojúri RS 25,00 até a sentença R$ 40,00 II havendojulgamento em plenário livramento condicional e revogação de medida de segurança RS 15,00 III RS 20,00 IV execução de sentença e reabilitação
-
-Palácio Antônio Martins Praça do Centro Cívico, 202 PABX: (95) 623-1516 - Teiefax: (95) 623-0033] CEP: 69301-380 Boa Vista Roraima Brás
 
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 

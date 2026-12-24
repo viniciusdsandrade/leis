@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-., ESTADO DA PARAÍBA ·'rência Executiva de Regis Ira de Atos f' ,,,; , ... 1. \_A. ' '''CaS::O f':iviltic, \_.0 .;~"' ,,,":"":
-
-LEI N° 8.515 , DE 23 DE ABRIL DE 2008
+LEI Nº 8.515, DE 23 DE ABRIL DE 2008.
 
 Altera o art. 4° da Lei n° 8.384, de 13 de novembro de 2007, e dá outras providências.
 

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA •AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEIN0 «3247-F de 18 de janeiro de2002.
 
 "Autoriza o Poder Executivo Estadual a fazer a doação da Escola Estadual Paulo Reglus Freire à Universidade Federal de Roraima e dá outras providências."

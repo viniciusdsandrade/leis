@@ -39,8 +39,6 @@ Art. 4' O ocupante do cargo de Agente de Metrologia fará jus à percepção de 
 
 Art. 5' As despesasdecorrentes desta lei correrão à conta das dotações orçamentárias do Poder Executivo.
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 -- Boa Vista Roraíma Brasíl. Fine (95) 4009-5500/5501 ALE-RR na internet: !!Uos://al.rr.lea.br/.
-
 -- a Pode r do Pago
 
 **Parágrafo único.** Caberá ao Poder Executivo, mediante a edição de créditos especiaise suplementares,prover as dotaçõesnecessáriasaos órgãos criados e modificados nos termos desta lei, observadasas disposiçõese os limites da Lei OrçamentáriaAnual e da Lei de Diretrizes Orçamentárias.

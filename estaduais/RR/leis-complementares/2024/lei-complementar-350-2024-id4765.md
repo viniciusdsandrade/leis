@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 26/12/24, 17:50 SEI/GRR - 15762749 - Lei Complementar
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI COMPLEMENTAR N° 350, DE 26 DE DEZEMBRO DE 2024.
 
 Dispõe sobre a alteração da Lei Complementar Estadual n° 205, de 13 de janeiro de 2013 e dá outras providências.
@@ -106,9 +102,5 @@ https://sei.r.gov.br/sei/controlador.php?acao=documento\_imprimi\_web&acao\_orig
 | sei |  | Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de |
 | assinatura |  |  |
 | eletranica |  | Roraima, em 26/12/2024, às 11:36, conforme Art. 5°, XIII, "'", do Decreto N° 27.971-E/2019. |
-
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 15734606 e o código CRC 79B02BCA.
-
-13101.0003188/2024.82 15762749v5
 
 https://sei.rr.qov.br/sei/controlador.oho?acao=documento imnrimir wehlaran nrinomsaminto tenligardid

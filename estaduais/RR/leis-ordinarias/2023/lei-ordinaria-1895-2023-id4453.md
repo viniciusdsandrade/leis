@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.895, DE 15 DE DEZEMBRO DE 2023.
 
 Dispõe sobre a obrigatoriedade da assinatura física das pessoas idosas em contratos de operação de crédito, empréstimos e financiamentos, sob consignação, firmados por meio eletrônico ou telefônico.
@@ -73,8 +69,6 @@ DETETIO
 
 00| 210/ 00025472723 9 0
 
-A autenticidade do documento pode ser conferida no , endereço https://sei.rr.gov.br/autenticar informando o código verificador 11016847 e o código CRC 6D1B248F.
-
-13101.0003552/2023.23 11133034v2
+A autenticidade do documento pode ser conferida no , endereço https://sei.rr.gov.br/autenticar informando o
 
 CEI 12101 0002552 022 28 1e 3

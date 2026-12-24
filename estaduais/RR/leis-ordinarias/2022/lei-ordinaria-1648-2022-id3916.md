@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.648, DE 22 DE FEVEREIRO DE 2022.
 
 Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor do Instituto de Educação de Roraima - IERR, Crédito Especial por Anulação no valor global de R$ 10.186.116,21 (dez milhões, cento e oitenta e seis mil, cento e dezesseis reais e vinte e um centavos), para os fins que especifica.
@@ -405,7 +401,3 @@ DESPESAS
 eletronica
 
 13:23, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código ¡s verificador 4172054 e o código CRC C1A08D2B.
-
-16101.000225/2022.81 4195446v2

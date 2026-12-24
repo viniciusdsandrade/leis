@@ -33,8 +33,6 @@ O GOVERNADOR DO ESTADO DE RORAIMA, no uso da atribuição que lhe foi conferida 
 
 **§ 2°** Os bens móveis e imóveis ora em uso, do Departamento do Meio Ambiente da Secretaria de Estado do Planejamento, Indústria e Comércio SEPLAN/RR e do Museu Integrado de Roraima - MIRR da SECD/RR, passarão a integrar o patrimônio da Fundação.
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301480 Telt: (095) 623-1663/ 623-1979/ 623-1410 - Fax (095) 623-2410 GOVIIINO DE ROSNAM Csiise./0 d<roa
-
 **Art. 5°** No caso de dissolução da Fundação, seus bens e direitos passarão a integrar o patrimônio do Estado.
 
 **Art. 6°** Os recursos financeiros da Fundação serão provenientes de:
@@ -79,8 +77,6 @@ III — Órgão de Execução
 
 a) Diretoria de Pesquisa e Estudos Amazônicos - Museu Integrado de Roraima
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEp 69 301-380 Telt: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 GOVIIINO DE ~MAM Cuidando d. wa
-
 1.Divisão de Pesquisas e Estudos Amazônicos; 2. Divisão de Documentação e Arquivo; 3. Divisão de Divulgação e Educação.
 
 b) Diretoria de Ciência e Tecnologia e Desenvolvimento Sustentável 1.Divisão de Desenvolvimento Científico e Tecnológico; 2. Divisão de Educação e Capacitação Sustentável; 3.Divisão de Planejamento e Ordenamento Territorial; 4. Divisão de Recursos Hídricos.
@@ -98,10 +94,6 @@ V- Fundo Estadual de Ciência e Tecnologia - FECT
 **Art. 8°** 0 Poder Executivo enviará à Assembléia Legislativa, Projeto de Lei criando o Quadro de Pessoal Permanente e o Plano de Cargos e Salários da Fundação, no prazo de sessenta dias a contar da publicação desta Lei.
 
 **Art. 9°** Ficam criados os cargos em comissão e as funções de confiança da FEMACT, de acordo com Anexo I, parte integrante desta Lei.
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima Brasil - CEP 69.301-380 Tais (095) 623-1663/ 623-1979/ 623-1410 — Fax (095) 623-2410 00VOINO Dl RONAISAA Cadeado ..da
-
-"AMAZÔNIA: PATRIMÓNIO DOS BRASILEIROS"
 
 **Art. 10** 0 ingresso no quadro efetivo da FEMACT dar-se-á mediante concurso público de provas e títulos.
 
@@ -121,8 +113,6 @@ Palácio Senador Hélio Campos- RR , 16 de Janeiro de 2003.
 
 FRANCISCO N PORTELA Gov o de Roraima
 
-Palácio Senador Hélio Campos - Praça do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Telt: (095) 623-1663/ 623-1979/ 623-1410 — Frac (095) 623-2410
-
 Gamado d. as
 
 e0e.. tr.4%
@@ -136,8 +126,6 @@ FUNDAÇÃO DE MEIO AMBIENTE, CIÊNCIA E TECNOLOGIA DE RORAIMA
 Presidente 01 7.807,59 7.807,59 Diretor 04 6.246,07 24.984,28 Presidente da CPL 01 3.000,00 3.000,00 Procurador Jurídico 01 2.000,00 2.000,00 Chefe de Gabinete 01 2.000,00 2.000,00 Assessor Especial 03 2.000,00 6.000,00 Membros da CPL 02 2.000,00 4.000,00 Chefe do Controle Interno 01 2.000,00 2.000,00 Chefe do Centro de Infor.Amb.Cient. e Tec. 01 1.500,00 1.500,00 Coordenador da Camara de Assis.Téc. E Cient. 01 1.500,00 1.500,00 Chefe de Divisão 14 1.500,00 21.000,00 Assessor Técnico 03 1.000,00 3.000,00 Secretária de Gabinete 01 415,75 415,75 Secretária de Diretor 04 353,39 1.413,56 Secretária de Divisão 14 300,37 4.205,18 Assistente de Gabinete 02 255,32 510 64
 
 A--4)
-
-Palacio Senador Hélio Campos - Praça do Centro Cívico - Cenho - Boa Viso - Roraima - Brasil - CEP 69.301-380 Tela.: (095) 623-1663/ 623-1979/ 623.1410— Fax (095) 623-2410 GOVERNO 0111 ROSANA Cedendo .10 roei
 
 J •
 

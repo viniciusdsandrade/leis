@@ -67,8 +67,6 @@ VI — os decisórios de recursos administrativos interpostos contra gabarito of
 
 E-mail.:gabinete @gabgov.rr.gov.br
 
-"Amazônia; Patrimônio dos Brasileiros"
-
 **§ 3°** O conteúdo mínimo do edital, sob pena de nulidade, é composto de:
 
 I — identificação da banca realizadora do certame e do órgão que o promove;
@@ -105,8 +103,6 @@ XIV — percentual de cargos ou empregos reservados a pessoas portadoras de defi
 
 E-mail.:gabinete @gabgov.rr.gov.br
 
-"Amazônia: Património dos Brasileiros"
-
 **§ 6°** Para os concursos que tenham previsão de prova discursiva, o edital deverá conter, de forma objetiva, os temas, os prazos de arguição e os critérios de correção e de atribuição de pontos.
 
 **§ 7°** A realização de provas físicas exige a indicação do tipo de prova, das técnicas admitidas e do desempenho mínimo que o candidato deve cumprir.
@@ -130,8 +126,6 @@ II — a adoção de critérios expressos e objetivos de pontuação e avaliaç�
 **§14** É vedada a exigência, como requisito de inscrição, de determinada naturalidade ou de residência em determinado local.
 
 E-mail.:gabinete @gabgov.rr.gov.br
-
-"Amazônia: Património dos Brasileiros"
 
 **§15** É admitido o condicionamento de correção de prova de determinada etapa à aprovação na etapa anterior.
 
@@ -182,8 +176,6 @@ IV — à nota mínima exigida para aprovação.
 **§ 2°** A devolução do valor relativo à inscrição é assegurada:
 
 I — no caso de anulação do concurso, por qualquer causa;
-
-Praça do Centro Cívico sina - CEP: 69.301-380 -Boa Vista-RR — Brasil E-ma il.:ga bi nete @gabgov.rr.gov.br
 
 II — no caso de ato em desconformidade com esta Lei ou com o edital do concurso, desde que redunde em prejuízo direto ao candidato inscrito quanto à realização da prova.
 
@@ -255,8 +247,6 @@ IV — serviço de atendimento médico de emergência.
 
 E-m a il.:ga binete @gabgov.rr.gov.br
 
-"Amazónia: Patrimônio dos Brasileiros"
-
 #### CAPÍTULO VI DA CORREÇÃO DAS PROVAS
 
 **Art. 25.** A correção das provas de matéria jurídica utilizará como critério vinculante da banca, sucessivamente:
@@ -283,8 +273,6 @@ IV — a posição dominante na doutrina nacional.
 
 E-ma il.:gabinete @gabgov.rr.gov.br
 
-"Amazónia: Patrimônio dos Brasileiros"
-
 **Art. 30.** A critério da banca, poderá ser utilizada fórmula de contagem de pontos que imponha a anulação de questões corretas por questões erradas.
 
 **Parágrafo único.** A fórmula de cálculo das notas parciais e final deverá estar claramente identificada e explicada no edital do concurso.
@@ -302,8 +290,6 @@ E-ma il.:gabinete @gabgov.rr.gov.br
 **Art. 34.** A correção das respostas será feita por, pelo menos, 2 (dois) examinadores, sendo a nota final a média dos 2 (dois) resultados.
 
 **Art. 35.** A avaliação das respostas às questões discursivas deverá ser feita mediante fornecimento de padrão de resposta ao examinador onde estejam indicados, pelo menos:
-
-Praça do Centro Cívico s/ne - CEP: 69.301-380 -Boa Vista-RR — Brasil E-ma il.:ga binete @gabgov.rr.gov.br
 
 I — os temas de abordagem obrigatórios e necessários à aferição do conhecimento específico;
 
@@ -324,10 +310,6 @@ IV — as razões da perda de pontos total ou parcial pelo candidato.
 **Art. 39.** A prova fisica é eliminatória e não será repetida, exceto se essa possibilidade estiver prevista no edital ou houver qualquer fator natural ou motivo de força maior previamente justificado que impeça de ser realizada.
 
 **Art. 40.** Os desempenhos mínimos serão fixados com atenção ao desempenho médio de pessoa em condição fisica ideal para a realização satisfatória das funções do cargo.
-
-Praça do Centro Cívico s/ns - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mai I.:gabinete @gabgov.rr.gov.br
-
-"Amazónia: Patrimônio dos Brasileiros"
 
 **Art. 41.** É vedada a discriminação com base em idade ou raça para fins de aceitação de desempenho fisico mínimo.
 
@@ -419,8 +401,6 @@ E-ma il.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930/ 21217932
 
 **Parágrafo único.** A lotação preservará, tanto quanto possível, a integridade do núcleo familiar do candidato, atendidas as condições gerais de lotação, a necessidade do órgão e a distribuição de pessoal no seu quadro funcional.
 
-Praça do Centro Cívico s/n 9 - CEP: 69.301-380 -Boa Vista-RR — Brasil E-ma il .:ga binete @gabgov.rr.gov.br
-
 **Art. 70.** No exame de saúde do candidato convocado para a posse somente poderão ser consideradas como inabilitadoras as condições físicas ou psíquicas que impeçam o exercício normal das funções do cargo.
 
 **Parágrafo único.** O Poder Público deverá editar norma que identifique, com objetividade e padrão científico, as condições mínimas de desempenho das funções físicas para o exercício normal das atribuições do cargo, especialmente quanto:
@@ -445,8 +425,6 @@ VI — às deficiências neurológicas.
 
 **Art. 73.** A coleta de dados relativos à vida social e história pessoal do candidato prescinde de autorização expressa e se presume da inscrição no concurso, desde que esse procedimento esteja expressamente indicado no edital.
 
-Praça do Centro Cívico sin.= - CEP: 69.301-380 -Boa Vista-RR — Brasil E-ma il.:ga bi nete @gabgov.rr.gov.br
-
 **Art. 74.** É assegurado ao candidato o acesso, a requerimento escrito, às razões de sua inabilidade nesta fase, sendo-lhe lícito produzir prova fundamentada, objetiva e cabal em contrário e deduzir argumentos comprováveis, por ato próprio, contra a decisão, os quais deverão ser analisados pela banca em até 20 (vinte) dias.
 
 #### CAPÍTULO XVI DOS ATOS CONTRA O CONCURSO PÚBLICO
@@ -470,8 +448,6 @@ VII — inserir ou fazer inserir no edital qualquer cláusula, requisito ou exig
 VIII — obstar à inscrição de pessoa portadora de deficiência em concurso público para cargo ou emprego cujas atribuições sejam compatíveis com a deficiência de que é portador.
 
 E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930/ 21217932
-
-"Amazónia: Patrimônio dos Brasileiros"
 
 **Art. 76.** Esta Lei entra em vigor na data de sua publicação.
 

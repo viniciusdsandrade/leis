@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-tertillco, para os dovldos fins, que esta
+LEI Nº 9.500, DE 27 DE OUTUBRO DE 2011.
 
-LEI foi publicada no DOE, Ne.t. Deta,. 2;;J.=f.º....L. .2i2A,I (h,'íCA ~V:Q\ -::oí\_ Gerência Executiva de Registro de Atos a Legislação da Casa Civil do Governador
-
-LEI N° 9.500 ,DE 27 DE OUTUBRO DE 2011 AUTORIA: DEPUTADO JOSÉ ALDENDR
+AUTORIA: DEPUTADO JOSÉ ALDENDR
 
 Cria o Programa Paraibano de Assistência aos Portadores de Doença Celíaca e dá outras providências.
 

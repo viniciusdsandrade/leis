@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 242 DE 06 DE MAIO DE 2016. Dispõe sobre a revisão dos vencimentos e proventos dos servidores públicos, ativos e inativos, do Poder Judiciário do Estado de Roraima e dá outras providências.
 
 A GOVERNADORA DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:
@@ -31,13 +29,9 @@ Lei Complementar.
 
 **Art. 4°** Esta Lei Complementar entra em vigor na data de sua publicação, com efeitos financeiros a contar de 1° de janeiro de 2016. de 2016. Palácio Senador Hélio Campos/RR, 06 de maio ayzo SUELY CAMPOS Governadora do Estado de Roraima ASSEMBLEIA LEGISLATIVA / RORAIMA 06-MAI-2016 17:39 001103 2/4
 
-Praça do Centro Cívico s/nº - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 OVERN • POV
 
 - RORAIMA -
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ANEXOS DA LEI COMPLEMENTAR Nº242
 
@@ -67,8 +61,6 @@ ANEXO C - Cargos efetivos de Nível Fundamental Quantidade Código Sub Total Car
 
 ANEXO D - Vencimentos iniciais dos cargos efetivos Vencimento Código 6.811,55 TJ/NS TJ/NM 3.405,8ął 1.950,57 TJ/NF
 
-Praça do Centro Cívico s/nº - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 GOVERNO ›o POVO
 
 — RORAIMA -
@@ -76,10 +68,6 @@ GOVERNO ›o POVO
 ạAmazônia: Patrimônio dos Brasileiros"
 
 ANEXO E - Progressão Funcional Vencimento Nivel Cód. TJ/NS Cód. TJ/NM Cód. TJ/NF 6.811,55 3.405,82 1.950,57 7.492,7ł 2.145,63 3.746,41 8.241,97 4.121,05 2.360,19 9.066,17 IV 2.596,21 4.533,16 9.972,7ął 2.855,83 4.986,48 10.970,07 VI 5.485,13 3.141,41 VII 6.033,64 12.067,08 3.455,55 VIII 6.637,00 13.273,79 3.801,1ł 14.601,17 IX 7.300,70 4.181,22 16.061,29 8.030,77 4.599,34 17.667,42 XI 8.833,85 5.059,2źšŚš 19.434,16 XII 9.717,2ął 5.565,20 21.377,5ął XIII 10.688,96 6.121,72 XIV 23.515,34 11.757,86 6.733,89 25.866,87 XV 12.933,65 7.407,28
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
-#Amazônia: Patrimônio dos Brasileiros\*
 
 ANEXO F - Cargos em Comissão Venc. Inicial Código Qtd. Sub Total TJ/DCA-1 17.745,99 17.745,99
 
@@ -120,8 +108,6 @@ ANEXO G - Resumo do Quadro de Pessoal Subtotal (RS) Quantidade Cargos Efetivos
 3.216.285,43
 
 2.890.624,45 Comissionados 1204 6.106.909,88 TOTAL
-
-Praça do Centro Cívico s/nº - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 OVERN O POV
 

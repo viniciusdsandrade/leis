@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico •. para os devidos fins. que esta
+LEI Nº 9.627, DE 27 DE DEZEMBRO DE 2011.
 
-LEI fOI publicada no DO'"'. "osta Data, ).$' l.R ....Lloll. Ge~ncia ....-- /~, Executiva de ,,- .- ~ R~iS:;o·'c;';'~;,. (.t legIslação da Casa Civil do GOvernador
-
-ESTADO DA PARAisA
-
-LEI N° 9,627 ,DE 27 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADA OLENKA MARANHÃO
+AUTORIA: DEPUTADA OLENKA MARANHÃO
 
 Estabelece a obrigatoriedade de veiculação de mensagens educativas sobre o uso indevido de drogas em shows culturais voltados para o público infanto - juvenil e em seus respectivos ingressos.
 

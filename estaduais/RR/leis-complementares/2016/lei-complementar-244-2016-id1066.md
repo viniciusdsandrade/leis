@@ -43,8 +43,6 @@ ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Amazônia: Património dos Brasileir
 
 **Art. 4°.** O artigo 3° desta Lei Complementar entra em vigor na data de sua publicação. Palácio Augusto Antônio Martins, 15 de setembro de 2016. Deputado JALSER RENIER Presidente da Assembleia Legislativa do Estado de Roraima Praça do Centro Cívico n° 202 - Centro - Fone (95) 4009-5500 - CEP 69.309-380 Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 244 DE 08 DE JUNHO DE 2016. Dispõe sobre alteração da Lei a Complementar n° 198, de 03 de agosto de 2012, que dispõe sobre a reestruturação do Programa Bolsa de Estudo Universitária, de que trata o Art. 151, parágrafo único, da Constituição de Roraima, e da outras providências.
 
 A GOVERNADORA DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei Complementar:

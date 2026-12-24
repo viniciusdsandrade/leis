@@ -49,8 +49,6 @@ CÓD. CARGOS QUANT. VALOR TOTAL PADRÃO Secretário de Estado Extraordinário R$
 
 Praçado Centro Cívico s/n°-Centro - CEP: 69.301-380 • BoaVista-RR - Brasil
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 **Art. 6o** Esta Lei entra em vigor na data de sua publicação.
 
 Palácio Senador Hélio Campos, 11 de março de 2008.

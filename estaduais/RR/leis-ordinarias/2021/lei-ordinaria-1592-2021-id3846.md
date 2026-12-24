@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 23/12/2021, 22:38 SEI/GRR - 3718706 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.592, DE 23 DE DEZEMBRO DE 2021
 
 Torna obrigatória a disponibilização de cadeiras de rodas nas agências bancárias do estado de Roraima, para atendimento às pessoas com deficiência, idosos ou com mobilidade reduzida de caráter permanente ou transitório.
@@ -49,12 +45,8 @@ Governador do Estado de Roraima
 
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura eletrônica Roraima, em 23/12/2021, às 22:20, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4171306&infra\_sistema=100000100&infr... 1/:
+1/:
 
 23/12/2021,22:38 SEI/GRR - 3718706 - Lei Ordinária
 
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 3705322 e o código CRC 1439C3FF.
-
-13101.0004820/2021.62 3718706v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4171306&infra\_sistema=100000100&infr... 2/:
+2/:

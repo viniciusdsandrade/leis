@@ -10,14 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/9041"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/9041/9041_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.636, de 18 de agosto de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certi fico, para os devidos fins, que cc-•<:t L~Jt publicadaQº DOE, nesro oa •.. : ~ o&~ :5~ '·~erência \_Ex~cut1v?. de Regist,.o de Ato~ '~qislaç~:>ca Casa Civil do Gcvemad.-• ESTADO DA PARAÍBA
-
-LEI Nº s .636 , DE 1s DE AGOSTO DE 2008
+LEI Nº 8.636, DE 18 DE AGOSTO DE 2008.
 
 Institui o Dia Estadual da Saúde do Coração.
 

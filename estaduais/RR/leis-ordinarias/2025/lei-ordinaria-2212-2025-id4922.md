@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.212, DE 13 DE MAIO DE 2025.
 
 Institui o Passaporte Equestre para trânsito de equinos esportivos.
@@ -55,8 +51,6 @@ IV - o atestado de exame clínico feito por médico veterinário cadastrado pera
 
 V - foto da frente da cabeça, da garupa e dos dois lados do corpo inteiro do animal;
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19182392&infra\_sistem... 1/2
-
 VI - todos os atestados clínicos, laboratoriais e exames exigidos pela legislação estadual, dentro do período de validade, como documentos anexos.
 
 **Art. 4º** O Passaporte Equestre deve conter as informações atualizadas, sob pena de aplicação de penalidades administrativas, tipificadas na legislação estadual e defesa sanitárias animal.
@@ -84,7 +78,3 @@ Governador do Estado de Roraima
 sejl 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 13/05/2025, às 18:21, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. Eletronica
 
 A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 17462319 e o código 9 CRC 4057FA78.
-
-13101.0001167/2025.11 17475871v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19182392&infra\_sistem... 2/2

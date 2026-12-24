@@ -46,5 +46,3 @@ VII - Yasnara Silveira de Medeiros.
 Palácio Antônio Augusto Martins, 25 de junho de 2026.
 
 Deputado Estadual JORGE EVERTON 1 exercício da Assembleia Legislativa do Estado de Roraima Presidente em ex
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

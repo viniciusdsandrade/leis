@@ -105,8 +105,6 @@ a) Turmas
 
 III - Direção Executiva
 
-Palacio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 1111 Tels.: (095) 623-1663/ 623.1979/ 623-1410 — Fax (095) 623-2410 1110VIENO DE IOSMMA Cuidando (1. =ma
-
 a) Presidência;
 
 b) Vice-presidência;
@@ -143,8 +141,6 @@ Mi. 6° Ficam criados os cargos em comissão e as funções de confiança da JUC
 
 **Art. 8°** Poderão ser postos à disposição da JUCERR, para prestação de serviços até a aprovação de quadro de pessoal permanente, servidores públicos da administração direta, indiréta e fundacional do Estado.
 
-Palacio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Telt: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 INOVIENO DE !OMS Cun n do d. woo
-
 Art. 9\* A Secretaria de Estado de Desenvolvimento Econômico de Roraima prestará à JUCERR, até a definitiva implantação de seu quadro de pessoal permanente e do plano de cargos e salários, o apoio administrativo que se fizer necessário.
 
 **Art. 10.** Os bens móveis e imóveis ora em uso pela Junta Comercial do Estado de Roraima passarão a integrar o patrimônio da autarquia regulamentada por esta Lei.
@@ -156,8 +152,6 @@ Art. 9\* A Secretaria de Estado de Desenvolvimento Econômico de Roraima prestar
 **Art. 13.** Revogam-se as disposições em contrário.
 
 Palácio Senador Hélio Campos - RR, 16 de Janeiro de 2003.
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tela.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 ~VIEMO Mi 1101tAWA Cuidamio de euj
 
 ANEXO I Quadro de Cargos Comissionados da JUCERR
 

@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins. que .".1
+LEI Nº 9.506, DE 14 DE NOVEMBRO DE 2011.
 
-LEI foi publicada n() De,\_\_\_ , Nesta Oat •• .J.:2...LIL.i%'f{ G ~ jC;kt1 ~ d.~\CiQ,..".:Ç ~-{ . ~ e nc:. 8 xecutiva de Registro de A\;;" ü Leglslaçlo da Casa Civil do Governador
-
-ESTADO DA PARAiBA
-
-LEI N° 9.506 ,DE 14 DE NOVEMBRO DE 2011 AUTORIA: DEPTUADO GENlVAL MATIAS
+AUTORIA: DEPTUADO GENlVAL MATIAS
 
 Reconhece de Utilidade Pública a Ordem dos Pregoeiros do Brasil Seccional Paraíba - OPBSPB, localizada no Município de João Pessoa, neste Estado.
 

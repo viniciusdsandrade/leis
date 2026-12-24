@@ -109,8 +109,6 @@ V - a discriminação da legislação da receita e da despesa, referente aos or�
 
 An An gabinete do governador OOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico • Centro • Boa Vista - Roraima - Brasil - CEP 69.301-380 DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 O nttu\*tr é etá^cU
 
-•AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 § 2o Os quadros orçamentários a que se refere o inciso II deste artigo, incluindo os complementos referenciados no art. 22, m, da Lei n°4.320, de 17 de março de 1964, são os seguintes:
 
 I - evolução da receita do Tesouro Estadual, segundo as categorias econômicas e seu desdobramento em fontes;
@@ -189,8 +187,6 @@ AnAn gabinete do governador GOVERNO Palácio SenadorHélio Campos• Praçado Ce
 
 **Art. 18.** As descentralizações e transferências de recursos do Estado, consignadas na lei orçamentária anual, para os municípios, a qualquer título, inclusive auxílios financeiros e contribuições, serão realizados exclusivamente mediante convênio, acordo, ajuste ou outros instrumentos congêneres, ressalvadas aquelas decorrentes de recursos originários da repartição de receitas previstas em legislação An An GABINETE DOgovernador GOVERNO Palácio Senador Hélio Campos • Praça do Centro Civieo •Centro • Boa Vista • Roraima - Brasil •CEP 69.301 -380 DE RORAIMA Teb.: (095)623-1663/ 623-1979/ 623-1410-Fok (095)623-2410 O A3k\*v 6 açut
 
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 unidade beneficiada, no ato da assinatura do instrumento original, de que.
 
 I- atende ao disposto no art. 212 da Constituição Federal;
@@ -212,8 +208,6 @@ Art 20 As despesas com o pagamento de precatórios judiciários correrão à con
 § 3o Os recursos destinados ao pagamento de precatórios judiciários derivados de órgãos da administração indireta serão alocados nas unidades orçamentárias responsáveis pelo debito.
 
 jnfcTT GABINETE DO GOVERNADOR r-PPAo-ínnBO ftíWFBrJO Poládo Senador Hélio Campo, -Praça do Centro Chico -Centro -Boa Vista -Rorauna -Bras,l -CEP 69.301-380 DE RORAIMA Tels.: p95) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 G /uZüxo- ê tvfttt
-
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 § 2o As empresascuja programação consteintegralmente no orçamento fiscal ou no orçamento da seguridade social não integrarãoo orçamento de investimento das estatais.
 
@@ -240,8 +234,6 @@ III - houver prévia autorização legislativa.
 § 2o Os projetos de lei que tenham por objeto o disposto no parágrafo anterior serão acompanhados de demonstrativo da suficiência de dotação.
 
 **Art. 28.** As dotações orçamentárias consignadas na Lei Orçamentária Anual contemplarão efeitos sobre as despesas decorrentes de revisões, reajustes ou adequações de remuneração, alterações na política de pessoal dosórgãos e entidades dos Poderes doEstado, incluídas as alterações na estrutura de/ciarreiras An An gabinete do governador GOVERNO Palácio Senador Hélio Campos • Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 DE RORAIMA Teb.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
-
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 e contratações a qualquer título, realizadas em 2001 e previstas para 2002, obedecidos limites na Lei Complementar n ° 101, de 2000.
 

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1271 DE 11 DE JULHO DE 2018
 
 Dispõe sobre a obrigatoriedade da apresentação da Carteira de Vacinação no ato da matrícula escolar.
@@ -38,5 +36,3 @@ fi g SÁ
 J-SSEMBUIçi LEGrigTMRP. Palácio Senador Hélio Campos, 11 de julho de 201
 
 SUELY C • OS Governadora do Esta• • de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa ista-RR — Brasil E-mail.:gabinete @gabgov.rr.gov.b Fone/Fax: (95) 21217930 / 2121793

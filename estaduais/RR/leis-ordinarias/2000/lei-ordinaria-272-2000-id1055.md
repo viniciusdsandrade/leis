@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 272 DE 17 DE OUTUBRO DE 2000
 
 "Altera dispositivos da Lei n° 215, de 11 de setembro de 1998 e dá outras
@@ -42,5 +38,3 @@ llfia Art. 3o Revogam-se as disposições em contrário. 53Pq
 Palácio Antônio Martins, 17 de outubro de 2000.
 
 Deputada ROSA DE ALMEJDA RODl»GWES Vice-Presidente i
-
-Palácio Antônio Martins - Praça do Centro Civico, 202 - PABX (85) 623-1516 - Tetefax (95) 623-1420 CEP:69.301-380 Boa Vista - Roraima- Brasil

@@ -49,8 +49,6 @@ Governadora do Estado de/Roraima
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Civico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 E-mail:gahinete@gabgov.rr.gov.br Fone/Fax: (95) 21217930/ 21217932
 
 |  |  | R$ 1,00 CRÉDITO ESPECIAL | TOTAL | 335.159,60 335.159,60 335.159,60 | 212.033,60 44.064,00 76.769,60 |

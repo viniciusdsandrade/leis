@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
-
-"'Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 1.741, DE 25 DE NOVEMBRO DE 2022
 
 Dispõe sobre o tratamento fisioterapêutico de mulheres mastectomizadas no estado de Roraima.
@@ -38,5 +34,3 @@ Palácio Antônio Martins, 25 de novembro de 2022.
 Deputado Estadual SOMADO SAMPAIO
 
 Presidente da Assembieia Test lativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

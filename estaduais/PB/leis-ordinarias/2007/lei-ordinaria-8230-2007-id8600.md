@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8600"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8600/8600_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.230, de 24 de maio de 2007
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-( .:ico, para os devidos fins, que esti E foi publicada no DOE, nesta Data 55 1 051200F Suzuet Serência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° B.230 , DE 24 DE MAIO DE 2007
+LEI Nº 8.230, DE 24 DE MAIO DE 2007.
 
 Reconhece de Utilidade Pública Estadual a Associação a Caminho do Progresso de Caldas Brandão - ASCAP, localizada no municipio de Caldas Brandão, neste Estado, e da outras providências.
 

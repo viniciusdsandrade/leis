@@ -15,9 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-partitiço, para os devidos frs, det este. del foi publicado no DOE, nesta Dara
+LEI Nº 8.992, DE 11 DE DEZEMBRO DE 2009.
 
-| LEI N". 8.992 | DE 11 DE DEZEMBRO DE 2009 | seronca Executiva de Repesro de Ator e |
+| seronca Executiva de Repesro de Ator e |
 |---|---|---|
 |  | AUTORIA: DEPUTADO RODRIGO SOARES | Irpsacho da Casa Cinido Governader |
 

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
-
 LEI N.° 1165 DE 16 DE JANEIRO DE 2017.
 
 Dispõe sobre a guarda responsável, proteção, identificação e o controle populacional de cães e gatos.
@@ -33,15 +31,11 @@ A GOVERNADORA DO ESTADO DE RORAIMA, no uso de suas atribuições legais: Faço s
 
 **Parágrafo único.** Ressalvada a hipótese de doença infectocontagiosa incurável, que ofereça risco à saúde pública, o animal que se encontre na situação prevista no capta poderá ser disponibilizado para resgate por entidade de proteção dos animais, mediante assinatura de termo integral de responsabilidade.
 
-Palácio Senador hélio Campos Praça do Centro Cívico 5/a’ CEP: 69.301-380 -Boa Vista-RR—Brasil -
-
 E-mail.:gabinete gabgov.rr.gov.br Fone/Pax: (95)21217930/21217932
 
 AssembV’ tsLvo do Esta. Protocolo em U IpjI ), ..amhi LAs JSJis.
 
 Raimunda Macêdo Co sta Matricula: 11570
-
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
 
 **Art. 3°** No recolhimento de cães e gatos pelo poder público, serão observados procedimentos protetivos de manejo, transporte, guarda e de averiguação da existência do proprietário, responsável, ou de cuidador em sua comunidade.
 
@@ -73,8 +67,6 @@ MaCêdO Costa Riiim MatrIta ii
 
 ol
 
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
-
 e) a importância da guarda responsável de cães e gatos, levando em consideração as necessidades fisicas, biológicas e ambientais desses animais, bem como a manutenção da sáúde pública e do equilíbrio ambiental; II - disponibilizar processo de identificação de cães e gatos capaz de identificá-lõs e relacioná-los com seu responsável e armazenar dados relevantes sobre a sua saúde.
 
 **§ 1°** Compete ao Estado disponibilizar sistema de banco de dados padronizado e acessível que armazene as informações de que trata o inciso II do capul deste artigo.
@@ -87,13 +79,7 @@ e) a importância da guarda responsável de cães e gatos, levando em considera�
 
 **Parágrafo único.** Quando da realização da esterilização, compete ao profissional responsável pelo procedimento incluir tal informação no cadastro eletrônico do animal, conforme definido em regulamento.
 
-**Art. 8°** Fica o poder público autorizado a celebrar convênio e parcerias com municípios, entidades de proteção animal e outras organizações não governamentais, universidades,
-
-Palácio Senador Hélio Campos Praça do Centro Cívico 5/a0 CEP: 69.301-380 -Boa vista-RR - — Brasil E-mail.:gabinete ZI.gabgov.rr.gov.br Fone/Fax: (95) 21217930/21217932
-
-i eç ‘)d:: Rcau 16...’.Qi 17\_\_ jAs lÇs 1CL -= Raimunda Macêdo Costa Matricuja: 11570
-
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
+**Art. 8°** Fica o poder público autorizado a celebrar convênio e parcerias com municípios, entidades de proteção animal e outras organizações não governamentais, universidades, i eç ‘)d:: Rcau 16...’.Qi 17\_\_ jAs lÇs 1CL -= Raimunda Macêdo Costa Matricuja: 11570
 
 estabelecimentos veterinários, empresas públicas ou privadas e entidades de classe, para execução dos objetivos dessa Lei.
 
@@ -104,8 +90,6 @@ estabelecimentos veterinários, empresas públicas ou privadas e entidades de cl
 Palácio Senador Hélio Campos, 16 de janeiro de 2017.
 
 Governadora do Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Civico s/n° CFP; 69.301-380 -boa Vista-RR - — Brasil E-maiI.:gabinete øgabgov.rr.gov.br Pone/Fax: (95)21217930121217932
 
 Assernhlér egisialivo do rca1 Roraima
 

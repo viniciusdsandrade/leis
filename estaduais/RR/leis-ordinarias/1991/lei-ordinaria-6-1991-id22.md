@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RORAIMA
-
 LEI Nº 006 DE 30 DE JULHO DE 1991
 
 Autoriza o Poder Executivo a proceder compensação doICMS para o fim que especifica.

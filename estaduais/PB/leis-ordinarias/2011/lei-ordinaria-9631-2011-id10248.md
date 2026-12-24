@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, Nasta Data, 281/2 12011
-
-Gerência Executiva de Registro de Alos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.631 ,DE 27 DE DEZEMBRO DE 2011
+LEI Nº 9.631, DE 27 DE DEZEMBRO DE 2011.
 
 AUTORIA: DEPUTADO ANÍSIO MAIA
 

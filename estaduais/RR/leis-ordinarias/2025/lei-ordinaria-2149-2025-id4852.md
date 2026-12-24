@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.149, DE 13 DE MARÇO DE 2025.
 
 Dispõe sobre a obrigatoriedade da criação ou adaptação de uma sala reservada para atender crianças e adolescentes vítimas de violência em todos os Institutos Médico-legais - IMLs do estado de Roraima e dá outras providências.
@@ -51,10 +47,6 @@ Denarium, Governador do Estado de Roraima, em 13/03/2025, às #ssinatura eletron
 
 20:19, conforme Art. 5º, XIII, '"b", do Decreto N° 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código 2 verificador 16560450 e o código CRC BDO6F206.
-
-13101.0000481/2025.79 16671017v3
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA all Roraima Assembleia Legislativi
 
 CONSIDERANDO que o veto parcial aposto à Lei n. 2.149, de 13 de março de 2025, foi rejeitado na sessão ordinária de 23 de abril de 2025, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, § 8°, da Constituição Estadual de Roraima.
@@ -80,5 +72,3 @@ tazão: Eu sou o autor deste document
 764200 ota: 202505.16 09:35-33-0450 Deputado Estadual SOLDADO SAMPAIO
 
 Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

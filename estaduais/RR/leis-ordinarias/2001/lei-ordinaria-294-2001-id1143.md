@@ -54,5 +54,3 @@ Art. 3oEsta Lei entra em vigor na data de sua publicação.
 o Antônio Martins, 13 de julho de 2001.
 
 Dep. BER Presidi
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX: (95) 623-1516 - Telefax: (95) 623-0033 CEP: 69301-380 Boa Vista Roraima Brasil

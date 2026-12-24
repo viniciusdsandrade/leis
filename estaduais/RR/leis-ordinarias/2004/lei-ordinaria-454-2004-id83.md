@@ -51,8 +51,6 @@ IX - fiscalizar o trânsito de animais susceptíveis, leilões, feiras, exposiç
 
 X- interditar, apreender e mandar desinfectar veículos usaa)6s'no transporte de animais acometidos das doenças citadas no artigo Io;
 
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX: (95) 621-4000 • Telefax: (95) 623-0033 / 623-9409 CEP: 69301-380 - Boa Vista - Roraima • Brasil • ALE-RR na Internet: www.al.rr.gov.br
-
 .7
 
 XI - executar vacinação compulsória de animais cujo proprietário não tenha cumprido o que prescreve esta Lei; XTT - executar o sacrifício de animais, conforme o plano local de erradicação da febre aftosa, em consonância com a Legislação Federal; e
@@ -98,5 +96,3 @@ Palácio Antônio Martins - Praça doCentro Cívico, 202 - PABX: (95) 621-4000 -
 icio Antônio Martins, 13 de julho de 2004.
 
 Dep MEÇIAS pE JESUS Presidente
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 • PABX: (95) 621-4000 - Telefax: (95) 623-0033 / 623-9409 CEP: 69301-380 • Boa Vista - Roraima - Brasil - ALE-RR na Internet: www.al.rr.gov.br

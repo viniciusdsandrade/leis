@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifiéo, para os devidos fins, que esta
+LEI Nº 9.614, DE 27 DE DEZEMBRO DE 2011.
 
-LEI foi pUblicada no DOE, Nesta Dat;!-/~8' ..LJ..c:l/ C/')()1 I (." :5 cÁ Gerência Executiva de Registro da Atos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAíBA
-
-LEI N° 9.614 ,DE 27 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO CAIO ROBERTO
+AUTORIA: DEPUTADO CAIO ROBERTO
 
 Institui o Dia Estadual do Alerta sobre o uso correto da cadeira e do cinto de segurança para crianças.
 

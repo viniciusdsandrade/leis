@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 12/05/2022,21:59 SEIGRA -435700 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1679, DE 12 DE MAIO DE 2022.
 
 Institui o dia 6 de dezembro como o Dia de Mobilização Estadual dos Homens pelo Fim da Violência Contra as Mulheres.
@@ -42,7 +38,3 @@ sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Esta
 8 Roraima, em 12/05/2022, às 16:26, conforme Art. 5°, XIII, "'", do Decreto N° 27.971- assinatura eletrónica E/2019.
 
 5° A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 4778648 e o código B. CRC 230C3349.
-
-13101.0001586/2022.01 4936200v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=5522462&infra\_sistema=100000100..

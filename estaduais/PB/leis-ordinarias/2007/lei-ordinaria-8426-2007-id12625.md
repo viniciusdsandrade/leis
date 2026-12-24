@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que ésia
-
-128 11007
-
-Gerência Executiva de Registro de Atos e
-
-ESTADO DA PARAÍBA Legislação da Casa Civil do Governado
-
-LEI N° 8.426 , DE 07 DE DEZEMBRO DE 2007
+LEI Nº 8.426, DE 07 DE DEZEMBRO DE 2007.
 
 Concede Título de Cidadão Paraibano ao Doutor Aloysio Campos da Paz Júnior e dá outras providências.
 

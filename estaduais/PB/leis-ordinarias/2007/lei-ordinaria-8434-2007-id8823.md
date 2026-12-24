@@ -15,17 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, 4'-''-' J.:>tq
-
--
-
-LEI oi publicada no DOE, nesta Dat~
-
-·\* · '"rência Executiva de R~gistro de At'"'"'~ ... r:;;~- .. . ,r.•· ·''
-
-ESTADO DA PARAÍBA
-
-LEI No 8.434 , DE 17 DE DEZEMBRO DE 2007
+LEI Nº 8.434, DE 17 DE DEZEMBRO DE 2007.
 
 Reconhece de Utilidade Pública Estadual a Instituição Comunitária Frei Galvão, localizada no Município de João Pessoa, neste Estado, e dá outras providências.
 

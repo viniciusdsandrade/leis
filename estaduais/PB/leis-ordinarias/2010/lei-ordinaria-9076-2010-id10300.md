@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos tins, Que esta
+LEI Nº 9.076, DE 13 DE ABRIL DE 2010.
 
-LEI foi publicada no DOE,
-
-N."r/is7-;lf L~-:~~\_. Gerência Executiva do RngistíO I1e Aios e Legislaç.lo da Casa Civil do Governador
-
-LEI N", 9,076 DE 13 DE ABRIL DE 2010 AUTORIA: DEPUTADO GUILHERME ALMEIDA
+AUTORIA: DEPUTADO GUILHERME ALMEIDA
 
 Reconhece de Utilidade Pública a Organização Não Governamental SEMEAR localizada no Município de Campina Grande, neste Estado,
 

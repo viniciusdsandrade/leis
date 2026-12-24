@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 602 DE 28 DE junho DE 2007.
 
 "Dispõe sobre a aplicação do Estatuto Nacional da Microempresa de Pequeno Porte de que trata a Lei Complementar n° 123, de 14 de dezembro de 2006".
@@ -38,5 +36,3 @@ Art 5o Esta Lei entra em vigor na data de sua publicação, produzindo efeitos a
 Palácio Senador Hélio Campos/RR^ 28 de junho de 2007
 
 OTTOMAR DE SOUSA/PINTO Governador do Estado ido dá Roraima de Roí
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945

@@ -455,8 +455,6 @@ TOTAL 1J0OO.OO0 TOTAL -1.000.000
 
 META: Suptementaçao de recursosvisandoatendera necessidadede execução(despesasde exercidos anteriores). Obs. A Secretária de Estado do Planejamento e Desenvolvimentoinfoimari ao Presidentedo Tribunal de Contas do Estado de Roraima a vlnculaçio dos r\*ecursos desta Emenda Parlamentar, priorizando sua execução no exercício de 2010.
 
-" Amazônia Patrimônio dos Brasileiros "
-
 LEI N° 760 DE 15 DE JANEIRO DE 2010. -ESTIMA A RECEITA E FIXA A DESPESA DOESTADO DE RQRABKA PARAO EXERCÍCIO FINANCEIRO DE 2010." AUTORIA: Comissão de Orçamento, FIscaBzaçao Financeira, Tributação e Controle
 
 EmendaN° 002 TPO DE EMENDA: SUPRESSIVA ( ) SUBSTITUTIVA ( ) MODIFICATrVA ( X) ADITIVA { ) AGLUTiNATIVA { )
@@ -481,8 +479,6 @@ Obs.: A Secretaria de Estadodo Planejamento e Desenvolvimento informará ao Proc
 
 Emenda Parlamentar, priorizando sua execução no exercido de 2010.
 
-. GOVERNO DO ESTADO DE RORAIMA " Amazônia Patrimônio dos Brasileiros "
-
 LEI N° 760 DE 15 DE JANEIRO DE 2010. "ESTIMA A RECEITA E FIXA A DESPESA DO ESTADO DE RORAIMA PARA O EXERCÍCIO FINANCEIRO OE 2010." AUTORIA:Comissão de Orçamento, Fiscalização Financeira, Tributação e Contido
 
 Emenda N° 00 3
@@ -506,8 +502,6 @@ TOTAL 5.000.000 TOTAL SOCO j0 CO
 META: Suplementar recursos naação: Apreciação e Julgamento de Feitos visando atendera necessidades de execução (construção de prédios para o Triburtal).
 
 Obsj a Secretaria de Estado doPlanejamento e Desenvolvimento Informará aoPresidente doTribunal deJustiça do Estado de Roraima avinculação dos recursos desta Emenda Parlamentar, priorizando sua execução no exerciclo de 20Í0.
-
-GOVERNO DO ESTADO DE RORAIMA " "Amazônia Patrimônio dos Brasileiros"
 
 LEI N° 760 DE 15 DE JANEIRO DE 2010. "ESTIMA A RECEITA EFIXA A DESPESA DO ESTADO DE RORAIMA PARA O EXERCÍCIO FINANCEIRO DE 2010." AUTORIA: Comissãode Orçamento, FIscaBzaçao Financeira, Tributação e Controle
 
@@ -535,8 +529,6 @@ TOTAL 8.000.000 TOTAL 8.000.000
 
 META: Suplementar recursos na ação: Apreciação e Julgamento de Feitos visando atenderá necessidades de execução (destinados àrubrica 3.1.90.11 ). Obs\_- ASecretaria de Estado do Planejamento eDesenvolvimento informará ao Presidente do Tribunal de Justiça do Estado de Roraima avincu laçôo dos desta Emenda Parlamentar, priorizando sua execução no exercício de 2010.
 
-"Amazônia Patrimônio dos Brasileiros" .
-
 LEI N° 760 DE 15 DE JANEIRO DE 2010. "ESTIMA A RECEITA E FOCA A DESPESA DOESTADO DERORAÍMA PARAO EXERCÍCIO FINANCEIRO DE 20Í0." ' AUTORIA: Comissãode Orçamento, Fiscalização Financeira, Tributação e Controle
 
 EmendaN°0O5 TIPO DE EMENDA: SUPRESSIVA ( ) SU8STITUTIVA( ) MODIFICATtVA ( X) ADITIVA ( ) AGLUTINATIVA ( )
@@ -548,8 +540,6 @@ NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE VALOR 4.6.90J71 0101 9
 TOTAL 9.0 00.000 TOTAL 9.0 00.000
 
 META: Suplementar recursos na ação: Apreciação eJulgamento de Feitos visando atenderá necessidades de execução (construção de prédios para oTribunal) Obsj ASecretaria de Estado do Planejamento eDesenvolvimento Informará ao Presidente do Tribunal de Justiça do Estado de Roraima avinculação dos recursos desta Emenda Parlamentar, priorizando sua execução no exercício de 2010. vinculação dos recursos
-
-- Amazônia Patrimônio dos Brasileiros "
 
 « LEI N° 760 DE 15 DE JANEIRO DE 201Q. "ESTIMA ARECEITA EFIXA ADESPESA DO ESTADO DE RORAIMA PARAO EXERCE» FINANCEIRO DE 2010." AUTORIA: Comissão deOrçamento, Fiscalização Financeira, Tributaçãoe Controle o
 
@@ -568,8 +558,6 @@ TOTAL 2.500.000 . .TOTAL 2.500.000
 META: Suplementar recursos à ação Manutenção de Estradas Vicinaisvisando melhorar a infra-estruturaviária.
 
 Obs.: ASecretaria deEstado do Planejamento e Desenvolvimento infonnará ao Secretário de Estado daInfra-Estrutura a vinculação dos recursos desta Emenda Parlamentar, priorizando sua execução no exercício de 2010.
-
-" Amazônia Patrimônio dos Brasileiros "
 
 LEI N° 760 DE 15 DE JANEIRO DE 2010. "ESTIMA A RECEITA E FOCA A DESPESADOESTADO DE RORAIMA PARAO EXERCÍCIO FINANCEIRO DE 2010." AUTORIA: Comissão de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -593,8 +581,6 @@ META: Suplementar recursos â ação Manutençãode Estradas Vicinaisvisando mel
 
 Obs.: ASecretaria deEstado do Planejamento e Desenvolvimemo Informará ao Secretário de Estado da Infra-Estrutura a vinculação dos recursos desta Emenda Parlamentar, prrorizando.sua execução no exercício de2010. «
 
-"Amazônia Patrimônio dos Brasileiros"
-
 LEI Nc 760 DE 15 DE JANEIRO DE 2010. "ESTIMA A RECEITA EFOCA A DESPESA OOESTADO DE RORAIMA PARA O EXERCÍCIO FINANCEIRO DE 2010." AUÍORIA: Comissão de Orçamento,FiscaBzaçIo Financeira, Tributação e Controle
 
 Emenda 0\*0 08 TIPO OE EMENDA: SUPRESSIVA ( ) SUBSTITUTIVA <) MODIFICATIVA {X) AOITIVA ( ) AGLUTINATIVA ( ) CANCELAMENTO SUPLEMENTAÇÁO ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CO0K3O ÔRÕÃÕI ~- • O ROAO: Secretaria'de Estado da Infra-Estrutura 21000 Secretariado Estado daInfra-Estrutura - 2100- O UNIDADE ORÇAMENTARIA: UNCDADE ORÇAMENTARIA: 21001 Secretaria de Estado da Infra-Estrutura 2100M fUNClQNAL /PROORAMÁTICA: 26782.0075 FUNCIONAL / PROGRAMATICA: \ 26.7I2.O075 dTULO ÍAçAo): • • TITULO |AÇ AO $ Manutenção de Rodovias Estaduais 222B ' 'Manutenção do Estradas Vicinais 222©
@@ -613,8 +599,6 @@ META: Suplementar recursos à ação Manutenção de Estradas Vicinais visandome
 
 boavista, 15 de janeiro de 2010 Diário Oficial PAG09
 
-" Amazônia Patrimônio dos Brasileiros"
-
 . LEI N° 760 DE 15 DE JANEIRO DE 201Ó. "ESTIMA A RECEITA E FIXA A DESPESA DO ESTADO DE RORAIMA PARAO EXERCÍCIO FINANCEIRO DE 2010." .
 
 AUTORIA: Mecias de Jesus, Célio Wanderiey, Chicão da Silveira, Sargento Dampsiei, Erci de Moraes, Rávio Chaves, Aurelina Medeiros, Chico Guerra, Flamarion Portela, lonllson Sampaio, Ivo Som, Jálser Renler, Zé Reinaldo, Leonidlo Laia, Marcelo Cabral, Socorro Simões, Lúcia Peixoto, Martiia Pinto, Raul Lima, Remídio Mpnai. Rodolfo Braga,Ronaldo Trajano, Naldoda Loteria,Tião Portella.
@@ -630,8 +614,6 @@ NATUREZA DA DESPESA FONTE VALOR NATUREZA DA DESPESA FONTE r VALOR 32.3021 0101 5
 TOTAL 14.900.000 TOTAL 14.000000
 
 META: suplementar recurso s naação Implamentação das Atividades Legislativas visando atendera necessidade de execução naCapitai e Municípios do Interior. Obs.: A Secretaria de Estado doPlanejamento e Desenvolvimento Informará aoPresidente da Assembléia Legislativa do Estado ae Roraima a vinculação dos recursos desta Emenda Parlamentar', priorizando sua execução no exercício de 2010.
-
-" Amazônia Patrimônio dos Brasileiros "
 
 LEI N° 760 DE 15 DE JANEIRO DE 2010. "ESTIMA A RECEITA EFIXA A DESPESA DOESTADO DE RORAIMA PARAO EXERCÍCIO FINANCEIRO DE 2010." AUTORIA-Dep. Aureüna Medeiros Emenda N« 010
 
@@ -657,8 +639,6 @@ META: Reforma de prédios públicos estaduais no município de Bonfim Obu ASecre
 
 PAG 10 Diário Oficial boavista, 15 de janeiro de 2010
 
-" Amazônia Patrimônio dos Brasileiros "
-
 LEI N° 760 DE 15 DE JANEIRO DE 2\*010. "ESTIMA ARECEITA EFIXA ADESPESA DO ESTADO DE RORAIMA PARAO EXERCÍCIO FINANCEIRO DE 2010." AUTORIA: Dep. Aurelina Medeiros
 
 Emenda N° 011
@@ -678,8 +658,6 @@ TOTAL. i~ ———\_\_—\_\_—\_\_\_ TOTAL -..\_ 600.000
 META: Recuperação oimpiantaçSc deestradas vicinais nosmunicípios dêMucajai, Bonfim eCanta.
 
 °tS" P^m^í Úü^!!Mi0fa P,aneJamento aD««nvoMmento informará ao Secretário de Estado da Infra-Estrutura avbictüação dos recursos desta En.er.da Parlamentar, priorizando sua exacução nc exercício de 2010.
-
-" Amazônia Patrimônio dos Brasileiros "
 
 LEI N° 760 DE 15 DE JANEIRO DE 2010. "ESTIMA ARECEITA EFIXA ADESPESA DO ESTADO DE RORAIMA PARAO EXERCÍCIO RNANCEIRO DE 2010 » AUTORIA: Dep. CóBo Wanderiey
 
@@ -787,8 +765,6 @@ TOTAL - TOTAL 600.000
 
 META: Recuperação dá Escola deEnsino Fundamental Sadoc Pereira nomuniciplo de Alto Alegre. Obs- ASecreUrfa de Estado do Planejamento eDesenvolvimento Infonnará ao Secretário de Estado da Educação, Cultura eDespoto àvinculação dos i destaEmenda Parlamentar, priorizando suaexecução noexercício de 2010.
 
-" Amazônia Patrimônio dos Brasileiros "
-
 LEI N° 760 DE 15 DE JANEIRO DE 2010. "ESTIMA A RECEITA E FIXA A DESPESA DO ESTADO DE RORAIMA PARA O EXERCÍCIO RNANCEIRO DE 2010." AUTORIA Dep. Chico Guerra
 
 Emenda Na 016 TIPO DE EMENDA: SUPRESSIVA ( ) SUBSTITUTIVA( } MODIFICATIVA ( X) ADITIVA { ) AGLUTINATIVA { ) CANCELAMENTO SUPLEMENTAÇÁO ESPECIFICAÇÃO CÓDIGO • . ESPECIFICAÇÃO CÓDIGO ÓRGÃO: ÓRGÃO: Secretaria de Estado do Trabalho e Bem Estar Social 230O0 • UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTARIA: Fundo Estadual de Assistência Social 230O2 \* FUNCIONAL (PROGRAMATICA FUNCIONAL/PROGRAMATICA: 08.2444)05\*
@@ -823,8 +799,6 @@ TOTAL •
 
 PAG 14 Diário Oficial boavista, 15 de janeiro ve 201 o
 
-" Amazônia Patrimônio dos Brasileiros "
-
 LEI N° 760 DE 15 DE JANEIRO DE 2010
 
 TPO.DE EMENDA SUPRESSIVA ( , SUBSTITUTIVAí. ) MODIFICATIVA (X, ADITIVA ( ) AGLUTINATIVA ( ) Emenda N^018
@@ -834,8 +808,6 @@ CANCELAMENTO SUPLEMENTAÇÁO ESPEanCÀÇÂO CÓDIGO ÓRGÃO: ESPECÍFICAÇÃO C�
 NATUREZA DADESPESA FONTE VALOR NATUREZA OA DESPESA FONTE VALOR 33.90J0 3.3.50.30 0101 0101 120.000 120.000,00
 
 TOTAL 120.003 TOTAL 120000 META: Fortalecimento das aüvriaades da SODIUR. destinados âaquisiçãode ,passagens tenrestres e alimentação.
-
-. "Amazônia Patrimônio dos Brasileiros "
 
 LEI N°760 DE 15 DE JANEIRO DE 2010
 
@@ -887,8 +859,6 @@ META: Extensão da rede elétrica ecolocação de transformadores no novo bairro
 
 !!JllJiU!«^lVJ;U)t^.TIUUJtL,.!>f^l.».lJtlj.l>IU.i--^U)ULIIJ^rl UijUULU DiáritCOfidlálI wjíau^—w—-^.<^»^u••lfc.^Ji..^.^.^,;i.^„^^«^^^^i.|.^^ bo#^i>^p#m^^ ^S»UJ!..(J|.l..!l!i!l~.''
 
-" Amazônia Patrimônio dos Brasileiros "
-
 LEI N • 760PE15 DE JANEIRO DE 2010. "ESTIMA ARECEITA EFIXA ADESPESA DÒ ESTADO DE RORÁ'ÍMÀCP&AO%l&:fè 20\*10;» AUTORIA Dep. Ercide Moraes " •.••". -.•'•'••i;";>,'ni:'! ..x» >í: J" if .'..•.:•..-.• . v i i !,•! -.«i>'.-'; ><•) .Em9ric|avN?92i, TIPÒDÈ éMENDÂi: SUPRESSIVA ( ) SUBSTITUTIVA ( ) MODiFICATIVA (X]| AOITiyAJ ) AGLUTINADA { )^
 
 CANCELAMENTO SyRLE:WEÍtT;AjÇAO
@@ -931,8 +901,6 @@ Obs.: . ASecretaria deEstado do Planejamento eDesenvolvimento informará ao Secr
 
 boavista, 15 de janeiro de 2010 Diário Oficial PAG 17
 
-" Amazônia Patrimônio dos Brasileiros "
-
 LEI N° 760 DE 15 DE JANEIRO DE 2010. "ESTIMA A RECEITA E FIXAA DESPESA DO ESTADO DE RORAIMA PARA O EXERCÍCIO FINANCEIRO DE 2010." AUTORIA: Dep. Erci de Moraes
 
 Emenda N°023 TIPO DÉ EMENDA SUPRESSIVA () SUBSTITUTIVA! ) MODIFICATIVA (X) ADITIVA () AGLUTINATIVA ( )
@@ -974,8 +942,6 @@ I
 "«SSGnraBBESRS LL-.JIIIUHI.^.-I!»-.^-
 
 PÁG18 Diário Oficial boavista, 15 de janeiro de 2010
-
-" Amazônia Patrimônio dos Brasileiros "
 
 LEI N° 760 DE 15 DE JANEIRO DE 2010. "ESTIMA A RECEITA EFIXA A DESPESA DO ESTADO DE RORAIMA PARA O EXERCÍCIO RNANCEIRO DE 20Í0." AUTORIA: Dep. Erci de"Moraes
 
@@ -1119,8 +1085,6 @@ NATUREZA OA DESPESA FONTE . VALOR NATUREZA DA DESPESA FONTE VALOR 3.3.S0.37 • 
 
 Obs.: A Secretária de.Estado do Planejamento e Desenvolvimento infonnará aoSecretário deEstado daEducação, Cultura e Desportes avinculação dos recursos desta Emenda Parlamentar, priorizando sua execução no exercido de 2010.
 
-"Amazônia Patrimônio dos Brasileiros "
-
 LEI N° 760 DE 15 DE JANEIRO DE 2010 "ESTIMA A RECEITA EFKA ADESPESA DO ESTADO DE RORAIMA PARAO EXERCÍCIO FINANCEIRO DE 2010." AUTORIA Dep. Ivo Som
 
 Emenda N° 032 TFO DE EMENDA SUPRESSIVA ( ) SUBSTITUTIVA( ) MODIFICATiVA (X) ADITIVA ( ) AGLUTINATIVA { ) CANCELAMENTO SUPLEMENTAÇÁO ESPEaFICAÇAO T CÓDIGO ESPECFICAÇÂO CONGO ÓRGÃO: ÓRGÃO: • • - ' • " V'' .. "" Secretaria de Estado daEducação, Cultura • Desportos 17000 Secretaria de Estado da Educação, Cultura e Desportos '17Í0Í\* UNIDADE ORÇAMENTARIA: . ' !"^—"" UNrDADEORÇAMENTÁRIA . . ". \" ^Çtv-v Secretaria deEstado daEducação,"Cultura e Desportos 17001 Secretariade Estado da Educação,Cultura e Desportos #\*«»\* FWOONALVPROGRAMATICA . 13.392.0031 FUNqONAL/PROGRAMATICA: . ^í^âS9W« TiufLO.^ÇAO): • ~" r~" TmíLOíAÇAÒV"^ \*. • • " ~ Fottaleclmentoda Atividades Culturais Fortalecimento da"Atividades ÇujtorálsV 2110 tf^ffifrS NATUREZA DA DESPESA \_,. • -FONTE .. VALOR . NATUREZADADESPEJA : , VFJçáff^:: \_ \_ 3.3.90.37 0101 75.000 3.3.90.39. oidi • -jrsjooo '.— • • •l ,' • . — — .
@@ -1130,8 +1094,6 @@ Emenda N° 032 TFO DE EMENDA SUPRESSIVA ( ) SUBSTITUTIVA( ) MODIFICATiVA (X) ADI
 ^1'. fjfliJ\*,TI llnWhl HJTT
 
 PÁG22 Diário Oficial boavista, 15 de janeiro de 2010
-
-" Amazônia Patrimônio dos Brasileiros "
 
 LEI N° 760 DÉ 15 DE JANEIRO DE 2010 "ESTIMA ARECEÍTA EFOCA AOESPESA DO ESTADO DE RORAIMA PARA O EXERCÍCIO FINANCEIRO DE 2010." AUTORIA:'Dep. Ivo Som
 
@@ -1168,8 +1130,6 @@ METAf . Construção de alojamentos e banheiros feminino e masculino naUnidade d
 Obsti .' . ASacretaria de Estado doPlanejamento e Desenvolvimento Infonnará aoSecretario de Estado daSegurança Pública avinculação dos recursos Ctst^ Emenda Partarãeirtar, prtortzandosuaexecuçãÓTK>exerçk:lode2Ò10^ \*
 
 BOAVISTA, 15 DE JANEIRO DE 2010 DÍáfÍÔ Oficial PÂG;23:
-
-"Amazônia Patrimônio dos Brasileiros "
 
 LEI N° 760 DE 15 DE JANEIRO DE 2010 "ESTIMA A RECEITA E FOCA A DESPESA DO ESTADO DE RORAÍMA PARAO EXERCÍCIO RNANCEIRO DE.2010." AUTORIA: Dep. IvoSom Eme nda N° 035 TIPO DE EMENDA SUPRESSIVA { ) SUBSTITUTIVA ( ) MODIFICATiVA ( X) ADITIVA{ ) AGLUTINATIVA ( )
 
@@ -1212,8 +1172,6 @@ META: Recuperação o Implantação de vicinais nos municípios de São JoSo dá
 Obs.: a Secretaria de Estado dóPlanejamento è Desenvolvimento Informará aoSecretário dS Estado daInfra-Estrutura a vinculação dos recursos dôstíEme\*>di Parlamentar, priorizando\*sua execução no exercido de 2010.
 
 PAG 24 Diário Oficial boavista, 15 de janeiro de20 10
-
-"Amazônia Patrimônio dos Brasileiros "
 
 LEI N° 760 DE 15 DE JANEIRO DE 2010 "ESTIMA A RECEITA E FKA A DESPESA DO ESTADO DE RORAIMA PARAO EXERCÍCIO RNANCEIRO DE 2010." AUTORIA: Dep. Lúcia Peixoto
 
@@ -1309,8 +1267,6 @@ META: Construção dequadras poBespoitJvas emescolas dascomunidades deBarata r»
 
 Diário Oficial boavista, is de janeiro dè zojo
 
-"Amazônia Patrimônio dos Brasileiros "
-
 LEI N° 760 PE 1Ç DE JANEIRQ DE 201.0 "ESTIMA A RECEITA EFIXA ADESPESA DO ESTADO DE RORAIMA PARAO EXERCfciO FINANCEIRO DÊ 2010." " AUTORIA Dep. Marcelo Cabral • EmertdaN<>04t TIRO pE EMENDA: SUPRESSIVA <) SUBSTITUTIVA!. ) MODIFICATIVA (X) ADITIVA ( ) AGLUTINATIVA 1 )
 
 CANCELAMENTO SUPLEMENTAÇÁO ESPECIFICAÇÃO 'CÓDIGO ESPECIFICAÇÃO CÓDIGO 0ROA0: V ORSAO: -- -••- •••••';;•• '•";•'•-• \ . Secretaria de Estado d»Educação; Çyrtoraepejpprtos 170OO '.^W\_\_.Ui ..,..,!.. \)N.rDAr\* ORÇAMENTÁRIA; UNIpêpE ORÇAMENTARIA -^ v- ....... . i •'-...|~'j\|..'.?i'r''í"i':' FUNDEB .. '-70O6 HMÇtONAL /PROGRAMATICA: FUNCIONAL/ pgQQRAMATIgA ' . ' 12561JO080 WWWifAP\* ..." '."V. V '." Reforma do Unidades Educacionais, dp Ensino Fundamental . . 2364 ..'.! •...•• ,-'J.
@@ -1347,8 +1303,6 @@ TOTAL . 100.000
 
 BOAVISTA, 15 DE JANEIRO DE 2010 Diário Oficial PAG.27
 
-"Amazônia Patrimônio dos Brasileiros "
-
 LEI N° 760 DE 15 DE JANEIRO DE 2010 "ESTIMA A RECEITA E FIXA A DESPESA DO ESTADO DE RORAIMA PARAO EXERCÍCIO FINANCEIRO DE 2010." AUTORIA: Dep. Marcelo Cabral
 
 Emenda N° 043 TIPO DE EMENDA SUPRESSIVA ( ) SUBSTITUTIVA{ ) MODIFICATIVA ( X) ADITIVA ( ) AGLUTINATIVA { )
@@ -1366,8 +1320,6 @@ TOTAL TOTAL j . 200.000
 META- Recuperação d3 vtcinai do Projeto Ametista no município de Amejsri..
 
 Obs- ASecretaria deEstado do Planejamento eOcsenvotvimento informará ao Secretário de Estado «ainfra-Estrjiurc avinculação dos recursós-desta Emenda -Parlamentar, priorizando sua execução no exercício de 20ip.
-
-"Amazônia Patrimônio dos Brasileiros "
 
 LEI N° 760 DE 15 DE JANEIRO DE 2010
 
@@ -1390,8 +1342,6 @@ l>\*'!f<Z/.
 WL'J.IUU'1-WJIH UIWLilumimurL.ujm ..i.i..^.
 
 PÁG2o\ Diário Oficial boavista, 15 de janeiro de 2010
-
-"Amazônia Patrimônio dos Brasileiros "
 
 LEI N° 760 DÉ 15 DE JANEIRO DE 2010 "ESTIMA A RECEITA E FOCA A DESPESA DOESTADO DE RORAIMA PARAO EXERCÍCIO RNANCEIRO DE 2010." AUTORIA: Dep. Marcelo Cabral
 
@@ -1467,8 +1417,6 @@ boavista, 15 de janeiro de 2010 Diário Oficial PAG 73 p0OO2. 1030200783207 Ampl
 
 BOAVISTA, 15DE JANEIRO DE 2010 Diário Oficial PAG29
 
-" Amazônia Patrimônio dos Brasileiros "
-
 LEI N° 760 DE 15 DE JANEIRO DE 2010 "ESTIMA A RECEITAE FKA A.OESPESA DOESTADODE RORAIMA PARAO EXERClCrO FINANCEIRO DE2010." AUTORIA: Dep. Naldo da Loteria
 
 EmendaN°047
@@ -1509,8 +1457,6 @@ META: Reforma doescolas estaduais no município deSfloLuis. \* Obs-- aSecretaria
 
 PiÍG30 Diário Oficial boavisita, 15 de janeiro de 2010
 
-" Amazônia Patrimônio dos Brasileiros "
-
 LEI N° 760 DE 15 DE JANEIRO DÊ 2010 "ESTIMA A RECEITA EFKAA DESPESA DO ESTADO DE RORAIMA PARA O EXERClCIO FINANCEIRO DE 2010." AUTORIA: Dep. Raul Lima
 
 Emenda N° 049 TIPO DE EMENDA: SUPRESSIVA ( ) SU8ST1TUTIVA( ) MODIFICATiVA {X) ADITIVA ( ) AGLUTINATIVA ( }
@@ -1520,8 +1466,6 @@ CANCELAMENTO SUPLEMENTAÇÁO ESPEÇIFJCAÇAO CÓDIGO ESPECIFICAÇÃO . I CÓDIGO
 NATUREZA OA DESPESA FONTE VALOR j NATUREZA DA DESPESA FONTE : VALOR ~ j 3.3.90.38 0134 500.000 —•-—— •—1 J J ; j j : : . ' . . ~""T -' 1 I ...... TOTAL 1 TOTAL j SCO.C0O META: Reforma de escolasestaduais no município de Ceroeòe.
 
 °bS" ' ^Í!2Í^,\*^t?\*tMÒ \* P'\*'"\*1"»8"\*6 aDesenvolvimento Informará ao Secretário do Estado da Educação. Cultura eDesportos avinculação dos desta" EmendaParlamentar, priorizando sua execução no exercício de 2010. ' ' .
-
-" Amazônia Patrimônio dos Brasileiros "
 
 LEI N° 760 DE 15 DE JANEIRO DE 2010 "ESTIMA ARECEITA ÈFKA A DESPESA DO ESTADO DE RORAIMA PARAO EXERCÍCIO FINANCEIRO DE 2010 " AUTORIA: Dep, Remídio«Onaí ".'... Em«ndaN°050 TIPO DE EMENDA: SUPRESSIVA ( ) SUBSTITUTIVA ( ) MODIFICATiVA (X) ADITIVA ( ) AGLUTINATIVA ( ) CANCELAMENTO SUPLEMENTAÇÁO ESPECIFICAÇÃO CÓDIGO ESPECFICAÇÂO •CÓOGO ÓRGÃO: ÓRGÃO: ! : ' Secretariada Estado da Infra-estrutura 21 «00 UNIDADE ORÇAMENTARIA: UNIOADEORÇAMENTARIA: Secretaria do Estado da Infra-estrutura 21\*01 FUNaONAL/PROGRAMATICA: . ; 25.7524048 ' TITULO (ACAÕ7~~ "T : '~~~. [ ~~ •Elaporaçso,Execução e Gestão de Projetos de bifra- Estruttira em Energia Elétrica 34»S0 '•>• /•!!.? '."J!,:
 
@@ -1637,8 +1581,6 @@ META: Recuperação e Implantação, devicinais. Obs.: A Secretariado Estado do 
 
 boavista, 15 de janeiro de 2010 Diário Oficial PAG.33
 
-" Amazônia Patrimônio dos Brasileiros "
-
 LEINC DE 15 DE JANEIRO DE 2010
 
 "ESTIMA A RECEITA E FIXAA DESPESA 00 ESTADO DE RORAIMA PARAO EXERCÍCIO RNANCEIRO DÉ 2010." AUTORIA Dep. Ronaldo Trajano
@@ -1687,8 +1629,6 @@ META: Construção da Unidade do Corpo de Bombeiros Militar no municípiode Rora
 
 PAG 34 Diário Oficial boavista. 15de janeiro pe 2010
 
-. GOVERNO DO ESTADO DE RORAIMA " Amazônia Patrimônio dos Brasileiros "
-
 LEI N° 760 DÊ 15 DEJANEIRO DE 2Ò10. "ESTIMA A.RECEITA EFKAA DESPESA DO ESTADO DE RORAIMA PARAO EXERCÍCIO FINANCEIRO DE 2010." AUTORIA: Dep. Sargento Damoslel
 
 Emenda N" 057
@@ -1723,8 +1663,6 @@ TOTAL - I TOTAL 1OC.00C
 
 META: -Construçãoda Unidade do Corpo ds Bombeiros Militar no município de Rorainópoís. Obs.: ASecretaria deEstado tào Planejamento eDosen.-oMrr.onto lnfo.mará ao Secretário oe Estado da Seguranç aPublica avlncutação dos recursos desta Emenda Parlamentar, priorizando sua oxecuçáo noexercidode 2010.
 
-. GOVERNO DO ESTADO DE RORAIMA \*•Amazônia Patrimônio dos Brasileiros "
-
 LEI N° 780 DE 15 DE JANEIRO DE 2010.
 
 "ESTIMA À RECEITA E FKA A DESPESA DOESTADO DE RORAIMA PARAOEXERCrClO FINANCEIRO DE 2010." AUTÓfUA: Dep. Sargento Damoslel
@@ -1755,8 +1693,6 @@ Obs.: ' ASecretaria deEstado do Planejamento eDesenvolvimento informará ao Secr
 
 \*Wj»J
 
-" Amazônia Patrimônio dos Brasileiros "
-
 LEI N° 760 DE 15 DE JANEIRO DE 2010. autor^I™^ .-DE EMENDA: SUPRESSIVA(, SUBSTITUTIVA, , MOD^.A,X, Wf ,\_„\_, , Emenda N°05S CANCELAMENTO ESPECIFICAÇÃO suf^éwentàVáò
 
 ^Secretaria ± Estado da Educacio. C.„h~. r^-r-rfn 17001 •»UNIDADE ZT\*ORÇAMENTÂRW: \* Estad0 da Educacaft • Cult""—'"T-- -• ' 17000 . FUNCIONAL /PROGRAMATICA: ' • Secretaria de Estado da Educação. c«^-Zr ^ : rnuLo (açao): ' 27312.0030 FUNCIONAL/PROGRAMATICA: .Manutentfoeimolementacaode UnHades <te8PoriJvaá 1TULO(AÇAO); 27,8Í?^03P';. 2277 ^°M Eventos rWortfros odéi^ 2275
@@ -1774,8 +1710,6 @@ Amazônia Patrimônio dosBrasileiros -
 META: Supiementaçâo de •3=S3SSSS«J£?\*-\*--- p-p--.; •\*--\*-\*. ^•«^-^•««ftT^^j^Vdi^- «MMRdòa •" ^ ^ ^ ^ ^
 
 PÁG36 Diário Oficial boavista, 15 de janeiro de 2010
-
-GOVERNO DO ESTADO DERORAIMA " Amazônia Patrimônio dos Brasileiros "
 
 LEI N° 760 DE 15 DE JANEIRO DE.2010. "ESTIMA ARECEITA EFIXA ADESPESA DO ESTADO DE RORAIMA PARAO EXERCÍCIO RNANCEIRO DE 2010." AUTORIA: Dep.Tlão Portela Emenda N"061
 
@@ -1814,8 +1748,6 @@ META: Recuperação de vtelnala no\* m.unlclplos de Iracema eCaraearaL. Obs, ASe
 u~\*\*\*-i^aBaimumji uiu «. u
 
 boavista, 15 de janeiro de 2010 Diário Oficial PAG 37
-
-" Amazônia Patrimônio dos Brasileiros "
 
 LEI N° 760DE 15 DE JANEIRO DE 2010.
 
@@ -1863,8 +1795,6 @@ META: Promover infra-estrutura urbana (calçadas, meio-fio, bueiros, etc), nomun
 
 boavista, 15 de janeiro de 2010 Diário Oficial PAG 37
 
-. " Amazônia Patrimônio dos Brasileiros "
-
 LEI N° 760DE 15 DE JANEIRO DE 2010.
 
 "ESTIMA A RECEITA E FIXA A DESPESADO ESTADODE RORAIMA PARAO EXERCÍCIO FINANCEIRO DE2010." AUTORIA: Dep. Zé Reinaldo
@@ -1889,8 +1819,6 @@ TOTAL 1 TOTAL ' 130.000
 
 META: Aquisição de veículos {micro ônibus) paraatender necessidades operadoreio da UNIVIRR. Obs.: A Secretaria de Estado do Planejamento e Oesenvofvimanto informará ao Secretária da Estado daEducação, Cultura e Desportos a vinculação dos recurso s dssta Emenda Parlamentar, priorizando sua execução no exercício de 2910.
 
-" Amazônia Patrimônio dos Brasileiros "'
-
 LEI N° 760 DE 15 DE JANEIRO DE 2010.
 
 "ESTIMAA RECEITA EFDCA A DESPESA DQ ESTADO DE RORAIMA PARAO EXERCfclO.nNANÇEIRO DE 2010." AUTORIA: Dep. Zé Reinaldo '
@@ -1908,8 +1836,6 @@ TOTAL ' TOTAL 2OO.000
 META: Promover Infra-estrutura urbana (calçadas, meio-flo, bueiros, etc), no município de RoralnôpòQs. Obsj ASecretaria de Estado do Planejamento eDesenvolvimento Informará ao Secretário de. Estado da Infra-Estrutura avinculação dos recursos desta Emendi Parlamentar, priorizandosua execução no exercício de 2010. .'....
 
 PAG38 Diário Oficial boavista, 15 de janeiro pe 2010
-
-••Amazônia patrimônio dos Brasileiros "
 
 LEI N° 760 DE 15 DE JANEIRO DE 2010. "ESTIMA ARECEITA EFOCA ADESPESA DO ESTADO DE RORAIMA PARAO EXERCÍCIO FINANCEIRO DE 2010.V AUTORIA: Dep. Zé Reinaldo Emenda N°065
 
@@ -1938,8 +1864,6 @@ J TOTAL - j TOTAL 120.000
 META; Rromo.ver-lnira-e8tnitarawbana(cato
 
 Obs.: ASecretaria de Estado do Planejamento oDesenvolvimento Informará ao Secrstário de Estado da Infra-Estrutura avinculação dos recurso\* desta Eníenda Parlamentar, priorizando sua execução no exercício de 2010.
-
-" Amazônia Patrimônio dos Brasileiros "
 
 LEI N° 760 DE 15 DE JANEIRO DE 2010. "ESTIMA A RECEITA EFKA A DESPESA DO ESTADO DE RORAÍMA PARAO EXERCÍCIO RNANCEIRO DE 2010." AUTORIA Dep..Zô Reinaldo
 
@@ -1972,8 +1896,6 @@ META: . Promover Infra-estrutura urbana (calçadas, meio-flo, bueiros; etc.),nom
 uljiy.ium.»!.»jj,mm,^ i.,.li,.. m L . i.w^iVJjj,wN,..^MaujliUAaM^iBk^Jut^iB^^ ^.i....u—mw^»—,.^
 
 boa vista, 15 de janeiro de 2010 Diário Oficial PÁG39
-
-" Amazônia Patrimônio dos Brasileiros "
 
 "i\*-. ••••.••?"\*\*«;••
 

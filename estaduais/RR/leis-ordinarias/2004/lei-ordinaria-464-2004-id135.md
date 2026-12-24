@@ -69,8 +69,6 @@ a) produtividade, qualidade e eficiência demonstradas em face da complexidade d
 
 b) capacidade de iniciativa, voltada para o aprimoramento da execução das tarefas individuais ou do órgãode sua lotação; i
 
-Palácio SenadorHélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraimo - Brasil - CEP 69 301-380 eovERNOMROBiiiuA Tels" (09S) «23-'4\*3/ «3-1979/623-1410- Fax: (095) 623-2410 6OWIRNO0E^!??M\* Lebb-26/10/2004 15:06:54
-
 c) resultados obtidos nos cursos promovidos para o aperfeiçoamento e capacitação profissional.
 
 IV- responsabilidade, assiduidade, pontualidade e disciplina.".
@@ -142,8 +140,6 @@ MP/NM-3 1.100,00 1.155,00 1.212,75 1.273,39 1.337,06 1.403,91 1.474,11 1.547,81 
 MP/NB-1 800,00 840,00 882,00 926,10 972,41 1.021,03 1.072,08 1.125,68 1.181,96 1.241,06 1.303,12 1.368,27 1.436,69 1.508,52 1.583,95
 
 MP/NB-2 600,00 630,00 661,50 694,58 729,30 765,77 804,06 844,26 886,47 930,80 977,34 1.026,20 1.077,51 1.131,39 1.187,96
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico • Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/623-1979/623-1410-Fax: (095) 623-2410 OOVERNO DE RORAIMA Lebb- 26/10/2004 15:06:42
 
 ANEXO V DA LEI N° 464 DE 26 DE OUTUBRO DE 2004
 

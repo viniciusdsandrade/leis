@@ -36,5 +36,3 @@ A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o P
 Palácio Antônio Martins, 02 de abril de 2014.
 
 Deputado FRA ter CISCO DE SALES GUERRA NETO
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 PABX (95) 3621.4000 • Telefax: (95) 3623 - 0033 i 3623 - 9409 CEP: 69301.380 • Boa Vista • Roraima - Brasil - ALE-RR na internei: wswcalscgover

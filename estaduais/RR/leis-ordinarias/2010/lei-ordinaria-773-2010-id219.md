@@ -85,8 +85,6 @@ IV CNS-17A Administrador de Banco de Dados
 
 $
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 V CNS-17A Administrador de Redes de Dados
 
 VI CNM-8A Técnico em Infra-estrutura de Tecnologia da Informação
@@ -233,8 +231,6 @@ XIV - elaborar relatórios e prestar informações sobre as atividades desenvolv
 
 **Art. 13.** Fica extinta a Unidade de Coordenação do Estado - UCE, e seus respectivos Cargos Comissionados, instituídos através da Lei n° 288, de 17 de maio de 2001. ^ [)
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vlsta-RR - Brasil
-
 **Art. 14.** Os cargos comissionados de Especialista em Desenvolvimento, Especialista em Bancos de Dados, Especialista em Redes de Computadores e de Técnico em Manutenção de Informática, da estrutura do Fundo de Modernização e Desenvolvimento Fazendário - FUNSEFAZ, instituído através da lei n°. 496, de 13 de junho de 2005, serão extintos concomitantemente com a nomeação e posse dos servidores efetivos do Centro de Tecnologia de Informação Fazendária, criados por esta lei.
 
 **Art. 15.** A Corregedoria Fazendária, com sede em Boa Vista e jurisdição administrativa em todo o Estado de Roraima, passa a integrar a estrutura da Secretaria de Estado da Fazenda, diretamente subordinada ao Titular da Pasta, tendo sua competência, estrutura e atribuições definidas nos termos da presente lei e em Regulamento.
@@ -297,8 +293,6 @@ XV - adotar medidas visando assegurar o perfeito funcionamento das Câmaras e de
 
 XVI - expedir os atos administrativos necessários às suas atribuições legais e exercer outras atividades inerentes à sua competência. J
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Visla-RR - Brasil
-
 **Art. 22.** A Corregedoria Fazendária será dirigida pelo Corregedor Geral, a quem compete exercer a superior administração de todos os seus órgãos e presidir o julgamento dos processos de sindicâncias e disciplinares submetidos à sua apreciação.
 
 **§1°** É privativo dos ocupantes do cargo de Fiscal de Tributos Estaduais estáveis, o exercício dos cargos de Corregedor Geral e Chefes das três Câmaras, os quais serão nomeados pelo Chefe do Poder Executivo, por indicação do Secretário de Estrado da Fazenda, escolhidos dentre servidores de notória idoneidade moral, para cumprirem mandato de três anos, admitidaa recondução por um igual período.
@@ -340,8 +334,6 @@ Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Visla-RR - Bras
 Palácio Senador Hélio Campos/RR, 4 de maio de 2010.
 
 J± JOSÉ DE píCfflETTA JÚNIOR Governado r do Esta< o de Roraima
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 FAI-II Assistente 321,39 05 1.606,95
 
@@ -391,8 +383,6 @@ PADRAO/REF 17-A CARGO Desenvolvedor de Software NÍVEL CNS REQUISITOS PARA INGRE
 
 ESCOLARIDADE Educação Superior CURSO ESPECÍFICO Administração, Informática, Processamento de Dados e Desenvolvimento Sistemas. ATRIBUIÇÕES GENÉRICAS Analisar, projetar, desenvolver, implantar, documentar e manter os sistemas de informação fazendários paraSecretaria de Estado da Fazenda; Elaborar os modelos de conceito e de implementação para os softwares desenvolvidos para Secretaria de Estado da Fazenda; Realizar o mapeamento e desenho de processos de software dentro do ambiente operacional da Secretaria; Definir e criar algoritmos lógicos, codificando, testando e preparando a documentação dos programas; e Dar suporte as atividades de r\ gerenciamento dos projetos de análise e desenvolvimento de softwares. C\ A)
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 PADRÃO/REF 15-E CARGO Implementador de Software NÍVEL CNS REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior curso específico Administração, Informática, Processamento de Dadose Desenvolvimento Sistemas. ATRIBUIÇÕES GENÉRICAS Elaborar o mapeamento e desenho de processos de software desenvolvidos para Secretaria de Estado da Fazenda; Elaborar, definir e criar algoritmos lógicos, codificar, compilar, testar e documentar os programas; Acompanhar e analisar a implementação de programas; e Documentar os softwares desenvolvidos e instalados na Secretaria de Estado da Fazenda.
 
 PADRÃO/REF 17-A CARGO Administrador de Banco de Dados NÍVEL CNS REQUISITOS PARA INGRESSO
@@ -439,11 +429,7 @@ Cargo: Secretária de Gabinete
 
 Atribuições:
 
-o Assessorar o Secretário de Estado Adjunto do CETIF no exercício de suas atribuições; o Organizar e manter atualizado o expediente a ser assinando pelo Secretário; o Encaminhar ao Secretário os expedientes, documentos e correspondências que
-
-"Amazônia: Patrimônio dos Brasileiros'
-
-lhe forem dirigidas; Estudar e examinar os assuntos que lhe forem confiados pelo Secretário; Acompanhar os despachos e a tramitação de documentos de interesse do CETIF; Promover as atividades de relações públicas e de cerimoniais do Secretário; Promover a guarda e catalogação de documentos de interesse do CETIF; Coordenar a agenda de trabalho do Secretário; Transmitir às unidades internas do CETIF as ordens emanadas pelo Secretário.
+o Assessorar o Secretário de Estado Adjunto do CETIF no exercício de suas atribuições; o Organizar e manter atualizado o expediente a ser assinando pelo Secretário; o Encaminhar ao Secretário os expedientes, documentos e correspondências que lhe forem dirigidas; Estudar e examinar os assuntos que lhe forem confiados pelo Secretário; Acompanhar os despachos e a tramitação de documentos de interesse do CETIF; Promover as atividades de relações públicas e de cerimoniais do Secretário; Promover a guarda e catalogação de documentos de interesse do CETIF; Coordenar a agenda de trabalho do Secretário; Transmitir às unidades internas do CETIF as ordens emanadas pelo Secretário.
 
 Cargo: Assistente
 
@@ -456,10 +442,6 @@ anexo vn
 ATRIBUIÇÕES DOS CARGOS COMISSIONADOS DO QUADRO DE PESSOAL DA CORREGEDORIA FAZENDÁRIA:
 
 Cargo: Assessor Especializado
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR- Brasil
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 Atribuições:
 
@@ -476,8 +458,6 @@ Cargo: Chefe de Câmara
 Atribuições:
 
 Câmara de Disciplina o Indicar nomes de servidores para comporem as Comissões, por provocação do corregedor Geral e após análise dos autos preliminares; &
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • BoaVista-RR - Brasil
 
 Presidir as Comissões de Processo Administrativo Disciplinar, à exceção das especificidades relativas à titulação ou ao nível hierárquico do investigado; Promover o rodízio na Presidência de Comissões Sindicantes, com vistas a resguardar o efeito multiplicadorda experiência específica junto ao Servidor Fazendário; Encaminhar a instalação das Comissões, de acordo com os prazos regulamentares, zelando pela adequada observância de suas fases específicas; Zelar para que, no devido tempo, os investigados venham a ser citados e provocados a promoverem suas defesas técnicas; Zelar para que o pessoal que o auxilia se mantenha habilitado e motivado, inclusive encaminhando as propostas de treinamento que julgar necessárias; Substituir o Corregedor Geral nos seus impedimentos, caso seja o indicado de acordo com os requisitos legais; Participar, preferencialmente, de todas as Comissões em Andamento, seja como Presidente, como Vogai, ou como Secretário; Zelar pela observânciado sigilo quanto aos assuntos de Processos; Pesquisar e identificar possibilidades de aprimoramento das atividades, elaborando pré-projetos para encaminhamento à discussão junto ao Corregedor Geral; Pesquisar e manter-se atualizado em termos do Direito Administrativo Brasileiro. Manifestar oficialmente e diretamente ao Secretário de Estado da Fazenda, com antecedência máxima de 90 (noventa) dias para o término do seu mandato, sua propositura quanto a permanecer ou deixar a Corregedoria, nesse último caso, especificando para onde gostaria de ser designado.
 

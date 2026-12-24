@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº1.693, DE 35 DE JUNHO DE 2022.
 
 Denomina o Centro de Especialidades Médicas de Rorainópolis e dá outras providências.
@@ -36,5 +32,3 @@ Palácio Senador Hélio Campos/RR 23- de junho de 2023.
 (assinatura eletrônica) ANTONIO DENARIUM
 
 Governador do Estado de Roraima
-
-13101.0002327/2022.99 5282897v5

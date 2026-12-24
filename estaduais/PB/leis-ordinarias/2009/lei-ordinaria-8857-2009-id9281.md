@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-isi Certifico, para os devidos fins, que col
+LEI Nº 8.857, DE 30 DE JUNHO DE 2009.
 
-LEI foi pubticada no DOE, neste Data o1et101
-
-irrenda F xecutiva de Registro de Atos e
-
-LEIN° 8.857 , DE 30 DE JUNHO DE 2009 ida Casa Civin ionizin
+ida Casa Civin ionizin
 
 AUTORIA: DEPUTADO JACÓ MACIEL
 

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.336, de 03 de março de 2026
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
-
 LEI Nº 2.336, DE 03 DE MARÇO DE 2026
 
 Dispõe sobre o parcelamento do licenciamento anual de veículos automotores e regulamenta a adesão do Estado de Roraima a convênios para o parcelamento de multas de trânsito.

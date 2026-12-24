@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.514, DE 6 DE OUTUBRO DE 2021 Assegura às mulheres o direito de serem acompanhadas por pessoa de sua confiança durante a realização de exames ginecológicos e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
@@ -35,4 +33,4 @@ O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do E
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 6 de outubro de 2021. (assinatura eletrônica) 1 А Оiá САСА САЛІ ПАТІ Л ЕІСІ АТВО 2072022 CEI 12101
 
-ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 06/10/2021, às assinatura 21:29, conforme Art. 5°, XIII, "b", do Decreto Nº 27.971-E/2019. eletronica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3062683 e o código CRC 9ABFB18B. 13101.0003785/2021.64 3073982v2 Tei Ominás CACA CN/ DATI 1 E2121 ATBO 2072022 CE) 12101 0002725/2021 21 / 08 2
+ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 06/10/2021, às assinatura 21:29, conforme Art. 5°, XIII, "b", do Decreto Nº 27.971-E/2019. eletronica 13101.0003785/2021.64 3073982v2 Tei Ominás CACA CN/ DATI 1 E2121 ATBO 2072022 CE) 12101 0002725/2021 21 / 08 2

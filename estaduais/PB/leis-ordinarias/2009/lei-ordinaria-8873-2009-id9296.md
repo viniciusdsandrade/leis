@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, yut esta El foi publicada no DOE, nesta Data 19/08 109
-
-ESTADO DA PARAÍBA dica Sa ASSEMBLÉIA LEGISLATaN Acutiva de Registro de Atos e Casa de Epitácio Ressoalação da Casa Civil do Governador
-
-LEI N° 8.873 , DE 18 DE AGOSTO DE 2009
+LEI Nº 8.873, DE 18 DE AGOSTO DE 2009.
 
 Dispõe sobre a criação dos Cargos de Delegado Titular e de Chefe de Cartório da Delegacia Especializada de Crimes Homofóbicos da Capital, alterando o anexo II, da lei no 8.186/2007 e dá outras providências.
 

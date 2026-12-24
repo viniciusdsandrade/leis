@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 Reajade LE, eNal. 273. 05010 20E. 3333. 07.10.1P
 
-ESTADO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 271 DE 27 DE JULHO DE 2018.
 
 Autoriza o Poder Executivo a utilizar os recursos de que tratam os Arts. 128 e 128-A, da Lei Complementar n° 54, de 31 de dezembro de 2001 e dá outras providências.
@@ -40,8 +36,6 @@ $1° A obrigação de recomposição de que trata o caput do Art. 1º obedecerá
 **§1°** No caso de os bens, depositados no Fundo Garantidor Estadual FGE/RR, excederem os valores já destinados à finalidade descrita no caput do Art. 1°, o montante excedente poderá compor patrimônio IPER (Instituto de Previdência do Estado de Roraima)
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
 
 **Art. 3°** O patrimônio do Fundo Garantidor Estadual FGE/RR poderá ser composto de:
 
@@ -69,8 +63,6 @@ VII - bens imóveis relacionados no Anexo Único desta lei, bem como o produto d
 
 **§2°** Os demonstrativos financeiros e os critérios para a prestação de contas do Fundo Garantidor Estadual FGE/RR observarão as normas gerais sobre contabilidade pública e fiscalização financeira e orçamentária, conforme disposto na legislação pertinente ao assunto.
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil 2
-
 **Art. 5°** A dissolução do Fundo Garantidor Estadual FGE/RR ficará condicionada à prévia quitação da totalidade das parcelas de que tratam o caput do Art. 1º ou liberação das garantias.
 
 **Art. 6°** Esta Lei entra em vigor na data de sua publicação.
@@ -84,8 +76,6 @@ thyo
 UELY CAMPOS
 
 Governadora do Estado de Roraima
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil 3
 
 ANEXO UNICO DA LEI COMPLEMENTAR N°. 271 DE 27 DE JULHO DE 2018.
 
@@ -146,5 +136,3 @@ ANEXO UNICO DA LEI COMPLEMENTAR N°. 271 DE 27 DE JULHO DE 2018.
 | 014.000 |  |  | 079.471 |  |  |  |  |  |  |
 | 015.000 |  |  | 079.472 |  |  |  |  |  |  |
 | 016.000 |  |  | 079.473 |  |  |  |  |  |  |
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil 4

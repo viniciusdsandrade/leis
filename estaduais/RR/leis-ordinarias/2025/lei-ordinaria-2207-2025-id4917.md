@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 13/05/25, 18:51 SEI/GRR - 17475841 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.207, DE 13 DE MAIO DE 2025.
 
 Institui a Semana dos Povos Indígenas no estado de Roraima.
@@ -49,12 +45,6 @@ Governador do Estado de Roraima
 
 sei! a Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 13/05/2025, às 18:21, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrónica
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 17452573 e o código CRC 74BF8235.
-
-13101.0001162/2025.81 17475841v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19182360&infra\_sistem... 1/1
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Izl Roraima Assembleia Legislativa •a socaria
 
 CONSIDERANDO que o veto parcial aposto à Lei n. 2.207, de 13 de maio de 2025, foi rejeitado na sessão ordinária de 10 de junho de 2025, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, § 8°, da Constituição Estadual de Roraima.
@@ -76,5 +66,3 @@ Palácio Antônio Augusto Martins, 30 de junho de 2025.
 Deputado Estadual dual SOLDADO SAMPAIO
 
 Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

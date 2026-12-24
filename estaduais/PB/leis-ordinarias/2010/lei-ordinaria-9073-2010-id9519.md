@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devido1, fins, que esH.~ .DlIl)lic~d" no DOE, neste Dala
+LEI Nº 9.073, DE 09 DE ABRIL DE 2010.
 
-. ' E.xecutiva de Registro de Atos e l N1slaçh)(l di'! C~sa eM! de Governado'
-
-LEI N" .. 9.073 DE 09 DE ABRIL DE 2010 AUTORIA: PODER JUDICIÁRIO
+AUTORIA: PODER JUDICIÁRIO
 
 Cria unidades e cargos efetivos na estrutura administrativa· dp Poder Judiciário do Estado.
 

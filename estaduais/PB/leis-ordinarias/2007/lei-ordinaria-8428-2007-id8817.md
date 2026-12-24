@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8817"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8817/8817_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.428, de 10 de dezembro de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico , para os devrclos fins, que estr·.
-
-LEI foi publicada no OE , r.esta Data ii~ ~LL~ \~~~.-n, <r- r;e:--ênc!;i f::·=-ecutiva d',.; :;~e'~is:r.·.. \,'!:; t •t··~ e l~·l ''""".".i~ .......;...1 (.~<~" - .... i. 11·! · .:#·.\ :..:. , -'"\ ,f!~'
-
-LEI Nº 8.428 , DE io DE DEZEMBRO DE 2007
+LEI Nº 8.428, DE 10 DE DEZEMBRO DE 2007.
 
 Institui o Plano de Cargos, Carreira e Remuneração dos Servidores Civis de Nível Superior , da Área Tecnológica SAT- 1900 da Administração Direta do Poder Executivo do Estado da Paraíba e define lºd açao. normas para sua conso 1 1 -
 

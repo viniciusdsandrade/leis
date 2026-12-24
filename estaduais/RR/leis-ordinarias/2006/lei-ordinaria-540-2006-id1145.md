@@ -19,10 +19,6 @@ D.O 306
 
 i 31.03.06
 
-GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 540 DE 30 DE MARÇODE 2006.
 
 "Corrige em 7% (sete por cento) os valores constantes dos Anexos I, II, III, IV, V, e VI, todos da Lei Estadual n° 153/96, de 1º de outubro de 1996, que dispõem sobre os vencimentos dos servidores do Ministério Público do Estado de Roraima."
@@ -69,11 +65,7 @@ DIONAL
 | MP/NB-2 | MOTORISTA | 10 | 642,00 | 6.420,00 |
 | MP/NB-2 | AUXILIAR DE LIMPEZA E COPA | 30 | 642,00 | 19.260.00 |
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil RORAIMA PABX: 0\* (95) 623-1410 - Fax: 0\*\*(95) 623-2344/623-99 GOVERNO SOLIDARIO •
-
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 4º** O Anexo IV da Lei Estadual n° 153, de 1° de outubro de 1996, passa a vigorar com a seguinte redação:
 
@@ -117,11 +109,7 @@ APNB-2 642,00 674,10 707,81 743,20 780,36 819,38 860,35 803,37 948,54 985,97 1.0
 |  | MP/CCA-8 VIGILANTE |  | 1.284,00 | 7704,00 |
 | TOTAL |  |  |  | 3126SA |
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil RORAIMA PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-99 GOVERNO SOLIDA NO
-
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 6°** O Anexo VI da Lei Estadual n° 153, de 1° de outubro de 1996, passa a vigorar com a seguinte redação:
 
@@ -144,5 +132,3 @@ GOVERNO DE RORAIMA
 Palácio Senador Hélio Campos/RR, 30 de MARÇO de 2006.
 
 Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil RORAIMA PABX: 0\*\*(95) 623-1410 • Fax: 0\* (95) 623-2344/623-99

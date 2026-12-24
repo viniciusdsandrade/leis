@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os aevidos fins, QIW %'0
+LEI Nº 9.743, DE 08 DE JUNHO DE 2012.
 
-LEI foi publicada no D~-'" , N•• t~ Data, º-7-./-;:Qk ,,', :iJ "1'1 -LG :::;;;l,~2d:,\_v."2\",\_.:;;-tÍ",, erêne,:ia E)(&cmiy~'l de f~;oogf~;tl-(' Ij; ,ldJ" ~." Legistação da Casa Givi! do ü{)VarM(!r:;,
-
-ESTADO DA PARAíBA
-
-LEI N° 9.743 ,DE 08 DE JUNHO DE 2012 AUTORIA: DEPUTADO ANTÔNIO MINERAL
+AUTORIA: DEPUTADO ANTÔNIO MINERAL
 
 Denomina de Maria da Guia Dantas Lustosa, a PB-306, uo trecho que liga Imaculada à Princesa Isabel.
 

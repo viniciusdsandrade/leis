@@ -37,8 +37,6 @@ lll - Orgão ou Entidade Gerenciadora: órgão ou entidade da administração p�
 
 IV - Órgão ou Entidade Participante: órgão ou entidade da administração-pública que participa dos procedimentos iniciais da contratação para registro de preço;se integra a Ata de Registro de Preços;
 
-Praça do Centro Cívico N. 202 - Bairro - Centro - Fine (95) 3623 -- 1395 -Telefax:(951 3623-3623 CEP: 69.300-000 - Boa Vista - Roraima - Brasil - ALE-RR na internet: www:aLr(:Éiev:bE
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima Auembleia Legislativa
 
 V - Órgão ou Entidade Não Participante: órgão ou entidade da administração pública que não participa dos procedimentos iniciais da licitação para registro de r)reços e não integra a Ata de Registro de Preços;
@@ -60,8 +58,6 @@ Art. 3' O SRP poderá ser adotado quandojulgado pertinente pela Administração,
 IV - quando, pela naUreza do objeto, não for possível definir previamenteo quantitativo a ser demandadopela Administração.
 
 **Parágrafo único.** O SRP poderá ser utilizado para a contratação de execu-çãode obras e serviços de engenharia, desde que atendidos os seguintes requisitos: 1 - existência de termo de referência, anteproleto, prometobásico ou prometoexecutivo padronizados, sem complexidade técnica e operacional; e 11- necessidade permanente ou frequente de obra ou serviço a ser contratado.
-
-Praça do Centro Cívico N. 202 - Bairro - Centro - Fine(95) 3623 - 1395 -Telefax:(95) 3623-3623 CEP:69.300-000 - Boa Vista - Roraima -- Brasil - ALE-RRna internet: www:a!:r!:É:ev:bl
 
 a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
@@ -99,8 +95,6 @@ Vlll - conduzir as negociações para alteração ou atualização dos preços r
 
 IX - deliberar quanto à adesão posterior de órgãos e entidades que não tenham manifestado interesse durante o período de divulgação da IRP;
 
-Praça do Centro Cívico N. 202 - Bairro - Centro - Fone(95) 3623 -- 1395 -Telefax:(95) 3623-3623 CEP:69.300-000 -- Boa Vista - Roraima -- Brasil -- ALE-RRna internet: www:a!:r!:É:av:b!
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima ' K Assembleia Legislati
 
 X - veriHlcar, pelas informações a que se refere a alínea "a" do inciso l do art. 7', se as manifestações de interesse em participar do registro de preços atendem ao disposto no art. 3' e indeferir os pedidos que não o atendam;
@@ -124,8 +118,6 @@ a) das especificações do item ou do termo de referência ou projeto básico ad
 b) da estimativa de consumo;
 
 c) do local de entrega. 11 - garantir que os atos relativos à inclusão no registro de pre(?osestejam formalizadas e aprovados pela autoridade competente; 111- solicitar, se necessário,a inclusão de novos itens, no prazo previsto pelo órgão ou pela entidade gerenciadora, acompanhadadas informações a que se refere o incisa l e da pesquisa de mercado que contemple a variação de custos locais e regionais;
-
-Praça do Centro Cívico N. 202 - Bairro - Centro - Fine (9513623-- 1395 -Telefax:(951 13623-3623 CEP:69.300-000 -- BoaVista - Roraima- Brasil- ALE-RRna internet: www:a!:rr:gov:br
 
 a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
@@ -152,8 +144,6 @@ CAPITULOIV DOS PROCEDIMENTOS PARA O REGISTRO DE PREÇOS
 Art. 8' Para fins de registro de preços, o órgão ou a entidade gerenciadora deverá, na fase preparatória do processo licitatório ou da contratação direta, realizar pt'ocedimento público de IRP mediante Sistema Eletrânico Thema ou mediante sistema Compras.gov, para possibilitar, pelo prazo mínimo de 8 (oito) dias úteis, a participação de outros órgãos ou outras entidades da Administração Pública na Ata de Registro cle Preços e detemiinar a estimativa total de quantidades da contratação, observado, em especial, o disposto nos incisos 111e IV do art. 6' e nos incisos 1, 111e IV do art. 7' $ 1' O prazo de que trata o caput será contado a partir do I' dia útil subsequenteà data de divulgação da intençãode registro de preçosvia sistemaThema ou via SRP ita digital $ 2' O procedimento previsto no caput poderá ser dispensado quando c órgão ou a entidade gerenciadora for o único contratante ou no caso de o objeto contralEadoatender apenas ao órgão ou entidade contratante. g 3' O órgão ou entidade interessadoem participar do SRP deverá maunifestarseu interesse,no prazo estipulado pelo órgão gerenciador, observando o disposto no art. 7' desta Resolução. g 4' A divulgação da IRP através do portal de compras do Gove:mo Federal (compras.gov) poderá ser dispensada pelo órgão gerenciador por motivo de conveniência e oportunidade da Administração.
 
 Art. 9' Os órgãos e as entidades de que trata o art. I', antes de inicl.ar processo licitatório ou contrataçãodireta, consultarãoas IRPs em andamentoe d-eliberarãoa respeito da conveniência de sua participação.
-
-Praça do Centro Cívico N. 202 - Bairro - Centro - Fine l95) 3623 -- 1395 - Telefax: (95) 13623-3623 CEP:69.300-000 - BoaVista - Roraima- Brasll- ALE-RRna internet: www:a!:rr:gev:br
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima A«emblema Legislar
 
@@ -188,8 +178,6 @@ d) por outros motivos justiHlcados no processo.
 IV - a possibilidade de o licitante oferecer ou não proposta em quantitativo inferior ao máximo previsto no edital e obrigar-se nos limites dela;
 
 V - o critério de julgamento da licitação;
-
-Praça do Centro Cívico N. 202 - Bairro - Centro - Fone(95) 3623 -- 1395 -Telefax: 195113623-3623 CEP:69.300-000 - Boa Vista - Roraima - Brasil - ALE-RRna internet: www:a!:rr:pDv:br
 
 @ ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima Auembleia Legislativa
 
@@ -255,8 +243,6 @@ b) dos licitantes ou dos fomecedores que mantiverem sua proposta original. 111- 
 
 9 2' Para Hlnsda ordem de classificação, os licitantes ou fornecedores d-sque trata a alínea "a'' do inciso ll do caput antecederãoaqueles de que trata a alínea "b" do referido inciso.
 
-Praça do Centro Cívico N. 202 - Bairro - Centro Fone(95) 3623 - 1395 -Telefax: j9S) 13623-3623 CEP:69.300-000 - Boa Vista - Roraima - Brasil - ALE-RRna internet: www:a!.rr:É:av:br
-
 @ ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima Auembleia Legislativa
 
 $ 3' A habilitação dos licitantes que comporão o cadastro de reserva a que se referem o inclusoll do caput e o $ 1' somente será efetuada quando houver nec;essidadede contratação dos licitantes remanescentes, nas seguintes hipóteses: [ - quando o ]icitante vencedor não assinar a Ata de Registro de Preços no prazo e nas condições estabelecidos no edital; ou
@@ -278,8 +264,6 @@ $ 4' O preço registrado, com a indicação dos fornecedores, será divulgad-a n
 Parágrafoúnico. Na hipótese de nenhum dos licitantes de que trata a alínea "a" do inciso 11,do art. 18, aceitar a contratação nos temposdo disposto no caput deste artigo, a Administração, observados o valor estimado e a sua eventual atualizaçêtona forma prevista no edital, poderá: 1 - convocaros licitantes de que trata a alínea "b" do inciso 11,do art. 18 para negociação, na ordem de classificação, com vistas à obtenção de preço me.Ihor,mesmo que acima do preço do adjudicatário; ou 11 - adjudicar e firmar o contrato nas condições ofertadospelos licitantes remanescentes,observada a ordem de classificação, quando âustrada a ne:gociaçãode melhor condição.
 
 **Art. 22.** A existência de preços registrados implicará compromisso de fomecimento nas condições estabelecidas,mas não obrigará a Administração a contratar, facultada a
-
-Praça do Centro Cívico N. 202 - Bairro - Centro - Fine(95) 3623 - 1395 -Telefax: j9S) 3623-3623 CEP:69.300-000 - Boa Vista - Roraima -- Brasil - ALE-RRna internet: www:a!:E!:ííev:br
 
 @ ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima Auembleia Legislativa
 
@@ -331,8 +315,6 @@ $ 1' Caso não aceite reduzir seu preço aos valores praticados pelo mercado, o 
 
 **Art. 28.** Na hipótese de o preço de mercado tornar-se superior ao preço registrado e o fornecedornão poder cumprir as obrigaçõesestabelecidasna ata, será ]làcultadoao
 
-Praça do Centro Cívico N. 202 - Bairro - Centro - Fine(95) 3623 - 1395 -Telefax:(95) 3623-3623 CEP: 69.300-000 - Boa Vista - Roraima - Brasll -- ALE-RR na internet: www:a!:r!:Ê:ev:bE
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraíma AwembleiaLegislativa
 
 fornecedor requerer ao gerenciador a alteração do preço registrado, mediante comprovação de fato superveniente que o impossibilita de cumprir o compromisso g I' Para fins do disposto no caput, o fornecedor encaminhará,juntamente com o pedido de alteração, a documentação comprobatória ou a planilha de custos que demonstre a inviabilidade do preço registrado em relação às condições inicialmente pactuadas.
@@ -348,8 +330,6 @@ CAPITULOVI DO CANCELAMENTO DO REGISTRO DO FORNECEDOR E DOS ]'REÇOS REGISTRADOS
 [V - sofrersançãoprevistanos incisos]]] ou ]V do art. 156da Lei n. 14.].33,de ]' de abrilde 2021.
 
 $ 1' Na hipótese prevista no inciso IV do caput, caso a penalidade aplicada ao fornecedor não ultrapasseo prazo de vigência da Ata de Registro de Preços;,o órgão ou a entidadegerenciadora poderá,mediantedecisãofundamentada, decidir pela manutençãodo registro de preços, vedadas novas contrataçõesderiv:idas da ata enquanto perduraram os efeitos da sanção.
-
-Praça do Centro Cívico N. 202 - Bairro - Centro - Fine(95) 3623 - 1395 -Telefax: l95) 3623-3623 CEP:69.300-000 - Boa Vista - Roraima- Brasil-- ALE-RRna internet: wwu(:a!:rlulev:br
 
 @ ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima Auembleia Legislativa
 
@@ -375,8 +355,6 @@ CAPÍTULOVll DO REMANEJAMENTO DAS QUANTIDADES REGISTRADASNA ATA DE REGISTRODEPRE
 
 **Art. 31.** As quantidades previstas para os itens com preços registrados nas atas de registro de preços poderão ser remendadas pelo órgão ou pela entidade Ê;erenciadora entre os órgãos ou as entidades participantes e não participantes do registro de preços. $ 1' O remandamento de que trata o caput somente será feito: 1 - de órgão ou entidade participante para órgão ou entidade participante; ou 11- de órgão ou entidade participante para órgão ou entidade não particip;ante. $ 2' O órgão ou a entidade gerenciadoraque tiver estimado as quantidades que pretende contratar será considerado participante para fins do remanejam-untode que trata o caput $ 3' Na hipótese de remanejamento de órgão ou de entidade participant€3para órgão ou entidade não participante, serão observadosos limites previstos no art. 3:;.
 
-Praça do Centro Cívico N. 202 - Bairro - Centro - Fone(951 3623 -- 1395 -Telefax:(95) 13623-3623 CEP:69.300-000 - Boa Vista - Roraima -- Brasil - ALE-RRna internet: www.a!:rr:pnv.bE
-
 @ @ '1 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima Assembleia Legislar
 
 $ 4' Para Hlnsdo disposto no capuz, competirá ao órgão ou à entidade !!erenciadora autorizar o remandamentosolicitado, com a redução do quantitativo inicialmente informado pelo órgão ou pela entidadeparticipante, desdeque haja prévia anuênciado órgão ou da entidade que sofrer redução dos quantitativos informados.
@@ -401,8 +379,6 @@ $ 4' O órgão ou a entidade poderá aderir a item da Ata de Registro de Preços
 
 Seção ll Adesão a Atamde Registro de Preços de Outros Orgãos Art. 33. A área requisitante, ao identificar ata de registro de preço vigente, gerenciadapor outro órgão ou entidade da Administração Pública, que atenda às
 
-Praça do Centro Cívico N. 202 Bairro - Centro - Fine(95) 3623 - 1395 -Telefax:(95) 3623-3623 CEP:69.300-000 -- Boa Vista -- Roraima -- Brasil -- ALE-RRna Internet: wwyí:a!:rr:Êles:b!
-
 @ ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima Assembleia Legislatívra
 
 especiÊlcações constantesdo estudo técnico preliminar, poderá sugerir que sda realizada a adesão.
@@ -426,8 +402,6 @@ $ 7' Após a autorização do órgão gerenciador, a Alerr deverá efetivar a co
 ##### Seção ll Limites Para as Adesões
 
 **Art. 34.** Serão observadas as seguintes regras de controle para a adesão à Ata de Registro de Preços de que trata o art. 33: 1 - as aquisições ou as contratações adicionais não poderão exceder a 50'1á(cinquenta por cento) dos quantitativos dos itens do instrumento convocatório registrados na Ata de Registro de Preços, para os órgãos ou as entidades participantes; e 11- o quantitativo decorrente das adesõesnão poderá exceder, na totalida-:ie, ao dobro do quantitativo registrado na Ata de Registro de Preços para o órgão ou a entidade gerenciadora e os órgãos ou as entidades participantes, independentemente:do número de órgãos ou entidades não participantes que aderirem à Ata de Registro de l?ruços.
-
-Praça do Centro Cívico N. 202 - Bairro - Centro - Fone (95) 3623 -- 1395 - Telefax: (95) 13623-3623 CEP: 69.300-000 - Boa Vista - Roraima - Brasil -- ALE-RR na internet: www:a!:El:gQv:bE
 
 @ ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima Assembleia Legislativa
 
@@ -464,5 +438,3 @@ CAPITULOX DISPOSIÇOESFINAIS
 **Art. 43.** Esta resolução entra em vigor na data de sua publicação.
 
 Palácio Antânio Martins, 13 de maio de 2025 FRANCiSCO H; Ê: yS lg:111111.:" DOS SANTOS ll ::Bi:l ?::=2:' SAMPAl0:68371gBmlU;m;l='" 764200 gÍl:h=.Ti=a#''. Deputado SOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima.
-
-Praça do Centro Cívico N. 202 - Bairro - Centro - Fone(95) 3623-- 1395 -Telefax:(951 3623-3623 CEP:69.300-000 -- BoaVista - Roraíma-- Brasil-- ALE-RRna internet: www:a!:rr:ílav:br

@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/13876"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/1990/13876/13876_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 3, de 07 de maio de 1990
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-J9ftlffico para 05 devidos fins, que esta
-
-LEI COMPLEMENTA~ foi publicada no OOE
-
-ESTADO DA PARAÍBA !>4es!~ oay,Ja.-f-~- VsQJ.ili\_. . ~~ ~ -G-e..;;ré-n-cicl Exe<.:utiv3 de Registro de Atos Legislacàoda casa Civil doGovernadoc. COMPLEMENTAR N9 03/90 07 de maio de 1990
+LEI COMPLEMENTAR Nº 3, DE 07 DE MAIO DE 1990.
 
 M odifica , suprime e acrescenta dispositivos à Lei Complementar n9 28 , de 06 de julho de 1 982 ( Lei Orgânica do Ministéri o PÚ blico ) e dá outras providências .
 

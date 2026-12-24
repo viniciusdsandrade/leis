@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 27/12/24, 15:12 SEI/GRR - 15776782 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.090, DE 27 DE DEZEMBRO DE 2024.
 
 Concede parcela pecuniária extraordinária aos servidores do Quadro do Magistério Público Estadual e demais profissionais administrativos vinculados à função educação da Secretaria de Estado da Educação e Desporto - SEED.
@@ -78,9 +74,3 @@ Palácio Senador Hélio Campos-RR, 27 de dezembro de 2024.
 Governador do Estado de Roraima
 
 sei! 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 27/12/2024, as 10:44, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletronicz
-
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 15774884 e o código CRC 7FA3DA89.
-
-17101.026550/2024.07 15776782V2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17338840&infra\_sistem... 2/2

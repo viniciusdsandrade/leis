@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: PatrimôrWi dos Brasileiros"
-
 LEI COMPLEMENTAR N° 264 DE 22 DE JANEIRO DE 2018.
 
 Altera a Lei n° 091, de 10 de novembro de 2005, e dá outras providências.
@@ -52,8 +50,6 @@ Art. 2°O título do Capítulo III passa a vigorar coM a seguinte redação:
 manáranummavemenstwaszaw... Palácio Senador Hélio Campos
 
 Fone/Fax: (95121217930 / 21217932
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 3°** ALei n° 091, de 10 de novembro de 2005, passa a vigorar acrescida do seguinte
 

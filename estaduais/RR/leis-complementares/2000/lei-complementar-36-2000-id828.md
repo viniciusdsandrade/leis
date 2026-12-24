@@ -41,8 +41,6 @@ VI — consultoria e orientação tributaria.
 
 Palácio Senador Mio Campos - Praça do Centro Cívico - Centro Boa isto - Roraima - - CEP GOVERNO DE RORAIMA 69.301-380 O .Curo e ewege. Tela: (095) 623-1663/ 623-1979/ 623-1410— Fax: (095) 623-2410
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÓNIO DOS BRASILEIROS"
-
 **Parágrafo único** — Excetuam-se das disposições deste Artigo, os cargos de Diretor do Departamento da Receita, Chefe da Divisão de Fiscalização do Departamento da Receita e membros representantes da Fazenda no Conselho de Recursos Fiscais, que são privativos de fiscais de Tributos Estaduais — FTE — ativo ou inativo".
 
 "Art. 35 -

@@ -47,8 +47,6 @@ Emenda ao Texto Constitucional:
 
 ter
 
-Praça do Centro Cívico, 202 - Centro - Fone (95) 3623 1395 - Telefax (95) 3224-7777 - CEP 69309-380
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA /-il Roraima Assembleia Legislativ - O pider do porr
 
 **Art. 5°** Esta Emenda entra em vigor na data de sua publicação.
@@ -64,5 +62,3 @@ Deplado estadual JORGE EVERTON
 Deputada Estadual AURE NA-MEDEIROS
 
 2ª Secretária da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380

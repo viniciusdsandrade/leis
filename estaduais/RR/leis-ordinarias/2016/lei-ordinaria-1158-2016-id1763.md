@@ -25,7 +25,7 @@ A GOVERNADORA DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa apr
 
 **Art. 1°** Ficam dispensados ou reduzidos os débitos fiscais relativos a multas e juros de mora decorrentes do atraso no pagamento do Imposto sobre a Propriedade de Veículos Automotores — IPVA, cujos fatos geradores tenham ocorrido até 31 de dezembro de 2015, inscritos em Dívida Ativa, para pagamento integral ou parcelado. observadas as condições e limites estabelecidos nesta Lei.
 
-**§ 10** O débito será consolidado na data do pedido de ingresso no beneficio, com todos os acréscimos legais previstos na legislação vigente na data dos respectivos fatos geradores da obrigação tributária.
+**§ 1º** O débito será consolidado na data do pedido de ingresso no beneficio, com todos os acréscimos legais previstos na legislação vigente na data dos respectivos fatos geradores da obrigação tributária.
 
 **§ 2°** Considera-se débito consolidado a soma de todos os débitos fiscais oriundos de IPVA vencidos vinculados ao veículo, atualizado monetariamente, acrescidos das multas e dos juros de mora previstos na legislação do Estado, respeitado o prazo prescricional.
 
@@ -40,8 +40,6 @@ A GOVERNADORA DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa apr
 Palácio Senudor Hélio Campos Praça do Centro Cívico sfn°— CEP: 69.301-380 -Boa Vista-RR— Brasil E-mail.:gabinetc gabgov.rngov.br Fone/Fax: (95) 21217930 / 21217932
 
 egisiatWo RQr3’ protoC°° em te
-
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
 
 **§ 2°** O valor de cada parcela será obtido mediante a divisão do valor do débito fiscal consolidado, no dia da concessão do parcelamento, pelo número de parcelas concedidas, acrescida de juros de mora 1% (um por cento) ao mês e atualização anual pela UFERR.
 
@@ -66,7 +64,5 @@ decreto do Poder Executivo.
 Palúcio Senador Hélio Campos, de 2016.
 
 Governadora do Estado )raima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° CEP: 69.301 -380 -Boa VisLa-RR - — Brasil E-mail.:gabinete gabgov.rr.gov.br Fone/Fax: (95) 21217930/ 21217932
 
 Assembléia Legislativo do Estado dc Roraima Protocolo em -O I\_jfl / é 1 lis. ctC mm

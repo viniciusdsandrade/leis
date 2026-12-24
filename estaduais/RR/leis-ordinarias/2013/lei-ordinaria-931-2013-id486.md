@@ -36,5 +36,3 @@ Art. Io Fica instituído o Dia Estadual do Empreendedor, a ser comemorado anualm
 Palácio Senador Hélio Campos/RR, 11 de novembro de 2013.
 
 JOSÉ DE ANCHIETA JÚNIOR Governaqor do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926/21217930 jose.lessa-07/11/2013 15:26:15 DATLACasa Civil - datl.casaciviI.rr@bol.com.br

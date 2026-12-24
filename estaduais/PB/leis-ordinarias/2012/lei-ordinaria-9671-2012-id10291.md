@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.671, DE 15 DE MARÇO DE 2012.
 
-LEI foi publicada no DOE, Na,," D,". jt:1,.Qª---L.1~ \_.J./Z,'JQI\_M C) q \_\_ .f.~ Geré(,c i : i:,,'-, o• • • r,!, ',: ••d .. e ".~ ,~lo' gi~,l:o Ato~ Legislaç.ào dJ (;;J~a Civil do GOl/'ernador
-
-ESTADO DA PARAiBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI N° 9.671, DE 15 DE MARÇO DE 2012 AUTORIA: DEPUTADO CAIO ROBERTO
+AUTORIA: DEPUTADO CAIO ROBERTO
 
 Dispõe sobre a produção e gratuidade ua obtenção do documento carteira de estudante aos estudantes da rede pública de ensino do Estado da Paraíba.
 

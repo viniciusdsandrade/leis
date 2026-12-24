@@ -28,5 +28,3 @@ Art. I' Fica o Poder Executivo autorizado a modificar a natureza das ações e o
 Art. 2' Esta Lei entra em vigor na data de sua publicação
 
 Palácio Antõnio Marfins, 27 de abril de 2022
-
-Praça do Centro Cívico, 202 -- Centro -- CEP 69301 -380 -- Boa Vista -- Roraima Brasa!. Fone (95) 4009-5500/5501 ALE-RR na intemet: https://al.rr.iea.br/

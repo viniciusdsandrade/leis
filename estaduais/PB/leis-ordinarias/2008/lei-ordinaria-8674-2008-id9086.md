@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifica. para os devidos fins, cue e2: -El foi publicada na POE. necta Data
+LEI Nº 8.674, DE 29 DE OUTUBRO DE 2008.
 
-| ESTADO DA PARAÍBA | Serencia Executiva do Registo 02 At0s e: |
-|---|---|
-| ASSEMBLÉIA LEGISLATIVA | Ligação da Casa Civil do Gestidere |
-| "Casa de Epitácio Pessoa" |  |
-| LEI Y" 8.674 , DE 29 DE OUTUBRO DE 2008 |  |
+|  |
 
 Fixa quantitativo de cargos efetivos para • Grupo Ocupacional Magistério de que trata a Lei n° 7.419, de 15 de outubro de 2003.
 

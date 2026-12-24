@@ -15,19 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no 005, Nesta Data, C,0/ 06/20/3
-
-Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-ASSEMBLÉIA LEGISLATIVA
-
-Casa de Epitácio Pessoa
-
-LEI N° 9.734DE 04 DE JUNHO DE 2012
+LEI Nº 9.734, DE 04 DE JUNHO DE 2012.
 
 AUTORIA: DEPUTADA OLENKA MARANHÃO
 

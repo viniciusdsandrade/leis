@@ -38,5 +38,3 @@ II - multa de 100 UPFs (cem unidades de padrão fiscal) em caso de reincidência
 **Art. 4°** Esta lei entra em vigor na data de sua publicação.
 
 Palácio Antônio Martins, 1° de abril de 2022.
-
-Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

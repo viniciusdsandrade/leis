@@ -59,8 +59,6 @@ III - aprendizado com foco no aperfeiçoamento de uma pessoa consciente e atuant
 
 **Art. 5°** O programa também incluirá:
 
-Praça do Centro Cívico n° 202 - Centro -CEP 69.309-380
-
 LEGIRLATNA
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA il Roraima
@@ -98,5 +96,3 @@ III - facilitar a comunicação entre a Assembleia Legislativa e os jovens do es
 Palácio Antônio Martins, 27 de agosto de 2024.
 
 Deputado Estatal SOLDADO SAMPAIO Presidente da Assemblei Legislativa do Estado de Roraima
-
-Praça do Centro Cívico n° 202 - Centro - Fone (95) 4009-5602 - CEP 69.309-380

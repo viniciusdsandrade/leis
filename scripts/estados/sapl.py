@@ -29,7 +29,7 @@ from integridade_texto import motivo_retencao
 from robots_txt import RedeConformeRobots
 from avisos_fonte import avisos_de_omissao
 from anexos_fonte import remissoes_sem_representacao
-from pdf_texto_fiel import conferir_visuais_pdf, extrair_camada_textual
+from pdf_texto_fiel import extrair_camada_textual, imagens_alem_de
 from visuais_fonte import exigir_sem_imagem_omitida
 
 
@@ -52,6 +52,9 @@ TIPO_NORMA = re.compile(r"constitui|emenda|\blei\b|decreto|resolu|regimento", re
 TIPO_EXCLUIR = re.compile(r"projeto|proposta|veto|requerimento|indica[çc][ãa]o|mensagem"
                           r"|portaria|ato da mesa|ato normativo da mesa", re.I)
 rede = RedeConformeRobots(rps=3)
+# brasões, logotipos e selos que se repetem nos PDFs e não têm texto da norma
+_LISTA = Path(__file__).resolve().parent.parent / "dados" / "sapl-imagens-conferidas.json"
+IMAGENS_CONFERIDAS = frozenset(json.loads(_LISTA.read_text("utf-8"))["imagens"]) if _LISTA.exists() else frozenset()
 
 
 def api(uf, caminho):
@@ -207,11 +210,19 @@ def reconciliar(uf, aplicar=False):
     return pares
 
 
+def exigir_imagens_conferidas(bruto):
+    """Recusa o PDF com imagem que ninguém olhou. O QR da assinatura eletrônica, um quadrado de 80 a 95 pontos, muda em cada documento."""
+    novas = [(pagina, medida) for pagina, medida in imagens_alem_de(bruto, IMAGENS_CONFERIDAS)
+             if not (len(set(medida.split("x"))) == 1 and 80 <= int(medida.split("x")[0]) <= 95)]
+    if novas:
+        raise ValueError("PDF contém imagem que exige conferência visual: " + ", ".join(f"página {pagina} ({medida})" for pagina, medida in novas[:5]))
+
+
 def converter_anexo_sem_omissoes(bruto, url):
     """Preserva números do PDF e retém conteúdo visual sem prova própria."""
     try:
         if bruto.startswith(b"%PDF"):
-            conferir_visuais_pdf(bruto)
+            exigir_imagens_conferidas(bruto)
             corpo, _ = extrair_camada_textual(bruto)
         elif imagem_bruta(bruto):
             return None, "imagem normativa exige OCR e conferência de identidade próprios"

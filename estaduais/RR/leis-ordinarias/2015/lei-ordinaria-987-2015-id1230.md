@@ -59,8 +59,6 @@ Dados Financeiros
 
 Fonte: 150 - Recursos Próprios Natureza da Despesa 2015 TOTAL Despesa Corrente : 62.447,25 62.447,25 Despesa de Capital: 37.552,75 37.552,75 Subtotal : 100.000,00 100.000,00
 
-Praça do CentroCívico. 202- Centro - PABX: (95)4009-5500 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: www.al.rr.gov.br
-
 "Amuzô»i:i; Paírinifinio dos Brasileiros ífS •
 
 LEI N° 987, DE 22 DE JANEIRO DE 2015.
@@ -74,5 +72,3 @@ Programa 079: Gestão de política da saúde
 Ação 2178 - Formulação e Implementação de Política de Saúde Alteração de Subfunção De: 304 - Vigilância Sanitária Para: 121 - Planejamento e orçamento
 
 Ação 3300 - Gestão do Processo de Regionalização eDescentralização da Saúde Alteração de Subfunção De: 302 - Assistência Ambulatória! e Hospital Para: 121 - Planejamento e orçamento
-
-Praça do Centro Cívico, 202 - Centro - PABX: (95) 4009-5500 CEP: 69.301-380 -Boa Vista -Roraima -Brasil -Site: www.al.rr.gov.br

@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que este LEl foi publicada no DOE, nesta Data 3./6c/1E
-
-Gerência Executiva de Registro de Alos r terstacáoria Casa Civil do Goverador
-
-LEI N° 9.201 ,DE 29 DE JULHO DE 2010
+LEI Nº 9.201, DE 29 DE JULHO DE 2010.
 
 AUTORIA: PODER EXECUTIVO
 

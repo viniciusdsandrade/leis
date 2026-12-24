@@ -43,8 +43,6 @@ Art 4o É vedada a participação remunerada de qualquer pessoa, ainda que na co
 
 **Parágrafo único.** Não serão consideradas faltas, as ausências legalmente justificadas.
 
-Palácio Senador Hélio Campos - Praça do Centro CMco - Centro - Boa Visla - Roraima - Brasil- CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410- Fax: J095) 623-2410 OOVtBHO DERORAIMA . \_ ,.,„\_,»\_,\_„,\_ ;•• • wfes-2- 14/08/03 12:35:43 CuiaaitJa At vu^A
-
 PUBLICADO NO DIÁRIO OFICIAL
 
 '•\*-<v- i<

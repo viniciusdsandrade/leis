@@ -43,8 +43,6 @@ Art. 3' A Indenizaçãode Risco de Vida (IRV), em razão de sua natureza,não se
 
 Art. 4' Não fmá jus à Indenizaçãode Risco de Vida (IRV) o policial militar ou bombeiro militar que incidir em uma das seguintes situações: 1- em Licença para Tratar de Interesse Particular LTIP;
 
-Praça do Centro Cívico, 202 -- Centro -- Fine (95) 3623-1 395 -- Telefax (95) 3224-7777 Boa Vista -- Roraima -- Brasi] -- ALE na ]ntemet: ]yww:g!:E:lÊ&.br
-
 0PodeídoPau'o
 
 11- na condição de ausentee/ou desertor;

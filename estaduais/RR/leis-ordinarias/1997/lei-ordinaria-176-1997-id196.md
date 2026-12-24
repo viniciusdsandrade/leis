@@ -38,5 +38,3 @@ Art 4° - Esta Lei entra em vigor na data de sua publicação.
 Palácio Senador RR, 08 de julho de 1997.
 
 POS Governador do Estado de Roraima
-
-Governo do Estado de Roraima - Palácio Senador Hélio Campos Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP: 69.301-970 Tels.: (095) 623 1663 / 623 1979 / 623 1410 - Fax: (095)623 2440

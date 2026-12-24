@@ -65,8 +65,6 @@ Palácio Senador Hélio Campos - RR, 03 de julho de 1998.
 
 OS Roraima
 
-Governo do Estado de Roraima - Palácio Senador Hélio Campos Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970 Tels.: (095) 623 1663 / 623 1979 / 623 1410 - Fax: (095) 623 2440
-
 REPUBLICAÇAO DA LEI N" 207, DE 03 DE JULHO DE 1998, PUBLICADA NO DIÁRIO OFICIAL DO ESTADO DE RORAIMA N" 1.833, DE 03 DE JULHO DE 1998, PARA RETIFICAÇÃO DAS ALÍNEAS b E c DO INCISO I, DO ARTIGO 2".
 
 "Dispõe sobre a dispensa de multas, juros c correção monetária, e concessão de parcelamento dos créditos tributários que especifica."

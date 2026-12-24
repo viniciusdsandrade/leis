@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins que esta
+LEI COMPLEMENTAR Nº 131, DE 16 DE JULHO DE 2015.
 
-LEI COMPLEMENTAR fo: publicada no DOE, Nesta Data 17 /, 07 / 2015
-
-| era | lúcia Já |
-|---|---|
-| ESTADO DA PARAÍBA | Gerencia Executiva de Registro de Atos e |
-|  | Leailação da Casa cine Soonrnacsi |
-| LEI COMPLEMENTAR N° 131 DE 16 DE JULHO DE 2015. |  |
+|  |
 
 AUTORIA: PODER EXECUTIVO E PODER JUDICIÁRIO
 

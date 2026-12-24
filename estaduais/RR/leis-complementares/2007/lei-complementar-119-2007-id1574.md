@@ -48,5 +48,3 @@ III - entidades civis criadas por mantenedora com mais de 10 (dez) anos de exist
 Palácio Senador Hélio Campos/RR, 30 de maio de 2007.
 
 JOSE DE TA JÚNIOR Governador, em do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n®- CEP: 69.301-380 • Boa Vista-RR - Brasil PABX; 0\*\*(95) 3623-1410 • Fax: 0"(95) 3623-2344/3623-9945

@@ -2293,9 +2293,9 @@ VI - gratificação de efetivo exercício em Comarca de difícil provimento, ass
 
 **Art. 113** - A ajuda de custo para moradia prevista no art. 112, IV será concedida aos magistrados em exercício que não residam em prédio do. Poder Público, no valor de 25% (vinte e cinco por cento) do vencimento básico;
 
-**§ 19** - Uma vez colocada à disposição do magistrado residência oficial, será automaticamente cancelada a ajuda de cust para moradia,
+**§ 1º** - Uma vez colocada à disposição do magistrado residência oficial, será automaticamente cancelada a ajuda de cust para moradia,
 
-**§ 22** - É defeso ao Poder Judiciário o pagamento sob qualquer titulo das despesas de água, luz, telefone, e demais encargos das residências dos Magistrados, bem como o pagamento de combustível para uso em viaturas particulares dos mesmos,
+**§ 2º** - É defeso ao Poder Judiciário o pagamento sob qualquer titulo das despesas de água, luz, telefone, e demais encargos das residências dos Magistrados, bem como o pagamento de combustível para uso em viaturas particulares dos mesmos,
 
 Estada de Roraima
 

@@ -49,10 +49,6 @@ Palácio Senadot-Hétio campo&ÍRRy^^ de junho de 2006.
 
 •\\_--^—zL\i
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 ANEXO ÚNICO DA LEI N° 548 DE 23 DE JUNHO DE 2006. Quadro de Cargos Comissionados e Funções de Confiança.
 
 CÓDIGO CARGOS QUANTIDADE VALOR (RS) TOTAL (RS) PADRÃO CNTES-II Consultor Técnico 3 3.210,00 9.630,00 CNES-I Gerente de Projeto I 3 4.586,57 13.759,71 CNES-III Assessor Especializado 5 3.210,00 16.050,00 CNES-III Gerente de Projeto II 5 3.210,00 16.050,00 CNES-ffl Assessor da Tecnologia da Informação 2 3.210,00 6.420,00 CNES-III Coordenador 7 3.210,00 22.470,00 CNES-IV Assessor Especial 13 2.500,00 32.500,00 CNES-IV Gerente de Projeto III 14 2.500,00 35.000,00 CDS-I Gerente de Núcleo 9 2.000,00 18.000,00 CDS-I Gerente de Projeto de Informática I 2 2.000,00 4.000,00 CDS-II Gerente de Projeto de Informática II 2 1.605,00 3.210,00 CDI-I Assessor de Gabinete 11 1.070,00 11.770,00 CDI-I Assessor Técnico 6 1.070,00 6.420,00 CDI-I Assistente de Projeto de Informática I 2 1.070,00 2.140,00 CDI-II Assistente de Gabinete 10 963,00 9.630,00 CDI-II Chefe de Posto 1 963,00 963,00 CDI-II Chefe de Oficina 15 963,00 14.445,00 FAI-I Secretária de Coordenador 7 444,85 ^rrt£9T FAI-I Secretária de Gabinete 5 444,85 ( 2.224,25 FAI-II Secretária de Núcleo 9 321,39 V 2.892,51 FAI-II Assistente 16 321,39 \5.14Z2^ FAI-II Auxiliar de Gabinete 6 321,39 \^Í8/4 TOTAL 153 2377^00
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° -CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95)623-1410 • Fax: 0\*\*(95)623-2344/623-9945

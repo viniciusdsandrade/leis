@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.458 DE 29 MARÇO DE 2021.
 
 Dispõe sobre a criação de incentivo tributário a estabelecimentos industriais localizados no Estado de Roraima.
@@ -49,7 +45,7 @@ III - da parcela do ICMS a recolher, incrementada no período em função do pro
 
 **§ 3°** A apropriação do crédito fiscal referente à devolução de venda de produto industrializado de que trata o § 2° fica limitada à diferença do valor do imposto destacado na nota fiscal e o percentual do crédito presumido concedido na respectiva operação de venda.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1810263&infra\_sistema=100... 1/
+1/
 
 **§ 4°** Na hipótese do inciso II, o crédito presumido não será utilizado quando o total de débitos do ICMS no período de apuração for igual ou inferior aos valores dos créditos fiscais existentes, relativos à aquisição de ativo imobilizado e à devolução de venda de produto industrializado ao estabelecimento de que trata o § 2° deste artigo.
 
@@ -81,7 +77,7 @@ IV - cumpra os termos desta Lei e de seu regulamento.
 
 **Art. 8°** O descumprimento de qualquer disposição desta Lei por estabelecimento industrial contemplado pelo incentivo tributário previsto no inciso I do artigo 2º acarretará:
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1810263&infra\_sistema=100.. 2/
+2/
 
 cumprimento desta perda imediata do incentivo para as operações realizadas a parir da data em que ocorer o
 
@@ -115,7 +111,7 @@ d) usar o crédito presumido em desacordo com a Legislação do Incentivo Tribut
 
 **Art. 11.** Fica o CDI autorizado a conceder o beneficio fiscal criado por esta Lei aos empreendimentos contemplados por outras Leis de Incentivo Fiscal, inclusive os que se encontram suspensos ou cancelados por imposição de penalidade, exceto aqueles cancelados definitivamente por ato do CDI.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1810263&infra\_sistema=100... 3/+
+3/+
 
 **Parágrafo único.** Na concessão do incentivo tributário previsto no caput, será considerado o mesmo percentual de crédito presumido concedido anteriormente pelo CDI, observado o limite estabelecido no artigo 2°.
 
@@ -141,8 +137,4 @@ sei Documento assinado eletronicamente por Antonio Denarium, Governador do Estad
 
 eletrônica
 
-A autenticidade do documento pode ser conferida no endereço https://sei.r. gov.br/autenticar informando o código verificador 1587158 e o código CRC 058E1330.
-
-18101.000034/2021.64 1587158v16
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1810263&infra\_sistema=100... 4%-
+4%-

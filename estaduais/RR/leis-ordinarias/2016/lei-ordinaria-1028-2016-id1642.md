@@ -113,8 +113,6 @@ I - plano de carreira: conjunto de carreiras estruturadas de acordo com a nature
 
 II - área IAVE: servidores públicos com formação profissional específica para o desempenho de atividades relacionadas às áreas de Infraestrutura (Engenharia e Arquitetura), Agronomia, Veterinária, Química, Zootecnia, Economia e Estatística;
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.: gabinete QiVgabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 III - cargo público: é o conjunto de atribuições e responsabilidades cometidas a um servidor e que tem como características essenciais a criação por lei, denominação própria, número certo de vagas, remuneração fixada e provimento em caráter efetivo ou em comissão;
 
 IV - carreira: conjunto de instrumentos de gestão, organizada por atividades, cargos, classes e níveis de escolaridade, escalonados segundo a complexidade e responsabilidades inerentes às respectivas atribuições;
@@ -148,10 +146,6 @@ CAPITULO II DA ORGANIZAÇÃO DO QUADRO DE PESSOAL
 I - Arquiteto;
 
 II - Engenheiro;
-
-Praça do Centro Cívico s/n" - CEP: 69.301 -3S0 - Boa Vista-RR - Brasil E-mail.: gabinete (agabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 III - Geólogo;
 
@@ -208,8 +202,6 @@ I - de nível superior na modalidade bacharelado: compreende as categorias profi
 II - de nível superior na modalidade tecnólogo: compreende as categorias profissionais que exigem, para o seu exercício, nível de escolaridade de ensino superior tecnólogo;
 
 III - de nível médio técnico: compreende as categorias profissionais que realizam atividades que exigem, para o seu exercício, nível de escolaridade de ensino médio completo, com formação técnica profissionalizante em nível técnico.
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.: gabinete @gabgOv.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 "Amazônia: Patrimônio dos BrasSekos"
 
@@ -291,8 +283,6 @@ VI - não ter sido destituído ou exonerado de cargo de provimento em comissão 
 
 Praçado Centro Cívico s/n°- CEP:69.301-380 - Boa Vista-RR - Brasil . r, E-mail.: gabinete (õ/gabgov.rr.gov.br SolPOVO Fone/Fax: (95) 21217930 / 21217932 — RORAIMA —
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 ##### SEÇÃO IV Da Progressão Vertical
 
 **Art. 19.** A Progressão Vertical será concedida, mediante critérios de merecimento verificados em Avaliação Periódica de Desempenho - APD, ao servidor efetivo estável que atenda, cumulativamente, às seguintes exigências:
@@ -373,8 +363,6 @@ II - avaliação de desempenho individual: caracterizada pela atribuição dos p
 
 **Art. 25.** As avaliações dar-se-ão em etapas autônomas entre si, que ocorrerão a cada 6 Q
 
-Praça do Centro Cívico s/n" - CEP: 69.301-3S0 - Boa Vista-RR - Brasil ,..,., .F- ,- E-mail.: gabinete (ftgabgov.rr.gov.br doPOVO Fone/Fax: (95) 21217930 / 21217932 — RORAIMA —
-
 (seis) meses até o fim do estágio probatório.
 
 **§1°** Os resultados serão apurados cm pontos.
@@ -402,8 +390,6 @@ III - plano de aperfeiçoamento do servidor: caracterizado pelas recomendações
 **Art. 28.** A tabela de vencimento dos servidores de que trata este PCCR é composta de classes e referências estabelecidas no anexo III desta Lei.
 
 **Parágrafo único.** A remuneração dos titulares de cargos do Quadro Geral, bem como os proventos, pensões ou outra espécie remuneratória percebida, cumulativamente ou não, incluídas as vantagens pessoais ou de qualquer outra natureza, não poderão exceder o subsídio mensal, em espécie, do Governador do Estado.
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br o POVO Fone/Fax: (95) 21217930 / 21217932 — RORAIMA —
 
 ##### SEÇÃO I Adicional de Interiorização
 
@@ -461,8 +447,6 @@ V - 25% (vinte e cinco por cento) ao servidor que concluir, com aproveitamento, 
 
 **Art. 33.** Fica autorizada a criação da Gratificação de Produtividade de Responsabilidade Técnica (GRT), que será implantada conforme regulamentação posterior por ato normativo do Poder Executivo.
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete («gabgov.rr.gov.br do POVO Fone/Fax: (95) 21217930 / 21217932 — RORAIMA —
-
 **Art. 34.** A Gratificação de Produtividade de Responsabilidade Técnica será implementada como forma de estímulo às atividades desenvolvidas em benefício do Estado de Roraima, ficando limitada ao valor de até 20% (vinte por cento) do vencimento básico inicial do cargo contemplado.
 
 I - a regulamentação a respeito dos cargos, requisitos, critérios para pontuação e proporcionalidade de valores a serem estabelecidos para o percebimento da Gratificação de Produtividade de Responsabilidade Técnica será fixada por ato posterior do Poder Executivo;
@@ -488,8 +472,6 @@ II - os critérios serão estabelecidos em função da especificidade de cada se
 **Art. 37.** Para a efetivação do disposto no artigo 26 desta Lei, a Secretaria de Estado da Gestão Estratégica e Administração - SEGAD, por meio da Comissão Específica para o enquadramento, terá o prazo de 180 (cento e oitenta) dias, prorrogáveis, contados a partir da vigência desta Lei, para realizar a avaliação funcional e o enquadramento dos servidores.
 
 **§1°** Os efeitos financeiros decorrentes do processo de enquadramento somente ocorrerão a partir da publicação da homologação dos trabalhos da Comissão Específica para o enquadramento.
-
-Praça do Centro Cívico s/n" - CEP: 69.301-3S0 - Boa Vista-RR - Brasil E-mail.: gabinete (agabgov.rr.gov.br Fone/Fax: (95) 21217930/21217932
 
 **§2°** Enquanto não ocorrer a publicação da homologação do enquadramento, a remuneração dos servidores será paga de acordo com o disposto na Lei n° 392, de 14 de agosto de 2003 e suas alterações.
 
@@ -518,8 +500,6 @@ III - 1/3 (um terço), a partir de 2019.
 **Art. 44.** Esta Lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário.
 
 Palácio Senador Hélio CamposyfRR, /í^de janeiro de 2016. (AÁU :ly caivíbós Governadora do Estatfo de Roraima
-
-Praça do Centro Cívico s/n"- CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.: gabinete (Sgabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 ANEXO I CARGOS DE NÍVEL SUPERIOR-CLASSE-AMPLITUDE-QUANTITATIVOS QUADRO I NÍVEL SUPERIOR - MODALIDADE BACHARELADO
 
@@ -557,8 +537,6 @@ AMPLITUDE QUANTIDA CARGO CLASSE SALARIAL DE Inicial Final A TECNÓLOGO EM B A-l 
 
 TOTAL 4
 
-Praça do Centro Cívico s/n" - CEP: 69.301 -380 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete (n gabgov.rr.gov.br do POVO Fone/Fax: (95) 21217930 / 21217932 — RORAIMA —
-
 QUADRO III NÍVEL MÉDIO TÉCNICO
 
 AMPLITUDE CARGO CLASSE SALARIAL QUANTIDADE Inicial Final
@@ -595,8 +573,6 @@ TOPOGRAEO
 
 C TOTAL 190
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR Brasil E-mail.: gabinete (a gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 ANEXO II REQUISITOS DE INVESTIDURA E ATRIBUIÇÕES GENÉRICAS CLASSE E REFERÊNCIA QUADRO I NÍVEL SUPERIOR - MODALIDADE BACHARELADO
 
 ARQUITETO CLASSE/REFERÊNCIA CARGO INICIAL: A-l FINAL: C-6 REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior, com registro profissional. CURSO ESPECIFICO Arquitetura. ATRIBUIÇÕES GENÉRICAS Planejamento, execução, acompanhamento e controle de atividades da Administração ligadas à Arquitetura, respeitada a formação, a legislação profissional e os regulamentos do Serviço.
@@ -608,8 +584,6 @@ ECONOMISTA CLASSE/REFERÊNCIA CARGO
 INICIAL: A-l FINAL: C-6 REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior, com registro profissional. CURSO ESPECIFICO Ciências Econômicas ou Economia ATRIBUIÇÕES GENÉRICAS
 
 Planejamento, execução, acompanhamento e controle de atividades administrativas voltadas às finanças, economia, planejamento e controle interno, respeitada a formação, a legislação profissional e os regulamentos do Serviço. V7
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.: gabinete (ãgabgov.rr.gov.br do POVO — RORAIMA — Fone/Fax: (95) 21217930 / 21217932
 
 fc\
 
@@ -627,10 +601,6 @@ GEÓGRAFO CLASSE/REFERÊNCIA CARGO INICIAL: A-l FINAL: C-6
 
 REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior, com registro profissional. CURSO ESPECIFICO Bacharel em Geografia. ATRIBUIÇÕES GENÉRICAS Planejamento, execução, acompanhamento e controle das atividades da Administração, na área de Geografia, voltadas à ciência, à extensão, à produção e ao desenvolvimento, respeitada a formação, a legislação profissional e os regulamentos do Serviço.
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR- Brasil E-mail.: gabinete (Tigabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
-"Amazônia: Patrimônio dos Brasileiros'
-
 MEDICO CLASSE/REFERÊNCIA CARGO VETERINÁRIO INICIAL: A-l FINAL: C-6 REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior, com registro profissional. CURSO ESPECÍFICO Medicina Veterinária.
 
 ATRIBUIÇÕES GENÉRICAS Planejamento, execução, acompanhamento e controle das atividades da Administração voltadas à ciência, à extensão, à saúde, ao bem-estar social e à produção na área de medicina veterinária, respeitada a formação, a legislação profissional e os regulamentos do Serviço.
@@ -645,8 +615,6 @@ CARGO QUÍMICO CLASSE/REFERÊNCIA
 
 INICIAL: A-l FINAL: C-6 REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior em Química, com registro profissional. CURSO ESPECIFICO Química - todas as áreas de atuação. ATRIBUIÇÕES GENÉRICAS Planejamento, execução, acompanhamento e controle das atividades da Administração voltadas à ciência, à extensão, à saúde, ao bem-estar social e produção na área da química, respeitada a formação e legislação profissional e os regulamentos do Serviço.
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.: gabinete (agabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 QUADRO II NÍVEL SUPERIOR - MODALIDADE TECNÓLOGO TECNÓLOGO EM CLASSE / REFERENCIA CARGO ENGENHARIA INICIAL: A-l FINAL: C-6
 
 REQUISITOS PARA INGRESSO ESCOLARIDADE Educação Superior, com registro profissional. CURSO ESPECIFICO Tecnólogo nas áreas de Engenharia. ATRIBUIÇÕES GENÉRICAS
@@ -658,8 +626,6 @@ QUADRO III NÍVEL MÉDIO TÉCNICO ELETROTÉCNICO CLASSE /REFERÊNCIA CARGO INICI
 TÉCNICO EM CLASSE/REFERENCIA CARGO AGRIMENSURA INICIAL: A-l FINAL: C-6
 
 REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo. CURSO ESPECIFICO Técnico em Agrimensura, com registro profissional. ATRIBUIÇÕES GENÉRICAS Executar ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e as atividades-fim do órgão de lotação, respeitada a formação em Técnico em Agrimensura, as normas técnicas, a legislação profissional e os regulamentos do Serviço.
-
-Praça do Centro Cívico s/n"- CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.: gabinete (n gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 TÉCNICO EM CLASSE / REFERENCIA CARGO AGROPECUÁRIA INICIAL: A-l FINAL: C-6
 
@@ -673,10 +639,6 @@ TÉCNICO EM CLASSE/REFERÊNCIA CARGO ELETRÔNICA INICIAL: A-l FINAL: C-
 
 REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo. CURSO ESPECIFICO Técnico em Eletrônica, com registro profi.ssional. ATRIBUIÇÕES GENÉRICAS Executar, ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e atividades-fim do órgão de lotação, respeitada a formação em Técnico em Eletrônica, a legislação profi.ssional, as normas técnicas e os regulamentos do Serviço.
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.: gabinete (rLgabgov.rr.gov.br Fone/Fax: (95) 21217930 ,'21217932
-
-"Amazônia: Patrimônio dos Brasileiros'
-
 TÉCNICO EMCLASSE / REFERÊNCIA CARGO ESTRADAS INICIAL: A-I FINAL: C-6
 
 REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo. CURSO ESPECIFICO Técnico em Estradas, com registro profissional. ATRIBUIÇÕES GENÉRICAS Executar,ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e atividades-fim do órgão de lotação, respeitada a formação em Técnico em Estradas, as normas técnicas, a legislação profissional e os regulamentos do Serviço.
@@ -688,10 +650,6 @@ TÉCNICO EM CLASSE / REFERENCIA CARGO TELECOMUNICAÇÕES INICIAL: A-l FINAL: C-6
 REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo. CURSO Técnico em telecomunicações , com registro profissional. ESPECÍFICO ATRIBUIÇÕES GENÉRICAS
 
 Executar, ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e as atividades-fim do órgão de lotação, respeitada a formação em Técnico em Telecomunicações, as normas técnicas, a legislação profissional e os regulamentos do Serviço.
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.: gabinete (n.gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
-"Amazônia: Patrimônio dos Brasileiras"
 
 TÉCNICO EM CLASSE /REFERENCIA CARGO MECÂNICA INICIAL: A-l FINAL: C-6
 
@@ -705,11 +663,7 @@ TÉCNICO EM CLASSE / REFERENCIA LABORATÓRIO DE CARGO SOLO INICIAL: A-l FINAL: C
 
 REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo. CURSO ESPECIFICO Técnico em Laboratório de Solo, com registro profissional. ATRIBUIÇÕES GENÉRICAS Executar, ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e as atividades-fim do órgão de lotação, respeitada a formação em Técnico em Laboratório de Solo, as normas técnicas, a legislação profissional e os regulamentos do Serviço.
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.: gabinete (agabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 TOPOGRAFO CLASSE/REFERENCIA CARGO INICIAL: A-l FINAL: C-6 REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo. CURSO ESPECIFICO Técnico em topografia, com registro profissional. ATRIBUIÇÕES GENÉRICAS Executar, ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e as atividades-fim do órgão de lotação, respeitada a formação em Topografo, as normas técnicas, a legislação profissional e os regulamentos do Serviço.
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete @gabgOV.rr.gov.br DO POVO Fone/Fax: (95) 21217930 / 21217932 — RORAIMA —
 
 ANEXO III TABELA FINANCEIRA, COMPOSTA PELOS VENCIMENTOS BÁSICOS JORNADA DE TRABALHO DE 40 HORAS SEMANAIS
 
@@ -718,8 +672,6 @@ TABELA FINANCEIRA DE ESCALONAMENTO NÍVEL SUPERIOR - 2017 ARQUITETO CLASSE REFER
 TABELA FINANCEIRA DE ESCALONAMENTO NÍVEL SUPERIOR - 2018 ARQUITETO REFERÊNCIA CLASSE ENGENHEIRO 1 2 3 4 5 6 GEÓLOGO gel GEÓGRAFO A 5.948,34 6.126,79 6.310,59 6.499,91 6.694,91 6.895,76 c 2 MÉDICO-VETERINÁRIO w ZOOTECNISTA 13 7.162,63 7.377,51 7.598,84 7.826,81 8.061,61 8.303,46 QUÍMICO tf) ECONOMISTA
 
 ESTATÍSTICO C 8.480,92 8.735,35 8.997,41 9.267,33 9.545,35 9.831,71
-
-Praça do Centro Cívico s/n° - CEP: 69.301 -380 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete (u/gabgov.rr.gov.br do POVO Fone/Fax: (95) 21217930 / 21217932 — RODA1MA —
 
 //•
 
@@ -739,11 +691,7 @@ TABELA FINANCEIRA DE ESCALONAMENTO SUPERIOR- MODALIDADE TECNÓLOGO-2018 REFERÊN
 
 TECNÓLOGO MODAL I SUPERIDADE OR- A 4.5.67902342,81,5,73,25,82,69416340651 TECNÓLEMOGO
 
-Praça do Centro Cívico s/n"- CEP: 69.301-3S0 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete (ó/gabgov.rr.gov.br do POVO Fone/Fax: (95) 21217930 / 21217932 — RORAIMA —
-
 l\ • Jl
-
-"Amazônia: Patrimônio dos Brasileiro\*"
 
 TABELA FINANCEIRA DE ESCALONAMENTO SUPERIOR - MODALIDADE TECNÓLOGO-2019 REFERÊNCIA CLASSE 243156
 
@@ -761,16 +709,10 @@ O TÉCNICO EM ESTRADAS 2.956,21 3.044,90 3.136,25 3.230,34 3.327,25 3.427,07 TÉ
 
 M GOVERNO Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.: gabinete (<;/;gabgov.rr.gov.br DO POVO Fone/Fax: (95) 21217930 / 21217932 — RORAIMA —
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 TABELA FINANCEIRA DE ESCALONAMENTO NÍVEL MÉDIO-2018
 
 ELETROTÉCNICO REFERENCIA CLASSE TÉCNICO EM 1 2 3 4 5 6 AGRIMENSURA TÉCNICO EM AGROPECUÁRIA A O TÉCNICO EM 2.734,84 2.816,89 2.901,40 2.988,44 3.078,09 3.170,43 u EDIFICAÇÕES z D TÉCNICO EM ELETRÔNICA B TÉCNICO EM C 3.265,54 3.363,51 3.464,42 3.568,35 3.675,40 ESTRADAS 3.785,66 E TÉCNICO EM TELECOMUNICAÇÕES TÉCNICO EM MECÂNICA TÉCNICO EM SEGURANÇA DO C TRABALHO 3.899,23 4.016,21 4.136,70 4.260,80 4.388,62 4.520,28 TÉCNICO DE LABORATÓRIO DE SOLO TOPÓGRAFO
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Visla-RR - Brasil E-mail.: gabinete (r» gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 TABELA FINANCEIRA DE ESCALONAMENTO NÍVEL MÉDIO - 2019
 
 ELETROTÉCNICO REFERÊNCIA CLASSE TÉCNICO EM AGRIMENSURA 1 2 3 4 5 6 TÉCNICO EM AGROPECUÁRIA O TÉCNICO EM EDIFICAÇÕES A u TÉCNICO EM ELETRÔNICA z TÉCNICO EM ESTRADAS 2.993,90 3.083,72 3.176,23 3.271,52 3.369,67 3.470,76 y TÉCNICO EM TELECOMUNICAÇÕES TÉCNICO EM MECÂNICA B C TÉCNICO EM SEGURANÇA DO 3.574,88 3.682,13 3.792,59 3.906,37 4.023,56 4.144,27 5 TRABALHO TÉCNICO DE LABORATÓRIO DE SOLO C TOPÓGRAFO 4.268,60 4.396,66 4.528,56 4.664,42 4.804,35 4.948,48
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR -Brasil GOVERNO E-mail.: gabinete (agabgov.rr.gov.br POVO Fone/Fax: (95) 21217930 /21217932 — ROBAIMA —

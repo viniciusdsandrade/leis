@@ -10,20 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/11020"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2011/11020/11020_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.383, de 15 de junho de 2011
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que osta
+LEI Nº 9.383, DE 15 DE JUNHO DE 2011.
 
-LEI foi publicada no DOE,
-
-Na.,,?-" 6=Q~-1~U\_\_ L~c?i ~VlO\::- r "G"'.r6±'nc"I.';-E"'XO:"::·U:::I':IV.::";;:".:':R';:c;~9:::i.:;;I'::'íodeXiõsã" LeglslaçAo da Casa Civil do Governador
-
-ItSTADO DA PARAIBA ASSRMIlLtIA LKGISLATIVA Caa fht Epittfcio l'a,oll
-
-LEIN°g.383, DE 15 DE JUNHO DE 2011 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Institui a Bolsa de Desempenho Profissional, no âmbito do Poder Executivo Estadual, e dá outras providências.
 

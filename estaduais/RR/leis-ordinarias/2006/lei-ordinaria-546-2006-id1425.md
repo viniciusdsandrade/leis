@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 \^^^Jt--[
 
-"AMAZÔNIA PATRIMÔNIO DOS BRASILEIROS"
-
 LEIN°546 DE 20 DE JUNHO DE 2006.
 
 "Cria a CEAPA - Central de Apoio e Acompanhamento de Penas e Medidas Alternativas da Comarca de Boa Vista, e dá outras providências."
@@ -43,11 +41,7 @@ IV - contribuir para a elaboração da política criminal voltada à prevenção
 
 Cf
 
-Praça do Centro Cfvico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 d»
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 V - informar aos Juízos de Direito das Varas Criminais Comuns e Especializadas e dos Juizados Especiais Criminais, o cumprimento ou o descumprimento das penas restritivas de direitos e medidas alternativas, bem como, o acompanhamento de cada beneficiário;
 

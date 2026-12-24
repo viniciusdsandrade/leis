@@ -35,8 +35,6 @@ ASSEN
 
 **Art. 3°** Esta Lei Complementar entra em vigor na data de sua publicação.
 
-Praça do Centro Cívico s/ni CEP: 69.301-380 - Boa Vista-RR - Brasil GOI
-
 DE 22 DE MARÇO
 
 Lei Complementar n° 239, de 15 de setembro de 2011, que dispõe sobre a instituição da
@@ -58,7 +56,5 @@ ASSEMBL
 **Art. 2º** As despesas decorrentes da aplicação desta Lei Complementar correrão à conta de
 
 **Art. 3°** Esta Lei Complementar entra em vigor na data de sua publicação.
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 GOVERNO Fone/Fax: (95) 21217930 / 21217932 DO POVO jose. lessa - 22/03/2016 09:42:37 - RORAIMA -

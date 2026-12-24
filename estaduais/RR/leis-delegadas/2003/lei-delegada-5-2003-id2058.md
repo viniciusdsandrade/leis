@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEI DELEGADA N° 05 DE 16 DE JANEIRO DE 2003.
 
 Dispõe sobre a reestruturação da Secretaria de Estado da Administração, e dá outras providências.
@@ -44,5 +42,3 @@ d) Secretária de Divisão - FAI-III - 02
 Palácio Senador Hélio Campos - RR, 16 de Janeiro de 2003.
 
 FRANCISCO FLAMA OPORTELA Governador dstad de Roraima
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tela.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 oannIWOot101W Cuidando do neo

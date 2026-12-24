@@ -55,8 +55,6 @@ VI - Assessor de Comunicação Social
 
 VII - Assessor Técnico de Procurador Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb- DATL/Casa Civil
 
-'Amazônia: Patrimônio dos Brasileiros'
-
 VIII - Chefe de Gabinete do Procurador Geral de Contas
 
 IX - Chefe de Gabinete de Procurador
@@ -82,8 +80,6 @@ Art. 5" Esta Lei entrará em vigor na data de sua publicação.
 Palácio Senador Hélio Campos/RR. 18 de janeiro de 2012.
 
 FRANCISCQLDE A^IS RODRIGUES Governador do Estado de Roraima, em exercício
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb- DATL/Casa Civil
 
 ## ANEXO I
 

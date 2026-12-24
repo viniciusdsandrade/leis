@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.237, DE 16 DE JULHO DE 2025.
 
 Dispõe sobre a obrigatoriedade de divulgação dos valores originais e promocionais de produtos comercializados de forma direta ao consumidor.
@@ -49,6 +45,4 @@ Denarium, Governador do Estado de Roraima, em 16/07/2025, às assinatura eletrô
 
 13:48, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
 
-1 a Orinara PARA CIVINATINEAISLATNIN 17: 46830103960610904 08 A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 18329134 e o código CRC CFB51242.
-
-13101.0001851/2025.95 18382474V2
+1 a Orinara PARA CIVINATINEAISLATNIN 17: 46830103960610904 08

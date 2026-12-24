@@ -31,9 +31,9 @@ I - Fica incluída a Ação 3547 - Construção da Sede Administrativa do IPEM/R
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 23/09/2020, às 19:29, conforme Art. 5°, XIII, b", do Decreto N° 27.971-E/2019.
 
-eletrônica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 0666744 e o código CRC E96684C8.
+eletrônica
 
-0666744v5 https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=769455&infra\_sistema=... 1/1
+0666744v5
 
 SEI/GRR - 0667236 - Anexo Governo do Estado de Roraima Casa Civil do Estado de Roraima
 
@@ -41,6 +41,4 @@ ANEXO 1 - INCLUSÃO DE AÇÃO PROGRAMA: 062 - PROTEÇÃO E SEGURANÇA AO CONSUMI
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 23/09/2020, às 19:29, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 0667236 e o código CRC C7A781FF.
-
-0667236v4 https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=770021&infra\_sistema=…. 1/1
+0667236v4

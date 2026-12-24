@@ -85,8 +85,6 @@ Despesa de Capital: 20.000,00 20.000,00 Subtotal: 20.000,00 20.000,00
 
 Fone/Fax: 0"(95} 2121-7926/2121-7930
 
-'Amazônia: Patrimônio dos Brasileiros"
-
 Fonte: Convênios
 
 Natureza da Despesa 2011 TOTAL

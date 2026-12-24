@@ -45,8 +45,6 @@ III - concessão de benefícios legais decorrentes da obtenção da titulação 
 
 rr
 
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX (95) 3621-4000 - Telefax: (95) 3623- 0033 / 3623- 9409 CEP: 69.301-380 • BoaVista - Roraima - Brasil - ALE-RR na internet: www.al.rr.gov.br
-
 ô"\*--\_ \*\* A
 
 J|£
@@ -58,8 +56,6 @@ J|£
 Casa Paulo VI - Sede Provisória do Poder Legislativo de Roraima, 19 de novembro de 2009.
 
 Deputado MECIAS DE JESUS Presidente
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX (95) 3621 -4000 - Telefax: (95) 3623- 0033 / 3623- 9409 CEP: 69.301-380 - BoaVista - Roraima - Brasil - ALE-RR na internetwww.al.nr.gov.br
 
 P
 
@@ -84,8 +80,6 @@ III - concessão de benefícios legais decorrentes da obtenção da titulação 
 **Parágrafo único.** Os Editais de concurso público para seleção de docentes ou pesquisadores não conterão exigências que possam ferir os princípios constitucionais.
 
 **Art. 3o** Não se aplicam àpresente Lei, os Títulos obtidos no estrangeiro em Instituição de Ensino localizada fora do território dos Estados-Membros dqJVÍERCOSUL, bem como aqueles oferecidos de forma não-presencial no país de origem.
-
-Palácio Antônio Martins - Praça do Centro Cívico. 202 - PABX (95) 3621-4000 - Telefax: (95) 3623- 0033 / 3623 - 9409 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - ALE-RR nainternet: www.al.rr.gov.br
 
 fJS
 

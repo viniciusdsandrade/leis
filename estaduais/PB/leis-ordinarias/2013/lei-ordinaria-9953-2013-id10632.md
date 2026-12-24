@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que cola LEl foi publicada no DO E, Nesta Dia, 12101/2013
-
-Gerencia Executiva de Registro de Atos e Logislação da Casa Civil do Governador.
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.953 , DE 11 DE JANEIRO DE 2013
+LEI Nº 9.953, DE 11 DE JANEIRO DE 2013.
 
 AUTORIA: DEPUTADO VITURIANO DE ABREU
 

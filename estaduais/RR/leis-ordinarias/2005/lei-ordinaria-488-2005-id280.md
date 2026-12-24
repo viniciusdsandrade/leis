@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 488, DE 28 DE MARÇO DE 2005
 
 Altera a Lei n° 372, de 16 de maio de 2003 que criou o Instituto de Pesos e Medidas do Estado de Roraima - IPEM/RR, e dá outras providências.

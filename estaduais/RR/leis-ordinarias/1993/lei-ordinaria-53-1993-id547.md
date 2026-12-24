@@ -63,7 +63,7 @@ DA CONSTITUIÇÃO E FORMAÇÃO DO CONSELHO
 
 Art. 32-0 Conselho Estadual dos Direitos da Criança e do Ado lescente será formado por doze (12) membros e seus respectivos su plentes, ^escolhidos paritariamente entre as entidades governamenta- tais e nao governamentais, assim disposto:
 
-**§ 12** - ENTIDADES GOVERNAMENTAIS:
+**§ 1º** - ENTIDADES GOVERNAMENTAIS:
 
 a) Secretaria de Estado da Saúde;
 
@@ -79,7 +79,7 @@ f) Assembléia Legislativa.
 
 I - os representantes dos órgãos das Políticas Públicas do Estado de Roraima deverão ter seus respectivos titulares e su plentes, dentre técnicos comprometidos com a defesa dos direitos da criança edo adolescente, os quais serão indicados pelos repectivos orgaos, para nomeação pelo Governador.
 
-**§ 22** - ENTIDADES NÃO GOVERNAMENTAIS
+**§ 2º** - ENTIDADES NÃO GOVERNAMENTAIS
 
 I - a sociedade civil indicará seus representantes, elei tos em assembléias coordenadas pelo Fórum de Entidades, obedecendo aos seguintes critérios: '
 

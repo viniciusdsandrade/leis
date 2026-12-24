@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-AMAZONIA: PATRIMONIO DOS BRASILEIROS"
-
 LEI COMPLEMENTAR N" 051 de 28 de Dezembro de 2001.
 
 "Dispoe sobre a Carreira, Remuneracao e o Quadro de Organizacao e Distribuicao do Efetivo da Policia Militar do Estado de Roraima, e da outras providencias."
@@ -187,8 +185,6 @@ Paragrafo Unico. As condicoes de intersticio e de servico arregimentado, para as
 
 GAB1NETE DO GOVERNADOR Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tcls.: (095) 623-1663/ 623-1979/ 623-1410 Fax: (095)623-2410 DE RORAIMA ldrv o iurwa, e aqui,
 
-"AMAZON1A: PATRIMONIO DOS BRASILEIROS"
-
 habilitara o mesmo a promocao a 3° Sargento QEPM passando a pertencer a este Quadro pelo criterio de classificacao no Curso Especial, observada a disponibilidade de vagas.
 
 **§ 4°** O 3° Sargento QEPM e QPPM, ao completar 20 (vinte) anos de servico, estando no minimo no comportamento "OTIMO", sera promovido a graduacao de 2° Sargento QEPM, observado o limite de 10 % (dez por cento) do efetivo de 3° Sargento QPPM.
@@ -214,8 +210,6 @@ Art 14. Os aprovados em concurso pUblico para o ingresso nos Quadros de Pracas P
 Paragrafo unico. O Aluno-Soldado PM, aprovado nos exames de instrucao policial militar, tecnica e profissional sera declarado Soldado PM de 2a Classe.
 
 0 O 0 '-'
-
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 - 380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 Fax: (095) 623-2410 DE RORAIMA Idry 0 ar,
 
 CAPITULO IV DO EXERCICIO
 
@@ -321,8 +315,6 @@ II - adicional de posto ou graduacao - parcela remuneratoria mensal devida ao po
 
 GABINFTF DO GOVERNADOR Palocio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista Roraima Brasil - CFP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 Fax: (095) 623-2410 DE RORAIMA ldry o 4,rway
 
-"AMAZ4:5NIA: PATRIMONIO DOS BRASILEIROS"
-
 III - adicional de certificacao profissional - parcela remuneratoria mensal devida ao policial militar, inerente aos cursos realizados com aproveitamento, constante na Tabela II do Anexo III;
 
 IV - adicional de operacoes militares parcela remuneratoria mensal devida ao policial militar pelo desempenho de operacOes policiais militares e para compensacao de desgastes organicos e danos psicossomaticos decorrentes do desempenho das atividades tecnico-profissionais nos respectivos Quadros, constante na Tabela III do Anexo III;
@@ -342,8 +334,6 @@ X — transporte - direito pecuniario devido ao policial militar, para custear d
 XI - ajuda de custo - direito pecuniario devido ao policial militar, pago adiantadamente, que se afastar da sede que efetivamente exerce suas funcOes, em razao de servico, para custeio das despesas de locomocao e instalacao, exceto as de transporte, nas movimentacoes para fora de sua sede, constante na Tabela I do Anexo V;
 
 XII - auxilio-fardamento - direito pecuniario devido ao policial militar para custear gastos com fardamento, constante na Tabela II do Anexo V,
-
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 Fax: (095) 623-2410 DE RORAIMA ldrv
 
 C-.) Pt.c. e
 
@@ -384,8 +374,6 @@ V- agregado, para exercer atividades estranhas a Corporacao; estiver em cargo, e
 0 0 0 0
 
 Palocio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 COVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 Fax: (095) 623-2410 DE rORAIMA ldrv 0 aqui,
-
-"AMAZoNIA: PATRIMONIO DOS BRASILEIROS"
 
 **§ 1°** O policial militar que usar do direito de opcao pela remuneracao faz jus a representacao mensal do cargo, emprego ou funcao publica temporaria, deixando de perceber o adicional de operacoes militares.
 
@@ -553,8 +541,6 @@ IV - por doenca, molestia profissional, doenca grave, contagiosa ou incuravel, d
 
 **Art. 52.** O policial militar reformado por incapacidade decorrente de acidente ou enfermidade sem relacao de causa e efeito com o servico, ressalvados os casos previstos no inciso IV do art. 51, desta
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 Fax: (095) 623-2410 DE RORAIMA Idry o e aqw,
-
 001/ERNO DE RORAIMA
 
 Lei Complementar, percebera os proventos nos limites impostos pelo tempo de servico computavel para a inatividade.
@@ -697,8 +683,6 @@ Palacio Senador Helio Campos — RR, 28 de Dezembro de 2001.
 
 : Governador do e de Roraima
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 Fax: (095) 623-2410 DE RORAIMA ldrv o aqui.
-
 "Ai\AAZONIA: PATRIMONIO DOS BRASILEIROS"
 
 LEI COMPLEMENTAR N° 051 de 28 de Dezembro de 2001.
@@ -740,8 +724,6 @@ ANEXO II TABELAS DE SOLDO E ESCALONAMENTO VERTICAL
 TABELA I - SOLDO
 
 POSTO OU GRADUACAO VALOR (R$) 1. OFICIAIS SUPERIORES Coronel PM 2.473,03 Tenente Coronel PM 2.374,11 Major PM 2.267,77 2. OFICIAIS INTERMEDIARIOS Capitao PM I 1.785,53 3. OFICIAIS SUBALTERNOS 1° Tenente PM 1.666,82 2° Tenente PM 1.486,29 4. PRACAS ESPECIAIS Aspirante-a-Oficial PM 1.387,37 Cadete (ultimo ano) - Cadete (demais anos) - 5. PRACAS GRADUADOS Subtenente PM 1.248,88 1° Sargento PM 1.088,13 2° Sargento PM 929,86 3° Sargento PM 754,27 Cabo 670,19 6. DEMAIS PRACAS Soldado PM la Classe 596,00 Soldado PM 2a Classe 409,00 Aluno Soldado 7) 351,17
-
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - l3oa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA ldrv iCerAura aqui,
 
 ANEXO II TABELAS DE SOLDO E ESCALONAMENTO VERTICAL
 

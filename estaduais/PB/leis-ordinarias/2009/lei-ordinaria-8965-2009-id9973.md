@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certinico, para os devidos ilha 4. vali
-
-Gerencie Execuliva de Registro de Atos e Legisiação da Casa Civil do Governado: cart.
-
-LEI N° 8.965 , DE 30 DE OUTUBRO DE 2009
+LEI Nº 8.965, DE 30 DE OUTUBRO DE 2009.
 
 AUTORIA: DEPUTADO GERVÁSIO MAIA
 

@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que col E pisadaje DOE, no Data 110:2007
-
-Gerência Executiva de Registo de Atos e Legislação de Casa Civil do Goverado
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.331 , DE 05 DE OUTUBRO DE 2007
+LEI Nº 8.331, DE 05 DE OUTUBRO DE 2007.
 
 Reconhece de Utilidade Pública Estadual a Cooperativa Agropecuária dos Produtores Rurais de Camucim - CAPRAC, localizada no Município de Pitimbu, neste Estado, e dá outras providências.
 

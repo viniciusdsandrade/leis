@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, párê os devirtos lins, Que esta
+LEI Nº 9.533, DE 30 DE NOVEMBRO DE 2011.
 
-LEI foi publicada no DOE., 0')\_/"' .1 ~1r~11 NestaC~~1~~~~;~'- ".t;(,~~~M'~ Gerência Executiva de ReQ!Siro do Atos ~ legislaçAo da Casa Civil do Governador
-
-ESTADO DA PARAíBA
-
-LEI N° 9.533 ,DE 30 DE NOVEMBRO DE 2011 AlTTORIA: DEPUTADO LINDOLFO PIRES
+AlTTORIA: DEPUTADO LINDOLFO PIRES
 
 Altera a redação do art. 2°, da Lei n° 9.230, de 21 de setembro de 2010, que dispõe sobre o Estatuto Estadual da Juveutude da Paraíba e dá outras providências.
 

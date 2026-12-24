@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que euthi
+LEI Nº 8.767, DE 15 DE ABRIL DE 2009.
 
-LEI foi publicada no DOE, nesta Data 1b/04109
-
-Gerencia Executiva de Rocisto DO ARBO
-
-LEIN° 8.767 , DE 15 DE ABRIL DE 2009 a secio de Casa Quil do Governator
+a secio de Casa Quil do Governator
 
 Torna obrigatória a realização de audiências publicas sobre os aumentos propostos nas tarifas ou preços praticados pelas empresas prestadoras de serviços públicos.
 

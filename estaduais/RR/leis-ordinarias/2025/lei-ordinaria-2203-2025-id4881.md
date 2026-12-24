@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 07/05/25, 16:02 SEI/GRR - 17387054 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.203, DE 7 DE MAIO DE 2025.
 
 Dispõe sobre a revisão dos vencimentos e proventos dos servidores públicos efetivos ativos e inativos da Assembleia Legislativa do Estado de Roraima.
@@ -57,8 +53,6 @@ TABELA DE VENCIMENTOS DOS CARGOS EFETIVOS DAALERR PARA O EXERCÍCIO DE 2025
 | IV | 4.341,32 | 7.402,70 | 9.048,99 | 14.074,83 |
 | V | 4.775,46 | 8.142,97 | 9.953,89 | 15.482,32 |
 | VI | 5.253,00 | 8.957,26 | 10.949,28 | 17.030,55 |
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19086801&infra\_sistem... 1/3
 
 | - 07/05/25, 16:02 |  | SEI/GRR - 17387054 - Lei Ordinária |  |  |
 |---|---|---|---|---|
@@ -116,7 +110,7 @@ TABELA 2026
 | ALE/CL | IV | R$ 31.201,43 |
 |  | V | R$ 38.065,75 |
 |  | VI | R$ 43.866,55 |
-|  |  | https://sei.rr.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=19086801&infra_sistem... 213 |
+|  |  | 213 |
 
 07/05/25.16:02 SEI/GRR - 17387054 - Lei Ordinária
 
@@ -134,9 +128,3 @@ TABELA DE SUBSÍDIOS DO CARGO DE PROCURADOR DAALERR PARA OS EXERCÍCIOS DE 2025
 | assinatura Roraima, em 07/05/2025, às 15:52, conforme Art. 5°, XIII, "'", do Decreto N° 27.971-E/2019. |  |  |  |
 
 letronic
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 17367554 e o código CRC 68EB9849.
-
-13101.0001327/2025.14 17387054v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19086801&infra\_sistem.. 3/3

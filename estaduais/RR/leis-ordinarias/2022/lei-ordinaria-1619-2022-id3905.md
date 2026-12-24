@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Roraima
-
 O Pc-der do Povo
 
 LEI N' 1.619, DE 14 DE JANEIRO DE 2022
@@ -43,8 +41,6 @@ Art. 5' O preso participante do programa de recuperaçãode que trata esta lei s
 
 Art. 6' Para o desenvolvimento do programa previsto nesta lei, a direção do estabelecimento prisional destinará espaços de atendimento coletivo e individual.
 
-Praça do Centro Cívico. 202 Centro -- CEP 69301-380 -- Boa Vista Roraima Brasil. Fine (95) 4009-5500/5501 ALE-RR na internet: hUl2$1//al:rr:leg:br/.
-
 Roraíma
 
 O Pcüor do Pwo
@@ -58,5 +54,3 @@ Art. 8' As despesas resultantes da execução desta lei correrão à conta das d
 Art. 9' Esta lei entra em vigor na data de sua publicação
 
 PalácioAntânio Martins, 14dejaneiro de 2022
-
-Praça do Centro Cívico, 202 -- Centro CEP 69301-380 Boa Vista Roraima-- Brasil. Fine (95) 4009-5500/5501 ALE-RR na internet: https://al.rr.leg.br/.

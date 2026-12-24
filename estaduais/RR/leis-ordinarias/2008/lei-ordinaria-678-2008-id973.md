@@ -51,8 +51,6 @@ Art 2o As metas e prioridades da Administração Pública Estadual para o exerc�
 
 **Art. 3o** As metas e resultados fiscais de que tratam os § § Io e 2o do art. 4o da í<e\*ij\ Complementar Federal n° 101/2000 são as constantes dos Anexos II a VIII desta Lei. V\ \*\
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vlsta-RR - Brasil
-
 -4/8/200808:28:44
 
 #### CAPÍTULO II DA ORGANIZAÇÃO E ESTRUTURA DOS ORÇAMENTOS
@@ -323,8 +321,6 @@ necessidade de limitação de empenho e da movimentação financeira de que trat
 
 § 3o Durante a execução orçamentária do exercício, não poderá haver a realização de despesas ou a assunção de obrigações que extrapolem os limites estabelecidos na Lei de Diretrizes Orçamentárias, exceto se previamente autorizadas, mediante a abertura de créditos suplementares especiais.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa vlsta-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95)2121-7926/2121-7930 - 4/8/2008 08:26:44
-
 § 4o O Poder Executivo apresentará, até o dia 25 de julho de 2008, aos demais Poderes, ao Ministério Público e à Defensoria Pública as informações das receitas orçamentárias estimadas para o exercício de 2009, inclusive da receita corrente líquida.
 
 Art 24. No Projeto de Lei Orçamentária de 2009, as receitas e as despesas serão orçadas a preços correntes de 2009, com base nos parâmetros macroeconômicos projetados para 2009, conforme discriminado nos Anexos de Metas Fiscais desta Lei.
@@ -354,8 +350,6 @@ II - indiquem os recursos necessários, admitidos apenas os provenientes de anul
 a) dotações para pessoal e seus encargos;
 
 b) serviço da dívida; e
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa vlsta-RR - Brasil
 
 -4/8/200808:26:44
 
@@ -623,8 +617,6 @@ c) outras despesas correntes.
 
 **Art. 51.** Para fins de transposição, remanejamento ou transferência de recursos de uma categoria de programação para outra, ou de um órgão para outro, fica autorizada aabertura de elementos J) de despesa à Lei Orçamentária Anual, quando se fizer necessário.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vlsta-RR - Brasil
-
 - 4/8/20080838:44
 
 SUBSEÇÃO n Dos Créditos Adicionais
@@ -660,8 +652,6 @@ I - pessoal e encargos sociais;
 II - pagamento de benefícios previdenciários;
 
 III - transferências constitucionais a municípios;
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa vlsta-RR - Brasil
 
 -4/8/200803:26:44
 
@@ -827,8 +817,6 @@ PROGRAMA: Divulgação e Difusão de Informações METASFÍSICAS Unld. Tipo Unid
 
 •«8/200810:13:28
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 PROGRAMA: Promoçãodo Desenvolvimento Municipal METAS FÍSICAS Unld. Tipo Unidade Medida Tipo 2009 Executora Produto a» Cooperação Técnica aos Municípios SEAM unidade AT 15 °> Fomento às Ações de Desenvolvimento SEAM Municipal Município Atendido unidade AT 15 <\*> Formulação e Implementação de Projetos de SEAM Indução ao Desenvolvimento Local e Sustentável e de Fortalecimento a Cidadania Municípios Atendidos unidade PJ 15 => Monitoramento das Ações Municipais e dos SEAM Investimentos Estaduais nos Municípios unidade PJ 15
 
 PROGRAMA: Registro Mercantil METASFÍSICAS Ações Untd. Tipo Unidade Produto Medida Tipo 2009 Executora => Construção de Undidade da JUCERR no JUCERR Interior do Estado Unidade Construída unidade PJ => Estruturação de Unidade da JUCERR no JUCERR interior do Estado Unidade Adequada e Equipada unidade PJ 1 «o Serviços de Registros Mercantis JUCERR Registro Efetivado unidade AT 13.000 => Automatização dosServiços da JUCERR JUCERR percentual PJ 20 => Modernização dos Serviços de Arquivo JUCERR Arquivo Modernizado percentual PJ 30
@@ -854,8 +842,6 @@ PROGRAMA: Execução do Controle Interno METAS FÍSICAS Unid. Tipo Unidade Produ
 PROGRAMA: Segurança e Defesa do Estado METAS FÍSICAS Ações Unid. Tipo Unidade Produto Medida Tipo 2009 Executora => Assessoramento Jurídico PROGE Manifestação Produzida unidade AT 1.102 => Ampliação da Sede da PROGE PROGE m\* PJ 100 => Acompanhamento de Processos PROGE Manifestação Produzida unidade AT 30.098 => Modernização da PROGE PROGE Sistema Modernizado percentual PJ 25 => Segurança de Autoridades CM unidade AT 21 °> Serviço de Inteligência CM Autoridade Protegida unidade AT 21 => Operacionaiização do Fundo Especial da FUNDEPRO Procuradoria Geral do Estado de Roraima - FUNDEPRG7RR FundoOperacionalizado unidade AT
 
 • 4/8/2008 08:26:44
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 PROGRAMA: Fortalecimento e Modernização da Administração Tributária METAS FÍSICAS Unid. Tipo Unidade Produto Tipo 2009 Executora => Operacionaiização doFundo de Modemização FUNSEFAZ e DesenvolvimentoFazendário - FUNSEFAZ Fundo Operacionalizado unidade AT => Implementação e Aperfeiçoamento do Processo SEFAZ de Execução Financeira e Contábil unidade AT => Construção de Unidades doAparelho SEFAZ Arrecadador Unidade Construída unidade PJ => Reforma de Unidades do Aparelho SEFAZ Arrecadador Unidade Reformada unidade AT => Implementação de Sistema Informatizado de SEFAZ Administração Tributária Sistema Implantado unidade PJ 30 => Instalação de Redede Comunicação de Dados SEFAZ Rede Implantada unidade PJ 1 => ApareBiamento de Unidades do Aparelho SEFAZ Arrecadador Unidade Aparelhada e Reaparelhada unidade PJ => Formulação e Implementação da Política SEFAZ Tributaria Política Implementada unidade AT => Manutenção de Unidades do Aparelho SEFAZ Arrecadador Manutenção Realizada unidade AT 10 => Ampliação de Unidades do Aparelho SEFAZ Arrecadador Unidade Ampliada unidade PJ
 
@@ -913,8 +899,6 @@ pessoa AT 12.593 => Implementação do Programa Estadual de SETRABES
 
 • «8/200808:26:44
 
-'Amazônia: Patrimônio dos Brasileiros'
-
 Qualificação e Requaiificação Profissional AT 1.650 °> Apoio ao Programa Integração das Políticas SETRABES de Geração de Trabalho, Emprego e Renda. EventoApoiado unidade AT => Fomento a Geração de Trabalho, Emprego e SETRABES Renda Pessoa Atendida pessoa AT 400 => Implementação do Meu Primeiro Emprego SETRABES AT 300 <\*> Reforma das Unidades de Atendimento para SETRABES Geração de Trabalho, Emprego e Renda Unidade Reformada unidade AT => ApareSiamento das Unidades de Atendimento SETRABES paraGeração de Trabalho, Emprego e Renda unidade PJ
 
 PROGRAMA: Proteção Social Especial METAS FÍSICAS Ações Unld. Tipo Unidade Produto Tipo 2009 Executora => Apoio do Programa de Proteção Social FEAS Especial unidade AT 4 => Proteção Social Especial Comunitária FEAS Pessoa Atendida AT 1.140 => Reforma das Unidades de Atendimento de FEAS Proteção Social Especial Unidade Reformada unidade AT 6 => Aparethamento das Unidades de Atendimento FEAS de ProteçãoSocial Especial unidade PJ 10 => Construção das Unidades de Atendimento de FEAS
@@ -930,8 +914,6 @@ PROGRAMA: Desenvolvimento da Educação Superior METAS FÍSICAS Ações Unid. Ti
 Servidor Habilitado e /ou Capacitado AT 370 => Apoio a Pesquisae Produção Cientifica UERR Docente e Discente PesquisaApoiada unidade AT 14 => Construção de Unidades Educacionais da UERR Educação Superior Unidade Construída unidade PJ 1 => Ampliação de UnidadesEducacionaisda UERR Educação Superior unidade PJ 4 => Reforma das Unidades Educacionais da UERR Educação Superior Unidade Reformada unidade AT 2 => Apareihamento das UnidadesEducacionaisda UERR Educação Superior Unidade Aparelhada e Reaparelhada PJ 5 => Desenvolvimento do Ensino Superior UERR '
 
 PABX: 0\*\*(96) 3623-1410 • Fax: 0\*\*(95)2121-7926/2121-7930 -4/3/200808:28:44
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 Aluno Atendido pessoa AT 5.605 => Gestãoda PoIiSca de Educação Superior SECD Aluno Beneficiado pessoa AT 1.050
 
@@ -959,8 +941,6 @@ PROGRAMA: Desenvolvimento Social METAS FÍSICAS Unid. Tipo Unidade Produto Tipo 
 
 PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95)2121-7926/2121-7930 •«8/200808:26:44
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 Reforma Efetuada unidade AT => Aparefhamento deUnidades de Atendimento SETRABES Comunitário Unidade Aparelhada unidade PJ 1 => Proteção Social Comunitário SETRABES Pessoa Assistida pessoa AT 34.970 => Apoio aoPrograma de Desenvolvimento Social SETRABES Unidade Atendida unidade AT 16
 
 PROGRAMA: Gestão das Políticas de Etnodesenvolvimento METAS FÍSICAS Ações Unid. Tipo Unidade Produto Medida Tipo 2009 Executora => Promoção da Identidade Étnica e Patrimônio SEI Sócto-Cultural dos Povos Indígenas Comunidades Indígenas Atendidas unidade AT 26 => Apoio as Açõesde Saúde Indígena SEI Comunidade Indígena Atendida unidade AT 37 °> Apoio às AçõesSociais aos Povos Indígenas SEI Comunidades Indígenas Atendidas unidade AT 34 => Fomento as Atividades Produtivas Auto SEI Sustentáveisem TerrasIndígenas Comunidades Indígenas Atendidas unidade AT 120 => Construções Prediais da Secretaria de Estado SEI do índio Unidade Construída unidade PJ 1
@@ -985,8 +965,6 @@ PROGRAMA: Inovação tecnológica nas Telecomunicações sações METAS FÍSICAS
 
 -4/8/2008 08:26:44
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 PROGRAMA: Elaboração e Execução de Obras Públicas e Urbanismo METAS FÍSICAS Ações Unid. Tipo Unidade Produto Medida Tipo 2009 Executora => Reforma e Ampliação da Sede e SEINF Estacionamento da Secretaria de Infra-estrutura percentual PJ 1.000 => Manutenção e Recuperação de Prédios SEINF Públicos Prédio Recuperado m\* AT 5.000 => Elaboração e Gestãode Projetos de Obras SEINF Públicas Projeto Elaborado unidade PJ 2 => Desenvolvimento da Infra-estrutura Urbana SEINF Projeto Elaborado unidade PJ 8 s> Construção de Prédio Públicos SEINF Prédio Construído unidade PJ 1
 
 PROGRAMA: Geração de Energia Elétrica METAS FÍSICAS Unid. Tipo Unidade Produto Medida Tipo 2009 Executora => Manutenção das Unidades de Geração de CER Energia porFontesAlternativas Unidades Geradora Mantidas mw/h AT 112 => Manutenção doParque Térmico CER ParqueMantido mw/h AT 28.608 => Revitalização e Expansão do Parque Térmico CER Parque Expandido e Revitalizado mw/h PJ 5.750 => Produção Independente de Energia Elétrica CER Energia Elétrica Gerada mw/h PJ 74.670 => Manutenção da UHE Alto Jatapu CER Hidrelétrica Mantida mw/h AT 10 => Revitalização e Expansão da UHE Alto Jatapú CER mw/h PJ 0 => Desenvolvimento da Política de Energética no CER Estado Política Implementada unidade AT 4 => Manutenção Administrativa da CER CER Unidade Mantida unidade PJ 1
@@ -996,8 +974,6 @@ PROGRAMA: Transmissão e Distribuição de Energia Elétrica Elétrica METAS FÍ
 PROGRAMA: Infra-estrutura de Saneamento Básico METAS FÍSICAS Ações Unld. Tipo Unidade Produto Medida Tipo 2009 Executora => Racionalização doConsumo deÁgua CAER Volume de Água Economizado percentual AT 6 °> Implantação, Ampliação e Melhoria do Sistema CAER de EsgotoSanitário unidade PJ 4.428 => Implantação, Ampliação e Melhoria do Sistema CAER V\ f^ deAbastecimento deÁgua Ligação Domicilar Efetuada unidade PJ 3.845 -Y
 
 PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(96) 2121-7926/2121-7930 • 4/8/200308:26:44
-
-'Amazônia: Patrimônio dos Brasileiros'
 
 => Fortalecimentoe DesenvolvimentoInstitucional CAER do Saneamento Básico percentual AT 31 => Elaboração, Execução e Gestão de Projetos de SEINF Infra-estrutura em Saneamento Básico em Áreas Rurais Rede Distribuída km PJ => Elaboração, Execução e Gestão de Projetos de SEINF Infra-estrutura em Saneamento Básico em ÁreasUrbanas Rede Distribuída km PJ 270
 
@@ -1054,8 +1030,6 @@ II.2.3 - Despesas de Transfer. Intragovernamental Total das Despesas Fiscais (II
 III - RESULTADO PRIMÁRIO (I - II) 62386 65.193
 
 FONTE: Secretaria de Estado da Fazenda/ Lei Orçamentária Anual 2008. 49350 54.149 56.857 59.415 Jl
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa vlsta-RR - Brasil
 
 -4/8/2008 08:26:44
 
@@ -1123,15 +1097,11 @@ Ano | Receita 1 Despesas | Saldo
 
 • «8/200808:28:44
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 PEMCAi. Pmtdtoco peto fmáu o Mjne'ptot CAIXA QUADRO 5 • Projeção Atuarial (continuação)
 
 Receita Despesas 2037 7.324.268.51 25.803.608.99 298.952.849.80 2038 7.278.118.95 26.920.000.64 297.248.139.11 2039 7.221.774.39 27.986.602.94 294.318.198.91 2040 7.183.300.39 28.797.505.53 290.363.085.71 2041 7.123.234.55 29.716.673.10 285.191.432.31 2042 7.130.382.18 30.125.257.31 279.308.043.12 2043 7.135.711.10 30.502.287.53 272.699.949.27 2044 7.149.820.76 30.809.137.46 265.402.629.52 2045 7.157.011.58 32.773.727.71 255.710.071.16 2046 7.102.761.72 34.987.427.70 243.168.009.46 2047 7.039.602.00 35.444.328.68 229.353.363.35 2048 7.051.071.98 35.456.273.46 214.709.363.66 2049 7.074.150.19 35.474.398.12 199.191.677.55 2050 7.093.552.78 35.415.111.54 182.821.619.45 2051 7.116.893.37 35.387.494.96 165.520.315.02 2052 7.131.392.63 35.299.574.89 147.283.351.66 2053 7.148.328.15 35.141.590.45 128.127.090.45 2054 7.162.406.79 35.028.128.80 107.948.993.87 2055 7.173.640.22 34.956.384.58 86.643.189.14 2056 7.180.362.62 34.660.642.09 64.361.501.02 2057 7.196.308.65 34.492.148.29 40.927.351.43 2058 7.200.169.18 34.204.013.19 16.379.148,50 2059 7.208.255.88 33.962.176.38 •9.392.023.09 2060 7.213.004.29 33.662.012.38 •26.449.008.09 2061 7.226.338.31 33.297.913.12 -26.071.574.81 2062 7.231.387.40 32.935.293.68 •25.703.906.28 2063 7.233.743.70 32.514.496.69 •25.280.752.99 2064 7.240.077.13 32.066.916.30 •24.826.839.17 2065 7.248.484.50 31.685.525.42 •24.437.040.92 2066 7.252.472.47 32.429.525.53 -25.177.053.06 |
 
 •418/200808:28:44
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 PEMCA1XA ftwadóneoporotnooono AfcAépta CAIXA QUADRO 5 • Projeção Atuarial (continuação)
 
@@ -1365,8 +1335,6 @@ Praça doCentro Cívico s/n° •CEP: 69.301-380 • BoaVista-RR - Brasil
 
 . 4\*8000811:09:12
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 DEMONSTRATIVO DAS METAS ANUAIS ( Art 4o ,§ 2o, Inciso II, da Lei Complementar n° 101, de 2000)
 
 A Lei de Responsabilidade Fiscal estabelece que a Lei de Diretrizes Orçamentárias deva conter o demonstrativo das metas anuais, instruído com memória e metodologia de cálculo que justifiquem os resultados pretendidos, comparando-as com as fixadas nos três exercícios anteriores, evidenciando a consistência delas com as premissas e os objetivos da política econômica nacional.
@@ -1383,11 +1351,7 @@ E3E1E2^ ESI B£2I ESI E3H E ^ ES^ ^ S ESI KSSS1 EU \*\*Weg&àimÊ : |l\* 'i&fr' 
 
 J
 
-Praça do CentroCívico s/n° • CEP:69.301-380 • BoaVista-RR - Brasil
-
 • 4/8/200811:08:86
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 - mmáÊ0MÊ^&t&$ \ Wür ,<D iÓ slO, # • #; i %&& ## ^Ül ' im~ 30.1 ] ' l.PSfflf\*^?" j \* \* 8 \* ai \*j' iftS!1 9SÍ '«#•! C«H\*; '0#v fOjSei' i?^SÊ^ÍtS^0f!^^^^!P^^S^S^' 1 9$ '^ $ 1 • •« •'ft 1 #% ^ i»s | $86 :^; Ül • 1 1W\*S!l»a!gifllj^ jÜ>.' 0$: 44 , $®i Jílfc QW !t\*í?7fi M ' Í4^7) ítM tesa»; .
 

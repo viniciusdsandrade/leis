@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima Amazânia: património dos brasileiros
-
 LEI N9 2.238, DE 16 DE JULHO DE 2025
 
 Institui o Julho Dourado, mês de reflexão e promoção de eventos sobre a saúde de animais de rua e animais domésticos de estimação e a importância para saúde pública no estado de Roraima.

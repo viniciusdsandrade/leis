@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico,.para os devidos fins, qUê ésta
+LEI Nº 9.622, DE 27 DE DEZEMBRO DE 2011.
 
-LEI fOi publicada no Dor . ,--. Ne.tapata, 2K..J. f q ! jk'#I'
-
-l- .><:'.., lA ~-><.......•.. ···.-;1 ~ -G;;;;:ê;;' ~er nela ::;:'",,~.!;- Execuf d~R :S:1"CA \_ ..".",(....roA ~)- L . I IV~ e eglstro Cló; 1"1'.'.\_ I,; agls ação da Casa Civil do Governador
-
-ESTADO DA PARAisA
-
-LEI N° 9.622 ,DE 27 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO GUILHERME ALMEIDA
+AUTORIA: DEPUTADO GUILHERME ALMEIDA
 
 Cria o Programa Permanente de Capacitação para os Servidores Públicos do Estado da Paraiba que atendam portadores de necessidades especiais e idosos e dá outras providências.
 

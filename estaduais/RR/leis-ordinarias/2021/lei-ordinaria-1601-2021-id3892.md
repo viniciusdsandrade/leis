@@ -45,8 +45,6 @@ A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:
 
 **Art. 8º** A fiscalização das atividades realizadas no âmbito da educação domiciliar caberá:
 
-Praça do Centro Cívico. 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501.
-
 Mall
 
 Roraima Assembleia Legislativa
@@ -78,5 +76,3 @@ Palácio Antônio Martins, 27 de dezembro de 2021.
 Deputado Fradual SOLDADO SAMPAIO
 
 Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501.

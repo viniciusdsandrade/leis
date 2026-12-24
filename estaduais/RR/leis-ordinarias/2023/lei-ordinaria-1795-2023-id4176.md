@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 \
 
-Estado de Roraima Amazõnia: património dos brasileiros
-
 LEI N9 1.795, DE 19 DE JANEIRODE 2023
 
 Estima a receita e fixa a despesa do Estado de Roraima para o exercício financeiro de 2023.

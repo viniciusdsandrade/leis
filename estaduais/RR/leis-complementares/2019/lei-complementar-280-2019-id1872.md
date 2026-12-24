@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 L«\*.J :
 
-:Amazõnia: Património dos Brasileiros
-
 LEI COMPLEMENTAR N' 280 DE 23DE SETEMBRO DE 2019
 
 Cria o art. 2'-A na Lei Complementar n' 259, de 24 de julho de 2017, que Institui o Plano de Cargos, Carreira e Remuneração dos Agentes Penitenciáriosdo Estado de Roraima, regulamentao ingressona carreira e dá outras providências.
@@ -56,5 +54,3 @@ referência Nível fiasse Cargo 2 39?©gÊigÊÊit &®$@4 A R$ 3.732.00 R$ 4.421
 TABELA ll EFEITOS FINANCEIROS A PARTIR DE JULHO DE 2018
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR -- Brasil cone/Fax:(95)21217930/21217932

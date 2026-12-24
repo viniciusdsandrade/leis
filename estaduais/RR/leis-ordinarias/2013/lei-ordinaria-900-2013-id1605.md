@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 EM L£fiISUra / RORflim W-fflK-2813 67:55 088534 1/3
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 900 DE 6 DE ABRIL 2013.
 
 "Regulamenta a vaquejada como prática desportiva e cultural no Estado de Roraima."
@@ -50,7 +48,5 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembléia Legislativa apr
 Palácio Senador Hélio Campos/RR, 6 de/abril de 2013.
 
 JOSÉ DE,ANCHrETA I JÚNIOR Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926/ 21217930 06/04/2013 11:17:01 DATLACasa Civil- datl.casacivil.rr@bol.com.br
 
 •

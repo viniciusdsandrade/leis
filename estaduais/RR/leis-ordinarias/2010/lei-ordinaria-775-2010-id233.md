@@ -38,5 +38,3 @@ art. 20-C da Constituição Estadual, no percentual de 4,5% (quatro inteiros e c
 Palácio Senador Hélio Campos/RR, 11 de maio de 2010.
 
 JOSÉ D)<; ANCIflETA JÚNIOR Governador do Est ido de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Visn-RR - Br.tsil PABX: (95) 4623-1410 • Fax: (95) 2121-7926 / 2121 7030

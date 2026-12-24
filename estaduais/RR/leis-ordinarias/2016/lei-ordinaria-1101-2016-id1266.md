@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1.101 DE 13 DE SETEMBRO DE 2016.
 
 "Assegura a matrícula ao aluno na Rede Estadual de Educação, e dá outras providências."

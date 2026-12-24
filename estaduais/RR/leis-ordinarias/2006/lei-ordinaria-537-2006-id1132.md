@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 Ao ?°1
 
-'Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 537 DE 24 DE MARÇO DE 2006.
 
 "Institui o Plano de Carreira dos Cargos Efetivos dos Servidores Públicos da Fundação Estadual de Meio Ambiente, Ciência e Tecnologia de Roraima - FEMACT/RR, e dá outras providências". Ci. G.: C5;>
@@ -96,8 +94,6 @@ I - Grupo Ocupacional I - Operacional, ensino fundamental incompleto para o carg
 II - Grupo Ocupacional II - Nível Médio, ensino/méaio completo para os cargos de Técnico Administrativo e Técnico Ambiental;
 
 III - Grupo Ocupacional III - Nível Superior, lens/no superior completo para os cargos de Analista Ambiental, Analista em Ciência e Tecnqíqgia e Analista Administrativo e grau de Mestre para o cargo de Pesquisador.
-
-'Amazônia: Patrimônio dos Brasileiros'
 
 seção n Das Atribuições Genéricas dos Cargos
 
@@ -177,8 +173,6 @@ seção n Das Formas de Desenvolvimento
 
 §4o No cumprimento dos critérios estabelecidos no Anexo III desta Lei, é vedada a soma de cargas horárias de cursos de capacitàáao.
 
-Praça do Centro Cívico s/n° • CEP:fô9.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*jf95) 623-2344/623-9945
-
 **§ 5°** O Conselho de Administração fixará o percentual de recursos a ser destinados às progressões vertical e horizontal dos servidores de que trata esta Lei.
 
 § 6o Os critérios e requisitos específicos para o desenvolvimento dos servidores do Plano de Carreira serão detalhados no Plano de Desenvolvimento dos Servidores, conforme o art. 21 desta Lei.
@@ -200,8 +194,6 @@ CAPITULO V DAS DISPOSIÇÕES FINAIS
 **Parágrafo único.** O Plano de Carreira será revisado, para adequação às necessidades e diversidades de que trata o caput deste artigo,/!^ prazo de cinco anos, a contar da data de sua publicação.
 
 **Art. 21.** A FEMACT/RR elaborará Plano di Dc&envolvimento dos Servidores integrantes do Plano de Carreira, com base nos princípio^? diretrizes elencados no art. 3o desta Lei, contendo:
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Bo£ Vista-RR - Brasil PABX: 0\*\*(95)623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 I - Programa de Capacitação e Aperfeiçoamento; e
 
@@ -258,8 +250,6 @@ II -NÍVEL MÉDIO A Exigência mfnima do cargo B 90 horas Técnico Ambiental C 1
 Título de Doutor e cinco anos de atuação err/pesqui: as, após obtenção do Pesquisador Título. / Cinco anos na classe anterior e reconhecida liderança na área consubstanciada, por publicações relevantes de circulação nacional, pela D coordenação de projetos ou de grupos de pesquisas e pela contribuiçãona formação de novos pesquisadores. í V\
 
 \.--^H i''
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 ANEXO IV DA LEI N° 537 DE 24 DE MARÇO DE 2006.
 

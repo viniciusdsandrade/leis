@@ -19,8 +19,6 @@ ROR/'\i.ViA HSir- ••••\_ • ;,' ' ATIVA
 
 002021 -<<\* ^ S4 2b
 
-GABINETE DO GOVERNADOR
-
 LEIN° 158 de 25 de Novembro de 1996.
 
 "Altera dispositivos da Lei n° 059, de 28.12.93, que Dispõe sobre o Sistema Tributário Estadual e dá outras providências".
@@ -40,5 +38,3 @@ Art. Io - O inciso IX do art. 5oda Lei n° 059, de 28.12.93, que dispõe sobre o
 Palácio Senador Hélio-eampos^RR, 25 de Novembro de 1996.
 
 Governador doffistado de Roraima
-
-Governo do Estado de Roraima - Palácio Senador Hélio Campos Praça do Centro Cívico - Centro - BoaVista - Roraima - Brasil - CEP: 69.301-970 Tels.: (095) 623 1663 / 623 1979 / 623 1410 - Fax: (095) 623 2440

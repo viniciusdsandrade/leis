@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.218, DE 30 DE JUNHO DE 2025.
 
 Institui o Programa Roraima Escola em Tempo Integral - PRETI, no Estado de Roraima, no âmbito da estrutura da Secretaria de Estado da Educação e Desporto - SEED, e dá outras providências.
@@ -161,10 +157,6 @@ sei! Documento assinado eletronicamente por Antonio
 
 Denarium, Governador do Estado de Roraima, em 30/06/2025, às 08:03, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 18129321 e o código CRC 6279B2CE.
-
-17101.012042/2025.14 18133643V2
-
 **Art. 9º** desta lei, e o processo de ensino e de aprendizagem promoverá a integração da Formação Geral Básica e Itinerários Formativos estabelecidos pelo Currículo Básico do Ensino Médio.
 
 **Art. 12.** O Atendimento Educacional Especializado (AEE) ocorrerá em consonância com a legislação vigente, às pessoas com deficiências (PCD) matriculadas em turmas comuns.
@@ -214,7 +206,3 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio
 
 Denarium, Governador do Estado de Roraima, em 30/06/2025, às 08:03, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 18129321 e o código CRC 6279B2CE.
-
-17101.012042/2025.14 18133643v2

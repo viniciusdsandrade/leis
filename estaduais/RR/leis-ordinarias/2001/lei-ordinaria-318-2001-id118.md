@@ -67,10 +67,6 @@ III - "design", artes plásticas, artes gráficas, fílatelia e congêneres;
 
 o
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 GOVERNO Tcb-:(°9S> 623-1663/ 623-1979/ 623-1410 - Fax: (095)623-2410 DE RORAIMA ""b O ft&ivur &ttífttí>
-
-"AMAZÔNIA. PATRIMÔNIO DOS BRASILEIROS"
-
 IV - música;
 
 V - literatura;

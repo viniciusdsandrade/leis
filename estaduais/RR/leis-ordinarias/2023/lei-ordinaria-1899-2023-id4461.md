@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazânia: património dos brasileiros"
-
 LEI N9 1.899, DE 19 DE DEZEMBRO DE 2023
 
 Dispõe sobre a criação do programa Amigos da Escola, com o objetivo de incentivar parcerias de pessoas físicas e jurídicas com escolas públicas estaduais, no âmbito do estado de Roraima, e dá outras providências.
@@ -59,8 +57,6 @@ PalácioSenador HélioCampos/RR, 19 de dezembro de 2023
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 19/12/2023,às eÊe!:rabi 20:36, conforme Art. 5e, Xlll, "b'', do Decreto Ne 27.971-E/2019.
 
-W A autenticidade do documento pode ser conferida no endereço informando o código verificador 11022860 e o código CRC 7BBIA565.
-
-13101.0003598/2023.42 11170619v2
+W
 
 Lei OrdenariaCASA Civil/DÂTL/LEGISLATIVO 1] 1706{9 $EI 13101.00a3598/2D23.42/ Pg. 2

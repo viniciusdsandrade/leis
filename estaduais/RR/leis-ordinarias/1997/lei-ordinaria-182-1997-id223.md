@@ -36,5 +36,3 @@ Art. Io - Fica revogado o inciso V do Art. 2o da Lei 050, de 12 de novembro de 1
 Palácio Senador Hélio RR, 17 de Dezembro de 1997.
 
 Roraima
-
-Governo do Estado de Roraima - Palácio Senador Hélio Campos Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP: 69.301-970 Tels.: (095) 623 1663 / 623 1979 / 623 1410 - Fax: (095) 623 2440

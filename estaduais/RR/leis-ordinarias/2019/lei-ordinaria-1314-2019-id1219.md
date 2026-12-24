@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA Amazõnia: Património dos Brasileiros
-
 LEI N' 1.314DE 5 DE .JUNHO DE 2019
 
 Dispõe sobre a Aquisição de Gêneros Alimentícios da Agricultura Familiar no âmbito da alimentação escolar.
@@ -40,5 +38,3 @@ Art. 6' Esta Lei entra em vigor a partir da data de sua publicação
 Palácio Senador Hélio Campg$ m-.de-201
 
 ANTONIO DENARIUM Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR -- Brasil E-mail.:gabinete@gabgov.rr.gov.br Fine/Fax:(95) 21217930/ 21217932 nazareno.lessa05/06/20 19 1 2:35:3 1

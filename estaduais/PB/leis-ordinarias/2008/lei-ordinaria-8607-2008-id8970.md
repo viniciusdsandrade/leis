@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foj publicada no DOE, nesta Data 91101108 dicia 5
-
-Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.607 , DE 30 DE JUNHO DE 2008
+LEI Nº 8.607, DE 30 DE JUNHO DE 2008.
 
 Institui o Dia do Instrumentador Cirúrgico.
 

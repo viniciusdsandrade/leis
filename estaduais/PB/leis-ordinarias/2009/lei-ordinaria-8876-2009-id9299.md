@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins . QUb este.
+LEI Nº 8.876, DE 25 DE AGOSTO DE 2009.
 
-LEI foi publicada no DOE, neste Data .JÇz I rc &.. ~ O! . ~ r
-
-' \* (c {·,1 g.~CAO, \_,c... -Gerência Executiva de Registro de Atos e
-
-• 'LPQ•slação da Casa Civil do Gove' n~t,~i~•.
-
-LEI N° 8 · 876 , DE 25 DE AGOSTO DE 2009 AUTORIA: DEPUTADO JOÁO GONÇALVES
+AUTORIA: DEPUTADO JOÁO GONÇALVES
 
 Concede o Titulo de Cidadão Paraibano ao Pe. José Alves de Sousa.
 

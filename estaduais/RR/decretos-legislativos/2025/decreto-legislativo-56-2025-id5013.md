@@ -77,8 +77,6 @@ XXV - Kauê Felipe Sousa Silva;
 
 XXVI - Leandro Figueiredo;
 
-Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501.
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima Assembleia Legislativ
 
 XXVII - Carla Laiane de Almeida Barros;
@@ -146,5 +144,3 @@ Palácio Antônio Augusto Martins, 05 de agosto de 2025.
 Deputado Estadual SOLDADO SAMPAIO
 
 Presidente da Asser bleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501.

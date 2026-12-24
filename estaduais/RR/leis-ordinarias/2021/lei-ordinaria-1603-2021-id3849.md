@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1,603, DE 28 DE DEZEMBRO DE 2021 Autoriza o Poder Executivo a abrir o Orçamento Fiscal do Estado, em favor da Secretaria de Estado da Educação e Desporto - SEED, a fim de liberar Crédito Especial por Anulação, no valor global de R$ 170.000,00 (cento e setenta mil reais), para os fins que especifica.
 
 O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -73,4 +71,4 @@ PROVER OS ÓRGÃOS DO ESTADO DOS MEIOS ADMINISTRATIVOS PARA A IMPLEMENTAÇÃO E 
 
 TOT,AL,
 
-sei! a Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 28/12/2021, às assinatura 14:38, conforme Art. 59, XIII, "b", do Decreto Nº 27.971-E/2019. eletrônica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3729746 e o código CRC 28745175. 16101.000703/2021.72 3740202v2
+sei! a Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 28/12/2021, às assinatura 14:38, conforme Art. 59, XIII, "b", do Decreto Nº 27.971-E/2019. eletrônica 16101.000703/2021.72 3740202v2

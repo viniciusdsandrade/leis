@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.778, DE 16 DE JANEIRO DE 2023. Institui, no âmbito do estado de Roraima, o Dia Estadual do Capoeirista e do Ofício de Mestre de Capoeira.
 
 O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
@@ -35,6 +33,6 @@ O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do E
 
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 7438497 SEI 13101 0000031/2023.14 / pg. 1
 
-(assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 16/01/2023, às assinatura 14:49, conforme Art. 59, XIII, 'bỗ®, do Decreto N° 27.971-E/2019. eletronica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 7359086 e o código CRC 649907DF. 13101.0000031/2023.14 7438497v3
+(assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 16/01/2023, às assinatura 14:49, conforme Art. 59, XIII, 'bỗ®, do Decreto N° 27.971-E/2019. eletronica 13101.0000031/2023.14 7438497v3
 
 Lei Ord nária CASA CIVIL/DATL/LEGISLATIVO 7438497 SEI 13101 0000031/2023.14 / pg. 2

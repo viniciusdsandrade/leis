@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins. que es(a
+LEI Nº 9.681, DE 20 DE ABRIL DE 2012.
 
-LEI foi publicada no DOE, "J l .•' t..,. . ,\_~ ..\_, -.- I"~ .J.,,:,\_::..jm~,\_, N0~la 02110" j fI') ,,..' ( I j-
-
-rL/iDl / G\ ~-- \~ ===..s2L.-\_ c Gerência Executiva de Hoglstro de Atos e Legislação da Casa Civil do Go",ernador ESTADO DA PARAisA
-
-LEI N° 9.681 , DE 20 DE ABRIL DE 2012 AUTORlA:DEPUTADOFREIANASTÁCIO
+AUTORlA:DEPUTADOFREIANASTÁCIO
 
 Reconhece de Utilidade Pública a Associação Centro Rural de Formação, localizada no Município de Cruz do Espírito Santo, neste Estado.
 

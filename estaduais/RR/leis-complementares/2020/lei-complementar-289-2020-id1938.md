@@ -15,12 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-19/03/2020 SEI/GRR - 0090142 - Lei Complementar
-
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI COMPLEMENTAR N° 289 DE 19 DE MARÇO DE 2020.
 
 Altera o Art. 21 da Lei Complementar Estadual n° 227/2014, que dispõe sobre a Organização do Quadro de Pessoal e o Plano de Carreira do Servidores do Poder Judiciário do Estado de Roraima; concede a revisão e reajuste anual dos vencimentos e proventos dos servidores públicos ativos e inativos do Poder Judiciário do Estado de Roraima; desindexa o reajuste anual nos beneficios dos artigos 19, 21, 22, 24 e 28, todos da Lei Complementar Estadual n° 227/2014, do artigo 1° da LCE n° 253/2017, e sobre a Gratificação por Encargo de Curso no ano de 2020.
@@ -41,7 +35,7 @@ Parágrafo Único. O reajuste de que trata o caput deste artigo não incidirá, 
 
 **Art. 4°** As despesas decorrentes da aplivação desta Lei Cumpiomentar correrão por conta das dotações orçamentárias próprias consignadas no Orçamento do Estado para o Poder Judiciário
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=107848&infra\_sistema=... 1/5 19/03/2020 SEI/GRR - 0090142 - Lei Complementar
+1/5 19/03/2020 SEI/GRR - 0090142 - Lei Complementar
 
 **Art. 5º** Esta Lei Complementar entra em vigor na data de sua publicação, com efeitos financeiros a contar de 1º de janeiro de 2020.
 
@@ -78,7 +72,7 @@ ANEXO C - Cargos efetivos de Nível Fundamental
 | TJ/NF |  |  |
 | Motorista - Em extinção 18 | 12.366,94 | 42.604,92 |
 
-https://sei.r.gov.br/sei/controlador.php?acao=documento\_imprimir\_ web&acao\_origem=arvore\_visualizar&id\_documento=107848&infra\_sistema=//. 2/E
+web&acao\_origem=arvore\_visualizar&id\_documento=107848&infra\_sistema=//. 2/E
 
 | 19/03/2020 |  | SEI/GRR - 0090142 - Lei Complementar |
 |---|---|---|
@@ -104,7 +98,7 @@ Cód. TJ/NS Cód. TJ/NM Cód. TJ/NF
 | IX | 17.717,79 8.859,03 |  | 5.073,69 |
 |  | 19.489,56 | 19.744,93 | 15.581,05 |
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=107848&infra\_sistema=... 3/E
+3/E
 
 | 19/03/2020 |  | SEI/GRR - 0090142 - Lei Complementar |
 |---|---|---|
@@ -131,8 +125,6 @@ ANEXO F - Cargos em Comissão
 | TJ/DCA-13 39 | 6.061,36 | 236.393,04 |
 | TJ/DCA-14 27 | 4.849,09 | 130.925,43 |
 | TJ/DCA-15 39 | 4.132,76 | /161.177,64 |
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=107848&infra\_sistema=... 4/5
 
 | 19/03/2020 |  | SEI/GRR - 0090142 - Lei Complementar |
 |---|---|---|
@@ -162,4 +154,4 @@ Código Quantidade Valor (RS) Subtotal (R$)
 | TOTAL 104 |  | 338.857,25 |
 | 13101.001886/2020.74 |  | 0090142v10 |
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=107848&infra\_sistema=... 5/!
+5/!

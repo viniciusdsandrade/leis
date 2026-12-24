@@ -41,8 +41,6 @@ Art 2o A Bolsa de Estudo Universitária será destinada aos alunos de baixa rend
 
 II - novas inscrições ocorrerão somente após a contemplação/de todos os( acadêmicos inscritos no último processo seletivo, considerados pela Comissão d/Avaliação como dentro do perfil socioeconômico,
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR- Brasil Fone / Fax: (95) 2121-7926 / 2121-7930 Lebb -02/08/2012 12:10:18
-
 III - uma vez inscrito, e o padrão socioeconômico aprovado, o acadêmico fará parte de uma lista de espera e será contemplado, dependendo da quantidade de vagas provenientes do semestre;
 
 IV - aquantidade de vagas será definida após aanálise do número de bolsistas diesligados do programa no semestre por reprovação, trancamento de matrícula, finalização do curso, desistência, abandono ou a pedido, bem como, por mudança no perfil socioeconômico ou pelas possibilidades orçamentárias da SECD; ;

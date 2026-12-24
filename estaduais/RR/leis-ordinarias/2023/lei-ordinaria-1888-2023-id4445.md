@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazânia: património dos brasileiros"
-
 LEI N9 1.888, DE 6 DE DEZEMBRO DE 2023
 
 Dispõe sobre o atendimento prioritário a pessoas portadoras de Lúpus Eritematoso Sistêmico - LES. nos hospitais, ambulatórios, unidades de saúde e demais estabelecimentos congêneres da rede pública e privada de saúde do Estado de Roraima.

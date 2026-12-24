@@ -45,8 +45,6 @@ IV - coexistência de instituições públicas e privadas de ensino; e
 
 iiii GABINETE DO GOVERNADOR GOVERNO fácio Senador Hélio Campos • Praça do Centro Cívico • Centro • Boa Vista • Roraima - Brasil - CEP 69.301•38 DE RORAIMA Is.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-241 O fitivro 6 aqret
 
-"AMAZÔNIA: PATRIMÓNIO DOS BRASILEIROS"
-
 V - gratuidade do ensino público em instituições oficiais, ressalvado o disposto no art. 242 da Constituição Federal;
 
 VI - gestão democrática do ensino, na forma desta Lei Complementar e da legislação específica;
@@ -175,8 +173,6 @@ III - as instituições de ensino fundamental e médio criadas e mantidas pela i
 
 xiii GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praça do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 O Fatura 6 aque
 
-"AMAZÔNIA: PATRIMONIO DOS BRASILEIROS"
-
 IV - a Secretaria de Estado da Educação, Cultura e Desportos, como órgão executivo;
 
 V - o Conselho Estadual de Educação como órgão normativo, consultivo e deliberativo; e
@@ -280,10 +276,6 @@ V - ministrar os dias letivos e as horas de efetivo trabalho escolar estabelecid
 
 xixi GABINETE DO GOVERNADOR
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 DE RORAIMA Tels.: (095) 623-1663/ 623.1979/ 623-1410 - Fax: (095) 623-2410
-
-"AMAZONIA: PATRIMÓNIO DOS BRASILEIROS"
-
 VI - colaborar nas atividades de articulação da escola com a família e a comunidade.
 
 **§ 1°** Compete, ainda, aos demais profissionais da educação lotados e em exercício no estabelecimento de ensino realizar as tarefas inerentes a seu campo de especialidade.
@@ -338,8 +330,6 @@ c) participação na elaboração da proposta pedagógica da escola e do calend�
 **Art. 23.** Ao Conselho Estadual de Educação, que tem por finalidade disciplinar as atividades do ensino público e privado no âmbito do Sistema Estadual de Educação, exercendo funções normativas, deliberativas, fiscalizadoras, consultivas e de controle de qualidade dos serviços educacionais, na forma da lei, compete:
 
 Xiii GABINETE DO GOVERNADOR GOVERNO alácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-38 DE RORAIMA /s.: (095) 623-1663/623-1979/ 623-1410 - Fax: (095) 623-241 O futiro 6 aque
-
-"AMAZÔNIA: PATRIMÓNIO DOS BRASILEIROS"
 
 I - emitir parecer sobre assunto de natureza pedagógica e educativa que lhe for submetido pelo Governador do Estado ou pelo Secretário da Educação, e propor modificações e medidas que, de qualquer maneira, possam interessar à expansão e ao aperfeiçoamento do ensino em geral;
 
@@ -438,8 +428,6 @@ DA COMPOSIÇÃO DOS NÍVEIS ESCOLARES DO SISTEMA ESTADUAL DE ENSINO
 
 xixi GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 -Fox: (095) 623-2410 2 fatias 6 apar
 
-"AMAZÔNIA: PATRIMÓNIO DOS BRASILEIROS"
-
 I - instituições de educação básica e superior, criadas e mantidas pelo Poder Público Estadual;
 
 II - instituições de educação superior, criadas e mantidas pelo poder Público Municipal;
@@ -465,8 +453,6 @@ educação incinico de educação básica criadas e mantidas pelo Poder Público
 1 - carga horária mínima anual de oitocentas horas, distribuídas por um mínimo de duzentos dias de efetivo trabalho escolar, excluído o tempo reservado aos exames finais, quando houver;
 
 xxx\* GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 O futuro 6 aque
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS".
 
 II- duração da hora-aula por disciplina definida de acordo com a proposta pedagógica da escola, garantida ao docente hora-atividade incluída na jornada de trabalho de todos os professores e com igual duração à da hora-aula, assim entendendo o período reservado a estudos, planejamento, preparação de aulas e avaliação;
 
@@ -495,8 +481,6 @@ d) possibilidade de avanço em séries ou cursos por alunos com comprovado desem
 e) aproveitamento de estudos concluídos com êxito;
 
 Xii\* GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 O futuro 6 aque
-
-"AMAZÔNIA: PATRIMÓNIO DOS BRASILEIROS"
 
 f) incluir conselhos de classe participativos, envolvendo todos os sujeitos do processo, ou comissões específicas, cabendo-lhes definir encaminhamentos e alternativas;
 
@@ -730,8 +714,6 @@ xxii
 
 GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 DE RORAIMA els.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 O fitiro 6 aque
 
-"AMAZÔNIA: PATRIMÓNIO DOS BRASILEIROS"
-
 **Art. 56.** A educação de jovens e adultos será destinada àqueles que não tiveram acesso ou continuidade de estudos no ensino fundamental e médio na idade própria.
 
 **§ 1°** Os sistemas de ensino assegurarão gratuitamente aos jovens e aos adultos que não puderam efetuar seus estudos em idade regular oportunidades educacionais apropriadas, consideradas as características do alunado, seus interesses, condições de vida e de trabalho, mediante cursos e exames.
@@ -764,8 +746,6 @@ II - em nível de conclusão do ensino médio, para maiores de dezoito anos.
 
 xix\* GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praça do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-38 E RORAIMA Tels.: (095) 623-1663/ 623-1979/623-1410-Fax: (095) 623-241 7 futisto E aqu
 
-"AMAZÔNIA: PATRIMÓNIO DOS BRASILEIROS"
-
 **Art. 60.** A educação escolar indígena deve ser intercultural e bilíngüe para a reafirmação de suas identidades étnicas, recuperação de suas memórias históricas, valorização de suas línguas e ciências, além de possibilitar o acesso às informações e conhecimentos valorizados pela sociedade nacional.
 
 **Art. 61.** A União é atribuída a incumbência sobre a organização plena da Escola Indígena, envolvendo todos os traços culturais e étnicos contextualizados das comunidades indígenas do Brasil.
@@ -795,8 +775,6 @@ IV - elaborar suas Propostas Pedagógicas.
 **Art. 67.** A educação especial, entendida como processo educacional que se materializa por meio de um conjunto de recursos e serviços educacionais especiais, organizada para apoiar, complementar, xixi
 
 GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praça do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 DE RORAIMA Tels.: (095) 623-1663/623-1979/ 623-1410 - Fax: (095) 623-2410 O filito 6 aque
-
-"AMAZÔNIA: PATRIMONIO DOS BRASILEIROS"
 
 suplementar e, em alguns casos, substituir os serviços educacionais comuns, de modo a garantir a educação formal e promover o desenvolvimento das potencialidades dos educandos que apresentem necessidades educacionais especiais, diferentes da maioria das crianças e jovens, em todos os níveis e modalidades da educação e ensino.
 
@@ -913,8 +891,6 @@ VI - formação pós-graduada, de caráter profissional, voltada para a atuaçã
 **Art. 78.** A educação superior abrange os seguintes cursos e programas:
 
 XAXE GABINETE DO GOVERNADOR
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-3 DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
 
 I - cursos sequenciais por campo de saber, de diferentes níveis de abrangência, abertos a candidatos que atendam às exigências das instituições de educação;
 

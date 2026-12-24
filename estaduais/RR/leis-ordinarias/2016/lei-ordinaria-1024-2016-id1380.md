@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 \ ...,/.
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 1024 DE 12 DE JANEIRO DE 2016.
 
 "Autoriza a Procuradoria Geral do Estado de Roraima a utilizar meios alternativos de cobrança de créditos tributários e não tributários do Estado de Roraima, observados os critérios de eficiência administrativa e de custos de administração e cobrança, especialmente o disposto na Lei Federal n° 9.492, de 10 de setembro de 1997, e dá outras providências."
@@ -38,8 +36,6 @@ II - os títulos executivos judiciais de quantia certa em favor do Estado de Ror
 **§1°** No que tange a créditos de natureza tributária, os efeitos do protesto alcançarão, também, os responsáveis tributários apontados no art. 135 da Lei Federal n° 5.172, de 25 de outuftfo de 1966 - Código Tributário Nacional, desde que seus nomes constem da respectiva Certidão Se g Dívida Ativa. :=! =g
 
 **§2°** Uma vez quitado integralmente ou parcelado o débito, inclusive os honorárf§s advocatícios devidos, a Procuradoria Geral do Estado de Roraima, por seu Departamento oe Protesto Extrajudicial, fornecerá ao devedor, por meio de carta de anuência, autorização para^ levantamento do protesto, que somente poderá ser efetivado após o pagamento, pelo devedor,
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Bra.siJ E-mail.: gabinete (ngabgov.rr.gov.br
 
 "Amazona: Patrimônio dos BrasMakos"
 
@@ -65,8 +61,6 @@ Títulos e Documentos.
 
 Praça do Cenlro Cívico s/n" - CEP: 69.301-380 - Boa Visla-RR - Brasil E-mail.: gabinete (Trgabgov.rr.gov.br
 
-"Amazônia: Patrimônio dos Brasileiros''
-
 ao limite estabelecido no caput do artigo anterior, deverá ser requerida a reunião das execuções fiscais, nos termos do artigo 28 da Lei n° 6.830, de 22 de setembro de 1980 - Lei de Execução Fiscal.
 
 **§2°** Em relação ao sujeito passivo que possuir mais de um débito inscrito em dívida ativa de mesma natureza, deverá ser proposta uma única execução fiscal, aparelhada com tantos
@@ -82,10 +76,6 @@ Títulos e Documentos, cujos valores serão pagos pelos respectivos devedores no
 **§2°** As Certidões de Dívida Ativa e os títulos executivos judiciais de quantia certa deverão ser encaminhados ao Tabelionato de Protesto de Títulos e Documentos competente juntamente com os respectivos Documento de Arrecadação de Receitas Estaduais - DARE e Documento de Arrecadação de Honorários - DAH.
 
 **§3°** A Certidão de Dívida Ativa e os títulos executivos judiciais de quantia certa deverão integrar o "Lote do Mês", que será transmitido ao Tabelionato de Protesto de Títulos e Documentos competente até o 5° dia útil do mês seguinte, na forma prevista no caput deste artigo.
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.: gabinete (agabgov.rr.gov.br
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **§4°** Formarão o "Lote do Mês\*" as Certidões de Dívida Ativa processadas entre o dia primeiro e último de cada mês.
 
@@ -103,11 +93,7 @@ II- suspenderá a exigibilidade do crédito tributário, nos moldes do artigo 15
 
 **§2°** Nas hipóteses em que haja penhora de ativos financeiros na Execução Fiscal, o devedor que sofreu a penhora poderá, para fins de parcelamento ou reparcelamento do débito, requerer, junto à Procuradoria da Dívida Ativa, por meio de expediente próprio, que o valor penhorado seja transferido para a conta do Estado de Roraima, para fins de abatimento da dívida a ser parcelada ou reparcelada.
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.: gabinete (ugabgov.rr.gov.br
-
 \ Á
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 8o** Os débitos de natureza não tributária, após inscritos em Dívida Ativa, serão atualizados em conformidade com os índices adotados pelo Poder Judiciário do Estado de Roraima, e acrescidos de juros de mora de 1% (um por cento) ao mês, pro rata tempore, sobre os quais, a partir de então, incidirão honorários no patamar de 10% (dez por cento) sobre o valor atualizado da dívida.
 
@@ -127,8 +113,6 @@ III - Chefe da Divisão de Controle e Ajuizamento de Execuções Fiscais (CAE) -
 
 **Parágrafo único.** Com a criação do cargo previsto no inciso I deste artigo, fica extinto o cargo de Chefe da Divisão de Parcelamento e Dívida Ativa - Código CDS-I.
 
-Praça do Centro Cívico s/n" - CEP: 69.301-3S0 - Boa Vista-RR - Brasil GOVBM5 E-mail.: gabinete (frgabgov.rr.gov.br doPOVO Fone/Fax: (95) 21217930 / 21217932 - RORAIMA -
-
 "Amazônia: Patrimônio dos Brasüeiros"
 
 **Art. 11.** Esta Lei entra em vigor na data de sua publicação e sua implementação, no que tange aos créditos já inscritos em Dívida Ativa, dar-se-á de forma gradativa, priorizando-se aqueles que tenham sido inscritos nos últimos 5 (cinco) anos.
@@ -136,8 +120,6 @@ Praça do Centro Cívico s/n" - CEP: 69.301-3S0 - Boa Vista-RR - Brasil GOVBM5 E
 Palácio Senador Hélio Campos/RR, 12 de janeiro de 2016.
 
 HJELY^eAMPOí Governadora do Eslado de/Roraima
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.: gabinete (frgabgov.rr.gov.br
 
 "Amazônia: Patrimônio dos Brasüetros"
 
@@ -153,10 +135,6 @@ II - Diretor do Departamento de Protesto Extrajudicial: Analisar previamente a p
 
 Praça do Ceniro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete (fl.gabgov.rr.gov.br DO POVO Fone/Fax: (95) 21217930 / 21217932 — OCOAWA —
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 pelos membros lotados na Procuradoria Fiscal; exercer outras atividades de cunho administrativo inerentes às atribuições do Departamento e necessárias a aplicação da lei de protesto.
 
 III - Chefe da Divisão de Controle e Ajuizamento de Execuções Fiscais: Efetuar o controle de entrada de processos administrativos tributários e não tributários; fazer a triagem de processos administrativos tributários e não tributários, quanto ao valor e natureza, remetendo-os para inscrição em Dívida Ativa e posterior protesto; receber os processos administrativos de créditos tributários e não tributários para fins de adotar todas as providências administrativas para o ajuizamento de Execução Fiscal, juntando nos respectivos autos todos os documentos pertinentes; arquivar e controlar os processos administrativos com Execução Fiscal ajuizada; adotar as providências administrativas necessárias para o apensamento de Execuções Fiscais ajuizadas contra o mesmo contribuinte; pesquisas junto à Junta Comercial do Estado de Roraima, nos sistemas GETRAN, INFOSEG, nos sítios dos Correios e da Receita Federal e de outros instrumentos, para fins de instruir as Execuções Fiscais, bem como localizar bens em nome do(s) devedor(es), visando a obtenção de informações atualizadas de dados do contribuinte; preparar a petição inicial da Execução Fiscal, remetendo-a para o Procurador Chefe da Dívida Ativa; digitalizar documentos necessários para aparelhar o ajuizamento de Execução Fiscal; efetuar o cadastramento de Execução Fiscal no sistema de processo judicial eletrônico, após assinatura dos arquivos pelo Procurador Chefe da Dívida Ativa; emitir relatórios mensais e anuais das Execuções Fiscais de créditos tributários e não tributários ajuizadas; prestar informações e esclarecimentos solicitados pelos membros lotados na Procuradoria Fiscal; exercer outras atividades de cunho administrativo inerentes às atribuições a cargo da Divisão de Controle e Ajuizamento de Execuções Fiscais.
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete (§gabgov.rr.gov.br ooPOVO — RORAIM\* — Fone/Fax: (95) 21217930/ 21217932

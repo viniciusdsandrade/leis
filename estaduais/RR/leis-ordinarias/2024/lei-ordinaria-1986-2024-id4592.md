@@ -45,8 +45,6 @@ O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos termos
 
 **Art. 4.°** Os trabalhos dos primeiros colocados poderão fazer parte, no ano seguinte, dos materiais distribuídos gratuitamente pela Secretaria de Educação aos alunos da rede estadual de ensino.
 
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA (all Roraima Assembleia Legislativ - o portar do pao
 
 **Parágrafo único.** Todo material será precedido das respectivas autorizações dos pais ou responsáveis
@@ -60,5 +58,3 @@ pelo aluno.
 Palácio Antônio Augusto Martins, 06 de maio de 2024.
 
 Deputado Estadual SOLDADO SAMPAIO Presidente da Assembleia apegislativa do Estado de Roraima
-
-Praça do Centro Civico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

@@ -35,8 +35,6 @@ O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do E
 
 1 - multa no valor de 5 UFERR (cinco vezes a Unidade Fiscal do Estado de Roraima) a 100 UFERR (cem vezes a Unidade Fiscal do Estado de Roraima);
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 3259023 SEI 13101.0004220/2021.021 pg. 1
-
 Il - apreensão do produto ou subproduto da pesca;
 
 III - interdição total ou parcial do estabelecimento, atividade, ou empreendimento comercial;
@@ -70,9 +68,3 @@ Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 3259023 SEI 13101.0004220/2021.02 / p
 Denarium, Governador do Estado de Roraima, em 01/11/2021, às assinatura eletrónica
 
 11:49, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3247078 e o código CRC DB407980.
-
-13101.0004220/2021.02 3259023v3
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 3259023 SEI 13101.0004220/2021.02 / pg. 3

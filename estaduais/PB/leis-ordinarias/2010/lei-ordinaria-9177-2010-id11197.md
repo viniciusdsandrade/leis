@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Carrico, pala us ucviuuu en. LEl foi publicada no DOE, nesta Dala 10/ 07/2010
-
-Gerência Executiva de Registro de Atos I agislação da Casa Civil do Governado
-
-LEI N° 9.177 , DE 09 DE JULHO DE 2010
+LEI Nº 9.177, DE 09 DE JULHO DE 2010.
 
 AUTORIA: DEPUTADO JOÃO GONÇALVES
 

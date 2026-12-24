@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/16620"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2023/16620/16620_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 189, de 29 de dezembro de 2023
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins que esta
+LEI COMPLEMENTAR Nº 189, DE 29 DE DEZEMBRO DE 2023.
 
-LEI COMPLEMENTAR foi publicada no DOE. Nesta DataJJ.:J\_\_/\_QJ\_/ JOi~
-
-ESTADO DA PARAÍBA -~~º'~ Gerência Executiva de Registro de Atos e Let.islacão da Casa Civil do Governado·
-
-LEI COMPLEMENTAR Nº 189 DE :i9 DE DEZEMBRO DE 2023. AUTORIA: TRIBUNAL DE JUSTIÇA DO ESTADO DA PARAÍBA
+AUTORIA: TRIBUNAL DE JUSTIÇA DO ESTADO DA PARAÍBA
 
 Eleva a Comarca de Boqueirão para a i3 Entrância do Poder Judiciário do Estado da Paraíba.
 

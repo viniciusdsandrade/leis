@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certitico, para os devrios 23, que esta -El foi publicada no DOe. nesta Dai: 2424 Lucia á Gerência Executiva de Registro de Atos e tenistacão da Casa Civildo Govemaso
-
-LEI N° 9.257 , DE 23 DE NOVEMBRO DE 2010
+LEI Nº 9.257, DE 23 DE NOVEMBRO DE 2010.
 
 AUTORIA: DEPUTADO LINDOLFO PIRES
 

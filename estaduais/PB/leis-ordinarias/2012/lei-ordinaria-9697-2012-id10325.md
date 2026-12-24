@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os de~'dos fins Que esta
+LEI Nº 9.697, DE 04 DE MAIO DE 2012.
 
-LEI foi publicada n'; DOE, N.... Dat~: QfJ:~,J.~q b. /..619 1f::..0.:L",[-!c\_ Ger~ncla Executl"ya de Registro de i~\.;I.J e Leglslaçêo da Casa Civil do Govornador
-
-ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Casa de Epitacio Pessoa
-
-LEI N° 9.697, DE 04 DE MAIO DE 2012 AUTORIA: DEPUTADO ANÍSIO MAIA
+AUTORIA: DEPUTADO ANÍSIO MAIA
 
 Institui o Cadastro de Fornecedores impedidos de Licitar e Contratar com a Administração Pública Estadual - CAFIL- PB, e dá outras providências.
 

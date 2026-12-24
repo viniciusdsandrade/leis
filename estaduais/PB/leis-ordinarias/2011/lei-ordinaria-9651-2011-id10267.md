@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, Que esta
+LEI Nº 9.651, DE 29 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no Dore •
-
-Ne,,?% -lºiL;j~-'!39J1 ::\4..~~0 :..i e .\_\_\_. .\_ Gef~ncia EKeculiv;,l de Heglslio 0 0 A IOS 1:1 Legislação da Cas,(l C ivil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.651 ,DE 29 DE DEZEMBRO DE 2011 AUTORIA: MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA
+AUTORIA: MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA
 
 Redefine e ratifica os limites do Mnnicípio de Cacimba de Dentro, e determina outras providências.
 

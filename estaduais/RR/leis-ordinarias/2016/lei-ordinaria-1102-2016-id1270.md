@@ -35,8 +35,6 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA, no uso de suas atribuições legais, faz
 
 **Parágrafo único.** Os municípios poderão participar da Semana da Cultura Roraimense apresentando as tradições culturais de seu povo.
 
-Praça do Centro Cívico n0 202 — Centro — Fone (95) 4009-5500 — CEP 69.309-380 Boa Vista — Roraima — Brasil —ALE na Internet: www.al.rr.leg.br
-
 "Amazônia: Patrimônio dos Brasileiros" Ir) ASSEMBLEIA LEGISLATIVA
 
 **Art. 4°** Durante a Semana de Valorização da Cultura Roraimense, será realizada programação oficial que consistirá em eventos e ações sobre temáticas envolvendo o Estado de Roraima e sua cultura.
@@ -54,5 +52,3 @@ Praça do Centro Cívico n0 202 — Centro — Fone (95) 4009-5500 — CEP 69.30
 Palácio Antônio A to Martins, 16 de setembro de 2016.
 
 Deputado J Presidente da Assembleia a do Estado de Roraima
-
-Praça do Centro Cívico n2 202 — Centro — Fone (95) 4009-5500 — CEP 69.309-380 Boa Vista — Roraima — Brasil —ALE na Internet: www.al.rr.leg.b r

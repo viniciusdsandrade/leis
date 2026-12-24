@@ -51,8 +51,6 @@ i) 01 (um) representante da Assembléia Legislativa do Estado de Roraima;
 | DE RORAIMA | Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 |
 | O fictira 6 aguet | Ldrv - 22/11/01 - 11:45 |
 
-"AMAZÔNIA: PATRIMÓNIO DOS BRASILEIROS"
-
 j) 01 (um) representante do Ministério Público Estadual;
 
 1) 01 (um) representante da Federação das Indústrias do Estado de Roraima - FIER;
@@ -94,8 +92,6 @@ XAxi
 GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praça do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
 
 Ldrv - 22/11/01 - 11:45
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 **Art. 2°** Esta Lei entrará em vigor na data de sua publicação.
 

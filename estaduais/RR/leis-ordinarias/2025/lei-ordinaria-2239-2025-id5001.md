@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.239, DE 16 DE JULHO DE 2025.
 
 Institui o Plano Estadual de Combate à Pedofilia, estabelecendo diretrizes para prevenir e combater crimes contra crianças e adolescentes.
@@ -76,9 +72,5 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 16/07/2025, às eletrônica
 
 13:48, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 18331159 e o código CRC 305928A5.
-
-13101.0001874/2025.08 18382623V2
 
 1 121: oi Arinário 10n000 PACA PIVINNATI E C| ATIVO 18229099 C6l12501 0004074493C 60--

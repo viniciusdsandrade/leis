@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos lins, que es!"
+LEI Nº 9.409, DE 12 DE JULHO DE 2011.
 
-LEI foi publicad" no DOE:. N••t. -~'.- D~ BIcO .\.:', -r. 141.- - Qa.M.~.~:L0 ........\_ ~ r \_\_ o " "' \_\_ .\_.1"-~- t::- .", .. , I~i··'" ·.,,'~·,-·,·'.·\_,·· do '-'.<.;:'''Jk'-,,,, ..... ',",'. ," .,1., ,·u .. .. ( ··':rl''' ..•• ,",<-,·,,"·~·> -, " ESTADO DA PARAÍBA l,;gi~l~vjlU dEi -Caso Cil/li do {;,)\;;,;;;",.O:\_iM
-
-LEI N° 9.409 ,DE 12 DE julho DE 2011 AI'TORIA: DEPUTADO DOMICIANO CABRAL
+AI'TORIA: DEPUTADO DOMICIANO CABRAL
 
 Torna obrigatória a apresentação da Caderneta de Saúde da Criança on do Cartão da Criança no ato da matrícula em creches, escolas ou berçários da rede pública e privada no Estado da Paraíba, e dá outras providências.
 

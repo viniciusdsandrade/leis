@@ -239,8 +239,6 @@ IV - a melhoria da qualidade do serviço de fornecimento de água e coleta e tra
 
 I - o aumento da eficiência administrativa;
 
-Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 — CEP 69309-380
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mil Roraima Assembleia Legislativa - o poderda som
 
 II - a implantação dos serviços públicos de governo eletrônico (e-government) aos cidadãos;
@@ -288,8 +286,6 @@ I - o fortalecimento do Programa de Formação de Recursos Humanos em Áreas Est
 II - o melhoramento de programas de cooperação interinstitucional para a formação de recursos humanos de alto nível (Mestrado e Doutorado); e
 
 III - o incentivo à formação e a fixação de talentos para atuação em Pesquisa, Desenvolvimento e Inovação (PD&I).
-
-Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 — CEP 69309-380
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA -i Roraima Assemblela Legislativa
 

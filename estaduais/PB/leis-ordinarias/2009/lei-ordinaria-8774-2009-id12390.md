@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fine, que 2
-
-16: 04/00
-
-Gerência Exacutiva de Registo de 4105 9 Legislação da Casa Civil do Govemader
-
-ESTADO DA PARAIBA
-
-LEI N° 8.774 DE 15 DE ABRIL DE 2009.
+LEI Nº 8.774, DE 15 DE ABRIL DE 2009.
 
 Inclui no Calendário de Eventos Turísticos da Paraíba o São João do Município de Itapororoca, neste Estado.
 

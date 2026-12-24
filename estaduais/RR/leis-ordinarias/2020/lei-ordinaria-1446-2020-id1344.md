@@ -57,7 +57,7 @@ V - de 20% (vinte por cento) do valor consolidado, se recolhidos em até 36 (tri
 
 VI - de 10% (dez por cento) do valor consolidado, se recolhidos em até 60 (sessenta) parcelas.
 
-**§ 2º** A regra prevista nos incisos V e VI deste artigo aplica-se apenas aos créditos tributários encaminhados para inscrição em dívida ativa. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1334666&infra\_sistema…. 1/2
+**§ 2º** A regra prevista nos incisos V e VI deste artigo aplica-se apenas aos créditos tributários encaminhados para inscrição em dívida ativa.
 
 31/12/202ął
 
@@ -85,4 +85,4 @@ II - o atraso consecutivo ou alternado superior a 02 (duas) parcelas.
 
 **Art. 8º** O prazo para adesão ao beneficio previsto nesta Lei será fixado por Decreto do Poder Executivo, não podendo exceder a 90 dias da data da instituição do benefício, prorrogável uma única vez por igual período.
 
-**Art. 9°** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 31 de dezembro de 2020. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 31/12/2020, às 10:29, sel conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrônica A autenticidade do documento pode ser conferida no endereço https://sci.rr.gov.br/autenticar informando o código verificador 1167466 e o código CRC 0B84389C. 22101.003752/2020.89 1167466v5 https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1334666&infra\_sistema... 2/2
+**Art. 9°** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 31 de dezembro de 2020. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 31/12/2020, às 10:29, sel conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrônica 22101.003752/2020.89 1167466v5

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima Amazõnia: património dos brasileiros
-
 LEI Ne 1.651, DE 22 DE FEVEREIRO DE 2022
 
 Fixa o índice de revisão geral anual, para o exercício de 2022, para as remunerações,salários, subsídios,proventos e pensões dos servidores civis e militares, ativos, inativos e pensionistas, da administração direta, autárquica: e fundacional do Poder Executivo do Estado de Roraima el:dá outras providências.
@@ -46,7 +44,5 @@ ANTONIO DENARIUM Governador do Estado de Roraima
 : A autenticidadedo documento pode ser conferida no
 
 HW endereço httos://sei.rr.gov.br/autenticar informando o código verificador 4197032 e o código CRCD3597FDO.
-
-16101.000244/2022.16 4209977v2
 
 e=f\ f"';\ :! ;;i"),i\'l"i ;! : i''=êe=i J':í"Ê"':'\j'f"'\,4')Í\€1:€1k'?'T

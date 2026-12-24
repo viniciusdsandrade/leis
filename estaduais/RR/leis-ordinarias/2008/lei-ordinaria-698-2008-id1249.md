@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 et as
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN°698 DE 31 DEDEZEMBRODE 2008.
 
 "Aprova a prorrogação do prazo de duração da?3 Secretaria de Estado Extraordinária para| Assuntos Internacionais. Bi

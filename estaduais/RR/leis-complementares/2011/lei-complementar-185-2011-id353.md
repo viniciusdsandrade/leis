@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apro
 
 §1`-) A FUNDALEGIS reger-se-á por esta Lei Complementar, pela legislação complementar que lhe for aplicável e pelo seu estatuto, fixando sede e foro em Boa Vista-RR, e adquirirá personalidade jurídica a partir da inscrição do seu ato constitutivo no Registro de Pessoas Jurídicas.
 
-**§20** A FUNDALEGIS funcionará no imóvel urbano localizado na esquina da avenida Ville Roy com Coronel Pinto, afetado às atividades do Poder Legislativo.
+**§2º** A FUNDALEGIS funcionará no imóvel urbano localizado na esquina da avenida Ville Roy com Coronel Pinto, afetado às atividades do Poder Legislativo.
 
 §3" A Mesa Diretora da Assembleia Legislativa do Estado de Roraima adotará as providências necessárias à instituição da FUNDALEGIS, que gozará de autonomia administrativa, orçamentária, financeira e de gestão.
 
@@ -33,11 +33,7 @@ Art. 2" Para a consecução dos objetivos de que trata o caput do art. 1" desta 
 
 II - criar, produzir, financiar, manter e administrar programas e projetos educacionais, culturais e jornalísticos, por meio de serviços de radiodifusão sonora e de sons e imagens, voltados à valorização, divulgação e aperfeiçoamento das atividades do Poder Legislativo; 111 - produzir e publicar documentos, normas, jornais, livros, revistas, estudos e pesquis além de outros materiais informativos relacionados às atividades do Poder Legislativo;
 
-Praça do Centro Civico sinu- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil Fone Fax: (95) 2121-7926 / 2121-7930 Lebb- 06/07:2011 20:10:32 DATLICasa Civil
-
 is" o f( ás
-
-"Amazónia: Património dos Brasileiros"
 
 IV - contribuir para a realização de estudos que permitam a elaboração de planos, programas e projetos voltados para o desenvolvimento sociocultural do estado de Roraima;
 
@@ -69,8 +65,6 @@ V - renda de seus bens patrimoniais e de aplicações financeiras sobre saldos d
 
 VI - o produto da alienação de seus bens e do valor remuneratório de eventual uso d bens imóveis da FUNDALEGIS;
 
-Praça do Centro Cívico sln°- Centro - CEP: 69.301-380 • Boa Vista-RR — Bras il Fone • Fax (95) 2121-7926 1 2121-7930 Lebb- 06;072011 20 10.32 DATLICasa Civil
-
 VII - renda originada da publicidade institucional de entidades, de direito público e de direito privado, a título de apoio cultural, inclusive, voltada a programas, eventos e projetos de utilidade pública, de promoção de cidadania, de responsabilidade social ou ambiental, sendo vedada a divulgação de anúncios de produtos e serviços, admitido o patrocínio de programas, eventos e projetos;
 
 VIII - renda proveniente de apoio prestado em decorrência da aplicação da legislação de incentivo à cultura, ao audiovisual, à radiodifusão e comunicação.
@@ -101,8 +95,6 @@ IV - doações, legados, auxílios ou patrocínio que receba de instituições p
 
 V - bens e direitos que vierem a ser adquiridos, no curso de sua administração e . roduç de programas de rádio e televisão;
 
-Praça do Centro Cívico slnu- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil Fone - Fax: (95) 2121-7926 / 2121-7930 Lebb- 06:07/2011 20:10:32 DATL/Casa Civil
-
 VI - bens móveis e imóveis que. a qualquer tempo. forem incorporados para a consecução de suas finalidades;
 
 VII - bens imóveis da administração direta que, eventualmente, sejam-lhe transferidos.
@@ -130,5 +122,3 @@ Art. 9" Em hipótese de extinção, sob quaisquer motivos, os bens da Fundação
 Palácio Senador Hélio Campos/RR, 1 5 de setembro de 2011.
 
 -"I JOSÉ DE A JUNIOR Governado do Estaddo de Roraima
-
-Praça do Centro Cívico s/l-1°- Centro - CEP: 69.301-38p • Boa Vist RR — Brasil Fone Fax: (95) 2121-7926 2121-7930 • Lebb- 06107i2011 20:10:32 DATL/Casa Civil

@@ -15,10 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Roraima
-
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
-
 DECRETO LEGISLATIVO N. 021/2026
 
 Declara de utilidade pública a Associação Atlético Real Master.
@@ -36,5 +32,3 @@ Palácio Antônio Augusto Martins, 09 de junho de 2026.
 Deputado Estadual JORGE EVERTON
 
 Presidente em Exe da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

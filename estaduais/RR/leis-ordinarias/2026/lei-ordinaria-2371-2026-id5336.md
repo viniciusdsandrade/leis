@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.371, DE 1º DE ABRIL DE 2026.
 
 Altera o art. 19 da Lei n° 1.475, de 18 de maio de 2021, que dispõe sobre o Plano de Cargos, Carreiras e Remunerações (PCCR) dos servidores, profissionais trabalhadores Estado de Roraima e dá outras providências.
@@ -41,8 +37,6 @@ II - obter média aritmética igual ou superior a 70% (setenta por cento) dos po
 
 Palácio Senador Hélio Campos/RR, 1º de abril de 2026.
 
-(assinatura eletrônica)
-
 EDILSON DAMIÃO LIMA
 
 Governador do Estado de Roraima
@@ -51,8 +45,6 @@ Governador do Estado de Roraima
 
 E/2019.
 
-autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 21863430 e o código CRC 8484AE59.
-
-20101.020634/2026.03 21864186v2
+autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o
 
 11 meses sugar sr mareado

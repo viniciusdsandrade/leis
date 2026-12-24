@@ -45,8 +45,6 @@ XI -
 
 h) Divisão de Estudos e Controle Ambiental."
 
-Palácio Senador Hélio Campos - Praça do Centro CMco - Cenho - Boa Vista - Roraima &cid - CEP 69.301-36
-
 GOVIICK) DG RORAIMA
 
 Cuja ui,
@@ -63,13 +61,9 @@ Palácio Senador Hélio Campos — RR, 3 de Fevereiro de 2003
 
 FRANCISCO pLA ARI N PORTELA Govemado' do E jtado e Roraima
 
-Palácio Senador Hélio Campos - Praça do Centro Chibo - Centro - Boa Visto - Roraima - Brasil - CEP 69201-380
-
 00VINN01:4 ■ oluumA l'uantat, do ~Ue
 
 •
-
-"AMAZÓNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 g
 

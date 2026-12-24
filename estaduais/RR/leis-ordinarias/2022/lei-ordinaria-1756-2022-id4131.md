@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.756, DE 27 DE DEZEMBRO DE 2022.
 
 Estabelece a Política Estadual de Estimulo Empreendedorismo no âmbito do Estado de Roraima e dá outras providências.
@@ -82,9 +78,5 @@ Governador do Estado de Roraima sei! Documento assinado eletronicamente por Anto
 Governador do Estado de Roraima, em 27/12/2022, às 12:35, assinatura eletronica
 
 conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 7158311 e o código CRC 9AFE5ECC.
-
-13101.0004298/2022.08 7277733v3
 
 C/ 12101 A004902/09902: "

@@ -297,8 +297,6 @@ INDICAÇÃO pE LOTAÇÃO:
 
 Diretoria <
 
-Palácio Senador Hélio Campos Praça do Centro Chico s/n0 • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0-05) 623-1410 • Fax: 0"(95) 623-2344/6234945 wtes 30/11/2005 23:2156 CC\*l,\*0 «3.'C\*-\*0
-
 TITULO DO CARGO: ANALISTA DE SISTEMAS GRUPO OPERACIONAL: NS-2
 
 DESCRIÇÃO SUMÁRIA: Analisar e desenvolver estruturas de sistema para a utilização dos programadores de computador da Defensoria Pública, bem como, prestar orientações sobre o uso dos equipamentos e operacionalização dos programas aplicativos.
@@ -489,8 +487,6 @@ INDICAÇÃO E LOTAÇÃO:
 
 Diretonat Geral. r
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0"<95) 623-1410 • Fax: 0"(95) 623-2344/623-9945 wlss 30/11/2005 23:21.-56 COVl«N9SO.'U\*'"\*l
-
 TÍTULODO CARGO: ANALISTA ADMINISTRATIVO GRUPO OCUPACIONAL: NS-2
 
 DESCRIÇÃO SUMÁRIA: Planejar, executar, acompanhar, organizar, dirigir e controlar os serviços administrativos e a utilização de recursos humanos.
@@ -570,8 +566,6 @@ DESCRIÇÃO DAS TAREFAS:
 REQUISITOS PARA PROVIMENTO: Curso Técnico em Contabilidade.
 
 CÃO DELOTAÇÃO: toria Geral.
-
-Palácio Senador Hélio Campos Praça do Centro Chico s/h° • CEP: 69.301-380 • Boa Vrsta-RR - Brasil PABX 0~(95) 623-1410 • Fax: 0-<95) 623-2344/6234945 — u„ wtes 30/11/2005 23:2156
 
 TÍTULO DO CARGO: TÉCNICO EM SECRETARIADO GRUPO OCUPACIONAL: NM-1
 

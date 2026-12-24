@@ -19,10 +19,6 @@ D. 0=0 045
 
 19/03/05
 
-GOVERNO DE RORAIMA
-
-"Amazônia: Património dos Brasileiros"|
-
 LEI COMPLEMENTAR N° 84 DE 08 DE MARÇO DE 2005.
 
 "Altera a Lei Complementar Estadual n° 043, de 30 de agosto de 2001, para incluir
@@ -50,5 +46,3 @@ IV- outras receitas a serem definidas pelo seu Estatuto.
 Palácio Senador Hélio Campos/RR, 08 de Março de 2005.
 
 OTTOMAR DE SOUSA PINTO Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil RORAIMA PABX: 0\*\*(95) 623-1410 - Fax: 0\*\*(95) 623-2344/623-9945

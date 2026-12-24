@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.994, DE 1º DE JULHO DE 2024.
 
 Institui a Política Estadual de Combate ao Racismo nos estádios e nas arenas esportivas do estado de Roraima.
@@ -42,8 +38,6 @@ b) a divulgação das políticas públicas voltadas para o atendimento às víti
 c) a interrupção da partida em andamento em caso de denúncia ou reconhecida manifestação de conduta racista por qualquer pessoa presente, sem prejuízo das sanções cíveis, penais e previstas no regulamento da competição e da legislação desportiva.
 
 Il - torna-se facultativo no âmbito das atividades esportivas realizadas em estádios e arenas:
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 13478052 SEI 13101.0001459/2024.65 / pg. 1
 
 a) a instrução dos funcionários e prestadores de serviços sobre as condutas combatidas por esta Lei.
 
@@ -71,8 +65,6 @@ V - após a interrupção e em caso da conduta racista praticada conjuntamente p
 
 Palácio Senador Hélio Campos/RR, 1º de julho de 2024.
 
-Lei Ordinária CASA CIVIL DATL/LEGISLATIVO 13478052 SEI 13101.0001459/2024.65 / pg.2
-
 (assinatura eletrônica) ANTONIO DENARIUM
 
 Governador do Estado de Roraima
@@ -82,9 +74,3 @@ Documento assinado eletronicamente por Antonio sei!
 Denarium, Governador do Estado de Roraima, em 01/07/2024, às assinatura eletrónica
 
 20:17, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 13340315 e o código CRC C5EFOD88.
-
-13101.0001459/2024.65 13478052v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 13478052 SEI 13101.0001459/2024.65 / pg. 3

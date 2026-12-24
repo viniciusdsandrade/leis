@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI COMPLEMENTAR N° 299 , DE 22 DE JUNHO DE 2021 Altera o art. 15 e os Anexos F, G e I da Lei Complementar n° 227, de 4 de agosto de 2014.
 
 O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei Complementar:
@@ -77,4 +75,4 @@ TJ/FC-6
 
 87.368,64 1.820,18 TJ/FC-7 910,08 6.370,56
 
-805.988,17 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 22/06/2021, às 21:37, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. assinatura eletrônica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 2243063 e o código CRC EED258AA. 13101.0002531/2021.29 2243063v9
+805.988,17 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 22/06/2021, às 21:37, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. assinatura eletrônica 13101.0002531/2021.29 2243063v9

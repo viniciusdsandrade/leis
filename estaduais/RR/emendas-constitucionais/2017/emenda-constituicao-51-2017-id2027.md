@@ -29,8 +29,6 @@ A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o P
 
 **Parágrafo único.** A redução de carga horária de que trata este artigo, perdurará enquanto permanecer a necessidade de horário especial, de assistência e a dependência socioeconômica do/com o servidor público.(NR)
 
-Praça do Centro Cívico ng 202 — Centro — Fone (95)4009-5500 — CEP 69.309-380 Boa Vista — Roraima — Brasil — ALE na Internet: www.atrr.leg.br
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA \_Amazónia: Patrimônio dos Brasileiros"' ASSEMBLEUN LEGISLATNA
 
 **Art. 2°** Esta emenda entra em vigor na data de sua publicação, revogadas as disposições em contrário.
@@ -48,5 +46,3 @@ Deputado CO
 Deputado C OZART
 
 3° Vice-Presidente da Assem islativa do Estado de Roraima
-
-Praça do Centro Cívico n2 202 — Centro — Fone (95) 4009-5500 — CEP 69.309-380 Boa Vista — Roraima — Brasil — ALE na Internet: www.alsr.leg.br

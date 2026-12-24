@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 i&:?.3L£IA J$:SJü^qÍfflfyJ& 28-JU.-2815 13:35 081806 2/2 \
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1001 DE 20 DE JULHO DE 2015.
 
 Garante a realização do exame de Oximetria de Pulso - Teste do Coraçãozinho, em todos os recém - nascidos nos berçários das maternidades da rede hospitalar do Estado de Roraima, e dá outras providências.
@@ -40,5 +38,3 @@ Art. 4°Esta Lei entra em vigor na data de sua publicação.
 Palácio Senador Hélio Campos/RR, 20 de julho de 2015.
 
 ;üely~camfoí Governadora do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.: gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930/ 21217932 jose.lessa- 17/07/2015 16:25:28

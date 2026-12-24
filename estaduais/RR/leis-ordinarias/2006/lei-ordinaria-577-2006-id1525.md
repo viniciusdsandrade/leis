@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 ck V iZ-°£> $\*>a^ ^«.>
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 LEINS77DE 29 DE DEZEMBRO DE 2006.
 
 "Cria 08 (oito) Cargos Comissionados para a i Academia de Polícia Integrada - API, da s Secretaria de Estado da Segurança Pública §j SESP, e dá outras providências." =
@@ -37,8 +35,6 @@ Art 4o Esta Lei entra em vigor na data de sua publicação.
 
 Palácio Senador Hélio Campos/RR, 29 de dezembro de 2006.
 
-Praça do CentroCívicos/n° • CEP: 69.301-380• Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 !rí.i',",/;,;/.?.F:f'í
 
 > -:^
@@ -51,11 +47,7 @@ r. •.••-»
 
 i-^-x,
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 ANEXO ÚNICO DA LEI N^y^E 29 DE DEZEMBRO DE 2006.. QUADRO DECARGOS COMISSIONADOS E FUNÇÕES GRA TIFICADAS DA ACADEMIA DE POLÍCIA INTEGRADA - API, DA SECRETARIA DE ESTADO DA SEGURANÇA PÚBLICA CÓDIGO CARGOS OUANTIDADE VALOR TOTAL CNETSI Diretor da Academia de Policia Integrada I 5.350,00 ^535Õj0v CNESI Vice - Diretor da Academia de Policia Integrada I 4.586,57 4.586,57 / CNESIV Assessor Especial 2 2.500.00N 5^00.00/ cdshv Gerente de Projetos de Informática 4 1.605.00 \6/420W TOTAL 8 - faJsySl
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95)623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 4t V
 
@@ -115,11 +107,7 @@ OTTOMAR DE SOUSA Governador do Estado d<
 
 ILIÇADO NO DIÁRIO OFICIAL
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0"(95) 623-2344/623-99
-
 X,
-
-'Amazônia: Patrimônio dos Brasileiros"
 
 PROJETO DE LEI N° DE 07 DE DEZEMBRO DE 2006.
 
@@ -137,10 +125,6 @@ Palácio Senador Hélio Campos/RR, 07 de Dezembro de 2006.
 
 OTTOMAR DE SOUSA PINT Governador do Estado de Roraima
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vlsta-RR - Brasil PABX: 0"(95) 623-1410 • Fax: 0\*\*{95) 623-2344/623-9945
-
-"Amazônia: Patrimônio dos Brasileiros'
-
 ANEXO ÚNICO DA LEI Na DE 07 DE DEZEMBRO DE 2006.
 
 QUADRO DE CARGOS COMISSIONADOS E FUNÇÕES GRA TIFICADAS DA ACADEMIA DE POLÍCIA INTEGRADA - API DA SECRETARIA DE ESTADO DA SEGURANÇA PÚBLICA
@@ -148,5 +132,3 @@ QUADRO DE CARGOS COMISSIONADOS E FUNÇÕES GRA TIFICADAS DA ACADEMIA DE POLÍCIA
 CÓDIGO CARGOS OUANTIDADE VALOR TOTAL CNETSI Diretor da Academia de Polícia I 5.350,00 5.350,00 Integrada CNESI Vice Diretor da Academia de Polícia I 4.586,57 4.586,57 Integrada CNESIV Assessor Especial 2 2.500,00 5.00Ó,Ôp Gerente de Projetos de Informática / / CDsnv 4 1.605,00 6/420,00
 
 V / TOTAL 8 - 2JÍ3's6,57
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95)623-2344/623-9945

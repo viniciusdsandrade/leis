@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico paro os devidos fins, que este
-
-LEI foi publicada no DOE, neste Data 18/12 1010
-
-Gerencia eroodia de Reglstro s0Ax0 a Lecislação da Casa OMi de Governado'
-
-LEIN" 9.268 , DE 17 DEdezembro DE 2010
+LEI Nº 9.268, DE 17 DE DEZEMBRO DE 2010.
 
 AUTORIA: DEPUTADO AGUINALDO RIBEIRO
 

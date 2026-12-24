@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 67 9 DE 19 DEAGOSTO DE 2008. / "Dispõe sobre a constituição dos Escritórios de Representação do Estado de Roraima nas cidadesg quemenciona e dá outras providências." §
 
 I
@@ -42,8 +40,6 @@ Art. 5oEsta Lei entra em vigor na data de sua publicação.
 Palácio Senador Hélio Campos/RR,19 deagosto de 2008.
 
 JOSÉ DE ANCfflE^A JUTOOR Governador d/> Estada de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívicos/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930
 
 \*-., •$
 

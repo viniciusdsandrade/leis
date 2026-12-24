@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.375, DE 03 DE JUNHO DE 2011.
 
-LEI foi publicada no DOE, Nesta Date, O S-- I (:> { ; tfJp/f (' I . r y /.0"'0 (}A.\Çó L:n 'C(~ Gerência Exocutiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-LEI N° 9.375 ,DE 03 DE JUNHO DE 2011 AUTORIA:DEPUTADO RANIERY PAULINO
+AUTORIA:DEPUTADO RANIERY PAULINO
 
 Dispõe sobre a obrigatoriedade das seguradoras comunicarem ao DETRANIPB todos os sinistros de veículos registrados no Estado que for considerada a perda total e dá outras providências.
 

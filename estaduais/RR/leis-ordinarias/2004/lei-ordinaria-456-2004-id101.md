@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 Lige
 
-GOVERNO DE RORAIMA
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEIN° 456 DE 19 DE JULHO DE 2004.
 
 "Altera dispositivos das Leis n°s 338, de 28 de junho de 2002 e 421, de 21 de janeiro de 2004, e dá outras providências."
@@ -51,7 +47,7 @@ III -
 
 c) Seção de Arquivo de Cadastro de Condutores. (NR)
 
-§ 30
+§ 3º
 
 II - Divisão de Engenharia e Fiscalização de Trânsito. (NR)
 
@@ -66,8 +62,6 @@ IV - Divisão da Dívida Ativa. (AC)
 a) Seção de Cadastro da Dívida Ativa (AC)
 
 b) Seção de Acompanhamento e Controle de Execução". (AC)
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301.380 GOVERNO DE RORAIMA Tela: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 (israfico os salodres Mcp III - 15/07/2004 14:06:50
 
 **Art. 2º** O "caput" do artigo 5º da Lei n° 421, de 21 de janeiro de 2004, passa a vigorar com a seguinte redação:
 
@@ -84,8 +78,6 @@ GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico
 Palácio Senador Hélio Campos-RR, 19 de Julho de 2004.
 
 FRANCISCO FLAMARION PORTELA Governador do Estado de Roraima
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-38( GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/623-1410-Fax: (095) 623-2410
 
 Mcp III - 15/07/2004 14:20:40 Coragens de indecor
 

@@ -87,9 +87,9 @@ Art. 62-0 mandato de Conselheiro terá a dura
 
 ção de dois anos.
 
-**§ 12** - No caso de vacância, será escolhido um substituto para cumprir o mandato anterior.
+**§ 1º** - No caso de vacância, será escolhido um substituto para cumprir o mandato anterior.
 
-**§ 22** - No caso de qualquer dos representantes, no decorrer de seu mandato, mudar de função, escola ou série por ele representada, perderá o mandato de membro do Conse lho e será substituído por outro, garantindo a representatividade original.
+**§ 2º** - No caso de qualquer dos representantes, no decorrer de seu mandato, mudar de função, escola ou série por ele representada, perderá o mandato de membro do Conse lho e será substituído por outro, garantindo a representatividade original.
 
 **Art. 72** - Cada Conselho terá o seu Regimento pró prio, aprovado por seus membros e homologado pela Secretaria de Educação, Cultura e Desporto, não podendo o mesmo contradi zer ou confrontar com as disposições do Regimento Escolar.
 

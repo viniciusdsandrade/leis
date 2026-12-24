@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE. Nos 020 24/97 /221 dúcia :
-
----- Geroncia Ent • tive de Registro de 7ias Legislação as Casa Ciel do Governada:
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.838 , DE 06 DE JULHO DE 2012
+LEI Nº 9.838, DE 06 DE JULHO DE 2012.
 
 AUTORIA: DEPUTADO HERVAZIO BEZERRA
 

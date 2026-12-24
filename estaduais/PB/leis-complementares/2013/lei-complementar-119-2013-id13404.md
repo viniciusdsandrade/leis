@@ -15,19 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para do devidas fins, que esta
-
-LEI COMPLEMENTAR di pubficada no 006. Nesta De 22 1Q/ / 2013
-
-Gerada Executiva co Registro de Stos o Legistnero da Caos Civil de Gover cm
-
-ESTADO DA PARAÍBA
-
-ASSEMBLÉIA LEGISLATIVA
-
-Casa de Enitácio Pessoa
-
-LEI COMPLEMENTAR N° 119, DE 21 DE JANEIRO DE 2013.
+LEI COMPLEMENTAR Nº 119, DE 21 DE JANEIRO DE 2013.
 
 AUTORIA: DEPUTADA OLENKA MARANHÃO
 

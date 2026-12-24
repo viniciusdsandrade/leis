@@ -41,8 +41,6 @@ VI—consultoria e orientação tributária.
 
 **Parágrafo único** - REVOGADO
 
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CD': 69.301-970
-
 GABINETE DO GOVERNADOR
 
 **Art. 2°** Esta Lei Complementar entra em vigor na data de sua publicação.
@@ -54,5 +52,3 @@ Palácio Senador Hélio Campos - RR, 23 de abril de 1999.
 %à u '1
 
 Governador d Esta de Roraima
-
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970

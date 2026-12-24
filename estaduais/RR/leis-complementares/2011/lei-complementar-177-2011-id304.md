@@ -31,8 +31,6 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apro
 
 **Art. 4°** As atribuições e os requisitos dos cargos efetivos de Analista de Sistemas, código TJ/NS-1, e Técnico em Informática, código TJ/NM-1, previstos no Anexo VII da Lei Complementar Estadual n° 175, de 26 de janeiro de 2011, passam a ser os descritos no anexo D da presente Lei.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil
-
 **Art. 5°** Fica criado o cargo em comissão de Coordenador, código TJ/DCA-8, da Coordenação de Gerenciamento de Projetos, cujas atribuições, vinculação administrativa e requisitos estão descritos no anexo E da presente Lei.
 
 **Art. 6°** Fica o cargo efetivo de Assistente Judiciário, código TJ/NM-1, transformado no cargo de Técnico Judiciário, código TJ/NM-1, cujas atribuições e requisitos previstos no Anexo VIII da
@@ -51,8 +49,6 @@ Palácio Senador Hélio Campos/RR, 5 de maio de 2011.
 
 JOSÉ DENCHI TA JUNIOR Governador do Esta o de Roraima
 
-Praça do Centro Cívico s/n° CEP: 69.301-380 • Boa Vista-RR — Brasil
-
 LEI COMPLEMENTAR N° 177 DE 5 DE MAIO DE 2011
 
 ANEXO A
@@ -67,8 +63,6 @@ TÍTULO DO CARGO: CHEFE DA DIVISÃO DE MODERNIZAÇÃO E GOVERNANÇA DE TIC - TJ/
 
 DESCRIÇÃO SUMÁRIA DE ATIVIDADES: Analisar, sugerir e coordenar os processos de modernização do uso de recursos de TIC, e, implantar e gerir os processos de governança da Tecnologia da Informação e Comunicação, assegurando os aspectos de eficiência, transparência e previsibilidade. DESCRIÇÃO DAS TAREFAS: I. Gerir as atividades relativas a projeto de modernização do uso de recursos de TIC, observando as diretrizes da Secretaria de Tecnologia da Informação; 2. Identificar, levantar e propor procedimentos e soluções para melhorar a eficiência do uso dos recursos e de governança de TIC; 3. Propor atos normativos e ações complementares aos projetos de TIC e de governança que visem consubstanciar a viabilidade operacional dos mesmos; 4. Coordenar as atividades das seções subordinadas; 5. Assessorar a Secretaria de Tecnologia da Informação em assuntos relacionados à sua pasta; 6. Executar outras atividades correlatas. REQUISITOS: diploma, devidamente registrado, de conclusão de curso de graduação de nível superior na área de Informática, fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação. LOTAÇÃO: Divisão de Modernização e Governança de TIC. VINCULAÇÃO ADMINISTRATIVA: Secretaria de Tecnologia da Informação.
 
-Praça do Centro Cívico siri° CEP: 69.301-380 • Boa Vista-RR — Brasil
-
 DATUCasa Civil
 
 LEI COMPLEMENTAR N° 17 7 DE 5 DE MAIO DE 2011
@@ -81,8 +75,6 @@ TÍTULO DO CARGO: CHEFE DA SEÇÃO DE ATENDIMENTO AO PROCESSO ELETRÔNICO - TJ/D
 
 DESCRIÇÃO SUMÁRIA DE ATIVIDADES: Coordenar as atividades relativas aos chamados do Sistema de Processo Eletrônico, atendendo e solucionando as dúvidas dos usuários que utilizam o sistema. Discutir e propor melhorias no sistema. Assessorar a Divisão de Sistemas, informando sobre necessidades de novas implementações. DESCRIÇÃO DAS TAREFAS: I. Receber e registrar todos os chamados referentes ao Sistema de Processo Eletrônico, orientando-os e primando sempre pela qualidade no atendimento; 2. Acompanhar o andamento do atendimento dos chamados até o seu encerramento; 3. Retornar ao usuário certificando da conclusão do serviço e registrando o grau de satisfação do usuário; 4. Identificar juntos aos usuários, as necessidades de melhorias no sistema visando sempre sua evolução; 5. Acompanhar o treinamento dos usuários visando sua correta utilização; e 6. Executar outras atividades correlatas. L,/ REQUISITOS: Certificado de conclusão de ensino médio. Conhecimento em Informática. LOTAÇÃO: Seção de Atendimento ao Processo Eletrônico. VINCULAÇÃO ADMINISTRATIVA: Divisão de Sistemas.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil Fone / Fax: 0.'(95) 2121-7926 / 2121-7930
-
 LEI COMPLEMENTAR N° 177 DE 5 DE MAIO DE2011
 
 ## ANEXO C
@@ -94,8 +86,6 @@ DESCRIÇÃO SUMÁRIA DE ATIVIDADES: Analisar, sugerir e coordenar processos de T
 TÍTULO DO CARGO: COORDENADOR DE DADOS ESTATÍSTICOS - TJ/DCA-8
 
 DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Coordenar a elaboração e divulgação dos dados estatísticos do Poder Judiciário e subsidiar as atividades do Núcleo de Estatística e Gestão Estratégica. DESCRIÇÃO DAS TAREFAS: 1. Atualizar periodicamente o Sistema de Dados Estatísticos do Poder Judiciário, instituído pelo Conselho Nacional de Justiça; 2. Coordenar a elaboração e divulgação dos indicadores e do Boletim Estatístico; 3. Atender ao público, interno e externo, quanto às solicitações de informações estatísticas; 4. Demonstrar, analiticamente, a evolução dos dados estatísticos; 5. Elaborar tabelas e gráficos demonstrativos para orientar as conclusões ou o processo de tomada de decisões; 6. Calcular, anualmente, a taxa de desempenho relativo aos processos julgados do ano anterior e, em seguida, fazer projeção para o período dos quatro anos seguintes; 7. Elaborar, mensalmente, relatório comparativo entre a meta prevista e a realizada; 8. Executar outras atividades correlatas. REQUISITOS: Certificado de nível superior em Economia, Estatística ou Matemática, Ciências Contábeis e Administra o. Expedido por instituição oficial de ensino reconhecida pelo MEC. LOTAÇÃO: Coordenação de Dados Estatísticos. VINCULAÇÃO ADMINISTRATIVA: Núcleo de Estatística e Gestão Estratégica.
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil Fone / Fax: 0\*\*(95) 2121-792612121-7930
 
 LEI COMPLEMENTAR N° 1 7 7 DE 5 DE MAIO DE 2011
 
@@ -113,8 +103,6 @@ TÍTULO DO CARGO: TÉCNICO EM INFORMÁTICA — TJ/NM-1
 
 DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: executar atividades de nível médio relacionadas com a implantação de sistemas, operação, suporte e manutenção de rede e equipamentos, instalação e operação de softwares básicos, aplicativos e corporativos. DESCRIÇÃO DAS TAREFAS: 1. Instalar e operar sistemas computacionais e programas aplicativos, prestando suporte técnico aos usuários; 2. Promover a distribuição e o acompanhamento preventivo de computadores; 3. Identificar arquitetura de redes, promovendo a operacionalidade de cabeamentos e conexões; 4. Fazer criação e editoração eletrônica; 5. Testar e avaliar programas obedecendo aos projetos pré-definidos, propondo-lhes melhorias em interfaces e funcionalidades; 6. Executar, sob supervisão e orientação, procedimento de extração e exibição de dados; 7. Preparar a documentação e material de treinamento para ser utilizado pelos operadores, de forma compatível com os equipamentos; 8. Organizar os procedimentos de controle de dados de entrada e saída; 9. Executar atividades correlatas. REQUISITOS: Certificado de conclusão do ensino médio, expedido por instituição de ensino reconhecida pelo Minis crio da Educação. Conhecimentos específicos: Informática (ênfase em rede, operação de computação, hardware). LOTAÇÃO: Divisões e Seções da Secretaria de Tecnologia da Informação. '
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil Fone 1 Fax: 0"\*(95) 2121-7926 / 2121-7930 DATLJCasa Civil
-
 LEI COMPLEMENTAR N° 17 7 DE 5 DE MAIO DE 2011
 
 ANEXO E
@@ -122,8 +110,6 @@ ANEXO E
 TITULO DO CARGO: COORDENADOR DE GERENCIAMENTO DE PROJETOS - TJ/DCA-8
 
 DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Assessorar a alta administração em relação aos projetos estratégicos do Poder Judiciário, prestar consultoria interna na área de gestão de projetos, zelar pela padronização e regulamentação da gestão de projetos, promover a melhoria contínua da gestão de projetos, promover a gestão do conhecimento em gerenciamento de projetos e subsidiar as atividades do Núcleo de Estatística e Gestão Estratégica. DESCRIÇÃO DAS TAREFAS: 1.Consolidar e publicar informações sobre o desempenho dos projetos; 2. Participar de reuniões da alta administração com os gestores de projetos e demais partes envolvidas com o trabalho; 3. Prestar apoio e assessoramento técnico às equipes de projeto; 4. Orientar na elaboração de documentos necessários à formalização do projeto (roteiros, planos, relatórios de situação e de encerramento); 5. Acompanhar o andamento dos projetos e as requisições de mudanças; 6. Participar das avaliações de desempenho de projetos; 7. Manter atualizada a metodologia utilizada pelo Conselho Nacional de Justiça; 8. Padronizar procedimentos, documentos e ritos relativos à gestão de projeto; 9. Orientar na escolha de ferramentas e atualização dos sistemas corporativos que sejam impactados com a gestão de projeto; 10. Definir treinamento relativo à metodologia de gestão de projeto; 11. Apoiar na realização dos eventos de capacitação; 12. Organizar, coordenar e atualizar repositório de lições aprendidas e de melhores práticas de gerenciamento de projetos; 13. Estabelecer meios de registro e disseminação de informações históricas de outros projetos; 14.Gerenciar e adotar medidas para manter atualizadas as bases de informação sobre projetos; 15. Realizar pesquisas sobre inovações na área de gestão de projeto; 16.Realizar intercâmbio e benchmarking com organizações privadas e públicas de sucesso na área de gestão de projeto; 17. Executar outras atividades correlatas. REQUISITOS: Certificado de nível superior em Administração, Ciências Contábeis, Direito, Economia ou Gestão Publica, expedido por instituição oficial de ensino reconhecida pelo MEC. LOTAÇÃO: Coordenação de Gerenciamento de Projetos. VINCULAÇÃO ADMINISTRATIVA: Núcleo de Estatística e Gestão Estratégica. \-9
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil Fone / Fax: 0\*\*(95) 2121-7926 I 2121-7930
 
 LEI COMPLEMENTAR N° 17 7 DE 5 DE MAIO DE 2011
 
@@ -155,8 +141,6 @@ TJ/NM - 1 Agente de Acompanhamento 20 2.530,04 50.600,76
 
 TOTAL 497 1.257.428,89
 
-Praça do Centro Cívico s/n° CEP: 69.301-380 • Boa Vista-RR — Brasil
-
 LEI COMPLEMENTAR N° 177 DE 5 DE MAIO DE 2011
 
 ANEXO H
@@ -172,8 +156,6 @@ TJ/NF - 1 Auxiliar Administrativo 20 1.449,00 28.980,00
 TJ/NF - 1 Motorista - Em extinção 20 1.449,00 28.980,00
 
 TOTAL 40 57.960,00
-
-Praça do Centro Cívico s/n° CEP: 69.301-380 • Boa Vista-RR — Brasil
 
 r- o 3.988,3 1 n. r- N- r.. M
 
@@ -237,8 +219,6 @@ TJ/DCA-1 1 Chefe de Gabinete de Juiz 32 2.530,01 80.960,46 TJ/DCA-11 Chefe de Ga
 
 TOTAL 304 1.524.637,86
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil
-
 DATUCasa Civil
 
 LEI COMPLEMENTAR N° 177 DE 5 DE MAIO DE 2011
@@ -256,8 +236,6 @@ Efetivos 702 2.150.291,03
 Comissionados 304 1.524.637,86
 
 TOTAL 1006 3.674.928,89
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 Boa Vista-RR — Brasil
 
 ti
 

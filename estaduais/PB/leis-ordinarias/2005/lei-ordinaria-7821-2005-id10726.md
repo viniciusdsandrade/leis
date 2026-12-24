@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta LEl foi publicada no DO E. Nosta Data, 06 11012002
-
-ESTADO DA PARAÍBA
-
-ASSEMBLÉIA LEGISLATIVA e Legislação da Casa Civil do Governador
-
-"Casa de Epitácio Pessoa"
-
-LEI N° 7.821 DE 05 DE outubro DE 2005
+LEI Nº 7.821, DE 05 DE OUTUBRO DE 2005.
 
 Institui o Prêmio Raymond Cantel e determina outras providências.
 

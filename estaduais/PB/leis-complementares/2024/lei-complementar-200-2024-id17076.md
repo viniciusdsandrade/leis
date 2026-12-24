@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/17076"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2024/17076/17076_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 200, de 27 de agosto de 2024
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ueninco, paraosaeviaosrins queesia
+LEI COMPLEMENTAR Nº 200, DE 27 DE AGOSTO DE 2024.
 
-LEI COMPLEMENTARfoi publicado DOE, Nesta Data SR I f f i I 'âOS/f f c l u g A O ' , •$CA\*’ ESTADO DA PARAÍBA Gerência Executiva de Registro dSWòs e . Leaislacão da Casa Civil do GovèrVfadrr
-
-LEI COMPLEMENTAR N° âOO DE XA DE AGOSTO DE 2024. AUTORIA: PODER EXECUTIVO.
+AUTORIA: PODER EXECUTIVO.
 
 Altera a Lei n° 9.004, de 30 de dezembro de 2009; a Lei Complementar n° 86, de Io de dezembro de 2008; e dá outras providências.
 

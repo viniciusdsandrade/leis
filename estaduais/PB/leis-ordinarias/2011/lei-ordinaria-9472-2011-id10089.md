@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-" Que esta Certifico, para os devidos fins,
+LEI Nº 9.472, DE 13 DE OUTUBRO DE 2011.
 
-LEI foi publicada no DOE, .J..4-..,.L'0",-.IJi! oli '-C/\ cj;;r Gerência Executiva de Registro de los a Leglslaçlo da Casa Civil do Governador
-
-LEI N° 9.472 ,DE 13 DE OUTUBRO DE 2011 AUTORIA: PODER JUDICIÁRIO
+AUTORIA: PODER JUDICIÁRIO
 
 Cria Núcleos de Tecnologia da Informação no Poder Judiciário Estadual, e Funções de Confiança das respectivas chefias.
 

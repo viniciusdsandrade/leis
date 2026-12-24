@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, pará os devidos fins, que esta
+LEI Nº 9.690, DE 25 DE ABRIL DE 2012.
 
-LEI foi publicada no Dor, Na.t. Dat •• r"","-T"'O tJ.../Jlo(,fL r\ ..-(....- =..,.".!~~!:':&.c:-!;~~Q\.. . \_",.0. Gerência Executiva de ReglstfO d~ AI(;:; iJ Legislaçlo da Casa Civil do Governador
-
-LEI N° 9.690 ,DE 25 DE ABRIL DE 2012 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Autoriza o Governo do Estado a contratar operação de crédito externo junto ao Fundo Internacional para o Desenvolvimeuto Agricola - FIDA, revoga as Leis nos 8.973/2009, 9.079/2010, 9.338/2011 e 9.576/2011 e dá outras providências.
 

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 LEIN0 916 DE 02 DE JULHO DE 2013. jg Hg >n
 
 "Altera a Tabela I do Anexo I, da Lei n° 392, <fe 14 de agosto de 2003; revoga o Anexo III, da IjBi n° 880, de 14 de dezembro de 2012 e dá outrgs providências." g s
@@ -43,8 +41,6 @@ Palácio Senador Hélio Campos/RR, 02 deA Julho de 2013.
 
 JOSÉ DE/ANCHIETJA JUN1 Governador do Estado de Roraima
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • BoajVista-RR - Brasil
-
 "Amazônia: Patrimônio doa Brasileiros'
 
 LEIN0 916 DE 02 DE JULHO DE 2013.
@@ -52,5 +48,3 @@ LEIN0 916 DE 02 DE JULHO DE 2013.
 ANEXO I QUADRO GERAL DE PESSOAL DO PODER EXECUTIVO DE RORAIMA
 
 TABELA I CARGOS DE NÍVEL SUPERIOR - CLASSE - PADRÃO - REFERÊNCIA GRUPO OCUPACIONAL - QUANTITATIVOS
-
-Praça do CentroCívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil

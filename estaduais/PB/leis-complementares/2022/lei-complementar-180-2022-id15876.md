@@ -10,14 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/15876"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2022/15876/15876_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 180, de 14 de dezembro de 2022
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins que esta
+LEI COMPLEMENTAR Nº 180, DE 14 DE DEZEMBRO DE 2022.
 
-LEI COMPLtMENTAR foi publicada no DOE, Nesta Data ~5 / l2 l\_fl:Q\_~ \_(/4~- ~CACi\_.~ .- Gerêncía Executiva de Registro de Atos E ESTADO DA PARAÍBA l~eois!acão da Casa Civil do Governado· LEICOMPLEMENTARNº ~80 DE A4 DE DEZEMBRO DE 2022. AUTORIA: MINISTÉRIO PÚBLICO DA PARAÍBA
+AUTORIA: MINISTÉRIO PÚBLICO DA PARAÍBA
 
 Modifica dispositivo da Lei Orgânica do Ministério Público da Paraíba.
 

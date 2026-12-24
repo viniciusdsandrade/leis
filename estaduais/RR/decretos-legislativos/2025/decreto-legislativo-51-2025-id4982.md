@@ -34,5 +34,3 @@ Art. 3' O Poder Executivo, por meio do órgão competente,dev-aráadotar as prov
 Art. 4' Este Decreto Legislativo entra em vigor na data de sua publicação.
 
 FRANCtsZlêl4clQ,An.Elà;ljâ,.A11gusto Martins, 26 de junho de 2025 Dos SANA(1)é2 8E;&ms'snwgS SAMPAIO:683#].Elgg$iHl:ilgl:iiK'' "' 764200 ?=npin:8Unã:,'$i!:;nii . DeputadoEstadualSOLDADO SAMPAIO Presidenteda AssembleiaLegislativa do Estadode Roraima
-
-Praça do Centro Cívico, 202 Centro -- CEP 6930 1-380 -- Boa Vista Roraima -- Brasil. Pane (95) 40t)9-5500/5501 ALE-RR na intemet: httns://al

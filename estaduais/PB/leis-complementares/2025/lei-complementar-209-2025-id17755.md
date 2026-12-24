@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/17755"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2025/17755/lc_209.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 209, de 17 de junho de 2025
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-üertitico, para os aeviaos rins que esi:
+LEI COMPLEMENTAR Nº 209, DE 17 DE JUNHO DE 2025.
 
-LEI COMPLEMENTAR foi publicada no DOE, Nesta ESTADO DA PARAÍBA . Cy&kK '5 c K' Gerência Executiva de Registro de Atos e Leoislacão da Casa Civil do Goverrksdo-
-
-LEI COMPLEMENTAR N° &Q0 DE W DE JUNHO DE 2025. AUTORIA: TRIBUNAL DE JUSTIÇA DO ESTADO
+AUTORIA: TRIBUNAL DE JUSTIÇA DO ESTADO
 
 Dispõe sobre a inclusão do art. 52-A na Lei Complementar n° 96, de 3 de dezembro de 2010.
 

@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-r: :'!'ti fi ,. ,... : ·:.ln.. <.~·::. .j evidos fins. que esta :1 t-OMPLf l\.. tNTAR foi publicada no DOE. n€:st..: ;a J:t l oh l ali' 'f :\_ '·" 'f (1J7An1M
-
-LEI COMPLEMENTAR Nº 83 , DE 16 DE JUNHO DE 2008
+LEI COMPLEMENTAR Nº 83, DE 16 DE JUNHO DE 2008.
 
 Modifica e revoga dispositivos da
 

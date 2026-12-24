@@ -10,14 +10,13 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9526"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/9526/9526_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.081, de 15 de abril de 2010
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-CertificO. [Ydra aS devidos fins, qUt: fJ L foi publicado no DOE, nesta DÓl ESTADO DA PARAfBA ASSEMBLÉIA LEGISLATIVA ~:c.)'-!~~~h~CA~!:f'~'~~:::<i \_ Casa de Epitácio Pessoa --"' .-'- Executivo. de F',eg "8lro df:: Ato:: Gerência r"v'l dO GQverm~d, Leqlslaf;M dél Cas.3 •..1 1
-
-LEIN" 9.081, DE15 DE ABRlL DE 2010.
+LEI Nº 9.081, DE 15 DE ABRIL DE 2010.
 
 Cria cargos de Inspetor Sanitário no qnadro de pessoal da Agência Estadual de Vigilância Sanitária-AGEVISAlPB.
 

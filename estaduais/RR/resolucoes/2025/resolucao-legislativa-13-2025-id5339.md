@@ -37,8 +37,6 @@ Vll - planear campanhas de incentivo à prática esportiva e à qualidade de vid
 
 IX - instituir e coordenar prêlnios e comendas de reconhecimento esportivo.
 
-Praça do Centro Cívica Ng 202 - Bairro Centro - Fine(95) 3623 :1395 -Telefax:(95) 361Z3-3623
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA M4Bep'we T= }Õ''"":
 
 **Art. 246-F.** Por meio do Programade Apoio e Iní;entiVoao Esporte, a Assembleia Legislativa poderá planear, organikã!}.e executar eventos esportivos onlciaís, de caráter competieNa@d. recreativo, educativo ou solidário, sob a coordenaçãoou apoio da' instituição. $1' Os eventos esportivos poderão ser realizados diretamente pelo Programa de Apoio e Incentivo ao Esporte ou em parceria com órgãos e entidades públicas federais, estaduais e naunicipais, instituições de ensino, federaçõesesportivas, clubes, ass.ociaçõese organizações da sociedade civil, ou empresas privada:; mediante convênios, termos de cooperaçãoou patrocínios. $2' Os eventos poderão contemplar todas as modalidades esportivas individuais ou coletivas, olímpicas ou não -- observadas as normas técnicas e de segurança aplicável:;.
@@ -94,8 +92,6 @@ D}RETGREXECUTIVO C(.)DIGO:PANE-ll ATRIBU!("'õES: 1 -- substituir o Presidente d
 V -- definir le acompanhar metas para as coordenadorias sob sua orientação e analisar os resultados das metas estabelecidas;
 
 VI -- exercer outras atividades compatíveis com o desempenhodo cargo.
-
-Praça do Centro Cívico N9 202 Bairro-Centro -Fine (95)3623 1395 -Telefax:(95)3623-3623
 
 ÃSSEMIBLEIA LEGl$LAT:\fj, Da ESTADO DE RORAIMA H COORDENADOR /l:.. .)'? C01)IG0: PAIO-lTI I'f ''''-----s::# ATRIBUIÇÕES: 1. --.. ':E /
 

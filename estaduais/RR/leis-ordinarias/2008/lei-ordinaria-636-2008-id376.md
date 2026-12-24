@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 636 DE 18 DE JANEIRO DE 2008.
 
 'Dá denominação à Hidrelétrica de Jatapu.'
@@ -38,8 +36,6 @@ Art. 3oEsta Lei entra em vigor na data de sua publicação.
 Palácio Senador Hélio Campos/RR, 18 de janeiro de 2008.
 
 JOSÉ DE ANCpBTJETA ÍTÜNIOR Governador dofEstado de/Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vlsta-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930
 
 /J.'í Mi .:.:\*. !í\* í j"1,
 

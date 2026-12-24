@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 LEI N° 983 DE 26 DE NOVEMBRO DE 2014.
 
 Dispõe sobre a criação do Fundo Estadual da Culturáe- FUNCULTURA, instrumento de financiamento <ms políticas públicas de cultura de Roraima, de naturüa contábil especial e dá outras providências. ^
@@ -104,8 +102,6 @@ Art 6o Os recursos do Fundo Estadual da Cultura serão depositados em estabeleci
 § 2o A concessão de recursos financeiros, materiais ou de infraestrutura pelo FUNCULTURA será formalizada por meio de convênios e contratos específicos.
 
 **Art. 10.** Em todos os projetos financiados pelo FUNCUL divulgação do apoio institucional do Governo do Estado de Roraima, da S Cultura - SECULT/Fundo Estadual da Cultura - FUNCULTURA e do Cultura - CEC/RR, com suas respectivas logomarcas, na forma que determinar
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 **Art. 11.** Aplicam-se ao FUNCULTURA as normas legais de licitação e contratos, prestação de contas e tomada de contas dos órgãos de controle interno da Administração Pública Estadual, sem prejuízo da competência específica do Tribunal de Contas do Estado.
 

@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 4-217 11:54 0I9?7 (‘2
 
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
-
 LEIN.° 1.162 DE 4 DE JANEIRO DE 2017.
 
 Torna obrigatória a exibição de sessões de cinema para pessoas com deficiência visual e/ou auditiva nas salas cinematográficas do Estado.

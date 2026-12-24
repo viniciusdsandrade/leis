@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEI COMPLEMENTAR N" 106 DE 14 DE JUNHO DE 2006.
 
 \*\*Altera dispositivos da Lei Complementar n° 002, de 22 de setembro de 1993, que institui o Código de iSi cc
@@ -34,5 +32,3 @@ Art. 3® Revogam-se as disposições em contrário, em especial a Lei Complement
 Palácio Senador Hélio Campos/RR, 14 de junho de 2006.
 
 OTTOMAR DE SOUSA PIOTO Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n®• CEP: 69.301-380 • Boa Vista-RR - Brasil HiRaimia Govcnso soiioAR«o PABX: 0\*\*(95) 623-1410 • Fax: 0"(95) 623-2344/623-9945

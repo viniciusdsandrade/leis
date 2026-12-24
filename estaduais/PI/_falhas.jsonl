@@ -279,3 +279,4 @@
 {"norma": "Lei nº 4.118, de 1987", "fonte": "https://sapl.al.pi.leg.br/norma/723", "motivo": "o arquivo da fonte é o de outra norma: Lei nº 4.118-A, de 03 de julho de 1987", "status": "sem_texto"}
 {"norma": "Decreto Legislativo nº 559, de 18 de dezembro de 2019", "fonte": "https://sapl.al.pi.leg.br/norma/4652", "motivo": "o arquivo da fonte é o de outra norma: Decreto Legislativo nº 561, de 18 de dezembro de 2019", "status": "sem_texto"}
 {"norma": "Lei nº 4.625, de 28 de setembro de 1993", "fonte": "https://sapl.al.pi.leg.br/norma/2176", "motivo": "o arquivo da fonte é o de outra norma: Lei nº 4.624, de 28 de setembro de 1993", "status": "sem_texto"}
+{"norma": "Lei nº 6.199, de 27 de março de 2012", "fonte": "https://sapl.al.pi.leg.br/norma/7249", "motivo": "os dois leitores do OCR só concordam em 27% das palavras; conferir na imagem", "status": "sem_texto"}

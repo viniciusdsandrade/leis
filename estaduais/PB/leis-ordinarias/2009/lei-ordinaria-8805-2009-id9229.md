@@ -10,16 +10,13 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9229"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2009/9229/9229_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.805, de 11 de maio de 2009
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-CertHico, para os devidos fins, c:.,~ · ~·~
-
-LEI foi publicada no DOE. nesta L,; ~:·: JJl os tb , r ':Eczv\_ c, -r <P' CcrénCt3 Executiva de Registre ~~ ~· .. :. LN)I';Iõ.J~O da casa Civil do G úlle rr.aoot
-
-LEI No A.Aos , DE l l DE MAIO DE 2009
+LEI Nº 8.805, DE 11 DE MAIO DE 2009.
 
 Obriga a fixação do cadastro das Empresas com maior índice de reclamações fundamentadas no PROCON e dá outras providências.
 

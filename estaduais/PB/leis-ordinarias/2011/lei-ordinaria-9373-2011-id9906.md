@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.373, DE 03 DE JUNHO DE 2011.
 
-LEI foi publicada no DOE, N.st.Dt'",~O;;1 oré I WfJ 1<,'&-)0 ,:61 0 '0 Sc" Gerência Executiva de Registro de Atos e legislaçAo da Casa Civil do Governador
-
-LEI N° 9.373 ,DE 03 DE JUNHO DE 2011 Al TORIA:DEPUTADA DANIEL L \ RIBEIRO
+Al TORIA:DEPUTADA DANIEL L \ RIBEIRO
 
 Dispõe sobre a obrigatoriedade de expedição de receitas médicas e odontológicas digitadas em computador, datilogr~fadas ou escritas manualmente em letra de forma ou caixa alta.
 

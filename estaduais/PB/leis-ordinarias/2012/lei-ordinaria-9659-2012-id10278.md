@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, pa.a os devidos fir.". ()11" 'l~ta t I foi public8c:Ja "i\,1 1..1'.,,\_';,"
+LEI Nº 9.659, DE 14 DE FEVEREIRO DE 2012.
 
-'cdí:L ~. lL I
-
-i' ESTADO DA pARAIBA ...R.r! ç~ kI QL.~c-i" ASSEMBLEIA LEGISLATIVA G" .,1CUU.... de R0gi~tro de J\toc; 0 Cam di! Eplt4do Pasoa Legbi\_"f'--"'" diJ Casa CNtI do GovernEld'Jr
-
-LEI N° 9.659, DE 14 DE FEVEREIRO DE 2012 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Trata da dispensa de jnros e mnltas e da remissão parcial do ICMS, incidente sobre as prestações de serviços de comunicação, e dá outras providências.
 

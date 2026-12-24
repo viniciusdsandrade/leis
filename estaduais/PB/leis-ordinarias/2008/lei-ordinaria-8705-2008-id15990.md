@@ -10,16 +10,13 @@ publicacao: "DO"
 fonte: "https://sapl.al.pb.leg.br/norma/15990"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/15990/15990_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.705, de 27 de novembro de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, pâfâ &è devtóos fins, que ftsth
-
-LEI foi publicada no D O E, nesta Data u tàm r J ÜIZã 'ca Gerência Executiva de Registro tíe Atos e l casacão da Casa Civil do 6cn/?.n«lo'
-
-LEIN0 8.705 ,D E 27 DE NOVEMBRO DE 2008
+LEI Nº 8.705, DE 27 DE NOVEMBRO DE 2008.
 
 Disciplina o pagamento do Adicional de Representação, previsto no artigo 57, inciso XIV, da Lei Complementar n° 58, de 30 de dezembro de 2003, aos ocupantes do Grupo Serviços de Saúde - SSA-1200.
 

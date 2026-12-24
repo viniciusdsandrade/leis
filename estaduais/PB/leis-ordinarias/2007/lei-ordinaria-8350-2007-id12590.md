@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-é:emfico, para os devidos fins, l,.E;1 foi publicada no DOE, neste ;)/ f.. LO I Oi .. <·:>:~i~,·; .:' filB ~4 : :1! ~2~!.~~- (JJ
-
-A
-
-Gerên.;;;7Executiva de Registro Lpn'~l e~~o cW Casa Civil do GC\· ~ ,· " v'.'
-
-LEI N° 8. 3 50 ,DE 19 DE OUTUBRO DE 2007
+LEI Nº 8.350, DE 19 DE OUTUBRO DE 2007.
 
 Dispõe sobre o Plano Estadual de Turismo e dá outl'as providências.
 

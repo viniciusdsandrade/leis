@@ -47,8 +47,6 @@ CARGO QUANTIDADE Procurador do Estado de categoria especial 10 9l075itò Procura
 
 PABX 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 **Art. 4°** Fica extinto o anexo 111 da Lei Complementar Estadual n° 071/03.
 
 Ait. 5® Nos valores dos subsídios constantes do anexo IV desta Lei, já se encontra incluso o percentual de 7% (sete por cento) atribuído aos servidores do Estado de Roraima, nos termos da Lei n° 514, de 29 de dezembro de 2005.

@@ -15,17 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que este DE 58 o D go DOE, nesta Cata \_-
-
-dormaa Executiva do Regisiro de Atos e Lesaca de Case Civido Governador
-
-ESTADO DA PARAÍBA
-
-ASSEMBLEIA LEGISLATIVA
-
-"Casa de Epitácio Pessoa"
-
-LEI N° 8.672 , DE 29 DE OUTUBRO DE 2008
+LEI Nº 8.672, DE 29 DE OUTUBRO DE 2008.
 
 Dispõe sobre os quantitativos de cargos do Grupo GPC-000 e dá outras atribuições.
 

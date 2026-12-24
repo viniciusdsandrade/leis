@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/12464"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/12464/12464_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.621, de 21 de julho de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fine. quro esta ..'t!'\ " LEI foi publi ada no OE. neste Data
-
-W .--; ,
-
-. , \_ Jl4I~.u.~.'"::"tl~ . CL ""- c:. /' Gcrénria E.xecutlva de Rogistro de Atos e Leglsíaçao da Casa Civil do Govemador ESTADO DA PARAíBA
-
-LE I N" 8.621 ,DE 2J DE JULHO DE 2008
+LEI Nº 8.621, DE 21 DE JULHO DE 2008.
 
 Cria e denomina escolas da rede pública estadual, neste Estado, e dá 011 tras providências,
 

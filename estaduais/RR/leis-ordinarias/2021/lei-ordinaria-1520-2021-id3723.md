@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1520, DE 13 DE OUTUBRO DE 2021 Altera e acrescenta dispositivos na Lei n° 1.449, de 8 de janeiro de 2021, que dispõe sobre as Diretrizes Orçamentárias para o Exercício de 2021 e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
@@ -33,4 +31,4 @@ de informações financeiras, contábeis e fiscais. (AC)
 
 **Art. 39-A.** É facultado ao Estado firmar instrumentos de cooperação com órgãos e entidades públicos e com entidades privadas, com ou sem transferência de recursos, visando ao incentivo do desenvolvimento científico, da pesquisa, da capacitação científica e tecnológica e da inovação, nos termos dos arts. 218 a 219-B da Constituição da República. (AC) L]"
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 13 de outubro de 2021. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 13/10/2021, às 18:25, conforme Art. 5°, XIII, "b"', do Decreto N° 27.971-E/2019. A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3106311 e o código CRC 4957C77E.
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 13 de outubro de 2021. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 13/10/2021, às 18:25, conforme Art. 5°, XIII, "b"', do Decreto N° 27.971-E/2019.

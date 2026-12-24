@@ -40,5 +40,3 @@ O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembléia Legislativa apr
 Palácio Senador Hélio Campos/RR, 6 de março de 2009.
 
 JOSÉ DE CHIETf JUNIOR Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil Fone/Fax: (95) 2121-7926 / 2121-7930

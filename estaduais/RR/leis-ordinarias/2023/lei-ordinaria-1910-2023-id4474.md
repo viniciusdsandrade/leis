@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazõnia: património dos brasileiros
-
 LEI N9 1.910, DE 27 DE DEZEMBRO DE 2023
 
 Concede parcela pecuniária extraordinária aos servidores do quadro do Magistério Público Estadual e demais profissionais administrativos vinculados à função educação da Secretaria de Estado da Educação e Desporto - SEED.
@@ -71,8 +69,6 @@ PalácioSenador HélioCampos/RR,27 de dezembro de 2023
 
 Documentoassinadoeletronicamentepor Antonio Denarium, Governador do Estado de Roraima, em 27/12/2023, às 19:06, conformeArt. 5e. XIII."b", do Decreto Ne 27.971-E/2019.
 
-® H.'!H:ii©BI A autenticidade do documento pode ser conferida no endereço li:lliãlÊI código CRC BED41066. informando o código verificador 11238430 eo
-
-17101.024189/2023.95 11238430v3
+® H.'!H:ii©BI informando o código verificador 11238430 eo
 
 Í"'í/\ e\ Â f"'tâ'\ /!: /:'"'\À'V"} ;! #=#""'-:<\{ A""f;\ ;:""'\ '{ '$ '""i'1>0 4'')f"'\ (\ Í=i 4 74 r\ 4 /)0H 4 06jOnq0 n=

@@ -32,5 +32,3 @@ Palácio Antônio Martins, 29 de julho de 2024.
 Deputado Est dual SOLDADO SAMPAIO
 
 Presidente da Assemileia Legislativa do Estado de Roraima
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br

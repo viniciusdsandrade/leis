@@ -10,18 +10,13 @@ publicacao: "Diario Oficial"
 fonte: "https://sapl.al.pb.leg.br/norma/7947"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/7947/7947_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.798, de 06 de setembro de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-v:)rH1co. para os oev1aos Ttris, q1:~ ema
-
-LEI foi publicada no Qf'JE, nesta Data \_o.t.1 o9 /(?5 1 -------------~r:J.a.-...'.R\_CY\.J \_\_f\\_... . . C:·:.~!::'.":;~ ExeC'..1tiva ele Reuistro de Atos o 'l· -·~:~ ·~:-da CasaCivi! doGovemaéor
-
-ESTADO DA PARA.ÍBA
-
-LEI Nº 1. 798 ' DE o6 DE SETEMBRO DE2005
+LEI Nº 7.798, DE 06 DE SETEMBRO DE 2005.
 
 Reconhece de Utilidade Pública a "Associação Comunitária dos Fretistas dos Mercados Públicos de Bayeox" e dá outras providências.
 

@@ -62,5 +62,3 @@ Art. 2' Esta Lei entra em vigor na data de sua publicação
 Palácio Antânio Augusto Martins, 21 de novembro de 2024
 
 Deputado Esl lal SOLDADO SAMPAIO Presidente da Asse ileia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 Centro - CEP 69301-380 Boa Vista - Roraíma Brasíl. Fone (9.5) 4009-5500/5501 ALE-RR na internet: https://al.rr.lea.br/.

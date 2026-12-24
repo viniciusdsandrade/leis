@@ -49,8 +49,6 @@ sei! Documento assinado eletronicamente por Antonio assinatura Denarium, Governa
 
 A autenticidade do documento pode ser conferida no
 
-4 endereço https://sei.rr.gov.br/autenticar informando o código verificador 5150640 e o código CRC 88E5B80C.
-
-13101.0003586/2021.56 5276967V2
+4 endereço https://sei.rr.gov.br/autenticar informando o
 
 lei Arga PAC MATHE CATIVA 5376057 S1121011826089031 66ena2

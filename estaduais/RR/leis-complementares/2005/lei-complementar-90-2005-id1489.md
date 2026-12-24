@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 D-(2 -0 2No Oh>/(95
 
-"Amazonia: Patrimonio dos Brasileiros"
-
 LEI COMPLEMENTAR N°90 DE 0 9 DE NOVEMBRO DE 2005.
 
 :1:16?9/1.1/2N588197ASSEMBIEIA LESISIATRIO/RORRINO "Altera a Lei Complementar Estadual n° 037, de 19 de maio de 2000, que organiza a estrutura da Defensoria Publica do Estado de Roraima, cria a carreira de Defensor Publico, estabelece o Regime Juridico de seus Membros e di outras providencias".
@@ -44,8 +42,6 @@ Palacio Senador Helio Campo 0 9 de NOVEMBRO de 20 5.
 OTTO • R DE SOUS PINTO Governador do Estado e Roraima Palacio Senador Halio Campos Praca do Centro Civico s/n° • CEP: 69.3 -380 • Boa Vista-RR — Brasil RMAIMA PABX: 0\*•(95) 623-1410 • Fax: 0\*\*(95) 3-2344/623-9945
 
 D-0 .910 .50/1/o5 J\_5/.1a/oS
-
-"Amazonia: PatrimOnio dos Brasileiros"
 
 LEI COMPLEMENTAR N° 09 t DE 1o DE NOVEMBRO DE 2005.
 
@@ -75,8 +71,6 @@ Paragrafo unico. No cumprimento d s finalidades, a Universidade Estadual de Rora
 
 4I■
 
-"Amazonia: Patrimanio dos Brasileiros"
-
 **Art. 2°** A Universidade Estadual de Roraima — UERR, tera prazo de duracao indeterminado, gozara de autonomia prevista na legislacao vigente e reger-se-a por Estatuto e Regimento Geral.
 
 CAPiTULO II DA ESTRUTURA
@@ -94,8 +88,6 @@ CAPiTULO II DA ESTRUTURA
 **Art. 5°** A estrutura organizacional e o funcionamento da Universidade Estadual de Roraima — UERR, sera definida em seu Estatuto, a ser aprovado por Decreto do Chefe do Poder Executivo Estadual.
 
 **Art. 6°** Os cursos de raduacao e s-graduacao ministrados pelo Instituto Superior de Educacao — ISE, pelo In tit Supe or de Educacao de Rorainopolis — ISER, e pelo Instituto Superior de Seguranca Cidada de Roraima ISSeC-RR, serao absorvidos pela Universidade Estadual de Roraim UERR.
-
-Praca do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 "Amazonia: PatrimOnfo dos Brasfiefros"
 
@@ -133,10 +125,6 @@ VI — dotacOes de fundos especiais, na forma da lei.
 
 VII — outras receitas eventuais.
 
-Praca do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
-"Amazonia: Patrimonio dos Brasileiros"
-
 **Art. 9°** Os recursos orcamentarios da Fundacao de Educacao Superior de Roraima — FESUR, do Instituto Superior de Educacao - ISE, e do Instituto Superior de Educacao de Rorainopolis - ISER, previstos no Plano Plurianual — PPA, e no Orcamento do Estado de Roraima serao remanejados para a Universidade Estadual de Roraima — UERR.
 
 CAPiTULO IV DO PESSOAL
@@ -162,10 +150,6 @@ CAPiTULO V DAS DISPOSICOES GERAIS
 I —Reitor(a) Tempore;
 
 II — represen te da FESUR;
-
-Praca do Centro Cfvico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0"(95) 623-2344/623-9945
-
-"Amazonia: Patrimonio dos Brasileiros"
 
 III — representante do Instituto Superior de Educacao - ISE/RR;
 
@@ -197,8 +181,6 @@ acio Senador Helio 10 EMBRO de 2005.
 
 OTTOMAR DE SOU • PINTO Governador do Estado e Roraima
 
-Praca do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 'ktidatilaklbX~tv,toi.:-sYmwsVc\*\*.ustA
 
 ASSEMBLIA LEGISIATTVA DO ESTADO DE RORATMA "Arnazonia: Patrimonio dos Brasileiros" SECRETARIA LEGISLATIVA
@@ -226,5 +208,3 @@ III - pela estrutura fisica, rnaterial, instalacoes e edificacoes existentes e p
 Palcio Antonio Martins, 27 de dezembro de 2005.
 
 c Deputado FRANCISCO DE SALES GUERRA NETO Vice-Presidente
-
-Palacio Antonio Martins - Praca do Centro Civico. 202 - PABX (95.1 3621-4000 - Telefax: (95) 3623-0033 / 3623-9409 CEP: 69.301-380 Boa Vista Roraima Brasil - ALE-RR na internet: www.al.rngov.Dr

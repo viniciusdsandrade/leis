@@ -45,8 +45,6 @@ VI - impulsionar práticas agrícolas sustentáveis, combate ao desmatamento ile
 
 VII - fornecer suporte técnico para auxiliar os agricultores na regularização de suas terras e na obtenção de licenças ambientais;
 
-Praça do Centro Cívico N° 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623
-
 CEP: 69.300-000 - Boa Vista - Roraima - Brasil-ALE-RR na internet: www.al.rr.gov.br ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mail Roraima Assembleia Legislativa
 
 VIII - apoiar a criação e o fortalecimento de associações e cooperativas de agricultores familiares;
@@ -81,8 +79,6 @@ VII - apoio à pesquisa e desenvolvimento de novas técnicas e produtos para a a
 
 VIII - criação de um portal on-line e de outros canais de comunicação para divulgar informações sobre programas, projetos e eventos de interesse dos agricultores;
 
-Praça do Centro Cívico Nº 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mall Roraima
 
 IX - produção de materiais informativos, como cartilhas r vídeos, sobre temas relevantes para a agricultura familiar.' (NR)
@@ -96,8 +92,6 @@ Palacio Antônio Martins, 08 de abril de 2025.
 OU=11825802000157, CN=FRANCISCO
 
 SAMPAIO:683 DOS SANTOS SAMPA 0.68371764200 71764200 RoliFF Race Vendo: 2020Ao Deputado SOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima.
-
-Praça do Centro Cívico N° 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA (l Roraima Assembleia Legislativa
 
@@ -125,8 +119,6 @@ CENTRO DE APOIO A AGRICULTURA FAMILIAR DE RORAIMA - CAAF-RR
 | CAAF-XII | Assistente Administrativo | 1.550,00 | 15 |
 |  | TOTAL DE VAGAS |  | 118 |
 
-Praça do Centro Cívico Nº 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623
-
 |  |  | ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA | F Roraima |
 |---|---|---|---|
 |  |  |  | Assembleia Legislativa |
@@ -149,8 +141,6 @@ Praça do Centro Cívico Nº 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Tel
 | PBEA-XI | Assistente Técnico | 1.800,00 | 10 |
 | PBEA-XII | Assistente Administrativo | 1.550,00 | 15 |
 |  | TOTAL DE VAGAS |  | 118 |
-
-Praça do Centro Cívico N° 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mail Roraima
 
@@ -200,8 +190,6 @@ DIRETOR ADMINISTRATIVO CÓDIGO: CAAF-IV ATRIBUIÇÕES:
 
 1 - Auxiliar o diretor executivo na execução das atividades do Centro;
 
-Praça do Centro Cívico Nº 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Assembleia Legislativa
 
 Il - Planejar a implementação de recursos institucionais e comunitários que permitam a execução dos programas presentes na estrutura do Centro de Apoio á Agricultura Familiar de Roraima;
@@ -245,8 +233,6 @@ II - Incentivar o uso e a criação de novas tecnologias, bem com estimular a bu
 III - Executar outras atividades compatíveis com o desempenho do cargo.
 
 ASSISTENTE OPERACIONAL CÓDIGO: CAAF-X
-
-Praça do Centro Cívico Nº 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA all Roraima Assembleia Legislativi
 
@@ -300,8 +286,6 @@ COORDENADOR GERAL CÓDIGO: PBEA-II ATRIBUIÇÕES:
 
 I - Dar apoio administrativo e coordenar o relacionamento social e administrativo do Programa do Bem-Estar Animal;
 
-Praça do Centro Cívico N° 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Assembleia Legislativa
 
 II - Oferecer assistência direta e imediata ao presidente do Centro na execução de suas atribuições e compromissos oficiais;
@@ -352,8 +336,6 @@ ASSESSOR ADMINISTRATIVO I CÓDIGO: PBEA-VIII ATRIBUIÇÕES:
 
 1 - Organização, coordenação das atividades, recursos e materiais do Programa do Bem-Estar Animal;
 
-Praça do Centro Cívico Nº 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mil Roraima
 
 Il - Controle, monitoramento e avaliação das atividades dos colaboradores, bem como realização de relatórios para executar as estratégias necessárias ao bom funcionamento do setor de trabalho.
@@ -393,5 +375,3 @@ II - Assessorar na manutenção dos arquivos para manter cadastro de informaçõ
 III - Assessorar nas atividades operacionais administrativas.
 
 IV - Executar outras atividades compatíveis com o desempenho.
-
-Praça do Centro Cívico N° 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623

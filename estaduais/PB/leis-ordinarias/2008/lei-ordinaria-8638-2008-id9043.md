@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, CJ!!e esta
-
-LEI oi publicada no DOE. nesta Data
-
-ESTADO DA PARAÍBA
-
-8.638 ,DE 18 DE AGOSTO DE 2008
+LEI Nº 8.638, DE 18 DE AGOSTO DE 2008.
 
 Institui o Dia Estadual de Prevenção das Lesões por Esforços Repetitivos/Distúrbios Osteomusculares Relacionados ao Trabalho LERJDORT.
 

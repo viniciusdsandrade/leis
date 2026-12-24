@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Amazõnia: Património dos Brasileiros
-
 LEI N' i sz4 DE 3 ) DE JULHO DE 2019
 
 Cria a Política de Diagnósticoe Tratamento da Síndrome da Depressão nas Redes Públicas de Saúde e dá outras providências.
@@ -47,8 +45,6 @@ Palácio Senador Hélio Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vis
 
 cone/Fax:(95) 21217930/ 21217932
 
-Amazõnía: Património dos Brasileiros
-
 V identificar, 11 n cadastrar e acompanhar pacientes da rrede pública U a diagnosticados com depressão
 
 VI - conscientizar pacientes e pessoas que desenvolvam atividades junto às unidades de saúde estaduais e privadas quanto aos sintomas e à gravidade da doença;
@@ -60,7 +56,5 @@ Art. 3' Para a realização da política de que trata esta lei, poderão ser rea
 Art. 4' Esta lei entra em vigor na data de sua publicação
 
 Palácio Senador Hélio Campos, 3 1 dejulho de êg
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/Ro- CEP: 69.301-380 -Boa Vista-RR -- Brasil
 
 [;one/Fax:(95)2 12]7930/ 21217932

@@ -47,6 +47,4 @@ VI - fomentar a participação ativa dos idosos em conselhos, audiências e aç�
 
 Palácio Senador Hélio Campos/RR, 13 de maio de 2026.
 
-(assinatura eletrônica)
-
 FRANCISCO DOS SANTOS SAMPAIO Governador do Estado de Roraima - Interino

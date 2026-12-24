@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, Que esta
+LEI Nº 9.628, DE 27 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DOE, Nest. oata.'l8 I (" ( ,,-:)(nº' ().M (,\{6 / ª' fiiçl1 / '-"::.~- Gerência Executiva de Registro de Atos e LegislaçãO da Casa Civil do Governador
-
-ESTADO DA PARAiBA
-
-LEI N° 9.628 ,DE 27 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO BRANCO MENDES
+AUTORIA: DEPUTADO BRANCO MENDES
 
 Dispõe sobre a instituição do Programa Juventude Campeã no Estado de Paraíba.
 

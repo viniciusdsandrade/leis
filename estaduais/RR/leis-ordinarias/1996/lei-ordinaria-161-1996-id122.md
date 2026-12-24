@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GABINETE DO GOVERNADOR
-
 LEIN" 161 de 30 de dezembro de 1996.
 
 'Dispõe sobre a cessão gratuita de passagens no sistema intermunicipal de transporte coletivo de passageiros a policiais militares e dá outras providências".
@@ -36,5 +34,3 @@ Art. 5o- Revogam-se as disposições em contrário.
 Palácio Senadprfleiio Campos - RR, 30 de dezembro de 1996.
 
 stado de Roraima
-
-Governo do Estado de Roraima - Palácio Senador Hélio Campos Praça do Centro Cívico - Centro - Boa Vista - Roraima- Brasil - CEP: 69.301-970 Tels.: (095) 623 1663 / 623 1979 / 623 1410 - Fax: (095) 623 2440

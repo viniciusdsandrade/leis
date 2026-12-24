@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.790, DE 17 DE JANEIRO DE 2023. Altera a Lei nº 1.370, de 15 de janeiro de 2020, que dispõe sobre o Plano Plurianual - PPA 2020-2023.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -47,8 +45,6 @@ Ação 2508 - Manutenção e Fortalecimento do Ensino Médio Indígena. Cód/Fun
 
 7.922.000,00 17.922.000,00 Ação 3567 - Construção de Unidades Educacionais e de Apoio Pedagógico - Ensino Fundamental Indígena. Cód/Função: 12 - Educação - Cód/Subfunção: 361 - Ensino Fundamental Tipo: Atividade - Unid. Executora: 17.601 - FUNDEB - Modo Implementação: Direta Produto: Unidade Construída - Unidade de Medida: Unidade Região: Estado Metas Físicas Ano
 
-Fonte: 1.540 - Transferência do FUNDEB - Impostos e Transferências de Impostos SEI 13101.0000144/2023.10 / pg. 2
-
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 7446287
 
 TOTAL DESPESA DE CAPITAL DESPESA CORRENTE ANO 2.440.000,00
@@ -62,8 +58,6 @@ Fonte: 1.540 - Transferência do FUNDEB- Impostos e Transferências de Impostos 
 Fonte: 1.500 - Recursos Não Vinculados de Impostos TOTAL DESPESA DE CAPITAL DESPESA CORRENTE 680.000,00 680.000,00 Ação 2504 - Gestão do Cadastro Ambiental Rural. Cód/Função: 18 - Gestão Ambiental - Cód/Subfunção: 542 - Controle Ambiental Tipo: Atividade - Unid. Executora: 18.201 - FEMARH - Modo Implementação: Direta Produto: Cadastro Elaborado - Unidade de Medida: Unidade Região: Estado Ano Metas Físicas
 
 Fonte: 1.500 - Recursos Não Vinculados de Impostos DESPESA CORRENTE DESPESA DE CAPITAL TOTAL 680.000,00 80.000,00 600.000,00 1.3 Instituto de Assistência Técnica e Extensão Rural do Estado de Roraima - No Programa 34: Abastecimento Agroalimentar e Segurança Alimentar Ação 2509 - Organização da Produção e Abastecimento de Centrais de Distribuição de Produtos da Agricultura Familiar. Cód/Função: 20 - Agricultura - Cód/Subfunção: 605 - Abastecimento Tipo: Atividade - Unid. Executora: 18.303 - LATER - Modo Implementação: Direta Produto: Produção Comercializada - Unidade de Medida: Tonelada Região: Estado Ano Metas Físicas
-
-SEI 13101.0000144/2023.10 / pg. 3
 
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 7446287
 
@@ -91,11 +85,7 @@ Fonte: 1.500 - Recursos Não Vinculados de Impostos TOTAL DESPESA CORRENTE DESPE
 
 1.870.000,00 2. EXCLUSÃO DE AÇÕES No Programa 83 - Proteção Social Básica. Ação 3560 - Ação de Enfrentamento Emergencial Decorrente do Coronavírus (COVID-19). Unidade Executora: FEAS No Programa 54 - Mais Emprego. Ação 3561 - Ação de Enfrentamento Emergencial Decorrente do Coronavírus (COVID-19). Unidade Executora: SETRABES No Programa 82 - Gestão Ambiental e Promoção do Desenvolvimento Sustentável. Ação 3563 - Apoio à Recategorização das Áreas de Proteção Ambiental do Baixo Rio Banco e Xeriuini. Unidade Executora: FEMARH No Programa 58 - Assistência Técnica e Extensão Rural. Ação 2482 - Programa Contínuo de Formação e Qualificação Técnica aos Servidores Unidade Executora: SEADI No Programa 36 - Gestão do Sistema Penitenciário. Ação 3306 - Ampliação de Unidades Prisionais. Unidade Executora: SEJUC No Programa 48 - Transmissão, Distribuição e Comercialização de Energia Elétrica. Ação 2409 - Transmissão e Distribuição de Energia Elétrica. Unidade Executora: CERR Ação 2410 - Comercialização de Energia Elétrica Unidade Executora: CERR 3. ALTERAÇÃO DOS ATRIBUTOS DE AÇÕES 3.1- Fundação Estadual do Meio Ambiente e Recursos Hídricos - FEMARH .
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 7446287 SEI 13101.0000144/2023.10 / pg. 5
-
 No Programa 82 - Gestão Ambiental e Promoção do Desenvolvimento Sustentável. Ação 2489: Gestão e Controle Florestal Produto: De: Atividade Realizada Para: Documento Elaborado 3.2 - Secretaria de Estado da Educação e Desporto - SEED. No Programa 80 - Gestão Ambiental e Promoção do Desenvolvimento Sustentável. Ação 4462: De: Remuneração dos Profissionais do Magistério do Ensino Fundamental Indígena FUNDEB - 70% Para: Remuneração dos Profissionais do Magistério do Ensino Fundamental FUNDEB - 70% 3.3- Fundo Estadual de Assistência Social - FEAS. No Programa 55 - Proteção Social Especial. Ação 2352: Cofinanciamento de Ações da Proteção Social Especial em Parceria com outros Orgãos Produto: De: Projeto Apoiado Para: Repasses do Cofinanciamento No Programa 93 - Planejamento e Gestão das Políticas de Assistência Social. Ação 2471: Manutenção do Conselho Estadual de Assistência Social - FEAS. Produto: De: Conselho Mantido Para: Atividade Realizada 3.4 - Secretaria de Estado do Trabalho e Bem-Estar Social - SETRABES. No Programa 93 - Planejamento e Gestão das Políticas de Assistência Social. Ação 2480: Manutenção do Funcionamento do Conselho Estadual da Pessoa com Deficiência Produto: De: Conselho Mantido Para: Atividade Realizada Ação 2497: Gestão do Conselho Estadual da Criança e do Adolescente. Produto: De: Conselho Mantido Para: Atividade Realizada Ação 2467: Manutenção do Funcionamento do Conselho Estadual da Pessoa Idosa. Produto: De: Conselho Mantido Para: Atividade Realizada 3.5 - Fundo Estadual do Trabalho - FET/RR. No Programa 93 - Planejamento e Gestão das Políticas de Assistência Social. Ação 2488: Manutenção do Funcionamento do Conselho Estadual do Trabalho. Produto: De: Conselho Mantido Para: Atividade Realizada
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 7446287 SEI 13101.0000144/2023.10 / pg. 6
 
 3.6- Instituto de Terras e Colonização do Estado de Roraima - ITERAIMA. No Programa 18 - Gestão do Planejamento Governamental. Ação 2344: Planejamento e Mapeamento Sistemático do Território do Estado de Roraima. Produto: De: Carta Topográfica Para: Documento Cartográfico 3.7 - Secretaria de Estado da Agricultura, Desenvolvimento e Inovação - SEADI. No Programa 84 - Ciência, Tecnologia, Pesquisa e Desenvolvimento. Ação 2419: Gestão da Politica de Ciência, Tecnologia e Inovação. Produto: De: Ação Realizada Para: Projeto Implementado Unidade Executora: De: ATER Para: SEADI Subfunção: De: 571 - Desenvolvimento Científico Para: 573 - Difusão do Conhecimento Científico Tecnológico No Programa 47 - Geração de Energia Elétrica. Ação 2405: Geração de Energia Elétrica por Fontes Alternativas. Unidade Executora: De: CERR Para: SEADI No Programa 72 - Desenvolvimento dos Setores Produtivos Ação 2483: Fortalecimento do Acesso ao Crédito Função: De: 20 - Agricultura Para: 23 - Comércio e Serviço Subfunção: De: 606 - Extensão Rural Para: 691 - Promoção Comercial Produto: De: Crédito Aprovado Para: Projeto Elaborado 3.8 - Fundação de Amparo à Pesquisa do Estado de Roraima - FAPERR No Programa 84 - Ciência, Tecnologia, Pesquisa e Desenvolvimento. Ação 3565: Apoio à Geração de Empreendimentos Inovadores & Centelha Roraima Unidade Executora: De: 18.101 - Secretaria de Estado da Agricultura, Desenvolvimento e Inovação - SEADI Para: 18.202 - Fundação de Amparo à Pesquisa do Estado de Roraima - FAPERR Função: De: 19 - Indústria Para: 22 - Ciência e Tecnologia Subfunção: De: 662 - Difusão do Conhecimento Científico e Tecnológico Ciência, Tecnologia E SEI 13101.0000144/2023.10 / pg. 7
 
@@ -105,7 +95,7 @@ Desenvolvimento Para: 573 - Produção Industrial Desenvolvimento dos Setores Pr
 
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 7446287
 
-Ação 3565: Apoio à Geração de Empreendimentos Inovadores & Centelha Roraima Do Programa: 72 - Desenvolvimento dos Setores Produtivos Para o Programa: 84 - Ciência, Tecnologia, Pesquisa e Desenvolvimento Documento assinado eletronicamente por Antonio Denarium, sei! Governador do Estado de Roraima, em 17/01/2023, às 11:04, assinatura conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019. eletrônica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 7415786 e o código CRC 63750DEE. 13101.0000144/2023.10 7446287v2 SEI 13101.0000144/2023.10 / pg. 9
+Ação 3565: Apoio à Geração de Empreendimentos Inovadores & Centelha Roraima Do Programa: 72 - Desenvolvimento dos Setores Produtivos Para o Programa: 84 - Ciência, Tecnologia, Pesquisa e Desenvolvimento Documento assinado eletronicamente por Antonio Denarium, sei! Governador do Estado de Roraima, em 17/01/2023, às 11:04, assinatura conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019. eletrônica 13101.0000144/2023.10 7446287v2 SEI 13101.0000144/2023.10 / pg. 9
 
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 7446287
 
@@ -144,8 +134,6 @@ Fonte: 1.759 - Recursos Vinculados a Fundos - CO: 0150
 138.398,00ął 46.129,00ł 92.269,00
 
 N° Programa 003-Prestação Jurisdicional da Justiça Estadual Ação 2124-Gestão das Atividades do FUNDEJURR Unid. Executora: 12601-FUNDEJURR
-
-SEI 13101.0000144/2023.10 / pg. 10
 
 Fonte: 1.759 - Recursos Vinculados a Fundos - CO: 0150
 
@@ -189,8 +177,6 @@ Ação 2456-Desenvolvimento das Atividades de Fiscolização, Auditoria e Correi
 
 Fonte: 1.759 - Recursos Vinculados a Fundos - CO: 0150
 
-SEI 13101.0000144/2023.10 / pg. 11
-
 100.000,00
 
 100.000,00
@@ -230,8 +216,6 @@ N° Programa 010-Apoio Administrativo Ação 4103-Manutenção e Conservação d
 1.319.668,00 271.950,00
 
 1.047.718,00 Ação 4104- Manutenção e Conservação de Bens Imóveis da Vice Governadoria Unid. Executora: 13102-VICE
-
-SEI 13101.0000144/2023.10 / pg. 12
 
 29.900,0ął 95.800,00 65.900,00 Ação 4105-Manutenção e Conservação de Bens Imóveis do SECOM Unid. Executora: 13104-SECOM
 
@@ -273,8 +257,6 @@ Ação 4110-Manutenção e Conservação de Bens Imóveis da SEPLAN Unid. Execut
 
 250.000,00
 
-SEI 13101.0000144/2023.10 / pg. 13
-
 1.121.645,00 226.000,0ął
 
 895.645,00 Ação 4111-Manutenção e Conservação de Bens Imóveis da SEED Unid. Executora: 17101-SEED
@@ -306,8 +288,6 @@ Ação 4114-Manutenção e Conservação de Bens Imóveis da Polícia Civil Unid
 528.000,00 528.000,00 Ação 4116-Manutenção e Conservação de Bens Imóveis da PMRR Unid. Executora: 19103-PMRR
 
 1.140.000,00
-
-1.140.000,00 SEI 13101.0000144/2023.10 / pg. 14
 
 Ação 4117-Manutenção e Conservação de Bens Imóveis du SESAU Unid. Executora: 20601-FUNSESAU
 
@@ -346,8 +326,6 @@ Ação 4129-Manutenção e Conservação de Bens Imóveis do SEJUC Unid. Executo
 Ação 4131-Manutenção e Conservação de Bens Imóveis do DETRAN Unid. Executora: 19301-DETRAN/RR
 
 Fonte: 1.752 - Recursos Vinculados ao Trânsito. - CO: 0150
-
-SEI 13101.0000144/2023.10 / pg. 15
 
 2.011.800,00
 
@@ -389,8 +367,6 @@ Ação 4136-Manutenção e Conservação de Bens Imóveis da SECIDADES Unid. Exe
 
 7.529.904,00
 
-7.529.904,00 SEI 13101.0000144/2023.10 / pg. 16
-
 Ação 4150-Manutenção e Conservação de Bens Imóveis da ADERR Unid. Executora: 18302-ADERR
 
 80.000,00 788.000,0ął
@@ -423,8 +399,6 @@ Ação 4159-Manutenção e Conservação de Bens Imóveis da SECULT Unid. Execut
 
 1.070.445,00 Ação 4172-Manutenção e Conservação de Bens Imóveis do IATER Unid. Executora: 18303-IATER-RR
 
-SEI 13101.0000144/2023.10 / pg. 17
-
 2.084.606,00 634.606,00
 
 1.450.000,00 Ação 4173-Manutenção e Conservação de Bens Imóveis do IERR Unid. Executora: 17301-IERR
@@ -456,8 +430,6 @@ Ação 4207-Manutenção de Serviços de Transportes da PROGE Unid. Executora: 1
 117.540,00 6.012,00źł
 
 111.528,00 Ação 4208-Manutenção de Serviços de Transportes da SEGAD Unid. Executora: 15101-SEGAD
-
-SEl 13101.0000144/2023.10 / pg. 18
 
 329.880,00 100.000,0ął 229.880,00
 
@@ -501,8 +473,6 @@ Fonte: 1.500 - Recursos não Vincalados de Impostos - CO: 0101
 
 Ação 4214-Manutenção de Serviços de Transportes da Polícia Civil Unid. Executora: 19105-PCRR
 
-SEI 13101.0000144/2023.10 / pg. 19
-
 6.250,00 561.250,0ął
 
 555.000,00
@@ -545,8 +515,6 @@ Ação 4218-Manutenção de Serviços de Transportes da SEINF Unid. Executora: 2
 
 Ação 4229-Manutenção de Serviços de Transportes da SEJUC Unid. Executora: 26101-SEJUC
 
-SEl 13101.0000144/2023.10 / pg. 20
-
 400.000,00
 
 400.000,00 Ação 4230-Manutenção de Serviços de Transportes da SEI Unid. Executora: 27101-SEI
@@ -578,8 +546,6 @@ Fonte: 1.753 - Recursos provenientes de taxas, contribuições e preços públic
 196.100,00
 
 196.100,00 Ação 4236-Manutenção de Serviços de Transportes da SECIDADES Unid. Executora: 30101-SECIDADES
-
-SEI 13101.0000144/2023.10 / pg. 21
 
 161.000,00
 
@@ -615,8 +581,6 @@ SEI 13101.0000144/2023.10 / pg. 21
 
 1.900.000,00 Ação 4259-Manutenção de Serviços de Transportes da SECULT Unid. Executora: 34101-SECULT
 
-SEI 13101.0000144/2023.10 / pg. 22
-
 279.800,00 379.800,0ął 100.000,00 Ação 4272-Manutenção de Serviços de Transportes do IATER Unid. Executora: 18303-IATER-RR
 
 Dados Finunceiros
@@ -644,8 +608,6 @@ Dados Finunceiros
 Ação 4307-Manutenção de Serviços Administrativos Gerais da PROGE Unid. Executora: 13107-PROGE
 
 -
-
-SEI 13101.0000144/2023.10 / pg. 23
 
 2.424.170,00 2.409.158,00 15.012.0łł
 
@@ -675,8 +637,6 @@ Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 1001
 
 330.000,0ął 300.000,00 30.000,00 Ação 4314-Manutenção de Serviços Administrativos Gerais da Polícia Civil Unid. Executora: 19105-PCRR
 
-SEI 13101.0000144/2023.10 / pg. 24
-
 2.926.250,00 2.926.250,00
 
 4.855.000,00 4.855.000,00 Ação 4315-Manutenção de Serviços Administrativos Gerais do CBMRR Unid. Executora: 19102-CBMRR
@@ -702,8 +662,6 @@ Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 1002
 8.820.660,00
 
 628.959,00 131.837,00 760.796,00 Ação 4321-Manutenção de Serviços Administrativos Gerais da SETRABES Unid. Executora: 23101-SETRABES
-
-2.390.224,00 200.000,00 2.590.224,00 SEI 13101.0000144/2023.10 / pg. 25
 
 Ação 4329-Manutenção de Serviços Administrativos Gerais da SEJUC Unid. Executora: 26101-SEJUC
 
@@ -734,8 +692,6 @@ Fonte: 1.753 - Recursos provenientes de taxas, contribuições e preços públic
 244.100,00îš 254.100,00 10.000,00 Ação 4336-Manutenção de Serviços Administrativos Gerais da SECIDADES Unid. Executora: 30101-SECIDADES
 
 1.356.650,00 1.356.650,00
-
-SEI 13101.0000144/2023.10 / pg. 26
 
 Ação 4338-Manutenção de Serviços Administrativos Gerais da CPL Unid. Executora: 13108-CPL
 
@@ -769,8 +725,6 @@ Ação 4357-Manutenção de Serviços Administrativos Gerais da CODESAIMA Unid. 
 
 104.020,00
 
-104.020,00 Ação 4358-Manutenção de Serviços Administrativos Gerais da CERR SEI 13101.0000144/2023.10 / pg. 27
-
 Unid. Executora: 21501-CERR
 
 1.452.000,00 1.452.000,00
@@ -802,8 +756,6 @@ Fonte: 1,500 - Recursos não Vinculados de Impostos - CO: 0101
 6.272.386,00
 
 6.272.386,00 Ação 4406-Administração de Recursos Humanos da CASA MILITAR Unid. Executora: 13103-CASA MILITAR
-
-SEl 13101.0000144/2023.10 / pg. 28
 
 1.000.000,00
 
@@ -845,8 +797,6 @@ Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 1001
 
 165.564.154,00 Ação 4412-Administração de Recursos Humanos da SEADI Unid. Executora: 18101-SEADI
 
-SEI 13101.0000144/2023.10 / pg. 29
-
 33.430.488,00
 
 33.430.488,00 Ação 4413-Administração de Recursos Humanos do ITERAIMA Unid. Executora: 18301-ITERAIMA
@@ -887,8 +837,6 @@ Ação 4417-Administração de Recursos Humanos da SESAU Unid. Executora: 20601-
 
 27.313.311,00
 
-27.313.311,00î Ação 4420-Administração de Recursos Humanos da SEFAZ SEI 13101.0000144/2023.10 / pg. 30
-
 Unid. Executora: 22101-SEFAZ
 
 14.000.000,00 14.000.000,00 Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0102
@@ -922,8 +870,6 @@ Fonte: 1.752 - Recursos Vinculados ao Trânsito. - CO: 0150
 Ação 4433-Administração de Recursos Humanos da FEMARH-RR Unid. Executora: 18201-FEMARH
 
 25.889.087,00 25.889.087,00 Ação 4434-Administração de Recursos Humanos da JUCERR Unid. Executora: 22301-JUCERR
-
-SEI 13101.0000144/2023.10 / pg. 31
 
 3.439.485,00
 
@@ -963,8 +909,6 @@ Ação 4455-Administração de Recursos Humanos da SESP Unid. Executora: 19101-S
 
 7.153.135,00
 
-7.153.135,00 Ação 4456-Administração de Recursos Humanos da SERBRAS Unid. Executora: 13111-SERBRAS SEI 13101.0000144/2023.10 / pg. 32
-
 4.384.094,00 4.384.094,00
 
 Ação 4457-Administração dos Recursos Humanos da CODESAIMA Unid. Executora: 18501-CODESAIMA
@@ -999,8 +943,6 @@ Ação 4473-Aúministração de Recursos Humanos do JERR Unid. Executora: 17301-
 
 6.015.277,00 6.015.277,00 Ação 4503-Ações de Informática da CASA CIVIL Unid. Executora: 13101-CASA CIVIL
 
-SEI 13101.0000144/2023.10 / pg. 33
-
 493.404,0ął 300.000,00
 
 193.404,00 Ação 4504-Ações de Informática da Vice Governadoria Unid. Executora: 13102-VICE
@@ -1030,8 +972,6 @@ Fonte: 1.802 - Recursos Vinculados ao RPPS - Taxa de Administração - CO: 0000
 1.134.000,00
 
 200.000,00 1.334.000,00 Ação 4510-Ações de Informática da SEPLAN Unid. Executora: 16101-SEPLAN
-
-SEl 13101.0000144/2023.10 / pg. 34
 
 1.118.296,00 719.500,0ą
 
@@ -1073,8 +1013,6 @@ Ação 4516-Ações de Informática da PMRR Unid. Executora: 19103-PMRR
 
 10.000,00
 
-10.000,00 Ação 4517-Ações de Informática da SESAU Unid. Executora: 20601-FUNSESAU SEI 13101.0000144/2023.10 / pg. 35
-
 1500
 
 Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 1002
@@ -1109,8 +1047,6 @@ Fonte: 1.752 - Recursos Vinculados ao Trânsito. - CO: 0150
 
 60.000,00 1.270.740,00 1.210.740,00 Ação 4533-Ações de Informática da FEMARH-RR Unid. Executora: 18201-FEMARH
 
-SEI 13101.0000144/2023.10 / pg. 36
-
 119.800,0ął 29.800,00ł
 
 90.000,00 Ação 4534-Ações de Informático da JUCERR Unid. Executora: 22301-JUCERR
@@ -1143,8 +1079,6 @@ Ação 4538-Ações de Informática da CPL Unid. Executora: 13108-CPL
 
 738.400,00 Ação 4555-Ações de Informática da SESP Unid. Executora: 19101-SESP
 
-SEI 13101.0000144/2023.10 / pg. 37
-
 1.095.938,00 300.000,00 795.938,00
 
 Ação 4556-Ações de Informática da SERBRAS Unid. Executora: 13111-SERBRAS
@@ -1172,8 +1106,6 @@ Ação 4573-Ações de Informática do IERR Unid. Executora: 17301-IERR
 236.273,00ł N° Programa 012-Prevenção, Combate a Sinistro e Defesa Civil ao Cidadão Ação 2016-Execução das Atividades de Defesa Civil Unid. Executora: 19102-CBMRR
 
 3.284.000,0îŚę
-
-3.284.000,00 SEI 13101.0000144/2023.10 / pg. 38
 
 Ação 2050-Prevenção e Combate a Sinistros Unid. Executora: 19102-CBMRR
 
@@ -1209,8 +1141,6 @@ N° Programa 013-Divulgação e Difusão de Informações Ação 2017-Produção
 
 Ação 2018-Operacionalização das Ações de Radiodifusão Unid. Executora: 13401-RADIORAIMA
 
-SEI 13101.0000144/2023.10 / pg. 39
-
 8640
 
 2.486.328,00
@@ -1241,8 +1171,6 @@ Fonte: 1.759 - Recursos Vinculados a Fundos - CO: 0150
 
 2,00 6.518,00 6.520,00 N° Programa 018-Gestão do Planejamento Governamental Ação 2246-Gestão dos Instrumentos de Planejamento do Estado Unid. Executora: 16101-SEPLAN
 
-SEI 13101.0000144/2023.10 / pg. 40
-
 325.000,00 325.000,00 Ação 2268-Gestão de Convênios e Captação de Recursos Públicos Unid. Executora: 16101-SEPLAN
 
 38.000,00 38.000,00
@@ -1268,8 +1196,6 @@ N° Programa 024-Desenvolvimento da Educação Profissional Ação 2197-Adequaç
 150.000,00
 
 150.000,00
-
-SEI 13101.0000144/2023.10 / pg. 41
 
 Ação 2199-Manutenção e Fortalecimento da Educação Profissional Unid. Executora: 17101-SEED
 
@@ -1306,8 +1232,6 @@ Ação 2277-Manutenção e Implementação das Unidades Desportivas Unid. Execut
 4.474.476,0ął
 
 150.000,00 4.324.476,00ł Ação 2353-Fortalecimento do Desporto Escolar Unid. Executora: 17101-SEED
-
-SEI 13101.0000144/2023.10 / pg. 42
 
 3.085.968,00
 
@@ -1349,8 +1273,6 @@ Fonte: 1.759 - Recursos Vinculados a Fundos - CO: 0150
 
 49.000,00 10.000,00 39.000,00
 
-SEI 13101.0000144/2023.10 / pg. 43
-
 Ação 2500-Execução das Atividades do Museu Integrado de Roraima - MIRR Unid. Executora: 34101-SECULT
 
 35.000,00 70.000,00ł 35.000,0ął
@@ -1391,8 +1313,6 @@ Fonte: 1.753 - Recursos provenientes de taxas, contribuições e preços públic
 
 901.968,00 2.000,00 903.968,00
 
-SEl 13101.0000144/2023.10 / pg. 44
-
 N° Programa 034-Abastecimento Agroalimentar e Segurança Alimentar Ação 2284-Apoio a Comercialização da Produção Agropecuária, Extrativa, Florestal e Agroindustrial Unid. Executora: 18101-SEADI
 
 28730
@@ -1430,8 +1350,6 @@ Fonte: 1.753 - Recursos provenientes de taxas, contribuições e preços públic
 35.000,00 35.000,00
 
 Ação 3120-Georreferenciamento e Titulação de Lotes em Áreas Rurais Unid. Executora: 18301-ITERAIMA
-
-1111 SEI 13101.0000144/2023.10 / pg. 45
 
 40.000,00
 
@@ -1483,8 +1401,6 @@ Ação 2376-Reforma de Unidades Prisionais Unid. Executora: 26101-SEJUC
 
 1.198.514,00 Ação 2386-Operacionalização do Fundo Penitenciário do Estado de Roraima - FUNPER Unid. Executora: 26601-FUNPER
 
-SEI 13101.0000144/2023.10 / pg. 46
-
 Fonte: 1.759 - Recursos Vinculados a Fundos - CO: 0150
 
 50.000.00 25.000,0ł 25.000,00
@@ -1531,8 +1447,6 @@ Ação 2049-Policiamento Preventivo Unid. Executora: 19103-PMRR
 
 17948
 
-SEl 13101.0000144/2023.10 / pg. 47
-
 119.000,00
 
 119.000,00 Ação 2185-Gestão de Políticas de Garantia dos Direitos do Cidadão Unid. Executora: 26101-SEJUC
@@ -1576,8 +1490,6 @@ Ação 2367-Reforma de Unidades da Polícia Civil Unid. Executora: 19105-PCRR
 25.000,00 25.000,00
 
 Ação 2369-Reforma de Quartéis e Casas de Apoio da PMRR Unid. Executora: 19103-PMRR
-
-SEI 13101.0000144/2023.10 / pg. 48
 
 100.000,00
 
@@ -1679,8 +1591,6 @@ Ação 3467-Construção de Prédios Públicos Unid. Executora: 21101-SEINF
 
 Ação 3536-Obras de Infraestrutura Urbanística Unid. Executora: 21101-SEINF
 
-SEl 13101.0000144/2023.10 / pg. 51
-
 2.500.000,00 2.500.000,00
 
 1.900.000,00 1.900.000,00
@@ -1719,8 +1629,6 @@ N° Programa 049-Infraestrutura do Saneamento Básico Ação 3452-Elaboração, 
 
 15.000,00 10.000,00 25.000,00
 
-SEI 13101.0000144/2023.10 / pg. 52
-
 Fonte: 1.700 - Outras Transferências de Convênios ou Instrumentos Congêneres da União - CO: 0000
 
 10.000.000,00 10.000.000,00
@@ -1758,8 +1666,6 @@ Ação 3168-Aperfeiçoamento da Tecnologia de Informação Fazendária Unid. Exe
 2.000.000,00
 
 25.000,0ął 4.750.474,00 4.725.474,0ąźł
-
-Ação 3315-Aparelhamento de Unidades do Aparelho Arrecadador Unid. Executora: 22101-SEFAZ SEI 13101.0000144/2023.10 / pg. 53
 
 100.000,00 100.000,00
 
@@ -1835,8 +1741,6 @@ Ação 3559-Ação de Enfrentamento Emergêncial Decorrente do Coronavírus (COV
 
 1584
 
-SEl 13101.0000144/2023.10 / pg. 55
-
 1.000,00 1.000,00 N° Programa 058-Assistência Técnica e Extensão Rural Ação 2209-Implementação dos Serviços de Assistência Técnica e Extensão Rural Unid. Executora: 18303-IATER-RR
 
 366.000,0oąłł 366.000,00 Ação 2283-Apoio a Produção e Difusão de Tecnologias Agropecuárias Unid. Executora: 18303-1ATER-RR
@@ -1858,8 +1762,6 @@ Fonte: 1.759 - Recursos Vinculados a Fundos - CO: 0150
 3.440.008,00
 
 3.440.008,00 Ação 2153-Promoção de Eventos Sócio-Politicos
-
-SEI 13101.0000144/2023.10 / pg. 56
 
 Unid. Executora: 13101-CASA CIVIL
 
@@ -1894,8 +1796,6 @@ Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0102
 18,694.877,00 Ação 2074-Transferência de Recursos a Municípios em Situação de Emergência ou Calamidade Unid. Executora: 22102-OE
 
 500,00
-
-500,00 Ação 2114-Contribuição para a Formação do Patrimônio do Servidor Público - PASEP SEl 13101.0000144/2023.10 / pg. 57
 
 Unid. Executora: 22102-OE
 
@@ -1949,8 +1849,6 @@ Fonte: 1.700 - Outras Transferências de Convênios ou Instrumentos Congêneres 
 
 184.000,00 Ação 2144-Serviço de Fiscalização da Qualidade
 
-SEI 13101.0000144/2023.10 / pg. 58
-
 Unid. Executora: 22302-IPEM/RR
 
 5760
@@ -1980,8 +1878,6 @@ Fonte: 1.759 - Recursos Vinculados a Fundos - CO: 0150
 Fonte: 1.753 - Recursos provenientes de taxas, contribuições e preços públicos - CO: 0150
 
 556.000,00 30.000,0ął 586.000,00 Nº Programa 065-Gestão da Previdência Social do Estado de Roraima Ação 2311-Pagumento de Aposentadoria e Pensões TCE-RR Unid. Executora: 11101-TCE
-
-SEI 13101.0000144/2023.10 / pg. 59
 
 481.962,00 481.962,0îŚ
 
@@ -2023,8 +1919,6 @@ Fonte: 1.802 - Recursos Vinculados ao RPPS - Taxa de Administração - CO: 0000
 
 N° Programa 066-Extinção e Liquidação de Entidades Públicas Estaduais Ação 3377-Departamento de Estradas de Rodagens em Extinção Unid. Executora: 28301-DER/RR em Extinção
 
-SEI 13101.0000144/2023.10 / pg. 60
-
 Dados Pinanceiros
 
 1.328.548,00 214.005,00 1.114.543,00 N° Programa 067-Desenvolvimento da Educação Superior Ação 2241-Realização de Cursos de Extensão Universitária Unid. Executora: 17201-UERR
@@ -2065,8 +1959,6 @@ Ação 2396-Atividade de Extensão, Graduação e Pós-Graduação Unid. Executo
 
 1.121.995,60
 
-SEI 13101.0000144/2023.10 / pg. 61
-
 Fonte: 1.700 - Outras Transferências de Convênios ou Instrumentos Congêneres da União - CO: 0000
 
 50.000,00
@@ -2101,8 +1993,6 @@ N° Programa 069-Gestão de Patrimônio Ação 2167-Administração dos Bens Pat
 
 860.000,00ł 1.337.079,00 477.079,00 Ação 2498-Aumento de Capital em Empresas Estatais Unid. Executora: 22102-OE
 
-SEI 13101.0000144/2023.10 / pg. 62
-
 500,00 500,00
 
 Ação 3527-Construção do Edifício Sede d SEGAD Unid. Executora: 15101-SEGAD
@@ -2136,8 +2026,6 @@ Fonte: 1.753 - Recursos provenientes de taxas, contribuições e preços públic
 466,00 466,00
 
 Ação 2312-Fortalecimento dos Arranjos Produtivos Locais Unid. Executora: 18101-SEADI
-
-SEI 13101.0000144/2023.10 / pg. 63
 
 60.000,00
 
@@ -2181,8 +2069,6 @@ Ação 2465-Apoio as Unidades de Produção, Industrialização e Mineração Un
 
 300.000,00
 
-SEI 13101.0000144/2023.10 / pg. 64
-
 Ação 2483-Fortalecimento do Acesso ao Crédito Unid. Executora: 18101-SEADI
 
 78.883,00
@@ -2220,8 +2106,6 @@ Ação 2231-Recuperação de Áreas Degradadas e Apoio a Projetos de Sistemas Ag
 Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0102
 
 334.800,00 334.800,00
-
-Ação 2278-Desenvolvimento de Projetos de Irrigação e Drenagem Unid. Executora: 18101-SEADI SEI 13101.0000144/2023.10 / pg. 65
 
 Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0102
 
@@ -2269,8 +2153,6 @@ Ação 3557-Aparelhamento do Prédio da SEADI Unid. Executora: 18101-SEADI
 
 Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0102
 
-SEI 13101.0000144/2023.10 / pg. 66
-
 150.000,00
 
 150.000,00
@@ -2314,8 +2196,6 @@ Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0102
 18.000.000,00
 
 18.000.000,00 Ação 2227-Manutenção de Obras de Artes Especiais Unid. Executora: 21101-SEINF
-
-SEI 13101.0000144/2023.10 / pg. 67
 
 6.000.000,00
 
@@ -2397,8 +2277,6 @@ Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 1002
 
 Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 1002
 
-SEI 13101.0000144/2023.10 / pg. 69
-
 14.042.361,00ł 14.042.361,00 Fonte: 1.600 - Transferências Fundo a Fundo de Rec.do SUS-Bloco de Manutenção das Ações e Serv. Púb. de Saúde - CO: 0000
 
 18.025.313,00 18.025.313,00 Ação 2370-Reforma de Unidades de Saúde Unid. Executora: 20601-FUNSESAU
@@ -2438,8 +2316,6 @@ Fonte: 1.601 - Transferências Fundo a Fundo de Rec. do SUS- Bloco de Estrutura�
 Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 1002
 
 200.000,00 200.000,00
-
-SEI 13101.0000144/2023.10 / pg. 70
 
 Fonte: 1.601 - Transferências Fundo a Fundo de Rec. do SUS- Bloco de Estruturação da Rede de Serv. Púb. de Saúde - CO: 0000
 
@@ -2482,8 +2358,6 @@ Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 1002
 4.162.257,00
 
 4.162.257,00 Fonte: 1.551 - Transferência de Recursos do FNDE referentes ao Programa Dinheiro Direto na Escola - PDDE - CO: 0000
-
-SEI 13101.0000144/2023.10 / pg. 71
 
 80.000,00
 
@@ -2549,8 +2423,6 @@ Fonte: 1.553 - Transferências de Recursos do FNDE Referentes ao Programa Nacion
 
 11.316,00ął Ação 2205-Manutenção e Fortalecimento da Educação Especial Unid. Executora: 17101-SEED
 
-SEI 13101.0000144/2023.10 / pg. 72
-
 1692
 
 749.070,00 749.070,00ł Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 1001
@@ -2609,8 +2481,6 @@ Fonte: 1.540 - Transferências do FUNDEB - Impostos e Transferências de Imposto
 
 2407
 
-SEl 13101.0000144/2023.10 / pg. 73
-
 202.240,00łł
 
 202.240,00 Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 1001
@@ -2661,8 +2531,6 @@ Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 1001
 
 Ação 2453-Reforma de Unidades Educacionais do Ensino Médio Indígena Unid. Executora: 17101-SEED
 
-SEl 13101.0000144/2023.10 / pg. 74
-
 Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 1001
 
 510.000,00 510.000,00 Ação 2496-Reforma de Unidades Educacionais e de Apoio Pedagógico do Ensino Fundamental Unid. Executora: 17601-FUNDEB
@@ -2707,8 +2575,6 @@ Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 1001
 
 1.931.536,00 Ação 3319-Ampliação de Unidades Educacionais e de Apoio Pedagógico Unid. Executora: 17101-SEED
 
-SEl 13101.0000144/2023.10 / pg. 75
-
 Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 1001
 
 600.000,00 600.000,00
@@ -2750,8 +2616,6 @@ Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 1001
 100.000,00 100.000,0ął
 
 Ação 3490-Ampliação de Unidades Educacionais de Ensino Fundamental Indigena Unid. Executora: 17101-SEED
-
-SEI 13101.0000144/2023.10 / pg. 76
 
 Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 1001
 
@@ -2800,8 +2664,6 @@ Fonte: 1.540 - Transferências do FUNDEB - Impostos e Transferências de Imposto
 33.006.000,00
 
 33.006.000,00 Ação 4445-Remuneração do Pessoal Técnico Administrativo do Ensino Médio - 30% Unid. Executora: 17601-FUNDEB
-
-Fonte: 1.540 - Transferências do FUNDEB - Impostos e Transferências de Impostos - CO: 1070 SEI 13101.0000144/2023.10 / pg. 77
 
 19.275.000,00
 
@@ -2853,8 +2715,6 @@ Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 1001
 
 2219
 
-SEI 13101.0000144/2023.10 / pg. 78
-
 67.200,0ł
 
 67.200,00 Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 1001
@@ -2903,8 +2763,6 @@ Fonte: 1.540 - Transferências do FUNDEB - Impostos e Transferências de Imposto
 
 8.590.000,00 Ação 4470-Remuneração do Pessoal Técnico Administrativo do Ensino Fundamental Indigena - FUNDEB 30% Unid. Executora: 17601-FUNDEB
 
-SEI 13101.0000144/2023.10 / pg. 79
-
 Fonte: 1.540 - Transferências do FUNDEB - Impostos e Transferências de Impostos - CO: 1070
 
 1.964.000,00 1.964.000,00 Ação 4471-Remuneração do Pessoal Técnico Administrativo do Ensino Médio Indigena -FUNDEB 30% Unid. Executora: 17601-FUNDEB
@@ -2941,8 +2799,6 @@ Ação 2335-Licenciamento e Gestão Ambiental Unid. Executora: 18201-FEMARH
 
 Ação 2388-Operacionalização do Fundo de Desenvolvimento Florestal do Estado de Roraima
 
-SEI 13101.0000144/2023.10 / pg. 80
-
 Unid. Executora: 18605-FUNDEFER
 
 Fonte: 1.759 - Recursos Vinculados a Fundos - CO: 0150
@@ -2968,8 +2824,6 @@ Ação 2504-Gestão do Cadastro Ambiental Rural Unid. Executora: 18201-FEMARH
 600.000,00 680.000,00 80.000,00 Ação 3540-Produção de Informações Científicas ao Planejamento Territorial Unid. Executora: 18201-FEMARH
 
 50.000,00 50.000,00 N° Programa 083-Proteção Social Básica Ação 2093-Cofinanciamento de Ações Sociais Descentralizadoras da Assistência Social Básica Unid. Executora: 23601-FEAS
-
-SEI 13101.0000144/2023.10 / pg. 81
 
 492.640,00
 
@@ -2998,8 +2852,6 @@ SEI 13101.0000144/2023.10 / pg. 81
 80.000,00 14.000,00 66.000,00 Ação 2418-Apoio à Qualificação Científica e Tecnológica Unid. Executora: 18303-IATER-RR
 
 Quantidades
-
-SEI 13101.0000144/2023.10 / pg. 82
 
 5.400,00 5.400,00
 
@@ -3030,8 +2882,6 @@ Ação 3565-Apoio à Geração de Empreendimentos Inovadores & Centelha Roraima 
 200.000,00 100.000,00
 
 100.000,00łźł N° Programa 085-Desenvolvimento Social Ação 2339-Fortalecimento do Sistema Sócio-Educativo Unid. Executora: 23602-FECA
-
-SEl 13101.0000144/2023.10 / pg. 83
 
 4.244.374,00
 
@@ -3079,8 +2929,6 @@ Ação 2470-Mais Esporte - Mais Cidadania Unid. Executora: 23101-SETRABES
 
 1.497.730,00 Ação 2479-Fortalecimento da Política de Inclusão e Atenção Integral à Pessoa com Deficiência Unid. Executora: 23603-FEPEDE
 
-SEI 13101.0000144/2023.10 / pg. 84
-
 12400
 
 1.000.000,00 1.000.000,00
@@ -3104,8 +2952,6 @@ Ação 3173-Adaptação de Casas para Pessoas com Deficiência Unid. Executora: 
 330.000,0ł 560.000,00 890.000,00 Ação 2299-Promoção da Identidade Etnica e Patrimônio Sócio-Cultural dos Povos Indígenas Unid. Executora: 27101-SEI
 
 240.000,00 405.000,00 645.000,00 Ação 3562-Construção da Sede da Secretária de Estado do Indio Unid. Executora: 27101-SEI
-
-SEI 13101.0000144/2023.10 / pg. 85
 
 120.000,00 120.000,0ął
 
@@ -3137,8 +2983,6 @@ Ação 2513-Gestão de Projetos Estratégicos da SEADI Unid. Executora: 18101-SE
 
 576.124,00 Ação 2480-Manutenção do Funcionamento do Conselhos Estadual da Pessoa com Deficiência
 
-SEI 13101.0000144/2023.10 / pg. 86
-
 Unid. Exccutora: 23603-FEPEDE
 
 30.000,00 30.000,00 Ação 2488-Manutenção do Funcionamento do Conselho Estadual do Trabalho Unid. Executora: 23604-FET/RR
@@ -3169,8 +3013,6 @@ Fonte: 1.759 - Recursos Vinculados a Fundos - CO: 0150
 
 Quantidade^
 
-SEI 13101.0000144/2023.10 / pg. 87
-
 201.007,00îŚšŚ 222.000,00 20.993,00ł Ação 3421-Construção das Unidades do SUAS-RR Unid. Executora: 23101-SETRABES
 
 501.000,0ął 501.000,00
@@ -3184,5 +3026,3 @@ Ação 3422-Aparelhamento das Unidades do SUAS-RR Unid. Executora: 23101-SETRABE
 8.439.100,00 8.439.100,00 N° Programa 098-Gestão do Consórcio Interestadual de Desenvolvimento Sustentável da Amazônia Legal Ação 2484-Implementação de Políticas Públicas para o Desenvolvimento Sócioeconômico da Amazônia Legal Unid. Executora: 18101-SEADI
 
 552.230,00 22.770,00 575.000,00
-
-SEI 13101.0000144/2023.10 / pg. 88

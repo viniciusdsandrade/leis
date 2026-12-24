@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.135, DE 8 DE MARÇO DE 2025.
 
 Institui o Programa Ouvidoria da Educação e dá outras providências.
@@ -49,8 +45,6 @@ VII - apoiar os profissionais da educação para o desenvolvimento autônomo das
 
 1 - receber sugestões com vistas ao aperfeiçoamento do Sistema de Ensino Estadual;
 
-Lei Ordinária CASA CIVIL DATL/LEGISLATIVO 16596800 SEI 13101.0000416/2025.43/ pg. 1
-
 Il - receber denúncias de abusos e maus-tratos nas Unidades Estaduais de Ensino;
 
 !! - receber reclamações ou denúncias de assédios, abusos de autoridade ou de poder sobre os profissionais da educação no desenvolvimento de suas atividades.
@@ -73,12 +67,6 @@ sei! Documento assinado eletronicamente por Antonio assinatura Denarium, Governa
 
 00:50, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16558432 e o código CRC 90F48A09.
-
-13101.0000416/2025.43 16596800V2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16596800 SEI 13101.0000416/2025.43 pg.2
-
 LEGISLATIVA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA [=7l Roraima
 
 CONSIDERANDO que o veto parcial aposto à Lei n. 2.135, de 08 de março de 2025, foi rejeitado na sessão ordinária de 15 de abril de 2025, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, § 8º, da Constituição Estadual de Roraima.
@@ -98,5 +86,3 @@ Palácio Antônio Augusto Martins, 28 de abril de 2025.
 A SOLDADO SAMPAIO
 
 Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

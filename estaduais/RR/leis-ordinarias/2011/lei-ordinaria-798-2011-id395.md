@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
-
 LEIN° 798 DE 10 DE JANEIRO DE 2011
 
 "Institui o dia 22 de julho como o Dia da Paz e Conciliação, no âmbito do território do Estado de Roraima, e dá outras providências." I
@@ -36,5 +34,3 @@ Art. 2" O Dia da Paz c da Conciliação será incluído no calendário oficial d
 Palácio Senador Hélio Campos/RR, 10 de janeiro de 2011.
 
 JOSÉ DE ÀNCHIf/tA JÚNIOR Governador do Estaíio de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: (95)2121-7926 / 2121-7930

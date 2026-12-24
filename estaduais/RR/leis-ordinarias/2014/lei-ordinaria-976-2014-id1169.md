@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
-
 Ofício n° 2070/2014/DATL/Casa Civil Boa Vista, 31 de julho de 2014.
 
 <:•••>
@@ -30,8 +28,6 @@ g Na oportunidade em que cumprimento Vossa Excelência, e de ordem do Exmo. Senh
 Atenciosamente,
 
 GLAIR FLORl^S-bE MENEZES Secretária-Chefe Adjunta da Casa Civil
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926/21217930 ronilson.sousa - 31/07/2014 23:01:09 DATLACasa Civil - datl.casaciviI.rr@bol.com.br
 
 LEI N° 976 DE 14 DE JULHO DE 2014
 
@@ -369,8 +365,6 @@ II - georreferenciamento, com elaboração de planta e memorial dbsGfitiyp^e
 
 III - emissão de parecer técnico da Diretoria Fundiária do ITERAÍM^yyíia>^sejji apontado o atendimento aos requisitos constantes do artigo 29 desta Lei.
 
-Praça do Centro Cívico s/n? • CEP: 69.301-380 • Boa Vista-RR - Brasil um governo para todos Fone/Fax: 0\*\*(95) 21217926 / 21217930
-
 DATL\Casa Civil - datl.casacivil.rr@bol.com.br
 
 r-A ^^^./L
@@ -450,8 +444,6 @@ II - cópia da Carteira de Trabalho e Previdência Social (CTP^, em se tratando 
 RORAIMA Praça do Centro Cívico s/n? •CEP: 69.301-380 •Boa Vista-RR - Brasil um governo mb\* tooos Fone/Fax: 0\*\*(95) 21217926/21217930
 
 DATLACasa Civil -datI.casacivil.rr@bol.com.br
-
-'Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 40.** As doações de que trata esta Lei serão isentas de quaisquer taxas de competência estadual.
 
@@ -783,8 +775,6 @@ FRANCISCO DE ASSIS RODRIGUES Governador do Estado/íe Roraima
 
 RORAIMA Praça do Centro Cívico s/n° •CEP: 69.301-380 • Boa Vista-RR - Brasil u»governo par\*todos Fone/Fax: 0\*\*(95) 21217926 / 21217930 Leandro.Bastos - 15/07/2014 18:11:08
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 ANEXO ÚNICO
 
 ITEM I - TABELA DE FATORES E PERCENTUAIS
@@ -828,8 +818,6 @@ FATORES DE REDUÇÃO PERCENTUAL DE REDUÇÃO 1. Tempo de Ocupação: 1% para cad
 - Inexistente /\Z.. 0% - Existente ' L.I.U .^^Oú%
 
 RORAIMA Praça do Centro Cívico s/n°- •CEP: 69.301-380 •Bc^Vista-RR - Brasil um governo para todos Fone/Fax: 0\*\*(95) 21217926/21217930
-
-'Amazônia: Patrimônio dos Brasileiros'
 
 9. Projeto de recuperação de área degradada 0%
 

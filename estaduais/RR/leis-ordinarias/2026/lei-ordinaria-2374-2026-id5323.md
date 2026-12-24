@@ -123,8 +123,6 @@ VII - criar as diretrizes operacionais para os Corpos de Bombeiros voluntários 
 
 Palácio Senador Hélio Campos/RR, 08 de abril de 2026.
 
-(assinatura eletrônica)
-
 EDILSON DAMIÃO LIMA
 
 Governador do Estado de Roraima
@@ -133,10 +131,6 @@ Governador do Estado de Roraima
 |---|---|
 | assinatura | Roraima, em 08/04/2026, às 18:32, conforme Art. 5°, XIII, "b", do Decreto N° 27.971- |
 | eletronica | E/2019. |
-
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 21707824 e o código CRC DF7BC6E0.
-
-13101.0000717/2026.58 21937071v3
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA -Il Roraima Assembleia Legislativa — Ustador da fase
 
@@ -166,8 +160,6 @@ II - a fabricação de equipamentos para prevenção e extinção de incêndios;
 
 **Art. 13.** Os artigos 14 e 15 da Lei n. 2.374, de 08 de abril de 2026, passam a vigorar com a
 
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 1l Roraima
 
 seguinte redação:
@@ -181,5 +173,3 @@ Palácio Antônio Augusto Martins, 26 de junho de 2026.
 adual JORGE EVERTON
 
 Presidente em exercici issembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

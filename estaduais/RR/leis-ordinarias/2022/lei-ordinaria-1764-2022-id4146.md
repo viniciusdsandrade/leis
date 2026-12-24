@@ -77,8 +77,6 @@ Documento assinadoeletronicamentepor Antonio Denarium, Governador do Estado de R
 
 SEI/GRR- 7297871- Lei Ordinária https://sei.rr.gov.br/sei/controlador.php?acao-documento imprimir.w.
 
-A autenticidade do documento pode ser conferida no endereço 1lgns://sei.rr.ggl::b11 /autenticar infomiando o código veriücador 7293390 e o código CRC A255DDE3
-
 ]7101.022953/2022.15 7297871v2
 
 of3

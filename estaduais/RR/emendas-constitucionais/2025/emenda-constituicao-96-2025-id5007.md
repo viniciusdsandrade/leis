@@ -49,8 +49,6 @@ IV - não integrarão a base de cálculo para fins do art. 29-A da Constituiçã
 
 **§ 2°** Na hipótese de transferências voluntárias destinadas exclusivamente a municípios de até 50.000 (cinquenta mil) habitantes, a emissão de nota de empenho, a transferência de recursos ou a assinatura dos instrumentos a que se refere o caput deste artigo, bem como a doação de bens, materiais ou insumos, não dependerão:
 
-Praça do Centro Cívico, 202 — Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380
-
 Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.or
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA -il Roraima Assembleia Legislativa • O poder do sa
@@ -76,7 +74,3 @@ Deputado Estadual RENATO SILVA
 Deputada Estadual AURELINA MEDEIROS
 
 2ª Secretária da Assembleia Legistativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380
-
-Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br

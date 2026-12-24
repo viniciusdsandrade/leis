@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 424 DE 18 DE MARÇO DE 2004
 
 Cria o Comitê Antidrogas em todas as unidades educacionais de Ensino Médio e Fundamental do Estado de Roraima.

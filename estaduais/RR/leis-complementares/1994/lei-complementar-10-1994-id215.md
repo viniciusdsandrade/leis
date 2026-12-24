@@ -69,11 +69,11 @@ III - ter idade mínima de 18 (de7.olto) anr.)s, IV s. possuir aptidão física 
 
 V - estar e.m gozo dos direitos poli. tirou; e VI .-- ter atendido às condics previstas para o cargo.
 
-**§ 19** De acordo COM as atribuicaes peculiares do cargo, poderão ser exigidos outros requisitos a serem estabelecidos.
+**§ 1º** De acordo COM as atribuicaes peculiares do cargo, poderão ser exigidos outros requisitos a serem estabelecidos.
 
-**§ 29** - As pessoas portadorws, de deticiêncja é assegurado o direito de se inscrever em concurso publico para provimento de cargo cujas atribui çóes sejam compatíveis com a deficáncía de que são portadoras; para tais pessoas seráo reservadas 109é, (dez por cento) das vagas oferecidas no concurso
+**§ 2º** - As pessoas portadorws, de deticiêncja é assegurado o direito de se inscrever em concurso publico para provimento de cargo cujas atribui çóes sejam compatíveis com a deficáncía de que são portadoras; para tais pessoas seráo reservadas 109é, (dez por cento) das vagas oferecidas no concurso
 
-**§ 39** - Os critérios para o preenchimento das. vagas referente aos deficientes serao estabelecidos no edital que regulamentar o concurso publico,
+**§ 3º** - Os critérios para o preenchimento das. vagas referente aos deficientes serao estabelecidos no edital que regulamentar o concurso publico,
 
 **Art. 69** - O provimento dos cargos públicas ter-se-à m edi ato da autoridade competente de cada Poder\_
 
@@ -143,7 +143,7 @@ Parágrafo Único - Só poderá ser empossado aquele que for julgado apto físic
 
 **Art. 15** - Exercício é o efetivo desempenho das atribuições do cargo e dar-se-á no prazo de até 30 (trinta) dias contados da data da posse.
 
-**§ 12** - Será tornada sem efeito a nomeação do servidor que não entrar em exercício no prazo estabelecido neste artigo.
+**§ 1º** - Será tornada sem efeito a nomeação do servidor que não entrar em exercício no prazo estabelecido neste artigo.
 
 **§ 22** - Compete à chefia imediata da unidade administrativa onde for lotado o servidor, dar-lhe exercício e providenciar os elementos necessários à compl~ação de seus assentamentos individuais.
 
@@ -167,7 +167,7 @@ II - estudo ou missão cientifica, cultural ou artística;e
 
 III - estudo ou missão especial de interesse do Estado.
 
-**§ 12** O servidor somente poderá ser posto à disposição de outros órgãos da administração direta, autarquias ou fundações de direito público do Estado, para exercer função de confiança.
+**§ 1º** O servidor somente poderá ser posto à disposição de outros órgãos da administração direta, autarquias ou fundações de direito público do Estado, para exercer função de confiança.
 
 **§ 22** O servidor somente poderá ser posto à disposição de outras entidades da administração • ota do Estado ou de outras esferas governamentais, para o exer íoio de cardo ou função de confiança.
 
@@ -177,9 +177,9 @@ III - estudo ou missão especial de interesse do Estado.
 
 **Art. 20** - O servidor preso para Perqui de sua. responsabilidade em crime comum ou func,.nra 1 serg ~siderado afastado do exercício do cargo, observado o inciso IV do art.61.
 
-**§ 19** Absoly terá crina, de rado este efetivo exercício. - lhe kk esse reIdas as pecuniárias a que fizer ias.
+**§ 1º** Absoly terá crina, de rado este efetivo exercício. - lhe kk esse reIdas as pecuniárias a que fizer ias.
 
-**§ 29** - No caso de ionder e-ia não toc de rk, que determine demisGão, coo lo aik., o o umpr ì ment total da pena.
+**§ 2º** - No caso de ionder e-ia não toc de rk, que determine demisGão, coo lo aik., o o umpr ì ment total da pena.
 
 Art 21 - O iníci re 111 do exeri ír io serão Ira id 1/ 1 doai servidor.
 
@@ -191,9 +191,9 @@ Parágrafo Único âo entrar em execcic. ser vid apresentará ao orgão r. m ;e 
 
 **Art. 24** - Os sm y dd. em razão das at ri bui Gde> keil ivos cargo respeitada a duraçáo máxima do traba1) al d horas e observados os limites mínimo 6ciseisp (oito) hGras diárias
 
-**§ 19** - O ocupai funçáo de confiança á submetido ao re J ao servir podendo ser convocado scmpr 5511 administração. G.
+**§ 1º** - O ocupai funçáo de confiança á submetido ao re J ao servir podendo ser convocado scmpr 5511 administração. G.
 
-**§ 29** - O disposto neste artigo ie aplica à duraçâo de trabalho ostabelecida em leis especiais.
+**§ 2º** - O disposto neste artigo ie aplica à duraçâo de trabalho ostabelecida em leis especiais.
 
 **Art. 25** - Ao entrar em exercicio, o cervidor nomeado para cargo de provimento efetivo ficará su.9 ei to a estáç7ìo Probatório por período de 21 (vinte e quatro) meses qual será verificada a conveniiINkncia de sua confirmação no mediante a apuração dos seguintes requisitos.
 
@@ -251,13 +251,13 @@ DA READAPTAÇÃO
 
 **Art. 33** - Readaptação é a investidura do servido estável em cargo de atribui responsabilidades mais comPD tív =is com sua vocçãc ou com as 1imitaçdes que tenha sofrido em sua rapacicia de física nu mental, podendo ser processado a pedido ou officio". readaptação
 
-**§ 19** - R r'eadaptaç =rá efetivada sempre que possí vel cargo compativel com aaptidão do servidor, observada a habilitação e a carga horária e>ciáida para o novo cargo,
+**§ 1º** - R r'eadaptaç =rá efetivada sempre que possí vel cargo compativel com aaptidão do servidor, observada a habilitação e a carga horária e>ciáida para o novo cargo,
 
-**§ 29** - A verificação de que o servidor tornou-se inapto para o exercício do cargo ocupado, em virtude de modifIcaçCies em sua -- tidâo vocacional no seu estado físico ou psíquico, será pelo órgão competente que a vista de laudo méd do social e psicológico, indicará o cargo em que julgar possivel a readaptação.
+**§ 2º** - A verificação de que o servidor tornou-se inapto para o exercício do cargo ocupado, em virtude de modifIcaçCies em sua -- tidâo vocacional no seu estado físico ou psíquico, será pelo órgão competente que a vista de laudo méd do social e psicológico, indicará o cargo em que julgar possivel a readaptação.
 
-**§ 39** - Definido c) cargo, serão cometidas as espect i atribuiçeles ao servidor em estágio experimental, pelo " competente, por prazo não inferior a 20 (noventa) d que poderá ser realizado na mesma repartição ou em outra, atende ndo, sempre que possivel, às peculiaridades do caso, med acompanhamento sistemático,
+**§ 3º** - Definido c) cargo, serão cometidas as espect i atribuiçeles ao servidor em estágio experimental, pelo " competente, por prazo não inferior a 20 (noventa) d que poderá ser realizado na mesma repartição ou em outra, atende ndo, sempre que possivel, às peculiaridades do caso, med acompanhamento sistemático,
 
-**§ 49** - No caso de ine✓ istencla de vaga .erão cometid servidor as atribuiçóes do cargo indicado, e dis nha deste para o regular provimento.
+**§ 4º** - No caso de ine✓ istencla de vaga .erão cometid servidor as atribuiçóes do cargo indicado, e dis nha deste para o regular provimento.
 
 **Art. 34** - Se o resultado da inspeção incapacidade para o serviço publico, determi a aposentadoria do readaptando.
 
@@ -299,7 +299,7 @@ DA REINTEGRAÇÃO
 
 § 2Q - Encontrando-se provido o cargo, o seu eventual ocupante será reconduzido ao oargo de origem, sem direito a indenização ou aproveitado em outro cargo, ou, ainda, disponibilidade.
 
-**§ 39** -• O servido reintegrado será submetido médica e verificada a i no a pa o idade para o se aposentado.
+**§ 3º** -• O servido reintegrado será submetido médica e verificada a i no a pa o idade para o se aposentado.
 
 ##### SEÇÃO XI
 
@@ -377,9 +377,9 @@ DA REMOÇA°
 
 - de uma repartição para outra; e - de uma unidade de trabalho para outra, it mesma repartição.
 
-**§ 19** - Deverá ser sempre comprovada por junta médica, remoção, a pedido, por motivo de saúde do servidor, do ct deste ou dependente, mediante prévia verifi ação da existem:ha vaga.
+**§ 1º** - Deverá ser sempre comprovada por junta médica, remoção, a pedido, por motivo de saúde do servidor, do ct deste ou dependente, mediante prévia verifi ação da existem:ha vaga.
 
-**§ 29** - Sendo o servidor removido da sede, dar-se-a, sempre que possível, a remoção do oónjuge, que for tambem servidor estadual; não sendo possível, observar'sesa o disposto no art.. 179.
+**§ 2º** - Sendo o servidor removido da sede, dar-se-a, sempre que possível, a remoção do oónjuge, que for tambem servidor estadual; não sendo possível, observar'sesa o disposto no art.. 179.
 
 **Art. 53** - A remoção por ocessada a pedido de ambas os interessados, h.uvidas, pre vi errente, as chefias envolvidas.
 
@@ -389,9 +389,9 @@ DA REDISTRIBUIÇÃO
 
 **Art. 54** uiçáo é o deslocamento do servidor com o respectivo cargo, de um quadro de pessoal ou entidade para outro do mesmo Poder, cuhc., planos de cargos e vencimentos sejam id@ntixos e o interesse da aduri ra 'stração, com prévia apreciação do Departamento de Pessoal.
 
-**§ 19** - Dar-se-á, exclusivamente a redistribuição, para ajustamento dos quadros de pessoal às necessidades dos serviços, inclusive nos casos de reorganização, extinção ou criação de or -o ou entidade., na forma da Lei.
+**§ 1º** - Dar-se-á, exclusivamente a redistribuição, para ajustamento dos quadros de pessoal às necessidades dos serviços, inclusive nos casos de reorganização, extinção ou criação de or -o ou entidade., na forma da Lei.
 
-**§ 29** - Nos casos de extinção de órgão Ou e.nt dc cle os servidores estáveis que não puderem ser redis s nos termos deste artigo, . adus em disponi seu aproveitamexito na forma do art. 46..
+**§ 2º** - Nos casos de extinção de órgão Ou e.nt dc cle os servidores estáveis que não puderem ser redis s nos termos deste artigo, . adus em disponi seu aproveitamexito na forma do art. 46..
 
 CAPITULO V
 
@@ -399,9 +399,9 @@ DA SUBSTITUIÇA0
 
 **Art. 55** - servidores investidos emfunção de direção ou o hefï a e os ocupan ti es de cargo em com i ss go \_ubstitutos indicados no regimento interno ou, nu caso de omissão, previ amei designados pela autoridade competente.
 
-**§ 19** - O substituto assumirá automaticamente o exercício do cargo ou função de direção ou chefia nos afastamentos ou impedimentos regulamentares do tí ar
+**§ 1º** - O substituto assumirá automaticamente o exercício do cargo ou função de direção ou chefia nos afastamentos ou impedimentos regulamentares do tí ar
 
-**§ 29** - O substituto f -c da função de direção ou esl efetiva substituição, obs o disposto no art. 83.
+**§ 2º** - O substituto f -c da função de direção ou esl efetiva substituição, obs o disposto no art. 83.
 
 **Art. 56** - O disposto tigo anter ares de unidades admhir tivas organizadas em
 
@@ -497,7 +497,7 @@ DA AJUDA DE CUSTO
 
 **Art. 72** - A aluda rir, custo destina-se compensa despesas de i do servidor que, no interes r drr se rvi.ç passar a ter exercicio em nova sede, com mudança caráter perma
 
-**§ 12** - Correm por conta da adro n.i transporte do servidor e de sua famïlia, compr bagagens e bens pessoais.
+**§ 1º** - Correm por conta da adro n.i transporte do servidor e de sua famïlia, compr bagagens e bens pessoais.
 
 § 2Q - A família do servidor que falecer na neva sede assegurados ajuda de custo e transporte para a localidade origem, dentro do prazo de 6 (seis) meses, contado do ebíto.
 
@@ -521,7 +521,7 @@ DAS DIÁRIAS
 
 § 1Q - Entende-se por sede a localidade onde o se estiver em exercício em caráter permanente
 
-**§ 22** - A diária será concedida por dia de afastamento, sendo devida pela metade quando o deslocamento rrão exigirpernoite fora da sede.
+**§ 2º** - A diária será concedida por dia de afastamento, sendo devida pela metade quando o deslocamento rrão exigirpernoite fora da sede.
 
 § 39- Não serão devidas diárias nos pedido, nem nas hipóteses em q constituir em exigdncia permanen
 
@@ -567,13 +567,13 @@ ASSESSORAMENTO E ASSISTÊNCIA
 
 **Art. 83** - Ao servidor investido em cargos de direção, chefia O LI o e assistência é devida uma gra ti ficaçeo pelo seu exercício.
 
-**§ 12** - A função gratificada será percebida pelo exercido de chefia, assistência ou assessoramento, cumulativamente ao vencimento do cargo de provimento efetivo.
+**§ 1º** - A função gratificada será percebida pelo exercido de chefia, assistência ou assessoramento, cumulativamente ao vencimento do cargo de provimento efetivo.
 
-**§ 22** - O servidor investido em cargo de direção, chefia, assessoramento e assistência ou cargo em comissão, previsto na
+**§ 2º** - O servidor investido em cargo de direção, chefia, assessoramento e assistência ou cargo em comissão, previsto na
 
 Lei nQ 068/94, incorporará, a c remuneração a importãncia equivalente à traça° de 1/5 (um ) da gratificação do cargo ou função para o qual foi desi nomeado, a cada doze meses de efetivo exercício, até o li 5/5 (cinco quintos).
 
-**§ 39** - A parcela a ser in o T ada a remuneração do servidor 'dirá sobre o total da Ler das gratificaçóes de que rt. 82. 14
+**§ 3º** - A parcela a ser in o T ada a remuneração do servidor 'dirá sobre o total da Ler das gratificaçóes de que rt. 82. 14
 
 § 4Q - Quando mais de .una função r.7r atifìoada ou cargo em comissão houver sido exercido no parindo, incorporado aquele de maior valor, desde que desempenhado, no mlnimo, por I( um) ano, ou quando náo ocorrer tal hipótese, o valor da função que tenha desempenhado por mais tempo.
 
@@ -613,9 +613,9 @@ PENOSAS
 
 **Art. 91** - Os servidores que trabalhem insalubres ou em contato pe rma ne n t.e com eu radioativas ou com risco de vida, farão ,jus a um 'bre o vencimento do cargo efetivo,
 
-**§ 12** - O servidor que fizer jus aos adicionais de insalubridade, periculosidade ou penosidade deverá optar por um deles,
+**§ 1º** - O servidor que fizer jus aos adicionais de insalubridade, periculosidade ou penosidade deverá optar por um deles,
 
-**§ 29** O direito ao adicional de de, periculosidade ou penos idade cessa com a eliminação ões ou dos riscos que deram causa a sua concessão,
+**§ 2º** O direito ao adicional de de, periculosidade ou penos idade cessa com a eliminação ões ou dos riscos que deram causa a sua concessão,
 
 **Art. 92** - Haverá permanente controle da atividade de em operações ou locais considerados penosos, u perigosos.
 
@@ -649,11 +649,11 @@ DO ADICIONAL NOTURNO
 
 **Art. 98** O serviço noturno, prestado em horário compreendido entre 22 (vinte e duas) horas de um dia (cinco) horas do dia seguinte, terá o valor/hora acrescido do-), (vinte e cinco por cento), computando-se cada hora como 52'30"(cinquenta e dois minutos e trinta segundos).
 
-**§ 19** - Em se tratando de serviço extraordinário, o acréscimo de que trata este artigo incidira sobre a remuneração prevista no
+**§ 1º** - Em se tratando de serviço extraordinário, o acréscimo de que trata este artigo incidira sobre a remuneração prevista no
 
 art.96.
 
-**§ 29** -- As disposições deste artigo não se aplicam quando o serviço noturno compreender ao horário normal de trabalho-
+**§ 2º** -- As disposições deste artigo não se aplicam quando o serviço noturno compreender ao horário normal de trabalho-
 
 SUBSEÇAO VII
 
@@ -715,7 +715,7 @@ DAS FÉRIAS
 
 § 1Q - Para o primeiro período açus ,t.- de férias serão q i. dos 12 (doze) rne se.s de exe,a• p.
 
-**§ 29** - ará. conta de férias qualquer falta ao Ço.
+**§ 2º** - ará. conta de férias qualquer falta ao Ço.
 
 Art. 1Wi. O pagamento da remuneração feries efetuado até 2 (dois) dias antes do início do respectivo observando-se o disposto no § 1c. deste artigo.
 
@@ -855,13 +855,13 @@ DA LICENÇA A GESTANTE, A ADOTANTE E A PATERNIDADE
 
 **Art. 123** - Será concedida licença ã servidora gestante por 120 (cento e vinte) dias consecutivos, sem prejuizo da remuneração e demais vantagens leg
 
-**§ 19** -. A licença poderá ter inicio no primeiro dia do nono rede de gestação, salvo antecipação por prescrição médica,
+**§ 1º** -. A licença poderá ter inicio no primeiro dia do nono rede de gestação, salvo antecipação por prescrição médica,
 
-**§ 29** - No caso de nascimento prematuro, a licença terá inicio a partir do parto.
+**§ 2º** - No caso de nascimento prematuro, a licença terá inicio a partir do parto.
 
-**§ 39** - No caso de natimorto, decorridos 30 (trinta) tias do evento, a servidora será submetida a exame médico, e se julgada apta, reassumirá o exercõeío do cargo,
+**§ 3º** - No caso de natimorto, decorridos 30 (trinta) tias do evento, a servidora será submetida a exame médico, e se julgada apta, reassumirá o exercõeío do cargo,
 
-**§ 49** - No caso de aborto atestado por médico oficial\_ a servidora terá direito a 30 (trinta) dias de repouso remurerado,
+**§ 4º** - No caso de aborto atestado por médico oficial\_ a servidora terá direito a 30 (trinta) dias de repouso remurerado,
 
 **Art. 124** - Ao término da licença a que se refere o artigo anterior, é assegurada à servidora lactante, durante o período de 2 (dois) meses, o direito de comparecer ao serviço em UM turno, quando seu regime de t.raba1ho obcdecer a dois turnos, ou a trás noras consecutivas por dia, quando seu regime de trabalho obedecer a turno único.
 
@@ -883,9 +883,9 @@ DA LICENÇA PARA PRESTAÇÃO DE SERVIÇO MILITAR
 
 **Art. 127** - Ao servidor convocado para o serviço militar seres licença, na forma e condições previstas na legidação especifica.
 
-**§ 19** - Concluido o serviço militar, o servidor reassumirá imediatamente, sob pena de perda de vencimento e, se a ausência exceder a 30 (trinta) dias, será demitido por abandono do cargo, observado o disposto no art. 19.
+**§ 1º** - Concluido o serviço militar, o servidor reassumirá imediatamente, sob pena de perda de vencimento e, se a ausência exceder a 30 (trinta) dias, será demitido por abandono do cargo, observado o disposto no art. 19.
 
-**§ 29** - guando a desincorporação se verificar 8ffi lugar diverso do da sede, o prazo para apresentação será de 10(dez) dias.
+**§ 2º** - guando a desincorporação se verificar 8ffi lugar diverso do da sede, o prazo para apresentação será de 10(dez) dias.
 
 ##### SEÇÃO VII
 
@@ -893,15 +893,15 @@ DA LICENÇA PARA TRATAR DE INTERESSES PARTICULARES
 
 Art. 12B - Ao servid entor de cargo de provimento efetivo, estável poderá dida licença para tratar de interesses P -, 2 (dois) anos c sem remunera
 
-**§ 19** -- A lice riça poder uando o afastamento for inconveniente ao interesse 22
+**§ 1º** -- A lice riça poder uando o afastamento for inconveniente ao interesse 22
 
-**§ 29** - O seividor devera e da licença, salvo hipótese de impe riosa ne comprovada à autoridade a que esti. ver subo se como faltas os dias de ausê ncia ao serviço, caso a c, a seja negacá a.
+**§ 2º** - O seividor devera e da licença, salvo hipótese de impe riosa ne comprovada à autoridade a que esti. ver subo se como faltas os dias de ausê ncia ao serviço, caso a c, a seja negacá a.
 
-**§ 39** - A licença poderá ser interrompida, a pedido do servidor ou no interesse do serviço
+**§ 3º** - A licença poderá ser interrompida, a pedido do servidor ou no interesse do serviço
 
-**§ 49** - Nâo se concederá nova licença antes de decá„ (dois) anos do término da anterior, contados desde a data tenha reassumido o exercício do cargo.
+**§ 4º** - Nâo se concederá nova licença antes de decá„ (dois) anos do término da anterior, contados desde a data tenha reassumido o exercício do cargo.
 
-**§ 59** - Não se concederá a licença a servidores non ad removidos ou transferidos antes de completar 2 (dais') anos de exercício.
+**§ 5º** - Não se concederá a licença a servidores non ad removidos ou transferidos antes de completar 2 (dais') anos de exercício.
 
 SEÇAO VIII
 
@@ -909,9 +909,9 @@ DA LICENÇA PARA ACOMPANHAR CÔNJUGE
 
 **Art. 129** O servidor detentor de cargo de provimento efetivo, estável, terá direito à licença, sem remuneração, para acompanhar o coniuge, guando este for transferido, independentemente de solicitação própria, para outro ponto do Estado ou do Território Nacional, para o exterior ou para o exercício de mandato eletivo dos Poderes Executivo e Legislativo Federal, Estadual ou Municipal.
 
-**§ 19** - A licença será concedida mediante pedido do servidor, devidamente instruido, devendo ser renovada a cada 2 (dois) anos.
+**§ 1º** - A licença será concedida mediante pedido do servidor, devidamente instruido, devendo ser renovada a cada 2 (dois) anos.
 
-**§ 29** - O período de licença, de que trata este artigo, não será computável como tempo de serviço para qualquer efeito, g 3Q - A mesma licença terá direito o servidor removido que preferir permanecer no domicilio do cônjuge.
+**§ 2º** - O período de licença, de que trata este artigo, não será computável como tempo de serviço para qualquer efeito, g 3Q - A mesma licença terá direito o servidor removido que preferir permanecer no domicilio do cônjuge.
 
 **Art. 130** - O servidor poderá ser lotado, provi. soriamente, na hipótese de transferência de que trata o artigo anterior, em repartição da administração estadual direta, autárquica ou i. undacional, desde que para o exercício de atividade compatível. com seu cargo.
 
@@ -925,11 +925,11 @@ DA LICENÇA PARA O DESEMPENHO DE MANDATO CLASSISTA
 
 **Art. 132** - O servidor do nos termos do art, 13 c: respectivo periodu coo COMO de efetivo e xE exceto para efeito de promo - merecimento.
 
-**§ 10** - O servidor lure noa ido para o exercioì o de olassista fica assegurad t terias em que ocorrer- esse at as game rito, e nos correspondentes a duraçao do mandato, com a percepçác do adicional de férias de que trata o inciso XVII do art. Lonstituiçáo Federal. Náo fazend o Joe', á conversá° de terias em abono pecuniário.
+**§ 1º** - O servidor lure noa ido para o exercioì o de olassista fica assegurad t terias em que ocorrer- esse at as game rito, e nos correspondentes a duraçao do mandato, com a percepçác do adicional de férias de que trata o inciso XVII do art. Lonstituiçáo Federal. Náo fazend o Joe', á conversá° de terias em abono pecuniário.
 
-**§ 22** - O servidor sl.j - c probatórdo por 24 (vinte e quatro) meses náo poderá se afastar para o desempenho de mandato nas en C. Idades 111015C1C)IlaCIa5 o art . 131.
+**§ 2º** - O servidor sl.j - c probatórdo por 24 (vinte e quatro) meses náo poderá se afastar para o desempenho de mandato nas en C. Idades 111015C1C)IlaCIa5 o art . 131.
 
-**§ 39** - Em decorrência, durante a ticença para o desempenho de mandato classista, o servidor não tara jus ao adicional de per iculosidade ou insalubridade, bem como à vantagem de cargo comissionado ou função de confiança.
+**§ 3º** - Em decorrência, durante a ticença para o desempenho de mandato classista, o servidor não tara jus ao adicional de per iculosidade ou insalubridade, bem como à vantagem de cargo comissionado ou função de confiança.
 
 sEçAo x
 
@@ -975,7 +975,7 @@ a) havendo compatibilidade de horário, perceberá as vantagens de seu cargo, se
 
 b) não havendo compatibilidade de horário, será afastado do cargo, sendo-lhe facultado optar pela sua remuneração.
 
-**§ 12** - No caso de afastamento do cargo, o servidor continuará contribuindo para o órgão da previdência e assistência do Estado, como se em exercício estivesse.
+**§ 1º** - No caso de afastamento do cargo, o servidor continuará contribuindo para o órgão da previdência e assistência do Estado, como se em exercício estivesse.
 
 § 2Q - O servidor investido em mandato eletivo ou classista não poderá ser removido ou redistribuído "ex-o ficio" para localidade diversa daquela onde exerce o mandato.
 
@@ -1125,7 +1125,7 @@ d) aos 65 (sessenta e cinco) anos de idade, se homem, e aos 60 (sessenta) anos s
 
 **Art. 152** - adoria voluntária ou por invalidez vigorará a partir ão do respectivo ato.
 
-**§ 12** - A apo o invalidez se precedida por para tratam de saúde, num período não superior a 24 quatro)
+**§ 1º** - A apo o invalidez se precedida por para tratam de saúde, num período não superior a 24 quatro)
 
 § 2QExpirado o período de licença e não estando em condiçóes de reassumir' do cargo ou de se proceder a sua readaptação, será p sentado.
 
@@ -1199,7 +1199,7 @@ II - em 120 (cento ) dias, nos demais casos, salvo quando, por prescrição leq 
 
 **Art. 168** - A representação será dirigida ao chefe imediato do servidor que, se a solução não for de sua alçada, a encaminhará a quem de direito.
 
-**§ 19** - Se não for dado andamento á representação, dentro do prazo de 5 (cinco) dias, poderá o servidor dirigi-la direta e sucessivamente às chefias superiores.
+**§ 1º** - Se não for dado andamento á representação, dentro do prazo de 5 (cinco) dias, poderá o servidor dirigi-la direta e sucessivamente às chefias superiores.
 
 § 2Q A representação está isen pagamento de taxa de expediente.
 
@@ -1441,9 +1441,9 @@ Parágrafo Único - Excetua-se do disposto neste artigo o servidor estável proc
 
 **Art. 191** - Verificada em processo disciplinar acumulação proibida e provada a boa-fé, o servidor optara por um dos cargos.
 
-**§ 12** Provada a má fé, perderá também o cargo que exercia a mais tempo e restituirá o que tiver percebido indevidamente.
+**§ 1º** Provada a má fé, perderá também o cargo que exercia a mais tempo e restituirá o que tiver percebido indevidamente.
 
-**§ 22** - Na h' do parágrafo anterior, sendo um dos cargos,emprego ou exercido em outro órgão ou entidade, a demissão lhe será
+**§ 2º** - Na h' do parágrafo anterior, sendo um dos cargos,emprego ou exercido em outro órgão ou entidade, a demissão lhe será
 
 **Art. 192** - de cargo em comissão exercido por não ocupante de carg e ativo sara aplicada nos casos de ração sujeita às pena da dm~,de. sus pc-rnsão ou de demissão.
 
@@ -1491,9 +1491,9 @@ III - 18 (dezoi me es, Por abandono de cargo ou faltas sucessivas ao serviç
 
 IV - 24 (vinte quanto às infrações puníveis com cassação de apose ou disponibilidade, e demissão.
 
-**§ 12** - O prazo de ç-o começa a fluir a partir da data do conhecimento do ato $ç. superior hierárquico.
+**§ 1º** - O prazo de ç-o começa a fluir a partir da data do conhecimento do ato $ç. superior hierárquico.
 
-**§ 29** - Quanto as faltas constituírem, também, I contravenção, a prescrição será regulada pela Penal.
+**§ 2º** - Quanto as faltas constituírem, também, I contravenção, a prescrição será regulada pela Penal.
 
 **Art. 201** - A autoridade que tiver ciência de irregularidade no izrviço público estadual ou prática de infração funcional é gada a promover a sua apuração imediata, mediante meios sumários OU processo administrativo disciplinar, no prazo de 10 (dez) dias, sob pena de se tornar co-responsável, assegurada ampla def
 
@@ -1513,7 +1513,7 @@ DA SINDICANCIA
 
 **Art. 204** - Toda autoridade estadual é competente, para no ãmbito da jurisdição do órgão sob sua chefia, determinar a realização de sindicância, de forma sumária, a qual deverá ser concluída no prazo máximo de 30(trinta) dias úteis, podendo ser prorrogado por até igual período.
 
-**§ 12** - A sindicância será sempre cometida a servidor de hierarquia igual ou superior à do implicado se houver.
+**§ 1º** - A sindicância será sempre cometida a servidor de hierarquia igual ou superior à do implicado se houver.
 
 § 2Q - O sindicante desenvolverá o encargo em tempo integral, ficando dispensado de suas atribuições normais até a apresentação do relatório final, no prazo estabelecido neste artigo.
 
@@ -1525,11 +1525,11 @@ Lei reguladora da
 
 GOVERNO DO ESTADO DE DORALMA
 
-**§ 20** - Somente poderá ser sugerida a j.nstauração de inquérito administrativo quando, comprovadamente apurados nr 'À a tal conduzirem na forma do inciso
+**§ 2º** - Somente poderá ser sugerida a j.nstauração de inquérito administrativo quando, comprovadamente apurados nr 'À a tal conduzirem na forma do inciso
 
 art 203.
 
-**§ 39** - Se a sindicância concluir pela culpabilidade do idor, será este notificado para apresentar defesa, requerendo, no prazo de 3 (três) dias úteis.
+**§ 3º** - Se a sindicância concluir pela culpabilidade do idor, será este notificado para apresentar defesa, requerendo, no prazo de 3 (três) dias úteis.
 
 **Art. 206** - A autoridade, de posse do relatório do sindicante, acompanhado dos elementos que instruírem o processo, decidirá pelo arquivamento do processo, pela aplicação da penalidade cabível de sua competência, pela instauração de inquérito administrativo, se estiver na sua alçada.
 
@@ -1649,13 +1649,13 @@ DOS ATOS E TERMOS PROCESSUAIS
 
 § 4Q - Quando houver fundada suspeita de ocultação do indiciado, proceder-se-á citação por hora certa, na forma dos arts. 227 a 229 do Código de Processo Civil.
 
-**§ 52** - Estando o indiciado afastado de seu domicílio e conhecido o seu endereço em outra localidade, a citação será feita por via postal, em carta registrada, juntando-se ao processo o comprovante do registro e o aviso de recebimento.
+**§ 5º** - Estando o indiciado afastado de seu domicílio e conhecido o seu endereço em outra localidade, a citação será feita por via postal, em carta registrada, juntando-se ao processo o comprovante do registro e o aviso de recebimento.
 
-**§ 69** - A citação pessoal, as intimações e as notificações serão feitas pelo secretário da comissão, apresentando ao destinatário o instrumento correspondente em duas vias para que, retendo uma delas, passe recibo devidamente datado na outra.
+**§ 6º** - A citação pessoal, as intimações e as notificações serão feitas pelo secretário da comissão, apresentando ao destinatário o instrumento correspondente em duas vias para que, retendo uma delas, passe recibo devidamente datado na outra.
 
-**§ 79** - Quando o indiciado comparecer voluntariamente junto à comissão, será dado como citado.
+**§ 7º** - Quando o indiciado comparecer voluntariamente junto à comissão, será dado como citado.
 
-**§ 82** - Não havendo indiciado, a comissão intimará as pessoas, servidores, ou não, que r esumiveimente, possam esclarecer a ocorrência, objeto do inquérito.
+**§ 8º** - Não havendo indiciado, a comissão intimará as pessoas, servidores, ou não, que r esumiveimente, possam esclarecer a ocorrência, objeto do inquérito.
 
 **Art. 232** - Na hipótese de a comissão entenc r que os elementos do processo sejam insuficientes para bem eterizar a ocorrência, poderá ouvir pessoalmente a vitima ou o renunciante da irregularidade ou infração funcional.
 
@@ -1717,7 +1717,7 @@ Parágrafo Único - Os órgãos estaduais atenderão com rio idade às solicita�
 
 **Art. 248** - Esgotado o prazo de defesa, a comissão apresentará, dentro de 10 (dez) dias, minucioso relatório, resumindo as peças essenciais dos autos e mencionando as provas principais em que se baseou para formular sua convicção.
 
-**§ 19** - O relatório será sempre conclusivo quanto inocência ou à responsabilidade do indiciado.
+**§ 1º** - O relatório será sempre conclusivo quanto inocência ou à responsabilidade do indiciado.
 
 **§ 29** - Se a defesa tiver sido dispensada ou apresentada antes da fluência do prazo, contar-se-á o destinado à feitura do relatório a partir do dia seguinte ao da dispensa da apresentação.
 
@@ -1725,17 +1725,17 @@ Parágrafo Único - Os órgãos estaduais atenderão com rio idade às solicita�
 
 **Art. 249** - O relatório da comiss será encaminhado à autoridade que determinou a sua insta uraçe para apreciação final no prazo de 30 (trinta) dias.
 
-**§ 19** - Apresentado o relatório, a comissão disposição da autoridade que houver instaurado o inqué qualquer esclarecimento ou providência julgada necessária.
+**§ 1º** - Apresentado o relatório, a comissão disposição da autoridade que houver instaurado o inqué qualquer esclarecimento ou providência julgada necessária.
 
-**§ 22** - quando não for da alçada da autoridade a apli c. penalidades e das providências indicadas, , d se postas a quem de direito competir, no azd marcado para ' mento.
+**§ 2º** - quando não for da alçada da autoridade a apli c. penalidades e das providências indicadas, , d se postas a quem de direito competir, no azd marcado para ' mento.
 
-**§ 39** - Na hipótese do dai dgrato anterior, o prazo para julgamento final sd 20 (vinte) dias.
+**§ 3º** - Na hipótese do dai dgrato anterior, o prazo para julgamento final sd 20 (vinte) dias.
 
-**§ 49** diddiridade julgadora promoverá publicação em órgão dficial, no prazo de 8 (oito) dias, da decisão que proferir, expedirá os atos decorrentes do julgamento e determinará as providências necessárias a sua execução.
+**§ 4º** diddiridade julgadora promoverá publicação em órgão dficial, no prazo de 8 (oito) dias, da decisão que proferir, expedirá os atos decorrentes do julgamento e determinará as providências necessárias a sua execução.
 
-**§ 59** - Cumprido o disposto no parágrafo anterior, dar-se-á da solução do processo ao autor da representação e à ão, procedendo-se, após, ao seu arquivamento.
+**§ 5º** - Cumprido o disposto no parágrafo anterior, dar-se-á da solução do processo ao autor da representação e à ão, procedendo-se, após, ao seu arquivamento.
 
-**§ 69** - Se o processo não for encaminhado à autoridade competente no prazo de 30 (trinta ) dias, ou julgado no prazo determinado no § 39 o indiciado poderá reassumir, automaticamente, o exercício do seu cargo, onde aguardará o julgamento.
+**§ 6º** - Se o processo não for encaminhado à autoridade competente no prazo de 30 (trinta ) dias, ou julgado no prazo determinado no § 39 o indiciado poderá reassumir, automaticamente, o exercício do seu cargo, onde aguardará o julgamento.
 
 CAPITULO X
 
@@ -1751,7 +1751,7 @@ I - a solução, se ficar provada a existdncïa de torça maior, coação ilegal
 
 II - a instauração de inquérito administrativo se inexistirem provas das mencionadas no inciso anterior, ou existindo, forem j godas nsa jsfaterias.
 
-**§ 19** - No caso d ser p pposta a demissão, o servidor terá o prazo de '(cinco) dias para apresentar defesa.
+**§ 1º** - No caso d ser p pposta a demissão, o servidor terá o prazo de '(cinco) dias para apresentar defesa.
 
 **§ 29** - Para afer -ã do número de faltas, as horas serão convertidas em dias, qaj o o servidor estiver sujeito a regime de plantões.
 
@@ -1855,7 +1855,7 @@ VI-para atender a área ou a encargos temporários de saúde, obras e serviços 
 
 § 1Q - A contratação para atender às necessidades decorrentes de calamidade pública prescindirá de processo seletivo.
 
-**§ 29** - A contratação de pessoal nos casos dos incisos V e VI do art. 264, poderá ser efetivada à vista de notória capacidade técnica ou científica do profissional, mediante análise do curri.culum vitae.
+**§ 2º** - A contratação de pessoal nos casos dos incisos V e VI do art. 264, poderá ser efetivada à vista de notória capacidade técnica ou científica do profissional, mediante análise do curri.culum vitae.
 
 **Art. 267** - As contrafações ser feitas por tempo terminado e mprorr à el, observados os segu prazos mos:
 

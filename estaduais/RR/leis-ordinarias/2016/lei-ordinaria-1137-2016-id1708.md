@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 Á
 
-ESTADO DE RORAIMA ‘Amazônia: Patrimônio dos Brasileiros”
-
 LEI N° 1137 DE 16 DE DEZEMBRO DE 2016
 
 Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor doTribunal de Contas do Estado de Roraima TCE-RR, Crédito Suplementar, -
@@ -41,13 +39,9 @@ Palácio Senador Hélio Campos, 16 de dezembro de 2016.
 
 SUELY CAMP Governadora do Estad74 Roraima
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° CEP: 69.301-380 -Boa Vista-RR - — Brasil E-mail.:gabinete gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 Assembléia Legislativo do Estado de Roraima protocotoern/9\_iI2i/ As J7 hs. .\_Q\_mH: (= P’8 0)
 
 I\.- Á
-
-ESTADO DE RORAIMA Amazônia: Patrimônio dos Brasileiros”
 
 ## ANEXO 1
 
@@ -129,13 +123,9 @@ ORGANIZAÇÃO AGRÁRIA 231).000,0I) 231)\_OU 0,01)
 
 ORDENAMENTO TERRITORIAL 230.000,00 230.000,00
 
-Palácio Senador Hélio Campos Praça do Centro Cívico sln3 CEP: 69.301-380 -Boa Vista-RR - — Brasil E-mail.:gabinete gabgov.rngov.br Fone/Fax: (95) 21217930 / 21217932
-
 Assembléia Legislativo do Estado de Roraima Prctr ofr em ,q 1)2/ ,& As hs. DE mm L&L
 
 ‘\ •‘i
-
-ESTADO DE RORAIMA Amazónia: Património dos Brasileiros”
 
 REGULARIZAÇÃO FUNDIÁRIA - 230.000,00 230.000,00
 
@@ -200,8 +190,6 @@ DESPESAS CAPITAL 101 - - -
 DESPESAS CAPITAL 101 - 353)00,00 3501)001) 439052- EQUIPAMENTOS E MATERIAL PERMANENTE 101 35.000,00 35.000,00
 
 TOTAL 595.1)00,00 IOSSOI),00 700.000,01)
-
-Palácio Senador Hélio Campos Praça do Centro Civico sin° CEP: 69.301-380 -Boa Vista-RR - — Brasil E-maiL:gabinete øgabgov.rr.gov.br Fone/Fax: (95)21217930/21217932
 
 Assemb!éia 1 c2isloiivo doEct c:Í:rrn3 Protocolo k’ jjijiadt.
 
@@ -347,13 +335,9 @@ ADMINISTRAÇÃO GERAL, 120.000,00 120 000,00
 
 APOIO ADMINISTRATIVO 120.000,00 - 120.000,00
 
-Palácio Senador Hélio Campos Praça do Centro CÍViCO sln° CEP: 69.301-380 -Boa Vista-RR - — Brasil E-mail.:gabineLc gahgov.rr.gov.br Fone/Fax: (95)21217930/21217932
-
 do Estado de Roraima Protocolo cm JIiiL!J j.LJ1s. o’ \_min
 
 •— Á
-
-ESTADO DE RORAIMA ‘Amazónia: Património dos Brasileiros’
 
 PROVER OS ÓRGÃOS DO ESTADO DOS MEIOS ADMINISTRATIVOS PARA A IMPLEMENTAÇÃO E GESTÃO DE SEUS PROGRAMAS FINAIJSTICOS.
 
@@ -362,8 +346,6 @@ MANUTENÇÃO DE SERVIÇOS ADMINISTRATIVOS GERAIS DA 11.122.010.4321 SETRABES DES
 TOTAL 1.600.000,00 200.000,00 1.800.0011,00
 
 ‘.895.000,00 305.000,00 — 3.200.000,00 TOTAL GERAL
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° CEP: 69.301-380 -Boa Vista-RR - — Brasil E-mail.:gabinete gabgov.rngov.br Fone/Fax: (95)21217930/21217932
 
 Assembléia Legislativo do Estado de Roraima ProlocolneT1 J1 1/2! IG As f?- lis. Üj miii
 

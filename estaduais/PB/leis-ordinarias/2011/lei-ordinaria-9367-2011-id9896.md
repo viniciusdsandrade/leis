@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-CerlHlco, para os devidos fins, que esta
+LEI Nº 9.367, DE 03 DE JUNHO DE 2011.
 
-LEI foi publicada no DOE,
-
-Gerência E;(9cutiva de Registro de Alos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.367 , DF 03 DE JUNHO DE 2011 AUTORIA: DEPUTADO GERVÁSIO MAIA
+AUTORIA: DEPUTADO GERVÁSIO MAIA
 
 Reconhece de Utilidade Pública a Fundação São Padre Pio de Pietrelcina, localizada no Município de João Pessoa, neste Estado.
 

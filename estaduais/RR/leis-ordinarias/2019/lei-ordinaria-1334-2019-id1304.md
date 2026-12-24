@@ -44,5 +44,3 @@ Art. 5' Esta lei tem como base o art. 13, XII. o art. 136 e o art. 39, 1, da Con
 Art. 6' Esta lei entra em vigor na data de sua publicação
 
 Art. 7' Revogam-se as disposições em contrário. Marfins, 13 de setembro de 2019
-
-Praça do Centro Cívico, 202 Centro - cone(95) 3623-1395- Telefax:(95) 3623-3623 CEP: 69301-380 - Boa Vista Roraima -- Brasil. ALE-RR na intemet: www .dl.FF.gov

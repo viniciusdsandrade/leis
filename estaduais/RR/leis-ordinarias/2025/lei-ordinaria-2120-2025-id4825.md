@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 27/02/2025, 18:31 SEI/GRR - 16510140 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.120, DE 27 DE FEVEREIRO DE 2025.
 
 Institui no Calendário Oficial do Estado de Roraima o Mês Agosto Indígena.
@@ -41,8 +37,4 @@ Governador do Estado de Roraima
 
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de issinatura Roraima, em 27/02/2025, às 11:06, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrónicz
 
-A autenticidade do documento pode ser conferida no endereço https:/lsei.rr, gov br/autenticar informando o código verificador 16405583 e o código CRC 63377F66.
-
-13101.0000323/2025.19 16510140v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore visualizar&id documentn=181?9A)Alinfra sictan
+visualizar&id documentn=181?9A)Alinfra sictan

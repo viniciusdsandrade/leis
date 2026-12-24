@@ -38,5 +38,3 @@ Art. 3" Esta lei entrará em vigor na data de sua publicação, produzindo efeit
 Palácio Senador Hélio Campos/RR, 17 de janeiro de 2011.
 
 JOSÉ DE ANCHIE/TA JÚNIOR Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: (95) 2121-7926 / 2121-7930

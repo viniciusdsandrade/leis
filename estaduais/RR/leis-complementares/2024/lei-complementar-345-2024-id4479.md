@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI COMPLEMENTAR Nº 345, DE 3 DE JANEIRO DE 2024.
 
 Dispõe sobre a alteração do artigo 7º, do § 3ª do artigo 12 e dos anexos A, B, C e E, todos da Lei Complementar Estadual n. 227, de 4 de agosto de 2014.
@@ -189,9 +187,5 @@ sei! Documento assinado eletronicamente por Antonio
 Denarium, Governador do Estado de Roraima, em 03/01/2024, às assinatura eletrônica
 
 110:40, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 11242282 e o código CRC 894A9D82.
-
-13101.0003810/2023.71 11287902v3
 
 1ai Camniosonise/66s@i/ 494T1600748 14227009 C:: 12361 0022010300074:

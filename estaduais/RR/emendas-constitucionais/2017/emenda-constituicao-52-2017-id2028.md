@@ -38,5 +38,3 @@ Deputado Estadual J Presidente da Assembleia Le do de Roraima
 Deputado E RON L CHAGAS 1° Vice-Presidente da Asse egisla Iva do Estado de Roraima
 
 Deputado Estadual MARC hl i ABRAL 2° Secretário da Assembleia Legisla iva do Estado de Roraima
-
-Praça do Centro Cívico N° 202 - Bairro - Centro - Fone (95) 3623 — 1395 - Telefax: (95) 3623-3623 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE-RR na internei www.al.mgov.br

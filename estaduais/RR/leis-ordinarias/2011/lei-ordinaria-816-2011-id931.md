@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 816 DE 8 DE JULHO DE 2011. "Corrige em 5% (cinco por cento) os valores constantes dos anexos I a VII da Lei n° 153, de 01 de outubro de 1996, e suas alterações, que dispõe sobre o vencimentos dos servidores do Ministério Público do Estado de Roraima."
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -32,8 +30,6 @@ orçamentários do Ministério Público do Estado de Roraima, fixados anualmente
 Palácio Senador Hélio Campos/RR, 8 de julho de 2011.
 
 JOSÉ DÈMÍCHIETA JÚNIOR Governador/do Estadode Roraima
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 LEIN° 816 DE 8 DE JULHO DE 2011.
 

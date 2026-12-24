@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esla
-
-LEI foi publicada no DOE, neste Data 30/07/09 Licia Sa "erência Executiva de Registro de A13s e
-
-LEI N° 8.864 , DE 29 DE JULHO DE 2009
+LEI Nº 8.864, DE 29 DE JULHO DE 2009.
 
 AUTORIA: DEPUTADO JOÃO GONÇALVES
 

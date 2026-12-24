@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-1 0E. neste Deta
-
-10s (LД0A00S Gerencia Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.690 , DE 13 DE NOVEMBRO DE 2008
+LEI Nº 8.690, DE 13 DE NOVEMBRO DE 2008.
 
 Reconhece de Utilidade Pública Estadual a Associação Família Lar Doce Lar, localizada no município de Campina Grande, neste Estado.
 

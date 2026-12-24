@@ -31,13 +31,7 @@ A GOVERNADORA DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apr
 
 **§ 3°** Para fins de aplicação do disposto no parágrafo anterior será considerado o valor consolidado do débito remanescente, na data de adesão ao Programa de Recuperação de Créditos Tributários de que trata esta Lei, sendo que, em nenhuma hipótese, o contribuinte fará jus a crédito,compensação e/ou restituição em desfavor do estado de Roraima, decorrente das regras estabelecidas no referido Convênio, exceto nas hipóteses de pagamento em duplicidade.
 
-**Art. 2°** O débito consolidado, quando composto por imposto, multa moratória, multa punitiva e jurospoderá ser pago com as seguintes deduções: - de 100% (cem por cento) dos juros e das multas moratórias e punitivas, se recolhido
-
-Palácio Senador hélio Campos Praça do Centro Cívico mn- CEP: 69.301-380 -Boa Vista-RR— Urasil E-malI.: gabinete @gahgov.rr.gov.hr Fone/Fax: (95) 21217930 / 21217932
-
-“Amazõni Patrimônio dos Brasileiros”
-
-em parcela única; II - de 90% (noventa por cento) dos juros e das multas moratórias e punitivas, em até 06 (seis) parcelas mensais e sucessivas; III - de 80% (oitenta por cento) dos juros e das multas moratórias e punitivas, em até 12 (doze) parcelas mensais e sucessivas; IV - de 50% (cinquenta por cento) dos juros e das multas moratórias e punitivas, em até 24 (vinte e quatro) parcelas mensais e sucessivas; V - de 40% (quarenta por cento) dos juros e das multas moratórias e punitivas, em até 36 (trinta e seis) parcelas mensais e sucessivas.
+**Art. 2°** O débito consolidado, quando composto por imposto, multa moratória, multa punitiva e jurospoderá ser pago com as seguintes deduções: - de 100% (cem por cento) dos juros e das multas moratórias e punitivas, se recolhido em parcela única; II - de 90% (noventa por cento) dos juros e das multas moratórias e punitivas, em até 06 (seis) parcelas mensais e sucessivas; III - de 80% (oitenta por cento) dos juros e das multas moratórias e punitivas, em até 12 (doze) parcelas mensais e sucessivas; IV - de 50% (cinquenta por cento) dos juros e das multas moratórias e punitivas, em até 24 (vinte e quatro) parcelas mensais e sucessivas; V - de 40% (quarenta por cento) dos juros e das multas moratórias e punitivas, em até 36 (trinta e seis) parcelas mensais e sucessivas.
 
 **Parágrafo único.** A regra prevista no inciso V deste Artigo contempla somente os créditos tributários, a partir do encaminhamento para inscrição em Dívida Ativa.
 
@@ -48,8 +42,6 @@ UFERR, somente poderão ser pagos em parcela única com dedução de 75% (setent
 **Art. 40** Os créditos decorrentes, exclusivamente, de multa punitiva aplicada em percentual superior a 100% (cem por cento), originários de auto de infração por descumprimento de obrigação principal ou acessória, serão reduzidos, de forma que resultem em valor equivalente àquele que seria obtido pela aplicação da multa no percentual de 100% (cem por cento).
 
 **§ 1°** Após a redução prevista no capta deste artigo, incidirão também os seguintes descontos: - de 50% (cinquenta por cento) do valor consolidado, se recolhido em parcela única; II - de 45% (quarenta e cinco por cento) do valor consolidado, se recolhido em até 06 (seis) parcelas; III - de 40% (quarenta por cento) do valor consolidado, se recolhidos em até 18 (dezoito) parcelas; IV - de 30% (trinta por cento) do valor consolidado, se recolhido em até 24 (vinte e quatro) parcelas;
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n’ CEP: 69.301-380 -Boa Vista-Mi - — Brasil E-mau.: gabinete gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 V de 20% (vinte por cento) do valor consolidado, se recolhido em até 36 (trinta e seis) -
 
@@ -84,5 +76,3 @@ decreto do Poder Executivo.
 Palácio Senador Hélio Campos/RR, 30 de novembro de 2016.
 
 ra do Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n- CEP: 69.301-380 -Boa visca-ítR— Brasil E-mail.: gabinete gabgov,rr,gov.br Fonu/Fax: (95) 21217930 /21217932

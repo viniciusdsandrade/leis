@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Roraima Assembleia Legislativa
-
 LEI N. 1.483, DE 11 DE JUNHO DE 2021 Dispõe sobre a visita virtual, por meio de videochamadas, de familiares a pacientes internados no estado de Roraima em decorrência do novo coronavírus (COVID- 19).
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:

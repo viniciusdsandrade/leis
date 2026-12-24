@@ -42,5 +42,3 @@ V - VETADO.
 Palacio Senador Helio Campos - RR, 0. de Janeiro de 2004.
 
 FRANCISCO FL • RIO PORTELA Governad r do E ado de Roraima
-
-GABINETE DO GOVERNADOR Palacio Senador Helio Campos - Praca do Centro Civieo - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979' 623-1410 — Fax: (095) 623-2410 GOVESIM) DE RORA:MA Ldrv - 2 - 05/01iO4 12:44:57 Cukia11•10

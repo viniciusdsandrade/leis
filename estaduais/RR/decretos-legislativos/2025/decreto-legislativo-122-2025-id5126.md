@@ -30,5 +30,3 @@ Art. I' Fica sustado o andamento da ação penal contida nos autos n. 0821087- 9
 Art. 2' Este decreto legislativo entra em vigor na data de sua publicação
 
 Palácio Antõnio Augusto Marfins, 18 dc novembro dc 2025 FRANCISCO DOS Assinadode forma digital por SANTOS FRANCISCO OOS SANTOS ÇAMPAI0:68371764200 SAMPA10:68371 7642 B.dos: 20zS.11.1814:58:z5 00a4'00' Deputado Estadual SOLDADO SAMPAIO Presidenteda Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 Centro CEP 69301-380 Boa Vista -- Roraima -- Brasil. Fine (95) 4009-5500/5501 ALE-RR na internet: httos://al.n.lea.br/.

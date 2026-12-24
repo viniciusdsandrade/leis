@@ -80,5 +80,3 @@ CÓDIGO ESPECIFICAÇÃO VALOR (R$ 1,00)
 1112.04.31 Impostos de Renda Retidos nas Fontes sobre os Rendimentos do Trabalho 2.684.819,77
 
 Tota I 2.684.819,77
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR — Brasil

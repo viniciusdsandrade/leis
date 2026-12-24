@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que est;:•,
-
-LEI foi publ;c,da no DOE, neste Data
-
-li-L~'l-· ~~--r' ~.... ~ "'"~.&::- -' c . c;crência EXflCUtiva ,· ·'i~·::::~~D de Atos e Lt:r,,slação da Casa, .. ~~.; u!~ ~~overnadc'
-
-ESTADO DA PARAÍBA
-
-LEIN° 8.397 , DE 27 DE NDIIEMBRO DE 2007
+LEI Nº 8.397, DE 27 DE NOVEMBRO DE 2007.
 
 Reconhece de Utilidade Pública Estadual a Associação Beneficente de Baraúna, localizada na cidade de Baraúna, neste Estado, e dá outras providências.
 

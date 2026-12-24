@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN0 1098 DE 8 DE SETEMBRO DE 2016.
 
 Dispõe sobre a obrigatoriedade da divulgação nas redes de ensino e saúde, públicas e privadas, bem como repartições públicas do estado de Roraima, do serviço Viva Voz 132, do Governo Federal, que orienta e informa sobre a prevenção e o uso de drogas.
@@ -49,11 +47,7 @@ II—pela afixação de adesivos em locais visíveis nos veículos de propriedad
 
 estabelecimentos enquadrados nesta Lei; ••.'•
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete í«:gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 ^.0s\oX<
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
 
 III—pela inclusão, em todas as peças publicitárias veiculadas pelos referidos estabelecimentos, sejam na imprensa escrita, falada, televisiva ou em folhetos, cartazes, entre outros, das informações objeto desta Lei;
 

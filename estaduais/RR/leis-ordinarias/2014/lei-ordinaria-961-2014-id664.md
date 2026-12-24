@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 ftSSEffllilfl LE6ISLATIUD / mm 29-JAN-2014 18:33 6881481/2
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 961 DE 28 DE JANEIRO DE 2014
 
 "Altera o padrão de referência inicial dos cargos de Eletrotécnico, Topógrafo e Técnicos em: Edificação, Eletrônica, Agrimensura, Estrada, Mecânica, Laboratório de Solo, Refrigeração, Segurança de Trabalho, e Telecomunicações, integrantes do Quadro Geral de Pessoal do Poder Executivo do Estado de Roraima, regidos pela
@@ -39,11 +37,7 @@ Eletrotécnico
 
 9-A (...) Técnico em Laboratório de Solo II < •>:-.%- (...) 1=1 iii (...) 9-A Szl Técnico em Agrimensura II (...) í^l III (...) 9-A (...) Técnico em Edificações II (...) (...) III 9-A Técnico em Eletrônica (...) II
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 DATLACasa Civil - datl.casacivil.rr@bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 III ^^^-•-:^^Mr^~:T' (...) I 9-A (...) Técnico em Estradas II (...) (...) III (...) I 9-A (...) Técnico em Mecânica II (...) (...) III (...) I 9-A (...) Técnico em Refrigeração II L-I^rl '~\* O (...) (...) III (...) I 9-A (...) Técnico em Segurança do Trabalho II (...) (...) III (...) I 9-A (...) r -n r\_ç^^.. \_ „~ Técnico em Telecomunicações II (...) (...) \_. III (...) I 9-A (...) Topógrafo II (...) (...) III (...) (...)
 
@@ -54,8 +48,6 @@ TABELA II NÍVEL MÉDIO
 CARGO PADRAO/REF 9-A NÍVEL CNM REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo CURSO ESPECIFICO Técnico em Eletrotécnica ou equivalente ATRIBUIÇÕES GENÉRICAS Executar ou auxiliar a execução de tarefas e trabalhos relacionados às atividades-meio e atividades-fim do órgão de lotação, respeitadas a formação, as normas técnicas, a legislação profissional e os regulamentos do Serviço CARGO técnico^-Twr.^mfsgmeíffB^ de; PADRAO/REF 9-A SOLO\* \*- ' / V "^ " '' r .\*\*" ' r NÍVEL CNM REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo CURSO ESPECIFICO Técnico em Laboratório de Solo ou equivalência legal ATRIBUIÇÕES GENÉRICAS Executar ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e as atividades-fim do órgão de lotação, respeitadas a formação, as normas técnicas, a legislação profissional e os regulamentos do Serviço. \_\_
 
 Praçado CentroCívicos/n° • CEP: 69.301-380• Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926 / 21217930 DATLXCasa Civil - datl.casaciviI.rr@bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 CARGO TOC^TCO EM AGRIMENSURA PADRAO/REF 9-A NÍVEL CNM REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo. CURSO ESPECIFICO | Técnico em Agrimensura. ATRIBUIÇÕES GENÉRICAS Executar ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e as atividades-fim do órgão de lotação, respeitadas a formação, as normas técnicas, a legislação profissional e os regulamentos do Serviço.
 
@@ -71,8 +63,6 @@ Praçado Centro Cívico s/n° • CEP: 69.301-380 • BoaVista-RR - Brasil
 
 DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 CARGO TE0mcóMmmw^EM^& PADRAO/REF 9-A NÍVEL CNM REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo CURSO ESPECIFICO Técnico ou Profissionalizante em Refrigeração ATRIBUIÇÕES GENÉRICAS Executar ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e as atividades-fim do órgão de lotação, respeitadas a formação, as normas técnicas, a legislação profissional e os regulamentos do Serviço. CARGO PADRAO/REF 9-A
 
 NÍVEL CNM REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo CURSO ESPECIFICO Técnico ou Profissionalizante na área de Segurança do Trabalho ATRIBUIÇÕES GENÉRICAS Executar ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e atividades-fim do órgão de lotação, respeitadas a formação, as normas técnicas, a legislação profissional e os regulamentos do Serviço.
@@ -82,10 +72,6 @@ CARGO PADRAO/REF 9-A W3 <mr^x-\
 NÍVEL CNM REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo CURSO ESPECIFICO Técnico ou Profissionalizante em Telecomunicações ATRIBUIÇÕES GENÉRICAS Executar ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e as atividades-fim do órgão de lotação, respeitadas a formação, as normas técnicas, a legislação profissional e os regulamentos do Serviço.
 
 CARGO flSJJEHlIMgS PADRAO/REF 9-A NÍVEL CNM REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo CURSO ESPECIFICO Técnico ou Profissionalizante em Topografia ATRIBUIÇÕES GENÉRICAS Executar ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades- •meio e as atividades-fim do órgão de lotação, respeitadas a formação, as normas técnicas, a legislação profissional e os regulamentos do Serviço.
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil Fone/Fax: 0\*\*(95) 21217926 / 21217930 DATLVCasa Civil - datl.casacivil.rr@boI.com.br
-
-"Amazônia: Patrimônio dos Brasileiros''
 
 TABELA II CARGOS DE NÍVEL MÉDIO
 
@@ -102,7 +88,5 @@ AMPLITUDE AMPLITUDE CARGO INICIA FINA CARGO INICIAL FINAL L L (...) (...) (...) 
 Palácio Senador Hélio Campos/RR, 28 de janeiro de 2014.
 
 JOSÉ DE ANCHIEtTA JÚNIOR Governador/do Estado de Roraima
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
 
 DATIACasa Civil - datl.casacivil.rr@bol.com.br

@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 Diário Oticial n° 187 de 31.12.08
 
-GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 575 DE 29 DE DEZEMBRO DE 2006.
 
 "Estima a receita e fixa a despesa do Estado para o exercício financeiro de 2007."
@@ -62,8 +58,6 @@ DOS ORÇAMENTOS FISCAL E DA SEGURIDADE SOCIAL E INVESTIMENTO DAS EMPRESAS
 | RORAIMA PABX: 0* (95) 623-1410 - Fax. 0**(95) 623-2344/623-9945 |  |
 
 GOVERNO DE RORAIMA
-
-"Amazónia: Patrimônio dos Brasileiros"
 
 | Alienação de Bens | 39.18.1 |
 |---|---|
@@ -136,8 +130,6 @@ SACA
 : 00 00
 
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 | Casa Militar | 3.670.948/ |
 |---|---|
@@ -221,8 +213,6 @@ okti irt inin
 
 GOVERNO DE RORAIMA
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 #### CAPÍTULO III
 
 DA AUTORIZAÇÃO PARA ABERTUTA DE CRÉDITOS SUPLEMENTARES
@@ -269,8 +259,6 @@ DA AUTORIZAÇÃO PARA CONTRATAÇÃO DE OPERAÇÕES DE CRÉDITO
 
 **Art. 6°** Em cumprimento ao disposto no art 32, § 1°, 1, da Lei de Responsabilidade Fiscal, fica autorizada a contratação das operações de crédito até o limite das despesas de capital, previstas nesta Lei.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 • Boa Vista-RR - Brasil RORAIMA PABX: 0(95) 623-1410 - Fax: 0(95) 623-2344/623-9945
-
 \* 2R
 
 ....
@@ -295,8 +283,6 @@ GABEREEN:#
 
 GOVERNO DE RORAIMA
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 #### CAPÍTULO VI DAS DISPOSIÇÕES FINAIS
 
 **Art. 7°** Fica o Poder Executivo autorizado a tomar as medidas necessárias para ajustar a programação das despesas autorizadas ao efetivo ingresso das receitas durante a execução orçamentária, dentro dos limites constitucionais e legal, salvo as transferências do duodécimo destinado aos demais Poderes.
@@ -306,5 +292,3 @@ GOVERNO DE RORAIMA
 **Art. 9°** Revogam-se as disposições em contrário.
 
 Palácio Senador Hélio Campos/RR, 29 de dezembro de 2006.
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil RORAIMA PABX: 0t:(95) 623-1410. Fax: 0(95) 623-2344/623-9945 .... 1.

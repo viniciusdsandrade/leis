@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/15795"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2022/15795/15795_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 179, de 20 de outubro de 2022
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins.que esta
+LEI COMPLEMENTAR Nº 179, DE 20 DE OUTUBRO DE 2022.
 
-LEI COMPLEMENTAR foi publicada no DOE, Ne\_§,t,aData\* /.l.!2..)~ V g O\ ~e-\0 ~ Gerênci~ Executiva ~~ ~egistro de Atos ; ESTADO DA PARAÍBA Leais!acao da Casa Civil do Governado
-
-LEI COMPLEMENTAR Nº ~ :f9 DE iü DE OUTUBRO DE 2022. AUTORIA: PODER JUDICIÁRIO
+AUTORIA: PODER JUDICIÁRIO
 
 Altera o art. 245, da Lei Complementar nº 96, de 03 de dezembro de 2010 (LOJE), que dispõe sobre a designação de chefe de cartório.
 

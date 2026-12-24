@@ -10,20 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/13141"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2019/13141/13141_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 153, de 21 de março de 2019
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-20. da Garidos 1a. 4-
-
-LEI COr -ENTAR foi publicado d DOE, 22 0312019
-
-Gerência Executivo de Registro de 1!
-
-ESTADO DA PARAÍBA
-
-LEI COMPLEMENTAR Nº 163 DE 21 DE MARÇO DE 2019.
+LEI COMPLEMENTAR Nº 153, DE 21 DE MARÇO DE 2019.
 
 AUTORIA: MINISTÉRIO PÚBLICO DO ESTADO DA PARAÍBA
 

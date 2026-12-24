@@ -47,8 +47,6 @@ FRANCISCO FLAMARION PORTELA Governador do Estado de Roraima GABINETE DO GOVERNAD
 
 ss
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEI N.e 375 DE 28 DE MAIO DE 2003. 3 at
 
 "Dispõe sobre a obrigatoriedade do g registro de racismo pelas Delegacias de K Polícia e dá outras providências " . g
@@ -68,5 +66,3 @@ Art. 2- Os trâmites para apuração do fato serão idênticos aos das outras oc
 Palácio Senador Hélio Campos - RR, 28 de maio de 2003.
 
 FRANCISCO FLAMARION PORTELA Governador do Estado de Roraima
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico- Centro - Boa Vista- Roraima - Brasil • CEP 69.301 -380 TeJs.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 oavBMODEBOUiMA Mcp 28/05/03 11:35:44

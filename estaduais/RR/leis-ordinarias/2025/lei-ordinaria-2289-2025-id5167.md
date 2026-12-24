@@ -45,8 +45,6 @@ IV - realizar campanhas de incentivo à leitura e atividades educativas como rod
 
 V - capacitação de profissionais e voluntários para atuarem na gestão e operação das bibliotecas itinerantes, bem como no atendimento ao público-alvo.
 
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mail Roraima Assembleia Legislativa
 
 **Art. 4º** As bibliotecas itinerantes deverão ter um calendário de visitas regular, com horários e locais previamente definidos e divulgados para as comunidades atendidas.
@@ -60,5 +58,3 @@ ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mail Roraima Assembleia Legislativa
 Palácio Antônio Augusto Martins, 1° de dezembro de 2025.
 
 Deputado Esta nal SOLDADO SAMPAIO Presidente da Assem pleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

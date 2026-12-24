@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 14 3 DE 15 DE JANEIRO DE 2009.
 
 Institui o Sistema de Planejamento 42 Ordenamento Territorial do Estado de Roraima dá outras providências. Cr,
@@ -52,10 +50,6 @@ V - o Plano Estadual de Recursos Hídricos e seus respectivos Comitês de Bacias
 I - soberania nacional e autonomia do Estado de Roraima;
 
 II - propriedade privada e função social da propriedade;
-
-Praça do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil PABX: 0"(95) 3823-1410 • Fax: 0"(95) 2121-7926/2121-7930
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 III - defesa do meio ambiente, inclusive mediante tratamento diferenciado conforme o impacto ambiental dos produtos e serviços e de seus processos de elaboração e prestação;
 
@@ -97,10 +91,6 @@ XIV - promover articulação entre as Políticas Nacional e Estadual de Recursos
 
 #### CAPÍTULO III DO COMITÊ GESTOR DE GEOTECNOLOGIA, CARTOGRAFIA, PLANEJAMENTI , ORDENAMENTO TERRITORIAL
 
-Praça do Centro Cívico s/n° CEP: 69.301-380 • Boa Vista-RR — Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0"(95) 2121-7926/2121-7930
-
-"Amazónia: Património dos Brasileiros"
-
 **Art. 6°** O SPOT/RR terá como órgão coordenador o Comitê Gestor de Geotecnologia, Cartografia, Planejamento e Ordenamento Territorial do Estado de Roraima e como principal instrumento o Zoneamento Ecológico-Econômico - ZEE/RR.
 
 **Art. 7°** O Comitê Gestor de Geotecnologia, Cartografia, Planejamento e Ordenamento Territorial, instituído pelo Decreto Estadual n° 6817-E, de 20 de dezembro de 2005, e coordenado pela Secretaria de Planejamento e Desenvolvimento, passa a ser um órgão colegiado, ampliado, dotado de funções de natureza executiva e consultiva, encarregado de coordenar e promover as medidas relativas à integração interinstitucional para a realização dos objetivos da ZEE/RR.
@@ -135,8 +125,6 @@ III - orientar e apoiar a localização racional de novos empreendimentos públi
 
 PABX: 0\*\*(95) 3623-1410 • Fax: 0"(95) 2121-7926/2121-7930
 
-"Amazónia: Património dos Brasileiros"
-
 IV - orientar, apoiar e subsidiar as ações de licenciamento, monitoramento, acompanhamento, avaliação e fiscalização ambiental e fitossanitária;
 
 V - planejar, coordenar, acompanhar e avaliar a execução dos trabalhos do ZEE/RR e promover medidas necessárias à cooperação e articulação das ações públicas, privadas e da população em geral para a gestão territorial em Roraima;
@@ -169,8 +157,6 @@ XI - acompanhar o desenvolvimento, a implementação e a revisão do ZEE/RR e de
 
 PABX: 0"(95) 3623-1410 • Fax: 0•195) 2121-7926/2121-7930
 
-"Amazónia: Património dos Brasilairos"
-
 **Art. 13.** A implementação de políticas públicas relativas a acessos a créditos, incentivos fiscais e outros tipos de investimentos somente receberão colaboração, apoio e estímulo quando em consonância com as diretrizes do ZEE/RR e compatíveis com o Plano Plurianual de Ações — PPA, do Estado de Roraima.
 
 **Art. 14.** O planejamento e execução das ações públicas e privadas serão orientadas pelo ZEE/RR, com base nas Unidades de Gestão e Planejamento Territorial, definidas pelo grau de ocupação, vulnerabilidade ambiental, aptidão de uso e regimes diferenciados.
@@ -196,8 +182,6 @@ III - a Reserva Legal deverá, preferencialmente, situar-se em área contígua �
 **§4°** O total das áreas correspondentes a esta unidade constarão do Anexo I, e sua representação cartográfica é apresentada em mapa no Anexo II.
 
 PABX: 0"(95) 3623-1410 • Fax: 04195) 2121-7926/2121-7930
-
-"Amazónia: Património dos Brasileiros"
 
 **Art. 17.** Unidade II, FLORESTAS, áreas de uso consolidado ou a consolidar, contidas no domínio das florestas, composta por áreas de uso na agricultura, pecuária, pastagens melhoradas, sistemas agroflorestais e florestais, manejo florestal, pesca, extrativismo, mineração para rochas ornamentais, materiais de uso imediato na construção civil, minerais metálicos e não metálicos, turismo.
 
@@ -228,10 +212,6 @@ VI - a Reserva Legal deverá, preferencialmente, situar-se em área contígua à
 **Art. 19.** Unidade IV, ÁREAS PROTEGIDAS, compostas por áreas institucionais federais, estaduais, municipais e particulares existentes, assim definidas em procedimentos legais próprios.
 
 **§1°** As áreas federais são compostas pelas Terras Indígenas, administradas pela Fundação Nacional do índio — FUNAI; Unidades de Conservação Ambiental, administradas pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis — IBAMA; e Áreas Militares, administradas pel Ministério da Defesa, e terão a definição de seu planejamento territorial realizado através de polític estabelecidas pelo Governo Federal.
-
-Praça do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil PABX: 0"(95) 3623-1410 • Fax: 0"(95) 2121-7926/2121-7930
-
-"Amazónia: Património dos Brasileiros"
 
 **§2°** As Unidades de Conservação Estaduais, Municipais e Particulares terão os seus usos estabelecidos pelos seus Planos de Manejo, tal como preconizado pela Lei Federal n° 9.985, de 18 de julho de 2000 (Sistema Nacional de Unidades de Conservação da Natureza — SNUC).
 
@@ -264,8 +244,6 @@ VI - ZEU - Zona de uso de áreas urbanas e seus entornos, consideradas as áreas
 #### CAPÍTULO V
 
 PABX: 0.195) 3623-1410 • Fax: 0"(95) 2121-7926/2121-7930
-
-"Amazónia: Património dos Brasileiros"
 
 DAS DIRETRIZES DE IMPLEMENTAÇÃO DO ZEE/RR
 
@@ -311,10 +289,6 @@ I - as características fisicas e biológicas, considerando todos os seus potenc
 
 II - a definição dos usos atuais e a formulação de recomendações quanto às ações mais ot...., adequadas a serem adotadas nas Unidades, de acordo com a capacidade e limitações dos re s ambientais, particularmente do solo, subsolo, águas superficiais e subterrâneas da flora e da fauna;
 
-Palacio Senador Hélio Campos Praça do Centro Cívico s/n° CEP: 69.301-380 • Boa Vista-RR — Brasil PABX: 01195) 3823-1410 • Fax: 0'195) 2121-7926/2121-7930
-
-"Amazónia: Patrimônio dos Brasileiros"
-
 III - a proteção ambiental e a conservação das águas, dos solos, do subsolo e dos demais recursos naturais renováveis e não-renováveis, em função da ordenação do território, inclusive através da indicação de áreas a serem reservadas para proteção integral da biodiversidade ou para a prática de usos sustentáveis;
 
 IV - a indicação de critérios alternativos para orientar processos de extrativismo madeireiro e não-madeireiro, agricultura, pecuária, pesca e piscicultura, urbanização, industrialização, inclusive madeireira, mineração e de outras opções de utilização dos recursos ambientais;
@@ -342,8 +316,6 @@ CAPITULO VI INSTRUMENTOS OPERACIONAIS DO ZEE-RR, CONTROLE E AVALIAÇÃO
 **Art. 26.** O ZEE-RR deverá em sua implementação, articular-se com a Política Estad Recursos Hídricos, estabelecida pela Lei Estadual n ° 547, de 23 de junho de 2006.
 
 PABX: 0\*\*(95) 3623-1410 • Fax: 0'195) 2121-7926/2121-7930
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ##### SEÇÃO II Programas de Ação
 
@@ -383,8 +355,6 @@ II - viabilizar a manutenção e apoio à regeneração natural de florestas em 
 
 PABX: 0\*\*(95) 3623-1410 • Fax: 0"(95) 2121-7926/2121-7930
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 III - permitir a recuperação ambiental com espécies nativas em cronograma de longo prazo, estabelecendo um mínimo de dez por cento, a cada três anos;
 
 IV - permitir a recuperação ambiental, utilizando espécies exóticas como pioneiras;
@@ -415,8 +385,6 @@ VIII - compensar a Reserva Legal — RL, de propriedades privadas mediante a doa
 
 PABX: 0"(95) 3623-1410 • Fax: 0\*•(95) 2121-7926/2121-7930
 
-"Amazónia: Património dos Brasileiros"
-
 I - Órgão Executivo - representado pelo órgão de planejamento estadual, responsável pela elaboração da proposta, apresentação de alterações e coordenação da implantação do Zoneamento Ecológico- Econômico - ZEE;
 
 II - Órgão Consultivo e Deliberativo - representado pelo Comitê de Geotecnologia, Cartografia, Planejamento e Ordenamento do Território, ao qual compete a aprovação da proposta, avaliação e o acompanhamento da implantação do ZEE, promoção da articulação entre as diversas instituições públicas e privadas, visando a divulgação e o debate acerca dos trabalhos realizados do zoneamento, bem como a avaliação de futuras alterações do ZEE.
@@ -442,8 +410,6 @@ Palácio Senador Hélio Campos/RR, 15 de janeiro de 2009.
 JOSÉ DE CHTA IOR Governado do Es o de Roraima
 
 PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ## ANEXO I
 
@@ -472,8 +438,6 @@ DETALHAMENTO DAS ÁREAS PROTEGIDAS EXISTENTES (Estado de Roraima)
 TOTAL 15.347.343 (\*) Excluídas as áreas de sobreposição Fonte: Leis, Decretos e Portarias de Criação - Cálculos: CGCOT/SEPLAN
 
 PABX: 0\*\*(95) 3623-1410 • Fax: 0"(95) 2121-7926/2121-7930
-
-"Amazónia: Património dos Brasileiros"
 
 ## ANEXO I
 

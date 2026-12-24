@@ -37,8 +37,6 @@ Art. Io. Esta Lei, em consonância comas Constituições Federai e Estadual e le
 
 I - mini produtores: aqueles produtores rurais cuja propriedade rural apresente áreade até 250 ha, ou cuja renda do trabalho rural anual sejja de até 70.000 UFIR;
 
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
-
 '. /
 
 II - pequenos produtores: aqueles produtores rurais cuja propriedade rural apresente área entre 251 a 400 ha, ou cuja produção da atividade rural anual seja superior a 70.000 UFIR e inferior a 150.000 UFIR;
@@ -99,8 +97,6 @@ XV - definir e realizar o zoneamento agroecológico do Estado, ouvidos os consel
 
 Art 4o. A política agrícola e agrária estadual levará em consideração as desigualdades regionais, culturais e manter-se-á pelas seguintes diretrizes:
 
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-9
-
 I - criação de condições para que os mini e pequenos produtores rurais possam desenvolver a agricultura familiar, de modo a, gradativamente, integrarem-se a economia de mercado;
 
 II - estímulo à implantação da agricultura e extrativismo auto- sustentáveis, discutida pelas organizações dos produtores e trabalhadores rurais para o desenvolvimento econômico e social;
@@ -120,8 +116,6 @@ Art 5o. O planejamento agropecuário, a cargo da Secretaria de Estado de Agricul
 **§ 3°.** Ao planejar o órgão governamental incluirá orientação ao produtor rural através de programas específicos de redução de perdas, nos processos de produção, transporte, armazenamento e transformação dos produtos perecíveis ou destinados à industrialização.
 
 **Art. 6°.** A política agropecuária será efetuada e coordenada pela Secretaria de Estado da Agricultura e Abastecimento - SEAAB, com efetiva participação e assessoramento do Conselho Estadual de Política Agrícola em articulação com a União e Municípios, consoante com as aptidões econômicas e sociais e dos recursos naturais das diferentes regiões do Estado, em sintonia com a atividade privada na identificação e na execução dos planos e programas.
-
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-97 Tels.: (095) 623 1663/ 623 1979/ 623 1410- Fax: (095) 623 2440
 
 **Art. 7o.** O Poder Público Estadual deverá:
 
@@ -224,8 +218,6 @@ capitulo vra DA ASSISTÊNCIA TÉCNICA E EXTENSÃO RURAL
 § 2o. A Assistência Técnica e Extensão Rural Oficial se articulará com a pesquisa, visando transferir tecnologia, para a expansão da rede de atendimento aos produtores nos programas de desenvolvimento rural.
 
 § 3o. A Assistência Técnica e Extensão Rural Oficial intensificará suas ações atravésda alocação de recursos materiais e humanos necessários às atividades de atendimento aos produtores rurais, considerando as condições peculiares do público beneficiário e das áreas a serem exploradas, de forma a assegurar a viabilidade sócio-econômica dos novos assentamentos.
-
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
 
 § 4o. A iniciativa privada poderá efetuar o serviço de Assistência Técnica e Extensão Rural, desde que devidamente credenciado e obedecendo critérios previamente estabelecidos pelo Poder Público.
 
@@ -337,8 +329,6 @@ II - conservar, recuperar e manter a capacidadeprodutiva dos solos; e
 
 III - preservaros demais recursos naturais e ambientais.
 
-Praça do Centro Chico - Centro - Boa Vista- Roraima - Brasil CEP: 69.301-970
-
 .\*/
 
 § Io. A origem dos recursos será orçamentária, de captação externa, bancária, Fundo de Desenvolvimento Econômico e Social do Estado de Roraima - FUNDER.
@@ -444,8 +434,6 @@ j) habitação rural; e 1) armazéns comunitários.
 § 2o. As obras e serviços promovidos pelo Poder Público atenderão, em caráter prioritário, as regiões de maior concentração de mini e pequenos produtores rurais e as de maior carência de infra-estrutura básica.
 
 Art 43. De acordo com o preceito constitucional, compete ao Poder Público satisfazer as necessidades básicas dos pequenos produtores e trabalhadores rurais e suas famílias, nas áreas de educação, atendimento médico, odontológico, saneamento e assistência social.
-
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
 
 \* i • #
 

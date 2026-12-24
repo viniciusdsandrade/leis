@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1213 DE 24 DE NOVEMBRO DE 2017 Altera a Lei n° 153, de 1° de outubro de 1996, dispõe sobre a extinção e criação de cargos no âmbito do Ministério Público do Estado de Roraima e dá outras providências.
 
 A GOVERNADORA DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:

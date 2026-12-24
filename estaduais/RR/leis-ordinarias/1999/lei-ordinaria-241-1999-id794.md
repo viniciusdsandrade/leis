@@ -70,5 +70,3 @@ Art 7o Revogam-se as disposições em contrário.
 Palácio Senador Hélio Campo>«--RrC"Õ6 "ã\ dezembro de 1999
 
 Governador do/Estado de Roraima
-
-Governo do Estado de Roraima - Palácio Senador Hélio Campos Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970 Tels.: (095) 623 1663 / 623 1979 / 623 1410 - Fax: (095) 623 2440

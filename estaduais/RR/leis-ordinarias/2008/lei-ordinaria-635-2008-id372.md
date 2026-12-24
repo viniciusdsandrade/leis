@@ -41,8 +41,6 @@ III - o Orçamento de Investimento das empresas em que o Estado, direta ou indir
 
 **Art. 2o** A receita total estimada nos orçamentos Fiscal, da Seguridade Social e Investimento&é de R$ 1.409.471.676,00 (um bilhão, quatrocentos enove milhões, quatrocentos e setenta e um mil, seiscenttà esetenta eseis reais) discriminada no Quadro I- Receita Orçamentária. V\ r\
 
-Praça do Centro Cívico s/h° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0"(95) 3623-2344/3623-9945
-
 R$1,00 1. RECEITAS DO TESOURO 1385.862.497
 
 1.1 RECEITAS CORRENTES
@@ -107,10 +105,6 @@ CÓDIGO FONTES DE RECURSOS VALOR
 
 070 Transferência Financeira do ICMS - Desoneração - LC. 87/96 456.748 K
 
-Praça do Centro Cívico s/h° • CEP: 69.301-380 - Boa Vista-RR - Brasil PABX: 0\*\*(95)3623-1410 • Fax: 0~(95) 3623-2344/3623-9945
-
-'Amazônia: Patrimônio dos Brasileiros"
-
 071 CompensaçãoFinanceira de ExtraçãoMineral 1.693
 
 072 FEX - Auxilio Financeiro as Exportações. 1.512.267
@@ -153,11 +147,7 @@ Fundo Especial do Ministério Público do Estado de Roraima - FUEMP/RR 180.164
 
 4. DEFENSORIA PÚBLICA DO ESTADO DE RORAIMA 9.440.156 ^
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0"(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945
-
 r-o^-^-v^í-i
-
-'Amazônia: Patrimônio dos Brasileiros"
 
 Defensoria Pública do Estado de Roraima 9.440.156
 
@@ -233,8 +223,6 @@ Companhia de Águase Esgotos de Roraima - CAER 5.509.207
 
 Secretaria de Estado da Infra-Estrutura 55.794.140
 
-Praça do Centro Cívico s/h° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 Companhia Energética de Roraima - CER 35.098.167
 
 Fundo Estadual de Infra-Estrutura de Transportes - FEIT 11.575.447
@@ -279,8 +267,6 @@ b) do excesso de arrecadação, nos termos do art. 43, § 3o, da Lei n° 4.320, 
 
 c) do superávit financeiro do Estado, apurado no balanço patrimonial do exercício 2007, nos termos do art. 43, § 2o, da Lei n° 4.320, de 1964;
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 d) do produto de operações de crédito e das respectivas variações monetária e cambial, até o limite autorizado por esta Lei.
 
 II - transpor, remanejar ou transferir recursos de uma categoria de programação para outra ou de um órgão para outro.
@@ -311,8 +297,6 @@ IX - transposição, remanejamento ou transferência de recursos de uma categori
 
 **Art. 6o** Em cumprimento ao disposto no art. 32, § Io, I, da Lei de Responsabilidade Fiscal, fica autorizada por lei, a contratação das operações de crédito até o limite das despesas de capital, nesta Lei.
 
-Praça do Centro Cívico s/h° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 #### CAPÍTULO V DAS DISPOSIÇÕES FINAIS
 
 Art. T Fica o Poder Executivo autorizado a tomar as medidas necessárias para ajustar a programação das despesas autorizadas ao efetivo ingresso das receitas durante a execução orçamentária, dentro doslimites constitucionais e legal salvo as transferências do duodécimo destinado aos demais Poderes.
@@ -326,5 +310,3 @@ Palácio Senador Hélio Campos/RR, 14 de Janeiro de 2008.
 V I \
 
 A- JOSÉ DE ÁNCHIETÁ JÚNFOR Governador do Estado(de Roraima
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil

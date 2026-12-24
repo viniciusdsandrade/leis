@@ -10,20 +10,13 @@ publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/7538"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2004/7538/7538_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.683, de 25 de novembro de 2004
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os demos fins, que esta
-
-L- E 1 foi publicada no oo E,
-
-'"·rz:::tc:;l ~4~ :;--. Wf;:2\ \_\_ }! 07 J - "'·..,,neta Executfva de Registro de Atm elo Governado. J i...001s1ação da Casa Civil
-
-ESTADO DA PARAÍBA
-
-LEI Nº 7 . 68 3 ' DE 2 5 DE NOVEMBRO DE 2004
+LEI Nº 7.683, DE 25 DE NOVEMBRO DE 2004.
 
 Dispõe sobre Remanejamento de Dotações Orçament árias Programa das no Orçament o 2004.
 

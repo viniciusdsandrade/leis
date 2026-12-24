@@ -15,12 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
--
-
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.951, DE 8 DE MARÇO DE 2024.
 
 Obriga o aeroporto do Estado a fixar placas contendo informação a respeito dos direitos do usuário em caso de atraso e cancelamento de voos.
@@ -48,9 +42,5 @@ sei! 8 Documento assinado eletronicamente por Antonio
 Denarium, Governador do Estado de Roraima, em 08/03/2024, às ass natura eletrónica 16:48, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
 
 0E 13101 A0002720004 15/na 1
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 11936172 e o código CRC 0370B622.
-
-13101.0000373/2024.15 12002143v2
 
 6612401 0000272302416{Aæ

@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que ••Ia
+LEI Nº 9.477, DE 27 DE OUTUBRO DE 2011.
 
-LEI foi publicada no DOE, , J Nesta Data, A. ~L.J.,,- , ~ , hc • C Gerência Executiva de Registro de Atos e LegislaçAo da Casa Civil do Governador
-
-ESTADO DA PARAIBA
-
-LEI N° 9.477 ,DE 27 DE OUTUBRO DE 2011 AUTORIA: DEPUTADO GERVÁSIO MAIA
+AUTORIA: DEPUTADO GERVÁSIO MAIA
 
 Dispõe sobre a obrigatoriedade de empresas prestadoras de serviço de assistência técnica de eletroeletrônicos e congêneres a disporem informações ao consumidor.
 

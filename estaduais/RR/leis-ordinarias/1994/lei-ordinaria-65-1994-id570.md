@@ -37,8 +37,6 @@ Palácio Antônio Martins, em 9 de março de 1994.
 
 Deputado Aí Soligo Presi
 
-Praça do Centro Civíco N.° 202-Centro Fone (\)9$) 224-9424 — Fdx: 224 9272 Boa Vista Roraima
-
 .íP?l-JCí .••,'""" -V; ;?"•:..-•\*\*?: -
 
 M'C-.i. ;'••\*: 0'J."?;"ii"i '!;"i :>0 ->:> •?•'"• v7^.>0 n''.

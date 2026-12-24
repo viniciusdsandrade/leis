@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 20/04/2021 SEI/GRR - 1806369 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.467, DE 20 DE ABRIL DE 2021.
 
 Fica reconhecida a essencialidade das atividades religiosas realizadas no templo e fora dele, em qualquer tempo, no âmbito do Estado de Roraima.
@@ -47,10 +43,8 @@ sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Esta
 
 CELESTES
 
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 1806369 e o código CRC C1CF2315.
-
 13101.0001371/2021.09 1806369-5
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2055386&infra\_sistema=100... 1/
+1/
 
 PROTOCOLO LEGISLATIVO/RR 20-PBR-2021 18:01 004539 12

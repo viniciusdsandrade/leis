@@ -15,12 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
--
-
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.257, DE 14 DE OUTUBRO DE 2025.
 
 Proíbe a participação de crianças e adolescentes em shows ou eventos artísticos que façam apologia ou menção elogiosa a crimes, criminosos ou organizações criminosas, e dá outras providências.
@@ -82,9 +76,3 @@ sei! Documento assinado eletronicamente por Antonio
 Denarium, Governador do Estado de Roraima, em 14/10/2025, às assinatura eletrônica
 
 16:42, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 19592794 e o código CRC 7604FD5D.
-
-13101.0002652/2025.02 19703851v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 19703851 SEI 13101.0002652/2025.02/ 1 pg. 2

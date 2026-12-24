@@ -50,7 +50,3 @@ sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Esta
 em 07/05/2020, às 18:39, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
 
 eletronica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar , informando o código verificador 0159736 e o código CRC 577151B8.
-
-13101.002245/2020.37 0159736v6

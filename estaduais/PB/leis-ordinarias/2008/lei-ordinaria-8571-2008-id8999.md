@@ -10,14 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8999"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/8999/8999_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.571, de 10 de junho de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certi fico. para os devidos fins, ~e ~stt. L f: fc1 i i~ ~". i bl 'c?.:.da no DOE nesta Oi~D .À.. / -~ \ . ,,.- r - ·-- ....&ti. . - Ct\ ~~~ ..- -. C::e• ,~nc'.1<1 F~ 1.1.~cutiva ele Registro de Jl,tci:.; e L1'<::sl0ç!~o da Casa C:1vii do Governa<;o•
-
-LEI Nº a.s11 , DE lo DE JUNHO DE 2008
+LEI Nº 8.571, DE 10 DE JUNHO DE 2008.
 
 Autoriza a doação de um imóvel industrial do acervo patrimonial do Estado da Paraíba para a Companhia de Desenvolvimento da Paraíba - CINEP e adota outras providências.
 

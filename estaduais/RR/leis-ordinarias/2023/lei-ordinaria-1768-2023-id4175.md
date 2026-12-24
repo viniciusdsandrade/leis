@@ -571,13 +571,9 @@ ANEXOl-VALORES DASTAXAS SEQ. TIPO VALOR(EM UFERR) l Vistoria 0,3 2 Reaistro de e
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima,em 30/12/2022,às 11;20 conforme Art. 5g, Xlll, ''b'', do Decreto Ng 27.971-E/2019.
 
-W A autenticidade do documento pode ser conferida no endereço informando o código verificador 7296298 e o código CRC 09D673EE.
-
-18302.001553/2021.83 7312274v4
+W
 
 Lcl Ordinária C;\$Â CIVIL/[)ATL/LEiGi$LÂ'í]V0 7:i1 2274 SEI 18=}02.001553/2021 .8:;/ F)g.20
-
-Estado de Roraima Amazânia: património dos brasileiros
 
 REPUBLIQUE-SE, por erro material, a Lei ne 1.768, de 30 de dezembro de 2022
 

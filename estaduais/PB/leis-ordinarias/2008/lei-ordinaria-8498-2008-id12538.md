@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, nesta Data
-
-Gerência Executiva de Registro de Atos + Legislação da Casa Civil do Governado
-
-ESTADO DA PARAÍBA
-
-LEI N° 8,498 , DE 19 DE MARÇO DE 2008
+LEI Nº 8.498, DE 19 DE MARÇO DE 2008.
 
 Reconhece de Utilidade Pública Estadual a Associação da Região Oeste de Jacaraí, localizada no município de Jacaraú, neste Estado e dá outras providências.
 

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEI N° 387 DE 04 DE JULHO DE 2003.
 
 Abre ao Orçamento Fiscal do Estado, em gj favor do Fundo de Desenvolvimento^ cg Industrial do Estado de Roraima, crédito g especial no valor global de R$ 1.000.000,00» (um milhão de reais), para os fins que|p especifica »
@@ -36,8 +34,6 @@ Art 3° Esta Lei entra em vigor na data de sua publicação.
 Palácio Senador Hélio Campos - RR, 04 de julho de 2003.
 
 FRANCISCO FLAMARION PORTELA Governado/do Estado de Roraima
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico- Centro - Boa Vista - Roraima - Brasil - CEP69.301-380 Tels.: (095) 623-1663/623-1979/623-1410- Fax: (095) 623-2410 governoDEBOKAIMA |drv - 7/4/03 11:07:28AM
 
 SECRETARIA DE ESTADODO PLANEJAMENTO E ORÇAMENTO
 

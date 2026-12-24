@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-(;ert~ico, para os devídos fins, Que esta
+LEI Nº 9.636, DE 27 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DO E, No.t. Data, :)!? I CÁ .J..l.pf{ k/):710. l{\(AQ\ ~Á \_ Gerência Executiva de Registro de Atos e Leglslaçlo da Casa CivH do Govornador
-
-ESTADO DA PARAíBA
-
-LEI N° 9.636 , DE 27 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADA DANIELLA RffiEIRO
+AUTORIA: DEPUTADA DANIELLA RffiEIRO
 
 Determina ao Governo do Estado da Paraíba fazer publicar em seu Portal institucional (www.paraiba.pb.gov.br).nainternet. e em material de divulgação, a frase "Violência contra a mulher, jamais! Denuncie!", e dá outras providências.
 

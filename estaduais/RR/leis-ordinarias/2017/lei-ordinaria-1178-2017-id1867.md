@@ -37,8 +37,6 @@ IV - possuir ETA emitido pela ANAC;
 
 V - possuir autorização de vôo aprovada pela ANAC (HOTRAN).
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil
-
 Fone/Fax: (95) 21217930/ 21217932 LI
 
 **Art. 4°** O Poder Executivo regulamentará os percentuais de redução da base de cálculo do ICMS nas operações internas, assim como as demais condições quanto a concessão dos incentivos fiscais previsto no Artigo 1° desta lei.
@@ -48,7 +46,5 @@ Fone/Fax: (95) 21217930/ 21217932 LI
 Palácio Senador Hélio Campos, 28 de abril de 2017.
 
 SUE AMPO(S Governadora do Estado de R raima
-
-Praça do Centro Cívico shf - CEP: 69.301-380 -Boa Vista-RR — Brasil
 
 Fone/Fax: (95) 21217930 / 21217932

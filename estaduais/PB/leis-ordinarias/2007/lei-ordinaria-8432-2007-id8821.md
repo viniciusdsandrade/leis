@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
--1tlfico, para os devidos fins, que t;;~ia C:l oi pu licada no DOE, nesta Data
-
-erência Executiva de Registro de Ato" -, C' r-.·.-~··~- --•-. Cas~ r,h,i! rjr (inve""~:J:.~~;
-
-ESTADO DA PARAÍBA
-
-LEI No 8.432 ,DE 17 DE DEZEMBRO DE 2007
+LEI Nº 8.432, DE 17 DE DEZEMBRO DE 2007.
 
 Concede Título de Cidadão Paraibano ao Senhor João Ricardo Coelho e dá outras providências.
 

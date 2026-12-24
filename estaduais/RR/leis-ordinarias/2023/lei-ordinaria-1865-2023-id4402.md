@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.865, DE 2 DE OUTUBRO DE 2023.
 
 Institui no Estado de Roraima a Semana de Conscientização sobre as Mudanças Climáticas.
@@ -43,8 +39,6 @@ IV - promover eventos científicos voltados, especialmente, para a comunidade es
 
 Palácio Senador Hélio Campos/RR, 2 de outubro de 2023.
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 10293356 SEI 13101.0002797/2023.33 / pg. 1
-
 (assinatura eletrônica) ANTONIO DENARIUM
 
 Governador do Estado de Roraima
@@ -54,9 +48,3 @@ sei! Documento assinado eletronicamente por Antonio
 Denarium, Governador do Estado de Roraima, em 02/10/2023, às assinatura eletrônica
 
 18:49, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 10100742 e o código CRC 879F0DB8.
-
-13101.0002797/2023.33 10293356v3
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 10293356 SEI 13101.0002797/2023.33 / pg. 2

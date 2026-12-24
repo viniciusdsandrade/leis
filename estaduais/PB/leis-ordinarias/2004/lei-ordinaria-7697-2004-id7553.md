@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-O:ertifico, para os deYldos fins · e 1 •'º'• PUblrcada 1 • no oo E , que esta
-
-'" fi n;.r.:::-141 1:; i Joo/t L/S<)'Ji 1\ "';~~:-:;,. . 01 ( 9 $ê( · '-'ª Executiva de Regfst 91 J l ···. !~ iação da Casa °' Civil d Gro de Atm o ovemado
-
-LEI Nº 7. 69 7 'DE 22 DE DEZEMBRO DE 2004.
+LEI Nº 7.697, DE 22 DE DEZEMBRO DE 2004.
 
 Autoriza a cessão de uso gratuito de um imóvel que especifica à Prefeitura Municipal de Cabedelo e adota outras providências.
 

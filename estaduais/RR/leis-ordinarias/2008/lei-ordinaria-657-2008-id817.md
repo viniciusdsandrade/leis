@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 657 DE 11 DE ABRIL DE 2008.
 
 "Institui a Semana Estadual da Saúde Bucal no s Estado de Roraima e dá outras providências." g CE
@@ -42,5 +40,3 @@ Art 6o Esta Lei entra em vigor na data de sua publicação.
 Palácio Senador Hélio Campos/RR, 11 de Abril de 2008.
 
 J\*4i JOSÉ DE ANCHIETA JÚNIOR Governador d< i Estada taddde]Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930

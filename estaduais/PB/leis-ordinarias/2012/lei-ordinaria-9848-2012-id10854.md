@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifica,.para os devidos fin~, Qu e esta
+LEI Nº 9.848, DE 06 DE JULHO DE 2012.
 
-LEI fOI publicada no DO E , Nas''},D2t~~.\_~-:t .. l~.1) õ.-Vgnº\~~ ~~ c...er~ ncl a ExaCU dV3 ai! Registro de .. los o Lr'::Qlslação da C asa C ivil do Govern êl dor
-
-ESTADO DA PARAíBA
-
-LEI N° 9.848 , DE 06 DE JULHO DE 2012 AUTORIA: DEPUTADO ARNALDO MONTEIRO
+AUTORIA: DEPUTADO ARNALDO MONTEIRO
 
 Institui o Dia Estadual Sem Ruído, a ser comemorado anualmente, no dia 25 de abril.
 

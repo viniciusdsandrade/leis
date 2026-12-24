@@ -10,18 +10,13 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/11525"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2014/11525/11525_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 123, de 10 de abril de 2014
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
--artifico, para os devidos fins, que esta
-
-LEI COMPLEMENTAR foi publicada no DO E 11 104.2014 Nesta Data,— via dícias a Geréncia Executiva de Registo e: AlUs Legislação da Casa Civil du Governador
-
-ESTADO DA PARAÍBA
-
-LEI COMPLEMENTAR N" 183 , DE 1O DE ADRIL DE 2014.
+LEI COMPLEMENTAR Nº 123, DE 10 DE ABRIL DE 2014.
 
 AUTORIA: MINISTÉRIO PÚBLICO DO ESTADO
 

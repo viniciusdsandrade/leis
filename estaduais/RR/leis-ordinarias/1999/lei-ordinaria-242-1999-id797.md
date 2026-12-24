@@ -33,8 +33,6 @@ Art. Io O Art. 6o da Lei n° 180, de 25 de setembro de 1997, passa a ter novos d
 
 § 2oA partir da parcela vencida e não paga, do contrato original, de aditivo contratual, de composição, de acrodos, de confissões e assunções de dívidas, até a data da renegociação, a atualização dos empréstimos rurais realizados com recursos próprios e créditos especiais (FNO, FINAME, EMBRATUR, BNDS, etc.) serão feitos mediante bases contratuais, ficando excluídoá os encargos relativos à mora, multa einadimplemento. <M-f\\
 
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
-
 § 3o Nas renegociações serão observados os seguintes prazos e critérios:
 
 I - mini-produtor e micro-empresa, juros de 4% (quatro por cento) ao ano mais correção monetária com base no IGP-DI divulgado pela Fundação Getúlio Vargas, com prazo de até 10 (dez) anos;
@@ -64,5 +62,3 @@ Art 3o Esta Lei entra em vigor na data de sua publicação
 Palácio Senador Hélio Campos - RR, 30 de dezembro de 1999.
 
 FRANCISCO PLAMARION PORTELA Governador do Estado de Roraima enVExercício
-
-Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970

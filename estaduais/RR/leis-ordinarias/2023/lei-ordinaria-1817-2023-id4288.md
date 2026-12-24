@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.817, DE 14 DE ABRIL DE 2023.
 
 Altera a Lei nº 1.475, de 18 de maio de 2021, que dispõe sobre o Plano de Cargos, Carreiras e Remunerações (PCCR) dos servidores, profissionais e trabalhadores de saúde do Estado de Roraima e dá outras providências.
@@ -374,9 +370,5 @@ lei Meinério PACA NIWINATIACOC ATIVO 02765O7
 |  |  |  | Denarium, Governador do Estado de Roraima, em 14/04/2023, às |  |
 | assinatura |  |  |  |  |
 | eletrónica |  |  | 16:14, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019. |  |
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 8347045 e o código CRC B479EE50.
-
-20101.016615/2023.21 8376587v2
 
 CL2Л10 180180092916wi7

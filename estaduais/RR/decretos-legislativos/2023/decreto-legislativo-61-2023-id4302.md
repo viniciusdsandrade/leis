@@ -37,5 +37,3 @@ Art. 2' Este Decreto Legislativo entra em vigor na data de sua publicação
 Palácio Antõnio Augusto Mastins, 02 de maio de 2023
 
 VAMP.MO Estado de Roraima
-
-Praça do Centro Cívico, 202 -- Centro - CEP 69301-380 -- Boa Vista Roraima -- Brasil. Fine (95) 4009-5500/5501 ALE-RR na intemet: httos://al.rr.lea.br/.

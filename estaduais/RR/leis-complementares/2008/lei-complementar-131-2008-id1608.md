@@ -43,8 +43,6 @@ Anexo I desta Lei.
 
 Art. 3® O Delegado de Polícia Civil do Estado de Roraima que exerça suas funções em Município do Interior do Estado de Roraima fará jus a uma verba indenizatória de interiorização n^nsal, calculada sobre o subsídio da carreira de Delegado de Polícia, Classe A, na proporção seguin^
 
-Praça do Centro Cívico s/n®• CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax 0\*\*(95) 212-7926/2121-7930
-
 1-7% (sete por cento) para os Delegados de Polícia que exerçam suas fimções em Unidades Policiais localizadas nos municípios distantes até 100km do município de Boa Vista;
 
 n - 10% (dez por cento) para os Delegados de Polícia que exerçam suas funções em Unidades Policiais localizadas nos municípios compreendidos entre 101 km e 200 km do município de Boa Vista; e
@@ -69,8 +67,6 @@ Palácio Senador Hélio Campos/RR, 8 de abril de 2008.
 
 JOSÉ DE lETA JÚNIOR Governador do E^do de Roraima
 
-Praça do Centro Cívico s/n® • CEP: 69.301-380 • Boa Vista-RR'- Brasil PABX:0\*\*(95) 3623-1410 • Fax: 0^(95) 212-7926/2121-7930
-
 LEI COMPLEMENTAR N° 131 DE 8 DE ABRIL DE 2008.
 
 ANEXO I QUADRO DA CARREIRA DE DELEGADOS DA POLÍCL\CIVIL DOESTADO DE RORAIMA
@@ -84,8 +80,6 @@ CÓDIGO DENOMINAÇÃO DA FUNÇÃO QUANTIDADE VALOR DA GRATIFICAÇÃO DA FUNÇÃO
 ANEXO m QUADRO DE CARGOS EXTINTOS CONSTANTES DA LEI N° 068, DE 18 DE ABRIL DE 1994.
 
 CARGO COD. QUANTTOADE Diretor de Departamento CNES-II 4 Corregedor de Polícia Civil CNES-III 1 Delegado Titular de Delegacia CNES-IV 23 Delegado Titular de Plantão Central CNES-IV 12 Delegado Titular Regional de I>elegacia CNES-IV 15 \ Delegado-Cbefe CNES-rV 7 r\ V1
-
-Praça do Centro Cívíco s/n® • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: O^^ÍSS) 3623-1410 • Fax: 0"{95) 212-7926/2121-7930
 
 mvisiA,08 D£ ABR1LDE2008 Diálio Oficial uol-Tneí PAG15 w^. csmas PAORAO rívb: íewCBSeStü (GEP)e Gratificação de Riscode Vida(GRV), regulamentadas pelaLei
 

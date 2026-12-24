@@ -46,5 +46,3 @@ Art 4o Esta Lei Complementar entra em vigor na data de sua publicação.
 Palácio Senador Hélio Campos/RR, 2 3 de janeiro de 2013.
 
 JOSÉ DFJANCmkjA JÚNIOR idprdc Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926 / 21217930 leandro.bastos - 24/01/2013 11:22:11 DATIACasa Civil - datl.casaciviI.rr@bol.com.br

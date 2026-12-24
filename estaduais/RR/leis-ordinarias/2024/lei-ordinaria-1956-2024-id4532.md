@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.956, DE 13 DE MARÇO DE 2024.
 
 Institui isenção do Imposto de Transmissão Causa Mortis e Doação - ICMD, nas situações e condições previstas no âmbito do programa federal Minha Casa, Minha Vida.
@@ -48,9 +44,5 @@ Documento assinado eletronicamente por Antonio sei!
 Denarium, Governador do Estado de Roraima, em 13/03/2024, às assinatura eletrônica 11:47, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
 
 Mainia PROA PRATICRO ATUA 10000310 00: 10806 302079 9092 76 ma
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 11987937 e o código CRC 6FE89CB5.
-
-18501.003972/2023.75 12056348V2
 
 00l 10401 000079090 750 9

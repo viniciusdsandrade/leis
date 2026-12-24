@@ -15,12 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
--
-
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEIN" 2.386, DE 11 DE JUNHO DE 2026.
 
 Institui a Política Estadual de Prevenção às Queimadas nos Períodos de Estiagem e dá outras providências.
@@ -53,7 +47,7 @@ I - implementação de sistemas de avaliação e certificação para instituiç�
 
 II - desenvolvimento de um plano de capacitação e formação continuada para profissionais envolvidos na prevenção e combate às queimadas, incluindo treinamentos regulares e simulações práticas;
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24993374&infra sistem... 1/2
+sistem... 1/2
 
 III- uso de drones e imagens de satélites para monitoramento em tempo real das áreas de risco e identificação precoce de focos de incêndio, bem como o estabelecimento de uma central de controle que integre os dados obtidos por essas tecnologias para otimização das operações de resposta e gestão de queimadas;
 
@@ -65,16 +59,10 @@ V - criação de programas de incentivo à pesquisa e inovação para o desenvol
 
 Palácio Senador Hélio Campos/RR, 11 de junho de 2026.
 
-(assinatura eletrônica)
-
 FRANCISCO DOS SANTOS SAMPAIO Governador do Estado de Roraima - Interino
 
 el. Documento assinado eletronicamente por Francisco dos Santos Sampaio, Governador do
 
 Estado de Roraima, em 11/06/2026, às 15:40, conforme Art. 5°, XIII, "b", do Decreto N° assinatura eletronicz 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 22643987 e o código CRC 700BE559.
-
-13101.0001475/2026.10 22869946v2
 
 https://sei.rr.aov.br/sei/controlador.php?acao=documento imprimir weh&acan nrinem=arvore visualizarkid documentn=24993374&infra sistem 212

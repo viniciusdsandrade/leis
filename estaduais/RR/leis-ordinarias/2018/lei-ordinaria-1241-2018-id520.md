@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 Jri
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1241 DE 22 DE JANEIRO DE 2018.
 
 Altera a Lei n° 1027, de 15 de janeiro de 2016, que dispõe sobre o Plano Plurianual — PPA 2016 — 2019.
@@ -42,10 +40,6 @@ IV — Ficam incluídas as Unidades Orçamentárias constantes no anexo IV desta
 Palácio Senador Hélio Campos, 22 de janeiro de 2018.
 
 w S IIELY C OS Governadora do ado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR — Brasil E-mail.: gabinete (regabgov.rr.gov.br Fone/Fax: (95) 212 17930 / 21217932
-
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 ANEXO I DA LEI N° 1241 DE 22 DE JANEIRO DE 2018.
 
@@ -71,10 +65,6 @@ Fonte: 17 FNDE 4-Transferências de Recursos do Fundo Nacional do Desenvolviment
 
 Despesa Corrente Despesa de Capital Total 2018 1.871.408,00 0,00 1.871.408,00 2019 1.871.408,00 0,00 1.871.408,00
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR — Brasil E-mail.: gabinete @gabgov.rr.gov.br 2 Fone/Fax: (95) 21217930/ 21217932
-
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 Ação 2323 — Manutenção e Fortalecimento do Ensino Médio Indígena Cód/Função: 12-Educação Tipo: Atividade Cód/Subfunção: 362 - Ensino Médio Unid. Executora: 17.101-SEED Produto: Muno Atendido Modo Implementação: Direta Região: Estado Unid. Medida: Pessoa
 
 Metas Físicas Quantidade 2018 2.119 2019 2.119 Fonte: 145-Transferências Constitucionais para a Educação
@@ -90,10 +80,6 @@ Metas Físicas Quantidade 2018 1 2019 1
 Fonte: 145-Transferências Constitucionais para a Educação
 
 Despesa Corrente Despesa de Capital 2018 Total 0,00 1.000.000,00 2019 1.000.000,00 0,00 1.000.000,00 1.000.000,00
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR — Brasil E-mail.: gabinete ei:/gabgov.rr.gov.br 3 Fone/Fax: (95) 21217930/ 21217932
-
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 Ação 3483 — Construção de Unidades do Ensino Médio Indígena Cód/Função: 12-Educação Tipo: Projeto Cód/Subfunção: 362 - Ensino Médio Unid. Executora: 17.101-SEED Produto: Unidade Construída Modo Implementação: Direta Região: Estado Unid. Medida: Unidade
 
@@ -111,8 +97,6 @@ Despesa Corrente Despesa de Capital 2018 Total 1.000.000,00 2019 0,00 1.000.000,
 
 Palácio Senador Hélio Capos Praça do Centro Cívico s/np - CEP: 69.301-380• Boa Vista-RR —Brasil E-mail.: gabinete @gabgov.rr.gov.br 4 Fone/Fax: (95) 21217930/ 21217932
 
-ESTADO DE RORAIMA "Amazónia: Patrimônio dos Brasileiros"
-
 Ação 2453 — Reforma de Unidades Educacionais do Ensino Médio Indígena CM/Função: 12-Educação Tipo: Projeto Cód/Subfunção: 362 - Ensino Médio Unid. Executora: 17.101-SEED Produto: Unidade Reformada Modo Implementação: Direta Região: Estado Unid. Medida: Unidade
 
 Metas Físicas Quantidade 2018 4 2019 4
@@ -124,10 +108,6 @@ Metas Físicas Quantidade 2018 4 2019 4 Fonte: 145-Transferências Constituciona
 Despesa Corrente Despesa de Capital 2018 Total 0,00 1.000.000,00 2019 1.000.000,00 0,00 200.000,00 200.000,00 Ação 3492 — Ampliação de Unidades do Ensino Médio Indígena CM/Função: 12-Educação CM/Subfunção: 362—Ensino Médio Tipo: Projeto Unid. Executora: 17.101-SEED Produto: Unidade AmpliadaUnid. Modo Implementação: Direta Medida: Unidade Região: Estado
 
 Metas Físicas Quantidade 2018 4 2019 4
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR — Brasil E-mail.: gabinete etigabgov.rr.gov.br 5 Fone/Fax: (95) 21217930 / 21217932
-
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 Fonte: 145-Transferências Constitucionais para a Educação
 
@@ -145,10 +125,6 @@ Metas Físicas Quantidade 2018 1 2019 1 Fonte: 101-Cota-Parte do Fundo de Partic
 
 Despesa Corrente Despesa de Capital 2018 Total 10.000,00 10.000,00 2019 10.000,00 20.000,00 10.000,00 20.000,00
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR — Brasil E-mail.: gabinete (eisabgov.mgov.br 6 Fone/Fax: (95) 21217930 / 21217932
-
-ESTADO DE RORAIMA "Amazónia: Patrimônio dos Brasileiros"
-
 3. Fundo Especial do Poder Judiciário do Estado de Roraima — FUNDEJURR No Programa 3: Prestação Jurisdicional da Justiça Estadual
 
 Ação 2456 — Desenvolvimento das Atividades de Fiscalização, Auditoria e Correição Cód/Função: 02- Judiciário Cód/Subfunção: 125-Normatização e Fiscalização Tipo: Atividade Unid. Executora: 1 2.601-FUNDEJURR Modo Implementação: Direta Produto: Atividade Realizada Unid. Medida: Unidade Região: Estado
@@ -162,10 +138,6 @@ Metas Físicas Quantidade 2018 80 2019 80 Fonte: 150 Recursos próprios da entid
 Despesa Corrente Despesa de Capital Total 2018 270.000,00 900.000,00 1.170.000,00 2019 270.000,00 900.000,00 1.170.000,00 Ação 2458 — Aprimoramento da Segurança do Poder Judiciário Cód/Função: 02- Judiciário Cód/Subfunção: 061-Ação judiciária Tipo: Atividade Unid. Executora: 12.601-FUNDEJURR Produto: Aprimoramento Efetivado Modo Implementação: Direta Unid. Medida: Percentual Região: Estado
 
 Metas Físicas Quantidade 2018 1 2019 1
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR -- Brasil E-mail.: gabinete @gabgovm.gov.br 7 Fone/Fax: (95) 21217930 / 21217932
-
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 Fonte: 150 Recursos próprios da entidade
 
@@ -185,19 +157,11 @@ Ação 2459 — Gestão do Fundo Previdenciário dos Militares do Estado de Rora
 
 Despesa Corrente Despesa de Capital Total 2018 15.674.900,00 0,00 15.674.900,00 2019 16.380.271,00 0,00 16.380.271,00
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR — Brasil E-mail.: gabinete (Firgabgov.u.gov.br Fone/Fax: (95) 21217930 / 21217932
-
-ESTADO DE RORAIMA "Amazónia: Património dos Brasileiros".
-
 6. Fundo de Reaparelhamento e Aperfeiçoamento da Polícia Militar FREA/PM No Programa 37: Segurança e Defesa do Cidadão Ação 2460 — Operacionalização do Fundo de Reaparelhamento e Aperfeiçoamento da PMRR CM/Função: 06- Segurança Pública Cód/Subfunção: 181 - Policiamento Tipo: Atividade Unid. Executora: 19.602- FREA/PM Modo Implementação: Produto: Fundo Operacionalizado Direta Região: Estado Unid. Medida: Unidade
 
 Metas Físicas Quantidade 2018 1 2019 1 Fonte: 150 Recursos próprios da entidade
 
 Despesa Corrente Despesa de Capital Total 2018 100.000,00 200.000,00 300.000,00 2019 104.500,00 209.000,00 313.500,00
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- CEP: 69.301-380 - Boa Vista-RR — Brasil E-mail.: gabinete Cregabgov.rr.gov.br 9 Fone/Fax: (95) 21217930/ 21217932
-
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 ANEXO II DA LEI N° 1241 DE 22 DE JANEIRO DE 2018
 
@@ -218,8 +182,6 @@ Ação 3555 — Construção do Anexo ao Prédio da SETRABES Unidade Executora: 
 No Programa 61: Operações Especiais
 
 Ação 2074 —Transferência de Recursos a Municípios Unidade Executora: SEFAZ
-
-Palácio Senador Hélio Campos Praça do Centro Cívico 5/0° - CEP: 69.301-380 - Boa Vista-RR — Brasil E-mail.: gabinete @sabgovir.gov.tir 10 Fone/Fax: (95) 21217930/ 21217932
 
 ESTADO DE RORAIMA rnazõnia Patrimônio dos Brasileiros'
 
@@ -252,8 +214,6 @@ Unidade Orçamentária: Fundo Previdenciário do Militares Estaduais — FUNPREV
 Unidade Orçamentária: Fundo de Reaparelhamento e Aperfeiçoamento da Polícia Militar FREA/PM Código: 19602
 
 Unidade Orçamentária: Fundo Estadual para Pessoa com Deficiência — FEPEDE Código: 23.603
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/M- CEP: 69.301-380 - Boa Vista-RR — Brasil E-mail.: gabinete (Mgabgovir.gov.br 12 Fone/Fax: (95) 21217930/ 21217932
 
 Plano Plurianual 2016-2019
 

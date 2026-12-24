@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, nesta Data 02/09/08 Vera dicia Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.649 , DE 01 DE SETEMBRO DE 2008
+LEI Nº 8.649, DE 1º DE SETEMBRO DE 2008.
 
 Dispõe sobre a inclusão do Festival de Coco, no município de Sousa, no Calendário de Eventos Turístico do Estado da Paraíba.
 

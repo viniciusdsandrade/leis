@@ -55,8 +55,6 @@ Art. 3' São diretrizes da Política:
 
 111 - promover a melhoria da infraestrutura no campo, de forma a s.e incrementar o transporte,a escoaçãoda produção,o deslocamentoe o acessoà educaçâuo, à cultura e ao lazer no meio rural;
 
-Praça do Centro Cívico, 202 -- Centro - CEP 69301-380 -- Boa Vista -- Roraima Brasil. Fone (95) 4009-5500/5501 ALE-RR na internet: httDS://al.rr. !ca.br/.
-
 @ l$glhU ASSEMSI.nn LEGiSLATivA DO ESTADO DE RORAiMA lillilnaalma
 
 IV - promover o acesso aos meios de comunicação e aos bens de consumo no meio rural, considerados os parâmetros de dignidade atuais da sociedade.
@@ -64,5 +62,3 @@ IV - promover o acesso aos meios de comunicação e aos bens de consumo no meio 
 Art. 4' Esta Lei entra em vigor na data de sua publicação
 
 FRANClséblách..4.nlâilia.Aamusto ND!::COBRI.IO=lCP-Bmsil. OU=AC Instituto Fenacon Martins, 0(; de maio de 2025 DOS SANTOS ,'' !:=.:=:H:: i=;:üP.T.i'.U SAM PAI O :6837 17E:: :gl:gll:$1illgi""''"' 64200 Eli1lBh::.Ç.=i:'!:".. Deputado Estadual SOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 -- Centro CEP 6930 1-380 -- Boa Vista -- Roraima -- Brasil. Fine (95) 4009-5500/5501 ALE-RR na internet: httos://al.rr.lea.br/.

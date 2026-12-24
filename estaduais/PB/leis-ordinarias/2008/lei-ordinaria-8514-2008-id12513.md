@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins. ir sola
-
-LEI foi publicada no DOE, nesta Data 24/ 04/08
-
-Gerência Executiva de Registro de Atos e Legistação da Casa Civil do Governad
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.514 , DE 23 DE ABRIL DE 2008
+LEI Nº 8.514, DE 23 DE ABRIL DE 2008.
 
 Dispõe sobre o Fundo Estadual de Ciência e Tecnologia - FECT e dá outras providências.
 

@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 \*^it
 
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEIN0 315 de 31 de Dezembro de 2001.
 
 "Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2002 e dá outras providências."
@@ -56,10 +54,6 @@ R$ 1,00 wm^m^mmmv^smms^SBmiiiX^Q VALOR I. RECEITAS DO TESOURO 564.656.094 1.1 RE
 **Art. 5o** A despesa fixada à conta dos recursos previstos no presente Capítulo, observada a programação constante dos Anexos leu desta Lei, apresenta a seguinte distribuição por órgão:
 
 R$1,00 ;;!i?jJiii!J!ÍÉJj^ Mm^MmAimm 1. PODER LEGISLATIVO 29.810.000 Assembléia Legislativa 20.602.000 Tribunal de Contas 9.208.000 2. PODER JUDICIÁRIO 20.422.000 Tribunal de Justiça 20.422.000 3. PODER EXECUTIVO 504.594.094 Governadoria 17.440.000 Procuradoria Geral do Estado 1.800.000 Secretaria de Estado da Administração 30.100.000 • Secretaria de Estado do Planejamento, Indústriae Comércio 26.300.000 - Secretaria de Estado da Educação, Cultura e Desporto 148.117.820 Secretaria de Estado da Agricultura e Abastecimento 27.000.000 • Secretaria de Estado da Segurança Pública 24.000.000 Secretaria de Estado da Saúde 63.600.000 Secretaria de Estado de Obras e Serviços Públicos 65.486.274 Secretaria de Estado da Fazenda 70.500.000 Secretaria de Estado do Trabalho c Bcm-Estar Social 24.600.000 Reserva de Contingência 5.650.000 4. MINISTÉRIO PUBLICO 9.830.000 Procuradoria Geral de Justiça 9.830.000 :;;:;;^TOTAL 564\*56.094 mm
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 GOVERNO Tels.:(095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 Idrv DE RORAIMA Cf ftãÔJur 6 tuftU
-
-'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 CAPITULO ni
 

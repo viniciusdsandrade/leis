@@ -51,8 +51,6 @@ GABINETE DO GOVERNADOR i M a;-,.- Palócio Senador Hélio Campos - Praça do Cen
 
 ^--^j $§§§!»&$#
 
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 ao incremento da competitividade da economia roraimense, a geração e a manutenção de empregos e a eliminação de desequilíbrios regionais;
 
 II - buscar novos meios de financiamentos, visando a exonerar o Estado dos custos de iniciativa, planejamento, execução, operacionalização e manutenção de obras e serviços inerentes aos transportes;
@@ -115,8 +113,6 @@ XV - outros recursos financeiros destinados aos investimentos na área de transp
 
 **Art. 5o** O FEIT é um fundo contábil, de natureza financeira, e seus recursos serão liberados em função de seus objetivos, sem retorno, com a observância da legislação aplicável e dos seguintes requisitos:
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 oovhmooeroraima Teb-: I095) 623-1663/ 623-1979/623-1410 - Fax: (095) 623-2410 , , Ldrv - 2 - 20/5/2004 17:49:47
-
 \*,
 
 I - existência de Plano de Trabalho previamente aprovado por ato do Chefe do Poder Executivo; e
@@ -142,8 +138,6 @@ II - receber as eventuais alterações dos programas de trabalho enviados pelos 
 **Art. 11.** Sem prejuízo do controle exercido pelos órgãos competentes, os Municípios deverão encaminhar à Secretaria de Estado da Infra-Estrutura, até o último dia útil de fevereiro de cada ano, relatório contendo demonstrativos da execução orçamentária e financeira dos respectivos programas de trabalho, e o saldo, em 31 de dezembro do ano imediatamente anterior, dos convênios celebrados.
 
 eíTT ^ Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 \*\*""" OOVERNO OE RORAIMA Tels.: (095) 623-1663/623-1979/623-1410- Fax: (095) 623-2410 , , Ldrv - 2 - 20/5/2004 17:49:47 Carajirm ti\* muaur
-
-•AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS\*
 
 **Art. 12.** O Estado e os Municípios poderão também aplicar recursos do FEIT, em especial os provenientes da CIDE, em infra-estrutura de transportes que não seja de sua responsabilidade direta, desde que a obra seja considerada prioritária, esteja acordada em planejamento integrado e tenha aprovação prévia do Ministério dos Transportes e da Secretaria Estadual de Infra-Estrutura, respectivamente.
 

@@ -45,12 +45,8 @@ Art. 4' Qualquer pessoa poderá denunciar aos órgãos competentes o descumprime
 
 único. A pessoacom deficiência ou mobilidade reduzida, idosos e gestantespoderão, através de suas entidades representativas, representar contra os estabelecimentos que descumprirem o disposto nesta lei.
 
-Praça do Centro Cívico, 202 -- Centro -- CEP 69301-380 Boa Vista Roraíma Brasil. Fine (95) 4009-5500/5501 ALE-RR na internet: httos://al.rr.leg.br/.
-
 Art. 5' O Poder Executivo estadual regulamentará a presente lei no que couber.
 
 Art. 6' Esta lei entra em vigor no prazo de l (um) ano após a data de suapublicação
 
 Palácio Antõnio Marfins, 21 de julho de 2022
-
-Praça do Centro Cívico, 202 -- Centro CEP 69301-380 Boa Vista Roraima -- Brasíl. Fone (95) 4009-5500/5501 ALE-RR na internet: httDs://al.rr.leg.br/.

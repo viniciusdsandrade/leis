@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.880, DE 7 DE NOVEMBRO DE 2023.
 
 Proíbe o corte no fornecimento de energia elétrica em instituições de longa permanência para idosos, abrigos de crianças e adolescentes e nos centros terapêuticos de dependentes químicos, e dá outras providências.
@@ -58,9 +54,3 @@ sei! Documento assinado eletronicamente por Antonio
 Denarium, Governador do Estado de Roraima, em 07/11/2023, às assinatura eletrónica
 
 21:28, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 10651238 e o código CRC 7BB31F3E.
-
-13101.0003173/2023.33 10680739v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 10680739 SEI 13101.0003173/2023.33 / pg.2

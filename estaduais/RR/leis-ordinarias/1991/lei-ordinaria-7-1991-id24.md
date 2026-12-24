@@ -47,23 +47,23 @@ IV - A Câmara Cível, constituída de três Desembargado res, com uma Secretari
 
 V - Câmara Criminal, composta por três Desembargado res, com uma Secretaria;
 
-**§ 12** - o Presidente do Tribunal presidirá o Tribunal Pleno e o Conselho Superior da Magistratura.
+**§ 1º** - o Presidente do Tribunal presidirá o Tribunal Pleno e o Conselho Superior da Magistratura.
 
-**§ 22** - O Vice-Presidente presidirá as Câmaras Reuni das.
+**§ 2º** - O Vice-Presidente presidirá as Câmaras Reuni das.
 
-**§ 32** - As Câmaras Cível e Criminal serão presididas por um dos seus membros, eleito anualmente, obedecendo a ordem da antigüidade.
+**§ 3º** - As Câmaras Cível e Criminal serão presididas por um dos seus membros, eleito anualmente, obedecendo a ordem da antigüidade.
 
-**§ 42** - Os representantes das Câmaras Cível e Criminal junto ao Conselho Superior da Magistratura serão eleitos anualmente por suas respectivas Câmaras.
+**§ 4º** - Os representantes das Câmaras Cível e Criminal junto ao Conselho Superior da Magistratura serão eleitos anualmente por suas respectivas Câmaras.
 
 s —
 
 **Art. 32** - A competência dos orgaos do Tribunal será fixada na Constituição do Estado, na Lei de Organização Judiciária e no Regimento Interno.
 
-**§ 12** - Na falta da Lei de Organização Judiciária e do Regimento, será adotada a competência fixada na Legislação Judicia ria do Estado de Rondônia, no que for aplicável. r LIDO NA SESSÃO DO I DIA / / 1.Q
+**§ 1º** - Na falta da Lei de Organização Judiciária e do Regimento, será adotada a competência fixada na Legislação Judicia ria do Estado de Rondônia, no que for aplicável. r LIDO NA SESSÃO DO I DIA / / 1.Q
 
 .•ec «r ér c.
 
-**§ 22** - Enquanto não criado o cargo de Corregedor Ge ral da Justiça, as suas atribuições serão exercidas por um Desembar gador eleito pelo Tribunal Pleno.
+**§ 2º** - Enquanto não criado o cargo de Corregedor Ge ral da Justiça, as suas atribuições serão exercidas por um Desembar gador eleito pelo Tribunal Pleno.
 
 **Art. 42** - Os Serviços Administrativos do Tribunal de Justiça.r abrangem os seguintes órgãos:
 
@@ -201,11 +201,11 @@ V-VETADO
 
 VI - Ser moralmente idôneo e gozar de sanidade física e mental.
 
-**§ 12** - Para inscrição no concurso exigir-se-á exame psicotécnico. LIDO NA SESSÃO DO DIA / / 19
+**§ 1º** - Para inscrição no concurso exigir-se-á exame psicotécnico. LIDO NA SESSÃO DO DIA / / 19
 
 Secrstár M~Í
 
-**§ 22** - o concurso terá validade por dois anso, conta dos da data da homologação.
+**§ 2º** - o concurso terá validade por dois anso, conta dos da data da homologação.
 
 Art. 17-0 Tribunal de Justiça indicará para nomea ção, sempre que possível, tantos candidatos, quantos forem ás vagas a preencher, mais dois, observada a ordem de classificação obtida no concurso.
 
@@ -219,11 +219,11 @@ Art. 17-0 Tribunal de Justiça indicará para nomea ção, sempre que possível,
 
 **Art. 19** - A remuneração dos Desembargadores não será inferior a dos membros dos demais Poderes Estaduais, com observân 0f\ cia do inciso V, para final, do Art. 93 da Constituição Federal.
 
-**§ 12** - Os vencimentos dos Magistrados serão fixados com diferença não superior a dez por cento de uma para outra cate goria (Anexo I).
+**§ 1º** - Os vencimentos dos Magistrados serão fixados com diferença não superior a dez por cento de uma para outra cate goria (Anexo I).
 
-**§22** - V E T A D O
+**§2º** - V E T A D O
 
-**§ 32** - o Presidente e o Vice-Presidente do Tribunal farão jus a uma gratificação equivalente a 30% (trinta por cento) e 20% (vinte por cento) respectivamente, de sua remuneração, não incorporavel.
+**§ 3º** - o Presidente e o Vice-Presidente do Tribunal farão jus a uma gratificação equivalente a 30% (trinta por cento) e 20% (vinte por cento) respectivamente, de sua remuneração, não incorporavel.
 
 LiDO NA SESSÃO DO DIA \_/ /19 B
 
@@ -233,9 +233,9 @@ reajustados, por proposta privativa do Tribunal de Justiça através de Lei ordi
 
 **Art. 21** - Os cargos efetivos do Poder Judiciário, quando criados só poderão ser preenchidos através de concurso pú blico.
 
-**§12** - V E T A D O
+**§1º** - V E T A D O
 
-**§22** - V E T A D O
+**§2º** - V E T A D O
 
 **Art. 22** - Para exercer cargo em comissão, poderão ser nomeados servidores dos Poderes da União, dos Estados e Munici pios, desde que expressamente cedidos ao Poder Judiciário.
 

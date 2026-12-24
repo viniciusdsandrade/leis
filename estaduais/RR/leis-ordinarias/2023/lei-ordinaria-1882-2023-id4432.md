@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.882, DE 7 DE NOVEMBRO DE 2023.
 
 Insere no cronograma oficial dos Jogos Escolares Universitários do Estado de Roraima a modalidade de jogos eletrônicos e dá outras providências.
@@ -83,12 +79,4 @@ Governador do Estado de Roraima
 
 I cail a Documento assinado eletronicamente por Antonio
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 10680906 SEI 13101.0003175/2023.22 / pg. 2
-
 Denarium, Governador do Estado de Roraima, em 07/11/2023, às 21:22, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 10645162 e o código CRC 979810A3.
-
-13101.0003175/2023.22 10680906v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 10680906 SEI 13101.0003175/2023.22 / pg. 3

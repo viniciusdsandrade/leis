@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 V
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 827 DE 24 DE NOVEMBRO DE 2011.
 
 "Dispõe sobre a instituição da Semana Cultural das Fanfarras e Bandas, no Estado de Roraima, e dá outras providências."
@@ -45,10 +43,6 @@ IV - contribuir para o desenvolvimento do pensamento cívico, do espírito ^e co
 
 **Art. 5o** As atividades realizadas durante a Semana Cultural das Fanfarras e Bandas do Estado de Roraima ocorrerão em locais próprios destinados a essas atividades ou adequados ao seu desenvolvimento.
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone • Fax: (95)2121-7926 / 2121-7930
-
-"Amazônia: Patrimônio dos Brasileiros'
-
 **Art. 6o** Para a realização da Semana Cultural das Fanfarras e Bandas do Estado de Roraima, o Poder Executivo Estadual poderá estabelecer normas e critérios relativos aos seguintes temas, sem prejuízo a outros que se fizerem necessários:
 
 I - a formação da comissão organizadora;
@@ -70,5 +64,3 @@ Palácio Senador Hélio Campos/RR, 24/rlde novembro de201
 /
 
 FRANCISCO DE ASSIS RODRIGUES Governador do Estado de Roraima) em exercício
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 •Boa Vista-RR - Brasil Fone • Fax: (95) 2121-7926 / 2121-7930

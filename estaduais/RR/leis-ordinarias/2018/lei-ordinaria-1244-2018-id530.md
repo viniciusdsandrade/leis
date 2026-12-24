@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1244 DE 02 DE FEVEREIRO DE 2018.
 
 Dispõe sobre a denominação do Dia da Marcha para JESUS no âmbito do Estado de Roraima.

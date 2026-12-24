@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 1.917, de 18 de janeiro de 2024
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.917, DE 18 DE JANEIRO DE 2024.
 
 Institui o cordão de girassol como símbolo e instrumento auxiliar na identificação de pessoas com deficiência oculta no estado de Roraima.
@@ -37,14 +35,6 @@ II - cordão de girassóis: faixa estreita de tecido ou material equivalente, na
 
 Palácio Senador Hélio Campos/RR, 18 de janeiro de 2024.
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11444346 SEI 13101.0003826/2023.84 / pg. 1
-
 (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 18/01/2024, às 12:13, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 11357829 e o código CRC 4337485B.
-
-13101.0003826/2023.84 11444346v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11444346 SEI 13101.0003826/2023.84 / pg. 2

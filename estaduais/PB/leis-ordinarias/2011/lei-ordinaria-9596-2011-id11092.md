@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-' \_\_\_ I #"' para os devidos fins , oue e:::tn Certifico, 1
+LEI Nº 9.596, DE 16 DE DEZEMBRO DE 2011.
 
-L\_ i.::: , rO ! p ubiic adrJ. n c: r)·"" .
-
-LEI N° 9. 5 96 , DE 16 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO RANIERY PAULINO
+AUTORIA: DEPUTADO RANIERY PAULINO
 
 Define Diretrizes para uma Política de Prevenção e Atenção Integral à Saúde da Pessoa Portadora , de Diabetes, no âmbito do Sistema Unico de Saúde e dá outras providências.
 

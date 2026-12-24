@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEI N° 354 de 20 de dezembro de 2002
 
 ca
@@ -42,8 +40,6 @@ II - o cônjuge, companheiro ou companheira, ascendente, descendente e dependent
 III - a testemunha sob coação ou grave ameaça por haver presenciado ou, indiretamente, tomado conhecimento de atos criminosos e detenha informações necessárias à investigação e apuração dos fatos pelas autoridades competentes.
 
 f^ GABINETE DO GOVERNADOR Palácio Senador HélioCampos - Praça do Centro Cívico- Centro • Boa Vista - Roraima - Brasil - CEP69.301-380 governopsroraima Tels.: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 w..-—.„„..:z„.i.»., 19/12/2002 13:59:16
-
-•AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 **Art. 4o** A proteção, o auxílio e a assistência às vítimas e testemunhas ameaçadas, previstos no Art. Io desta Lei, consistem em:
 
@@ -72,8 +68,6 @@ Art. S° A Secretaria de Estado da Segurança Pública e os demais órgãos envo
 **Art. 7o** As medidas constantes nos artigos anteriores não prejudicarão aquelas previstas nos dispostos da Lei Federal n° 9.807, de 13 de julho de 1999.
 
 j^,y GABINETE DO GOVERNADOR Palácio Senador HélioCampos - Praça do Centro Cívico- Centro - Boa Vista - Roraima - Brasil - CEP69.301 -380 OOvehnoos sobaima Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Ar~-«.~«™.~i.,A«». 19/12/2002 13:59:16
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 **Art. 8o** O Poder Executivo regulamentará a presente Lei no prazo de 60 (sessenta) dias, após a sua publicação.
 

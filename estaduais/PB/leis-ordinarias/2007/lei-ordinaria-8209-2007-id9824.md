@@ -10,14 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/9824"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/9824/9824_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.209, de 07 de maio de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-r:pr:tlficQ. para.O,II devidos fins,.q~~Qesta .. a1 foí.publlcadano coa. nesta.l:~ta \_jd; i 12i"' ~q,- aoi·~! I ~ r=.xecuttva do Registro d&Aios e l ::( !'', -:à' 1.13 Cas~ Civil do Gclt~ ESTADO DA PARAíBA
-
-LEI N" e . 209 , DE n1 DE MAIO DE2007
+LEI Nº 8.209, DE 07 DE MAIO DE 2007.
 
 I' Tonhece de Utilidade Póblica a Cooperativa de Serviço Médico- I ·~<ritalar do Agreste da Borborema- c JSMHAB, sediada no muniefpio de 1 ··' pcrança, neste Estado, e dá outras p ·~~,·iUências.
 

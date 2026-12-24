@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.629, DE 18 DE JANEIRO DE 2022. Altera dispositivos da Lei n° 023, de 21 de dezembro de 1992, que institui o Fundo de Desenvolvimento Econômico e Social do Estado de Roraima - FUNDER e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -71,4 +69,4 @@ c) (revogado)
 
 **Art. 3°** Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 4°** Revoga-se a Lei n° 490, de 28 de março de 2005. Palácio Senador Hélio Campos/RR, 18 de janeiro de 2022. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 18/01/2022, as assinatura 21:33, conforme Art. 5º, XIII, 'bi, do Decreto Nº 27.971-E/2019. eletronica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3856117 e o código CRC 1B47F9FO. 16101.000486/2021.11 3891493v2 SEI 16101 000488/9091 117n4 8
+**Art. 4°** Revoga-se a Lei n° 490, de 28 de março de 2005. Palácio Senador Hélio Campos/RR, 18 de janeiro de 2022. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 18/01/2022, as assinatura 21:33, conforme Art. 5º, XIII, 'bi, do Decreto Nº 27.971-E/2019. eletronica 16101.000486/2021.11 3891493v2 SEI 16101 000488/9091 117n4 8

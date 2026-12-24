@@ -48,5 +48,3 @@ Art. 4" Revogam-se as disposições em contrário.
 Palácio Senador Hélio Campos - RR, 07 de dezembro de 1999.
 
 OS Governador do siado e Roraima
-
-Praça do Centro Cívico - Centro - Boa Visa-Roraima - Brasil CEP: 69.301-970 'reis.' (095) 623 1663 / 623 1979 / 623 1410 - Fax: (095) 623 2440

@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.080, DE 16 DE DEZEMBRO DE 2024.
 
 Dispõe sobre a criação do selo Escola Amiga do Autismo, no âmbito do estado de Roraima, e dá outras providências.
@@ -55,15 +51,9 @@ Governador do Estado de Roraima
 |---|---|
 | assinatura | Roraima, em 16/12/2024, às 10:21, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. |
 | eletrónica |  |
-|  | https://sei.rr.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=17213776&infra_sistem... 1/2 |
+|  | 1/2 |
 
 -
-
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 15626038 e o código CRC 77B18C9F
-
-13101.0002990/2024.55 15660333v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17213776&infra\_sistem... 2/2
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA /-Il Roraima
 
@@ -92,5 +82,3 @@ Palácio Antônio Augusto Martins, 11 de abril de 2025.
 MAiSOLDADO SAMPAIO
 
 Presidente de A pageia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

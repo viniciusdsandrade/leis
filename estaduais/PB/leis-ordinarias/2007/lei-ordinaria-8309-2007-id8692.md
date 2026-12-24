@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cerfifico, para os devidos fins , :,·.le € f. t
-
-LEI foi publicada nQ. DOE, nesta Data ,)3 I vt I fJ-t IbM Gerência ~eculiva de Registre de Atm.' G
-
-• tpo'SI~C.:j0na Casa Civil do Go\!~rngjor
-
-ESTADO DA PARAÍBA
-
-LEI N° 8 . 3 09 ,DE 22 DE AGOSTO DE 2007
+LEI Nº 8.309, DE 22 DE AGOSTO DE 2007.
 
 Altel"d O § 1° do art. 15 da Lei na 8.186, de 16 de março de 2007, e dá outras providências.
 

@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-~.rtiflco, para os devidos fins, que esl\!
+LEI Nº 9.906, DE 10 DE OUTUBRO DE 2012.
 
-LEI foi publicada no DOE, Nesta Dat~. 'tJ-'- {O f flOf,'] -~--,.,,,-, .. ,
-
-A,10\ M~'C71 ~\_r GerêncIa EX$cutiva de Registro de I~:, t~·' Legislaçêo da CI)38 Civil do Governador
-
-ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA Casa de Epitacio Pessoa
-
-LEI N° 9.906 DE 10 DE OUTUBRO DE 2012 AUTORIA: MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA
+AUTORIA: MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA
 
 Institni o Programa de Aposentadoria Incentivada - PAI - para os Servidores Efetivos da Assembleia Legislativa.
 

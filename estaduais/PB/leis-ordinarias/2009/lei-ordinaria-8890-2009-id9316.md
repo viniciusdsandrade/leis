@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cerüfico, para os devidos fins , qut'l' esta
+LEI Nº 8.890, DE 23 DE SETEMBRO DE 2009.
 
-• ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI foi publicada no DOE, nesta Data
-
--Pã;:l:~~L-~-- Gsréncia Execu tiva de Regrstra óe A!·y:: E Lr>0 1Siac;<10 da Casa Civii do G tWt'lrna c11J~
-
-LEI N° 8.890, DE 23 DE SETEMBRO DE 2009 AUTORIA: DO DEPUTADO NIVALDO MANOEL
+AUTORIA: DO DEPUTADO NIVALDO MANOEL
 
 Institui o plantão de 24 horas, inclusive, nos feriados e finais de semana, na delegacia de repressão aos crimes praticados contra a infância e a juventude.
 

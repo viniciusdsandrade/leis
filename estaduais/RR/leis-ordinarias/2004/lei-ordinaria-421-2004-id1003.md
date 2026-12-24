@@ -45,8 +45,6 @@ d) a instituição de sistema de retribuição para os cargos de provimento efet
 
 II - mediante progressão funcional, instituir perspectivas básicas de:
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Visto - Roraima - Brasil • CEP 69.301 -380 oavrotooieoMiMA Tel»-: I095) 623-1663/ 623-1979/623-1410 - Fax: (095) 623-2410 J - Caragrta a\* andar Idrv- 2 -19/1/2004 09:43:37
-
 a) avanço dos servidores: 1. nas referências e na série de classes para os titulares de cargo integrado por série de classes; 2. nas referências dos cargos isolados.
 
 b) melhoria salarial e da qualidade de vida.
@@ -76,8 +74,6 @@ III - série de classes: agrupamento de cargos, em classes dispostas em ordem cr
 IV - cargo isolado: cargo de provimento efetivo desprovido de série de classes;
 
 V - descrição das atividades do cargo: identificação das atribuições típicas de cada cargo na respectiva classe, compreendendo também as funções abrangidas pelo exercício do cargo;
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 oovebnomrobaima Tels.: (095) 623-1663/623-1979/623-1410 - Fax: (095)623-2410 - • Ldrv - 2 - 19/1/2004 09:43:37 Coragem de mudar
 
 VI - quadro de pessoal: sistematização dos recursos humanos do DETRAN-RR, observada a forma de provimento do respectivo cargo, área de atuação, lotação, complexidade das atribuições e os graus diferenciados de responsabilidades, escolaridade e de experiência profissional exigidos para o correspondente exercício;
 
@@ -141,8 +137,6 @@ III - o Quadro das Funções Gratificadas - QFG, na conformidade do Anexo I, Tab
 
 **Parágrafo único.** O disposto neste artigo somente será observado com a nomeação dos servidores efetivos.
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico- Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 aoVERKOWRoraima Teb-: I095) 623-1663/623-1979/623-1410 - Fax: (095) 623-2410 rLtiragem de , mudar • Ldrv-2-19/1/2004 09:43:37
-
 **Art. 6o** Para o exercício de funções gratificadas serão designados, exclusivamente, servidores efetivos.
 
 ##### SEÇÃO II Da Jornada de Trabalho
@@ -179,8 +173,6 @@ CAPÍTULO ni DOS ESTTPÊNDIOS FINANCEIROS
 
 **Art. 12.** Os estipêndios financeiros devidos ao servidor público do DETRAN-RR estão organizados em Tabela Financeira, na conformidade do Anexo III desta Lei, integrad; pela:
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Visto - Roraima - Brasil - CEP69.301-380 Oovernoderoraima Teb-: I095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 - .' " Coragem de mudar Ldrv-2-19/1/2004 09:43:37
-
 I - tabela I: Tabela de Vencimento Básico do QCPE, expressa em classes, padrões e referências;
 
 II - tabela II: Tabela de Remuneração do QDAS, expressa em vencimento e gratificação de representação; e
@@ -208,8 +200,6 @@ I - pagar horas extras para servidor nomeado para cargo do QDAS ou designado par
 II - designar Função Gratificada para ocupante de cargos do QDAS; e
 
 III - nomear para o exercício de cargo do QDAS servidor designado para Função Gratificada.
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 governoocroraima Tels-: I095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 " •/ Coragem de mudar Ldrv - 2 - 19/1/2004 09:43:37
 
 CAPÍTULO rv DO SISTEMA DE AVALIAÇÃO DE DESEMPENHO - SAD
 
@@ -255,8 +245,6 @@ c) à instituição de sistema de mérito no serviço público.
 
 seção n
 
-Palácio Senador HélioCampos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP69.301-380 oovkkomroraima ToU-: l095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 ,- J Coragem de mudar Ldrv-2-19/1/2004 09:43:37
-
 Do Subsistema de Avaliação Especial de Desempenho - SAED
 
 **Art. 21.** O Subsistema de Avaliação Especial de Desempenho - SAED, será operacionalizado por comissão instituída para essa finalidade e nele serão avaliados os aspectos funcionais de atuação do servidor e os elementos relativos ao seu comportamento no ambiente de trabalho, entre eles:
@@ -294,8 +282,6 @@ VII - a eficácia.
 **Art. 24.** São instrumentos da Avaliação Periódica de Desempenho - APD:
 
 I - acompanhamento de Desempenho: caracterizado pela troca de informações entre a chefia e o servidor, visando a apontar problemas de execução dos projetos e atividades ou ausência de meios que estejam interferindo na obtenção dos resultados, identificando, ainda, ações corretivas a serem adotadas;
-
-Palácio Senador Hélio Campos - Praça do Centro Civico - Centro - Boa Vista - Roraima - Brosil - CEP 69.301-380 oovrrno oi robaima Tels- I095) 623"' 663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 , • Coragem de mudar Ldrv- 2- 19/1/2004 09:43:37
 
 rA^-^
 
@@ -379,8 +365,6 @@ SEÇÃO ffl Da Progressão Vertical
 
 **Art. 30.** A Progressão Vertical poderá ser concedida mediante critérios de merecimento, verificados em Avaliação Periódica de Desempenho - APD, ao servidor efcjtivo estável que atenda cumulativamente às seguintes exigências:
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Visto - Roraima - Brasil - CEP 69.301 -380 oovkmomrobaima Tell-: I095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 . " Ldrv-2- 19/1/2004 09:43:37 Caragem de mudar
-
 I - ter completado pelo menos cinco anos de efetivo exercício na classe em que se encontra;
 
 II - obter conceito igual ou superior a oitenta por cento dos pontos possíveis em todos os procedimentos de Avaliação Periódica de Desempenho;
@@ -411,11 +395,7 @@ SUBSEÇÃO ÚNICA Da Avaliação Interna de Conhecimentos para a Progressão Ver
 
 I - a formação inicial, a preparação do servidor para o exercício das atribuições dos cargos, propiciando conhecimentos, métodos, técnicas e habilidades adequadas;
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 oovirno oeroraima Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 • • Ldrv-2-19/1/2004 09:43:37 Caragem de mudar
-
 \.^^~jt^
-
-"AMAZÔNIA. PATRIMÔNIO DOS BRASILEIROS"
 
 II - nos cursos regulares de aperfeiçoamento, a habilitação do servidor para o desempenho eficiente dasatribuições inerentes à classe imediatamente superior;
 
@@ -467,8 +447,6 @@ Palácio Senador Hélio Campos -RR, 21 de janeiro de 2004.
 
 FRANCISCO FLA RTELA Governador do Roraima
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 OOVIRNO OS RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Ldrv-2- 19/1/2004 09:43:37 Girtígrm J\* mufar
-
 LEIN0 421 DE 21 DE JANEIRO DE 2004.
 
 ## ANEXO I
@@ -482,8 +460,6 @@ Analista de Sistemas 02 Contador 03 Economistas 03 Analista Técnico I III 11-E 
 Assistente I III 5-B 8-A 109 Administrativo Programador de Computador 4 6-A 8-G Técnico cm Contabilidade 6 Auxiliar Administrativo 2-C 5-B 33 Motorista 4-D 7-C 08 Auxiliar de Serviços Gerais 1-A 3-G 23
 
 TOTAL 207
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista • Roraima - Brasil - CEP 69.301-380 GOVERNO D8 RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Ldrv-2- 19/1/2004 09:43:37 Coragem de mudar
 
 r-\—'^-^i
 
@@ -519,8 +495,6 @@ TABELA IV QUADRO DAS FUNÇÕES GRATIFICADAS, NOMENCLATURA E QUANTITATIVOS
 
 DENOMINAÇÃO NÍVEL QUANT. Chefe de Seção FG-3 18 Chefe de equipe de agente de fiscalização de trânsito 03 Chefe de equipe de examinadores FG-2 01 Chefe de equipe de vistoríadores 01 Agente de fiscalização de trânsito 36 Examinadores FG-1 10 Vistoríadores 08 TOTAL 77
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 OOVONOOERCtlAiMA Tels.: (095) 623-1663/623-1979/623-1410 - Fax: (095) 623-2410 Ldrv - 2 - 19/1/2004 08:40:39 Coragem de mudar
-
 l\^-^l
 
 LEIN° 421 DE 21 DE JANEIRO DE 2004.
@@ -537,8 +511,6 @@ Palócio Senador Hélio Campos - Praça do Centro Cívico - Centro - BoaVista - 
 
 ATRIBUIÇÕES GENÉRICAS" Executar, ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e as atividades-fím do órgão de lotação, nas áreas de Informática c Computação, incluídas as atividades de desenvolvimento de programas, digitação, identificação de falhas nos sistemas, de verificação das condições de operação dos computadores, digitação de textos respeitados as normas técnicas e os regulamentos do serviço CARGO | TÉCNICO EM CONTABILIDADE | PADRÃO E REFERÊNCIA INICIAIS 16-A REQUISITOS PARA POSSE NÍVEL DE ESCOLARIDADE CNM CURSO ESPECÍFICO Técnico em Contabilidade REQUISITOS ESPECÍFICOS | Registro Profissional ATRIBUIÇÕES GENÉRICAS Executar, ou auxiliar o planejamento, execução, acompanhamento c controle de atividades- administrativas voltadas às finanças, contabilidade pública, planejamento e controle interno, respeitada a formação e legislação profissional e os regulamentos do serviço CARGO AUXILIAR ADMINISTRATIVO | PADRÃO E REFERÊNCIA INICIAIS |Tc REQUISITOS PARA POSSE NÍVEL DE ESCOLARIDADE | CNF ATRIBUIÇÕES GENÉRICAS Auxiliar a execução de tarefas relacionadas com as atividades-meio e as atividades-fim do órgão de lotação, incluídas aí a digitação, respeitados os regulamentos do serviço CARGO MOTORISTA PADRÃO E REFERENCIA INICIAIS 4-D REQUISITOS PARA POSSE NÍVEL DE ESCOLARIDADE CNB REQUISITO BÁSICO Carteira Nacional de Habilitação da categoria "E". ATRIBUIÇÕES GENÉRICAS" Condução de veículos automotores de acordo com a legislação, as normas técnicas e os regulamentos do serviço. CARGO AUXILIAR DE SERVIÇOS PADRÃO E REFERÊNCIA INICIAIS 1-A GERAIS REQUISITOS PARA POSSE NÍVEL DE ESCOLARIDADE CNB ATRIBUIÇÕES GENÉRICAS" Execução de tarefas de baixa complexidade que exijam habilidade motora e médio esforço físico de apoio às atividades administrativas nas áreas de copa, limpeza, vigilância e jardinagem, em conformidade com os regulamentos do serviço. ^
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP69.301 -380 GOVERNO Ot RORAIMA Tels.: (095) 623-1663/623-1979/623-1410 - Fax: (095) 623-2410 Ldrv-2- 19/1/2004 09:43:37 Cttragrta dt mudar
-
 V.-^-J,
 
 LEIN0 421 DE 21 DE JANEIRO DE 2004.
@@ -552,8 +524,6 @@ REFERÊNCIA A B C D E F G l 400,00 408,00 416,16 424,48 432,97 441,63 450,46 2 4
 12 1.837,69 1.874,45 1.911,94 1.950,18 1.989,18 2.028,96 2.069,54 13 2.110,93 2.153,15 2.196,21 2.240,14 2.284,94 2.330,64 2.377,25 14 2.424,80 2.473,29 2.522,76 2.573,22 2.624,68 2.677,17 2.730,72
 
 15 2.785,33 2.841,04 2.897,86 2.955,82 3.014,93 3.075,23 3.136,74 16 3.199,47 3.263,46 3.328,73 3.395,30 3.463,21 3.532,47 3.603,12 17 3.675,19 3.748,69 3.823,66 3.900,14 3.978,14 4.057,70 4.138,86 18 4.221,63 4.306,07 4.392,19 4.480,03 4.569,63 4.661,02 4.754,24 19 4.849,33 4.946,32 5.045,24 5.146,15 5.249,07 5.354,05 5.461,13
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boo Vista - Roraima - Brasil - CEP 69.301-380 OOVtRNO OS RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Ldrv-2- 19/1/2004 08:40:39 Coragem de mudar
 
 \ v\-\.~-'^-Ms\{
 

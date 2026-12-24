@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-(;ornr-icc, í='~;ra os devidos fin3. ql.:.~ !::sta
-
-\_ ~ ." LEi fo;.pubncada ~9.DOE. nesta Data . .d.~4·~\_L~ ( .' \_,\_. ~a..I.I.~ç;Q. W \_\_\_\_ Gerenr:!;:1 é::<t:C'uH:~a d ~ Rf3gi~\ro de Ato~ ~; , lr.::ji:-'!2:-:""C r;ID C3EG Civil do GovernadOí ESTADO DA P ARAIBA ' ,
-
-LEI N° 8 . 49 1 ,DE 11 DE MAnço DE 2008
+LEI Nº 8.491, DE 11 DE MARÇO DE 2008.
 
 Concede Título de Cidadão Paraibano ao Senhor Severino Alves de Lucena Filho e dá outras providências.
 

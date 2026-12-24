@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 836 DE 16 DE JANEIRO DE 2012.
 
 "Dispõe sobre reserva de vagas para mulheres §§ o\*
@@ -38,5 +36,3 @@ Art. Io Os estacionamentos mantidos pelas instituições públicas e concession�
 Palácio Senador Hélio Campos/RR, 16 de janeiro de 2012.
 
 edeKnchieta, JOSÉ DE KNCHIÉTA JÚNIOR Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone • Fax: (95) 2121-7926 / 2121-7930 DATL/Casa Civil - 13/04/2011 13:25

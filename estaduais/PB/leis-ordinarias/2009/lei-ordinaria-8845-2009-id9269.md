@@ -10,18 +10,15 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9269"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2009/9269/9269_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.845, de 25 de junho de 2009
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins. que est~
+LEI Nº 8.845, DE 25 DE JUNHO DE 2009.
 
-LEI '- - . . · • foi publicada no DOE . nestél Data ' 1 (. ~b I ··· ( / r- 11 ' ; · \_..
-
-I f • •. . \_ , .. , ) . \_ \_, \_ \ •. . . . ( c ' .::; '-' Gerência Executiva de Registro de Atos e L~ni!' l(l~O da Casa C1v11 do Governador
-
-LEI No a . R4S , DE ?5 DE JUNHO DE 2009 AUTORIA: DEPUTADO JOÃO HENRIQUE
+AUTORIA: DEPUTADO JOÃO HENRIQUE
 
 Concede o Título de Cidadão Paraibano ao Deputado Estadual Dr. Leonardo de Melo Gadelha.
 

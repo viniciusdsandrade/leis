@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
-
 LEI N° 994 DE 14 DE MAIO DE 2015.
 
 £ "Fixa o índice de Revisão Geral, exercício 2015, $ preceituada no art. 37, inciso X, da CF/88 e § art.20-C da Constituição Estadual, combinado I com oart. 1° da Lei n° 769, de 5de abril de 2010, £ para as remunerações, salários, subsídios, g proventos e pensões dos servidores, civis e 5p militares, ativos, inativos e pensionistas do Poder 22 Executivo da Administração Pública Estadual Direta e Indireta e dá outras providências".
@@ -36,5 +34,3 @@ S Art. Io Fixa o índice de Revisão Geral, exercício 2015, prevista no art. 37
 Palácio Senador Hélio Campos/RR, 14 de maio de 2015.
 
 SUELY CAI Governadora do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926/21217930 jose.lessa - 14/05/2015 16:55:49 DATLACasa Civil - datl.casacivil.rr@bol.com.br

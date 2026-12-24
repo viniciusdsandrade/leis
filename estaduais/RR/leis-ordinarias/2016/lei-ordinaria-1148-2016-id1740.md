@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA “Amazónia: Património dos Brasileiros”
-
 LEI N°1148 DE 27 DE DEZEMBRO DE 2016.
 
 ‘Fixa o índice de Rcviio Geral Anual, exercício 2016, dos vencimentos dos servidores piblicos ativos do Departamento Estadual dc Tnsito dc Roraima —

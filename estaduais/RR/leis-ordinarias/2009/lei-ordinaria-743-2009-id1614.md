@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 743 DE 16 DE OUTUBRO DE 2009.
 
 "Dispõe sobre a prática da Educação Física na Rede § Pública Estadual de Ensino." Ü m as t\*j
@@ -41,10 +39,6 @@ VI - que tenha prole.
 
 **Parágrafo único.** Compete ao profissional com curso superior completo em Educação Física participar da execução de trabalhos, planos e projetos, bem como, da realização de treinamentos especializados e da gestão desportiva, nas áreas de atividades físicas e do desporto, da unidade esco| que estiver trabalhando.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
-"Amazônia: Patrimônio dos Brasileiros'
-
 **Art. 3o** VETADO:
 
 I-VETADO;
@@ -60,5 +54,3 @@ Art. 5oEsta Lei entra em vigor na data de sua publicação.
 Palácio Senador Hélio Campos/RR, 16 de outubro de 2009.
 
 JOSÉ DE^CfflETA^bNIOR Governador do Estado de Roraima
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vlsta-RR - Brasil

@@ -55,8 +55,6 @@ IV - que sejam repetidos pelo mesmo usuário, incompreensíveis ou que não este
 
 emendas, projetos de decreto legislativo ou projetos de resolução.
 
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
-
 Roraima Assembleia Legislativa
 
 - O Poder do Puro
@@ -70,5 +68,3 @@ Palácio Antônio Martins, 25 de novembro de 2021.
 Deputado Estadua SOLDADO SAMPAIO
 
 presidense de Assemble leilativa do Ficado de Foraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

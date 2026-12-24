@@ -69,8 +69,6 @@ VII - Gabinete dos Audjtopés; Vm - Consultoria Jur
 
 \^—/L\,
 
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 IX - Assessoria de Comunicação Social;
 
 X - Secretaria-Geral de Gestão Administrativa e Financeira;
@@ -233,8 +231,6 @@ III - é inacumulável com outros de espécie semelhante.
 
 § 2o Para os efeitos deste artigo, considera-sel como' dia trabalhado a participação do servidor em programa de treinamento regularmente^nstituído, conferências, congressos, treinamento e/ou outros eventos similares, sem deslocamento da sede.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 •AMAZÔNIA: PATRIMÔNIO DOSBRASILEIROS"
 
 § 3o As diárias de viagem a serviço sofrerão desconto correspondente ao auxílio-alimentação a que fizer jus o servidor, exceto aquelas eventualmente pagas em finais de semanas ou feriados, observada a proporcionalidade prevista no § Io.
@@ -371,8 +367,6 @@ TABELA DO TOTAL GERAL DE VENCIMENTOS CARGOS EM COMISSÃO
 
 Cargo/Código Quantidade Vencimento TOTAL Inicial TC/DAS-4 4 R$ 7.500,00 R$ 30.000,00 TC/DAS-3 23 R$ 6.500,00 R$ 149.500,00 TC/DAS-2 36 R$ 5.000,00 R$ 180.000,00 TC/DAS-1 10 R$ 4.500,00 R$ 45.omoo TC/CAI-4 20 R$ 2.500,00 R$#f.000]00 TC/CAI-3 46 R$ 1.500,00 RSf69.000,00 TC/CAI-2 9 R$ 1.000,00 R$ 9.000,00 TC/CAI-1 | 6 R$ 800,00 M/800,00 TOTAL GERAL R$ 837.300,00
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95)623-1410 • Fax 0\*\*(95) 623-2344/623-9945
-
 ANEXO H DA LEI N° 507 DE 02 DE DEZEMBRO DE 2005.
 
 FUNÇÕES GRATIFICADAS TABELA DE FUNÇÕES, GRATIFICAÇÕES e QUANTITATIVOS
@@ -456,8 +450,6 @@ DIVAL.. DETIN... Divisão de Almoxarifàdo DISUP... -Departamento DISIN ologia d
 Praça do Cento Cívico s/n° •CEP: 69.301-380 •Boa Vista-RR - Brasil
 
 DivAL Divisão deAlmoxarifado DETIN Departamento d&^fccnologia da Informação qisup (..../. Divisão de Suporte DisiN DivisãoWsegurança da Informação rjjrjES Divisão de Desenvolvimento de Sistemas DIMAN....... Âa I Divisão de Manutenção
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0"(95) 623-2344/623-9945
 
 ANEXO VII - ORGANOGRAMA ESTRUTURA ORGANIZACIONAL DO TRIBUNAL DE CONTAS DO ESTADO DE RORAIMA
 

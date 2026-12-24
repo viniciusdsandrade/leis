@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RORAIMA
-
 LEI Nº 038 DE 26 DE ABRIL DE 1993.
 
 "DISPÕE SOBRE O CANCELAMENTO E REDUÇÃO DE CRÉDITOS TRIBUTÁRIOS NAS CONDIÇÕES QUE ESPECIFICA".

@@ -45,8 +45,6 @@ VI - desenvolvimento de ações direcionadas ao aperfeiçoamento e a qualificaç
 
 I - tarifas recolhidas pelo serviço de elaboração de projetos:
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vlsta-RR - Brasil
-
 a) de financiamento rural e assistência técnica gerados no âmbito dos recursos do PRONAF;
 
 b) voltados para a habitação rural, junto à Caixa Econômica Federal, e
@@ -150,8 +148,6 @@ V - outros recursos que lhe forem destinados.
 **Art. 9o** Fica o Poder Executivo autorizado a abrir junto ao Orçamento Fiscal do Estado - Lei Orçamentária Anual n° 635, de 14 de janeiro de 2008, crédito especial no valor global de R$ 100.000,00 (cem mil reajs), em favor do FUNDATER-RR, paraatender a programação constante dos anexos I e II destaLei.
 
 Palácio Senador Hólio Campos
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 § Io O Decreto de abertura de crédito especial estabelecerá seu detalhamento, por natureza de despesa, observadas as disposições contidas nesta Lei e na legislação em vigor.
 

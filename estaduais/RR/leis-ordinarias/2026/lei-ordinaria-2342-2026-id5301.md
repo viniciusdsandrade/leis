@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
 LEIN DES DE DE 5 MARCO DE 2026.
 
 Dispõe sobre o reconhecimento do direito da pessoa com transtorno de espectro autista - TEA, portadora da carteira de identificação instituída pela Lei Federal n. 13.977, de 2020, ao estacionamento em vagas de deficientes no estado de Roraima.
@@ -40,7 +38,3 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura
 
 Roraima, em 05/03/2026, às 16:41, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrónica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 21378379 e o código CRC 7219D130.
-
-13101.0000340/2026.37 21426572v2

@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que êsta
+LEI Nº 9.641, DE 29 DE DEZEMBRO DE 2011.
 
-LEI foi p:..lblicada no DC)L, N.slaD,c:~L...1L-' dO H \_.LL.Q1K.J&","~\_~.0 GertH1Cla E"ecu~i·".1 de Ftegistro d" IVo:; e Legislação do Casa Civil do Governador
-
-LEI N° 9;641 , DE 29 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO RANIERY PAULINO
+AUTORIA: DEPUTADO RANIERY PAULINO
 
 Dispõe sobre a obrigatoriedade do Governo do Estado da Paraíba em fornecer relatório trimestral de dados relativos aos crimes contra a vida, contra o patrimônio, a dignidade sexual, incolumidade pública e crimes econômicos ocorridos em todo o Estado e dá outras providências.
 

@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, Nesa Dar, 211 0615011 era sucia sei Gerência Execuliva de Registro de Atos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA
-
-Casa de Epirácio Pessoa
-
-LEI N° 9.387, DE 20 DE JUNHO DE 2011
+LEI Nº 9.387, DE 20 DE JUNHO DE 2011.
 
 AUTORIA: PODER EXECUTIVO
 

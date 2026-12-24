@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 16/07/2024, 21:12 SEI/GRR - 13663687 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.011, DE 16 DE JULHO DE 2024.
 
 Dispõe sobre a prioridade no atendimento às pessoas portadoras de Diabetes Mellitus nos Estabelecimentos de Saúde de Roraima.
@@ -46,9 +42,3 @@ Palácio Senador Hélio Campos/RR, 16 de julho de 2024.
 Governador do Estado de Roraima
 
 sei! 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 16/07/2024, às 20:24, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrónica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 13624075 e o código CRC 3733BC67.
-
-13101.0001607/2024.41 13663687v4
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15055440&infra\_sistem... 1/1

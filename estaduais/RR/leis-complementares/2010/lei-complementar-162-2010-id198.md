@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 162 DE 18 DE MAIO DE 2010.
 
 1.4.1 -a "Altera Dispositivos da Lei Complementar n" 142, de 29 de dezembro de 2008, e dá outras g providências". e e
@@ -36,5 +34,3 @@ Art. 3" Esta Lei Complementar entra cm vigor na data de sua publicação.
 Palácio Senador Hélio Campos, 18 de maio de 2010.
 
 JOSÉ DENCIIIE A JUNIOR Governador do Estaco de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/rP- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil Fone / Fax: (95) 2121-7926 / 2121-7930 EL — 10/05/2010 10:30

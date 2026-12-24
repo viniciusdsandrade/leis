@@ -33,11 +33,7 @@ Palácio Senador Hélio Campos/RR, 28 de dezembro de 2009.
 
 JOSÉ DE ANCHIETA JUNIOR Governador do Estado de Roraima
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/no • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\* (95) 3623-1410 - Fax: 0# (95) 2121-7926/2121-7930 •
-
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ANEXO ÚNICO DA LEI N° 754 DE 28 DE DEZEMBRO DE 2009
 
@@ -77,8 +73,6 @@ Palácio Sonador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-38
 
 GOVERNO DE RORAIMA
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 2.8 - Rede Elétrica 3#4 CAA 13,8 KV, com 40.946m, na Vicinal 01/Cujubim (Vista Alegre/Caracaraí).
 
 3 - Rede Elétrica de Baixa Tensão, com 1.470m e Média Tensão com 6.874m, com Usina Termoelétrica para 2 geradores de 80 KVA, localizado na Vila do Tepequém, no Município de Amajarí.
@@ -111,11 +105,7 @@ GOVERNO DE RORAIMA
 
 5.5 - Rede Elétrica Trifásica, com 13,66 km, Alimentador Trifásico de 13,8 KV 4/0 CAA el poste de concreto, localizada no trecho da Sede do Município de Mucajaí até o Entroncamento com o Roxin
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/no - CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*(95) 3623-1410 - Fax: 0\* (95) 2121-7926/2121-7930 ..
-
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 5.6 - Rede Elétrica Trifásica, com 16,00 km, em cabo 1/0 AWG CAA, 13,8 KV, em estrutura de concreto, localizada na Vila Samauma.
 
@@ -132,5 +122,3 @@ GOVERNO DE RORAIMA
 7.3 - Rede Elétrica com 18,735 km, cabo 1/0 AWG CAA, 13,8 KV, em estrutura de concreto, localizada nas Comunidades Manauá e Pium.
 
 Comunidade Coqueirinho, no Município de Normandia.
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 - Boa Vista-RR - Brasil PABX: 0\*\* (95) 3623-1410- Fax: 0\* (95) 2121-7926/2121-7930

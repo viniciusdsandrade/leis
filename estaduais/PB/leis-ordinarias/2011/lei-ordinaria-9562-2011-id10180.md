@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.562, DE 06 DE DEZEMBRO DE 2011.
 
-LEI foi publicad" no DOE, "L Nesta Data, .,.LLL 12 .. \_ \_ ~~ /;),J.Lj -, 11 .-,," " /'" f"" /;() A o:,...=<:~ Gerênc a Executiva de Registre de Atos e Legislação da Casa Civil do GO'lernador
-
-ESTADO DA PARAíBA
-
-LEI N° 9.562 ,DE 06 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADA OLENKA MARANHÃO
+AUTORIA: DEPUTADA OLENKA MARANHÃO
 
 Institui o Dia do Desporto Adaptado no Estado da Paraiba.
 

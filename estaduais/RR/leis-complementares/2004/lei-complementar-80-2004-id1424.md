@@ -69,8 +69,6 @@ XII - Comissão Permanente de Sindicância e de Processo Administrativo Discipli
 
 XIII - Comissão Permanente de Arquitetura e Engenharia.
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
-
 Lebb | - 28/10/2004 17:17:28
 
 **Art. 9°** Carreira é o agrupamento de cargos de provimento efetivo com a mesma complexidade e vencimentos, organizados em níveis de acordo com a escolaridade.
@@ -107,8 +105,6 @@ III - nível fundamental - NF.
 
 **Art. 23.** As denominações, os quantitativos e os vencimentos básicos dos cargos de provimento em comissão são os constantes do Anexo VI.
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
-
 Lebb I- 28/10/2004 17:17:28
 
 **§ 1º** As atribuições e os requisitos de provimento dos cargos em comissão serão descritos em Resolução do Tribunal Pleno.
@@ -135,8 +131,6 @@ Lebb I- 28/10/2004 17:17:28
 
 **Art. 9°** Conceder-se-á auxílio-alimentação ao ocupante de cargo efetivo ou comissionado, conforme critérios estabelecidos em Resolução ao Tribunal Pleno, no limite de até 40% (quarenta por cento) do vencimento básico do cargo TJ/NM-1, nível I.
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/623-1979/623-1410-Fax: (095) 623-2410 GOVERNO DE RORAIMA
-
 Lebb | - 28/10/2004 17:17:28 Coragent te mwaar
 
 **Art. 10.** Poderá ser concedida gratificação de atividade judiciária (GAJ) ao ocupante de cargo efetivo ou comissionado, conforme critérios estabelecidos em Resolução do Tribunal Pleno, no limite de até 30% (trinta por cento) do vencimento básico do cargo TJ/NM-1, nível I.
@@ -156,8 +150,6 @@ Palácio Senador Hélio Campos/RR, 29 de Outubro de 2004.
 FRANCISCO FLAMARION PORTELA
 
 Governador do Estado de Roraima
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA
 
 Lebb 1 - 28/10/2004 17:17:28
 
@@ -213,8 +205,6 @@ CARGOS EFETIVOS DE NÍVEL MÉDIO
 | TJ/NF-1 |  | 800,00 |  |
 | TJ/NF-2 |  | 600,00 |  |
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Teis.: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 GOVERNO DE RORAIMA
-
 Lebb I - 28/10/2004 17:17:28
 
 ANEXO À LEI COMPLEMENTAR N° 80 DE 29 DE OUTUBRO DE 2004.
@@ -245,8 +235,6 @@ Agente de Proteção
 | TJNF-1 Auxiliar Administrativo | 600,00 630,00 661,50 / 694,58 729,30 | 765,77 804,06 844,26 886,47 930,80 977,34 1.026,20 1.077,51 1.131,39 1.187,96 |
 
 TJNF-2 1 Motorista
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 els: 095) 623-1663/ 623-1979/ 623-1410-Fax: (095) 623-2410 GOVERNO DE RORAIMA Lebb 1- 28/10/2004 17:17:28
 
 | ANEXO À LEI COMPLEMENTAR N° 80 |  | DE 29 DE OUTUBRO DE 2004. |  |  |
 |---|---|---|---|---|

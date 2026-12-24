@@ -15,17 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os dEWfdos fins, que ~ .o'-
-
-LEI foi pUbifada n DOE, nesta Dali.
-
--:-~~:loQ... \_ \_ \_\_ m\_
-
-Gerênci xecuHva de Registro de ".' l ery slaÇl10 da Casa Civil do Govema.,;;,
-
-ESTADO DA PARAmA
-
-LEI N° 8.352 ,DE 19 DE OUTUBRO DE 2007
+LEI Nº 8.352, DE 19 DE OUTUBRO DE 2007.
 
 Dispõe sobre a utilização de papel reciclado, no âmbito do Govern o do Estado da Paraíba, e dá outras providências.
 

@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta L~I ~publicada no DOE, nesta Data
-
-~~'!J.d ~o.r ·- " ncra \_Ex~cu!1va de Registro de f\t(~ .. . '1 Cus:: Civli do 8overn.a:J01
-
-ESTADO DA PARAÍBA
-
-LEI Nº 8.474 ,DE 08 DE JANEIRO DE 2008
+LEI Nº 8.474, DE 08 DE JANEIRO DE 2008.
 
 Inclui, no Calendário Estadual, o Dia 20 de novembro como Dia Zumbi dos Palmares, dedicado à Consciência Negra, e dá outras providências.
 

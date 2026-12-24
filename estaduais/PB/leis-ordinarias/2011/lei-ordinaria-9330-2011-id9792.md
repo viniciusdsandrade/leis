@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devido. fins, que I,,;t;l
+LEI Nº 9.330, DE 11 DE JANEIRO DE 2011.
 
-LEI foi publicada no DO,,:, Nesta Da'a" 1;) I CO ( b.L2.'2lf ..,.. V.0]C\ Ch..cCAq~;;{.\_ (,L-f~nCja Executiva de Reolstrv ,)= {"-..l." Q
-
-ESTADO DA PARAÍ:à'X"t.çãO d. c... Civil do Go,amador
-
-LEI N" 9.330 ,DE 11 DE JANEIRO DE 2011 AUTORIA: MINISTÉRIO PÚBLICO DA PARAÍBA
+AUTORIA: MINISTÉRIO PÚBLICO DA PARAÍBA
 
 Institui o Diário Oficial Eletrônico do Miuistério Público do Estado da Paraíba, como instrumeuto oficial de publicação, divulgação e comunicação dos seus atos.
 

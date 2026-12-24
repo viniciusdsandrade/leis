@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cettlfico. para os devidos fins, L: .,:.; :~ · -~ L ~i' foi publicada no DOE, nesta Data ~ o CS'
-
-LEINº 7.808 • ESTADO DA PARAÍBA
-
-' DE 16 DE SETEMBRO DE 2005
+LEI Nº 7.808, DE 16 DE SETEMBRO DE 2005.
 
 Concede Titulo de Cidadão Paraibano ao Tenente Coronel Ivan Moreira Paz e dai outras providências.
 

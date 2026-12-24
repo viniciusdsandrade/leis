@@ -51,8 +51,6 @@ Ministério Público. (NR)
 
 Protocolado emLO.L (JXU'^ Praça do Centro Cívicos/n° • CEP: 69.301-380 • Boa Vista-RR - Bra
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 **§5°** O concurso de ingresso será composto das seguintes fases: (AC) í
 
 I - provas objetivas; |

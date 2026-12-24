@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"'Amazônia: patrimônio dos brasileiros"
-
 REPUBLIQUE-SE, por erro material, a Lei n° 2.128, de 7 de fevereiro de 2025.
 
 LEI Nº 2.128, DE 7 DE MARÇO DE 2025.
@@ -84,9 +80,5 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio Denariurn, Governador
 
 do Estado de Roraima, em 13/03/2025, às 20:19, conforme Art. 5º, XIII, "b", assinatura eletrônica do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16660786 e o código CRC D72D69AA
-
-13101.0000371/2025.15 16660786V6
 
 Cm!

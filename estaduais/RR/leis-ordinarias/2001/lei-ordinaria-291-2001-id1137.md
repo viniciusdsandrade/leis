@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA
-
-"AMAZÔNIA: PATRIMÓNIO DOS BRASILEIROS"
-
 LEIN° 291 DE 06 DE JULHO DE 2001.
 
 "Acrescenta inciso ao Artigo 100 da Lei n° 059, de 28 de dezembro de 1993."

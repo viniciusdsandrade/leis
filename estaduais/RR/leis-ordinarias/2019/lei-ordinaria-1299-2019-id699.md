@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazonia: Patrimonio dos Brasileiros'
-
 LEI N° / 299 DE / -7 DE JANEIRO DE 2019.
 
 Dispõe sobre a revisão dos vencimentos e proventos dos servidores públicos, ativos e inativos, do Ministério Público do Estado de Roraima.
@@ -35,8 +33,6 @@ O GOVERNADOR DO ESTADO DE RORAIMA Faço saber que a Assembleia Legislativa aprov
 
 ANTONIO DENARIUM Governador do Estado de Roraima
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 ## ANEXO I
 
 CARGOS DE NIVEL SUPERIOR DE PROVIMENTO EFETIVO
@@ -44,8 +40,6 @@ CARGOS DE NIVEL SUPERIOR DE PROVIMENTO EFETIVO
 CÓDIGO CARGO QUANT. VENCIMENTO TOTAL INICIAL
 
 MP/NS-1 ADMINISTRADOR 1 7.577,16 7.577,16 MP/NS-1 ANALISTA AMBIENTAL 2 7.577,16 15.154,32 MP/NS-1 ANALISTA DE BANCO DE DADOS 2 7.577,16 15.154,32 MP/NS-1 ANALISTA DE REDES 2 7.577,16 15.154,32 MP/NS-1 ANALISTA DE SISTEMAS 2 7.577,16 15.154,32 MP/NS-1 ANALISTA EM SAÚDE 1 7.577,16 7.577,16 MP/NS-1 ANALISTA JURÍDICO 2 7.577,16 15.154,32 MP/NS-1 ARQUITETO 2 7.577,16 15.154,32 MP/NS-1 ASSISTENTE SOCIAL 3 7.577,16 22.731,48 MP/NS-1 BIBLIOTECONOMISTA 1 7.577,16 7.577,16 MP/NS-1 CONTADOR 8 7.577,16 60.617,28 MP/NS-1 ENGENHEIRO CIVIL 3 7.577,16 22.731,48 MP/NS-1 ESTATÍSTICO 1 7.577,16 7.577,16 MP/NS-1 MÉDICO 1 7.577,16 7.577,16 MP/NS-1 PEDAGOGO 2 7.577,16 15.154,32 MP/NS-1 PSICÓLOGO 2 7.577,16 15.154,32 TOTAL 35 265.200,60
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ## ANEXO II
 
@@ -70,8 +64,6 @@ TOTAL 55 119.340,10
 TOTAL CARGOS EFETIVOS 224
 
 E-mail.:gabinete ggabgov.mgov.br Fone/Fax: (95)21217930 / 21217932
-
-' Amazonia. Patrimorno dos Brasileiros"
 
 ANEXO IV PROGRESSÃO FUNCIONAL
 

@@ -40,5 +40,3 @@ Art. Io Os arts. 4oe 5oda Lei n° 220/99 passam a vigorar com a seguinte redaç�
 Palácio Antônio Martins, 19 de setembro de 2013.
 
 Deputado FRANCISCO DE SALES GUERRA NETO Presidente da Assembléia Legislativa do Estado de Roraima
-
-PALÁCIO ANTÔNIO AUGUSTO MARTINS Praça do Centro Cívico, 202- Centro - PABX: (95)4009-5500 CEP: 69.301-380 - Boa Vista- Roraima- Brasil- Site: www.al.rr.gov.br

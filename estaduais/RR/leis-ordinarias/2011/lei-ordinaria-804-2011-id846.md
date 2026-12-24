@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 804 DE 18 DE MAIO DE 2011
 
 "Fixa o índice de revisão geral anual, preceituada no art. 37, X, da CF/88, exercício g 2011, para as remunerações, proventos e j pensões dos servidores ativos, inativos e s pensionistas da Defensoria Pública do Estado ^ de Roraima." ÍS
@@ -40,5 +38,3 @@ Lei n° 775, de 11 de maio de 2010, para o Exercício Financeiro de 2011.
 Palácio Senador Hélio Campos/RR, 18 de maio de 2011.
 
 J A- JOSE DE ANCHIETA JÚNIOR Governador oo Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 DATL/Casa Civil

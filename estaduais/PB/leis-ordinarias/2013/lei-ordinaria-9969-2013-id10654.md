@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para as devidos fins, que esta 1. E1 t paticade no DOE, 103/2013 Lera \_aucia Sá 2a06da Bacoliva de Registro de Atos e Legislação da Casa Civil do Govornador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.969 , DE 08 DE MARÇO DE 2013
+LEI Nº 9.969, DE 08 DE MARÇO DE 2013.
 
 AUTORIA: MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA
 

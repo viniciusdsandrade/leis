@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 374, de 25 de março de 2026
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI COMPLEMENTAR Nº 374, DE 25 DE MARÇO DE 2026.
 
 Institui o Código de Meio Ambiente e Desenvolvimento Sustentável do Estado de Roraima.
@@ -49,7 +47,7 @@ X - o Plano de Desenvolvimento Sustentável do Estado de Roraima – Roraima 203
 
 **Art. 2º** O meio ambiente ecologicamente equilibrado é bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao poder público e à coletividade o dever de defendê-lo e preservá-lo para as presentes e futuras gerações, garantindo-se o desenvolvimento econômico do estado sob os preceitos da sustentabilidade.
 
-**Art. 3º** O estado promoverá a inclusão produtiva e a regularização ambiental prioritária dos povos originários, comunidades tradicionais e agricultores familiares, respeitando suas práticas culturais e https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 1/59
+**Art. 3º** O estado promoverá a inclusão produtiva e a regularização ambiental prioritária dos povos originários, comunidades tradicionais e agricultores familiares, respeitando suas práticas culturais e
 
 peculiaridades econômicas, assegurando a simplificação de procedimentos, a inexigibilidade de licenciamento para atividades de subsistência, o apoio técnico necessário e a gratuidade nos atos previstos em lei.
 
@@ -86,8 +84,6 @@ V - precaução e prevenção de danos ambientais;
 VI - poluidor–pagador e usuário–pagador, sem prejuízo da responsabilidade compartilhada;
 
 VII - informação, transparência, participação social e controle social;
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 2/59
 
 VIII - respeito às peculiaridades regionais, ecológicas, sociais, culturais e econômicas de Roraima, com especial atenção às particularidades e distinções de manejo dos ecossistemas e dos biomas de formações florestais amazônicas, do cerrado roraimense e aos valores culturais locais.
 
@@ -135,8 +131,6 @@ V - incentivar tecnologias, instrumentos econômicos e boas práticas de control
 
 VI - assegurar publicidade ativa e acesso à informação ambiental, observado o sigilo legal;
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 3/59
-
 VII - estimular a cooperação interinstitucional e a interfederativa e o uso integrado de sistemas de informação;
 
 VIII - assegurar proteção dos ecossistemas e da biodiversidade, com atenção às peculiaridades do lavrado (cerrado roraimense) e às áreas de relevância ambiental e cultural.
@@ -177,8 +171,6 @@ V - a se manifestar em matéria de interesse do estado de Roraima.
 
 ##### Seção II Do Órgão Consultivo E Deliberativo
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 4/59
-
 **Art. 10.** O Conselho Estadual de Meio Ambiente e Desenvolvimento Sustentável – Cemads, é o órgão de natureza normativa, consultiva e deliberativa do Sismarr, com a finalidade de assessorar o Conselho de Governo na formulação da política ambiental, regulamentar assuntos de interesse ambiental e dirimir questões de natureza contenciosa administrativa em última instância, competindo–lhe:
 
 I - estabelecer normas, critérios e padrões relativos ao controle e manutenção da qualidade do meio ambiente, observada a legislação federal;
@@ -213,7 +205,7 @@ c) revitalização, manutenção e recuperação de recursos hídricos; e
 
 d) outras ações correlatas de relevante interesse ambiental aprovadas pelo Conselho.
 
-**Art. 11.** O Cemads será constituído por representantes do poder público, Procuradoria do Estado, OAB, Ministério Público e da sociedade civil, assegurada participação de municípios, setor produtivo, associações e cooperativas de relevante interesse de classe, comunidade científica e organizações socioambientais, bem como, quando couber, de povos originários e comunidades tradicionais, na forma do regulamentos definidos em decreto governamental, observados os princípios de representatividade e de participação social. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 5/59
+**Art. 11.** O Cemads será constituído por representantes do poder público, Procuradoria do Estado, OAB, Ministério Público e da sociedade civil, assegurada participação de municípios, setor produtivo, associações e cooperativas de relevante interesse de classe, comunidade científica e organizações socioambientais, bem como, quando couber, de povos originários e comunidades tradicionais, na forma do regulamentos definidos em decreto governamental, observados os princípios de representatividade e de participação social.
 
 **§ 1º** O Cemads exercerá suas atribuições e deliberações, conforme definidos em decreto governamental, por meio de atas, resoluções, julgamentos, pareceres técnicos, recomendações, moções e outros atos, conforme dispuser seu regimento, devendo seus atos serem publicados no Diário Oficial do Estado e disponibilizados em sítio eletrônico oficial.
 
@@ -251,7 +243,7 @@ VI - organizar, manter e validar cadastros, monitorar a qualidade dos recursos a
 
 VII - prestar apoio técnico e institucional aos municípios para o fortalecimento da gestão ambiental local;
 
-VIII - celebrar Termos de Ajustamento de Conduta – TAC e Termos de Compromisso Ambiental – TCA; https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 6/59
+VIII - celebrar Termos de Ajustamento de Conduta – TAC e Termos de Compromisso Ambiental – TCA;
 
 IX - emitir pareceres e notas técnicas sobre a viabilidade ambiental de empreendimentos, atividades, planos e políticas públicas;
 
@@ -291,8 +283,6 @@ I - disponibilização de módulos informatizados para licenciamento, cadastro e
 
 II - oferta regular de treinamento técnico aos servidores municipais;
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 7/59
-
 III - suporte técnico–científico para a estruturação dos órgãos ambientais locais e Conselhos Municipais de Meio Ambiente;
 
 IV - compartilhamento de base de sistemas de informação ambiental e dados ambientais georreferenciados, visando fortalecer a gestão municipal do meio ambiente.
@@ -320,8 +310,6 @@ IV - compartilhamento de base de sistemas de informação ambiental e dados ambi
 I - licenciamento e a regularização ambiental para o controle de atividades poluidoras ou utilizadoras de recursos ambientais e passivos ambientais;
 
 II - Zoneamento Ecológico–Econômico – ZEE;
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 8/59
 
 III - Fundo Estadual de Meio Ambiente e Desenvolvimento Sustentável – Femads e Fundo Estadual de Reposição Florestal – Ferf;
 
@@ -367,8 +355,6 @@ I - Cessão de Tecnologia: disponibilização gratuita de acesso e módulos do s
 
 II - Capacitação Continuada: oferta de cursos e treinamentos para os técnicos municipais sobre legislação, geoprocessamento e uso do Siggarr;
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 9/59
-
 III - Delegação Assistida: possibilidade de convênios para que técnicos da Femarh auxiliem os municípios na fase inicial de implantação do licenciamento local.
 
 **Art. 28.** Os municípios habilitados adotarão, obrigatoriamente, ritos de licenciamento ágeis e simplificados para a agricultura familiar e pequenos empreendimentos, alinhados à Lei Federal nº 15.190, de 2025, priorizando:
@@ -397,7 +383,7 @@ II - Licenciamento Simplificado: procedimento unificado, concedido em etapa úni
 
 III - Licenciamento Ambiental por Adesão e Compromisso (LAC): procedimento declaratório, emitido eletronicamente, aplicável a atividades padronizadas, sob os critérios e pré–condições estabelecidos pelo órgão licenciador, cujos impactos sejam conhecidos e mitigáveis por meio de condicionantes pré–estabelecidas;
 
-IV - Licenciamento Corretivo: para regularização de atividades instaladas ou em operação sem a devida licença ambiental, desde que viável ambientalmente, mediante emissão de Licença de Operação Corretiva (LOC), exigindo-se termo de compromisso para adequação de passivos, se houver; https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 10/59
+IV - Licenciamento Corretivo: para regularização de atividades instaladas ou em operação sem a devida licença ambiental, desde que viável ambientalmente, mediante emissão de Licença de Operação Corretiva (LOC), exigindo-se termo de compromisso para adequação de passivos, se houver;
 
 V - Licenciamento Especial: para o licenciamento de atividades ou empreendimentos considerados estratégicos ou de interesse estadual para o desenvolvimento do estado, em procedimento especial simplificado ou prioritário, mediante emissão de Licença Especial Ambiental (LEA);
 
@@ -429,11 +415,7 @@ I - quando a nova atividade licenciada for desenvolvida em polígono distinto da
 
 II - quando o próprio licenciamento tiver por objetivo a regularização ambiental da atividade ou a recuperação da área degradada, caso em que a licença suspende os efeitos do embargo administrativo preexistente;
 
-III - quando o embargo tiver sido lavrado por órgão ambiental não licenciador e a Femarh, na qualidade de órgão licenciador competente, atestar tecnicamente a viabilidade ambiental da atividade ou
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 11/59
-
-de sua regularização, prevalecendo a manifestação estadual nos termos do art. 65 da Lei Federal nº 15.190, de 2025.
+III - quando o embargo tiver sido lavrado por órgão ambiental não licenciador e a Femarh, na qualidade de órgão licenciador competente, atestar tecnicamente a viabilidade ambiental da atividade ou de sua regularização, prevalecendo a manifestação estadual nos termos do art. 65 da Lei Federal nº 15.190, de 2025.
 
 **Art. 36.** A inscrição do nome do proprietário ou do imóvel em bancos de dados restritivos não impede a análise técnica dos estudos ambientais nem a aprovação de Planos de Manejo Florestal Sustentável, desde que preenchidos os requisitos técnicos de sustentabilidade da exploração.
 
@@ -462,8 +444,6 @@ VI - para Licença Ambiental de Ampliação – LAA: no mínimo 5 (cinco) anos e
 **Art. 40.** O licenciamento trifásico (ordinário) é o rito ordinário e mais complexo, aplicável obrigatoriamente a empreendimentos de significativo impacto ambiental ou àqueles que, por sua magnitude ou localização sensível, não se enquadrem nos critérios de simplificação, exigindo-se as seguintes etapas e estudos sequenciais:
 
 I - Licença Prévia (LP): concedida na fase preliminar do planejamento, aprovando a localização e concepção, atestando a viabilidade ambiental e estabelecendo os requisitos básicos, com a apresentação de Estudo de Impacto Ambiental – EIA e Relatório de Impacto Ambiental – Rima (EIA/Rima) para atividades de significativa degradação, ou Relatório Ambiental Simplificado – RAS para atividades de médio potencial que não exijam EIA e desde que tenha compatibilidade do projeto, das medidas mitigadoras e das compensatórias preliminares com o ZEE–RR;
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 12/59
 
 II - Licença de Instalação (LI): autoriza a instalação do empreendimento de acordo com as especificações constantes dos planos aprovados, com a apresentação de Plano Básico Ambiental (PBA) e do Projeto Executivo de Controle Ambiental, detalhando os programas de monitoramento e mitigação para a fase de instalação para atividades de significativa degradação, com o fim de garantir as melhores práticas ambientais;
 
@@ -494,8 +474,6 @@ d) não se situem no interior de Unidades de Conservação ou em suas zonas de a
 **§ 2º** Para empreendimentos desenvolvidos com atividade de pecuária e agricultura, o licenciamento será instruído mediante Relatório de Controle Ambiental - RCA e o Plano de Controle Ambiental – PCA ou estudos técnicos equivalentes definidos pelo órgão licenciador, salvo situações excepcionais devidamente motivadas.
 
 **§ 3º** A dispensa de EIA/Rima prevista neste artigo implica a desobrigação de realização de audiência pública, sem prejuízo de outras modalidades de participação técnica ou consulta a critério do órgão licenciador.
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 13/59
 
 **Art. 43.** A autoridade licenciadora poderá, excepcionalmente, exigir EIA/Rima para empreendimentos, mediante decisão técnica fundamentada, quando verificar a ocorrência cumulativa dos seguintes critérios de significativa degradação:
 
@@ -537,8 +515,6 @@ III - obras de infraestrutura rural de baixo impacto.
 
 **§ 6º** A qualificação do imóvel para o benefício de o rito simplificado dar-se-á exclusivamente pela comprovação da área do imóvel objeto do licenciamento através do Cadastro Ambiental Rural – CAR, sendo vedada a exigência de Declaração de Aptidão ao Pronaf ou Cadastro Nacional da Agricultura Familiar para fins estritamente ambientais.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 14/59
-
 **§ 7º** O disposto no caput visa garantir a isonomia no tratamento administrativo, reconhecendo que o impacto ambiental é correlato à extensão da área e ao tipo de atividade, e não à condição socioeconômica do proprietário.
 
 ##### Seção III Do Licenciamento por Adesão e Compromisso (LAC)
@@ -571,7 +547,7 @@ V - projetos de irrigação de baixo impacto.
 
 **§ 2º** Caso o imóvel possuía passivo ambiental superior a área sujeita a ser regularizada para uso e adequação, o órgão ambiental estadual poderá exigir estudos complementares, se for o caso, como Plano de Recuperação de Áreas Degradadas – PRAD as áreas de Reserva Legal e Área de Preservação Permanente – APP.
 
-**§ 3º** A emissão da LOC fica condicionada à celebração de Termo de Compromisso Ambiental – TCA para a adequação de passivos e cumprimento de condicionantes, funcionando como instrumento de transição para a legalidade. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 15/59
+**§ 3º** A emissão da LOC fica condicionada à celebração de Termo de Compromisso Ambiental – TCA para a adequação de passivos e cumprimento de condicionantes, funcionando como instrumento de transição para a legalidade.
 
 **Art. 48.** O Estado de Roraima reconhece a Regularização Ambiental, por meio da emissão do CRRA, DRA e/ou CAR validado, como instrumento efetivo de regularização, recuperação, melhoria e controle da qualidade do meio ambiente, equiparando-se, para fins de saneamento de passivos administrativos, às medidas de regeneração natural, recomposição, compensação e aquisição de Cotas de Reserva Ambiental (CRA).
 
@@ -603,8 +579,6 @@ III - desbloqueio econômico: autoriza o acesso imediato a crédito rural e merc
 
 ##### Seção VI Da Dispensa de Licenciamento
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 16/59
-
 **Art. 52.** A dispensa de licenciamento ambiental é o ato administrativo declaratório destinado a atividades de impacto ambiental insignificante ou não listadas como passíveis de licenciamento, delimitados pela Femarh, por meio de ato normativo e resoluções do Cemads, garantindo a desburocratização para o pequeno produtor e atividades de subsistência.
 
 **§ 1º** A dispensa será formalizada por meio da emissão automática da Certidão Declaratória de Não Sujeição ao Licenciamento, nos termos do § 4º do Art. 9º da Lei Federal nº 15.190, de 2025, documento hábil para fins de crédito rural e operações financeiras.
@@ -632,8 +606,6 @@ III - tenham sido cumpridas as condicionantes ambientais aplicáveis ou, se aind
 #### CAPÍTULO III DA AUDITORIA AMBIENTAL
 
 **Art. 57.** O órgão ambiental competente poderá determinar a realização de auditoria ambiental, nos termos da Resolução Conama nº 306, de 5 de julho de 2002, por meio de equipe multidisciplinar independente, às expensas do empreendedor, com o objetivo de avaliar os sistemas gestão ambiental, tendo em vista a observância das normas ambientais.
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 17/59
 
 **Art. 58.** Para os efeitos desta lei denomina-se auditoria ambiental a realização de um processo sistêmico de avaliações e estudos destinados a determinar:
 
@@ -667,8 +639,6 @@ II - vinculação administrativa: é vedado ao órgão licenciador indeferir lic
 
 III - incentivos econômicos: As atividades desenvolvidas em conformidade com o ZEE–RR terão prioridade na concessão de crédito oficial e benefícios fiscais estaduais.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 18/59
-
 **Art. 63.** Para fins de aplicação das regras do ZEE–RR no licenciamento ambiental:
 
 I - nas Zonas de Uso Produtivo – ZUP, o licenciamento priorizará a celeridade e a simplificação de procedimentos para atividades agrossilvipastoris;
@@ -697,7 +667,7 @@ III - nas zonas de transição, prevalecerá a interpretação técnica que melh
 
 **Art. 69.** O Fundo Estadual de Meio Ambiente e Desenvolvimento Sustentável – Femads, gerido pela Femarh, tem por objetivo financiar atividades, planos, programas, projetos e ações de controle, fiscalização, defesa e recuperação do meio ambiente, bem como de desenvolvimento institucional dos órgãos do Sismarr, que visem o uso racional e sustentado de recursos naturais.
 
-**Parágrafo único.** Fica transformado o Fundo Estadual de Meio Ambiente, criado pela Lei Complementar nº 07, de 26 de agosto de 1994, em Fundo Estadual de Meio Ambiente e Desenvolvimento Sustentável – Femads, que assume as dotações orçamentárias, direitos, obrigações, valores em conta e estrutura administrativa. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 19/59
+**Parágrafo único.** Fica transformado o Fundo Estadual de Meio Ambiente, criado pela Lei Complementar nº 07, de 26 de agosto de 1994, em Fundo Estadual de Meio Ambiente e Desenvolvimento Sustentável – Femads, que assume as dotações orçamentárias, direitos, obrigações, valores em conta e estrutura administrativa.
 
 **Art. 70.** O Femads será mantido com recursos financeiros:
 
@@ -743,8 +713,6 @@ X - pagamentos excepcionais de locomoção, passagens, diárias a servidores, ag
 
 XI - pagamentos excepcionais de contratação de palestrantes e especialistas para cursos, treinamentos, workshops e qualquer instrumento de capacitação aos servidores da Femarh, membros do Cemads, Sismarr e a sociedade em geral;
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 20/59
-
 XII - pagamento de despesas de manutenção predial da Femarh, bem como de impostos que incidam sobre ele.
 
 **Parágrafo único.** VETADO.
@@ -771,11 +739,7 @@ II - gestão e proteção de unidades de conservação: custeio de ações de re
 
 **§ 2º** Para os fins do disposto no inciso II, os recursos poderão ser aplicados na aquisição de tecnologias de sensoriamento remoto, equipamentos de fiscalização, drones, viaturas, embarcações, estruturação de bases operacionais nas RDS, pagamento de despesas com deslocamentos e diárias de fiscais ambientais.
 
-**§ 3º** O estado poderá lançar editais de chamamento público para selecionar projetos de recuperação ambiental apresentados por entidades privadas ou do terceiro setor, preferencialmente associações de pequenos produtores rurais, comunidades tradicionais e cooperativas florestais locais,
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 21/59
-
-utilizando os recursos do fundo para financiar a execução dessas iniciativas em áreas críticas definidas pelo Zoneamento Ecológico–Econômico (ZEE).
+**§ 3º** O estado poderá lançar editais de chamamento público para selecionar projetos de recuperação ambiental apresentados por entidades privadas ou do terceiro setor, preferencialmente associações de pequenos produtores rurais, comunidades tradicionais e cooperativas florestais locais, utilizando os recursos do fundo para financiar a execução dessas iniciativas em áreas críticas definidas pelo Zoneamento Ecológico–Econômico (ZEE).
 
 **Art. 76.** O pagamento ao Fundo quita integralmente a obrigação de reposição florestal do empreendedor referente ao volume licenciado, transferindo ao estado a responsabilidade pela execução das medidas de equivalência ecológica.
 
@@ -800,8 +764,6 @@ utilizando os recursos do fundo para financiar a execução dessas iniciativas e
 **§ 2º** Para fins de regularidade junto às instituições financeiras e manutenção de contratos de crédito rural, a licença ambiental emitida sob a base cartográfica anterior permanece válida e eficaz, gerando presunção de boa–fé e regularidade ambiental do empreendimento até o exaurimento de seu prazo de validade.
 
 **Art. 82.** A adequação das informações do imóvel à nova base cartográfica de alta resolução deverá ocorrer, exclusivamente, no momento da renovação da licença ambiental, mediante notificação do órgão ambiental ou chamamento específico para retificação do CAR, sem caráter punitivo.
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 22/59
 
 **§ 1º** Constatada a divergência cartográfica técnica, a Femarh notificará o proprietário para realizar a adequação da licença ambiental e a retificação administrativa do CAR, concedendo prazo razoável, garantindo-se o contraditório e a ampla defesa.
 
@@ -835,8 +797,6 @@ IV - Compensação por Perda de Vegetação Nativa (CPV): mecanismo destinado à
 
 **Art. 86.** VETADO.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 23/59
-
 #### CAPÍTULO I DO DIÂMETRO MÍNIMO DE CORTE
 
 **Art. 87.** Para fins de cálculo de reposição contabilizará apenas no inventário florestal os indivíduos arbóreos que atendam aos Diâmetros Mínimos de Corte (DMC) a seguir, dispensando-se a reposição para biomassa residual:
@@ -865,11 +825,7 @@ II - em áreas de Cerrado Roraimense: Indivíduos com Diâmetro à Altura do Pei
 
 **Art. 89.** VETADO.
 
-**Art. 90.** O estado instituirá a Política Estadual de Pagamento por Serviços Ambientais (PSA), destinada a recompensar, monetária ou não monetariamente, os produtores rurais, comunidades
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 24/59
-
-tradicionais e povos indígenas que provejam serviços de conservação, restauração e uso sustentável dos recursos naturais.
+**Art. 90.** O estado instituirá a Política Estadual de Pagamento por Serviços Ambientais (PSA), destinada a recompensar, monetária ou não monetariamente, os produtores rurais, comunidades tradicionais e povos indígenas que provejam serviços de conservação, restauração e uso sustentável dos recursos naturais.
 
 #### CAPÍTULO I DA DEFINIÇÃO E EMISSÃO DE COTA DE RESERVA AMBIENTAL (CRA)
 
@@ -907,7 +863,7 @@ III - VETADO.
 
 **§ 3º** A utilização da CRA para compensação dispensa o adquirente da obrigação de regenerar ou recompor a vegetação na sua propriedade, regularizando o passivo ou a obrigação mediante a manutenção da floresta na propriedade do emissor da cota.
 
-**§ 4º** Nos casos em que ocorrer a emissão de CRA, o proprietário ou o adquirente deverá dar publicidade em sua propriedade, com sinalização e placas, comunicando que o imóvel possui relevância e https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 25/59
+**§ 4º** Nos casos em que ocorrer a emissão de CRA, o proprietário ou o adquirente deverá dar publicidade em sua propriedade, com sinalização e placas, comunicando que o imóvel possui relevância e
 
 equivalência ambiental.
 
@@ -946,8 +902,6 @@ III - por decisão administrativa da Femarh, em caso de degradação da vegetaç
 **Art. 97.** O Termo de Ajustamento de Conduta Ambiental (TAC) é instrumento de natureza civil e administrativa, com eficácia de título executivo extrajudicial, celebrado entre o órgão ambiental e o causador de dano ou infração, destinado a promover a adequação de condutas às exigências legais, mediante a fixação de obrigações de fazer, não fazer e indenizar, visando a reparação de danos ambientais e cessar a atividade lesiva.
 
 **§ 1º** O TAC será aplicado preferencialmente nas hipóteses de:
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 26/59
 
 I - necessidade de reparação ou indenização de danos ambientais irreversíveis ou de difícil recuperação;
 
@@ -989,7 +943,7 @@ V - o foro da Comarca do local do empreendimento ou da capital do estado para di
 
 **§ 1º** O prazo de vigência do TCA será fixado de acordo com a complexidade das obrigações, podendo variar entre o mínimo de 90 (noventa) dias e o máximo de 5 (cinco) anos, admitida a prorrogação mediante justificativa técnica.
 
-**§ 2º** Nos casos de regularização de Reserva Legal, o prazo para recomposição poderá estender-se por até 20 (vinte) anos, conforme o art. 66, § 2º, da Lei Federal nº 12.651, de 2012. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 27/59
+**§ 2º** Nos casos de regularização de Reserva Legal, o prazo para recomposição poderá estender-se por até 20 (vinte) anos, conforme o art. 66, § 2º, da Lei Federal nº 12.651, de 2012.
 
 **Art. 100.** O descumprimento injustificado do TCA ou do TAC ensejará:
 
@@ -1020,8 +974,6 @@ III - a revogação da Licença de Operação Corretiva (LOC) ou da adesão ao P
 **Art. 104.** A Fundação Estadual do Meio Ambiente e Recursos Hídricos – Femarh, exigirá o pagamento de compensação financeira por danos ambientais, aplicáveis aos casos de supressão de vegetação realizada sem prévia autorização ou licença ambiental, realizada no período compreendido entre 22 de julho de 2008 e a data de aprovação do Zoneamento Ecológico–Econômico (ZEE) do estado de Roraima, com a finalidade de promover a regularização da conversão do uso do solo, quando se tratar de áreas passíveis de regularização, destinadas à implantação de atividades ou empreendimentos de qualquer natureza.
 
 **§ 1º** As compensações financeiras de que trata este artigo deverão observar os princípios da proporcionalidade, da razoabilidade e da reparação integral do dano ambiental.
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 28/59
 
 **§ 2º** Os valores para pagamento das compensações financeiras para regularizações de conversão do uso do solo sem licença, serão destinados em conta específica vinculada ao Fundo Estadual de Meio Ambiente e Desenvolvimento Sustentável (Femads), observadas as seguintes faixas de área suprimida:
 
@@ -1063,7 +1015,7 @@ II - a responsabilidade administrativa e penal pelas multas e infrações cometi
 
 **Art. 107.** VETADO.
 
-**Art. 108.** VETADO. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 29/59
+**Art. 108.** VETADO.
 
 **Art. 109.** VETADO.
 
@@ -1099,11 +1051,7 @@ II - Praga Quarentenária A2: praga de importância econômica potencial, já pr
 
 III - Praga Não Quarentenária Regulamentada: praga cuja presença em plantas para plantio afeta o uso proposto e causa impacto econômico inaceitável.
 
-**Art. 121.** As medidas de controle, erradicação e destruição de culturas ou vegetação infestada por pragas quarentenárias, quando determinadas por autoridade sanitária competente, são
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 30/59
-
-consideradas de interesse social e emergência ambiental, tendo prioridade absoluta na tramitação administrativa.
+**Art. 121.** As medidas de controle, erradicação e destruição de culturas ou vegetação infestada por pragas quarentenárias, quando determinadas por autoridade sanitária competente, são consideradas de interesse social e emergência ambiental, tendo prioridade absoluta na tramitação administrativa.
 
 **§ 1º** Fica dispensada de licenciamento ambiental prévio ou autorização de queima controlada a destruição emergencial de lavouras, pomares, restos culturais ou vegetação nativa hospedeira, quando tal medida for determinada por laudo técnico fitossanitário oficial para contenção de pragas ou doenças de alto risco de disseminação.
 
@@ -1129,7 +1077,7 @@ consideradas de interesse social e emergência ambiental, tendo prioridade absol
 
 **Art. 127.** A autorização para o manejo e abate no interior de propriedades rurais será concedida de forma simplificada e gratuita pela Agência de Defesa Agropecuária – ADERR, mediante cadastro digital.
 
-**Parágrafo único.** O cadastro terá validade de 01 (um) ano ou até enquanto durar a permissão do chefe do Poder Executivo, com a finalidade de medida de controle de praga, permitindo o trânsito de equipamentos de manejo autorizados em lei, respeitada a legislação federal sobre uso e porte de armas de fogo. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 31/59
+**Parágrafo único.** O cadastro terá validade de 01 (um) ano ou até enquanto durar a permissão do chefe do Poder Executivo, com a finalidade de medida de controle de praga, permitindo o trânsito de equipamentos de manejo autorizados em lei, respeitada a legislação federal sobre uso e porte de armas de fogo.
 
 **Art. 128.** É permitido o transporte da carcaça do animal abatido exclusivamente para consumo próprio ou destruição, sendo vedada a comercialização ou industrialização dos produtos e subprodutos oriundos do abate.
 
@@ -1157,11 +1105,7 @@ consideradas de interesse social e emergência ambiental, tendo prioridade absol
 
 **Art. 133.** Para fins de licenciamento ambiental e outorga no estado, respeitados os limites da Lei Federal 12.334, de 2010, as barragens classificam-se em:
 
-I - Microbarragens e Açudes: estruturas com altura de maciço inferior a 2 (dois) metros e capacidade de armazenamento inferior a 50.000 m³ (cinquenta mil metros cúbicos), destinadas
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 32/59
-
-preponderantemente à dessedentação animal, piscicultura familiar e prevenção de queimadas;
+I - Microbarragens e Açudes: estruturas com altura de maciço inferior a 2 (dois) metros e capacidade de armazenamento inferior a 50.000 m³ (cinquenta mil metros cúbicos), destinadas preponderantemente à dessedentação animal, piscicultura familiar e prevenção de queimadas;
 
 II - Barragens de Irrigação de Baixo Risco: estruturas com altura de maciço menor que 5 (cinco) metros e capacidade inferior a 2.000.000 m³ (dois milhões de metros cúbicos);
 
@@ -1197,8 +1141,6 @@ II - Plano de Segurança Simplificado, focado na manutenção regular e inspeç�
 
 **Art. 138.** As Barragens de Irrigação de Médio serão licenciadas mediante apresentação de:
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 33/59
-
 I - Projeto Técnico de Engenharia, acompanhado de Anotação de Responsabilidade Técnica – ART de engenheiro habilitado;
 
 II - Plano de Segurança, focado na manutenção regular e monitoramento periódico, acompanhado de Anotação de Responsabilidade Técnica – ART de engenheiro habilitado.
@@ -1229,7 +1171,7 @@ III - priorização do uso para dessedentação animal e culturas perenes em ris
 
 **Art. 146.** Para fins de regularização e outorga, os sistemas de drenagem classificam-se em:
 
-I - Microdrenagem ou Drenos Secundários: canais de pequena seção, valetas ou camalhões situados internamente aos talhões agrícolas, destinados a coletar o excesso de água da chuva e conduzi-lo aos canais coletores, sem alterar cursos d'água naturais; https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 34/59
+I - Microdrenagem ou Drenos Secundários: canais de pequena seção, valetas ou camalhões situados internamente aos talhões agrícolas, destinados a coletar o excesso de água da chuva e conduzi-lo aos canais coletores, sem alterar cursos d'água naturais;
 
 II - Macrodrenagem ou Canais Coletores: estruturas de maior porte que recebem as águas da microdrenagem e as conduzem para o corpo hídrico receptor natural ou para bacias de contenção.
 
@@ -1261,11 +1203,7 @@ II - drenagem que implique o secamento total e irreversível de áreas úmidas c
 
 **Parágrafo único.** A Outorga de Direito de Uso da Água, emitida pela Femarh, constitui
 
-título administrativo suficiente para legitimar a intervenção na APP necessária à instalação do ponto de
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 35/59
-
-captação, limitando-se a supressão de vegetação à área estritamente necessária para a passagem da tubulação, instalação da casa de bombas e acesso para manutenção.
+título administrativo suficiente para legitimar a intervenção na APP necessária à instalação do ponto de captação, limitando-se a supressão de vegetação à área estritamente necessária para a passagem da tubulação, instalação da casa de bombas e acesso para manutenção.
 
 **Art. 152.** Para a atividade de Rizicultura e para o método de arroz irrigado, consideram-se integrantes do sistema produtivo e dispensadas de licenciamento específico de obra civil, desde que inseridas em áreas antropizadas ou consolidadas:
 
@@ -1294,8 +1232,6 @@ I - Queima Prescrita: uso planejado, monitorado e autorizado do fogo para fins d
 II - Aceiros Negros: realização de queimas lineares preventivas nas divisas ou no interior da propriedade, criando barreiras de proteção sem vegetação combustível para impedir o avanço de incêndios externos;
 
 III - Pastoreio de Manejo: utilização de animais de grande porte, tipicamente conhecidos como Boi Bombeiro, para o pastejo extensivo sobre a vegetação herbácea nativa no interior da Reserva Legal, como método biológico de redução da biomassa inflamável, desde que respeitada a capacidade de suporte da área e previsto no Plano de Manejo.
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 36/59
 
 **Art. 157.** A realização de aceiros preventivos e queimas prescritas em Reserva Legal depende de autorização específica, devendo ser aprovada e emitida pela Presidência da Femarh com a anuência e deliberação do Comitê Estadual de Prevenção e Combate a Incêndios Florestais.
 
@@ -1326,8 +1262,6 @@ VI - fomento à pesquisa científica e tecnológica na busca da inovação para 
 VII - criação e mobilização de incentivos econômicos para fomentar a preservação e a recuperação da vegetação nativa e para promover o desenvolvimento de atividades produtivas sustentáveis;
 
 VIII - respeito ao Planejamento Territorial estabelecido no Zoneamento Ecológico Econômico do Estado de Roraima – ZEE/RR para ocupação de áreas passíveis de uso do solo.
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 37/59
 
 **Art. 160.** A Política Estadual de Floresta e Cerrado do Estado de Roraima será definida em
 
@@ -1367,11 +1301,7 @@ II - aprovar o funcionamento de criadouros da fauna silvestre;
 
 III - controlar a apanha de espécimes da fauna silvestre, ovos e larvas destinadas à implantação de criadouros e à pesquisa científica na forma da lei federal.
 
-**Art. 166.** Para a instalação e manutenção de criadouro será permitida, conforme o regulamento próprio, a apanha de animais da fauna silvestre, dentro de rigoroso controle e segundo critérios
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 38/59
-
-técnicos e científicos estabelecidos pelo órgão ambiental.
+**Art. 166.** Para a instalação e manutenção de criadouro será permitida, conforme o regulamento próprio, a apanha de animais da fauna silvestre, dentro de rigoroso controle e segundo critérios técnicos e científicos estabelecidos pelo órgão ambiental.
 
 **Art. 167.** Poderá ser concedida a cientistas, pertencentes a instituições científicas, oficiais ou oficializadas, ou por estas indicadas, licença especial para a coleta de material destinado a fins científicos.
 
@@ -1408,8 +1338,6 @@ V - desenvolvimento socioeconômico, cultural e profissional dos que exercem ati
 I - pesca profissional artesanal, quando praticada diretamente por pescador profissional, de forma autônoma ou em regime de economia familiar, com meios de produção próprios ou mediante contrato de parceria, desembarcado ou utilizando embarcações de pequeno porte;
 
 II - pesca profissional ornamental, que tem sua atividade voltada à captura e comercialização de espécies da ictiofauna destinadas à ornamentação;
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 39/59
 
 III - pesca científica, quando praticada por pessoa física ou jurídica, com a finalidade de pesquisa científica, mediante autorização do órgão ambiental;
 
@@ -1459,7 +1387,7 @@ Lei Estadual nº 986, de 22 de janeiro de 2015.
 
 I - caracterização do meio físico e biológico;
 
-II - intensidade de exploração compatível com a capacidade da floresta; https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 40/59
+II - intensidade de exploração compatível com a capacidade da floresta;
 
 III - ciclo de colheita compatível com o tempo de restabelecimento do volume de produto extraído da floresta;
 
@@ -1507,11 +1435,7 @@ VII - procedimentos para recuperar, manter e melhorar as caraterísticas física
 
 VIII - adequação aos princípios conservacionistas na construção e manutenção de barragens, estradas e canais de irrigação.
 
-**Art. 181.** O parcelamento do solo urbano levará em consideração a natureza da ocupação, mantendo o equilíbrio da sua utilização com a infraestrutura a ser instalada, especialmente no que diz
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 41/59
-
-respeito às condições de saneamento básico e do escoamento das águas pluviais, respeitando os planos diretores ou aprovados por lei municipais.
+**Art. 181.** O parcelamento do solo urbano levará em consideração a natureza da ocupação, mantendo o equilíbrio da sua utilização com a infraestrutura a ser instalada, especialmente no que diz respeito às condições de saneamento básico e do escoamento das águas pluviais, respeitando os planos diretores ou aprovados por lei municipais.
 
 **Art. 182.** O solo rural deve ter uso adequado, que consiste na adoção de conjunto de práticas e procedimentos visando à conservação, melhoramento e recuperação do solo, atendendo a função socioeconômica e cultural da propriedade e a manutenção das funções ecológicas, respeitando a aptidão de uso e ocupação do solo.
 
@@ -1538,8 +1462,6 @@ respeito às condições de saneamento básico e do escoamento das águas pluvia
 **Art. 190.** VETADO.
 
 **Art. 191.** VETADO.
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 42/59
 
 **Art. 192.** Fica assegurado ao proprietário ou possuidor rural o direito à retificação imediata de dados ambientais incorretos ou desatualizados constantes nos sistemas oficiais, nos termos do art. 18 da
 
@@ -1583,7 +1505,7 @@ XI - outras de interesse ambiental.
 
 #### CAPÍTULO I DOS PADRÕES DE QUALIDADE AMBIENTAL
 
-**Art. 196.** Os padrões de qualidade ambiental têm por objetivo estabelecer parâmetros que determinam o estado de equilíbrio ambiental adequada à vida, que não poderão ser ultrapassados pelas atividades licenciadas, sob pena de responsabilização administrativa. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 43/59
+**Art. 196.** Os padrões de qualidade ambiental têm por objetivo estabelecer parâmetros que determinam o estado de equilíbrio ambiental adequada à vida, que não poderão ser ultrapassados pelas atividades licenciadas, sob pena de responsabilização administrativa.
 
 **§ 1º** Serão adotados os parâmetros definidos pelo Conama, em caráter supletivo, até que sejam definidos no âmbito regional pelo Cemads.
 
@@ -1611,7 +1533,7 @@ III - Controle da Poluição: o estado apoiará os municípios no monitoramento 
 
 #### CAPÍTULO III DA GESTÃO DE RESÍDUOS SÓLIDOS
 
-**Art. 201.** A gestão de resíduos sólidos no estado de Roraima reger-se-á pela Lei Federal nº 12.305, de 2010 – Política Nacional de Resíduos Sólidos e pela Lei Federal 14.026, de 15 de julho de 2020 – Novo Marco Legal do Saneamento, cabendo ao estado: https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 44/59
+**Art. 201.** A gestão de resíduos sólidos no estado de Roraima reger-se-á pela Lei Federal nº 12.305, de 2010 – Política Nacional de Resíduos Sólidos e pela Lei Federal 14.026, de 15 de julho de 2020 – Novo Marco Legal do Saneamento, cabendo ao estado:
 
 I - fomentar a erradicação dos lixões a céu aberto;
 
@@ -1647,7 +1569,7 @@ VIII - segregação na fonte e coleta seletiva a ser implantada gradualmente em 
 
 IX - certificação de práticas sustentáveis de produção, consumo e disposição final;
 
-X - incentivo à adoção de consórcios ou de outras formas de cooperação entre os entes federados, com vistas à elevação das escalas de aproveitamento e à redução dos custos envolvidos; https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 45/59
+X - incentivo à adoção de consórcios ou de outras formas de cooperação entre os entes federados, com vistas à elevação das escalas de aproveitamento e à redução dos custos envolvidos;
 
 XI - monitoramento e fiscalização ambiental, sanitária e agropecuária.
 
@@ -1695,7 +1617,7 @@ IV - metas para o aproveitamento energético dos gases gerados nas unidades de d
 
 V - metas para a eliminação e recuperação de lixões, associadas à inclusão social e à emancipação econômica de catadores de materiais reutilizáveis e recicláveis;
 
-VI - programas, projetos e ações para o atendimento das metas previstas; https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 46/59
+VI - programas, projetos e ações para o atendimento das metas previstas;
 
 VII - normas e condicionantes técnicas para o acesso a recursos do estado, para a obtenção de seu aval ou para o acesso de recursos administrados, direta ou indiretamente, por entidade estadual, quando destinados às ações e programas de interesse dos resíduos sólidos;
 
@@ -1737,8 +1659,6 @@ IV - resíduos de mineração: os gerados na atividade de pesquisa, extração o
 
 **§ 2º** Cessará a responsabilidade do gerador de resíduos e de rejeitos somente quando estes, após utilização por terceiro, sofrerem transformações que os descaracterizem como tais.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 47/59
-
 **§ 3º** O poder público poderá instituir cobrança pela realização de atividades de responsabilidade das pessoas físicas ou jurídicas abrangidas pelo caput deste artigo.
 
 **§ 4º** As cooperativas ou associações de catadores poderão ser remuneradas por atividades previstas no Plano de Gerenciamento de Resíduos Sólidos, mediante acordo prévio.
@@ -1771,7 +1691,7 @@ VII - dar disposição final ambientalmente adequada aos rejeitos oriundos dos s
 
 **Art. 213.** A logística reversa é o instrumento de desenvolvimento econômico e social caracterizado pelo conjunto de ações, procedimentos e meios destinados a viabilizar a coleta e a restituição dos resíduos sólidos ao setor empresarial, para reaproveitamento, em seu ciclo ou em outros ciclos produtivos, ou ainda, outra destinação final ambientalmente adequada.
 
-**Art. 214.** Os fabricantes, importadores, distribuidores e comerciantes são obrigados a estruturar e implementar sistemas de logística reversa, mediante retorno dos subprodutos residuais e https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 48/59
+**Art. 214.** Os fabricantes, importadores, distribuidores e comerciantes são obrigados a estruturar e implementar sistemas de logística reversa, mediante retorno dos subprodutos residuais e
 
 embalagens após o uso pelo consumidor, de forma independente do serviço público de limpeza urbana e de manejo dos resíduos sólidos na forma da lei.
 
@@ -1811,8 +1731,6 @@ IV - atuar em parceria com cooperativas e associações formadas exclusivamente 
 
 **Parágrafo único.** A coleta seletiva deverá ser implementada sem prejuízo da implantação de sistemas de logística reversa.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 49/59
-
 **Art. 219.** Na operação de coleta e manuseio dos resíduos sólidos recicláveis e reutilizáveis, o poder público priorizará a contratação de cooperativas e associações legalmente instituídas, formadas exclusivamente de catadores de materiais recicláveis e reutilizáveis existentes no município, comprovadamente de baixa renda, inclusive com a dispensa de licitação na forma da lei.
 
 **§ 1º** A coleta seletiva deverá ser implantada em todos os municípios conforme regulamentação específica.
@@ -1843,7 +1761,7 @@ II - registro, transporte, estocagem, tratamento e disposição final dos resíd
 
 **Art. 225.** Compete ao órgão responsável pelo respectivo licenciamento ou autorização de natureza ambiental, lavrar auto de infração e instaurar processo administrativo para a apuração de infrações à legislação cometidas pelo empreendimento ou atividade licenciada ou autorizada.
 
-**§ 1º** Qualquer pessoa legalmente identificada pode, e o servidor público deve, ao constatar infração ambiental decorrente de empreendimento ou atividades utilizadoras de recursos ambientais, efetiva ou potencialmente poluidores, dirigir representação ao órgão a que se refere o caput, para efeito do exercício de seu poder de polícia. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 50/59
+**§ 1º** Qualquer pessoa legalmente identificada pode, e o servidor público deve, ao constatar infração ambiental decorrente de empreendimento ou atividades utilizadoras de recursos ambientais, efetiva ou potencialmente poluidores, dirigir representação ao órgão a que se refere o caput, para efeito do exercício de seu poder de polícia.
 
 **§ 2º** Nos casos de iminência ou ocorrência de degradação da qualidade ambiental, o ente federativo que tiver conhecimento do fato deverá determinar medidas para evitá-la, fazer cessá-la ou mitigá-la, comunicando imediatamente ao órgão competente para as providências cabíveis.
 
@@ -1877,7 +1795,7 @@ I - Autorização Ambiental Simplificada emitida pelo órgão ambiental competen
 
 II - compromisso de recolhimento integral dos resíduos sólidos gerados;
 
-III - instalação de banheiros químicos ou sistemas de tratamento de efluentes que impeçam o lançamento de esgoto no corpo hídrico. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 51/59
+III - instalação de banheiros químicos ou sistemas de tratamento de efluentes que impeçam o lançamento de esgoto no corpo hídrico.
 
 **§ 1º** Para a atividade de Praias de Rio Sazonais, a licença poderá ser emitida para a temporada, englobando o conjunto de barracas e estruturas de apoio.
 
@@ -1917,8 +1835,6 @@ I - identificação do detentor da autorização e das propriedades de origem e 
 
 II - especificação das espécies, produtos e volumetria transportada;
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 52/59
-
 III - declaração expressa de uso não comercial;
 
 IV - dados do veículo transportador e do responsável pelo transporte;
@@ -1957,8 +1873,6 @@ I - impulsionar o desenvolvimento econômico-ambiental do estado;
 
 II - fortalecer setores produtivos estratégicos; e
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 53/59
-
 III - construir e consolidar conexões com mercados globais.
 
 **§ 1º** O impulsionamento do desenvolvimento econômico ambiental tem por premissa a manutenção de um ambiente favorável à implementação e ao fortalecimento de negócios no estado, buscando ampliar a competitividade.
@@ -1994,8 +1908,6 @@ IX - observar especialmente os princípios constitucionais previstos no art. 225
 X - observar a Lei Federal nº 6.938, de 1981, que tem por objetivo a preservação, melhoria e recuperação da qualidade ambiental propícia à vida, visando assegurar, no País, condições ao desenvolvimento socioeconômico, aos interesses da segurança nacional e à proteção da dignidade da vida humana;
 
 XI - observar a Lei Federal nº 12.187, de 29 de dezembro de 2009, que institui a Política Nacional de Mudanças do Clima, assim como as políticas nacionais e normas gerais que venham a regular os incentivos e pagamentos por serviços ambientais;
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 54/59
 
 XII - observar a Lei Federal nº 14.119, de 13 de janeiro de 2021, que institui a Política Nacional de Pagamento por Serviços Ambientais;
 
@@ -2033,7 +1945,7 @@ II - promover o desenvolvimento sustentável com especial atenção às populaç
 
 III - proteger os recursos naturais necessários à subsistência de populações tradicionais, respeitando e valorizando seu conhecimento e sua cultura, e promovendo–as social e economicamente;
 
-IV - preservar as paisagens naturais e beleza cênica da região, mantendo as características relevantes de natureza geológica, geomorfológica, espeleológica, arqueológica, paleontológica e cultural; https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 55/59
+IV - preservar as paisagens naturais e beleza cênica da região, mantendo as características relevantes de natureza geológica, geomorfológica, espeleológica, arqueológica, paleontológica e cultural;
 
 V - proteger e recuperar recursos hídricos e edáficos, promovendo a restauração dos ecossistemas eventualmente degradados;
 
@@ -2079,7 +1991,7 @@ VI - Reserva Particular do Patrimônio Natural.
 
 **Art. 255.** A Autorização de Pesquisas em Unidade de Conservação não exime a instituição requerente de obter a Autorização de Acesso aos Recursos da Biodiversidade nos termos da Lei Federal nº 13.123, de 20 de maio de 2015.
 
-### TÍTULO XIX https://sei.rr.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=23791306&infra_siste… 56/59
+### TÍTULO XIX
 
 DA FISCALIZAÇÃO, DAS INFRAÇÕES E DO PROCESSO ADMINISTRATIVO
 
@@ -2118,8 +2030,6 @@ VI - celebração de Termo de Ajustamento de Conduta – TAC.
 **§ 4º** Não obtida, abre-se o prazo para defesa, no prazo de 20 (vinte) dias.
 
 **Art. 261.** Da decisão proferida caberá recurso ao Cemads, no prazo de vinte dias.
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 57/59
 
 **§ 1º** A autoridade julgadora junto ao Cemads não poderá modificar a penalidade aplicada para agravar a situação do recorrente.
 
@@ -2163,17 +2073,9 @@ III - às regras de conversão de multas.
 
 Palácio Senador Hélio Campos/RR, 25 de março de 2026.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 58/59
-
 (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 25/03/2026, às 20:26, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 21543056 e o código CRC 7B19BBB9.
-
-13101.0000557/2026.47 21751670v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 59/59
 
 Roraima Assembleia Legislativa
 
@@ -2295,8 +2197,6 @@ $2' Identiülcada a sobreposição do alerta com uma área detentora de autoriza
 
 **Art. 266.** Os cargos de analista de ciência e i:etnologia, nas especialidadesde Turismólogo, Geógrafo, Tecnólogo de Alimentos,
 
-Praça do Centro Cívico, 202 Centro - CEP 69301-380 Boa Vista Roraima Brasil. Fone(95) 4i309-5500/5501 ALE-RR na internet: !UDs://al.rr.leg.br/
-
 Roraima Assembleia Legislativa Q
 
 Tecnólogo em Agronegócio e Tecnólogo em Gesí:ãoAmbiental, oritmdos do Instituto de Amparo à Ciência, Tecnologia e Inovação do Estado de Roraima lacti, nos termos da Lei n' 1 .642, de janeiro de 2022, ficam transformados e incorporados ao Galgo de Analista Fiscal Ambiental.
@@ -2310,5 +2210,3 @@ Tecnólogo em Agronegócio e Tecnólogo em Gesí:ãoAmbiental, oritmdos do Insti
 [ .. .]
 
 Palácio Antânio Augusto Martins, 07 de maio de 2026
-
-Praça do Centro Cívico, 202 Centro CEP 69301-380 -- Boa Vista-- Roraima -- Brasil. Fone (95) 4009-5500/5501 ALE-RR na intemet: htttlggal.rr.leg.br/.

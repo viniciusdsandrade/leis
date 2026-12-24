@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.623, DE 27 DE DEZEMBRO DE 2011.
 
-LEI foi p"blicada no DOE, Nesta Dal~' '::t\_.L!hÇJ.L{ /. -. ... ri /' /' ...>(., v \ l - , \ CA'-' c:.~ Gerência Executiva de RegIstro de A~,>-e- legislação da Casa Civil do Go .... ernador
-
-ESTADO DA PARAiBA
-
-LEI N" 9.623 ,DE 27 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO ASSIS QUINTANS
+AUTORIA: DEPUTADO ASSIS QUINTANS
 
 Torna obrigatório o encaminhamento, por escrito, dos contratos firmados por meio de call center e formas similares aos contratantes e dá ontras providências.
 

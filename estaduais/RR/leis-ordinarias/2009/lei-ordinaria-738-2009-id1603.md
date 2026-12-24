@@ -345,8 +345,6 @@ IV - termo de compromisso de averbação de reserva legal.
 
 § Io Transcorrido o prazo de que trata o inciso I deste artigo, e tendo o legitimado c cumulativamente as condições exigidas noTítulo Definitivo, a propriedade tornar-se-á plena.
 
-Praça do Centro Cívicos/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 **§2°** Aqueles que já estavam na terra há;pelo menos 5 (cinco) anos, com posse devidamente comprovada, por si ou por antecessor, tem a propriedade plena, sem a necessidade de observar o prazo a que se refere o inciso I, desde que preenchidos os requisitos dos incisos III e IV, todos deste artigo.
 
 **Art. 43.** Iniciado o procedimento para Legitimação de Posse, em caso de não preenchimento de algum requisito constante nesta Seção, o ITERAIMA, havendo concordância do Requerente, adotará o procedimento pertinente à regularização fundiária e suas formas, sefor o caso.
@@ -372,8 +370,6 @@ Praça do Centro Cívicos/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
 **§4°** Aconcessão de direito real de uso^e-Sãm mediante processo licitatório, na modalidade de concorrência pública, salvo na hipótese de repasse da concessão a terceiros prevista no §2o deste artigo ou se for concedida em favor de entidade de direito público.
 
 **Art. 46.** O beneficiário da concessão de direito real de uso do imóvefy não poderá cedê-lo oi transferi-lo a terceiros; sem o prévio consentimento do ITERAIMA, devendo o terceiro curnoj^as^ condições do artigo 47 desta Lei.
-
-Praça do CentroCívico s/n° • CEP: 69.301-380 • BoaVista-RR - Brasil
 
 **Art. 47.** A concessão de direito real de uso conterá as seguintes condições resolutivas:
 
@@ -420,8 +416,6 @@ IX - interesse ecológico para a preservação dos ecossistemas;
 X - projeto de recuperação da áreadegradada; -B-
 
 XI - efetiva recuperação da área degradada.
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil Fone/Fax: 0"(95) 2121-7926/2121-7930
 
 **§2°** São considerados de interesse ecológico para a preservação dos ecossistemas os sítios de relevante beleza cênica, fontes hidrotermais, áreas de proteção da vida silvestre e aquelas definidas na forma da legislação ambiental.
 
@@ -475,8 +469,6 @@ Anexo Único desta Lei será anulada\*se,no prazo de 36 (trinta e seis) meses,o 
 
 **Art. 60.** Serão reservados^mediante decretasse receberão adequada conservação^os imóveis^ rurais estaduais que:
 
-Praça do Centro Cívicos/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 I - sejam notabilizados por fatos históricos relevantes e por sua vinculação a fatos memoráveis dahistória de Roraima, bem como, aqueles que representarem referência à identidade, à ação, à memória dos diferentes grupos formadores da sociedade roraimense;
 
 II - por motivo de conservação da natureza, possuam recursos naturais que devam ser protegidos por interesses estéticos, recreativos, culturais, científicos, sanitários, sociais ou preservação de espécies da fauna e da flora;
@@ -502,8 +494,6 @@ IV - por motivo de preservação do ambiente, sejam cobertos por florestas e mat
 § 2o Adecisão sobre a nulidade de título e retomada de imóvel, na forma prevista neste será por maioria absoluta.
 
 § 3o Nahipótese de empate.a decisão final caberá ao Presidente do Conselho.
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil
 
 § 4o O Diretor de Regularização Fundiária do ITERAIMA exercerá as atribuições de Secretário Executivo do referido Conselho.
 
@@ -565,8 +555,6 @@ título, hipótese em que, constituída a hipoteca, assegura-se ao Estado de Ror
 
 **Art. 80.** As situações não previstas nesta Lei e no seu regulamento serão submeti apreciação da presidência do ITERAIMA.
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 **Art. 81.** O Poder Executivo regulamentará esta Lei no prazo de 90 (noventa) dias, a contar da publicação. O 9.
 
 **Art.82.** Revoga-se a Lei n° 197, de 08 de abril de 1998 e as demais disposições em contrário, em especial.1.
@@ -576,8 +564,6 @@ título, hipótese em que, constituída a hipoteca, assegura-se ao Estado de Ror
 Palácio Senador Hélio Campos/RR, 10 de setembro de 2009.
 
 JtX JOSÉ DE ^/NCHIEfA JÚNIOR Governador do Estado de Roraima
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 ANEXO ÚNICO DA LEI N° 738 DE 10 DE SETEMBRO DE 2009 ITEM I - TABELA DE FATORES E COEFICIENTES
 
@@ -606,8 +592,6 @@ I6. Acesso porrodovia RR/BR/pavimentado I
 I 7. Acesso por vicinais -Existente 1,0 - Inexistente 0,8
 
 Fone/Fax: 0"(95) 2121-7926/2121-7930
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 8. Distância da capital Boa Vista
 

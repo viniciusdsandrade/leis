@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazónia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 164 DE 19 DE MAIO DE 2010.
 
 "Dispõe sobre a reorganização da Defensoria Pública do Estado de Roraima e estabelece a competência e estrutura dos seus órgãos, a organização c estatuto da respectiva carreira."
@@ -34,10 +32,6 @@ Art. 2" A Defensoria Pública do Estado é instituição permanente, essencial �
 **§ 1°** Considera-se necessitado, para fins deste artigo, o brasileiro ou estrangeiro cuja insuficiência de recursos não lhe permita constituir advogado para a defesa de seus direitos, sem prejuízo de seu próprio sustento ou de sua familia.
 
 § 2' A comprovação da condição de necessitado far-se-á mediante a declaração interessado, sob as penas da lei.
-
-Praça do Centro Cívico s/n°- Centro - CEP: :-59.301-380 Boa Vista-RR -- Brasil
-
-GOVERNO RORAIMA "Amazónia: Património dos Brasileiros"
 
 § 3" A Defensoria Pública do Estado manterá permanente atividade de apuração do estado de
 
@@ -86,8 +80,6 @@ interesses antagônicos ou colidentes entre destinatários de suas funções.
 Art. 6" São funções institucionais da Defensoria Pública do Estado, dentre outras:
 
 — prestar orientação jurídica e exercer a defesa dos necessitados, em todos os grau
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil
 
 "Amazónia: Património dos Brasileiros" IT — promover, prioritariamente, a solução extrajudicial dos litígios, visando a composição entre as pessoas em conflito de interesses, por meio de mediação, conciliação, arbitragem e demais
 
@@ -143,10 +135,6 @@ origem, raça, etnia, sexo, orientação sexual, identidade de gênero, cor, ida
 
 econômica, filosofia ou convicção política, religião, deficiência Fsica, imunológica, sensorial ou metal cumprimento de pena, ou em razão de qualquer outra particularida.de ou condição;
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR — Brasil
-
-"Amazônia: Património dos Brasileiros"
-
 XIII — acompanhar inquérito policial, inclusive com a comunicação imediata da prisão em
 
 flagrante pela autoridade policial do Estado de Roraima, quando o preso não constituir advogado;
@@ -196,10 +184,6 @@ direito público.
 **§ 4°** Aos membros da Defensoria Pública do Estado é garantido sentar-se no mesmo plano do
 
 Ministério Público.
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **§ 5°** Se o Defensor Público do Estado entender inexistir hipótese de atuação institucional, dará
 
@@ -251,10 +235,6 @@ bem como a fixação, a revisão e o reajuste dos vencimentos de seus servidores
 
 e dos serviços auxiliares, por nomeação, posse, remoção ou promoção;
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 VII — compor os seus órgãos de administração superior c de atuação;
 
 VIII — organizar os serviços de apoio institucional e administrativo;
@@ -303,10 +283,6 @@ compreendidos os créditos suplementares e especiais, ser-lhe-ão entregues, at�
 
 forma do art. 168 da Constituição Federal e art. 114 da Constituição Estadual.
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR Brasil
-
-GOVERNO RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 **§ 4°** As decisões da Defensoria Pública do Estado, fundadas cm sua autonomia funcional,
 
 financeira e administrativa, obedecidas às formalidades legais, têm eficácia plena e executoriedade
@@ -347,10 +323,6 @@ IV — Câmaras de Conciliação, Mediação e Arbitragei
 
 V — Central de Relacionamento com o Cidadão.
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasi!
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 **Art. 12** São órgãos de execução da Defensoria Pública do Estado os Defensores Públicos do Estado.
 
 **Art. 13** São órgãos auxiliares da Defensoria. Pública do Estado:
@@ -390,10 +362,6 @@ DOS ÓRGÃOS DE ADMINISTRAÇÃO SUPERIOR
 dentre os membros estáveis da carreira maiores de trinta e cinco anos, escolhidos em lista tríplice,
 
 formada pelo voto direto, secreto, plurinominal c obrigatório de seus membros, para mandato de doi pD anos, permitida uma recondução.
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR -- Brasil
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 § I" 0 Defensor Público-Geral será substituído em suas faltas, licenças, férias e impedimentos
 
@@ -442,8 +410,6 @@ marcada, no prazo de quarenta e oito horas a reunião que apreciará o documento
 Defensor Público-Geral fazer sustentação oral, linda a qual, o Presidente do Conselho Superior procederá
 
 a coleta dos votos.
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR — Brasil
 
 GOVERNO Dii." 12012A IMA "Amazônia: Patrimônio dos Brasileiros"
 
@@ -499,8 +465,6 @@ XI — nomear, dar posse, lotar, remover e promover membros da Defensoria Públi
 
 e seus servidores;
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR — Brasil
-
 GOVERNO 1)1 RORAIMA "Amazónia: Patrimônio dos Brasileiros"
 
 XII — editar, após decisão do Conselho Superior sobre o estágio probatório, ato dc confirmação ou exoneração de Defensor Público do Estado na carreira;
@@ -530,10 +494,6 @@ XXIII — autorizar servidor da Defensoria Pública do Estado a. afastar-se do E
 XXIV -- organizar e/ou promover curso oficial de preparação à carreira, objetivando o treinamento especifico para o desempenho das funções técnico-jurídicas e noções de outras disciplinas necessárias à consecução dos princípios institucionais da Defensoria Pública do Estado;
 
 XXV — determinar a instauração de sindicância ou de processo administrativo disciplina.
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil
-
-GOVERNO RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 XXVI — determinar, atendendo a proposta do Corregedor Geral, o afastamento do Defensor
 
@@ -595,10 +555,6 @@ XLII — exercer outras atribuições que lhe forem conferidas por lei ou que fo
 
 seu cargo.
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil
-
-"Amazônia: Património dos Brasileiros"
-
 ##### Seção II Da Subdefensoria Pública-Geral
 
 **Art. 19** A Subdefensoria Pública-Geral, órgão executivo da administração superior da Defensoria Pública cio Estado, tem como titular o Subdefensor Público-Geral, nomeado pelo Defensor Público-Geral, dentre os membros estáveis da carreira maiores de trinta e cinco anos, escolhido em lista tríplice, formado pelo voto direto, secreto, plurinominal e obrigatório de seus membros, para mandato de
@@ -626,10 +582,6 @@ IV — coordenar o Estágio Forense.
 a) Defensor Público-Geral;
 
 b) Subdefensor Público-Geral;
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR — Brasil
-
-"Amazônia: Património dos Brasileiros"
 
 c) Corregedor Geral; e
 
@@ -671,11 +623,7 @@ Defensoria Pública do Estado terá assento e voz nas reuniões do Conselho Supe
 
 **Art. 22** Ao Conselho Superior compete:
 
-1— elaborar seu regimento interno e as normas reguladoras da eleição de seus membro
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-PR — Brasil
-
-cim — 10/05/2010 10:30
+1— elaborar seu regimento interno e as normas reguladoras da eleição de seus membro cim — 10/05/2010 10:30
 
 GOVERNO DE RORMMA "Amazónia: Património dos Brasileiros"
 
@@ -741,10 +689,6 @@ XV — decidir, por voto de dois terços de seus membros, sobre proposta do Defe
 
 Geral visando à destituição do Subdelensor Público-Geral e do Corregedor Geral;
 
-Praça do Centro Cívico s/n°- Centro - CEP: 50.301-380 Boa Vi:;1.: RR — Brasil
-
-"Amazônia: Património dos Brasileiros"
-
 XVI — sugerir ao Defensor Público-Geral a edição dc recomendações aos órgãos da Defensoria Pública do Estado para o desempenho de suas funções e a adoção de medidas convenientes ao
 
 aprimoramento dos serviços;
@@ -786,10 +730,6 @@ desta lei complementar; e
 XXVII — exercer outras atribuições previstas nesta lei complementar.
 
 **Parágrafo único.** As decisões do Conselho Superior serão motivadas e publicadas, e suas sessões deverão ser públicas, salvo nas hipóteses legais de sigilo, e realizadas, no mínimo, bimestralmente, podendo ser convocada por qualquer conselheiro, caso não realizada dentro deste~....... p - zo, ou excepcionalmente por convocação dc dois terços de seus membros.
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 - Boa Vista-RR — Brasil
-
-"Amazônia: Património dos Brasileiros"
 
 ##### Seção IV Da Corregedoria Geral
 
@@ -833,11 +773,7 @@ IV — apresentar ao Defensor Público-Geral, até o dia vinte de janeiro de cad
 
 das atividades desenvolvidas no ano anterior;
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil
-
 cim — 10/05/2010 10:30
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 V — receber e processar as representações contra os membros da Defcnsoria Pública do
 
@@ -876,10 +812,6 @@ Seção 1 Das Disposições Preliminares
 **Art. 27** As Defensorias Públicas da. Capital, do Interior, Especializadas, Câmaras de Conciliação, Mediação e Arbitragem e a Central de Relacionamento com o Cidadão competem, em toda comarca ou órgão jurisdicional dentro dc sua área de atuação, a instalação dc local apropriado
 
 atendimento jurídico dos necessitados.
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil
-
-"Amazónia: Património dos Brasileiros"
 
 **Art. 28** Sem prejuízo das demais atribuições institucionais da Defensoria Pública do Estado,
 
@@ -929,10 +861,6 @@ competência; e
 
 IV — exercer outras funções que lhe forem delegadas.
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-PR — Brasil
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 ##### Seção III
 
 Das Defensorias Públicas do Interior
@@ -975,10 +903,6 @@ solução extrajudicial dos litígios, visando à composição entre as pessoas 
 
 meio de mediação, conciliação, arbitragem e demais técnicas de composição e administração de coito
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil
-
-"Amazônia: Património dos Brasileiros"
-
 **Art. 35.** As Câmaras de Conciliação, Mediação e Arbitragem serão compostas por um Defensor Público, um Analista Jurídico um Psicólogo, um Assistente Social, um Secretário de Gabinete,
 
 dois Estagiários de Direito, dois Estagiários de Psicologia e dois Estagiários dc Serviço Social.
@@ -1010,10 +934,6 @@ Roraima.
 CAPITULO IV DOS ÓRGÃOS DE EXECUÇÃO
 
 Seção Única Dos Defensores Públicos do Estado
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 39.** Ao Defensor Público do Estado incumbe, sem prejuízo de outras atribuições conferidas pelas Constituições Federal e Estadual, e demais diplomas legais, a orientação jurídica. e a
 
@@ -1055,10 +975,6 @@ X — patrocinar a defesa em processo disciplinar.
 
 **Parágrafo único.** A capacidade postulatória do Defensor Público do Estado decorre exclusivamente de sua nomeação e posse no cargo.
 
-Praça do Centro Cívico s/l-1°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil
-
-"Amazónia: Património dos Brasileiros"
-
 CAPITULO V DOS ÓRGÃOS AUXILIARES
 
 ##### Seção I Da Ouvidoria Geral
@@ -1084,10 +1000,6 @@ II — propor aos órgãos de administração superior da Defensoria Pública do
 III — elaborar e divulgar relatório semestral de suas atividades, que conterá também medidas propostas aos órgãos competentes e a descrição dos resultados obtidos;
 
 IV — participar, com direito a voz, do Conselho Superior;
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 V — promover atividades de intercâmbio com a sociedade civil;
 
@@ -1126,10 +1038,6 @@ II — dirigir os serviços da Secretaria, cabendo-lhe:
 a) despachar todo o expediente do órgão;
 
 b) preparar o expediente para o despacho do Defensor Público-Geral;
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 c) efetuar comunicados administrativos aos membros da Defensoria Pública do Estado; e
 
@@ -1181,10 +1089,6 @@ VIII — exercer outras funções a serem normatizadas pelo Defensor Público-Ge
 
 membro da Defensoria Pública do Estado, designado pelo Defensor Público-Geral.
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR — Brasil
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 ##### Seção IV
 
 Da Comissão de Concurso
@@ -1230,8 +1134,6 @@ dc atuação institucional da Defensoria Pública. do Estado;
 lI - promover a capacitação funcional dos membros e servidores, necessária ao exercício das chefias, direção e assessoramento, principalmente para a incorporação de técnicas de ge
 
 administração, relacionamento interpessoal e liderança;
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR — Brasil
 
 GOVERNO Dl RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
@@ -1285,10 +1187,6 @@ entidades públicas, privadas ou fundacionais para alcançar suas finalidades.
 
 um Estagiário de Direito.
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil
-
-"Amazónia: Patrimônio dos Brasileiros"
-
 ##### Seção VII Dos Órgãos de Apoio Administrativo
 
 **Art. 50.** Lei de iniciativa do Defensor Público-Geral disciplinará os órgãos e serviços auxiliares de apoio administrativo, organizados em quadro próprio de carreiras, com os cargos que atendam às suas peculiaridades c às necessidades da administração e das atividades funcionais.
@@ -1308,10 +1206,6 @@ Dos Estagiários
 **§ 3°** O tempo de estágio será considerado serviço público relevante e como prática forense.
 
 **§ 4°** O estagiário que exercer as suas funções por no mínimo um ano, com aproveitamento satisfatório, receberá certificado válido como título no concurso para ingresso na carreira. da Defens ia Pública do Estado.
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 - Boa Vista-RR — Brasil
-
-"Amazónia: Patrimônio dos Brasileiros"
 
 **§ 5°** Pelo exercício da função, o estagiário receberá uma bolsa de até dois salários mínimos mensais, de acordo com regulamentação do Conselho Superior.
 
@@ -1350,10 +1244,6 @@ horário cm período alternativo.
 — auxiliar o membro da Defensoria Pública do Estado junto ao qual servir, acompanhand
 
 em todos os atos c termos judiciais;
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR -- Brasil
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 II — auxiliar o membro da Dcfcnsoria Pública do Estado no exame de autos e papéis,
 
@@ -1405,10 +1295,6 @@ efetivos:
 
 III — Defensor Público da Primeira Categoria (semifinal);
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR — Brasil
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 IV — Defensor Público da Categoria Especial (final).
 
 **Art. 61.** Os Defensores Públicos de todas as categorias, previstas no artigo anterior, atuarão junto aos juízos de grau dc jurisdição, núcleos, órgãos judiciários de 2° grau de jurisdição, instâncias administrativas e Tribunais Superiores, na forma e número que dispuser o Regimento Interno da Instituição.
@@ -1436,10 +1322,6 @@ VI — os títulos que o candidato poderá apresentar e os respectivos critério
 **§ 2°** O prazo para a inscrição no concurso será, no mínimo, de trinta dias e os editais n respectivos serão publicados na íntegra, no Diário Oficial do Estado e no Diário do Poder Judiciário, e extrato, ern jornal diário da Capital, de larga circulação.
 
 **Art. 63.** São requisitos para inscrição no concurso:
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 - Boa Vista-RR — Brasil
-
-"Amazônia: Património dos Brasileiros"
 
 — ser brasileiro;
 
@@ -1475,8 +1357,6 @@ Conselho Superior.
 
 **Art. 67.** Aos aprovados no concurso deverá ser ministrado curso oficial de preparação à isD carreira, objetivando o treinamento específico para o desempenho das funções técnico-jurídicas e noç
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil
-
 "Amazónia: Património dos Brasileiros" de outras disciplinas necessárias à consecução dos princípios institucionais da Defensoria Pública do
 
 Estado.
@@ -1495,7 +1375,7 @@ ordem de classificação e o número de vagas abertas para o certame.
 
 **Art. 69.** Os Defensores Públicos do Estado são empossados pelo Defensor Público-Geral, em sessão solene do Conselho Superior, mediante assinatura do termo de compromisso de desempenhar com retidão as funções de Defensor Público do Estado, de respeito às instituições democráticas e de cumprir a Constituição e as leis.
 
-**§ 10** É de trinta dias da publicação do ato de nomeação o prazo para a posse, salvo prorrogação por igual período por ato do Defensor Público-Geral a requerimento do candidato.
+**§ 1º** É de trinta dias da publicação do ato de nomeação o prazo para a posse, salvo prorrogação por igual período por ato do Defensor Público-Geral a requerimento do candidato.
 
 **§ 2°** São condições para a posse do nomeado:
 
@@ -1508,10 +1388,6 @@ III — quitação com o serviço militar e com a Justiça Eleitoral;
 IV — exercício dos direitos políticos;
 
 V — declaração de bens; e
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 VI — inscrição como advogado nos quadros da. Ordem dos Advogados do Brasil.
 
@@ -1558,10 +1434,6 @@ compromisso, para os demais.
 fará jus ao período de trânsito, devendo assumir incontinente suas novas funções, apenas interrompi
 
 anteriores.
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 - Boa Vista-RR -- Brasil
-
-"Amazónia: Património dos Brasileiros"
 
 **§ 2°** Quando promovido ou removido durante o gozo de férias ou licença, o prazo para. o
 
@@ -1615,10 +1487,6 @@ funções nas hipóteses previstas nos incisos IV, V, VI do caput deste artigo, 
 
 100 desta lei complementar.
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 - Boa Vista-RR — Brasil
-
-"Amazónia: Património dos Brasileiros"
-
 § 2" O Defensor Público do Estado cm estágio probatório poderá afastar-se de suas funções, na hipótese prevista no inciso III do caput, no período máximo de sete dias.
 
 **Art. 76.** A apuração do tempo dc serviço na carreira será. feita cm dias, convertidos em anos e meses, a razão de trezentos e sessenta e cinco dias por ano e trinta dias por mês.
@@ -1645,11 +1513,7 @@ II — certidão cie freqüência; ou 111— justificação judicial, nos casos 
 
 cargo de substituto.
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR — Brasil
-
 clm 10/05/2010 10:30
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **§ 2°** Os membros da Defensoria Pública cio Estado exercerão nos órgãos de atuação funções como titular, se regularmente lotados, ou em auxílio ou substituição ao titular, se expressamente
 
@@ -1673,13 +1537,7 @@ de atividades.
 
 **Parágrafo único.** O curso de preparação à carreira objetivará treinamento específico para o desempenho das funções técnico-jurídicas, integrado com noções fundamentais de psicologia, ciência política, sociologia, mediação, criminologia e de filosofia do direito, necessárias à consecução dos princípios e atribuições institucionais da Defensoria Pública do Estado.
 
-**Art. 81.** Até sessenta dias antes do término do estágio probatório, o Corregedor Geral apresentará ao Conselho Superior relatório circunstanciado sobre a atuação pessoal e funcional dos p,... Defensores Públicos do Estado em estágio probatório, obrigando-se o Conselho Superior a pronunciar
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR — Brasil
-
-"Amazónia: Património dos Brasileiros"
-
-nos trinta dias subseqüentes, sobre o atendimento pelo candidato dos requisitos para confirmação na
+**Art. 81.** Até sessenta dias antes do término do estágio probatório, o Corregedor Geral apresentará ao Conselho Superior relatório circunstanciado sobre a atuação pessoal e funcional dos p,... Defensores Públicos do Estado em estágio probatório, obrigando-se o Conselho Superior a pronunciar nos trinta dias subseqüentes, sobre o atendimento pelo candidato dos requisitos para confirmação na
 
 carreira, obedecido o seguinte procedimento:
 
@@ -1724,8 +1582,6 @@ impugnação, o respectivo prazo.
 § 2" O membro da Defensoria Pública do Estado não aprovado no estágio probatório
 
 exonerado antes de completar três anos de exercício.
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR Brasil
 
 COVERNO RORAIMA "Amazónia: Patrimônio dos Brasileiros"
 
@@ -1775,10 +1631,6 @@ b) cumprindo pena administrativa ou criminal;
 
 TIT — for declarado impedido por decisão do Conselho Superior.
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil
-
-"Amazônia: Património dos Brasileiros"
-
 **§ 2°** A mobilidade funcional é revogada se o Defensor Público do Estado for condenado em processo disciplinar ou criminal iniciado em data anterior à concessão, com sentença passada em julgado.
 
 ##### Seção II Da Promoção
@@ -1802,8 +1654,6 @@ mesma.
 **§ 7°** As promoções serão efetivadas por ato do Defensor Público-Geral.
 
 **Art. 87.** O Conselho Superior fixará os critérios de ordem objetiva para aferição de merecimento dos membros da Instituição, considerando-se, entre outros, a eficiência e a pre
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR — Brasil
 
 "Amazônia: Patrimônio dos Brasileiros" demonstrada no desempenho da função e a aprovação cm cursos de aperfeiçoamento de natureza jurídica.
 
@@ -1853,10 +1703,6 @@ quinze dias seguintes à publicação, no Diário Oficial do Estado, do aviso de
 
 igualdade de condição para a remoção, serão observados os seguintes critérios dc desempate:
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR — Brasil
-
-"Amazónia: Patrimônio dos Brasileiros"
-
 I — o mais antigo na categoria;
 
 II — o mais antigo na carreira;
@@ -1888,8 +1734,6 @@ IV — dez cargos de Defensor Público da Categoria Especial.
 **Art. 93.** O subsídio mensal do membro da Defensoria Pública do Estado deverá ser fixado em
 
 lei de iniciativa exclusiva do Defensor Público-Geral, ouvido o Conselho Superior, observado o disposto nos arts. 37, X, XI e XV, 39 § 4", 134 e 1.35, todos da Constituição Federal em nível condizente co
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR — Brasil
 
 "Amazônia: Patrimônio dos Brasileiros" relevância da função e em harmonia com as demais carreiras essenciais à prestação jurisdicional do
 
@@ -1938,8 +1782,6 @@ limitado ao teto constitucional.
 **§ 7°** O subsídio do Ouvidor Geral será fixado cm valor igual a cinqüenta por cento do subsí ,..p 'o
 
 da categoria inicial.
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR — Brasil
 
 GOVERNO DE ROR IMA "Amazónia: Patrimônio dos Brasileiros"
 
@@ -1991,11 +1833,7 @@ importe em alteração do domicílio legal, correspondente a um mês de vencimen
 
 assumir, para indenização das despesas de mudança, transporte e instalação na nova sede de exercício;
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR — Brasil
-
 W 4 t
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 Ill — por acumulação dc função, quando o Defensor Público do Estado desempenhar cumulativamente atividades com outros órgãos de execução, no equivalente a um sexto do subsídio
 
@@ -2040,8 +1878,6 @@ respectivo período.
 § 1" É facultado ao membro da Defensoria Pública do Estado converter dois terços das Á)s, for'
 
 em abono pecuniário, desde que requeira com trinta dias dc antecedência..
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 - Boa Vista-RR -- Brasil
 
 GOVE'RNO RORAIMA "Amazónia: Patrimônio dos Brasileiros"
 
@@ -2089,10 +1925,6 @@ afastamento do Defensor Público do Estado.
 
 ....c
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR — Brasil
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 Subseção 1
 
 Da Licença Para Tratamento de Saúde
@@ -2139,10 +1971,6 @@ meses de Licença para Tratamento de Saúde ininterrupta e pela mesma patologia,
 
 do Defensor Público do Estado.
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil
-
-"Amazónia: Património dos Brasileiros"
-
 **Parágrafo único.** Para fim de aposentadoria, o prazo acima referido pode ser desconsiderado
 
 pela Junta Médica Oficial quando a doença se apresentar como patologia de incapacitação permanente.
@@ -2184,10 +2012,6 @@ meses.
 I— outro membro da família, o qual não motivou a primeira concessão; ou
 
 II — o mesmo ente familiar, o qual motivou a primeira concessão, em razão de nova patolo
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil
-
-"Amazônia: Património dos Brasileiros"
 
 **§ 5°** Não é exigido do Defensor Público do Estado interstício para a concessão de nova licença
 
@@ -2231,11 +2055,7 @@ salvo prescrição médica em contrário, a ser avaliada pela Junta Médica Ofic
 
 Oficial, a Defensora Pública do Estado tem direito a trinta dias de repouso remunerado.
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil
-
 rim — 10/05/2010 10:30
-
-"Amazônia: Património dos Brasileiros"
 
 ###### Subseção IV Da Licença Paternidade
 
@@ -2267,11 +2087,7 @@ Il — perda da remuneração ou subsídio por período igual ao da licença, se
 
 Da Licença Para Tratar de Assuntos Particulares
 
-Praça do Centro Cívico s/r)°- Centro - CEP: 69.301-380 - Boa Vista-RR — Brasil
-
 WN,
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 109** A critério da Defensoria Pública do Estado, pode ser concedida ao Defensor Público
 
@@ -2317,10 +2133,6 @@ classe de âmbito estadual ou nacional, de maior representatividade, sem prejuí
 
 vantagens ou qualquer direito inerente ao cargo.
 
-Praça do Centro Cívico sin°- Centro - CEP: 69.301-380 • Boa Vista-RR -- Brasil
-
-"Amazónia: Património dos Brasileiros"
-
 **§ 1°** O afastamento será concedido ao presidente da entidade de classe e terá duração igual à
 
 do mandato, devendo ser prorrogado em caso de reeleição.
@@ -2340,10 +2152,6 @@ do mandato, devendo ser prorrogado em caso de reeleição.
 ##### Seção V Das Concessões
 
 **Art. 114** Sem qualquer prejuízo, pode o Defensor Público do Estado ausentar-se do Á se iço por um dia, para doação de sangue.
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR — Brasil
-
-"Amazónia: Património dos Brasileiros"
 
 ##### Seção VI Das Garantias e das Prerrogativas
 
@@ -2393,10 +2201,6 @@ VI — ter vista aos Processos Judiciais ou Administrativos de qualquer natureza
 
 na repartição competente, ou retirá-los pelos prazos legais;
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil
-
-"Amazónia: Patrimônio dos Brasileiros"
-
 VII - examinar, em qualquer repartição, autos de flagrantes, inquéritos e processos, assegurada a obtenção de cópias e podendo tomar apontamentos;
 
 VIII — manifestar-se cm autos administrativos ou judiciais por meio de cota;
@@ -2424,10 +2228,6 @@ Subseção 1 Dos Deveres
 **Art. 118** São deveres dos Defensores Públicos do Estado
 
 1— residir na localidade onde exercer suas funções;
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR — Brasil
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 II — desempenhar com zelo e presteza, dentro dos prazos, os serviços a seu cargo e os que, na forma da Lei, lhes sejam atribuídos pelo Defensor Público-Geral;
 
@@ -2477,11 +2277,7 @@ V — exercer atividades político-partidárias, enquanto atuar junto à jurisdi
 
 Dos Impedimentos
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR — Brasil
-
 le
-
-"Amazónia: Patrimônio dos Brasileiros"
 
 **Art. 120** Ao Defensor Público do Estado é defeso exercer suas funções cm processo ou procedimento:
 
@@ -2507,10 +2303,6 @@ Seção 1 Das Disposições Gerais
 
 **Art. 122** A atividade funcional dos membros da Defensoria Pública do Estado e a ujeita a:
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil
-
-GOVERNO RORAIMA "Amazónia: Patrimônio dos Brasileiros"
-
 1 - visita de inspeção;
 
 II - correição ordinária; e
@@ -2532,10 +2324,6 @@ erros ou omissões de membros da Defensoria Pública do Estado sujeitos à corre
 **§ 1°** Concluída a correição, o Corregedor Geral apresentará ao Defensor Público-Geral e ao órgão que a houver determinado relatório circunstanciado, mencionando os finos observados, as providências adotadas e propondo as de caráter disciplinar ou administrativo, que excedam suas atribuições, bem como informando sobre os aspectos da conduta social, intelectual e funcional dos Defensores Públicos do Estado.
 
 § 2" O relatório cia correição será sempre levado ao conhecimento do Conselho Superior n primeira sessão que ocorrer após a sua elaboração.
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR -- Brasil
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 126** Com base nas observações feitas nas correições, o Corregedor Geral poderá baixar instruções aos Defensores Públicos do Estado.
 
@@ -2560,8 +2348,6 @@ III — censura;
 IV — suspensão;
 
 V — remoção compulsória;
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil
 
 GOVERNO IDE RORAIMA "Amazônia: Património dos Brasileiros"
 
@@ -2589,11 +2375,7 @@ II — de quarenta e cinco a noventa dias, em caso de inobservância das vedaç�
 
 lei ou de reincidência em falta anteriormente punida com suspensão de até quarenta c cinco dias.
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 clm - 10/05/2010 10:30
-
-"Amazónia: Patrimônio dos Brasileiros"
 
 **Parágrafo único.** A pena dc suspensão importa, durante o seu cumprimento, em perda dos direitos inerentes ao exercício do cargo e a metade dos vencimentos e das vantagens pecuniárias a este relativo, vedada a sua conversão em multa.
 
@@ -2616,10 +2398,6 @@ VI — improbidade administrativa nos termos do § 4" do art. 37 da Constituiç�
 VII — abandono dc cargo.
 
 **§ 1°** Considera-se abandono de cargo a ausência de membro da Defensoria Pública do Estado ao exercício de suas funções, sem causa justificada, por mais de trinta dias consecutivos.
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil
-
-"Amazônia: Património dos Brasileiros"
 
 **§ 2°** Equipara-se ao abandono de cargo as faltas injustificadas por mais de sessenta dias,
 
@@ -2659,10 +2437,6 @@ Subseção 111 Da Prescrição
 
 **Art. 141.** Prescreverá:
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil
-
-"Amazônia: Património dos Brasileiros"
-
 — em seis meses, a falta punível com admoestação verbal, advertência ou censura;
 
 Ii — cm um ano, a falta punível com suspensão; e
@@ -2689,11 +2463,7 @@ citação para a ação de perda do cargo.
 
 **Parágrafo único.** A reabilitação, nos demais casos, à exceção da pena de demissão, somente poderá ser obtida. decorridos dois anos do trânsito cm julgado, da decisão que as aplicou, desde que lesse período não haja sofrido outra punição disciplinar. •
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR — Brasil
-
 Wh
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 Seção 11
 
@@ -2741,10 +2511,6 @@ preliminar do processo administrativo, sempre que a infração não estiver sufi
 
 sua materialidade ou autoria.
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR — Brasil
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 **Parágrafo único.** No caso do sindicado ser o Defensor Público-Geral, a sindicância será
 
 presidida pelo decano do Conselho Superior.
@@ -2780,8 +2546,6 @@ Defensoria Pública do Estado nos fatos sindicados. obedecer-se-á. o disposto n
 qualquer que seja a fase em que se encontre o procedimento.
 
 § 3" O sindicado será intimado pessoalmente da decisão, salvo se for revel ou furtar- ILD intimação, casos cm que esta será feita por publicação no órgão oficial do Estado.
-
-Praça do Centro Cívico s/n°- Centro - CEP: 62301-380 • Boa Vista-RR — Brasil
 
 COVERNO DF. RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
@@ -2833,8 +2597,6 @@ verbal, advertência e censura.
 
 a súmula de acusação ou peças informativas, o Presidente convocará os membros para a instalação
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR --- Brasil
-
 "Amazónia: Patrimônio dos Brasileiros" trabalhos, ocasião em que será compromissado o Secretário e se fará a autuação, deliberar-se-á sobre a realização das provas e diligências necessárias à comprovação dos fatos e de sua. autoria, designando-se data para audiência do denunciante, se houver, e do acusado, lavrando-se ata circunstanciada.
 
 § 1" O Presidente mandará intimar o denunciante e citar o acusado, com antecedência mínima de seis dias, com a entrega da cópia da Portaria, do relatório final da sindicância, da súmula da acusação e da ata de deliberação.
@@ -2853,11 +2615,7 @@ Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR --- Brasil
 
 **Art. 154** Após o interrogatório, o acusado terá dez dias para. apresentar defesa prévia, oferecer provas e requerer a produção de outras, que poderão ser indeferidas se forem impertinentes ou tiver intuito meramente protelatorio, a critério da comissão.
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR — Brasil
-
 clrn — 10/05/2010 10:30
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **Parágrafo único.** No prazo da defesa prévia, os autos ficarão à disposição do acusado para
 
@@ -2873,7 +2631,7 @@ testemunhas de acusação e da defesa, mandando intimá-las e bem assim o acusad
 
 Presidente poderá, desde logo, designar tantas quantas forem necessárias.
 
-**§ 30** A ausência injustificável do acusado a qualquer ato para o qual haja sido regularmente
+**§ 3º** A ausência injustificável do acusado a qualquer ato para o qual haja sido regularmente
 
 intimado, não obstará sua realização.
 
@@ -2900,10 +2658,6 @@ audiência.
 **Art. 159** As testemunhas poderão ser inquiridas por todos os integrantes da comiss-
 
 reinquiridas pelo Presidente, após as perguntas do acusado.
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 160** Os atos e termos para. os quais não forem fixados prazos serão realizados dentro
 
@@ -2948,10 +2702,6 @@ Do Recurso
 **Art. 165** Os recursos, com efeito suspensivo, serão conhecidos pelo Conselho Superior
 
 forma desta lei complementar.
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR — Brasil
-
-"Amazônia: Património dos Brasileiros"
 
 **Art. 166** São irrecorríveis as decisões que determinarem a instauração de sindicância e os atos
 
@@ -3001,10 +2751,6 @@ imposição de pena mais branda.
 
 revisão.
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR Brasil
-
-"Amazônia: Património dos Brasileiros"
-
 **§ 2°** Não será admitida a reiteração dc pedido pelo mesmo motivo.
 
 **Art. 172** A instauração do processo revisional poderá ser determinada de oficio pelo Defensor Público-Geral, a requerimento do próprio interessado ou, se falecido ou interdito, do seu cônjuge, ascendente, descendente, irmão ou curador.
@@ -3025,10 +2771,6 @@ Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR Brasil
 
 **Art. 177** Deferida a revisão, a autoridade competente poderá alterar a classificação da i\ infração, absolver o punido, modificar a pena ou anular o processo, vedado cm qualquer cas agravamento da pena.
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR — Brasil
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 **Art. 178** Julgada procedente a revisão, será tornada sem efeito a sanção aplicada, restabelecendo-se em sua plenitude os direitos atingidos pela punição, exceto se for o caso de aplicar-se pena inferior.
 
 ### TÍTULO V DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
@@ -3046,8 +2788,6 @@ Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR — Brasil
 **Art. 182** O dia 19 de maio será festejado, condignamente, como o Dia do Defensor Público, oportunidade em que será considerado feriado junto a. Defensoria Pública do Estado.
 
 **Art. 183** Fica criada a Medalha de Mérito "DEFENSOR PÚBLICO ANDERSON CAVALCANTI DE MORAES", a ser conferida aos representantes da Defensoria Pública do Estado coII 1 P
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Bna Vista-RR -- Brasil
 
 "Amazônia: Patrimônio dos Brasileiros" dez anos, pelo menos, de serviço à instituição que mais se destacarem no exercício dc suas funções, e às
 
@@ -3095,10 +2835,6 @@ lhes, subsidiariamente, as normas pertinentes ao regime instituído pela Lei Com
 
 janeiro de 1994. •
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil
-
-"Amazônia: Património dos Brasileiros"
-
 **Parágrafo único.** Havendo conflito de normas entre os diplomas mencionados no caput deste artigo, prevalecerão as disposições contidas nesta lei complementar.
 
 **Art. 190** A Defensoria Pública do Estado terá insígnia identificativa de seus membros, a qual será utilizada por todos os Defensores Públicos do Estado.
@@ -3110,5 +2846,3 @@ Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Br
 Palácio Senador Hélio Campos, 19 de maio de 2010.
 
 JOSÉ DE ANCHI A .11 i4TIOR Governad r do Esta o de Roraima
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil

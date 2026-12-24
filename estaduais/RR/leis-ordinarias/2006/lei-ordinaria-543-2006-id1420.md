@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 o &H lLo>$.06
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEI N° 543 DE 15 DE MAIO DE 2006.
 
 "Altera dispositivos da Lei n° 290, de 06 de julho de 2001, e dá outras providências." CO
@@ -40,5 +38,3 @@ Art 3o Revogam-se as disposições em contrário.
 Palácio Senador Hélio Campos/RR, \*5 de maio de2006.
 
 OTTOMAR DE SOUSA PINTI Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945 5/5/2006 15:31:49

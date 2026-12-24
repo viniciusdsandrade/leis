@@ -35,8 +35,6 @@ Anexo I, Tabela II, desta Lei, as quais serão preenchidas por candidatos aprova
 
 **Art. 4°** Os §§ Io e 2o do artigo 6o da Lei n° 598, de 11 de junho de 2007, passam a vigorar cò> as seguintes redações:
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 I
 
 **Art. 6o** [...]
@@ -53,11 +51,7 @@ Palácio Senador Hélio Campos/RR, 4 de julho de 2011.
 
 JOSÉ DE ANCHIETA JÚNIOR Governadí ir do Estado de Roraima
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 \..^ A-..
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 ANEXO I QUADRO GERAL DE PESSOAL DO PODER EXECUTIVO RORAIMA
 
@@ -67,17 +61,11 @@ PADRÃO/ CARGO CLASSE G.O. QUANT. REF. INICIAL
 
 12-B 50 SBE Médico - 20 horas (...) TCP (...) 17-B 216 SBE Médico - 40 horas (...) TCP (...) 17-B 140 SBE Médico - 40 horas (DE) (...) TCP H \
 
-Praça do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
-'Amazônia: Patrimônio dos Brasileiros'
-
 LEI N° 809 DE 4 DE JULHO DE 2011
 
 TABELA II CARGOS DE NÍVEL SUPERIOR - CLASSE - PADRÃO- REFERÊNCIA GRUPO OCUPACIONAL - QUANTITATIVOS
 
 CARGO PADRÃO/ QUANT. CLASSE G.O. REF. INICIAL I 11-E 84 SBE Assistente Social II 51 TCP III 33 I 11-E 16 SBE Biólogo II 09 TCP III 07 I 11-E 74 SBE Bioquímico 11 44 TCP III 30 I 12-C 108 SBE Cirurgião Dentista II 64 TCP III 44 1 12-C 279 SBE Enfermeiro II 167 TCP III 112 I 11-E 71 SBE Farmacêutico II 42 TCP III 29 I 11-E 84 SBE Fisioterapeuta II 50 TCP III 34 I 11-E 24 SBE Fonoaudiólogo II 14 TCP III 10 I 11-E 38 Nutricionista SBE II 23 TCP III 15 I 11-E 59 Psicólogo SBE II 35 TCP III 24 I 11-E 12 Químico TCP II 07 INF III 05
-
-Praça do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
 
 TABELA III CARGOS DE NÍVEL MÉDIO - CLASSE - PADRÃO - REFERÊNCIA GRUPO OCUPACIONAL - QUANTITATIVOS
 
@@ -100,5 +88,3 @@ I 6-A 58
 Técnico em Radiologia II SBE 34
 
 III 24
-
-Praça do Centro Cívico s/n° •CEP: 69.301-380 • Boa Vista-RR - Brasil

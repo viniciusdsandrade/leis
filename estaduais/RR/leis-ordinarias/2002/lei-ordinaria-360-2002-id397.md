@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEIN0 360 DE 30 DE dezembro DE 2002.
 
 "Cria, no âmbito do Poder Executivo, o Quadro Especial de Pessoal de Assessoramento Temporário e o Banco de Recursos Humanos e dá outras providências ".
@@ -41,8 +39,6 @@ l^jK GABINETE DO GOVERNADOR 1 PalácioSenador Hélio Campos - Praçado CentroCí
 
 ~4f-
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 **Art. 5o** Com a criação do Quadro Especial de Pessoal de Assessoramento Temporário e do Banco de Recursos Humanos, ficam extintos todos os atuais cargos temporários existentes no âmbito do Poder Executivo, independentemente do regime de contratação de seus integrantes, com exceção daqueles amparados pelo Regime Jurídico Único e dos Comissionados, na forma da Lei, que fazem parte da estrutura organizacional da Administração Pública do Estado.
 
 **Art. 6o** As despesas decorrentes da presente Lei serão custeadas com recursos próprios, consignados no Orçamento do Estado.
@@ -58,8 +54,6 @@ FRANCISCO FL PORTELA Governador do Est Roraima
 GABINETE DO GOVERNADOR 2 Palácio Senador Hélio Campos - Praça do Centro Cívico- Centro - Boa Vista - Roraima - Brasil - CEP69.301-380 OOVE9NO OS RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
 
 %^É\*'\*
-
-•AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 ## ANEXO I
 

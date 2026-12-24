@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, quD eSl::.
+LEI Nº 8.913, DE 06 DE OUTUBRO DE 2009.
 
-LEI foi publicada no DOE, nesta ClBta .-J2}-~ ) O ~ O~J ~I :;p;çn+-e. RW) . Gerência Executiva de Regi3tro de Atos e l.eqlsla<;ao da Casa Civil do Governada,
-
-LEI N° 8.913 ,DE 06 DE OUTUBno DE 2009 AUTORIA: DEPUTADO IV ALDO MORAES
+AUTORIA: DEPUTADO IV ALDO MORAES
 
 Autoriza o Poder Executivo a instituir curso preparatório para concursos públicos, destinado à pessoas carentes do Estado da Paraíba, e dá outras providências.
 

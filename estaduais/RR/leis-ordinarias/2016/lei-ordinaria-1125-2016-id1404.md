@@ -43,8 +43,6 @@ Governadora do Estado/e Roraima
 
 Lfl
 
-Praça do Centro Cívico sin°- CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gnbinete gabgov.rr.gov.br Fone/Fax: (95)21217930/21217932
-
 Amazônia: Pufri,,,ônio dos Brasileiros’
 
 ## ANEXO 4
@@ -77,8 +75,6 @@ DESPESAS CAPITAL 150 1.050.000,00 1.050.000,00 449052 - EQUIPAMENTOS E MATERIAL 
 
 OPERALIZAÇÃO DA ESCOLA DO PODER 02.061.003.2430 JUDICIÁRIO DESPESAS CORRENTES 150
 
-Praça do Centro Cívico s1n° CEP: 69.301-380-Boa Vista-RR
-
 — Brasil E-mail.:gabineLe gabgov.rr.gov.br FonciFax: (95) 21217930 / 21217932
 
 Ámo:ónia: Património dos Brasileiros
@@ -99,8 +95,6 @@ DESPESAS CORRENTES 150 100.000,00 100.000,00 339039- OUTROS SERVIÇOS DE TERCEIR
 
 TOTAL 1.700.000,00 1.700.000,00
 
-Praça do Centro Cívico s/n° CEP: 69.301-380 -Boa Vista-RR
-
 — Brasil E-mail.:gabinete gabgov.rr.gov.br Fon&Fax: (95)21217930/21217932
 
 ‘Amazónia: Poirinzónio dos Brasileiros’
@@ -116,7 +110,5 @@ FONTE: 150- RECURSO PRÓPRIO DA ENTIDADE
 CÓDIGO ESPECIFICAÇÃO VALOR (RS 1,00) 1000.00.00 Receitas Correntes 1.700.000,00 1100.00.00 Receita Tributária 1.700.000,00 1120.08.00 Taxas 1.700.000,00
 
 Total 1.700.000,00
-
-Praça do Centro Cívico s/n° CEP: 69.301-380 -Doa Vista-RR— Brasil
 
 E-mail.:gabinete EubgDv.rr.gov.br Fone/Fax: (95) 21217930 / 21217932

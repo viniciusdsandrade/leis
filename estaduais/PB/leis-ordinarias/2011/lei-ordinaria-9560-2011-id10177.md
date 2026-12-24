@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cerlilico, para os devidos fins, que e~\_la
+LEI Nº 9.560, DE 06 DE DEZEMBRO DE 2011.
 
-LEI foi public8da no DOc, 1L1L.cLL.1.J,.Q1 Nesla Dala, ...
-
-\(,. /" l.d.n.c". . ,~,:,""'l!:6.-"-"~ Gerência Executiva de Registro de Ato" e LegislaçãO da Casa Civil do Governador
-
-ESTADO DA PARAIBA
-
-LEI N" 9.560 , DE 06 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO JOÃO HENRIQUE
+AUTORIA: DEPUTADO JOÃO HENRIQUE
 
 Institui a Semana Estadual de Valorização do Educador e dá outras providências.
 

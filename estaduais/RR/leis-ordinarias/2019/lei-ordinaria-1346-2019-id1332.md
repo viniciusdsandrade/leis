@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-"Amazônia: Património dos Brasileiros"
-
 LEIN" 1.346 DE 04 DE NOVEMBRO DE 2019.
 
 Institui, no âmbito do Estado de Roraima, o Dia Estadual de Combate ao Feminicídio, a Semana Estadual de Combate Feminicídio e dá outras providências.
@@ -37,11 +35,7 @@ O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do E
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Civico s/o" - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail.:gabincto@ygabgov.r.gov.br Fonc/Fax: (95) 21217930 / 21217932
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 Instituições Governamentais e Não Governamentais, Empresas Públicas e Privadas, Movimentos
 
@@ -66,7 +60,5 @@ ANTONIO DENARIUM
 Governador do Estado de Roraima
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Civico sin° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 i-mail. gabinete @@gabgov.rr.gov.b Fone/Fax: (95) 21217930/ 2121793

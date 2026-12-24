@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.253, DE 14 DE OUTUBRO DE 2025.
 
 Institui a Semana Estadual do "Não te julgo, te ajudo", no âmbito do estado de Roraima, a ser realizada anualmente na terceira semana do mês de setembro, e dá outras providências.
@@ -66,9 +62,3 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio
 
 Denarium, Governador do Estado de Roraima, em 14/10/2025, às assinatura eletrônica 16:42, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 19589591 e o código CRC 9517879B.
-
-13101.0002647/2025.91 19703763v2
-
-Lei Ordinária CASA CIVIUDATL/LEGISLATIVO 19703763 SEI 13101.0002647/2025.91/ pg.2

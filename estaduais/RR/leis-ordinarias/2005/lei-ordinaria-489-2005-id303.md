@@ -68,5 +68,3 @@ Art 13. Revogam-se as disposições em contrário.
 palácio jAntônio Martins,28 de marçode 2005.
 
 Deputado MECIAS DE JESUS Presidente
-
-Palácio Antônio Martins -Praça do Centro Cívico, 202 -PABX: (95) 6214000 -Telefax: (95) 623-0033 /623-9409 CEP: 69301-380 - Boa Vista • Roraima - Brasil - ALE-RR na Internet: www.al.rr.gov.br

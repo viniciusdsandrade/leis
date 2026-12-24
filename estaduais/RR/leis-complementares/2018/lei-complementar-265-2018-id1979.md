@@ -49,8 +49,6 @@ V — Coordenador da Região Sul;
 
 VI — Coordenador da Região Norte;
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil
-
 VII — Coordenador da Região Leste;
 
 VIII — Gerente de Ação Comunitária;
@@ -95,8 +93,6 @@ XXI — Assistente de Proteção e Defesa Civil. (N
 
 **Art. 4°** A competência para as designações das funções que serão ocupadas pelos bombeiros militares para atuarem nos termos desta Lei será Chefe do Poder Executivo.
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil 2 E-mail.:gabinete @gabgov .rr.gov.br
-
 "Amazônia: Patrimônio dos BraSpeiros"
 
 **§ 1°** Fica vedada a acumulação das funções previstas no §1°, do art. 24, desta Lei, com
@@ -122,8 +118,6 @@ Anexo II, constantes da Lei Delegada n° 08, de 16 de janeiro de 2003.
 **§ 5°** O planejamento e a supervisão do cargo de Assistente de Proteção e Defesa Civil far-se-á de acordo com as diretrizes do Coordenador Estadual de Proteção e Defesa Civil.
 
 **§ 6°** O pagamento dos cargos de provimento em comissão para os Assistentes de Proteção e Defesa Civil de que trata a nomeação do caput deste artigo será as expensas das dotações orçamentárias do Corpo de Bombeiros Militar.
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil 3 E-mai I . :gabinete @gabgov. mgov. br
 
 **§ 7°** Os proventos do Assistente de Proteção e Defesa Civil não poderá ser inferior ao do Salário mínimo.
 
@@ -169,8 +163,6 @@ II — ...e
 
 III - ..."
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil 4
-
 **Art. 9°** Fica o Chefe do Poder Executivo autorizado a expandir os atos necessários à regulamentação desta Lei.
 
 **Art. 10.** As despesas decorrentes da aplicação desta Lei correrão à conta de dotações consignadas no orçamento do Corpo de Bombeiros Militar de Roraima, as quais serão suplementadas em caso de insuficiência.
@@ -190,8 +182,6 @@ VALOR PERCENTUAL QUE INCIDE SOBRE O SUBSÍDIO DE Padrão Cargos Quant. CORONEL P
 ANEXO II CARGO COMISSIONADO CRIADO NA CEPDC
 
 Padrão Cargos Quant. Valor (R$) Assistente de Proteção e Defesa Civil CDI -III 150 801,80 (Item XXI do § 1° do art. 24) L
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil 6
 
 ANEXO III ATRIBUIÇÕES EXIGIDAS PARA O CARGO COMISSIONADO CRIADO NO ANEXO II
 

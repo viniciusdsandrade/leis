@@ -36,5 +36,3 @@ Palácio Antônio Martins, 03 de outubro de 2024.
 eputado EstaduaL SOLDADO SAMPAIO
 
 residente da Assembleia Legislativa do Estado de Roraima
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br

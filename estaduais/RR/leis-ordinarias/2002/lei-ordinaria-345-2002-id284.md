@@ -41,8 +41,6 @@ FRANCISCO FLAMARION PORTELA Governador do Estado de Roraima
 
 Palácio Senador HólioCampos - Praça do Centro Cívico - Centro • Boa Vista - Roraima - Brasil - CEP 69.301-380 a9^Momaoafía^ Tels.: (095) 623-1663/623-1979/623-1410 - Fcoc (095) 623-2410 .W-\*«-~~\*L,l.~,i mcp - 20/9/2002 13:18:07
 
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 QUADRO DE DISTRIBUIÇÃO DO EFETIVO DA POLÍCIA MILITAR DO ESTADO DE RORAIMA EFETIVO DE 3.000 POLICIAIS
 
 I. Quadro de Oficiais Policiais Militares (QOPM)

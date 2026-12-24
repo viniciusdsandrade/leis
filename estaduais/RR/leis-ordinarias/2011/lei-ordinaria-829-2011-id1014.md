@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 \ A ASSEMBLÉIA LEGISLAI IVA DO ESTADO DE RORAIMA •'Aui.t/òii-.i. P.iihmúnii\* dos I)kimIl'Íh>.>
 
-A Força do Povo
-
 LEI N" 829, DE 1" DE DEZEMBRO DE 2011.
 
 Dispõe sobre consignações facultativas em folha de pagamento de servidores públicos das parcelas referentes a financiamento ou consórcio de imóvel e dá
@@ -60,5 +58,3 @@ Art. 8" Esta Lei entra em vigor na data de sua publicação.
 Palácio Antônio Martins. Io de dezembro de 201 1.
 
 ^4 Deputado FRANCISCO DE SALES GUERRA NETO Presidente
-
-Praça do Centro Cívico. 202 - Centro - PABX: (95) 1009-5500 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Sile: www.al.rr gov.br

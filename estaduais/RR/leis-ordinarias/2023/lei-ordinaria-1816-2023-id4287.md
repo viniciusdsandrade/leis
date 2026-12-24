@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.816, DE 14 DE ABRIL DE 2023.
 
 Dispõe sobre a revisão geral anual da remuneração dos servidores públicos ativos do Tribunal de Contas do Estado de Roraima e dá outras providências.
@@ -146,8 +144,6 @@ Documente assinado eletronicamente por Antonio el8
 
 15:40, conforme Art. 59, XiII. "b", de Decreto Nº 27.971-E/2019.
 
-: A autenticidade do documento pode ser conferida no g endereço https://sei.rr.gov.br/autenticar informando o código verificador 8319845 e o código CRC 41C728FD.
-
-13101.0001096/2023.87 8375640v2
+: A autenticidade do documento pode ser conferida no g endereço https://sei.rr.gov.br/autenticar informando o
 
 CEI 12101 n001n0a1209a 07 ina r

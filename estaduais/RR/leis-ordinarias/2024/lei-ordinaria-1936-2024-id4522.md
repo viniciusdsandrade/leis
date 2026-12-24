@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.936, DE 29 DE FEVEREIRO DE 2024.
 
 Institui a Política Estadual de Promoção da Educação Socioemocional.
@@ -44,8 +40,6 @@ V - garantia do direito à formação continuada na educação socioemocional;
 VI - compromisso com a redução da evasão escolar;
 
 VII - liberdade de aprender, ensinar, pesquisar e divulgar a cultura, o pensamento, a arte e o saber;
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11893465 SEI 13101.0000291/2024.71/ pg. 1
 
 VIII - pluralismo de ideias e de concepções pedagógicas;
 
@@ -117,12 +111,6 @@ sei! Documento assinado eletronicamente por Antonio
 
 Denarium, Governador do Estado de Roraima, em 29/02/2024, às 20:24, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11893465 SEI 13101.0000291/2024.71/ pg. 3
-
 ELA autenticidade do documento pode ser conferida no
 
-endereço https://sei.rr.gov.br/autenticar informando o código verificador 11763811 e o código CRC A2A30948.
-
-13101.0000291/2024.71 11893465v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11893465 SEI 13101.0000291/2024.71/ pg. 4
+endereço https://sei.rr.gov.br/autenticar informando o

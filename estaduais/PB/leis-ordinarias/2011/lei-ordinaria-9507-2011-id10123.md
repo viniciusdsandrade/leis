@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, qUg I3sla
+LEI Nº 9.507, DE 14 DE NOVEMBRO DE 2011.
 
-LEI foi publicadCl no DÇ: , No.t. Dat •• .J..!i.L...iL\_) :gc(j ; (/'MQ: J!::Í ~C~C\, C<:3 Gerênda Execuliva de Registro de Atv~ íS'~ LegIIIaQIo da Caaa CtvH do GO\lernador
-
-ESTADO DA PARAíBA
-
-LEI N° 9.507 ,DE 14 DE NOVEMBRO DE 2011 AUTORIA: DEPUTADO ARNALDO MONTEIRO
+AUTORIA: DEPUTADO ARNALDO MONTEIRO
 
 Reconhece de Utilidade Pública a Associação Cultural e Social Mãos que trabalham - ACSMT, localizada uo Município de João Pessoa, neste Estado.
 

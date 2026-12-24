@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.151, DE 13 DE MARÇO DE 2025.
 
 Dispõe sobre a instituição da Campanha Permanente Informativa e de Conscientização sobre o Risco de Doenças e Agravos Relacionados à intoxicação por Agrotóxicos e dá outras providências.
@@ -99,10 +95,6 @@ sei! Documento assinado eletronicamente por Antonio
 
 Denarium, Governador do Estado de Roraima, em 13/03/2025, às assinatura eletrônica 20:19, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16646928 e o código CRC 4E5D0D06.
-
-13101.0000479/2025.08 16671042v2
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA ESTADO RORAIMA II Roraima Assembleia Roraima Legislativa
 
 CONSIDERANDO que o veto parcial aposto à Lei n. 2.151, de 13 de março de 2025, foi rejeitado na sessão ordinária de 23 de abril de 2025, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, § 8º, da Constituição Estadual de Roraima.
@@ -131,8 +123,6 @@ IV - Secretaria de Comunicação do Estado de Roraima (Secom).
 
 **Art. 7º** As despesas decorrentes da aplicação desta lei correrão por conta da dotação orçamentária prevista nos Orçamentos Fiscal e da Seguridade Social, observados os limites impostos pela Lei
 
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/ -
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Mil Roraima
 
 Complementar n. 101, de 4 de maio de 2000 e a capacidade orçamentária do estado.
@@ -146,5 +136,3 @@ SAMPAIO:6837 Ra2ao:Eu Eu sov aulor Beste dal
 Razão: Eu sou o autor deste documento
 
 1764200 Data: 2025.05.16 09-37:31-0400 Deputado Estadual SOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 — Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

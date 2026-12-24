@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEf N° 455 DE 13 DE JULHO DE 2004.
 
 Autoriza o Poder Executivo Estadual a isentar asilos, orfanatos, creches e afins de impostos, quando na compra de veículos, e dá outras providências.

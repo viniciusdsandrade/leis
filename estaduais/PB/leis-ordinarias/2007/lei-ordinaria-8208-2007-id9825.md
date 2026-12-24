@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cortlfico, para os devidos fins, que Li .; LE~r·pallllcád;;;r&•rtnta.Oak . I fi .1< , Í/V! €> J W.CAA -;;, 0V \_ Gmên~·~xecutl; do Registro <I& Atos e 1 f'I\W•!a~1e Cae~ Civil do~
-
-ESTADO D \PARAÍBA
-
-LEI N• 8.208 ,DE 07 DE MAIO DE2007
+LEI Nº 8.208, DE 07 DE MAIO DE 2007.
 
 R ···onhcce de Utilidade Pública a H,. mo Vitae Associação Beneficente d llomem, localizada na cidade de I t • uba, neste Estado, e dá outras pmvidências.
 

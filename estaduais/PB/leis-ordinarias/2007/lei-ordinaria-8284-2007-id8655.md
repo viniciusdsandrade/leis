@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-C:ertlfico, para os devidos fins, que ê i;(a
-
-LEI foi publicada no DOE, nesta Data • 0-1- I ºl6P +- Gerênia8:ecutiva de Registro de AID6 8 Le,l'slac<~" da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8 .284 ,DE 06 DE JULHO DE 2007
+LEI Nº 8.284, DE 06 DE JULHO DE 2007.
 
 Reconhece de Utilidade Pública Estadual a Associação dos T rabalhadot-es d e Estivas - ASTRE, localizada na cidade de Alhandra, neste Estado, e dá outras providências.
 

@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 02/07/2024, 23:11 SEI/GRR - 13496864 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.002, DE 2 DE JULHO DE 2024.
 
 Cria o Selo de responsabilidade social Empresa Sem Assédio, que objetiva estimular boas práticas empresariais para coibir e prevenir casos de assédio e importunação sexual
@@ -47,7 +43,7 @@ II - fixação de procedimentos para recebimento e acompanhamento de denúncias,
 
 III - desenvolvimento ou apoio ao desenvolvimento de ações de capacitação e formação em metodologias aplicáveis de orientação e de sensibilização dos empregados e das empregadas de todos os níveis hierárquicos da empresa, fomentando o debate sobre o assédio sexual e importunação sexual.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14875134&infra\_sistem. 1/2 - 02/07/2024, 23:11 SEI/GRR - 13496864 - Lei Ordinária
+1/2 - 02/07/2024, 23:11 SEI/GRR - 13496864 - Lei Ordinária
 
 **Parágrafo único.** As empresas que se habilitem para o recebimento do selo de que trata esta lei deverão prestar contas semestralmente quanto ao atendimento dos requisitos previstos.
 
@@ -66,9 +62,3 @@ Governador do Estado de Roraima
 sei! 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de
 
 Roraima, em 02/07/2024, às 22:08, conforme Art. 5°, XIII, "b", do Decreto N° 27.971- assinatura eletrónica E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr. gov.br/autenticar informando o código verificador 13452519 e O código CRC 9B6BD613.
-
-13101.0001491/2024.41 13496864v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14875134&infra\_sistem... 2/2

@@ -49,10 +49,6 @@ Palácio Senador Hélio Campos-RR, 22 de fevereiro de 2006.
 
 OTTOMAR DE SOUSA ^TO Governador do Estado de Roraima
 
-Praça do Centro Cívico s/n" • CEP; 69.301-380 • Boa Vista-RR - Brasil PABX; 0\*^(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
-"Amazônia: Patrimônio dos Brasiieiros"
-
 ANEXO DA LEI COMPLEMENTAR N" 9 4 DE 22 dE FEVEREIRO DE 2006.
 
 ## ANEXO II
@@ -99,10 +95,6 @@ n 4.516,30 D in 4.7^12 1 IV 4. p9,2^
 
 V 5 22^8
 
-Praça do Centro Cívico s/n®• CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0-(95)623-1410- Fax: 0\*\*(95) 623-2344/623-9945
-
-"Amazônia: Patrimônio dos Brasileiros '
-
 ANEXO m
 
 TABELA DE SALÁRIOS - CATEGORIA: NÍVEL SUPERIOR - NSPC - 500
@@ -147,8 +139,6 @@ II 4.044,69 D III 4.246.92
 
 IV ^A5%21 V ^Ç2,23
 
-Praça do Centro Cívico s/n®• CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 L ••••
 
 ## ANEXO IV
@@ -191,8 +181,6 @@ D III
 
 IV Usfil V ^é22,32
 
-Praça do Centro Cívico s/n" • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410- Fax: 0\*\*(95) 623-2344/623-9945
-
 ## ANEXO V
 
 TABELA DE SALÁRIOS - CATEGORLi: SEVIÇOS GERAIS - SGPC - 530 5. Carreira Policial Civil 5.1 Escrivão de Polícia Civil 5.2 Agente de Polícia Civil
@@ -234,5 +222,3 @@ I 889,79
 11 934,28
 
 D m 9mo IV 1/03^5 V 1.^,55
-
-Praça do Centro Cívico s/n® • CEP; 69.301-380 • Boa Vista-RR - Brasil PABX: O^ÍSõ) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945

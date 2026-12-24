@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.377, DE 25 DE ABRIL DE 2026.
 
 Institui o Abril Verde como o Mês de Combate ao Sedentarismo e de Prevenção da Obesidade em todas as idades, no âmbito do estado de Roraima.
@@ -53,18 +49,10 @@ VI - estabelecer parcerias com os conselhos regionais e estadual de educação f
 
 Palácio Senador Hélio Campos/RR, 25 de abril de 2026.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id documento=24245982&infra sistem 1/7
-
-(assinatura eletrônica)
+documento=24245982&infra sistem 1/7
 
 EDILSON DAMIÃO LIMA
 
 Governador do Estado de Roraima
 
-sei! ED Documento assinado eletronicamente por Edilson Damião Lima, Governador do Estado de assinatura Roraima, em 25/04/2026, às 18:45, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrónica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.r. gov.br/autenticar informando o código verificador 22020638 e o código CRC AB4F236E.
-
-13101.0000994/2026.61 22174662v3
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento imprimir web&acan origem=arinra vicializarl id
+sei! ED Documento assinado eletronicamente por Edilson Damião Lima, Governador do Estado de assinatura Roraima, em 25/04/2026, às 18:45, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrónica https://sei.rr.gov.br/sei/controlador.php?acao=documento imprimir web&acan origem=arinra vicializarl id

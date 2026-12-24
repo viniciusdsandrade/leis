@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta El foi publicada no DOE, neste Dat 41041202 Vira sucia Sai Gerência Executiva de Registro de Atos 3 Legislação da Casa Civil do Governada
-
-LEIN°. 9.075 DE 13 • DE ABRIL DE 2010
+LEI Nº 9.075, DE 13 DE ABRIL DE 2010.
 
 AUTORIA: DEPUTADO JOÃO HENRIQUE
 

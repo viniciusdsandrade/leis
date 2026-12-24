@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-lJert\l \CP , )J m~ '..l$ m~ Yll.ms \\11';;, 4u~ Ij~\d
+LEI Nº 9.646, DE 29 DE DEZEMBRO DE 2011.
 
-LEI f o i publi c ada no D O E. Ne'" Dot,. 1 ~ \_\_L 2Q11 mo-. "D c, J;, 5"s<>L\_ Gerência Executiva de Registio de AIos e LegislaçAo da Casa Civil do Governador
-
-ESTADO DA PARAIBA
-
-LEI N° 9 . 64 6 , DE 29 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO DOMICIANO CABRAL
+AUTORIA: DEPUTADO DOMICIANO CABRAL
 
 Dispõe sobre as normas para a destinação final do descarte de medicamentos vencidos ou impróprios para uso, no âmbito do Estado da Paraíba e dá outras providências.
 

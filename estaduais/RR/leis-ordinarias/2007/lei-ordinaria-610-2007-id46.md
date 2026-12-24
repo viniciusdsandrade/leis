@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 610 DE 22 DE AGOSTO DE 2007.
 
 "Autoriza a extinção e a liquidação da jg Companhia de Desenvolvimento do Estado s de Roraima, e dá outras providências." s
@@ -32,5 +30,3 @@ Art3° Esta Lei entra em vigor na data de sua publicação.
 Palácio Senador Hélio Campos/RR, 22 de agosto de 2007.
 
 X)MAR DE SOUSA/PINTO Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa vlsta-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945

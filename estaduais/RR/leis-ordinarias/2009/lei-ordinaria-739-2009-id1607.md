@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 739 DE 14 DE SETEMBRO DE 2009
 
 S ••o i2 "Altera o caput, o inciso II e o § 4o, do art. 2o, da g
@@ -38,5 +36,3 @@ II - dois representantes dos Poderes Executivos Municipais. (NR)
 Palácio Senador Hélio Campos/RR, 14 de setembro de 2009.
 
 JOSÉ DE AjfíCHIETA JUMOR Governador Jo Estado neRoraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930

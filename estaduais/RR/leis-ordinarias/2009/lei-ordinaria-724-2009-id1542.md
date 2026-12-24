@@ -53,8 +53,6 @@ V - Microônibus: veículo fechado com capacidade para transportar de 12 (doze) 
 
 PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95)2121-7926/2121-7930
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 **Art. 2o** O parágrafo único do art. 26 da Lei n° 664, de 17 de abril de 2008 passa a ter a seguinte redação:
 
 **Art. 26.** [...]

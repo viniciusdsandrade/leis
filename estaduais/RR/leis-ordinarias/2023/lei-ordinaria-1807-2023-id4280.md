@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 58129
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.807, DE 11 DE ABRIL DE 2023.
 
 Altera dispositivos da Lei nº 153, de 12 de outubro de 1996; dispõe sobre a reestruturação do Quadro de Pessoal, do Plano de Carreira e de Cargos dos Servidores do Ministério Público do Estado de Roraima e dá outras providências.
@@ -58,8 +54,6 @@ Governador do Estado de Roraima
 CARGOS DE NÍVEL SUPERIOR DE PROVIMENTO EFETIVO - VAGAS DE CARGO EM
 
 EXTINÇÃO OCUPADAS
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 8333002 SE: 13101.0001083/2023.161 pg. 1
 
 | CÓDIGO | CARGO | QUANT. | VENCIMENTO | TOTAL |
 |---|---|---|---|---|
@@ -253,8 +247,6 @@ ANEXO REVOGADO POR FORÇA DA LEI 1.609, DE 03 DE JANEIRO DE 2022.
 
 CARGOS DE NÍVEL SUPERIOR DE PROVIMENTO EFETIVO - VAGAS EXTINTAS PELA LEI 1.609, DE 03 DE JANEIRO DE 2022.
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 8333002 SEI 13101.0001083/2023.16/ pg. 4
-
 ## Anexo X
 
 CARGOS DE NÍVEL MÉDIO, TÉCNICO E ADMINISTRATIVO DE PROVIMENTO EFETIVO - VAGAS
@@ -298,9 +290,3 @@ sei! Documento assinado eletronicamente por Antonio
 Denarium, Governador do Estado de Roraima, em 11/04/2023, às assinatura
 
 20:19, conforme Art. 58, XIII, "'", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código : verificador 8327100 e o código CRC EDFF3644.
-
-13101.0001083/2023.16 8333002V2
-
-Lei Ordinária CASA CIVIL/DATL/LECISLATIVO 8333002 SEI 13101.0001083/2023.16 pg.5

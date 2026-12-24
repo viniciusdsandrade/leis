@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI COMPLEMENTAR N° 303, DE 28 DE DEZEMBRO DE 2021 Dispõe sobre critérios de distribuição do produto da arrecadação do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS, pertencente aos Municipios, revoga a
 
 Lei Complementar n° 293, de 17 de agosto de 2020, e dá outras providências.
@@ -33,4 +31,4 @@ II - 99% (noventa e nove por cento) do total de forma equitativa para Município
 
 **Art. 3º** Esta Lei Complementar entra em vigor na data da sua publicação, com efeitos a partir de 1º de janeiro de 2022.
 
-**Art. 4º** Fica revogada a Lei Complementar n° 293, de 17 de agosto de 2020. Palácio Senador Hélio Campos/RR, 28 de dezembro de 2021. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 28/12/2021, às assinatura 14:38, conforme Art. 5º, XIII, ibi, do Decreto N° 27.971-E/2019. eletrônica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3729798 e o código CRC FCAC047F. 16101.002590/2021.40 3740172V2 РАСА СВИ /ПАТІ (ЕСІ21 АТИ 97Л 172 Se. A A 2221 19 1o 2
+**Art. 4º** Fica revogada a Lei Complementar n° 293, de 17 de agosto de 2020. Palácio Senador Hélio Campos/RR, 28 de dezembro de 2021. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 28/12/2021, às assinatura 14:38, conforme Art. 5º, XIII, ibi, do Decreto N° 27.971-E/2019. eletrônica 16101.002590/2021.40 3740172V2 РАСА СВИ /ПАТІ (ЕСІ21 АТИ 97Л 172 Se. A A 2221 19 1o 2

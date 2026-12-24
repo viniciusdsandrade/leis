@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para \,15 devidos r;.n.s, Que est?
+LEI COMPLEMENTAR Nº 91, DE 29 DE OUTUBRO DE 2009.
 
-LEI COMPLEMENTAR l0' p"blic.da no DOE. nzsl'o,,'" \_:;J,O \_\ . , L/o k 'l ~ ~ ( q.\_~Y' C?l..Jol-O\"'~ \_ \_\_ Gerência EXCcülivB. ce Regslro de Atos e leglsla ~o da Casa Civil do Governad"r
-
-LEI COMPLEMENTAR N° 91 ,DE 29 DE OUTUBRO DE 2009 AUTORIA: TRIBUNAL DE CONTAS DO ESTADO
+AUTORIA: TRIBUNAL DE CONTAS DO ESTADO
 
 Dispõe sobre alterações na Lei Orgânica do Tribunal de Contas do Estado da Paraíba (Lei Complementar Estadual n° 18/93).
 

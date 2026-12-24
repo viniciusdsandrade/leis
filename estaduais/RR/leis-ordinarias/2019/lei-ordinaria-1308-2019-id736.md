@@ -56,5 +56,3 @@ Art. 4' Esta lei entra em vigor na data de sua publicação
 Palácio Senador Hélio Campos, 10 de abril de 2019
 
 ANTONIO DENARIUM Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR - Brasa E-mail.:gabínete@gabgov.rr.gov.br cone/Fax:(95) 21217930/21217932 nazareno.lassa10/04/2019 10:42:34

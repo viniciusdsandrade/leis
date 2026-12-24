@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Assembleia Legislativa
-
 EMENDA À CONSTITUIÇÃO N. 107, DE 23 DE JUNHO DE 2026.
 
 Altera o art. 77 da Constituição do Estado de Roraima e dá outras providências.

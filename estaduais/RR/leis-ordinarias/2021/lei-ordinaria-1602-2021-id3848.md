@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazânia: património dos brasileiros"
-
 LEI Ng 1.602, DE 27 DE DEZEMBRO DE 2021
 
 Concede parcela pecuniária extraordinária aos servidores do quadro do Magistério Público Estadual e demais profissionais administrativos vinculados à função educação da Secretaria de Estado da Educaçãoe Desporto - SEED.

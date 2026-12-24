@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.109, DE 19 DE FEVEREIRO DE 2025.
 
 Institui o Dia Estadual do Biomédico no estado de Roraima e dá outras providências.
@@ -42,9 +38,5 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 19/02/2025, às eletrónica
 
 10:34, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16222773 e o código CRC BB1A4CF5.
-
-13101.0000183/2025.89 16383824V2
 
 1 ai Ordinário ГАС C/DATA CAR ATN01A20909

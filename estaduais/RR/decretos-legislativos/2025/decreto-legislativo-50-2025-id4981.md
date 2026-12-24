@@ -52,5 +52,3 @@ X - Raylan de Souza Silva - Soldado PM.
 Palácio Antônio Augusto Martins, 25 de junho de 2025.
 
 Deputado EstadA SOT.DADO SAMPAIO
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

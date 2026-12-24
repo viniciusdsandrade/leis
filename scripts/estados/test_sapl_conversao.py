@@ -6,7 +6,7 @@ import sapl
 class ConversaoSAPL(unittest.TestCase):
     def test_pdf_nao_passa_pelo_removedor_de_numeros(self):
         original = 'Art. 1º ' + 'Texto normativo com conteúdo suficiente. ' * 4 + '\n0\n001\n123\n'
-        with patch.object(sapl, 'conferir_visuais_pdf'), patch.object(sapl, 'extrair_camada_textual', return_value=(original, original)), patch.object(sapl, 'documento_para_md', side_effect=AssertionError('conversor destrutivo')):
+        with patch.object(sapl, 'imagens_alem_de', return_value=[]), patch.object(sapl, 'extrair_camada_textual', return_value=(original, original)), patch.object(sapl, 'documento_para_md', side_effect=AssertionError('conversor destrutivo')):
             corpo, erro = sapl.converter_anexo_sem_omissoes(b'%PDF', 'norma.pdf')
         self.assertIsNone(erro)
         self.assertIn('\n0\n001\n123\n', corpo)
@@ -18,16 +18,24 @@ class ConversaoSAPL(unittest.TestCase):
 
     def test_timeout_do_extrator_registra_falha(self):
         import subprocess
-        with patch.object(sapl, 'conferir_visuais_pdf', side_effect=subprocess.TimeoutExpired('pdfimages', 120)):
+        with patch.object(sapl, 'imagens_alem_de', side_effect=subprocess.TimeoutExpired('pdfimages', 120)):
             corpo, erro = sapl.converter_anexo_sem_omissoes(b'%PDF', 'norma.pdf')
         self.assertIsNone(corpo)
         self.assertIn('timed out', erro)
 
     def test_pdf_com_imagem_desconhecida_rejeitado(self):
-        with patch.object(sapl, 'conferir_visuais_pdf', side_effect=ValueError('imagem sem hash visual comprovado')):
+        with patch.object(sapl, 'imagens_alem_de', return_value=[(1, '86x86'), (2, '1094x587')]):
             corpo, erro = sapl.converter_anexo_sem_omissoes(b'%PDF', 'norma.pdf')
         self.assertIsNone(corpo)
-        self.assertIn('hash visual', erro)
+        self.assertEqual(erro, 'PDF contém imagem que exige conferência visual: página 2 (1094x587)')
+
+    def test_pdf_so_com_brasao_e_qr_conhecidos_passa(self):
+        original = 'Art. 1º ' + 'Texto normativo com conteúdo suficiente. ' * 4
+        with patch.object(sapl, 'imagens_alem_de', return_value=[(1, '86x86')]) as inventario, \
+                patch.object(sapl, 'extrair_camada_textual', return_value=(original, original)):
+            corpo, erro = sapl.converter_anexo_sem_omissoes(b'%PDF', 'norma.pdf')
+        self.assertEqual((corpo, erro), (original, None))
+        self.assertTrue(all(len(sha) == 64 for sha in inventario.call_args[0][1]))
 
     def test_anexo_declarado_nao_transcrito_rejeitado(self):
         html = '<p>Art. 1º '+ 'Norma com conteúdo suficiente. '*4 +'</p><p>ANEXO</p><p>OBS: O Anexo não foi transcrito por impossibilidade técnica.</p>'

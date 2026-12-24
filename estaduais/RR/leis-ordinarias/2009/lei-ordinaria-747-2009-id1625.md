@@ -86,5 +86,3 @@ Art 5o Fica o Poder Executivo autorizado a editar atos para regulamentação da 
 Palácio Senador Hélio Campos/RR, 13 de novembro de 2009.
 
 JOSÉ DE ANCHIeÍa JUT^IOR Governador do Estad<{ de Roraima
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vlsta-RR - Brasil

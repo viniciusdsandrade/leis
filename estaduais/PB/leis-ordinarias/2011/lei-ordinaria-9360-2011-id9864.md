@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos ·fins, que e~!a
+LEI Nº 9.360, DE 1º DE JUNHO DE 2011.
 
-LEI foi publicada no DO"" c, ') \< rJ L: :.:.)C' t, Nesta Data ~.LJ".:.. tf..:..-.-.; ,- , "L, ,-
-
-l/Su'1 o. .fr!i:'\_'0\_0... ~S.".\_ I
-
-Gerência Executiva de Hegi:".rc· d:.'i ':',to.:; e legislação da Casa Civil do G\.wcrr.adof
-
-LEI N° 9.360 ,DE 01 DE JUNHO DE 2011 AUTORIA: DEPUTADO ANDRÉ GADELHA
+AUTORIA: DEPUTADO ANDRÉ GADELHA
 
 Incentiva a agroecologia e a agricultura orgânica na agricultura familiar no Estado e dá ontras providências.
 

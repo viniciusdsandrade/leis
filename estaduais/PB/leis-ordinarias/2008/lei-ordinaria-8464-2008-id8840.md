@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que está
-
-LEI f i publicada no DOE, nesta Data O O
-
-Gerénci8 Executiva di:-Registra de ,A io~ f' l 0~tS: ry~ ;:L~~ d 21 Cas8 Clvii de Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.464 ,DE 08 DE JANEIRO DE 2008
+LEI Nº 8.464, DE 08 DE JANEIRO DE 2008.
 
 Denomina de Cel. Benedito de Lima Júnior a Organização Policial Militar - OPM, localizado na cidade de Sousa, neste Estado, e dá outras providências.
 

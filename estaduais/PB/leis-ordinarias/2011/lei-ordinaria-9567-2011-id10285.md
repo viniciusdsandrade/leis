@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, Que esta
+LEI Nº 9.567, DE 06 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DOE. Ne.te O.'a. . j)3- I ( ~..L§?:,Q) , / ' /' J c' ","" --" ~~~-~-\_. Gerência Executiva da r·h."l)btr'l da Atos e Legislação da Casa Civil do Govornador
-
-ESTADO DA PARAiBA
-
-LEI N° 9.567 , DE 06 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADA OLENKA MARANHÃO
+AUTORIA: DEPUTADA OLENKA MARANHÃO
 
 Dispõe sobre a obrigatoriedade de implantação e manutenção de cadastro dos presos hospitalizados para informação a parentes e dá outras providências.
 

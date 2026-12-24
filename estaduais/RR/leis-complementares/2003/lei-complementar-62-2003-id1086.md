@@ -51,8 +51,6 @@ III - articulacao intra e interinstitucional, atraves do trabalho integrado e ar
 
 IV - publicidade, para garantir o direito a informacao, facilitando seu acesso mediante sistematizacao, divulgacao ampla e motivacao dos atos; e
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 -- Fax: (095) 623-2410 11,,S .A.
-
 V - privacidade, devendo as ackies de vigilancia sanitaria e epidemiologica preservar este direito do cidadao, somente sendo sacrificado quando for a unica maneira de evitar perigo atual ou iminente para a saude pUblica.
 
 TiTULO II OBJETO, CAMPO DE ACA,0 E METODOLOGIA
@@ -80,8 +78,6 @@ VI - assegurar e promover a participacao da comunidade nas acOes de saude.
 **Art. 6°** A politica de recursos humanos da Secretaria de SaUde do Estado de Roraima devera manter atividade de capacitacao permanente dos profissionais que atuam em vigilan ia sanitaria e epidemiologica, de acordo com os objetivos e campo de atuacao das mesmas.
 
 Palocio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 •ppra ramv,
-
-"AmAzONiA: PATRIMONIO DOS BRASILEIROS"
 
 **Art. 7°** Em consonancia com o Sistema Estadual de Informacao em Saude, a Secretaria de Sande do Estado de Roraima devera organizar, em articulacao com os Municipios, o Sistema de InformacOes em Vigilancia Sanitaria e Epidemiologica.
 
@@ -303,8 +299,6 @@ CAPliTU LO I ESTABELECIMENTOS DE ASSISTENCIA A SAUDE
 
 Paragrafo unico. A responsabilidade pessoal dos profissionais de saude pelo controle de infeccao em seus ambientes de trabalho independe da existencia de comissao referid neste artigo.
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraimo - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
-
 **Art. 47.** Os estabelecimentos de assistencia a saude e os velculos para transporte de paciente deverao ser mantidos em rigorosas condicOes de higiene, devendo ser observadas as normas de controle de infeccao estipuladas na legislacao sanitaria.
 
 **Art. 48.** Os estabelecimentos de assistencia a saude deverao adotar procedimentos adequados na geracao, acondicionamento, fluxo, transporte, armazenamento, destino final, e demais questOes relacionadas com residuos de servicos de saude, conforme legislacao sanitaria.
@@ -320,8 +314,6 @@ Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Ror
 **§ 1°** Respondem solidariamente pelo funcionamento adequado dos equipamentos: 1- o proprietario dos equipamentos, que devera garantir a compra do equipamento adequado, instalacao, manutencao permanente e reparos; 2- o fabricante, que devera prover os equipamentos do certificado de garantia, manual de instalacao, operacionalizacao, especificacoes tecnicas e assistencia tecnica permanente; e 3- a rede de assistencia tecnica, que devera garantir o acesso aos equipamentos nas condicOes estabelecidas no item 2.
 
 **§ 2°** Os equipamentos, quando nao estiverem em perfeitas condicoes de uso, deverao estar fora da area de atendimento ou, quando a remocao for impossivel, exibir viso inequivoco de proibicao de uso.
-
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 /4• j11,
 
 **Art. 53.** Os estabelecimentos de assistencia a saUde que utilizarem em seus procedimentos medicamentos ou substancias psicotropicas ou sob regime de controle especial deverao manter controles e registros na forma prevista na legislacao sanitaria.
 
@@ -477,8 +469,6 @@ TiTULO II COMPETENCIAS
 
 **Art. 87.** Os profissionais das equipes de Vigilancia Sanitaria e EpidemiolOgica, investidos das suas funcOes fiscalizadoras, serao competentes para fazer cumprir as leis e
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 --- Fax: (095) 623-2410 Agnes .da romos cada.
-
 regulamentos sanitarios, expedindo termos, autos de infracao e de imposic.;ao de penalidades, referentes a prevencao e controle de tudo quanto possa comprometer a sat:ide.
 
 Paragrafo unico. O Secretario de Estado da Sade, bem como o Diretor do orgao de vigilancia sanitaria, sempre que se tornar necessario, poderao desempenhar funcoes de fiscalizacao, com as mesmas prerrogativas e as mesmas atribuicoes conferidas por este Codigo as autoridades fiscalizadoras.
@@ -587,8 +577,6 @@ XIII - intervencao.
 
 **§ 1°** Os recursos publicos que venham a ser aplicados em um servico privado durante a intervencao deverao ser cobrados dos proprietarios em dinheiro ou em prestacao de servico ao SUS.
 
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro Boa Vista Roraima - Brasil - CEP 69.301-380 GOVENNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Ayeara wrfe nomans adatar
-
 **§ 2°** A duracao da intervencao devera ser aquela julgada necessaria pela autoridade sanitaria para que cesse o risco aludido no "capul" deste artigo, nao podendo exceder o periodo de 180 (cento e oitenta) dias.
 
 **§ 3°** A intervencao e a nomeacao do interventor dos estabelecimentos apenados devera.o ficar a cargo da autoridade executiva maxima estadual, nao sendo permitida a nomeacao do entao dirigente, socios ou responsaveis tecnicos, seus conjuges e parentes ate segundo grau.
@@ -628,8 +616,6 @@ II - cometido a infracao para obter vantagem pecuniaria decorrente de acao ou om
 III - deixado de tomar providencias de sua alcada, tendentes a evitar ou sanar a situacao que caracterizou a infracao; IV coagido outrem para a execucao material da infracao; e
 
 V - reincidido.
-
-Palacio Senador Helio Campos Praca do Centro Civico - Centro - Boa Vista - Roraima Brasit - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 Fax: (095) 623-2410 .4,11,87\* 111.4. ruHlo, irrklardo
 
 **Art. 113.** Havendo concurso de circunstancias atenuantes e agravantes, a apficac,ao da penalidade devera ser considerada em razao das que sejam preponderantes.
 
@@ -704,10 +690,6 @@ IV — a indicacao do dispositivo legal que comina a penalidade a que fica sujei
 V- o prazo de 10 (dez) dias, para defesa ou impugnacao do auto de infracao-
 
 VI — o nome e cargo legiveis da autoridade autuante e sua assinatura; e
-
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 Fax: (095) 623-2410 .4,114o tloa:
-
-"AMAZON1A: PATRIMONIO DOS BRASILEIROS"
 
 VII — o nome, identificacao e assinatura do autuado ou, na sua ausencia, de seu representante legal ou preposto, e, em caso de recusa, a consignacao do fato pela autoridade autuante e a assinatura de duas testemunhas, quando possivel.
 
@@ -800,8 +782,6 @@ II - mediante notificacao, que podera ser feita por carta registrada com aviso d
 **Art. 134.** Os prazos mencionados no presente Codigo e suas Normas Tecnicas Especificas correm ininterruptamente.
 
 **Art. 135.** Quando o autuado for analfabeto ou fisicamente incapacitado, o auto podera ser assinado "a rogo" na presenca de duas testemunhas ou, na falta destas, devera ser feita a devida ressalva pela autoridade autuante. 1 /
-
-Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista Roraima - Brasil - CEP 69.301-380 GOVERNO DE itORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 -- Fax: (095) 623-2410 ratn,,ujar
 
 •
 

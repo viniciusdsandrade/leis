@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N°772 DE 13 DE ABRIL DE 2010.
 
 "Dispõe sobre a reposição da remuneração dos § servidores públicos do Tribunal de Contas do g Estado de Roraima para o exercício de 2009 cdág outras providencias". g
@@ -38,8 +36,6 @@ Tribunal de Contas do Estado de Roraima, nos termos do art. 37, X, da Constitui�
 Palácio Senador Hélio Campos/RR, 13 de abril de 2010.
 
 ,FOSE DE fVNCHIlTTA JÚNIOR Governador do Estalo de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone / Fax: (95) 2121-7926 / 2121-7930 CLM-08/04/2010 12:45
 
 s\iv>-f.;:"'í;.y.'
 

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA 'Amazônia: Patrimônio dos Brasileiros'
-
 LEIN° 847 DE 15 DE MARÇO DE 2012.
 
 "Dispõe sobre a revisão geral anual dos vencimentos e proventos dos servidores públicos do Tribunal de Contas do Estado de Roraima e dá outras providências".

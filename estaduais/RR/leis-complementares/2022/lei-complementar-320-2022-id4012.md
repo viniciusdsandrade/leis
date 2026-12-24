@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI COMPLEMENTAR N° 320, DE 19 DE JULHO DE 2022 Altera a Lei Complementar n° 104, de 9 de julho de 2006, que cria e regulamenta a concessão de Gratificação de Risco de Vida - GRV aos ocupantes do cargo de Agente Socio-orientador e Socioinstrutor e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -31,8 +29,4 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apro
 
 **Art. 2°** Esta lei complementar entra em vigor na data de sua publicação e produzirá efeitos a partir de 1° de janeiro de 2022. Palácio Senador Hélio Campos/RR, 1° de julho de 2022. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 01/07/2022, às assinatura eletrônica 19:21, conforme Art. 59, XIII, "b", do Decreto Nº 27.971-E/2019.
 
-SEI 13101.0002763/2022.68 / pg. 1
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 5405985 e o código CRC 545DB558. 13101.0002763/2022.68 5406212v2
-
-SEI 13101.0002763/2022.68 / pg. 2
+13101.0002763/2022.68 5406212v2

@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certlnco, para os devidos fins, qUi" e:\_~,,\'
+LEI Nº 9.067, DE 19 DE MARÇO DE 2010.
 
-LEI foi public:::de no DOE, neste DHt3 r!JtJ:!l,.t \_.. . ,JCJ. r q\_~!a.~~\_""'~'h '-;orén:\_T'\_l E:dl::.utIV8 d'.:~ r~\'1(:1ist; () d'2;' t(,~·; f.- i el~,:,I;:lc-'k) ();I CJ~,a CIV;l fi, . ,:'( ,,,.~:ri .,:~,·\_i,."
-
-LEI N". 9.067 DE 19 DE MARÇO DE 2010 AUTORIA: DEPUTADO RODRIGO SOARES
+AUTORIA: DEPUTADO RODRIGO SOARES
 
 Reconhece de Utilidade Pública o Centro de Desenvolvimento Social e Cultural CEDES C, localizado no Município de J acaraú, neste Estado.
 

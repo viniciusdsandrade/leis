@@ -56,5 +56,3 @@ aparelhos supracitados e estabelecer as sanções cabíveis à infração.
 Palácio Aug ntônio Martins, 03 de outubro de 2016.
 
 Deputas° RENIER Presidente da Assembleia sl tiva do Estado de Roraima
-
-Praça do Centro Cívico n° 202 — Centro — Fone (95) 4009-5500 — CEP 69.309-380 Boa Vista — Roraima — Brasil — ALE na Internet: wwm.al.rr.leg.br

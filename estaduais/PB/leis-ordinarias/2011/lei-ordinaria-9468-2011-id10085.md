@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certihcô, pata os devidos fins, que esta
+LEI Nº 9.468, DE 11 DE OUTUBRO DE 2011.
 
-LEI foi publicada no DOE, Ne.t. O ta. 2. Li 0-12-"1/ c -",' ,~
-
-(7\ I l\ ~ c: ....,~.\_ Gerência Executiva de Registro de Atos e Leglataçlo da Casa Civil do Gov8foador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.468 , DE 11 DE OUTUBRO DE 2011 AUTORIA: DEPUTADO CAIO ROBERTO
+AUTORIA: DEPUTADO CAIO ROBERTO
 
 Declara o Município de São Bento como a Capital do Artesanato de Redes e Mantas.
 

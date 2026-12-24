@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.456 DE 29 MARÇO DE 2021.
 
 Dispõe sobre a dispensa dos débitos fiscais referentes a multas e juros de mora decorrentes do atraso no pagamento do Imposto sobre a Propriedade de Veículos Automotores - IPVA
@@ -47,7 +43,7 @@ III - em até 12 (doze) parcelas mensais e sucessivas com redução de 40% das m
 
 **§ 1º** A primeira parcela ou parcela única deverá ser recolhida imediatamente, na data ao ingresso do programa, na rede bancária credenciada, ficando a homologação do pedido de adesão ao benefício condicionada ao efetivo recolhimento da primeira parcela.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1807329&infra\_sistema=100... 1/
+1/
 
 **§ 2°** O valor de cada parcela será obtido mediante a divisão do valor do débito fiscal consolidado, no dia da concessão do parcelamento, pelo número de parcelas concedidas, acrescida de juros de mora de 1% (um por cento) ao mês e atualização anual pela UFERR
 
@@ -77,8 +73,4 @@ sei. Documento assinado cletronicamente por Antonio Denarium, Governador do Esta
 
 eletronica
 
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 1584509 e o código CRC 5024A515.
-
-22101.000965/2021.30 1584509v10
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1807329&infra\_sistema=100... 2/:
+2/:

@@ -67,13 +67,13 @@ XIX - exercer outras atividades correlatas.
 
 **Art. 3º** - O Conselho Estadual de Cultura (CEC) de Roraima com põe-se de onze (11) membros, sendo nove (09) efetivos e dois (02) suplentes, nomeados pelo Governador do Estado para um mandato de dois (02) anos, com a participação do Poder Público, e, majoritária mente, por representantes, da sociedade civil cultural, devendo no Conselho ficar devidamente representadas as ARTES, LETRAS e CIÊN CIAS, por pessoas residentes no Estado há mais de cinco (05) anos,
 
-**§ 12** - Os membros do CEC serão representantes das seguin tes áreas:
+**§ 1º** - Os membros do CEC serão representantes das seguin tes áreas:
 
 1) área de Ciências Humanas 2) área de Patrimônio Histórico (Arqueologia) 3) área de Literatura 4) área de Cultura Indígena (Antropólogo) 5) área de Artesanato 6) área de Artes Plásticas 7) área de Música 8) área de Rádio e Televisão 9) área de Artes Cênicas
 
-**§ 22** - Em sua primeira composição o Conselho terá o manda to de dois (02) anos, garantida a recondução por igual período pe lo menos de 1/3 dos conselheiros.
+**§ 2º** - Em sua primeira composição o Conselho terá o manda to de dois (02) anos, garantida a recondução por igual período pe lo menos de 1/3 dos conselheiros.
 
-**§ 32** - ocorrendo vaga ou licença superior a sessenta (60) dias, assumirá imediata e automaticamente aquela vaga, o Conselhei ro suplente, pelo sistema de rodízio.
+**§ 3º** - ocorrendo vaga ou licença superior a sessenta (60) dias, assumirá imediata e automaticamente aquela vaga, o Conselhei ro suplente, pelo sistema de rodízio.
 
 **Art. 42** - As funções de membro do CEC serão consideradas de relevante interesse público e o seu exercício tem prioridade sobre outros cargos públicos de que sejam titulares seus Conselheiros.
 
@@ -95,17 +95,17 @@ f) condenação judicial que comprometa a honorabilidade do cargo;
 
 g) exercício de mandato político-partidário com incom patibilidade de horário. |
 
-**§ 12** - A apreciação das justificadas de ausência será da competência do Plenário, cabendo recursos no prazo máximo de quin ze (15) dias da decisão tomada.
+**§ 1º** - A apreciação das justificadas de ausência será da competência do Plenário, cabendo recursos no prazo máximo de quin ze (15) dias da decisão tomada.
 
-**§ 22** - Somente em circunstâncias excepcionais a presidên cia do CEC concederá licença a Conselheiros efetivo sem aprovação do Plenário, a qual não poderá ultrapassar sessenta (60) dias no máximo, sob pena de perder o mandato.
+**§ 2º** - Somente em circunstâncias excepcionais a presidên cia do CEC concederá licença a Conselheiros efetivo sem aprovação do Plenário, a qual não poderá ultrapassar sessenta (60) dias no máximo, sob pena de perder o mandato.
 
-**§ 32** - Finda à licença de que trata o parágrafo anterior, bem como cessados os impedimentos, poderá o Conselheiro reassumir de imediato e automaticamente suas funções.
+**§ 3º** - Finda à licença de que trata o parágrafo anterior, bem como cessados os impedimentos, poderá o Conselheiro reassumir de imediato e automaticamente suas funções.
 
 **Art. 62** - Após a instalação do Conselho, pelo titular da pas ta da Educação, Cultura e Desporto, assumirá a Presidência do mes mo o conselheiro mais idoso.
 
-**§ 12** - As eleições para Presidente e Vice-Presidente do CEC serão realizadas conforme dispuser o Regimento do mesmo.
+**§ 1º** - As eleições para Presidente e Vice-Presidente do CEC serão realizadas conforme dispuser o Regimento do mesmo.
 
-**§ 22** - Sempre que estiver presente às reuniões, o Governa dor do Estado ou o Secretário Estadual de Educação, Cultura e Des porto, assumirá a presidência de honra.
+**§ 2º** - Sempre que estiver presente às reuniões, o Governa dor do Estado ou o Secretário Estadual de Educação, Cultura e Des porto, assumirá a presidência de honra.
 
 Art. 72-0 CEC delibera por maioria de votos cabendo ao seu
 
@@ -115,11 +115,11 @@ Presidente, além do voto comum, o de desempate, sendo os votos dos Conselheiros
 
 órgão de deliberação coletiva de 3S grau conforme alínea "c" do ar tigo 12 do Decreto Federal n2 60.382 de 19 de outubro de 197Í1. í
 
-§12~o Conselheiro que residir fora da cidade sede do CEC,terá direito a diária e passagem para sua locomoção, quando convocado para reunião do Colegiado. j I i
+§1º~o Conselheiro que residir fora da cidade sede do CEC,terá direito a diária e passagem para sua locomoção, quando convocado para reunião do Colegiado. j I i
 
-**§ 22** - a diária de Conselheiro será fixada com base! no ma ior vencimento de cargo em comissão do quadro geral do Poder! Execu tivo e previsto no Decreto que a fixar.
+**§ 2º** - a diária de Conselheiro será fixada com base! no ma ior vencimento de cargo em comissão do quadro geral do Poder! Execu tivo e previsto no Decreto que a fixar.
 
-**§ 32** - o Presidente terá direito a diária em valor jigual ao fixado para Dirigente de órgãos Autárquicos, quando em viagem a serviço do Conselho.
+**§ 3º** - o Presidente terá direito a diária em valor jigual ao fixado para Dirigente de órgãos Autárquicos, quando em viagem a serviço do Conselho.
 
 Art. 92-0 CEC terá a seguinte organização para realização de suas atividades:
 
@@ -139,9 +139,9 @@ c) Comissões
 
 **Art. 10** - As Comissões de que trata a alínea "c" do inciso II do artigo 92 poderão ser Permanentes ou Temporárias.
 
-**§ 12** - a Comissão de Legislação e Normas é Permanente.
+**§ 1º** - a Comissão de Legislação e Normas é Permanente.
 
-**§ 22** - são temporárias as Comissões com denominação,objeti vos, composição e prazo de duração fixados no ato de sua constitui, ção.
+**§ 2º** - são temporárias as Comissões com denominação,objeti vos, composição e prazo de duração fixados no ato de sua constitui, ção.
 
 **Art. 11** - Cabe ao Poder Executivo, através da Secretaria da Educação, Cultura e Desporto, destinar e fornecer ao CEC para o seu pleno funcionamento;
 
@@ -149,13 +149,13 @@ a) instalações condignas, exclusivas e apropriadas à sua natureza de trabalho
 
 b) recursos materiais, financeiros e humanos.
 
-**§ 12** - o CEC é parte integrante da estrutura de cargos da
+**§ 1º** - o CEC é parte integrante da estrutura de cargos da
 
 . v-: <\*
 
 Secretaria Estadual da Educação, Cultura e Desporto.
 
-**§ 22** - o CEC constitui unidade orçamentária da Secretaria da Educação, Cultura e Desporto, devendo encaminhar à mesma sua programação anual, com previsão orçamentária para, inclusão no orçamento Global da Secretaria.
+**§ 2º** - o CEC constitui unidade orçamentária da Secretaria da Educação, Cultura e Desporto, devendo encaminhar à mesma sua programação anual, com previsão orçamentária para, inclusão no orçamento Global da Secretaria.
 
 Art. 12-0 CEC, de acordo com a legislação em vigor, terá sua estrutura administrativa e demais atribuições definidas no seu Regimento Interno.
 

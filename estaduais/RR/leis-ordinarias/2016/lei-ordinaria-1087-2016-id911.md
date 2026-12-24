@@ -61,8 +61,6 @@ ca
 
 Palácio Senador Hélio Campos r.j • -••
 
-Praça do Centro Cívico s/n"- CEP: 69.301-380 -Boa Vista-RR - Brasil CO
-
 E-mail.:gabinctc (agabgov.rr.gov.br
 
 ## ANEXO II
@@ -80,5 +78,3 @@ CÓDIGO ESPECIFICAÇÃO VALOR (RS 1,00)
 1600.04.00 Serviços de Comunicação 13.764,17
 
 Total 13.764,17
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n"- CEP: 69.301-3S0 -Boa Vista-RR - Brasil E-mail.:gabinete (agabgov.rr.gov.br

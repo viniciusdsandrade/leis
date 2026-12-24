@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, nue esta
-
-LEI foi publicada en 2os. Nasta roma 28LC1:171
-
-Gerência Executiva do Registro duri... Logislação da Casa Civil rio Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.887 , DE 27 DE SETEMBRO DE 2012
+LEI Nº 9.887, DE 27 DE SETEMBRO DE 2012.
 
 AUTORIA: DEPUTADO ANTÔNIO MINERAL
 

@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.243, DE 25 DE AGOSTO DE 2025.
 
 Estabelece medidas protetivas às mulheres para aquisição de passagem e uso dos serviços de transporte coletivo rodoviário intermunicipal de passageiros.
@@ -67,10 +63,4 @@ Palácio Senador Hélio Campos/RR, 25 de agosto de 2025.
 
 Governador do Estado de Roraima
 
-sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 25/08/2025, às 14:41, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrônica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 18861205 e o código CRC 059D2DB6.
-
-13101.0002177/2025.66 18953078v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento imprimir web&acan nrinem=arvore vieralizarlin
+sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 25/08/2025, às 14:41, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrônica https://sei.rr.gov.br/sei/controlador.php?acao=documento imprimir web&acan nrinem=arvore vieralizarlin

@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 c:-E-2aI6 Ç:4fl QC1S5 1
 
-GOVERNO DE RORAIMA “Amazônia: Património dos Brasileiros”
-
 LEI N° 1 57 DE 29 DE DEZEMBRO DE 2016.
 
 “Estabelece normas para a cobrança de custas dos sei-viços forenses e emolumentos extrajudiciais a que se referem os Artigos 24, mc. IV e 98, § 2° da Constituição Federal e o controle de sua arrecadação no estado de Roraima, e dá outras providências.”
@@ -31,7 +29,7 @@ CAPÍTULO 1 DAS DISPOSIÇÕES PRELIMINARES
 
 **Art. 2°** Anualmente, o Tribunal de Justiça, por seu árgão Corregedor, atualizará as Tabelas deste Regimento de Custas, segundo a variação percentual anual do Incide Nacional de Preços ao Consumidor INPC/IBGE, ou índice similar que o substitua. -
 
-**§ 10** Atualizadas as tabelas, ao órgüo Corregedor do Tribunal de Justiça compete publicá-las até o décimo dia útil de janeiro de cada exercício, contados do término do recesso forense, nos termos do An. 127, inciso], do COJERR, com a redação dada pela Lei Complementar Estadual n.° 099/2006, informando o índice e percentual utilizados na correção monetária dos valores.
+**§ 1º** Atualizadas as tabelas, ao órgüo Corregedor do Tribunal de Justiça compete publicá-las até o décimo dia útil de janeiro de cada exercício, contados do término do recesso forense, nos termos do An. 127, inciso], do COJERR, com a redação dada pela Lei Complementar Estadual n.° 099/2006, informando o índice e percentual utilizados na correção monetária dos valores.
 
 **§ 2°** Os valores constantes das tabelas desta Lei serão expressos em moeda corrente nacional e terão vigência a contar da publicação da tabela corrigida.
 
@@ -42,8 +40,6 @@ Art. 3’ Respeitado o direito assegurado pelo Art. 50, mc. LXXIV da Constituiç
 Paliicio Senador Hélio Campos Praça do Centro Cívico s/n CEP: 69.301-380 -Boa Vista-RR - — Brasil E-mail.:ubinete gabgovrr.gov.br Fone/Eu: (95)21217930/21217932
 
 do Esc. nxaIma Protocolo emC !i2I P6 4As n2 hs. (lo miri
-
-GOVERNO DE RORAIMA “Amazónia: Patrimônio dos Brasileiros”
 
 Poder Judiciário de Roraima - FUNDEJURR, mediante documento próprio de arrecadação em instituição bancária pública, conforme procedimentos disciplinados pelo Conselho da Magistratura.
 
@@ -57,11 +53,7 @@ a) Expedidos a requerimento do Defensor Público;
 
 b) Do interesse de beneficiário da assistênciajudiciária. XII — as consultas de andamento de processos por via eletrônica, ou da informática;
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/W’ CEP: 69.301-380 -boa Vista-RR - — Brasil E-mail.:gabínete gabgov.rr.gov.br Fone/Pax: (95)21217930/21217932
-
 1 Assemçj gisiatjvo 1 do EsfDdo de Roraima 1. Protoco;o em lis.
-
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
 
 XIII — o porte de remessa e de retorno de autos, quando não forem isentos pelos Tribunais superiores; XIV — todas as demais despesas que não correspondam aos serviços relacionados no caput deste artigo.
 
@@ -83,13 +75,9 @@ VIII —as ações de acidente de trabalho sob a regência da Lei n.° 8.213, de
 
 IX— nos processos de Habeas Corpus (Art. 654 do DL n.° 3.689, de 03.10.1941) e de Habeas Data (art. 21 da Lei n.° 9.507, de 12.11.1997); X — nas causas relativas à jurisdição da Justiça da Infãncia e da Juventude, ressalvada a hipótese de litigãncia de má-fé (Art. 141, § 2° da Lei n.° 8.069, de 13.07.1990), salvo as hipóteses que não envolvam interesses de crianças e adolescentes;
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n” CEP: 69.301-380 -Boa Vista-RR - — Brasil E-mail.:gabineLe gabgov.rr.gov.br Fone/Fax: (95)21217930/21217932
-
 Assemh gistativo do Estado ao Roraima Protooolo em 3’o /j\_jI fc fÃ9 hs. LQ mir Y —,
 
 os
-
-GOVERNO DE RORAIMA “Amazônia: Património dos Brasileiros”
 
 Xl — nas ações de alimentos (para prestações mensais de até dois salários-mínimos), se comprovada a carência económica da parte; XII — os processos de competência dos Juizados Especiais, salvo nas hipóteses previstas nos Artigos 51, inciso 1; 54. parágrafo único; e 55, todos da Lei n.° 9.099, de 26 de setembro de 1995; XIII — as petições e as certidões de que trata o Artigo 5°, inciso XXXIV da Constituição Federal; XIV — os feitos criminais em ação pública; XV — as ações e recursos interpostos pelos defensores públicos e os reexames necessários.
 
@@ -107,13 +95,9 @@ Xl — nas ações de alimentos (para prestações mensais de até dois salário
 
 **§ 2°** Para efeito de cobrança das custas judiciais a soma dos percentuais a que se refere o parágrafo anterior não poderá ultrapassar o percentual de 6% (seis por cento), obedecidos, ainda, o limite mínimo, correspondente a 0,18 salários-mínimos, e máximo, de 100 (cem) salários-mínimos.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico sln° CEP: 69.301-380 -Boa Vista-RR— Brasil -
-
 L-mail.:gabincce gabgov.rr,gov.br Fone/PaN: (95) 21217930 / 21217932
 
 ho8d cr “Õh sWG 3 ‘f. ) iJ )j eis:
-
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
 
 **§ 3°** Nos pedidos de natureza condenatória o valor do preparo a que se refere o inciso II deste artigo será calculado sobre o valor fixado na sentença, se for líquido e certo. Não sendo líquido e certo, incidirá o valor mínimo previsto no parágrafo anterior.
 
@@ -139,13 +123,9 @@ b) no prazo determinado pelo Juiz, contados a partir da publicação em diário 
 
 **§ 2°** O Conselho de Magistratura fixará os procedimentos e critérios para devolução de valores pagos ao FUNDEJURR.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico sin° CLI’: 69.301-380 -boa Vista-RR— Brasil -
-
 E-maiI.:gabinete ‘gahgov.rr.gov.br Fone/Fas: (95)21217930/21217932
 
 AssernF SI3tk’O do EF.tLu u Rorama Protocolo em 30 /12/ I As Q hs. 110 mm 1 fl@nN
-
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
 
 **Art. 13.** O juiz não dará andamento a feito ou a recurso se não houver nos autos prova do pagamento das custas judiciais e taxas exigíveis ressalvadas as hipóteses do Artigo 8° desta Lei.
 
@@ -173,13 +153,9 @@ Anexo 1, Tabela A, Item 1 desta Lei.
 
 **§ 2°** Serão devidas normalmente as custas dos atos executados e tornados sem efeito por culpa dos interessados.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° CEP: 69.301-380 Boa Vista-RR - — Brasil E-mafl. gabinete gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 Assombk ‘sIativo do EstJo de Roraima robcooem 3olsj/; fMoS\_\_hs. L4Q ifihti
 
 00\_o. OG J o
-
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
 
 **§ 3°** Em nenhuma hipótese, em qualquer juízo, serão contadas custas a favor dos juízes, promotores de justiça e servidores dajustiça.
 
@@ -201,13 +177,9 @@ CAPÍTULO 111 DOS EMOLUMENTOS
 
 **Art. 24.** Os valores dos emolumentos são fixados de acordo com o efetivo custo e adequada à suficiente remuneração dos serviços prestados, levando-se em conta a natureza pública e o caráter social dos serviços notariais e de registros, atendidas, ainda, as seguintes regras: — os valores dos emolumentos constam das tabelas anexas e são expressos em moeda corrente do país; li — os atos comuns aos vários tipos de serviços notariais e de registros são remunerados por emolumentos específicos, fixados para cada espécie de ato; III — os atos específicos de cada serviço são classificados em:
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° CEP: 69.301-380 -Boa Vista-RR - — Brasil E-mail.:gahinete gabgov.rr.gov.br FonefFax: (95)21217930/21217932
-
 do Estado de Roraima ProtccoIoem 3Q (Jflzlk 4O mh
 
 poo. O o
-
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasiieiros’
 
 a) atos relativos a situaçõesjurídicas sem conteúdo financeiro;
 
@@ -227,11 +199,7 @@ Arr. 27. Considerar-se-á como base de cálculo para fins de enquadramento nas t
 
 **Parágrafo único.** Para fins do disposto no capta, são considerados como base de cálculo os valores decorrentes de avaliaçãojudicial ou fiscal, quando dispuser a lei.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° CEP: 69.301-380 -Boa Visw-RR - — Brasil E-mail.:gabinete gabgov.rr.gov.br Fone/Fax: (95)21217930/21217932
-
 o
-
-GOVERNO DE RORAIMA “Amazônia: Património dos Brasileiros”
 
 **Art. 28.** A União, o estado e os municípios de Roraima, bem como suas respectivas autarquias e fundações públicas, não estão sujeitos ao pagamento de emolumentos.
 
@@ -255,13 +223,9 @@ GOVERNO DE RORAIMA “Amazônia: Património dos Brasileiros”
 
 **Art. 33.** É vedado: — fixar emolumentos em percentual incidente sobre o valor do negócio jurídico objeto dos serviços notariais e de registro;
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° CEP: 69.301-380 -Boa Vism-RR - — Brasil E-mail.:gabinete gahgov.rr.gov.br FonefFax: (95) 21217930 / 21217932
-
 rMsernbsÓ,a 1 do Estado de Roraima Protocolo em jQjfl/ 1 pg hs. 40 miii
 
 Qa.oS
-
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
 
 II — cobrar das partes interessadas quaisquer outras quantias não expressamente previstas na tabela de emolumentos exceto a reposição de custos com serviços de terceiros, como tributos, inclusive os incidentes sobre a transferência de recursos, despesas com correios, publicações e entrega de documentos, tarifas bancárias incidentes sobre valores pagos em favor de terceiros, inclusive as relativas a boletos e cartões de débito e crédito: III — não cobrar ou cobrar parcialmente emolumentos, ressalvadas as hipóteses de isenção. não incidência ou diferimento previstas em lei; IV — cobrar emolumentos sobre ato retificado, reCeito ou renovado em razão de erro imputável aos respectivos serviços notariais e de registro; V — cobrar acréscimo por serviço de urgência ou de plantão.
 
@@ -284,8 +248,6 @@ E-mail.:gabinete gabgov.rr.gov.br FoneJFax: (95) 21217930 / 21217932
 rAssembv: Ç! .sIativo do ESt8CL L. airn Protocdo em 3-Qj lL! g
 
 lo
-
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
 
 **Art. 36.** Os notários e os registradores tém direito à percepção dos emolumentos integrais pelos atos praticados na serventia.
 
@@ -311,8 +273,6 @@ Pahkio Senador Hélio Campos Praça do (‘entro Cívico sfn°- CEP: 69.301-380 
 
 io 5biéiaI.effli a do Estado de Ro ra im I, Protocob em 32Ljj2\_I in j ik pghç4Q\_m J 11.
 
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
-
 **Parágrafo único.** Após decorrido o prazo previsto neste artigo, o valor do documento será corrigido, valendo-se pelo Índice Nacional de Preço ao Consumidor — INPC.
 
 **Art. 42.** Os serviços notarias e registrais poderão expedir certidões, enviar e receber arquivos, bem como prestar os serviços de sua atribuição através de meios eletrônicos.
@@ -330,8 +290,6 @@ Ad. 45. Os tabeliães de protesto de títulos deverão receber, para protesto, a
 **§ 2°** Nas hipóteses de desistência ou cancelamento por remessa indevida do tributo, bem como nos casos de sustação judicial do protesto em caráter definitivo, a Fazenda Pública, apresentante do título, não estará sujeita ao pagamento de custas e emolumentos.
 
 **§ 3°** Ocorrendo o parcelamento do crédito levado a protesto, ou a sua extinção por quaisquer hipóteses do Artigo 156 do Código Tributário Nacional, serão devidos, integralmente, os emolumentos, taxas judiciárias, custas, contribuições e demais despesas.
-
-Palácio Senador Hélio Campos Praça do Centro Civico s/n°- CEP: 69.301-380 -Boa Vista-RR— Brasil E-mail.:gabinete gabgov.rr.gov.br Fone/Fac (95) 21217930 / 21217932
 
 —
 
@@ -357,11 +315,7 @@ GOVERNO DE RORAIMA siAmazãnia: Patrimônio dos Brasileiros”
 
 **§ 1°** A entidade mencionada no capu! deste artigo deverá contar, para a gerência dos recursos, com o auxilio de uma comissão integrada por 5 (cinco) membros, e respectivos suplentes, todos delegatários titulares de comarcas do estado de Roraima, preferencialmente na seguinte conformidade: 1 — 1 (um) tabelião de notas;
 
-Palácio Senador Hélio Campos Praça do Centro Civico sln°- CLI’: 69.301-380 -Boa Vista-kR— Brasil E-mail.:gabinete Qgabgov.rr.gov.br FonelFax: (95)21217930121217932
-
 do Est2dQ w kcralffla ProtOCQ\3 em 3jJLLL—
-
-GOVERNO DE RORAIMA “Amazónia: Património dos Brasileiros”
 
 II — 1 (um) tabelião de protesto; III — 1 (um) oficial de registro de imóveis; IV — 1 (um) oficial de registro de títulos e documentos e registro civil das pessoas jurídicas; V — 1 (um) oficial do registro civil das pessoas naturais.
 
@@ -379,13 +333,9 @@ II — 1 (um) tabelião de protesto; III — 1 (um) oficial de registro de imóv
 
 **Art. 52.** Se a arrecadação mensal for insuficiente para a compensação dos atos gratuitos ou com diferimento legal e complementação da receita bruta mínima, e inexistir sobra de meses anteriores, far-se-á o
 
-Palácio Senador Hélio Campos Praça do Centro Cívico 5/a’ CEP: 69.301-380 -Boa Vista-Rk - — Brasil E-mail.:gabinete gabgov.rr.gov.br Fonc/Fa’: (95)21217930/21217932
-
 biéia1 do Estado de Roraima
 
 k. hs -
-
-GOVERNO DE RORAIMA “Amazõnia Patrimônio dos Brasileiros”
 
 repasse proporcional, mediante rateio, a ser regulamentado mediante provimento da Corregedoria Geral de Justiça.
 
@@ -405,13 +355,9 @@ repasse proporcional, mediante rateio, a ser regulamentado mediante provimento d
 
 **Art. 56.** O Tribunal de Justiça deverá publicar uma vez por ano o seu Regimento de Custas e respectivas tabelas em Diário Oficial e mantê-lo em seu sítio eletrônico (site) permanentemente e atualizado.
 
-Palácio Senador Hélio Campos Praça do Centro Civico s/n° CEP: 69.301-380 -Boa Vista-RR— Brasil -
-
 E-mail.:gabinete gabgov.rr.gov.br Fone/Fax: (95)21217930/21217932
 
 n
-
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
 
 **Art. 57.** No que diz respeito às custas judiciais, o servidor que, após o preparo, não der andamento regular ao feito ou não praticar o ato, sujeitar-se-á à multa de 05 (cinco) Unidades Fiscais do Estado de Roraima — UFERR vigente.
 
@@ -431,13 +377,9 @@ GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
 
 **Art. 63.** O notário ou registrador que receber emolumentos indevidos ou excessivos ficará obrigado a restituir o valor percebido em dobro ao usuário e pagar multa equivalente de até seis vezes o valor dos emolumentos previstos na respectiva tabela para o ato praticado, sem prejuízo das demais sanções.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/W’- CEP: 69.301-380 -Boa Vista-RR—Brasil E-mail.;gabinete gabgov.rngov.br Fone/Fax: (95)21217930/21217932
-
 ÂssembIéi 1 ‘sIntivo -
 
 do EstDdo e RQrAInia Protocola em O íJjj 1 ( La jQ mhi
-
-GOVERNO DE RORAIMA “Amazônia: Património dos Brasileiros”
 
 **Art. 64.** O notário ou registrador que conceder descontos sobre os emolumentos ou custas ficará sujeito à multa equivalente a duas vezes o valor do desconto concedido, sem prejuízo das demais sanções.
 
@@ -459,13 +401,9 @@ GOVERNO DE RORAIMA “Amazônia: Património dos Brasileiros”
 
 **Art. 69.** As tabelas que integram a presente Lei, ou sua atualização, serão aplicadas a todos os processos, bem como aos registros e atos notariais protocolizados a partir da data de sua vigência.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° CEP: 69.301-380 -Boa Vista-lUZ - — Brasil -mail.:gabineLe gabgov.rngov.br Fone/Fax; (95)21217930/21217932
-
 Z g Irj
 
 r°iu —3cr
-
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
 
 **Art. 70.** As multas aplicadas, em virtude de descumprimento desta Lei, deverão ser recolhidas ao Fundo Especial do Poder Judiciário de Roraima — FUNDEJURR, através de guia própria, mencionando-se, na natureza da causa, tratar-se de multa prevista nesta Lei.
 

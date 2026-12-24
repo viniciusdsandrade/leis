@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazânia: Património dos Brasileiros"
-
 LEiCOWPLEMENTAK\ç?&$3 DE \=À DE DEZEMBRO DE 2019
 
 Altera a forma de fixação dos subsídios mensais dos Membros do Poder Judiciário do Estado de Roraima, conforme a Constituição Federalde 1988e a Lei Complementar N' 35/79(LOMAN).

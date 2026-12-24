@@ -309,8 +309,6 @@ XL - empregar com dedicação, o conhecimento e o aprimoramento técnico-profiss
 
 **Parágrafo único.** A violação dos preceitos militares é mais grave quanto mais elevado for o grau hierárquico de quem a cometer.
 
-\*Amazônia: Patrimônio dos Brasileiros"
-
 ##### Seção II Vedação a manifestações coletivas
 
 **Art. 25.** São proibidas manifestações coletivas e individuais sobre atos de superiores que violem os preceitos desta Lei.

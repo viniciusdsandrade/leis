@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-r;ertifico, para os deviuos ftns, •.; •;·=:t=:: i\_EI fo, pub!1C.a ':-; lt(· DOE, ilE:Stu Data
-
--~~if~~-·- · ;,,rénnd E....h ..U<Na ds 1-:eclistr~ •k: :· ••t":o.:;laç;'h' ··1;1 Casa Civil d(1 i.?.Ovr)õl)~t1•\_•·
-
-ESTADO DA PARAÍBA
-
-LEI N° 8 . 586 ,DE 18 DE JTTNHO DE 2008
+LEI Nº 8.586, DE 18 DE JUNHO DE 2008.
 
 Denomina de Irmã Zuleide Cavalcante Porto (Irmã Porto) a Escola Estadual de E nsino Fundamental e Médio localizada no Município de Campina Grande, neste Estado.
 

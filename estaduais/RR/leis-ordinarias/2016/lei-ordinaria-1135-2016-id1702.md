@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
-
 LEI N° 1135 DE 14 DE DEZEMBRO DE 2016
 
 Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor do Fundo Especial do Poder Legislativo -
@@ -43,8 +41,6 @@ Palácio Senador Hélio Campos -o Praça do Centro Cívico s/n”- CEP: 69.301-3
 
 -&r , OflrCJOJd J eweJod p íip:R] op
 
-ESTADO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
-
 ## ANEXO 1
 
 01 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 01601 FUNDO ESPECIAL DO PODER LEGISLATIVO FUNESPLE -
@@ -68,8 +64,6 @@ TOTAL - 193.592,00 193.592.00
 Palilcia Senador Hélio Campos Praça do (‘entro Cívico s/n”- CEI’: 69.301-380 -Boa Vista-FUi Brasil E-muil.:gahinctc gahgov.rr.gov.br Fonc/Fax: (95) 21217930 /21217932
 
 \ léiaIegisativo do Estado de Roraima ProtocolO em E- hs. ‘V9 mmi
-
-ESTADO DE RORAIMA “Amazônia: Património dos Brasileiros”
 
 ## ANEXO II
 

@@ -43,8 +43,6 @@ VII - aos treinamentos e capacitação de produtores, no sentido de aprimorar su
 
 VIII - ao pagamento de débitos avalizados e não honrados pelos tomadores beneficiados contemplados por esta Lei.
 
-Praça do Centro Chico • Centro - Boa Vista- Roraima - Brasil CEP: 69.301-970
-
 **Parágrafo único.** Para o fim do disposto nos incisos I e VII, parte do Fundo Estadual de Aval poderá ser utilizado para celebração de convênios com instituições, empresas ou técnicos especializados, previamente qualificados, no propósito de elaborar projetos e prestar assistência técnica, abrangendo aspectos técnicos, financeiros, organizacionais, administrativos, de capacidade gerencial, qualificação de mão-de-obra e de comercialização para viabilização e garantia do objeto do programa.
 
 **Art. 3o.** O Plano de Desenvolvimento Rural, a ser regulamentado, nos termos da Lei n° 191 de 04 de março de 1998 tem a finalidade de:
@@ -163,8 +161,6 @@ CAPITULO VIII DO CONTROLE
 
 **Parágrafo único.** Se o Poder Executivo Estadual não estabelecer novos limites de responsabilidades e provisões orçamentárias no prazo fixado neste artigo, ter-se-á por renovado o limite estabelecido para o exercício anterior.
 
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
-
 #### CAPÍTULO IX DA DISSOLUÇÃO
 
 **Art. 16.** O Governo do Estado, através de autorização legislativa, ouvido o Conselho Diretor, poderá dissolver o Fundo Estadual de Aval, cessando suas atividades.
@@ -186,5 +182,3 @@ Art 21. Esta Lei entra em vigor na data de sua publicação.
 Palácio Senador HéHoUampos, 09\ie junhode 1998.
 
 <n NEUDCLRIBétRTr^MPOS Governador do Estado de Roraima
-
-Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970

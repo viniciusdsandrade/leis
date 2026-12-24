@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/11151"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/11151/11151_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.240, de 21 de setembro de 2010
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, po. veti
-
-2 e DE neste Dita 120%0
-
-Cola vicia Sá Gerência Executiva de Registro de Alos e Legislacão da Casa Civil de Governado'
-
-LEI N" 9,240 DE SETEMBRO DE 2010
+LEI Nº 9.240, DE 21 DE SETEMBRO DE 2010.
 
 AETORIA: PODER EXECUTO
 

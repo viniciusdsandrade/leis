@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-vertifico, para os devidos fins,
-
-LEI foi publicada no DOE, nesta De.:. 23/08 / 07
-
-Gerência Executiva de Registro de Ai Leaislação da Casa Civil do Governacor
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.310 , DE 22 DE AGOSTO DE 2007
+LEI Nº 8.310, DE 22 DE AGOSTO DE 2007.
 
 Altera dispositivos da Lei n° 8.250, de 18 de junho de 2007, e dá outras providências.
 

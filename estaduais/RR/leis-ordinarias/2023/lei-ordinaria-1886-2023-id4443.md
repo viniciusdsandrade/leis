@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.886, DE 6 DE DEZEMBRO DE 2023.
 
 Institui, no âmbito do Estado de Roraima, o Mês Dezembro Vermelho, dedicado a ações de prevenção do HIV/AIDS.
@@ -48,9 +44,3 @@ Documento assinado eletronicamente por Edilson Damião sei! ED Lima, Governador 
 Lei Ordinária CASA CIVIL/CATU/LEGISLATIVO 11018052 SE: 13101.0003488/2023.18/ pg. 1 -
 
 ш E/2019.
-
-: A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código a verificador 10910065 e o código CRC AF10C989.
-
-13101.0003468/2023.18 11018052v3
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11018052 SEI 13101.0003468/2023.18 / pg. 2

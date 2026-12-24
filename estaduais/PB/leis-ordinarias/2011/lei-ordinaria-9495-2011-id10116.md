@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Certifico, para os dovidos fins, que esta
+LEI Nº 9.495, DE 27 DE OUTUBRO DE 2011.
 
-LEI foi publicada no nc"':,
-
-, ")( 'u" ,Il ')"i A l·x..-U,f/ Nesta Data, --A\~7-'~""-''''''''''''-'~~~ ( , /51.." 0. éIM.' /C .00-v\_I2' . \_ Gerêrl:tlã Executiva de Registro da Ato:; ., Legislação da Casa Civil do Governador
-
-LEI N° 9.495 ,DE 27 DE outubro DE 2011 AUTORIA: DEPUTADO DOUTOR ANÍBAL
+AUTORIA: DEPUTADO DOUTOR ANÍBAL
 
 Dispõe sobre a obrigatoriedade das empresas com página na Internet com sede no Estado da Paraiba a disponibilizar o número do CNPJ e endereço da sede, bem como o número do serviço de SAC da empresa, e dá outras providências.
 

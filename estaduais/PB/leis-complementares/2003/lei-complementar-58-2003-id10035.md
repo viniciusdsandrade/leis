@@ -10,16 +10,13 @@ publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/10035"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2003/10035/10035_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 58, de 30 de dezembro de 2003
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico par21 os lleVl!.ios f1n~, Qui:, ept,. LE1 COMPLEMENTAR foi publicad~'nc :..).dlJ...JJ.3.
-
-DOE. oêsta ata ---"'"'"'~-i.11: ..iü~~'.a 11 °'=--- Gerência Executiva d~ Registro de Atos e Legislação da Casa Civil do Governador
-
-LEI COMPLEMENTAR Nº 5 B , OE 3 O OE DEZEMBRO DE 2003
+LEI COMPLEMENTAR Nº 58, DE 30 DE DEZEMBRO DE 2003.
 
 Olspéle sobre o Regime Jurldico dos Servidores Públicos Civis do Estado da Paraiba e dã outras providências.
 

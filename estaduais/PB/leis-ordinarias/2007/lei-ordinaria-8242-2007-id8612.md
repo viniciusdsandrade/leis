@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-,tifico, para 0& devidos fins, .que esta ..., EI fQi." ,nUblicada no DOE, nesta Data ,,,, , ', . , C/D ' . . .i ' '';
-
-LEI N° 8 . 242
-
-ESTADO DA PARAíBA
-
-,DE 01 DE JUNHO DE 2007
+LEI Nº 8.242, DE 1º DE JUNHO DE 2007.
 
 Institui escolas da rede pública estadual, no Estado da Parafba, e dá outras providências.
 

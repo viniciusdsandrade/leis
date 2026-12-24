@@ -40,7 +40,3 @@ Palácio Antônio Augusto Martins, 23 de janeiro de 2023.
 Deputado Fistadual SOLDADO SAMPAIO
 
 pesadono de semico e firo do fisio de Rosina
-
-Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380
-
-Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br

@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.322, DE 12 DE JANEIRO DE 2026.
 
 Institui a Política Estadual de Conscientização e Atenção Integral à Saúde das Mulheres no Climatério e na Menopausa, e dá outras providências.
@@ -87,8 +83,6 @@ Roraima em Exercício, em 12/01/2026, às 18:02, conforme Art. 5°, XIII, "b", d
 
 A autenticidade do documento pode ser conferida no endereço https:/sei.rr.gov.br/autenticar informando o código verificador 20766888 e o código 2 CRC 8172C414.
 
-13101.0003461/2025.50 20785203v2
-
 https://sei.rr.aov.br/sei/controlador.nhn?acan=dneumentn imnrimir wahlaran arinom=aninra victalizarkid donuimanta-97711@179intan mintas t
 
 Roraima Assembleia Legislativa
@@ -120,5 +114,3 @@ SANTOS SANTOS SAMPAIO:683717 SAMPAIO:68371764200 Dados: 2026.04.08
 Deputado Estadual SOLDADO SAMPAIO
 
 Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

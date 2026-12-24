@@ -309,8 +309,6 @@ CDIII Administrador do Complexo Cultural e Poli esportivo 01 1.098,95 1.098,95 P
 
 TOTAL 09 A 16.906,40
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926/21217930 Lcandro.Bastos-17/01/2013 13:11:43 DATIACasa Civil - datl.casacivil.rr@bol.com.br
-
 ## ANEXO III
 
 COMPETÊNCIAS E ATRIBUIÇÕES DOS CARGOS COMISSIONADOS. Secretaria de Estado da Cultura

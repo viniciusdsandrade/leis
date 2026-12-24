@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.479, DE 27 DE OUTUBRO DE 2011.
 
-LEI foi publicada no DOE, Ne.ta Data • .J1J.LJ (J I, (.1 Vx?Iv '7 CS I -J.M' --- v, 0. :: C--3 Gerência Executiva du Registro da Atos e LeglslaçAo da Casa Civil do Governador
-
-LEI N° 9.479 , DE 27 DE OUTUBRO DE 2011 AUTORIA: DEPUTADO RANIERY PAULINO
+AUTORIA: DEPUTADO RANIERY PAULINO
 
 Dispõe sobre a instalação de terminais eletrônicos de consulta de preços nos supermercados, hipermercados, lojas de departamentos e magazines localizados no âmbito do Estado da Paraíba.
 

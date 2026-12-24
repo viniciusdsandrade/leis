@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.021, DE 24 DE JULHO DE 2024.
 
 Dispõe sobre a criação do Selo da Empresa Amiga da Agricultura Familiar, destinado a empresas do setor público e privado que utilizem produtos da agricultura familiar na preparação dos alimentos comercializados e dá outras providências no estado de Roraima.
@@ -46,7 +42,3 @@ sei! Documento assinado eletronicamente por Antonio
 Denarium, Governador do Estado de Roraima, em 24/07/2024, às assinatura eletrônlea
 
 16:31, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 13679802 e o código CRC AA5AA2EF.
-
-13101.0001714/2024.70 13768615v2

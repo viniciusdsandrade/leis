@@ -50,5 +50,3 @@ V - a memóriadas famílias pioneiras; (AC)
 VI - os Títulos Imobiliários registrados no Cartório de Registro de Imóveisde Vista, até 1990; ae Boa vista, íyyu; (AC) h
 
 VII -aSerra do Tepeduéràfl no Município de Amajari; (AC) I
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX (95) 3621-4000 - Telefax: (95) 3623 -0033 / 3623 -9409 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - ALE-RRnainternetwww.al.rr.gov.br

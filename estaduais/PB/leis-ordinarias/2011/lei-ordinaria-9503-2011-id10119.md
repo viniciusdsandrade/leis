@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.503, DE 14 DE NOVEMBRO DE 2011.
 
-LEI foi publicada no DOE, N.... D.t., ' / / I /&1 Q\ 00 Lu (1---i~MI. J!LL (~ Li C) .- r- .:;-.(4. \_\_ 0 \_\_ 0 .
-
-Ger6ncta Executiva <I~ Roglstro de Atos (~ LegfataçAo da Casa Civil do Governador
-
-ESTADO DA PARAíBA
-
-LEI N° 9,503 ,DE 14 DE NOVEMBRO DE 2011 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Modifica a nomenclatura do Conselho Estadual de Defesa do Homem e do Cidadlio, altera dispositivos da Lei n° 5.551, de 14 de janeiro de 1992 e dá outras providências.
 

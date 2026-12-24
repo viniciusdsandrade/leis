@@ -51,8 +51,6 @@ aprovados em concurso público de provas e títulos, com a participação da Ord
 
 Parágrafo Único. O subsídio dos integrantes da categoria, grau ou nível máximos da carreira de Procurador do Estado terá como limite o teto previsto no art. 20-D. (AC)
 
-PALÁCIO ANTONIO AUGUSTO MARTINS Praça do Centro Cívico, 202 - Centro - PABX (95) 4009-5500 CEP 69.301-380 - Boa Vista - Roraima - Brasil - Site www al rr gov Ur
-
 \`-,L,Ii\1131.1. 11E IATE \I kl I \ \ UO l SIADO I 1:.\1\1.1
 
 **Art. 4°** Esta Emenda Constitucional entra em vigor na data de sua publicação.
@@ -64,5 +62,3 @@ Dep. ERA. CISCO DE SALES GUERRA NETO Preside e
 Dep. JIA! 1' o
 
 Dep. RIM MONAIn 2 S
-
-PALÁCIO ANTÔNIO AUGUSTO MARTINS Praça do Centro Civico, 202 - Centro - PABX (95) 4009-5500 CEP 09.301-380 - Boa Vista - Roraima - Brasil - Site' www al rr gov. br

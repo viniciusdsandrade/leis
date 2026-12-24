@@ -45,8 +45,6 @@ III - outros crimes de natureza sexual contra crianças ou adolescentes previsto
 
 **Art. 2°** Para cumprimento do disposto nesta Lei, o órgão competente da administração pública deve providenciar a certidão de antecedentes criminais.
 
-Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380
-
 ASSEMBIEIA LEGISLATIVA DO ESTADO DE RORAIMA 1l Porta
 
 **Parágrafo único.** A administração pública deve guardar sigilo dos dados a que obtiver acesso, adotando todas as medidas necessárias para resguardar a privacidade da pessoa que é objeto da consulta.
@@ -58,5 +56,3 @@ ASSEMBIEIA LEGISLATIVA DO ESTADO DE RORAIMA 1l Porta
 Palácio Antônio Augusto Martins, 13 de abril de 2023.
 
 Presidento da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro -- Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380

@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.038, DE 2 DE SETEMBRO DE 2024.
 
 Obriga hotéis, motéis, pousadas e estabelecimentos com função similares a adotar medidas de auxílio à mulher que se sinta em situação de risco no estado de Roraima e dá outras providências.
@@ -39,8 +35,6 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apro
 
 **Art. 4º** Esta Lei entra em vigor na data da sua publicação.
 
-Lei Ordinaria CASA CIVIL/DATL/LEGISLATIVO 14297926 SEI 13101.0002090/2024.16/ pg. 1
-
 Palácio Senador Hélio Campos/RR, 2 de setembro de 2024.
 
 (assinatura eletrônica) ANTONIO DENARIUM
@@ -50,9 +44,5 @@ Governador do Estado de Roraima
 sei. Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 02/09/2024, às eletrónica
 
 23:16, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 14200226 e o código CRC 8617FF83.
-
-13101.0002090/2024.16 14297926v2
 
 Lei Ordinária CASA CIVILIDATL LEGISLATIVO 14297026 SE 13101.0002090/2024.16 pg.2

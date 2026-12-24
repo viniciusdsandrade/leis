@@ -47,8 +47,6 @@ VII - desenvolver atividades delegadas pelo Ministério da Agricultura, Pecuári
 
 VIII - propor e executar os programas de promoção, proteção da saúde animal, vegetal e da educação sanitária, cumprindo os dispositivos da legislação federal e estadual;
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vlsta-RR - Brasil
-
 IX - estabelecer medidas de prevenção e monitoramento sobre as ocorrências; zoofitossanitárias no Estado;
 
 X - exercer as atividadesde vigilânciaepidemiológica para o diagnóstico precoce de doençase pragas;
@@ -160,8 +158,6 @@ I - os recursos provenientes de dotações orçamentárias;
 II - as doações, legados, subvenções e contribuições de pessoas físicas e jurídicas, de direito público ou privado nacionais ou estrangeiras;
 
 III - as transferências de recursos consignados nos orçamentos da União, do Estado e do: Municípios;
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vlsta-RR - Brasil
 
 IV - as rendas patrimoniais, inclusive juros e dividendos;
 
@@ -295,10 +291,6 @@ OUTRAS DESPESAS CORRENTES 001 23.148 INVESTIMENTOS 001 116.500
 
 DEFESA SANITÁRIA VEGETAL 128.380 -
 
-Praça do Centro Cíívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 36253-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930 }' -
-
-"Amazônia: Patrimônio dos Brasileiros'
-
 20.603.33.2380 SERVIÇO DE INSPEÇÃO EFISCALIZAÇÃO VEGETAL 128.380 OUTRAS DESPESAS CORRENTES 001 124.380 INVESTIMENTOS 001 4.000
 
 DEFESA SANITÁRIA ANIMAL 1.839.127
@@ -321,11 +313,7 @@ PROVER OS ÓRGÃOS DO ESTADO DOS MEIOS ADMINISTRATIVOS PARA A IMPLEMENTAÇÃO E 
 
 20.122.10.4450 ADMINISTRAÇÃO DERECURSOS HUMANOS DAADERR 1.171.000 PESSOAL E ENCARGOS SOCIAIS 001 1.171.000
 
-Praça do CentroCívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 Amazônia: Patrimônio dos Brasileiros' "XÇÕES DE IhffORMÁTICA DA ADERR OUTRAS DESPESAS CORRENTES INVESTIMENTOS Hélio Campos
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 20.122.10.4550 AÇÕES DE INFORMÁTICA DA ADERR 140.000 OUTRAS DESPESAS CORRENTES 000 80.000 INVESTIMENTOS 000 60.000
 
@@ -400,8 +388,6 @@ PESSOAL E ENCARGOS SOCIAIS 001 1.171.000
 Palácio S enador Hélio Campos f\. J> r— Praça do <Sentro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0" (95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930
 
 "Amazônia: Patrimônio dos Brasileiros' ÕES DEINFORMÁTICA DA AGRICULTURA 140.000 - OUTRAS DESPESAS CORRENTES 000 80.000 INVESTIMENTOS 000 60.000 TOTAL - 3.234.770 3.234.770 dor Hélio Campos tro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil ) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 REPUBLICAÇÃO DA LEI N°644DE8 DE ABRIL DE2008, POR TER SIDO PUBLICADA SEM SEUS ANEXOS.
 

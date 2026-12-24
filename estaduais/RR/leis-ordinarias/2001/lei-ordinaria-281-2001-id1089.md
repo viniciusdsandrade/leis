@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 <" \*\*.^&
 
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS'
-
 LEIN\* 281 de 23 de janeiro de 2001. |
 
 CD
@@ -36,10 +34,6 @@ I - o Orçamento Fiscal referente aos Poderes do Estado, seus fundos, órgãos e
 II - o Orçamento da Seguridade Social, abrangendo todas as entidades e órgãos a ele vinculados, da administração estadual direta e indireta, bem como os fundos e fundações instituídos e mantidos pelo Poder Público; m - o Orçamento de Investimento das empresas em que o Estado, direta ou indiretamente, detém a maioria do capital com direito a voto.
 
 ÀÀÀÀ GOVERNO
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro • Boa Vista - Roraima - Brasil - CEP DE RORAIMA 69.301-380 OAaüvrêav\* Teb. (f>95) 623-1663/623-1979/623-1410-Fax: (095)623-2410
-
-•AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 CAPITULO n
 
@@ -59,8 +53,6 @@ R$ 1,00 ot\* wsmfflm&i&to' wMmi 1. RECEITAS DO TESOURO 538.809.181
 
 GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP DE RORAIMA 69.301-380 Tels.: (095) 623-1663/623-1979/623-1410-Fax: (095)623-2410 Plb
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS\*
-
 ##### Seção II DA FIXAÇÃO DA DESPESA Da Despesa Total
 
 **Art. 4o** ADespesa Orçamentária, no mesmo valor da Receita Orçamentária, é fixada em R$ 538.809.181 (quinhentos e trinta e oito milhões, oitocentos e nove mil, cento e oitenta e um reais).
@@ -74,8 +66,6 @@ R$ 1,00
 ÓRGÃO O' .i-S ! VAE0BI 22.838.928 1. PODER LEGISLATIVO 15.052.967 Assembléia Legislativa - 7 .785.961 Tribunal de Contas 16.800.000 2. PODER JUDICIÁRIO 16.800.000 Tribunal de Justiça 490.590.253 3. PODER EXECUTIVO 15.542.800 Governadoria 2.209.000 Procuradoria Geral do Estado 28.283.540 Secretaria de Estado da Administração Secretaria de Estado doPlanejamento, Indústria e Comércio 28.331.700 137.527.258 Secretaria de Estado da Educação, Cultura e Desportos 28.928.240 Secretaria de Estadoda Agricultura e Abastecimento 23.056.200 Secretaria de Estado da Segurança Pública 64.657.100 Secretaria de Estado da Saúde Secretaria de Estado de Obras e Serviços Públicos 57.014.252 70.547.000 Secretaria de Estado da Fazenda Secretaria de Estado do Trabalho e Bem-Estar Social 24.405.173 10.087.990 Reserva de Contingência 8.580.000 4. MINISTÉRIO PÚBLICO Procuradoria Geral de Justiça 8.580.000 'SSfeJMJ
 
 GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP DE RORAIMA 69.301-380 & AiZía&é acfui- Tels.: (095) 623-1663/ 623-1979/ 623-1410 -Fax: (095) 623-2410
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 CAPITULO ni
 
@@ -101,8 +91,6 @@ iài<>;\* < ^«/ iY rtrSSS &v >'K.ff ?%mâ£^'?r
 
 AAÀA GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP DE RORAIMA 69.301 -380 °\*\*~"i<\*T-« feij.. (095) 623-1663/ 623-1979/ 623-1410-Fax: (095) 623-2410
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 Seção H DAS FONTES DE FINANCIAMENTO
 
 **Art. 7o** As fontes de receita, para cobertura da despesa fixada no artigo anterior, são estimadas com o seguinte desdobramento:
@@ -122,8 +110,6 @@ I - abrir créditos suplementares, com a finalidade de atender a insuficiência 
 a) da anulação parcial de dotações orçamentárias autorizadas por esta Lei, inclusive da Reserva de Contingência, conforme dispõe o Decreto-Lei Federal n° 1.763, de 01 de janeiro de 1980;
 
 GOVERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP DE RORAIMA 69.301-380 Tels.: (095) 623-1663/623-1979/623-1410-Fax: (095) 623-2410
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 b) do excesso de arrecadação;
 
@@ -160,8 +146,6 @@ I - contratar operações de crédito, por antecipação de receita, até o limi
 AAAA GABINETE DO GOVERNADOR GOVERNO Palácio Senador Hélio Compôs - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP DE RORAIMA 69.301 -380 O Aw é «^ Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
 
 i
-
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 n° 4.320, de 17 de março de 1964 e do art. 38, da Lei n° 101, de 04 de maio de 1999;
 

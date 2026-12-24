@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
-
 LEI N° 656 DE 11 DE ABRIL DE2008. g
 
 ã "Dispõe sobre a obrigatoriedade de instalação g de Terminais de Auto-Atendimento nas Redes « Bancárias com caracteres em Braile". §
@@ -36,5 +34,3 @@ Art 2o Os terminais devem ser identificados e dotados de fone de ouvido, para qu
 Palácio Senador Hélio Campos/RR, 11 de Abril de 2008.
 
 JOSÉ DE A^CHlWrA jJjNIOR Governador fio Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0"(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930

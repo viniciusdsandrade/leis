@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.292, DE 9 DE DEZEMBRO DE 2025.
 
 Dispõe sobre a Política Estadual de Proteção a Crianças contra Brincadeiras Nocivas e Desafios Perigosos nos Ambientes Virtuais, e dá outras providências.
@@ -51,8 +47,6 @@ V - incluir temas relacionados à segurança digital no currículo escolar;
 
 VI - incentivar o treinamento de professores e educadores para identificar sinais de envolvimento de crianças e adolescentes em práticas perigosas.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22375699&infra\_sistem. 1/2
-
 **Art. 5º** Os provedores de serviços de internet e plataformas digitais deverão cooperar com as autoridades estaduais através da identificação e remoção de conteúdos que promovam brincadeiras nocivas e desafios perigosos.
 
 **Art. 6º** O estado de Roraima poderá disponibilizar um canal de denúncia, acessível por telefone e internet, para relatos de casos de brincadeiras nocivas e desafios perigosos, garantindo o anonimato dos denunciantes.
@@ -68,9 +62,3 @@ Palácio Senador Hélio Campos/RR, 9 de dezembro de 2025.
 Governador do Estado de Roraima
 
 sei. B Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinalura Roraima, em 09/12/2025, às 21:33, conforme Art. 5º, XIII, "'", do Decreto N° 27.971-E/2019. eletrónkca
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 20306066 e o código CRC 160B9F15.
-
-13101.0003206/2025.15 20448230v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22375699&infra\_sistem.. 2/2

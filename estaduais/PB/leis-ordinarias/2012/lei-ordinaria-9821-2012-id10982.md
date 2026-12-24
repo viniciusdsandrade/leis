@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, parn os devidos fins, Qu e e>.;U
+LEI Nº 9.821, DE 06 DE JULHO DE 2012.
 
-LEI foi puI,Jli c a ,ia n ,') [V'<: , Nos t" "ate" \_QO.. t, .?? ' 2ol.-Z- \_\_ 0.7\_9\" . ,~ç-i.0...(;:: . .... Gerõn;:.i.(! ~': ; . .:": .. ' .,}' :.: . ~ " .' ;' , .~ Lcg i!"-.I:;:Çi';;J "' ':J r.: .~ :i ::. : ~.' < • • ' .... 1. . •' .": : . : :.,~;'; :
-
-ESTADO DA PARAfsA
-
-LEI N° 9.8 2 1 ,DE 06 DE JULHO DE 2012 AUTORIA: DEPUTADO HERVAZIO BEZEIU~
+AUTORIA: DEPUTADO HERVAZIO BEZEIU~
 
 Dispõe sobre a obrigatoriedade de apresentação de certidão em cumprimento à Lei Federal D° 8.213, de 24 de julho de 1991, em licitações e contratos pertinentes fi obras, serviços, compras, alienações e locações no âmbito dos Poderes do Estado da Paraíba, emitida por óI'gão competente.
 

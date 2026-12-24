@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 1366 DE 23 DE DEZEMBRO DE 2019.
 
 Fixa o índice de revisão geral anual, preceituado no art. 37, X, da CF/88, exercício 2019, para as remunerações, proventos e pensões dos servidores ativos, inativos e pensionistas da Defensoria Pública do Estado de Roraima.

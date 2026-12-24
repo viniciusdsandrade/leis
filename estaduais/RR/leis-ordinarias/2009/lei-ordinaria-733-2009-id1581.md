@@ -45,8 +45,6 @@ Art. 4Ü Consideram-se assemelhados as fontes naturais de água, como nascentes,
 
 **Art. 6o** As formas de compensação e proteção à Prestação de Serviço Ambiental dar-Sj^ão conforme os seguintes mecanismos de fomento:
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa vlsta-RR - Brasil
-
 I - do médio ao grande agricultor, acesso aos programas de governo, com enfoque em agroindústrias, agroecologia, linhas de crédito, financiamentos, comercialização, assistência técnica e pesquisa, sem prejuízo de outros benefícios que possa o Estado disponibilizar;
 
 II - ao agricultor e empreendedor familiar apoio e acesso prioritário às formas de compensação constantes do inciso I do presente artigo e demais a seguir especificadas:

@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10189"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2011/10189/10189_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.572, de 07 de dezembro de 2011
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certirico"para os devidos fins, que esta
+LEI Nº 9.572, DE 07 DE DEZEMBRO DE 2011.
 
-LEI fOI pub1icnd8. no DOE,
-
-~;'~D..8'L\_J2J. ,i!:L11 . ...&:J.0\_.JY.,"'0 .. ~Q.Í G úr,cnclêl\_ EX~~(:U(IVd dI] Ileg,.;tro ;\_h? 7\Tô'Se leglslaçao da Casa Ci"a do Govornador ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI N° 9.572, DE0'7DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO ANÍSIO MAIA
+AUTORIA: DEPUTADO ANÍSIO MAIA
 
 Destina as entidades do movimento de moradia 10 0/0 (dez por cento) das unidades habitacionais populares dos programas do Governo do Estado da Paraíba, e dá outras providências.
 

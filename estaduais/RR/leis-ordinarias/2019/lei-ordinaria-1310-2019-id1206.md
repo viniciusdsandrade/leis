@@ -37,8 +37,6 @@ SEÇAOI Da Estimativa da Receita Total
 
 Art. 2' A Receita Total estimada nos Orçamentos Fiscal, da Seguridade Social e de Investimentosé de R$3.629.636.294,00(três bilhões, seiscentose vinte e nove milhões,
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR -- Brasa E-mail.: gabinete@gabgov.rr.gov.br cone/Fax:(95) 21217930/ 21217932 nazareno.lesse 30/04/2019 16:43
-
 @ ESTADO DE RORAIMA :.Aitte:t:unia: Pata'intõllio dos Brasitei+'os
 
 trinta e seis mil, duzentos e noventa e quatro reais), conforme discriminada no Quadro 1 - Receita Orçamentária e no Quadro ll Fontes de Recursos
@@ -53,8 +51,6 @@ Receita de Serviços 75.644.335 Transferências Correntes 2.858.441.435 Outras R
 
 1.3 RECEITAS INTRAORÇAMENTARIAS 99.551.341 CORRENTES 1.4DEDUÇÃO DE RECEITAS CORRENTES 849.886.347 Dedução de Recursos Destinados ao FUNDEB 590.520.723 Deíduçãode Recursos Destinados aos Municípios 259.365.624 TOTAL 3.629.636.294
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR -- Brasil E-mail.: gabinete@gabgov.rr.gov.br Fone/Fax:(95) 21217930/21217932 nazareno.lesse 30/04/2019 16:43
-
 @ ESTADO DE RORAIMA Anta:unia: Patrimõtlio dos Bl"asiteit'os
 
 QUADRO II FONTES DE RECURSOS
@@ -62,8 +58,6 @@ QUADRO II FONTES DE RECURSOS
 CODIGO FONTES DE RECURSOS VALOR 100 Recwsos Ordinários--RO 428.335.082 Cota. Parte do Fundo de Participação dos Estados e do Distrito Federal - 101 1.280.133.810 FPE llmposto de Renda Retido nas Fontes Sobre o Rendimento do Trabalho 102 87.017.757 IRRF 103 Cota-Parte do Imposto Sobre Produtos Industrializados - IPI 125.249 104 Transferências do Salário Educação 7.049.037 Cota-Parte do Imposto sobre Operações de Crédito, Câmbio e Seguro, 105 782 lou Relativas a Títulos ou Valores - IOF OURO 106 afundo Especial de Petróleo 8.648.685 107 Transferências de Recursos do Sistema Único de Saúde - SUS 87.770.498 108 Convênios com Orgãos Federais 128.896.952 109 Transferências Constitucionais para a Saúde 558.912.853 116 Transferências Constitucionais para os Municípios 0 117 Operações de Crédito Internas 3 .174.855
 
 118 IOperações de Crédito Externas 500.000 Cota-Parte da Contribuição de Intervenção no Domínio Económico - 133 12.569.576 CIDE 134 Transferências do FUNDEB 411.706.568 145 ITransferências Constitucionais para a Educação 185.785.306 150 Recursos Próprios da Entidade 139.862.012 164 IConvênios com Orgãos Integrantesda Estrutura do GER 1.241.124 170 Transferência Financeira do ICMS -- Desoneração -- LC 87/96 368.189 171 Compensação Financeira de Extração Mineral 7Q.838
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR -- Brasil E-mail.: gabinete@gabgov.rr.gov.br cone/Fax:(95)21217930/21217932 nazareno.lesse 30/04/20 19 16:43
 
 @ ESTADO DE RORAIMA AI lci:õttia: Pau'imâ)tio dos B}'asileil'os
 
@@ -78,8 +72,6 @@ SEÇAO ll Da fixação da despesa
 Art. 3' A Despesa Orçamentária,no mesmo valor da Receita Orçamentária,é fixada em R$ 3.355.246.312,00(três bilhões,trezentos e cinquenta e cinco milhões,duzentos e quarenta e seis mil,trezentos e doze reais) e nas contribuições ao Instituto de Previdência do Estado e seus respectivos fundos, com o valor de R$ 274.389.982,00(duzentose setentae quatro milhões, trezentose oitentae nove mil, novecentos e oitenta e dois reais) que totaliza R$ 3.629.636.294,00(três bilhões seiscentos e vinte e nove milhões seiscentos e trinta e seis mil duzentos e noventa e quatro reais), distribuídas entre os órgãos orçamentários conforme Quadro 111- Distribuição da Despesa por Poder e Unidade Orçamentária, desdobrada nos seguintes agregados: 1 - orçamento Fiscal, em R$ 2.629.860.479,00(dois bilhões, seiscentos e vinte e nove milhões, oitocentos e sessenta mil, quatrocentos e setenta e nove reais); 11 - orçamento da Seguridade Social, em R$ 988.450.466(novecentos e oitenta e oito
 
 milhões, quatrocentos e cinquenta mil, quatrocentos e sessenta e seis reais); e
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR -- Brasil E-mail.: gabinete@gabgov.rr.gov.br Fone/Fax:(95) 21217930/ 21217932 nazareno.lassa 30/04/2019 16:43
 
 .f. @ ESTADO DE RORAIMA :ón/ai Pa//'/mó/?io dos ,Bus//e1l'os
 
@@ -133,8 +125,6 @@ companhia de Desenvolvimento de Roraima CODESAIMIA -- 39 969 440
 
 Fundo Especial da Assistência Técnica e Extensão Rural do Estado de 375 863
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR Brasil E-mail.: gabinete@gabgov.rr.gov.br cone/Fax:(95) 21217930/21217932 nazareno.lassa 30/04/20 19 16:43
-
 @ ESTADO DE RORAIMA Áftt(t:õttia: Pau'imõllio dos !Jrasiteiros
 
 Roraima- FUNDATER Secretaria de Estado da Segurança Pública 7.314.854
@@ -169,8 +159,6 @@ Fundo Estadual para a Criança e o Adolescente -- FECA l 201 995
 
 Fundo Estadual para Pessoa com DeHicíência- FEPEDE 489 924 Secretaria de Estado da Justiça e da Cidadania 47 789 143 Fundo Penitenciário do Estado de Roraima -- FUNPER 149 479 becrelariade Estado do Índio 3 983 953
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR -- Brasil E-mail.: gabinete@gabgov.rr.gov.br Fine/Fax:(95) 21217930/21217932 nazareno.lesse 30/04/201916:43
-
 ESTADO DE RORAIMA Á.ittct=õnia:Puta'i)nõ io dos Brasileit'os
 
 Departamento de Estudas de Rodagem do Estado de Roraima -- DER/RR em 1.437.851 Extinção
@@ -188,8 +176,6 @@ Art. 4' Fica o Poder Executivo autorizado a
 a) da reserva de contingência, nas situações previstas no Ad. 23, Lei n' 1.280, de 07 de agostode 2018 - Lei de Diretrizes Orçamentárias para o exercício de 2019;
 
 b) do excesso de arrecadação, nos termos do Art. 43, $ 3', dtj$1:t%í 7 de malta de 1964;
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR -- Brasil E-mail.: gabinete@gabgov.rr.gov.br Fone/Fax:(95)21217930/ 21217932 nazareno.lassa 06/05/20 19 16:59
 
 ESTADO DE RORAIMA Att\ct:unia: Pata.intâ}io dos Bt'asileil'os
 
@@ -222,8 +208,6 @@ uin
 Art. 7' O Prometo de Lei Orçamentária Anual foi elaborad( seguindo a estrutura S
 
 i)rogramática e as iniciativas definidas no Plano Plurianual - PPA 2016-2019
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR -- Brasil E-mail.: gabinete@gabgov.rr.gov.br Fone/Fax:(95) 21217930/ 21217932 nazareno.]essa 30/04/20 19 ] 6:43
 
 ilta=õ}2ia: Pau'imõllio dos Brasiíeircls
 

@@ -39,8 +39,6 @@ d) Quadro de Oficiais Músicos Policiais Militares (QOM PM): Tenente-Coronel PM 
 
 e) Quadro Especial de OficiaisPoliciais Militares (QEO Pi 2o Tenente PM
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa vlsta-RR - Brasil
-
 DATL/Casa Civil - dati.casacivil.rr@bol.com.br
 
 II-QUADROS DE PRAÇAS: .
@@ -60,7 +58,5 @@ d) Quadro Especial de Praças Policiais Militares (QEP PM): Subtenente PM 12 Io 
 Palácio Senador Hélio Campos/RR, 23 de maio de 2013.
 
 JOSÉ DE ANCfflETA JUMOR Governad\* r do Estado de Roraima
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil
 
 DATUCasa Civil - datl.casacivil.rr@bol.com.br

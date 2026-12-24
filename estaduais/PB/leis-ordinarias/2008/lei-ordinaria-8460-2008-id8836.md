@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-CertIfico, para os devidos fins, que esta \* LEI foi publicada no DOE, nesta Data
-
-.. PJ;!$;fg 'J?lo> e ssf· . \_ Gerência Executiva de Registro de Atos e Leg.slacao da Casa Civil do Goyemador
-
-ESTADO DA PARAíBA
-
-LEI ~ 8.460 , DE 08 DE JANEIRO DE 2008
+LEI Nº 8.460, DE 08 DE JANEIRO DE 2008.
 
 Concede Título de Cidadão Paraibano a Felipe de Nóbrega Ribeiro (Bi Ribeiro), baixista do Grupo Paralamas do Sucesso, e dá outras providências.
 

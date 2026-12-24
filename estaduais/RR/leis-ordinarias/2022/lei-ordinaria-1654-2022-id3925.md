@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 . 11/03/2022 09:28 SEI/GRR - 4332002 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEIN 1654, DE 1O DE MARÇO DE 2022.
 
 regulamenta o art. 79 do Regimento interno da Assembleia Legislativa do Estado le Roraima, que dispõe sobre a Consultoria Técnico-Legislativa, e 0 regime jurídico da carreira de Consultor Legislativo do Quadro de Pessoal do Poder Legislativo do Estado de Roraima e dá outras providências.
@@ -53,7 +49,7 @@ CAPITULO HE
 
 DO INGRESSO NA CARREIRA
 
-https://sei.r.gov.br/sei/controlador.php?acao=documento\_imprimir\_websecan, origem=arvore\_visualizaraid\_documento 4855204&infra\_sistema... 1/3 11/03/2022 09:26 SEI/GRR - 4332002 - Lei Ordinária
+origem=arvore\_visualizaraid\_documento 4855204&infra\_sistema... 1/3 11/03/2022 09:26 SEI/GRR - 4332002 - Lei Ordinária
 
 **Art. 5º** O ingresso na Carreira dar-se-á no cargo efetivo de Consultor Legislativo, na classe inicial, mediante prévia aprovação em concurso público de provas ou provas e títulos.
 
@@ -93,7 +89,7 @@ IX - servidor na Classe B, Padrão IV, e posteriores, será reenquadrado na Clas
 
 **Parágrafo único.** No reenquadramento será considerado o temperde serxiço-no cargo, dias de efetivo exercício no cargo ocupado pelo servidor e a qualificação, senz prejuizades fatetas par progressão e
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_webßacao\_ongem-arvore\_visualizar&id\_documento=4856208&infra\_sistema... 2/3 • 11/03/2022 09:26 SEI/GRR - 4332002 - Lei Ordinária
+2/3 • 11/03/2022 09:26 SEI/GRR - 4332002 - Lei Ordinária
 
 promoção funcional expressos na Lei. 1.160, de 29 de dezembro de 2016, respeitados os direitos adquiridos anteriores a publicação desta Lei.
 
@@ -112,8 +108,6 @@ Palácio Senador Hélio Campos/RR.10 de março de 2022.
 (assinatura eletrônica) ANTONIO DENARIUM S
 
 Governador do Estado de Roraima
-
-13101.0000831/2022.34 4332002v5
 
 3/3
 

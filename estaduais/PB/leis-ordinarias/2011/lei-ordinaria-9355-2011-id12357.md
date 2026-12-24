@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta LEl foi publicada no DOE, Nanta Dala, 26:1x4 Rc11 era lucia sá Gerência Exocutiva de Registro de Ato3 e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA SSEMBLELA LAGISLATIV, asa de Epiracio Pesso
-
-LEI N°9.355 , DE 19 DE ABRIL DE 2011
+LEI Nº 9.355, DE 19 DE ABRIL DE 2011.
 
 AUTORIA: PODER EXECUTIVO
 

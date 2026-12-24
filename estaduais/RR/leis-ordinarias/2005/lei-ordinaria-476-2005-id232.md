@@ -57,8 +57,6 @@ IX - 01 (um) representante da Secretaria de Educação, Cultura e Desportos.
 
 **Art. 4o** Caberá ao titular de cada órgão com assento no Comitê ora criado indicar seu representante e ao Chefe do Poder Executrv/Í, nomeá-lo até 30 (trinta) dias após a publicação da presente Lei.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa vlsta-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0"(95) 623-2344/623-9945 Uoacc» vincos iaso 16
-
 u
 
 CE9
@@ -75,8 +73,6 @@ ar
 
 V
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 **Art. 5o** O Comitê a que se refere a presente Lei terá um Presidente, um Vice- Presidente e um Secretário-Geral, e funcionará nas dependências da Secretaria de Estado da Justiça e Cidadania - SEJUC, em dia e horário previamente definido por seus membros.
 
 **Parágrafo único.** Não havendo espaço físico adequado na SEJUC, poderá o comitê reunir-se em local previamente estabelecido.
@@ -92,8 +88,6 @@ Art. V A SEJUC dará apoio material e de pessoal para o Comitê.
 Palácio Senador Hélio Campos/RR, 3 de fevereiro de 2005.
 
 OTTOMAR DE SOUSA/PINTO Governador do Estado de/Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945 Uocfctil «2O0051SS916
 
 í? •
 

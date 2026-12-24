@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 EMENDA CONSTITUCIONAL N" 014 DE 20 DE MAIO DE 2003
 
 Altera dispositivos da Constituição do Estado de Roraima.
@@ -32,5 +30,3 @@ Ar!. 36. lell- /// que deixar de comparecer, em cada sessão legislativa, à ter
 Art.49.
 
 Parágrafo único.
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX: (95) 6 CEP: 69301-380 Boa Vista Rorai ALE-RR na internet: www.al.rr

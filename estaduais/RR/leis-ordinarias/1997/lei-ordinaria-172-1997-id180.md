@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GABINETE DO GOVERNADOR
-
 LEIN0 172 de 16 de junho de 1997.
 
 "Institui o dia de Ação de Graças no Estado de Roraima."
@@ -32,5 +30,3 @@ Art. Io - Fica instituído no Estado de Roraima, o Dia de Ação de Graças, a s
 Palácio Senador Hélio Campos - RR, 16 de junho de 1997.
 
 h^X\*y NEUDORIBBI OS "Governador < ido de Roraima
-
-Governo do Estado de Roraima - Palácio Senador Hélio Campos Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP: 69.301-970 Tels.: (095) 623 1663 / 623 1979 / 623 1410 - Fax: (095) 623 2440

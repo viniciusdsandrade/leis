@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para ins devidon fro S.2310 160400000
-
-Gerência Executiva de Regimes Apre contapão da Casa Civil de Covemacer
-
-ESTADO DA PARAIBA
-
-LEI N° 8.775 DE 15 DE ABRIL DE 2009.
+LEI Nº 8.775, DE 15 DE ABRIL DE 2009.
 
 Inclui no Calendário de Eventos Turísticos da Paraiba o São João e São Pedro do Municipio de PILAR, neste Estado.
 

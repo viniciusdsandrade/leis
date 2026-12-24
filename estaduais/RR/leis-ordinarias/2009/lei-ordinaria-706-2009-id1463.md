@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 :
 
-GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasilotros"
-
 LEIN° 708 DE 30 DE MARÇO 2009
 
 "Dispõe sobre a criação do Instituto de Desenvolvimento Florestal do Estado de Roraima - IDEFER, do Fundo de Desenvolvimente Florestal do Estado de Roraima - FUNDEFER c dá outras providências."
@@ -45,15 +41,11 @@ I - coordenar, planejar e executar as estratégias, as políticas, os planos e o
 
 II - propor programas e projetos de apoio, de incentivo e de fomento ao florestamento e reflorestamento de áreas alteradas ou degradadas, com finalidades múltiplas de recuperação de sistemas de proteção ambiental e atendimento à demanda de matéria-prima de base florestal, especialmente energética, industrial madeireira, celulose, frutíferas industriais e alimentares e outras;
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 :
 
 :
 
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 III - propor programas e projetos de apoio à pesquisa, à capacitação, à assistência técnica e ao fomento de manejo florestal e de modelos sustentáveis de produção e exploração de produtos e subprodutos madeireiros, não-madeireiros e de serviços florestais, com atenção especial àqueles de cunho comunitário e familiar;
 
@@ -79,13 +71,9 @@ XIII - propor e apoiar o órgão ambiental do Estado na criação de florestas p
 
 XIV - elaborar e executar, em articulação com os demais órgãos estaduais e federais pertinentes, todos os procedimentos necessários ao aproveitamento e ao uso dos recursos florestais das florestas públicas estaduais para produção sustentável, em conformidade com a legislação estadual federal pertinente;
 
-Palácio Senador Hélio Campos Praça do Centro Civico s/n'- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 :
 
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 XV - elaborar e executar, em articulação com os demais órgãos estaduais e federais pertinentes, todos os procedimentos necessários para disponibilizar florestas públicas estaduais para compensação de reserva legal; e
 
@@ -133,8 +121,6 @@ Palácio Senador Hélio Campos PAX: (9) 402-1410- Fax (85) 2120-028 1 21210-Boa 
 
 GOVERNO DE RORAIMA
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 II - UNIDADES DE ASSESSORAMENTO:
 
 a) Gabinete;
@@ -172,8 +158,6 @@ b) Diretoria Administrativa Financeira:
 **Art. 8º** Constituem receitas do IDEFER:
 
 Palácio Senador Hélio Campos raça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Bras
-
-"Amazônia: Património dos Brasileiros"
 
 I - recursos oriundos do Fundo de Desenvolvimento Florestal do Estado de Roraima - FUNDEFER, dotações orçamentárias que lhe forem consignadas do Orçamento do Estado, seus créditos adicionais, transferências e repasses que lhe forem conferidos;
 
@@ -215,8 +199,6 @@ Palácio Senador Hélio Campor Praça do Centro Cívico s/n°- Centro - CEP: 69.
 
 GOVERNO DE RORAIMA
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 II - recursos oriundos da contribuição dos beneficiários de autorização de Uso Florestal em áreas públicas estaduais de florestas;
 
 III - dotações ou créditos específicos consignados no orçamento estadual;
@@ -245,8 +227,6 @@ VII - amortizações, juros, retornos e qualquer renda resultante de operações
 
 o apoio administrativo que se fizer necessário.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: (95) 4623-1410 - Fax: (95) 2121-7926 / 2121-7930
-
 **Art. 18.** O Poder Executivo Estadual encaminhará Projeto de Lei ao Legislativo para abrir crédito especial ao Orçamento Fiscal e da Seguridade Social para o corrente Exercício Financeiro em favor do IDEFER vinculado à Secretaria de Estado do Planejamento e Desenvolvimento, no valor global de . R$1.000.000,00 (hum milhão de reais), para atender a programação constante dos Anexos III e IV desta
 
 Lei e, para o FUNDEFER, no valor global de R$50.000,00 (cinqüenta mil reais), para atender a programação constante dos Anexos V e VI, respectivamente.
@@ -264,8 +244,6 @@ Palácio Senador Hélio Campos/RR, 30 de março de 2009.
 DAL
 
 JOSÉ DE ANCHIET A JUNIOR Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Civico s/n°- Centro - CEP: 69.301-380 - Boa Vista-RR - Brasil
 
 ANEXO IDA LEI N° 706 DE 30 DE MARÇO DE 2009.
 
@@ -292,8 +270,6 @@ DIRETORIA ADMINISTRA.
 | volvimento da Cadeia |  | Recursos Humanos, Con- |
 | Florestal |  | tabilidade e Convênios. |
 
-Palácio Senador Hélio Campos Praça do Centro Civico s/n°- Centro - Fax: (95) 21297928 2121-7- Boa Vista-RR - Brasil
-
 ANEXO II DA LEI N° 706DE 30 DE MARÇO DE 2009.
 
 QUADRO DE CARGOS DE PROVIMENTO EM COMISSÃO DO IDEFER
@@ -312,8 +288,6 @@ QUADRO DE CARGOS DE PROVIMENTO EM COMISSÃO DO IDEFER
 | TOTAL |  |  | 17-010,001 |
 
 :
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil
 
 ANEXO III DA LEI N° 708 DE 30 DE MARÇO DE 2009.
 
@@ -338,8 +312,6 @@ FONTE: 001 - FUNDO DE PARTICIPAÇÃO DOS ESTADOS EDO DISTRITO FEDERAL • IPE 8$
 |  | OUTRAS DESPESAS CORRENTES | 001 | 850.000 | 850.000 |
 |  | INVESTIMENTOS | 001 | 150.000 | 150.000 |
 |  |  | TOTAL | 1.000.000 | 1.000000 |
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil
 
 ANEXO IV DALEIN706 DE 30 DE MARÇO DE 2009.
 
@@ -391,8 +363,6 @@ PONTI 050 - RECURSOS FRÓPEIOS DA ENTIDADE
 | INVESTIMENTOS |  | 0s0 25,000 | 25.000 |
 |  |  | TOTAL 50.,000 | 50.,000 |
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: (95) 4623-1410-Fax: (95) 2121-7926 / 2121-7930
-
 ANEXO VI DA LEI N° 706 DE 30 DE MARÇO DE 2009.
 
 QUADRO DE RECEITAS DO FUNDEFER
@@ -413,5 +383,3 @@ FONTE: 050 - RECURSOS PRÓPRIOS DA ENTIDADE
 | 133284.00 | PRecia Ores Comecadas Tarsal Doada Vilares | 50.000 |
 | /IL332.84D4 |  | 50.000 |
 |  |  | Total 50,000 |
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: (95) 4623-1410 • Fax: (95) 2121-7926 | 2121-7930

@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-certlflco, para os devidos fins, qL:C csf.r-
-
-LEI foi publicada no DOE, neste Data Oi l Oi I Oi iJy,c. -.e'('!ncia:e;;ecutiva de Registro de AIC's ~ L (":'sIJC~" 1a Casa Civil do Govemado.
-
-ESTADO DA PARAíBA
-
-LEI N° 8 . 2 72 ,DE 06 DE JULHO DE 2007
+LEI Nº 8.272, DE 06 DE JULHO DE 2007.
 
 Denomina Manoel Pereira da Costa (Manoel Mineral) o trecho da PB- 228, que liga o Município de Quixaba a Assunção.
 

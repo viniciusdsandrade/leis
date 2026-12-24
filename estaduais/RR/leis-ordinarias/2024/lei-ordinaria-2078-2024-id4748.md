@@ -19,10 +19,6 @@ SEI/GRR - 15659217 - Lei Ordinária
 
 16/12124, 19:10
 
-Estado de Roraima
-
-'Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.078, DE 16 DE DEZEMBRO DE 2024.
 
 Assegura às crianças e aos adolescentes que, comprovadamente, por meio de laudo médico ou pericial, tenham sido vítimas de abuso, violência ol exploração sexual a prioridade no atendimento psicológico na rede pública de saúde do estado de Roraima.
@@ -45,12 +41,6 @@ Governador do Estado de Roraima
 
 sei! Porain, as 6 2024 109, por mt At. 9 Xii, o trado 0 237d 2019. assinatura eletrónica
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 15588436 e o código CRC 9AAA39A6.
-
-13101.0002985/2024.42 15659217v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17212597&infra\_sistem... 1/1
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA (fil Roraima
 
 CONSIDERANDO que o veto parcial aposto à Lei n. 2.078, de 16 de dezembro de 2024, foi rejeitado na sessão ordinária de 1° de abril de 2025, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, § 8°, da Constituição Estadual de Roraima.
@@ -70,5 +60,3 @@ Palácio Antônio Augusto Martins, 11 de abril de 2025.
 SOLDADO SAMPAIO
 
 Presidente da Assem cia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

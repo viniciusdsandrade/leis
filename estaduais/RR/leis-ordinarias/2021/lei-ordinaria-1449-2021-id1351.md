@@ -43,7 +43,7 @@ VIII - os Anexos de Metas Fiscais e de Riscos Fiscais, conforme definidos nagLei
 
 **§ 1º** As Prioridades e Metas de que trata o caput deste artigo terão precedência na alocação de recursos nos orçamentos para o Exercício de 2021, não constituindo limites à programação das despesas.
 
-**§ 2º** As metas fiscais poderão ser ajustadas no Projeto de Lei Orçamentária Anual para o exercício financeiro de 2021 (PLOA 2021), se forem observadas alterações da legislação e mudanças na https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1360081&infra\_sistem….. 1/18
+**§ 2º** As metas fiscais poderão ser ajustadas no Projeto de Lei Orçamentária Anual para o exercício financeiro de 2021 (PLOA 2021), se forem observadas alterações da legislação e mudanças na
 
 SEI/GRR - 1190154 - Lei Ordinária 08/01/2021 conjuntura econômica, nos parâmetros macroeconômicos utilizados para a estimativa das receitas e despesas ou no comportamento da execução de 2020.
 
@@ -75,7 +75,7 @@ VI - demonstrativos e informações complementares.
 
 **§ 1º** O anexo dos orçamentos fiscal e da seguridade social será composto de quadros ou demonstrativos, com dados consolidados, inclusive dos referenciados no art. 22 da Lei n° 4.320, de 17 de março de 1964, observadas as alterações posteriores.
 
-**§ 2º** O anexo do orçamento de investimento a que se refere o inciso IV do caput deste artigo será composto de demonstrativos consolidados e por empresa, com a indicação das respectivas fontes de financiamento e aplicação dos recursos. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1360081&infra\_sistem... 2/18
+**§ 2º** O anexo do orçamento de investimento a que se refere o inciso IV do caput deste artigo será composto de demonstrativos consolidados e por empresa, com a indicação das respectivas fontes de financiamento e aplicação dos recursos.
 
 SEI/GRR - 1190154 - Lei Ordinária 08/01/2021
 
@@ -111,7 +111,7 @@ V - grupo 5 - Inversões financeiras, incluídas quaisquer despesas referentes �
 
 VI - grupo 6 - Amortização da Dívida - 6.
 
-**§ 3º** A modalidade de aplicação constitui-se numa informação gerencial, com a finalidade de indicar se os recursos orçamentários serão aplicados diretamente pelos Órgãos e Entidades da Administração https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1360081&infra\_sistem... 3/18
+**§ 3º** A modalidade de aplicação constitui-se numa informação gerencial, com a finalidade de indicar se os recursos orçamentários serão aplicados diretamente pelos Órgãos e Entidades da Administração
 
 SEI/GRR - 1190154 - Lei Ordinária 08/01/2021 Pública Estadual ou mediante transferência por Órgãos e Entidades de Outras Esferas de Governo ou por Instituições Privadas, sendo identificada na Lei Orçamentária e em seus créditos adicionais, consoante especifica a Portaria 163, de 04 de maio de 2001.
 
@@ -143,7 +143,7 @@ III - juros, encargos e amortizações das dívidas interna e externa; TV - prec
 
 V - contrapartidas previstas em contratos de empréstimos internos e externos, em convênios ou outros instrumentos similares, observados os respectivos cronogramas de desembolso;
 
-VI - outras despesas administrativas, investimentos e inversões financeiras. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1360081&infra\_sistem... 4/18
+VI - outras despesas administrativas, investimentos e inversões financeiras.
 
 08/01/2021 SEI/GRR - 1190154 - Lei Ordinária
 
@@ -181,7 +181,7 @@ VI - investimentos e inversões financeiras.
 
 **Art. 16.** É vedada a inclusão na Lei Orçamentária Anual e em seus créditos adicionais de dotações para atender despesas com pagamento, a qualquer título, a servidor da Administração Pública Estadual Direta ou Indireta por serviços de consultoria ou assistência técnica custeados com recursos provenientes de convênios ou outros instrumentos congêneres firmados pelos Órgãos ou Entidades a que pertencer o servidor ou por aquele em que estiver eventualmente em exercício.
 
-**Parágrafo único.** Não se aplica o disposto neste artigo a pesquisadores de instituições de pesquisas e a instrutores de programas de treinamento de recursos humanos. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1360081&infra\_sistem... 5/18
+**Parágrafo único.** Não se aplica o disposto neste artigo a pesquisadores de instituições de pesquisas e a instrutores de programas de treinamento de recursos humanos.
 
 08/01/2021 SEI/GRR - 1190154 - Lei Ordinária
 
@@ -213,7 +213,7 @@ IV - sentenças judiciais transitadas em julgado constantes de precatórios judi
 
 **Art. 21.** Os Poderes Legislativo e Judiciário, o Tribunal de Contas, o Ministério Público, a Defensoria Pública e o Ministério Público de Contas, terão como parâmetros, para fins de elaboração de suas propostas orçamentárias para o exercício de 2021, o montante das dotações orçamentárias referentes ao exercício de 2020 atualizado até a data de envio do Projeto de Lei Orçamentária Anual para apreciação legislativa.
 
-**§1°** O Poder Executivo apresentará, até o dia 17 de agosto de 2020, aos demais Poderes, ao Tribunal de Contas, ao Ministério Público, à Defensoria Pública e ao Ministério Público de Contas, as informações das receitas orçamentárias estimadas para o exercício de 2021, da receita corrente líquida, https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1360081&infra\_sistem... 6/18
+**§1°** O Poder Executivo apresentará, até o dia 17 de agosto de 2020, aos demais Poderes, ao Tribunal de Contas, ao Ministério Público, à Defensoria Pública e ao Ministério Público de Contas, as informações das receitas orçamentárias estimadas para o exercício de 2021, da receita corrente líquida,
 
 08/01/2021 SEI/GRR - 1190154 - Lei Ordinária inclusive da receita prevista para o Fundo de Participação dos Estados - FPE, que constará da Lei Orçamentária 2021.
 
@@ -235,7 +235,7 @@ II - encaminhar, através do Sistema Integrado de Planejamento, Contabilidade e 
 
 **Art. 27.** Em cumprimento ao Art. 4°, inciso I, e", da Lei Complementar n° 101, de 04 de maio de 2000, a avaliação anual dos programas de governo financiados com recursos do orçamento dos Poderes Executivo, Legislativo, Judiciário, do Tribunal de Contas, do Ministério Público Estadual, da Defensoria Pública e do Ministério Público de Contas, denominado Relatório da Ação Governamental, será entregue pelo Chefe do Poder Executivo à Assembleia Legislativa e ao Tribunal de Contas do Estado até 15 de abril do ano subsequente.
 
-###### SUBSEÇÃO I Das Emendas ao Projeto de Lei Orçamentária https://sei.rr.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=1360081&infra_sistem... 7/18
+###### SUBSEÇÃO I Das Emendas ao Projeto de Lei Orçamentária
 
 SEI/GRR - 1190154 - Lei Ordinária 08/01/2021
 
@@ -281,7 +281,7 @@ IV - compra de títulos públicos por parte de Orgãos da Administração Indire
 
 V - celebração, renovação e prorrogação do contrato de locação e arrendamento de quaisquer veículos para representação pessoal, exceto para atividades legalmente atribuídas ao Órgão.
 
-**Art. 30.** Nas programações da despesa, não poderão ser: https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1360081&infra\_sistem... 8/18
+**Art. 30.** Nas programações da despesa, não poderão ser:
 
 SEI/GRR - 1190154 - Lei Ordinária 08/01/2021
 
@@ -319,7 +319,7 @@ b) à custa de anulação de dotações destinadas a projetos em andamento.
 
 **§ 2º** No Projeto de Lei Orçamentária Anual, a programação de recursos para pagamento de precatórios judiciários obedecerá aos parâmetros adotados pelo Supremo Tribunal Federal - STF nas ADIs n°s 4357, 4425, 4372 e 4400 e modulação dos efeitos naquilo que se referir a Emenda Constitucional n° 62, de 9 de dezembro de 2009.
 
-**§ 3º** À programação de recursos para pagamento de precatórios judiciais, naquilo que não for aplicável ao § 2º, dever-se-á aplicar os mandamentos da Emenda Constitucional n° 94, de 15 de dezembro de 2016. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1360081&infra\_sistem... 9/18
+**§ 3º** À programação de recursos para pagamento de precatórios judiciais, naquilo que não for aplicável ao § 2º, dever-se-á aplicar os mandamentos da Emenda Constitucional n° 94, de 15 de dezembro de 2016.
 
 08/01/2021 SEI/GRR - 1190154 - Lei Ordinária
 
@@ -355,7 +355,7 @@ V - valor do precatório a ser pago, atualizado até 1° de julho de 2020.
 
 **Art. 38.** As transferências voluntárias de recursos do Estado, consignadas na Lei Orçamentária e seus créditos adicionais para os Municípios, a título de cooperação, auxílio ou assistência financeira, dependerão da comprovação, por parte da Unidade beneficiada, no ato da assinatura do instrumento original, de que se encontra em conformidade com o disposto no art. 25 da Lei Complementar n° 101, de 4 de maio de 2000, do art. 116 da Lei n° 8.666, de 21 de junho de 1993, e suas alterações e no Decreto n° 19.850 - E, de 3 de novembro de 2015.
 
-**§ 1º** A contrapartida do Município deverá ser financeira e será estabelecida em termos percentuais do valor previsto no instrumento de transferência voluntária, considerando-se a capacidade financeira da Unidade beneficiada e tendo como limite mínimo 2% (dois por cento) do valor total pactuado. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1360081&infra\_siste….. 10/1łął
+**§ 1º** A contrapartida do Município deverá ser financeira e será estabelecida em termos percentuais do valor previsto no instrumento de transferência voluntária, considerando-se a capacidade financeira da Unidade beneficiada e tendo como limite mínimo 2% (dois por cento) do valor total pactuado. 10/1łął
 
 08/01/2021 SEI/GRR - 1190154 - Lei Ordinária
 
@@ -389,7 +389,7 @@ III - auxílios: despesas orçamentárias previstas no § 6° do art. 12 da Lei 
 
 **Art. 40.** As entidades qualificadas como Organização da Sociedade Civil de Interesse Público - OSCIP poderão receber recursos oriundos de transferências previstas na Lei n° 4.320, de 17 de março de 1964, por meio dos seguintes instrumentos:
 
-I - termo de parceria, observada a legislação específica pertinente a essas Entidades, e processo seletivo de ampla divulgação; 11/18 https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1360081&infra\_siste...
+I - termo de parceria, observada a legislação específica pertinente a essas Entidades, e processo seletivo de ampla divulgação; 11/18
 
 08/01/2021 SEI/GRR - 1190154 - Lei Ordinária
 
@@ -415,7 +415,7 @@ III - integração de recursos financeiros a fundo de investimento gerido por Ag
 
 **Parágrafo único.** A proposta do orçamento da seguridade social contemplará recursos necessários à aplicação mínima para atender às despesas anuais com o Sistema Estadual de Saúde, conforme , 1 da Constituição Federal c/c art. 6° da Lei Complementar n° 141/2012. estabelece o art. 198, §3°
 
-SEÇÃO III Das Diretrizes do Orçamento de Investimento das Empresas 12/18 https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1360081&infra\_siste…..
+SEÇÃO III Das Diretrizes do Orçamento de Investimento das Empresas 12/18
 
 SEI/GRR - 1190154 - Lei Ordinária 08/01/2021
 
@@ -443,7 +443,7 @@ SEI/GRR - 1190154 - Lei Ordinária 08/01/2021
 
 ###### SUBSEÇÃO I Das Alterações da Lei Orçamentária
 
-**Art. 47.** Fica o Poder Executivo autorizado, por meio de Portaria do Secretário de Estado do Planejamento e Desenvolvimento, a incluir ou modificar, justificadamente, na Lei Orçamentária, fontes de recursos orçamentários. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1360081&infra\_siste... 13/18
+**Art. 47.** Fica o Poder Executivo autorizado, por meio de Portaria do Secretário de Estado do Planejamento e Desenvolvimento, a incluir ou modificar, justificadamente, na Lei Orçamentária, fontes de recursos orçamentários.
 
 SEI/GRR - 1190154 - Lei Ordinária 08/01/2021
 
@@ -501,7 +501,7 @@ IV - forem atendidas eventuais condicionantes relativas a limitação de gastos 
 
 **§ 4º** Os Projetos de Lei de que trata este artigo não poderão conter dispositivos com efeitos financeiros retroativos a exercícios financeiros anteriores à sua entrada em vigor.
 
-**§ 5º** Nas hipóteses dos §§ 2° e 3º deste artigo, os efeitos financeiros das medidas remuneratórias somente passarão a vigorar após atendidas as condições previstas nos incisos I a III do caput deste artigo, sendo vedada, em qualquer hipótese, a concessão de efeitos retroativos. 15/18 https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1360081&infra\_siste...
+**§ 5º** Nas hipóteses dos §§ 2° e 3º deste artigo, os efeitos financeiros das medidas remuneratórias somente passarão a vigorar após atendidas as condições previstas nos incisos I a III do caput deste artigo, sendo vedada, em qualquer hipótese, a concessão de efeitos retroativos. 15/18
 
 SEI/GRR - 1190154 - Lei Ordinária 08/01/2021
 
@@ -565,7 +565,7 @@ III - quando atendidos demais requisitos constantes da Lei Complementar n° 101,
 
 **Art. 60.** Para efeito do art. 16 da Lei Complementar 101, de 4 de maio de 2000, considera-se que:
 
-I - as informações exigidas nos incisos I e II do mencionado artigo da Lei Complementar integrarão o processo administrativo de que trata o art. 38 da Lei n° 8.666, de 21 de junho de 1993, assim como os procedimentos relativos à dispensa ou inexigibilidade de licitação e de desapropriação de imóveis urbanos a que se refere o § 3° do art. 182 da Constituição Federal; 17/18 https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1360081&infra\_siste...
+I - as informações exigidas nos incisos I e II do mencionado artigo da Lei Complementar integrarão o processo administrativo de que trata o art. 38 da Lei n° 8.666, de 21 de junho de 1993, assim como os procedimentos relativos à dispensa ou inexigibilidade de licitação e de desapropriação de imóveis urbanos a que se refere o § 3° do art. 182 da Constituição Federal; 17/18
 
 SEI/GRR - 1190154 - Lei Ordinária 08/01/2021
 
@@ -589,7 +589,7 @@ II - anular os restos a pagar inscritos em 2020 e em exercícios anteriores para
 
 **Parágrafo único.** Considerar-se-á antecipação de crédito à conta da Lei Orçamentária de 2021 a despesa executada na forma do caput deste artigo.
 
-**Art. 64.** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 08 de janeiro de 2021. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 08/01/2021, às 17:23, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. assinatura eletrônica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 1190154 e o código CRC 3D63CAAE. 1190154v13ł 13101.005569/2020.27 https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1360081&infra\_siste... 18/18
+**Art. 64.** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 08 de janeiro de 2021. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 08/01/2021, às 17:23, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. assinatura eletrônica 1190154v13ł 13101.005569/2020.27
 
 Social Tipo de Programa: 1 Finalístico => Operacionalização do Fundo de Reequipamento do CBMRR - FREBOM/RR Ações METAS FÍSICAS => Execução das Atividades de Defesa Civil DIMENSÃO ESTRATÉGICA: Inclusão PROGRAMA: => Prevenção e Combate a Sinistros DIMENSÃO ESTRATÉGICA: Inclusão Social Tipo de Programa: 1 Finalístico Profissional METAS FÍSICAS Tipo de Programa: 1 Finalístico PROGRAMA: Ações Fundo Operacionalizado Ocorrências Atendidas Operações Realizadas Produto Produto 24 - Desenvolvimento da Educação Unidade de Medida E\_mail nahinata Anahaou m nou hr Fone/Fay: (95) 21217930 / 21217932
 
@@ -650,8 +650,6 @@ LEI DE DIRETRIZES ORÇAMENTÁRIAS 2021 "Amazônia: Patrimônio dos Brasileiros" 
 ANEXO DE METAS FISCAIS 3.822.772.676 3.706.160.046 4.777.523.439 1.618.976.885łł 3.822.772.676 4.515.106.225 -909.778.604 -808.946.179 -909.778.604źîšŚ -808.946.179 GOVERNO DE RORAIMA R$ R$
 
 ANEXO II. B 2020 2020 7981,26% 1793,94% 127,10% 105,32% 104,63% 131,64% 94,91% 76,51 17,20 0,91 1,00 1,26 1,22 4.857.118.695 5.165.550.020 4.093.869.814 1.476.113.965ł 4.198.123.738 1.520.544.995ł -880.098.698 4.324.487.262 4.217.095.295 5.321.033.076 5.003.317.968 -763.248.882źŚź -786.222.67zźšł -906.589.669 R$ R$ 2021 2021 110,81% 113,12% 111,38% Й 113,79% 93,92% 97,19% 99,65% 1,08 0,94 0,97 0,91 1,10 1,08 1.278.451.095 4.322.522.677 5.321.033.076 4.995.375.090 4.432.599.444 5.170.213.218 1.323.196.883 5.507.269.234 4.473.810.971 -672.852.413łśł 4.587.740.424 -796.228.584 -696.402.247 -824.096.584ł R$ R$ 2022 2022 105,59% 102,85% 105,59% 103,01% 103,34% 86,61% 106,09% 88,16% 90,47% 106,09% 103,50% 90,90% 87,02% 88,58% R$ 1,00 5.507.269.234 4.585.373.491 1.079.264.803 5.165.049.009ł 4.702.433.935 1.114.340.909 -710.562.213 4.855.263.038 4.734.398.129 5.686.255.484 5.332.913.101 579.675.518 -733.655.48śł 598.514.972 R$ R$ 2023 2023 103,50% 103,40% 106,09% 106,08% 103,25% 103,15% 89,24% 105,83% 105,82% 86,15% 84,42% 85,94% 89,03% 84,22%
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 ANEXO II. B GOVERNO DE RORAIMA
 
@@ -1051,8 +1049,6 @@ ANEXO DE METAS FISCAIS "Amazônia: Patrimônio dos Brasileiros" Fone/Fax: (95) 2
 
 ANEXO II.G Valor Previsto para 2021 220.185.083,00 159.956.663,00 159.956.663,00 64.756.663,00 39.959.166,00 20.239.254,00 95.200.000,00 95.200.000,00 R$ 1,00 0,00
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros\*
-
 ANEXO II.H GOVERNO DE RORAIMA
 
 LEI DE DIRETRIZES ORÇAMENTÁRIAS 2021
@@ -1076,8 +1072,6 @@ ANEXO DE METAS FISCAIS AVALIAÇAO DO CUMPRIMENTO DAS METAS E RISCOS FISCAIS 2021
 3.435.257.05
 
 635.940.126ł 97% 19% Receitas Primárias % %
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros" | 3.769.752.37 | 27
 
@@ -1103,15 +1097,11 @@ Dívida Pública -51.189.566 -3% 46%
 
 A) Principais resultados econômicos de 2019 O ano de 2019 foi marcado por uma retomada do crescimento econômico para o Estado de Roraima, com resultados bastante expressivos principalmente na parte de geração de emprego, onde foram criados 2.261 novos postos de trabalho com carteira assinada, representando um aumento de 4,25%, o melhor resultado entre todas as unidades da federação, sendo 2,5 vezes maior do que a média nacional (1,68%). As exportações também cresceram acentuadamente no ano passado, atingindo a marca de US$ 156 milhões, graças principalmente as vendas recordes de mais de 120 mil toneladas de soja, o que gerou uma receita de US$ 44 milhões. Deve-se ressaltar também o recorde nas vendas para a Venezuela, que adquiriu US$ 72 milhões em mercadorias oriundas de Roraima, principalmente de gêneros alimentícios como açúcar (US$ 21,6 milhões), arroz (US$ 11,5 milhões), óleo de soja (US$ 7,6 milhões) e preparações alimentícias de farinhas (US$ 7,2 milhões). A arrecadação de impostos estaduais também apresentou bons resultados em 2019, com destaque para o ICMS que cresceu quase 26%, atingindo valor de R$ 1,183 bilhões, motivado pelo aumento do consumo de combustíveis e da melhoria da atividade econômica em Roraima.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros" Esse quadro mais otimista em 2019 refletiu na melhora da perspectiva dos empresários, que aumentaram sua confiança em 6%, motivados entre outros fatores, por uma melhora na intenção de consumo das famílias roraimenses (25%) e na redução da inadimplência destas famílias (-10%). O conjunto dos bons resultados afetou diretamente o PIB de Roraima, que segundo estimativas da CGEES cresceu no ano passado 4,3%, chegando a R$ 14 bilhões. E seguindo o ritmo médio de crescimento apresentado nos últimos 3 anos, em 2021 Roraima deixará de ser a última economia brasileira, ultrapassando o estado do Acre.
 
 B) Receitas estaduais em 2019 Fundo de Participação dos Estados - FPE No ano de 2019 as transferências do FPE para Roraima somaram em valores brutos aproximadamente R$ 2,467 bilhões, o que representa um crescimento de aproximadamente 11,5%, em comparação com 2018. Em termos líquidos, já descontados os valores referentes ao FUNDEB (20%), fundo de saúde (16%), PASEP (1%), e parcelamentos de dívidas atreladas ao FPE (1%), foram efetivamente recebidos pelo Governo do Estado 62% do valor total, o que representa pouco mais de R$ 1,5 bilhões, elevando-se 14,3% a mais do que em 2018, o que representou R$ 190 milhões a mais. Gráfico 1 - Repasse total e deduções do FPE de Roraima • 2018 • 2019 3.000 2.467 2.500 2.214 2.000 R$ milhões 1.520 1.330 1.500 1.000 443 493
 
 22 25 FPE Líquido Outras SAÚDE PASEP FUNDEB FPE Bruto deduções
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros\* Fonte: SISBB; Elaboração: CGEES/SEPLAN-RR. Na análise mensal, as transferências líquidas do FPE em 2019 foram superiores as apresentadas em 2018 em praticamente todos os meses, com exceção dos meses de fevereiro e junho. Gráfico 2 - Repasse mensal do FPE líquido -•- 2019 - 2018
 
@@ -1120,10 +1110,6 @@ GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros\* Fonte: SISBB; Elabo
 & 110
 
 Jan Fev Mar Abr Mai Jun Set Out Nov Jui Ago Dez Fonte: SISBB; Elaboração: CGEES/SEPLAN-RR. Destaca-se o repasse líquido do FPE para o mês de dezembro de 2019, quando foram recebidos cerca de R$ 76 milhões a mais do que no mesmo período de 2018, representando um aumento de 58%. Tal diferença se deve ao fato de não ter sido deduzido em nenhuma das três parcelas do FPE de dezembro o valor referente ao fundo de saúde (18%), o que representaria cerca de R$ 47 milhões. Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação - FUNDEB Houve também aumento nos repasses do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (FUNDEB), sendo transferido ao Estado pouco mais de R$ 452,7 milhões em 2019, tendo um crescimento de 22% na comparação com 2018, quando foram repassados cerca de R$ 372,5 milhões. Gráfico 3 - Composição do FUNDEB por fonte em Roraima - 2019
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 R$ milhões
 
@@ -1141,8 +1127,6 @@ R$ milhões
 
 Agosto Janeiro Setembro Novembro Julho Dezembro Outubro Fevereiro Março Maio Fonte: SEFAZ-RR; Elaboração: CGEES/SEPLAN-RR. O aumento das receitas de ICMS está diretamente ligado ao crescimento da arrecadação do imposto sobre os combustíveis. Em média, no ano de 2018 a arrecadação sobre os combustíveis era de R$ 23 milhões ao mês, passando para cerca de R$ 37 milhões em 2019, elevando sua participação na arrecadação total de 31% em 2018 para 40% em 2019.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros" Gráfico 6 - Arrecadação mensal de ICMS dos combustíveis
 
 R$ milhões
@@ -1153,8 +1137,6 @@ Abril Julho Junho Janeiro Agosto Fevereiro Outubro Março Setembro Novembro Deze
 
 C) Taxa de desocupação no 4° trimestre de 2019 Segundo dados da Pesquisa Nacional por Amostra de Domicílios Contínua Trimestral (PNADC/T) do IBGE, a taxa de desocupação no último trimestre de 2019 foi de 14,8% em Roraima, caindo 0,2 pontos percentuais em relação ao 3° trimestre de 2019 Gráfico 1 - Taxa de desocupação trimestral - Roraima (%) Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros" 16,0 15,0 14,9 15,0 14,8 15,0 14,0 13,5 14,0 13,0 12,0 10,8 11,2 11,0 10,3 10,3 9,7 9,4 10,0 9,3 9,2 8,9 8,9 8,1 8,3 8łął 9,0 8,0 7,0 3° trim.2018 3° trim.2019 4° trim.2018 4° trim.2019 4° trim.2015 1° trim.2017 3° trim.2015 2° trim.2017 3º trim.2017 1° trim.2019 1° trim.2015 2° trim.2016 4° trim.2016 2° trim.2019 3° trim.2016 2° trim.2018 1º trim.2018 1° trim.2016 4° trim.2017 2° trim.2015 Fonte: Pnad Contínua Trimestral, IBGE; Elaboração: CGEES/SEPLAN. Comparando com o mesmo período de 2018 a taxa de desocupação subiu 0,8 pontos percentuais, contudo, apesar deste aumento, o número de pessoas ocupadas aumentou de 217 mil no último trimestre de 2018 para 218 mil em 2019. O fator principal dessa elevação na taxa de desemprego está ligado ao aumento no número de pessoas a mais que estão procurando emprego no Estado, que saiu de 35 mil no 4° trimestre de 2018 para 38 mil no mesmo período do ano passado. Gráfico 2 - Total de pessoas desocupadas por trimestre - Roraima (mil pessoas)
 
 39 37 37 38
@@ -1164,8 +1146,6 @@ GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros" 16,0 15,0 14,9 15,0 
 19 17 20 18 18 18
 
 1.2018 3° trim.2019 4° trim.2019 4° trim.2018 1° trim.2018 1° trim.2019 2° trim.2019 1.2016 3° trim.2017 4° trim.2016 4° trim.2017 1.2018 1.2017 4° trim.2015 3ª trim.2016 1° trim.2015 1.2017 2° trim.2015 1° trim.2016 1° trim. 2° trim 2° trim. 2° trim. 3° trim. 3º trim Fonte: Pnad Contínua Trimestral, IBGE; Elaboração: CGEES/SEPLAN
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros" Em relação à taxa anual de 2019, houve pelo quinto ano consecutivo um aumento no nível médio de desempregados em Roraima, saindo de 12,3% em 2018 para 14,8% em 2019, sendo esta a maior taxa desde o início da série histórica. Gráfico 3 - Média anual de pessoas desocupadas e taxa de desocupação - Roraima 14,9
 
@@ -1181,11 +1161,7 @@ Pessoas desocupadas (mil pessoas)
 
 2019 2018 2017 2016 2015 2014 2012 2013 •- Taxa de desocupação (%) 1 Pessoas desocupadas (mil pessoas) Fonte: Pnad Contínua Trimestral, IBGE; Elaboração: CGEES/SEPLAN. Em relação ao rendimento médio de todos os trabalhadores, no 4° trimestre de 2019 ficou em R$ 2.205, estando 6,4% abaixo do valor apresentado no 3° trimestre de 2019. Contudo, em relação ao mesmo período de 2018, houve um aumento de 1,3%. Gráfico 4 - Rendimento médio de todos os trabalhadores por trimestre - Roraima (RS) 2 400 2 356 2 336 2 350 2 300 2 255 2 250 2 205 2 207 2 176 2 200 2 172 2 169 2 150 2 100 1° trim.2018 2° trim.2018 3º trim.2018 4º trim.2018 19 trim.2019 2° trim.2019 3° trim.2019 49 trim.2019 Fonte: Pnad Contínua Trimestral, IBGE; Elaboração: CGEES/SEPLAN. Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros" Na média anual o rendimento dos trabalhadores ficou R$ 2.276, maior valor desde 2012, quando o IBGE começou a elaborar essa pesquisa. Comparando com 2018, quando o rendimento era de R$ 2.193, houve um aumento de 3,8%.
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 GOVERNO DE RORAIMA
 
@@ -1203,8 +1179,6 @@ Em §
 
 2018 2017 2016 2015 No Gráfico 3, verifica-se uma redução de gasto de pessoal comparado com o exercício anterior tal redução decorre de cancelamentos de empenhos que não possuíam recursos financeiros para serem honrados no momento da transição de um Governo para o outro, ta l decisãofoi tomada levando-se em consideração a Lei de Responsabilidade Fiscal — LRF, uma vez que essa exige que não sejam efetivadas despesas sem a respectiva disponibilidade de caixa nos 2(dois) últimos quadrimestres. Palácio Senador Hélio Campos
 
-Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 GOVERNO DE RORAIMA 3. Gráfico 4 - Receita de arrecadação própria Em Milhões 1200 1000
 
 2017 2018 2016 2015 4. A evolução das receitas de arrecadação própria indica que o estado vem investindo na sua sustenta ao fiscal e financeira com base nas receitas de sua competência, evitando que flutuações nos valores dos repasses governamentais comprometam seu equilíbrio. No entanto, no exercício de 2018 o Estado não conseguiu reduzir sua dependência de Transferências da União. Quadro 1: Receita Bruta 2016-2018, em R$ milhões a pregos correntes. Var. % Part. % 2018 2017 2016 Discriminação 2018-2017 2018 5,53% 71,46% 2.652 2.513 2.567 Receitas de Transferências 7,43% 59,63% 2.213 2.19€ 2.060 F. P.E -3,09% 11,83%
@@ -1216,8 +1190,6 @@ Receitas de Arrecada9ño Própria 12,81% 23,50%
 ICM S 8,72% 5,04%
 
 Outras 7,32% 100,00% 3.711 3.458 3.463 Receita Bruta Fonte: balanço geral 6. Conforme quadro 1, podemos observar que em 2018, as Receitas de Transferências representam 71,46%, enquanto as receitas de arrecadação própria representam 28.54%. Em relação a 2018, houve um aumento de 5,53%, das receitas de transferências em termos nominais. Já as receitas de arrecadação própria concentram-se num patamar de 12,06% no período, desta forma, o Estado permanece dependente das Transferências da União. Gráfico 5 — Disponibilidade de Caixa de recursos não vinculados Em milhões (RS) 1.631.625 1.800.000 1.600.000 1.400.000 1.200.000 1.000.000 745.148 663.718 800.000 398.440ł 600.000 400.000 200.000 2018 2017 2016 2015 7. Conforme demonstrado no Gráfico 5, o Estado vem apresentando no decorrer dos anos uma diminui ao da disponibilidade de caixa bruta, impossibilitando o cumprimento das obrigações financeiras Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 GOVERNO DE RORAIMA contraídas pela ente o que ocasionou medidas extremas para o encerramento das contas de governo do referido exercício. METAS E COMPROMISSOS Este é o Programa de Reestruturação e de Ajuste Fiscal que o Governador do Estado de Roraima subscreve em cumprimento ao § 3 ° do art. 1° da Lei n° 9.496/97 e suas alterações. O comprometimento com as metas ou compromissos considerados neste Programa não desobriga o Estado de cumprir a legislação e as regulamentações existentes. As descrições das metas e aspectos específicos da metodologia de apuração e avalia ao estão detalhadas no TET. Seguem nesta seção do Programa as metas para o Estado de Roraima. META 1 - RELAÇÃO DÍVIDA FINANCEIRA (DF) / RECEITA LÍQUIDA REAL (RLR) RELAÇÃO DF/RLR 2021 2020 2019 42,66% 49,23% 56,32% A meta 1 do Programa, é não ultrapassar em 2019 a relação DF/RLR acima especificada. A relação considera o estoque dasdívidas suportadas pelo Estado e os efeitos financeiros das operações de crédito em execuçãoo. A projeção acima considera acima o espaço fiscal previsto no TET. META 2 - RESULTADO PRIMARIO RESULTADO PRIMÁRIO EM R$ MILHÕES 2021 2020 2019 - 190 -317
 
@@ -1234,8 +1206,6 @@ b) Divulgar, inclusive emmeios eletrônicos de acesso publico, os dados informa�
 c) O Estado deveráreveras classificações orçamentárias e fiscais de suas empresas estatais em dependentes e não dependentes de forma a convergir para as regras previstas no Constitui§ao, na Lei de Responsabilidade Fiscal e na Resolução do Senado n° 43, de 2001. META 6 - DESPESAS DE INVESTIMENTOS/RECEITA LÍQUIDA REAL 2019 2020 2021 5,64% 5,29% 5,07% A meta 6 do Programa é se limitar em 2019 a relação indicada acima. Em caso de eventual frustração das fontes de financiamento, o Estado buscara os ajustes pertinentes em suas despesas, de forma a manter os resultados definidos na meta 2. Sistemática de acompanhamento do Programa e de verificação e revisão das metas ou compromisso Durante a vigência do Contrato, o Programa será revisto acada exercíciodevendo o Estado manter interlocução com a STN por meio de remessa tempestiva de dados, informações e documentos discriminados noTET. OEstado em conjunto com a STN estabelecera metas e compromissos para o exercíciode referência estimativas para os dois exercícios financeiros subsequentes. A avaliação preliminar do cumprimento de metas e compromissos estabelecidos no Programa será efetuada anualmente até 3 1 de julho, conforme Decreto n°8.616, de 29 de dezembrode 2015, Portaria STN n° 690, de 1 1 de agosto de 2017 eTET. O Estado poderá encaminhar pleito de revisão da avaliação preliminar nos termos da Portaria MF n° 265, de 10 de maio de 2018. O Estado entende que a não revisãodo Programa equivale ao descumprimento da totalidade das metas ou compromissos, implicando penalidade nos termos da alínea a do inciso IV do art. 5°-Ada Lei Complementar n°148, de 2014, eno paragrafo únicodoart. 26 da Medida Provisória no2.192-70, de 2001. OEstado autoriza a STN a divulgar, inclusive em meios eletrônicos de acesso público, os dados e informações relativos ao Programa, consoante o que dispõe o § 10 do art. 1-° da Lei Complementar n°- 101, de 4 de maio de 2000. Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 ANEXO III GOVERNO DE RORAIMA
 
@@ -1257,8 +1227,6 @@ E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros" FPE (valor em R$ (15,34) % 2.181 2.516 9,84% 2.467 2.246 milhões) Fonte: CGCE / SEFAZ / Anexo X - 2019 (29/04/2020) FIP729 - Demonstrativo da Receita Orçada e Arrecadada (29/04/2020) Para o exercício de 2020, temos observado incertezas na arrecadação do FPE em relação à Previsão Inicial, em razão de impactos da COVID-19. O Estado de Roraima como ferramenta de política econômica da atual gestão, vem buscando o equilíbrio fiscal, adotando as seguintes medidas: • Restrição do Gasto Público para sanar compromissos financeiros da Dívida Fundada e Flutuante; • Aumento das receitas próprias por meio de melhorias nos mecanismos de inteligência fiscal, eficiência e qualidade da tributação, atração de investimentos privados, objetivando aumento da base tributária; • Contingenciamento de recursos e normatização da execução orçamentária. Paralelamente a essas ações, o Estado, em parceria com o Governo Federal via Secretaria do Tesouro Nacional do Ministério da Economia vem implementando o Programa de Reestruturação e Ajuste Fiscal com revisão de metas fiscais, visando assegurar o equilíbrio das contas e eficiência na gestão pública com o propósito de garantir melhores níveis de Investimentos. Desta forma, o Governo Estadual priorizará a otimização na aplicação dos recursos em programas e serviços públicos essenciais prestados à sociedade. • DOS RISCOS • DIVIDA Os riscos da Dívida Pública Estadual são decorrentes de variações das taxas de juros e de câmbio, afetando o volume de recursos necessários ao pagamento do serviço e do estoque da Dívida, podendo gerar ou não despesa primária. Os riscos da Dívida são especialmente relevantes porque afetam a relação entre Dívida e PIB, que é considerada o indicador mais importante de solvência do setor público. Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros" O esforço para atingir o equilíbrio financeiro é influenciado pela conjuntura econômica nacional e pelas próprias características da economia local. A Dívida Estadual tem influência fundamental na realização das despesas correntes e de capital, no sentido de que os recursos devem ser canalizados para suprir os débitos anteriores e atuais. Por outro lado, o controle deve ser rigoroso, de forma que o Estado adote uma visão de vanguarda, em relação à evolução das Dívidas, buscando resultados primários futuros maiores que aqueles inicialmente estimados, de forma a manter a trajetória da razão Dívida/PIB em nível desejado. Nos últimos anos o estoque da Dívida tem se elevado significativamente, comprometendo assim a capacidade de investimentos do Estado. No entanto, nos exercícios de 2018 e 2019, houve uma redução da Dívida Fundada, como podemos observar no quadro abaixo. ESTOQUE DA DÍVIDA INTERNA FUNDADA 2010 2011 2012 2013 2014 2015 2016 2.017 2.018 2019 2020 PERÍODO |1.578 1.801|1.855 1.833 1.844 2.037 1.911|1.692 Saldo ao Final do
 
 Exercício
@@ -1267,12 +1235,8 @@ Exercício
 
 (Amortização) PREVISÃO 1.725 FINAL 2018 Fonte: SEFAZ/TESOURO Todavia, no que tange o atingimento de metas, quanto à Dívida Consolidada Líquida em 2019, o comprometimento da Receita Corrente Líquida - RCL permanece com o percentual abaixo do estabelecido na Resolução n° 40/2001 do Senado Federal. • RECEITA PRÓPRIA As Receitas do Estado, projetadas com base nas estimativas da STN, do Tesouro Estadual e a composição inflacionária para os anos de 2021 - 2023, poderão sofrer impactos de mudanças de acordo com o cenário econômico nacional e, assim, ocorrer frustração ou excesso de arrecadação. No caso de frustração, as metas deverão ser reavaliadas e o Estado adotará as medidas necessárias em termos de aumento de outras receitas e/ou diminuição de despesas, de forma a alcançar o superávit primário Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros" estabelecido, garantindo desta forma sua sustentação fiscal e financeira em bases permanentes. A renúncia de receitas é outro fator que afeta as receitas do tesouro, visto que o Estado deixa de arrecadar devido à concessão de algum benefício fiscal a certos setores e empresas. Todavia, espera-se que o benefício social em termos de geração de emprego e renda compense a parcela de receita que não se arrecada. Considerando as arrecadações das Receitas Próprias efetivadas no exercício de 2019, o Estado alcançou o total de R$ 1,544 bilhão. Receitas de Arrecadação Própria R$ bilhões • Realizada • Prevista • 1.454 1.197 Fonte: CGCE / SEFAZ / Anexo X - 2019 (29/04/2020) FIP729 - Demonstrativo da Receita Orçada e Arrecadada (29/04/2020) • Mesmo com o planejamento e controle do Departamento de Receita / SEFAZ, especificamente nas Divisões de Fiscalização e Mercadoria em Trânsito, os esforços não foram suficientes para alcançar um resultado previsto. O Estado busca uma política de expansão da Receita Própria por incremento do esforço de arrecadação e do crescimento econômico. Para efetivação da meta, vem implementando as seguintes ações: • Melhorar a capacitação do aparelho fiscal, visando agregar maior conhecimento técnico-operacional, objetivando dar mais agilidade e qualidade aos trabalhos fiscais na busca da maior eficiência e eficácia das fiscalizações desenvolvidas; • Desenvolver relatórios gerenciais que proporcionem com maior rapidez, eficiência e eficácia a identificação de indícios de irregularidades praticadas pelos contribuintes, visando o indicativo de fiscalização. Em especial o relatório da "malha fiscal, que, além de diversas informações, permitirá a utilização de índices de desempenho a fim de diagnosticar os contribuintes abaixo da média de cada setor de atividade econômica; • Intensificar a fiscalização de estabelecimentos através do monitoramento das operações realizadas pelos contribuintes, por setor econômico, com base nas informações extraídas Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros" do banco de dados existentes na SEFAZ em confronto com as informações levantadas junto aos contribuintes, visando o incremento da arrecadação tributária espontânea, bem como a repressão à sonegação fiscal; • Intensificar a cobrança de débitos fiscais seja declarado pelo contribuinte ou lançado de ofício, mediante a expedição de aviso de débito, as omissões de apresentação da Guia de Informação Mensal do ICMS - GIM, devidas pelos contribuintes obrigados a apresentação; • Reestruturação dos postos fiscais, em especial o Posto Fiscal do Jundiá, realizando melhorias nas instalações e equipamento existentes, visando proporcionar melhores condições ao desenvolvimento das atividades de fiscalização realizadas naqueles órgãos de fiscalização; • Modernização e melhorias no serviço de atendimento via site da SEFAZ para os contribuintes e contadores, e ferramentas de trabalho via intranet para os servidores fazendários; • Revisão e alteração da legislação tributária, visando sua atualização e exclusão de lacunas existentes, por exemplo, das infrações referentes a documentos eletrônicos antes não existentes, em andamento; • Em elaboração projeto de alteração de margem de valor agregado de produtos sujeitos à substituição tributária, com previsão de aumento de arrecadação para essa modalidade de tributação. Em suma, as metas fiscais podem ser afetadas por vários fatores e no evidenciam-se as mais coerentes. As metas fixadas confirmam o momento comprometimento do Governo Estadual com a responsabilidade fiscal, contribuindo para a estabilidade e transparência das contas públicas, com o objetivo de assegurar um atendimento adequado das demandas da população, propiciando a criação das condições- necessárias para o crescimento sustentado com inclusão social. Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932

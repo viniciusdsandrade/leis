@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, pata os devidos fins, que esta
+LEI Nº 9.691, DE 03 DE MAIO DE 2012.
 
-LEI foi publicada no DOE, '-'--,L-"-''~.'.Í-l~'·' r~ !"'T/í , ',.~r. .--..... ,?, Gerência Execut!va de Rogistro de Atos e li.eglslaçlo da Casa Clvfl do Governador
-
-LEIN° 9,691 ,DE 03 DE MAIO DE 2012 AUTORIA: PODER JUDICIÁRIO
+AUTORIA: PODER JUDICIÁRIO
 
 Modifica o Anexo I da Lei Estadnal n' 9.586, de 14 de dezembro de 2011 e dá ontras providências.
 

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.502, DE 14 DE SETEMBRO DE 2021. Institui o Dia Estadual de Combate e Prevenção ao Câncer de Cabeça e de Pescoço, o mês do Julho Verde e dispõe sobre a realização anual de ações relacionadas à conscientização sobre o câncer de cabeça e pescoço.
 
 O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
@@ -27,7 +25,7 @@ O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do E
 
 **Parágrafo único.** VETADO.
 
-**Art. 3°** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, de setembro de 2021. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio seil Denarium, Governador do Estado de Roraima, em 14/09/2021, às assinatura eletrônica 09:51, conforme Art. 59, XIII, ibi, do Decreto Nº 27.971-E/2019. A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 2882593 e o código CRC 486FA47B. 13101.0003448/2021.77 2904186v2
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, de setembro de 2021. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio seil Denarium, Governador do Estado de Roraima, em 14/09/2021, às assinatura eletrônica 09:51, conforme Art. 59, XIII, ibi, do Decreto Nº 27.971-E/2019. 13101.0003448/2021.77 2904186v2
 
 CONSIDERANDO que o veto parcial aposto à Lei n. 1.502, de 14 de setembro de 2021, foi rejeitado na sessão ordinária de 13 de outubro de 2021, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, §8°, da Constituição Estadual de Roraima.
 

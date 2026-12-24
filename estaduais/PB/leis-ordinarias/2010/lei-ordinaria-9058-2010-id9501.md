@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins, que eSIE.
+LEI Nº 9.058, DE 19 DE MARÇO DE 2010.
 
-LEI fo'l PUbl~ada.r DOE, nest.e Data
-
-~i%~~=PÇj'çl :f de Gerência Executiva de Registro de AIos 8 l. "!fl'",I:;JC80 ria Casa Civil d~7 Governada'
-
-LEI N". 9.058 DE 19 DE MARÇO DE 2010 AUTORIA: DEPUTADO ASSIS QUINTANS
+AUTORIA: DEPUTADO ASSIS QUINTANS
 
 Concede Titulo de Cidadão Paraibano ao Profissional da Imprensa Simorion Matos.
 

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEI N° 350 DE 17 DE outubro de 2002.
 
 "Altera o Anexo V da Lei Estadual n° 153/96, que dispõe sobre o vencimento do cargo de Assessor Jurídico do Ministério r— d

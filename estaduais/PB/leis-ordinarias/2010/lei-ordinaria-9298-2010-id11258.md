@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Conife: para es devidos fns, que este •2il0 aulicada no DO, nesta Data 30 112 1-2010
-
-Serência Executiva de Papel : C2 Aos e Legislação da Casa Civil do Govonado
-
-LEI N° 9.298 29 DE DEZEMBRO DE 2010
+LEI Nº 9.298, DE 29 DE DEZEMBRO DE 2010.
 
 AUTORIA: DEPUTADO JOÃO GONÇALVES
 

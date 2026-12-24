@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que Ast.a
+LEI Nº 9.565, DE 06 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no [)()E::, N.8t.D~11 ~. ~ ....:1,2 !~",A1 \_\_........ ~..:J. . . I" c..;' .,.,,... G '" - \_\_ Cl..\_"",,º,- er em Executl'... a da Reg:é.!~;;; do: Aios (I • LegiSlaçAo da Casa Civil do Govornador
-
-LEI N° 9.565 , DE 06 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADA GILMA GERMANO
+AUTORIA: DEPUTADA GILMA GERMANO
 
 Institui a Semana Estadual da Adoção de Crianças e Adolescentes, e dá outras providências.
 

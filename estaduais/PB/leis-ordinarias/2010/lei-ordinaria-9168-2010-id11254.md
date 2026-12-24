@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que da5ic -E foi publicada no DOE, nesta Data 301 00/10 era luciaía.
-
-LEI N° 9.168 , DE 29 DE JUNHO DE 2010
+LEI Nº 9.168, DE 29 DE JUNHO DE 2010.
 
 AUTORIA: DEPUTADO DINALDO WANDERLEY
 

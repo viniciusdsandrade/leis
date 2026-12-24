@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/9807"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/9807/9807_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.238, de 31 de maio de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-LEr pu!'f"gOE, nesta Cert'ifico, para os devidos fins, que esta
-
-Da~a ~LI y;º ' 'á g, Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA LEGISLAÇÃO l\0':0 8ada • o f.) 2? ASSEMBLÉIA LEGISLATIVA Pela Le1 ~ ~-..;:..- L- !-, "Casa de Epitácio Pessoa" D.O.E. . ;, , , l , .r ~
-
-LEI Nº a. 238 ,DE 31 DE MAIO DE 2007
+LEI Nº 8.238, DE 31 DE MAIO DE 2007.
 
 Dá nova denominação ao Programa "Geração de Emprego e Renda na Paraíba", estabelece regra para gestão e funcionamento do Programa renomeado e dá outras providências.
 

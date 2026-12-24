@@ -32,5 +32,3 @@ Art. 3' As despesas decorrentesda execução desta Lei correrão por conta de do
 Art. 4' Esta lei entra em vigor na data de sua publicação.
 
 Palácio Antânio Augusto Marfins, 25 de setembro de 2019
-
-Praça do Centro Cívico, 202 Centro- CEP 69301-380- Boa Vista - Roraima Brasil. Fine(95) 4009-5500/550 1 ALE-RR na internet: https:/7al.rr.leQ.br,

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 713 DE 5 DE MAIO DE 2009 «? ia CE
 
 "Altera aLei n° 567, de Io de dezembro de 2006, | que autoriza o Poder Executivo a constituir a ,5 empresa Rádio e Televisão Difusora de Roraima g - RADIORAIMA, e dá outras providências." S csa
@@ -44,5 +42,3 @@ Art T [...]
 Palácio Senador Hélio Campos/RR, 5 de maio de 2009.
 
 JOSÉ DE ANCHIETA JÚNIOR Governad ar do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívicos/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930

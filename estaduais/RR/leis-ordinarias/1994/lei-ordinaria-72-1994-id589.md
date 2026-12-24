@@ -167,9 +167,9 @@ IV - propor alteração ou reforma do Regimento do Conselho de Recursos Fiscais.
 
 **Art. 17** - Os Conselheiros Representantes dos contribuintes e seus Suplentes serão indicados pelas Federações do Comércio, da Indústria e da Agricultura do Estado de Roraima.
 
-**§ 19** - Cada uma das Federações aludidas neste artigo terá direito a um representante e a um suplente no Conselho de Recursos Fiscais.
+**§ 1º** - Cada uma das Federações aludidas neste artigo terá direito a um representante e a um suplente no Conselho de Recursos Fiscais.
 
-**§ 29** - A indicação será feita através de lista sêxtupla encaminhada ao Secretário da Fazenda por cada uma das Federações citadas no caput, competindo ao Chefe do Poder Executivo escolher e nomear os Conselheiros Titulares e respectivos Suplentes.
+**§ 2º** - A indicação será feita através de lista sêxtupla encaminhada ao Secretário da Fazenda por cada uma das Federações citadas no caput, competindo ao Chefe do Poder Executivo escolher e nomear os Conselheiros Titulares e respectivos Suplentes.
 
 **Art. 18** - Os Conselheiros Titulares e Suplentes representantes da Fazenda Estadual, serão indicados pelo Secretário da Fazenda escolhidos e nomeados pelo Chefe do Poder Executivo, obedecidos os critérios estabelecidos no artigo 69 desta Lei.
 
@@ -205,11 +205,11 @@ III - representar administrativamente contra Agentes do Fisco que, por omissão 
 
 IV - sugerir às autoridades competentes, através da Presidência do Contencioso Administrativo Fiscal, a adoção de medidas administrativas ou judiciais que visem resguardar a Fazenda Pública de danos que possam ser causados por qualquer sujeito passivo de obrigações tributárias.
 
-**§ 19** - O Procurador do Estado que funcionar junto à Câmara de Julgamento será designado para participar das sessões do Conselho, na forma como se dispuser em Regulamento.
+**§ 1º** - O Procurador do Estado que funcionar junto à Câmara de Julgamento será designado para participar das sessões do Conselho, na forma como se dispuser em Regulamento.
 
-**§ 29** - A juízo do Procurador Geral do Estado, poderá ser dispensado de outras atribuições inerentes a seu cargo o Procurador que represente os interesses do Estado junto ao Contencioso Administrativo Fiscal.
+**§ 2º** - A juízo do Procurador Geral do Estado, poderá ser dispensado de outras atribuições inerentes a seu cargo o Procurador que represente os interesses do Estado junto ao Contencioso Administrativo Fiscal.
 
-**§ 39** - O Procurador do Estado designado para participar das sessões do Conselho terá direito a "jeton" equivalente a 50% (cinqüenta por cento) da UFERR por sessão a que comparecer, até o máximo de 15 (quinze) por mês.
+**§ 3º** - O Procurador do Estado designado para participar das sessões do Conselho terá direito a "jeton" equivalente a 50% (cinqüenta por cento) da UFERR por sessão a que comparecer, até o máximo de 15 (quinze) por mês.
 
 ##### SEÇÃO VI
 
@@ -321,17 +321,17 @@ II - por via postal, com aviso de recepção (AR);
 
 III - por edital.
 
-**§ 19** - Quando feita pela forma estabelecida no inciso I deste artigo, a intimação será comprovada pela assinatura do intimado na via do documento que se destinar ao Fisco.
+**§ 1º** - Quando feita pela forma estabelecida no inciso I deste artigo, a intimação será comprovada pela assinatura do intimado na via do documento que se destinar ao Fisco.
 
-**§ 29** - Recusando-se o intimado a apor sua assinatura, o funcionário intimante declarará essa circunstância na via do documento destinado ao Fisco, devendo a intimação, neste caso, ser feita na forma do inciso II, do" Caput" deste artigo.
+**§ 2º** - Recusando-se o intimado a apor sua assinatura, o funcionário intimante declarará essa circunstância na via do documento destinado ao Fisco, devendo a intimação, neste caso, ser feita na forma do inciso II, do" Caput" deste artigo.
 
-**§ 39** - Far-se-á obrigatoriamente a intimação por carta, com aviso de recepção (AR), quando o contribuinte não for localizado em seu domicílio tributário.
+**§ 3º** - Far-se-á obrigatoriamente a intimação por carta, com aviso de recepção (AR), quando o contribuinte não for localizado em seu domicílio tributário.
 
-**§ 49** - Far-se-á a intimação por edital no caso de encontrar-se a parte em lugar incerto e não sabido, ou quando não surtir efeito a forma indicada no inciso II, do "Caput" deste artigo.
+**§ 4º** - Far-se-á a intimação por edital no caso de encontrar-se a parte em lugar incerto e não sabido, ou quando não surtir efeito a forma indicada no inciso II, do "Caput" deste artigo.
 
-**§ 59** - A intimação por edital far-se-á, na Capital, por publicação no Diário Oficial do Estado e, no interior, por a fixação em local acessível ao público, no período em que funcionar o órgão intimador.
+**§ 5º** - A intimação por edital far-se-á, na Capital, por publicação no Diário Oficial do Estado e, no interior, por a fixação em local acessível ao público, no período em que funcionar o órgão intimador.
 
-**§ 69** - Considera-se feita a intimação:
+**§ 6º** - Considera-se feita a intimação:
 
 I - se por funcionário fazendário, na data da ciência do intimado no documento destinado ao Fisco;
 
@@ -339,7 +339,7 @@ II - se por carta, na data da juntada ao processo administrativo do aviso de rec
 
 III - se por edital, 10 (dez) dias após a data da sua publicação ou afixação, salvo se outro não se fixar no próprio edital.
 
-**§ 79** - A intimação válida deve conter:
+**§ 7º** - A intimação válida deve conter:
 
 I - a identificação do contribuinte ou responsável juntamente com a do seu advogado, quando for o caso:
 
@@ -427,7 +427,7 @@ c) interposição de recurso voluntário ou liquidação do crédito tributário
 
 d) liquidação do crédito tributário após decisão irrecorrível.
 
-**§ 19** - Não havendo prazo expressamente previsto, o ato será praticado no prazo que for fixado pela Divisão de Procedimentos Administrativos Fiscais, pela Secretaria Geral ou pelo Presidente do Conselho:
+**§ 1º** - Não havendo prazo expressamente previsto, o ato será praticado no prazo que for fixado pela Divisão de Procedimentos Administrativos Fiscais, pela Secretaria Geral ou pelo Presidente do Conselho:
 
 I - ordinariamente, em até 3 (três) dias;
 
@@ -491,9 +491,9 @@ DAS PROVAS
 
 **Art. 43** - Ninguém se exime do dever de colaborar com o Contencioso Administrativo Fiscal para o descobrimento da verdade.
 
-**§ 19** - Os órgão do Contencioso Administrativo Fiscal podem ordenar que a parte, ou terceiro, exiba documento, livro ou coisa, que esteja ou deva estar na sua guarda, presumindo-se verdadeiros, no caso de recusa injustificada, os fatos a serem provados pela exibição, podendo, também, ouvir pessoas para esclarecimentos dos fatos.
+**§ 1º** - Os órgão do Contencioso Administrativo Fiscal podem ordenar que a parte, ou terceiro, exiba documento, livro ou coisa, que esteja ou deva estar na sua guarda, presumindo-se verdadeiros, no caso de recusa injustificada, os fatos a serem provados pela exibição, podendo, também, ouvir pessoas para esclarecimentos dos fatos.
 
-**§ 29** - O dever previsto neste artigo não abrange a prestação de informações ou a exibição de documento, livro ou coisa, a respeito dos quais o informante esteja legalmente obrigado a guardar sigilo em razão do cargo, função, atividade, ministério, ofício ou profissão.
+**§ 2º** - O dever previsto neste artigo não abrange a prestação de informações ou a exibição de documento, livro ou coisa, a respeito dos quais o informante esteja legalmente obrigado a guardar sigilo em razão do cargo, função, atividade, ministério, ofício ou profissão.
 
 **Art. 44** - Será admitida a prova pericial, que consist em exame,
 
@@ -515,9 +515,9 @@ DA FORMAÇÃO DO PROCESSO
 
 **Art. 47** - Instaura-se a relação contenciosa administrativa pela impugnação à exigência do crédito tributário ou pela revelia.
 
-**§ 19** - Formaliza-se a exigência do crédito tributário pela intimação regularmente feita, ao contribuinte ou responsável, seu mandatário ou preposto.
+**§ 1º** - Formaliza-se a exigência do crédito tributário pela intimação regularmente feita, ao contribuinte ou responsável, seu mandatário ou preposto.
 
-**§ 29** - O Processo Administrativo Fiscal tem início na sua instauração e termina com a decisão irrecorrível.
+**§ 2º** - O Processo Administrativo Fiscal tem início na sua instauração e termina com a decisão irrecorrível.
 
 **Art. 48** - A impugnação, que tem efeito suspensivo, será apresentada nos prazos previstos no artigo 36, inciso IV, alínea "e", inciso V, alínea "a" e inciso VI alínea "b".
 
@@ -589,11 +589,11 @@ DO PROCEDIMENTO DA DIVISÃO DE PROCEDIMENTOS ADMINISTRATIVOS FISCAIS
 
 **Art. 54** - Recebido o Processo Administrativo Fiscal, o Serviço de Instrução Processual do Contencioso, na forma estabelecida em Regulamento, o encaminhará para o Serviço de Julgamento de Processos do Contencioso
 
-**§ 19** - Quando, em decisão fundamentada, for reconhecida a ilegitimidade total ou parcial da exigência tributária ou verificada a ocorrência de nulidade processual insanável ou sua extinção, o julgador de primeira instância recorrerá de ofício para o Conselho de Recursos Fiscais.
+**§ 1º** - Quando, em decisão fundamentada, for reconhecida a ilegitimidade total ou parcial da exigência tributária ou verificada a ocorrência de nulidade processual insanável ou sua extinção, o julgador de primeira instância recorrerá de ofício para o Conselho de Recursos Fiscais.
 
-**§ 29** - Quando, também, em decisão fundamentada, a exigência tributária for considerada totalmente procedente, o julgador de primeira instância, notificará o sujeito passivo de sua decisão, observando nesta, o prazo regulamentar para interposição de recurso voluntário ou para liquidação do crédito tributário, findo o qual, sem que o interessado se manifeste, os autos serão encaminhados para inscrição em Dívida Ativa.
+**§ 2º** - Quando, também, em decisão fundamentada, a exigência tributária for considerada totalmente procedente, o julgador de primeira instância, notificará o sujeito passivo de sua decisão, observando nesta, o prazo regulamentar para interposição de recurso voluntário ou para liquidação do crédito tributário, findo o qual, sem que o interessado se manifeste, os autos serão encaminhados para inscrição em Dívida Ativa.
 
-**§ 39** - Poderá o julgador de primeira instância determinar, de ofício, a produção de provas ou diligências que entender necessárias, observando o prazo para sua conclusão.
+**§ 3º** - Poderá o julgador de primeira instância determinar, de ofício, a produção de provas ou diligências que entender necessárias, observando o prazo para sua conclusão.
 
 Art. 55-0 Serviço de Instrução Processual do Contencioso recebendo o Processo Administrativo Fiscal, definitivamente julgado em\ prime: ra instância, providenciará a remessa dos autos para o setor competentey no prazo de 05 (cinco) dias, contados da data do recebimento do proc conforme se dispuser em Regulamento.
 
@@ -699,13 +699,13 @@ DO JULGAMENTO
 
 **Art. 71** - Compete à Câmara de Julgamento do Conselho de Recursos Fiscais conhecer e decidir originariamente os pedidos de restituição, conforme se dispuser em Regulamento.
 
-**§ 19** - Quando o pedido de restituição for interposto no prazo de impugnação, a Câmara de Julgamento o receberá como tal, encaminhado^o ao Serviço de Julgamento de Processos do Contencioso, para julgamento do Auto de Infração.
+**§ 1º** - Quando o pedido de restituição for interposto no prazo de impugnação, a Câmara de Julgamento o receberá como tal, encaminhado^o ao Serviço de Julgamento de Processos do Contencioso, para julgamento do Auto de Infração.
 
-**§ 29** - Na hipótese da primeira instância decidir pela procedência total ou parcial da autuação, o requerente será intimado, tão-somente, para, se quiser, interpor recurso voluntário contra a decisão proferida;
+**§ 2º** - Na hipótese da primeira instância decidir pela procedência total ou parcial da autuação, o requerente será intimado, tão-somente, para, se quiser, interpor recurso voluntário contra a decisão proferida;
 
-**§ 39** - Qualquer que seja a decisão proferida em primeira instância, após decorrido o prazo para interposição de recurso voluntário, o processo será devolvido, em até 05 (cinco) dias, à Câmara de Julgamento.
+**§ 3º** - Qualquer que seja a decisão proferida em primeira instância, após decorrido o prazo para interposição de recurso voluntário, o processo será devolvido, em até 05 (cinco) dias, à Câmara de Julgamento.
 
-**§ 49** - Nas hipóteses excepcionais previstas nos parágrafos anteriores, na forma como se dispuser em regulamento, a Câmara de Julgamento, antes de decidir sobre a restituição, apreciará e julgará em grau de preliminar o(s) recurso(s) das decisões de primeira instância, se for o caso.
+**§ 4º** - Nas hipóteses excepcionais previstas nos parágrafos anteriores, na forma como se dispuser em regulamento, a Câmara de Julgamento, antes de decidir sobre a restituição, apreciará e julgará em grau de preliminar o(s) recurso(s) das decisões de primeira instância, se for o caso.
 
 #### CAPÍTULO V
 
@@ -729,7 +729,7 @@ Lei e na forma que se dispuser em Regulamento.
 
 **Art. 75** - A consulta será formulada por escrito, através de petição, dirigida ao Presidente do Contencioso Administrativo Fiscal, através da repartição do domicílio fiscal do consulente, devendo indicar se versa sobre hipótese em relação a qual já se verificou ou não a ocorrência de fato gerador.
 
-**§ 19** - A petição de que trata este artigo deverá conterj no mínimo:
+**§ 1º** - A petição de que trata este artigo deverá conterj no mínimo:
 
 I - qualificação do consulente:
 
@@ -739,7 +739,7 @@ b) número de inscrição no CGC, CGF, CPF ou de outra a que estiver obrigada.
 
 II - exposição completa e circunstanciada da matéria consultada, indicando de modo sucinto e claro, a dúvida a ser dirimida.
 
-**§ 29** - Cada consulta deverá referir-se a uma matéria, admitindo-se acumulação, numa mesma petição, apenas quando se tratar de questões conexas.
+**§ 2º** - Cada consulta deverá referir-se a uma matéria, admitindo-se acumulação, numa mesma petição, apenas quando se tratar de questões conexas.
 
 **Art. 76** - A consulta carateriza a espontaneidade do sujeito passivo, em relação à espécie consultada, exceto quando:
 
@@ -753,17 +753,17 @@ IV - tratar de indagação versando sobre matéria que tenha sido objeto de deci
 
 V - versar sobre matéria já objeto de resposta, com efeito normativo, adotado em resolução.
 
-**§ 19** - Proferida'a decisão da consulta e cientificado o consulente, desaparece a espontaneidade prevista neste artigo.
+**§ 1º** - Proferida'a decisão da consulta e cientificado o consulente, desaparece a espontaneidade prevista neste artigo.
 
-**§ 29** - A adoção da resposta à consulta, não exime o consulente das sanções cabíveis, se já houver se cons/jrmadp o ilícito tributário à data de sua entrada na repartição competente.
+**§ 2º** - A adoção da resposta à consulta, não exime o consulente das sanções cabíveis, se já houver se cons/jrmadp o ilícito tributário à data de sua entrada na repartição competente.
 
 **Art. 77** - Aplicam-se ao Processo Especial de Consulta, no que couber, as normas do Processo Administrativo Fiscal
 
 **Art. 78** - Nenhum procedimento fiscal será promovido, em relação a matéria consultada, contra o sujeito passivo que proceda em estrita conformidade com a resposta dada à consulta por ele formulada, nem durante a tramitação inicial desta ou enquanto a solução não for reformulada.
 
-**§ 19** - O tributo considerado devido pela solução dada a consulta será cobrado sem imposição de qualquer penalidade, se recolhido dentro do prazo de 10 (dez) dias, contados da data em que o consulente tomar ciência da resposta.
+**§ 1º** - O tributo considerado devido pela solução dada a consulta será cobrado sem imposição de qualquer penalidade, se recolhido dentro do prazo de 10 (dez) dias, contados da data em que o consulente tomar ciência da resposta.
 
-**§ 29** - O consulente passará a adotar o entendimento constante da resposta dada à sua consulta, a partir da data da ciência.
+**§ 2º** - O consulente passará a adotar o entendimento constante da resposta dada à sua consulta, a partir da data da ciência.
 
 #### CAPÍTULO II
 
@@ -781,9 +781,9 @@ DO JULGAMENTO
 
 Art 82 Compete ao Chefe da Divisão de Procedimentos Administrativos Fiscais, através do Serviço de Julgamento de Processos, apreciar, conhecer e decidir em instância única o Processo Especial de Consulta, conforme se dispuser em regulamento.
 
-**§ 19** - A autoridade julgadora, antes de proferir sua decisão , poderá requerer diligência, que se realizará no prazo de 10 (dez) dias, contados da data de recebimento dos autos.
+**§ 1º** - A autoridade julgadora, antes de proferir sua decisão , poderá requerer diligência, que se realizará no prazo de 10 (dez) dias, contados da data de recebimento dos autos.
 
-**§ 29** - A decisão de que trata este artigo, além dos elementos necessários para o controle e catalogação, deverá conter:
+**§ 2º** - A decisão de que trata este artigo, além dos elementos necessários para o controle e catalogação, deverá conter:
 
 I - ementa;
 
@@ -845,11 +845,11 @@ Art. 94-0 Presidente, o Vice-Presidente e os Conselheiros ficam reconduzidos em 
 
 Art. 95-0 Conselho de Recursos Fiscais do Estado de Roraima, instituído pelo Decreto-Lei n9 001 de 31 de dezembro de 1990, passa a denominar-se Contencioso Administrativo Fiscal do Estado de Roraima, na forma disposta nesta Lei.
 
-**§ 19** - O Corpo Deliberativo do Conselho denominar-se-á Conselho de Recursos Fiscais.
+**§ 1º** - O Corpo Deliberativo do Conselho denominar-se-á Conselho de Recursos Fiscais.
 
-**§ 29** - Os vogais que integram o Corpo Deliberativo do Conselho de Recursos Fiscais denominar-se-ão Conselheiros.
+**§ 2º** - Os vogais que integram o Corpo Deliberativo do Conselho de Recursos Fiscais denominar-se-ão Conselheiros.
 
-**§ 39** - A Representação da Secretaria da Fazenda Estadual será composta por Procuradores do Estado nos termos previstos no artigo 49 da presente Lei.
+**§ 3º** - A Representação da Secretaria da Fazenda Estadual será composta por Procuradores do Estado nos termos previstos no artigo 49 da presente Lei.
 
 Art. 96-0 Processo de parcelamento deixa de integrar a estrutura do Processo Administrativo Fiscal.
 

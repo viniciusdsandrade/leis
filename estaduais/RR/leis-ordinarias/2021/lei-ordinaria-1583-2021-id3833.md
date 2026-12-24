@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima 'Amazânía: património dos brasileiros"
-
 LEI N9 1.583, DE 13 DE DEZEMBRO DE 2021
 
 Dispõe sobre a instituição do Programa de Prevenção às Doenças Ocupacionais do Educador da Rede Estadual de Ensino e dá outras providências.

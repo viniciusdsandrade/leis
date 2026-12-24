@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RORAIMA
-
 LEI N° 106/95 Boa Vista-RR, 07 de Dezembro de 1995. o
 
 í.!1 "Autoriza o Poder Executivo a contratar c operação de crédito junto à Caixa Econômica Federal - CEF, lançado pelo Conselho Monetário Nacional, referente o Programa de Apoio à Reestruturação e ao Ajuste Fiscal de Estados, abrir Crédito Suplementar/Especial e dá outras providências\*\*. O CO í tu •-.

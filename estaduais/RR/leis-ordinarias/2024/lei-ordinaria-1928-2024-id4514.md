@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 29/02/2024, 10:45 SEI/GRR - 11874664 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.928, DE 28 DE FEVEREIRO DE 2024.
 
 Institui o Estatuto do Portador de Diabetes, no âmbito do Estado de Roraima, e dá outras providências.
@@ -53,7 +49,7 @@ V - informação clara e confiável sobre a doença e o seu tratamento;
 
 VI - transparência das informações dos órgãos e das entidades em seus processos, prazos e fluxos;
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13118953&infra\_sistem.. 1/5 29/02/2024, 10:45 SEI/GRR - 11874664 - Lei Ordinária
+1/5 29/02/2024, 10:45 SEI/GRR - 11874664 - Lei Ordinária
 
 VII - oferecimento de tratamento sistêmico referenciado em acordo com diretrizes preestabelecidas por órgãos públicos competentes;
 
@@ -91,7 +87,7 @@ X - prioridade de atenção odontológica nas unidades públicas de saúde no qu
 
 XI - permissão de ingresso e permanência nos locais públicos ou privados de uso coletivo portando insulina, insumos, aparelhos de monitoração de glicemia, pequenas porções de alimentos e bebidas não alcoólicas necessárias à proteção de sua saúde;
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13118953&infra\_sistem.. 2/5 29/02/2024, 10:45 SEI/GRR - 11874664 - Lei Ordinária
+2/5 29/02/2024, 10:45 SEI/GRR - 11874664 - Lei Ordinária
 
 XIl - provimento de alimentação escolar adequada aos alunos que comprovarem a necessidade de atenção nutricional individualizada em virtude medias de seu estado ou condição de saúde, com cardápio especial elaborado com base nas recomendações médicas e nutricionais;
 
@@ -125,7 +121,7 @@ XXIV - disponibilidade de profissionais em estabelecimentos de ensino da rede p�
 
 **Parágrafo único.** Entende-se por atendimento integral aquele realizado nos diversos níveis de hierarquia e de complexidade, bem como nas diversas especialidades médicas, de acordo com as necessidades de saúde das pessoas com diabetes, incluindo a assistência médica e de medicamentos, psicológica, nutricional, odontológica, ajudas técnicas, oficinas terapêuticas e atendimentos especializados.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13118953&infra\_sistem... 3/5 : 29/02/2024, 10:45 SEI/GRR - 11874664 - Lei Ordinária
+3/5 : 29/02/2024, 10:45 SEI/GRR - 11874664 - Lei Ordinária
 
 #### CAPÍTULO IV DOS DEVERES
 
@@ -159,8 +155,6 @@ Palácio Senador Hélio Campos/RR, 28 de fevereiro de 2024.
 
 (assinatura eletrônica) ANTONIO DENARIUM
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13118953&infra\_sistem... 4/5
-
 | 29702/2024, 10:45 | SE-GRR• 11874804 - Lei Ordinária |
 |---|---|
 |  | Governador do Estado de Roraima |
@@ -170,10 +164,6 @@ https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_or
 eletrônica
 
 A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 11801625 e o código 2 CRC 65BEB591.
-
-13101.0000274/2024.33 11874664v3
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=13118953&infra\_sistem... 5/5
 
 Roraima Assembleia Legislativa
 
@@ -230,5 +220,3 @@ X - fornecimento de medicamentos comprovadamente eficazes, órteses, próteses e
 Palácio Antônio Augusto Martins, 15 de abril de 2024.
 
 Deputado Estadnal SOLDADO SAMPAIO Presidente da Assembl da Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 ERRATA o
 
 to
@@ -48,8 +46,6 @@ Palácio Senador Hélio Campos/RR, 27 de agosto de 2009.
 JOSÉ DET^CHffiTA JTJNIOR iddr do Estado d< Governador de Roraima
 
 Publicado no DOE/RR W Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Em. Fone / Fax: 0\*\*(95) 2121-7926/2121-7930
-
-"Amazônia: Patrimônio dos Brasileiros''
 
 LEIN0 734 DE 22 DE JULHO DE 2009.
 
@@ -132,8 +128,6 @@ Decreto de Criação n° 1534, de 16/04/1997; Não-Indígena; 64. Escola Prof. V
 70. Escola Vitória Mota Cruz, localizada no Bairro Paraviana, Decreto de Criação n° 79, de 07/11/1986; Não-Indígena; 71. Escola Vovó Júlia, localizada na Av. Mário Homem de Melo, Decreto de Criação n° 43, de 01/04/1991; Não-Indígena;
 
 IV - Município de Boa Vista (Interior) - acervo de registro dos seguintes unidades escolares: 1. Escola Agripino Gomes de Araújo, localizada na Fazenda Santa Cruz, Decreto de Criação n° 1993, de 14/05/1998, Extinta; 2. Escola Albino Tavares, localizada na Região do Murupu. Decreto de Criação n° 1288, de 28/09/1990; Não-Indígena; 3. Escola Armando Macuxi, localizada na Maloca do Tigre, Decreto de Criação n° 23, de 26/02/1992; Indígena; 4. Escola Davi de Souza, localizada na Maloca da Vista Alegre, Decreto de Criação n° 231, de 26/02/1992; Indígena; 5. Escola Diogo Feijó, localizada na Fazenda São Vicente, Decreto de Criação n° 12, de 20/06/1945; Extinta; 6. Escola Domingos Marcolino, localizada na Maloca Santo Antônio, Decreto de Criação n° 239, de 12/03/1992; Indígena; 7. Escola Emiliano Magalhães, localizada na Fazenda Campina, Decreto de Criação n° 27, de 24/08/1977; Não-Indígena; 8. Escola Gonçalves Dias, localizada no Sítio Santa Cruz, Decreto de Criação n° 8, de 28/01/1964; Não-Indígena; 9. Escola Homero Cruz, localizada na Região do Parimé, Decreto de Criação n° 18, de 28/07/1965; Extinta; 10. Escola Indígena índio Dionisio Figueiredo, localizada na Maloca do Milho, Decreto de Criação n° 25, de 12/10/1988; Indígena; 11. Escola Indígena José Aleixo Ângelo, localizada na Fazenda 01hoD'Agua, Decreto de Criação n° 6, de 23/01/1964; Indígena; 12. Escola Indígena Lino Augusto da Silva, localizada na Maloca do Campo Alegre, Decreto de Criação n° 25, de 12/10/1988; Indígena; 13. Escola Indígena Paulo Augusto Silva, localizada na Maloca do Darora, Decreto de Criação n° 27, de 24/08/1977; Indígena; 14. Escola Indígena Prof. Genival Thomé Mac, localizada na Maloca da Vista Alegre, Decreto de Criação n° 27, de 24/08/1977; Indígena; 15. Escola índio Ajuricaba, localizada na Maloca Serra da Moça, Decreto de Criação n° 42, de 04/04/1946; Indígena; 16. Escola Marcilio Dias, localizada no Povoado do Jabuti, Decreto de Criação n° 15, de 30/06/1971 Não-Indígena; 17. Escola Matias de Albuquerque, localizada no Povoado do Anzol, Decreto de Criação n° 12, de 20/06/1945; Extinta; 18. Escola Nilo José de Melo. localizada no Povoado do Passarão, Decreto de Criação n° 18,de 10/02/1963; Não-Indígena; 19. Escola Rosa Nascimento, localizada na Maloca Truaru, Decreto de Criação n° 1997, de 15/05/1998; Indígena; 20. Escola Santa Izabel. localizada no Sítio Santa Izabel. Decreto de Criação n° 25, de 12/10/1982; Não-Indígena;
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • BoaVista-RR - Brasil
 
 21. Escola São Jorge, localizada na Fazenda Truaru, Decreto de Criação n° 1994, de 14/05/1998; Não-Indígena; 22. Escola São Marcos, localizada na Fazenda São Marcos, Decreto de Criação n° 27, de 24/08/1977; Não-Indígena; 23. Escola Senador Filinto Muller, localizada na Maloca do Lago Grande, Decreto de Criação n° 27, de 24/08/1977; Indígena; 24. Escola Severino Pereira da Silva, localizada na Maloca do Truaru, Decreto de Criação n° 27, de 24/08/1977; Extinta; 25. Escola Vicente Costa, localizada no Monte Além, Decreto de Criação n° 25, de 12/10/1988; Extinta;
 

@@ -19,10 +19,6 @@ ta rondo Diano - 354
 
 13/06/06
 
-GOVERNO DE RORAIMA
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEI COMPLEMENTAR N° 103 DE 9 DE JUNHO DE 2006.
 
 "Altera e afrescenta dispositivos da Lei
@@ -46,8 +42,6 @@ Art. 8°
 **§ 4°** 0 Policial Militar beneficiado pela promoção de que trata o § 1° deste artigo não ocupará vaga. (AC).
 
 **Art. 2°** O art. 12 da Lei Complementar n° 051, de 28 de dezembro de 2001, passa a vigorar com as alterações nos §§ 2°, 3º, 4°, 7°, 8°, 9°%10, 11 e 12, e acrescido do § 13, com a seguinte redação:
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/no . CEP: 69.301-380 - Boa Vista-RR - Brasil RORAIMA PABX: 0E (95) 623-1410 - Fax: 0\*\*(95) 623-2344/623-9945
 
 Art. 12.
 
@@ -112,5 +106,3 @@ sinistro, ocorrência ou em caso de Um Soldo calamidade.
 Palácio Senador Hélio Campos/RR, 9 de Junho 2006.
 
 OTTOMAR DE SOUSA PINTO Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil RORAIMA PABX: 0\*(95) 623-1410 • Fax: 0\*(95) 623-2344/623-9945

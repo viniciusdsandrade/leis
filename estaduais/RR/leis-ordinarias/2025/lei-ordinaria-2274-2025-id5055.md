@@ -169,6 +169,4 @@ Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de
 
 A autenticidade do documento pode ser coiúerida no endereço ]!!!p$;ZZse!:u:gez:b lçz iiúomaando o código veriíicador 19852945 e o código CRC DOC10691.
 
-13101.0002958/2025.51 19857878v2
-
 https://sei.rr.gov.br/sei/controlador.php?acao:documento.imprimi(. web&acao.origem=arvore.visualizar&iddocumento=21 741241 8&infra l l/ll

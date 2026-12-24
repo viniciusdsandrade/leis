@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ÚII'tlnto, paf1i OG ~evldôi M~, qtii! UW L E I loi publlcad. no D O E, ::;1 / 01/ fl,005 Nesta Dat.:\, C/J< ' J 7JMo o 'º' "Ç7\ ~r Gerhela Executiva da Heg\.tro de Atos a Leglslaçl'lo d. Casa Civil do Governador
-
-LEI N° 7.818 ,DE 29 DE SETEMBRO DE 2005
+LEI Nº 7.818, DE 29 DE SETEMBRO DE 2005.
 
 Altera dispositivos da Lei n° 7.518, de 09 de janeiro de 2004.
 

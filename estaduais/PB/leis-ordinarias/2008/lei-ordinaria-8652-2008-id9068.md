@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, cue esta ta foi publicada no De nosto Data 09:05108
-
-•arencia Executiva de Rege sitos e irrestação da Casa Civil dio uverador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.652 , DE 08 DE SETEMBRO DE 2008
+LEI Nº 8.652, DE 08 DE SETEMBRO DE 2008.
 
 Concede o Título de Cidadão Paraibano a0 Engenheiro Civil Marcos Túlio de Melo, Presidente do CONFEA.
 

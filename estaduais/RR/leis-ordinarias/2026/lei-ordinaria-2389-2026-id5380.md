@@ -38,5 +38,3 @@ Palácio Antônio Martins, 26 de junho de 2026.
 stado Estadual JORGE EVERTON
 
 Presidente em cio da Assembleia Legislativa do Estado de Roraima
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br

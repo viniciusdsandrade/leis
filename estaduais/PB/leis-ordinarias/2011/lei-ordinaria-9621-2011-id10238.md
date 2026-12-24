@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.621, DE 27 DE DEZEMBRO DE 2011.
 
-lEI foi publicada no DOE, Ne.la fa'~, dg'~L:q.lf L, ~-, CÃ cW LA' (7\ ..:, <'?\
-
-LEI N° 9.621 ,DE 27 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADA GILMA GERMANO
+AUTORIA: DEPUTADA GILMA GERMANO
 
 Institui o Programa de Atendimento Multidisciplinar mediante ações coordenadas das áreas de segurança pública, saúde e de assistência social do Estado a crianças e adolescentes vitimas de crimes sexuais.
 

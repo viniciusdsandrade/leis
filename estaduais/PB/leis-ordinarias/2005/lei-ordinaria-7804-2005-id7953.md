@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Gt'rtifico. para os devidos fins, que es'a Llil foi p1.1blicada no U)"JE, nesta Data ~ } ..,wia.; .: 1 .e ôL-?. er}'P\ ... Ge:rê"ncia Executiva de Registro de Atos o l.i<>111slação d!l Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI Nº 7. 804 , DE 16 DE SETEMBRO DE 2005
+LEI Nº 7.804, DE 16 DE SETEMBRO DE 2005.
 
 Denomina de Raimundo Soares da Silva o contorno da PB 323, que desvia o perímetro urbano do município de Brejo dos Santos/PB.
 

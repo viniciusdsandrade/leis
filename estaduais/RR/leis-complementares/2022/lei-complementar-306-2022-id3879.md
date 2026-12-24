@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI COMPLEMENTAR Nº 306, DE 18 JANEIRO DE 2022.
 
 Dispõe sobre a criação do Instituto de Educação de Roraima - IERR e a extinção da Fundação Universidade Virtual de Roraima - UNIVIRR.
@@ -331,7 +327,3 @@ DENOMINAÇÃO ORD. DO CARGO - CDI-II
 | TOTAL | 117 --- | 283.733,98 TOTAL | 117 -- | [283.733,98 |
 
 Documento assinado eletronicamente por Antonio seil a Denarium, Governador do Estado de Roraima, em 18/01/2022, às assinatura eletrónica 21:38, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3862035 e o código CRC 32562887.
-
-17202.000131/2021.56 3892737v2

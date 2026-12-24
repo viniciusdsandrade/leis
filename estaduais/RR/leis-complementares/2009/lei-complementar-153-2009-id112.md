@@ -45,8 +45,6 @@ e) lancem matérias ou energias em desacordo com os padrões estabelecidos em le
 
 IV - [...] ... V N GOER:.:i
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR — Brasil pubK-2,jc,,
-
 ,1\_02
 
 V - AGENTE POLUIDOR: é a pessoa fisica ou jurídica, de direito público ou privado, responsável, direta ou indiretamente, por atividade causadora de degradação ambiental; (NR)
@@ -67,11 +65,7 @@ XIII - USO SUSTENTÁVEL: exploração do ambiente de maneira a garantir a pereni
 
 XIV - CORREDORES ECOLÓGICOS: porções de ecossistemas naturais ou seminaturais, ligando unidades de conservação que possibilitam entre elas o fluxo de genes e o movimento da biota, facilitando a dispersão de espécies e recolonização de áreas degradadas, bem como, a manutenção de populações que demandam para a sua sobrevivência áreas com extensão maior que aquela das unidades individuais; (AC)
 
-XV - ÁREA DE PRESERVAÇÃO PERMANENTE: área protegida nos termos do item "a" do art. 2° da Lei n° 4.771/65, coberta ou não por vegetação nativa, com função ambiental de preservar os recursos hídricos, a paisagem, a estabilidade geológica, a biodiversidade e Q fl
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380. Boa Vista-RR — Brasil
-
-gênico de fauna e flora, assim como, proteger o solo e assegurar o bem estar das populações humanas; (AC)
+XV - ÁREA DE PRESERVAÇÃO PERMANENTE: área protegida nos termos do item "a" do art. 2° da Lei n° 4.771/65, coberta ou não por vegetação nativa, com função ambiental de preservar os recursos hídricos, a paisagem, a estabilidade geológica, a biodiversidade e Q fl gênico de fauna e flora, assim como, proteger o solo e assegurar o bem estar das populações humanas; (AC)
 
 XVI - RESERVA LEGAL: área localizada no interior de uma propriedade ou posse rural, excetuada a de preservação permanente, necessária ao uso sustentável dos recursos naturais, à conservação da biodiversidade o ao abrigo e proteção da fauna e flora nativas; (AC)
 

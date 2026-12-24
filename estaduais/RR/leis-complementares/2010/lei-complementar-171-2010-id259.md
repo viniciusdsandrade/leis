@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 DE 13 DE DEZEMBRO DE 2010. .<-r ...
 
 LEI COMPLEMENTAR N° 171 ... -" -- .., Acresce §§1" e 2° ao art. 15 da Lei Complementar n" ... 114, de 29 de dezembro de 2006, que alterou os .,-- „, artigos 1", 2" 6" e 15 da Lei Complementar ti" 86, de ......\_, — ..., 1" de agosto de 2005, que dispõe sobre o Programa ... ,... . de Bolsa de Estudo e dá outras providências. .-, r--, CO 0-, IS 05:1 IS ■S ■-!. O GOVERNO IX) EST-UDO DE RORAIMA:

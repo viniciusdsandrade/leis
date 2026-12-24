@@ -47,11 +47,7 @@ V - 20% (vinte por cento) do valor do imposto devido no mês, para contribuintes
 
 §2o Adedução somente será iniciada pelo contribuinte após oefetivo repasse dos recursos^) ao empreendedor cultural. (NR) ^\ ^K
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vlsta-RR - Brasil
-
 \-^M
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 9o** Para receber apoio financeiro com recursos provenientes da aplicação desta Lei, o projeto cultural deverá ser aprovado pelo Grupo Técnico para Avaliação de Projetos - GTAP.
 
@@ -72,5 +68,3 @@ parágrafo único do artigo 10 não poderá ultrapassar 35% (trinta e cinco por 
 Palácio Senador Hélio Campos/RR, 13 de julho de 2009.
 
 JOSÉ DE ÍANCHIÊTA JÚNIOR Governador do Estado de Roraima
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil

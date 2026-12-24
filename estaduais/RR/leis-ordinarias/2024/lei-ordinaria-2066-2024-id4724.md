@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.066, DE 29 DE OUTUBRO DE 2024.
 
 Dispõe sobre a Política de Prevenção ao Pé Diabético, visando o combate às amputações em pacientes portadores de diabetes mellitus.
@@ -60,9 +56,5 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio
 
 Denarium, Governador do Estado de Roraima, em 29/10/2024, às assinatura eletrônica 21:16, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 14895045 e o código CRC 7B4A95F0.
-
-13101.0002576/2024.46 15041379v2
 
 MACARA MATACA AME

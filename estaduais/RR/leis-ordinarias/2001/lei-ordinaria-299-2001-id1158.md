@@ -55,8 +55,6 @@ IV - implantação de medidas pedagógicas relacionadas com a profissionalizaç�
 
 V - formação cultural do preso e do internj
 
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX: (95) 623-1516 - Telefax: (òq) 623-0033
-
 // if ASSEMBLÉIA LEGÍSLATIVA DO ESTADO DE RORAIMA '$ "Amazônia: Patrimônio dos Brasileiros"
 
 VII - programas de assistênciajurídica aos presos e internados carentes; e
@@ -76,5 +74,3 @@ Art 5o O dirigente da unidade de despesa a qual se encontra vinculado o Fundo, s
 vAntônio Martins, 18 de outubro de 2001.
 
 rGUES^WANDERLEY Presidente em exercício
-
-Palácio Antônio Martins - Praça do Centro Civico, 202 - PABX: (95) 623-1516 - Telefax: (95) 623-0033

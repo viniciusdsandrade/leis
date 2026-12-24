@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 SABLETA LEGISLATTUA / RORAIRA 28-400-2812 11:35 000935 33
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR Nº200 DE 28 DE NOVEMBRO DE 2012.
 
 "Dispõe sobre a criação do Juizado Especial da Fazenda Pública e altera a redação do XIV do Art. 31 da Lei Complementar Estadual n° 002/93."
@@ -48,5 +46,3 @@ XIV - Juizado Especial Criminal e de Execução de Penas e Medidas Alternativas;
 Palácio Senador Hélio Campos/RR, 28 de novembro de 2012.
 
 JOSÉ DE ANCHIETA JUNIOR Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0#+(95) 21217926/ 21217930 DATLICasa Civil- dati.casacivil.rr@bol.com.br

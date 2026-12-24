@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.784, DE 17 DE JANEIRO DE 2023. Institui a Semana Estadual do Educador Roraimense.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -27,7 +25,7 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apro
 
 **Parágrafo único.** As entidades indígenas serão consideradas na promoção das atividades relacionadas aos profissionais da educação indígena.
 
-**Art. 3°** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 17 de janeiro de 2023. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio Denarium, sei! Governador do Estado de Roraima, em 17/01/2023, às 11:04, assinatura eletrônica conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019. A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 7440472 e o código CRC 184542CE. SEI 13101.0000053/2023 84 / pg. 1
+**Art. 3°** Esta lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 17 de janeiro de 2023. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio Denarium, sei! Governador do Estado de Roraima, em 17/01/2023, às 11:04, assinatura eletrônica conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019. SEI 13101.0000053/2023 84 / pg. 1
 
 Lei Ordinaria CASA CIVIL/DATL/LEGISLATIVO 7446202
 

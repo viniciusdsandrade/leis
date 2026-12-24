@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 8.905, DE 23 DE SETEMBRO DE 2009.
 
-LEI foi publicada no DOE neste Data
-
-~~Jf:~;g ·- • ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa ~8 rên ci a Executiva de R.c-)r.}istrc• r.k· N ··· t: j ,"" -:- 1 ~· . .·-=···~ r; ;~ CaS(·~ (:i~tti d; . ·~·f}\f",:\tf!{~-.: ·::·:
-
-LEI No 8.905, DE 23 DE SETEMBRO DE 2009. AUTORIA: DO DEPUTADO BRANCO MENDES
+AUTORIA: DO DEPUTADO BRANCO MENDES
 
 Reconhece de Utilidade Pública a Associação dos Servidores do Tribunal Regional Eleitoral da Paraíba - ASSTREIPB, localizado no Município de João Pessoa, neste Estado.
 

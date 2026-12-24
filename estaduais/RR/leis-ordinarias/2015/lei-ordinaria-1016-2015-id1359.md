@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 1016 DE 16 DE SETEMBRO DE 2015.
 
 Institui o dia Estadual do Administrador, no Estado de Roraima.
@@ -62,5 +60,3 @@ PaláciçiAntônio Martins, 09 de setembro de 2015.
 Dep. NALDTTDÁ LOTERIA Io Secretário
 
 Dep.lvTA-R^^éfeRÃL=> 2o Secretário
-
-Praça do Centro Cívico, 202, Centro -CEP: 69301-3801 Boa Vista-Roraima \Telefone: (95) 4009-5500/5501 m

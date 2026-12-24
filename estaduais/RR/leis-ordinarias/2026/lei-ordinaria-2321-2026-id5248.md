@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.321, DE 12 DE JANEIRO DE 2026.
 
 Proíbe o uso de celulares e outros dispositivos eletrônicos pelos alunos nas unidades escolares da rede pública e privada de ensino, no âmbito do estado de Roraima.
@@ -68,8 +64,6 @@ Governador do Estado de Roraima - em exercício
 | assinatura | Roraima em Exercício, em 12/01/2026, às 18:02, conforme Art. 5º, XIII, "b", do Decreto N° |
 | eletrónica | 27.971-E/2019. |
 
-A autenticidade do documento pode ser conferida no 4 endereço https://sei.r.gov.br/autenticar informando o código verificador 20783767 e o código CRC BA9B762C.
-
-13101.0003460/2025.13 20785169v2
+A autenticidade do documento pode ser conferida no 4 endereço https://sei.r.gov.br/autenticar informando o
 
 https://sei.rr.gov.br/sei/controlador.php?acao=documento imorimir web&acao nridem=arvore visualizarlin documantn=29741An7linfra cietam

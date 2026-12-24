@@ -15,9 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-(., uf/l:U, para os devidos tlnu, U:I foi publicada nf.'! DOE, nesta Data ,0J.~L~. ~~ C3Jº,M~!Ã..~\á \_, f;erência Executiva de Ragistro de Atos e i pfl,,,,I::]ç:'in ri;.) CaS8 (:i\!i: dc=! Goverr.sd.-:!'
+LEI Nº 9.061, DE 19 DE MARÇO DE 2010.
 
-LEI N°. 9.061 DE 19 DE MARÇO DE 2010 AUTORIA: DEPUTADO ASSIS QUINTANS
+AUTORIA: DEPUTADO ASSIS QUINTANS
 
 Denomina de Vicente Batista da Silva - Vicente Canário - o Açude Público da Comunidade Salgadinho no Município de Amparo, e dá outras providências.
 

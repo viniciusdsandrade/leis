@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.246, de 01 de setembro de 2025
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.246, DE 1° DE SETEMBRO DE 2025.
 
 Aprova o Plano Estadual pela Primeira Infância (PEPI) para o decênio 2025-2035 e dá outras providências.
@@ -52,8 +50,6 @@ X - os deveres da família, da sociedade e do Estado.
 **§ 1º** Diretrizes Políticas:
 
 a) Prioridade absoluta na Lei de Diretrizes Orçamentárias (LDO), no Plano Plurianual (PPA) e no Orçamento;
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 19059287 SEI 23101.011222/2025.81 / pg. 1
 
 b) Articulação e complementação dos Planos Nacional, Estaduais, Distrital e Municipais pela Primeira Infância;
 
@@ -95,23 +91,11 @@ g) Foco nos resultados, transparência, disponibilidade e divulgação dos dados
 
 Palácio Senador Hélio Campos/RR, 1° de setembro de 2025.
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 19059287 SEI 23101.011222/2025.81 / pg. 2
-
 (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 01/09/2025, às 19:58, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 19058653 e o código CRC C6F2A969.
-
-23101.011222/2025.81 19059287v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 19059287 SEI 23101.011222/2025.81 / pg. 3
-
 ANEXO ÚNICO
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 4
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 5
 
 FICHA TÉCNICA O processo de elaboração deste plano foi coordenado pela Secretaria de Estado do Trabalho e Bem-Estar Social (SETRABES), com a colaboração do Comitê Estadual Intersetorial de Políticas Públicas para a Primeira Infância do Estado de Roraima.
 
@@ -133,25 +117,15 @@ FICHA CATALOGRÁFICA Plano Estadual pela Primeira Infância Roraima: 2025/2035/ 
 
 Boa Vista – RR 2025
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 6
-
 SIGLAS BNCC: Base Nacional Comum Curricular CAPS: Centro de Atenção Psicossocial CEAS: Conselho Estadual de Assistência Social CEDCAR: Conselho Estadual dos Direitos da Criança e do Adolescente de Roraima CEPOS: Coordenação Estadual de Assistência Social CONANDA: Conselho Nacional dos Direitos da Criança e do Adolescente CRAS: Centro de Referência da Assistência Social CREAS: Centro de Referência Especializado da Assistência Social DPE: Defensoria Pública Estadual ECA: Estatuto da Criança e do Adolescente FÓRUM DCA: Fórum dos Direitos da Criança e do Adolescente FUNAI: Fundação Nacional dos Povos Indígenas IBGE: Instituto Brasileiro de Geografia e Estatística LDO: Lei de Diretrizes Orçamentárias MPE: Ministério Público Estadual MDS: Ministério do Desenvolvimento, Assistência Social, Família e Combate à Fome MEC: Ministério da Educação e Cultura OAB: Ordem dos Advogados do Brasil PPA: Plano Plurianual PPCAAM: Programa de Proteção a Crianças e Adolescentes Ameaçados de Morte SEED: Secretaria de Educação e Desporto do Estado de Roraima SIPIA: Sistema de Informações para Infância e Adolescência SIPIA-CT: Sistema de Informações para Infância e Adolescência - Conselho Tutelar SUAS: Sistema Único de Assistência Social SUS: Sistema Único de Saúde TCERR: Tribunal de Contas de Roraima UNICEF: Fundo das nações Unidas para a Infância
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 7
 
 SUMÁRIO RORAIMA PARA AS CRIANÇAS ...................................................................................................... 11 1. APRESENTAÇÃO ................................................................................................................. 13 2. INTRODUÇÃO .................................................................................................................... 14 3. DIAGNÓSTICO.................................................................................................................... 18 3.1. Objetivos de Desenvolvimento Sustentável para e com as Crianças ............................. 20 ODS 1 Acabar com a pobreza em todas as suas formas, em todos os lugares ............................ 23 ODS 2 Acabar com a fome, alcançar a segurança alimentar e a melhoria da nutrição, e promover a agricultura sustentável ...................................................................................................... 26 ODS 3 Assegurar uma vida saudável e promover o bem-estar para todos, em todas as idades ... 32 ODS 4 Assegurar a educação inclusiva e equitativa de qualidade, e promover oportunidades de aprendizagem ao longo da vida para todos ............................................................................ 44 ODS 5 Alcançar a igualdade de gênero e emponderar todas as mulheres e meninas .................. 48 ODS 6 Assegurar a disponibilidade e o manejo sustentável da água e do saneamento para todos ........................................................................................................................................... 55 ODS 8 Promover o crescimento econômico sustentado, inclusivo e sustentável, emprego pleno e produtivo, e trabalho decente para todos.............................................................................. 60 ODS 10 Reduzir a desigualdade dentro dos países e entre eles ................................................ 64 ODS 11 Tornar as cidades e os assentamentos humanos inclusivos, seguros, resilientes e sustentáveis......................................................................................................................... 69 ODS 16 Promover sociedades pacíficas e inclusivas para o desenvolvimento sustentável, proporcionar o acesso à Justiça para todos e construir instituições eficazes, responsáveis e inclusivas em todos os níveis................................................................................................. 72 4. METODOLOGIA.................................................................................................................. 77 5. PRINCÍPIOS E DIRETRIZES.................................................................................................... 80 5.1. Princípios ................................................................................................................. 80 5.2. Diretrizes ................................................................................................................. 85 5.2.1. Diretrizes Políticas ........................................................................................... 85 5.2.2. Diretrizes Técnicas........................................................................................... 86 6. DESAFIOS DA MUDANÇA: Contextualizando a realidade da primeira infância em Roraima ..... 90 6.1. O que Roraima quer Fazer por suas Crianças? ............................................................. 97 6.2. Para isso, nas esferas Estadual e Municipais: .............................................................. 97 7. CRIANÇA COM SAÚDE .......................................................................................................100 7.1. Criança com Saúde ..................................................................................................100 8. EDUCAÇÃO INFANTIL ........................................................................................................105 8.1. A Educação Infantil na Base Nacional Comum Curricular ............................................105 8.2. A Educação Infantil no contexto da Educação Básica .................................................106 8.3. Direitos de Aprendizagem e Desenvolvimento na Educação Infantil ...........................109 8.4. Panorama da Educação Básica em Roraima...............................................................110 9. A POLÍTICA DE ASSISTÊNCIA SOCIAL ...................................................................................114 9.1. Sistema Único de Assistência Social ..........................................................................114 9.2. Proteção Social Básica (PSB) .....................................................................................115 9.3. Proteção Social Especial (PSE) ..................................................................................116 9.4. Proteção Social Especial de Média Complexidade ......................................................117 9.5. Proteção Social Especial de Alta Complexidade .........................................................117
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 8
-
 9.6. As Famílias com Criança na Primeira Infância ............................................................ 118 9.7. Programas, Projetos e Benefícios para a Primeira Infância ......................................... 120 9.7.1. Programa Bolsa Família .................................................................................. 121 9.7.2. Primeira Infância no SUAS/ Programa Criança Feliz .......................................... 121 9.7.3. Programa Colo de Mãe ................................................................................... 121 9.7.4. Projeto Brincar e Sonhar. ................................................................................ 123 9.7.5. Benefício de Prestação Continuada (BPC) ........................................................ 125 10. DIREITO DE BRINCAR ........................................................................................................ 128 10.1. Direito de Brincar .................................................................................................... 128 11. ENFRENTANDO AS VIOLÊNCIAS CONTRA AS CRIANÇAS ....................................................... 131 11.1. Enfrentamento ao Trabalho Infantil ......................................................................... 133 11.2. Enfrentamento à Violência Sexual ............................................................................ 134 12. CRIANÇA E AS INFÂNCIAS DIVERSAS .................................................................................. 137 12.1. Criança e as Infâncias Diversas ................................................................................. 137 12.2. Infância Indígena..................................................................................................... 137 12.3. Infância Migrante.................................................................................................... 140 12.4. Grupos Populacionais Tradicionais e Específicos (GPTE’S) .......................................... 146 12.5. As Infâncias e Crianças Negras ................................................................................. 147 13. REGISTRO CIVIL E CIDADANIA DE TODAS AS CRIANÇAS ....................................................... 155 13.1. Registro Civil e Cidadania de Todas as Crianças ......................................................... 155 13.2. A Importância do Registro Civil ................................................................................ 158 13.3. Principais Motivos do Sub-Registro e de Falta de Registro Civil em Roraima ............... 160 13.4. Registro Civil na Maternidade .................................................................................. 161 13.5. A Importância da Atuação em Rede ......................................................................... 163 14. PROTEGENDO AS CRIANÇAS CONTRA A PRESSÃO CONSUMISTA.......................................... 165 14.1. Protegendo as Crianças Contra a Pressão Consumista ............................................... 165 14.2. Criança e Consumo: Quem Consome, o que é Consumido?........................................ 168 15. A CRIANÇA E A CULTURA................................................................................................... 171 15.1. A Criança como Produtora de Cultura de Pares ......................................................... 171 16. OBJETIVOS DE DESENVOLVIMENTO SUSTENTÁVEL PARA E COM AS CRIANÇAS ..................... 176 16.1. CONSTRUINDO UM FUTURO SUSTENTÁVEL .............................................................. 177 16.2. O QUE SÃO OS ODS E O QUE ELES TÊM A VER COM AS CRIANÇAS? ............................ 179 17. AS EMPRESAS E A PRIMEIRA INFÂNCIA .............................................................................. 182 17.1. BOAS PRÁTICAS ...................................................................................................... 182 17.1.1. Boas práticas de RH:....................................................................................... 182 17.1.2. Práticas para além dos muros da empresa ....................................................... 183 17.1.3. Melhores Empresas na Atenção à Primeira Infância ......................................... 183 17.1.4. Melhores Empresas na Atenção à Primeira Infância de 2020 ............................ 184 17.2. INICIATIVAS IMPORTANTES ..................................................................................... 186 PLANO DE AÇÃO DO PLANO ESTADUAL PELA PRIMEIRA INFÂNCIA EM RORAIMA........................... 190 18. PLANO DE AÇÃO DO PLANO ESTADUAL PELA PRIMEIRA INFÂNCIA DE RORAIMA .................. 191 A CRIANÇA E A SAÚDE ............................................................................................................ 191 EDUCAÇÃO INFANTIL.............................................................................................................. 193 ASSISTÊNCIA SOCIAL - AS FAMÍLIAS COM CRIANÇA NA PRIMEIRA INFÂNCIA .............................. 196 DIREITO DE BRINCAR .............................................................................................................. 201 ENFRENTANDO AS VIOLÊNCIAS CONTRA AS CRIANÇAS ............................................................. 203 CRIANÇA E AS INFÂNCIAS DIVERSAS ........................................................................................ 205 REGISTRO CIVIL E A CIDADANIA DE TODAS AS CRIANÇAS .......................................................... 208 A CRIANÇA E A CULTURA ........................................................................................................ 211 OBJETIVO DE DESENVOLVIMENTO SUSTENTÁVEL PARA E COM AS CRIANÇAS ............................ 213
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 9
 
 AS EMPRESAS E A PRIMEIRA INFÂNCIA ....................................................................................216 GOVERNANÇA ........................................................................................................................217 GOVERNANÇA DO PLANO ESTADUAL PELA PRIMEIRA INFÂNCIA ...................................................223 19. GOVERNANÇA DO PLANO ESTADUAL PELA PRIMEIRA INFÂNCIA ..........................................224 INSTRUMENTOS .....................................................................................................................225 FINANCIAMENTO DAS AÇÕES PELA PRIMEIRA INFÂNCIA ..............................................................227 20. FINANCIAMENTO DAS AÇÕES PELA PRIMEIRA INFÂNCIA .....................................................228 20.1. ANEXO I – PRIORIDADES E METAS 2024 ....................................................................228
 
 I – Prioridades da Administração Pública Estadual. ................................................................228 MONITORAMENTO DO PLANO ESTADUAL PELA PRIMEIRA INFÂNCIA .............................................231 21. MONITORAMENTO DO PLANO ESTADUAL PELA PRIMEIRA INFÂNCIA ...................................232 METODOLOGIA DE MONITORAMENTO E AVALIAÇÃO ...............................................................232 SITUAÇÕES PRIORITÁRIAS DO PÚBLICO NA PRIMEIRA INFÂNCIA NO SUAS .................................233 REFERÊNCIAS BIBLIOGRÁFICAS....................................................................................................234 Sites Visitados: .......................................................................................................................235
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 10
 
 GOVERNO DO ESTADO DE RORAIMA
 
@@ -159,11 +133,7 @@ ANTONIO OLIVERIO GARCIA DE ALMEIDA Governador do Estado de Roraima
 
 EDILSON DAMIÃO LIMA Vice-Governador do Estado de Roraima
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 11
-
 COMITÊ ESTADUAL INTERSETORIAL DE POLÍTICAS PÚBLICAS PARA A PRIMEIRA INFÂNCIA TÂNIA SOARES DE SOUZA Secretária de Estado do Trabalho e Bem-Estar Social – SETRABES RAFAEL INÁCIO DE FRAIA E SOUZA Secretário de Estado de Planejamento MIKAEL WALLAS CUNHA CURY-RAD Secretário de Estado da Educação e Desporto JAFFÉ DA SILVA OLIVEIRA Secretário de Estado da Cultura e Turismo ELLAN WAGNER OLIVEIRA DE SOUZA Secretário de Estado da Segurança Pública HÉRCULES DA SILVA PEREIRA Secretário de Estado da Justiça e da Cidadania CECÍLIA SMITH LORENZON BASSO Secretária de Estado da Saúde EDILSON DAMIÃO LIMA Secretário de Estado da Infraestrutura SÍRIA MOTTA Secretária de Estado dos Povos Indígenas EDÉCIO MARQUES DE SOUZA JÚNIOR Secretário de Estado das Cidades, Desenvolvimento Urbano e Gestão de Convênios SORAIMA RODRIGUES DO CARMO Secretária de Estado Extraordinária de Desenvolvimento Humano e Social DARLINDA DE MOURA SANTOS VIANA Delegada-Geral da Policia Civil de Roraima - PCRR CEL. MIRAMILTON DE SOUZA GOIANA Comandante-Geral da Polícia Militar de Roraima-PMRR ANDERSON CARVALHO DE MATOS Comandante-Geral do Corpo de Bombeiros Militar de Roraima - CBMRR
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 12
 
 O FUTURO COMEÇA HOJE Antônio Denarium Governador do Estado de Roraima
 
@@ -175,15 +145,9 @@ Além disso, importantes avanços na estrutura de atendimento à saúde materno-
 
 Essas iniciativas têm gerado impactos positivos na vida das famílias roraimenses, garantindo mais oportunidades e qualidade de vida para nossas crianças, especialmente aquelas em situação de vulnerabilidade. Esse documento é um marco, pois orienta nossas ações e estabelece diretrizes para que possamos seguir transformando a realidade da infância no nosso estado.
 
-O Plano Estadual Pela Primeira Infância está alinhado à Lei nº 1.825, de 04 de maio de 2023, que institui o Plano de Longo Prazo do Estado de Roraima. Esse plano é um instrumento fundamental para o desenvolvimento sustentável e a qualidade de vida de todos
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 13
-
-os roraimenses até o ano de 2030. Nossa visão é clara: até 2030, queremos que Roraima seja um excelente estado para se viver e empreender, promovendo políticas públicas empreendedoras, inovadoras e efetivas que garantam o crescimento do nosso estado e o bem-estar da população.
+O Plano Estadual Pela Primeira Infância está alinhado à Lei nº 1.825, de 04 de maio de 2023, que institui o Plano de Longo Prazo do Estado de Roraima. Esse plano é um instrumento fundamental para o desenvolvimento sustentável e a qualidade de vida de todos os roraimenses até o ano de 2030. Nossa visão é clara: até 2030, queremos que Roraima seja um excelente estado para se viver e empreender, promovendo políticas públicas empreendedoras, inovadoras e efetivas que garantam o crescimento do nosso estado e o bem-estar da população.
 
 O Plano Estadual Pela Primeira Infância não é apenas um compromisso do governo, mas de toda a sociedade. Sua construção foi fruto do trabalho conjunto de profissionais, gestores e instituições dedicadas a essa causa. Agora, cabe a cada um de nós garantir sua implementação, com ações concretas que façam a diferença na vida das crianças roraimenses. Seguimos avançando, pois, o nosso objetivo é fazer de Roraima um estado cada dia melhor para todos. Com trabalho, dedicação e fé, construiremos um futuro mais digno para nossas crianças.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 14
 
 Tânia Soares de Souza Secretária do Trabalho e Bem-Estar Social
 
@@ -197,17 +161,11 @@ Dedico este plano a todos os profissionais que atuam na linha de frente do cuida
 
 Seguimos juntos na missão de construir um Roraima mais humano e acolhedor para nossas crianças.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 15
-
 RORAIMA PARA AS CRIANÇAS O Governo de Roraima assinou, em 2019, como signatário do Pacto Global “Não Deixar Ninguém para Trás”, da Agenda 2030, e do Pacto Nacional pela Primeira Infância, do Conselho Nacional de Justiça (CNJ), reafirmando o compromisso com o desenvolvimento efetivo e focado das políticas públicas voltadas à primeira infância. Em 2023, reforçamos esse compromisso ao assinar o Termo de Compromisso do Pacto Estadual pela Primeira Infância, que instituiu o Comitê Interinstitucional Estadual do Tribunal de Contas de Roraima (TCERR). Esse comitê é composto por representantes dos Poderes Legislativo e Judiciário, pelo Procurador-Geral do Estado, pelo Defensor Público-Geral, pelo Reitor da Universidade Federal de Roraima, pelo Presidente da OAB, pelo Unicef (Chefe de Escritório-RR), pelo Presidente da FUNAI e por todos os prefeitos dos quinze municípios do estado. Nosso compromisso é transformar Roraima e torná-lo o Estado da Primeira Infância. Todos os membros do Comitê Gestor Estadual Intersetorial pela Primeira Infância de Roraima foram convocados a unir esforços com a sociedade civil organizada e as famílias roraimenses, formando um movimento com objetivos e metas a serem alcançados. Assim, cada um poderá contribuir para a construção de um Roraima melhor para cada criança e suas diversas infâncias. Esses compromissos foram firmados com base no documento aprovado na 27ª Sessão Especial das Nações Unidas, em 2002, intitulado “Um Mundo para as Crianças”. Na ocasião, diversos países, incluindo o Brasil, assumiram o compromisso de trabalhar para construir um mundo mais justo para as crianças (ONU, 2002). O Governo do Estado de Roraima está comprometido com os seguintes princípios e objetivos sustentáveis:
 
 1. Colocar as crianças em primeiro lugar, garantindo prioridade absoluta. 2. Erradicar a pobreza e combater a fome, com investimentos na infância. 3. Não abandonar nenhuma criança, fortalecendo a família. 4. Cuidar de cada criança, respeitando sua individualidade. 5. Garantir educação de qualidade e um ambiente adequado para cada criança. 6. Proteger as crianças da violência e da exploração. 7. Protegê-las dos conflitos e da guerra. 8. Combater o HIV/Aids e garantir a proteção das crianças. 9. Ouvir as crianças e assegurar sua participação. 10. Proteger o planeta para as futuras gerações, cuidando do meio ambiente.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 16
-
 Brithany, 06 anos, participante da oficina do Projeto Social Brincar e Sonhar, desenhou a sua família.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 17
 
 1. APRESENTAÇÃO O Brasil possui um conjunto de leis específicas para a proteção das crianças. A base desse arcabouço jurídico foi estabelecida pelo artigo 227 da Constituição Federal, que preconiza: "É dever da família, da sociedade e do Estado assegurar à criança e ao adolescente, com absoluta prioridade, o direito à vida, à saúde, à alimentação, à educação, ao lazer, à profissionalização, à cultura, à dignidade, ao respeito, à liberdade e à convivência familiar e comunitária, além de colocá-los a salvo de toda forma de negligência, discriminação, exploração, violência, crueldade e opressão ”.
 
@@ -216,8 +174,6 @@ Após a promulgação da Constituição Federal, em 1990, foi lançado o Estatut
 Respaldado por esses importantes instrumentos, este documento tem como objetivo apresentar à sociedade o Plano Estadual pela Primeira Infância de Roraima (PEPI-RR), configurando-se como um instrumento técnico e político para o aprimoramento da implementação de políticas públicas. Seu propósito é garantir o acesso, a ampliação e a qualidade dos serviços públicos essenciais à efetivação dos princípios constitucionais, tendo como prioridade absoluta a prevenção, a promoção e a proteção integral das crianças roraimenses.
 
 A elaboração deste PEPI-RR traduz, portanto, o compromisso do Governo de Roraima em cuidar da primeira infância, compreendendo que, ao fazê-lo, está cuidando do futuro da sociedade. É por esse motivo que a Política pela Primeira Infância no estado de Roraima adota o lema: “O FUTURO COMEÇA AQUI”.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 18
 
 2. INTRODUÇÃO De acordo com o Marco Legal da Primeira Infância (MLPI), como é mais conhecida a
 
@@ -229,8 +185,6 @@ Para Shonkoff (2011), os primeiros anos de vida são essenciais para o desenvolv
 
 No Brasil, estudos divulgados pela Fundação Maria Cecília Souto Vidigal (FMCSV) afirmam que “o grau de aprendizagem de uma criança chega a ser três vezes maior quando acompanhada por algum programa durante a primeira infância” – além disso, menos da metade dessas crianças tem problemas relacionados ao envolvimento com drogas em comparação com aquelas do mesmo meio sem acompanhamento. E mais: “Crianças bem cuidadas na infância tendem a ter salários, em média, 36% maiores aos 40 anos de idade”, assinala outro estudo divulgado pela Fundação.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 19
-
 Essas pesquisas são respaldadas na neurociência, que revela que, aos 2 anos de idade, o cérebro humano chega a formar 700 novas conexões por segundo. Nesse contexto, aos 4 anos, a criança já desenvolve mais da metade do potencial mental de um adulto e, aos 6, possui 90% das sinapses cerebrais. No entanto, para alcançar esses números, é essencial que ela tenha um ambiente favorável.
 
 James Heckman (2008), Prêmio Nobel de Economia, demonstrou que cada dólar investido em programas de educação para crianças, que também envolviam seus pais, gerou um retorno de nove dólares para a sociedade. Para ele, quando as crianças chegam à escola já preparadas e com maior motivação, o desempenho do sistema de ensino se torna muito mais efetivo. Heckman também afirma que “um programa de primeira infância de qualidade para a população é uma condição necessária para avançarmos em direção a uma sociedade mais educada, igualitária e, sobretudo, menos violenta”.
@@ -239,21 +193,15 @@ O investimento na Primeira Infância é, portanto, a melhor maneira de reduzir a
 
 Em Roraima, atendendo ao preconizado no artigo 227 e nas leis que regulamentam a política da Primeira Infância, que dispõe sobre a proteção integral à criança, nasceu o Projeto Colo de Mãe, em junho de 2021, por meio do Decreto nº 30.480-E, com o objetivo de promover proteção social, segurança alimentar e nutricional às famílias com gestantes e crianças. Para aperfeiçoar o projeto em execução, por meio do Decreto nº 35.388-E, de dezembro de 2023, foi implementado o Programa Social de Cuidado e Acompanhamento a Gestante e Alimentação Complementar, com o objetivo de atender mulheres grávidas entre a 21ª e a 35ª semana gestacional, salvo aquelas diagnosticadas com gravidez de alto risco e possibilidade de parto prematuro, pertencentes a famílias em situação de alta e média vulnerabilidade. Para esse fim, o Programa se estrutura em quatro pilares: 1. Acompanhamento social das gestantes e crianças; 2. Entrega de enxoval para as crianças recém-nascidas; 3. Oferta de complemento lácteo; 4. Promoção do acesso ao registro civil de nascimento da criança, na dependência da maternidade, em parceria com os cartórios.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 20
-
 Dando continuidade ao cumprimento das legislações que tratam dos direitos da criança, o Estado de Roraima dá início ao processo de construção do Plano Estadual da Primeira Infância e apoia os municípios na construção dos Planos Municipais da Primeira Infância, conforme preconizado pela Lei nº 13.257, do Marco Legal da Primeira Infância, em seu artigo 3º, que estabelece como dever do Estado a elaboração de políticas, planos, programas e serviços para a primeira infância que atendam às especificidades dessa faixa etária, visando garantir seu desenvolvimento integral.
 
 Para a elaboração deste documento, iniciamos com o diagnóstico situacional da Primeira Infância, cuja narrativa tem como objetivo de apresentar indicadores sociais na faixa etária de 0 a 06 anos. A metodologia de pesquisa utilizada foi uma análise documental e de dados descritivos, com uso de dados secundários oriundos prioritariamente do Censo Demográfico através do Sistema de Informação de Dados Desagregados – SIDRA, produzido pelo Instituto Brasileiro de Geografia e Estatística – IBGE bem como do uso de dados agregados do Cadastro Único e demais sistemas de informação da Rede de Sistemas de Informação do SUAS, da Rede de Informação do SUS através do TABSUS, do Sistemas de Informação do INEP e demais sistemas de informação de programas específicos, tanto federais quanto estaduais, com recorte territorial para os municípios de Roraima, em conformidade com os Objetivos de Desenvolvimento Sustentável e metas prioriza das pela Gestão Estadual e Coordenação Estadual dos ODS.
 
 Este processo culminou no apoio do Estado na elaboração dos planos municipais e na criação do Plano Estadual, pois o objetivo é firmar o compromisso do Estado com a Primeira Infância. Para Roraima, a criança é prioridade absoluta!
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 21
-
 “As crianças, quando bem cuidadas, são uma semente de paz e esperança”.
 
 (Zilda Arns Neumann: última conferência, Haiti, 2010)
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 22
 
 3. DIAGNÓSTICO O estado de Roraima está localizado no extremo norte do território brasileiro, compondo a região Norte do país. Faz fronteira, ao sul, com o Amazonas; a sudeste, com o Pará; a leste e nordeste, com a Guiana; e a oeste e noroeste, com a Venezuel a. Roraima é composto por 15 municípios e teve sua população estimada em 636.707 habitantes, segundo o Instituto Brasileiro de Geografia e Estatística (IBGE) (Censo 2022).
 
@@ -264,8 +212,6 @@ Tabela 1- DISTRIBUIÇÃO DA POPULAÇÃO TOTAL DO ESTADO DE RORAIMA, EM 2022
 Do ponto de vista demográfico, Roraima pode ser considerado um estado bastante dinâmico. A população do estado cresceu de 450.479 habitantes em 2010 para 636.707 habitantes, o que corresponde a um aumento de 41,34% no período considerado. Em números absolutos, a população roraimense aumentou em 186.228 habitantes nos últimos 12 anos.
 
 Esse ritmo de crescimento demográfico não tem uma causa única, mas é provável que o crescimento populacional registrado em Roraima, nesse período, reflita o recente processo migratório ocorrido no estado. Sabe-se que Roraima está intimamente relacionado à imigração para o Brasil, especialmente a venezuelana. Devido à sua localização geográfica na fronteira com a Venezuela, Roraima tornou-se a principal porta de entrada e destino dos venezuelanos que escaparam e continuam escapando da crise econômica, humanitária e política que atingiu a Venezuela desde de 2015.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 23
 
 Conforme a divulgação dos resultados do Censo Demográfico de 2022 pelo Instituto Brasileiro de Geografia e Estatística (IBGE), verificou-se que o total de crianças na primeira infância residentes em Roraima é de 90.338, das quais 52.398 residem na capital do estado, Boa Vista. Isso é demonstrado pelo Gráfico 1, que apresenta a estimativa da população infantil na primeira infância nos municípios de Roraima. Os municípios de Rorainópolis e Alto Alegre vêm logo atrás. Gráfico 1 – DISTRIBUIÇÃO DE CRIANÇAS NA PRIMEIRA INFÂNCIA, POR MUNICÍPIO DE RESIDÊNCIA, RORAIMA, 2022.
 
@@ -297,27 +243,19 @@ Masculino Feminino Total
 
 Fonte: Censo Demográfico 2022 (IBGE); Elaboração: CMAGI/SETRABES
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 24
-
 3.1. OBJETIVOS DE DESENVOLVIMENTO SUSTENTÁVEL PARA E COM AS CRIANÇAS Os ODS representam um plano de ação global para eliminar a pobreza extrema e a fome, oferecer educação de qualidade ao longo da vida para todos, proteger o planeta e promover sociedades pacíficas e inclusivas até 2030. Estão respaldadas nos compromissos para as crianças e os adolescentes nas áreas de pobreza, nutrição, saúde, educação, água e saneamento e igualdade de gênero contidos nos precursores dos ODS, os Objetivos de Desenvolvimento do Milênio. De acordo com o UNICEF, os 193 Estados membros da ONU, incluindo o Brasil, comprometeram-se a adotar a chamada Agenda Pós-2015, considerada uma das mais ambiciosas da história da diplomacia internacional. A partir dela, as nações trabalharão para cumprir os Objetivos de Desenvolvimento Sustentável (ODS).
 
 Ainda em 2015, os 193 países que compõem a ONU (incluindo o Brasil) se comprometeram a implementar um plano de ação global que inclui medidas como eliminar a pobreza extrema e a fome, promover a paz, dar uma educação de qualidade a meninas e meninos e proteger o planeta. Essa ambiciosa agenda é formada pelos 17 Objetivos de Desenvolvimento Sustentável (ODS), cada um com suas metas próprias, que devem ser colocados em prática até 2030.
 
 A meta que trata especificamente dos primeiros anos de vida está no ODS 4 (Educação de Qualidade) e afirma que é preciso "garantir que todos os meninos e meninas tenham acesso a um desenvolvimento de qualidade na primeira infância, cuidados e educação pré-escolar, de modo que eles estejam prontos para o ensino primário". Mesmo se alguns ODS não mencionam diretamente crianças menores de 6 anos, o GOVERNO DE RORAIMA reitera que todos são relevantes para o desenvolvimento e o futuro delas, especialmente para proteger seus direitos. O UNICEF orienta que os ODS "são uma oportunidade histórica para melhorar os direitos e o bem-estar de cada criança, especialmente as mais desfavorecidas" e deixa claro que sem oportunidades justas para as meninas e meninos não há desenvolvimento sustentável.
 
-Assim o desenvolvimento sustentável não vai acontecer se as crianças não tiverem oportunidades justas. Não pode haver desenvolvimento sustentável, prosperidade ou paz sem equidade – oportunidades justas para cada criança e cada adolescente. Se as crianças e os adolescentes mais desfavorecidos não compartilham desse progresso, ele não será sustentável. A nova agenda tem o potencial de definir o desenvolvimento global em um
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 25
-
-caminho mais equitativo. Ela dá a oportunidade de se oferecer a todas as crianças e todos os adolescentes as ferramentas, as habilidades e os serviços de que necessitam para sobreviver, prosperar e percorrer a maior parte de sua vida. Os progressos para alcançar as metas serão avaliados levando-se em consideração se as intervenções estão reduzindo a desigualdade e chegando às crianças, aos adolescentes e às comunidades mais vulneráveis.
+Assim o desenvolvimento sustentável não vai acontecer se as crianças não tiverem oportunidades justas. Não pode haver desenvolvimento sustentável, prosperidade ou paz sem equidade – oportunidades justas para cada criança e cada adolescente. Se as crianças e os adolescentes mais desfavorecidos não compartilham desse progresso, ele não será sustentável. A nova agenda tem o potencial de definir o desenvolvimento global em um caminho mais equitativo. Ela dá a oportunidade de se oferecer a todas as crianças e todos os adolescentes as ferramentas, as habilidades e os serviços de que necessitam para sobreviver, prosperar e percorrer a maior parte de sua vida. Os progressos para alcançar as metas serão avaliados levando-se em consideração se as intervenções estão reduzindo a desigualdade e chegando às crianças, aos adolescentes e às comunidades mais vulneráveis.
 
 Para que as crianças e os adolescentes possam herdar um planeta mais sustentável, os ODS requerem a integração das políticas de mudança climática nas estratégias e planos nacionais e a garantia de acesso aos serviços de energia mais acessíveis, confiáveis e modernos para todos até 2030. Muitos dos novos objetivos abordam os perigos mais iminentes que as crianças e os adolescentes enfrentam hoje. A violência ameaça a vida e o futuro de milhões de meninas e meninos e destrói o tecido social de comunidades e nações. A inclusão da agenda de resposta e enfrentamento da violência – incluindo abuso, exploração e tráfico – na agenda internacional é uma das grandes realizações dos Objetivos de Desenvolvimento Sustentável.
 
 Alguns objetivos dialogam diretamente com os temas sem os quais as meninas e os meninos não podem sobreviver, prosperar e desenvolver plenamente seu potencial – alimentação, cuidados de saúde, água potável, educação e perspectivas de emprego. O objetivo sobre nutrição exige um fim à desnutrição, que ameaça a vida das crianças e prejudica a sua saúde e seu crescimento físico, sua educação e seu futuro. O objetivo sobre saúde aborda os riscos que meninas e meninos enfrentam ao longo do seu ciclo de vida, da mortalidade na infância às doenças não transmissíveis.
 
 O foco sobre os determinantes sociais – e a necessidade de fortalecer os sistemas de saúde e redes de segurança social – dialoga com os fatores que afetam a saúde dos mais desfavorecidos. O objetivo sobre água e saneamento segue sendo um assunto inacabado sobre desenvolvimento, visando ao acesso universal e equitativo, com especial atenção para as necessidades das mulheres e meninas e das pessoas vulneráveis. Muitas crianças não frequentam a escola, enquanto muitas outras passam anos na sala de aula e não aprendem nem mesmo as habilidades básicas. O objetivo sobre educação aborda o acesso a oportunidades de aprendizagem e a qualidade do ensino. Acrescenta a educação infantil na agenda e visa assegurar que a educação esteja acessível a todas as crianças, independentemente de seu gênero, condição física, raça ou etnia ou local de moradia.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 26
 
 O objetivo sobre crescimento econômico e emprego pede uma estratégia global para garantir oportunidades de trabalho para as pessoas jovens. Ele também visa acabar com o trabalho infantil e aborda o recrutamento e emprego de crianças como soldados – uma inclusão fundamental para a agenda do desenvolvimento global. Os objetivos abordam o enfrentamento da pobreza, da desigualdade e da discriminação de gênero, que prejudicam as crianças e os adolescentes e afetam o seu potencial.
 
@@ -328,8 +266,6 @@ Acordados os ODS, serão necessários empenho e determinação para fornecer opo
 Importante lembrar que os ODS foram respaldados nos Objetivos de Desenvolvimento do Milênio (ODM), que vigoraram até 2015 e trouxeram progressos importantes, especialmente no que diz respeito à infância, como mais crianças na escola e redução drástica da mortalidade infantil, incluindo queda do número de mortes por malária e tuberculose. Como, direta ou indiretamente, os ODS se referem à primeira infância, é importante conhecer os Objetivos de perto.
 
 Os países integrantes da ONU não são obrigados por lei a seguir os ODS. Mas espera - se que eles criem estratégias nacionais para conseguir alcançá-los, com diferentes políticas, planos e programas de desenvolvimento sustentável. Os avanços de cada país em relação aos ODS são acompanhados por indicadores globais, registrados em relatórios todos os anos. O Estado de Roraima, agrega a este esforço nacional a partir da adoção desta estratégia no Plano para a Primeira Infância.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 27
 
 ODS 1 ACABAR COM A POBREZA EM TODAS AS SUAS FORMAS, EM TODOS OS LUGARES 1.1 Até 2030, erradicar a pobreza extrema para todas as pessoas em todos os lugares, atualmente medida como pessoas vivendo com menos de US$ 1,90 por dia. 1.2 Até 2030, reduzir pelo menos à metade a proporção de homens, mulheres e crianças, de todas as idades, que vivem na pobreza, em todas as suas dimensões, de acordo com as definições nacionais. Atualmente acompanhamos a inclusão das famílias em situação de pobreza extrema, através do CADASTRO ÚNICO, cujos extratos podem ser lidos conforme a Tabela 2. Do universo total de 90.338 crianças na primeira infância, 65.495 delas estão cadastradas, sendo que 77,20% está vivendo em famílias na pobreza, ou seja, se somarmos o total dos campos pobreza 1 e 2, são 50.560 crianças que devem ser impactadas com iniciativas de geração de renda e autonomia de suas famílias, a fim de mudar suas vidas. Tabela 2 - PROPORÇÃO DE CRIANÇAS NA PRIMEIRA INFÂNCIA, POR SEXO E FAIXA DE RENDA FAMILIAR PER CAPITA, RORAIMA, JUNHO/2024 Pobreza 1 (até R$ Pobreza 2 (de R$ 109 a R$ Acima de ½ Sexo Baixa Renda TOTAL 109) 218) S.M. % Masculino 18.058 7.827 6.483 1.233 33.601 51,30% Feminino 17.229 7.446 6.113 1.106 31.894 48,70% TOTAL 35.287 15.273 12.596 2.339 65.495 100,00% Taxa (%) 53,90% 23,30% 19,20% 3,60% 100,00% Fonte: Microdados do Cadastro Único; Elaboração: CMAGI/SETRABES
 
@@ -342,8 +278,6 @@ Pobreza 1 (até R$ 109) 53,9% Pobreza 2 (de R$ 109 a R$ 218) Baixa Renda Acima d
 23,3%
 
 Fonte: Microdados do Cadastro Único, Junho/2024; Elaboração: CMAGI/SETRABES
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 28
 
 Na desagregação por municípios do estado de Roraima, excetuando Boa Vista, os dados da Tabela 3 evidenciam que a maior concentração populacional do estado, ocorre no município de Pacaraima, com crianças vivendo em famílias na pobreza. Pacaraima é reconhecido como a porta de entrada de famílias migrantes oriundas da Venezuela, país cujo o estado tem fronteira seca, isto é, pode ser atravessada por terra, facilitando acesso, fato este que pode aumentar o cadastramento de crianças em situação de pobreza. Tabela 3 - POPULAÇÃO DE CRIANÇAS NA PRIMEIRA INFÂNCIA, POR FAIXA DE RENDA FAMILIAR PER CAPITA E MUNICÍPIOS DE RESIDÊNCIA, RORAIMA, JUNHO/2024 Pobreza 2 (de R$ Taxa (%) de Pobreza 1 Acima de 1/2 Município 109 a R$ Baixa Renda TOTAL crianças (até R$ 109) S.M. 218) cadastradas Alto Alegre 334 1.436 199 39 2.008 3,07% Amajarí 1.063 304 137 17 1.521 2,32% Boa Vista 12.162 10.962 9.268 1.781 34.173 52,18% Bonfim 2.272 84 182 27 2.565 3,92% Cantá 2.359 183 280 68 2.890 4,41% Caracaraí 1.952 324 371 49 2.696 4,12% Caroebe 1.045 201 174 36 1.456 2,22% Iracema 741 51 85 14 891 1,36% Mucajaí 2.309 119 220 46 2.694 4,11% Normandia 2.595 174 240 22 3.031 4,63% Pacaraima 3.002 604 415 46 4.067 6,21% Rorainópolis 1.792 417 486 100 2.795 4,27% São João da Baliza 702 184 152 39 1.077 1,64% São Luiz 863 58 89 22 1.032 1,58% Uiramutã 2.096 172 298 33 2.599 3,97% Roraima 35.287 15.273 12.596 2.339 65.495 100,00% Fonte: Microdados do Cadastro Único; Elaboração: CMAGI/SETRABES
 
@@ -363,8 +297,6 @@ Masculino Feminino
 
 Fonte: Microdados do Cadastro Único, Junho/2024; Elaboração: CMAGI/SETRABES
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 29
-
 O direito a renda e autonomia destas crianças vivendo em famílias em situação de pobreza, é então assegurado por programas de transferência de renda, como o Bolsa Família, cujo percentual de crianças em famílias incluídas no Programa é 77,3 % contra 22,7%, conforme demonstrado no Gráfico 5, abaixo.
 
 Gráfico 5 – DISTRIBUIÇÃO PERCENTUAL (%) DE CRIANÇAS NA PRIMEIRA INFÂNCIA COM BENEFÍCIO DO PROGRAMA BOLSA FAMÍLIA (PBF), RORAIMA, MAIO/2024
@@ -376,8 +308,6 @@ Não Sim
 77%
 
 Fonte: Microdados do Cadastro Único, Junho/2024; Elaboração: CMAGI/SETRABES
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 30
 
 ODS 2 ACABAR COM A FOME, ALCANÇAR A SEGURANÇA ALIMENTAR E A MELHORIA DA NUTRIÇÃO, E PROMOVER A AGRICULTURA SUSTENTÁVEL 2.1 Até 2030, erradicar a fome e garantir o acesso de todas as pessoas, em particular os pobres e as pessoas em situação vulnerável, incluindo crianças e idosos, a alimentos seguros, culturalmente adequados, saudáveis e suficientes durante todo o ano.
 
@@ -393,8 +323,6 @@ Gráfico 6 – DISTRIBUIÇÃO PERCENTUAL (%) DE CRIANÇAS DE 0 A 5 ANOS COM MAGR
 
 Fonte: SISVAN - Sistema de Vigilância Alimentar e Nutricional; Elaboração: CMAGI/SETRABES
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 31
-
 O Gráfico 7, nos apresenta a distribuição percentual de crianças de 0 a 5 anos com magreza no Brasil e em Roraima, no período de 2019 a 2023. Roraima demonstra a prevalência de magreza consistentemente inferior à média nacional em todos os anos analisados, apresentando uma redução entre 2019 e 2022, seguido por uma leve elevação em 2023, mantendo em níveis inferiores aos do Brasil. Gráfico 7 – DISTRIBUIÇÃO PERCENTUAL (%) DE CRIANÇAS DE 0 A 5 ANOS COM MAGREZA, BRASIL E RORAIMA, 2019 A 2023 4,00% 3,56% 3,40% 3,39% 3,50% 3,21% 3,22% 3,05% 3,00% 2,48% 2,39% 2,50% 2,50% 2,00% Brasil 1,56% 1,50% Roraima 1,00% 0,50% 0,00% 2019 2020 2021 2022 2023
 
 Fonte: SISVAN - Sistema de Vigilância Alimentar e Nutricional; Elaboração: CMAGI/SETRABES
@@ -404,8 +332,6 @@ O Gráfico 8 apresenta a distribuição percentual de crianças de 0 a 5 anos co
 Em Roraima, o peso eutrófico parece ter apresentado uma leve queda entre 2019 e 2021, seguido por uma estabilidade ou leve recuperação nos anos seguintes, embora sempre se mantendo em níveis inferiores aos do Brasil. O ano de 2020 se destaca como o período de menor prevalência de peso eutrófico no Brasil e em Roraima, foi no ano 2021. Gráfico 8 – DISTRIBUIÇÃO PERCENTUAL (%) DE CRIANÇAS DE 0 A 5 ANOS COM PESO EUTRÓFICO OU ADEQUADO, BRASIL E RORAIMA, 2019 A 2023 70,00% 68,00% 67,70% 68,00% 66,08% 66,00% 63,94% 63,44% 64,00% 62,74% 61,90% 62,00% 61,27% Brasil 59,80% 60,29% 60,00% Roraima 58,00% 56,00% 54,00% 2019 2020 2021 2022 2023
 
 Fonte: SISVAN - Sistema de Vigilância Alimentar e Nutricional; Elaboração: CMAGI/SETRABES
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 32
 
 Comparando o Gráfico 6 com o Gráfico 8, que mostram os percentuais de crianças com prevalência de magreza acentuada e peso eutrófico ou adequado, podemos observar uma relação inversa: quando a magreza acentuada aumenta, o peso eutrófico diminui, e vice-versa. Essa relação sugere que os fatores que influenciam a magreza acentuada também afetam o peso adequado das crianças.
 
@@ -421,8 +347,6 @@ Comparando com os Gráficos 6 e 8, que mostram a prevalência de magreza 17,52% 
 
 Em relação ao Sobrepeso em crianças, o Gráfico 10 apresenta a distribuição percentual de crianças de 0 a 5 anos com sobrepeso no Brasil e em Roraima, no período de 2019 a 2023. Roraima demonstra uma prevalência de sobrepeso variando em 1 a 0,5 % a menos que a média nacional em todos os anos analisados.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 33
-
 O sobrepeso parece ter apresentado um aumento entre 2019 e 2021, seguido por uma leve queda nos anos seguintes, embora sempre se mantendo em níveis próximos aos do Brasil. O ano de 2021 se destaca como o período de maior prevalência de sobrepeso. Gráfico 10 – DISTRIBUIÇÃO PERCENTUAL (%) DE CRIANÇAS DE 0 A 5 ANOS COM SOBREPESO, BRASIL E RORAIMA, 2019 A 2023 9,00% 8,49% 8,17% 7,89% 7,86% 7,82% 7,68% 8,00% 7,42% 6,77% 7,00% 6,36% 6,32% 6,00% 5,00% Brasil 4,00% Roraima 3,00% 2,00% 1,00% 0,00% 2019 2020 2021 2022 2023
 
 Fonte: SISVAN - Sistema de Vigilância Alimentar e Nutricional; Elaboração: CMAGI/SETRABES
@@ -430,8 +354,6 @@ Fonte: SISVAN - Sistema de Vigilância Alimentar e Nutricional; Elaboração: CM
 Comparando com o Gráfico 9, que mostra a prevalência de risco de sobrepeso, podemos observar que a tendência é similar, porém com valores percentuais menores. Isso indica que o risco de sobrepeso é um indicador que precede o desenvolvimento do sobrepeso em si. Na outra ponta da análise está a linha da obesidade em crianças: Roraima demonstra uma prevalência de obesidade consistentemente inferior à média nacional em todos os anos analisados, como nos mostra o Gráfico 11. A obesidade parece ter apresentado um aumento entre 2019 e 2020, seguido por uma leve queda nos anos seguintes. Comparando com os Gráficos 9 e 10, que mostram a prevalência de risco de sobrepeso e sobrepeso, respectivamente, podemos observar que a tendência da obesidade é similar, porém com valores percentuais menores. Isso indica que o risco de sobrepeso precede o sobrepeso, que por sua vez precede a obesidade. Gráfico 11 – DISTRIBUIÇÃO PERCENTUAL (%) DE CRIANÇAS DE 0 A 5 ANOS COM OBESIDADE, BRASIL E RORAIMA, 2019 A 2023 8,00% 7,39% 7,58% 6,95% 7,00% 6,35% 5,81% 6,00% 4,92% 4,77% 5,00% 4,34% 4,01% 3,67% Brasil 4,00% 3,00% Roraima 2,00% 1,00% 0,00% 2019 2020 2021 2022 2023
 
 Fonte: SISVAN - Sistema de Vigilância Alimentar e Nutricional; Elaboração: CMAGI/SETRABES
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 34
 
 Algumas taxas elevadas, como prevalência de obesidade em Roraima, sugere a necessidade de investigação de fatores específicos da região que possam estar contribuindo para essa situação, como hábitos alimentares inadequados, falta de acesso à alimentação saudável e atividade física insuficiente. Os riscos podem estar relacionados a fatores socioeconômicos como a crise econômica, a pandemia de COVID-19 e o aumento da pobreza, e podem ter afetado os hábitos alimentares e o acesso à alimentação saudável da população.
 
@@ -445,8 +367,6 @@ Gráfico 13 – DISTRIBUIÇÃO PERCENTUAL (%) DE CRIANÇAS DE 0 A 5 ANOS COM PES
 
 Fonte: SISVAN - Sistema de Vigilância Alimentar e Nutricional; Elaboração: CMAGI/SETRABES
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 35
-
 Gráfico 14 – DISTRIBUIÇÃO PERCENTUAL (%) DE CRIANÇAS DE 0 A 5 ANOS COM RISCO DE SOBREPESO, NO BRASIL E EM RORAIMA, DE 2019 A 2023 25,00%
 
 19,51% 19,82% 19,00% 20,00% 18,20% 17,52% 17,82% 18,06%18,25% 17,06% 15,47% 15,00% Brasil 10,00% Roraima
@@ -456,8 +376,6 @@ Gráfico 14 – DISTRIBUIÇÃO PERCENTUAL (%) DE CRIANÇAS DE 0 A 5 ANOS COM RIS
 0,00% 2019 2020 2021 2022 2023
 
 Fonte: SISVAN - Sistema de Vigilância Alimentar e Nutricional; Elaboração: CMAGI/SETRABES
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 36
 
 ODS 3 ASSEGURAR UMA VIDA SAUDÁVEL E PROMOVER O BEM-ESTAR PARA TODOS, EM TODAS AS IDADES 3.2 Até 2030, enfrentar as mortes evitáveis de recém-nascidos e crianças menores de 5 anos de idade, objetivando reduzir a mortalidade neonatal para no máximo cinco para cada mil nascidos vivos e a mortalidade de crianças com até 5 anos para no máximo oito para cada mil nascidos vivos.
 
@@ -475,8 +393,6 @@ Através da análise visual, podemos observar que a taxa de mortalidade infantil
 
 Fonte: SIM/NSIS/DVE/CGVS/SESAU/RR (Dados de 11/03/2024); Elaboração: CMAGI/SETRABES
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 37
-
 Ao cruzarmos o número de Nascidos Vivos com os Óbitos Infantis em Roraima (2018- 2023), o Gráfico 16 apresenta no período de 2018 a 2023, uma tendência de queda ao longo do período analisado, com uma diminuição mais acentuada nos nascidos vivos a partir de 2020. Já o número de óbitos infantis em Roraima apresenta uma tendência de queda similar à dos nascidos vivos, com uma diminuição mais acentuada a partir de 2020. Na análise dos principais pontos apresentados no Gráfico 16, destaca-se:
 
 1. Relação entre Nascidos Vivos e Óbitos Infantis: a queda no número de óbitos infantis acompanha a queda no número de nascidos vivos, o que é esperado, já que há menos crianças expostas ao risco de mortalidade. No entanto, é importante ressaltar que a taxa de mortalidade infantil também apresentou uma queda no mesmo período, o que pode indicar que houveram melhorias nas condições de saúde e assistência a crianças, independentemente da diminuição do número de nascidos vivos. 2. Queda no número de nascidos vivos: pode ser atribuída a diversos fatores, como: mudanças na estrutura familiar; diminuição do número de filhos por casal; maior acesso a métodos contraceptivos; planejamento familiar mais eficaz; fatores socioeconômicos, tais como crise econômica, desemprego e dificuldades financeiras podem influenciar a decisão de ter filhos. 3. Queda no número de óbitos infantis: como já mencionado, pode ser atribuída a: melhoria nas condições de saúde, maior acesso a serviços de saúde, pré-natal adequado, assistência ao parto e acompanhamento pós-natal, detecção precoce e tratamento eficaz de doenças que afetam os bebês, redução da pobreza e da desigualdade social, melhores condições de vida, saneamento básico e acesso à alimentação adequada.
@@ -489,8 +405,6 @@ Nº de nascidos vivos Nº de óbitos
 
 Fonte: SIM/NSIS/DVE/CGVS/SESAU/RR (Dados de 11/03/2024); Elaboração: CMAGI/SETRABES
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 38
-
 A Tabela 4 detalha a distribuição da mortalidade infantil em Roraima por subcomponentes (neonatal precoce, neonatal tardia e pós-neonatal) no período de 2018 a 2023, fornecendo insights valiosos sobre a evolução e as características da mortalidade infantil na região. Tabela 4 - NÚMERO DE NASCIDOS VIVOS, NÚMERO DE ÓBITOS EM MENORES DE 1 ANO E TAXA GERAL DE MORTALIDADE INFANTIL POR SUBCOMPONENTES (POR 1.000 NASCIDOS VIVOS) DISTRIBUÍDOS POR ANO, RORAIMA, 2018 A 2023 Neonatal precoce Neonatal tardia Pós-neonatal Nº de Nº de Taxa (por Nº de Taxa (por Nº de Taxa (por óbitos Taxa (por Total de Ano nascidos Nº de óbitos 1.000 óbitos (01 1.000 óbitos (07 a 1.000 (28 1.000 óbitos (< 1 vivos (< 1 hora) nascidos a 06 nascidos 27 nascidos dias e nascidos ano) vivos) dias) vivos) dias) vivos) <1 vivos) ano) 2018 12.697 38 3,0 90 7,1 48 3,8 94 7,4 270 2019 14.654 51 3,5 66 4,5 33 2,3 137 9,3 287 2020 13.769 67 4,9 85 6,2 31 2,3 92 6,7 275 2021 13.907 43 3,1 68 4,9 39 2,8 119 8,6 269 2022 13.096 37 2,8 42 3,2 41 3,1 124 9,5 244 2023 11.963 51 4,3 73 6,1 47 3,9 127 10,6 298 Fonte: SIM/NSIS/DVE/CGVS/SESAU/RR (Dados de 11/03/2024); Elaboração: CMAGI/SETRABES
 
 Na análise dos principais pontos apresentados na Tabela 4, destaca -se: 1. Nascidos Vivos: Os dados desse indicador, mostram um aumento no número de nascidos vivos em Roraima, no período de 2018 a 2019 e confirma a tendência de queda no período de 2019 a 2023, como já observado no Gráfico 16. Essa redução pode influenciar o número de óbitos infantis, como discutido anteriormente.
@@ -499,19 +413,13 @@ Na análise dos principais pontos apresentados na Tabela 4, destaca -se: 1. Nasc
 
 3. Mortalidade Neonatal Tardia: A mortalidade neonatal tardia, que ocorre entre 7 e 27 dias de vida, também apresenta variações ao longo dos anos, sem uma tendência definida. Somente no ano de 2023, há um aumento no número de óbitos neonatais tardios em relação aos anos anteriores, similar ao observado na mortalidade neonatal precoce.
 
-4. Mortalidade Pós-Neonatal: A mortalidade pós-neonatal, que ocorre em bebês entre 28 dias e 1 ano de vida, demonstra uma tendência de aumento no número de óbitos a partir de 2022. Esse aumento na mortalidade pós-neonatal pode estar relacionado a fatores como: condições socioeconômicas, pobreza, falta de acesso a saneamento básico e alimentação
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 39
-
-adequada, doenças infecciosas como diarreia, pneumonia e outras infecções que podem ser prevenidas com vacinação e higiene; falta de acesso à saúde por dificuldade em agendar consultas, realizar exames e obter tratamento adequado e outros.
+4. Mortalidade Pós-Neonatal: A mortalidade pós-neonatal, que ocorre em bebês entre 28 dias e 1 ano de vida, demonstra uma tendência de aumento no número de óbitos a partir de 2022. Esse aumento na mortalidade pós-neonatal pode estar relacionado a fatores como: condições socioeconômicas, pobreza, falta de acesso a saneamento básico e alimentação adequada, doenças infecciosas como diarreia, pneumonia e outras infecções que podem ser prevenidas com vacinação e higiene; falta de acesso à saúde por dificuldade em agendar consultas, realizar exames e obter tratamento adequado e outros.
 
 5. Taxa de Mortalidade Infantil: A taxa de mortalidade infantil total, que inclui todas as causas de óbito em menores de 1 ano, também apresenta variações ao longo dos anos, sem uma tendência clara de queda ou aumento. Em 2023, a taxa de mortalidade infantil é a mais alta do período analisado, o que reforça a necessidade de investigação e ações para reverter esse cenário.
 
 6. Implicações e Recomendações: É necessário fortalecer a atenção à saúde materno-infantil, garantindo o acesso a serviços de qualidade em todas as etapas da gestação, parto e primeira infância, aliados às políticas públicas que combatam a pobreza, a desigualdade social e a falta de acesso a saneamento básico e alimentação adequada.
 
 A Tabela 5 apresenta dados sobre óbitos de crianças de 0 a 4 anos em Roraima, classificando-os por causas evitáveis, causas mal definidas e demais causas, no períod o de 2020 a 2023. Em relação à Causas Evitáveis, em 2023, as mesmas representaram 39,4% do total de óbitos de crianças de 0 a 4 anos em Roraima. As causas evitáveis são aquelas que poderiam ser prevenidas por meio de intervenções de saúde, como vacinação, assistência pré-natal e ao parto, tratamento adequado de doenças e promoção da saúde. A tabela também detalha as causas evitáveis em subgrupos, como "Reduzíveis por ações de imunização", "Reduzíveis por atenção à mulher na gestação", entre outros.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 40
 
 Tabela 5 - NÚMERO ABSOLUTO E PERCENTUAL DE ÓBITOS DE 0 A 4 ANOS POR CAUSAS EVITÁVEIS, CAUSAS MAL DEFINIDAS E DEMAIS CAUSAS, RORAIMA, 2020 A 2023 Óbitos de crianças 0 a 4 anos 2020 2021 2022 2023 Óbitos por causas evitáveis nº Abs % nº Abs % nº Abs % nº Abs % Reduzíveis pelas açõs de imunização 6 0,2% 6 0,1% 5 0,1% 9 0,3% Reduzíveis atenção à mulher na gestação 128 3,4% 133 3,0% 126 3,7% 150 4,4% Reduzíveis por adequada atenção à mulher no 52 1,4% 30 0,7% 32 0,9% 57 1,7% parto Reduzíveis atenção ao recém nascido 38 1,0% 39 0,9% 44 1,3% 39 1,2% Reduzíveis por ações, diagnótico e tratamento 352 9,3% 398 8,9% 433 12,9% 465 13,7% Adequado Reduzíveis por ações adequadas à promoção da saúde, vinculadas à ações adequadas de 633 16,8% 716 16,1% 660 19,6% 614 18,1% atenção à Saúde Sub total - causas evitáveis 1.209 32,1% 1.322 29,6% 1.300 38,6% 1.334 39,4% Causas mal definidas 199 5,3% 199 4,5% 180 5,3% 173 5,1% Demais causas (não claramente evitáveis) 2.361 62,6% 2.939 65,9% 1.889 56,1% 1.878 55,5% Total - óbitos crianças 0 a 4 anos 3.769 100,0% 4.460 100,0% 3.369 100,0% 3.385 100,0% Fonte: SIM/NSIS/DVE/CGVS/SESAU/RR (Dados de 21/03/2024); Elaboração: CMAGI/SETRABES
 
@@ -525,8 +433,6 @@ O Gráfico 17 apresenta a distribuição percentual de óbitos infantis de 0 a 4
 
 1. Causas Evitáveis: O gráfico mostra que a proporção de óbitos por causas evitáveis se manteve relativamente estável ao longo dos anos, com uma leve tendência de aumento em 2023. Em 2023, as causas evitáveis representaram cerca de 40% do total de óbitos infantis em
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 41
-
 Roraima. As causas evitáveis são aquelas que poderiam ser prevenidas por meio de intervenções de saúde, como vacinação, assistência pré-natal e ao parto, tratamento adequado de doenças e promoção da saúde.
 
 2. Causas Mal Definidas: A proporção de óbitos por causas mal definidas se manteve relativamente estável ao longo dos anos, com uma pequena variação. Em 2023, as causas mal definidas representaram cerca de 5% do total de óbitos infantis em Roraima. As causas mal definidas são aquelas em que não é possível identificar a causa específica do óbito.
@@ -536,8 +442,6 @@ Roraima. As causas evitáveis são aquelas que poderiam ser prevenidas por meio 
 4. Implicações e Recomendações: Os dados do Gráfico 17 revelam que uma parcela significativa dos óbitos infantis em Roraima é evitável, o que indica a necessidade de fortalecer as ações de prevenção e assistência à saúde da criança. É fundamental investir em medidas que visem reduzir as causas evitáveis de óbito, como:
 
 • Ampliação da cobertura vacinal: Garantir que todas as crianças recebam as vacinas recomendadas no calendário de vacinação. Melhoria da assistência pré-natal: Oferecer um acompanhamento adequado às gestantes, com a realização de exames e orientações sobre saúde. Qualificação da assistência ao parto: Garantir que o parto seja realizado em um ambiente seguro, com a presença de profissionais qualificados. • Tratamento adequado de doenças: Diagnosticar e tratar precocemente as doenças que afetam as crianças, como infecções respiratórias, diarreia e desnutrição. • Promoção da saúde: Incentivar hábitos saudáveis, como aleitamento materno exclusivo até os 6 meses de idade, alimentação complementar adequada e prática de atividades físicas. • É importante investigar as causas mal definidas de óbito, para identificar possíveis causas específicas que não estão sendo reconhecidas e monitorar continuamente os dados de óbitos infantis, para avaliar o impacto das ações implementadas e ajustar as estratégias, se necessário.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 42
 
 Gráfico 17 – PERCENTUAL DE ÓBITOS INFANTIL, DE 0 A 4 ANOS DE IDADE, POR CAUSAS EVITÁVEIS, MAL DEFINIDAS E DEMAIS CAUSAS, RORAIMA, 2020 A 2023
 
@@ -563,8 +467,6 @@ O Gráfico 18 apresenta a evolução do número de nascidos vivos e óbitos mate
 
 • Fortalecer a rede de atenção materno-infantil, garantindo o acesso a serviços de qualidade em todas as etapas, desde o pré-natal até o acompanhamento pós-parto;
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 43
-
 • Investigar cada óbito materno ocorrido em Roraima, buscando identificar as causas e os fatores contribuintes. Com base nessas informações, é possível implementar medidas de prevenção e qualificação da assistência, visando reduzir a mortalidade materna no estado; • Monitorar continuamente os dados de nascidos vivos e óbitos maternos, para avaliar o impacto das ações implementadas e ajustar as estratégias, se necessário. Gráfico 18 – NÚMERO DE NASCIDOS VIVOS E NÚMERO DE ÓBITOS MATERNO, RORAIMA, 2018 A 2023 16000 14.654 13.769 13.907 14000 12.697 13.096 11.963 12000
 
 10000
@@ -589,19 +491,13 @@ O Gráfico 19 apresenta a evolução do número de nascidos vivos e partos de m�
 
 2. Partos de Mães Adolescentes: O número de partos de mães adolescentes, representado pela linha laranja, também apresentou uma tendência de queda no mesmo período. Em 2018, foram registrados 2.831 partos de mães adolescentes, enquanto em 2022 esse número caiu para 2.735. Essa redução é um dado positivo, pois a gravidez na adolescência pode trazer diversos riscos para a saúde da mãe e do bebê, além de impactar negativamente o desenvolvimento social e econômico da jovem.
 
-3. Proporção de Partos de Mães Adolescentes: Apesar da queda no número absoluto de partos de mães adolescentes, a proporção de partos de mães adolescentes em relação ao
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 44
-
-total de nascidos vivos se manteve relativamente estável ao longo dos anos, como podemos observar na tabela abaixo: Ano Nascidos Vivos Partos de Mães Adolescentes Proporção 2018 12.697 2.831 22,3% 2019 14.654 3.199 21,8% 2020 13.769 2.932 21,3% 2021 13.907 2.871 20,6% 2022 13.096 2.735 20,9%
+3. Proporção de Partos de Mães Adolescentes: Apesar da queda no número absoluto de partos de mães adolescentes, a proporção de partos de mães adolescentes em relação ao total de nascidos vivos se manteve relativamente estável ao longo dos anos, como podemos observar na tabela abaixo: Ano Nascidos Vivos Partos de Mães Adolescentes Proporção 2018 12.697 2.831 22,3% 2019 14.654 3.199 21,8% 2020 13.769 2.932 21,3% 2021 13.907 2.871 20,6% 2022 13.096 2.735 20,9%
 
 Essa estabilidade na proporção indica que, apesar da redução no número de partos de mães adolescentes, a gravidez na adolescência ainda é um problema relevante em Roraima e requer atenção contínua.
 
 4. Implicações e Recomendações: A queda no número de nascidos vivos, como já mencionado, pode ser influenciada por diversos fatores e precisa ser investigada para que sejam tomadas medidas adequadas, caso seja necessário. A redução no número de partos de mães adolescentes é um dado positivo, mas a proporção de partos de mães adolescentes em relação ao total de nascidos vivos ainda é alta e indica que é preciso reforçar as ações de prevenção da gravidez na adolescência. Assim sendo:
 
 • É fundamental investir em educação sexual e reprodutiva para adolescentes, com o objetivo de fornecer informações claras e acessíveis sobre os riscos da gravidez na adolescência, métodos contraceptivos e planejamento familiar; • É importante fortalecer a atenção à saúde da mulher e do adolescente, garantindo o acesso a serviços de qualidade, como consultas ginecológicas, aconselhamento e acompanhamento psicológico; • É crucial envolver a família e a comunidade nas ações de prevenção da gravidez na adolescência, para que os jovens se sintam acolhidos e tenham apoio para tomar decisões informadas sobre sua saúde sexual e reprodutiva; • É necessário monitorar continuamente os dados de nascidos vivos e partos de mães adolescentes, para avaliar o impacto das ações implementadas e ajustar as estratégias, se necessário.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 45
 
 Gráfico 19 – NÚMERO DE NASCIDOS VIVOS E NÚMERO DE PARTOS DE MÃES ADOLESCENTES (COM IDADE DE ATÉ 19 ANOS), RORAIMA, 2018 A 2022 16.000 14.654 13.769 13.907 14.000 12.697 13.096 12.000 10.000 8.000 6.000 4.000 3.047 3.210 2.829 2.936 2.638 2.000
 
@@ -621,8 +517,6 @@ Em 2018, foram registrados 259 óbitos fetais, enquanto em 2023 esse número sub
 
 • Condições de saúde da gestante: Doenças preexistentes, como diabetes e hipertensão, infecções, complicações na gravidez, como pré-eclâmpsia e diabetes gestacional; • Assistência pré-natal inadequada: Falta de acesso a consultas de pré-natal, exames e orientações adequadas durante a gestação; • Condições socioeconômicas: Pobreza, falta de acesso a saneamento básico e alimentação adequada; • Fatores relacionados ao feto: Malformações congênitas, problemas cromossômicos, restrição de crescimento intrauterino; • É crucial fortalecer a atenção à saúde da mulher durante a gravidez, garantindo o acesso a serviços de qualidade, como consultas de pré-natal, exames e acompanhamento especializado em casos de gravidez de alto risco;
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 46
-
 • É importante investigar cada óbito fetal ocorrido em Roraima, buscando identificar as causas e os fatores contribuintes. Com base nessas informações, é possível implementar medidas de prevenção e qualificação da assistência, visando reduzir a mortalidade fetal no estado; • É fundamental monitorar continuamente os dados de óbitos fetais, para avaliar o impacto das ações implementadas e ajustar as estratégias, se necessário. Gráfico 20 – NÚMERO DE ÓBITO FETAL (PERDA FETAL OU NATIMORTO) EM RORAIMA DE 2018 A 2023 180 162 157 160 142 145 146 140 124
 
 2018 2019 2020 2021 2022 2023
@@ -639,13 +533,9 @@ O Gráfico 21 apresenta a distribuição percentual de gestantes em Roraima, em 
 
 4. Baixo Peso: O baixo peso é o estado nutricional menos prevalente entre as gestantes de Roraima em 2022, representando 8% do total. No entanto, o baixo peso na gestação também pode trazer riscos para a mãe e o bebê, como desnutrição, parto prematuro e baixo peso ao nascer.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 47
-
 5. Implicações e Recomendações: A alta prevalência de obesidade e sobrepeso entre gestantes em Roraima é um sinal de alerta e indica a necessidade das ações de prevenção e combate à obesidade na população feminina em geral, com atenção especial para o período gestacional. Assim sendo, é fundamental oferecer acompanhamento nutricional adequado às gestantes, com orientações sobre alimentação saudável, ganho de peso adequado durante a gestação e incentivo à prática de atividades físicas. Gráfico 21 – PROPORÇÃO DE GESTANTES EM ESTADO NUTRICIONAL DE OBESIDADE, SOBREPESO, PESO EUTRÓFICO OU ADEQUADO E BAIXO PESO, RORAIMA, 2022
 
 Fonte: SIM E SISNAC/NSIS/DVE/CGVS/SESAU/RR
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 48
 
 ODS 4 ASSEGURAR A EDUCAÇÃO INCLUSIVA E EQUITATIVA DE QUALIDADE, E PROMOVER OPORTUNIDADES DE APRENDIZAGEM AO LONGO DA VIDA PARA TODOS 4.2 Até 2030, assegurar a todas as meninas e todos os meninos o desenvolvimento integral na primeira infância e acesso a cuidados e à educação infantil de qualidade, de modo que estejam preparados para o ensino fundamental. O Gráfico 22 apresenta a taxa de matrículas de crianças em creche, por município de residência, em Roraima, no período de 2019 a 2023. Através da análise visual, podemos extrair os seguintes insights:
 
@@ -656,8 +546,6 @@ ODS 4 ASSEGURAR A EDUCAÇÃO INCLUSIVA E EQUITATIVA DE QUALIDADE, E PROMOVER OPO
 3. Evolução Temporal: De 2019 a 2023, observa-se um aumento gradual na taxa de matrículas em creches na maioria dos municípios de Roraima. Esse aumento pode ser atribuído a diversos fatores, como: Maior conscientização da importância da educação infantil; Aumento da demanda por creches; Investimentos em infraestrutura e expansão da rede de creches; Programas governamentais de apoio à educação infantil; no entanto, é importante ressaltar que a evolução não é uniforme em todos os municípios, e alguns ainda apresentam desafios significativos na oferta de vagas em creches.
 
 4. Implicações e Recomendações: A análise do Gráfico 22 revela que, apesar dos avanços, ainda há um longo caminho a percorrer para garantir o acesso à educação infantil para todas as crianças em Roraima.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 49
 
 • É fundamental investir na construção e ampliação de creches, especialmente n os municípios com maior demanda e menor taxa de matrículas; e • É crucial sensibilizar a população sobre a importância da educação infantil, para que mais famílias busquem matricular seus filhos em creches. Gráfico 22 – TAXA DE MATRÍCULAS DE CRIANÇAS EM CRECHE, POR MUNICÍPIO DE RESIDÊNCIA, RORAIMA, 2019 A 2023
 
@@ -671,19 +559,13 @@ O Gráfico 23 apresenta a evolução do Índice de Desenvolvimento da Educação
 
 3. Destaques por Município: O gráfico permite observar que há uma variação considerável no IDEB entre os municípios de Roraima. Alguns municípios se destacam por apresentarem um desempenho acima da média estadual e até mesmo próximo ou superior à média nacional. Outros municípios, no entanto, apresentam um desempenho abaixo da média estadual, o que indica a necessidade de atenção e investimentos específicos.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 50
-
 4. Implicações e Recomendações: A análise do Gráfico 20 revela que, apesar dos avanços, ainda há desafios a serem superados para garantir um ensino fundamental de qualidade em todos os municípios de Roraima. É fundamental investir em políticas públicas que visem melhorar o desempenho dos municípios com menor IDEB, como:
 
 • Formação continuada de professores: Garantir que os professores tenham acesso a formação de qualidade e atualização constante sobre as melhores práticas pedagógicas. • Melhoria da infraestrutura escolar: Construir e reformar escolas, salas de aula e garantir acesso a materiais didáticos adequados. • Acompanhamento pedagógico: Oferecer suporte técnico e pedagógico às escolas, com o objetivo de melhorar o ensino e a aprendizagem. • Valorização dos profissionais da educação: Oferecer salários e condições de trabalho adequadas aos professores, além de incentivos para o desenvolvimento profissional. • É importante monitorar continuamente o IDEB dos municípios de Roraima, para avaliar o impacto das ações implementadas e ajustar as estratégias, se necessário. • É crucial promover a participação da comunidade escolar na gestão da educação, para que pais, alunos e demais membros da comunidade possam contribuir para a melhoria da qualidade do ensino. Gráfico 23– TAXA DO ÍNDICE DO DESENVOLVIMENTO DA EDUCAÇÃO BÁSICA (IDEB), ANOS INICIAIS DO ENSINO FUNDAMENTAL, MUNICÍPIOS, RORAIMA E BRASIL, 2011 A 2021
 
 Fonte: Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (INEP)
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 51
-
 Tabela 6 - TAXA (POR 1.000 HABITANTES) DE PARTICIPAÇÃO DE CRIANÇAS DE 5 ANOS QUE FREQUENTAM ESCOLA, POR SEXO, RORAIMA, 2023 Unidade da Federação – Roraima Ano – 2023 Sexo Total Homens Mulheres 11 5 6 Fonte: IBGE - Pesquisa Nacional por Amostra de Domicílios Contínua Anual - 2º trimestre
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 52
 
 ODS 5 ALCANÇAR A IGUALDADE DE GÊNERO E EMPONDERAR TODAS AS MULHERES E MENINAS 5.1 Acabar com todas as formas de discriminação contra todas as mulheres e meninas em toda parte. 5.2 Eliminar todas as formas de violência contra todas as mulheres e meninas nas esferas públicas e privadas, incluindo o tráfico e exploração sexual e de outros tipos. A Tabela 7 apresenta dados sobre o número absoluto e a taxa (por 100.000 habitantes) de estupro de vulnerável (vítimas mulheres menores de 14 anos) no Brasil e em Roraima, nos anos de 2022 e 2023. Vamos analisar os principais pontos:
 
@@ -696,8 +578,6 @@ ODS 5 ALCANÇAR A IGUALDADE DE GÊNERO E EMPONDERAR TODAS AS MULHERES E MENINAS 
 4. Implicações e Recomendações: Os dados da Tabela 7 revelam a necessidade de fortalecer as ações de combate à violência sexual contra crianças e adolescentes em todo o país, com atenção especial para Roraima. Assim sendo, recomenda-se que:
 
 • Deve-se investir em medidas de prevenção, como campanhas de conscientização sobre os riscos da violência sexual e a importância da denúncia; • É crucial garantir o acesso à justiça para as vítimas de violência sexual, com a criação de mecanismos facilitadores para a denúncia e o acompanhamento dos casos.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 53
 
 • É importante oferecer apoio psicológico e social para as vítimas e seus familiares, para que possam superar os traumas da violência sexual; • É necessário qualificar os profissionais que atuam no atendimento às vítimas de violência sexual, como policiais, assistentes sociais, psicólogos e profissionais de saúde; e • É fundamental monitorar continuamente os dados de estupro de vulnerável em todo o país, para avaliar o impacto das ações implementadas e ajustar as estratégias, se necessário. Tabela 7 – NÚMERO ABSOLUTO E TAXA (POR 100.000 HABITANTES) DE ESTUPRO DE VULNERÁVEL, BRASIL E RORAIMA, 2022-2023 Vítimas mulheres menores de 14 anos)
 
@@ -713,8 +593,6 @@ A Tabela 8 apresenta dados sobre o número absoluto e a taxa (por 100.000 habita
 
 4. Roraima - Vítimas de 5 a 9 anos: Em 2023, foi registrado 1 caso de exploração infantil nessa faixa etária em Roraima. A taxa de exploração infantil para essa faixa etária em Roraima em 2023 é de 1,6 por 100.000 habitantes.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 54
-
 5. Comparativo Brasil vs. Roraima: A taxa de exploração infantil em Roraima é muito superior à média nacional em ambas as faixas etárias. Isso indica que Roraima apresenta uma das maiores taxas de exploração infantil do país.
 
 6. Implicações e Recomendações: Os dados da Tabela 8 revelam a necessidade de fortalecer as ações de combate à exploração infantil em todo o país, com atenção especial para Roraima.
@@ -724,8 +602,6 @@ Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 54
 A Tabela 9 apresenta dados sobre o número absoluto e a taxa (por 100 mil habitantes) de lesão corporal dolosa em contexto de violência doméstica no Brasil e em Roraima, nos anos de 2022 e 2023, separando as vítimas em duas faixas etárias: 0 a 4 anos e 5 a 9 anos. Vamos analisar os principais pontos:
 
 1. Brasil - Vítimas de 0 a 4 anos: Em 2023, foram registrados 2.102 casos de lesão corporal dolosa nessa faixa etária no Brasil, um aumento de 9,4% em relação a 2022. A taxa de lesão corporal dolosa para essa faixa etária no Brasil em 2023 é de 16,5 por 100 mil habitantes, um aumento de 1,4 em relação a 2022.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 55
 
 2. Brasil - Vítimas de 5 a 9 anos: Em 2023, foram registrados 2.634 casos de lesão corporal dolosa nessa faixa etária no Brasil, um aumento de 11,4% em relação a 2022. A taxa de lesão corporal dolosa para essa faixa etária no Brasil em 2023 é de 19,2 por 100 mil habitantes, um aumento de 2 em relação a 2022.
 
@@ -740,8 +616,6 @@ Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 55
 7. Implicações e Recomendações: Os dados da Tabela 9 revelam a necessidade de fortalecer as ações de combate à violência doméstica em todo o país, com atenção especial para crianças e adolescentes. Sendo assim, recomenda-se:
 
 • É fundamental investir em medidas de prevenção, como campanhas de conscientização sobre os riscos da violência doméstica e a importância da denúncia; • É crucial garantir o acesso à justiça para as vítimas de violência doméstica, com a criação de mecanismos facilitadores para a denúncia e o acompanhamento dos casos; • É importante oferecer apoio psicológico e social para as vítimas e seus familiares, para que possam superar os traumas da violência doméstica; • É necessário qualificar os profissionais que atuam no atendimento às vítimas de violência doméstica, como policiais, assistentes sociais, psicólogos e profissionais de saúde; e • É fundamental monitorar continuamente os dados de lesão corporal dolosa em contexto de violência doméstica em todo o país, para avaliar o impacto das ações implementadas e ajustar as estratégias, se necessário.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 56
 
 Tabela 9 – NÚMERO ABSOLUTO E TAXA (POR 100.000 HABITANTES) DE LESÃO CORPORAL DOLOSA EM CONTEXTO DE VIOLÊNCIA DOMÉSTICA, BRASIL E RORAIMA, 2022-2023
 
@@ -758,8 +632,6 @@ A Tabela 10 apresenta dados sobre o número absoluto e a taxa (por 100.000 habit
 4. Roraima - Vítimas de 5 a 9 anos: Em 2023, foram registrados 4 casos de subtração de crianças nessa faixa etária em Roraima. A taxa de subtração de crianças para essa faixa etária em Roraima em 2023 é de 6,3 por 100.000 habitantes.
 
 5. Comparativo Brasil vs. Roraima: A taxa de subtração de crianças em Roraima é muito superior à média nacional em ambas as faixas etárias. Isso indica que Roraima apresenta uma das maiores taxas de subtração de crianças do país.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 57
 
 6. Implicações e Recomendações: Os dados da Tabela 10 revelam a necessidade de fortalecer as ações de combate à subtração de crianças em todo o país, com atenção especial para Roraima. Assim sendo,
 
@@ -779,8 +651,6 @@ A Tabela 11 apresenta dados sobre o número absoluto e a taxa (por 100.000 habit
 
 2. Roraima: Em 2023, foram registradas 2 mortes violentas intencionais de crianças de 0 a 11 anos em Roraima. A taxa de mortes violentas intencionais de crianças em Roraima em 2023 é de 1,3 por 100.000 habitantes.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 58
-
 3. Comparativo Brasil vs. Roraima: A taxa de mortes violentas intencionais de crianças em Roraima é superior à média nacional. Isso indica que Roraima apresenta uma das maiores taxas de mortes violentas intencionais de crianças do país.
 
 4. Implicações e Recomendações: Os dados da Tabela 11 revelam a necessidade de fortalecer as ações de combate à violência contra crianças em todo o país, com atenção especial para Roraima. Além disso,
@@ -788,8 +658,6 @@ Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 58
 • É fundamental investir em medidas de prevenção, como campanhas de conscientização sobre os riscos da violência contra crianças e a importância da denúncia; • É crucial garantir o acesso à justiça para as vítimas de violência, com a criação de mecanismos facilitadores para a denúncia e o acompanhamento dos casos; • É importante oferecer apoio psicológico e social para as vítimas e seus familiares, para que possam superar os traumas da violência; • É necessário qualificar os profissionais que atuam no atendimento às vítimas de violência, como policiais, assistentes sociais, psicólogos e profissionais de saúde; e • É fundamental monitorar continuamente os dados de mortes violentas intencionais de crianças em todo o país, para avaliar o impacto das ações implementadas e ajustar as estratégias, se necessário. Tabela 11 – NÚMERO ABSOLUTO E TAXA (POR 100.000 HABITANTES) DE MORTES VIOLENTAS INTENCIONAIS DE CRIANÇAS, BRASIL E RORAIMA, 2022-2023
 
 Vítimas 0 a 11 anos Brasil e Unidades da Federação Ns. Absolutos Taxa (Por 100 hab) Variação (%) 2022 2023 2022 2023 Brasil 211 263 0,7 0,8 24,6 Roraima 2 - 1,3 - ... Fonte: Fórum Brasileiro de Segurança Pública (2024)
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 59
 
 ODS 6 ASSEGURAR A DISPONIBILIDADE E O MANEJO SUSTENTÁVEL DA ÁGUA E DO SANEAMENTO PARA TODOS 6.1 Até 2030, alcançar o acesso universal e equitativo à água para consumo humano, segura e acessível para todas e todos. 6.2 Até 2030, alcançar o acesso a saneamento e higiene adequados e equitativos para todos, e acabar com a defecação a céu aberto, com especial atenção para as necessidades das mulheres e meninas e daqueles em situação de vulnerabilidade O Gráfico 24 apresenta dados sobre o número absoluto de óbitos de crianças em Roraima no ano de 2022, discriminados por sexo e faixa etária, e atribuídos à falta de higiene, fontes de água e saneamento inadequados. Vamos analisar os principais pontos:
 
@@ -800,8 +668,6 @@ ODS 6 ASSEGURAR A DISPONIBILIDADE E O MANEJO SUSTENTÁVEL DA ÁGUA E DO SANEAMEN
 3. Implicações e Recomendações: Os dados do Gráfico 21 revelam a necessidade de fortalecer as ações de promoção da saúde e prevenção de doenças relacionadas à falta de higiene, água e saneamento em Roraima, com atenção especial para as crianças de 1 a 4 anos e as de menos de 1 ano. Para tanto, torna-se fundamental investir em medidas que visem melhorar as condições de higiene, água e saneamento nas comunidades, como:
 
 • Ampliação do acesso à água potável: Garantir que todas as famílias tenham acesso à água de qualidade para consumo e higiene pessoal; • Implantação de sistemas de esgoto: Construir e manter sistemas de esgoto adequados para evitar a contaminação do ambiente e a propagação de doenças;
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 60
 
 • Promoção da higiene: Incentivar hábitos de higiene, como lavar as mãos regularmente e manter a higiene pessoal e do ambiente; • É importante oferecer educação em saúde para as famílias, com informações sobre os riscos da falta de higiene, água e saneamento inadequados e como prevenir doenças relacionadas a esses fatores; e • É crucial monitorar continuamente os dados de óbitos infantis relacionados à falta de higiene, água e saneamento, para avaliar o impacto das ações implementadas e ajustar as estratégias, se necessário. Gráfico 24 – NÚMERO ABSOLUTO DE ÓBITOS DE CRIANÇAS POR SEXO, ATRIBUIDOS A FALTA DE HIGIENE, FONTES DE ÁGUA E SANEAMENTO INADEQUADO, SEGUNDO GRUPOS ETÁRIOS, RORAIMA, 2022
 
@@ -825,8 +691,6 @@ O Gráfico 25 apresenta a taxa de mortalidade da população total, atribuída �
 
 3. Boa Vista: A taxa de mortalidade em Boa Vista também é superior à média nacional em todos os anos, com uma tendência de aumento a partir de 2020, similar ao observado em Roraima. Em 2022, a taxa de mortalidade em Boa Vista é de 24,5 óbitos por 100 mil habitantes, praticamente igual à taxa estadual.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 61
-
 4. Implicações e Recomendações: Os dados do Gráfico 25 revelam que a falta de higiene, fontes de água e saneamento inadequados são um problema de saúde pública relevante no Brasil, especialmente em Roraima e em Boa Vista. A taxa de mortalidade nessas localidades é mais que o dobro da média nacional, o que indica a necessidade de investimentos urgentes em infraestrutura e saneamento básico. Dessa forma,
 
 • É fundamental garantir o acesso à água potável para toda a população, com a construção e manutenção de sistemas de abastecimento de água adequados; • É crucial implementar sistemas de esgoto eficientes, para evitar a contaminação do ambiente e a propagação de doenças; • É importante promover a higiene pessoal e a higiene dos alimentos, com campanhas de conscientização e educação em saúde; e • É necessário monitorar continuamente os dados de mortalidade relacionados à falta de higiene, água e saneamento, para avaliar o impacto das ações implementadas e ajustar as estratégias, se necessário. Gráfico 25 – TAXA (%) DE MORTALIDADE DA POPULAÇÃO TOTAL, ATRIBUIDOS A FALTA DE HIGIENE, FONTES DE ÁGUA E SANEAMENTO INADEQUADO, BRASIL, RORAIMA E BOA VISTA, 2018-2022
@@ -842,8 +706,6 @@ O Gráfico 26 apresenta a taxa (%) da população atendida pela rede de esgoto n
 1. Brasil: A taxa de atendimento pela rede de esgoto no Brasil apresenta uma lenta e gradual melhora ao longo dos anos, passando de 54,3% em 2018 para 57,1% em 2022.
 
 2. Roraima: A taxa de atendimento pela rede de esgoto em Roraima é significativamente inferior à média nacional em todos os anos, com uma lenta e gradual melhora similar à observada no Brasil. Em 2022, a taxa de atendimento em Roraima é de 28,1%.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 62
 
 3. Implicações e Recomendações: Os dados do Gráfico 23 revelam que o acesso à rede de esgoto ainda é um desafio significativo no Brasil, especialmente em Roraima. A baixa cobertura da rede de esgoto em Roraima indica a necessidade de investimentos urgentes em infraestrutura e saneamento básico. Além disso,
 
@@ -863,15 +725,11 @@ A Tabela 12 apresenta a taxa de mortalidade (óbitos por 100 mil habitantes) atr
 
 3. Taxa de Mortalidade por Faixa Etária: Na faixa etária de 0 a 4 anos, não foram registrados óbitos por intoxicação não intencional. Na faixa etária de 5 a 9 anos, a taxa de mortalidade total é de 1,75 óbitos por 100 mil habitantes, sendo 0 para meninos e 3,57 para meninas.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 63
-
 4. Implicações e Recomendações: Os dados da Tabela 12 revelam que a taxa de mortalidade por intoxicação não intencional de crianças em Roraima é maior entre meninas do que entre meninos, especialmente na faixa etária de 5 a 9 anos. Sendo assim, torna -se fundamental:
 
 • Investigar os fatores que estão contribuindo para essa diferença entre os sexos, para que sejam tomadas medidas preventivas mais eficazes; • Reforçar as ações de prevenção de intoxicações não intencionais em crianças, como: armazenamento seguro de produtos tóxicos, manter produtos de limpeza, medicamentos, pesticidas e outros produtos perigosos fora do alcance das crianças, em locais altos e fechados; • Educação sobre os riscos: Ensinar as crianças sobre os perigos de ingerir produtos tóxicos e como identificar embalagens perigosas; • Supervisão constante: Supervisionar as crianças em ambientes onde há produtos tóxicos, como a cozinha e o banheiro; e • Monitorar continuamente os dados de mortalidade por intoxicação não intencional de crianças, para avaliar o impacto das ações implementadas e ajustar as estratégias, se necessário. Tabela 12 – TAXA DE MORTALIDADE (ÓBITOS POR 100 MIL HABITANTES) ATRIBUÍDA A INTOXICAÇÃO NÃO INTENCIONAL DE CRIANÇAS, POR SEXO E FAIXA ETÁRIA, RORAIMA, 2022
 
 Sexo Grupo de idade Total Homens Mulheres Total 0,75 0,29 1,24 0 a 4 anos 0 0 0 5 a 9 anos 1,75 0 3,57 Fonte: Fontes: Sistema de Informações sobre Mortalidade (SIM/MS)
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 64
 
 ODS 8 PROMOVER O CRESCIMENTO ECONÔMICO SUSTENTADO, INCLUSIVO E SUSTENTÁVEL, EMPREGO PLENO E PRODUTIVO, E TRABALHO DECENTE PARA TODOS 8.1 Tomar medidas imediatas e eficazes para erradicar o trabalho forçado, acabar com a escravidão moderna e o tráfico de pessoas, e assegurar a proibição e eliminação das piores formas de trabalho infantil, incluindo recrutamento e utilização de crianças-soldado, e até 2025 acabar com o trabalho infantil em todas as suas formas.
 
@@ -884,8 +742,6 @@ A Tabela 13 apresenta dados sobre a população de crianças de 5 a 9 anos que r
 3. Comparativo Brasil vs. Roraima: Em 2019, Roraima apresentava uma das maiores taxas de trabalho infantil do país, muito acima da média nacional. Em 2022, Roraima não registrou nenhum caso de trabalho infantil nessa faixa etária, enquanto o Brasil apresentou um aumento tanto no número absoluto quanto na taxa de crianças envolvidas nessas atividades.
 
 4. Implicações e Recomendações: A redução drástica do trabalho infantil em Roraima entre 2019 e 2022 é um dado positivo e sugere que esforços específicos podem ter sido efetivos no estado. No entanto, é importante investigar os fatores que levaram a essa redução para que as estratégias possam ser replicadas em outras regiões e para garantir a sustentabilidade dos resultados em Roraima. O aumento do trabalho infantil no Brasil como um todo é preocupante e indica a necessidade de intensificar as ações de combate a esse problema. Para tanto,
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 65
 
 • É fundamental investir em medidas de prevenção, como campanhas de conscientização sobre os riscos do trabalho infantil e a importância da educação; • É crucial garantir o acesso à educação de qualidade para todas as crianças, como forma de afastá-las do trabalho infantil; • É importante fortalecer a fiscalização para identificar e punir os responsáveis pela exploração do trabalho infantil; • É necessário oferecer apoio social e psicológico para as crianças que são vítimas de trabalho infantil e suas famílias; • É fundamental monitorar continuamente os dados de trabalho infantil em todo o país, para avaliar o impacto das ações implementadas e ajustar as estratégias, se necessário. Tabela 13 – POPULAÇÃO DE 5 A 9 ANOS DE IDADE, QUE REALIZARAM ATIVIDADES IDENTIFICADAS NA LISTA TIP DAS PIORES FORMAS DE TRABALHO INFANTIL, BRASIL E RORAIMA, 2019 E 2022
 
@@ -905,8 +761,6 @@ O Gráfico 27 apresenta a taxa (%) de menores de 14 anos ocupados em estabelecim
 
 4. Distribuição por Municípios: O gráfico mostra que a taxa de trabalho infantil em estabelecimentos agropecuários varia consideravelmente entre os municípios de Roraima. Alguns municípios apresentam taxas muito acima da média estadual, o que indica a necessidade de atenção e intervenções específicas nessas localidades.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 66
-
 5. Implicações e Recomendações: A alta taxa de trabalho infantil em estabelecimentos agropecuários em Roraima revela a necessidade de intensificar as ações de combate a esse problema no estado. Para tanto;
 
 • É fundamental investir em medidas de prevenção, como campanhas de conscientização sobre os riscos do trabalho infantil e a importância da educação; • É crucial garantir o acesso à educação de qualidade para todas as crianças, como forma de afastá-las do trabalho infantil; • É importante fortalecer a fiscalização para identificar e punir os responsáveis pela exploração do trabalho infantil; • É necessário oferecer apoio social e psicológico para as crianças que são vítimas de trabalho infantil e suas famílias; • É fundamental monitorar continuamente os dados de trabalho infantil em Roraima, para avaliar o impacto das ações implementadas e ajustar as estratégias, se n ecessário. Gráfico 27 – TAXA(%) DE MENOR DE 14 ANOS DE IDADE OCUPADA EM ESTABELECIMENTOS AGROPECUÁRIOS, BRASIL, RORAIMA E MUNICÍPIOS, 2017
@@ -922,8 +776,6 @@ Fonte: Instituto Brasileiro de Geografia e Estatística (IBGE) - Censo Agropecu�
 O Gráfico 28 apresenta o número total de acidentes relacionados ao trabalho de crianças e adolescentes entre 5 e 17 anos no Brasil e em Roraima, no período de 2010 a 2018. Vamos analisar os principais pontos:
 
 1. Brasil: O número de acidentes de trabalho com crianças e adolescentes no Brasil apresenta uma tendência de crescimento ao longo do período analisado, com algumas oscilações. Em 2010, foram registrados 5 acidentes, enquanto em 2018 esse número subiu para 409. Esse aumento é um dado preocupante e indica a necessidade de intensificar as ações de combate ao trabalho infantil no país.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 67
 
 2. Roraima: O número de acidentes de trabalho com crianças e adolescentes em Roraima é muito menor do que o registrado no Brasil. No entanto, observa-se que houve um aumento no número de acidentes de trabalho no estado a partir de 2016, com 11 ocorrências em 2016, 2 em 2017 e 4 em 2018. É importante ressaltar que, apesar do menor número de acidentes de trabalho em Roraima, qualquer número de ocorrências registradas envolvendo crianças e adolescentes é inaceitável, pois o trabalho infantil é proibido no Brasil.
 
@@ -941,8 +793,6 @@ Brasil Roraima
 
 Fonte: Instituto Brasileiro de Geografia e Estatística (IBGE) - Censo Agropecuário.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 68
-
 ODS 10 REDUZIR A DESIGUALDADE DENTRO DOS PAÍSES E ENTRE ELES 10.2 Até 2030, empoderar e promover a inclusão social, econômica e política de todos, independentemente da idade, gênero, deficiência, raça, etnia, origem, religião, condição econômica ou outra. O Gráfico 29 apresenta a distribuição da população indígena residente no Brasil, em Roraima e seus municípios, nos anos de 2010 e 2022. Através da análise visual, podemos extrair os seguintes insights:
 
 1. Brasil: Em 2010 e 2022, a maior parte da população indígena do Brasil residia em áreas rurais. No entanto, houve um aumento significativo da população indígena em áreas urbanas no período.
@@ -955,8 +805,6 @@ ODS 10 REDUZIR A DESIGUALDADE DENTRO DOS PAÍSES E ENTRE ELES 10.2 Até 2030, em
 
 5. Implicações e Recomendações: A análise do Gráfico 29 revela a diversidade da população indígena no Brasil e em Roraima, com diferentes padrões de distribuição entre áreas rurais e urbanas e entre os municípios. Assim sendo,
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 69
-
 • É fundamental considerar essa diversidade ao formular e implementar políticas públicas voltadas para a população indígena, como saúde, educação, assistência social e desenvolvimento; • É importante garantir o acesso a serviços e recursos para a população indígena, tanto em áreas rurais quanto em áreas urbanas, levando em conta as necessidades específicas de cada grupo e comunidade; • É crucial promover o respeito e a valorização da cultura indígena, combatendo o preconceito e a discriminação; e • É necessário monitorar continuamente os dados sobre a população indígena, para avaliar o impacto das ações implementadas e ajustar as estratégias, se necessário. Gráfico 29 – DISTRIBUIÇÃO DA POPULAÇÃO INDÍGENA RESIDENTE NO BRASIL, RORAIMA E MUNICÍPIOS, ANOS 2010 E 2022
 
 Fonte: Censo Demográfico 2010 E 2022 (IBGE)
@@ -964,8 +812,6 @@ Fonte: Censo Demográfico 2010 E 2022 (IBGE)
 O Gráfico 30 apresenta a distribuição da população de crianças indígenas de 0 a 6 anos inseridas no Cadastro Único por município de residência em Roraima, em fevereiro de 2024. Vamos analisar os principais pontos:
 
 1. Distribuição por Município: O gráfico mostra que a distribuição de crianças indígenas, de 0 a 6 anos, inseridas no Cadastro Único, varia consideravelmente entre os municípios de Roraima. Alguns municípios concentram um número muito maior de crianças indígenas cadastradas, enquanto outros têm uma presença menor. Essa distribuição desigual pode estar relacionada a fatores como a presença de Terras Indígenas, a história de cada município, as oportunidades de acesso a serviços e recursos e a efetividade das ações de cadastramento.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 70
 
 2. Implicações e Recomendações: A análise do Gráfico 30 revela a diversidade na distribuição da população de crianças indígenas em Roraima, com diferentes concentrações nos municípios. Dentre as recomendações destaca-se que:
 
@@ -983,8 +829,6 @@ O Gráfico 31, que representa a distribuição da população de crianças migra
 
 1. Distribuição Desigual: O gráfico revela uma distribuição desigual de crianças migrantes de 0 a 6 anos inseridas no Cadastro Único entre os municípios de Roraima. Há municípios com maior concentração de crianças migrantes, enquanto outros apresentam números significativamente menores.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 71
-
 2. Fatores Contribuintes: A distribuição desigual da população de crianças migrantes em Roraima pode ser influenciada por diversos fatores, incluindo:
 
 • Proximidade da fronteira: Municípios próximos à fronteira com a Venezuela, como Pacaraima e Boa Vista, podem atrair um número maior de migrantes; • Oportunidades de trabalho e serviços: Municípios com maior oferta de trabalho e serviços podem ser mais atrativos para famílias migrantes; • Políticas de acolhimento e assistência: A presença de programas e serviços de acolhimento e assistência a migrantes em determinados municípios pode influenciar a escolha do local de residência.
@@ -997,8 +841,6 @@ Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 71
 
 • Vulnerabilidade Social: As crianças migrantes podem enfrentar situações de vulnerabilidade social, como pobreza, insegurança alimentar e falta de acesso a serviços básicos. É importante que as políticas públicas e os programas sociais considerem as necessidades específicas dessas crianças, oferecendo apoio integral às famílias migrantes;
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 72
-
 • Acesso à Documentação: A falta de documentação pode dificultar o acesso das crianças migrantes a serviços públicos, como saúde e educação. É fundamental garantir que as crianças migrantes tenham acesso à documentação necessária para que seus direitos sejam assegurados. Gráfico 31 – DISTRIBUIÇÃO DA POPULAÇÃO DE CRIANÇAS MIGRANTES, DE 0 A 6 ANOS, INSERIDAS NO CADASTRO ÚNICO POR MUNICÍPIO DE RESIDÊNCIA, RORAIMA, FEVEREIRO/2024
 
 7608 8000 7000 5467 6000 5000 4000 3000 2000 1134 1000 79 80 118 90 88 67 17 157 19 100 91 96 5
@@ -1008,8 +850,6 @@ Amajarí Boa vista Caracaraí Caroebe Normandia Iracema Alto Alegre Cantá Bonfi
 São João da Baliza Pacaraima Total RR Rorainópolis
 
 Fonte: Microdados do Cadastro Único, fevereiro/2024; Elaboração: CMAGI/SETRABES
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 73
 
 ODS 11 TORNAR AS CIDADES E OS ASSENTAMENTOS HUMANOS INCLUSIVOS, SEGUROS, RESILIENTES E SUSTENTÁVEIS 11.1 Até 2030, garantir o acesso de todos à moradia digna, adequada e a preço acessível; aos serviços básicos e urbanizar os assentamentos precários de acordo com as metas assumidas no Plano Nacional de Habitação (PlanHab), com especial atenção para grupos em situação de vulnerabilidade. A Tabela 14 apresenta dados sobre o número de crianças e adolescentes com menos de 5 anos de idade que residem em domicílios cujas paredes externas são construídas predominantemente com materiais não duráveis, em Roraima, Região Norte e Brasil, no período de 2016 a 2022. Vamos analisar os principais pontos:
 
@@ -1022,8 +862,6 @@ ODS 11 TORNAR AS CIDADES E OS ASSENTAMENTOS HUMANOS INCLUSIVOS, SEGUROS, RESILIE
 4. Implicações e Recomendações: Os dados da Tabela 14 revelam que a moradia precária é um problema persistente no Brasil, especialmente em Roraima, que apresentou um aumento no número de crianças e adolescentes vivendo nessas condições. Para reverter esse quadro,
 
 • É fundamental investir em políticas públicas que visem garantir o acesso à moradia digna para toda a população, com atenção especial para as famílias com crianças e adolescentes;
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 74
 
 • É importante construir e reformar moradias, com materiais duráveis e adequado s, que ofereçam segurança e conforto para as famílias; • É crucial garantir o acesso a serviços básicos, como água potável, esgoto, coleta de lixo e energia elétrica, para as famílias que vivem em moradias precárias; e • É necessário monitorar continuamente os dados sobre moradia precária, para avaliar o impacto das ações implementadas e ajustar as estratégias, se necessário.
 
@@ -1039,8 +877,6 @@ O Gráfico 32, apresenta o número de crianças e adolescentes com menos de 5 an
 
 • Políticas Públicas de Habitação: O aumento do número de crianças e adolescentes em moradias precárias em Roraima exige a implementação urgente de políticas públicas de habitação que garantam o acesso à moradia digna para famílias de baixa renda. É fundamental investir na construção de moradias populares e na melhoria das condições habitacionais de famílias que vivem em áreas de risco; • Saneamento Básico: É crucial garantir o acesso a serviços básicos como água potável, esgoto e coleta de lixo para famílias que residem em moradias precárias. A falta de saneamento básico adequado pode ter graves consequências para a saúde das crianças, aumentando o risco de doenças infecciosas e parasitárias;
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 75
-
 • Assistência Social: É fundamental oferecer assistência social para famílias que vivem em moradias precárias, com o objetivo de reduzir a vulnerabilidade social e garantir o acesso a direitos básicos como saúde, educação e alimentação; e • Monitoramento e Avaliação: É essencial monitorar e avaliar continuamente a situação de moradia de crianças e adolescentes em Roraima, para identificar possíveis problemas e ajustar as políticas públicas e os programas sociais, se necessário.
 
 3. Considerações Adicionais:
@@ -1055,8 +891,6 @@ Gráfico 32 – NÚMERO DE CRIANÇAS E ADOLESCENTES COM MENOS DE 5 ANOS DE IDADE
 
 Fonte: Instituto Brasileiro de Geografia e Estatística (IBGE)
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 76
-
 ODS 16 PROMOVER SOCIEDADES PACÍFICAS E INCLUSIVAS PARA O DESENVOLVIMENTO SUSTENTÁVEL, PROPORCIONAR O ACESSO À JUSTIÇA PARA TODOS E CONSTRUIR INSTITUIÇÕES EFICAZES, RESPONSÁVEIS E INCLUSIVAS EM TODOS OS NÍVEIS 16.1 Reduzir significativamente todas as formas de violência e as taxas de mortalidade relacionada em todos os lugares. 16.2 Acabar com abuso, exploração, tráfico e todas as formas de violência e tortura contra crianças. A Tabela 15 apresenta dados sobre o número de notificações de exploração sexual de crianças e adolescentes de até 9 anos de idade em Roraima, no período de 2018 a 2022, com detalhes para o estado como um todo e para os municípios de Boa Vista e Uiramutã. Vamos analisar os principais pontos:
 
 1. Notificações por Faixa Etária - Menores de 1 ano: Em Roraima, foram registradas notificações de exploração sexual de crianças menores de 1 ano em 2019 e 2020, mas não em outros anos. Em Boa Vista, não houve notificações de exploração sexual de crianças menores de 1 ano em nenhum ano.
@@ -1066,8 +900,6 @@ ODS 16 PROMOVER SOCIEDADES PACÍFICAS E INCLUSIVAS PARA O DESENVOLVIMENTO SUSTEN
 2. Notificações por Faixa Etária - 5 a 9 anos: Em Roraima, foram registradas notificações de exploração sexual de crianças nessa faixa etária em todos os anos, com variação no número de casos. Em Boa Vista, também foram registradas notificações em todos os anos, com números semelhantes aos de Roraima. Em Uiramutã, houve apenas uma notificação em 2019.
 
 3. Comparativo entre Municípios: Boa Vista concentra a maioria das notificações de exploração sexual de crianças e adolescentes em Roraima, o que pode ser explicado por ser a capital do estado e ter uma maior população. Uiramutã apresenta um número muito menor de notificações em comparação com Boa Vista, o que pode ser influenciado pela menor população e outros fatores.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 77
 
 4. Implicações e Recomendações: Os dados da Tabela 15 revelam que a exploração sexual de crianças e adolescentes é uma realidade em Roraima, com notificações em diferentes faixas etárias.
 
@@ -1079,8 +911,6 @@ FAIXA/ANO 2018 2019 2020 2021 2022 Menores de 1 ano de idade Roraima 0 3 1 0 0 B
 
 O Gráfico 30, que representa o número de casos notificados de negligência e abandono contra crianças e adolescentes em Roraima no período de 2018 a 2022, nos permite ter uma melhor compreensão sobre a situação de vulnerabilidade que afeta crianças e adolescentes no estado. Os principais pontos a destacar, são:
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 78
-
 1. Tendência de Aumento: O gráfico revela um aumento significativo no número de casos notificados de negligência e abandono contra crianças e adolescentes em Roraima ao longo do período analisado.
 
 2. Implicações e Recomendações:
@@ -1089,11 +919,7 @@ Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 78
 
 3. Considerações Adicionais:
 
-• Notificação Compulsória: É importante ressaltar que a notificação de casos de negligência e abandono contra crianças e adolescentes é compulsória, ou seja, é um dever de todos os cidadãos. Ao presenciar ou suspeitar de um caso de negligência ou abandono, é fundamental denunciar às autoridades competentes; • Responsabilidade Compartilhada: A proteção da criança e do adolescente é uma responsabilidade compartilhada entre a família, a sociedade e o Estado. É preciso que
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 79
-
-todos façam a sua parte para garantir que as crianças e os adolescentes cresçam em um ambiente seguro e saudável. Gráfico 33 – NÚMERO DE CASOS NOTIFICADOS DE NEGLIGÊNCIA E ABANDONO CONTRA CRIANÇAS E ADOLESCENTES, RORAIMA, 2018 A 2022
+• Notificação Compulsória: É importante ressaltar que a notificação de casos de negligência e abandono contra crianças e adolescentes é compulsória, ou seja, é um dever de todos os cidadãos. Ao presenciar ou suspeitar de um caso de negligência ou abandono, é fundamental denunciar às autoridades competentes; • Responsabilidade Compartilhada: A proteção da criança e do adolescente é uma responsabilidade compartilhada entre a família, a sociedade e o Estado. É preciso que todos façam a sua parte para garantir que as crianças e os adolescentes cresçam em um ambiente seguro e saudável. Gráfico 33 – NÚMERO DE CASOS NOTIFICADOS DE NEGLIGÊNCIA E ABANDONO CONTRA CRIANÇAS E ADOLESCENTES, RORAIMA, 2018 A 2022
 
 1 1
 
@@ -1101,13 +927,9 @@ todos façam a sua parte para garantir que as crianças e os adolescentes cresç
 
 Fonte: Ministério da Saúde/SVS - Sistema de Informação de Agravos de Notificação (Sinan).
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 80
-
 “É preciso se espantar, se indignar e se contagiar, só assim é possível mudar a realidade”.
 
 (Nise da Silveira)
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 81
 
 4. METODOLOGIA Com o objetivo de garantir a efetiva legitimidade e continuidade das Políticas de Primeira Infância no Estado de Roraima, o Plano Estadual pela Primeira Infância foi elaborado com a participação ativa de diversos atores do poder público e da sociedade civil organizada, cumprindo efetivamente o dever do Estado de assegurar a prioridade absoluta dos direitos das crianças, conforme previsto no artigo 227 da Constituição Federal. Além disso, utilizamos como base o Plano Nacional pela Primeira Infância, o Plano Estadual Decenal dos Direitos da Criança e do Adolescente e os Planos Municipais, que também contaram com a participação direta daqueles que serão os maiores beneficiários dessa política: as crianças.
 
@@ -1123,8 +945,6 @@ Após essas etapas, realizamos o Seminário e o Concurso de Boas Práticas Munic
 
 Em parceria com o Tribunal de Contas do Estado, foram realizadas oficinas para os gestores municipais, com o objetivo de realinhar os Planos Municipais pela Primeira Infância.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 82
-
 A consultoria especializada e a realização das oficinas foram realizadas por meio do Instituto da Infância (IFAN), que colaborou na construção de instrumentos mais efetivos.
 
 Considerando essas etapas preliminares, o diagnóstico e a matriz lógica consolidada pelos municípios serviram como base inicial para a elaboração do Plano Estadual. Além disso, foram realizadas reuniões intersetoriais com os membros do Comitê Estadual, reuniões de planejamento com os técnicos, escutas com as crianças e seus cuidadores, consultas às representações indígenas e à população migrante, e acompanhamentos sistemáticos às famílias com crianças beneficiárias de programas sociais do Estado.
@@ -1133,11 +953,7 @@ A escuta das crianças foi realizada por meio de oficinas de convivência no Cen
 
 Este documento tem a finalidade de estabelecer e comprometer a ação do poder público, cujo papel na garantia dos direitos da criança é central. Cada gestão que assumir o governo deverá apresentar um plano de ação detalhado, com iniciativas específicas para alcançar as metas aqui estabelecidas.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 83
-
 Brincando de carrinho Ou de bola de gude Criança quer carinho Criança quer saúde Chutando uma bola Ou fazendo um amigo Criança quer escola Criança quer abrigo Lendo um gibi Ou girando um bambolê Criança quer sorrir Criança quer crescer A gente quer A gente quer A gente quer ser feliz Criança é vida E a gente não se cansa De ser para sempre uma criança Na hora do cansaço Ou na hora da preguiça Criança quer abraço Criança quer justiça Sério ou engraçado No frio ou no calor Criança quer cuidado Criança quer amor Em qualquer lugar criança quer o quê? Criança quer sonhar Criança quer viver A gente quer A gente quer A gente quer ser feliz Criança é vida E a gente não se cansa De ser para sempre uma criança (Criança é vida – Toquinho)
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 84
 
 5. PRINCÍPIOS E DIRETRIZES 5.1. PRINCÍPIOS Os princípios a seguir orientarão a atenção e as ações que visam à proteção e à promoção dos direitos da criança até os seis anos de idade.
 
@@ -1153,8 +969,6 @@ III. Integridade da criança
 
 No estágio atual do conhecimento sobre a criança e seu processo de desenvolvimento na primeira infância, é necessário superar a visão fragmentada que ainda prevalece na organização setorial da ação governamental, na formulação e implementação de políticas públicas, e que é comum na prática cotidiana de muitos profissionais que atuam no atendimento da criança.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 85
-
 Um esforço de aproximação progressiva entre os diversos departamentos, seções e programas, tanto dentro de um mesmo setor quanto entre diferentes órgãos setoriais, visando uma percepção abrangente da criança, é o caminho mais curto para alcançar a compreensão integral dessa pessoa, que, por definição, é única e indivisível, com aprendizagem e desenvolvimento ocorrendo de maneira global, interconectada e complementar.
 
 Uma visão holística e integrada – ainda que não imediatamente do “todo”, mas progressivamente mais abrangente – nos ajudará a perceber as inter-relações e intersecções que foram artificialmente separadas como campos específicos de atividades profissionais distintas. Exemplos de articulações e integrações já presentes nas políticas incluem: criança, família e comunidade; criança e meio ambiente; educação infantil e cultura. No entanto, o número de temas tratados como questões independentes é muito maior, e esses poderi am se beneficiar em eficiência e eficácia se fossem abordados de maneira integrada. Nos últimos anos, governos federal, distrital, estaduais e um número crescente de governos municipais têm criado políticas e programas intersetoriais para a primeira infância. Alguns articulam três setores (educação, saúde e assistência, por exemplo), enquanto outros avançam corajosamente na articulação de dez, quinze setores. O resultado disso é uma sinergia de ações, maior eficiência do esforço público e um atendimento integral às crianças.
@@ -1162,8 +976,6 @@ Uma visão holística e integrada – ainda que não imediatamente do “todo”
 IV. Inclusão de toda criança em todas as circunstâncias
 
 Para que a sociedade roraimense seja verdadeiramente inclusiva, todas as crianças devem ser reconhecidas como sujeitos de pleno direito, com seus direitos garantidos e cumpridos. Uma sociedade inclusiva acolhe todos os indivíduos em suas expressões próprias, respeitando a diversidade que torna cada um único, ao mesmo tempo que promove a igualdade fundamental e a equidade social. Ela abrange os diversos grupos étnico -raciais, sociais e culturais e valoriza a diversidade como um patrimônio da nação brasileira. O princípio da inclusão no Plano Estadual pela Primeira Infância age como uma luz potente, trazendo à cena as crianças que foram marginalizadas dos valores socioeconômicos e culturais , dos vínculos familiares, das condições adequadas de moradia, alimentação saudável, saúde e bem-estar, cuidado e educação familiar, educação infantil, segurança, proteção, acessibilidade, acompanhamento especializado e do brincar – uma ocupação intensa, livre e exuberante da infância. Esse princípio visa garantir um ambiente propício para o desenvolvimento pleno das potencialidades dessas crianças.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 86
 
 V. Integração das visões científica, ética, política, estética e humanista da criança
 
@@ -1189,8 +1001,6 @@ b) Racionaliza a utilização dos recursos públicos e evita desperdícios; e
 
 c) Aumenta a eficiência e a eficácia dos esforços governamentais para atender aos direitos.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 87
-
 VII. Sinergia das ações
 
 As ações articuladas se complementam e, assim, alcançam maior eficiência e eficácia quando realizadas no mesmo espaço e tempo, de forma integrada. Ganha-se tempo, gasta-se menos e alcançam-se resultados mais consistentes. Não se trata de transformar a creche em um centro de saúde ou de atribuir a uma unidade básica de saúde as funções de um estabelecimento de educação infantil, mas de encontrar as complementaridades de serviços e as possibilidades de expansão das ações em cada um dos lugares em que as crianças são atendidas – em casa, na creche ou na pré-escola, no centro de saúde, nos centros de assistência social, no hospital, no consultório médico, nos espaços institucionalizados do brincar.
@@ -1203,11 +1013,7 @@ A coragem de cumprir a prioridade absoluta criará um novo panorama para a infâ
 
 IX. Prioridade, com destinação privilegiada de recursos, aos programas e às ações para as crianças socialmente mais vulneráveis.
 
-O Estado tem o dever de proteger e oferecer meios de promoção para todas as crianças. Ele o faz por meio de políticas universais. No entanto, tendo em vista a desigualdade estrutural da sociedade brasileira e, ao longo da história, a exclusão sistemática de povos e comunidades tradicionais, de infâncias inteiras e de crianças individualmente, é necessário que o Estado construa políticas e programas que tenham como objetivo específico a proteção de suas vidas e a promoção do seu desenvolvimento. Todas as crianças têm todos os direitos afirmados na Convenção sobre os Direitos da Criança, na Constituição Federal, no Estatuto da Criança e do Adolescente, no Marco Legal da Primeira Infância e nas leis setoriais; no entanto,
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 88
-
-sendo os meios atuais insuficientes para atender a todas simultaneamente, o Estado tem a responsabilidade política e o dever moral de voltar-se, em primeiro lugar, aquelas que, sem a atenção pública, estão ou estariam privadas de direitos fundamentais.
+O Estado tem o dever de proteger e oferecer meios de promoção para todas as crianças. Ele o faz por meio de políticas universais. No entanto, tendo em vista a desigualdade estrutural da sociedade brasileira e, ao longo da história, a exclusão sistemática de povos e comunidades tradicionais, de infâncias inteiras e de crianças individualmente, é necessário que o Estado construa políticas e programas que tenham como objetivo específico a proteção de suas vidas e a promoção do seu desenvolvimento. Todas as crianças têm todos os direitos afirmados na Convenção sobre os Direitos da Criança, na Constituição Federal, no Estatuto da Criança e do Adolescente, no Marco Legal da Primeira Infância e nas leis setoriais; no entanto, sendo os meios atuais insuficientes para atender a todas simultaneamente, o Estado tem a responsabilidade política e o dever moral de voltar-se, em primeiro lugar, aquelas que, sem a atenção pública, estão ou estariam privadas de direitos fundamentais.
 
 A ordem da atenção às crianças é inversa à ordem das condições econômicas das famílias. O princípio da equidade, no Estado Democrático, atribui ao Estado a tarefa de assegurar aos mais necessitados as condições necessárias para que possam ter acesso e usufruir dos bens sociais, econômicos, tecnológicos e culturais, assim como os mais favorecidos. A equidade é condição essencial para que a igualdade, como princípio universal, se torne uma igualdade real.
 
@@ -1225,27 +1031,15 @@ d) a possibilidade de criar, apoiar e participar de redes de proteção e cuidad
 
 e) a possibilidade de promover e participar de campanhas e ações para aprofundar a consciência social sobre a importância da primeira infância. O Estado tem um duplo papel frente às crianças e suas famílias: primeiro, executar políticas econômicas e sociais que assegurem às famílias as condições para cumprir suas funções de cuidado e educação dos filhos; segundo, formular e manter políticas públicas, programas e ações voltados para as crianças, como grupo etário específico, visando à garantia de seus direitos fundamentais.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 89
-
 5.2. DIRETRIZES 5.2.1. DIRETRIZES POLÍTICAS I. Atenção à prioridade absoluta na Lei de Diretrizes Orçamentárias (LDO), no Plano Plurianual (PPA) e no Orçamento, para garantir o atendimento às necessidades dos direitos da criança (e do adolescente). A determinação constitucional e a opção política de situar a criança (assim como o adolescente) no topo das prioridades do Estado acarretam a obrigação de incluir e manter, na LDO e no PPA, as diretrizes que assegurem que os orçamentos anuais forneçam os meios financeiros para que essa prioridade seja efetivada na prática. As crianças estão em nossos corações, nas leis, nos discursos e até nas políticas sociais, mas, se não estiverem nos orçamentos, suas vozes ecoarão no vazio, e os esforços dos gestores, profissionais e de todos os envolvidos no atendimento às crianças serão insuficientes. II. Articulação e complementação dos Planos Nacional, Estaduais, Distrital e Municipais pela Primeira Infância. Cada esfera elabora seu plano de acordo com sua realidade local, tendo o plano nacional como fonte e referência. Dessa maneira, todos estarão articulados e se complementando no mapa do país. III. Manutenção de uma perspectiva de longo prazo. É preciso persistir por vários anos nos objetivos e nas metas para garantir condições dignas de vida e promotoras do desenvolvimento pleno a todas as crianças brasileiras. São muitas as crianças, são muitos os problemas, e só a continuidade por vários anos, em busca dos objetivos, poderá mudar o quadro de dificuldades em que grande parte das criança s está imersa. A soma do PEPI, com os planos estaduais, o plano distrital e os planos municipais, certamente colocará a primeira infância brasileira em um patamar de vida e desenvolvimento condizente com a condição que lhe é devida, de promoção integral de seus direitos. IV. Elaboração dos planos em conjunto: governo e sociedade, gerando corresponsabilidade do Estado, da sociedade e das famílias. Assim como o PEPI resultou de um processo de cooperação entre a sociedade e o governo, desde a sua concepção até a redação final, os Planos Municipais também foram ou estão sendo elaborados de forma participativa. Esse princípio é a aplicação do que determina o art. 227, § 7º, combinado com o art. 204, inciso II, da Constituição
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 90
 
 Federal e os artigos 4º, 7º e 12 da Lei nº 13.257, de 2016 (Marco Legal da Primeira Infância). Daí advêm sua qualidade técnica e sua legitimidade social. V. Participação do Poder Legislativo no processo de elaboração do Plano. Na sua elaboração, o PEPI contou com a participação Parlamentar e na revisão e atualização deste Plano a participação foi da Frente Parlamentar homônimas nas Assembleias Legislativas e envolvendo-na construção dos planos estaduais pela Primeira Infância. VI. Atribuição de prioridade para regiões, áreas geográficas ou localidades com maior necessidade. VII. Participação do Sistema de Garantia dos Direitos da Criança e do Adolescente. Os órgãos que compõem esse sistema têm exercido um papel relevante, e mais do que isso, imprescindível na defesa e garantia dos direitos de cada criança, bem como da infância enquanto faixa etária específica. À medida que cresce a articulação entre os setores do Poder Executivo, o Judiciário e os Conselhos de Direito da Criança e do Adolescente, a eficiência e a eficácia das ações aumentam significativamente.
 
 5.2.2. DIRETRIZES TÉCNICAS I. Integralidade do Plano, abrangendo todos os direitos da criança no contexto familiar, comunitário e institucional, garantindo a proteção e o desenvolvimento pleno em todas as esferas da vida infantil. II. Multissetorialidade das ações, garantindo que, na sua aplicação junto às crianças, sejam realizadas de forma integrada, envolvendo diferentes áreas e serviços de maneira coordenada. III. Valorização dos processos que incentivam atitudes de defesa, proteção e promoção dos direitos da criança. IV. Valorização e qualificação dos profissionais que atuam diretamente com as crianças ou cuja atividade influencia a qualidade de vida das crianças de até seis anos. O lema é “cuidar de quem cuida”. V. Reconhecimento de que a forma como se olha, se escuta e se atende à criança reflete o valor que se lhe atribui, o respeito que se tem por ela, a solidariedade e o compromisso assumidos em relação a ela; reconhecimento, também, de que a criança percebe esses sentimentos e valores pela maneira como é tratada pelos adultos.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 91
-
 VI. Escuta qualificada da criança como sujeito capaz e participante, acolhendo suas mensagens e oferecendo respostas que reconheçam sua participação. VII. Foco nos resultados: é necessária insistência e persistência para alcançar os objetivos e metas do PEPI. VIII. Transparência, disponibilidade e divulgação dos dados coletados no acompanhamento e na avaliação do PEPI. Esses dados servirão como indicadores para o controle social da execução do Plano. Divulgar os avanços obtidos contribuirá para que o Plano seja visto como um instrumento de transformação das condições de vida e desenvolvimento das crianças e do País, além de manter o interesse da sociedade por ele, acompanhando sua execução e contribuindo para aprimorar sua implementação.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 92
-
 “A esperança não é para amanhã. A esperança é este instante. Precisa-se dar outro nome a certo tipo de esperança porque esta palavra significa sobretudo espera. E a esperança é já ”. (Clarice Lispector-1984)
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 93
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 94
 
 6. DESAFIOS DA MUDANÇA: Contextualizando a realidade da primeira infância em Roraima “Se você não sabe para onde vai, qualquer caminho serve”. Essa conhecida frase explica bem a história recente de Roraima e ilustra a importância do planejamento na reconstrução do nosso estado.
 
@@ -1257,17 +1051,11 @@ Do ponto de vista demográfico, Roraima pode ser considerado um estado bem dinâ
 
 O crescimento demográfico em Roraima não pode ser atribuído a uma única causa. No entanto, é provável que o aumento populacional registrado no estado nesse período esteja diretamente ligado ao recente fluxo migratório. Por sua posição geográfica na fronteira com a Venezuela, Roraima tornou-se a principal porta de entrada e destino para os venezuelanos que deixaram seu país e continuam a deixá-lo devido à grave crise econômica, humanitária e política dos últimos anos.
 
-O crescimento econômico tem se expressado ao longo deste período (2019 - 2024). Ainda em 2018, durante a intervenção federal, o então interventor recebeu o Estado com uma dívida superior a R$ 8,4 bilhões, referente a precatórios, dívida pública, previdência estadual e federal, Imposto de Renda, empréstimos consignados dos servidores, transferências
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 95
-
-constitucionais, restos a pagar, empenhos cancelados, processos judiciais, duodécimos dos poderes, retiradas indevidas de convênios, além de dívidas de água e energia.
+O crescimento econômico tem se expressado ao longo deste período (2019 - 2024). Ainda em 2018, durante a intervenção federal, o então interventor recebeu o Estado com uma dívida superior a R$ 8,4 bilhões, referente a precatórios, dívida pública, previdência estadual e federal, Imposto de Renda, empréstimos consignados dos servidores, transferências constitucionais, restos a pagar, empenhos cancelados, processos judiciais, duodécimos dos poderes, retiradas indevidas de convênios, além de dívidas de água e energia.
 
 Nesta direção, e considerando os esforços para tornar Roraima um estado cada vez melhor para se viver, destacamos alguns avanços nas diversas áreas, que têm repercutido na implementação de políticas públicas comprometidas com a primeira infância:
 
 • A inclusão da criança na Agenda Roraima 2030, que já traz estampada em sua capa a imagem de uma criança, promove a participação social na construção das políticas públicas destinadas a elas, ouvindo e incluindo suas ideias e sugestões sobre o que elas desejam para suas vidas. Além de garantir um atendimento integral aos direitos da criança na primeira infância, é uma demonstração política da consciência estadual e contribui para o alcance dos Objetivos do Desenvolvimento Sustentável (ODS) (2020- 2030). • Instituição do Comitê Gestor Estadual Intersetorial pela Política Pública da Primeira Infância; edição do Plano Decenal Estadual de Direitos Humanos da Criança e dos Adolescentes; sanção da Lei Estadual nº 1.861/2023, que institui a Política Pública da Primeira Infância em Roraima; e elaboração dos Planos Municipais pela Primeira Infância. • Desenvolvimento de uma política estadual de transferência de renda de ampla cobertura e boa focalização (para famílias com crianças), com incidência direta nas famílias socioeconomicamente mais vulneráveis, visando transformar o quadro de pobreza em Roraima.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 96
 
 • Implementação e ampliação crescente de ações e serviços de cuidado às gestantes e às crianças na primeira infância, reconhecendo-as como sujeitos de direitos, com o objetivo de fortalecer o papel protetivo da família e promover uma convivência comunitária saudável. • Apoio e fortalecimento da rede de atendimento e garantia dos direitos de crianças e adolescentes. • Nas unidades estaduais de acolhimento institucional, cuja estrutura física, material e de recursos humanos está em contínuo aperfeiçoamento. • O Conselho Estadual de Defesa dos Direitos das Crianças e dos Adolescentes (CEDCAR) é apoiado efetivamente no cumprimento de suas funções deliberativas e de controle social. • Aos Conselhos Tutelares dos 14 municípios do interior do Estado, foi cedido o uso de veículos do tipo pick-up, o que tem permitido o desenvolvimento efetivo do trabalho na defesa e garantia dos direitos das crianças e dos adolescentes. • As políticas, os planos, programas, projetos e ações seguem orientações provenientes de planos estaduais ou nacionais, de planos setoriais específicos para a primeira infância ou que a incluam em seu escopo, tais como: o Plano Nacional de Saúde; o Plano Nacional de Educação (2014-2024); o Plano Decenal de Assistência Social (2016-2026); o Plano Decenal Estadual dos Direitos Humanos de Crianças e de Adolescentes (2023-2033); e a
 
@@ -1277,8 +1065,6 @@ O Governo do Estado tem investido, de forma crescente, recursos financeiros na i
 
 O capítulo “Financiamento das Ações pela Primeira Infância” deste Plano Estadual pela Primeira Infância trará importantes considerações sobre o direito da criança ao investimento prioritário, as dificuldades para a apropriação dos valores efetivamente aplicados na primeira infância, a necessidade de criação de um orçamento específico para essa faixa etária e as iniciativas em curso.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 97
-
 A Secretaria de Planejamento, responsável pelo monitoramento dos recursos destinados à Primeira Infância, demonstra que, em 2023, houve uma expressiva mudança em comparação aos anos anteriores. Essa transformação reflete o compromisso assumido desde 2019 por meio do Plano de Governo. O Estado vem aprimorando esse processo por meio da solicitação do Governo Estadual e dos diálogos promovidos pelo Comitê Estadual Intersetorial de Políticas Públicas para a Primeira Infância, com o objetivo de elevar os investimentos para essa área no Plano Plurianual (PPA). Quando as políticas voltadas à primeira infância são incluídas nesse nível de avaliação, elas ganham mais efetividade e visibilidade nas esferas de decisão governamental.
 
 A articulação entre o Governo do Estado e o Poder Legislativo, fortalecida em 2023 por meio do Núcleo da Primeira Infância do TCE-RR, resultou na sensibilização dos parlamentares quanto à importância do investimento focado na Primeira Infância. Essa mobilização levou à destinação de recursos por meio de emendas parlamentares, configurando uma perspectiva otimista para a concretização desse objetivo. Afinal, sem investimento, não há política pública efetiva.
@@ -1287,11 +1073,7 @@ O Fundo Estadual da Criança e do Adolescente de Roraima foi criado com o propó
 
 O Estado tem se empenhado em fortalecer e ampliar a captação de recursos para os Fundos da Infância e da Adolescência (FIAs), utilizando estratégias como palestras, campanhas informativas, divulgação nas redes sociais, rádios e outros meios de comunicação. O objetivo é conscientizar e incentivar pessoas físicas e jurídicas a destinarem parte de seus impostos a esses fundos, conforme permitido por lei. Esse esforço busca garantir mais investimentos para ações e programas voltados à proteção e ao desenvolvimento da infância e da adolescência em Roraima.
 
-Os investimentos na agricultura familiar, tanto indígena quanto não indígena, têm crescido significativamente em Roraima, com incentivos técnicos e financeiros voltados para o fortalecimento da produção local. A política de Segurança Alimentar e Nutricional no Estado tem garantido a aquisição de 30% da produção da agricultura familiar para abastecimento da
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 98
-
-alimentação escolar dentro do Programa Nacional de Alimentação Escolar (PNAE), promovendo a sustentabilidade agrícola e a segurança alimentar. Além disso, iniciativas como o programa "Planta Roraima", recentemente premiado, e o projeto "Horta Cidadã" vêm se destacando ao apoiar famílias em situação de vulnerabilidade, com prioridade para aquelas com crianças, garantindo acesso a alimentos saudáveis e fortalecendo a autonomia produtiva dessas comunidades.
+Os investimentos na agricultura familiar, tanto indígena quanto não indígena, têm crescido significativamente em Roraima, com incentivos técnicos e financeiros voltados para o fortalecimento da produção local. A política de Segurança Alimentar e Nutricional no Estado tem garantido a aquisição de 30% da produção da agricultura familiar para abastecimento da alimentação escolar dentro do Programa Nacional de Alimentação Escolar (PNAE), promovendo a sustentabilidade agrícola e a segurança alimentar. Além disso, iniciativas como o programa "Planta Roraima", recentemente premiado, e o projeto "Horta Cidadã" vêm se destacando ao apoiar famílias em situação de vulnerabilidade, com prioridade para aquelas com crianças, garantindo acesso a alimentos saudáveis e fortalecendo a autonomia produtiva dessas comunidades.
 
 A plataforma possibilitará um acompanhamento contínuo e integrado das políticas públicas, permitindo a identificação de avanços, desafios e lacunas no atendimento às crianças de 0 a 6 anos. A partir da análise desses indicadores, será possível aprimorar estratégias, alocar recursos de forma mais eficiente e garantir maior transparência na gestão das ações voltadas à primeira infância.
 
@@ -1305,15 +1087,9 @@ Destaques Importantes:
 
 • Em 2019, o Governo Estadual instituiu a Agenda Roraima 2030, com a perspectiva de atender ao desenvolvimento do estado por meio de eixos; • O Projeto Vida Ativa oferece atividades de lazer, dança, cultura e esporte em todo o estado, tendo como sede o Centro de Atendimento Social (CAS) Vila Jardim;
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 99
-
 • O Compromisso Criança Alfabetizada tem como objetivo garantir que 100% das crianças roraimenses estejam alfabetizadas ao final do 2º ano do Ensino Fundamental (meta 5 do PNE); • Está em processo a construção e doação de duas creches em dois municípios do Estado; • Foi realizado concurso específico para professores indígenas atuarem nas escolas. O Estado possui mais de 251 escolas em comunidades indígenas, com o objetivo de preservar a cultura dos povos originários. Também está em andamento a construção de novas escolas indígenas. Atualmente, 1.576 crianças indígenas, com 6 anos de idade, estão matriculadas no 1º ano do Ensino Fundamental, atendidas em 185 das 251 escolas; • A Formação Inicial de Magistério Indígena de Nível Médio oferece quatro cursos: Magistério Indígena Tamikan, Magistério Indígena Amooko Lisatan, Magistério Indígena Yarapiari e Magistério Indígena Tamarai, todos voltados para a atuação docente nos anos iniciais do Ensino Fundamental; • Em 2020, foi implantado o Programa Colo de Mãe, com o objetivo de cuidar e proteger a primeira infância, abrangendo o período da gestação até a criança completar 3 anos. O programa foca no cuidado durante o pré-natal, no bem-estar ao nascer, no acesso ao registro civil (dentro da maternidade), nas orientações sobre a imp ortância do aleitamento materno, no complemento alimentar e no acompanhamento do desenvolvimento, além de fortalecer os vínculos por meio de visitas domiciliares; • O Programa “Amigo do Peito”, promovido pelo Corpo de Bombeiros Militar do Estado, realiza a coleta de leite das mães doadoras nas residências e o transporta até a maternidade, onde é destinado ao Banco de Leite Humano. Este banco recebe, armazena e doa o leite às crianças que necessitam; • O Centro de Referência da Mulher realiza o acompanhamento de gestantes com gravidez de risco e também oferece o “follow-up” para crianças prematuras ou que nascem com algum tipo de deficiência ou má formação, acompanhando seu desenvolvimento até completarem 2 anos de vida; • Foi inaugurada uma segunda maternidade no município de Rorainópolis, além da ampliação e reforma da maternidade em Boa Vista. Também foi implementado o Método Canguru na maternidade, permitindo a participação da família durante a permanência de crianças nascidas prematuras;
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 100
-
 • No âmbito do Centro Integrado de Comando e Controle (CICC/SESP), promover a capacitação dos operadores quanto ao atendimento humanizado e diligente das ocorrências envolvendo crianças; • A Delegacia de Proteção à Criança e ao Adolescente (DPCA), unidade sediada na capital e especializada no atendimento a crianças e adolescentes vítimas de crimes sexuais e de violência doméstica, dispõe de um espaço de acolhimento denominado “Espaço Acalento”, voltado para o atendimento humanizado, com uma brinquedoteca. A DPCA conta, ainda, com uma equipe de psicólogos e assistentes sociais do Projeto MOSAICO; • A Delegacia de Proteção à Criança e ao Adolescente realiza palestras em escolas da capital e do interior, voltadas para o público da primeira infância e adolescentes, abordando temas como estupro de vulnerável e abusos sexuais, além de orientar sobre como identificar essas situações e buscar ajuda. Da mesma forma, a Delegacia de Repressão a Entorpecentes (DRE) promove ciclos de palestras sobre os malefícios do consumo de drogas no sistema nervoso central, em escolas e associações de bairro, alcançando públicos tanto adolescentes quanto da primeira infância. Durante essas palestras, são realizadas oficinas com exposição de material entorpecente para ajudar no reconhecimento e identificação visual desses itens; • Programas de visitação familiar: O sistema prisional estabelece programas que promovem visitas regulares de crianças pequenas aos pais ou cuidadores que estão em cumprimento de pena. Essas visitas ajudam a fortalecer os laços afetivos e proporcionam um senso de normalidade e estabilidade para a criança; • O sistema prisional oferece serviços de apoio emocional, educacional e acessos a serviços básicos de saúde para os pais ou cuidadores privados de liberdade, capacitando -os a desempenhar um papel ativo no desenvolvimento da criança, mesmo estando fisicamente separados. Isso inclui aulas sobre parentalidade, aconselhamento, programas de educação e apoio psicológico, para que possam se manter saudáveis e buscar o desenvolvimento integral da criança; • No Instituto Médico Legal e na sede da Central de Flagrantes, unidade instalada no 5º Distrito Policial da capital, foi implantada a Sala Lilás, que oferece um atendimento humanizado ao público da primeira infância, adolescentes, mulheres e à comunida de LGBTQIAPN+.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 101
 
 6.1. O QUE RORAIMA QUER FAZER POR SUAS CRIANÇAS? O Estado, no âmbito do Governo Estadual e dos Governos Municipais, avançará nos atendimentos, com prioridade absoluta, ao compromisso constitucional de garantir à criança os direitos:
 
@@ -1327,15 +1103,9 @@ As ações serão realizadas por todos os meios disponíveis, para que a crianç
 
 6.2. PARA ISSO, NAS ESFERAS ESTADUAL E MUNICIPAIS: • O Poder Executivo formulará e implementará uma Política Estadual Integrada para o Atendimento Integral das Crianças nas diversas infâncias roraimenses ou que residem no estado de Roraima, sem distinção, sejam brasileiras ou de outras nacionalidades, incluindo condições especiais (migrantes, refugiados e entre outras), conforme as diretrizes do Estatuto da Criança e do Adolescente e do Marco Legal da Primeira Infância, sob a égide da prioridade absoluta estabelecida no art. 227 da Constituição Federal. Contará com o apoio do Governo Federal e outras instituições não governamentais, além de apoiar os municípios na elaboração e implementação dos seus respectivos Planos pela Primeira Infância;
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 102
-
 • O Poder Legislativo aprovará as leis necessárias para disciplinar o cumprimento dos ditames constitucionais, do ECA, do Marco Legal da Primeira Infância e das leis estaduais pertinentes aos direitos da criança, assegurando que, nos instrumentos próprios, esteja prevista a dotação orçamentária correspondente. Além disso, acompanhará e fiscalizará as ações governamentais relativas a esses direitos, conforme determinado neste Plano, e contribuirá efetivamente para a criação do orçamento voltado à primeira infância; • O Estado, ao elaborar o plano de governo Roraima 2020-2030 para o desenvolvimento do estado, firmou compromisso com o Conselho Nacional de Justiça ao aderir ao Pacto Nacional pela Primeira Infância; • O Ministério Público Estadual e a Defensoria Pública do Estado zelarão pelo cumprimento dos direitos da criança e pela execução das determinações deste Plano pelos órgãos responsáveis; • A sociedade civil, por meio de suas organizações representativas, participará do planejamento, da elaboração e da implementação das políticas estaduais e municipais direcionadas à criança na primeira infância; • As crianças serão ouvidas, e suas contribuições, acolhidas.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 103
-
 "Os seres humanos aprendem mais - e mais rápido - da gestação aos três anos do que em todo o resto de suas vidas". (Andrew Meltzoff, Pesquisador e PhD da Universidade de Washington)
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 104
 
 7. CRIANÇA COM SAÚDE 7.1. CRIANÇA COM SAÚDE A Política Nacional de Atenção Integral à Saúde da Criança (PNAISC) foi instituída pelo Ministério da Saúde por meio da Portaria nº 1.130, de 5 de agosto de 2015, estabelecendo objetivos, princípios e diretrizes a fim de “promover e proteger a saúde da criança e o aleitamento materno, mediante a atenção e cuidados integrais e integrados da gestação aos 9 (nove) anos de vida, com especial atenção à primeira infância e às populações de maior vulnerabilidade, visando à redução da morbimortalidade e um ambiente facilitador à vida com condições dignas de existência e pleno desenvolvimento”.
 
@@ -1344,8 +1114,6 @@ Em Roraima, como ainda não há uma política estadual de saúde da criança for
 Os três indicadores que serão apresentados a seguir têm como finalidade realizar uma breve análise da dinâmica de nascimentos da população de Roraima, bem como da mortalidade infantil, com ênfase na mortalidade entre zero e 28 dias de vida dos recém-nascidos. Dessa forma, é possível identificar o desempenho dos serviços públicos de saúde, conforme demonstrado nos parágrafos seguintes.
 
 De acordo com o gráfico abaixo, em relação à Taxa de Natalidade Bruta, pelo terceiro ano consecutivo, a taxa de nascimentos registrou queda em Roraima, segundo cálculos feitos com base nas estimativas do IBGE e nas informações do SINASC. Nos três últimos anos avaliados, houve uma redução de 15,14% na taxa de natalidade
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 105
 
 GRÁFICO 34: TAXA DE NATALIDADE BRUTA EM RORAIMA – DE 2018 A 2022.
 
@@ -1371,8 +1139,6 @@ Fonte: dados diretos do SIM e SINASC/NSIS/DVE/CGVS/SESAU-RR (dados extraídos do
 
 Conforme o gráfico 36, a taxa de mortalidade neonatal (entre zero a 27 dias) continua sendo um grande desafio tanto em nível nacional quanto no Estado de Roraima. Reduzir a mortalidade neonatal exige ações mais efetivas, como a atenção humanizada e qualificada à gestação, ao parto, ao nascimento e ao recém-nascido. No período em análise, observa-se uma oscilação na taxa de mortalidade neonatal, em vez de uma redução. Até o momento, há um aumento significativo de 43,09%, embora o dado de 2023 ainda esteja sujeito a alterações.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 106
-
 GRÁFICO 36: TAXA DE MORTALIDADE NEONATAL EM RORAIMA – DE 2018 A 2023.
 
 14,49 14,56 14,28
@@ -1389,17 +1155,9 @@ A alimentação é reconhecida como um direito na Constituição Brasileira desd
 
 No período de 2015 a 2023, os dados de cobertura do Sistema de Vigilância Alimentar e Nutricional (SISVAN) para crianças menores de 5 anos passaram de 15.565 para 32.512. Em 2023, aproximadamente 57.730 crianças menores de 10 anos foram acompanhadas quanto ao estado nutricional. Os dados de acompanhamento revelam o seguinte cenário: magreza acentuada e magreza (7,87%), sobrepeso (19,32%) e obesidade, incluindo obesidade grave (11,02%). A prevalência do risco de sobrepeso entre menores de 5 anos foi de 18,68%.
 
-As ações de Promoção da Alimentação Adequada e Saudável (PAAS) no contexto da promoção da saúde estabelecem formas mais amplas de intervenção sobre os condicionantes e determinantes sociais da saúde, de forma intersetorial e com participação da sociedade civil,
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 107
-
-abrangendo todos os ciclos de vida. Além disso, refletem a preocupação com a prevenção e com o cuidado integral dos agravos relacionados à alimentação e nutrição, como a desnutrição e a prevenção de carências nutricionais específicas, como anemia ferropriva e hipovitaminose A, por meio dos programas de suplementação de ferro e vitamina A. Essas ações também contribuem para a redução da prevalência do sobrepeso, obesidade e das doenças crônicas não transmissíveis, além de contemplar necessidades alimentares especiais.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 108
+As ações de Promoção da Alimentação Adequada e Saudável (PAAS) no contexto da promoção da saúde estabelecem formas mais amplas de intervenção sobre os condicionantes e determinantes sociais da saúde, de forma intersetorial e com participação da sociedade civil, abrangendo todos os ciclos de vida. Além disso, refletem a preocupação com a prevenção e com o cuidado integral dos agravos relacionados à alimentação e nutrição, como a desnutrição e a prevenção de carências nutricionais específicas, como anemia ferropriva e hipovitaminose A, por meio dos programas de suplementação de ferro e vitamina A. Essas ações também contribuem para a redução da prevalência do sobrepeso, obesidade e das doenças crônicas não transmissíveis, além de contemplar necessidades alimentares especiais.
 
 “O principal objetivo da educação é criar pessoas capazes de fazer coisas novas e não simplesmente repetir o que outras gerações fizeram”. (Jean Piaget)
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 109
 
 8. EDUCAÇÃO INFANTIL A Educação Infantil é considerada uma das etapas mais importantes da formação das crianças, pois é nela que elas começam a se desenvolver fora do convívio familiar. Esse processo envolve lidar com diferenças, desenvolver a personalidade e a autonomia, criar laços de amizade e fazer descobertas nas diversas áreas do conhecimento. Ela funciona como a base para as demais etapas da educação formal, e o aproveitamento adequado dessa fase permite que as crianças cresçam com maior autonomia e tenham mais sucesso tanto na vida escolar quanto no seu desenvolvimento pessoal.
 
@@ -1409,11 +1167,7 @@ Com a Constituição Federal de 1988, o atendimento em creche e pré-escola para
 
 Embora reconhecida como direito de todas as crianças e dever do Estado, a Educação Infantil passou a ser obrigatória para as crianças de 4 e 5 anos apenas com a Emenda Constitucional nº 59/2009, que determinou a obrigatoriedade da Educação Bási ca para crianças de 4 a 17 anos. Essa extensão da obrigatoriedade foi incorporada à LDB em 2013, consagrando plenamente a exigência de matrícula de todas as crianças de 4 e 5 anos em instituições de Educação Infantil. Com a inclusão da Educação Infantil na BNCC, mais um importante passo é dado nesse processo histórico de integração desta etapa ao conjunto da Educação Básica.
 
-A primeira infância, etapa que representa um grande marco na aprendizagem do ser humano, é um período fundamental no desenvolvimento cerebral. Isso se deve à constatação
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 110
-
-de que os primeiros seis anos de vida são a fase em que são construídas habilidades e capacidades que terão repercussão ao longo de toda a vida.
+A primeira infância, etapa que representa um grande marco na aprendizagem do ser humano, é um período fundamental no desenvolvimento cerebral. Isso se deve à constatação de que os primeiros seis anos de vida são a fase em que são construídas habilidades e capacidades que terão repercussão ao longo de toda a vida.
 
 Nessa perspectiva, a Educação Infantil se estabelece como a base inicial do processo de desenvolvimento infantil, devendo garantir um ambiente educativo propício para descobertas. Isso possibilita à criança construir seu próprio conhecimento e identidade, ampliando sua percepção de si, do outro e do mundo, permitindo que a infância seja vivida em sua plenitude. Ao frequentar uma instituição de Educação Infantil, a criança desenvolve habilidades comunicativas e sociais essenciais para seu futuro.
 
@@ -1424,8 +1178,6 @@ Nas últimas décadas, tem se consolidado, na Educação Infantil, a concepção
 Nessa direção, e para potencializar as aprendizagens e o desenvolvimento das crianças, a prática do diálogo e o compartilhamento de responsabilidades entre a instituição de Educação Infantil e a família são essenciais. Além disso, a instituição precisa conhecer e trabalhar com as culturas plurais, estabelecendo um diálogo constante com a riqueza e diversidade cultural das famílias e da comunidade.
 
 As Diretrizes Curriculares Nacionais da Educação Infantil (DCNEI, Resolução CNE/CEB nº 5/2009)27, em seu Artigo 4º, definem a criança como:
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 111
 
 Sujeito histórico e de direitos, que, nas interações, relações e práticas cotidianas que vivencia, constrói sua identidade pessoal e coletiva, brinca, imagina, fantasia, deseja, aprende, observa, experimenta, narra, questiona e constrói sentidos sobre a natureza e a sociedade, produzindo cultura (BRASIL, 2009).
 
@@ -1439,15 +1191,11 @@ Essa concepção da criança como ser que observa, questiona, levanta hipóteses
 
 Essa intencionalidade consiste na organização e proposição, por parte do educador, de experiências que permitam às crianças conhecerem a si mesmas e ao outro, além de compreenderem as relações com a natureza, com a cultura e com a produção científica. Essas experiências se traduzem em práticas de cuidados pessoais (como alimentar-se, vestir-se e
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 112
-
 higienizar-se), nas brincadeiras, nas experimentações com materiais variados, na aproximação com a literatura e no encontro com outras pessoas.
 
 Parte do trabalho do educador consiste em refletir, selecionar, organizar, planejar, mediar e monitorar o conjunto das práticas e interações, garantindo a pluralidade de situações que promovam o desenvolvimento pleno das crianças.
 
 Além disso, é essencial acompanhar tanto as práticas quanto as aprendizagens das crianças, observando a trajetória de cada uma e do grupo – suas conquistas, avanços, possibilidades e aprendizagens. Por meio de diversos registros, feitos em diferentes momentos, tanto pelos professores quanto pelas crianças (como relatórios, portfólios, fotografias, desenhos e textos), é possível evidenciar a progressão ocorrida durante o período observado, sem a intenção de selecionar, promover ou classificar as crianças como 'aptas' ou 'não aptas', 'prontas' ou 'não prontas', 'maduras' ou 'imaturas'. O objetivo é reunir elementos para reorganizar tempos, espaços e situações que garantam os direitos de aprendizagem de todas as crianças.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 113
 
 8.3. DIREITOS DE APRENDIZAGEM E DESENVOLVIMENTO NA EDUCAÇÃO INFANTIL Na BNCC aparecem os direitos de:
 
@@ -1463,8 +1211,6 @@ Expressar, como sujeito dialógico, criativo e sensível, suas necessidades, emo
 
 Conhecer-se e construir sua identidade pessoal, social e cultural, constituindo uma imagem positiva de si e de seus grupos de pertencimento, nas diversas experiências de cuidados, interações, brincadeiras e linguagens vivenciadas na instituição escolar e em seu contexto familiar e comunitário. (BRASIL, 2017, p. 36).
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 114
-
 8.4. PANORAMA DA EDUCAÇÃO BÁSICA EM RORAIMA De acordo com a organização "Todos Pela Educação", em 2019, Roraima ocupava o 11º lugar no Índice de Desenvolvimento da Educação Básica (IDEB) do país nos Anos Iniciais do Ensino Fundamental, e apenas o 20º lugar nos Anos Finais. No Ensino Médio, o estado obteve o 19º melhor índice em 2019. Além disso, os resultados dessa etapa estão estagnados.
 
 Apenas 12,1% das crianças de 0 a 3 anos de Roraima tinham acesso à creche em 2019, um percentual significativamente inferior à média nacional, que era de 37,9%. As taxas de atendimento escolar em todas as etapas diminuíram entre 2016 e 2019. Em 2022, em Roraima, apenas 65 em cada 100 jovens de 19 anos haviam concluído o Ensino Médio, o que representa o 14º maior índice de conclusão do Brasil.
@@ -1476,8 +1222,6 @@ EDUCAÇÃO BÁSICA: MATRÍCULAS, ESCOLAS E PROFESSORES (2022)
 Fonte: MEC/Inep/DEED- Microdados do Censo Escolar 2022.
 
 Em 2023, o IDEB em Roraima alcançou 5,5 pontos nos anos iniciais do Ensino Fundamental (1º ao 5º), resultado que ficou 0,4 pontos abaixo da meta estabelecida para o estado no primeiro ciclo do IDEB (2007-2021). Nos anos finais (6º ao 9º) do Ensino
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 115
 
 Fundamental, Roraima alcançou 4,3 pontos, e o Ensino Médio registrou 3,5 pontos, ficando abaixo da meta do IDEB projetada para o estado em todas as etapas de ensino.
 
@@ -1495,8 +1239,6 @@ Total Rede Pública Rede Privada
 
 Fonte: Elaborado pelo Deed/Inep com base nos dados do Censo Escolar da Educação Básica Em relação à localização, observa-se que 11,1% das matrículas da Educação Infantil estão em escolas situadas na zona rural. Nota-se também que 96,7% das matrículas da zona rural são atendidas pela rede pública. Enquanto na pré-escola 13,3% das matrículas estão em escolas rurais, esse valor é de apenas 8,3% nas creches, conforme gráfico a seguir: GRÁFICO 37 – NÚMERO DE MATRÍCULAS NA CRECHE E NA PRÉ-ESCOLA. 2023, BRASIL
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 116
-
 Segundo o Censo Escolar (BRASIL, 2017), a Rede Estadual de Educação de Roraima conta atualmente com 381 escolas, das quais 258 são escolas indígenas, distribuídas entre as 32 Terras Indígenas homologadas, o que representa 46,2% do território do Estado, com algumas já localizadas na zona urbana da capital, Boa Vista. Outro aspecto importante a ser destacado é a migração maciça de venezuelanos, que, de acordo com os dados da Secretaria Estadual de Educação, gerou uma demanda de atendimento para mais de 1.300 alunos nas classes de Ensino Fundamental II e Ensino Médio entre 2017 e 2018. Além disso, o número crescente de alunos a serem atendidos no âmbito da Educação Especial representa cerca de 1,7% do total de matrículas.
 
 A Educação Infantil no Estado de Roraima foi implementada em todas as redes municipais, tanto públicas quanto privadas, e está regulamentada pelas normativas e resoluções gerais dos Conselhos Estadual e Municipal de Educação.
@@ -1507,13 +1249,9 @@ Atualmente, nas Escolas do/no Campo, estão matriculadas 2.464 crianças, distri
 
 Nesse contexto, diversos desafios se apresentam para atender ao estado multiétnico em suas especificidades, assegurando os direitos de aprendizagem, bem como a oferta de espaços e propostas pedagógicas que atendam à criança em toda a plenitude de seus direitos. É necessário, ainda, direcionar esforços para a formação dos profissionais da educação e o investimento nas políticas públicas de ensino, além de um urgente delineamento da formação dos profissionais para promover o respeito à criança como cidadã de direitos.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 117
-
 “Se mudarmos o começo da história, mudamos a história toda”.
 
 (Dimitri Christakis)
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 118
 
 9. A POLÍTICA DE ASSISTÊNCIA SOCIAL A Assistência Social é uma política pública de Seguridade Social não contributiva, instituída pela Constituição Federal (CF) de 1988 e pela Lei Orgânica de Assistência Social (LOAS), Lei nº 8.742, de 1993. Essa política tem como objetivo o atendimento a famílias e indivíduos em situação de vulnerabilidade social, risco pessoal e social, e violação de direitos, por meio de um conjunto integrado de ações de iniciativa pública estatal e não estatal. A partir da Constituição Federal de 1988 – que a reconhece como política social de direitos, juntamente com a saúde e a previdência social – e da LOAS, a Assistência Social tem se distanciado da lógica assistencialista, passando a ser tratada como direito do cidadão.
 
@@ -1524,8 +1262,6 @@ A centralidade na família na Política de Assistência Social indica que a aten
 9.1. SISTEMA ÚNICO DE ASSISTÊNCIA SOCIAL O Sistema Único de Assistência Social (SUAS), que organiza a Política de Assistência Social no Brasil, é um sistema descentralizado e participativo que regulamenta, no território nacional, a oferta de serviços, programas e projetos de assistência social, bem como a concessão de benefícios. As ofertas da rede socioassistencial devem garantir as seguintes seguranças:
 
 • Segurança de renda e autonomia, voltada a assegurar a subsistência dos usuários, incluindo a inserção no mundo do trabalho e o desenvolvimento de competências para a vida autônoma.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 119
 
 • Segurança de acolhida, voltada ao acolhimento a quem se encontra em situação de abandono, situação de rua ou necessita ser afastado do núcleo familiar devido a situações de violação de direitos, dentre outras. • Segurança do convívio, voltada ao fortalecimento de vínculos familiares e comunitários e de apoio às famílias no seu papel de cuidado e proteção aos seus membros em situação de dependência, como crianças na primeira infância.
 
@@ -1539,8 +1275,6 @@ As ofertas socioassistenciais no SUAS são organizadas por níveis de complexida
 
 9.2. PROTEÇÃO SOCIAL BÁSICA (PSB) • Entende-se como um conjunto de serviços, programas, projetos e benefícios socioassistenciais que visa prevenir situações de vulnerabilidade, risco pessoal e social, e violação de direitos. • Que se organiza nos territórios em torno do Centro de Referência de Assistência Social (CRAS), o qual se constitui na principal porta de acesso da população à Assistência Social. • A Proteção Social Básica (PSB) organiza sua oferta por meio dos seguintes serviços:
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 120
-
 a) Serviço de Proteção e Atendimento Integral à Família (PAIF); b) Serviço de Convivência e Fortalecimento de Vínculos; c) Serviço de Proteção Social Básica no domicílio para pessoas com deficiência e idosos. O PAIF é um serviço ofertado exclusivamente no âmbito dos CRAS. Os demais serviços podem ser também ofertados por outras unidades, programas ou projetos da rede socioassistencial, composta pelas entidades e Organizações da Sociedade Civil (OSC).
 
 De forma geral, é a partir do atendimento e do encaminhamento do CRAS que as famílias e os indivíduos, de acordo com a especificidade de suas necessidades, acessam os demais serviços e ações da rede socioassistencial em seus níveis de complexidade, bem como outras políticas públicas, por meio de encaminhamentos e referenciamentos feitos pelas equipes dos CRAS.
@@ -1548,8 +1282,6 @@ De forma geral, é a partir do atendimento e do encaminhamento do CRAS que as fa
 Especialmente na primeira infância, destaca-se a importância do fortalecimento dos vínculos familiares e comunitários e da parentalidade, numa perspectiva de promoção do cuidado, da proteção social e do desenvolvimento integral nesse ciclo de vida. Nesse sentido, a Política de Assistência Social (e a PSB, em particular) cumpre um papel importante na primeira infância, demarcando o campo de atuação com as famílias, especialmente aquelas em situação de risco social, pautado no atendimento das suas demandas, no fortalecimento dos vínculos e na parentalidade, por meio do trabalho social integrado entre áreas e serviços.
 
 9.3. PROTEÇÃO SOCIAL ESPECIAL (PSE) • Modalidade de atendimento assistencial destinada a famílias e indivíduos que se encontram em situação de risco pessoal e social, decorrente de abandono, maus-tratos físicos e/ou psíquicos, abuso sexual, uso de substâncias psicoativas, cumprimento de medidas socioeducativas, situação de rua, trabalho infantil, entre outras. • São serviços que exigem acompanhamento individualizado e maior flexibilidade nas soluções protetivas. Da mesma forma, envolvem encaminhamentos monitorados, apoios e processos que garantam a qualidade da atenção protetiva e a efetividade na reintegração desejada. • Os serviços de proteção especial possuem uma estreita interface com o sistema de garantia de direitos, exigindo, muitas vezes, uma gestão mais complexa e compartilhada com o Poder Judiciário, o Ministério Público e outros órgãos e ações do Executivo.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 121
 
 9.4. PROTEÇÃO SOCIAL ESPECIAL DE MÉDIA COMPLEXIDADE São considerados serviços de média complexidade aqueles que oferecem atendimento às famílias e indivíduos com seus direitos violados, mas cujos vínculos familiar e comunitário não foram rompidos. Nesse sentido, esses serviços requerem maior estruturação técnico-operacional, atenção especializada e mais individualizada, além de acompanhamento sistemático e monitorado, tais como:
 
@@ -1573,8 +1305,6 @@ c) Serviço de Acolhimento em Família Acolhedora;
 
 d) Serviço de Proteção em Situações de Calamidades Públicas e de Emergências
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 122
-
 9.6. AS FAMÍLIAS COM CRIANÇA NA PRIMEIRA INFÂNCIA No âmbito da assistência social, a primeira infância se insere no princípio da matricialidade sociofamiliar, que é um pilar essencial da atuação do Sistema Único da Assistência Social (SUAS). A família é conceituada como uma unidade composta por pessoas unidas por laços consanguíneos, afetivos e/ou de solidariedade. Independentemente dos arranjos e configurações existentes, que variam conforme o contexto histórico e cultural, a família representa uns lócus de proteção, socialização e referência para seus membros, ao mesmo tempo que está sujeita a ocorrências de violências e violações.
 
 Ao falarmos sobre o potencial protetivo das famílias, é necessário reconhecer que ele está diretamente relacionado aos contextos socioculturais e econômicos em que essas famílias estão inseridas, às redes de apoio e pertencimento das quais elas dispõem, bem como à oferta ou ausência de políticas públicas para esses contextos. Esses são elementos de análise importantes para não sobrecarregar e culpabilizar as famílias em maior situação de vulnerabilidade social, pois são elas que justamente mais necessitam da proteção do Estado. Ademais, tal contextualização é necessária para evitar que fenômenos como a violência, a pobreza, entre outros, seja atribuída unicamente a trajetórias individuais, retirando, assim, a responsabilidade do Estado na provisão de políticas públicas nas mais diversas áreas, que enfrentem as desigualdades e vulnerabilidades sociais.
@@ -1584,8 +1314,6 @@ Assim, as atividades com crianças na primeira infância devem considerar, sobre
 A necessária multidimensionalidade na proteção e promoção dos direitos das crianças na primeira infância supõe, portanto, a atuação das diversas políticas públicas no fortalecimento da capacidade protetiva das famílias e na proteção e promoção do desenvolvimento integral da criança.
 
 Neste contexto, a rede socioassistencial de Roraima oferta programas, projetos, serviços e benefícios, sendo a coordenação estadual do SUAS sob a responsabilidade da
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 123
 
 SETRABES. No âmbito dos 15 (quinze) municípios, as secretarias equivalentes organizam suas ofertas.
 
@@ -1599,17 +1327,11 @@ GESTÃO ESTADUAL: 01 Abrigo para idosos; 01 Abrigo para crianças; 03 Abrigos pa
 
 As unidades diretamente vinculadas à gestão estadual, comportam os seguintes equipamentos:
 
-• Casa de Acolhimento Infantil destina-se ao acolhimento para cumprimento de medida protetiva (Art. 101, VII, ECA), em caráter provisório e excepcional, de crianças de ambos os sexos, inclusive crianças com deficiências, na faixa etária de 0 a 12 anos de idade incompletos, oriundas do interior do Estado. • Abrigo Feminino “Pastor Josué da Rocha Araújo” é uma instituição de cunho protetivo, de caráter provisório e excepcional, destinado ao atendimento de adolescentes na faixa
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 124
-
-etária de 12 a 18 anos incompletos, oriundas da capital e dos municípios do interior do Estado, que foram afastadas do convívio familiar por medida protetiva (Art. 101, VII, ECA). • Abrigo Masculino é uma unidade socioassistencial destinada à oferta do Serviço de Acolhimento em caráter provisório e excepcional, na modalidade de Abrigo Institucional, para adolescentes do sexo masculino, oriundos da capital e interior do estado, na faixa etária de 12 a 18 anos incompleto, que foram afastadas do convívio familiar por medida protetiva (Art. 101, VII, ECA). • Casa Lar é uma unidade de acolhimento institucional destinada a atender até 10 adolescentes do sexo masculino que estejam desacompanhados de seus pais ou responsáveis, oriundos dos países fronteiriços e que estejam em risco pessoal ou social. • Abrigo de Maria é destinada à oferta do Serviço de Acolhimento Institucional para mulheres vítimas de violência doméstica e familiar, acompanhadas ou não de seus filhos, em situação de risco de morte ou ameaça. • Abrigo de Idosos “Maria Lindalva Teixeira de Oliveira”: é uma Instituição de Longa Permanência destinada ao acolhimento de idosos, de ambos os sexos, em caráter provisório ou de longa permanência quando esgotadas todas as possibilidades de autossustento e convívio com familiares. • Casa de Passagem é uma unidade que se destina ao acolhimento provisório e temporário de pessoas em situação de rua e desabrigo por abandono, migração e ausência de residência ou pessoas em trânsito e sem condições de autossustento.
+• Casa de Acolhimento Infantil destina-se ao acolhimento para cumprimento de medida protetiva (Art. 101, VII, ECA), em caráter provisório e excepcional, de crianças de ambos os sexos, inclusive crianças com deficiências, na faixa etária de 0 a 12 anos de idade incompletos, oriundas do interior do Estado. • Abrigo Feminino “Pastor Josué da Rocha Araújo” é uma instituição de cunho protetivo, de caráter provisório e excepcional, destinado ao atendimento de adolescentes na faixa etária de 12 a 18 anos incompletos, oriundas da capital e dos municípios do interior do Estado, que foram afastadas do convívio familiar por medida protetiva (Art. 101, VII, ECA). • Abrigo Masculino é uma unidade socioassistencial destinada à oferta do Serviço de Acolhimento em caráter provisório e excepcional, na modalidade de Abrigo Institucional, para adolescentes do sexo masculino, oriundos da capital e interior do estado, na faixa etária de 12 a 18 anos incompleto, que foram afastadas do convívio familiar por medida protetiva (Art. 101, VII, ECA). • Casa Lar é uma unidade de acolhimento institucional destinada a atender até 10 adolescentes do sexo masculino que estejam desacompanhados de seus pais ou responsáveis, oriundos dos países fronteiriços e que estejam em risco pessoal ou social. • Abrigo de Maria é destinada à oferta do Serviço de Acolhimento Institucional para mulheres vítimas de violência doméstica e familiar, acompanhadas ou não de seus filhos, em situação de risco de morte ou ameaça. • Abrigo de Idosos “Maria Lindalva Teixeira de Oliveira”: é uma Instituição de Longa Permanência destinada ao acolhimento de idosos, de ambos os sexos, em caráter provisório ou de longa permanência quando esgotadas todas as possibilidades de autossustento e convívio com familiares. • Casa de Passagem é uma unidade que se destina ao acolhimento provisório e temporário de pessoas em situação de rua e desabrigo por abandono, migração e ausência de residência ou pessoas em trânsito e sem condições de autossustento.
 
 No arcabouço desses equipamentos, a unidade que atende o público infantil, especialmente da primeira infância é a Casa de Acolhimento Infantil, com a garantia da proteção integral. Por outro lado, as unidades: Abrigo Institucional Feminino “Pastor Josué da Rocha Araújo”, Abrigo de Maria e Casa de Passagem, excepcionalmente, acolhem crianças nessa faixa etária, como público dependente das pessoas que são acolhidas nas referidas unidades, garantindo assim o direito à convivência familiar.
 
 9.7. PROGRAMAS, PROJETOS E BENEFÍCIOS PARA A PRIMEIRA INFÂNCIA A oferta pública, seja da gestão estadual ou municipal do SUAS, considera as famílias como um todo, com olhares específicos para os ciclos de vida dos seus membros. Destacamos algumas:
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 125
 
 9.7.1. PROGRAMA BOLSA FAMÍLIA Programa federal de transferência direta de renda, com condicionalidades, voltado para famílias em situação de pobreza e extrema pobreza em todo o País. É considerado uma das mais importantes ações de proteção social brasileira e é responsável por tirar milhões de brasileiros da pobreza absoluta.
 
@@ -1621,8 +1343,6 @@ A atuação integrada entre o SUAS e o PCF deve contribuir para:
 
 9.7.3. PROGRAMA COLO DE MÃE Implementado pelo governo estadual, desenvolvido por meio da Secretaria do Trabalho Bem Estar Social – SETRABES, o Programa Social de Cuidado à Gestante e
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 126
-
 Alimentação Complementar, denominado “COLO DE MÃE”, tem como finalidade promover a proteção social, segurança alimentar e nutricional para mulheres grávidas e crianças em situação de vulnerabilidade social.
 
 O objetivo do programa é atender mulheres grávidas entre a 21ª e a 35ª semana gestacional, salvo aquelas diagnosticadas com gravidez de alto risco e possibilidade de parto prematuro, que pertençam a famílias em situação de alta e média vulnerabilidade. Para garantir a proteção social, o programa utiliza a seguinte metodologia:
@@ -1631,11 +1351,7 @@ O objetivo do programa é atender mulheres grávidas entre a 21ª e a 35ª seman
 
 Acompanhamento de crianças do programa pela equipe de visitadores.
 
-A seleção do público beneficiário é realizada por meio de parâmetros relacionados à vulnerabilidade social e econômica das famílias. Os critérios para a seleção incluem: possuir
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 127
-
-renda per capita familiar de até meio salário mínimo; estar realizando regularmente as consultas pré-natais, com comprovação por meio do cartão da gestante, com no mínimo 3 consultas realizadas; e ter cadastro aprovado pela equipe técnica do Programa.
+A seleção do público beneficiário é realizada por meio de parâmetros relacionados à vulnerabilidade social e econômica das famílias. Os critérios para a seleção incluem: possuir renda per capita familiar de até meio salário mínimo; estar realizando regularmente as consultas pré-natais, com comprovação por meio do cartão da gestante, com no mínimo 3 consultas realizadas; e ter cadastro aprovado pela equipe técnica do Programa.
 
 Entrega do kit enxoval em comunidade indígena
 
@@ -1643,19 +1359,13 @@ Entrega do kit enxoval em comunidade indígena
 
 O objetivo do projeto é atender crianças de 0 a 12 anos de idade, por meio da oferta de brinquedos infantis, atividades em grupos, ações artísticas e culturais de lazer, além de momentos de recreação. As brincadeiras são cuidadosamente selecionadas, conforme a faixa etária dos beneficiários, com o intuito de amenizar os impactos das múltiplas vulnerabilidades, com ênfase na promoção de uma convivência saudável no âmbito familiar e comunitário.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 128
-
 Recreação e entrega de brinquedos em abrigo da Operação Acolhida.
 
 É uma forma de intervenção social planejada que cria situações desafiadoras, estimula e orienta os beneficiários na construção e reconstrução de suas histórias e vivências individuais, coletivas e familiares. Por meio das brincadeiras, as crianças serão incentivadas a compreender quem elas são e a sonhar com o seu futuro.
 
 Oficinas de Recreação e Valorização Cultural no Centro de Atendimento Social do Vila Jardim.
 
-A metodologia utilizada inclui oficinas pedagógicas, recreações e a oferta de brinquedos. A seleção do público beneficiário é realizada por meio de parâmetros relacionados à vulnerabilidade social e econômica das famílias, além do sistema de demandas oriundas do Programa Colo de Mãe. Dessa forma, o Projeto Brincar e Sonhar funciona como um projeto complementar ao Programa Colo de Mãe, ampliando o suporte e as oportunidades para as crianças e suas famílias. De 2021 a 2023, três anos de implementação do projeto,
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 129
-
-aproximadamente 50.000 (cinquenta mil) crianças de 0 a 12 anos incompletos foram atendidas.
+A metodologia utilizada inclui oficinas pedagógicas, recreações e a oferta de brinquedos. A seleção do público beneficiário é realizada por meio de parâmetros relacionados à vulnerabilidade social e econômica das famílias, além do sistema de demandas oriundas do Programa Colo de Mãe. Dessa forma, o Projeto Brincar e Sonhar funciona como um projeto complementar ao Programa Colo de Mãe, ampliando o suporte e as oportunidades para as crianças e suas famílias. De 2021 a 2023, três anos de implementação do projeto, aproximadamente 50.000 (cinquenta mil) crianças de 0 a 12 anos incompletos foram atendidas.
 
 9.7.5. BENEFÍCIO DE PRESTAÇÃO CONTINUADA (BPC) Previstos na Lei nº 8.742, de 1993 o Benefício de Prestação Continuada (BPC) compõe o rol de ofertas da Política de Assistência Social que garante o pagamento mensal de um salário-mínimo a pessoas idosas, a partir de 65 anos, e pessoas com deficiência que sejam incapazes de prover a própria manutenção ou de tê-la provida por suas famílias. Este benefício está previsto no art. 203 da Constituição Federal e nos arts. 20, 21 e 21-A da LOAS, regulamentado pelo Decreto nº 6.214, de 2007.
 
@@ -1693,8 +1403,6 @@ Total do Estado - RR: 106 0 0,00% 106 100,00%
 
 Fonte: Sistema BPC na Escola. MDS
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 130
-
 TABELA 17 - RELATÓRIO QUANTITATIVO DE BENEFICIÁRIOS POR MUNICÍPIO. ANO DE PARTICIPAÇÃO DO BENEFICIÁRIO NO PROGRAMA: 2018. TIPO: Todos os Beneficiários. IDADE: 4 a 6 anos
 
 ESTADO DE RORAIMA – RR
@@ -1717,13 +1425,9 @@ SAO JOÃO DA BALIZA 1400506 Ges tão Básica PEQUENO I 2 2 100,00% 0 0,00% SÃO 
 
 UIRAMUTÃ 1400704 Ges tão Básica PEQUENO I 7 0 0,00% 7 100,00% Total do Estado - RR: 247 77 31,17% 170 68,83%
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 131
-
 “Nós não paramos de brincar porque ficamos velhos. Ficamos velhos porque paramos de brincar”.
 
 (George Shaw)
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 132
 
 10. DIREITO DE BRINCAR 10.1. DIREITO DE BRINCAR Segundo Adriana Friedmann, a brincadeira é a linguagem essencial de todo ser humano. Ela oferece a oportunidade de lidar com sentimentos, descobrir potências e limites, além de possibilitar a convivência com seus pares, crianças mais novas ou mais velhas e adultos. O brincar abre um universo de possibilidades para a imersão em diversas culturas, no mundo das letras, das artes e da ciência.
 
@@ -1735,11 +1439,7 @@ O art. 31 da Convenção dos Direitos da Criança afirma o direito de toda crian
 
 O Marco Legal da Primeira Infância, no artigo 5º, estabelece o brincar e o lazer, entre outros aspectos, como áreas prioritárias para as políticas públicas voltadas à primeira infância. Além disso, determina que a União, os Estados, o Distrito Federal e os Municípios organizem e incentivem “a criação de espaços lúdicos que propiciem o bem-estar, o brincar e o exercício da criatividade em locais públicos e privados onde haja circulação de crianças, bem como a fruição de ambientes livres e seguros em suas comunidades ”.
 
-Pesquisas sobre o desenvolvimento humano mostram que o ato de brincar tem conquistado mais espaço, tanto no âmbito familiar quanto no educacional. No Referencial Curricular Nacional para a Educação Infantil (1998), a brincadeira é apresentada como um dos
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 133
-
-princípios fundamentais, sendo defendida como um direito e uma forma particular de expressão, pensamento, interação e comunicação entre as crianças.
+Pesquisas sobre o desenvolvimento humano mostram que o ato de brincar tem conquistado mais espaço, tanto no âmbito familiar quanto no educacional. No Referencial Curricular Nacional para a Educação Infantil (1998), a brincadeira é apresentada como um dos princípios fundamentais, sendo defendida como um direito e uma forma particular de expressão, pensamento, interação e comunicação entre as crianças.
 
 Assim, o brincar é cada vez mais compreendido como uma atividade que, além de promover o desenvolvimento global das crianças, incentiva a interação entre os pares, a resolução construtiva de conflitos e a formação de um cidadão crítico e reflexivo (Branco, 2005; DeVries, 2003; DeVries & Zan, 1998; Tobin, Wu & Davidson, 1989; Vygotsky, 1984, 1987).
 
@@ -1751,8 +1451,6 @@ De acordo com o Médico Dráuzio Varella “Uma das lições ensinadas ao brinca
 
 O brincar é um direito fundamental, conforme preconizam o Estatuto da Criança e do Adolescente (ECA) e o Marco Legal da Primeira Infância. No dia 20 de março, o presidente Lula sancionou a Lei nº 14.826/2024, que estabelece que o Estado, a família e a sociedade têm o dever de proteger, preservar e garantir o direito ao brincar a todas as crianças. A lei também determina que a parentalidade positiva e o direito ao brincar sejam observados em todos os níveis de governo, da União aos municípios
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 134
-
 As brincadeiras têm respaldo em leis e diretrizes, além de contarem com o apoio de um dos principais estudiosos da educação infantil, Jean Piaget, psicólogo, pedagogo e filósofo, que trabalhou os estágios de desenvolvimento infantil. Os estágios são: O Sensório-motor (0 – 2 anos): é o estágio em que a criança entende o mundo por meio das sensações. Pré- operatório (2 – 7 anos): a criança entende o mundo por meio da linguagem e das imagens mentais. Operacional concreto (7 – 11 anos): a criança entende o mundo por meio do pensamento lógico e de categorias. Operacional formal (11 anos ou mais): o pré-adolescente entende o mundo por meio do pensamento hipotético e do raciocínio científico.
 
 A brincadeira promove vários benefícios, contribuindo para o desenvolvimento infantil. Mas, para além disso, ela tem um papel decisivo nas relações entre a criança e o adulto, entre as próprias crianças e destas com o meio ambiente. Ao brincar, a criança desenvolve a empatia, ou seja, a capacidade de se colocar no lugar do outro. Seja ao brincar com pessoas de diferentes idades, seja ao representar papéis nas brincadeiras (como, por exemplo, no "faz de conta"), ela aprende a se colocar em outras perspectivas, reais e imaginárias. Assim, percebe o mundo de forma mais plural, diversa e inclusiva.
@@ -1761,15 +1459,11 @@ Além do fato de que brincar é um ato essencial para a própria criança, tamb�
 
 O bom desempenho da função mediadora do adulto requer conhecimento sobre a importância do brincar no desenvolvimento infantil e, também, o resgate da esquecida ou recusada dimensão lúdica de sua própria infância. Sendo assim, é necessário incluir nos encontros com as famílias das crianças e nos cursos de formação dos profissionais da educação infantil meios que possibilitem a esses adultos dialogar sobre o brincar e reviver a brincadeira em si mesmos. O resgate dessa dimensão lúdica torna o adulto mais sensível aos processos de desenvolvimento da criança.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 135
-
 11. ENFRENTANDO AS VIOLÊNCIAS CONTRA AS CRIANÇAS O Fundo das Nações Unidas para a Infância (UNICEF) trabalha para garantir que nenhum menino ou menina seja vítima de violência. Para isso, dá visibilidade ao tema, influencia mudanças na legislação e nas políticas públicas, e apoia serviços de prevenção e resposta à violência. Neste capítulo do PEPI, abordaremos a temática por meio das contribuições da UNICEF.
 
 As violências contra crianças e adolescentes são um fenômeno complexo e multifacetado, relacionado a fatores culturais, sociais e econômicos. Elas podem ocorrer em qualquer contexto geográfico, em qualquer classe social, atingindo crianças e adolescentes de todas as idades e, na maioria das vezes, são cometidas por pessoas próximas e de confiança. No Brasil, a violência afeta milhares de meninos e meninas diariamente, comprometendo sua qualidade de vida e seu desenvolvimento físico, emocional e intelectual.
 
 Entender os conceitos de violências contra crianças e adolescentes é importante para conseguir identificá-las, preveni-las e responder a elas. Os tipos de violências contra crianças e adolescentes são variados e muitas vezes apresentam conceitos diversos. Para facilitar a compreensão do que constitui uma violência, costumamos nos basear pelo que diz a legislação nacional, em especial a Lei 13.431/2017 (Lei da Escuta Protegida), de 4 de abril de 2017, que define os seguintes tipos de violência:
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 136
 
 Além do que diz a Lei 13.431/2017, outras definições importantes de violência contra crianças e adolescentes são:
 
@@ -1783,8 +1477,6 @@ A violência contra crianças e adolescentes, portanto, afeta toda a sociedade, 
 
 Após as considerações sobre o conceito e tipos de violência, nos reportamos aos números:
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 137
-
 Violência contra crianças e adolescentes
 
 De acordo com o Anuário Brasileiro de Segurança Pública, produzido pelo Fórum Brasileiro de Segurança Pública, em 2022, entre os crimes não letais contra crianças e adolescentes de zero a 17 anos, foram registrados no Brasil, em 2021, 45.076¹ casos de estupro, 7.908 casos de abandono de incapaz, 19.136 de maus-tratos e 18.461 de lesões corporais em violência doméstica, entre outras violações de direitos. Já no que se refere a crimes letais, o registro contabiliza 2.555 crianças ou adolescentes vítimas fatais de violência. O levantamento “Maus-tratos entre crianças e adolescentes: perfil inédito das vítimas e circunstâncias desse crime no Brasil”, também produzido pelo Fórum, aponta ainda que 81% dos crimes dos maus-tratos ocorreram nas residências, percentual que pouco varia de acordo com a faixa etária da vítima. E, reforçando a necessidade de notificações mais aprofundadas, apenas 8% dos registros apresentam a informação sobre a relação entre agressor e vítima.
@@ -1793,11 +1485,7 @@ De acordo com o Anuário Brasileiro de Segurança Pública, produzido pelo Fóru
 
 O enfrentamento ao trabalho infantil ainda é um desafio para as políticas públicas no Brasil, pois, mesmo com os programas implantados e o empenho de diversos organismos de defesa, um elevado número de crianças nessa condição persiste, exigindo a realização de um trabalho articulado de mobilização e planejamento estratégico de ações capazes de fortalecer a luta contra o trabalho infantil, com intervenções técnicas, políticas e financeiras.
 
-A SETRABES vem fortalecendo toda a rede de proteção a partir de um trabalho que mobiliza os atores para o desenvolvimento de estratégias voltadas a sanar essa forma de violação de direitos contra crianças e adolescentes. As Ações Estratégicas do Programa de Erradicação do Trabalho Infantil – AEPETI, no âmbito da gestão estadual e junto aos municípios, têm se desenvolvido por meio do acompanhamento e orientação dos gestores
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 138
-
-municipais de assistência social e técnicos de referência do PETI, com ações focadas no incentivo à disseminação de informações, identificação, busca ativa, encaminhamento e proteção social.
+A SETRABES vem fortalecendo toda a rede de proteção a partir de um trabalho que mobiliza os atores para o desenvolvimento de estratégias voltadas a sanar essa forma de violação de direitos contra crianças e adolescentes. As Ações Estratégicas do Programa de Erradicação do Trabalho Infantil – AEPETI, no âmbito da gestão estadual e junto aos municípios, têm se desenvolvido por meio do acompanhamento e orientação dos gestores municipais de assistência social e técnicos de referência do PETI, com ações focadas no incentivo à disseminação de informações, identificação, busca ativa, encaminhamento e proteção social.
 
 Essas ações estão estruturadas em cinco eixos, cujos objetivos são:
 
@@ -1807,11 +1495,7 @@ No estado de Roraima, as políticas de proteção social para crianças e adoles
 
 11.2. ENFRENTAMENTO À VIOLÊNCIA SEXUAL O fenômeno da violência sexual contra crianças e adolescentes é uma realidade em todo o Estado brasileiro e, em sua concepção, reveste-se de grande complexidade, com inúmeras interfaces, necessitando de uma análise abrangente e articulada. O fato não é novo nem local, pois ocorre desde tempos remotos e em qualquer lugar, independentemente de grupos sociais, econômicos, étnicos ou religiosos.
 
-As ações de enfrentamento à violência sexual no estado de Roraima se desenvolvem por meio de articulações que possibilitam intervenções técnicas, políticas e financeiras
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 139
-
-eficazes, buscando promover a mobilização social, sensibilização, responsabilização e o compromisso de todos nessa luta.
+As ações de enfrentamento à violência sexual no estado de Roraima se desenvolvem por meio de articulações que possibilitam intervenções técnicas, políticas e financeiras eficazes, buscando promover a mobilização social, sensibilização, responsabilização e o compromisso de todos nessa luta.
 
 Nessa intervenção, é importante estimular o protagonismo familiar, assegurar a prevenção por meio de grupos locais, implementar programas e projetos nas escolas, oferecer capacitação multidisciplinar, garantindo o atendimento especializado e priorit ário de forma integrada, de modo a inviabilizar a revitimização, fortalecendo assim o sistema de defesa e responsabilização.
 
@@ -1821,13 +1505,9 @@ Cabe esclarecer que o atendimento de emergência é realizado nos hospitais púb
 
 Diante dessa realidade, é importante destacar a necessidade de integração dos serviços que possibilite um atendimento mais humanizado, que preserve a diversidade cultural, promova a proteção e seja capaz de agilizar procedimentos de intervenção, como forma de amenizar o sofrimento das vítimas e suas famílias e evitar a revitimização. Um equipamento multidisciplinar que promova atenção qualificada a partir d o registro da denúncia, com intervenções mínimas até o efetivo encaminhamento aos serviços especializados de proteção social.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 140
-
 “Cada Criança é única, e a diversidade da infância deve ser celebrada como riqueza humana”.
 
 (Marcia Oliveira)
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 141
 
 12. CRIANÇA E AS INFÂNCIAS DIVERSAS 12.1. CRIANÇA E AS INFÂNCIAS DIVERSAS O Brasil é reconhecido internacionalmente por sua enorme biodiversidade, assim como por sua sociodiversidade. A imigração de estrangeiros desde a colonização trouxe para o nosso país uma variedade de costumes, caracterizados por uma pluralidade de identidades. O multiculturalismo é o reconhecimento dessas diferenças com o intuito de promover o convívio e o respeito entre esses distintos grupos sociais, demonstrando que todos os seres humanos devem ter igualdade de direitos, mesmo sendo diferentes. Esse leque de realidades múltiplas abre o olhar para a existência, em nosso país, não de uma, mas de várias infâncias. Entender os processos culturais nos quais a criança está inserida é ter ciência de que cada indivíduo e grupo possui uma identidade étnica, racial e cultural própria.
 
@@ -1839,8 +1519,6 @@ Duas das etnias indígenas de Roraima são a Terra Indígena Yanomami, localizad
 
 O Instituto Brasileiro de Geografia e Estatística (IBGE), por meio do Censo Demográfico de Indígenas 2022, constatou um aumento considerável na população indígena de Roraima, que passou de 55.922 em 2010 para 97.320 em 2022, um crescimento de 74,03%. Esse aumento representa o quarto maior crescimento absoluto da população indígena no país, com um acréscimo de cerca de 41.398 pessoas indígenas. Isso reflete uma forte presença e
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 142
-
 influência das comunidades indígenas na cultura, sociedade e dinâmica demográfica de Roraima.
 
 Ao comparar a distribuição proporcional de indivíduos indígenas entre as diferentes unidades da federação no ano de 2022, Roraima destaca-se como líder, com 15,29% de sua população total composta por indígenas. Em seguida, estão o estado vizinho, Amazonas, com 12,45%, Mato Grosso do Sul, com 4,22%, Acre, com 3,82%, e Bahia, com 1,62%. Observa-se que, em relação aos dados do Censo Demográfico de 2010, a proporção da população indígena aumentou em Roraima, passando de 12,41% para 15,29% em 2022, o que representa um crescimento de 2,8 pontos percentuais.
@@ -1851,15 +1529,11 @@ Cinco municípios roraimenses possuem uma grande proporção de sua população 
 
 Ao examinar os municípios com a maior incidência proporcional de cidadãos indígenas em relação à totalidade de residentes, dois municípios de Roraima figuram entre os principais do país. Uiramutã ocupa o primeiro lugar do ranking nacional, com 96,60% de seus habitantes identificados como indígenas, e Normandia ocupa a quinta posição, com 88,94%. Em números absolutos, Boa Vista figura na oitava posição, com 20.394 pessoas que se declararam indígenas.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 143
-
 TABELA 18 – MUNICÍPIO COM MAIOR QUANTIDADE RELATIVA DE PESSOAS INDÍGENAS (2022) Municípios com maior quantidade relativa de pessoas indígenas – Brasil – 2022 Município População residente Pessoas indígenas Proporção de pessoas indígenas na população residente no município Uiramutã (RR) 13.751 13.283 96,60% Santa Isabel do Rio 14.164 13.622 96,17% Negro (AM) São Gabriel da 51.795 48.256 93,17% Cachoeira (AM) Amaturá(AM) 10.819 9.948 91,95% Normandia (RR) 13.669 12.144 88,84% Marcação (PB) 8.999 7.926 88,08% Baía da Traição (PB) 9.224 7.992 86,64% Carnaubeira da Penha 12.239 10.506 85,84% (PE) São Paulo de Olivença 32.967 26.619 80,74% (AM) São João das Missões 13.024 10.398 79,84% (MG) Fonte: População Indígena em Roraima. SEPLAN/RR.
 
 TABELA 19 – MUNICÍPIO COM MAIOR QUANTIDADE ABSOLUTA DE PESSOAS INDÍGENAS (2022) Municípios com maior quantidade absoluta de pessoas indígenas - Brasil – 2022 Município População residente Pessoas indígenas Proporção de pessoas indígenas na população residente no município Manaus (AM) 2.063.547 71.713 3,48% São Gabriel da 51.795 48.256 93,17% Cachoeira (AM) Tabatinga (AM) 66.764 34.497 51,67% Salvador (BA) 2.418.005 27.740 1,15% São Paulo de Olivença 32.967 26.619 80,74% (AM) Pesqueira (PE) 62.722 22.728 36,24% Autazes (AM) 41.582 20.442 49,16% Boa Vista (RR) 413.486 20.410 4,94% Tefé (AM) 73.669 20.394 27,68% São Paulo (SP) 11.451.245 19.777 0,17% Fonte: População Indígena em Roraima. SEPLAN/RR
 
 TABELA 20 - POPULAÇÃO INDÍGENA, POR TERRA INDÍGENA EM RORAIMA População indígena Nome da Terra Indígena 2010 2022 por UF População Pessoas População Pessoas indígenas residente indígenas residente Ananás – RR 14 X 26 26 Anaro – RR 39 X 55 52 Aningal – RR 208 208 267 264 Anta – RR 115 99 166 160 Araçá – RR 1.080 1.043 2.403 2.289 Barata Livramento – RR 669 665 865 820 Bom Jesus – RR 107 97 54 50 Boqueirão – RR 460 459 473 466 Cajueiro – RR 113 112 246 234 Canauanim - RR 834 832 1.177 1.169 Jabuti – RR 307 307 463 450
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 144
 
 População indígena Nome da Terra Indígena 2010 2022 por UF População Pessoas População Pessoas indígenas residente indígenas residente Jacamim – RR 1.518 1.518 1.206 1.174 Malacacheta - RR 776 774 1.169 1.156 Mangueira – RR 80 80 119 113 Manoa/Pium - RR 2.009 1.999 2.720 2.695 Moskow – RR 559 559 853 839 Fonte: População Indígena em Roraima. SEPLAN/RR.
 
@@ -1867,23 +1541,11 @@ TABELA 21 - POPULAÇÃO INDÍGENA, POR TERRA INDÍGENA EM RORAIMA População in
 
 12.3. INFÂNCIA MIGRANTE A crise humanitária na Venezuela teve início em 2013 e se intensificou em 2016. Com a desvalorização do petróleo no mercado internacional, o país, que adotava uma economia rentista, na qual todos os preços eram definidos com base no mercado do petróleo, passou a enfrentar uma grave crise no abastecimento, privando a população de itens essenciais, como alimentos e medicamentos (SILVA, 2018). Esse contexto de crise alimentar, de saúde e, sobretudo, política, provocou a migração em massa da população venezuela na, incluindo a migração infantil. Este fenômeno contemporâneo é preocupante, mas ainda pouco estudado, pois, em geral, não se reconhece a existência das crianças como um sujeito independente dentro do núcleo familiar no processo migratório (BHABHA, 2014).
 
-É preciso analisar o fenômeno das crianças migrantes de maneira mais profunda. As crianças, longe de serem sujeitas passivas, desempenham um papel crucial dentro do contexto familiar, criando novos vínculos, aprendendo o novo idioma e assimilando os códigos culturais
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 145
-
-locais. São sujeitos ativos, que percebem o movimento migratório e também desenvolvem e contribuem com suas próprias estratégias de sobrevivência.
+É preciso analisar o fenômeno das crianças migrantes de maneira mais profunda. As crianças, longe de serem sujeitas passivas, desempenham um papel crucial dentro do contexto familiar, criando novos vínculos, aprendendo o novo idioma e assimilando os códigos culturais locais. São sujeitos ativos, que percebem o movimento migratório e também desenvolvem e contribuem com suas próprias estratégias de sobrevivência.
 
 Segundo o Subcomitê Federal para Recepção, Identificação e Triagem dos Imigrantes – Migração Venezuelana, entre janeiro de 2017 e junho de 2024, entraram no Brasil um total de 1.120.661 pessoas migrantes.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 146
-
 Os municípios de Pacaraima e Boa Vista são os que mais receberam imigrantes.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 147
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 148
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 149
 
 Neste contexto de movimentos fronteiriços intensos e constantes, também aumentaram as vulnerabilidades daqueles que migram, incluindo idosos, gestantes, crianças, entre outros grupos.
 
@@ -1899,8 +1561,6 @@ No contexto da migração de povos indígenas, tem ocorrido a “integração”
 
 Essa realidade e as especificidades culturais têm gerado debates na construção e implantação de políticas afirmativas e de não discriminação, desdobrando-se em aplicações práticas na legislação e nas ações. Contudo, ainda há um longo caminho a percorrer. Povos e
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 150
-
 comunidades tradicionais, especialmente suas crianças, permanecem como sujeitos invisibilizados nas políticas públicas setoriais, o que os deixa expostos a um alto grau de vulnerabilidade social.
 
 As várias infâncias são o que de mais valioso possuímos na história cultural do país. Elas devem estar presentes nas políticas públicas. Todas, sem nenhuma exclusão, devem ser tratadas pelas diferentes políticas e setores (educação, saúde, alimentação, medidas socioeducativas, serviços socioassistenciais, convivência familiar e comunitária, esporte e lazer, meio ambiente, cultura) com o cuidado ao ciclo de vida, de acordo com as suas particularidades.
@@ -1913,11 +1573,7 @@ São reconhecidas como tais: povos indígenas, comunidades quilombolas, povos e 
 
 É certo, porém, que outras categorias étnicas ainda estão lutando pelo reconhecimento do direito fundamental de serem reconhecidas como povos ou comunidades culturalmente diferenciadas da sociedade nacional, e, portanto, com direitos específicos.
 
-Em um número expressivo dos povos e comunidades tradicionais, há uma compreensão culturalmente diferenciada da infância como um período específico, marcado por determinadas particularidades e modos distintos de tratar temas como educação, saúde, cuidado e ciclo de vida. As relações das crianças com os demais membros de sua comunidade
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 151
-
-são baseadas na vivência do que acontece na vida social da coletividade: a autonomia, o ensino-aprendizagem, o trabalho, os rituais e, quando presente, a fluência na língua nativa.
+Em um número expressivo dos povos e comunidades tradicionais, há uma compreensão culturalmente diferenciada da infância como um período específico, marcado por determinadas particularidades e modos distintos de tratar temas como educação, saúde, cuidado e ciclo de vida. As relações das crianças com os demais membros de sua comunidade são baseadas na vivência do que acontece na vida social da coletividade: a autonomia, o ensino-aprendizagem, o trabalho, os rituais e, quando presente, a fluência na língua nativa.
 
 Assim, a “primeira infância” seria mais elástica para os povos e comunidades tradicionais, não se restringindo à idade nem ao imaginário da infância como uma etapa da vida limitada ao lúdico, à inocência ou à carência de conhecimentos. As 'primeiras infâncias', no plural, seriam, portanto, constituídas na relação entre cultura, território e corpo -pessoa, sendo este último manejado a partir dos pressupostos de autonomia, cuidado e responsabilidade, sempre em termos coletivos.
 
@@ -1925,19 +1581,13 @@ A Resolução nº 181, de 10 de novembro de 2016, do Conselho Nacional dos Direi
 
 Roraima é um estado que está enfrentando vários desafios e mudanças culturais, o que tem gerado impactos diretos nas crianças. O Plano Estadual pela Primeira Infância propõe uma escuta com as lideranças das comunidades, com as mães, mulheres e grupos de mulheres, além de ouvir as crianças indígenas que vivem em comunidades. É importante também desenvolver um trabalho conjunto com os professores indígenas, agentes indígenas de saúde, conselhos tutelares, as agências das Organizações das Nações Unidas (ONU) e todos que trabalham diretamente nas comunidades indígenas e desempenham um trabalho específico com as crianças, em especial com a primeira infância.
 
-12.5. AS INFÂNCIAS E CRIANÇAS NEGRAS As infâncias e as crianças estão cada vez mais ameaçadas. A pobreza, as guerras civis, os conflitos armados, as doenças sexualmente transmissíveis, a desigualdade e a violência têm roubado a infância no Brasil e no mundo. Práticas de ódio, discursos nas redes sociais por meio de vídeos e postagens cheias de intolerância, racismo e machismo são situações corriqueiras com as quais nos deparamos ao fazer uso das redes sociais. É necessário repensar as ações em prol das crianças em um tempo em que as vidas de pouca idade são impulsionadas a lutar
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 152
-
-pela sobrevivência, pela própria vida e pela existência. Nesse contexto, as crianças precisam ser ouvidas. Como elas identificam e como têm lidado com esse tenso processo de desumanização? O que pensam sobre isso? E como esse contexto as atinge?
+12.5. AS INFÂNCIAS E CRIANÇAS NEGRAS As infâncias e as crianças estão cada vez mais ameaçadas. A pobreza, as guerras civis, os conflitos armados, as doenças sexualmente transmissíveis, a desigualdade e a violência têm roubado a infância no Brasil e no mundo. Práticas de ódio, discursos nas redes sociais por meio de vídeos e postagens cheias de intolerância, racismo e machismo são situações corriqueiras com as quais nos deparamos ao fazer uso das redes sociais. É necessário repensar as ações em prol das crianças em um tempo em que as vidas de pouca idade são impulsionadas a lutar pela sobrevivência, pela própria vida e pela existência. Nesse contexto, as crianças precisam ser ouvidas. Como elas identificam e como têm lidado com esse tenso processo de desumanização? O que pensam sobre isso? E como esse contexto as atinge?
 
 As opiniões e os conhecimentos das crianças são formados com base naquilo que elas vivem, sentem e constroem ao longo de suas trajetórias de vida. Não podemos nos esquecer do forte impacto que as crianças enfrentaram no período pandêmico, com o distanciamento social, a ausência de escola, as incertezas e as perdas, o que transformou as trajetórias das infâncias, tornando ainda mais desiguais aqueles que já viviam em situação de vulnerabilidade. É o que revela a pesquisa realizada pelo Núcleo de Estudo e Pesquisa sobre Infância (NEPI), da Faculdade de Educação da UFMG, em 2020, intitulada Infância no Tempo de Pandemia. A pesquisa online teve como pergunta central: Como as crianças estão vivendo a pandemia do coronavírus? Participaram 2.200 crianças de 8 a 12 anos de idade. Os pesquisadores constataram que o sofrimento das crianças com o distanciamento social, pela transformação do seu cotidiano e o medo do adoecimento, era evidente. E, no meio de tanto sofrimento, ainda constataram que existe uma desigualdade na forma de vivenciar a experiência da infância em tempos tão difíceis. Crianças negras, pobres e residentes em lugares periféricos apresentaram níveis diferenciados e desiguais de vivência.
 
 O livro Boaventura de Sousa Santos: A cruel pedagogia do vírus (2020) mostra que os impactos são maiores para quem vive no “Sul da quarentena”, incluindo mulheres, trabalhadores precários, informais, autônomos, trabalhadores de rua, população em situação de rua, moradores de periferias pobres das cidades, refugiados, pessoas com deficiência, idosos, entre outros. O autor explica o que significa “Sul da quarentena”: Tais grupos compõem aquilo a que chamo de Sul. Na minha concepção, o Sul não designa um espaço geográfico. Designa um espaço-tempo político, social e cultural. É a metáfora do sofrimento humano injusto causado pela exploração capitalista, pela discriminação racial e pela discriminação sexual. Proponho-me analisar a quarentena a partir da perspectiva daqueles e daquelas que mais têm sofrido com estas formas de dominação e imaginar, também da sua perspectiva, as mudanças sociais que se impõem depois de terminar a quarentena. São muitos esses coletivos sociais. Seleciono uns poucos. (SANTOS,2020, p.15).
 
 É necessário reconhecer que, juntamente com os grupos citados pelo autor, estão também as crianças, que muitas vezes não são lembradas. Para as crianças, o 'Sul da
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 153
 
 quarentena' se apresenta de maneira ainda mais perversa. Ao mesmo tempo em que sofrem junto com os adultos, elas são atingidas pela desigualdade, pobreza, fome e violência. E essas implicações se acentuam de forma diferenciada, especialmente na vida das crianças pobres, meninas e negras.
 
@@ -1951,8 +1601,6 @@ A ilustração abaixo exemplifica o desenvolvimento cerebral da criança nos pri
 
 Fonte: https://www.primeirainfanciaempauta.org.br/a-crianca-e-seu-desenvolvimento-o-desenvolvimento- cerebral.html
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 154
-
 Aos 8 (oito) meses de vida, a criança começa a entender as relações étnico-raciais e a identificar as diferenças físicas. Ela passa a compreender que é diferente da mãe, que a mãe é diferente do pai, e que ela é diferente dos irmãos e dos coleguinhas. A problematização se inicia quando a criança se relaciona com o mundo. Nessa fase, ela começa a perceber e entender as diferenças, que também podem ser hierarquizadas (organizadas em uma hierarquia). É nesse momento que ela constrói sua subjetividade, autoestima e autoconfiança.
 
 Além disso, na escola, a criança percebe que o professor elogia mais um tipo de cabelo, que determinado tom de pele, traços, narizes e bocas são mais bem vistos, e começa a construir suas subjetividades, ou seja, a construção de sua identidade. Abaixo, uma outra ilustração sobre o desenvolvimento da sinapse desde o nascimento.
@@ -1963,8 +1611,6 @@ O funcionamento do cérebro ainda é desconhecido pela maior parte dos brasileir
 
 Neste outro exemplo abaixo, a ilustração de uma casa aponta que o afeto e o estímulo são a base da construção do cérebro da criança. O processo todo de formação dos neurônios, ou seja, nesta analogia, o alicerce da casa é o afeto e o estímulo. A base sólida permitirá o desenvolvimento; quando ela é forte, todo o resto permanecerá firme, como raciocínio, autoestima, estudo, inteligência emocional, trabalho e relacionamento. A Primeira Infância determinará o cidadão que a criança será no futuro.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 155
-
 Fonte: https://www.primeirainfanciaempauta.org.br/a-crianca-e-seu-desenvolvimento-o- desenvolvimento-cerebral.html
 
 É essencial construir todas as bases cerebrais. A pessoa estruturada dep ende desses primeiros 2 (dois) anos de vida. Não apenas do pai e da mãe, mas de todos: avó, avô, irmão e cuidadores. As crianças precisam de pessoas ao seu redor, ao seu lado. Essa temática é uma responsabilidade de todos nós. Pensando nisso, o UNICEF Brasil desenvolveu uma estratégia em parceria com diversas organizações, incluindo os movimentos negros e indígenas.
@@ -1973,19 +1619,13 @@ Nesta perspectiva, para combater o racismo estrutural e institucional, ele preci
 
 Fonte: https://www.unicef.org/brasil/pia , 2023.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 156
-
 Além disso, o racismo é um fator promotor de estresse tóxico. De acordo com a BBC News Brasil, em reportagem de 09 de dezembro de 2020, foram apontados quatro efeitos do racismo no cérebro da criança, com respaldo em Harvard. A conclusão, como mencionada na reportagem, é do Centro de Desenvolvimento Infantil da Universidade de Harvard. O primeiro efeito está relacionado às “experiências adversas na infância”. Ou seja, “passar constantemente por essas experiências faz com que o cérebro se mantenha em estado constante de alerta, provocando o estresse tóxico”. Por exemplo, o “racismo indireto”, ou seja, presenciar cenas de violência contra pessoas da mesma raça, pode ter efeitos de longo prazo no aprendizado, comportamento, saúde física e mental", concluiu o documento de Harvard.
 
 O segundo efeito refere-se às chances de doenças crônicas ao longo da vida, como detalha o Centro de Harvard: 'as evidências são enormes: pessoas negras, indígenas e de outras raças', traçando um paralelo com o Brasil, 'homens e mulheres negros têm, historicamente, maior incidência de diabetes – 9% mais prevalente em negros do que em brancos'. Nesse sentido, a BBC News apontou outros dados sobre 'os números mais marcantes, que são de violência armada e, em seguida, também o suicídio'. Nesta perspectiva, a CNN de 2022 trouxe em sua reportagem dados sobre o suicídio de jovens negros no Brasil , que é 45% maior do que o de jovens brancos. Esses dados foram coletados no site do Ministério da Saúde.
 
 O terceiro efeito está relacionado à disparidade na saúde e na educação. De acordo com Harvard, esses efeitos são potencializados pelo menor acesso aos serviços públicos de saúde. No Brasil, não é diferente, como aponta a BBC News, pois a população negra realiza proporcionalmente menos consultas médicas e atendimentos de pré-natal. Além disso, a renda da população negra é a menor no Brasil. De acordo com o IBGE (2023), apontado pelos dados da Síntese de Indicadores Sociais (SIS), negros e pardos ocupam cargos em serviços domésticos, construção, agropecuária, armazenagem e correios. Por outro lado, os trabalhadores brancos ocupam cargos administrativos, na área da saúde e serviços sociais.
 
-O quarto efeito é relacionado a cuidadores mais fragilizados e ao 'racismo indireto'. De acordo com o Centro de Desenvolvimento Infantil de Harvard, os efeitos do estresse não se limitam às crianças, mas se estendem aos pais e responsáveis por elas, e, com efeito bumerangue, voltam a afetar diretamente as crianças. Por outro lado, a representatividade tem um efeito positivo, isto é, a presença de referências. A única referência atual nos livros
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 157
-
-didáticos é de escravos passivos, acorrentados e em situação de vulnerabilidade. É necessário mudar esse cenário, e a segregação nos espaços educativos precisa ser resolvida de forma eficaz. É na escola que a criança tem seu primeiro contato coletivo, e é aí que surge a relevância de falar sobre a primeira infância antirracista (PIA).
+O quarto efeito é relacionado a cuidadores mais fragilizados e ao 'racismo indireto'. De acordo com o Centro de Desenvolvimento Infantil de Harvard, os efeitos do estresse não se limitam às crianças, mas se estendem aos pais e responsáveis por elas, e, com efeito bumerangue, voltam a afetar diretamente as crianças. Por outro lado, a representatividade tem um efeito positivo, isto é, a presença de referências. A única referência atual nos livros didáticos é de escravos passivos, acorrentados e em situação de vulnerabilidade. É necessário mudar esse cenário, e a segregação nos espaços educativos precisa ser resolvida de forma eficaz. É na escola que a criança tem seu primeiro contato coletivo, e é aí que surge a relevância de falar sobre a primeira infância antirracista (PIA).
 
 O primeiro contato das crianças com o racismo ocorre ainda nos primeiros anos de vida. Nessa mesma perspectiva, a criança também é ensinada que existe uma hierarquia entre as diferenças, o que é extremamente prejudicial. Quando a criança negra ou indígena percebe que é considerada inferior, que seus traços, seu cabelo, e sua cultura são vistos como inferiores, isso gera um impacto negativo na autoconfiança, na autoestima e, inclusive, na saúde física e mental.
 
@@ -1997,11 +1637,7 @@ O livro de Nilma Gomes e Marlene de Araújo, Infâncias Negras – Vivências e 
 
 Nesse sentido, o Plano Estadual pela Primeira Infância vai elencar proposições que estabelecerão parâmetros que promovam a igualdade racial.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 158
-
 "A infância é uma janela que, fechada ou aberta, permanece viva dentro de nós”. (Mia Couto, escritor moçambicano)
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 159
 
 13. REGISTRO CIVIL E CIDADANIA DE TODAS AS CRIANÇAS 13.1. REGISTRO CIVIL E CIDADANIA DE TODAS AS CRIANÇAS O Governo Federal, nos últimos anos, em parceria com estados, municípios e a sociedade civil, vem desenvolvendo diversas ações com o objetivo de erradicar o sub-registro civil de nascimento em todo o território brasileiro. Vale enfatizar que as políticas públicas de combate ao sub-registro são acompanhadas pelo Comitê Gestor Nacional, que foi criado em 2007 com o objetivo principal de promover a articulação dos órgãos e entidades envolvidos na implementação dos programas relacionados à garantia do acesso à documentação civil básica.
 
@@ -2025,8 +1661,6 @@ GRÁFICO 38 – REGISTROS CIVIS EMITIDOS. 2020 – 2024, BRASIL
 
 Fonte: https://transparencia.registrocivil.org.br/registros Em:03/07/2024
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 160
-
 GRÁFICO 39 – REGISTROS CIVIS EMITOS. 2020 – 2024, RORAIMA
 
 14.000 12.376 12.137 11.674 11.757 12.000
@@ -2047,8 +1681,6 @@ Fonte: https://transparencia.registrocivil.org.br/registros Em:03/07/2024
 
 2021 Registros Cidade 12.376 Alto Alegre 185 Boa Vista 9870 Bonfim 382 Caracaraí 348 Mucajaí 261 Pacaraima 312 Rorainópolis 753 São Luiz 265 Fonte: https://transparencia.registrocivil.org.br/registros Em:03//07/2024
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 161
-
 2022 Registros Cidade 12.137 Alto Alegre 201 Boa Vista 10408 Bonfim 125 Caracaraí 258 Mucajaí 212 Pacaraima 171 Rorainópolis 564 São Luiz 198 Fonte: https://transparencia.registrocivil.org.br/registros Em:03//07/2024
 
 2023 Registros Cidade 11.757 Alto Alegre 253 Boa Vista 10173 Bonfim 9 Caracaraí 297 Mucajaí 251 Rorainópolis 721 São Luiz 53 Fonte: https://transparencia.registrocivil.org.br/registros Em:03//07/2024
@@ -2058,8 +1690,6 @@ Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 161
 O registro civil de nascimento é de suma importância para a garantia de direitos e acesso às políticas públicas, mas, infelizmente, até a presente data, o sub -registro é um desafio enfrentado em todo o território brasileiro.
 
 Em Roraima, o número de sub-registro se destaca, especialmente, devido a fatores de vulnerabilidade social e dificuldades de acesso aos cartórios, principalmente em territórios onde vivem nossos povos e comunidades tradicionais, em bairros e/ou municípios com baixo Índice de Desenvolvimento Humano Municipal (IDHM), além de crianças e adolescentes que vivem em entidades de abrigo, população em situação de rua, partos domiciliares e pessoas com transtorno mental.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 162
 
 Vale enfatizar que várias medidas vêm sendo realizadas a fim de erradicar o sub-registro, como ações conjuntas entre diversos órgãos públicos para universalizar o acesso à certidão de nascimento e à documentação básica em todas as faixas etárias, realizadas tanto na capital quanto nos municípios.
 
@@ -2073,8 +1703,6 @@ Destacamos também aqueles que vivem em comunidades tradicionais ou em áreas de
 
 13.2. A IMPORTÂNCIA DO REGISTRO CIVIL O acesso ao registro civil é um importante passo para o exercício pleno da cidadania no Brasil. Vale destacar que, com a certidão, é possível obter os demais documentos básicos, tais como a Carteira de Trabalho, a Carteira de Identidade, o Título de Eleito r, o Cadastro de Pessoa Física (CPF) e o acesso a benefícios governamentais. O registro é gratuito para todas as idades, inclusive para os adultos que ainda não possuem o documento. Além disso, todos os outros direitos de um cidadão dependem do registro civil de nascimento, como acesso à educação, saúde, trabalho, lazer, previdência, entre outros.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 163
-
 Destaca-se a Lei nº 6.015, de 31 de dezembro de 1973, que determina que o recém-nascido deva ser registrado em Cartório no prazo de 15 dias após o nascimento, ou de até 90 dias nos casos em que a residência dos pais seja distante mais de 30 km da sede do Cartório. O registro de nascimento pode ser efetuado a qualquer tempo, sem ônus para os responsáveis pela criança. Nela, deverão constar todos os dados do registro civil de nascimento, que reconhece perante a lei o nome, filiação, naturalidade e nacionalidade da pessoa.
 
 Conforme previsto na Lei 13.112/2015, mães que precisam registrar seus filhos sem a presença e o reconhecimento do pai podem comparecer ao Cartório de Registro Civil munidas de seu documento de identidade (RG ou CNH) e da Declaração de Nascido Vivo (DNV) do filho, emitida e entregue pelo profissional de saúde responsável pelo parto. Nesse caso, a mãe poderá registrar o filho apenas com o seu sobrenome. Se o pai for ausente, será intimado para declarar ou negar a paternidade. Caso o pai seja reconhecido posteriormente, ele poderá incluir seu sobrenome ao da criança mediante autorização judicial.
@@ -2084,8 +1712,6 @@ Considerando que, caso o pai da criança se recuse a reconhecê-lo como filho, a
 A princípio, é importante esclarecer que o direito à filiação é um direito de todos, previsto na Constituição Federal, conforme o Art. 227, § 6º: "Os filhos, havidos ou não da relação do casamento, ou por adoção, terão os mesmos direitos e qualificações, proibidas quaisquer designações discriminatórias relativas à filiação.
 
 Destacamos o que diz o ECA (Lei nº 8.069, de 13 de julho de 1990) em seu Art. 249: "Descumprir, dolosa ou culposamente, os deveres inerentes ao pátrio poder familiar ou decorrentes de tutela ou guarda, bem assim determinação da autoridade judiciária ou Conselho Tutelar (Expressão substituída pela Lei nº 12.010, de 2009)". Vigência: Pena - multa de três a vinte salários de referência, aplicando-se o dobro em caso de reincidência.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 164
 
 A universalização do acesso ao registro civil de nascimento e à documentação básica é, portanto, não apenas uma questão de garantia dos direitos individuais, mas também parte do processo de expansão da cidadania e da consolidação da nossa democracia.
 
@@ -2099,8 +1725,6 @@ Além disso, o artigo 4º do Comitê Gestor estabelece que o Comitê será compo
 
 Em Roraima, os principais indicadores que impossibilitam as famílias são:
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 165
-
 • Mães que adiam o registro de filhos por não terem o reconhecimento inicial ou espontâneo da paternidade; • Falta de conhecimento na ausência do pai para o reconhecimento posterior da paternidade; • Falta da documentação dos pais, impossibilitando a realização da documentação dos filhos; • Pais menores de 16 anos; • Distâncias dos cartórios e o custo do deslocamento; • Desconhecimento da importância do registro, da gratuidade do processo e da inexistência de multa para sua efetivação fora do prazo; • Ausência de cartórios em alguns municípios.
 
 Vale ressaltar que é importante considerar outros fatores associados ao sub-registro, bem como fatores técnicos e tecnológicos que estão implicados indiretamente nessa questão. A modernização tecnológica dos serviços de registro de nascimento, especialmente nos municípios mais precários, poderia trazer mais agilidade ao processo.
@@ -2110,8 +1734,6 @@ Vale ressaltar que é importante considerar outros fatores associados ao sub-reg
 Como parte das ações empreendidas no estado para a consolidação da política de promoção do registro civil, está a implantação do Projeto “Colo de Mãe”, criado pelo Governo do Estado de Roraima em 2021, por meio da Secretaria do Trabalho e Bem-Estar Social (SETRABES). Este projeto foi uma resposta ao Pacto Nacional pela Erradicação do Sub-registro Civil de Nascimento e Ampliação do Acesso à Documentação Básica, bem como ao Provimento nº 13, do Conselho Nacional de Justiça (CNJ), que dispõe sobre a emissão de certidão de nascimento nos estabelecimentos de saúde que realizam partos.
 
 O Governo do Estado de Roraima, por meio da Secretaria de Estado do Trabalho e Bem-Estar Social (SETRABES), em parceria com a Secretaria de Estado Extraordinária do Desenvolvimento Humano e Social (SEEDHS), altera o projeto para programa, assim nomeado
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 166
 
 Programa Social de Cuidado à Gestante e Alimentação Complementar, conforme o Decreto nº 35.388-E, de 15 de dezembro de 2023.
 
@@ -2129,29 +1751,19 @@ Unidade Interligada U.I: Hospital Materno Infantil Nossa Senhora de Nazareth Est
 
 2022 2023 2024
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 167
-
 13.5. A IMPORTÂNCIA DA ATUAÇÃO EM REDE Para erradicar o sub-registro civil de nascimento e ampliar o acesso à documentação básica, é fundamental articular esforços de diferentes setores públicos e privados de forma intersetorial. Isso implica construir espaços coletivos para compreensão do prob lema, promover debates, deliberações e organizar iniciativas colaborativas.
 
 A atuação em rede é fundamental para avançarmos no enfrentamento do sub - registro e na melhoria do acesso à documentação básica em Roraima. Vale destacar que esse trabalho em rede exige articulação, colaboração, conexão e corresponsabilidade entre órgãos públicos, privados, sociedade civil e os poderes, todos com o poder de influenciar a política pública.
 
 Para fortalecer a rede estadual no enfrentamento do sub-registro e promover a melhoria do acesso à documentação básica em todo o Estado de Roraima, o primeiro passo é mapear os órgãos envolvidos, a fim de estabelecer uma comunicação direta, simples, clara e ágil. Em seguida, será definido o papel de cada membro dessa rede, ou seja, o que se espera de cada um. Ter clareza sobre as responsabilidades de cada parte é essencial para gerar fluxos de trabalho bem definidos e eficientes.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 168
-
 “Olhos têm de ser educados para que a nossa alegria aumente”. (Rubem Alves)
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 169
 
 14. PROTEGENDO AS CRIANÇAS CONTRA A PRESSÃO CONSUMISTA 14.1. PROTEGENDO AS CRIANÇAS CONTRA A PRESSÃO CONSUMISTA O direcionamento de comunicação mercadológica ao público infantil é incompatível com o dever constitucional de proteger as crianças com absoluta prioridade, conforme estipulado pela Constituição Federal. De acordo com Andreucci e Nassar (2023), os interesses comerciais e a busca por lucratividade não podem se sobrepor à garantia de direitos, especialmente durante a primeira infância. O Marco Legal da Primeira Infância (Lei nº 13.257/2016), alinhado à prioridade absoluta conferida pela Constituição à proteçã o e promoção dos direitos da criança, estabelece diretrizes para a criação de políticas públicas voltadas à infância, reforçando o entendimento de que a criança é um sujeito de direitos. Em razão de seu desenvolvimento cognitivo e psicossocial peculiar, a criança requer atenção especial do Estado, da família e da sociedade. No artigo 5º do Marco Legal, destaca -se a proteção da criança contra qualquer forma de violência, incluindo a pressão consumista, enfatizando a necessidade de medidas que previnam sua exposição precoce à comunicação mercadológica.
 
 Ao estabelecer essa legislação, a lei reforça a consonância com o arcabouço constitucional e legal que assegura os direitos da infância de maneira ampla, inclusive em face de interesses privados e comerciais. Ela ratifica o objetivo de promover uma sociedade mais ética e sustentável, desde os primeiros anos de vida de seus indivíduos. A pressão consumista, por sua vez, refere-se às estratégias do mercado de consumo voltadas para as crianças, com o objetivo de persuadi-las a desejar determinado produto ou serviço. A comunicação mercadológica, conforme definida pela Resolução nº 163/2014 do Conselho Nacional dos Direitos da Criança e do Adolescente (Conanda), engloba “toda e qualquer atividade de comunicação comercial, incluindo publicidade, voltada à divulgação de produtos, serviços, marcas e empresas, independentemente do suporte, da mídia ou do meio utilizado”.
 
-Cabe pontuar que, desde 1990, a legislação brasileira rechaça a ideia de que a criança deve ser tratada como objeto da pressão consumista e da comunicação mercadológica. O Código de Defesa do Consumidor (CDC), por exemplo, proíbe toda publicidade que não seja claramente identificada como tal, assim como qualquer forma de publicidade considerada
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 170
-
-abusiva. Dentre essas práticas abusivas, o CDC conceitua, entre outras, a publicidade que “se aproveite da deficiência de julgamento e experiência da criança”, protegendo -a, portanto, contra a manipulação e o estímulo ao consumo precoce”.
+Cabe pontuar que, desde 1990, a legislação brasileira rechaça a ideia de que a criança deve ser tratada como objeto da pressão consumista e da comunicação mercadológica. O Código de Defesa do Consumidor (CDC), por exemplo, proíbe toda publicidade que não seja claramente identificada como tal, assim como qualquer forma de publicidade considerada abusiva. Dentre essas práticas abusivas, o CDC conceitua, entre outras, a publicidade que “se aproveite da deficiência de julgamento e experiência da criança”, protegendo -a, portanto, contra a manipulação e o estímulo ao consumo precoce”.
 
 Diversos estudos apontam que crianças de zero a seis anos têm grande dificuldade em diferenciar publicidade de conteúdo de entretenimento. Durante a primeira infância, esse período crucial de desenvolvimento, as crianças são especialmente vulneráveis à comunicação mercadológica. Elas absorvem o conteúdo comercial sem a capacidade de compreender criticamente seu caráter persuasivo, o que as torna altamente influenciáveis de forma silenciosa e sutil por essas estratégias do mercado.
 
@@ -2159,11 +1771,7 @@ A ilegalidade dessa prática, reforçada pelas disposições do Marco Legal da P
 
 Entre as graves consequências da comunicação mercadológica e das pressões consumistas sobre as crianças, destacam-se a formação de hábitos alimentares prejudiciais à saúde, como o aumento das taxas de obesidade e o crescimento de doenças crônicas não transmissíveis, como o diabetes, associadas à publicidade de produtos alimentícios não saudáveis. Além dos impactos na saúde, essa prática também está diretamente ligada à aceleração de processos de adultização e erotização precoce, e à perpetuação de estereótipos de gênero e raça. O mercado frequentemente cria nichos de produtos direcionados de forma distinta a meninas e meninos, e muitas vezes não só negligencia, mas também reforça estigmas raciais em relação à cultura negra. Isso não apenas limita a expressão criativa infantil, mas também aprofunda as desigualdades estruturais presentes na sociedade.
 
-A indução a padrões consumistas não só resulta em comportamentos prejudiciais à saúde, mas também propaga hábitos ambientalmente insustentáveis. No entanto, embora a exposição de crianças à comunicação mercadológica e às pressões consumistas seja reconhecidamente prejudicial ao seu desenvolvimento e seja rechaçada pelas leis e tribunais brasileiros, como se explica a continuidade e o refinamento dessas práticas, que não só persistem, mas assumem formatos cada vez mais sofisticados e menos transparentes,
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 171
-
-atingindo as crianças em ambientes que vão desde a TV, as escolas, os pontos de venda e lojas até o ambiente digital?
+A indução a padrões consumistas não só resulta em comportamentos prejudiciais à saúde, mas também propaga hábitos ambientalmente insustentáveis. No entanto, embora a exposição de crianças à comunicação mercadológica e às pressões consumistas seja reconhecidamente prejudicial ao seu desenvolvimento e seja rechaçada pelas leis e tribunais brasileiros, como se explica a continuidade e o refinamento dessas práticas, que não só persistem, mas assumem formatos cada vez mais sofisticados e menos transparentes, atingindo as crianças em ambientes que vão desde a TV, as escolas, os pontos de venda e lojas até o ambiente digital?
 
 A resposta, de início, passa pela constatação de que a prática é lucrativa para o mercado, que a utiliza na tentativa de fidelizar as crianças a hábitos de consumo desenfreado e ao consumo específico de determinadas marcas, produtos e serviços desde os primeiros anos de vida. Além disso, pesquisas indicam que as crianças possuem grande poder de influência sobre as decisões de compra de seus pais, o que explica, inclusive, o fato de que muitas campanhas publicitárias direcionadas a crianças promovem produtos que não são tipicamente infantis. No entanto, a lucratividade e os interesses comerciais não podem se sobrepor à garantia dos direitos de qualquer criança, especialmente das que estão na primeira infância. O direcionamento de comunicação mercadológica ao público infantil e sua exposição a pressões consumistas são incompatíveis com o dever constitucional de toda a sociedade, inclusive das empresas, de proteger a infância.
 
@@ -2171,29 +1779,19 @@ Chama-se, assim, todos os atores a enfrentarem e abraçarem esses temas com a de
 
 Essa lei, pioneira na América Latina, representa uma inovação e uma atitude de vanguarda, pois estabelece políticas públicas para as crianças como 'sujeitos de direito em grau superlativo', reconhecendo-as como 'cidadãs' e agentes atuantes no Estado, na família e na sociedade, influenciando as decisões políticas. De acordo com os autores, “pesquisas científicas contemporâneas revelam que os investimentos em políticas públicas para a primeira infância são os mais eficazes e trazem os maiores retornos, apresentando inúmeros resultados tanto no presente quanto na formação futura da criança e da sociedade”.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 172
-
 14.2. CRIANÇA E CONSUMO: QUEM CONSOME, O QUE É CONSUMIDO? De acordo com Pasqualotto, professor da Escola de Direito da PUCRS, a criança é um sujeito de direitos, assim como qualquer pessoa de outra idade. Essa condição resulta diretamente da Constituição de 1988, que, embora hoje não seja mais novidade, foi inovadora na época. Antes disso, o ordenamento jurídico brasileiro considerava a criança apenas em sua vida de relação: com os pais, com a escola e, no caso de cometimento de ato infracional, tratava-a como “menor” de idade diante do Estado.
 
 A Constituição de 1988 se caracteriza por posicionar a pessoa humana no centro do sistema jurídico. A dignidade da pessoa humana é um dos fundamentos da República, e entre seus objetivos está o de “promover o bem de todos, sem preconceito de origem, raça, sexo, cor, idade ou quaisquer outras formas de discriminação”. Em relação à criança, o artigo 227 da Constituição atribui à família, à sociedade e ao Estado a responsabilidade de “assegurar à criança, ao adolescente e ao jovem, com absoluta prioridade”, diversos direitos, “além de protegê-los de toda forma de negligência, discriminação, exploração, violência, crueldade e opressão”.
 
 A exploração refere-se a qualquer forma de abuso que utilize a criança para fins que não atendem ao seu legítimo interesse. O Estatuto da Primeira Infância (Lei 13.256/2013) complementa essa proteção, assegurando a criança contra “toda forma de violência, pressão consumista e exposição precoce à comunicação mercadológica”. O consumismo ocupa uma posição central nas preocupações relacionadas à infância, e não é por acaso. As redes sociais revelam como as crianças são alvos constantes do marketing: brinquedos, jogos e outros itens de interesse infantil são “desempacotados” em lives de influenciadores digitais, promovendo discretamente os produtos. Trata-se de publicidade disfarçada. A criança é alvo da publicidade de três maneiras: como consumidora de produtos infantis, como influenciadora do consumo dos pais e como futura consumidora, já sendo fidelizada.
 
-O Código de Defesa do Consumidor considera abusiva a publicidade que “se aproveite da deficiência de julgamento e experiência da criança”. Publicidade que utiliza recursos como músicas infantis, personagens do universo infantil e desenhos com uma profusão de cores é, presumivelmente, abusiva, pois incorre na vedação estabelecida pelo Código. Além disso, o Código também considera abusivo o ato de explorar a idade do usuário para impingir-lhe um produto ou serviço. A criança, em sua fase de desenvolvimento, percebe
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 173
-
-o mundo conforme é apresentado pelos adultos. Vivemos em uma sociedade marcada pelo efêmero e pelo descarte, onde substituímos a visão de futuro por prazos de validade, não determinados pela durabilidade, mas pelos constantes lançamentos de novos produtos e tendências. Na sociedade de consumo, o valor das pessoas está atrelado à maneira como se apresentam, especialmente nas redes sociais, onde o mandamento único é ser (ou parecer) feliz.
+O Código de Defesa do Consumidor considera abusiva a publicidade que “se aproveite da deficiência de julgamento e experiência da criança”. Publicidade que utiliza recursos como músicas infantis, personagens do universo infantil e desenhos com uma profusão de cores é, presumivelmente, abusiva, pois incorre na vedação estabelecida pelo Código. Além disso, o Código também considera abusivo o ato de explorar a idade do usuário para impingir-lhe um produto ou serviço. A criança, em sua fase de desenvolvimento, percebe o mundo conforme é apresentado pelos adultos. Vivemos em uma sociedade marcada pelo efêmero e pelo descarte, onde substituímos a visão de futuro por prazos de validade, não determinados pela durabilidade, mas pelos constantes lançamentos de novos produtos e tendências. Na sociedade de consumo, o valor das pessoas está atrelado à maneira como se apresentam, especialmente nas redes sociais, onde o mandamento único é ser (ou parecer) feliz.
 
 Neste universo, a criança aprende que os brinquedos possuem marcas que se estendem a alimentos, roupas e material escolar. Os super-heróis estão presentes em todos os momentos, nos seus aniversários e nos dos amigos. Muito cedo, ela é alfabetizada digitalmente e começa a fazer migrações constantes para universos míticos enquanto os pais almoçam ou conversam com outros adultos. Nesse processo, é capturada pelo consumismo, que se infiltra nos programas dos super-heróis ou se comunica diretamente com ela. Mas, mais do que isso, ela descobre no mundo paralelo das telas pessoas que falam sua linguagem, inclusive outras crianças como ela, com quem cria amizades virtuais. E passa a seguir seus comportamentos, querendo comprar o que elas compram, consumir o que consomem e viver como elas vivem.
 
 É inevitável que a criança tenha contato com a tecnologia e com o modo de viver da sociedade atual. A tecnologia deve servir aos propósitos construtivos de qualquer criação humana, contribuindo para a construção de um mundo melhor para todos. No entanto, em sua relação com a tecnologia da comunicação, frequentemente incentivadora do consumo, é fundamental evitar que o futuro da criança seja consumido por ela. A primeira tarefa de quem educa nos dias de hoje é fazer com que a criança perceba que o imediatismo e a sedução do mundo onírico e fantasioso, prometido pelo consumismo, são ilusórios e fugazes.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 174
-
 “ A Infância é o tempo de maior criatividade na vida de um ser humano”. (Jean Piaget)
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 175
 
 15. A CRIANÇA E A CULTURA Embora para muitos pequenos o Dia das Crianças seja sinônimo de ganhar presentes e celebração, para os educadores, essa data oferece uma excelente oportunidade para refletir sobre o trabalho pedagógico desenvolvido durante a primeira infância — período que vai até os 6 anos. É o momento de valorizar a cultura da infância e reafirmar o compromisso com os direitos de aprendizagem previstos pela Base Nacional Comum Curricular (BNCC) da Educação Infantil.
 
@@ -2205,8 +1803,6 @@ O segundo aspecto está relacionado às brincadeiras, histórias, cantigas e mú
 
 15.1. A CRIANÇA COMO PRODUTORA DE CULTURA DE PARES Durante muito tempo, a criança foi entendida como um ser incompleto e a infância, como uma simples fase de preparação para a vida adulta. A criança não era considerada como um ser produtor de cultura, sendo vista apenas como um indivíduo receptor da cultura dos adultos. De acordo com Barbosa (2007, p. 1066), a Sociologia da Infância contribuiu para “[...]
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 176
-
 compreender como vivem e pensam as crianças, entender suas culturas, seus modos de ver, sentir e agir, e escutar seus gostos e preferências. Isso é uma das formas de poder compreendê-las como grupo humano”.
 
 A reprodução interpretativa entra em contraste com as teorias tradicionais sobre a Infância que consideram o desenvolvimento infantil realizado apenas com a transmissão e internalizarão dos conhecimentos dos adultos pelas crianças. Segundo Co rsaro (2011, p.31) “[...] O termo interpretativo abrange os aspectos inovadores e criativos da participação infantil na sociedade. [...]” já o termo reprodução para Corsaro (2011, p.31) “[...] inclui a ideia de que as crianças não se limitam a internalizar a sociedade e a cultura, mas contribuem ativamente para a produção e mudança culturais. [...]”.
@@ -2217,11 +1813,7 @@ Os estágios de desenvolvimento elaborados por Jean Piaget apresentam uma teoria
 
 O termo “pares”, de acordo com Corsaro (2011, p. 127), é usado especificamente para se referir ao grupo de crianças que passam quase todos os dias juntas, formando uma coorte ou círculo social. Segundo o autor, a cultura de pares infantil pode ser definida como um conjunto estável de rotinas, atividades, valores, artefatos e preocupações que as crianças produzem e compartilham por meio da interação com seus pares. Barbosa (2007), por sua vez, apresenta uma interpretação sobre a criança e sua forma de habitar e se inserir no mundo, refletindo sobre as relações estabelecidas entre elas.
 
-As crianças têm uma forma ativa de ser e habitar o mundo, participando da criação de relações sociais e nos processos de aprendizagem e produção de conhecimento desde
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 177
-
-muito pequenas. Sua inserção no mundo ocorre pela observação cotidiana das atividades dos adultos, uma observação e participação que, por vezes, se apresentam de forma heterodoxa, permitindo que elas desenvolvam suas próprias sínteses e expressões. A partir de sua interação com outras crianças – por meio de brincadeiras e jogos – ou com os adultos, realizando tarefas e afazeres cotidianos, as crianças vão construindo suas próprias identidades pessoais e sociais." (BARBOSA, 2007, p. 1066)
+As crianças têm uma forma ativa de ser e habitar o mundo, participando da criação de relações sociais e nos processos de aprendizagem e produção de conhecimento desde muito pequenas. Sua inserção no mundo ocorre pela observação cotidiana das atividades dos adultos, uma observação e participação que, por vezes, se apresentam de forma heterodoxa, permitindo que elas desenvolvam suas próprias sínteses e expressões. A partir de sua interação com outras crianças – por meio de brincadeiras e jogos – ou com os adultos, realizando tarefas e afazeres cotidianos, as crianças vão construindo suas próprias identidades pessoais e sociais." (BARBOSA, 2007, p. 1066)
 
 De acordo com Barbosa, a interação social entre as crianças e seus pares vai constituindo suas características pessoais e sociais. A observação feita pelas crianças em relação aos adultos e suas práticas cria condições para que elas possam criar, recriar e formar suas próprias opiniões e maneiras de compreender o mundo em que vivem. Sobre o surgimento e desenvolvimento das culturas de pares em uma abordagem interpretativa, Corsaro (2011) afirma que: "Uma suposição importante da abordagem interpretativa é que características essenciais das culturas de pares surgem e se desenvolvem como consequência das tentativas infantis de dar sentido ao mundo e, em certa medida, de resistir ao mundo adulto." (CORSARO, 2011, p. 129)
 
@@ -2229,27 +1821,17 @@ Com o intuito de atribuir sentido às atividades realizadas pelos adultos com os
 
 Segundo Corsaro (2011), a participação das crianças nas rotinas culturais mediadas pelos adultos, geralmente nos primeiros anos de vida dentro da família, destaca o papel fundamental que as famílias desempenham no desenvolvimento da cultura de pares. De modo geral, até mesmo as primeiras interações sociais da criança são decididas pelos pais.
 
-De acordo com o autor, após as crianças começarem a deixar o âmbito familiar, suas atividades com outras crianças e sua produção coletiva de uma série de culturas de pares tornam-se tão importantes quanto as interações com os adultos. Corsaro também ressalta que as influências interpessoais e emocionais, resultantes da interação anterior com seus familiares, afetam diretamente o relacionamento das crianças com os outro s, seu desenvolvimento e suas opiniões sobre a amizade. Sobre essa concepção de influências interpessoais e os primeiros contatos da criança com um ambiente que não seja o familiar, Giddens e Ladd (Apud Corsaro, 2011, p. 132) descrevem que: “[...] as crianças buscam, nos
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 178
-
-cuidadores adultos e nos pares, laços emocionais e sentimentos de segurança que estabelecem pela primeira vez nas famílias […]”.
+De acordo com o autor, após as crianças começarem a deixar o âmbito familiar, suas atividades com outras crianças e sua produção coletiva de uma série de culturas de pares tornam-se tão importantes quanto as interações com os adultos. Corsaro também ressalta que as influências interpessoais e emocionais, resultantes da interação anterior com seus familiares, afetam diretamente o relacionamento das crianças com os outro s, seu desenvolvimento e suas opiniões sobre a amizade. Sobre essa concepção de influências interpessoais e os primeiros contatos da criança com um ambiente que não seja o familiar, Giddens e Ladd (Apud Corsaro, 2011, p. 132) descrevem que: “[...] as crianças buscam, nos cuidadores adultos e nos pares, laços emocionais e sentimentos de segurança que estabelecem pela primeira vez nas famílias […]”.
 
 A pesquisa de William Corsaro contribui significativamente para a compreensão da criança como um ser produtor de cultura, por meio das relações cotidianas com seus pares. Ela reforça a ideia da criança como um ator social capaz e competente de agir na sociedade na qual está inserida. No pátio da escola, na sala de aula, no refeitório e em outros diversos espaços de interação social, a criança vai construindo, por meio da produção e compartilhamento de rotinas, valores, objetos e conceitos, sua cultura de pares.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 179
-
 “O investimento em desenvolvimento na primeira infância cria os alicerces de uma sociedade próspera e sustentável”. (Shonkoff, 2009)
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 180
 
 16. OBJETIVOS DE DESENVOLVIMENTO SUSTENTÁVEL PARA E COM AS CRIANÇAS De acordo com o UNICEF, os 193 Estados membros da ONU, incluindo o Brasil, comprometeram-se a adotar a chamada Agenda Pós-2015, considerada uma das mais ambiciosas da história da diplomacia internacional. A partir dela, as nações trabalharão para cumprir os Objetivos de Desenvolvimento Sustentável (ODS). Os ODS representam um plano de ação global para eliminar a pobreza extrema e a fome, oferecer educação de qualidade ao longo da vida para todos, proteger o planeta e promover sociedades pacíficas e inclusivas até 2030. Esses objetivos estão respaldados nos compromissos para as crianças e os adolescentes nas áreas de pobreza, nutrição, saúde, educação, água e saneamento e igualdade de gênero, contidos nos precursores dos ODS, os Objetivos de Desenvolvimento do Milênio.
 
 Os ODS também incluem novos objetivos e metas relacionados à proteção da criança e do adolescente, à educação infantil e à redução das desigualdades. Essa nova agenda apresenta uma oportunidade histórica para melhorar os direitos e o bem-estar de cada criança e cada adolescente, especialmente os mais desfavorecidos, e garantir um planeta saudável para as meninas e os meninos de hoje e para as futuras gerações. O UNICEF saúda esse 'plano de ação para as pessoas, planeta e prosperidade' ambicioso e universal e compromete-se a fazer todo o possível para alcançar os objetivos. A organização trabalhará em parceria com governos, sociedade civil, empresas, universidades e outras agências das Nações Unidas – e especialmente com as crianças, os adolescentes e os jovens – para fortalecer o que funciona, inovar para melhorar soluções e resultados, medir o progresso e compartilhar lições aprendidas.
 
 O desenvolvimento sustentável não vai acontecer se as crianças não tiverem oportunidades justas. Não pode haver desenvolvimento sustentável, prosperidade ou paz sem equidade – oportunidades justas para cada criança e cada adolescente. Se as crianças e os adolescentes mais desfavorecidos não compartilham desse progresso, ele não será sustentável. A nova agenda tem o potencial de definir o desenvolvimento global em um caminho mais equitativo. Ela dá a oportunidade de se oferecer a todas as crianças e todos os adolescentes as ferramentas, as habilidades e os serviços de que necessitam para sobreviver, prosperar e percorrer a maior parte de sua vida. Os progressos para alcançar as metas serão avaliados levando-se em consideração se as intervenções estão reduzindo a desigualdade e chegando às crianças, aos adolescentes e às comunidades mais vulneráveis.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 181
 
 Dados consistentes e desagregados desempenham um papel crucial na identificação e no alcance das meninas e dos meninos que estão à margem da sociedade. Crianças, adolescentes e jovens precisam de um espaço para se envolver com aqueles que vão implementar os ODS. Os jovens podem ajudar a mudar sua própria vida e suas comunidades – eles têm ideias, energia ilimitada para a ação e uma grande participação no futuro. Capacitadas e fortalecidas pelo conhecimento e pela consciência de seus direitos e das necessidades urgentes do mundo, elas podem ajudar a garantir que os gestores cumpram os compromissos assumidos.
 
@@ -2259,8 +1841,6 @@ Para que as crianças e os adolescentes possam herdar um planeta mais sustentáv
 
 Alguns objetivos estão diretamente relacionados aos temas essenciais para a sobrevivência, prosperidade e desenvolvimento pleno das meninas e dos meninos, como alimentação, cuidados de saúde, água potável, educação e perspectivas de emprego. O objetivo sobre nutrição busca erradicar a desnutrição, que ameaça a vida das crianças e compromete sua saúde, crescimento físico, educação e futuro. Já o objetivo sobre saúde aborda os riscos enfrentados por meninas e meninos ao longo de seu ciclo de vida, desde a mortalidade infantil até as doenças não transmissíveis.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 182
-
 O foco nos determinantes sociais e na necessidade de fortalecer os sistemas de saúde e as redes de segurança social está diretamente relacionado aos fatores que afetam a saúde dos mais desfavorecidos. O objetivo sobre água e saneamento continua sendo um tema crucial no desenvolvimento, com o intuito de garantir acesso universal e equitativo, com especial atenção às necessidades das mulheres, meninas e pessoas vulneráveis. Muitas crianças não frequentam a escola, enquanto outras passam anos na sala de aula sem aprender sequer as habilidades básicas. O objetivo sobre educação busca garantir o acesso a oportunidades de aprendizagem de qualidade e inclui a educação infantil na agenda, visando assegurar que a educação seja acessível a todas as crianças, independentemente de gênero, condição física, raça, etnia ou local de moradia.
 
 O objetivo sobre crescimento econômico e emprego propõe uma estratégia global para garantir oportunidades de trabalho para os jovens. Ele também visa erradicar o trabalho infantil e aborda o recrutamento e emprego de crianças como soldados – uma inclusão crucial na agenda do desenvolvimento global. Além disso, os objetivos focam no enfrentamento da pobreza, da desigualdade e da discriminação de gênero, questões que prejudicam o desenvolvimento das crianças e adolescentes, afetando diretamente seu potencial.
@@ -2268,8 +1848,6 @@ O objetivo sobre crescimento econômico e emprego propõe uma estratégia global
 O objetivo sobre a pobreza reconhece a abrangência e as múltiplas dimensões desse problema, instando os países a desenvolver e fortalecer seus sistemas de proteção social. Ao destacar que as crianças e adolescentes mais pobres não estão recebendo oportunidades justas, e que a discriminação com base em fatores como raça, etnia ou local de moradia pode perpetuar a pobreza de geração em geração, o objetivo sobre desigualdade convoca os países a adotar políticas que diminuam as disparidades entre ricos e pobres. Como muitas meninas ainda enfrentam discriminação, o objetivo sobre igualdade de gênero estabelece metas voltadas para o fortalecimento de capacidades, o combate à discriminação e o fim de práticas como o casamento infantil e a mutilação/corte genital.
 
 Ao concordarmos com os ODS, será necessário empenho e determinação para garantir oportunidades justas na vida de cada criança e adolescente. O desafio é grande. A forma como decidirmos investir nas crianças e adolescentes e como os envolveremos na construção do futuro determinará, em última instância, se seremos bem-sucedidos na criação de um mundo mais pacífico, próspero e sustentável.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 183
 
 16.2. O QUE SÃO OS ODS E O QUE ELES TÊM A VER COM AS CRIANÇAS? Em 2015, os 193 países membros da ONU (incluindo o Brasil) comprometeram-se a implementar um plano de ação global, que abrange medidas como erradicar a pobreza extrema e a fome, promover a paz, garantir uma educação de qualidade para meninas e meninos, e proteger o planeta. Essa agenda ambiciosa é composta pelos 17 Objetivos de Desenvolvimento Sustentável (ODS), cada um com suas metas específicas, que devem ser alcançadas até 2030.
 
@@ -2279,15 +1857,9 @@ A meta que trata especificamente dos primeiros anos de vida está no ODS 4 (Educ
 
 Os países integrantes da ONU não são legalmente obrigados a seguir os ODS, mas espera-se que cada nação desenvolva estratégias nacionais para alcançar as metas, por meio de políticas, planos e programas voltados para o desenvolvimento sustentável. O progresso de cada país em relação aos ODS é monitorado com indicadores globais, e esses avanços são registrados em relatórios anuais. Esses relatórios permitem uma avaliação contínua e
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 184
-
 transparente dos esforços de cada país, além de fornecer informações sobre as áreas que precisam de mais atenção para garantir que os objetivos sejam cumpridos até 2030.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 185
-
 “Os princípios básicos da neurociência indicam que oferecer condições favoráveis ao desenvolvimento infantil é mais eficaz e menos custoso do que tentar tratar as consequências das adversidades iniciais mais tarde. ” (Knudsen EI, 2006)
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 186
 
 17. AS EMPRESAS E A PRIMEIRA INFÂNCIA A Doutrina da Proteção Integral, fundamentada no artigo 227 da Constituição Federal e expressa no Estatuto da Criança e do Adolescente (Lei nº 8.069, de 1990), apresenta como princípio basilar a corresponsabilidade entre família, sociedade e Estado no cump rimento, com prioridade absoluta, dos direitos das crianças e dos adolescentes.
 
@@ -2301,15 +1873,11 @@ art. 170 da Constituição Federal, que trata da ordem econômica e tem por fim 
 
 17.1.1. BOAS PRÁTICAS DE RH: • Conceder licença-maternidade de pelo menos 6 meses; • Conceder licença paternidade de pelo menos 20 dias e avaliar a possibilidade de estendê- la, já existem bons exemplos de empresas que concedem licença de até 6 meses para os pais; • Garantir os direitos de licença paternidade e maternidade em casos de adoção ou para casais homoafetivos; • Ter uma sala de lactação permanente e dedicada exclusivamente para este uso;
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 187
-
 • Conceder auxílio-creche para mães e pais; • Ampliar o valor do auxílio-creche de acordo com a realidade da região, onde a empresa está instalada. 17.1.2. PRÁTICAS PARA ALÉM DOS MUROS DA EMPRESA • Exportar sua cultura para outras empresas, como parceiros ou fornecedores, defender a causa ou realizar investimentos coletivos; • Apoiar ações de voluntariado, ONGs e creches da comunidade; • Promover intensa comunicação sobre a primeira infância, não só para seus colaboradores como também para o público em geral; • Divulgar e promover a causa junto a governos e formadores de opinião é fundamental. Juntos, os setores público e empresarial podem fazer muito pela primeira infância. 17.1.3. MELHORES EMPRESAS NA ATENÇÃO À PRIMEIRA INFÂNCIA Conforme a Fundação Maria Cecília Souto Vidigal (FMCSV), toda empresa tem o potencial de ser aliada da primeira infância. No entanto, ainda falta engajamento e compreensão da importância desta causa. A mudança de cultura é possível e pode reverter esse cenário. Para isso, a Fundação apoia iniciativas como a do instituto Great Place to Work (GPTW) — maior autoridade mundial em avaliar a qualidade do ambiente de trabalho — que mede o quão amigáveis as empresas são com os colaboradores que são pais e mães.
 
 Todas as empresas avaliadas apresentaram baixa taxa de rotatividade, oferecem bolsas de estudo, mentoria e programas de coaching, além de terem um profissional dedicado a promover a diversidade e combater a discriminação. São organizações, portanto, que foram além ao adotar ações que colocam em primeiro lugar o bem-estar das crianças e das famílias, buscando um ambiente que proporcione condições para que os funcionários possam focar em criar seus filhos com tempo, amor e dedicação. Um ambiente em que os responsáveis por uma criança não precisem trabalhar como se não tivessem filhos, escondendo suas necessidades de, por exemplo, adaptação de horários, de disponibilidade e até financeiras.
 
 O resultado desse investimento, sabemos, é o de formar famílias em que as crianças podem crescer com um vínculo forte com seus cuidadores, desenvolver todo o seu potencial e se transformar em cidadãos mais preparados e realizadores. É, portanto, uma contribuição significativa para toda a nossa sociedade.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 188
 
 17.1.4. MELHORES EMPRESAS NA ATENÇÃO À PRIMEIRA INFÂNCIA DE 2020 CISCO A diversidade é parte essencial dos processos de atração, seleção e contratação de talentos na empresa. Afirmações de que uma vaga é específica para um determinado grupo demográfico ou população são uma forma de exclusão, não de inclusão. Nos anúncios, não há menção a sexo, idade, paternidade, estado civil ou quaisquer outros dados que possam resultar em discriminação ou que sejam de alguma forma limitantes. Quando um candidato ou candidata chega à fase de entrevista, são formados painéis diversificados de entrevistadores para garantir decisões efetivas e livres de vieses ou preconceitos.
 
@@ -2317,11 +1885,7 @@ Na fase de entrevistas, a empresa envolve líderes, pares e profissionais de dif
 
 JOHNSON & JOHNSON Muitos dos temas relacionados às questões que envolvem colaboradores pais e mães abrangem as áreas de Recursos Humanos e Diversidade & Inclusão, cujos porta-vozes incluem executivos como Guilherme Rhinow, diretor de RH Brasil da J&J, e Alejandro Tubolski, diretor de Diversidade & Inclusão para a América Latina. Também fazem parte deste grupo as executivas que lideram o Women's Leadership & Inclusion (WLI): Mariana Wakatsuki, diretora de operações de Trade Marketing da J&J Consumo, e Thaís Leite, líder de RH para Corporate Functions da América Latina. Além desses porta-vozes, a companhia investe no treinamento de outros executivos e na conscientização de toda a liderança sobre temas ligados às iniciativas que envolvem paternidade e maternidade. Na verdade, esses princípios estão no Credo da empresa, amplamente difundido entre todos os integrantes da J&J.
 
-VIVO A empresa é signatária do Programa Na Mão Certa, da ChildHood Brasil, que visa influenciar a agenda de proteção da infância e adolescência no país, por meio de parcerias com empresas, sociedade civil e governo. A organização tem como papel garantir que os
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 189
-
-temas relacionados ao abuso e à exploração sexual sejam tratados como prioridade em políticas públicas e privadas, oferecendo informações, soluções e estratégias para os diferentes setores da sociedade.
+VIVO A empresa é signatária do Programa Na Mão Certa, da ChildHood Brasil, que visa influenciar a agenda de proteção da infância e adolescência no país, por meio de parcerias com empresas, sociedade civil e governo. A organização tem como papel garantir que os temas relacionados ao abuso e à exploração sexual sejam tratados como prioridade em políticas públicas e privadas, oferecendo informações, soluções e estratégias para os diferentes setores da sociedade.
 
 TAKEDA Na indústria farmacêutica, um dos maiores exemplos de um coletivo estrutura do formalmente em torno das temáticas de inclusão são os Comitês de Diversidade, compostos por colaboradores de diversas áreas e um executivo embaixador, com a missão de levantar discussões e propor ações voltadas a esses grupos. Na empresa, o tema da primeira infância é inserido na pauta de dois desses comitês: Gênero e Etário. Todos os veículos internos (de comunicação unidirecional ou interativos) contribuem para o tratamento das reivindicações, cada um à sua maneira: Yammer, myTakeda Intranet, myTakeda News, TV Corporativa, Comunicado da Liderança, TabMedia, Fale Conosco, Linha Ética da Takeda e HUB Digital do Código de Conduta.
 
@@ -2329,11 +1893,7 @@ A Takeda promove movimentos e ações para garantir que o programa de Diversidad
 
 SANTANDER BRASIL Atualmente, como parte dos benefícios financeiros, os centros administrativos do banco oferecem lactários, facilitando a conciliação entre a vida pessoal e profissiona l. A empresa também disponibiliza auxílio creche e babá para colaboradores com filhos de até 5 anos e 11 meses. Este benefício é concedido por filho (ou no caso de menores sob tutela ou guarda judicial), o que significa que ele se aplica individualmente pa ra cada nome e CPF registrados como beneficiários. O valor médio do auxílio creche no Santander Brasil é de R$ 488,61.
 
-Também existe a bolsa de estudos para Filhos Excepcionais, destinada a filhos, dependentes sob guarda judicial ou tutela, de qualquer idade, que tenham deficiência intelectual grave e irreversível. O valor do reembolso corresponde a 70% do valor da mensalidade. No universo das 150 melhores empresas para trabalhar\*, 36% oferecem licença
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 190
-
-paternidade estendida, com duração de 20 dias ou mais, e 50% oferecem licença-maternidade de seis meses ou mais.
+Também existe a bolsa de estudos para Filhos Excepcionais, destinada a filhos, dependentes sob guarda judicial ou tutela, de qualquer idade, que tenham deficiência intelectual grave e irreversível. O valor do reembolso corresponde a 70% do valor da mensalidade. No universo das 150 melhores empresas para trabalhar\*, 36% oferecem licença paternidade estendida, com duração de 20 dias ou mais, e 50% oferecem licença-maternidade de seis meses ou mais.
 
 Em total, 92% dos funcionários das empresas premiadas afirmaram estar satisfeitos com a qualidade da creche oferecida pela companhia. Essa aprovação cai para 52% entre as empresas participantes que não foram premiadas. Outra diferença foi revelada quando a pergunta se referia ao apoio da corporação ao desenvolvimento dos funcionários durante a gestação ou adoção, por meio de palestras, cursos ou cartilhas – 82% contra 52%. O GPTW também mostrou que menos de um quarto das empresas oferece flexibilidade de horários para resolver questões familiares, como uma reunião na escola ou uma consulta pediátrica. Quando essa condição é oferecida, a corporação espera maior responsabilidade da mãe no cuidado com os filhos. Segundo a pesquisa, 24% permitem mudança de horário para as mães, contra apenas 16% para os pais. O auxílio-creche pode ser requisitado pelo pai em apenas 17% das empresas. Esses dados indicam que ainda há um longo caminho a percorrer nas políticas de apoio às famílias com crianças na primeira infância.
 
@@ -2345,23 +1905,13 @@ Sala de aleitamento: Esse tipo de ação, além de beneficiar as crianças e inc
 
 Troca de experiência entre pais: Criar um espaço físico ou virtual para que os funcionários compartilhem suas experiências sobre maternidade, paternidade e adoção gera um impacto positivo na imagem da empresa, além de melhorar o ambiente de trabalho, criando uma rede de apoio entre eles.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 191
-
 Orientação para pais e cuidadores: As empresas podem ajudar pais e cuidadores oferecendo orientação sobre o desenvolvimento infantil, abordando temas como gestação, educação, nutrição e outros assuntos que os auxiliem a promover o desenvolvimento saudável das crianças.
 
 Retenção de talentos: Uma comunicação interna eficaz sobre as ações da empresa também é essencial.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 192
-
 “Investir na primeira infância é como uma vacina para o desenvolvimento humano” (Tabita Said)
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 193
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 194
-
 PLANO DE AÇÃO DO PLANO ESTADUAL PELA PRIMEIRA INFÂNCIA EM RORAIMA
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 195
 
 18. PLANO DE AÇÃO DO PLANO ESTADUAL PELA PRIMEIRA INFÂNCIA DE RORAIMA A CRIANÇA E A SAÚDE PERIODICIDADE DA ÁREA TEMÁTICA AÇÕES METAS ATINGIDAS SETORIAL TEMPO ESTIMADO AÇÃO
 
@@ -2373,31 +1923,21 @@ Articular com a rede de prevenção e A CRIANÇA E A SAÚDE cuidado contra as dr
 
 70% das gestantes com pelo Fortalecer o parto humanizado. Curto prazo menos seis consultas pré- Pré-natal realizados, sendo a Promover a identificação e o primeira até a décima segunda Curto prazo combate à violência obstétrica; semana de gestação. Redução na mortalidade Fortalecer ações de incentivo à infantil precoce em 1% por ano Contínua amamentação até os 6 meses; em um período decenal.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 196
-
 PERIODICIDADE DA ÁREA TEMÁTICA AÇÕES METAS ATINGIDAS SETORIAL TEMPO ESTIMADO AÇÃO
 
 Reduzir a mortalidade infantil de Curto Prazo crianças negras, indígenas; Redução da mortalidade Retomar a estratégia amamenta e Médio e longo materna em 50% em dez anos. alimenta Brasil prazo Assegurar a qualidade do pré-natal, Curto prazo do parto e pós-parto; Acompanhar a criança no crescimento e no desenvolvimento Apoiar aos municípios nas ações A CRIANÇA E A SAÚDE voltadas ao planejamento familiar; Reduzir a gravidez na Secretaria de Saúde 2025-2035 Contínua Fortalecer programas como saúde adolescência de 10 a 19 anos; na escola para prevenção da gravidez na adolescência; Fortalecer as ações intersetoriais;
 
 Garantir a disponibilidade de Garantir 75% do calendário Curto prazo e vacinas e insumos para as básico de vacinação da contínua campanhas de vacinação; criança com cobertura vacinal Promover ações intersetoriais de Reduzir 90% do sobrepeso na promoção alimentação adequada e Curto e médio prazo obesidade infantil. saudável;
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 197
-
 EDUCAÇÃO INFANTIL
 
 PERIODICIDADE DA ÁREA TEMÁTICA AÇÕES METAS ATINGIDAS SETORIAL TEMPO ESTIMADO AÇÃO Apoiar os municípios por meio de colaboração na construção de pré- Médio e longo prazo escolas. Apoiar os municípios na ampliação da oferta da jornada de tempo Apoiar os municípios para integral nas pré-escolas e escolas universalização da oferta de que ofertam educação infantil para, pré-escola para crianças de 4 no mínimo, 25% das crianças de 4 a e 5 anos 5 anos e 11 meses de acordocom a demanda. Apoiar os municípios na ampliação da oferta da jornada de tempo integral Secretaria de 2025-2035 EDUCAÇÃO INFANTIL Apoiar, em regime de colaboração Educação com os municípios, com base na Contínua demanda de vagas na educação infantil e na situação de vulnerabilidade, a construção de Apoiar os municípios na centros de educação infantil. ampliação da oferta de creches para, no mínimo, 50% das crianças de 0 a 3 Apoiar os municípios na ampliação anos de acordo com a da oferta da jornada de tempo demanda integral nas creches para, no mínimo, 25% das crianças de 0 a 3 anos e 11 meses de acordo com a demanda
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 198
 
 PERIODICIDADE DA ÁREA TEMÁTICA AÇÕES METAS ATINGIDAS SETORIAL TEMPO ESTIMADO AÇÃO Fortalecer os municípios na promoção de uma educação infantil equânime, justa e democrática, ampliando as discussões sobre práticas pedagógicas inclusivas nas Médio e longo prazo creches e pré-escolas, pautadas nos eixos estruturantes brincadeiras e interações, com foco nos direitos de aprendizagem e desenvolvimento. Fortalecimento, via regime de cooperação, da relação escola- Estimular, via regime de família no âmbito dos processos colaboração, a promoção de educativos, garantindo a um projeto de educação participação de mães, pais e Secretaria de EDUCAÇÃO INFANTIL democrático, por meio de Curto e médio prazo 2025-2035 cuidadoras(es) nos conselhos Educação uma Educação Infantil com escolares e outros órgãos e qualidade e equidade em colegiados, como espaços todo território roraimense. institucionais de participação inclusiva.
 
 Assessorar tecnicamente e pedagogicamente os municípios na Contínuo implementação do programa de apoio ao desenvolvimento infantil
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 199
-
 PERIODICIDADE DA ÁREA TEMÁTICA AÇÕES METAS ATINGIDAS SETORIAL TEMPO ESTIMADO AÇÃO Apoiar os municípios do Estado de Roraima, com metodologias e técnicas que propiciem, nos espaços Curto e médio prazo de atendimento à família, o fortalecimento do sentimento de família e de infância Utilizar os espaços mais adequados Apoiar e orientar os para encontros com os grupos municípios para o Curto prazo Secretaria de EDUCAÇÃO INFANTIL familiares fortalecimento dos vínculos 2025-2035 Educação familiares e entre família e Fortalecer programas e projetos, em escola rede, para a prevenção aos problemas com uso de álcool e drogas nas famílias Contínua Fortalecer programas e projetos, em rede, para solidificar a relação família e escola
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 200
 
 ASSISTÊNCIA SOCIAL - AS FAMÍLIAS COM CRIANÇA NA PRIMEIRA INFÂNCIA
 
@@ -2409,8 +1949,6 @@ Acesso a linhas de crédito especiais Redução de 50% da extrema pobreza infant
 
 Assegurar que todas beneficiarias do Programa Colo de Mãe, sejam Contínua contempladas com o benefício cartão alimentação.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 201
-
 PERIODICIDADE DA ÁREA TEMÁTICA AÇÕES METAS ATINGIDAS SETORIAL TEMPO ESTIMADO AÇÃO
 
 Formação dos profissionais que atuam na primeira infância para que SETRABES e garantam alimentação e cardápio Médio e longo prazo Comitê Estadual adequados em parceria com Intersetorial de municípios Políticas Públicas para a Primeira Infância Consolidação do Pacto pela Primeira Curto e médio prazo Infância e o fortalecimento do SUAS
@@ -2420,8 +1958,6 @@ Cofinanciamento da proteção social básica e especial do SUAS- Sistema ASSIST�
 Contínua SETRABES
 
 Fortalecimento dos municípios na execução da proteção social básica cumprindo as normativas da política e o pacto pelo fortalecimento da assistência social do estado
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 202
 
 PERIODICIDADE DA ÁREA TEMÁTICA AÇÕES METAS ATINGIDAS SETORIAL TEMPO ESTIMADO AÇÃO
 
@@ -2435,8 +1971,6 @@ Curto e Médio prazo
 
 Promoção do acesso à informação sobre desenvolvimento infantil
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 203
-
 PERIODICIDADE DA ÁREA TEMÁTICA AÇÕES METAS ATINGIDAS SETORIAL TEMPO ESTIMADO AÇÃO
 
 Implantação de projetos de parentalidade
@@ -2447,13 +1981,9 @@ Acompanhamento das crianças afastadas do convívio familiar em Contínua progra
 
 Fortalecimento do atendimento às crianças e famílias com direitos violados pelo Serviço de Proteção e atendimento especializado a famílias Contínua e indivíduos (PAEFI) e pelo Centro de Referência Especializado de Assistência Social (CREAS).
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 204
-
 PERIODICIDADE DA ÁREA TEMÁTICA AÇÕES METAS ATINGIDAS SETORIAL TEMPO ESTIMADO AÇÃO
 
 Qualificação e capacitação continuada dos profissionais dos das unidades sociassistenciais que ofertam serviços de acolhimento institucional. Acolher 100% das crianças ASSISTÊNCIA SOCIAL - AS afastadas do convívio FAMÍLIAS COM CRIANÇA Contínua SETRABES 2025-2035 familiar de acordo com a NA PRIMEIRA INFÂNCIA Disponibilizar até 20 vagas na Casa de legislação Acolhimento Infantil “Viva Criança” para crianças que estejam afastadas temporariamente do núcleo familiar e/ou comunitário.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 205
 
 DIREITO DE BRINCAR PERIODICIDADE DA ÁREA TEMÁTICA AÇÕES METAS ATINGIDAS SETORIAL TEMPO ESTIMADO AÇÃO
 
@@ -2463,15 +1993,11 @@ Priorizar o direito ao brincar, considerando a criança como sujeito desse direi
 
 Formar profissionais que atuam diretamente com a criança para que compreendam as etapas e as características do desenvolvimento Curto e médio prazo infantil e a relevância do ato de brincar para a formação da identidade de um indivíduo.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 206
-
 PERIODICIDADE DA ÁREA TEMÁTICA AÇÕES METAS ATINGIDAS SETORIAL TEMPO ESTIMADO AÇÃO
 
 Criar oficinas do brincar, visando à valorização da cultura da infância nas comunidades e famílias e ao Curto prazo fortalecimento da experiência lúdica intergeracional e dos adultos que atuam com crianças de até seis anos.
 
 Realizar anualmente, em datas significativas para os direitos da SETRABES e criança, campanhas de informação e Comitê Estadual DIREITO DE BRINCAR AO Fortalecer o brincar como 2025-2035 sensibilização da sociedade, em Intersetorial de BRINCAR DE TODAS AS direito das crianças nos especial das famílias e comunidades, Políticas Públicas CRIANÇAS municípios. sobre o direito e a importância do para a Primeira brincar. Infância Contínua Divulgar e comemorar o Dia Mundial do Brincar em 28 de maio, como data consagrada à conscientização da sociedade acerca do direito de brincar, mobilizando gestores públicos municipais para a instituição oficial desta data em suas cidades.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 207
 
 ENFRENTANDO AS VIOLÊNCIAS CONTRA AS CRIANÇAS
 
@@ -2487,21 +2013,15 @@ Fortalecer programas sociais de geração de renda para famílias vítimas da vi
 
 Realizar campanhas para o SETRABES enfrentamento da violência na primeira infância. SEED
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 208
-
 PERIODICIDADE DA ÁREA TEMÁTICA AÇÕES METAS ATINGIDAS SETORIAL TEMPO ESTIMADO AÇÃO
 
 Proteger as crianças de até Realizar ações de educação e seis anos contra todas as orientação às crianças para que formas de violência que ENFRENTANDO AS 2025-2035 aprendam a perceber e a se defender coloquem em risco a sua VIOLÊNCIAS CONTRA AS Contínua SESAU das insinuações, dos convites, das integridade física e CRIANÇAS tentativas e dos atos de exploração psicológica, nos âmbitos sexual. familiar, institucional e comunitário.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 209
 
 CRIANÇA E AS INFÂNCIAS DIVERSAS PERIODICIDADE DA ÁREA TEMÁTICA AÇÕES METAS ATINGIDAS SETORIAL TEMPO ESTIMADO AÇÃO
 
 Assegurar aos povos indígenas e as comunidades tradicionais o acesso às Promover acesso à informações relativas às políticas, aos Curto prazo informação serviços e aos direitos da primeira infância.
 
 Formar parcerias com instituições para realizar estudos e pesquisa para 2025-2035 CRIANÇA E AS DIVERSAS SETRABES SESAU identificar os parâmetros do modo INFÂNCIAS SEED SEPI como as comunidades tradicionais (Comunidades indígenas) conceitua Combater o racismo e a família, infância e cuidados e Curto e médio prazo desigualdade educação dos filhos, para que possam ser criados programas e projetos de apoio às famílias para garantir o respeito à diversidade das infâncias roraimenses.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 210
 
 PERIODICIDADE DA ÁREA TEMÁTICA AÇÕES METAS ATINGIDAS SETORIAL TEMPO ESTIMADO AÇÃO
 
@@ -2513,8 +2033,6 @@ Ampliar a temática da Primeira infância e diversidade na rede Educacional do E
 
 Promover debates, conversas com os profissionais de educação sobre a Contínuo temática das diversas infâncias.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 211
-
 PERIODICIDADE DA ÁREA TEMÁTICA AÇÕES METAS ATINGIDAS SETORIAL TEMPO ESTIMADO AÇÃO
 
 Oferecer incentivo à produção e à divulgação de pesquisas voltadas para a diversidade humana, com ênfase na população negra.
@@ -2522,8 +2040,6 @@ Oferecer incentivo à produção e à divulgação de pesquisas voltadas para a 
 Curto prazo Cuidar para que, nos equipamentos públicos de saúde infantil, a decoração contemple a diversidade Implantar e fortalecer a 2025-2035 CRIANÇA E AS DIVERSAS étnico-racial da nação brasileira. política pública igualdade SETRABES INFÂNCIAS racial nos municípios
 
 Orientar os programas sociais sobre a necessidade de rever seus procedimentos, a fim de coibir o Curto e médio prazo racismo institucional, presente desde a recepção dos candidatos às políticas até a sua execução.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 212
 
 REGISTRO CIVIL E A CIDADANIA DE TODAS AS CRIANÇAS
 
@@ -2535,8 +2051,6 @@ Promover permanentemente campanhas informativas e de sensibilização social, ga
 
 Organizar, nas escolas, ações que estimulem o registro de nascimento e dar orientação às famílias Contínua (palestras aos pais, gincanas e trabalhos com os alunos, com a participação dos pais).
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 213
-
 PERIODICIDADE DA TEMPO ÁREA TEMÁTICA AÇÕES METAS ATINGIDAS SETORIAL AÇÃO ESTIMADO
 
 Inserir orientações aos pais e/ou responsáveis sobre o registro civil nos materiais informativos assegurando o documento de cidadania a todas as crianças.
@@ -2545,15 +2059,11 @@ Inserir orientações, sobre o direito ao registro civil de nascimento e a SETRA
 
 Organizar mutirões para o registro Médio e longo civil em locais de maior incidência Prazo de sub-registro ou de difícil acesso.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 214
-
 PERIODICIDADE DA TEMPO ÁREA TEMÁTICA AÇÕES METAS ATINGIDAS SETORIAL AÇÃO ESTIMADO
 
 SETRABES e Comitê Gestor Estadual Incorporar orientações sobre o pela Erradicação do registro civil em seus materiais Sub-registro Civil de informativos, em círculos de Curto e médio prazo Nascimento e debates, em cursos Ampliação da profissionalizantes. Documentação Básica
 
 Dar continuidade à divulgação do direito ao registro gratuito, por ASSEGURANDO O 2025-2035 meio de campanhas de incentivo ao Erradicar o sub-registro civil DOCUMENTO DE CIDADANIA registro civil, e que ele seja de nascimento A TODAS AS CRIANÇAS entendido como um direito da criança e um dever dos pais e do Estado. Comitê do Sub- Contínua Registro Realizar anualmente uma Campanha de mobilização para o Registro Civil de Nascimento, até que a prática de fazer o registro no prazo estipulado pela lei seja universalizada e nenhuma criança roraimense deixe de ter sua certidão de nascimento.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 215
 
 A CRIANÇA E A CULTURA
 
@@ -2563,19 +2073,13 @@ Estimular a realização de atividades culturais compartilhadas entre adultos e 
 
 Estabelecer ações de coparticipação entre as áreas da saúde, da educação infantil, da assistência Curto e médio social, da justiça, da atenção à prazo criança em situação de vulnerabilidade.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 216
-
 PERIODICIDADE DA TEMPO ÁREA TEMÁTICA AÇÕES METAS ATINGIDAS SETORIAL AÇÃO ESTIMADO
 
 Criar parcerias de colaboração efetiva entre diversas secretarias Médio e longo para criar editais de circulação de prazo atividades culturais ao vivo – arte viva. SECULT e Comitê Estadual Garantir o direito da criança Intersetorial de 2025-2035 A CRIANÇA E A CULTURA a cultura Políticas Públicas Incluir, nos cursos de formação para a Primeira inicial e de educação continuada de Infância artistas e de profissionais da Contínua educação, o estudo sobre a relação das artes com a primeira infância.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 217
-
 OBJETIVO DE DESENVOLVIMENTO SUSTENTÁVEL PARA E COM AS CRIANÇAS
 
 PERIODICIDADE TEMPO ÁREA TEMÁTICA AÇÕES METAS ATINGIDAS SETORIAL DA AÇÃO ESTIMADO Reduzir pelo menos à metade a proporção de homens, mulheres e Curto e Médio crianças, de todas as idades, que Longo prazo vivem na pobreza, em todas as suas dimensões. Promover políticas públicas de Proteção Social, segurança, alimentar .e nutricional com o foco SETRABES para famílias em situação de SESAU OBJETIVO DE vulnerabilidade e risco social, com Contínua DESENVOLVIMENTO presença de crianças na Primeira 2025-2035 Até 2030 cumprir as ODS. SUSTENTÁVEL PARA E COM Infância. AS CRIANÇAS Acabar com todas as formas de desnutrição. Reduzir a taxa de mortalidade Curto e Médio materna. Longo prazo Comitê Estadual Enfrentar as mortes evitáveis de Intersetorial de recém-nascidos e crianças Contínua Políticas Públicas menores de 5 anos, objetivando para a Primeira reduzir a mortalidade neonatal. Infância
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 218
 
 PERIODICIDADE TEMPO ÁREA TEMÁTICA AÇÕES METAS ATINGIDAS SETORIAL DA AÇÃO ESTIMADO Reduzir a mortalidade prematura por doenças não transmissíveis via Curto e médio prevenção e tratamento, longo prazo promover a saúde mental e o bem-estar. Garantir que todos os meninos e 2025-2035 as meninas tenham acesso a um desenvolvimento de qualidade na primeira infância.
 
@@ -2583,13 +2087,9 @@ Acabar com todas as formas de discriminação contra todas as Contínua Comitê 
 
 Alcançar o acesso universal e 2025-2035 equitativo à água potável, segura e acessível para todos. Médio e longo Conseguir o acesso a saneamento prazo e higiene adequados e equitativos para todos.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 219
-
 PERIODICIDADE TEMPO ÁREA TEMÁTICA AÇÕES METAS ATINGIDAS SETORIAL DA AÇÃO ESTIMADO
 
 Garantir o acesso de todos a uma habitação segura, adequada e a preço acessível, bem como a serviços básicos. Comitê Estadual OBJETIVO DE Intersetorial de 2025-2035 DESENVOLVIMENTO Até 2030 cumprir as ODS Contínua Políticas Públicas SUSTENTÁVEL PARA E COM para a Primeira AS CRIANÇAS Acabar com o abuso, a exploração, Infância o tráfico e todas as formas de violência e tortura contra crianças.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 220
 
 AS EMPRESAS E A PRIMEIRA INFÂNCIA
 
@@ -2598,8 +2098,6 @@ PERIODICIDADE DA TEMPO ÁREA TEMÁTICA AÇÕES METAS ATINGIDAS SETORIAL AÇÃO E
 Promover campanhas específicas para empresas, demonstrando a Curto e Médio Prazo importância do apoio à causa da primeira infância.
 
 Buscar eficiência e equidade para a promoção do crescimento e do desenvolvimento econômico, com o cumprimento da legislação Comitê Estadual Demonstrar para as sobre os direitos da criança. Intersetorial de AS EMPRESAS E A PRIMEIRA empresas a importância 2025-2035 Políticas Públicas INFÂNCIA Estimular as empresas a fazer do apoio a causa da para a Primeira doações ao Fundo dos Direitos da primeira infância Infância Criança e do Adolescente, do Contínua Conselho de Direitos da Criança e do Adolescente. Produzir e disseminar materiais informativos com diretrizes metodológicas para o engajamento das empresas na proteção e promoção dos direitos das crianças da primeira infância.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 221
 
 GOVERNANÇA PERIODICIDADE DA TEMPO ÁREA TEMÁTICA AÇÕES METAS ATINGIDAS SETORIAL AÇÃO ESTIMADO
 
@@ -2611,8 +2109,6 @@ Manter parcerias com órgãos estatísticos e/ou universidades e Curto e médio 
 
 SETRABES e as demais Promover a integração das bases setoriais do Comitê de dados das diferentes Médio prazo Estadual da Primeira secretarias de estado. Infância
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 222
-
 PERIODICIDADE DA TEMPO ÁREA TEMÁTICA AÇÕES METAS ATINGIDAS SETORIAL AÇÃO ESTIMADO
 
 Promover mais publicações de estudos, e/ou livros sobre a Curto e médio prazo primeira infância em Roraima.
@@ -2621,8 +2117,6 @@ Manter sempre atualizada o conjunto de normas que regem a gestão do comitê ass
 
 Assegurar que as propostas e formulação de políticas e diretrizes de programas e projetos Curto e Médio prazo com foco no desenvolvimento infantil e no comitê, seja em sua maioria relevadas pelos órgãos.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 223
-
 PERIODICIDADE DA TEMPO ÁREA TEMÁTICA AÇÕES METAS ATINGIDAS SETORIAL AÇÃO ESTIMADO
 
 Instituir um comitê consultivo Curto prazo composto por crianças. SETRABES Disponibilizar o acesso a todos os 15 planos municipais.
@@ -2630,8 +2124,6 @@ Instituir um comitê consultivo Curto prazo composto por crianças. SETRABES Dis
 Assegurar parceira com Fortalecer o regime de Médio prazo instituições para promover o monitoramento e da execução dos colaboração entre Estado e planos municipais de primeira Municípios infância (15 municípios).
 
 Continuar com incentivos do 2025-2035 GOVERNANÇA estado para que os municípios Curto Prazo SETRABES e as demais executem seus planos pela setoriais do Comitê primeira infância. Estadual da Primeira Infância. Instituir um modelo de governança para gestão e Médio prazo monitoramento do plano. Sistemática de monitoramento do plano e seus indicadores Criar um grupo técnico para instituída e consolidada monitorar o plano estadual pela Curto prazo primeira infância do estado de Roraima.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 224
 
 PERIODICIDADE DA TEMPO ÁREA TEMÁTICA AÇÕES METAS ATINGIDAS SETORIAL AÇÃO ESTIMADO
 
@@ -2645,8 +2137,6 @@ Garantir que venha no projeto de
 
 lei de diretrizes orçamentárias (LDO) no anexo de metas Médio prazo informações das destinadas à primeira infância.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 225
-
 PERIODICIDADE DA TEMPO ÁREA TEMÁTICA AÇÕES METAS ATINGIDAS SETORIAL AÇÃO ESTIMADO
 
 Estabelecer metas para a primeira infância no plano plurianual (PPA) Curto prazo e na lei de diretrizes orçamentárias (LDO).
@@ -2657,17 +2147,11 @@ Apoiar os municípios para a elaboração do PPA pela primeira Plano de comunica
 
 Produzir uma plataforma interativa do plano de primeira Médio prazo infância em Roraima.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 226
-
 PERIODICIDADE DA TEMPO ÁREA TEMÁTICA AÇÕES METAS ATINGIDAS SETORIAL AÇÃO ESTIMADO
 
 Assegurar treinamentos para sensibilizar gestores públicos estaduais e municipais em relação Contínua à primeira infância nas políticas públicas. Plano de comunicação do Plano SETRABES e as demais Estadual para primeira Infância setoriais do Comitê 2025-2035 GOVERNANÇA – PEPI elaborado e Estadual da Primeira implementado Infância. Estabelecer relação entre o legislativo e o executivo para execução das metas do Plano Curto prazo Estadual pela Primeira Infância do Estado de Roraima.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 227
-
 GOVERNANÇA DO PLANO ESTADUAL PELA PRIMEIRA INFÂNCIA
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 228
 
 19. GOVERNANÇA DO PLANO ESTADUAL PELA PRIMEIRA INFÂNCIA A melhor maneira de analisar e construir uma política pública é ter uma abordagem sistêmica. É fundamental definir a relação entre todas as partes de uma política e as interligações entre os atores envolvidos.
 
@@ -2676,8 +2160,6 @@ Não basta apenas compreender o que deve ser feito por meio de evidências cient
 O Plano Estadual da Primeira Infância de Roraima (PEPI-RR) regulamenta as ações voltadas aos primeiros anos de vida e estabelece as diretrizes para as políticas públicas e a garantia dos direitos das crianças de zero a seis anos, com vigência de 10 anos. Nele constam todas as metas e estratégias gerais.
 
 A fim de garantir a execução e efetivação ao longo de cada gestão, será elaborado o plano de mandato contendo as estratégias específicas, com garantia orçamentária prevista no Plano Plurianual. Anualmente, será elaborado um plano operacional, onde estarão contidos os projetos e as entregas previstas, conforme representado na figura abaixo:
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 229
 
 INSTRUMENTOS
 
@@ -2703,8 +2185,6 @@ COORDENADORIA PRIMEIRA INFÂNCIA:
 
 • Atuar como Secretaria Executiva do Comitê Técnico; • Apoiar a operacionalização da construção e acompanhamento da execução dos planos.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 230
-
 COMITÊ TÉCNICO:
 
 • Elaborar Plano Operacional a cada ano do Mandato; • Acompanhar execução operacional; • Propor revisões do Plano de Ação;
@@ -2719,11 +2199,7 @@ Para plena efetivação do plano caberá a equipe de monitoramento, o acompanham
 
 Plano de Ação • Aferição anual ou bianual da meta; • 04 ANOS PPA METAS ESTRATÉGIAS • % execução das estratégias início, ESPECIFICAS meio e fim de mandato • Monitoramento Plano Operacional bimestral/trimestral das entregas dos projetos de cada estratégia. • PROJETO/ENTREGAS
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 231
-
 FINANCIAMENTO DAS AÇÕES PELA PRIMEIRA INFÂNCIA
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 232
 
 20. FINANCIAMENTO DAS AÇÕES PELA PRIMEIRA INFÂNCIA O reconhecimento das crianças na Constituição Federal de 1988 como sujeitos de direito, tanto na família quanto na sociedade, resultou em um robusto marco jurídico - administrativo e na emergência de uma agenda de políticas públicas, nas quais o cuidado, o acolhimento e a proteção às crianças se estendem a todas as áreas sociais. Dentro desse contexto, as políticas públicas para a Primeira Infância – que abrange os primeiros 6 (seis) anos completos ou 72 (setenta e dois) meses de vida da criança – tornaram-se objeto de um marco legal específico, devendo, portanto, ser prioridade nos instrumentos orçamentários, como a
 
@@ -2739,21 +2215,13 @@ I – PRIORIDADES DA ADMINISTRAÇÃO PÚBLICA ESTADUAL. As prioridades dos Poder
 
 • Promover o desenvolvimento, buscando maior equilíbrio entre as regiões do Estado; • Estimular a diversificação e o crescimento da agricultura familiar e o agronegócio; • Melhorar o acesso e a qualidade dos serviços em saúde, educação e segurança pública; • Assegurar a eficiência na gestão das contas públicas e garantir o equilíbrio fiscal do Estado; • Aprimorar a infraestrutura rodoviária, priorizando melhoria das estradas vicinais; • Modernizar processos no âmbito da estrutura do Poder Executivo;
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 233
-
 • Garantir a execução de programas e ações voltadas à promoção do desenvolvimento socioeconômico, consoante as priorizações estabelecidas na Lei do Plano Plurianual para o período de 2024-2027; • Fortalecimento de políticas públicas no Estado de Roraima destinada à promoção, à prevenção, à proteção e à defesa dos direitos da criança na primeira infância, conforme as diretrizes do Plano Nacional pela Primeira Infância; • Promover e ampliar o atendimento voltado à saúde da mulher, como a detecção precoce do câncer de mama, com a oferta de exames de mamografia, fortalecendo a parceria entre o Executivo estadual e os executivos municipais para desenvolvimento e execução de ações voltadas à saúde, inclusive com o fornecimento de equipamentos, manutenção e mão de obra qualificada para atender a população do Estado de Roraima; • Promover tratamento oncológico integral, por meio das terapias atualmente disponíveis na rede estadual de saúde com a inclusão da radioterapia, a ser ofertada dentro do Estado de Roraima, concluindo a obra de construção da solução de radioterapia no Hospital Geral de Roraima; • Ampliar o acesso e qualificar os serviços nas áreas de atenção à pessoa com deficiência incluídas as Pessoas com Transtorno do Espectro Autista, à mulher e ao idoso; • Assegurar a assistência, valorização da saúde, educação e cultura, geração de renda, organização e promoção dos direitos dos povos originários e tradicionais; • Garantia de condições institucionais para a promoção do acesso à justiça, com o fortalecimento da atividade pública de orientação jurídica, a promoção dos direitos humanos e a defesa, de forma integral e gratuita, dos direitos dos necessitados e de grupos vulneráveis, conforme o Inciso LXXIV do art. 5º da Constituição Federal de 1988; • Fortalecer políticas públicas destinadas a ampliar a oferta dos serviços de saúde prestados às populações do campo, proporcionando o acesso aos serviços de saúde, a redução de riscos à saúde decorrentes dos processos de trabalho e das inovações tecnológicas agrícolas e a melhoria dos indicadores de saúde e da sua qualidade de vida; • Promover ações que envolvam: valorização profissional, incluindo-se segurança do trabalho, qualificação, desenvolvimento da carreira, atenção psicossocial e assistência institucional para a qualidade de vida dos profissionais de segurança pública.
 
 Destaca-se que como prioridade no orçamento público, a primeira infância está repercutida nas diversas políticas públicas setoriais (assistência social, educação, saúde, segurança pública, etc).
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 234
-
 “O importante é jamais parar de questionar” (frase atribuída a Albert Einstein)
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 235
-
 MONITORAMENTO DO PLANO ESTADUAL PELA PRIMEIRA INFÂNCIA
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 236
 
 21. MONITORAMENTO DO PLANO ESTADUAL PELA PRIMEIRA INFÂNCIA A atenção à primeira infância deve ser prioridade nas políticas públicas brasileiras. É sabido, conforme explicitado neste PEPI-RR, que o período que vai dos 0 aos 6 anos de idade é crucial não apenas para o desenvolvimento individual das crianças. No enta nto, a escassez de dados públicos acessíveis e a distribuição fragmentada das fontes de informação dificultam o planejamento eficaz de ações.
 
@@ -2769,8 +2237,6 @@ Sobre a formulação de indicadores, propõe-se a identificação de indicadores
 
 • Periodicidade dos dados: Período em que o dado é publicado, inclusive pode influenciar o tempo de atualização do índice. Bimestral, semestral, anual ou bianual;
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 237
-
 • Acesso aos dados: Os dados podem ser acessados de forma pública ou restrita, disponíveis sob solicitação do governo e/ou download pela internet; • Recorte populacional: O recorte populacional pode influenciar a representatividade do índice em relação à população total. Fonte: Cadastro Único (CadÚnico), Estratégia da Saúde da Família, PNAD Contagem populacional, Usuários do Sistema Único de Saúde (SUS) ou do sistema público de educação; • Fonte de dados: Os dados provêm de coletas de dados (primários) ou sistemas (secundários) ou predições-projeções. A fonte de dados pode influenciar o quanto o índice reflete a situação real. Fonte: Projeção, pesquisa e sistema.
 
 SITUAÇÕES PRIORITÁRIAS DO PÚBLICO NA PRIMEIRA INFÂNCIA NO SUAS
@@ -2778,8 +2244,6 @@ SITUAÇÕES PRIORITÁRIAS DO PÚBLICO NA PRIMEIRA INFÂNCIA NO SUAS
 No ciclo de vida da primeira infância, constatam-se situações que exigem atenção prioritária para a proteção social, as quais serão prioridade de acompanhamento deste PEPI- RR:
 
 • Crianças com deficiência, com prioridade para as beneficiárias do BPC; • Crianças cujas famílias são beneficiárias de programas de transferência de renda; • Crianças residentes em territórios com ausência ou precariedade na oferta de serviços e oportunidades de convívio familiar e comunitário; • Crianças que vivenciam situações de fragilização de vínculos familiares; • Crianças em situação de trabalho infantil; • Crianças em situação de isolamento; • Crianças em vivência de violência e/ou negligência; • Crianças que trabalham; • Crianças em situação de abuso e/ou exploração sexual; • Crianças em situação de acolhimento; • Crianças com medidas de proteção do Estatuto da Criança e do Adolescente (ECA); • Crianças em situação de rua; • Crianças na condição de migrantes ou refugiadas.
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 238
 
 REFERÊNCIAS BIBLIOGRÁFICAS Andreucci Ana Claudia Pompeu Torezan. Em nome do direito de ser criança: o papel vanguardista do marco legal da primeira infância no combate à pressão consumista e a comunicação mercadológica. Signos do consumo. [S.I], v.11, n. 1, p. 26- 33, 2018. Disponível em: http://revistas.usp.br/signosdoconsumo/article/view/150731 Acesso em: 14 de ago de 2024.
 
@@ -2803,8 +2267,6 @@ MAÍRA, Souza. Desigualdades sócio raciais e de gênero: o papel do SUAS na pro
 
 REVISTA NOVA ESCOLA. Brincar mais que aprender. Disponível em: https://novaescola.org.br/conteudo/120/brincar-emais-que-aprender Acesso em: 10 de janeiro de 2024.
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 239
-
 ROSA, Mariana. Como educar crianças anticapacitistas [livro eletrônico] Mariana Rosa Karla Garcia Luiz; organização Geisa Letícia Kempeler Bock. Ilustração Paloma Santos. 1º ed. Floriano polis, SC: Ed. Das autoras, 2023.
 
 PIAGET, J. Os estágios do desenvolvimento intelectual da criança e adolescente. IN: Piaget. Rio de Janeiro: Forense, 1972.
@@ -2827,10 +2289,4 @@ https://www.gov.br/mdh/pt-br/assuntos/noticias/2021/julho/ministra-damares-faz- 
 
 SITES VISITADOS: 01. https://www.kidsindoors.com.br 02. www.tempojunto.com 03. https://mds.gov.br/criancafeliz 04. https://primeirainfanciaprimeiro.fmcsv.org.br/ 05. https://www.bbc.com/portuguese/geral-55239798 06. https://www.planalto.gov.br/ccivil\_03/\_ato2023-2026/2024/lei/l14811.htm 07. https://www.cnnbrasil.com.br/ 08. https://brasilescola.uol.com,br/sociologia/capacitismo.htm 09. https://www.g20.org/pt-br/noticias/ods-18-enfretamento-a-discriminação-etnico- racial-deve-ser-central-nas-prioridades-do-g20 10. https://www.uff.br/?q=noticia/25-01-2024/uff
 
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 240
-
 11. https://www.ifsc.edu.br/web/noticias/w/psicóloga-do-ifsc-e-coautora-de-livro- sobre-como-educar-criancas-anticapacitistas 12. https://www.primeirainfanciaempauta.org.br/a-crianca-e-seu-desenvolvimento-o- desenvolvimento-cerebral.html 13. https://redemarista.org.br 14. https://mpiobserva.org.br/ 15. http://primeirainfancia.org.br 16. https://culturainfancia.org.br/carta-de-brasilia\_carta-de-intencoes-primeira- infancia/
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 241
-
-Anexo Ùnico (19058765) SEI 23101.011222/2025.81 / pg. 242

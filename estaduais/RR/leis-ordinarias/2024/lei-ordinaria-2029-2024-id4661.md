@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.029, DE 5 DE AGOSTO DE 2024.
 
 Dispõe sobre as diretrizes para implementação do Programa de Incentivo 20 Emprego para mães solo do estado de Roraima, e dá outras providências.
@@ -47,8 +43,6 @@ II - ofertar serviços em áreas de oportunidades com maior potencial de rendime
 
 Paragrafo Único. Para fins deste artigo, consideram-se políticas de intermediação de mão de obra também as políticas legalmente denominadas como de orientação e recolocação, e consideram-se políticas de qualificação profissional também as políticas denominadas como de educação profissional e tecnológica.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=1f328971&infra\_sistem.. 1/2
-
 **Art. 5°** Fica instituído, o Selo Empresa Amiga da Mãe Solo, que será concedido às empresas participantes do programa e que tenham contribuído na geração de emprego e renda às mães solo, pelo reconhecimento aos relevantes serviços prestados.
 
 **Art. 6º** Será incluído, nas campanhas de promoção anual, material que vise estimular a contratação de mãe solo.
@@ -66,7 +60,3 @@ Seil a Documento assinado eletronicamente por Antonio Demarium, Governador do Es
 Roraima, em 05/08/2024, às 18:52, conforme Art. 5°, XIII, "'", do Decreto N° 27.971-E/2019. eletronica
 
 A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 13859096 e o código 2 CRC D11839F6.
-
-13101.0001823/2024.97 13916170v3
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15328971&infra\_sistem... 2/2

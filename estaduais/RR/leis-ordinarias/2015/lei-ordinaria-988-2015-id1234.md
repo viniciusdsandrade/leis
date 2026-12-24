@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Amazônia: Patrimônio dos Brasileiros'
-
 LEI N° 988 DE 29 DE JANEIRO DE 2015
 
 "Estima a Receita e ílxa a Despesa do Estado para o Exercício Financeiro de 2015."
@@ -41,8 +39,6 @@ III - o Orçamento de Investimento das Empresas em que o Estado, direta oií\* i
 
 Palácio Senador Hélio Campos f "ubfcscto no D'"' '•'" •vá JP/jr-À Praça do Centro Cívico s/n°- Centro -CEP: 69.301-380- Boa Vista-RR- Brasil \ .- Os\* W,"',"',;~^.^ÍZ^ i Fone/Fax: (95) 2121-7926 / 2121-7930 ? Cfn \*&3Ll\_\_Cj/ ' / "\ ' Leandro.Bastos- 30/1/201S 11:05 '- ♦••« ~~«\*«^ZII]T~— ~~-£-X\_\_ ;• DATUCasaCivil-datl.casacivil.rr@bol.com.br -«—.— . •-..„„., j
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 QUADRO I RECEITA ORÇAMENTÁRIA R$1,00
 
 1. DESCR1MINAÇÃO DA RECEITA
@@ -54,10 +50,6 @@ QUADRO I RECEITA ORÇAMENTÁRIA R$1,00
 Total 3.068.843.523
 
 RECEITA POR FONTE RS 1,00 CÓDIGO FONTE DE RECURSOS VALOR 100 Recursos Ordinários - RO 308.624.458 101 Cota-Parte do Fundo de Participação dos Estados e do Distrito Federal - FPE 1.251.014.927 102 Imposto deRenda Retido nas Fontes Sobre o Rendimento do Trabalho - 1RRF 54.6J2.245 103 Cota-Parte do Imposto Sobre Produtos Industrializados-IPI 1^15j670 104 Transferênciasdo Salário Educação \ 5.889.967 105 lÕFOURO | J9.I25 106 FundoEspecial l'^5\*! 107 Transferências de Recursos do Sistema Único de Saúde - SUS 78.170.210 108 Convênios comÓrgãos Federais 44.410.820 109 TransferênciasConstitucionais para a Saúde 304.761.306 116 Transferências Constitucionaispara os Municípios 169.415.176 117 Operaçõesde Credito Internas 2.652.816 118 Operações de Crédito Externas 2.795.285 133 Cota-Parte da Contribuição de Intervenção no Domínio Econômico- CIDE . 41.444
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: (95) 2121-7926 / 2121-7930 Leandro.Bastos- 30/1/2015 09:13 DATUCasa Civil - datl.casaclvil.rr@bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 134 Transferências do FUNDEB | 362.706.211 | 145 TransferênciasConstitucionais pura a Educação 1 144.331.397 \ 150 Recursos Próprios da Entidade 1 88:658.945 j 164 Convênios com Órgflos Integrantes da Estrutura do GER ! 3J5^U98J 170 Transferência Financeira do ICMS - Desoneração - LC 87/96 | 3A4757 . 171 Compensação Financeira de Extração Mineral \ 59.190 172 FEX - Auxilio Financeiro às Exportações \ 491.411 i 173 Transferencia Financeira Lei Pele - Lei N" 9.615/98 j 183.157 ; 174 Transferência de Recursos do Fundo Nacional de Desenvolvimento da Educação - FNDE j 7.751.936 1 176 Transferência de Recursos do Fundo Nacional do Assistência Social - FN AS 1.474.234 rAL 2.839.632.772
 
@@ -74,10 +66,6 @@ I - Orçamento Fiscal, em R$ 2.261.068.579.00 (dois bilhões, duzentos e sessent
 II - Orçamento da Seguridade Social, em R$ 751.627.631,00 (setecentos e cinqüenta e um milhões, seiscentos e vinte e sete mil, seiscentos e trinta e um reais); e
 
 III - Orçamento de Investimento das Empresas, em R$ 56.147.313,00 (cinqüenta e seis milhões, cento e quarenta e sete mil,trezentos e treze reais).
-
-Praça do Centro Cívico s/nc- Centro - CEP: 69.301-380 •Boa Vista-RR - Brasil Fone/Fax: (95) 2121-7926 / 2121-7930 Leandro.Bastos- 30/1/2015 09:13 DATUCasa Civil -datl.casacivil.rr@bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 QUADRO II DISTRIBUIÇÃO DA DESPESA POR PODER E ÓRGÃO
 
@@ -105,21 +93,13 @@ Secretaria de Estado do Planejamento c Desenvolvimento 11.865.160 Fundação Est
 
 >€\_
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Visla-RR - Brasil Fone/Fax: (95) 2121-7926 / 2121-7930 Leandro.Bastos- 30/1/2015 09:13 DATL/Casa Civil-datl.casacivil.rr@bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros'
-
 Fundo de Desenvolvimento Florestal do Estadode Roraima - FUNDEFER 72.820 Sccrctoriadc Estado daEducação c Desportos 162.540.267 Universidade Estadual de Roraima - UERR 42.617.033 Fundaçflo Universidade Virtual de Roraima - UN1VIRR 5.869.576 FUNDEB 368.596.178 Secretaria de Estado da Agricultura. Pecuária e Abastecimento 57.351.641 Institutode Terrasc Colonizaçãodo Estadode Roraima - ITERAIMA 11.204.738 Agenciade DefesaAgropecuária do Estado de Roraima - ADERR 19.866.307 Companhiade Desenvolvimento de Roraima• CODESAIMA 17.146.787 Fundo Especial da Assistência Técnica e Extensão Rural do Estado de Roraima - FUNDATER 328.193 Secretaria de Estadoda SegurançaPública 17.454.505 Corpo de Bombeiros Militar do Estado de Roraima 44.750.868 Policia Militar do Estado de Roraima 121.086.631 Academiade Polícia Integrada 1.272.806 Polícia Civil do Estado de Roraima 104.926.611 Departamento Estadual de Transito de Roraima - DETRAN/RR 20.434.344 Companhia de Águas e Esgotos deRoraima - CAER 9.613.973 Fundo Estadual de Saúde 424.231.516 Secretaria de Estado da Infracsmmira 127.036.315 CompanhiaEnergéticade Roraima • CERR 46.533.340 Fundo Estadual de lnfracsirutura de Transportes - FEIT 41.030 Secretaria de Estado da Fazenda 57.209.870 Operações Especiais 380.637.858 Junta Comercial do Estado de Roraima • JUCERR 4.039.197 Instituto de Pesos e Medidos do Estado de Roraima • IPEM/RR 3.264.133 Fundode Modernização c Desenvolvimento Fuzcndnrio - FUNSEFAZ 959.682 Secretaria de Estado do Trabalho c Bcm-Estar Social 93.187.485 Fundo Estadual de Assistência Social 3.874.234 FundoEstadualparaa Criança e o Adolescente • FECA 1.123.645 Secretariade Estado da Justiça e da Cidadania 35.896.175 Fundo Penitenciário do Estado de Roraima - FUNPER 87.383 Secretaria de Estado do índio 3.627.314 Departamento de Estradas de Rodagem do Estado de Roraima - DER/RR em Extinção 1.407.352 Secretaria de Estado de Articulação Municipal c Política Urbana 5.110.115 Secretaria de Estado da Cultura • SECULT 6.314.000 7. RESERVA DE CONTINGÊNCIA 631.770
 
 TOTAL 2.839.632.772
 
 8. INSTITUTODE PREVIDÊNCIA, FUNDO FINANCEIRO E FUNDO PREVIDENCIARIO 229.210.751 Instituto de Providência do Estado de Roraima • IPER 9.069.806 Fundo Financeiro do IPER 157.513.627 Fundo Previdenciorio do IPER 62.627.318 TOTAL GERAL 3.068.843.523
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: (95) 2121-7926 / 2121-7930 Leandro.Bastos- 30/1/2015 09:13 DATL/CasaClvil-datl.casacivll.rr@bol.com.br
-
 \-.-'--j/i-'
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 #### CAPÍTULO III DA AUTORIZAÇÃO PARA ABERTURA DE CRÉDITOS SUPLEMENTARES
 
@@ -157,10 +137,6 @@ VII - superávit apurado em balanço.
 
 **Art. 5o** Em cumprimento ao disposto no art. 32 da Lei de Responsabilidade Fiscal fica autorizada a contratação de Operações de Crédito, até o limite das Despesas de Capital.
 
-Praça do Centro Civicos/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone / Fax: (95) 2121-7926 / 2121-7930 Leandro.Bastos- 30/1/2015 09:13 DATL/Casa Clvil-datl.casaclvil.rr@bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 #### CAPÍTULO V DAS DISPOSIÇÕES FINAIS
 
 **Art. 6o** Fica o Poder Executivo autorizado a tomaras medidas necessárias para ajustar a programação das despesas autorizadas ao efetivo ingresso das receitas durante a execução orçamentária, dentro dos limites constitucionais e legais salvo as transferências do duodécimo destinado aos demais Poderes.
@@ -178,8 +154,6 @@ Praça do Centro Civicos/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil
 Palácio SenadorHélio Campos /RR, 29 dejaneiro de 2015.
 
 SÚlÍLYlCAMPOS Governadora do Estado de Roraima
-
-Praça do Centro Cívicos/n°- Centro- CEP: 69.301-380 • BoaVista-RR - Brasil Fone/Fax: (95) 2121-7926 / 2121-7930 Loandro.Bastos- 30/1/201511:05 DATL/Casa Civil - datl.casacivil.rr@bol.com.br
 
 ANEXO DA LEI N" 988 DE 29 DEJANEIRO DE 2015- RECEITAS E DESPESAS PORCATEGORIAS ECONÔMICAS E»fiíc(cio2015 RS 100 DEMONSTRATIVO DA RECEITA E DESPESA SEGUNDO AS CATEGORIAS ECONÔMICAS RECURSOS DE TODAS AS FONTES
 

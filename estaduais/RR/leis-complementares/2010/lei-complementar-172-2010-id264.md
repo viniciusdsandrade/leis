@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 17 2 DE 2 0 DE DEZEMBRO DE 2010.
 
 "Altera dispositivos da Lei Complementar n° 052E de 28 de dezembro de 2001 e suas alterações- 5,-`

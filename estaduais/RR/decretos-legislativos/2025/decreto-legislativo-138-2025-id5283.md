@@ -32,5 +32,3 @@ Art. 2' Este Decreto Legislativo entra em vigor na data de suapublicação.
 Palácio Antõnio Augusto Martins, 18 de dczcrnbro de 2025 Aççinadode forma digital por FRANCISCO DOS FãINCISCOOOSSANTOS SANTOSSAUPAÍO:ó83Z17ó4200 SAMPAI0:68371 764200 Dadói: 2026.02.05 16:18:09 -04'00
 
 Deputado Estadual SOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 Centro -- CEP 69301-380 Boa Vista -- Roraima Brasil. Fine (95) 4009-5500/5501 ALE-RR na intemet: httpsl//a!:n:lea.br/

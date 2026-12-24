@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 1066 DE 4 DE julho DE 2016.
 
 Reconhece o Monte Caburaí como ponto extremo norte do estado de Roraima c dá outras providências.
@@ -40,5 +38,3 @@ SUELY CAI Governadora do EstadMe Roraima &
 (S •-•-
 
 o
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n"- CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabineic («Jgabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932

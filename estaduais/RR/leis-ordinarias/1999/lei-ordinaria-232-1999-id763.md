@@ -45,7 +45,7 @@ Governo do Estado de Roraima • Palácio Senador Hélio Campos Praça do Centro
 
 § 3S. Para os efeitosdo parágrafo anterior, o benefício sob a forma de financiamento será equivalente a até 75% (setenta e cinco por cento) do ICMS devido e somente alcançará a parte do imposto gerada pelo incremento das importações da empresa ou cooperativa interessada e de suas filiais sediadas no Estado de Roraima, tomando-se como base, para conhecimento do incremento obtido, o volume das importações no período considerado, comparado com a média mensal obtida no exercício fiscal imediatamente anterior.
 
-**§ 42.** A concessão de qualquer dos incentivos, previstos no "caput" deste artigo, deverá ser publicada no Diário Oficial do Estado, especificando-se a natureza do benefício, o nome da Empresa ou Cooperativa Industrial, os sócios detentores de seu capital social e seus dirigentes.
+**§ 4º.** A concessão de qualquer dos incentivos, previstos no "caput" deste artigo, deverá ser publicada no Diário Oficial do Estado, especificando-se a natureza do benefício, o nome da Empresa ou Cooperativa Industrial, os sócios detentores de seu capital social e seus dirigentes.
 
 Art 3a. O Conselho Diretor do Fundo de Desenvolvimento Industrial do Estado de Roraima - CDI - é composto pelo Governador do Estado; pelos Secretários de Estado do Planejamento, Indústria e Comércio, da Fazenda e da Agricultura; pelo Presidente da Agência de Fomento do Estado de Roraima -
 
@@ -62,8 +62,6 @@ Art 4fi. O Fundo de Desenvolvimento Industrial do Estado de Roraima - FDI - ser�
 § 2-. O gestor financeiro do Fundo de Desenvolvimento Industrial do Estado de Roraima - FDI - somente procederá as operações de que trata o "caput" deste artigo mediante prévia autorização escrita do Conselho Diretor do Fundo de Desenvolvimento Industrial do Estado de Roraima - CDI.
 
 **§ 32.** No caso de extinção do Fundo de Desenvolvimento Industrial do Estado de Roraima - FDI -, o seu patrimônio será incorporado à conta do capital da Agência de Fomento do Estado de Roraima - AFERR - como participação acionária do Estado de Roraima.
-
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970 Tels.: (095) 623 1663/623 1979/623 1410 - Fax: (095) 623 2440
 
 Art 5fi. São recursos do Fundo de Desenvolvimento Industrial do
 
@@ -84,8 +82,6 @@ II - as transferências estimadas, provenientes do Fundo de Participação dos E
 Art 6S. São operações do Fundo de Desenvolvimento Industrial do Estado de Roraima - FDI:
 
 I - aquisição e alienação de ações, de debêntures conversíveis ou não em ações e de quotas de empresas industriais com sede, foro e domicílio fiscal no Estado de Roraima;
-
-Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970 Tels.: (095) 623 1663 / 623 1979/ 623 1410 - Fax: (095) 623 2440
 
 II - concessão de empréstimos, a médio e longo prazos, às empresas industriais com sede, foro e domicílio no Estado de Roraima;
 
@@ -111,8 +107,6 @@ Art 9a. Para a fruição dos benefícios do Fundo de Desenvolvimento Industrial 
 
 **Parágrafo único.** Considera-se controle efetivo (Ja empresa ou cooperativa, para os fins deste artigo, aquele exercido pelos sócios que detenham a maioria das quotas ou das ações com direito a voto e exercitem, de fato e de direito, o poder decisório para gerir as atividades sociais.
 
-Praça do Centro Chico - Centro - Boa vista - Roraima - Brasil CEP: 69.301-970
-
 Art 10. A Secretaria de Estado da Fazenda creditará em conta
 
 específica da Agência de Fomento do Estado de Roraima - AFERR - as dotações previstas no inciso I do Art. 5S desta Lei.
@@ -126,8 +120,6 @@ Regulamento, observado, no que couber, o que dispuserem as normas do Banco Centr
 Art 12. Em nenhuma hipótese será permitida a liberação de recursos do Fundo de Desenvolvimento Industrial do Estado de Roraima - FDI - em favor de empresas ou cooperativas inadimplentes para com o fisco Estadual.
 
 Art 13. Caberá à Agência de Fomento do Estado de Roraima - AFERR - prestar contas das operações realizadas com recursos do Fundo de Desenvolvimento Industrial do Estado de Roraima - FDI - perante as Secretarias de Estado de Planejamento, Indústria e Comércio e de Fazenda, na forma estabelecida em Regulamento.
-
-Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
 
 K \*
 
@@ -158,5 +150,3 @@ Art 21. Revogam-se as disposições em contrário.
 Palácio Senador^íélio Campos, 30 de setembro de 1999.
 
 (iovemadÕrdo^stado de Roraima
-
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970

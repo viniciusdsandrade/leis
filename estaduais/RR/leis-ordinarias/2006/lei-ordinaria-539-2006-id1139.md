@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 t.0 5°6
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 539 DE 30 DE MARÇO DE 2006.
 
 "Autoriza o Executivo a abrir ao Orçamento g Fiscal do Estado, em favor do Fundo £ Estadual para a Infância e Adolescência do S Estado de Roraima vinculado à Secretaria de s Estado do Trabalho e Bem-Estar Social, ~ crédito especial no valor global de gg R$ 574.820,00 (quinhentos e setenta e quatro ^ mil, oitocentos e vinte e dois reais), para os g: fins que especifica." g;
@@ -40,8 +38,6 @@ Palácio Senador Hélio Campos/RR, 30 de MARÇO de 2006
 OTTOMAR DE SOUS^PINTO Governador do Estado de Roraima
 
 -\ ^^JÍa
-
-"Amazônia: Patrimônio dos Brasileiros "
 
 LEI N° 5 3 9 DE 3 0 DE MARÇO DE 2006.
 
@@ -68,8 +64,6 @@ IMPLANTAÇÃO DE CONSELHOS MUNICIPAIS DOS DIREITOS DA CRIANÇA E DO ADOLESCENTE 
 APOIO TÉCNICO E FINANCEIRO AOS MUNICÍPIOS E ORGANIZAÇÕES NÃO GOVERNAMENTAIS - ONGS, PARA EXECUTAR AÇÕES DE PROTEÇÃO E PREVENÇÃODA CRIANÇA E ADOLESCENTE 355.000 355.000 OUTRA DESPESA CORRENTE 000 355.000 355.000 INVESTIMENTOS 000 20.000
 
 TOTAL 355.000 206.419 \%>\Ap
-
-"Amazônia: Patrimônio dos Brasileiros "
 
 LEI N° 539 DE 30 DE MARÇO DE 2006.
 
@@ -102,8 +96,6 @@ TOTAL 225.150 349.670 ) /74.820
 PABX 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 >\^^^Jm
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 LEI N° 539 DE 30 DE MARÇO DE 2006.
 

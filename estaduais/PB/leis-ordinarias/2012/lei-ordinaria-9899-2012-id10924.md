@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fies. que esta
-
-LEI foi publicada no DOE, Nosta Data, 071 10 / 2012 Lena aúcia vá Gerência Exocuza da Registro de Atos e Legislação da Casa Civi do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.899 , DE 05 DE OUTUBRO DE 2012
+LEI Nº 9.899, DE 05 DE OUTUBRO DE 2012.
 
 AUTORIA: DEPUTADO RANIERY PAULINO
 

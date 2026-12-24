@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 397 DE 30 DE SETEMBRO DE 2003
 
 Dispõe sobre monumento à liberdade de imprensa no Estado de Roraima e dá outras providências.
@@ -48,5 +46,3 @@ Art 5o Revogam-se as disposições em contrário.
 alácio Antônio Martins, 30 de setembro de 2003.
 
 Dep. MECIAS DE JESUS Presidente
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX: (95) 621-4000 - Telefax: (95) 623-1420 CEP: 69301-380 Boa Vista Roraima Brasil ALE-RR na internet: www.al.rr.gov.br

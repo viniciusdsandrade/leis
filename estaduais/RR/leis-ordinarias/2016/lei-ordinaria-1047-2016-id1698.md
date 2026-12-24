@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA
-
 LEI N° 1047 DE 13 DE MAIO DE 2016.
 
 "Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor do Fundo Especial do Ministério Público do Estado de Roraima, Crédito Suplementar por Superávit Financeiro, no valor global de RS 20.342.957,25 (vinte milhões, trezentos e quarenta e dois mil, novecentos e cinqüenta e sete reais e vinte e cinco centavos), para os fins que especifica."

@@ -50,5 +50,3 @@ contrário.
 Palácio Senador Hélio Campos, 4 de maio de 2010.
 
 .10SE DE A CHIE A JUNIOR Governador lo Estad -) de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° CEP: 69.301-380 Boa Vista-RR — Brasil Fone/Fax: 0—(95) 2121-7926/2121-7930

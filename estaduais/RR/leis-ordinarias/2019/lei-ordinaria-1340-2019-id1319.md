@@ -33,8 +33,6 @@ Art. 3' O consumidor poderá, a qualquer momento e por qualquer meio disponível
 
 Art. 4' São práticas abusivas e lesivas ao consumidor: 1 - a oferta e a comercialização de serviços de valor adicionado, digitais, complementares, suplementaresou qualquer outro, independentementede sua denominação, de forma onerosa ao consumidor, quando agregados a planos de serviços de telecomunicações;
 
-Praça do Centro Cívico, 202 -- Centro - CEP 69301-380-- Boa Vista -- Roraima -- Brasil. cone (95) 4009-5500/5501 ALE-RR na intemet: httos://al .rr.lea. br/.
-
 \ ASSEM13LEIA LE(}lSLAT:lVA 1)(:) ESTAI)(:) 1)E RoRAIMA .htiiizõitia : Património dos Br;isileirüs
 
 11- a cobrança de serviços de valor adicionado, digitais, complementares, suplementaresou qualquerserviço, independentemente de sua denominação,em naturade plano de serviço de telecomunicações, sem autorização prévia e expressa do consumidor 111- a falta de atendimento à solicitação do consumidor para cancelar cobrança indevida e restitui-lo dos pagamentos indevidamente realizados; e
@@ -50,5 +48,3 @@ Art. 7' Os prestadores de serviços têm o prazo de até 90 (noventa) dias, a co
 Art. 8' Esta lei entra em vigor na data da sua publicação.
 
 Palácio Antõnio Augusto Mastins, 25 de setembrode 2019
-
-Praça do Centro Cívico, 202 - Centro - CEP 6930 1-380 - Boa Vista Roraima - Brasil. Fone(95) 4009-5500/5501 ALE-RR na internet: https://al. .lea .br/.

@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI 'foi publicada 'nO'ooe. nellte Data ~I06LQr .Q2!:~~chJ'x,ecutiva de Registro de Atos-e , "", .,I"l~o da Casa Civil do Govemador
-
-ESTADO DA PARAíiBA
-
-LEI N° 8 239 ,DE 01 DE JlINHO DE 2007
+LEI Nº 8.239, DE 1º DE JUNHO DE 2007.
 
 Autoriza remanejamento total ou parcial de dotações orçamentárias para suplementação até o limite de dotações vinculadas a despesas obrigatórias de caráter continuado e dá outras providências.
 

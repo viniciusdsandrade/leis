@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/18556"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2026/18556/lc_221.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 221, de 09 de março de 2026
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI COMPLEMENTAR Nº 221, DE 09 DE MARÇO DE 2026.
 
-LEI COMPLEMENTAR foi publicada no DOE, Nesta Data AQj...05 /, M 6
-
-ESTADO DA PARAÍBA Gerência Executiva de Registro cie Atos e Leoislacão da Casa Civil u v Govemadfr
-
-LEI COMPLEMENTAR N° DE 0 3 DE MARÇO DE 2026. AUTORIA: DEFENSORIA PÚBLICA DO ESTADO DA PARAÍBA
+AUTORIA: DEFENSORIA PÚBLICA DO ESTADO DA PARAÍBA
 
 Altera o art. 13 da Lei Complementar n° 205/2024, para estabelecer os parâmetros mínimos de reserva de vagas em seus concursos públicos e dá outras providências.
 

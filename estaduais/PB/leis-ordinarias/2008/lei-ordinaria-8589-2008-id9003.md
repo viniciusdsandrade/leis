@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-CertifIco, pr!ra os devido!' flfoS,. t; ~JS:i'J
-
-LEI foi publicada r;g DOE. nesta D.1to
-
-j%:xi~~§á. \_\_ Ge'êncifl Executl'.'~'l d J Rêgi~~lro de Atos C , ,~o,<:1.:lr."('I da Casa Cr.rll do G:wema\10' ESTADO DA PARAIDA
-
-LEIN° 8.589 ,DE 25 DE JUNHO DE 2008
+LEI Nº 8.589, DE 25 DE JUNHO DE 2008.
 
 Redefine os limites do município de Montadas e dá outras providências.
 

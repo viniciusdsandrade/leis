@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.937, DE 29 DE FEVEREIRO DE 2024. Institui a Campanha Estadual 21 dias de Ativismo pelo Combate à Violência contra a Mulher e ao Racismo e pelos Direitos Humanos.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -37,8 +35,6 @@ V - 10 de dezembro: Dia Internacional dos Direitos Humanos.
 
 **Art. 3º** A campanha de cunho educacional, cultural e preventivo terá como objetivo:
 
-SEl 13101.0000277/2024.77 / pg. 1
-
 I - alertar sobre a problemática da violência de gênero e de cor;
 
 II - reprimir a violência e incentivar o respeito às mulheres, negros e portadores do virus da AIDS;
@@ -49,6 +45,4 @@ III - expandir a luta pelo direito à vida, à dignidade e à cidadania de todos
 
 **Art. 5º** O Poder Executivo regulamentará o disposto nesta Lei.
 
-**Art. 6°** Esta Lei entra em vigor na publicação. Palácio Senador Hélio Campos/RR, 29 de fevereiro de 2024. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 29/02/2024, às assinatura 20:24, conforme Art. 59, XIII, ibi, do Decreto Nº 27.971-E/2019. eletrônica : A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 11705526 e o código CRC 34761F1F. 13101.0000277/2024.77 11893468v2
-
-SEI 13101.0000277/2024.77 / pg. 2
+**Art. 6°** Esta Lei entra em vigor na publicação. Palácio Senador Hélio Campos/RR, 29 de fevereiro de 2024. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 29/02/2024, às assinatura 20:24, conforme Art. 59, XIII, ibi, do Decreto Nº 27.971-E/2019. eletrônica 13101.0000277/2024.77 11893468v2

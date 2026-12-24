@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEIN° 346 DE 27 DE SETEMBRO DE 2002. S
 
 "Cria o Quadro de Organização e Distribuição' do Efetivo do Corpo de Bombeiros Militar doÉ Estado de Roraima". «
@@ -34,10 +32,6 @@ III - Quadro Complementar de Oficiais Bombeiros Militares (QCOBM) • Major BM 0
 IV - Quadro de Oficiais de Administração Bombeiros Militares (QOABM) • Capitão BM 05 • Io Tenente BM 06 • 2o Tenente BM 08
 
 V - Quadro Auxiliar de Oficiais Bombeiros Militares (QAOBM) • Capitão BM 01 • 1° Tenente BM 01 • T Tenente BM 02
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 qowawoPEaottfl'M^ Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fox: (095) 623-2410 Ã«™rf.««-^ü.,ATOf mcp - 20/9/2002 12:29:23
-
-'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 VI - Quadro de Oficiais Especialistas Bombeiros Militares (QOEBM) • 2o Tenente BM 01
 

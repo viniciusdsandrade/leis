@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEIN°558 DE 26 DE JULHO DE 2006.
 
 "Altera disposições da Lei Estadual n° 352, de 14 de novembro de 2002, que institui o Fundo de Modernização do Tribunal de Contas do Estado de Roraima-FMTCE/RR."

@@ -48,5 +48,3 @@ Art 5oEsta Lei entra em vigor na data de sua publicação.
 Casa Paulo VI - Sede Provisória do Poder Legislativo, 18 de março de 2009.
 
 Deputado MECIAS DE JESUS Presidente
-
-Palácio Antônio Martins - Praça do Centro Cívico. 202 - PABX (95) 3621-4000 - Tetefax: (95) 3623 -0033 / 3623 •9409 CEP: 69.301-380 - Boa Vista • Roraima - Brasil - ALE-RRrvaintemetwww.al.rr.gov.br

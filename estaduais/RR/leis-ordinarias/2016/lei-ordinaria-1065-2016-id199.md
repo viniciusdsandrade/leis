@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 \\_—^
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEINÜ 1065 DE 4 DE JULHO DE 2016.
 
 inclui, no Calendário Oficial do estado de Roraima, a Semana Estadual de Valorização da Vida e Prevenção ao Suicídio."
@@ -39,11 +37,7 @@ Art. Io Fica incluída, no Calendário Oficial do estado de Roraima, a Semana Es
 
 de palestras e outras atividades educativas.
 
-Praça do Centro Cívico s/n"- CEP: 69.301-380 -Boa Visia-RR - Brasil E-mail.:gahincie (oJgabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 \*JL
-
-'Amazônia: Patrimônio dos Brasileiros'
 
 **Art. 3o** As Secretarias Estaduais de Educação e de Saúde poderão firmar convênios e parcerias com ONGs - Organizações não Governamentais para a execução plena das atividades previstas na Semana Estadual de Valorização da Vida e Prevenção ao Suicídio.
 

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1.099 DE 13 DE SETEMBRO DE 2016
 
 "Altera dispositivos normativos da Lei Estadual n" 136, de 27 de junho de 1996, que estabelece atribuição para oficinas e dá outras providências"
@@ -42,8 +40,6 @@ VI- Não havendo notafiscal do bem, declaração do vendedor sobre a procedênci
 Palácio Senador Hélio Campos/RR, 13 de setembro de 2016.
 
 o SUELY CAMPOS Governadora do Estado de Roraima •::• !--
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete @gabgo\.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 Assembléia Legislativo do Estado de Roraima Protocolo ern As hs. 03 min
 

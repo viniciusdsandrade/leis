@@ -55,8 +55,6 @@ A autenticidade do documento pode ser conferida no
 
 CRC F9FIF50C. gal!:!zrzja!!!g!!!jçali infomiando o código veriHicador 2tD653128e o código
 
-13101.0003493/2025.55 20845640v3
-
 CONSIDERANDO que o veto parcial aposto à Lei Complementar n. 370, de 16 de janeiro de 2026, foi rejeitado na sessão ordinária de 31 de março de 2026, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, § 8°, da Constituição Estadual de Roraima.
 
 LEI COMPLEMENTAR N. 370, DE 16 DE JANEIRO DE 2026
@@ -75,8 +73,6 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA, nos termos do § 8�
 
 **§ 1º** A Assessoria Militar será chefiada por Oficial da ativa da Polícia Militar do Estado de Roraima, com habilitação ao posto de
 
-Praça do Centro Cívico, 202 – Centro – CEP 69301-380 – Boa Vista – Roraima – Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
-
 Tenente-Coronel, de livre escolha do Defensor Público-Geral.
 
 **§ 2º** O contingente da Assessoria Militar será constituído por policiais militares da ativa da Polícia Militar do Estado de Roraima, colocados à disposição da Defensoria Pública por ato do Chefe do Poder Executivo, mediante solicitação do Defensor Público-Geral.
@@ -84,5 +80,3 @@ Tenente-Coronel, de livre escolha do Defensor Público-Geral.
 **§ 3º** A estrutura organizacional interna, o funcionamento e as atribuições específicas da Assessoria Militar serão definidos em Resolução do Conselho Superior da Defensoria Pública do Estado.” (NR)
 
 Palácio Antônio Augusto Martins, 06 de abril de 2026. FRANCISCO DOS Assinado de forma digital por FRANCISCO DOS SANTOS SANTOS SAMPAIO:683717 SAMPAIO:68371764200 Dados: 2026.04.08 64200 12:24:27 -04'00' Deputado Estadual SOLDADO SAMPAIO Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 – Centro – CEP 69301-380 – Boa Vista – Roraima – Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

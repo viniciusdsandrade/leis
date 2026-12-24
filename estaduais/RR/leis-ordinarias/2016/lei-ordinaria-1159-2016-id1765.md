@@ -49,11 +49,7 @@ JELY CAMI
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Civico s/n° - CEP: 69.301-380 -Boo Visto-RR - Brasil E-mail gabincte @gabgoy.rr.gov.hr Fone/Fax: (95) 21217930 / 2121793 Assembléia Legislativo do Estado dr Roraima Protocolo em 29/121/6 1As 18 hs. Os min - Raimunda 88 01
-
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ## ANEXO 1
 
@@ -65,13 +61,9 @@ Unidade Orçamentária: Secretária de Estado de Articulação Municipal e Polí
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n\* - CEP: 69.301-380 -Boo Vista-RR - Brasil
-
 E-mail gabinete @gobgov.r.gov.br Fone/Enx (95121212030/2121293 Assembléia Legislativo do Estado de Roraima Protocolo em 29/ 12/6
 
 88 02
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 ## ANEXO II
 
@@ -96,11 +88,7 @@ Fonte: 150 - Recursos Próprios
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Civico s/n° - CEP: 69 301-380 -Bon Visto-RR - Brasil E-mail gabinete @ gabgov. rr. gov.br Fone/Fax: (95) 21217930 / 2121793 Assembleia Legislativo do Estado or Roraima Protocolo em 29 1/21/6 iAs 18hs. OS min Raizada
-
 88 03
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros»
 
 ## ANEXO III
 

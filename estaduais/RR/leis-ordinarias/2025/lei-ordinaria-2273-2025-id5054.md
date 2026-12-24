@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 24/10/2025, 16:36 SEI/GRR - 19847740 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.273, DE 24 DE OUTUBRO DE 2025.
 
 Altera o artigo 6º da Lei n° 2.249, de 5 de setembro de 2025, que institui o Programa de Recuperação de Créditos não Tributários do Tribunal de Contas do Estado de Roraima (Refis-TCERR).
@@ -42,9 +38,3 @@ Palácio Senador Hélio Campos/RR, 24 de outubro de 2025.
 Governador do Estado de Roraima
 
 sei! 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 24/10/2025, às 09:01, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019. eletrónica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rı.gov.br/autenticar informando o código verificador 19829152 e o código CRC 1182A06B.
-
-13101.0002925/2025.19 19847740v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=21731626&infra\_sistem... 1/1

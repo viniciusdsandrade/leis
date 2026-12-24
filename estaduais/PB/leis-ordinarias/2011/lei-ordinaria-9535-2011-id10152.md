@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.535, DE 30 DE NOVEMBRO DE 2011.
 
-LEI foi publicada no DOE:, Ne.,. Data, (1~,"\_y'\_,J.J2j1 / f r ,,/ ,.- =r.l",,"lJl0 \_\.!d CA - 0\ Ger6neia Executiva {le Registro d'ãÃÍÕsT l.egisfaçio da Casa Civil do Governador
-
-LEI N° 9.535 ,DE 30 DE NOVEMBRO DE 2011 AUTORIA: DEPUTADO CAIO ROBERTO
+AUTORIA: DEPUTADO CAIO ROBERTO
 
 Dispõe sobre a obrigatoriedade das empresas de Potencial Poluidor Degradador Médio ou Alto de contratarem responsável técnico na área ambiental.
 

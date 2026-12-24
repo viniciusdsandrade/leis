@@ -15,17 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certilico, para os devidos fins, que esta
-
-- Tl foi puplicada no DOE, nesta Data
-
-108.
-
-Gerência Executiva de Registro de Atos e Ligalação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.701 , DE 27 DE NOVEMBRO DE 2008
+LEI Nº 8.701, DE 27 DE NOVEMBRO DE 2008.
 
 Dispõe sobre alteração no Anexo V da Lei n° 7.376, de 11 de agosto de 2003, e dá outras providências.
 

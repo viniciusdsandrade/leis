@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins, qtJt· ,. ;-;::,
+LEI Nº 8.896, DE 23 DE SETEMBRO DE 2009.
 
-\*.• ~~OE , nesta Daló ~ \_: ~~ sa ~{\_\_\_:.\_\_. • ESTADO DA pARAÍBA Gerên::::ia Executiva de Registro dr- Ato~~ e Lcn•s!a'::~O (f~ Casa Civi: do Governado:
-
-ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI No 8.896, DE 23 DE SETEMBRO DE 2009. AUTORIA: DO DEPUTADO ROMERO RODRIGUES
+AUTORIA: DO DEPUTADO ROMERO RODRIGUES
 
 Inclui no Calendário de Eventos Turísticos da Paraíba o Projeto Motolama, do Município de Nova Floresta, neste Estado.
 

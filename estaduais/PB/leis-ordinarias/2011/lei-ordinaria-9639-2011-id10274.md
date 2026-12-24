@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins. que esta LEl foi publicada no DOE, Nesta Data, 30/12 12011 (era dúcita sá Gerência Executiva de Registro de / 0: e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.639 , DE 29 DE DEZEMBRO DE 2011
+LEI Nº 9.639, DE 29 DE DEZEMBRO DE 2011.
 
 AUTORIA: DEPUTADO VITURIANO DE ABREU
 

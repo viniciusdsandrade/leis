@@ -15,17 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-v~, lIlICO para d .
+LEI Nº 9.295, DE 28 DE DEZEMBRO DE 2010.
 
-LEI fO'j os. eVldos fins, que esta Publicada no DOE N foZ ~ Q ../.d .M'i/ esta Dala, """" .1 (470 I i~ ~
-
-. '- , /' ,
-
-Gerência Executiva '. ·~-l.S 1 Q, >< C:L Legislaçao da Casa ~~ RI °O,slro d. Atos e IVI do Govornador
-
-ESTADO DA PARAíBA ASSEMBLÉIA LEGISLATIV A Casa de Epltácio Pessoa
-
-LEI N° 9.295 ,DE ;· 28 DE DEZEMBRO DE 2010. AUTORIA: DEPUTADO DINALDO WANDERLEY
+AUTORIA: DEPUTADO DINALDO WANDERLEY
 
 Dispõe sobre o envio dos holerites dos servidores estaduais aposentados e pensionistas pelo correio e dá outras providências.
 

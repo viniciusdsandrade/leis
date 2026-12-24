@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 16/07/2024, 21:14 SEI/GRR - 13663705 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.015, DE 16 DE JULHO DE 2024.
 
 Institui o Dia do Assessor Parlamentar a ser comemorado anualmente no dia 25 de junho.
@@ -40,9 +36,3 @@ Palácio Senador Hélio Campos/RR, 16 de julho de 2024.
 Governador do Estado de Roraima
 
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinalura Roraima, em 16/07/2024, às 20:24, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrônica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 13624143 e o código CRC E05C933B.
-
-13101.0001612/2024.54 13663705v3
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15055460&infra\_sistem... 1/1

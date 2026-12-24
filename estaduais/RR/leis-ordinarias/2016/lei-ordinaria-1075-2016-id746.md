@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N" 1075 DE 22 DE JULHO DE 2016
 
 Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor do Departamento Estadual de Trânsito de Roraima - DETRAN/RR, Crédito Suplementar no valor global de RS4.662.402,()0 (quatro milhões, seiscentos e sessenta e dois mil e quatrocentos e dois reais), para o reforço de dotações constantes da Lei Orçamentária vigente.
@@ -40,8 +38,6 @@ CAMP '•ê Governadora do Estado íç Roraima & to
 ^ — — — & e, Palácio Senador Hélio Campos J5 Praça do Centro Cívico s/n" - CEP: 69.301 •380 -Boa Vista-RR - Brasil 5 E-mail.:gabinctc @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932 S
 
 \-^JL
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 ## ANEXO I
 
@@ -75,10 +71,6 @@ COMUNICAÇÃO SOCIAL - 239.400,00 239.400,00
 
 SEGURANÇA E DEFESA DO CIDADÃO - \ u"239.400,00 239.400,00
 
-Praça do Centro Cívico s/n"- CEP: 69.301-380 -Boa Visla-RR - Brasil E-maiI.:gabincte (agabgov.rr.gov.br
-
-'Amazônia: Patrimônio dos Brasileiros'
-
 PROMOVER A DEFESA DO CIDADÃO, APRIMORANDO A CAPACIDADE GERENCIAL E OPERACIONAL DOS ÓRGÕS DE SEGURANÇA PÚBLICA.
 
 06.131.037.2288 EDUCAÇÃO PARA O TRÂNSITO OUTRAS DESPESAS CORRENTE 150 239.400,00 239.400.00
@@ -103,11 +95,7 @@ OUTRAS DESPESAS CORRENTE 150 440.000,00 440.000,00 OUTRAS DESPESAS CAPITAL 150
 
 06.122.010.4331 MANUTENÇÃO DE SERVIÇOS
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabincie (oigabgov.rr.gov.br
-
 \^jL
-
-'Amazônia: Patrimônio dos Brasileiros'
 
 ADMINISTRATIVOS GERAIS DO DETRAN
 
@@ -121,11 +109,7 @@ OUTRAS DESPESAS CAPITAL 150 - -
 
 TOTAL - 4.662.402,00 4.662.402,00
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinetc (ftgabgov.rr.gov.br
-
 -JJ-'\
-
-Amazônia: Patrimônio dos Brasileiros'
 
 ## ANEXO II
 
@@ -136,5 +120,3 @@ ANEXOU QUADRO DE RECEITA
 FONTE: 150- RECURSOS PRÓPRIOS DA UNIDADE CÓDIGO ESPECIFICAÇÃO VALOR (RS 1,00) 1000.00.00 Receitas Correntes 4.662.402,00 1100.00.00 Receitas Tributária 4.662.402,00 1120.00.00 Taxas 4.662.402,00 1121.00.00 Taxa Pelo Exercício de Poder de Polícia 4.662.402,00 1121.02.00 Taxas do Detran 4.662.402,00
 
 Total 4.662.402,00
-
-Praça do Centro Cívico s/n°- CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail .'.gabinete @gabgpv .rr.gov.br

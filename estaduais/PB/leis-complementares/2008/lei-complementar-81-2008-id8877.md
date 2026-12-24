@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-f . ,\_,..,, para os devidos fins, que está
-
-LEI foi publicada no DOE, nesta Data . lO J \ /fJi •1 ' ' . •r .. """'1tfhi • • • • • - 4 .,, • \ t;
-
-Gerência Executiva de f :".'!gistro de Atos e · Legislação dà·C3sa Civil do Gbvemador. . <
-
-LEI COMPLEMENTAR Nº 81 , DE 09 DE JANEIRO DE2008
+LEI COMPLEMENTAR Nº 81, DE 09 DE JANEIRO DE 2008.
 
 Dá nova redação ao inciso IV do § 1º do art. 142, acrescenta§ 4° ao mesmo dispositivo da Lei Complementar nº 25/1996 - LOJE, e determina outras providências.
 

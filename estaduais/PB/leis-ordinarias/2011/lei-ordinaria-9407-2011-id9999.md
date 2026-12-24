@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, Que e~a
+LEI Nº 9.407, DE 12 DE JULHO DE 2011.
 
-LEI foi publiefJd", no 00-.
-
-ESTADO DA PARAíBA
-
-LEI N° 9.407 ,DE 12 DE julho DE 2011 Al'TORIA: DEPUTADO JANDUHY CARNEIRO
+Al'TORIA: DEPUTADO JANDUHY CARNEIRO
 
 Dispõe sobre a criação do PROGRAMA 3R nas escolas da Rede Estadual de Ensino e dá outras providências.
 

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazõnia: património dos brasileiros"
-
 LEI Ne 2.096, DE 3 DE JANEIRO DE 2025
 
 Dispõe sobre a alienação de áreas e a regularização fundiária em imóveis urbanos de domínio do estado de Roraima, e dá outras providências.

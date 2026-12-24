@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 15/07/2024, 21:14 SEI/GRR - 13663709 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.016, DE 16 DE JULHO DE 2024.
 
 Incorpora à legislação tributária estadual o Convênio ICMS n. 226, de 21 de dezembro de 2023, que prorroga as disposições de convênios ICMS que dispõem sobre benefícios fiscais.
@@ -48,8 +44,6 @@ e) Convênio ICMS n. 57/98, de 19 de junho de 1998, que isenta do ICMS as saída
 1) Convênio ICMS n. 9/07, de 30 de março de 2007, que autoriza os Estados a conceder isenção do ICMS nas operações internas e interestaduais e na importação de medicamentos e equipamentos destinados a pesquisas que envolvam seres humanos inclusive em programas de acesso expandido;
 
 g) Convênio ICMS n. 23/07, de 30 de março de 2007, que isenta o ICMS na saída de reagente para diagnóstico da doença de Chagas destinada a órgão ou entidade da administração pública direta, suas autarquias e fundações;
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15055464&infra\_sistem... 1/4
 
 h) Convênio ICMS n. 73/10, de 03 de maio de 2010, que concede isenção do ICMS nas operações com medicamento destinado ao tratamento dos portadores de Gripe A (HIN1);
 
@@ -81,8 +75,6 @@ u) Convênio ICMS n. 95/98, de 18 de setembro de 1998, que concede isenção do 
 
 v) Convênio ICMS n. 116/98, de 11 de dezembro de 1998, que concede isenção do ICMS às operações com preservativos;
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15055464&infra\_sistem...
-
 W) Convênio ICMS n. 96/00, de 15 de dezembro de 2000, que autoriza os Estados do Amazonas e Roraima a conceder isenção nas operações internas com pescado regional, exceto pirarucu;
 
 x) Convênio ICMS n. 87/02, de 28 de junho de 2002, que concede isenção do ICMS nas operações com fármacos e medicamentos destinados a órgãos da Administração Pública Direta Federal, Estadual e Municipal;
@@ -113,12 +105,4 @@ Palácio Senador Hélio Campos/RR, 16 de julho de 2024.
 
 Governador do Estado de Roraima
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15055464&infra\_sistem.. 3/4
-
 sei! Eo Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 16/07/2024, às 20:24, conforme Art. 5°, XIII, ''", do Decreto N° 27.971-E/2019. eletrônica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.u.gov.br/autenticar informando o código verificador 13583117 e o código CRC F0726543.
-
-22101.000200/2024.42 13663709v3
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15055464&infra\_sistem... 4/4

@@ -41,8 +41,6 @@ Palácio Senador Hélio Campos - RR, 30 de junho de 1999.
 
 NEUDO RJBEJ tO CAMPOS Svêrnãdor do Estado fle Roraima
 
-Governo do Estado de Roraima - Palácio Senador Hélio Campos Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
-
 LEIN2 223 de 30 de junho de 1999.
 
 ANEXO ÚNICO

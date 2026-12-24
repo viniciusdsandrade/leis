@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/9058"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/9058/9058_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.632, de 31 de julho de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cerfificc. para os devidos fins. o•Je esta
-
-LEI foi publlcada no DOE, nesta Data
-
-Q\_16dJ íJ~ 5C: - Gerência Exeo;tlvf. de1 Registro de Atos f: Lc'r;rsl ~u;ão dr.: Ça~a C!vi1 do Governado~
-
-LEI No s .632 ,DE 31 DE JULHO DE 2008
+LEI Nº 8.632, DE 31 DE JULHO DE 2008.
 
 Altera dispositivos da Lei no 8.186, de 16 de março de 2007.
 

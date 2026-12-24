@@ -39,8 +39,6 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA, no uso de suas atribuições legais, faz
 
 **Art. 6°** Cabe à fundação Rio Branco, entidade vinculada ao Poder Legislativo Estadual, buscar os meios necessários à catalogação, preservação, formação de seu acervo próprio, bem como a divulgação para toda a sociedade, colocando-o à disposição para visitação e pesquisa.
 
-PALACIO ANTÔNIO AUGUSTO MARTINS Praça do Centro Clvico. 202- Centre - PABX: (95) 4009-5500 CEP) 60301-380 - Boa Vista Roraima - Brasil - Lite wwwarrsgovbr
-
 -Ama, fl x Patrinionsi N, ■i■
 
 **Art. 7°** Os bens elencados no art. 159 e seus dispositivos da Constituição do Estado, bem como aqueles constantes da Lei n° 718, de 07 de julho de 2009, poderão fazer parte dos acervos da ALE/RR e da Fundação Rio Branco em face da relevância e do interesse público presentes.
@@ -54,5 +52,3 @@ PALACIO ANTÔNIO AUGUSTO MARTINS Praça do Centro Clvico. 202- Centre - PABX: (9
 Palácio Antônio Martins, 08 de agosto de 2013.
 
 Deputado FRANCISCO DE SALES GUERRA NETO Presidente da Assembleia Legislativa do Estado de Roraima
-
-PALÁCIO ANTONIO AUGUSTO MARTINS Praça do Centro Civico, 202 - Centro - PAU: (95) 4009-5500 www alscgov br CEP. 69.301-390 - Boa Vista - Roraima-Brasil - Site.

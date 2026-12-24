@@ -63,8 +63,6 @@ II - respeito ao valor máximo anual para aquisições de alimentos, por unidade
 
 I. proposta de participação, devidamente assinada, pelo produtor familiar/indígen
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 II. declaração de responsabilidade, devidamente assinada, pelo produtor familiar/ indígena; III. cópia do CPF e RG; IV. dados bancários do produtor rural; V. nota fiscal; VI. termo de recebimento e aceitabilidade preenchido conforme a nota fiscal, com assinatura da instituição, pessoa ou família beneficiária; VII. laudo da Vigilância Sanitária, no caso de produtos processados ou de origem animal; e VIII. DAP - Declaração de Aptidão ao PRONAF.
 
 **Art. 6o** A Secretaria Estadual de Agricultura, Pecuária e Abastecimento - SEAPA, elaborará Projeto Técnico Específico, Plano de Aplicação e Termo de Referência, para o PAA Roraima, os quais deverão ser referendados pelo Conselho de Segurança Alimentar e Nutricional de Roraima - CONSEA-RR e Comitê Gestor Estadual, a ser instituído pelo Secretário de Estado de Agricultura, Pecuária e Abastecimento.

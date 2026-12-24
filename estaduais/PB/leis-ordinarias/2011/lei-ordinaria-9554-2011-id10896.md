@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.554, DE 06 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DOE, ",-,,-'-'.,--'.1 "L~l..2Djj ", /-- =:;:±i::i'~±:":t:'.i;\:,;Cj=r.~-~~G- Gerência Executiva de Registro de Atos e LeglslaçAo da Casa Civil do Governador
-
-ESTADO DA PARAiBA
-
-LEI N° 9,554 ,DE 06 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO TRÓCOLLI JÚNIOR
+AUTORIA: DEPUTADO TRÓCOLLI JÚNIOR
 
 Denomina de Juvêncio Coelho de Carvalho, a Casa da Cidadania, localizada -no '~unicfpio de Cabedelo, neste Estado.
 

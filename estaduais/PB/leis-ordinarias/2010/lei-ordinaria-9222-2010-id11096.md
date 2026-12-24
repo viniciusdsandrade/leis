@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifleo, para os devidos fins, que este
-
-22129 DE nois Daisa
-
--25249 25 Gerència Exocutiva de Registro de Atos 5 Legislação da Casa Civil do Governado'
-
-LEI N° 9.222 , DE 21 DE SETEMBRO DE 2010
+LEI Nº 9.222, DE 21 DE SETEMBRO DE 2010.
 
 AUTORIA:DEPUTADO JOÃO GONÇALVES
 

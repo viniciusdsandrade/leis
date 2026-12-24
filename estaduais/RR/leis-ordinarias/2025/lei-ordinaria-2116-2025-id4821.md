@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 27/02/2025, 18:28 SEI/GRR - 16508567 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.116, DE 27 DE FEVEREIRO DE 2025.
 
 Institui o Programa Cuidar de Quem Educa, no âmbito da Secretaria de Estado de Educação e Desporto - RR, e dá providências correlatas.
@@ -51,7 +47,7 @@ IV - estimular a adoção de um estilo de vida ativo e saudável, incentivando a
 
 V - fornecer educação e orientação sobre temas relacionados ao bem-estar, como habilidades sociais, gestão do estresse, resiliência emocional, prevenção de doenças, autocuidado,
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore visualizar&id documento=18137912&infra sistem 1/2 27/02/2025, 18:28 SEI/GRR - 16508567 - Lei Ordinária • desenvolvimento pessoal e gestão financeira, por meio de palestras, workshops, materiais educativos e programas de capacitação para professores e equipe técnica.
+visualizar&id documento=18137912&infra sistem 1/2 27/02/2025, 18:28 SEI/GRR - 16508567 - Lei Ordinária • desenvolvimento pessoal e gestão financeira, por meio de palestras, workshops, materiais educativos e programas de capacitação para professores e equipe técnica.
 
 **Parágrafo único.** As diretrizes do Programa Cuidar de Quem Educa, de que trata este artigo, deverão ser desenvolvidas por meio de planos de qualidade de vida no trabalho, mediante participação ativa e escuta dos profissionais da educação em perspectiva preventiva.
 
@@ -85,12 +81,6 @@ sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Esta
 
 https://sei.rr.gov.br/sei/controlador.php?acao=documento imprimir web&acao origem=arvore visualizar&id documento=18137912&infra sistem... 2/3 . 27/02/2025, 18:28 SEI/GRR - 16508567 - Lei Ordinária
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16391187 e o código CRC E3D697D6.
-
-13101.0000315/2025.72 16508567v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=18137912&infra\_sistem... 3/3
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA all Roraima Assembleia Legislativa
 
 CONSIDERANDO que o veto parcial aposto à Lei n. 2.116, de 27 de fevereiro de 2025, foi rejeitado na sessão ordinária de 15 de abril de 2025, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, § 8°, da Constituição Estadual de Roraima.
@@ -118,5 +108,3 @@ La SOLDADO SAMPATO
 Deputado Esta
 
 Presidente da Assen leia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

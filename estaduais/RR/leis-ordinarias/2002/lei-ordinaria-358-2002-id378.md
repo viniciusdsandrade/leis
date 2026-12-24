@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEIN° 358 DE 30 DE dezembro DE 2002.
 
 "Altera dispositivos da Lei n° 59, de 28 de dezembro de 1993, que dispõe sobre o Sistema Tributário Estadual". C J
@@ -39,8 +37,6 @@ XI - da aquisição em licitação pública de mercadorias ou bens importados do
 
 PolócioSenador HélioCampos - Praça do Centro Cívico- Centro - Boa Vista - Roraima - Brasil - CEP69.301 -380 OOVERNODER9!\*IMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fox: (095) 623-2410
 
-•AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 § 5o. Na hipótese de entrega de mercadoria ou bem importados do exterior antes do desembaraço aduaneiro, considera-se ocorrido o fato gerador neste momento, devendo a autoridade responsável, salvo disposição em contrário, exigir a comprovação do pagamento do imposto. (AC)
 
 Art. 11"
@@ -58,10 +54,6 @@ I - da entrada ou recebimento da mercadoria, do bem ou do serviço;
 II - da saída subseqüente por ele promovida, ainda que isenta ou não tributada;
 
 III - ocorrer qualquer saída ou evento que impossibilite a ocorrência do fato determinante do pagamento do imposto.
-
-Palácio Senador HélioCampos - Praça do Centro Cívico• Centro - Boa Vista - Roraima - Brasil - CEP69.301 -380 eoviRNO OC RORAIMA Teb . (0o5) 623.]6o3/ 623-19 79/ 623-1410 - Fax: (095) 623-2410 Ai/um MÍm miwm miJar </\* rmeâ
-
-•AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 § 6o. Em substituição ao disposto no inciso II do caput, a base de cálculo em relação às operações ou prestações subseqüentes poderá ser o preço a consumidor final usualmente praticado no mercado considerado, relativamente ao serviço, à mercadoria ou sua similar, em condições de livre concorrência, adotando-se pára sua apuração as regras estabelecidas no § Io deste artigo. (AC)
 
@@ -85,11 +77,7 @@ Art.33°
 
 § 2o É também contribuinte a pessoa física ou jurídica que, mesmo sem habitualidade ou intuito comercial:
 
-Palácio Senador HélioCampos - Praça do Centro Cívico- Centro - Boa Vista - Roraima - Brasil - CEP69.301-380 <»WW«>IK»?««\*\* Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 jfgjufti i+iU ramii fuiJarde tato
-
 \^,^Vt>.d-:.
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 I - importe mercadorias ou bens do exterior, qualquer que seja a sua finalidade;
 
@@ -98,5 +86,3 @@ III- adquira em licitação, mercadorias ou bens apreendidos ou abandonados; (NR
 **Art. 2o** Esta Lei entra em vigor na data de sua publicação, produzindo efeitos a partir de Io de janeiro de 2003. 0S Palácio Senador Hélio Campos - RR, 30 de dezembro de 2002.
 
 FRANCISCO FLAMARION PORTELA Governador/do Estado de Roraima
-
-Palácio Senador HélioCampos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP69.301-380 oovraNODE,,??AIMA Tek: (095) 623-1663/623-1979/623-1410- Fax: (095) 623-2410 Affim M.Í\* eamou iwktarÀ' nxâ

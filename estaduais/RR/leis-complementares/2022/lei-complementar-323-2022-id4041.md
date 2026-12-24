@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI COMPLEMENTAR Nº 323, DE 2 DE AGOSTO 2022.
 
 Dispõe sobre a criação do Zoneamento Ecológico-Econômico do estado de Roraima - ZEE-RR e dá outras providências.
@@ -37,8 +33,6 @@ Faço saber que a Assembleia Legislativa aprovou e eu sanciono as seguinte Lei C
 
 Parágrafo Único. O Mapa de Gestão Territorial (Zonificação) é resultado dos estudos de vulnerabilidade natural à perda de solos, aptidão agrícola, potencialidade social e mineral e vegetação.
 
-Lei Complementar CASA CIVIL/DATL/LEGISLATIVO 5768442 SEI 18101.002578/2022.41/pg. 1
-
 **Art. 4º** O mapa de aptidão agrícola do ZEE-RR é caracterizado pelos diferentes níveis de manejo, obtidos em função do grau limitativo mais forte, referente a qualquer um dos fatores que influenciam a sua utilização agrícola: deficiência de fertilidade, deficiência de água, excesso de água (deficiência de oxigênio), susceptibilidade à erosão e impedimentos à mecanização.
 
 **Art. 5º** Nas classes definidas (boa, regular, restrita e baixa aptidão agricola), seu desenvolvimento depende dos níveis tecnológicos adotados, das culturas a serem implantadas, das correções feitas na área e do projeto apresentado pelo empreendedor no ato do licenciamento.
@@ -54,8 +48,6 @@ III - Classe Restrita: terras que apresentam limitações em suas condições na
 IV - Baixa Aptidão Agrícola: as terras consideradas de baixa aptidão agrícola têm suas possibilidades analisadas para usos menos intensivos (pastagem plantada, integração lavoura-pecuária, silvicultura ou pastagem natural), indicadas para a preservação da fauna e flora, recreação ou algum outro tipo de uso não agrícola, nos casos previstos na legislação em vigor, sobretudo, nas áreas de preservação permanente; contudo, mesmo nestas áreas, observa-se que há inclusões de áreas com melhor aptidão, em menor proporção do que a observada nesta escala geográfica.
 
 **Art. 7º** Para os processos de licenciamento ambiental e de financiamento de empreendimentos, o mapa de aptidão agrícola ou quaisquer outros mapas temáticos do ZEE-RR, individualmente, não devem ser utilizados como único documento técnico legal para embasar o licenciamento ambiental, uma vez que os ZEEs são documentos orientadores e não vinculantes, para impedir ou autorizar licenciamento ou financiamento de projetos.
-
-LeI Complementar CASA CIVILIDATL/LEGISLATIVO 5768442 SEI 18101.002578/2022.41 / pg. 2
 
 **Parágrafo único.** Nos processos de licenciamento ou financiamento de projetos, deve ser considerada como vinculante a legislação ambiental em vigor e os projetos técnicos da área a ser licenciada, tendo como diretriz de orientação os estudos do ZEE-RR.
 
@@ -80,8 +72,6 @@ IV - servir como parâmetro para a elaboração de todas as políticas públicas
 II - áreas legalmente protegidas (unidades de conservação, territórios indígenas e áreas militares);
 
 III - potencialidade social das unidades territoriais;
-
-Lei Complementar CASA CIVIL/DATL/LEGISLATIVO 5768442 SEI 18101.002578/2022.41/ pg. 3
 
 IV - vulnerabilidade natural à erosão;
 
@@ -110,8 +100,6 @@ XI - legislação ambiental e fundiária.
 **Art. 14.** O ZEE deve indicar processos de apropriação, preservação e conservação de recursos renováveis e não renováveis, considerando seus valores de uso direto, indireto e de opção e valores de não uso, de herança e de existência, assegurando compatibilidade entre os instrumentos planejamento governamental, como Plano Plurianual, Lei de Diretrizes Orçamentárias, Orçamento Anual e as diretrizes a serem recomendadas pelo ZEE-RR.
 
 ##### Seção I Das Zonas de Gestão e Planejamento Territorial
-
-Lei Complementar CASA CIVIL/DATL/LEGISLATIVO 5768442 SEI 18101.002578/2022.41/ pg. 4
 
 **Art. 15.** Para implementação do ZEE-RR, ficam estabelecidas 03 (três) Unidades e respectivas subunidades de Gestão e Planejamento Territorial, doravante denominadas Zonas e Subzonas.
 
@@ -167,8 +155,6 @@ IV - a Reserva Legal deverá, preferencialmente, situar-se em área contígua à
 
 $ 8º O total das áreas correspondentes a esta Zona constarão do Anexo l e a sua representação cartográfica é apresentada em mapa no Anexo II.
 
-Lei Complementar CASA CIVIL/DATL/LEGISLATIVO 5768442 SE: 18101.002578/2022.41/ pg. 6
-
 **§ 9º** Estímulo ao manejo sustentado dos recursos florestais e, em particular, o reflorestamento e a recuperação de áreas degradadas, de áreas de preservação permanente e da reserva legal, quando se tratar de propriedade com passivo ambiental.
 
 **§ 10º** Aplicação de políticas públicas compensatórias visando à manutenção dos recursos florestais remanescentes, evitando a sua conversão em sistemas agropecuários extensivos.
@@ -186,8 +172,6 @@ $ 2º As Unidades de Conservação Estaduais, Municipais e Particulares terão o
 **Parágrafo único.** A zona de que trata o caput deste artigo consiste nas áreas de manchas urbanas dos municípios do Estado, e tem como objetivo básico a regulação do espaço sob o ponto de vista do fenômeno antrópico, porém, sem deixar de lado os serviços ambientais e a organização sócio-política-administrativa do Estado.
 
 ##### Seção II Das Subzonas de Gestão e Planejamento Territorial
-
-Ler Complementar CASA CIVIL/DATL/LEGISLATIVO 5768442 SEI 18101.002578/2022.41/ pg. 7
 
 **Art. 19.** As subzonas estabelecidas na Seção | deste Capítulo representam detalhamento de maior amplitude, conforme as peculiaridades regionais, mediante instrumentos próprios.
 
@@ -271,8 +255,6 @@ V - sugestões quanto à melhor distribuição dos investimentos públicos capaz
 
 VI - medidas destinadas a promover o desenvolvimento do setor rural de forma ordenada e integrada, com o objetivo de melhorar as condições de adaptabilidade das populações ao meio agrícola, inclusive com estabelecimento de diretrizes para implementação da infraestrutura considerada necessária ao fomento dessas atividades;
 
-Lei Compiementar CASA CIVIL/DATL/LEGISLATIVO 5768442 SEI 18101.002578/2022.41/pg. 11
-
 VIl - os Planos Diretores municipais e documentos pormenorizados de aplicação das respectivas Leis Orgânicas para ordenar o desenvolvimento urbano, dentre outros meios, pelo estímulo e pela cooperação para a efetiva institucionalização dos Conselhos Municipais do Meio Ambiente;
 
 VIII - sugestão de medidas de controle e de ajustamento de planos de zoneamento de atividades econômicas e sociais resultantes da iniciativa dos municípios, visando a compatibilizar, no interesse da proteção ambiental, funções conflitantes em espaços municipais contíguos e a integrar iniciativas regionais mais amplas do que as restritas às cidades;
@@ -329,8 +311,6 @@ VIII - Programa de Apoio à Implementação dos Planos de Gestão Territorial e 
 
 ##### Seção III Do Monitoramento
 
-Lei Complementar CASA CIVIL/DATL/LEGISLATIVO 5768442 SEI 18101.002578/2022.41/ pg. 13
-
 **Art. 28.** Compete aos órgãos estaduais de Planejamento, Gestão Territorial e de Meio Ambiente a realização do monitoramento das Zonas, avaliando periodicamente seu índice de sustentabilidade por meio de sistema de monitoramento do território.
 
 **Art. 29.** O cálculo do índice de sustentabilidade por Unidades de Gestão e Planejamento Territorial será adotado para possibilitar o monitoramento da implementação do Zoneamento Ecológico-Econômico
@@ -355,8 +335,6 @@ IV - manter informados todos os setores envolvidos no Zoneamento Ecológico-Econ
 
 **Parágrafo único.** O Comitê de Geotecnologia, Cartografia, Planejamento e Ordenamento do Território do Estado de Roraima deverá se reunir, ao menos a cada 06 (seis) meses, para avaliar o andamento das ações e o cumprimento de metas previstas nos Programas estabelecidos nesta lei, devendo emitir relatório técnico quanto às discussões e resultados.
 
-Lei Complementar CASA CIVIL/DATL/LEGISLATIVO 5768442 SEI 18101.002578/2022.41/ pg. 14
-
 **Art. 33.** No processo de licenciamento ambiental, o órgão ambiental deverá observar as indicações de uso da zona ou subzona definidas no mapa de gestão territorial, onde o empreendimento requerido se localiza, avaliando a sua compatibilidade face às diretrizes.
 
 ##### Seção V Do Sistema de Avaliação e Acompanhamento da Implantação do ZEE-RR
@@ -376,8 +354,6 @@ III - Órgão Deliberativo: representado pelo Comitê de Geotecnologia, Cartogra
 **Art. 36.** O. Comitê de Geotecnologia, Cartografia, Planejamento e Ordenamento do Território recomendará e indicará aos órgãos e entidades da Administração Pública Estadual, mediante a avaliação periódica dos resultados do monitoramento do índice de sustentabilidade, a fixação de prioridades e a necessidade de implementação de ações, políticas, planos e programas relativos às diretrizes gerais e específicas das Zonas.
 
 CAPITULO V DAS DISPOSIÇÕES FINAIS
-
-Lei Complementar CASA CIVIL/DATL/LEGISLATIVO 5768442 SEI 18101.002578/2022.41/ pg.15
 
 **Art. 37.** Fica o Poder Executivo autorizado a adotar critérios de regionalização que se ajustem aos Planos Inter-regionais, Nacionais e Internacionais.
 
@@ -414,8 +390,6 @@ territorial do ZEE Roraima.
 
 Zonas e Subzonas delimitadas para o ZEE-RR.
 
-Lel Complementar CASA CIVIL/DATL/LEGISLATIVO 5768442 SEI 18101.002578/2022.41/ pg. 16
-
 ZONIFICAÇÃO ZEE-RR
 
 ESTADO DE RORAIMA
@@ -431,8 +405,6 @@ GUIANA
 | Extail | um SiMAS 2 |  |  |
 
 Zonas delimitadas para o ZEE-RR
-
-Lei Complementar CASA CIVIL/DATL/LEGISLATIVO 5768442 SEI 18101.002578/2022.41 / pg. 17
 
 ZONIFICAÇÃO ZEE-RR
 
@@ -508,9 +480,3 @@ Também faz-se necessário estabelecer que, no âmbito deste relatório, conside
 sei! Documento assinado eletronicamente por Antonio
 
 Denarium, Governador do Estado de Roraima, em 02/08/2022, às 855031413 eletrônica 18:34, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 5655377 e o código CRC 8C876C24.
-
-18101.002578/2022.41 5768442v2
-
-Le Complementar CASA CIVIL/DATL/LEGISLATIVO 5768442 SEI 18101.002578/2022.41/ pg. 21

@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.642, DE 29 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DO"" N.", De"",;iQt l ' l" ,', 11 \_~U:;;ç6;-:- RI:IQTbtr;::;'·~1,~;-::J.:', Gerência E"eculi... a de ... Legislação da Casa Ciyjl do Governador
-
-ESTADO DA PARAíBA
-
-LEI N" 9,642 , DE 29 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO VITURIANO DE ABREU
+AUTORIA: DEPUTADO VITURIANO DE ABREU
 
 Dispõe sobre a obrigatoriedade de higienização dos óculos utilizados para filmes em Terceira Dimensão - 3D, e dá outras providências.
 

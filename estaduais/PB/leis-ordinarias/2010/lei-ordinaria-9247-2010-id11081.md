@@ -15,17 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEi foi publicada no DOE, nesta Data
-
-311,10/10 -Cena tico
-
-Gerência Executiva de Registro de Atos c ¿ cgisiactio de Casa Civil do Governado'
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.247, DE 30 DE OUTUBRO DE 2010.
+LEI Nº 9.247, DE 30 DE OUTUBRO DE 2010.
 
 Cria o subsídio do Grupo Ocupacional de Apoio Judiciário - GAJ1700, e dá outras providências.
 

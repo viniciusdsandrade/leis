@@ -66,5 +66,3 @@ Art. 5" O caput, c os parágrafos Io e 2°, do artigo 25, da Lei n° 570, de Io 
 Palácio Senador Hélio Campos/RR, 16 de julho de 2010.
 
 rK~;::;^,TL\ JüSíIOR Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: (95)2121-7926 / 2121-7930 Ronison - 10:20:19 AM 7/16/2010

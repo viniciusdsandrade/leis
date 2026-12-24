@@ -32,5 +32,3 @@ Art. I' Altera o $ 8' ao art. 4' do Ato das Disposições Constitucionais Transi
 Art. 2' Esta emenda constitucional entra em vigor na data de sua publicação
 
 Palácio Antânio Augusto Martins, 20 de ;agosto de 2025
-
-Praça do Centro Cívico, 202 -- Centro -- Fone (95) 3623- ] 395 -- Tplpfnv ro<\ I'>',H -'',.,- Cl:P 69309-380 Boa Vista -- Roraima -- Brasil - ALE na Intemet: }l:l!:ll!:aLa:!sg:br

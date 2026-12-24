@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, neste Data
-
-Vera Lúcia \*Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.625 , DE 31 DE JULHO DE 2008
+LEI Nº 8.625, DE 31 DE JULHO DE 2008.
 
 Reconhece de Utilidade Pública Estadual a Associação de Idosos do Conjunto Glauce Burity-Grotão "Jeová Samá", localizada na cidade de João Pessoa, neste Estado.
 

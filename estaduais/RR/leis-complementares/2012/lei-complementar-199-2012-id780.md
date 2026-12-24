@@ -19,8 +19,6 @@ baixado_em: 2026-10-13
 
 ASSEMBLÉIA LESISLATIUfl / RORAIMA 24-flS0-2812 18:48 888489 1/3
 
-'Amazônia: Patrimônio dos Brasileiros'
-
 LEI COMPLEMENTAR N° 199 DE 20 DE AGOSTO DE 2012.
 
 "Altera dispositivos da Lei Complementar n° 002, de 22-9-1993, que institui o Código de Organização Judiciária do Estado de Roraima, e da Lei Complementar n° 088, de 29-9-2005, e dá outras providências."
@@ -41,10 +39,6 @@ Art. Io Os dispositivos, a seguir enumerados, da Lei Complementar n° 002, de 22
 
 **Parágrafo único.** Os atuais Juizes de Direito de Ia e 2a entrânciçts passam ocupar o cargo de Juiz de Direito. (NR)
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 **Art. 2o** O §1°, do art. Io, da Lei Complementar n° 088, de 29 de setembro de 2005, passa a ter a seguinte redação:
 
 Art. 1°[...]
@@ -62,5 +56,3 @@ art. 93, V, da Constituição Federal
 Palácio Senador Hélio Campos/RR, 20 de agosto de 2012.
 
 JOSÉ DE ÀNCHIEi A JUN JÚNIOR Governador do Estac o de Roraima
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil

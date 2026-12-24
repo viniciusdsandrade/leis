@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazânia: património dos brasileiros"
-
 LEI COMPLEMENTAR Ne 334, DE 10 DE ABRIL DE 2023
 
 Fixa o subsídio dos Membros do Ministério Público de Contasdo Estadode lloraima,de acordocom a Constituição Federal e dispositivos da Lei Complementar na 205, de 23 de janeiro de 2013. que dispõe sobre a organização, as atribuições e o estatuto do Ministério Público de Contas do Estado de ft)raima; e altera dispositivos da Lei Complementar RQ205, de 23 de janeiro ae 2u13

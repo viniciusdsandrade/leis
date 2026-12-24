@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-éertlfÍco, para os devídos lins, Que asla c
+LEI Nº 9.442, DE 16 DE SETEMBRO DE 2011.
 
-LEI foi publicada no DC " Nesta oato"l-+ l (' Cf .J JI ,j A' I~ ~A1 g i {(\ b> ---v.!?t."r ".'.,\_ Gerência Exaeutirae Registro de Atui; >J Legislaçlo da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.442 ,DE 16 DE SETEMBRO DE 2011 AUTORIA: DEPUTADA GILMA GERMANO
+AUTORIA: DEPUTADA GILMA GERMANO
 
 Reconhece de Utilidade Pública o Grnpo de Estudos e Apoio à Adoção de João Pessoa - GEAD- JP, localizado no Município de João Pessoa, neste Estado.
 

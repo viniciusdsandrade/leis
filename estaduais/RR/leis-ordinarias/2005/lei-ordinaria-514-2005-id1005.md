@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 i-X^^-^M--\
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 LEI N.° 514 DE 29 DE DEZEMBRO DE 2005.
 
 "Altera o Anexo III da Lei n° 392/03 que § dispõe sobre os vencimentos dos Servidores S Públicos Efetivos do Quadro Geral de Pessoal zs do Poder Executivo do Estado de Roraima". C--4 CS. I •:••
@@ -41,13 +39,9 @@ Palácio Senador Hélio Campos/RR,
 
 OTTOMAR DE SOUSA PINT Governador do Estado de Roraima
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 -'Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 ~ ,
 
 . '
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ANEXO ÚNICO DA LEI N° 514 DE 29 DE DEZEMBRO DE 2005.
 
@@ -88,5 +82,3 @@ D 1.297,34 1.323.29 1.349,75 1.376,75 1.404,28 1.432,37 1.461,01 R 10 1.490.23 1
 4.517,15 4.607.49 4.699,64 4.793,63 4.88?,;5LA 4.98730 5.087,04
 
 5.188,78 5.292,56 5.398,41 5.506,38 5.6^50 5,728,83 5.843,41
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0"(95) 623-2344/623-9945

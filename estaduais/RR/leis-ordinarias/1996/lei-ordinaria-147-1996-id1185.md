@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA
-
 LEI N° 147 DE 30 DE AGOSTO DE 1996
 
 "Torna obrigatória a afixação no mural do Poder Legislativo, dos Editais de Licitação, realizados pela Administração Pública Estadual, Direta e Indireta e dá outras providências ".
@@ -34,5 +32,3 @@ Art 3o. Esta Lei entrará em vigor na data de suapublicação.
 Art 4o. Revogam-se as disposições em contrário.
 
 !Cagosto de 1996.
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX (095) 623-1516 - Telefax (095) 623-142 0 CEP 69.301-380 - BoaVista - Roraima - Braal

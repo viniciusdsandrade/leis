@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.131, DE 8 DE MARÇO DE 2025.
 
 Dispõe sobre a obrigatoriedade de hospitais maternidades, públicas e privadas, designarem • local individual para acolhimento das gestantes cuja gestação termine em abortamento ou em morte perinatal no estado de Roraima.
@@ -43,8 +39,4 @@ sei! Documento assinado eletronicamente por Antonio
 
 Denarium, Governador do Estado de Roraima, em 08/03/2025, às assinatura eletronica 00:50, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16560711 e o código CRC 6245446E.
-
 Lei Ordinaria CASA CIVIL/DATL/LEGISLATIVO 16594626 SEI 13101.0000404/2025.19/ pg. 1 13101.0000404/2025.19 16594626v2
-
-Lei Ordinaria CASA CIVIL DATL/LEGISLATIVO 16594626 SEI 13101.0000404/2025.19 / pg. 2

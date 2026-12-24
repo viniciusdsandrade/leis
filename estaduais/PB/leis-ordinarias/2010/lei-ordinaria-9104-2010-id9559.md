@@ -15,17 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, qu~:
+LEI Nº 9.104, DE 07 DE MAIO DE 2010.
 
-.
-
-LEI foi publicada no DOE, nesta Di:
-
-::q~" ~;h2
-
-C -~~~~.m~ Gerência Ex-ecutivEl d.:~ ~'il(.Jl:;tr;; de Azo leqlslação tia GasaDlilt do Gove.rnaQI
-
-LEI N° 9.104 ,DE 07 DE MAIO DE 2010 AUTORIA: DEPUTADO ARNALDO MONTEIRO
+AUTORIA: DEPUTADO ARNALDO MONTEIRO
 
 Denomina de Agamenon da Silva Lnna o Ginásio de Esportes da Escola Estadual de Ensino Fundamental e Médio Deputado Carlos Pessoa Filho, no Município de Aroeiras, neste Estado.
 

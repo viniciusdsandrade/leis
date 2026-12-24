@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1224 DE 27 DE DEZEMBRO DE 2017.
 
 Dispõe sobre a instituição da Farmácia do Povo no âmbito do território estadual e dá outras providências.
@@ -46,5 +44,3 @@ Palácio Senador Hélio Campos/RR, 27 de dezembro de 2017.
 Ljc
 
 SUELY CAMPOS Governadora do Estado de ora ma
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete lüjgabgov.rr.gov.br Fone/Fax: (95) 21217930/ 21217932

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
-
 LEI N°9£0 DE 23 DE JANEIRO DE 2014.
 
 "Dispõe sobre a disponibilização de assentos em locais que oferecem atendimento ao público, e dá outras providências."
@@ -38,5 +36,3 @@ Palácio Senador Hélio Campos/RR, 23 de janeiro de 2014. g i
 JOSEDE^NCHIETA JÚNIOR A cs
 
 Governador do Estado ie Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 ediangela.siqueira - 23/1/2014 11:52:34 DATL/Casa Civil - datl.casacivil.rr@bol.com.br

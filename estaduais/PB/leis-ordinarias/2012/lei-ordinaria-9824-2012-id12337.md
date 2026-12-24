@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Cerfifico, para es devidos fins, que eca
-
-LEi foi publicada en re 08 : 07 2012 Nosta ? Veja dúcia 5cá Seroner ci Logista, Da
-
-ESTADO DA PARAIBA
-
-LEI N° 9.824 , DE, 06 DE JULHO DE 2012
+LEI Nº 9.824, DE 06 DE JULHO DE 2012.
 
 AUTORIA: DEPUTADO TRÓCOLLI JÚNIOR
 

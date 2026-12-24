@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/11076"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/11076/11076_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.301, de 29 de dezembro de 2010
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-ai por co devidos fos. que este •ta no De E, habia Data
-
-30 1 12.000 Lera dicia sci evencia Execuliva de Regi Legistação da Casa Cil.- 47.001
-
-LEI N° 9.301 DE DEZEMBRO DE 2010
+LEI Nº 9.301, DE 29 DE DEZEMBRO DE 2010.
 
 AUTORIA: PODER EXECUTIVO DE 29
 

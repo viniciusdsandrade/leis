@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 +1ll
 
-Roraima Assembleia Legislativa
-
 •O foder do Peru
 
 LEI N° 1.556, DE 23 DE NOVEMBRO DE 2021
@@ -52,5 +50,3 @@ Palácio Antônio Martins, 23 de novembro de 2021.
 Deputado Estadyz SOLDADO SAMPAIO
 
 Presidente da Assemblola Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

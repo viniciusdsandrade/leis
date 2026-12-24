@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-., ESTADO DA PARAÍBA eerência Executiva de Registro de Atos e Leg's~.ão da Casa CivIl do GO\I8I'!ladof
-
-LEI N° 8 .532 ,DE 07 DE MAIO DE 2008
+LEI Nº 8.532, DE 07 DE MAIO DE 2008.
 
 Reconhece de Utilidade Pública Estadual a Associação Paraibana de Portadores de Anemias Hereditárias - ASPPAH, localizada na cidade de J oão Pessoa, neste Estado e dá outras providências.
 

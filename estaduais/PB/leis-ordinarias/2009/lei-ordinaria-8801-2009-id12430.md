@@ -10,16 +10,13 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/12430"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2009/12430/12430_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.801, de 11 de maio de 2009
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-C .~rtiiicO. p,~ra os devidns ftn~, que ~Mõ tr-: foi nuUic:adn no DOE. neste Data .4.,2/ oS, 09. , ..14...'112 .N (.A ' " ~ ""
-
-., ' ' -11 :~: ~'«(·::H::V .'" ~19 r-:C9!:!tl ,; de 1'.1,')~~ n .:'.~" i;. c:.)~:.~ .:.';:;;.!:'; GJ' 0\_ rn~!~'!'
-
-LEI N° 8 .801 • DE J.l DE MAIO DE 2009
+LEI Nº 8.801, DE 11 DE MAIO DE 2009.
 
 Determina que os Centros de Formação de Condutores disponibilizem no mínimo um veiculo para o aprendizado de pessoa com deficiência física.
 

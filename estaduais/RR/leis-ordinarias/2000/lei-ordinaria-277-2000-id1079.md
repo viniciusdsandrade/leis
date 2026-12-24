@@ -291,8 +291,6 @@ f) usar nota fiscal impressa sem autorização da Secretaria de Estado^da Fazend
 
 \*\*\*\* GOVERNO
 
-Palácio SenadorHélio Campos- Praça do CentroCívico - Centro - BoaVista - Roraima - Brasil - CEP 69.301-380 DERORAIMA Tels.: (095) 623-1663/ 623-1979/623-1410 - Fax: (095) 623-2410 O /utu\*& é aqui.
-
 g) deixar de apresentar à Secretaria de Estado da Fazenda, semestralmente, a Declaração de Movimento Econômico de Micro Empresa - DMEM -, conforme disposto no inciso IV, do artigo 9o desta Lei, e
 
 h) outras irregularidades previstas em regulamento.
@@ -426,8 +424,6 @@ b) de 11 a 50 apartamentos (anual); 90,00
 b) acima de 51 apartamentos (anual). 160,00 1.21. Escolas, Creches, Asilos e Congêneres 20,00 1.22. Cinemas, Teatros e Casas de Espetáculos 93,00
 
 GOVERNO Palddo Senador HélioCampos - Praça do Centro Qvico - Centro - Boa Vista - Roraima- Brasil - CEP69.301-380 DE RORAIMA Tels.: (095)623-1663/623-1979/623-1410-Fax: (095)623-2410 O /ÚTaXa- 6 aqui
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS'
 
 1.23. Estabelecimentos Esportivos e de Recreação 46,00 1.24. Mudança de endereços 20,00 1.25. Outros Estabelecimentos de Interesse da Saúde 46,00 LICENÇA ESPECIAL (ANUAL) 2.1. Laboratório Industrial que Manipulam Substâncias Entorpecentes ou 208,00 Psicotrópicos 2.2. Termo de Abertura, Encerramento e Transferência nos Livros exigidos pelo Regulamento Sanitário, (por termo) 20,00
 

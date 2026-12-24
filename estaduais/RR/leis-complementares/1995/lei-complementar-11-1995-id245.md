@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RORAIMA
-
 R N. 011 DE 11 DE ABR L DEtio- 7 N.
 
 "Altera a redação dos incisos iI e III do Artigo 2. ALTERA A REDAÇÃO DOS INCISOS da Lei Complementar n. 001/92, de 04 de feve- II E Dl DO ARTIGO 2° DA LEI COMPLE de 1992", MENTAR N°001/92, DE 11.04.92.- D. O. E. N° 045, DE 10.04.92.

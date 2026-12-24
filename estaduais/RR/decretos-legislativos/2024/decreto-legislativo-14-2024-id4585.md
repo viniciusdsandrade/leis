@@ -33,5 +33,3 @@ Art. ]' Fica declarada de uti]idade pública, nos tempos da Lei Estadual n. 050,
 Art. 2' Este decreto legislativo entre em vigor na data de sua publicação.
 
 Palácio Antânio Augusto Mastins, 30 de abril de 2024
-
-Praça do Centro Cívico, 202 Centro ALE-RR CEP 69301-380 na intemet: BoaVista httos://al.rr.lea.br/.Roraima Brasil. Fone(çw5) 4009-5500/5501

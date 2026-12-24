@@ -15,12 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-14/01/2026, 21:03 SEI/GRR - 20815108 - Lei Complementar
-
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI COMPLEMENTAR N° 367, DE 14 DE JANEIRO DE 2026.
 
 Altera dispositivos da Lei Complementar n° 81, de 10 de novembro de 2004, que dispõe sobre a organização básica da Polícia Militar do Estado de Roraima.
@@ -53,8 +47,6 @@ II - Adjunto.
 
 Palácio Senador Hélio Campos/RR, 14 de janeiro de 2026.
 
-(assinatura eletrônica)
-
 -
 
 | 14/01/2026, 21:03 | SEI/GRR - 20815108 - Lei Complementar |
@@ -66,6 +58,4 @@ Palácio Senador Hélio Campos/RR, 14 de janeiro de 2026.
 | assinatura |  |
 | eletrônica 27.971-E/2019. |  |
 
-A autenticidade do documento pode ser conferida no ; endereço https://sei.rr.gov.br/autenticar informando o código verificador 20653138 e o código CRC 57926712.
-
-13101.0003495/2025.44 20815108v3
+A autenticidade do documento pode ser conferida no ; endereço https://sei.rr.gov.br/autenticar informando o

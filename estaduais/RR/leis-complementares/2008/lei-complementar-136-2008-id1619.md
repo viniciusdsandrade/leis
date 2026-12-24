@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N°13 6 DE 17 DE JUNHO DE 2008.
 
 "Altera o dispositivo da Lei Complementar n° 59, de 9 de outubro de 2002, que alterou a Lei Complementar n^ 52/01, que dispõe sobre a Lei Orgânica do Corpo de Bombeiros Militar do Estado de Roraima
@@ -42,5 +40,3 @@ Art. 3® Esta Lei Complementar entra em vigor na data de sua publicação.
 Palácio Senador Hélio Campos/RR, 17 de junho de 2008.
 
 JOSÉ DE CHIE A JÚNIOR Govemador do Estadò de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n® •CEP: 69.301-380 •Boa VIsta-RR - Brasil PABX: 0^(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945

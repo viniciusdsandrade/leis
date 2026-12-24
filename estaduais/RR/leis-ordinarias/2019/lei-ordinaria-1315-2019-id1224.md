@@ -31,8 +31,6 @@ E Art. 3' Serão priorizados os municípios que apresentem conjuntamente a mala)
 
 Art. 4' A relação das máquinas e equipamentos, os planos de mallutençãoe os recursos repassados pelo Governo Estadual para custear a manutenção deverão obrigatoriamente ser acompanhados e fiscalizados pelo Conselho Municipal de Ag imento Rural
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vista-RR -- Brasil
-
 cone/Fax:(95)21217930/21217932
 
 Amazõnia: Patrimõniados Brasileiros
@@ -50,7 +48,5 @@ Art. 9' Esta Lei entra em vigor na data de sua publicação
 Palácio Senador Hélio Campos, 5 de junho de 2019
 
 ANTONIO DENARIUM Govemador do Estado de Roraima
-
-Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR -- Brasil
 
 cone/Fax:(95)21217930/ 21217932

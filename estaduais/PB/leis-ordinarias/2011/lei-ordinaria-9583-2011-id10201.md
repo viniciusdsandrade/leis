@@ -10,20 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10201"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2011/10201/10201_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.583, de 13 de dezembro de 2011
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos lins, que esta
-
-LEI foi publicada no 00: Nasta Data, 14/1 12/201.
-
-Gerencia Executiva de Registro de Alos u Legislação da Casa Civil do Governacler
-
-ESTADO DA PARAÍBA
-
-LEI N° 9,583 DE 1 DE DEZEMBRO DE 2011
+LEI Nº 9.583, DE 13 DE DEZEMBRO DE 2011.
 
 AUTORIA: DEPUTADO JOÃO GONÇALVES
 

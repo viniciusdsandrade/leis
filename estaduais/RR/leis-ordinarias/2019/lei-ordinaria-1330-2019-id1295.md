@@ -32,5 +32,3 @@ Art. 3' Esta Lei poderá ser regulamentada para garantir sua fiel execução
 Art. 4' Esta lei entra em vigor na data de sua publicação
 
 Palácio Antânio Augusto Martins, 3 1 dejulho de 2019
-
-Praça do Centro Cívico, 202 Centro - Fone (95) 3623-1395 Telefax: (95) 3623-3623 CEP: 69.300-000 -- Boa Vista Roraima -- Brasil -- ALE-RR n internet: W!!\y:ê!:;lt:gQv:br

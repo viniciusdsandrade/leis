@@ -51,8 +51,6 @@ I - arrecadação integral dos valores pertinentes e encargos processuais^ de qu
 
 m\* GOVERNO GABINETE DO GOVERNADOR PolódoSenodtw Hélio Campos- Praçado CentroCívico • Centro - Boo Vista - Roraima - Brasil • CEP 693D1 -380 693D1 DE RORAIMA TeU.: (095)623-1663/623-1979/623-1410- Fax: (095) 623-2410 Ofáâxoiay\* Mcp 10/09/0111:07:33
 
-'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 II - arrecadação integral das taxas de inscrição em concursos, seminários, cursos, simpósios e congêneres, onerosos aos seus participantes, que venham a serexigidas pelo Tribunal de Justiça, inclusive para custear os eventos;
 
 III - subvenções, doações e auxílios oriundos de convênios com instituições públicas e privadas, nacionais e internacionais, aprovados pelo Poder Judiciário;
@@ -86,8 +84,6 @@ XVI - cobrança de valores pela publicação de contratos e outros documentos no
 XVII - bens de heranças jacente esaldo das coisas vagas pertencentes ao Estado^, |-i
 
 ÀAÃA GABINETE DO GOVERNADOR GOVERNO PalácioSenadorHélioCampos - Praça do Centro Gvtco - Centro - BoaVisto - Roraima - Brasil - CEP 69.301 -380 DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 O Rã\*\*, 6<\*pa Mcp 10/09/01 11:07:33
-
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 XVIII - cobrança devalores pela prestação de informações viacorreios eletrônicos; e
 

@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.544, DE 06 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DOE, Nesta Data,...o L ..L2\_L:2D.J 1 ih' Gerência Executiva de Registro deÃI'õ'Sã Legislação da Casa Civil do Governador
-
-LEI N° 9.544 , DE 06 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO CAIO ROBERTO
+AUTORIA: DEPUTADO CAIO ROBERTO
 
 Dispõe sobre a aplicação de multas para os praticautes de trotes contra o SAMU - Serviço de Assistência Médica de Urgência, Corpo de Bombeiros, CIOP - Centro Integrado da Polícia Militar e Defesa Civil no Estado.
 

@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos tins, u t suta
-
-LEI foi publicada no DOE, nesta Data 03/ 10/09 Lista Luna sá Gerência Executiva de Registro de Atos e Lepretação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEIN" 8.910 , DE 02 DE OUTUBRO DE 2009.
+LEI Nº 8.910, DE 02 DE OUTUBRO DE 2009.
 
 Reconhece de Utilidade Pública o Núcleo Espírita Joana de Angelis - NEJA, localizado no Município de Juripiranga, neste Estado.
 

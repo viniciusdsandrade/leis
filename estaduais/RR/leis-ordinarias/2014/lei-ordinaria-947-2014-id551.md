@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 IA LESISLÍITIUí) / RORfllfífl 89-JAH-2814 18:39 068065 1/2
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 947 DE 8 DE JANEIRO DE 2014.
 
 "Dispõe sobre o serviço temporário de Brigadista da Defesa Civil, no Corpo de Bombeiros Militar de Roraima, e dá outras providências."
@@ -52,8 +50,6 @@ VII - não ter antecedentes criminais;
 VIII - ser aprovado em Processo Seletivo regulamentado em Edital, sob coordenaçãordo Corpo de Bombeiros Militar de Roraima;
 
 DATL/Casa Civil - datl.casacivil.rr@boI.com.br
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 **Art. 4o** 0 quantitativo do efetivo de brigadistas a ser contratado será precedido de diagnóstico da Coordenadoria Estadual de Defesa Civil, por meio de levantamento técnico feito em conjunto com os demais órgãos competentes, que opinarão sobre o período dos serviços a serem prestados pelos brigadistas.
 

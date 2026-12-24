@@ -19,10 +19,6 @@ Diario u19,
 
 12109106
 
-GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 111 DE 11 DE SETEMBRO DE 2006.
 
 "Altera dispositivos da Lei Complementar n° 091, de 10 de novembro de 2005, que dispõe sobre a criação da Universidade Estadual de Roraima - UERR, e dá outras providências."
@@ -41,11 +37,7 @@ Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei C
 
 **Parágrafo único.** Ato do Chefe do Poder Executivo estadual promoverá adequação dos cargos e funções da Academia de Polícia/Integrada de Roraima (APİ/RR) para a nomenclatura dos cargos comissionados da Administração Direta
 
-Palácio Senador Hélio Campos Praça do Centro Civico s/no . CEP: 69.301-380 - Boa Vista-RR - Brasil PABX: 0(95) 623-1410-Fax: O (95) 623-2344/623-9945 :.
-
 GOVERNO DE RORAIMA
-
-'Amazônia: Patrimônio dos Brasileiros
 
 **Art. 12-C.** O funcionamento da Academia de Polícia Integrada de Roraima (API/RR) e as normas disciplinares relativas ao corpo docente e discente serão definidos no Regimento Interno e no Regulamento Disciplinar Acadêmico, a serem aprovados por decreto do Chefe do Poder Executivo estadual.
 
@@ -56,5 +48,3 @@ GOVERNO DE RORAIMA
 Palácio Senador Hélio Campos/RR, 11 de setembro de 2006.
 
 OTTOMAR DE SOUSA PÍNTO Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/no . CEP: 69.301-380 - Boa Vista-RR - Brasil PABX: 0\* (95) 623-1410 - Fax: 0(95) 623-2344/623-9945

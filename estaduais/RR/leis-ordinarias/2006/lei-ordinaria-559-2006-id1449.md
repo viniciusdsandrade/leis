@@ -31,8 +31,6 @@ CÓDIGO CARGO QUANT. VENCIMENTO SUB- INICIAL TOTAL MP/DAS-1 DIRETOR-GERAL 1 5.88
 
 MP/CCA-3 CHEFE DE GABINETE DE COORDENADORIA 3.424.00 10.272.00 MP/CCA-4 CHEFE DE GABINETE ADJUNTO DO PROCURADOR-GERAL DE JUSTIÇA i 3.103.00 3.103.00 MP/CCA-5 CHEFE DE SEÇÃO 4 2.889.00 11.556.00 MP/CCA-5 ASSESSOR TÉCNICO 15 2.889.00 43.335.00 MP/CCA-6 ASSESSOR ADMINISTRATIVO 31 1.605.00 49,755.00 MP/CCA-7 CHEFE DE SEGURANÇA E TRANSPORTE DE 7 1.391.00 í). 73 7.00 GABINETE ' / TOTAL 101 3?|5.3Í29,00 v r / X
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 - Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 **Art. 4o** Dos Cargos em Comissão, de direção, chefia e assessoramento, no mínimo, 10% (dez por cento) até 50% (cinqüenta por cento), calculados sobre o número de cargos ocupados, serão preenchidos por servidores efetivos do quadro de pessoal do Ministério Público.
 
 **Art. 5o** Esta Lei entra em vigor na data de sua publicação.
@@ -42,5 +40,3 @@ Art 6o Revogam-se as disposições em contrário.
 Palácio Senador Hélio Campos/RR, 27 de julho de 2006.
 
 OTTOMAR DE SOUJSA PINTO Governador do Estadode Roraima
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vlsta-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95)623-2344/623-9945

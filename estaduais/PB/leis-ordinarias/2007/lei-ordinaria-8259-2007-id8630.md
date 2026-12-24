@@ -10,20 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8630"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8630/8630_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.259, de 27 de junho de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-c!ert'llicet, pará ()9 devidos fins, Qd~ ·:."- Lf:l foi publicada no DOE, nesta Data
-
-\* ;Jf 6 o
-
-• ~erência E ecutiva de Registro de Atos e · ·'--"·"" f'l:o~ Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI No ·a. 259 , DE 21 DE JUNHO DE 2007
+LEI Nº 8.259, DE 27 DE JUNHO DE 2007.
 
 Denomina de Prefeito Ivan de Menezes Lyra a PB-065 que liga a cidade de Mataraca à Rodovia Federal BR-101, neste Estado.
 

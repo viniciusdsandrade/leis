@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico,.para os devidos fins, Que esta
+LEI Nº 9.835, DE 06 DE JULHO DE 2012.
 
-LEI fOI publica d a n o DOE , Nesta Data ...L--º.l- { J.D -1.;L . .v-, d-.§Cl) 9\ 5 i-- Ger~ncla Executiva de Registro de Atõ$; ' Legislação da Ca,.a Civil do Governador
-
-LEI N° 9 835 o ,DE 06 DE JULHO DE 2012 AUTORIA: DEPUTADO RANIERY PAULINO
+AUTORIA: DEPUTADO RANIERY PAULINO
 
 Dispõe sobre as informações de liberação de créditos de natureza alimentícia, em página eletrônica disponível na Internet, na forma que especifica.
 

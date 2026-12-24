@@ -125,8 +125,6 @@ V- Câmaras Técnicas.
 
 DATUCasa Civil - datl.casacivil.rr@bol.com.br
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 I - 1 (um) Diretor Presidente;
 
 II - 1 (um) Diretor Executivo de Regulação de Serviços Públicos;
@@ -449,8 +447,6 @@ PADRÃO Classe I II III IV
 
 A 4.000,00 4.200,00 4.410,00 4.630,50 B 4.862,03 5.105,13 5.360,38 5.628,40 C 5.909,82 6.205,31 6.515,58 6.841,36 D 7.183,43 7.542,60 7.919,73 8.315,71
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 ## ANEXO II
 
 TABELA I
@@ -464,8 +460,6 @@ TABELA II
 FUNÇÕES GRATIFICADAS DA ARESD/RR
 
 CÓDIGO CARGO QUANT. VENCIMENTO INICIAL (RS) ARESD/FG-I Procurador Jurídico 1 35% do subsídio do Diretor-Presidente ARESD/FG-II Ouvidor 1 25% do subsídio do Diretor-Presidente ARESD/FG-III Pregoeiro 1 15% do subsídio do Diretor-Presidente ARESD/FG-IV Coordenador Temático o j 10% do subsídio do Diretor-Presidente 1 ARESD/FG-V ERCF 6 50% da Classe A - Padrão I f\ ,
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR - Brasil
 
 DATUCasa Civil - datl.casacivil.rr@bol.com.br
 
@@ -490,8 +484,6 @@ HEFE DE GABINETE ASSESSOR TÉCNICO CHEFE DE GABINETE ASSESSOR TÉCNICO
 ASSESSOR JURÍDICO
 
 GERENTE DE GERENTE DE GERENTE DE GERENTE DE ADMINISTRAÇÃO E PLANEJAMENTO. CONTABILIDADE INFORMÁTICA ORÇAMENTO EFINANÇAS RECURSOS HUMANOS
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR - Brasil
 
 ## ANEXO IV
 

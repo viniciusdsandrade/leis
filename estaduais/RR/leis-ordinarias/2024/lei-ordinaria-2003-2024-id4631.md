@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 02/07/2024.23:11 SEI/GRR - 13496866 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.003, DE 2 DE JULHO DE 2024.
 
 Institui a Campanha de Prevenção e Combate ao Assédio Sexual nas Escolas, Universidades e Faculdades das Redes de Ensino Público e Privado no Estado de Roraima.
@@ -53,7 +49,7 @@ III - realização de debates acerca do tema com os pais e familiares dos alunos
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14875136&infra\_sistem... 1/2 02/07/2024, 23:11 SEI/GRR - 13496866 - Lei Ordinária
+1/2 02/07/2024, 23:11 SEI/GRR - 13496866 - Lei Ordinária
 
 Palácio Senador Hélio Campos/RR, 2 de julho de 2024.
 
@@ -65,10 +61,4 @@ sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Esta
 
 Roraima, em 02/07/2024, às 22:08, conforme Art. 5º, XIII, "b", do Decreto N° 27.971- assinatur Jetrônic E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 13462043 e o código CRC 44098193.
-
 62130
-
-13101.0001492/2024.95 13496866v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14875136&infra\_sistem.. 2/2

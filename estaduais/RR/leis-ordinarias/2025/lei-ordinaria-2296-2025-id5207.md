@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 26/12/2025, 08:45 SEI/GRR - 20655061 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.296, DE 24 DE DEZEMBRO DE 2025.
 
 Institui o Dia Estadual contra Antissemitismo e Fascismo.
@@ -42,9 +38,3 @@ Palácio Senador Hélio Campos/RR, 24 de dezembro de 2025.
 Governador do Estado de Roraima
 
 sei! 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 24/12/2025, às 15:58, conforme Art. 5º, XIII, "'", do Decreto N° 27.971-E/2019. eletrânica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.u.gov.br/autenticar informando o código verificador 20651524 e o código CRC 90AB6A04.
-
-13101.0003353/2025.87 20655061v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22596172&infra\_sistem.. 1/1

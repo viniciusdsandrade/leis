@@ -32,5 +32,3 @@ Art. 4' Esta Lei entra em vigor na data de sua
 Palácio 13 de abril dc 2020
 
 Presidente
-
-Praça do Centro CEP: 69.301-380 Boa Vista Rorainla Brasil ALE-RR na internet: www:al.rr.gov.br

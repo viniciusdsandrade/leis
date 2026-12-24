@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 ^
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS\*
-
 LEIN° 332 DE 29 DE abril DE 2002.
 
 Extingue o Departamento de Estradas de Rodagem do Estado de Roraima - DER/RR, e dá outras providências.
@@ -42,8 +40,6 @@ O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assembléia Legislativa apr
 m 1> \* Palácio Senador Hélio Campos - Praça do Centro Cívico- Centro - Boa Vista - Roraima - Brasil - CEP69.301-380 GABINETE DO GOVERNADOR GOVERNO DE RORAIMA Cs /uGtxcr 6 t»ful Tels.: n i (095) 623-1663/623-1979/623-1410-Fax: (095) 623-2410
 
 3,1^
-
-•AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 **§1°** (VETADO)
 

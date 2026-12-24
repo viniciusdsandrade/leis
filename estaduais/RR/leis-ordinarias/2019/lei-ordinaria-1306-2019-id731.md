@@ -37,8 +37,6 @@ considerada pessoa com deficiência, para todos os efeitos, com direito à assis
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail.:gabinete@gabgov.rr.gov.br Fonc/Fax: (95) 21217930/ 21217932
 
 **§ 1°** No caso de pessoa estrangeira autista naturalizada ou domiciliada no estado de Roraima, deverá ser apresentado título declaratório de nacionalidade brasileira ou passaporte.
@@ -56,8 +54,6 @@ ANTONIO DENARIUM
 Governador do Estado de Roraima
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 E-mail.:gabinete@gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
@@ -94,5 +90,3 @@ Palácio Antônio Augusto Martins, 23 de maio de 2019.
 Deputado Estadual JALSER RENTER
 
 Presideme da Asci legiai o igual de Roresina
-
-Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3623-3623 CEP: 69.300-000 - Boa Vista - Roraima - Brasil - ALE-RR na internet: www.al.r.gov.br

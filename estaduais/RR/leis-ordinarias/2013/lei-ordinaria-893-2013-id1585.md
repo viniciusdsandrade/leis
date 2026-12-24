@@ -49,8 +49,6 @@ VI - Funções gratificadas: aquelas exercidas exclusivamente por servidores ocu
 
 Lebb- 24/01/2013 19:32:37
 
-'Amazônia: Patrimônio dos Brasileiros'
-
 ##### Seção I Dos Cargos de Carreira
 
 **Art. 5o** Os cargos de carreira têm provimento de caráter efetivo, requerendo aprovação mediante concurso público de provas ou de provas e títulos, conforme a natureza do respectivo cargo, sendo organizados em classes e níveis de complexidade e retribuição crescentes, obedecendo-se ao disposto nesta Lei.
@@ -229,8 +227,6 @@ IV - conhecimento, pelo servidor, do resultado da avaliação, sendo-lhe oportun
 
 DATL/Casa Civil - datl.casacivil.rr@boI.com.br
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 CAPITULO V
 
 ##### Seção I Das Férias
@@ -262,8 +258,6 @@ IV - por motivo de acompanhamento do cônjuge.
 **Art. 38.** O servidor não poderá gozar novas férias, ou etapas, sem que tenha usufruído o período interrompido ou alterado.
 
 **Art. 39.** A unidade responsável encaminhará ao servidor, até o dia 05 do mês anterior ao do inícüto das férias, comunicação de aviso de férias informando o período a ser usufruído. f\ fY
-
-'Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 40.** As férias somente poderão ser acumuladas no caso de necessidade do serviço e até o máximo de dois períodos, ressalvadas as hipóteses previstas em legislação específica.
 
@@ -388,8 +382,6 @@ II - 7% (sete por cento), em se tratando de título de Mestre;
 III - 4% (quatro por cento), em se tratando de certificado de Especialização;
 
 IV - 2% (dois por cento) para os cargos de nível médio e básico portadores de certificado de Graduação, nas áreas de Direito, Administração, Economia, Contabilidade, Engenharia, Meio Ambieq e Tecnologia da Informação.
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR-Brasil
 
 § Io Em relação às hipóteses dos incisos I, II e III, somente serão admitidos títulos nas áreas de conhecimento relacionadas direta e imediatamente com as atividades administrativas e jurisdicionais do Tribunal de Contas.
 
@@ -637,8 +629,6 @@ Agente Administrativo Administrativa SUB-TOTAL 20
 
 TOTAL 200
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 LEIN0 DE DE JANEIRO DE 2013.
 
 ANEXO B
@@ -664,8 +654,6 @@ C 6.889,80 7.578,78 8.336,65 9,170,32 10.087,35
 A 1.412,93 1.554,22 1.709,64 1.880,61 2.068,67 TC/ AGA B 2.275,53 2.503,09 2.753,40 3.028,74 3.331,61 C 3.664,77 4.031,25 4.434,37 4.877,81 5.365,59
 
 Fone/Fax: 0\*\*(95) 2121 -7926/2121 -7930
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 LEIN0 DE DE JANEIRO DE 2013.
 
@@ -725,8 +713,6 @@ ANEXO E
 
 CÓDIGO CARGO GRATIFICAÇÃO TEMPORÁRIA (RS) TC/GT COORDENADOR DE EQUIPE DE CAMPO 200,00
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 LEI N° DE DE JANEIRO DE 2013.
 
 ANEXO F
@@ -766,8 +752,6 @@ REQUISITOS PARA PROVIMENTO Prévia habilitação em concurso público; Diploma d
 LEIN0 DE DE JANEIRO DE 2013.
 
 DATL/Casa Civil - datl.casacivil.rr@boI.com.br
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 ANEXO G
 
@@ -847,10 +831,6 @@ k) exercer suas atribuições em qualquer unidade em que for requisitado; 1) des
 
 REQUISITOS PARA PROVlMENT( Prévia habilitação em concurso público; Diploma de graduação, na área de Tecnologia da Informação, devidamente reconhecido; Registro profissional no respectivo conselho de classe, quando exigido por lei..
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR Brasil
-
-"Amazônia: Patrimônio dos Brasileiros'
-
 LEIN0 DE DE JANEIRO DE 2013.
 
 ANEXO G
@@ -900,8 +880,6 @@ r) realizar empréstimos de livros e/ou periódicos promovendo o seu devido cont
 t) planejar, desenvolver e coordenar as atividades culturais e de fomento à leitura, disseminando os serviços e produtos bibliotecários;
 
 u) desempenhar outras atribuições correlatas inerentes ao exercício do cargo. REQUISITOS PARA PROVIMENTO Prévia habilitação em concurso público; Diploma de graduação, em Biblioteconomia, devidamente reconhecido; Registro profissional no respectivo conselho de classe, quando exigido por le
-
-'Amazônia: Patrimônio dos Brasileiros'
 
 LEI N° DE DE JANEIRO DE 2013.
 
@@ -981,8 +959,6 @@ Fone/Fax: 0\*\*(95) 2121 -7926/2121-7930
 
 -"IA
 
-'Amazônia: Patrimônio dos Brasileiros'
-
 LEIN° DE DE JANEIRO DE 2013.
 
 ANEXO G
@@ -1046,8 +1022,6 @@ g) exercer suas atribuições em qualquer unidade em que for requisitado;
 h) desempenhar outras atribuições correlatas inerentes ao exercício do cargo.
 
 REQUISITOS PARA PROVIMENTO Prévia habilitação em concurso público; Diploma de graduação, em Engenharia Elétrica, devidamente reconhecido; Registro profissional no respectivo conselho de classe, quando exigido por
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 LEIN° DE DE JANEIRO DE 2013.
 
@@ -1239,8 +1213,6 @@ Fone/Fax: 0\*\*(95) 2121 -7926/2121 -7930
 
 DATL/Casa Civil - datI.casacivil.rr@boI.com.br
 
-'Amazônia: Patrimônio dos Brasileiros'
-
 LEIN0 DE DE JANEIRO DE 2013.
 
 ANEXO J
@@ -1292,5 +1264,3 @@ s) exercer suas atribuições em qualquer unidade que for requisitado;
 t) desempenhar outras atribuições correlatas inerentes ao exercício do cargo.
 
 REQUISITOS PARA PROVIMENTO Prévia habilitação em concurso público; Certificado de conclusão de curso de nível fundamental, devidamente reconhecido pelo MEC Carteira Nacional de Habilitação, categoria C.
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil Fone/Fax: 0\*\*(95) 2121 -7926/2121 -7930

@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 -\\_----^
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1044 DE 13 DE MAIO DE 2016.
 
 "Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor do Corpo de Bombeiros Militar do Estado de Roraima, Crédito Suplementar por Superávit Financeiro:, no valor global de RS 220.843,77 (duzentos e vinte mil, oitocentos c quarenta e três reais e setenta c sete centavos), para os fins que especifica."

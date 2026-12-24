@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 @
 
-Amazõnia: Património dos Brasileiros:
-
 LEI N' 1.307 DE 10 DE ABRIL DE 2019
 
 AI,tercla Lei n'1.241,de 22 de janeiro de 2018, que dispõe sobre o Plano Plurianual - PPA pat"a2Q18e 20}9.
@@ -37,8 +35,6 @@ Palácio Senador Hélio Campos, 10 de abril de 2019.i H
 
 ê y ANTONIO DENARIUM b Governador do Estado de Roraima
 
-Praça do Centro Cívico s/Ho- CEP: 69.301-380 -Boa Vista-RR -- Brasil E-mail.:gabinete@gabgov.rr.gov.br Fone/Fax:(95)21217930/ 21217932 nazareno.lesse10/04/201 9 10:42:15
-
 Amazõnia: Patrimóniodos Brasileiros
 
 ANEXO l - INCLUSÃO DE UNIDADE ORÇAMENTÁRIA
@@ -46,10 +42,6 @@ ANEXO l - INCLUSÃO DE UNIDADE ORÇAMENTÁRIA
 Unidade Orçamentária:Fundo de Modernização, Manutenção e Desenvolvimento da Polícia Civil do Estado de Roraima -- FUNDESPOL-RR
 
 Código: 19.603
-
-Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR -- Brasil E-mail.:gabinete(@gabgov.rr.gov.br Fine/Fax:(95) 2 1217930/ 21217932 nazareno.lassa10/04/201911:50:46
-
-Amazõnia: Património dos Brasileiros
 
 ANEXO ll INCLUSÃODE AÇÃO DE PROGRAMA
 

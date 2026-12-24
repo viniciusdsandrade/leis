@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEi foi publicada no DOE, nesta Data 07/ 10 10% Frime
-
-el clicone Serência Executiva de Registro de Atos e Legislação da Casa Civil do Governade:
-
-LEI N° 8.918 , DE 06 DE OUTUBRO DE 2009.
+LEI Nº 8.918, DE 06 DE OUTUBRO DE 2009.
 
 AUTORIA: DEPUTADO JOÃO GONÇALVES
 

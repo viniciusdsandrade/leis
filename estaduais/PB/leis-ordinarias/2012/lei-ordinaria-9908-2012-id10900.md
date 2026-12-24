@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos lins, que esta L. El foi publicada no 2r Nesta Dara, 25 / /c.. 2012 ala sucosa Gerencia Exoouva de Registro de niss Legislação de Cana Civil do Govertadar
-
-ESTADO DA PARAÍBA
-
-ASSEMBLÉIA LEGISLATIVA
-
-Casa de Epitácio Pessoa
-
-LEI N° 9.908, DE 23 DE OUTUBRO DE 2012.
+LEI Nº 9.908, DE 23 DE OUTUBRO DE 2012.
 
 AUTORIA: DEPUTADO VITURIANO DE ABREU
 

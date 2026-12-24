@@ -15,17 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, nesta Data 31/ 0712008 Vera Lucia Sá Gerência Executiva de Registro de Atos e
-
-ESTADO DA PARAIBA Legislação da Casa Civil do Governader
-
-ASSEMBLÉIA LEGISLATIVA
-
-"Casa de Epitácio Pessoa"
-
-LEI N°8.623 , DE 30 DE JULHO DE 2008
+LEI Nº 8.623, DE 30 DE JULHO DE 2008.
 
 Altera disponitivo da Lei n° 8.236, de 31 de maio de 2007, que diapõe sobre a dispensa ou redução de juros e multas mediante parcelamento de débitos fiscais relacionados com ICM e o ICMS, e dá outras providências.
 

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima Amazânia: patrimânia dos brasileiros'
-
 LEI Ne l.g13, DE g DE JANEIRO DE 2024
 
 Altera a Lei ng 1.849, de 27 de julho de 2023, que dispõe sobre as diretrizes para a elaboração e execução da Le OrçamentáriaAnual para o ExercícioF:inanceiro de 2024 e dá outras providências.
@@ -61,10 +59,8 @@ S.$4e.8=+.91g $.$$+.}6n3=a Õ.879.49$.{?ã Õ.$?P.+D3.+?3 ?.l+$.}P3=44 ;.39$.$$?
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 09/01/2024,às 11:06, conforme Art. 5Q,Xlll, "b", do Decreto Ne 27.971-E/2019.
 
-W verificador 11150648 e o código CRC 68BB796F oo código
+W oo código
 
 La[ Ordinária CASA C[Vi[/DA"r]/LEGISLATIVO ] } 1345$4] $EÊ161e},Q01569/2Ü23.99/ Pg.2
-
-16101.001569/2023.99 11345541v2
 
 Le[ Ordiüàf[ CASA C;iVIL/[)ÂTL/LEGISLATIVO ] { 134$$4} SEI 161ül.OOl$69/2ü23.99/ Pg. 3

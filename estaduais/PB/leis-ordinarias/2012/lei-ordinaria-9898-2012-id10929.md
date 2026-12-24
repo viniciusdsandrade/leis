@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10929"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/10929/10929_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.898, de 05 de outubro de 2012
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os desides fins, que esta
-
-LEI foi publicada no DOE, Nesta Data, 071 10 12012 Vira súciató Gerência Exacutida un fogisito de Ates e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.898 , DE OS DE OUTUBRO DE 2012
+LEI Nº 9.898, DE 05 DE OUTUBRO DE 2012.
 
 AUTORIA: DEPUTADO ASSIS QUINTANS
 

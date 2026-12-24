@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 16/12/24, 19:13 SEI/GRR - 15661507 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.083, DE 16 DE DEZEMBRO DE 2024.
 
 Altera a toponímia do município de São Luiz, no estado de Roraima, para São Luiz do Anauá.
@@ -47,8 +43,4 @@ Governador do Estado de Roraima
 
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 16/12/2024, às 10:21, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrônica
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 15460375 e o código CRC BC3AB89C.
-
 13101.0002998/2024.11 1566150772
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17215024&infra\_sistem... 1/1

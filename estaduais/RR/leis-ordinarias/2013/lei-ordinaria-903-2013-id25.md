@@ -148,5 +148,3 @@ CÓDIGO ESPECIFICAÇÃO VALOR (R$ 1,00)
 1721.01.01 Cota-Parte do Fundo de Participação dos Estados e do Distrito Federal 3.243.676
 
 Total 3.243.676 „ f\
-
-Praça do Centro Cívico s/np • CEP: 69.301-380 • Boa Vista-RR - Brasil

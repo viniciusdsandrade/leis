@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1.730, DE 27 DE OUTUBRO DE 2022 Determina que as concessionárias de serviços públicos ofereçam condições para que o consumidor inadimplente faça a quitação do débito antes da interrupção do serviço. Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA aprovou, o Governador do Estado de Roraima, nos termos do § 4° do art. 43 da Constituição Estadual sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, nos termos do § 8º do mesmo artigo, promulgo a seguinte lei:
 
 **Art. 1°** As concessionárias de serviços públicos, no ato de interrupção do fornecimento do serviço, deverão oferecer condições para que o consumidor inadimplente faça a quitação do débito, evitando assim o corte do serviço.

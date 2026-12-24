@@ -37,8 +37,6 @@ Governadora do Estado de Roraima
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 ANEXO I DA LEI N° 1147 DE 27 DE DEZEMBRO DE 2016
 
 17 SECRETARIA DE ESTADO DA EDUCAÇÃO E DESPORTO 17101 SECRETARIA DE ESTADO DA EDUCAÇÃO E DESPORTO
@@ -91,8 +89,6 @@ ENSINO MÉDIO
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 E-mail:gabinete@gabgov.rr.gov.br
 
 | EDUCAÇÃO | - | 263.628,00 | 263.628,00 |
@@ -137,5 +133,3 @@ FONTE: 145 - TRANSFERÊNCIAS CONSTITUCIONAIS PARA A EDUCAÇÃO
 |  |  | Total 12.704.379,03 |
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR - Brasil

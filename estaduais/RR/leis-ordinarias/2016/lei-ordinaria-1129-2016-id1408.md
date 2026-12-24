@@ -39,13 +39,9 @@ Governadora do Estado de Roraima
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 E-mail. gabinete @ gabgov.n.gov.b
 
 ESTADO DE RORAIMA
-
-"Amazônia: Património dos Brasileiros"
 
 130 EMPRESA LADO E EDE S DESORA DE HORUM 1 - RADIORIN.
 
@@ -69,7 +65,5 @@ PROGRAVIS DE TRABALHO - (SEPLEMENTAÇÃO)
 |  |  | TOTAL | 32.84-,08 | 33.840,04 |
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Bou Vista-RR - Brasil
 
 E-mail.:gabinele @gabgov.r.gov.br

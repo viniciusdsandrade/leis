@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 -Amazónia: Património dos Brattileiros
 
-A Força do Povo
-
 LEI N° 965, DE 17 DE ABRIL DE 2014.
 
 Institui o Estatuto da Pessoa com Deficiência nos limites territoriais do Estado de Roraima, e dá outras providências.
@@ -40,8 +38,6 @@ III - incapacidade - uma redução efetiva e acentuada da capacidade de integra�
 PALÁCIO ANTÓNIO AUGUSTO MARTINS
 
 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: www.alsr.gov.br
-
-• "Amazónia: Património dos Brasileiros
 
 A Forço do Povo
 
@@ -74,8 +70,6 @@ h) trabalho;
 V - deficiência múltipla - associação de duas ou mais deficiências.
 
 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: www.al.rr.gov.br 4
-
-"Amazônia: Património dos Brasileiros
 
 **Art. 2°** Os diversos graus e peculiaridades que caracterizam a condição de pessoa com deficiência serão definidos no regulamento desta Lei, baseados em definições técnico-científicas, devendo-se considerar, sempre que possível, os padrões internacionais.
 
@@ -129,8 +123,6 @@ VIII — garantir o efetivo atendimento às pessoas com deficiência, de forma a
 
 CEP: 69.301-350 - Boa Vista - Roraima - Brasil - Site: www.al.rr.gov.br
 
-"Amazônia: Patrimônio dos Brasileiros
-
 A Força do Povo
 
 CAPITULO III DO DIREITO À VIDA E À SAÚDE
@@ -148,8 +140,6 @@ CAPITULO III DO DIREITO À VIDA E À SAÚDE
 **Art. 13.** Constituem ajuda técnica os elementos que permitem compensar uma ou mais limitações funcionais motoras, sensoriais ou mentais da pessoa com deficiência, com o objetivo de permitir-lhe superar as barreiras da comunicação e da mobilid e e de possibilitar sua plena inclusão social.
 
 CEP: 69.301-390 - Boa Vista - Roraima - Brasil - Site: www.al.nov.br
-
--Amazônia: Patrimônio dos Brasileiros
 
 orca do Povo
 
@@ -172,8 +162,6 @@ orca do Povo
 **Art. 20.** Deverão ser criados, no âmbito da Secretaria de Estado de Saúde do Estado de Roraima, centros de biologia genética como referência para a informação e prevenção de deficiências.
 
 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: www.al.m.govix
-
-"Amazônia: Patrimônio dos Brasileiros
 
 #### CAPÍTULO IV DO ACESSO À EDUCAÇÃO
 
@@ -203,8 +191,6 @@ VI — acesso de aluno, pessoa com deficiência, aos benefícios conferidos aos 
 
 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: www.al.mgov.br
 
-"Amazônia: Patrimônio dos Brasileiros
-
 A Força do Povo
 
 **Art. 22.** Os serviços de educação especial serão ofertados nas instituições de ensino público ou privado do sistema de educação geral, de forma transitória ou permanente, mediante programas de apoio ao aluno que estiver integrado ao sistema regular de ensino.
@@ -226,8 +212,6 @@ A Força do Povo
 **§ 3°** Entende-se por habilitação profissional o processo destinado a propiciar à pessoa com deficiência, em nível formal e sistematizado, aquisição de conhecimentos e habilidades especificamente associados a determinada profissão ou ocupação.
 
 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: www.al.rr.gov.br
-
-"Amazônia: Patrimônio dos Brasileiros
 
 A Força do Povo
 
@@ -256,8 +240,6 @@ Lei Complementar n° 198, de 03 de agosto de 2012.
 **Art. 27.** Deverá ser instalada, em todas as regiões administrativas, pelo menos uma escola equipada para o atendimento à educação especial.
 
 **Art. 28.** O currículo dos cursos de Pedagogia no nível superior e seu correlato no nível técnico deverão, obrigatoriamente, conter disciplina que capacite o profissional para o atendimento ao aluno, pessoa com deficiência, notadamente para viabilizar a educação inclusiva.
-
-Praça do Centro CiV103, 202 - Centro - PABX: (95) 4009-5500 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Sde: www.alsr.gov.br
 
 "AlflathIlid: Património dos Brasileiros
 
@@ -301,8 +283,6 @@ II — comercialização de bens e serviços decorrentes de programas de habilit
 
 Praça do Centra Cívico, 202 - Centro - PABX: (95) 4009-5500 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: WNw .al .rr .gov tr
 
-"Amazónia: Patrimônio dos Brasileiros
-
 A forço do Povo
 
 **§ 5°** Considera-se oficina protegida terapêutica a unidade que funciona em relação de dependência com entidade pública ou beneficente de assistência social, que tenha por objetivo a integração social por meio de atividades de adaptação e capacitação para o trabalho de adolescentes e adultos que, devido ao seu grau de deficiência, transitória ou permanente, não possam desempenhar atividade laborai no mercado competitivo de trabalho ou em oficina protegida de produção.
@@ -325,8 +305,6 @@ IV — mais de mil empregados, cinco por cento.
 
 **§ 1°** A dispensa de empregado, na condição estabelecida neste artigo, quando se tratar de contrato por prazo determinado, superior a noventa dias, e a dispensa imotivada, no contrato por prazo indeterminado, somente poderão ocorrer após a contratação de substituto em condições semelhantes.
 
-Praça do Centro Cívico, 202 Centro - PABX: (95) 4009-5500 CEP: 69.301-350 - Boa Vista - Roraima - Brasil - Site: www.al.rraov.br
-
 "Amazónia: Patrimônio dos. Brasileiros
 
 o do Povo
@@ -346,8 +324,6 @@ o do Povo
 **§ 2°** Caso a aplicação do percentual de que trata o parágrafo anterior resulte em número fracionado, este deverá ser elevado até o primeiro número inteiro subsequente.
 
 PALÁCIO ANTONIO AUGUSTO MARTINS Praça do Centro afico, 202 - Centro - PABX: (95) 4009-5500 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: www.al.mgov.br
-
-"Amazónia: Patrimônio dos Brasileiros
 
 A Força do Povo
 
@@ -379,10 +355,6 @@ I — ao conteúdo das provas;
 
 II — à avaliação e aos critérios de aprovação; — ao horário e ao local de aplicação das provas;
 
-Praça do Centro Clvico, 202 - Centro - PABX: (95) 4009-5500 CEP: 69,301-380 - Boa Vista - Roraima - Brasil - Site: www.al.mgov.br
-
-"Amazônia: Patrimônio dos Brasileiros
-
 IV — à nota mínima exigida para todos os demais candidatos.
 
 **Art. 41.** A publicação do resultado final do concurso será feita em duas listas, contendo, a primeira, a pontuação de todos os candidatos, inclusive a das pessoas com deficiência, e a segunda, somente a pontuação destes últimos.
@@ -398,8 +370,6 @@ I — criar condições que garanta a toda pessoa com deficiência o direito a r
 II — organizar os meios de formação necessários para qualificar a pessoa com deficiência para a inserção competitiva no mercado laborai;
 
 III — ampliar a formação e qualificação profissional sob a base de educação geral para fomentar o desenvolvimento harmônico da pessoa com deficiência, assim como para satisfazer as exigências derivadas do progresso técnico, dos novos métodos de produção e da evolução social e econômica.
-
-Praça do Centro Clvico, 202 - Centro - PABX: (95) 4009-5500 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: vnvw.al.rr.gov.br
 
 "Amazónia: Patrimomo dos Brasileiros
 
@@ -431,8 +401,6 @@ PALÁCIO ANTÓNIO AUGUSTO MARTINS
 
 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: www.alsr.gov.br
 
-"Amazônia: Patrimônio dos Brasileiro
-
 A Forca do Povo
 
 **Parágrafo único.** Os projetos culturais financiados pelo Poder Público, inclusive oriundos de programas especiais de incentivo à cultura, deverão facilitar o livre acesso da pessoa com deficiência, de modo a possibilitar-lhe o pleno exercício dos seus direitos culturais.
@@ -455,10 +423,6 @@ IV — construção, ampliação, recuperação e adaptação de instalações d
 
 **Art. 48.** Na execução das políticas públicas voltadas para a pessoa com deficiência, a Administração Pública atuará de modo integrado e coordenado, seguindo planos e programas, com prazos e objetivos determinados, aprovados e supervisionados por órgão colegiado de articulação institucional.
 
-Praça do Centro Civico, 202 - Centro - PABX: (95) 4009-5500 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: www.al.mgov.br
-
-"Amazônia: Patrimônio dos Brasileiros
-
 .4 Forço do Povo
 
 **Art. 49.** O órgão colegiado a que se refere o art. 48 deverá ser constituído, paritariamente, por representantes de instituições governamentais e da sociedade civil.
@@ -478,8 +442,6 @@ I — a promoção de ações preventivas destinadas a evitar deficiências limi
 II — a criação de rede de serviços especializados em habilitação e reabilitação;
 
 III — a garantia de tratamento domiciliar de saúde ao deficiente grave não internado;
-
-Praça do Centro Civico, 202 - Centro - PABX: (95) 4009-5500 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: www.al.mgov.br
 
 -Atwitantx Patrimônio dos Brasileiros
 
@@ -505,10 +467,6 @@ II — formação e qualificação profissional, nas diversas áreas de conhecim
 
 III — incentivo à pesquisa e ao desenvolvimento tecnológico em todas as áreas do conhecimento relacionadas com a pessoa com deficiência.
 
-Praça do Centro Cheio°, 202 - Centro - PABX: (95) 4009-5500 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Sde: wvAv.al.rr.gov.br
-
-"Amazônia: Patrimônio dos Brasileiros
-
 CAPITULO XI DA ACESSIBILIDADE EM PRÉDIOS PÚBLICOS
 
 **Art. 54.** Os órgãos e as entidades da Administração Pública deverão adotar providências para garantir a acessibilidade e a utilização dos bens e serviços, no âmbito de suas competências, à pessoa com deficiência ou com mobilidade reduzida, mediante a eliminação de barreiras arquitetônicas e obstáculos, bem como evitando a construção de novas barreiras.
@@ -527,8 +485,6 @@ IV — pelo menos um dos elevadores deverá ter a cabine, assim como sua porta d
 
 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: wffiv.alsr.gov.br
 
-"Amazónia: Património dos Brasileiros
-
 A Ursa do Povo
 
 V — os edifícios disporão, pelo menos, de um banheiro acessível para cada gênero, distribuindo-se seus equipamentos e acessórios de modo que possam ser utilizados por pessoa com deficiência ou com mobilidade reduzida.
@@ -544,8 +500,6 @@ V — os edifícios disporão, pelo menos, de um banheiro acessível para cada g
 #### CAPÍTULO XIII DAS DISPOSIÇÕES FINAIS
 
 **Art. 59.** O Poder Executivo deverá elaborar, por meio dos órgãos competentes, o Plano Estadual de Ações Integradas destinado a atender às demandas das pessoas com deficiência.
-
-Praça do Centro Cívico. 202 - Centro - PABX: (95) 4009-5500 CEP: 59.301-380 - Boa Vista - Roraima - Brasil - Site: www.al.mgov.br
 
 "Amazónia: Patrimâno dos Brasileiros
 

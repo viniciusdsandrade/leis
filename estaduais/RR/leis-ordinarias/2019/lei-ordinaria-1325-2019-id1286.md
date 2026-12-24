@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Amazõnía: Património dos Brasileiros
-
 LEI N' 1 .3zg DE 3 1 DE JULHO DE 2019
 
 Dispõe sobre o incentivo à doação de sangue no âmbitodo Estadode Roraimae dá outras providências.
@@ -40,8 +38,6 @@ Art. 5' VETADO
 Palácio Senador l-hélio Cam pos
 
 E-mail.:gabinete@gabgov.rr.gov.br Fone/Fax:(95)2 1217930/ 21217932
-
-Amazõnia: Património dos Brasileiros
 
 **Parágrafo único.** VETADO.
 

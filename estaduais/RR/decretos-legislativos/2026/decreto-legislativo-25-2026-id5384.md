@@ -71,8 +71,6 @@ a) Marcio Roberto Alves de Amorim.
 
 IX - Delegacia Regional I:
 
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA a Roraimag Assembleia Legislativ
 
 a) Pacaraima (Uiramutã):
@@ -138,5 +136,3 @@ Palácio Antônio Augusto Martins, 09 de junho de 2026.
 Deputado Estadual JORGE EVERTON
 
 Presidente em exercio Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

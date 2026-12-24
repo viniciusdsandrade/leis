@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.361, DE 31 DE MARÇO DE 2026.
 
 Dispõe sobre a conscientização e o combate ao abuso sexual e moral contra crianças e adolescentes no meio cibernético no estado de Roraima e dá outras providências.
@@ -55,8 +51,6 @@ IV - capacitação de profissionais da educação e da segurança pública com o
 
 Palácio Senador Hélio Campos/RR, 31 de março de 2026.
 
-(assinatura eletrônica)
-
 EDILSON DAMIÃO LIMA
 
 Governador do Estado de Roraima
@@ -64,7 +58,3 @@ Governador do Estado de Roraima
 Documento assinado eletronicamente por Edilson Damião sei! a Lima, Governador do Estado de Roraima, em 31/03/2026, às assinatura 11:57, conforme Art. 5°, XIII, "b" , do Decreto Nº 27.971- eletrónica
 
 E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o codigo verificador 21625873 e o código CRC 2616C7BA.
-
-13101.0000637/2026.01 21832230V2

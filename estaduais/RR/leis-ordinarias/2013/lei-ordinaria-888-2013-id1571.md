@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 ASSEYELEIA LEGISLATIVA / MIMA 89-JAM-2813 89:34 E9E0213 2/3
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 888 DE 8 DE JANEIRO DE 2013.
 
 "Aprova prorrogação do prazo de duração da Secretaria de Estado Extraordinária de Articulação Institucional e Promoção de Investimentos - SEAPI."
@@ -34,5 +32,3 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa de R
 Palácio Senador Hélio Campos/RR, 8 de janeiro de 2011
 
 JOSÉ DE ANCHI A JUNIOR Governa r do Est o de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° CEP: 69.301-380 • Boa Vista-RR — Brasil Fone / Fax: 0\*\*(95) 2121-7926/2121-7930 Dyuske.Rodrigues - 08/01/2013 16:36 DATUCasa Civil — datl.casacivil.rr@bol.com.br

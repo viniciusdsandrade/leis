@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que està LE I f oi publica da n o DOE ,
+LEI Nº 9.831, DE 06 DE JULHO DE 2012.
 
-NestaCf;{!k~~J~ Gerência Exe cu ti vD de f ~ eQ l z tr o de Atos e Legisl açã o .:13 Ca sa Civil do Governa dor
-
-ESTADO DA PARAíBA
-
-LEI N° 9.831 • DE 06 DE JULHO DE 2012 AUTORIA: DEPUTADO ADRIANO GALDINO
+AUTORIA: DEPUTADO ADRIANO GALDINO
 
 Estadualiza a estrada que liga à cidade de Pocinhos a BR- 230, passando pela Fazenda Palmares, neste Estado.
 

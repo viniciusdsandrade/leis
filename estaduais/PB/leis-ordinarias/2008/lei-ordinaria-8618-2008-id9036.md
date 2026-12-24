@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-tertifico, para os devidos fins, que esta
-
-LEI foi pubi!cada no DC i:: ,
-
-Nesta ~ ~~--1...Q.L.L. ~Q.Q~ ..R..n O.. ~ e,' °' Srº'---·-- Gerência Executiva de Rsgistro de Atos e Legisl ação da Casa Civil do Govern ador
-
-LEI Nº 8.618 , DE 15 DE JULHO DE 2008
+LEI Nº 8.618, DE 15 DE JULHO DE 2008.
 
 Cria o Programa de Incentivo ao Atendimento Voluntário para alunos com deficiência no aprendizado escolar.
 

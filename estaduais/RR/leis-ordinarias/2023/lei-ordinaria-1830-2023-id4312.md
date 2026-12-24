@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.830, DE 31 DE MAIO DE 2023.
 
 Altera o Quadro 2 do Anexo l e o Quadro 2 do Anexo II, da Lei nº 892, de 25 de janeiro de 2013, que dispõe sobre o Plano de Cargos, Carreiras e Remunerações dos Servidores da Educação Básica do Estado de Roraima, e o Quadro 1 e 2 do Anexo III da Lei n° 1.222, de 11 de dezembro de 2017, e dá outras providências.
@@ -48,8 +44,6 @@ ANEXO!
 (QUADRO 2 DO ANEXO I DA LUADRO 2. DE 25 DE JANEIRO DE 2013) QUADRO 2
 
 TABELA DE VENCIMENTOS DO CARGO DE PROVIMENTO EFETIVO DE
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 8886818 SEI 13101.0001730/2023.81/ pg. 1
 
 PROFESSORES DA CARREIRA DE MAGISTÉRIO DA EDUCAÇÃO BÁSICA
 
@@ -196,9 +190,3 @@ Documento assinado eletronicamente por Antonio sei!
 Denarium, Governador do Estado de Roraima, em 31/05/2023, às §sinatur letronic
 
 19:02, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 8821518 e o código CRC E2805703.
-
-13101.0001730/2023.81 8886818v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 8886818 SEI 13101.0001730/2023.81/ 1 pg. 4

@@ -45,8 +45,6 @@ PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95)623-2344/623-9945 MCP -17/8/200510:22
 
 \*. \* \^-J>
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 Art 13.
 
 § Io Para atendimento ao disposto neste artigo, o Poder Executivo instituirá sistema de avaliação do Plano Plurianual, sob coordenação do Órgão Central do Sistema Estadual de Planejamento e Desenvolvimento. (NR)

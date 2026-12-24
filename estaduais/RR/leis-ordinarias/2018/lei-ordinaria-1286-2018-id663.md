@@ -35,8 +35,6 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA: Faço saber que Ple
 
 **Art. 2°** As unidades de saúde mencionadas no atigo anterior deverão providenciar as instalações e pessoal técnico qualificado para a realização das referidas cirurgias.
 
-Praça do Centro Cívico N° 202 - Bairro - Centro - Fone (95) 3823 — 1395 - Telefax: (95) 3623-3623
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazónia: Património dos Brasileiros". ASSFM131 FIA LEC■P+1 ATTVA DE 110~
 
 **Art. 3°** O órgão responsável pela saúde no Estado deverá adotar providências imediatas para a fiscalização do fiel cumprimento da presente Lei.
@@ -46,5 +44,3 @@ ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazónia: Património dos Brasilei
 Palácio Antônio Augusto Martins, 28 de novembro de 2018.
 
 Deputado Estad ()NEL GAS Vice-Presidente da Assemblei tiva o Estado de Roraima
-
-Praça do Centro Cívico N° 202 - Bairro - Centro - Fone (95) 3623 — 1395 - Telefax: (95) 3623-3623

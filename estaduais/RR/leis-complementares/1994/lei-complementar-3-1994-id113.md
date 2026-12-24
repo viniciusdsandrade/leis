@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RORAIMA
-
 LEI COMPLEMENTAR N2003/94 BOA VISTA-RR, 07 de Janeiro de 1994.
 
 DISPOE SOBRE A LEI ORGÂNICA DO NINISTERIO PUBLICO DO ESTADO DE RORAIMA.
@@ -55,9 +53,9 @@ XIII- dispor sobre a competância dos seus órgãos e agentes; e
 
 XIV - adquirir bens e contratar serviços, efetuando a respectiva contabilização.
 
-**§ 19** - As decisões fundadas na autonomia administrativa, financeira e funcional do Ministério Público, têm eficácia plena e executoriedade imediata, ressalvada a competência constitucional do Poder Judiciário e do Tribunal de Contas.
+**§ 1º** - As decisões fundadas na autonomia administrativa, financeira e funcional do Ministério Público, têm eficácia plena e executoriedade imediata, ressalvada a competência constitucional do Poder Judiciário e do Tribunal de Contas.
 
-**§ 22** - Os órgãos do Ministério Público têm asseguradas instalações privativas nos edifícios das sedes administrativas e nos Fóruns, por decorrência de suas funções.
+**§ 2º** - Os órgãos do Ministério Público têm asseguradas instalações privativas nos edifícios das sedes administrativas e nos Fóruns, por decorrência de suas funções.
 
 **Art. 3º** - A proposta orçamentária do Ministério Público contemplará:
 
@@ -139,15 +137,15 @@ DA PROCURADORIA-GERAL DE JUSTIÇA
 
 **Art. 10** - O Procurador-Geral de Justiça poderá ser destituído, mediante ato do Governador do Estado, por deliberação da maioria absoluta do Poder Legislativo, após representação aprovada pelo voto de 2/3 (dois terços) dos membros do Colégio de Procuradores de Justiça, em caso de abuso de poder ou de grave omissão no cumprimento do dever.
 
-**§ 10** - A iniciativa de processo de destituição do mandato caberá ao Colégio de Procuradores de Justiço, nela maioria absoluta de seus membros.
+**§ 1º** - A iniciativa de processo de destituição do mandato caberá ao Colégio de Procuradores de Justiço, nela maioria absoluta de seus membros.
 
-**§ 29** - Recebida e protocolado a proposta pelo Secretário do Colégio, este, no prazo de 72 (setenta e duas) horas, dela cientificará, pessoalmente, o Procurador-Geral de Justiça, fazendo-lhe entrega da segunda via.
+**§ 2º** - Recebida e protocolado a proposta pelo Secretário do Colégio, este, no prazo de 72 (setenta e duas) horas, dela cientificará, pessoalmente, o Procurador-Geral de Justiça, fazendo-lhe entrega da segunda via.
 
-**§ 30** - Oferecida a contestação, no prazo de cinco (05) dias, contados da ciência da proposta, será marcada, no prazo de 48 (quarenta e oito) horas, a reunião que apreciará o documento. facultando-se, então, ao Procurador-Geral de Justiça fazer sustentação oral, finda a qual, o Presidente do Colégio de Procuradores de Justiça procederá à coleta dos votos.
+**§ 3º** - Oferecida a contestação, no prazo de cinco (05) dias, contados da ciência da proposta, será marcada, no prazo de 48 (quarenta e oito) horas, a reunião que apreciará o documento. facultando-se, então, ao Procurador-Geral de Justiça fazer sustentação oral, finda a qual, o Presidente do Colégio de Procuradores de Justiça procederá à coleta dos votos.
 
 § 4ó - A reunião será presidida pelo Procurador de Justiça mais antigo no cargo, servindo de Secretário aquele que exercer as funções perante o Colégio de Procuradores de Justiça.
 
-**§ 59** - Confirmada a proposta, esta será encaminhada imediatamente, ao Poder Legislativo.
+**§ 5º** - Confirmada a proposta, esta será encaminhada imediatamente, ao Poder Legislativo.
 
 **Art. 11** - O Procurador-Geral de Justiça poderá ser assessorado por gabinete constituído por Procurador de Justiça ou por Promotor de Justiça da entrância mais elevada, ficando estes, nesse caso, desobrigados de suas funções originárias.
 
@@ -315,9 +313,9 @@ III - que estejam no exercício de cargo ou função não privativa de membro do
 
 **Art. 19** - O Conselho Superior do Ministério Público deliberará com a presença da maioria absoluta de seus membros e suas decisões serão adotadas por maioria dos presentes, cabendo ao seu Presidente o voto de qualidade, para desempate.
 
-**§ 12** - As sessões relativas a dcs nvolvimento de processo disciplinar referente a membro do Ministério Público serão secretas.
+**§ 1º** - As sessões relativas a dcs nvolvimento de processo disciplinar referente a membro do Ministério Público serão secretas.
 
-**§ 29** - As decisões do Conselho Superior do Ministério Público serão motivadas e publicadas, por extrato, salvo nas hipóteses legais de sigilo ou por deliberação da maioria de seus integrantes.
+**§ 2º** - As decisões do Conselho Superior do Ministério Público serão motivadas e publicadas, por extrato, salvo nas hipóteses legais de sigilo ou por deliberação da maioria de seus integrantes.
 
 **Art. 20** - Ao Conselho Superior do Ministério Público compete:
 
@@ -363,7 +361,7 @@ XIX - solicitar informações ao Corregedor-Geral sobre a conduta e a atuação 
 
 XX - autorizar o afastamento de Procurador ou Promotor de Justiça para o exercício de cargo ou função não privativa de membro do Ministério Público.
 
-**§ 19** - A remoção e a promoção voluntliria por antigüidade e por merecimento, bem como a convocação, dependerá.) de prévia manifestação escrita do interessado.
+**§ 1º** - A remoção e a promoção voluntliria por antigüidade e por merecimento, bem como a convocação, dependerá.) de prévia manifestação escrita do interessado.
 
 § 2Q - Na indicação por antigüidade, o Conselho Superior somente pelo voto de 2/3 (dois terços) de seus integrantes poderá recusar o mais antigo, observado o procedimento previsto no seu Regimento Interno, repetindo-se a votação até fixar-se t indicação após o julgamento de eventual recurso interposto pelo interessado.
 
@@ -425,11 +423,11 @@ DAS PROMOTORIAS DE JUSTIÇA
 
 **Art. 29** - As Promotorias de . Justiça são órgãos e administração do Ministério Público com pelo menos um cargo de Promotor de Justiça e serviços auxiliares necessários ao desempenho das funções que lhe forem cometidas nesta Lei.
 
-**§ 12** - As Promotorias de Justiça poderão ser judicias ou extrajudiciais, especializadas, gerais ou cumulativas, locais ou regiontis.
+**§ 1º** - As Promotorias de Justiça poderão ser judicias ou extrajudiciais, especializadas, gerais ou cumulativas, locais ou regiontis.
 
-**§ 22** - As atribuições e a divisão interna dos sei viços das Promotorias de Justiça e dos cargos dos Promotores de Justiça que a integram serão fixadas mediante proposta do Procurador-Geral de Justiça, aprovada pelo Colégio de Procuradores de Justiça.
+**§ 2º** - As atribuições e a divisão interna dos sei viços das Promotorias de Justiça e dos cargos dos Promotores de Justiça que a integram serão fixadas mediante proposta do Procurador-Geral de Justiça, aprovada pelo Colégio de Procuradores de Justiça.
 
-**§ 39** - A exclusão, inclusão ou outra modificação nas atribuições das Promotorias de Justiça ou dos cargos dos Promotores de Justice que a integram serão efetuadas mediante proposta do Procurador-Geral de Justiça, aprovada por maioria absoluta do Colégio de Procuradores.
+**§ 3º** - A exclusão, inclusão ou outra modificação nas atribuições das Promotorias de Justiça ou dos cargos dos Promotores de Justice que a integram serão efetuadas mediante proposta do Procurador-Geral de Justiça, aprovada por maioria absoluta do Colégio de Procuradores.
 
 **Art. 30** - O Procurador-Geral de Justiça poderá, com a concordância do Promotor de Justiça Titular, designar outro Promotor para funcionar em feito determinado, de atribuição daquele.
 
@@ -521,7 +519,7 @@ VIII - sugerir ao Poder competente a edição de normas e alterações da legisl
 
 IX - manifestar-se em qualquer fase dos processos, acolhendo solicitação do juiz, da parte ou por sua iniciativa, quando entender existente interesse em causa que justifique a intervenção.
 
-**§ 19** - As notificações e requisições previstas neste artigo, quando tiverem como destinatário o Governador do Estado, os membros do Poder Legislativo e os Desembargadores, serão encaminhados pelo Procurador-Geral de Justiça.
+**§ 1º** - As notificações e requisições previstas neste artigo, quando tiverem como destinatário o Governador do Estado, os membros do Poder Legislativo e os Desembargadores, serão encaminhados pelo Procurador-Geral de Justiça.
 
 **§ 29** - O membro do Ministério Público será responsável pelo uso indevido das informações e documentos que requisitar, inclusive nas hipóteses legais de sigilo. 41111 § 39 - serão cumpridas gratuitamente as requisições feitas pelo Ministério Público às autoridades, órgãos e entidades da Administração Pública direta, indireta ou fundacional, de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios.
 
@@ -723,9 +721,9 @@ DA COMISSÃO DE CONCURSO
 
 **Art. 41** - it Comissão dc Concurso, órgão auxiliar de natureza transitória, incumbe realizar a seleção oe candidatos ao ingresso na carreira do Ministrio Público, na forma desta liei e observado o art. 90, da Constituição Estadual.
 
-**§ 19** - A Comissão de Concurso, presidida pelo Procurador-Geral • de Justiça, é constituída de membros do Ministério Público e de representante da Ordem dos Advogados do Brasil, Seção de Roraima, e seu suplente, por esta indicado.
+**§ 1º** - A Comissão de Concurso, presidida pelo Procurador-Geral • de Justiça, é constituída de membros do Ministério Público e de representante da Ordem dos Advogados do Brasil, Seção de Roraima, e seu suplente, por esta indicado.
 
-**§ 29** - Os membros do Ministério Público junto ã Comissão de Concurso e respectivos suplentes, serão eleitos pelo Conselho Superior.
+**§ 2º** - Os membros do Ministério Público junto ã Comissão de Concurso e respectivos suplentes, serão eleitos pelo Conselho Superior.
 
 **Art. 42** - Não poderão servir na Comissão de Concurso cônjuge, companheiro(a), parentes consangüíneos ou afins até o quarto grau de qualquer candidato, enquanto durar o impedimento.
 
@@ -749,9 +747,9 @@ DOS ESTAGIÁRIOS
 
 **Art. 46** - Nos termos desta Lei e de Regulamento, por ato do Procurador- Geral de Justiça, pwierão ser estagiários Co Ministério Público, corno auxiliares das Promotorias de Justiça, os alunos dos três últimos anos do Curso de Bacharelado em Direito, de escolas oficiais ou reconhecidas, designados para um período não superior a três anos.
 
-**§ 19** - O Estagiário poderá ser dispensado, a qualquer tempo, pelo Procurador-Geral de Justiça e, obrigatoriamente, quando concluir o curso.
+**§ 1º** - O Estagiário poderá ser dispensado, a qualquer tempo, pelo Procurador-Geral de Justiça e, obrigatoriamente, quando concluir o curso.
 
-**§ 22** - O estagiário que exercer as suas funções por no mínimo 01 (um) ano, com aproveitamento satisfatório, receberá certificado válido como
+**§ 2º** - O estagiário que exercer as suas funções por no mínimo 01 (um) ano, com aproveitamento satisfatório, receberá certificado válido como
 
 título no concurso para ingresso na carreira do Ministério Público.
 
@@ -765,9 +763,9 @@ II - certidão das notas obtidas durante o curso ou histórico escolar; III decl
 
 IV - título que possua.
 
-**§ 12** - A prova de seleção será realizada por Comissão designada pelo Procurador-Geral.
+**§ 1º** - A prova de seleção será realizada por Comissão designada pelo Procurador-Geral.
 
-**§ 29** - O Conselho Superior do Ministério Público, na primeira reunião que se seguir à proclamação dos resultados, apreciará a idoneidade e a capacidade dos candidatos e fará a indicação dos nomes para a designação, observada a ordem de classificação.
+**§ 2º** - O Conselho Superior do Ministério Público, na primeira reunião que se seguir à proclamação dos resultados, apreciará a idoneidade e a capacidade dos candidatos e fará a indicação dos nomes para a designação, observada a ordem de classificação.
 
 **Art. 48** - A orientação do serviço de estagiário, bem como a fiscalização de sua freqüência, que é obrigatória, competirá ao membro do Ministério Público junto ao qual servir.
 
@@ -807,13 +805,13 @@ II - inamovibilidade, salvo por motivo de interesse público, mediante decisão 
 
 III - irredutibilidade de vencimentos, observado, quanto à remuneração, o disposto na Constituição Federal.
 
-**§ 19** - O membro vitalício do Ministério Público somente perderá o cargo por sentença judicial transitada em julgado, proferida em ação civil própria, nos seguintes casos: - prática de crime incompatível com o exercício do cargo, após decisão judicial transitada em julgado;
+**§ 1º** - O membro vitalício do Ministério Público somente perderá o cargo por sentença judicial transitada em julgado, proferida em ação civil própria, nos seguintes casos: - prática de crime incompatível com o exercício do cargo, após decisão judicial transitada em julgado;
 
 II - exercício da advocacia; e
 
 III - abandono do cargo por prazo superior a trinta dias corridos.
 
-**§ 29** - A ação civil para a decretação da perda do cargo será proposta pelo Procurador-Geral de Justiça perante o Tribunal de Justiça do Estado, após autorização de 2/3 (dois terços) do Colégio de Procuradores. 1110
+**§ 2º** - A ação civil para a decretação da perda do cargo será proposta pelo Procurador-Geral de Justiça perante o Tribunal de Justiça do Estado, após autorização de 2/3 (dois terços) do Colégio de Procuradores. 1110
 
 **Art. 55** - Em caso de extinção do órgão de execução da Comarca ou mudança da sede da Promotoria de Justiça, será facultado ao Promotor de Justiça remover-se para outra Promotoria de igual entrãncia ou categoria, ou obter a disponibilidade com vencimentos e vantagens integrais e a contagem do tempo de serviço, como se em exercício estivesse.
 
@@ -865,9 +863,9 @@ I - o uso da Carteira de Identidade Funcional, expedida pelo Procurador-Geral de
 
 II - a prestação de auxílio ou colaboração por }.arte das autoridades administrativas, policiais e seus agentes, sempre que lhes foi solicitado; e - dispor, nas comarcas onde servir, de instalações próprias e condignas, no edifício do foro.
 
-**§ 12** - Ao membro do Ministério Público aposentado é assegurada, em razão das funções que exerceu, a Carteira de Identidade Funcional, nas condições estabelecidas no inciso I.
+**§ 1º** - Ao membro do Ministério Público aposentado é assegurada, em razão das funções que exerceu, a Carteira de Identidade Funcional, nas condições estabelecidas no inciso I.
 
-**§ 29** - A Carteira de. Identidade Funcional de aposentado por invalidez decorrente de incapacidade mental, não valerá como licença para porte de arma, e a doença menta], posteriormente constatada, autorizará o cancelamento da licença.
+**§ 2º** - A Carteira de. Identidade Funcional de aposentado por invalidez decorrente de incapacidade mental, não valerá como licença para porte de arma, e a doença menta], posteriormente constatada, autorizará o cancelamento da licença.
 
 CAPITULO II .
 
@@ -925,9 +923,9 @@ DOS VENCIMENTOS E VANTAGENS
 
 **Art. 61** - Os vencimentos dos membros do Ministério Público serão fixados em nível condizente com a relevãncia da função.
 
-**§ 12** - A remuneração dos membros do Ministério Público observará, como limite máximo, os valores percebidos corno remuneração, em espécie, a qualquer título, pelos membros do Poder Judiciário local, ressalvadas as vantagens de caráter pessoal e em razão de exercício de cargo ou função 411 temporária.
+**§ 1º** - A remuneração dos membros do Ministério Público observará, como limite máximo, os valores percebidos corno remuneração, em espécie, a qualquer título, pelos membros do Poder Judiciário local, ressalvadas as vantagens de caráter pessoal e em razão de exercício de cargo ou função 411 temporária.
 
-**§ 22** - A atualização dos vencimentos dos membros do Ministério Público ocorrerá, automaticamente, nas mesmas datas e índices concedidos aos membros do Poder Judiciário Estntl•al.
+**§ 2º** - A atualização dos vencimentos dos membros do Ministério Público ocorrerá, automaticamente, nas mesmas datas e índices concedidos aos membros do Poder Judiciário Estntl•al.
 
 **Art. 62** - Os vencimentos dos membros do Ministério Público serão fixados com diferença de 10% (dez por cento) de uma para outra entrãncia ou categoria, ou da entrãncia mais elevada para o cargo de Procurador-Geral de Justiça, garantindo-se aos Procuradores de Justiça os mesmos vencimentos atribuídos ocurador-Geral.
 
@@ -959,7 +957,7 @@ XII - verba de representação pelo exercício do cargo de Procurador-Geral de J
 
 XIII - 139 (décimo terceiro) salário no valor da remuneração integral.
 
-**§ 19** - Aplicam-se aos membros do Ministério Público os direitos sociais previstos nos incisos VIII, XII, XVII, XVIII e XIX do art. 79 da Constituição Federal.
+**§ 1º** - Aplicam-se aos membros do Ministério Público os direitos sociais previstos nos incisos VIII, XII, XVII, XVIII e XIX do art. 79 da Constituição Federal.
 
 **§ 29** - Constitui parcela dos vencimentos, para todos os efeitos,a gratificação de representação de Ministério Público.
 
@@ -971,11 +969,11 @@ DA AJUDA DE CUSTO
 
 **Art. 66** - Ao membro do Ministério Público nomeado, promovido, removido ou designado de ofício para sede de exercício que importe em alteração do domicílio legal, será paga uma ajuda de custo correspondente a um mês de vencimentos do cargo que deva assumir, para indenização das despesas de mudança, transporte e instalação na nova sede de exercício.
 
-**§ 19** - Não terá direito à ajuda de custo o Promotor de Justiça com residência no lugar onde passar a exercer o cargo.
+**§ 1º** - Não terá direito à ajuda de custo o Promotor de Justiça com residência no lugar onde passar a exercer o cargo.
 
-**§ 29** - Ao Promotor Substituto designado para exercício por período superior a 90 (noventa) dias fará jus a metade do valor da ajuda de custo prevista neste artigo.
+**§ 2º** - Ao Promotor Substituto designado para exercício por período superior a 90 (noventa) dias fará jus a metade do valor da ajuda de custo prevista neste artigo.
 
-**§ 39** - A família do membro do Ministério Público que falecer na nova sede será assegurada ajuda de custo para o transporte à localidade de origem, dentro do prazo de 01 (um) ano do óbito.
+**§ 3º** - A família do membro do Ministério Público que falecer na nova sede será assegurada ajuda de custo para o transporte à localidade de origem, dentro do prazo de 01 (um) ano do óbito.
 
 SEÇÃO 11
 
@@ -1021,7 +1019,7 @@ DAS FÉRIAS
 
 **Art. 72** - As férias serão remuneradas com o acréscimo de 1/3 (um terço) da remuneração global do membro do Ministério Público e o seu pagamento se efetuará até dois dias antes do início do respectivo período.
 
-**§ 12** - É facultado ao membro do Ministério Público converter 1/3 (um terço) das férias, em abono pecuniário, desde que o requeira com 30 (trinta) dias de antecedência.
+**§ 1º** - É facultado ao membro do Ministério Público converter 1/3 (um terço) das férias, em abono pecuniário, desde que o requeira com 30 (trinta) dias de antecedência.
 
 § 2Q - No cálculo do abono pecuniário será considerado o valor de adicional de férias.
 
@@ -1155,15 +1153,15 @@ DA APOSENTADORIA E DA PENSÃO
 
 **Art. 93** - O membro do Ministério Público será aposentado, com proventos integrais, compulsoriamente, por invalidez ou aos 70 (setenta) anos de idade, e, facultativamente, aos 30 (trinta) anos de serviço após 5 (cinco) anos de efetivo exercício na carreira.
 
-**§ 19** - O membro do Ministério Público também poderá ser aposentado, voluntariamente, aos 65 (sessenta e cinco) anos de idade, se homem, e aos 60 (sessenta), se mulher, com proventos proporcionais ao tempo de serviço.
+**§ 1º** - O membro do Ministério Público também poderá ser aposentado, voluntariamente, aos 65 (sessenta e cinco) anos de idade, se homem, e aos 60 (sessenta), se mulher, com proventos proporcionais ao tempo de serviço.
 
-**§ 29** - Será aposentado o membro do Ministério Público que, após 24 (vinte e quatro) meses contínuos de licença para tratamento de saúde, for considerado inválido para o exercício de suas funções; não terá efeito interruptivo desse prazo qualquer período de exercício das funções inferior a 30 (trinta) dias.
+**§ 2º** - Será aposentado o membro do Ministério Público que, após 24 (vinte e quatro) meses contínuos de licença para tratamento de saúde, for considerado inválido para o exercício de suas funções; não terá efeito interruptivo desse prazo qualquer período de exercício das funções inferior a 30 (trinta) dias.
 
 **Art. 94** - Os proventos da aposentadoria, que corresponderão à totalidade dos vencimentos percebidos no serviço ativo, a qualquer 'título, serão revistos na mesma proporção e na mesma data, sempre que se modificar a remuneração dos membros do Ministério Público em atividade, sendo também estendidos aos inativos quaisquer benefícios ou vantagens posteriormente concedidos àqueles, inclusive quando decorrente de transformação ou reclassificação do cargo ou função em que se deu a aposentadoria.
 
-**§ 12** - Para o cálculo dos proventos da aposentadoria serão considerados os vencimentos do cargo imediatamente superior ao último exercido pelo aposentado; caso a aposentadoria se dê no Ultimo nível da carreira, os vencimentos deste serão acrescidos do percentual de 10% (dez por cento).
+**§ 1º** - Para o cálculo dos proventos da aposentadoria serão considerados os vencimentos do cargo imediatamente superior ao último exercido pelo aposentado; caso a aposentadoria se dê no Ultimo nível da carreira, os vencimentos deste serão acrescidos do percentual de 10% (dez por cento).
 
-**§ 22** - Os proventos dos membros do Ministério Público aposentados serão pagos na mesma ocasião em que o forem os vencimentos dos membros do Ministério Público da ativa, figurando em folha de pagamento expedida pelo Ministério Público.
+**§ 2º** - Os proventos dos membros do Ministério Público aposentados serão pagos na mesma ocasião em que o forem os vencimentos dos membros do Ministério Público da ativa, figurando em folha de pagamento expedida pelo Ministério Público.
 
 **Art. 95** - O aposentado conservará as prerrogativas previstas nos incisos II e III do art. 57 desta Lei.
 
@@ -1241,9 +1239,9 @@ VI - ter boa conduta social e não estar respondendo a processo crime por infra�
 
 **Art. 105** - O pedido de inscrição ao concurso, dirigido ao Procurador- Geral de Justiça, será instruído com a prova de preenchimento dos requisitos do artigo anterior.
 
-**§ 12** - Não obstante inscrito, e até julgamento final do concurso, qualquer candidato poderá dele ser excluído, verificado, pela Comissão do Concurso, motivo relevante, cabendo a deliberação ao Conselho Superior do Ministério Público.
+**§ 1º** - Não obstante inscrito, e até julgamento final do concurso, qualquer candidato poderá dele ser excluído, verificado, pela Comissão do Concurso, motivo relevante, cabendo a deliberação ao Conselho Superior do Ministério Público.
 
-**§ 29** - A omissão, pelo candidato, no ato de inscrição, de dados relevantes à sindiancia de sua vida pregressa, é causa suficiente para o cancelamento de sua inscrição.
+**§ 2º** - A omissão, pelo candidato, no ato de inscrição, de dados relevantes à sindiancia de sua vida pregressa, é causa suficiente para o cancelamento de sua inscrição.
 
 **Art. 106** - Encerradas as provas, a Comissão, em sessão secreta, procederá ao julgamento do concurso.
 
@@ -1257,11 +1255,11 @@ DA POSSE, DO COMPROMISSO E DO EXERCÍCIO
 
 **Art. 109** - O Promotor de Justiça deverá tomar posse em sessão solene, até 15 (quinze) dias após a publicação do ato de nomeação no Diário Oficial, prorrogáveis por mais 15 (quinze) dias a requerimento do interessado.
 
-**§ 19** - A posse será dada pelo Procurador-Geral de Justiça, em sessão solene do Colégio de Procuradores, mediante a assinatura de termo de compromisso de desempenhar, com retidão, as funções do cargo e cumprir a Constituição e as Leis.
+**§ 1º** - A posse será dada pelo Procurador-Geral de Justiça, em sessão solene do Colégio de Procuradores, mediante a assinatura de termo de compromisso de desempenhar, com retidão, as funções do cargo e cumprir a Constituição e as Leis.
 
-**§ 29** - E condição indispensável para a posse, ter o nomeado aptidão física e psíquica, comprovada por inspeção do serviço médico, indicado pelo Procurador-Geral de Justiça.
+**§ 2º** - E condição indispensável para a posse, ter o nomeado aptidão física e psíquica, comprovada por inspeção do serviço médico, indicado pelo Procurador-Geral de Justiça.
 
-**§ 39** - No ato da posse, o candidato nomeado deverá apresentar declaração de bens e valores que constituem seu patrimônio e declaração quanto ao exercício ou não de outro cargo, emprego ou função pública.
+**§ 3º** - No ato da posse, o candidato nomeado deverá apresentar declaração de bens e valores que constituem seu patrimônio e declaração quanto ao exercício ou não de outro cargo, emprego ou função pública.
 
 **Art. 110** - Os membros do Ministério Público deverão entrar no exercício de suas funções dentro de 10 (dez) dias, contados:
 
@@ -1269,9 +1267,9 @@ I - da data da Posse, para o Promotor de Justiça Substituto recém nomeado; e
 
 II - da data da publicação do ato de promoção ou remoção, independentemente de novo compromisso, para os demais.
 
-**§ 12** - O prazo de que trata este artigo poderá ser prorrogado por igual tempo, havendo motivo de força maior, a critério do Procurador-Geral de Justiça.
+**§ 1º** - O prazo de que trata este artigo poderá ser prorrogado por igual tempo, havendo motivo de força maior, a critério do Procurador-Geral de Justiça.
 
-**§ 29** - Quando promovido ou removido, durante o gozo de férias ou licença, o prazo para o membro do Ministério Público assumir o exercício, contar-se-á do seu término.
+**§ 2º** - Quando promovido ou removido, durante o gozo de férias ou licença, o prazo para o membro do Ministério Público assumir o exercício, contar-se-á do seu término.
 
 ##### SEÇÃO III
 
@@ -1291,19 +1289,19 @@ III - dedicação ao trabalho; e
 
 IV - eficiência no desempenho das funções.
 
-**§ 19** - Se a conclusão do relatório for desfavorável à confirmação o Conselho Superior do Ministério Público ouvirá, no prazo de dez dias, o Promotor interessado, que exercerá ampla defesa, podendo requerer provas e assistir à sessão de julgamento.
+**§ 1º** - Se a conclusão do relatório for desfavorável à confirmação o Conselho Superior do Ministério Público ouvirá, no prazo de dez dias, o Promotor interessado, que exercerá ampla defesa, podendo requerer provas e assistir à sessão de julgamento.
 
-**§ 29** - Esgotado o prazo, com a defesa ou sem ela, e produzidas as provas requeridas, o Conselho Superior do Ministério Público, após sustentação oral facultada ao Promotor interessado pelo prazo de trinta minutos, decidirá pelo voto de dois terços de seus membros, excluído da votação o Corregedor- Geral.
+**§ 2º** - Esgotado o prazo, com a defesa ou sem ela, e produzidas as provas requeridas, o Conselho Superior do Ministério Público, após sustentação oral facultada ao Promotor interessado pelo prazo de trinta minutos, decidirá pelo voto de dois terços de seus membros, excluído da votação o Corregedor- Geral.
 
-**§ 32** - Os membros do Conselho Superior do Ministério Público e do Colégio de Procuradores poderão impugnar, por escrito e motivadamente, a proposta de confirmação contida no relatório do Corregedor-Geral do Ministério Público.
+**§ 3º** - Os membros do Conselho Superior do Ministério Público e do Colégio de Procuradores poderão impugnar, por escrito e motivadamente, a proposta de confirmação contida no relatório do Corregedor-Geral do Ministério Público.
 
-**§ 42** - O prazo para impugnação será de quinze dias a contar do recebimento do relatório pelo Conselho Superior, ou de sua cópia pelo membro do Colégio de Procuradores, a quem será entregue, mediante recibo, enviada pelo Procurador-Geral de Justiça, aplicando-se, no que couber, os parágrafos anteriores, inclusive quanto à vedação do direito de voto ao impugnante.
+**§ 4º** - O prazo para impugnação será de quinze dias a contar do recebimento do relatório pelo Conselho Superior, ou de sua cópia pelo membro do Colégio de Procuradores, a quem será entregue, mediante recibo, enviada pelo Procurador-Geral de Justiça, aplicando-se, no que couber, os parágrafos anteriores, inclusive quanto à vedação do direito de voto ao impugnante.
 
-**§ 59** - Durante a tramitação do procedimento de impugnação, por iniciativa de Procurador de Justiça ou do Corregedor-Geral e deliberação do Conselho Superior, suspende-se o exercício funcional do membro do Ministério Público, sem prejuízo de sua remuneração, contando-se, para todos os efeitos, o tempo do afastamento em caso de vitaliciamento.
+**§ 5º** - Durante a tramitação do procedimento de impugnação, por iniciativa de Procurador de Justiça ou do Corregedor-Geral e deliberação do Conselho Superior, suspende-se o exercício funcional do membro do Ministério Público, sem prejuízo de sua remuneração, contando-se, para todos os efeitos, o tempo do afastamento em caso de vitaliciamento.
 
-**§ 69** - O Conselho Superior do Ministério Público decidirá o procedimento de impugnação no prazo de sessenta dias, e o Colégio de Procuradores decidirá eventual recurso no prazo de trinta dias.
+**§ 6º** - O Conselho Superior do Ministério Público decidirá o procedimento de impugnação no prazo de sessenta dias, e o Colégio de Procuradores decidirá eventual recurso no prazo de trinta dias.
 
-**§ 79** - O Procurador-Geral de Justiça comunicará, no prazo de cinco dias, ao Colégio de Procuradores, a decisão do Conselho Superior contrária à confirmação do Promotor de Justiça para efeito de exoneração deste.
+**§ 7º** - O Procurador-Geral de Justiça comunicará, no prazo de cinco dias, ao Colégio de Procuradores, a decisão do Conselho Superior contrária à confirmação do Promotor de Justiça para efeito de exoneração deste.
 
 ##### SEÇÃO IV
 
@@ -1331,9 +1329,9 @@ DAS REMOÇÕES
 
 **Art. 116** - As remoções por permuta serão requeridas mediante pedido escrito e conjunto, subscrito por ambos os pretendentes, dirigida ao Conselho Superior do Ministério Público, que apreciará o pedido em função da conveniência do serviço e emitirá decisão fundamentada.
 
-**§ 12** - A renovação de remoção por permuta só será permitida após o decurso de dois anos.
+**§ 1º** - A renovação de remoção por permuta só será permitida após o decurso de dois anos.
 
-**§ 29** - A remoção por permuta não confere direito à ajuda de custo.
+**§ 2º** - A remoção por permuta não confere direito à ajuda de custo.
 
 **Art. 117** - A remoção compulsória far-se-á mediante representação. do Procurador-Geral de Justiça, com aprovação de dois terços dos membros do Conselho Superior do Ministério Público, assegurada ampla defesa.
 
@@ -1419,9 +1417,9 @@ V - os títulos que o membro do Ministério Público julgou capazes de atestar s
 
 **Art. 131** - A elevação de entrância da comarca não acarreta a promoção do respectivo Promotor de Justiça, atribuindo-se a este, no entanto, transitoriamente e enquanto nela permanecer, a diferença do valor dos seus vencimentos para os devidos ao Promotor da nova entrincia ou categoria.
 
-**§ 12** - O Promotor de Justiça em exercício na comarca elevada, que, encontrando-se na hipótese deste artigo, venha a ser promovido, poderá requerer, no prazo de dez dias, que sua promoção se efetive naquela Comarca, ouvido o Conselho Superior do Ministério Público.
+**§ 1º** - O Promotor de Justiça em exercício na comarca elevada, que, encontrando-se na hipótese deste artigo, venha a ser promovido, poderá requerer, no prazo de dez dias, que sua promoção se efetive naquela Comarca, ouvido o Conselho Superior do Ministério Público.
 
-**§ 22** - A opção será motivadamente indeferida se confránta aos interesses do serviço.
+**§ 2º** - A opção será motivadamente indeferida se confránta aos interesses do serviço.
 
 ###### SUBSEÇÃO IV
 
@@ -1543,13 +1541,13 @@ V - demissão; e
 
 VI - disponibilidade.
 
-**§ 12** - A pena de demissão é aplicável apenas a Promotor de Justiça não vitalício, a de disponibilidade exclusivamente a membro do Ministério Público vitalício e as demais a qualquer membro da Instituição.
+**§ 1º** - A pena de demissão é aplicável apenas a Promotor de Justiça não vitalício, a de disponibilidade exclusivamente a membro do Ministério Público vitalício e as demais a qualquer membro da Instituição.
 
-**§ 22** - Na aplicação das penas disciplinares, considerar-se-Ao a natureza e a gravidade da infração, os danos que dela provierem para o serviço e os antecedentes do infrator.
+**§ 2º** - Na aplicação das penas disciplinares, considerar-se-Ao a natureza e a gravidade da infração, os danos que dela provierem para o serviço e os antecedentes do infrator.
 
-**§ 32** -- A decisão referente à imposição de pena disciplinar, uma vez transitada em julgado, será publicada no órgão oficial dó- Estado, ressalvado os casos dos incisos I, II e III do ecaput" deste artigo.
+**§ 3º** -- A decisão referente à imposição de pena disciplinar, uma vez transitada em julgado, será publicada no órgão oficial dó- Estado, ressalvado os casos dos incisos I, II e III do ecaput" deste artigo.
 
-**§ 42** - Somente o próprio infrator poderá obter certidão jelativa a imposição de pena não publicada no órgão oficial.
+**§ 4º** - Somente o próprio infrator poderá obter certidão jelativa a imposição de pena não publicada no órgão oficial.
 
 **Art. 153** - A pena de admoestação verbal será aplicada reservadamente, no caso de negligência no cumprimento dos deveres do cargo previstos no artigo 59 desta Lei e não constará da ficha funcional do infrator.
 
@@ -1675,9 +1673,9 @@ DO PROCESSO ADMINISTRATIVO
 
 **Art. 172** - O processo administrativo será presidido pelo Corregedor- Geral, que designará dois membros do Ministério Público de categoria igual ou superior à do acusado para compor a Comissão Processante, escolhendo um dentre eles para secretariar os trabalhos.
 
-**§ 19** - Quando o acusado for Procurador de Justiça, o processo será presidido pelo Procurador-Geral de Justiça, que designará dois Procuradores de Justiça para compor a Comissão, escolhendo um dentre eles para secretariar os trabalhos.
+**§ 1º** - Quando o acusado for Procurador de Justiça, o processo será presidido pelo Procurador-Geral de Justiça, que designará dois Procuradores de Justiça para compor a Comissão, escolhendo um dentre eles para secretariar os trabalhos.
 
-**§ 29** - Quando o acusado for o Procurador-Geral de Justiça, os autos serão encaminhados ao Colégio de Procuradores de Justiça, na forma do artigo 10.
+**§ 2º** - Quando o acusado for o Procurador-Geral de Justiça, os autos serão encaminhados ao Colégio de Procuradores de Justiça, na forma do artigo 10.
 
 **Art. 173** - O processo administrativo iniciar-se-á dentro de dois dias após a constituição da comissão e deverá estar concluído dentro de sessenta dias, prorrogáveis por mais trinta dias, a juizo da autoridade processante vista de proposta fundamentada do Presidente.
 
@@ -1721,19 +1719,19 @@ art. 174 .
 
 ▪
 
-**§ 12** - Se o órgão julgador não se considerar habilitado a decidir poderá converter o julgamento em diligência, devolvendo os autos à comissão para os fins que indicar, com prazo não superior a dez dias.
+**§ 1º** - Se o órgão julgador não se considerar habilitado a decidir poderá converter o julgamento em diligência, devolvendo os autos à comissão para os fins que indicar, com prazo não superior a dez dias.
 
-**§ 22** - Retornando os autos, o órgão julgador decidirá em seis dias.
+**§ 2º** - Retornando os autos, o órgão julgador decidirá em seis dias.
 
 **Art. 185** - Será competente para decidir o processo administrativo disciplinar:
 
 I - o Procurador-Geral de Justiça, quando o acusado for Promotor de Justiça e o relatório concluir pela aplicação das penas de admoestação verbal, advertência ou censura; e 11 - o Conselho Superior do Ministério Público, nos demais casos.
 
-**§ 12** - Na hipótese de o Procurador-Geral de Justiça entender cabível ao acusado pena diversa das elencadas no inciso I, remeterá os autos que receber ao Conselho Superior do Ministério Público para julgamento.
+**§ 1º** - Na hipótese de o Procurador-Geral de Justiça entender cabível ao acusado pena diversa das elencadas no inciso I, remeterá os autos que receber ao Conselho Superior do Ministério Público para julgamento.
 
 § 2Q - É vedado ao Conselho Superior do Ministério Público fazer retornar os autos de processo disciplinar recebido do Procurador-Geral de Justiça, cabendo-lhe, nesse caso, decidir da aplicação das penas disciplinares previstas nesta Lei.
 
-**§ 32** - Quando o Conselho Superior do Ministério Público decidir pela aplicação da pena de disponibilidade, remeterá os autos ao ProcuradOr- Geral de Justiça, para os devidos fins.
+**§ 3º** - Quando o Conselho Superior do Ministério Público decidir pela aplicação da pena de disponibilidade, remeterá os autos ao ProcuradOr- Geral de Justiça, para os devidos fins.
 
 **Art. 186** - O acusado, em qualquer caso, será intimado da decisão pessoalmente, ou, se for Teve], através do órgão oficial do Estado.
 

@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-eertilico, patà OS devidos fins, que esta
+LEI Nº 9.723, DE 29 DE MAIO DE 2012.
 
-LEI foi publicada nu DOE,
-
-N.st~:?i::f~"úd~l:( -G -. ····5<J!l.0.".\_,\_\_\_0\,~ ..,;;.s{.\_ ar nelS E\_X8culi'l:.l doHt~gi,;tro ~!c i ... tfts., Legi8ja~o da Casa Civil do Governador
-
-LEI N° 9,723 ,DE 29 DE MAIO DE 2012 AUTORIA: DEPUTADO VITURIANO DE ABREU
+AUTORIA: DEPUTADO VITURIANO DE ABREU
 
 Dispõe sobre a afixação de cartazes ou adesivos indicativos sobre a obrigatoriedade da emissão de receitas médicas e odontológicas digitadas em computador, datilografadas ou escritas manualmente em letra de forma, na forma que menciona, e dá outras providências.
 

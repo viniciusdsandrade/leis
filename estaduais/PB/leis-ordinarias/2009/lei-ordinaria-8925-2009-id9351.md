@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para 0$ devIdOS fins. ql!e eSIé-. l.EI foi publicada no DOE, nesta Data
+LEI Nº 8.925, DE 27 DE OUTUBRO DE 2009.
 
-. ~{Jt:; .;;i",-,-'l\_ \_ Geréncla Executiva de RCllislrú de Ato~ e L.PQ1slação da Casa C!vil do Governarlm
-
-LEI N" 8.925 , DE 27 DE OUTUBRO DE 2009 AUTORIA: DEPUTADO ROMERO RODRIGUES
+AUTORIA: DEPUTADO ROMERO RODRIGUES
 
 Dispõe sobre o beneficio para a formação profissional em Artes Cênicas de Pessoas com Deficiência e dá outra providências.
 

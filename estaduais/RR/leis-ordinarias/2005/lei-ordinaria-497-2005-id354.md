@@ -45,8 +45,6 @@ PABX: 0\*\*(95)623-1410 • Fax: 0"(95) 623-2344/623-9945
 
 X^^Á
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 § 8o Para os fins do § 7o, poderão ser indicados até 03 (três) condutores autorizados, sendo permitida a substituição destes, desde que o beneficiário da isenção, diretamente ou por intermédio de seu representante legal, informe este fato à autoridade competente que autorizou o benefício, apresentando, na oportunidade, a indicação de outro(s) condutor (es) autorizado(s) em substituição àquele(s). (AC)
 
 **Art. 2o** Esta Lei entra em vigor na data de sua publicação.

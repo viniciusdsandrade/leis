@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devIdos fins, que esta
+LEI Nº 9.662, DE 23 DE FEVEREIRO DE 2012.
 
-LEI foi puh!icad<:~ :10 DO~- Nes , a ,-,3"" n,'., "1.1 I ., J ""'-11:~ ~,\_J.,( , ,~ Jü 1 ,;l ,. " .. ~ , c =~.J2l0,\_ 0.-.;;9\ ' , Gerência E:.,ti~;j';Vil Clt'} Reg!stl":) d.j i-\"U., "- Legislação da Casa Ci .... 1I do Governador
-
-ESTADO DA PARAíBA
-
-LEI N° 9.662 , DE 23 DE FEVEREIRO DE 2012 AUTORIA: DEPUTADO FREI ÁNASTÁCIO
+AUTORIA: DEPUTADO FREI ÁNASTÁCIO
 
 Estadualiza a Rodovia que liga os Municípios de Campina Grande à Montadas, via Povoado de Alvinho e o Distrito de Canpinote e dá outras providências.
 

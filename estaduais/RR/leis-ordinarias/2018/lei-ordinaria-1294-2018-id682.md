@@ -40,5 +40,3 @@ art.43 da Constituição Estadual, promulgo a seguinte Lei:
 Palácio Antônio Aux,sto Martins, 29 de novembro de 2018.
 
 Deputado Estadual JA '.`""r Presidente da Assembleia Legi• ativ do estado de Roraima
-
-Praça do Centro Cívico N° 202 - Bairro - Centro - Fone (95) 3623 — 1395 - Telefax: (95) 3623-3623 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE-RR na internet: www.al.rr.gov.br

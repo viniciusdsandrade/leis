@@ -52,5 +52,3 @@ Art 1° O § 3® do art. 35, da Lei Complementar n® 081, de 10 de novembro de 2
 Palácio Senador Hélio Campos/RR, 11 de setembro de 2006.
 
 OTTOMAR DE SOUSA P][ÍÍTO Governador do Estadode Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945

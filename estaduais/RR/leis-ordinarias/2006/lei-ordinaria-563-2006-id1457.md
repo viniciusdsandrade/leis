@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 A..^ v o «o
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
-
 LEIN° 563 DE 1Q DE NOVEMBRO DE 2006. ca os
 
 "Institui o Dia da Bíblia no Estado de S LU
@@ -38,5 +36,3 @@ Art Io Fica instituído no Estado de Roraima o Dia da Bíblia, a ser comemorado 
 Palácio Senador Hélio Campos/RR, 1Q de novembro de 2006.
 
 OTTOMAR DE SOUSA P1OTO Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945

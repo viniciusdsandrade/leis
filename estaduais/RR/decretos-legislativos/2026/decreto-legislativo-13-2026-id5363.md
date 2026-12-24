@@ -63,8 +63,6 @@ IV - Rogelson Heleno dos Santos;
 
 V - Cely Rodrigues Eda;
 
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: lttps://al.mr.leg.br/.
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 1 Roraima Assembleia Legislativa
 
 VI - Tamária Alencar da Silva Granjeiro;

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 15 0 DE 13 DE NOVEMBRO DE 2009.
 
 "Altera o subsídio mensal dos Membros do Ministério Público do Estado de Roraima, conforme a Constituição Federal e dispositivos da
@@ -34,5 +32,3 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembléia Legislativa apr
 Palácio Senador Hélio Campos/RR, 13 de novembro de 2009.
 
 —1 JOSÉ D ANCHA TA JUlNIOR Governador do Es o de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico siri°. Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil Fone/Fax: (95) 2121-7926 / 2121-7930

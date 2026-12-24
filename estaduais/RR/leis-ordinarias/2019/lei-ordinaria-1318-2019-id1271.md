@@ -37,10 +37,6 @@ agroecológícos; familiar tdedores V - organizações com maioria de agricultor
 
 familimes em seu quadro de sócios
 
-Praça do Centro Cívico s/n' - CEP: 69.301-380-Boa Vist: .RR Brasil E-mail.:gabincte@gabgov.rr.gov.br Pane/Fax:(95) 21217930/21217932
-
-'Amazõnia: Património dos Brasileiros:
-
 Art. 4' O Governo do Estado poderá utilizar seus institucionais, veiculados nos meios de comunicação com os quais mantém contrato de publicidade, para divulgação do Calendário de Produção da Agricultura Familiar do Estado de Roraima.
 
 Art. 5' Esta lei entra em vigor na data de sua publicação

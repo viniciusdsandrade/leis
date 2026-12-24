@@ -37,8 +37,6 @@ Art. 20-11 IS...]
 
 **§ 2°** Toda e qualquer aplicação que ocorrer através de fundos, gestores ou instituições diversas daquelas constantes do § 1° deverá, obrigatoriamente, antes de sua efetivação, ser submetida à Assembleia Legislativa, que, observando as condições de vantagens, garantias e segurança das operações para o IPERR, mediante o voto favorável de 2/3 de seus membros, autorizará sua realização. (AC)
 
-Praça do Centro Cívico n2 202 — Centro — Fone (95) 4009-5500 — CEP 69.309-380 Boa Vista — Roraima — Brasil — ALE na Internet: www.al.rr.leg.br
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE. RORAIMA - Amazônia. Patrimônio dos ♦ rASSEMBLEIA LEGISLATIVA
 
 **§ 3°** As operações que forem efetuadas sem atender aos preceitos aqui definidos, que venham gerar qualquer prejuízo para o IPERR, serão de responsabilidade do gestor do Instituto, que por elas responderá civil,
@@ -54,5 +52,3 @@ Deputado J NIER Presidente da Assemblei iva do Estado de Roraima
 / - Deputado NALDO DALÕTERIA 1° Secretário da Assembleia Legislativa do Estado de Roraima
 
 Deputado N1 GRAL r Legislativa do Estado de Roraima 2° Secretário da Assembleia
-
-Praça do Centro Cívico ng 202 — Centro — Fone (95) 4009-5500 — CEP 69.309-380 Boa Vista — Roraima — Brasil — ALE na Internet: www.al.mleg.lar

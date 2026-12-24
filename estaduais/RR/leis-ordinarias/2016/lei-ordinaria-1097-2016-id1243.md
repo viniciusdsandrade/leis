@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA
-
 LEI N° 1097 DE 26 DE AGOSTO DE 2016
 
 "Autoriza o Poder Executivo a abrir ao Orçamento Fiscal, Crédito Adicional Suplementar, em favor da Polícia Civil do Estado de Roraima, no valor global de R$2.100.000,00(dois milhões e cem mil reais) para os fins que especifica."

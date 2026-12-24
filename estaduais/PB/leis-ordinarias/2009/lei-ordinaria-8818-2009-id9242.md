@@ -10,18 +10,13 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9242"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2009/9242/9242_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.818, de 12 de junho de 2009
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, nesta Data 14/06,109 Laradúcia 5á Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAIBA
-
-LEI N° B.818 DE 12 DE JUNHO DE 2009.
+LEI Nº 8.818, DE 12 DE JUNHO DE 2009.
 
 AUTORIA: MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA
 

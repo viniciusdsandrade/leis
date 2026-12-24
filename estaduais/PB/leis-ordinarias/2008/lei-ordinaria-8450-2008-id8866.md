@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-cortlfico. para os devidos fins. til.;" : sta . DO'" nesta Dal3
-
-LEI foi publicada 110 -.
-
-Q-5fii ~t~; d .; '''listro de Ato~ o Gerência Executiva ~,~' \ 00 Governado,' Legl5laç~ o da Casa 1\11
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.450 ,DE 04 DE JANEIRO DE 2008
+LEI Nº 8.450, DE 04 DE JANEIRO DE 2008.
 
 Denomina de João Batista de Carvalho o Conjunto Habitacional em execução pela CEHAP na cidade de Pedro Régis e dá outras providências.
 

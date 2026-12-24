@@ -57,8 +57,6 @@ III — Órgãos de Execução:
 
 a) Diretoria de Administração; (NR) s/2
 
-Praça do Centro Cívico s/n° CEP: 69.301-380 Boa Vista-RR — Brasil
-
 b) Diretoria de Previdência; (NR)
 
 c) Diretoria de Finanças. (AC)
@@ -84,5 +82,3 @@ Complementar n° 181, de 8 de julho de 2011.
 Palácio Senador Hélio Campos/RR, 27 de dezembro de 2011 .
 
 JOSÉ DE NCHIF,TA JUNIOR Governadot do Estado de Roraima
-
-Praça do Centro Cívico s/n° CEP: 69.301-380 • Boa Vista-RR — Brasil

@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no COF. Nesta Data, \_: 281 0112% 12/1022 Gerencia Execuliva da Reolatro de rios: Logislação da Casa Civil do Govamador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.893 , DE 27 DE SETEMBRO DE 2012
+LEI Nº 9.893, DE 27 DE SETEMBRO DE 2012.
 
 AUTORIA: DEPUTADA LEA TOSCANO
 

@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.153, DE 13 DE MARÇO DE 2025.
 
 Cria a Política Estadual de Segurança Escolar e dá outras providências.
@@ -80,9 +76,5 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio assinatura Denarium, Governador do Estado de Roraima, em 13/03/2025, às eletrônica
 
 20:19, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16647666 e o código CRC 180C3316.
-
-13101.0000488/2025.91 16671058V2
 
 ai Grinório PARA PARA e e n

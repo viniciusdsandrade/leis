@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazânia: património dos brasileiros"
-
 LEI Ne 1.639, DE 24 DE JANEIRO DE 2022
 
 Dispõe sobre a alteração do nome do Programa Estadual de transferência de Renda, denominado Programa Renda Cidadãde Roraíma,para Cestada Família,e dá outras providências.
@@ -69,8 +67,6 @@ Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de
 
 r'l-
 
-© A autenticidadedo documento pode ser conferida no endereço httDS ://sei.rr.gov.bry©uteílticar informando o código verificador 3807375 e o código CRC 784CDED6. l=J [. i.r.: ..U.-'i'çn
-
-23101.013424/2021.34 3914103v2
+© A autenticidadedo documento pode ser conferida no endereço httDS ://sei.rr.gov.bry©uteílticar informando o l=J [. i.r.: ..U.-'i'çn
 
 ê'""! I' f«é

@@ -21,8 +21,6 @@ t
 
 r
 
-GOVERNO DO ESTADO DE RORAIMA
-
 LEI NQ 003 DE 17 DE JUNHO DE 1991
 
 Altera a Lei NO 001 de 10 de Janei ro de 1991.

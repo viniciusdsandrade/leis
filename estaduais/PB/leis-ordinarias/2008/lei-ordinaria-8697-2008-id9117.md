@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/9117"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/9117/9117_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.697, de 26 de novembro de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-.•i.. CertHic i> , para os devidos fim;, que esm
-
-L~~~ f .oi pub!icada no DOE, nesta Data ct:::s....~l. '::1 L~~~ ..-.. . -.. Z12.~. ,- ' - r "· ~·-~.,.~u.t0w...\_\_. .\_H'Uo\~·-..1 C erênc1f1 Í::(~1 :;.•t?ve tfo ~!, •.-,j~\"''i .i··' '\to•' e ESTADO DA p ARAÍBA Legi~laçao da Casa CivH·;ü'(i~v~~:~g~r ASSEMBLÉIA LEGISLATIVA "Casa de Epitácio Pessoa"
-
-LEI Nº a. 697 ,DE 26 DE NOVEMBRO DE 2008
+LEI Nº 8.697, DE 26 DE NOVEMBRO DE 2008.
 
 Altera a Le~ nº 6.379, de 02 de dezembro de 1996, que trata do ICMS, e dá outras vidências.
 

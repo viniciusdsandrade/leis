@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 '
 
-'Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 238 DE 16 DE ARRIL DE 2015
 
 Altera a Lei Complementar n° 228, de 3 de dezembro de 2014, que dispõe sobre nova redação e revogação de artigos da Lei Complementar Estadual n° 221/14 (Código de Organização Judiciária do Estado de Roraima).
@@ -42,10 +40,6 @@ Art. r Acrescenta-se o parágrafo único ao Art. 97-A da Lei Complementar n° 22
 **Art. 97-A** [...J. IaVIU[...].
 
 **Parágrafo único.** Adestituição dos imóveis constantes dos incisos deste artigo será definida por meio de Resolução do Tribunal do Pleno. (AC)
-
-Palácio SenadorHélio Campos Praça do Centro Cívico s/n"- Ccniro -CEP: 69JO 1-380 •Boa Vbia-RR - Brasil Fone / Fax: (95) 2121-7926 / 2121-7930 Aríete de Souza Santos - IS/O4/2015 17:21:46 DATL/Casa Civil - datl.casacivil.rr«)bol-com.br
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 3o** Fica revogado o inciso V do Art. 97-A da Lei Complementar Estadual n° 228, de 3 de dezembro de 2014.
 

@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que 981'
+LEI Nº 9.427, DE 12 DE JULHO DE 2011.
 
-LEI foi republicada no DOE,
-
-Nes~~ â O ; ~ ~ ~9off La JM \ -<'> Gerência Executivil de Registro de Atos e legislaçãO da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.427 ,DE 12 DE julho DE 2011 AUTORIA: DEPUTADA DANIELLA RIBEIRO
+AUTORIA: DEPUTADA DANIELLA RIBEIRO
 
 Dispõe sobre a comercialização e as condições de armazenamento e uso de gás liquefeito de petróleo (GLP) e dá outras providências
 

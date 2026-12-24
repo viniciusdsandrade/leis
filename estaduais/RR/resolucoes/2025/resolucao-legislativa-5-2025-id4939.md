@@ -45,8 +45,6 @@ XIII - assessoramento técnico e elaboração de propostas para a promoção do 
 
 XIV - promover a articulação entre órgãos, instituições e entidades públicas e privadas, em âmbito municipal, para intercâmbio técnico e cooperação estratégica" (NR)
 
-Praça do Centro Cívico N° 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623
-
 CEP: 69.300-000 - 8oa Vista - Roraima - Brasil - ALE-RR na internet: www.al.rr.gov.br
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA al Roraima Assembleia Legislativa
@@ -68,7 +66,5 @@ FRANCISCO DOS SANTOS SAMPAIO:6837 2N
 Deputado SOLDADO SAMPAIO
 
 Presidente da Assembleia Legislativa do Estado de Roraima.
-
-Praça do Centro Cívico N° 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623
 
 CEP: 69.300-000 - Boa Vista - Roraima --Brasil-ALE-RR na internet: www.al.rr.gov.br

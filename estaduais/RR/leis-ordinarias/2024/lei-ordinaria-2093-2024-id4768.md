@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 . 27/12124, 15:15 SEI/GRR - 15777446 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.093 DE 27 DE DEZEMBRO DE 2024.
 
 Incorpora à legislação tributária estadual o Convênio ICMS n° 143, de 6 de dezembro de 2024, e altera a Lei n° 2.012, de 16 de julho de 2024.
@@ -49,10 +45,6 @@ Governador do Estado de Roraima
 
 seil a Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 27/12/2024, às 10:44, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrónica
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17339551&infra\_sistem... 1/2 27/12124, 15:15 SEI/GRR - 15777446 - Lei Ordinária
+1/2 27/12124, 15:15 SEI/GRR - 15777446 - Lei Ordinária
 
 A autenticidade do documento pode ser conferida no endereço https://sei.n.gov.br/autenticar informando o código verificador 15734822 e o código 2 CRC 6ED4AB61.
-
-22101.015636/2024.36 15777446v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17339551&infra\_sistem... 2/2

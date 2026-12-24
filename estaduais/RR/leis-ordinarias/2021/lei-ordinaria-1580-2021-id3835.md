@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.580, DE 13 DE DEZEMBRO DE 2021
 
 Inclui, no Calendário Oficial do Estado de Roraima, o Dia Estadual de Combate à Gordofobia.
@@ -48,9 +44,5 @@ Governador do Estado de Roraima
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 3628690 SEI 13101.0004584/2021.84/ pg. 1 2C d| Denarium, Governador do Estado de Roraima, em 13/12/2021, às
 
 23:40, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3616971 e o código CRC 317DBF79.
-
-13101.0004584/2021.84 3628690v3
 
 -ei Ordinária CASA CIVIL/DATL/LEGISLATIVO 3628690 SEI 13101.00 4684/2021.64 / po. 2

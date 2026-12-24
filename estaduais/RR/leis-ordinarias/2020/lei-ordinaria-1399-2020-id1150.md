@@ -39,4 +39,4 @@ sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Esta
 
 eletrônica
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 0158404 e o código CRC FA4C5322. ESSEMBLEIA LEGISLATIVA DE RORAIMA SUPERINTENDÊNCIA LEGISLATIVA PROTOCOLO LEGISLATIVO Recebido em: 07 105 12020
+ESSEMBLEIA LEGISLATIVA DE RORAIMA SUPERINTENDÊNCIA LEGISLATIVA PROTOCOLO LEGISLATIVO Recebido em: 07 105 12020

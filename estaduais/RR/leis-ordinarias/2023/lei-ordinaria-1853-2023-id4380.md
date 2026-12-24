@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.853, DE 21 DE AGOSTO DE 2023.
 
 Dá denominação do Ginásio Poliesportivo Estadual da Sede do Município de Pacaraima, para Ginásio Poliesportivo Ten. PM. José Antônio Moreira Silva Filho.
@@ -42,9 +38,5 @@ sei! Documento assinado eletronicamente por Antonio
 Denarium, Governador do Estado de Roraima, em 21/08/2023, as assinatura eletrônica
 
 11:29, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 9719546 e o código CRC E42C93B5.
-
-13101.0002389/2023.81 9785619v3
 
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 9785619 SEI 13101.0002389/2023.81/ po. 1

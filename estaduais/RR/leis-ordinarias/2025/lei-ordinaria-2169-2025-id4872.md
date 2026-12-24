@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima Amazânia: património dos brasileiros
-
 LEI NQ 2.169, DE 24 DE ABRIL DE 2025
 
 Assegura as mulheres submetida:; à mastectomia, a prioridade no atendimento e tratamento de fisioterapia no estado de Roraima.
@@ -38,7 +36,5 @@ PalácioSenador Hélio Campos/RR, 24 de abril de 2025
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 2.4/04/2025. às :eÊelrâ :w 19:47, conforme Art. 5e, Xlll, ''b'', do Decreto Ng 27.971-1:/2019.
 
 A autenticidadedo documento pode ser conferida no endereço informando o có(ligo
-
-verificador 17160308 e o código CRC 5F15B389
 
 13101.0001005/2025.75 ].7251002v2

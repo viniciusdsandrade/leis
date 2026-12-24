@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.301, DE 29 DE DEZEMBRO DE 2025.
 
 Dispõe sobre a criação do Instituto de Desporto, Juventude e Lazer do Estado de Roraima - IDJuv no âmbito da Estrutura Organizacional do Poder Executivo Estadual, e dá outras providências.
@@ -57,7 +53,7 @@ V - executar a educação e desporto estudantil, compreendendo o esporte educaci
 
 VI - promover e gerir o esporte de alto rendimento e apoiar as Organizações Esportivas;
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao oriaem=arvore visualizar&id documont=226220528 infor mintam a ir 29/12/20,25, 21:22 SEI/GRR - 20688547 - Lei Ordinária
+oriaem=arvore visualizar&id documont=226220528 infor mintam a ir 29/12/20,25, 21:22 SEI/GRR - 20688547 - Lei Ordinária
 
 VII - atuar na gestão inclusiva e qualidade de vida, promovendo o esporte, o lazer, a saúde e a inclusão social através do desenvolvimento do paradesporto;
 
@@ -167,7 +163,7 @@ VI - recursos provenientes do Fundo de Manutenção e Desenvolvimento da Educaç
 
 1 - bens, direitos e valores que a qualquer título lhe sejam adjudicados ou transferidos;
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao origem=arvore visualizar&id documentn=22633053linfra sistam 2/5
+origem=arvore visualizar&id documentn=22633053linfra sistam 2/5
 
 II - bens patrimoniais, em uso ou não, da Administração Pública Estadual, Direta ou Indireta, que lhe sejam transferidos;
 
@@ -207,15 +203,13 @@ $3° A investidura nos cargos efetivos e em comissão far-se-á por ato do Diret
 
 Palácio Senador Hélio Campos/RR, 29 de dezembro de 2025.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id documento=22633053&infra sistem... 4/5
+documento=22633053&infra sistem... 4/5
 
 (assinatura eletrônica) ANTONIO DENARIUM
 
 Governador do Estado de Roraima
 
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 29/12/2025, às 21:13, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrônica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 20652139 e o código CRC B7F3A82D.
 
 ## ANEXO I
 
@@ -243,4 +237,4 @@ IDJUV - IDJUVR QUADRO DE CARGOS COMISSIONADOS E REMUNERAÇÃO
 | TOTAIS |  | 98 |  | R$ 457.045,11 |
 | 13101.0003252/2025.14 |  |  |  | 20688547v3 |
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao origem=arvore visualizar&id dorumantn=22622053Pinfon
+origem=arvore visualizar&id dorumantn=22622053Pinfon

@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certiftco,.para OS ~evidos fins, que esta
+LEI Nº 9.645, DE 29 DE DEZEMBRO DE 2011.
 
-LEI fOI publicada no DOE • Ncsla ,Data {)f r U !dill1 Ger~ncia E.'(8Cul!\{a de Reg/stlo de Atos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAíBA
-
-LEI N° 9.645 ,DE 29 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO ASSIS QUINTANS
+AUTORIA: DEPUTADO ASSIS QUINTANS
 
 Cria o Comitê Estadual da Reserva da Biosfera da Caatinga no Estado da Paraíba - CERBCAAT-PB, na forma que indica, e dá outras providências.
 

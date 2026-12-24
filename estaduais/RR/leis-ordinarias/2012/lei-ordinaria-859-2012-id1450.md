@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
-
 LEIN0 859 DE 18 DE JULHO DE 2012.
 
 "Aprova prorrogação do prazo de duração da Secretaria de Estado Extraordinária da Promoção Humana e Desenvolvimento - SEPHD."
@@ -34,5 +32,3 @@ Art. Io Fica aprovada a prorrogação do prazo de duração da Secretaria de Est
 Palácio Senador Hélio Campos/RR. 18 de julho de 2012.
 
 JOSÉ DE KNCHIÈTA JÚNIOR Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: (95)2121-7926 / 2121-7930 Lebb-17/07/2012 09:57:53 DATL/Casa Civil - datl.casacivil.rr(5)bol.com.br

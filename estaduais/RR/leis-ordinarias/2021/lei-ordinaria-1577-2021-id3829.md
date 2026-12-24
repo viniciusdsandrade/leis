@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.577, DE 13 DE DEZEMBRO DE 2021
 
 Dispõe sobre a alteração da Lei 1.450, de 18 de janeiro de 2021, sobre o Plano Plurianual - PPA, para o quadriênio 2020-2023.

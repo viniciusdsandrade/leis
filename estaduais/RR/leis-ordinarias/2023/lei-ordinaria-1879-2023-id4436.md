@@ -78,5 +78,3 @@ Art. 6' O Poder Executivo poderá regulamentar esta lei, no que couber.
 Art. 7' Esta lei entra em vigor 90 (noventa) dias após a sua publicação.
 
 Palácio Antânio Augusto Mastins, 3 1 de outubro de 2023
-
-Praça do Centro Cívico, 202 Centro -- Fone (95) 3623-1395 Telefax (95) 3224-7777 CEP 69309-380 Boa Vista Roraima -- Brasil ALE na Internet: WUW:ê!:!.!:kg:br

@@ -88,8 +88,6 @@ CARGOS DE NÍVEL SUPERIOR DE PROVIMENTO EFETIVO
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail.:gabinete @gabgov.rr.gov.br
 
 ## ANEXO II
@@ -113,8 +111,6 @@ CARGOS DE NÍVEL MÉDIO, TÉCNICO E ADMINISTRATIVO DE PROVIMENTO EFETIVO
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil s-mail. gabinete @gabgov.rr.gov.br
-
 ## ANEXO III
 
 CARGOS DE NÍVEL BÁSICO (AUXILIAR) DE PROVIMENTO EFETIVO
@@ -131,11 +127,7 @@ CARGOS DE NÍVEL BÁSICO (AUXILIAR) DE PROVIMENTO EFETIVO
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete @gabgov.rr.gov.br a lA
-
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ## ANEXO IV
 
@@ -177,8 +169,6 @@ VENCIMENTO (RS)
 | XV | 29.893,57 | 14.947,01 | 8.560,46 |
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 -mail.:gabinete @@gabgov.r.gov.t Fone/Fax: (95) 21217930 / 2121793
 
@@ -238,8 +228,6 @@ CÓDIGO
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail.:gabinete @gabgov.rr.gov.br
 
 ## ANEXO VI
@@ -256,8 +244,6 @@ MP/NB-1 2.254,23
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete@gabgov.rr.gov.br Fone/Fax: (95) 21217930/21217932
-
 ## ANEXO VII
 
 CARGOS DE NÍVEL BÁSICO (AUXILIAR) DE PROVIMENTO EFETIVO
@@ -273,5 +259,3 @@ CARGOS DE NÍVEL BÁSICO (AUXILIAR) DE PROVIMENTO EFETIVO
 |  |  |  | 164.625,45 |
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete@gabgov.rr.gov.br

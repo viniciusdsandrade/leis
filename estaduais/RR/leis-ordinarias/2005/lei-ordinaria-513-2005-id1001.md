@@ -33,8 +33,6 @@ Art. Io No âmbito da Administração Pública Estadual direta, autárquica e fu
 
 § 2o Não poderão ser objeto de execução indireta as atividades inerentes às categorias funcionais abrangidas pelo plano de cargos do órgão ou entidade, salvo expressa disposição legal em contrárje-etkauando se tratar de cargo extinto, total ou parcialmente, cuja expansão quantitativa ^steja vedada ou para os quais inexistam concursados aprovados ou, ainda, cuja quantifícaçato do concurso seja insuficiente para a realização das atividades no âmbito do quadro geral drçessoal/
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 ^—A
 
 **§ 3°** Em razão das disposições contidas nesta Lei, os Cargos abaixo enumerados, previstos no Anexo I, da Lei n° 392, de 14 de agosto de 2003, por se constituírem em atividade meio e não atividade fim de qualquer dos órgãos da Administração Pública, Direta, Indireta, Autárquica e Fundacional, são, nesta oportunidade, estratificados nos quantitativos estipulados no referido Anexo I, podendo, ser objeto de execução indireta, a saber:
@@ -80,8 +78,6 @@ III-subordinação dos empregados da contratada à administração da contratant
 **Art. 5o** Os contratos de que trata esta Lei, que tenham por objeto a prestação de serviços executados de forma contínua poderão, desde que previsto no edital, admitir repactuação visando à adequação aos novos preços de mercado, observados o interregno mínimo de um ano e a demonstração analítica da variação dos componentes dos custos do contrato, devidamente justificada.
 
 **Art. 6o** A administração mdicará um gestor do contrato, que será responsável pelo acompanhamento e fiscalização de/sua execução, procedendo ao registro das ocorrências e adotando as providências necessárias ao seu fiel cumprimento, tendo por parâmetro os resultados previstos no contrato.
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
 
 **Art. 7o** Os órgãos e entidades contratantes divulgarão ou manterão em local visível e acessível ao público, listagem mensalmente atualizada dos contratos firmados, indicando a contratada, o objeto, valor mensal e quantitativo de empregados envolvidos em cada contrato de prestação de serviços.
 

@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-Assembléia Legislativa
-
 LEI NQ 064/94 DE 09 DE MARÇO DE 1994
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA, DEPUTADO AÍRTON ANTÔNIO SOLIGO, faço saber que a Assembléia Legislativa do Estado de Roraima manteve, e eu, nos termos do art. 43, § 8, da Constituição Estadual, c/c o art, 254 do Regimento Interno deste Poder, promulgo as seguintes Lei.
@@ -36,8 +32,6 @@ Art. 2º - Os veículos de que trata esta Lei serão recolhidos aos seus órgão
 Parágrafo Único - 0 não recolhimento sem justificativa implicará responsabilidade conjunta do motorista e dos seus chefes imediato e mediato.
 
 Art. 3º - Os veículos destinados a viagens ao Interior ou que se desloquem no perímetro urbano da Capital ou das localidades onde estejam lotados, fora do horário permitido e no uso executivo em serviço, deverão portar autorização especial emitida pela autoridade maior do órgão ao qual pertença, excluídos dessa obrigatoriedade o Governador do Estado, o Presidente da Assembléia Legislativa e os Presidentes do Tribunal de Justiça, Tribunal de Contas e Procurador Geral do Ministério Público Estadual.
-
-Praça do Centro Civíco N.° 202-üeiitro — Fone (095) 224-9424 — Foz: 224-9272 Boa Vista — Roraima
 
 :) 1\* .'• •; '>.,' 'j,• "~-.j" ' ,. •' :'•. •\*'• 'V "' -'
 
@@ -66,8 +60,6 @@ Art. 6º - Revogam-se as disposições em contrário.
 Palácio Antônio Martins, em 9 de março de 1994,
 
 Deputado Aírto Pres
-
-Praça do Centro Cívico N.° 202-Centro Fone IU9S) 224-9424 — Fax- 224 9272 Boa Vista Roraima
 
 WJ^JJWS"^ üíiK')4?"' Sf-1'r."" ,-J'-:
 

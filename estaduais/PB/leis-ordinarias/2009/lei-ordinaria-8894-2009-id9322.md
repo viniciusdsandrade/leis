@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico , para os devidos fins, que esta
+LEI Nº 8.894, DE 23 DE SETEMBRO DE 2009.
 
-LEI foi publicada no DOE, neste Data íJI. t i 0::u. o:r. ESTADO DA PARAÍBA \_(I.o'A=·"::'Q."",-bJl"\_"'~S",4;J;'; ,.. '\_S">.;9,.,..-\_.\_ \_ H . . .. .
-
-ASSEMBLÉIA LEGISLATIVA Gerênc:ia E~ecuth!~ tle Regi~;lf() d-3 N o:' r: Casa de Epitácio Pessoa l. PQ'<':],':::="l') (j::=! Casf: C Ivil (io G0'/~,!rrlaÕV!
-
-LEI N° 8.894, DE 23 DE SETEMBRO DE 2009. AUTORIA: DO DEPUTADO BRANCO MENDES
+AUTORIA: DO DEPUTADO BRANCO MENDES
 
 Institui o Dia do Atleta Paraolimpico DO Estado da Paraíba.
 

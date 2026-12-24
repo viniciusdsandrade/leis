@@ -53,8 +53,6 @@ a) Diretoria de Administração. (NR) 1 - Coordenadoria de Informática. (NR) 2 
 
 b) Diretoria de Previdência Social. 1 - Assessoria Técnica.
 
-Praça do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil Fone / Fax: 0\*\*(95) 2121-7926 12121-7930 Lebb - 08/07/2011 16:3735
-
 2 - Gerência de Previdência. 2.1 - Divisão de Concessão de Benefícios. 2.1.1 - Seção de Análise de Beneficios. (NR) 2.2 - Divisão de Acompanhamento, Controle e Normatização.
 
 c) Diretoria de Finanças. (AC) 1 - Assessoria Técnica."
@@ -65,8 +63,6 @@ c) Diretoria de Finanças. (AC) 1 - Assessoria Técnica."
 
 CARGO QUANTIDADE CCIPER Presidente 01 1 Diretor Administrativo 01 Diretor Financeiro 01 2 Diretor de Previdência Social 01 Procurador Jurídico 01 3 Gerente 02 4 Assessor Especial 02 Chefe de Gabinete 01 5 Chefe de Controle Interno 01 Assessor de Comunicação 01 Presidente da C.P.L. 01 6 Coordenador de Informática 01 Chefe de Divisão 06 7 Assessor Técnico 02 8 Chefe de Sessão 05 9 Secretária I 01 10 Secretária II 03 11 Assistente I 03 12 Assistente II 04 13 TOTAL 38 ....
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil
-
 QUADRO DE REMUNERAÇÃO DOS CARGOS COMISSIONADOS, DE DIREÇÃO, CHEFIA E ASSESSORAMENTO.
 
 CCIPER VENCIMENTO 1 13.950,00 2 9.765,00 3 3.913,53 4 3.354,45 5 2.236,30 6 2.096,53 7 1.677,23 8 1.118,15 9 1.006,34 10 888,93 11 637,35 12 545,00 13 545,00
@@ -76,5 +72,3 @@ Art. 3" Esta Lei Complementar entra em vigor na data de sua publicação.
 Palácio Senador Hélio Campos/RR, 8 de julho de 2011.
 
 ,La JOSÉ D1 ANCHITA JUNIOR Governador do Estado de Roraima
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 Boa Vista-RR — Brasil

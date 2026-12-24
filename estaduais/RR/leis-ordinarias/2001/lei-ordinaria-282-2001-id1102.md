@@ -37,8 +37,6 @@ III - declaração de matricula fornecida pela instituição.
 
 **Art. 4o** O valor do auxílio creche/pré-escola é estipulado de acordo com a/ disponibilidade de recursos financeiros de cada órgão, a ser pago mensalmente junto com o^ proventos do Servidor.
 
-Palácio Antônio Martins - Praça do Centro Civico. 202 - PABX (95) 623-1516 - Tetefax (95) 623-1420 CEP: 69.301-380 Boa Vista - Roraima - Brasil
-
 **Parágrafo único.** São ratificadas as concessões já realizadas, devendo seus valores serem adaptados a partir de Io de janeiro de 2001 às normas da presente Lei.
 
 **Art. 5o** O Servidor deixará de receber os benefícios desta Lei nos seguintes casos:
@@ -60,5 +58,3 @@ IV - deixar de apresentar documentos constantes do Art. 3o da presente Lei.
 io Antônio Martins, 09 de março de 2001.
 
 Dep HERBSON JAIROTOpSEIRO BANTIM Presider
-
-Palácio Antônio Martins - Praça do Centro Cívico. 202 - PABX (95) 623-1516 - Telefax (96) 623-1420 m CEP: 69.301-380 - Boa Vista - Roraima - Brasil

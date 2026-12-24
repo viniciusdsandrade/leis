@@ -40,5 +40,3 @@ O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos termos
 **Art. 7°** Esta lei entra em vigor a partir da data de sua publicação.
 
 Palácio Antônio Augusto Martins, 15 de abril de 2024.
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

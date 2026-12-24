@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN0 1114 DE 27 DE OUTUBRO DE 2016.
 
 "Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor do Instituto de Amparo a Ciência, Tecnologia e Inovação do Estado de Roraima, Crédito Suplementar, no valor global de RS400.000,00 (quatrocentos mil reais), para os fins que especifica."
@@ -37,13 +35,9 @@ Palácio Senador Hélio Campos. 27 ^e outubro de 2016.
 
 SUELY CAMPOS/ Governadora do Estado de
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete tóigabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 Assembf-a Legislativo doEsfcds Roraima AS ÍO hg r\p, - -^à\_min
 
 %--q£
-
-ESTADO DE RORAIMA 'Amazônia: Patrimônio dos Brasileiros
 
 ## ANEXO I
 
@@ -73,11 +67,7 @@ DESPESAS CAPITAL 102 199.960,00 199.960,00
 
 TOTAL 400.000,00 - 400.000,00
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinctc @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 Assembléia Legislativo do Estado de Roraima Protocolo ei n3JJJ2/J& As hO hs. rQOj min "Kõ^rvQ ?&. C6L
-
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 ## ANEXO II
 
@@ -100,7 +90,5 @@ CÓDIGO ESPECIFICAÇÃO VALOR (RS 1,00)
 1112.04.31 Imposto de Renda retido nas Fontes sobre os Rendimentos do Trabalho 400.000.00
 
 Total 400.000,00
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinctc v7.gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 Assembiéia Legislativo \ do Estado de Roraima Protocolo em ZJJJQlkl As tO hs.âQ\_min

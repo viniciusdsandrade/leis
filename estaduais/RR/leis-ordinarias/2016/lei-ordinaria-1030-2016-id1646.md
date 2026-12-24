@@ -97,10 +97,6 @@ a) 5 (cinco) horas de trabalhopedagógico na unidade escolar; (AC)
 
 b) 9 (nove) horas de estudo, planejamento epesquisa, em local de livre escolha. (AC)
 
-Praça do Centro Cívico s/n? - CEP: 69.301-380 -Boa Vista-RR - Brasil ^dtSia E-mail..-gabinete @gabgov.rr.gov.br íífJSSK Fone/Fax: (95) 21217930 / 21217932
-
-"Amazônia: Patrimônio dos Brasileiros'
-
 **§4°** Além dos professores com licenciatura plena em áreas específicas de ensino, farão jus ao direito de opção por qualquer uma das jornadas de trabalho previstas neste artigo os professores com formação em pedagogia, os professores readaptados, os professores com magistério de Nível Médio e os professores com formação em cursos Normal Superior que desempenhem funções de assessoramento pedagógico nas escolas em apoio aos discentes:(AC)
 
 Art. T A Lei n° 892, de 25 de janeiro de 2013, passa a vigorar acrescida do artigo 15- A, com a seguinte redação:
@@ -135,8 +131,6 @@ II-adicionalde interiorização;
 
 **Art. 28.** A Gratificação de Incentivo à Docência pelo Atendimento Educacional Especializado (GIDAE) corresponde a 30% (trintapor cento) do vencimento básico do profissional. fNR)
 
-Praça do Centro Cívico s/n? - CEP: 69.301-380 -Boa Vista-RR - Brasil G(ortVft E-mail.:gabinete @gabgov.rr.gov.br ^rSSÜ- Fone/Fax: (95) 21217930 / 21217932
-
 **Art. 11.** O caput do artigo 30 da Lei n° 892, de 25 de janeiro de 2013, passa a vigorar com a seguinte redação:
 
 **Art. 30.** A remuneração de Função de Direção de Escola (GFDE) incide sobre o vencimento inicial da classe B, padrão I, da respectiva carreira e será paga nos seguintes percentuais: (NR)
@@ -170,8 +164,6 @@ a) 20 (vinte) horaspara atividades em sala de aula; (AC)
 b) 10 (dez) horaspara atividades extraclasse. (AC)
 
 III-jornada de trabalho de 40 (quarenta) horas semanais, sendo: (AC)
-
-Praça do Centro Cívico s/n2 - CEP: 69.301-380 -Boa Vista-RR - Brasil GOVERNO E-mail.:gabinete @ga bgov.rr.gov. br -(525? Fone/Fax: (95) 21217930 / 21217932
 
 a) 26 (vinte e seis) horas paraas atividades em sala de aula; (AC)
 
@@ -245,8 +237,6 @@ I-de 5% (cinco por cento), para acessopor estradas ao território etnoeducaciona
 
 M Palácio Senador Hélio Campos Praça do Centro Cívicos/n\* - CEP: 69.301-380 -Boa Vista-RR- Brasil GOVERNO E-mail.:gabinete @gabgov.rr.gov.br ^SSX- Fone/Fax: (95) 21217930 / 21217932
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 IlaV[...]
 
 VI- VETADO
@@ -279,11 +269,7 @@ VI- VETADO
 
 **Art. 101-A.** Osprofissionais da educação que se encontram afastados para tratamento de saúde, em decorrência do exercício de suajunção, somentepoderão ser readaptados em funções de Magistério, sem acréscimo dejornada de trabalho e sem redução de seus vencimentos e 'gratificações. (AC)
 
-Praça do Centro Cívicos/n? - CEP: 69.301-380 -Boa Vista-RR- Brasil ®°^I5\*S E-mail.:gabinete @ga bgov.rr.gov.br S5SS? Fone/Fax: (95) 21217930 / 21217932
-
 à^jLji
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 **Art. 30.** VETADO
 
@@ -311,8 +297,6 @@ b) não havendo compatibilidade de horário, será afastado do cargo, sendo-lhe 
 
 §1°No caso de afastamento do cargo, o servidor contribuirá para a seguridade social como se em exercício estivesse. (AC)
 
-Praça do Centro Cívico s/n^ - CEP: 69.301-380 -Boa Vista-RR- Brasil GOVERNO E-mail.:gabinete @gabgov.rr.gov.br ^52í? Fone/Fax: (95) 21217930 / 21217932
-
 C^—^^-^li
 
 **§2°** O servidor investido em mandato eletivo ou classista não poderá ser removido ou redistribuído de oficiopara localidade diversa daquela onde exerce o mandato (AC). Art.l02-B. O servidor da Educação Básica do Estado de Roraima não poderá ausentar-se do País para estudo ou missão oficial sem autorização do Governador do Estado. (AC)
@@ -339,8 +323,6 @@ C^—^^-^li
 
 **Art. 109.** Os atuais ocupantes dos cargos efetivos professor 1 e II, criados pela Lei 321, de 2001, e reestruturados pela Lei 609, de 2007, desde que optem e atendam o requisito de habilitação em Licenciatura Plena, Licenciatura Curta, Licenciatura Intercultural, Normal Superior e Magistério Indígena, passam a integrar o cargo da Carreira de
 
-Praça do Centro Cívico s/n? - CEP: 69.301-380 -Boa Vista-RR - Brasil GOVTOIO E-mail.:gabinete @gabgov.rr.gov.br ^SSma- Fone/Fax: (95) 21217930 / 21217932
-
 Magistério de Educação Indígena, constante do Quadro 3 do Anexo II desta Lei, ficando assegurados os direitos adquiridos. (NR)
 
 **Art. 36.** VETADO
@@ -364,8 +346,6 @@ Magistério de Educação Indígena, constante do Quadro 3 do Anexo II desta Lei
 **Art. 124.** [...]
 
 **§1°** Odisposto no caput deste artigo não poderá reduzir as16 (dezesseis) horas paraas atividades em classe, nem as 3 (três) horas de trabalho pedagógico coletivo na unidade escolar, da jornada de trabalho de tempo parcial dos servidores da Carreira de Magistério da Educação Básica e da Carreira de Magistério da Educação Indígena optantes dajornada de trabalho de 25 (vinte e cinco) horas. (NR)
-
-Praça do Centro Cívico s/n? - CEP: 69.301-380 -Boa Vista-RR - Brasil GOVERNO E-mail.:gabinete @gabgov.rr.gov.br ™RSS3Í? Fone/Fax: (95) 21217930 / 21217932
 
 **§2°** O disposto no caput deste artigo não poderá reduzir as20 (vinte) horas para as atividades em classe, nem as 4 (quatro) horas de trabalho pedagógico coletivo na unidade escolar, da jornada de trabalho de tempo parcial dos servidores da Carreira de Magistério da Educação Básica e da Carreira de Magistério da Educação Indígena optantes dajornada de trabalho de 30 (trinta) horas.(NR)
 
@@ -391,8 +371,6 @@ III - Seção III: Do Afastamento para Estudo ou Missão no Exterior, compreende
 
 **Art. 44.** Revogam-se os incisos I do art. 30 e o inciso I do art. 56 da Lei n° 892, de 25 de janeiro de 2013.
 
-Praça do Centro Cívico s/ne - CEP: 69.301-380 -Boa Vista-RR - Brasil 6<d«ua E-mail.:gabinete @gabgov.rr.gov.br "roSma- Fone/Fax: (95) 21217930 / 21217932
-
 **Art. 45.** Revogam-se os incisos III, IV, V e VI do artigo 27, os artigos 31, 32, 33, 56, 57, 58, 59, 120 e 121, parágrafo único do artigo 124 e 127 da Lei n°892, de 25 de janeiro de 2013, assegurados os direitos adquiridos.
 
 **Art. 46.** Os efeitos financeiros serão considerados a partir da publicação desta Lei.
@@ -403,11 +381,7 @@ Palácio Senador Hélio Camposi de janeiro de 2016.
 
 STJEÈY CAMPpS Governadora do Estadt de Roraima
 
-Praça do Centro Cívicos/ns - CEP: 69.301-380 -Boa Vista-RR- Brasil GOVERNO E-mail.:gabinete @gabgov.rr.gov.br DO POVO — RORAIMA — Fone/Fax: (95) 21217930 / 21217932
-
 --\\_----~\_\*£-1,
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 ANEXO I QUADR02 TABELA DE VENCIMENTO BÁSICO DO CARGO DE PROVIMENTO EFETIVO DE PROFESSORDE EDUCAÇÃO BÁSICA CARGO CLASSE PADRÃO VENCIMENTO BÁSICO REGIME DE TRABALHO
 
@@ -426,10 +400,6 @@ PROFESSOR DA II 3.407,28 5.140,26 6.853,69 EDUCAÇÃO B III 3.577,65 5.397,28 7.
 V 3.944,35 5.950,50 7.934,00 I 4.218,55 6.063,72 8.084,96 11 4.429,48 6.366,91 8.489,21 C III 4.650,95 6.685,25 8.913,67
 
 IV 4.883,50 7.019,51 9.359,35 V 5.127,67 7.370,49 9.827,32 I 5.483,21 7.581,31 10.108,41 II 5.757.37 7.960,38 10.613,83 D III 6.045,24 8.358,39 11.144,52 IV 6.347,50 8.776,31 11.701,75 V 6.664,88 9.215,13 12.286,84
-
-Praça do Centro Cívico s/n? - CEP: 69.301-380 -Boa Vista-RR - Brasil GOVERNO E-mail.:gabinete @gabgov.rr.gov.br DO POVO — RORAIMA — Fone/Fax: (95) 21217930 / 21217932
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 ANEXO II QUADRO 2 TABELA DE VENCIMENTO BÁSICO DO CARGO DE PROVIMENTO EFETIVO DE PROFESSOR DE EDUCAÇÃO INDÍGENA
 
@@ -471,11 +441,7 @@ IV 6.347,50 8.776,31 11.701,75
 
 V 6.664,88 9.215,13 12.286,84
 
-Praça do Centro Cívico s/n\* - CEP: 69.301-380 -Boa Vista-RR - Brasil GOVERNO E-mail.:gabinete @gabgov.rr.gov.br do POVO - RiMÍA'.Y.A- Fone/Fax: (95) 21217930 / 21217932 leandro.bastos- 21/01/2016 17:26:09
-
 \ y
-
-'Amazônia: Patrimônio dos Brasileiros"
 
 ## ANEXO V
 
@@ -492,10 +458,6 @@ II 5.296,12 III 5.560,92 IV 5.838,97 V 6.130,92 I 6.527,32 II 6.853,69 ORIENTADO
 V 9.827,32
 
 I 10.108,41 II 10.613,83 D III 11.144,52 IV 11.701,75 V 12.286,84
-
-Praça do Centro Cívico s/n\* - CEP: 69.301-380 -Boa Vista-RR - Brasil GOVERNO E-mail.:gabinete @gabgov.rr.gov.br DO POVO — RORAIMA — Fone/Fax: (95) 21217930 / 21217932
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 ## ANEXO V
 
@@ -520,5 +482,3 @@ I 8.084,96
 II 8.489,21 C III 8.913.67
 
 IV 9.359,35 V 9.827,32 I 10.108,41 II 10.613,83 D III 11.144,52 IV 11.701,75 V 12.286,84
-
-Praça do Centro Cívico s/ns - CEP: 69.301-380 -Boa Vista-RR - Brasil GOVERNO E-mail.:gabinete @ga bgov.rr.gov. br oo POVO — RORAIMA — Fone/Fax: (95) 21217930 / 21217932

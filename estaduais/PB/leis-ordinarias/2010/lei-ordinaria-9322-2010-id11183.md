@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE,
-
-Nesta Data, 3/1/2 12020
-
-Gerência Exacuilva da Registro de Atos e Legislação da Casa Civil de Governador
-
-LEI N° 9.322 , DE 30 DE DEZEMBRO DE 2010
+LEI Nº 9.322, DE 30 DE DEZEMBRO DE 2010.
 
 AUTORIA: DEPUTADO ASSIS QUINTANS
 

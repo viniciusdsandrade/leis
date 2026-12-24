@@ -27,8 +27,6 @@ A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o P
 
 **Art. 1°** O Art. 20-D, da Constituição do Estado de Roraima, passa a vigorar com a seguinte redação: "Art. 20-D. A remuneração e o subsídio dos ocupantes de cargos, funções e empregos públicos da administração direta, autárquica e fundacional, dos membros de qualquer dos Poderes do Estado e dos Municípios; do Ministério Público; da Defensoria Púbica; do Tribunal de Contas; dos detentores de mandato eletivo, e dos demais agentes políticos; bem como os proventos, pensões ou outra espécie remuneratória, percebidos cumulativamente ou não, incluídas as vantagens pessoais ou de qualquer outra natureza, não poderão exceder o subsídio mensal, em espécie, aplicando-se como limite: nos Municípios, o subsídio do Prefeito; no Estado, no âmbito dos Poderes Executivo, Legislativo e Judiciário, o subsídio dos Desembargadores do Tribunal de Justiça do Estado de Roraima, limitado a 90,25% (noventa inteiros e vinte e cinco centésimos por cento) do subsídio mensal, em espécie, dos Ministros do Supremo Federal, limite aplicável aos ocupantes de cargos de natureza jurídica, essenciais e exclusivas do Estado, que são os membros do Ministério Público do Estado, membros da Procuradoria Geral do Estado, Delegados de Polícia Civil do Estado, membros da Procuradoria Geral da Assembleia Legislativa, membros da Defensoria Pública do Estado e membros do 'tribunal de Contas do Estado." (NR)
 
-Praça do Centro Cívico ne 202 — Centro — Fone (95) 3623-1395 — Telefax (95) 3224-7777 — CEP 69.309-380 1
-
 ASSEM' tL. EIA LEGISLA 1.IVA IX ) ESTAI ) DE RORAIMA " \ mazánia Pau iniónio dos BÉasilenos- ASEMBLEA LEGISLATNA DE RORAIMA
 
 **Art. 2°** O inciso XI, do Art. 33, da Constituição do Estado de Roraima, passa a vigorar com a seguinte redação: "XI - processar e julgar o Procurador-Geral de Justiça, o Procurador-Geral de Contas, o Procurador-Geral do Estado, o Delegado Geral da Polícia Civil do Estado, o Procurador-Geral da Assembleia Legislativa, o Defensor Público-Geral e o Presidente do Tribunal de Contas, nos crimes de responsabilidade; " (NR)
@@ -57,8 +55,6 @@ passa a vigorar com a seguinte redação: "m) mandados de segurança e de injun�
 
 a seguinte redação: "§4" Quando o Tribunal de Justiça apreciar a inconstitucionalidade, em tese, de norma legal ou ato normativo estadual ou municipal, citará previamente o Procurador-Geral do Estado, o Procurador-Geral da Assembleia Legislativa, o Procurador-Geral do Município ou o Procurador-Geral da Câmara Municipal, conforme o caso, a quem compete a defesa do texto impugnado. " (NR)
 
-Praça do Centro Cívico n2 202 — Centro — Fone (95) 3623-1395 — Telefax (95) 3224-7777 — CEP 69.309-380 3
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA ".VnazôIIia Patiiiiiótlio dos Brasileiros - fr ASSEMBLEIA LEGISLATIVA DE FORNIA
 
 **Art. 7°** O art. 178-A da Constituição do Estado de Roraima passa a vigorar com a seguinte redação e acrescido de parágrafo único: "Art. 178-A. À Policia Civil, órgão permanente do Poder Público, subordinada diretamente ao Governador do Estado de Roraima, e dirigida por Delegado de Polícia de carreira, de livre nomeação e exoneração pelo Governador do Estado, de natureza jurídica, essencial e exclusiva do Estado e organizada de acordo com os princípios da hierarquia e da disciplina, incumbe, ressalvada a competência da União, as funções de polícia judiciaria e apuração, no território do estado, das infrações penais, exceto as militares." (NR) "Parágrafo Único. O cargo de delegado de polícia é privativo de bacharel em Direito, devendo-lhe ser dispensado o mesmo tratamento protocolar que recebem os magistrados, os membros da Defensoria Pública e do Ministério Público e os
@@ -78,5 +74,3 @@ Deputado Estadual NAL D TERIA
 1 0 Secretário da Assembleia Legislativa do Estado de Roraima
 
 Deputado Estadual MÃI C ÇO CABRAL 2° Secretário da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico n 2 202 — Centro — Fone (95) 3623-1395 — Telefax (95) 3224-7777 — CEP 69.309-380 4

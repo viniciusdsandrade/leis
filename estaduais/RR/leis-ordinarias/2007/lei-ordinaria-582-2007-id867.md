@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 LEI N° 582 DE I4 DE MARÇO DE 2007.
 
 "Abre ao Orçamento Fiscal do Estado, em È favor do Fundo de Modernização do § Poder Legislativo, criado pela Resolução ê§ n° 039/03, de 23 de outubro de 2003, | crédito especial no valor global de RS g 160.249,89 (cento e sessenta mil, duzentos J. e quarenta e nove reais e oitenta e nove g centavos) para fins que especifica." í" C5>
@@ -59,11 +57,7 @@ Reportando-me ao OF./S.L./PRES./N0 042/07, de 13-4-07, encaminho cópiada republ
 
 Atenciosamente,
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 CO.(«NO SOUÜ\*»!" CJMS-4/5/2007 08:37:03
-
 \*•' A
-
-"Amazônia:Patrimônio dos Brasileiros"
 
 REPUBLICAÇÃO DA LEI N° 582 DE 28 DE MARÇO DE 2007, EM RAZÃO DE FALHAS EM SEU TEXTO E AUSÊNCIA DOS ANEXOS. "Abre ao Orçamento Fiscal do Estado, em g favor do Fundo de Modernização do ^ Poder Legislativo, criado pela Resolução è n° 039/03, de 23 de outubro de 2003, g crédito especial no valor global de R$ £ 160.250,00 (cento e sessenta mil, duzentos g e cinqüenta reais) para fins que g especifica." era
 
@@ -85,8 +79,6 @@ Praça doCentro Cívico s/n° •CEP: 69.301-380 • Boa Vista-RR - Brasil PABX:
 
 PUBLICADO NO DIÁRIO OHCIAl N» S\*i i H\*0fr IO\* /Q»
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 01000 - ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA 01002 - FUNDO DE MODERNIZAÇÃO DA ASSEMBLÉIA LEGISLATIVA DO ESTADO FONTE: 050 - PRÓPRIOS DA ENTIDADE
 
 ANEXO I DA LEI N° 582 DE28 DE MARÇO DE2007 CRÉDITO ESPECIAL R$1,00
@@ -105,12 +97,8 @@ OUTRAS DESPESAS CORRENTES
 
 125.163,00 125.163,00 INVESTIMENTOS
 
-Praça do Centro Cívico s/n° •CEP: 69.301-380 •Boa Vista-RR - Brasil PABX: 0"(95) 623-1410 • Fax: 0"(95) 623-2344/623-9945 -17/4/2007 15:14:05
-
 -A "..-^!, 7~~ \ '
 
 •íhmtzànta: Patrimônio dos Brasii&ifos SSEMBLÉIA LEGISLATIVA DO ESTADO DE RORIMA UNDO DE PODER LEGISLATIVO ESTADUAL - FUNESPLE
 
 ANEXO II DA LEI N°582 DE 28 DE MARÇO DE2007 QUADRO SÍNTESE POR RECEITA FT DETALHADO TOTAL ESPECIFICAÇÃO N.DESPESA GO Operacionalizaçflo do Fundo do Poder Legislativo Estadual 339014 50 30.000,00 339030 50 26.380.00 339039 50 16.279.00 449051 50 44.391.00 449052 50 43.200.00 160.250.00 \_
-
-Praça do Centro Cívico s/n° •CEP: 69.301-380 •Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945 -17/4/2007 16:12:22

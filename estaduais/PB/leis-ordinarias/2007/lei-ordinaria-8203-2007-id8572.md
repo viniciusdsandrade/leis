@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-~!fir.l) , j;ara os devidos fins,:, : r ' :.f : .~icada no DOE, nesta Oatà
-
-;!ífL2! Gerência Executiva de Registro de Atos e leo ; ~I~('t'o da Casa eMI do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.203 ,DE 12 DE ABRIL DE 2007
+LEI Nº 8.203, DE 12 DE ABRIL DE 2007.
 
 Concede o Título de Cidadão Paraibano ao Professor José Stênio de Lucena Lopes.
 

@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Cortffico, para os devidos fins, que esta L. El fof pubileada no DO E, Mas0 21 /02:2013
-
-Gorencia Executiva de Registro de Aton e Legislação da Caan Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N" 9.963 , DE 20 DE fevereiro DE 2013.
+LEI Nº 9.963, DE 20 DE FEVEREIRO DE 2013.
 
 AUTORIA: MINISTÉRIO PÚBLICO DO ESTADO
 

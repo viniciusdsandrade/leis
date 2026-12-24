@@ -71,8 +71,6 @@ XXII - Jucilene Barbosa da Costa;
 
 XXIII - Lisarb Padilha Pinheiro;
 
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA a Roraima Assembleia Legislativa — O pacter do tra
 
 XXIV - Marcos Domingos da Silva;
@@ -114,5 +112,3 @@ XXXIX - Zacarias Castelo Branco.
 Palácio Antônio Augusto Martins, 06 de novembro de 2024.
 
 Deputado Estada SOLDADO SAMPAIO ela Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

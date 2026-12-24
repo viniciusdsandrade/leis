@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.236, DE 16 DE JULHO DE 2025.
 
 Assegura a todos os profissionais devidamente inscritos na Ordem dos Advogados do Brasil a possibilidade de realizar sustentação oral em recursos administrativos perante os órgãos de trânsito do Estado de Roraima - Jari e Cetran/RR
@@ -43,10 +39,6 @@ sei! 8 Documento assinado eletronicamente por Antonio assinatura Denarium, Gover
 
 13:46, conforme Art. 5º, XIII, "'", do Decreto Nº 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 18278768 e o código CRC 3C8120F1.
-
-13101.0001850/2025.41 18382171V2
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA • Mail Roraima Assembleia Legislativa
 
 CONSIDERANDO que o veto parcial aposto à Lei n. 2.236, de 16 de julho de 2025, foi rejeitado na sessão ordinária de 16 de setembro de 2025, PUBLIQUEM-SE os dispositivos vetados, conforme art. 43, § 8º, da Constituição Estadual de Roraima.
@@ -66,5 +58,3 @@ Palácio Antônio Augusto Martins, 22 de outubro de 2025. FRANCISCO DOS Assinsdo
 Deputado Estadual SOLDADO SAMPAIO
 
 Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico. 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

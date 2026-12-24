@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico"para os devidos fins, que estio
+LEI Nº 9.525, DE 24 DE NOVEMBRO DE 2011.
 
-LEI fOI pUhlicada no DOE • Nos,," Dula, 21j~1.t\_.!JJ2..~ 1 - Geri, /~7 cz\_.~ ~ .. -~~0\_, ..\_ç~ - . nCI~ ·xecul.llla \.1(- Reg",tfO di;JAtos e: Leglslaçao da Casa CjY;1 do Governadar
-
-LEI N° 9.525 , DE 24 DE NOVEMBRO DE 2011 AUTORIA: DEPUTADO DOUTOR ANÍBAL
+AUTORIA: DEPUTADO DOUTOR ANÍBAL
 
 Institui no âmbito do Estado da Panuba a Campanha Pennanente de Esclarecimento e Prevenção do Conlágio de Hepatite dos Tipos B e C, voltada a protlssionais de salão de beleza e estabelecimentos congêneres e dá outras providências.
 

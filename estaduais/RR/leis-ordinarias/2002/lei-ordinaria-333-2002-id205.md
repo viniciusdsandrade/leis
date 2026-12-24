@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS'
-
 LEIN°333 de 23 cie maio de 2002.
 
 â: Altera o Regimento de Custas do Estado | de Roraima e dá outras providências.
@@ -43,10 +41,6 @@ b) de condução e estada, quando necessárias, dos Juizes, representantes do Mi
 
 § 1o Consideram-se despesas judiciais os encargos a que se obrigam as partes para obterem o pronunciamento judicial e nos registros de fatos ou atos jurídicos asseguradores de sua atividade.
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista • Roraima - Brasil - CEP 69.301 -380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 «MfcNOWTOTWTO flids
-
-'AMAZÔNIA. PATRIMÔNIO DOS BRASILEIROS"
-
 **§ 2°** Para inclusão na conta, as despesas deverão ser comprovadas pelo servidor ou pela parte que as houver satisfeito.
 
 § 3o Nos casos das alíneas "c"e "d"do inciso III deste artigo, as despesas deverão ser previamente aprovadas pelo Juiz, ouvida a parte interessada na diligência."
@@ -70,8 +64,6 @@ Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista �
 "Art. 18. As cartas precatórias recebidas serão acompanhadas de comprovante dos pagamentos dos encargos referentes ao seu cumprimento".
 
 $lC GABINETE DO GOVERNADOR ^ Palácio Senador Hélio Campos - Praça do Centro Cívico- Centro • Boa Vista - Roraima - Brasil - CEP69.301 -380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax:(095) 623-2410 cofE-ownaww) fhds
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 "Art. 19. O cumprimento das cartas precatórias será condicionado ao pagamento dos encargos devidos".
 
@@ -101,8 +93,6 @@ FRANCISCO FLAMARIOty PORTELA Governador rdo Estado de Roraima
 
 PalácioSenador Hélio Campos - Praça do CentroCívico - Centro - BoaVista - Roraima - Brasil - CEP 09.301 -380 Tels.:(095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410
 
-AMAZÔNIA PATRIMÔNIO DOS BRASILEIROS"
-
 ## ANEXO I
 
 TABELA A Encargos Judiciais do primeiro grau Ações de valor inestimável R$ 50,00 B Ações de valor estimável Até 5.000,00 R$ 50,00 De 5.001,00 até 20.000,00 R$ 150,00 De 20.001,00 até 50.000,00 R$ 500,00 Acima de 50.001,00 R$ 1.000,00 C | Incidente processual R$ 50,00 Observações: 1a) Salvo as disposições concernentes à Justiça Gratuita, cabe às partes prover as despesas dos atos que realizam ou requerem no processo, antecipando-lhes o pagamento desde o início até sentença final; e bem ainda na execução até plena satisfação do direito. Por ocasião do ajuizamento, as partes deverão antecipar as custas em 50% (cinqüenta por cento). 2a) O preparo final será feito antes do julgamento, salvo se, em contrário, determinar o Juiz. Terminando o feito por acordo entre as partes, antes da sentença, as custas finais serão pagas por metade. 3a) Das modificações de valores: somente haverá complementação de custas quando o valor atribuído à inicial, por erro ou impossibilidade de correta determinação, sofrer o necessário reajuste, caso em que se compensará o valor já pago, da seguinte forma:
@@ -119,15 +109,11 @@ PalácioSenador Hélio Campos - Praça do Centro Cívico - Centro - Boa Visto - 
 
 J
 
-"AMAZÔNIA PATRIMÔNIO DOS BRASILEIROS'
-
 ## ANEXO II
 
 TABELA B Encargos Sociais do segundo grau A Apelação, agravo de instrumento e embargos infringentes R$ 12,00 B Ações de competência originária do Tribunal: R$ 15,00 C Recursos oriundos do 2o grau R$ 25,00 Observações: Acrescido o porte de remessa e retorno ao STJ e STF.
 
 ^ Palácio Senador Hélio Campos - Praça do Centro Cívico • Centro - Boa Vista - Roraima - Brosil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 ccwowtíiww flids
-
-"AMAZÔNIA PATRIMÔNIO DOS BRASILEIROS"
 
 ## ANEXO III
 

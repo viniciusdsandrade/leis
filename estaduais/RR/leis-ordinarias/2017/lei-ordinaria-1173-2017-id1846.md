@@ -43,8 +43,6 @@ Art. 5". O Poder Executivo regulamentará esta lei no que lhe for pertinente no 
 
 (sessenta) dias de sua publicação.
 
-Praça do Centro Cívico ne 202 — Centro — Fone (95) 3623-1395 — Telefax (95) 3224-7777 — CEP 69.309-380
-
 ASSI I tI l• IA I VGISI ATIVA I X) PS I Al)( Dr R( AtAimA ASSE MIM OP [AIS L :VA
 
 **Art. 6°.** Esta lei entra em vigor na data de sua publicação.
@@ -54,8 +52,6 @@ Palácio Antônio Augusto Martins, 22 de maio de 2017.
 Deputado Estadual J ENIER
 
 Presidente da Assembleia Leg o Estado de Roraima
-
-Praça do Centro Cívico n2 202 — Centro — Fone (95) 3623-1395 — Telefax (95) 3224-7777 — CEP 69.309-380 Boa Vista — Roraima — Brasil — ALE na Internet: www.alsr.leg.br
 
 ASSEMBLEIA LEGISLATIVA DO ESTAD( ) DE R( )RALIVIA 1ma zõ ma Pairam:mio dos Bram leitos'. vr ASTSF MN FIA LEGISLATIVA DE RORMMA
 
@@ -78,8 +74,6 @@ Arts. 1° a 3° [ ]
 Palácio An o Martins, 23 de maio de 2017.
 
 Deputado JALSER HA Presidente da Assembleia a do Estado de Roraima
-
-Praça do Centro Cívico n° 202 — Centro — Fone (95) 3623-1395 — Telefax (95) 3224-7777 — CEP 69.309-380
 
 ASSEMBLEIA LEGISLATIVA IX) ESTADO DE RORAIMA \_Lnuônla Patrimônio dos Brasileiros ALLSEMBI FIA LEGISLATIVA
 
@@ -104,8 +98,6 @@ Art. 2" A parte ora promulgada entra em vigor na data de sua publicação.
 Palácio ntôn' s A sto Martins, 23 de maio de 2017.
 
 Deputado JAL r . 1, , A Presidente da Assemblei iva do Estado de Roraima
-
-Praça do Centro Cívico n° 202 — Centro — Fone (95) 3623-1395 — Telefax (95) 3224-7777 — CEP 69.309-380
 
 ASSEME11 EL4 LEGISLATIVA DO ESTADO DE RORAIMA mazôma H-M.5M° (Los Ri andei. os— VI ASSEMBLEIA LEL,ISLATEJA
 
@@ -145,8 +137,6 @@ Roraima — JURR, bem como a viabilização da participação da delegação ror
 
 (sessenta) dias de sua publicação.
 
-Praça do Centro Cívico n 9 202 — Centro — Fone (95) 3623-1395 — Telefax (95) 3224-7777 — CEP 69.309-380
-
 ASSEMBLEIA LEGISLATIVA DO ES-1 AIR \rnaziinia: PaifIllIC11110 dos Biasilem RORAIMA V JP PSSEMBI F IP LIX■ 6lArNFl
 
 **Art. 6°.** Esta lei entra em vigor na data de sua publicação.
@@ -156,8 +146,6 @@ Palácio Antôni• Augusto Martins, 22 de maio de 2017.
 / /
 
 Deputado Estadual J SE,' • NIER Presidente da Assembleia LegAatiia dó Estado de Roraima
-
-Praça do Centro Cívico n 2 202 — Centro — Fone (95) 3623-1395 — Telefax (95) 3224-7777 — CEP 69.309-380
 
 ASSEN1E311-1A EGISI ATEVA IX ) ESTADO DE R( diAIMA \ mazômisa l'ali1111C.11110 CIOS Iteasdeet os V &SSFMRI !IA I ,C,ISLATPJA
 
@@ -187,8 +175,6 @@ Art. 5". O Poder Executivo regulamentará esta lei no que lhe for pertinente no 
 
 (sessenta) dias de sua publicação.
 
-Praça do Centro Cívico n2 202 — Centro — Fone (95) 3623-1395 — Telefax (95) 3224-7777 — CEP 69.309-380 Boa Vista — Roraima — Brasil — ALE na Internet: www.al.rnleg.br
-
 ASSFMRLELA 1.K;151 AVIVA DOESTAI)) DE RORAIMA \mazinua: Patrimônio dos BraNileeros- V IP A.5.51 NIEVLEIA .( Mr. DE ROR/UMA
 
 Art. 6". Esta lei entra em vigor na data de sua publicação.
@@ -198,10 +184,6 @@ Palácio Antônir Augusto Martins, 22 de maio de 2017.
 Deputado Estadual J NIER
 
 Presidente da Assembleia Le lati , do Estado de Roraima
-
-Praça do Centro Cívico n 2 202 — Centro — Fone (95) 3623-1395 — Telefax (95) 3224-7777 — CEP 69.309-380
-
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 LEI N.° 1173 DE 10 DE ABRIL DE 2017.
 
@@ -228,5 +210,3 @@ Art. 5". O Poder Executivo regulamentará esta lei no que lhe for pertinente no 
 Palácio Senador Hélio Campos, 10 de abril de 2017.
 
 SUELY CAMP Governadora do Estado e Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n2 - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932

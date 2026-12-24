@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins. Que e""
+LEI Nº 9.585, DE 13 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no [) . N.... Da'., ! r Lj~--1.~J~ºj rí \ .\_\_ r ~ "XJ - C <Jç.j"..... ertõcla Executiva de Registro de Alo" <.! LeglataçAo da Case Civil do Governador
-
-LEI N" 9,585 ,DE 13 DE DEZEMBRO DE 2011 Al'TORIA: DEPUTADO GUILHERME ALMEIDA
+Al'TORIA: DEPUTADO GUILHERME ALMEIDA
 
 Disciplina a forma de participação, reclamação e denúncia do usuário na Administração Pública Estadual e dá outras providências.
 

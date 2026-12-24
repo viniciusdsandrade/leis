@@ -66,8 +66,6 @@ Art. I' Fica concedida a comenda Orgulho de Roraima às pessoas que indica a aba
 
 21 Walter Coelho; 22 Francisco de Assim Limo;
 
-Praça do Centro Cívico, 202 Centro CEP 69301-380 -- Boa Vista Roraima Brasil. Fine (95) 4009-5500/5501 ALE-RR na internet: httDs://al.rr.lea.br/. Roraima ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Assembleia Legislativa 0 Podwü Few n m '@
-
 23 Adilson Rodrigues de Carvalho;
 
 24 Wanderlan Gomos Souza;
@@ -113,5 +111,3 @@ Art. 3' Este Decreto Legislativo entra em vigor na data de sua publicação
 Palácio Antõnio Augusto Martins, 23 de agosto de 2023
 
 Deputado SOLDADO SAMPAIO Presidente da Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202Centro -- CEP 6930 1 -380 -- Boa Vista RoraimaBrasil. Fine(95) 4009-5500/5501 ALE-RR na internet: httos:#al,tt:;lçg:br/.

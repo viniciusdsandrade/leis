@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-~ Certifico, para os devidos fins, que esta ~ LEI foi PUbTd8 no DOE, nesta Data
-
-F.sTA~ ~ARAIBA 'º !fhIL~c, fS $;LI?) D'A ASSEMBLÉIA LEGISLATIVA Gerência Executiva de Registro de Atos e Casa de E{Jlláclo Pusoa ' nn'cl"r "" <1" Casa Civil do Govemador
-
-LEI N' 8.454 DE 08 DE JANEIRO DE 2008
+LEI Nº 8.454, DE 08 DE JANEIRO DE 2008.
 
 Convalida os Atos de Concessão da GIAJ IIOS Procuradores da Assembléia Legislativa, e dá outras providências.
 

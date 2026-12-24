@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.017, DE 16 DE JULHO DE 2024.
 
 Dispõe sobre a proibição de uso, posse, fabricação e a comercialização de linhas cortantes no Estado de Roraima e dá outras providências.
@@ -47,8 +43,6 @@ Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
 **Art. 6º** Os Poderes Executivos Estadual e Municipais poderão instituir locais para a prática da atividade de empinar/soltar pipas, papagaios ou similares, onde ficarão dispensados do cumprimento desta Lei, desde que não sejam menores de idade.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15055475&infra\_sistem... 1/2
-
 **Art. 7°** Os Poderes Executivos Estadual e Municipais poderão regulamentar esta Lei em suas áreas de competência.
 
 **Art. 8°** Revogam-se todas as disposições em contrário.
@@ -62,12 +56,6 @@ Palácio Senador Hélio Campos/RR, 16 de julho de 2024.
 Governador do Estado de Roraima
 
 sei! 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatur Roraima, em 16/07/2024, às 20:45, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. letrônic
-
-A autenticidade do documento pode ser conferida no endereço https://sei.m. gov.br/autenticar informando o código verificador 13496514 e o código CRC 91A269CE.
-
-13101.0001617/2024.87 13663719v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15055475&infra\_sistem... 2/2
 
 Roraima Assembleia Legislativ
 
@@ -96,5 +84,3 @@ Palácio Antônio Augusto Martins, 15 de outubro de 2024.
 Deputado Esta a SOLDADO SAMPAIO
 
 Presidente da Assembl ela Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

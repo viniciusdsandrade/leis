@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 7"
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN0 939 DE 18 DE DEZEMBRO DE 2013.
 
 'institui o Dia do Radialista, no âmbito estadual, e dá outras providências."
@@ -40,5 +38,3 @@ JOSÉ DE ÁNCHIETA JÚNIOR Governador do Estadjo de Roraima
 CD
 
 Oi ífí -\l VO
-
-Palácio Senador Hélio Campos Praça do Centro Civico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone /Fax: (95)2121-7926 / 2121-7930 Lebb-17/12/2013 17:50:02 DATL/Casa Civil - datl.casacivil.rr@bol.com.br

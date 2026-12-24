@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE Nosta Data. - 08 : 07 / 2012
-
-Legislação da Casa Civil do Govorador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.816 , DE 06 DE JULIO DE 2012
+LEI Nº 9.816, DE 06 DE JULHO DE 2012.
 
 AUTORIA: DEPUTADO JOAO GONÇALVES
 

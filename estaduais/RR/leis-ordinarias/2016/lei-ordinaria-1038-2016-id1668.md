@@ -37,8 +37,6 @@ Art. Io Fica a Agência de Fomento do Estado Roraima S/A autorizada a renegociar
 
 I - com desconto de 50% (cinqüenta por cento), a ser pago em 4(quatro) parcelas: mensais e consecutivas, sem juros ou correção, contados a partir da data da renegociação; §>
 
-Praça do Centro Cívico s/ne - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 Ò^JU
 
 II - com desconto de 30% (trinta por cento), a ser pago em até 12 (doze) parcelas fixas, mensais e consecutivas;
@@ -87,8 +85,6 @@ VI - comprovante de endereço dos últimos 3 (três) meses, número do telefone 
 
 VII - outros documentos, a critério da autoridade competente.
 
-Praça do Centro Cívico s/n? - CEP: 69.301-380 -Boa Vista-RR - Brasil GOVERNO E-mail.:gabinete @gabgov.rr.gov.br °-SzZ- Fone/Fax: (95) 21217930/ 21217932
-
 **Art. 7°** Implicará na revogação do parcelamento:
 
 I - a inobservância de qualquer das exigências estabelecidas nesta Lei; e
@@ -105,8 +101,6 @@ II - o atraso, por prazo superior a 90 (noventa) dias, de qualquer parcela.
 
 **Art. 9o** As dívidas que se encontram em fase de cobrança judicial poderão ser renegociadas com base nesta Lei, devendo o devedor arcar com o pagamento dos honorários advocatícios e custas judiciais geradas, quando for o caso. Cf/7 ^
 
-Praça do Centro Cívico s/ne - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 ^.-.M
 
 **Art. 10.** Os contratos liquidados junto à Agencia de Fomento - AFERR, originários de dividas contratadas junto ao extinto BANER S/A, os honorários advocatícios serão fixados no percentual de até 10% (dez por cento) sobre o valor do pagamento efetivamente realizado.
@@ -122,5 +116,3 @@ Palácio Senador Hélio Campos/RR, 1°de abril de 2016.
 ;amp<
 
 Governadora do Estado df/Roraima
-
-Praça do Centro Cívico s/n9 - CEP: 69.301-380 -Boa Vista-RR - Brasil

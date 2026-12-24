@@ -43,8 +43,6 @@ I - coordenar a elaboração e execução da política e do plano estadual de ed
 
 II - promover o desenvolvimento da fornWáo continuada, visando ao atendimento das demandas profissionais por aperfeiçoamento para o tralho, em consonância com as políticas de governo;
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa vlsta-RR - Brasil
-
 III - articular a cooperação entre órgãos públicos municipais, estaduais, federais e/ou privados na implantação de novas iniciativas na área da formação continuada; e
 
 IV - celebrar convênios, contratos, acordos e parcerias, visando à promoção da formação continuada no Estado.

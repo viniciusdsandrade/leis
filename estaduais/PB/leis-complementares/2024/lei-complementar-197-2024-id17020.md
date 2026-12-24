@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/17020"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2024/17020/17020_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 197, de 29 de julho de 2024
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, paraosdevidos fins que estê
+LEI COMPLEMENTAR Nº 197, DE 29 DE JULHO DE 2024.
 
-LEI COMPLtMENTAR foi publicada nc DO~ta . O l..JEj ~4 ESTADO DA PARAÍBA Gerência Executiva de Registro de Atos e Leaislacão da Casa Civil do Governadoy
-
-LEI COMPLEMENTAR Nº ~9::f DE ~9 DE JULHO DE 2024. AUTORIA: TRIBUNAL DE JUSTIÇA DO ESTADO DA PARAÍBA
+AUTORIA: TRIBUNAL DE JUSTIÇA DO ESTADO DA PARAÍBA
 
 Altera e acrescenta dispositivos à Lei Complementar nº 96, de 3 de dezemb ro de 2010.
 

@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 \^M
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1074 DE 22 DE JULHO DE 2016.
 
 Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor da Secretaria de Estado da Infraestrutura, Crédito Suplementar no valor global de RS 6.820.000,00 (seis milhões, oitocentos e vinte mil), para reforço de dotações constantes da Lei Orçamentária vigente.
@@ -37,13 +35,9 @@ Art. 2" Os recursos necessários à execução do disposto no Art. Io decorrerã
 
 ÜH^ t^CAMR0S 1I Govcrníídora do Estaqo de Roraima
 
-Praça do Centro Cívico s/n"- CEP: 69.301-380 -Boa Vista-RR - Brasil es E-mail.:gabincic @gabgov.rr.gov.br
-
 s
 
 n\*s^\*&\*^J/L
-
-'Amazônia: Patrimônio dos Brasileiros'
 
 ## ANEXO I
 
@@ -83,15 +77,9 @@ OUTRAS DESPESAS CORRENTE 100 \_ s^ f——• c Paliicio Senador Hélio Campos P
 
 •J^
 
-'Amazônia: Patrimônio dos Brasileiros"
-
 OUTRAS DESPESAS CAPITAL 100 1.000.000,00 - 1.000.000,00
 
 TOTAL 6.820.000,00 - 6.820.000,00
-
-Praça do Centro Cívico s/n"- CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete (agabgov.rr.gov.br
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ## ANEXO II
 
@@ -108,5 +96,3 @@ CÓDIGO ESPECIFICAÇÃO VALOR (RS 1,00)
 1000.00.00 Receitas Correntes 6.820.000,00 1100.00.00 Receitas Tributárias 6.820.000,00 1110.00.00 Impostos 6.820.000,00
 
 Total 6.820.000,00
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete (agabgov.rr.gov.br

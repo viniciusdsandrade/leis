@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN0 929 DE 26 DE SETEMBRO DE 2013.
 
 "Institui o auxílio-alimentação para os servidores da carreira da Polícia Civil do Estado de Roraima e dá outras providências." „
@@ -52,5 +50,3 @@ IV - licençapor motivo de afastamento do cônjuge ou companheiro;
 V - licença por motivo de doença em pessoa da família, quando concedida sem remuneração, na forma do art. 80, §2° da Lei Complementar 53, de 31 de dezembro de 2001 e suas alterações; e
 
 VI - por estar à disposição para outro órgão ou entidade integrante da administração direta, autárquica e fundacional dos Poderes Executivo, Legislativo e Judiciário, em quaisquer esferas, bem como em organismo internacional do qual o Brasil participa ou com o qual coopere, desde que não estejan exercendo atividade de natureza policial. I j r^
-
-Palácio Senador Hélio Campos Praça do CentroCívicos/n°- Centro - CEP: 69.301-380 • BoaVista-RR - Brasil Fone / Fax: (95) 2121-7926 / 2121-7930 Leandro.Bastos- 20/9/2013 09:41 DATUCasa Civil - datl.casacivil.rr@bol.com.br

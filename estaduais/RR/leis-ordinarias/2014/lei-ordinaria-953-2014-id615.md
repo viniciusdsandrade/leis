@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 965BELEIA LE6BLAIRIR / RINDO 234R4-2814 16:87 000115 1/2
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 953 DE 22 DE JANEIRO DE 2014.
 
 "Aprova a prorrogação do prazo de duração da Secretaria de Estado Extraordinária para Assuntos Internacionais — SEAI."
@@ -34,5 +32,3 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apro
 Palácio Senador Hélio Campos/RR, 22 de janeiro de 2014.
 
 JOSÉ DFIANCHI A JUNIOR Governa r do Est o de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Leandro.Bastos — 16/1/2014 12:04:38 DATUCasa Civil — datl.casacivil.rr@bol.com.br

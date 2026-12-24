@@ -32,7 +32,3 @@ Palácio Antônio Martins, 14 de novembro de 2024.
 Deputado Estadual SOLDADO SAMPAIO
 
 Presidente da Asse bleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico nº 202 - Centro -CEP 69.309-380
-
-Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br

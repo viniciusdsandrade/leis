@@ -15,8 +15,6 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
-
 DECRETO LEGISLATIVO N. 011/2025
 
 Declara de utilidade pública a Associação de Catadores e Catadoras de Recicláveis e Reutilizáveis - Associação Cata Tudo.
@@ -40,5 +38,3 @@ DOS SANTOSFB eCPE SAMPAIO:683 DOS SANTOS SAMPAIO. 6837176420 Razão: Eu sou o au
 Deputado Estadual SOLDADO SAMPAIO
 
 Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

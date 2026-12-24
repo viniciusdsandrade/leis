@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico,.para os devidos fins, Que esta"
+LEI Nº 9.522, DE 24 DE NOVEMBRO DE 2011.
 
-LEI fOI publicada no DOE, No". D.t~,Q\_ "\_H---1) 011 ~/)In q ih\ º' -2-~ (A Ger~ncla Executi'la de Registro de A~;;- Legislação da Casa Civil do Governador
-
-ESTADO DA PARAíBA
-
-LEI N° 9.522 , DE 24 DE NOVEMBRO DE2011 AUTORIA: DEPUTADO CAIO ROBERTO
+AUTORIA: DEPUTADO CAIO ROBERTO
 
 Veda qualquer discriminação à criança e ao adolescente portador de deficiência ou doença crônica nos estabelecimentos de ensino, creches ou similares, em Instituições Públicas ou Privadas.
 

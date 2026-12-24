@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para 0& devidos fins, que esta
+LEI COMPLEMENTAR Nº 103, DE 27 DE DEZEMBRO DE 2011.
 
-lEI COMPlEMEtlTAR foi publicada no DOE,
-
-ESTADO DA PARAisA
-
-LEI COMPLEMENTAR N° 103 ,DE 27 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADA FRANCISCA MOTTA
+AUTORIA: DEPUTADA FRANCISCA MOTTA
 
 Institui a Região Metropolitana de Patos e dá outras providências.
 

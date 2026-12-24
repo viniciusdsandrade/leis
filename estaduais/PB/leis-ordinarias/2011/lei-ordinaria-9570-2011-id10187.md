@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10187"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2011/10187/10187_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.570, de 07 de dezembro de 2011
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.570, DE 07 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DOE, °L' ~ Nesta ()éta,. . .0....q \_\_I ~"1'1 \_~ ~. , r- ,--- ~ .... ' / --, . ~~~ZL\_, \_\_ Gerência Exocutiva de n.egistrc dli.' /\t05 li:! Legislação da Casa Civil do Governador
-
-ESTADO DA PARAIBA ASSEMBL~IA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI N° 9.570, DI9~DE DEZEMBRO DE 2011 AUTORIA: DEPUTADA FRANCISCA MOTTA
+AUTORIA: DEPUTADA FRANCISCA MOTTA
 
 Inclui dispositivo na Lei nO 8.481/2008 - Bolsa Atleta, e dá outras providências.
 

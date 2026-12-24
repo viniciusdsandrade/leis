@@ -34,5 +34,3 @@ Art. 2" A prorrogação de que trata o artigo Io terá duração de 01 (um) ano,
 Palácio Senador Hélio Campos/RR, 27 de Dezembro de 2010.
 
 JOSÉ DE ^NCHIEflTA JÚNIOR Governador do Estádio de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone /Fax: (95) 2121-7926 / 2121-7930

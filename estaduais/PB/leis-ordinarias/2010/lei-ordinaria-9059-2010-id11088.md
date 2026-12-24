@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cet1ltko, para os devidot. f'.n~" (p.• e ,",'.,,\.'-
+LEI Nº 9.059, DE 19 DE MARÇO DE 2010.
 
-LEI f;)1 (lublicB.da no DOE, nf;sta Data
-
-~~'~n sÚ~'. S.~ ... Gerênd<3 Executiva de Registro de Ato~ c L ec",~I<lção da Cas3 Civil de Governado'
-
-LEI N". 9.059 DE 19 DE MARÇO DE 2010 AUTORIA: DEPUTADO ASSIS QUINTANS
+AUTORIA: DEPUTADO ASSIS QUINTANS
 
 Denomina de Sandoval Nepomuceno a Rodovia Estadual PB-133, que liga os Municípios de Barra de Santa Rosa, Damião, Araruna e Campo de Santana, no Curimataú Paraibano.
 

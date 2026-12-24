@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.329, DE 28 DE JANEIRO DE 2026.
 
 Altera o Anexo Único da Lei n° 1.199, de 24 de julho de 2017, que fixa ( efetivo da Polícia Militar do Estado de Roraima em 3.500 Policiais Militares.
@@ -35,8 +31,6 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apro
 
 Palácio Senador Hélio Campos/RR, 28 de janeiro de 2026.
 
-(assinatura eletrônica)
-
 ANTONIO DENARIUM
 
 Governador do Estado de Roraima
@@ -44,8 +38,6 @@ Governador do Estado de Roraima
 Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 28/01/2026, assinatura às 18:18, conforme Art. 5º, XIII, "b", do Decreto Nº eletrônica
 
 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 20757108 e o código CRC E267EBAC.
 
 ANEXO ÚNICO QUADRO DE DISTRIBUIÇÃO DO EFETIVO DA POLICIA MILITAR DO ESTADO DE RORAIMA
 

@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEIN° 2312 , DE31 DE DEZEMBRO DE 2025.
 
 Altera a Lei Estadual n°. 1.032, de 08 de janeiro de 2016 que dispõe sobre o Plano de Cargos, Carreiras e Remunerações - PCCR dos Servidores Públicos Efetivos do Quadro Geral do Poder Executivo do Estado de Roraima, e adota outras providências.
@@ -98,8 +94,6 @@ TABELA FINANCEIRA DE ESCALONAMENTO NÍVEL MÉDIO II-C REFERÊNCIA
 **Art. 6°** Esta lei entrará em vigor na data de sua publicação.
 
 Palácio Senador Hélio Campos/RR, 31 de dezembro de 2025.
-
-(assinatura eletrônica)
 
 ANTONIO DENARIUM
 

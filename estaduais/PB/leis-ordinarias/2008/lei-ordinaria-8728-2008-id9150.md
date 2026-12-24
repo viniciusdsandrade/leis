@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins. g.0e LEl foi publicada no DOE, cestosit 24/12103
-
-Goénsa Executiva de : ingislação da Casa Chic
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.728 , DE 23 DE DEZEMBRO DE 2008
+LEI Nº 8.728, DE 23 DE DEZEMBRO DE 2008.
 
 Dispõe sobre a Educação Ambiental, institui a Política Estadual de Educação Ambiental e complementa a Lei Federal n" 9.795 no âmbito do Estado da Paraíba.
 

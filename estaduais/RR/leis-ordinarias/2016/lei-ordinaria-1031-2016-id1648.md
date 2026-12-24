@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 \^JL
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1031 DE 21 DE JANEIRO DE 2016.
 
 "Estima a Receita e fixa a Despesa do Estado para o exercício Financeiro de 2016."
@@ -42,8 +40,6 @@ CAPITULO II DOS ORÇAMENTOS FISCAL, DA SEGURIDADE SOCIAL E DE INVESTIMENTO DAS E
 **Art. 2o** A receita total estimada nos Orçamentos Fiscal, da Seguridade Social /e de Investimentos é de R$ 3.282.827.845,00 (três bilhões, duzentos e oitenta e dois milhões, oitocentos e vinte e sete mil, oitocentos e quarenta e cinco reais), conforme discriminada no Quadro I - Receita Orçamentária, e sua distribuição por Fontes de Recursos, conforme apresentada no Quadro II - Fontes de Recursos.
 
 Palácio Senador Hélio Campos <£• Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Visla-RR - Brasil G0YERN0 E-mail.: gabinete @gabgov.rr.gov.br g doPOVO Fone/Fax: (95)21217930/21217932 — RORAIMA — leandro.baslos - 21/01/2016 16:33:52
-
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 QUADRO I RECEITA ORÇAMENTÁRIA R$ 1,00
 
@@ -99,11 +95,7 @@ CÓDIGO FONTES DE RECURSOS VALOR
 
 116 Transferências Constitucionais para os Municípios 190.853.157i
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br do POVO Fone/Fax: (95) 21217930 / 21217932 — RORAIMA — leandro.bastos - 21/01/2016 16:33:52
-
 ~-Jj-A
-
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 117 Operações de Crédito Internas 2.837.791
 
@@ -140,10 +132,6 @@ I - Orçamento Fiscal, em R$ 2.948.179.489,00 (dois bilhões, novecentos e quare
 II - Orçamento da Seguridade Social, em R$ 324.364.020,00 (trezentos e vinte e quatro milhões, trezentos e sessenta e quatro mil e vinte reais); e
 
 III - Orçamento de Investimento das Empresas, em R$10.284.336,00(dez milhões, duzentos e oitenta e quatro mil, trezentos e trinta e seis reais).
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br oo POVO Fone/Fax: (95) 21217930/21217932 — ROftAIMA — leandro.bastos - 21/01/2016 16:33:52
-
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 QUADRO II DISTRIBUIÇÃO DA DESPESA POR PODER EUNIDADE ORÇAMENTÁRIA R$ 1,00
 
@@ -190,8 +178,6 @@ Fundo de Modernização e Aparelhamento do Ministério Público de Contas - FMMP
 Casa Civil 19.422.276
 
 x^ Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br do POVO Fone/Fax: (95) 21217930 / 21217932 — fcCíí-iy.A — leandro.bastos-21/01/2016 16:33:52
-
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
 
 Vice-Governadoria 2.195.448
 
@@ -249,11 +235,7 @@ Companhia de Desenvolvimento de Roraima - CODESAIMA 20.342.398
 
 Fundo Especial da Assistência Técnica e Extensão Rural do Estado de Roraima - 351.077 FUNDATER
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil ~?=^ GOVERNO E-mail.: gabinete @gabgov.rr.gov.br oo POVO Fone/Fax: (95) 21217930/21217932 — RORAIMA — leandro.bastos - 21/01/2016 16:33:52
-
 ~\--'' Ji-
-
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 Secretaria de Estado da Segurança Pública 17.671.573
 
@@ -317,8 +299,6 @@ Fundo Financeiro do IPER 168.496.737
 
 Palácio Senador Hélio Campos 7T= Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO E-mail.: gabinete @gabgov.rr.gov.br oo POVO Fone/Fax: (95) 21217930/21217932 — RORAIMA — leandro.bastos - 21/01/2016 16:33:52
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
-
 Fundo Previdenciário do IPER 66.994.196
 
 TOTAL GERAL 3.282.827.845
@@ -359,8 +339,6 @@ M Palácio Senador Hélio Campos Praçado Centro Cívico s/n°- CEP: 69.301-380 
 
 ,fe3w^íífe...j#»
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 **Art. 5o** Ficam os Poderes Legislativo e Judiciário, o Ministério Público, a Defensoria Pública e o Ministério Público de Contas, autorizados a proceder, mediante ato próprio, através do Sistema FIPLAN, no âmbito de suas respectivas Unidades Orçamentárias, o remanejamento de recursos dentro da mesma ação, categoria econômica e grupo de despesa.
 
 #### CAPÍTULO IV DA AUTORIZAÇÃO PARA CONTRATAÇÃO DE OPERAÇÕES DE CRÉDITO
@@ -380,8 +358,6 @@ ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 Palácio Senador Hélio Campos /RR, 21 de janeiro de 2016.
 
 CAI Governadora do Estadb de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil E-mail.: gabinete @gabgov.rr.gov.br ooPOVO Fone/Fax: (95) 21217930 / 21217932 -«\*\*"\*- leandro.bastos - 21/01/2016 16:33:52
 
 ANEXODA LEI N° DE 19 DE JANEIRO DE 2016- RECEITAS E DESPESAS POR CATEGORIAS ECONÔMICAS Exercício 2016 RS 1.00 DEMONSTRATIVO DA RECEITA E DESPESA SEGUNDO AS CATEGORIAS ECONÔMICAS RECURSOS DE TODAS AS FONTES RECEITA DESPESA ESPECIFICAÇÃO PARCIAL TOTAL ESPECIFICAÇÃO PARCIAL TOTAL RECEITAS CORRENTES 3.253.252.302,00 DESPESA CORRENTE 2.867.438.629,24 RECEITA TRIBUTÁRIA 847.008.862,00 PESSOAL E ENCARGOS SOCIAIS 1.636.457.009,00 RECEITA DECONTRIBUIÇÃO 171.900.352,00 JUROS E ENCARGOS DA DIVIDA 60.373.489,00 RECEITA PATRIMONIAL 66.615.133,00 OUTRAS DESPESAS CORRENTES 1.170.608.131,24 RECEITA AGROPECUÁRIA 0,00 -
 
@@ -579,8 +555,6 @@ META: Construção da 1? Fase do Projeto do Complexo da Polícia Civil, referent
 
 Justificativa: Prover recursos para atender as demandas da sociedade, prestadas pela Policia Civil do Estado.
 
-"Amazônia Patrimônio dos Brasileiros "
-
 PROJETO DE LEI N° 061/15 que "Estimaa receita e fixa a despesa do Estado de Roraima para o exercíciofinanceiro de 2016" Comissão Mista de Orçamento, Fiscalização, Financeira, Tributação e AUTORIA: Controle
 
 Emenda N°\_ TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa í X) Aditiva ( ) Agluti nativa ( )
@@ -650,8 +624,6 @@ TOTAL 300.000,00 TOTAL 300.000,00
 META: Recursos para atender despesas com a construção do parque de vaquejada no Município de Caroebe.
 
 Justificativa: Suplementar recursos visando contribuir com a promoção do agronegócio no Município de Caroebe.
-
-"Amazônia Patrimônio dos Brasileiros "
 
 PROJETO DE LEI N° 061/15 que "Estima a receita e fixa a despesa do Estado de Roraima para o exercício financeiro de 2016' AUTORIA: Comissão de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -849,8 +821,6 @@ META: Recuperação e manutenção de estradas nos municipios do Estado de Rorai
 
 Justificativa: Suplementar recursos viando a melhoria das condições da infra-estrutura viária e o escoamento da produção, bem como a trafegabilidade na região. iÊi ASecretaria de Estado do Planejamento e Desenvolvimento informará ao Secretário de Infra-Estrutura a vinculação dos recursos desta Emenda Parlamentar, °DS- priorizando sua execução no exercício de 2016.
 
-" Amazônia: Patrimônio dos Brasileiros "
-
 PROJETO DE LEI N° 061/15 que "Estima a receita e fixa a despesa do Estado de Roraima para o exercício financeiro de 2016." AUTORIA: Dep. Brito Bezerra
 
 Emenda N°
@@ -878,8 +848,6 @@ TOTAL 100.000,00 TOTAL 100.000,00
 META: Possibilitar a operacionalização das ações de radiodifusão de Radio Roraima
 
 Justificativa: Suplemetação de dotações orçamentárias destinada ao fomento da difusão cultural do Estado de Roraima.
-
-" Amazônia: Patrimônio dos Brasileiros "
 
 PROJETO DE LEI N° 061/15 que "Estima a receita e fixa a despesa do Estado de Roraima para o exercício financeiro de 2016." AUTORIA: Dep. Brito Bezerra
 

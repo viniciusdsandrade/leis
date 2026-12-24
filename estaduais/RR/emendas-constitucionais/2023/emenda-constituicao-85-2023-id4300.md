@@ -49,8 +49,6 @@ IV - Polícia Penal.
 
 **Art. 181** A Polícia Penal, órgão permanente do Estado, integrante do Sistema Único de Segurança Pública, essencial à segurança pública e à execução penal e vinculada ao órgão administrador do Sistema Penal do Estado de Roraima, cabe, mediante o exercício do poder e da atividade de polícia, a segurança dos estabelecimentos penais, com a realização de ações preventivas e operativas para a manutenção da ordem pública e da incolumidade das pessoas e do património, devendo atuar com fundamento no respeito à
 
-Praça do Centro Cívico, 202 Centro Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380
-
 Boa Vista < Roraima - Brasil - ALE na Internet: www.al.te.leg.bi SSEMBLE ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima EGISLATIV Assemblele Legislatıya
 
 dignidade humana e nos direitos e garantias fundamentais, nos limites de sua competência, além de outras atribuições estabelecidas em lei.
@@ -88,7 +86,3 @@ ado Estadual JORGE EVERTON
 1° Secretário da Assembleia Legislativa do Estado de Roraima
 
 Deputada Estadual AURELINA MEDEIROS 2ª Secretária da assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380
-
-Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br

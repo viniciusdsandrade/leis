@@ -49,8 +49,6 @@ II - 25% (vinte e cinco por cento), para as empresas prestadoras de serviços;
 
 III - 20% (vinte por cento), para as empresas que exercerem atividades estritamente comerciais.
 
-Praça do Centro Chico - Centro - Boa Vista - Roraima- Brasil CEP: 69.301-970
-
 "Art. 3o Considera-se pequena empresa, para os fins desta Lei, a firma individual ou sociedade por quota de responsabilidade limitada que tenha receita bruta anual equivalente a 93.000 (noventa e três mil) Unidades Fiscais de Referência - UFIR, tomando-se para efeito de cálculo o valor da UFIR vigente no período da concessão do beneficio, bem como a totalidade dos 12 (doze) meses ou fração que compreenda o ano base."
 
 "Art. 4o
@@ -138,8 +136,6 @@ a) b) c) d) e) f) g)
 h) outras irregularidades previstas em Regulamento.
 
 III - multa de 500 (quinhentas) UFIR em caso de descumprimento do disposto no § 4o do artigo 5odesta Lei;
-
-Praça do Centro Cívico - Centro - Boa Vista - Roraima- Brasil CEP: 69.301-970 Tels.: (095) 623 1663/623 1979/623 1410 - Fax: (095) 623 2440
 
 IV - multa de 50 (cinqüenta) UFIR por entrega de DMEM em atraso."
 

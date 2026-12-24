@@ -81,8 +81,6 @@ CDI-I 758,52 CDI-II 644,74 CDI-1II 548,02 CDI-IV 465,82
 
 FAI-I 395,95 FAi-n 336,56 FAi-ra 286,07 FAI-IV 243,16 FAI-V 206,69
 
-Governo do Estado de Roraima - Palácio Senador Hélio Campos Praça do Centro Cívico - Centro - Boa Vista- Roraima- Brasil - CEP: 69.301-970 Tels.: (095) 623 1663 / 623 1979 / 623 1410 - Fax: (095) 623 2440
-
 r\*
 
 u ti i:»'if; '.»•

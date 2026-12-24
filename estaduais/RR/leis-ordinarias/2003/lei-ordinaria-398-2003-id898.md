@@ -49,8 +49,6 @@ T PalácioSenador Hélio Campos - Praça do Centro Cívico • Centro • Boa Vi
 
 &
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 Art 6o Fica extinto o cargo de Diretor do Departamento de Tecnologia da Informação.
 
 Art 7o Fica alterado o Anexo I, da Lei Delegada n° 01, de 06 de janeiro de 2003, na especificação dos Cargosde NaturezaEspecial SuperiorCNES leu, criados.

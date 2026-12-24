@@ -51,8 +51,6 @@ Lei Complementar, não ser suficiente para honrar a restituição ou o pagamento
 
 **Art. 4º** A instituição financeira responsável pelos depósitos deverá disponibilizar, sempre que solicitado, à Secretaria de Estado de Planejamento e Desenvolvimento de Roraima- SEPLAN e à Secretaria de Orçamento e Finanças do Tribunal de Justiça de Roraima, extratos com a movimentação dos depósitos judiciais e administrativos, indicando os saques efetuados, novos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 — RORAIMA —
 
 "Amazônia: Patrimônia dos Brasileiros\* depósitos e rendimentos, bem como o saldo do Fundo de Reserva e o da conta vinculada de pagamento de precatórios, apontando eventual excesso ou insuficiência.

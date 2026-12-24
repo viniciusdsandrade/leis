@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.677, DE 18 DE ABRIL DE 2012.
 
-LEI foi publicada no DOE, Nesta Data, j~"Lº"L~.i1!J.(') ');'1 ,J<\_ ./,..- , (1\ ~ ....., (A .:.- \_CZL\_ ,Á/
-
-Gerência Executiva de Registro de Atos e Leglsla~ da Casa Civ" do GovenHtQpr ESTADO DA PARAÍBA ASSI:MBÚIA LEGlSLATIVA Ctua IM Epit4cio Pf!1l604
-
-LEI N° 9.677, DE 18 DE ABRIL DE 2012 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Altera a Lei n° 6.000, de 23 de dezembro de 1994, que consolida as normas que dispõem sobre o Fundo de Apoio ao Desenvolvimento Industrial da Paraiba - F AIN, e dá outras providências.
 

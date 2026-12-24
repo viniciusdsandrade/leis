@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.037, DE 2 DE SETEMBRO DE 2024.
 
 Institui Política Estadual de Valorização da Mulher do Campo.
@@ -66,9 +62,3 @@ sei! Documento assinado eletronicamente por Antonio
 Denarium, Governador do Estado de Roraima, em 02/09/2024, às assinatura eletrônica
 
 23:16, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 14240772 e o código CRC B7A1743A.
-
-13101.0002082/2024.61 14297924v2
-
-Lei Ordinaria CASA CIVIL DATU/LEGISLATIVO 14297924 SEI 13101.0002082/2024.61/ pg. 2

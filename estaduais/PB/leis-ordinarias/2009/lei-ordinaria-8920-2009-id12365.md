@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, nesta Data 03/ 12 209. Palme Frime Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-LEIN°. 8.920 DE 06 DE OUTUBRO DE 2009
+LEI Nº 8.920, DE 06 DE OUTUBRO DE 2009.
 
 AUTORIA: DEPUTADO NIVALDO MANOEL
 

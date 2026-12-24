@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 ^Yl -: r -: :: bhumbíS 38:53 39998' 1 2
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 231 DE 30 DE DEZEMBRO DE 2014.
 
 Altera a redação do § 4o do art. 66 acrescido pela
@@ -44,5 +42,3 @@ Art. 1" O § 4o do art. 66 acrescido pela Lei Complementar n° 214, de 29 de jul
 Palácio Senador Hélio Campos/RR. 30 de dezembro de 2014.
 
 %r FRANCISCO DE ASSIS/RODRIGUES Governador do Estada de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121 -7926/2121 -7930 DATL/Casa Civil - datl.casacivil.rr@bol.com.br

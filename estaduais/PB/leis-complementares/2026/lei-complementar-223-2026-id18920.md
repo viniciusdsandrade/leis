@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/18920"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2026/18920/lc_223.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 223, de 01 de junho de 2026
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins. que esta E! COMPLEMENTAR foi publicada no o )0E, Nesta Data L/vj
+LEI COMPLEMENTAR Nº 223, DE 1º DE JUNHO DE 2026.
 
-( /oKjbCibv ESTADO DA PARAÍBA Gerência Executiva de Registro de Atos e Leaislscão da Casa Civil do Governado1-
-
-LEI COMPLEMENTAR N° DE DE JUNHO DE 2026. AUTORIA: MINISTÉRIO PÚBLICO DO ESTADO DA PARAÍBA
+AUTORIA: MINISTÉRIO PÚBLICO DO ESTADO DA PARAÍBA
 
 Altera e suprime dispositivos da Lei Complementar do Estado da Paraíba n° 97/2010.
 

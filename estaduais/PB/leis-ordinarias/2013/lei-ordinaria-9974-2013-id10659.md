@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10659"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2013/10659/10659_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.974, de 25 de abril de 2013
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cortlfico. para os devidos iiM, Quo e,I:, L E I foi publica da no O O E, ot/ ,. ;)oU
+LEI Nº 9.974, DE 25 DE ABRIL DE 2013.
 
-\* ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA Gerência Elcculiva de Registro de Ato.os e Legislação da Casa Civil do Gov8rnaoor
-
-Casa de Epilácio Pessoa
-
-LEI N° 9 \_97~, DE 25 DE ABRIL DE 2013 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Define reajuste no subsidio dos Defensores Públicos do Estado da Paraiba e dá outras providências.
 

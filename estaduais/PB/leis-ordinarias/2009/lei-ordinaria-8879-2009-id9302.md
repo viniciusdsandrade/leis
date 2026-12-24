@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico para os devidos fins, que esta
+LEI Nº 8.879, DE 25 DE AGOSTO DE 2009.
 
-LEI foi pubHcada nc DOE. neste Data
-
-..ill~~- \_ \_f6J:!. -' ~.0..-:'.~----- OI r Gerência Executiva de Registro de Atos e L r>o•c;l:~r~o rl<1 Casa C1vil do GovFJrn::~ctcr
-
-LEI N° 8 . 879 , DE 25 DE AGOSTO DE 2009 AUTORIA: DEPUTADO RANIERY PAULINO
+AUTORIA: DEPUTADO RANIERY PAULINO
 
 Concede título de Cidadão Paraibano ao Senhor Guilherme Travassos Sarinho.
 

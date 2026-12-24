@@ -67,13 +67,7 @@ XIV - Diretoria de Controle Interno. (NR)
 
 DA ESTRUTURA ORGANIZACIONAL, DA COMPETÊNCIA E ATRIBUIÇÕES DOS ÓRGÃOS E UNIDADES
 
-previstas Art. 4° no art. a estrutura 3° será traçada organizacional esta das unidades técnico-administrativas funções
-
-Palácio Senador Hélio Campos Praça do Centro Civico s/° • CEP: 69.301-380 - Boa Vista-RR - Brasil RORAIMA PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945 ..
-
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
-atribuições definidas por Resolução, observando sempre a legislação vigente. (NR)
+previstas Art. 4° no art. a estrutura 3° será traçada organizacional esta das unidades técnico-administrativas funções atribuições definidas por Resolução, observando sempre a legislação vigente. (NR)
 
 **Art. 3º** O artigo 22 passa a vigorar da seguinte forma:
 
@@ -99,17 +93,11 @@ Art. 23.
 
 elaboração do plangiamento de adiona de spo o eis c
 
-Palácio Senador Hélio Campos Praça do Centro Civico s/n° . CEP: 69.301-380 • Boa Vista-RR - Brasa RORAINA PABX: 09(95) 623-1410 - Fax: 0\*(95) 623-2344/623-9945
-
 Destes
 
 •
 
-GOVERNO DE RORAIMA
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
-expedição definitiva do relatório de auditoria e inspeção, e serão graduadas de acordo com a complexidade da auditoria, pela DIFIS. (AC)
+GOVERNO DE RORAIMA expedição definitiva do relatório de auditoria e inspeção, e serão graduadas de acordo com a complexidade da auditoria, pela DIFIS. (AC)
 
 **§ 2º** Se, no decorrer da instrução do processo a que se refere o parágrafo anterior, for identificada a necessidade da equipe retornar a campo para complementação das atividades, o Coordenador não fará jus a nova
 
@@ -133,13 +121,9 @@ III - de Secretário de Atividades Plenárias e Cartorárias para Diretor de Ati
 
 **Art. 12.** Fica criada a função gratificada TC/FG-II, de Gerente de Acompanhamento de Contas de Governo do Estado e Gerente de Acompanhamento de Contas de Governo dos Municípios, com gratificação prevista no ANEXO III desta Lei, a ser exercida exclusivamente por Analistas-Fiscais de Contas Públicas. (AC)
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/no . CEP: 69.301-380 • Boa Vista-RR - Brasil RORAIMA PABX: 0\* (95) 623-1410 - Fax: 0\*(95) 623-2344/623-9945 .....
-
 •
 
 GOVERNO DE RORAIMA
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 **Art. 13.** Fica transformada a função gratificada de Presidente da Comissão Permanente de Licitação em função gratificada TC/FG-II, Pregoeiro, com gratificação prevista no ANEXO III desta Lei. (AC)
 
@@ -167,11 +151,7 @@ Palácio Senador Hélio Campos/RR, 15 de dezembro de 2006.
 
 OTTOMAR E SOUSA PINTO
 
-Palácio Senador Hélio Campos Praça do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil RORAIMA PABX: 0t#(95) 623-1410 • Fax: 0#(95) 623-2344/623-9945 ...... ст.
-
 GOVERNO DE RORAIMA
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 ## ANEXO I
 
@@ -205,8 +185,6 @@ TABELA DE CARGOS, VENCIMENTOS E QUANTITATIVOS
 
 Palácio Senador Hélio Campos raça do Centro Cívico s/no . CEP: 69.301-380 • Boa Vista-RR - Bras RORAAA PABX: 0\* (95) 623-1410- Fax: 0(95) 623-2344/623-9945 ..
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 ## ANEXO II
 
 TABELA DO TOTAL GERAL DE VENCIMENTOS CARGOS EM COMISSÃO
@@ -222,10 +200,6 @@ TABELA DO TOTAL GERAL DE VENCIMENTOS CARGOS EM COMISSÃO
 | TC/CAI-2 | 9 | 1.000,00 | 2.000,00 |
 | TC/CAI-1 | 10 | 800,00 | 8.000,00 |
 | TOTAL GERAL | 140 |  | 477.500,00 |
-
-Palácio Senador Hélio Campos Praça do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil RORAIMA PABX: 0\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945 ..
-
-• GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 ## ANEXO III
 
@@ -254,10 +228,6 @@ TABELA DE FUNÇÕES, GRATIFICAÇÕES E QUANTITATIVOS
 |  | TC/FG-1 / CHEFE DE DIVISÃO | 1.800,00 | 26 |
 | TOTAL |  | 4.300,00 | 38 |
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/no • CEP: 69.301-380 • Boa Vista-RR - Brasil RORAIMA PABX: 0\* (95) 623-1410 • Fax: 0\* (95) 623-2344/623-9945 ...
-
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 ## ANEXO IV
 
 TABELA DE GRATIFICAÇÃO TEMPORÁRIA POR ATIVIDADE
@@ -273,13 +243,9 @@ TABELA DE GRATIFICAÇÃO TEMPORÁRIA POR ATIVIDADE
 
 \*AG = auditoria de grande complexidade \*AM = auditoria de média complexidade \*AP = auditoria de pequena complexidade
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Bras RORAIMA ABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-99‹ ..
-
 •
 
 GOVERNO DE RORAIMA
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 ## ANEXO V
 
@@ -335,8 +301,6 @@ NÍVEL MÉDIO E NÍVEL BÁSICO
 | RORAIMA |  | PABX: 0**(95) 623-1410 • Fax: 0**(95) 623-2344/623-9945 |  |
 
 .. •
-
-• GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 LEI N° 507, DE 02 DE DEZEMBRO DE 2005.
 
@@ -396,8 +360,6 @@ TABELA DE VENCIMENTOS
 
 GOVERNO DE RORAIMA
 
-"AMAZÔNIA: PATRIMÓNIO DOS BRASILEIROS"
-
 ANEXO X - ÓRGÃOS/UNIDADES TÉCNICO-ADMINISTRATIVAS - SIGLAS
 
 | PLENO. | Plenário Ordinário/Administrativo |
@@ -445,13 +407,9 @@ ANEXO X - ÓRGÃOS/UNIDADES TÉCNICO-ADMINISTRATIVAS - SIGLAS
 
 DIAAP. Divisão de Apoio e variação de Pessoa
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° . CEP: 69.301-380 • Boa Vista-RR - Brasil RORAIMA PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 688E
 
 GOVERNO DE RORAIMA
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS
 
 | DIPREV | Divisão de Previdência |
 |---|---|
@@ -471,8 +429,6 @@ GOVERNO DE RORAIMA
 Palácio Senador Héllo Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil RORAIMA PABX: 0\* (95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 GOVERNO DE RORAIMA
-
-"AMAZÔNIA: PATRIMÓNIO DOS BRASILEIROS"
 
 ANEXO XI - ESTRUTURA ORGANIZACIONAL
 
@@ -504,11 +460,7 @@ Pessoal de Apoio:
 
 1 Assistente Administrativo (CC)
 
-Palácio Senador Hélio Campos Praça do Centro Civico s/no . CEP: 69.301-380 • Boa Vista-RR - Brasil RORAIMA PABX: 04(95) 623-1410 • Fax: 04(95) 623-2344/623-9945 ..
-
 •
-
-• GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 • VICE-PRESIDÊNCIA (VIPRE):
 
@@ -550,13 +502,9 @@ Pessoal de Apoio: 1 Secretária (CC) 2 Assistente Administrativo (CC) 1 Motorist
 
 3 Consultor Tecnicg (CO)
 
-Palácio Senador Hélio Campos Praça do Centro Civico s/no . CEP: 69.301-380 • Boa Vista-RR - Brasil RORAINIA PABX: 0\* (95) 623-1410 - Fax: 0\* (95) 623-2344/623-9945 •
-
 •
 
 GOVERNO DE RORAIMA
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 DIRETORIA DE GESTÃO ADMINISTRATIVA E FINANCEIRA - DIGAF: titular: Diretor de Gestão Administrativa e Financeira (CC)
 
@@ -602,11 +550,7 @@ alácio Senador Hélio Campo: raça do Centro Cívico s/n° . CEP: 69.301-380 �
 
 3.4. Divisão de Previdência (DIPREV): titular: Chefe de Divisão de Previdência (FG)
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil RORAIMA PABX: 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945 •. •
-
 GOVERNO DE RORAIMA
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 4. DEPARTAMENTO DE TECNOLOGIA DA INFORMAÇÃO (DETIN): titular: Diretor-Adjunto de Tecnologia da Informação (FG)
 
@@ -618,11 +562,7 @@ GOVERNO DE RORAIMA
 
 4.4. Divisão de Manutenção (DIMAN); titular: Chefe de Divisão de Manutenção (FG)
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/no - CEP: 69.301-380 - Boa Vista-RR - Brasil RORAIMA PABX: 0\*(95) 623-1410 • Fax: 0\*(95) 623-2344/623-9945 ..
-
 GOVERNO DE RORAIMA
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 • DIRETORIA DE ATIVIDADES PLENÁRIAS E CARTORÁRIAS (DIPLE):
 
@@ -654,11 +594,7 @@ titular: Chefe de Divisão de Auditoria Interna (FG)
 
 • CONSULTORIA JURÍDICA (COJUR itular: Consultor Jurídico EC
 
-Palácio Senador Hélio Campos Praça do Centro Civico s/no . CEP: 69.301-380 • Boa Vista-RR - Brasil RORAIMA PABX: 05(95) 623-1410-Fax: 0(95) 623-2344/623-9945
-
 GOVERNO DE RORAIMA
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 • DIRETORIA DE FISCALIZAÇÃO DAS CONTAS PÚBLICAS (DIFIP):
 
@@ -687,5 +623,3 @@ titular: Gerente de Acompanhamento de Contas de Governo dos Municípios (FG)
 3. Controladoria de Engenharia e Meio Ambiente (CEMAM):
 
 titular: Controlador-Chefe de Engenharia e Mo Ambiente (FG)
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/no . CEP: 69.301-380 • Boa Vista-RR - Brasil RORAIMA PABX: 0\* (95) 623-1410 • Fax: 0\*(95) 623-2344/623-9945

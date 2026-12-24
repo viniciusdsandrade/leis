@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico,.para os devidos fins, que esta
+LEI Nº 9.519, DE 24 DE NOVEMBRO DE 2011.
 
-LEI fOI publicada no DOE N.s~ Dal~, • S ;-1.L\_.1.1011' , ~ '1 Oi 'G'OI ;S(;; Eer~nc,~ Ex.ecutlva da Registro deA~'::-os-'.- eglslaçao da Casa Civil do Governador
-
-LEI N° 9.519 ,DE 24 DE NOVEMBRO DE 2011 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Autoriza a doação de um imóvel rural do acervo patrimonial do Estado da Paraíba para a Diocese de Patos, neste Estado, revoga a Lei n° 9.358, de 04 de maio de 2011, e adota outras providências.
 

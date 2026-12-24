@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.545, DE 9 DE NOVEMBRO DE 2021. Disciplina a concessão de incentivos fiscais de estímulos à realização de Projetos Culturais no Estado de Roraima.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
@@ -175,4 +173,4 @@ c) recibo ou outro documento legalmente aceito que não corresponda ao efetivo p
 
 **Art. 18.** Revogam-se as disposições em contrário, especialmente a Lei nº 318, de 31 de dezembro de 2001, e a Lei nº 727, de 13 de julho de 2009.
 
-**Art. 19.** Esta Lei entra em vigor na data de sua publicação, produzindo efeitos enquanto vigorar o Convênio ICMS 35/20, de 16 de abril de 2020. Palácio Senador Hélio Campos, 9 de novembro de 2021. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 09/11/2021, às assinatura 19:01, conforme Art. 59, XIII, 'b®, do Decreto Nº 27.971-E/2019. eletrônica : A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3281043 e o código CRC 875144F1. 34101.000565/2021.11 3326316v2 1 si Oriere CACA CB/ /ПАТІ / ECICI ATRO 3326216 QE1 24104 000565/2021
+**Art. 19.** Esta Lei entra em vigor na data de sua publicação, produzindo efeitos enquanto vigorar o Convênio ICMS 35/20, de 16 de abril de 2020. Palácio Senador Hélio Campos, 9 de novembro de 2021. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 09/11/2021, às assinatura 19:01, conforme Art. 59, XIII, 'b®, do Decreto Nº 27.971-E/2019. eletrônica 34101.000565/2021.11 3326316v2 1 si Oriere CACA CB/ /ПАТІ / ECICI ATRO 3326216 QE1 24104 000565/2021

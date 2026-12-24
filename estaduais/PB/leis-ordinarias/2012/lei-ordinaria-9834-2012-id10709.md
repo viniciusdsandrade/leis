@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certitico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, Nesta Data, 08 1 07 / 2012 era Lúcia sá Gerência Executiva de Registro de Alos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 9.834 , DE 06 DE JULHO DE 2012
+LEI Nº 9.834, DE 06 DE JULHO DE 2012.
 
 AUTORIA: DEPUTADO ASSIS QUINTANS
 

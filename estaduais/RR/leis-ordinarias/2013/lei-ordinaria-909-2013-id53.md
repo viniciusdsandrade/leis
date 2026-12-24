@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 PALATTUA / RORAINA 06-J48-2813 19:49 001299 1/3
 
-GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 909 DE 3 DE JUNHO DE 2013.
 
 • «Altera dispositivos das Leis nos 392, de 14 de agosto de 2003 e 598, de 11 de junho de 2007, e dá,
@@ -40,10 +36,6 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apro
 Palácio Senador Hélio Campos/RR, 3 de junho de 2013.
 
 JOSÉ DE ANCHIETA JUNIOR: Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\* (95) 2121-7926/2121-7930 ronilson.sousa
-
-"Amazônia: Patrimônio dos Brasileiros"'
 
 ANEXO ÚNICO - LEI N° 909 DE 3 DE JUNHO DE 2013.
 
@@ -102,10 +94,6 @@ GRUPO OCUPACIONAL - QUANTITATIVOS
 |  |  |  | TCP |  |
 |  | =E |  |  |  |
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 ronilson.sousa DATL/Casa Civil - datl.casacivil.rr@bol.com.br ...
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 TABELA II
 
 CARGOS DE NÍVEL MÉDIO - CLASSE - PADRÃO - REFERÊNCIA
@@ -146,5 +134,3 @@ PADRAON
 |---|---|---|---|
 |  | INICIAL |  |  |
 | Auxiliar de Serviços de Saúde | 2-C | SBE |  |
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 ronilson sousa

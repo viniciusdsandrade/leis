@@ -115,8 +115,4 @@ Código Quantidade Vencimento (R$) Subtotal (R$)
 | assinatura |  |  |  |
 | eletrônica do Decreto N° 27.971-E/2019. |  |  |  |
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 8282394 e o código CRC EA7FEABE.
-
-13101.0001073/2023.72 8282394V6
-
 1eChmnlamontoPДCA PRA 00I 0780 0929200 C0l12201 000107209239i0a9

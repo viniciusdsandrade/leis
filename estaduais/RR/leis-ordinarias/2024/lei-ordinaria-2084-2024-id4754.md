@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 16/12/24, 19:13 SEI/GRR - 15661882 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.084, DE 16 DE DEZEMBRO DE 2024.
 
 Institui a Semana de Mobilização da Juventude
@@ -46,12 +42,6 @@ Palácio Senador Hélio Campos/RR, 16 de dezembro de 2024.
 Governador do Estado de Roraima
 
 sei! 8 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura eletrónica Roraima, em 16/12/2024, às 10:21, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 15584274 e o código CRC 14096140.
-
-13101.0002999/2024.66 15661882v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17215418&infra\_sistem... 1/1
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA (1-1ll Roraima
 
@@ -80,5 +70,3 @@ Palácio Antônio Augusto Martins, 11 de abril de 2025.
 Deputado Estar CASOLDADO SAMPAIO
 
 Presidente da assem leia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

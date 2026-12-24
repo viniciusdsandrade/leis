@@ -40,5 +40,3 @@ Parágrafo único: Os pontos de parada constantes do caput, localizados no perí
 Palácio Senador Hélio Campos/RR, 6 de Janeiro de 2011
 
 FRANCISCO DE ASSIS RODRIGUES Governador, em exercício, do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone / Fax: 0\*\*(95) 2121-7926 / 2121-7930

@@ -31,7 +31,7 @@ II - ocuparem cargo em comissão, de direção e as sessoramento no âmbito da S
 
 III - designados para participar de cursos de treinamento ou especialização de interesse da Administração) Fazen daria ou do Governo do Estado de Roraima. 1
 
-**§ 12** - Considera-se em exercício o Agente Fiscal em:
+**§ 1º** - Considera-se em exercício o Agente Fiscal em:
 
 a) férias; e
 
@@ -39,15 +39,15 @@ b) gozo de licenças;
 
 - para tratamento de saúde; - à gestante; - para o desempenho de mandato classista, na função de Presidente. fl
 
-**§ 22** - Farão jus também à GEP, servidores ocupantes de outros cargos quando no exercício das funções de Diretor de Departa mento da Receita e de Chefe de suas divisões, na forma estabelecida em regulamento. |
+**§ 2º** - Farão jus também à GEP, servidores ocupantes de outros cargos quando no exercício das funções de Diretor de Departa mento da Receita e de Chefe de suas divisões, na forma estabelecida em regulamento. |
 
 **Art. 32** - a GEP será apurada na forma de pontos, até d máximo de 2.000 (dois mil) mensais, por servidor, em função de seu desempe nho individual, ficando seu recebimento mensal limitado a 50% (cin quenta) por cento do número máximo de pontos.
 
-**§ 12** - Será assegurado ao servidor participante da GEP um piso mínimo de 20% (vinte) por cento dos pontos a serem rece bidos no mês.
+**§ 1º** - Será assegurado ao servidor participante da GEP um piso mínimo de 20% (vinte) por cento dos pontos a serem rece bidos no mês.
 
-**§ 22** - Se, em um mis, o servidor alcançar mais de 1.000 (um mil) pontos, para efeito de recebimento, os pontos exce dentes serão computados para os meses seguintes e, seu pagamento se ra efetuado na forma que dispuser o regulamento.
+**§ 2º** - Se, em um mis, o servidor alcançar mais de 1.000 (um mil) pontos, para efeito de recebimento, os pontos exce dentes serão computados para os meses seguintes e, seu pagamento se ra efetuado na forma que dispuser o regulamento.
 
-**§ 32** - a expressão monetária inicial de cada ponto a que se refere este artigo corresponderá a 1,5% (um inteiro e cinco décimo) por cento da Unidade Fiscal do Estado de Roraima - UFERR , sendo que, suas majorações posteriores corresponderão aos mesmos ín dices de aumento de vencimento concedidos pela União Federal, caben do ao Chefe do Poder Executivo Estadual compensá-los, positiva ou negativamente, em percentuais correspondentes ao superávit ou déficit real na receita tributária, naquele período. ,
+**§ 3º** - a expressão monetária inicial de cada ponto a que se refere este artigo corresponderá a 1,5% (um inteiro e cinco décimo) por cento da Unidade Fiscal do Estado de Roraima - UFERR , sendo que, suas majorações posteriores corresponderão aos mesmos ín dices de aumento de vencimento concedidos pela União Federal, caben do ao Chefe do Poder Executivo Estadual compensá-los, positiva ou negativamente, em percentuais correspondentes ao superávit ou déficit real na receita tributária, naquele período. ,
 
 Art. 42-0 Poder Executivo regulamentará, no prazo de 30 (trin ta) dias, a forma e os procedimentos para a percepção e o recebimen to da Gratificação instituída por esta Lei. I
 

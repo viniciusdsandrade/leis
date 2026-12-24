@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.107, de 28 de janeiro de 2025
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.107, DE 28 DE JANEIRO DE 2025.
 
 Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2025.
@@ -43,15 +41,11 @@ Quadro I Receita Orçamentária
 
 1. DISCRIMINAÇÃO DA RECEITA VALOR (R$ 1,00) 1.1 RECEITAS CORRENTES 10.503.543.187 Impostos, Taxas e Contribuições de Melhoria 3.160.416.344 Contribuições 279.920.000 Receita Patrimonial 89.323.629 Receita Agropecuária 0 Receita Industrial 0 Receita de Serviços 41.638.674 Transferências Correntes 6.909.444.616
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16084054 SEI 13101.0000090/2025.54 / pg. 1
-
 Outras Receitas Correntes 22.799.924 1.2 RECEITAS DE CAPITAL 163.670.287 Operações de Crédito 0 Alienação de Bens 4.265.362 Amortização de Empréstimos 838.070 Transferências de Capital 158.566.855 Outras Receitas de Capital 0 1.3 RECEITAS INTRAORÇAMENTÁRIAS CORRENTES 281.919.945 1.4 DEDUÇÃO DE RECEITAS CORRENTES 2.138.121.505 Dedução de Recursos Destinados ao FUNDEB 1.506.265.881 Dedução de Recursos Destinados aos Municípios 631.855.624 TOTAL 8.811.011.914
 
 Quadro II Fontes de Recursos
 
 FONTE CO NOMES FONTES DE RECURSOS VALOR (R$ 1,00) 1.500 0000 Recursos não Vinculados de Impostos 5.192.968.068 1.500 1001 Transferências Constitucionais para a Educação 553.237.329 1.500 1002 Transferências Constitucionais para a Saúde 988.561.541 1.501 0000 Outros Recursos não Vinculados 33.048.931 1.501 0150 Outros Recursos não Vinculados (Indiretas) 64.409.377 1.540 1070 Transferências do FUNDEB - Remuneração Educação Básica 847.811.910 1.540 0000 Transferências do FUNDEB - Desenvolvimento do Ensino 29.078.332 1.550 0000 Transferências do Salário Educação 7.360.924 Transferência de Recursos do FNDE - Programa Dinheiro Direto na 1.551 0000 339.132 Escola (PDDE) Transferências de Recursos do FNDE - Programa Nacional de 1.552 0000 8.664.443 Alimentação Escolar (PNAE) Transferências de Recursos do FNDE - Programa Nacional de Apoio ao 1.553 0000 2.131.845 Transporte Escolar (PNATE) 1.569 0000 Outras Transferências de Recursos do FNDE 3.986.993 Transferências do Governo Federal - Convênios e Instrumentos 1.570 0000 3.357.944 Congêneres vinculados à Educação 1.599 0000 Outros Recursos Vinculados à Educação 477.070 Transferências Fundo a Fundo SUS - Bloco de Manutenção das Ações 1.600 0000 133.219.642 e Serv. Púb. de Saúde Transferências Fundo a Fundo SUS - Bloco de Estruturação da Rede de 1.601 0000 8.274.435 Serv. Púb. de Saúde Assistência Financeira da União - Complementação dos Pisos Salariais 1.605 0000 70.042 dos Profissionais da Enfermagem Transferências do Governo Federal - Convênios e Instrumentos 1.631 0000 1.908.658 Congêneres Vinculados à Saúde 1.659 0000 Outros Recursos Vinculados à Saúde 770.167 Transferência de Recursos do Fundo Nacional de Assistência Social - 1.660 0000 1.090.529 FNAS Transferências de Convênios e Instrumentos Congêneres Vinculados à 1.665 0000 105.863 Assistência Social Outras Transferências de Convênios ou Instrumentos Congêneres da 1.700 0000 122.435.158 União Outras Transferências de Convênios ou Instrumentos Congêneres da 1.700 3110 10.000.000 União Decorrentes de Emendas Parlamentares Individuais Outras Transferências de Convênios ou Instrumentos Congêneres da 1.700 3120 71.495.303 União Decorrentes de Emendas Parlamentares de Bancada Outras Transferências de Convênios ou Instrumentos Congêneres da 1.700 3130 1.146.000 União Decorrentes de Emendas Parlamentares de Comissão Outras Transferências de Convênios ou Instrumentos Congêneres da 1.700 3140 4.200.000 União Decorrentes de Emendas Parlamentares de Relator Outras Transferências de Convênios ou Instrumentos Congêneres de 1.703 0000 1.606.911 outras Entidades Transferência da União Referente à Compensação Financeira de 1.708 0000 70.333 Recursos Minerais Transferências Fundo a Fundo de Recursos do Fundo de Segurança 1.713 0000 441.977 Pública - FSP
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16084054 SEI 13101.0000090/2025.54 / pg. 2
 
 Transferências Fundo a Fundo de Recursos do Fundo de Amparo ao 1.714 0000 760.796 Trabalhador - FAT Transferências da União Ref. às Part. na Exploração de Petróleo e Gás 1.720 0000 26.188.304 Natural Destinadas ao FEP 1.750 0000 Recursos da Contribuição de Intervenção no Domínio Econômico - CIDE 5.715.064 1.752 0000 Recursos Vinculados ao Trânsito 7.404.372 1.756 0000 Recursos de Alienação de Bens/Ativos - Administração Indireta 4.169.200 1.759 0000 Recursos Vinculados a Fundos 25.654.578 SUB TOTAL 8.162.161.171 INSTITUTO DE PREVIDÊNCIA DO ESTADO, FUNDO FINANCEIRO E FUNDO PREVIDENCIÁRIO Recursos Vinculados ao RPPS - Fundo em Capitalização (Plano 1.800 0000 211.126.512 Previdenciário) 1.801 0000 Recursos Vinculados ao RPPS - Fundo em Repartição (Plano Financeiro) 329.960.798 1.802 0000 Recursos Vinculados ao RPPS - Taxa de Administração 35.040.000 Recursos Vinculados ao Sistema de Proteção Social dos Militares 1.803 0000 72.723.433 (SPSM) SUB TOTAL 648.850.743 TOTAL GERAL 8.811.011.914
 
@@ -67,11 +61,7 @@ Quadro III Distribuição da despesa por Poder e Unidade Orçamentária
 
 ESPECIFICAÇÃO VALOR (R$ 1,00) 1. PODER LEGISLATIVO 556.358.615,00 Assembleia Legislativa do Estado de Roraima - ALE 435.556.535,00 Fundo Especial do Poder Legislativo – FUNESPLE 460.068,00 Tribunal de Contas do Estado de Roraima - TCE 119.670.982,00 Fundo de Modernização do Tribunal de Contas do Estado de Roraima – FMTCE 671.030,00 2. PODER JUDICIÁRIO 439.649.627,00 Tribunal de Justiça do Estado de Roraima - TJ 426.495.110,00 Fundo Especial do Poder Judiciário do Estado de Roraima – FUNDEJURR 13.154.517,00 3. MINISTÉRIO PÚBLICO DO ESTADO DE RORAIMA 151.364.868,00 Ministério Público do Estado de Roraima - MPE 150.933.196,00 Fundo Especial do Ministério Público do Estado de Roraima – FUEMP/RR 431.672,00 4. DEFENSORIA PÚBLICA DO ESTADO DE RORAIMA 113.048.542,00 Defensoria Pública do Estado de Roraima - DPE 112.502.634,00 Fundo Especial da Defensoria Pública do Estado de Roraima – FUNDPE/RR 545.908,00 5. MINISTÉRIO PÚBLICO DE CONTAS 27.174.578,00 Ministério Público de Contas - MPC 27.024.642,00 Fundo de Modernização e Aparelhamento do Ministério Público de Contas – FMMPC 149.936,00 6. PODER EX ECUTIVO 6.872.017.391,00
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16084054 SEI 13101.0000090/2025.54 / pg. 3
-
 Casa Civil - CC 31.489.995,00 Vice Governadoria - VICE 3.106.635,00 Casa Militar – CM 17.501.410,00 Secretaria de Estado da Comunicação Social – SECOM 31.016.722,00 Controladoria-Geral do Estado – CGE 11.669.253,00 Procuradoria-Geral do Estado de Roraima – PGE 54.009.432,00 Secretaria de Estado de Representação do Governo de Roraima em Brasília – 7.287.308,00 SERBRAS Empresa Rádio e Televisão Difusora de Roraima – RADIORAIMA 7.310.213,00 Fundo Especial da Procuradoria-Geral do Estado de Roraima – FUNDEPRO/RR 2.694.950,00 Secretaria de Estado da Gestão Estratégica e Administração – SEGAD 52.526.733,00 Secretaria de Estado do Planejamento e Orçamento – SEPLAN 33.083.291,00 Secretaria de Estado da Educação e Desportos - SEED 630.966.949,00 Universidade Estadual de Roraima – UERR 111.751.093,00 Instituto de Educação de Roraima - IERR 13.516.187,00 FUNDEB 876.890.242,00 Secretaria de Estado da Agricultura, Desenvolvimento e Inovação - SEADI 87.989.803,00 Fundação Estadual do Meio Ambiente e Recursos Hídricos de Roraima – FEMARH/RR 49.421.975,00 Fundação de Amparo à Pesquisa do Estado de Roraima - FAPERR 20.840.591,00 Instituto de Terras e Colonização do Estado de Roraima - ITERAIMA 27.566.401,00 Agência de Defesa Agropecuária do Estado de Roraima – ADERR 56.892.173,00 Instituto de Assistência Técnica e Extensão Rural do Estado de Roraima - IATER 84.617.875,00 Companhia de Desenvolvimento de Roraima – CODESAIMA 44.057.210,00 Agência de Desenvolvimento de Roraima – DESENVOLVE/RR 16.531.161,00 Fundo Especial da Assistência Técnica e Extensão Rural do Estado de Roraima – 1.667,00 FUNDATER Fundo Estadual de Aval - FUNAVAL 203.621,00 Fundo de Desenvolvimento Industrial do Estado de Roraima – FDI 231.797,00 Fundo Estadual do Meio Ambiente - FEMA 1.876.140,00 Fundo de Desenvolvimento Florestal do Estado de Roraima – FUNDEFER 1.000,00 Fundo de Desenvolvimento Econômico e Social do Estado de Roraima – FUNDER 659.276,00 Secretaria de Estado da Segurança Pública - SESP 34.790.559,00 Corpo de Bombeiros Militar do Estado de Roraima – CBMRR 157.934.740,00 Polícia Militar do Estado de Roraima – PMRR 458.234.289,00 Academia de Polícia Integrada – API 1.637.734,00 Polícia Civil do Estado de Roraima – PCRR 288.735.770,00 Departamento Estadual de Trânsito de Roraima – DETRAN/RR 79.330.903,00 Fundo de Reequipamento do Corpo de Bombeiros Militar de Roraima – FREBOM 1.951.669,00 Fundo de Reaparelhamento e Aperfeiçoamento da Polícia Militar – FREA/PM 695.608,00 Fundo de Modernização, Manutenção e Desenvolvimento da Polícia Civil – 1.563.450,00 FUNDESPOL-RR Fundo Estadual de Segurança Pública do Estado de Roraima - FESP/RR 441.977,00 Fundo Estadual de Saúde – FUNSESAU 1.426.743.371,00 Secretaria de Estado da Infraestrutura – SEINF 608.384.006,00 Companhia Energética de Roraima - CERR 22.553.869,00 Fundo Estadual de Infraestrutura de Transportes – FEIT 5.674.612,00 Secretaria de Estado da Fazenda - SEFAZ 108.065.829,00 Operações Especiais – OP 722.191.431,00 Junta Comercial do Estado de Roraima – JUCERR 7.350.764,00 Instituto de Pesos e Medidas do Estado de Roraima – IPEM/RR 8.031.810,00 Fundo de Modernização e Desenvolvimento Fazendário – FUNSEFAZ 364.847,00 Secretaria de Estado do Trabalho e Bem-Estar Social - SETRABES 287.176.469,00 Fundo Estadual de Assistência Social - FEAS 43.552.303,00 Fundo Estadual para a Criança e o Adolescente – FECA 4.423.911,00 Fundo Estadual para Pessoa com Deficiência - FEPEDE 2.000.945,00 Fundo Estadual do Trabalho - FET/RR 1.144.362,00 Fundo Estadual dos Direitos dos Idosos de Roraima - FEDDIR 441.912,00 Secretaria de Estado da Justiça e da Cidadania – SEJUC 149.321.217,00 Fundo Penitenciário do Estado de Roraima – FUNPER 52.115,00 Fundo Estadual de Defesa do Consumidor - FUNDECON 260.574,00 Secretaria de Estado dos Povos Indígena – SEPI 39.541.966,00 Departamento de Estradas de Rodagem do Estado de Roraima – DER/RR em Extinção 1.417.488,00
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16084054 SEI 13101.0000090/2025.54 / pg. 4
 
 Secretaria de Estado das Cidades, Desenvolvimento Urbano e Gestão de Convênios - 17.915.231,00 SECIDADES Secretaria de Estado da Cultura – SECULT 84.720.043,00 Fundo Estadual da Cultura - FUNCULTURA 52.115,00 Secretaria de Estado de Licitação e Contratação – SELC 12.137.301,00 Secretaria de Estado de Governo Digital - SEGOD 19.471.096,00 7. RESERVAS 2.547.550,00 Reserva de Contingência 547.550,00 Reserva de Emendas Parlamentares 0,00 8. INSTITUTO DE PREVIDÊNCIA, FUNDO FINANCEIRO E FUNDO 648.850.743,00 PREVIDENCIÁRIO Instituto de Previdência do Estado de Roraima – IPER 35.040.000,00 Fundo Financeiro do IPER – FUNFIPER 329.960.798,00 Fundo Previdenciário do IPER - FUNPREIPER 211.126.512,00 Fundo de Proteção Social dos Militares do Estado de Roraima - FUNPROS/MILITAR 72.723.433,00 TOTAL GERAL 8.811.011.914,00
 
@@ -100,8 +90,6 @@ I - pessoal e encargos sociais;
 II - pagamento de benefícios previdenciários;
 
 III - recursos próprios das unidades;
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16084054 SEI 13101.0000090/2025.54 / pg. 5
 
 IV - pagamento do serviço da dívida;
 
@@ -139,19 +127,11 @@ Anexo específico contendo as emendas aprovadas pelo Poder Legislativo.
 
 **Art. 11.** Esta Lei entra em vigor na data de sua publicação.
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16084054 SEI 13101.0000090/2025.54 / pg. 6
-
 Palácio Senador Hélio Campos/RR, 28 de janeiro de 2025.
 
 (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 28/01/2025, às 13:16, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16066848 e o código CRC 4E7E34EE.
-
-13101.0000090/2025.54 16084054v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16084054 SEI 13101.0000090/2025.54 / pg. 7
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
@@ -162,8 +142,6 @@ DEMONSTRATIVO DA RECEITA E DESPESA SEGUNDO AS CATEGORIAS ECONÔMICAS RECURSO DE 
 RECEITA DESPESA ESPECIFICAÇÃO PARCIAL TOTAL ESPECIFICAÇÃO PARCIAL TOTAL RECEITAS CORRENTES 8.647.341.627,00 DESPESA CORRENTE 7.284.379.168,00 PESSOAL E ENCARGOS RECEITA TRIBUTÁRIA 3.160.416.344,00 4.797.303.600,00 SOCIAIS RECEITA DE JUROS E ENCARGOS DA 561.839.945,00 112.752.383,00 CONTRIBUIÇÃO DIVIDA OUTRAS DESPESAS RECEITA PATRIMONIAL 89.323.629,00 2.374.323.185,00 CORRENTES RECEITA AGROPECUÁRIA 0,00 RECEITA INDUSTRIAL 0,00 RECEITA DE SERVIÇOS 41.638.674,00 TRANSFERÊNCIAS 6.909.444.616,00 CORRENTES OUTRAS RECEITAS 22.799.924,00 CORRENTES REDUÇÃO DE RECEITAS 2.138.121.505,00 CORRENTES SUPERAVIT DO 1.362.962.459,00 ORÇAMENTO CORRENTE TOTAL 8.647.341.627,00 TOTAL 8.647.341.627,00 SUPERAVIT DO 1.362.962.459,00 ORÇAMENTO CORRENTE RECEITA DE CAPITAL 163.670.287,00 DESPESA DE CAPITAL 673.892.797,00 OPERAÇÕES DE CRÉDITO 0,00 INVESTIMENTOS 407.984.423,00 ALIENAÇÃO DE BENS 4.265.362,00 INVERSÕES FINANCEIRAS 1.656.692,00 AMORTIZAÇÃO DE 838.070,00 AMORTIZAÇÃO DA DÍVIDA 264.251.682,00
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil – Site: https://al.rr.leg.br
-
-Anexo I, II, III e IV (16068694) SEI 13101.0000090/2025.54 / pg. 8
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
@@ -177,8 +155,6 @@ RECEITA DESPESA ESPECIFICAÇÃO PARCIAL TOTAL ESPECIFICAÇÃO PARCIAL TOTAL RECE
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil – Site: https://al.rr.leg.br
 
-Anexo I, II, III e IV (16068694) SEI 13101.0000090/2025.54 / pg. 9
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
 CORRENTES OUTRAS RECEITAS 18.969.687,00 CORRENTES REDUÇÃO DE RECEITAS 2.138.121.505,00 CORRENTES SUPERAVIT DO 2.623.497.467,00 ORÇAMENTO CORRENTE TOTAL 7.860.973.845,00 TOTAL 7.860.973.845,00 SUPERAVIT DO 2.623.497.467,00 ORÇAMENTO CORRENTE RECEITA DE CAPITAL 154.987.194,00 DESPESA DE CAPITAL 648.850.992,00 OPERAÇÕES DE CRÉDITO 0,00 INVESTIMENTOS 382.942.618,00 ALIENAÇÃO DE BENS 4.265.362,00 INVERSÕES FINANCEIRAS 1.656.692,00 AMORTIZAÇÃO DE 838.070,00 AMORTIZAÇÃO DA DÍVIDA 264.251.682,00 EMPRÉSTIMOS TRANSFERÊNCIA DE OUTRAS DESPESAS DE 149.883.762,00 CAPITAL CAPITAL OUTRAS RECEITAS DE 0,00 CAPITAL TRANSF. ORÇAMENTO 1.724.086.119,00 SEGURIDADE SUPERAVIT 405.547.550,00 TOTAL 2.778.484.661,00 TOTAL 2.778.484.661,00
@@ -187,15 +163,11 @@ RESUMO RECEITAS CORRENTES - 7.860.973.845,00 DEPESAS CORRENTES - 5.237.476.378,0
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil – Site: https://al.rr.leg.br
 
-Anexo I, II, III e IV (16068694) SEI 13101.0000090/2025.54 / pg. 10
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
 DEMONSTRATIVO DA RECEITA E DESPESA SEGUNDO AS CATEGORIAS ECONÔMICAS RECURSO DE TODAS AS FONTES SEGURIDADE RECEITA DESPESA ESPECIFICAÇÃO PARCIAL TOTAL ESPECIFICAÇÃO PARCIAL TOTAL RECEITAS CORRENTES 786.367.782,00 DESPESA CORRENTE 2.046.902.790,00 PESSOAL E ENCARGOS RECEITA TRIBUTÁRIA 0,00 1.325.000.565,00 SOCIAIS RECEITA DE JUROS E ENCARGOS DA 561.839.945,00 0,00 CONTRIBUIÇÃO DIVIDA OUTRAS DESPESAS RECEITA PATRIMONIAL 48.911.784,00 721.902.225,00 CORRENTES RECEITA AGROPECUÁRIA 0,00 RECEITA INDUSTRIAL 0,00 RECEITA DE SERVIÇOS 35.040.000,00 TRANSFERÊNCIAS 136.745.816,00 CORRENTES OUTRAS RECEITAS 3.830.237,00 CORRENTES REDUÇÃO DE RECEITAS 0,00 CORRENTES DEFICIT DO ORÇAMENTO 1.260.535.008,00 CORRENTE TOTAL 2.046.902.790,00 TOTAL 2.046.902.790,00 DEFICIT DO ORÇAMENTO 1.260.535.008,00 CORRENTE RECEITA DE CAPITAL 8.683.093,00 DESPESA DE CAPITAL 25.041.805,00 OPERAÇÕES DE CRÉDITO 0,00 INVESTIMENTOS 25.041.805,00 ALIENAÇÃO DE BENS 0,00 INVERSÕES FINANCEIRAS 0,00 AMORTIZAÇÃO DE 0,00 AMORTIZAÇÃO DA DÍVIDA 0,00 EMPRÉSTIMOS TRANSFERÊNCIA DE 8.683.093,00 OUTRAS DESPESAS DE
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil – Site: https://al.rr.leg.br
-
-Anexo I, II, III e IV (16068694) SEI 13101.0000090/2025.54 / pg. 11
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
@@ -207,8 +179,6 @@ DEMONSTRATIVO DA RECEITA E DESPESA SEGUNDO AS CATEGORIAS ECONÔMICAS RECURSO DE 
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil – Site: https://al.rr.leg.br
 
-Anexo I, II, III e IV (16068694) SEI 13101.0000090/2025.54 / pg. 12
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
 OUTRAS RECEITAS 0,00 CORRENTES REDUÇÃO DE RECEITAS 0,00 CORRENTES DEFICIT DO ORÇAMENTO 0,00 CORRENTE TOTAL 0,00 TOTAL 0,00 DEFICIT DO ORÇAMENTO 0,00 CORRENTE
@@ -219,8 +189,6 @@ RESUMO RECEITAS CORRENTES - 0,00 DESPESAS CORRENTES - 0,00 RECEITAS DE CAPITAL -
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil – Site: https://al.rr.leg.br
 
-Anexo I, II, III e IV (16068694) SEI 13101.0000090/2025.54 / pg. 13
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
 ## ANEXO II
@@ -228,8 +196,6 @@ ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 RECEITA CORRENTE LIQUIDA - ESTIMATIVA 2025 RECEITAS DO TESOURO E RECEITA CORRENTE LIQUIDA ADMINISTRAÇÃO INDIRETA I. RECEITAS CORRENTES 10.420.132.389 Impostos, Taxas e Contribuições de Melhoria 3.160.416.344 Contribuições 279.920.000 Receitas Patrimoniais 40.952.831 Receitas Industriais - Receitas Agropecuárias - Receitas de Serviços 6.598.674 Receitas de Transferências Correntes 6.909.444.616 Outras Receitas Correntes 22.799.924 II. DEDUÇÕES 2.418.041.505 Transferências Constitucionais a Municípios 631.855.624 Contribuições do Servidor Civil, Militar e Patrimonial 279.920.000 ao IPER Deduções da Receita para Formação do FUNDEB 1.506.265.881 III. RECEITA CORRENTE LIQUIDA (I-II) 8.002.090.884 Fonte:1) Relatórios FIPLAN/2024; 2) Dados SEFAZ;
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil – Site: https://al.rr.leg.br
-
-Anexo I, II, III e IV (16068694) SEI 13101.0000090/2025.54 / pg. 14
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
@@ -243,15 +209,11 @@ DEMONSTRATIVO DA DESPESA RECURSOS OUTRAS FONTES POR GRUPO DE DESPESA SEGURIDADE 
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil – Site: https://al.rr.leg.br
 
-Anexo I, II, III e IV (16068694) SEI 13101.0000090/2025.54 / pg. 15
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
 6 AMORTIZACAO DA DIVIDA 10,00 10,00 8 PROVISÃO PARA EMENDAS PARLAMENTARES 9 RESERVA DE CONTINGENCIA 24.582.407,00 241.120.763,00 265.703.170,00 TOTAL 390.715.561,00 652.466.269,00 1.043.181.830,00
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil – Site: https://al.rr.leg.br
-
-Anexo I, II, III e IV (16068694) SEI 13101.0000090/2025.54 / pg. 16
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
@@ -262,8 +224,6 @@ DEMONSTRATIVO DETALHADO RECURSOS DE TODAS AS FONTES POR FUNÇÃO E SUBFUNÇÃO S
 122 Administração Geral 924.245.887,00 924.245.887,00 125 Normatização e Fiscalização 260.900,00 260.900,00
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil – Site: https://al.rr.leg.br
-
-Anexo I, II, III e IV (16068694) SEI 13101.0000090/2025.54 / pg. 17
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
@@ -277,8 +237,6 @@ DEMONSTRATIVO DETALHADO RECURSOS DE TODAS AS FONTES POR FUNÇÃO E SUBFUNÇÃO S
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil – Site: https://al.rr.leg.br
 
-Anexo I, II, III e IV (16068694) SEI 13101.0000090/2025.54 / pg. 18
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
 364 Ensino Superior 10.556.290,00 10.556.290,00 368 Educação Básica 14.578.332,00 14.578.332,00 847 Transferência para a Educação 9.734.069,00 9.734.069,00 Básica 13 Cultura 44.724.086,00 44.724.086,00
@@ -289,8 +247,6 @@ DEMONSTRATIVO DETALHADO RECURSOS DE TODAS AS FONTES POR FUNÇÃO E SUBFUNÇÃO S
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil – Site: https://al.rr.leg.br
 
-Anexo I, II, III e IV (16068694) SEI 13101.0000090/2025.54 / pg. 19
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
 423 Assistência aos Povos Indígenas 10.862.417,00 10.862.417,00 605 Abastecimento 3.330.020,00 3.330.020,00 606 Extensão Rural 43.655.667,00 43.655.667,00 608 Promoção da Produção 25.118.657,00 25.118.657,00 Agropecuária 609 Defesa Agropecuária 4.679.770,00 4.679.770,00 661 Promoção Industrial 787.200,00 787.200,00 21 Organização Agrária 27.566.401,00 27.566.401,00 122 Administração Geral 26.521.201,00 26.521.201,00 127 Ordenamento Territorial 401.600,00 401.600,00 572 Desenvolvimento Tecnológico e 99.000,00 99.000,00 Engenharia 632 Colonização 544.600,00 544.600,00 22 Indústria 2.146.218,00 2.146.218,00 661 Promoção Industrial 1.475.418,00 1.475.418,00 692 Comercialização 670.800,00 670.800,00 23 Comércio e Serviço 26.083.677,00 26.083.677,00 122 Administração Geral 6.860.724,00 6.860.724,00 691 Promoção Comercial 2.691.792,00 2.691.792,00 694 Serviços Financeiros 16.531.161,00 16.531.161,00 24 Comunicações 28.879.073,00 28.879.073,00
@@ -298,8 +254,6 @@ ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 DEMONSTRATIVO DETALHADO RECURSOS DE TODAS AS FONTES POR FUNÇÃO E SUBFUNÇÃO SEGURIDADE FISCAL INVESTIMENTO TOTAL SOCIAL 721 Comunicações Postais 21.499.230,00 21.499.230,00 722 Telecomunicações 7.379.843,00 7.379.843,00 25 Energia 82.445.150,00 82.445.150,00 122 Administração Geral 41.553.869,00 41.553.869,00 752 Energia Elétrica 40.891.281,00 40.891.281,00 26 Transporte 269.645.986,00 269.645.986,00 122 Administração Geral 37.699.979,00 37.699.979,00 781 Transporte Aéreo 5.050.000,00 5.050.000,00 782 Transporte Rodoviário 226.896.007,00 226.896.007,00 27 Desporto e Lazer 6.475.627,00 6.475.627,00 812 Desporto Comunitário 6.475.627,00 6.475.627,00 28 Encargos Especiais 711.286.858,00 711.286.858,00 843 Serviço da Dívida Interna 373.813.427,00 373.813.427,00 844 Serviço da Dívida Externa 46.000,00 46.000,00 845 Outras Transferências 104.322.024,00 104.322.024,00 846 Outros Encargos Especiais 233.105.407,00 233.105.407,00 99 Reserva de Contingência 611.619.186,00 611.619.186,00 999 Reserva de Contingência 611.619.186,00 611.619.186,00 TOTAL 6.497.946.556,00 2.313.065.358,00 8.811.011.914,00
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil – Site: https://al.rr.leg.br
-
-Anexo I, II, III e IV (16068694) SEI 13101.0000090/2025.54 / pg. 20
 
 AUTORIA: Dep. Ângela Águida
 
@@ -327,8 +281,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 21 Razão: Eu sou o autor deste documento Localização: 71764200Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Dep. Ângela Águida
 
 Emenda Nº 02
@@ -352,8 +304,6 @@ Justificativa: Destinar recursos objetivando garantir ações de promoção, pre
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 22 Razão: Eu sou o autor deste documento Localização: 71764200Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Dep. Ângela Águida
 
@@ -379,8 +329,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 23
-
 AUTORIA: Dep. Ângela Águida
 
 Emenda Nº 04
@@ -405,8 +353,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 24 Razão: Eu sou o autor deste documento Localização: 71764200Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Dep. Ângela Águida
 
 Emenda Nº 05
@@ -430,8 +376,6 @@ Justificativa: Disponibilizar recursos objetivando dotar Unidade de Oncologia de
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 25 Razão: Eu sou o autor deste documento Localização: 71764200Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Dep. Ângela Águida
 
@@ -459,8 +403,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 26
-
 AUTORIA: Dep. Ângela Águida
 
 Emenda Nº 07
@@ -487,8 +429,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 27
-
 AUTORIA: Dep. Ângela Águida
 
 Emenda Nº 08
@@ -512,8 +452,6 @@ Justificativa: Disponibilizar recursos objetivando dotar a Guarda Municipal de P
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 28 Razão: Eu sou o autor deste documento Localização: 71764200Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Dep. Ângela Águida
 
@@ -539,8 +477,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 29
-
 AUTORIA: Dep. Ângela Águida
 
 Emenda Nº 10
@@ -564,8 +500,6 @@ Justificativa: Disponibilizar recursos objetivando desenvolver políticas públi
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 30
 
 AUTORIA: Dep. Ângela Águida
 
@@ -591,8 +525,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 31 Razão: Eu sou o autor deste documento Localização: 71764200Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Dep. Ângela Águida
 
 Emenda Nº 12
@@ -617,8 +549,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 32 Razão: Eu sou o autor deste documento Localização: 71764200Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Dep. Armando Neto \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_013
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -638,8 +568,6 @@ META: .Fomento da difusão cultural por meio de promoção de eventos no Estado 
 Justificativa: Disponibilizar recursos objetivando a difusão cultural no Estado de Roraima, através da promoção de eventos realizados pela Secretaria de Estado da Cultura e Turismo, .através de Emenda Parlamentar Individual Impositiva de acordo com o previsto no art. 113, § 5º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 33
 
 AUTORIA: Dep. Armando Neto \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_014
 
@@ -661,8 +589,6 @@ Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de s
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 34
-
 AUTORIA: Dep. Armando Neto \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_015
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -682,8 +608,6 @@ META: .Aquisição de material de expediente para atendimento das Unidades Bási
 Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do município de Mucajaí, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida de acordo com o previsto no art. 113-A, § 4º, Inciso II da Constituição do Estado de .Roraima Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 35
 
 AUTORIA: Dep. Armando Neto \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_016
 
@@ -705,8 +629,6 @@ Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de s
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 36
-
 AUTORIA: Dep. Armando Neto \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_017
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -727,8 +649,6 @@ Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de s
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 37
-
 AUTORIA: Dep. Armando Neto \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_018
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -748,8 +668,6 @@ META:.Aquisição de equipamento médico-hospitalar para atender as Unidades de 
 Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do município Rorainópolis, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida de acordo com o previsto no art. 113-A, § 4º, inciso II da Constituição do Estado de .Roraima Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 38
 
 AUTORIA: Dep. Aurelina Medeiros \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_019
 
@@ -773,8 +691,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 39 Razão: Eu sou o autor deste documento Localização: 71764200Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Dep. Aurelina Medeiros \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_020
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -794,8 +710,6 @@ META: . .Revitalização de escolas no município de Mucajaí
 Justificativa: .Alocação de recursos objetivando a melhoria da infraestrutura física das unidades educacionais do município de Mucajaí, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida de acordo com o previsto no art. 113-A, § 4º, inciso II da Constituição do Estado de Assinado digitalmente por FRANCISCO
 
 ..Roraima FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 40
 
 AUTORIA: Dep. Aurelina Medeiros \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_021
 
@@ -817,8 +731,6 @@ Justificativa: .Disponibilizar recursos objetivando melhores condições de laze
 
 .Constituição do Estado de Roraima FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 41
-
 AUTORIA: Dep. Aurelina Medeiros \_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_\_022
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -839,8 +751,6 @@ Justificativa: .Disponibilizar recursos visando contribuir com a oferta dos serv
 
 .Roraima ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 42
-
 AUTORIA: Dep. Aurelina Medeiros \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_023
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -859,8 +769,6 @@ Justificativa: .Disponibilizar recursos objetivando a melhoria dos serviços de 
 
 .Roraima FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 43
-
 AUTORIA: Dep. Aurelina Medeiros \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_024
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -878,8 +786,6 @@ META: . .Aquisição de insumos farmacêuticos para atender as Unidades de Saúd
 Justificativa: .Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do município Normandia, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida de acordo com o previsto no art. 113-A, § 4º, inciso II da Constituição do Estado de Assinado digitalmente por FRANCISCO
 
 .Roraima FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 44
 
 AUTORIA: Dep. Aurelina Medeiros \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_025
 
@@ -905,8 +811,6 @@ Educacional, Social e Cultural- IRDESC, através de Emenda Parlamentar Individua
 
 .Roraima PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 45
-
 AUTORIA: Dep. Aurelina Medeiros \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_026
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -924,8 +828,6 @@ TOTAL 300.000,00 TOTAL 300.000,00
 META: . .Apoio as atividades de ensino no município de Caroebe
 
 Justificativa: .Disponibilizar recursos objetivando o fortalecimento das atividades de ensino das unidades educacionais do município de Caroebe, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º, inciso II da Constituição do ..Estado de Roraima FRANCISCO Assinado digitalmente por FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 46
 
 AUTORIA: Dep. Catarina Guerra \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_027
 
@@ -947,8 +849,6 @@ Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 47
-
 AUTORIA: Dep. Catarina Guerra \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_028
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -969,8 +869,6 @@ Justificativa: . Disponibilizar recursos objetivando a melhoria dos serviços de
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 48
-
 AUTORIA: Dep. Catarina Guerra \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_029
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -990,8 +888,6 @@ META: ..Contratação de empresa para serviço de limpeza urbana no município d
 Justificativa: . Disponibilizar recursos objetivando a melhor qualidade de vida dos moradores da sede do município de Pacaraima, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida de acordo com o previsto no § 4º art. 113-A, inciso II da Constituição Estadual do Estado de .Roraima Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 49 Razão: Eu sou o autor deste documento Localização: 71764200Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Dep. Chico Mozart \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_030
 
@@ -1015,8 +911,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 50
-
 AUTORIA: Dep. Chico Mozart \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_031
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -1038,8 +932,6 @@ Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviço
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 51
 
 AUTORIA: Dep. Chico Mozart \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_032
 
@@ -1063,8 +955,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 52
-
 AUTORIA: Dep. Chico Mozart \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_033
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -1087,8 +977,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 53
-
 AUTORIA: Dep. Coronel Chagas \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_034
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -1109,8 +997,6 @@ Justificativa: Disponibilizar recursos objetivando melhores condições de lazer
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 54
-
 AUTORIA: Dep. Coronel Chagas \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_035
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -1128,8 +1014,6 @@ TOTAL 1.150.000,00 TOTAL 1.150.000,00
 META: .Construção de praça e de campo de grama sintética na comunidade do Monoa no município de Bonfim . Justificativa: Disponibilizar recursos objetivando melhores condições de lazer para os desportistas e público em geral, com a melhoria da infraestrutura com a construção de Praça e de Campo de grama sintética, oferecendo maior conforto e qualidade de vida aos moradores, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial de acordo com o previsto no art. 113-A, inciso I c/c § 6º da Constituição Estadual do Estado de .Roraima Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 55
 
 AUTORIA: Dep. Coronel Chagas \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_036
 
@@ -1150,8 +1034,6 @@ META:.Construção de malocão na comunidade São Domingo, no município de Bonf
 Justificativa: Suplementar recursos, objetivando disponibilizar espaços físicos adequados com vistas ao apoio à eventos diversos demandados pela comunidade Cumaru, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial de acordo com o previsto no art. 113-A, .inciso I c/c § 6º da Constituição Estadual do Estado de Roraima Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 56
 
 AUTORIA: Dep. Coronel Chagas \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_037
 
@@ -1177,8 +1059,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 57
-
 AUTORIA: Dep. Coronel Chagas \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_038
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -1200,8 +1080,6 @@ Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviço
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 58
 
 AUTORIA: Dep. Coronel Chagas \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_039
 
@@ -1225,8 +1103,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 59
-
 AUTORIA: Dep. Coronel Chagas \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_040
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -1249,8 +1125,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 60
-
 AUTORIA: Dep. Dr. Cláudio Cirurgião \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_041
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -1270,8 +1144,6 @@ Justificativa: Disponibilizar recursos objetivando a manutenção da estrutura f
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 61
 
 AUTORIA: Dep. Dr. Cláudio Cirurgião \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_042
 
@@ -1295,8 +1167,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 62
-
 AUTORIA: Dep. Dr. Cláudio Cirurgião \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_043
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -1318,8 +1188,6 @@ Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviço
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 63
 
 AUTORIA: Dep. Dr. Cláudio Cirurgião \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_044
 
@@ -1343,8 +1211,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 64
-
 AUTORIA: Dep. Dr. Cláudio Cirurgião \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_045
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -1366,8 +1232,6 @@ Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviço
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 65
 
 AUTORIA: Dep. Dr. Cláudio Cirurgião \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_046
 
@@ -1391,8 +1255,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 66
-
 AUTORIA: Dep. Dr. Cláudio Cirurgião \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_047
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -1414,8 +1276,6 @@ Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviço
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 67
 
 AUTORIA: Dep. Dr. Cláudio Cirurgião \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_048
 
@@ -1439,8 +1299,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 68
-
 AUTORIA: Dep. Dr. Meton \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_049
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -1461,8 +1319,6 @@ Justificativa: . Disponibilizar recursos visando a melhoria da oferta dos servi�
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 69
-
 AUTORIA: Dep. Dr. Meton \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_050
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -1482,8 +1338,6 @@ META:Ofertar, disponibilizar cursos de capacitação, extensão, aperfeiçoament
 Justificativa: Disponibilizar recursos objetivando promover a capacitação do público beneficiado promovendo o desenvolvimento de habilidades e oportunizando o conhecimento e acesso a área de interesse, aumentando o número de pessoas qualificadas para o mercado de trabalho, através de Emenda Parlamentar Individual Impositiva de acordo .com o previsto no art. 113, § 5º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 70
 
 AUTORIA: Dep. Eder Lourinho \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_051
 
@@ -1506,8 +1360,6 @@ Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de s
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 71
 
 AUTORIA: Dep. Eder Lourinho \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_052
 
@@ -1533,8 +1385,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 72
-
 AUTORIA: Dep. Eder Lourinho \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_053
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -1557,8 +1407,6 @@ Justificativa: Disponibilizar recursos para contribuir com funcionamento das ati
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 73
-
 AUTORIA: Dep. Eder Lourinho \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_054
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -1578,8 +1426,6 @@ META: .Reforma da sede social que atende os associados da Associação de Pescad
 Justificativa: Disponibilizar recurso para apoio ao desenvolvimento da produção de pesca artesanal realizadas pela Federação das Colônias de Pescadores e Piscicultores do Estado de Roraima, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência com finalidade definida, de acordo com o previsto no .art. 113, § 5º, da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 74
 
 AUTORIA: Dep. Eder Lourinho \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_055
 
@@ -1603,8 +1449,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 75
-
 AUTORIA: Dep. Eder Lourinho \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_056
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -1627,8 +1471,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 76
-
 AUTORIA: Dep. Eder Lourinho \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_057
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -1648,8 +1490,6 @@ META:Executar cursos de formação profissional, capacitação em empreendedoris
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de assistência social prestados Instituto Conecta Gente, com execução através de Emenda Parlamentar .Individual Impositiva, de acordo com o previsto no § 5º do art. 113, da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 77
 
 AUTORIA: Dep. Eder Lourinho \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_058
 
@@ -1673,8 +1513,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 78
-
 AUTORIA: Dep. Eder Lourinho \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_059
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -1696,8 +1534,6 @@ Justificativa: Disponibilizar recursos visando a realização da Festa de Campeo
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 79
 
 AUTORIA: Dep. Eder Lourinho \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_060
 
@@ -1721,8 +1557,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 80
-
 AUTORIA: Dep. Gabriel Picanço \_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_\_\_061
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -1745,8 +1579,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 81
-
 AUTORIA: Dep. Gabriel Picanço \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_062
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -1766,8 +1598,6 @@ META: .Aquisição de medicamentos e materiais médico-hospitalares para atender
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 82
 
 AUTORIA: Dep. Gabriel Picanço \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_063
 
@@ -1791,8 +1621,6 @@ Emenda Parlamentar Individual Impositiva, com execução na modalidade de transf
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 83
-
 AUTORIA: Dep. Idazio da Perfil \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_064
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -1814,8 +1642,6 @@ META: .Atendimentos odontológicos e oftalmológicos, ofertados pela Associaçã
 Justificativa: Disponibilizar recursos objetivando a melhoria da oferta dos serviços de assistência social de atendimento odontológicos e oftalmológicos prestados pela Associação Parima e Amigos por Roraima - PARIMA/RR, através de Emenda Parlamentar Individual Impositiva, de acordo com o previsto no art. 113, § 5º da Constituição do Estado .de Roraima Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 84
 
 AUTORIA: Dep. Idazio da Perfil \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_065
 
@@ -1839,8 +1665,6 @@ Justificativa: Disponibilizar recursos para garantir ao educando a oferta de mer
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 85
-
 AUTORIA: Dep. Idazio da Perfil \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_066
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -1862,8 +1686,6 @@ Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de s
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 86
 
 AUTORIA: Dep. Idazio da Perfil \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_067
 
@@ -1887,8 +1709,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 87
-
 AUTORIA: Dep. Idazio da Perfil \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_068
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -1909,8 +1729,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 88
-
 AUTORIA: Dep. Idazio da Perfil \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_069
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -1930,8 +1748,6 @@ Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de s
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 89
 
 AUTORIA: Dep. Idazio da Perfil \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_070
 
@@ -1955,8 +1771,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 90
-
 AUTORIA: Dep. Idazio da Perfil \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_071
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -1978,8 +1792,6 @@ Justificativa: Disponibilizar recursos objetivando melhorar a infraestrutura fí
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 91
 
 PROJETO DE LEI Nº 288/2020 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Isamar Júnior \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_072
 
@@ -2005,8 +1817,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 92
-
 PROJETO DE LEI Nº 288/2020 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Isamar Júnior \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_073
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -2026,8 +1836,6 @@ META:.Implantação de construção de poços freáticos, na vicinal 11, localiz
 Justificativa: Disponibilizar recursos visando atender a alta demanda dos produtores rurais em todas as comunidades rurais do município de Mucajaí, em virtude de que no período de estiagem vários produtores sofrem com a escassez de água e com a construção de poços artesianos será um grande incentivo principalmente aos pequenos produtores oriundos da agricultura familiar, servindo para irrigação de plantios e bebedouros, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com .execução na modalidade de transferência especial de acordo com o previsto no art. 113-A, inciso I c/c § 6º, da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 93
 
 PROJETO DE LEI Nº 288/2020 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Isamar Júnior \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_074
 
@@ -2049,8 +1857,6 @@ Justificativa: Disponibilizar recursos visando atender a alta demanda dos produt
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 94
-
 PROJETO DE LEI Nº 288/2020 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Isamar Júnior \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_075
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -2070,8 +1876,6 @@ META: .Serviço de limpeza e dedetização de prédios públicos da Secretaria M
 Justificativa: Disponibilizar recursos visando atender a prestação de serviços de controle sanitário integrado no combate a pragas urbana com a realização de limpeza e dedetização de prédios públicos da Secretaria Municipal de Saúde de Mucajaí, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial de acordo com o previsto no art. 113-A, inciso I c/c § 6º da Constituição do .Estado de Roraima Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 95
 
 PROJETO DE LEI Nº 288/2020 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Isamar Júnior \_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_\_076
 
@@ -2095,8 +1899,6 @@ Emenda Parlamentar Individual Impositiva, através de Emenda Parlamentar Individ
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 96
-
 PROJETO DE LEI Nº 288/2020 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Isamar Júnior \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_077
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -2118,8 +1920,6 @@ Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviço
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 97
 
 PROJETO DE LEI Nº 288/2020 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Isamar Júnior \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_078
 
@@ -2143,8 +1943,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 98
-
 PROJETO DE LEI Nº 288/2020 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Isamar Júnior \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_079
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -2166,8 +1964,6 @@ Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviço
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 99
 
 PROJETO DE LEI Nº 288/2020 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Isamar Júnior \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_080
 
@@ -2191,8 +1987,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 100
-
 AUTORIA: Dep. Joilma Teodora \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_081
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -2214,8 +2008,6 @@ Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de s
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 101
 
 AUTORIA: Dep. Joilma Teodora \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_082
 
@@ -2239,8 +2031,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 102
-
 AUTORIA: Dep. Joilma Teodora \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_083
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -2262,8 +2052,6 @@ Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de s
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 103
 
 AUTORIA: Dep. Joilma Teodora \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_084
 
@@ -2289,8 +2077,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 104
-
 AUTORIA: Dep. Jorge Everton \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_085
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -2314,8 +2100,6 @@ Emenda Parlamentar Individual Impositiva, com execução na modalidade de transf
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 105
 
 AUTORIA: Dep. Jorge Everton \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_086
 
@@ -2341,8 +2125,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 106
-
 AUTORIA: Dep. Jorge Everton \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_087
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -2364,8 +2146,6 @@ Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviço
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 107
 
 AUTORIA: Dep. Jorge Everton \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_088
 
@@ -2389,8 +2169,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 108
-
 AUTORIA: Dep. Lucas Souza \_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_\_089
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -2412,8 +2190,6 @@ Justificativa: Garantir recursos para a Secretaria de Estado do Trabalho e Bem -
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 109
 
 AUTORIA: Dep. Lucas Souza \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_090
 
@@ -2437,8 +2213,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCODOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 110 Razão: Eu sou o autor deste documento Localização: 71764200Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Dep. Lucas Souza \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_091
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -2460,8 +2234,6 @@ Justificativa: Garantir a continuidade dos serviços, evitando desabastecimento 
 Assinado digitalmente por FRANCISCO
 
 FRANCISCODOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 111 Razão: Eu sou o autor deste documento Localização: 71764200Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Dep. Lucas Souza \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_092
 
@@ -2487,8 +2259,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 112
-
 AUTORIA: Dep. Lucas Souza \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_093
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -2511,8 +2281,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCODOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 113 Razão: Eu sou o autor deste documento Localização: 71764200Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Dep. Lucas Souza \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_094
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -2532,8 +2300,6 @@ Justificativa: Oferecer serviços de qualidade, garantindo o adequado funcioname
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 114
 
 AUTORIA: Dep. Marcelo Cabral \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_095
 
@@ -2559,8 +2325,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 115
-
 AUTORIA: Dep. Marcelo Cabral \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_096
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -2583,8 +2347,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCODOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 116 Razão: Eu sou o autor deste documento Localização: 71764200Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Dep. Marcelo Cabral \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_097
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -2604,8 +2366,6 @@ Justificativa: Disponibilizar recursos para atender obra de eletrificação rura
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 117
 
 AUTORIA: Dep. Marcelo Cabral \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_098
 
@@ -2627,8 +2387,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 118
-
 AUTORIA: Dep. Marcelo Cabral \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_099
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -2648,8 +2406,6 @@ Justificativa: Disponibilizar recursos objetivando a melhoria da trafegabilidade
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 119
 
 AUTORIA: Dep. Marcinho Belota \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_100
 
@@ -2671,8 +2427,6 @@ Justificativa: Disponibilizar recursos objetivando o desenvolvimento e execuçã
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - I Emendas Impositivas Individuais (16063892) SEI 13101.0000090/2025.54 / pg. 120
-
 AUTORIA: Dep. Marcinho Belota \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_101
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -2692,8 +2446,6 @@ META: Desenvolvimento e execução de ações de vigilância e saúde, com foco 
 Justificativa: Disponibilizar recursos objetivando o desenvolvimento e execução de ações de vigilância e saúde, com foco na promoção e proteção da saúde humana, voltadas para o controle da população e vacinação de animais domésticos no município de Alto Alegre, através de Emenda Parlamentar Individual Impositiva, com execução na .modalidade de transferência com finalidade definida, de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 121
 
 AUTORIA: Dep. Marcinho Belota \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_102
 
@@ -2715,8 +2467,6 @@ Justificativa: Disponibilizar recursos objetivando o desenvolvimento e execuçã
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 122
-
 AUTORIA: Dep. Marcinho Belota \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_103
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -2736,8 +2486,6 @@ META: Desenvolvimento e execução de ações de vigilância e saúde, com foco 
 Justificativa: Disponibilizar recursos objetivando o desenvolvimento e execução de ações de vigilância e saúde, com foco na promoção e proteção da saúde humana, voltadas para o controle da população s de animais domésticos no município de Uiramutã, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de .transferência com finalidade definida de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 123 Razão: Eu sou o autor deste documento Localização: 71764200Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Dep. Marcinho Belota \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_104
 
@@ -2759,8 +2507,6 @@ Justificativa: Disponibilizar recursos objetivando o desenvolvimento e execuçã
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 124
-
 AUTORIA: Dep. Marcinho Belota \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_105
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -2780,8 +2526,6 @@ META: Desenvolvimento e execução de ações de vigilância e saúde, com foco 
 Justificativa: Disponibilizar recursos objetivando o desenvolvimento e execução de ações de vigilância e saúde, com foco na promoção e proteção da saúde humana, voltadas para o controle da população s de animais domésticos no município de Mucajaí, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de .transferência com finalidade definida de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 125 Razão: Eu sou o autor deste documento Localização: 71764200Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Dep. Marcinho Belota \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_106
 
@@ -2805,8 +2549,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 126
-
 AUTORIA: Dep. Marcinho Belota \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_107
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -2829,8 +2571,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 127
-
 AUTORIA: Dep. Marcinho Belota \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_108
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -2852,8 +2592,6 @@ Justificativa: Recursos para atender despesas das atividades administrativas da 
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 128
 
 AUTORIA: Dep. Marcos Jorge \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_109
 
@@ -2879,8 +2617,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 129
-
 AUTORIA: Dep. Marcos Jorge \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_110
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -2904,8 +2640,6 @@ Emenda Parlamentar Individual Impositiva, com execução na modalidade de transf
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 130
 
 AUTORIA: Dep. Marcos Jorge \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_111
 
@@ -2931,8 +2665,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 131
-
 AUTORIA: Dep. Marcos Jorge \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_112
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -2957,8 +2689,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 132
-
 AUTORIA: Dep. Marcos Jorge \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_113
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -2981,8 +2711,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 133
-
 AUTORIA: Dep. Neto Loureiro \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_114
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -3000,8 +2728,6 @@ META: .Obra de ampliação da rede de iluminação pública da sede e vilas do m
 Justificativa: Disponibilizar recursos objetivando oferecer melhor iluminação pública para sedes e vilas do município de Caracaraí, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, Inciso I c/c § 6º, da Constituição Estadual do Estado de Roraima. Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 134
 
 AUTORIA: Dep. Neto Loureiro \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_115
 
@@ -3025,8 +2751,6 @@ Emenda Parlamentar Individual Impositiva, com execução na modalidade de transf
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 135
-
 AUTORIA: Dep. Neto Loureiro \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_116
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -3049,8 +2773,6 @@ Emenda Parlamentar Individual Impositiva, com execução na modalidade de transf
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 136
-
 AUTORIA: Dep. Neto Loureiro \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_117
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -3071,8 +2793,6 @@ Justificativa: Disponibilizar recursos objetivando a Construção de unidade bá
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 137
-
 AUTORIA: Dep. Neto Loureiro \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_118
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -3088,8 +2808,6 @@ TOTAL 246.336,74 TOTAL 246.336,74
 META:Atender despesa com Reequilíbrio econômico-financeiro e reajuste de contrato para a Contratação de Empresa para a Construção de Unidade Básica de Saúde – Porte I, Na .Vila Serra Grande II, Município de Cantá/RR, PROPOSTA SISMOB Nº 11856.9130001/22-005 . Justificativa: Disponibilizar recursos objetivando a Construção de Unidade Básica de Saúde - Porte I, para atender as demandas e necessidades de saúde da Vila Serra Grande II, Município de Cantá/RR, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, Inciso I c/c § 6º, da Constituição Estadual do Estado de Roraima. Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 138
 
 AUTORIA: Dep. Neto Loureiro \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_119
 
@@ -3108,8 +2826,6 @@ META:Atender despesa com Reequilíbrio econômico-financeiro e reajuste de contr
 Justificativa: Disponibilizar recursos objetivando a Construção de Pronto Atendimento – UPA, para atender as demandas e necessidades de saúde da Vila Felix Pinto, Município de Cantá/RR, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, Inciso I c/c § 6º, da Constituição Estadual do Estado de Roraima. Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 139
 
 AUTORIA: Dep. Neto Loureiro \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_120
 
@@ -3130,8 +2846,6 @@ META:.Aquisição de equipamentos médico-hospitalares para atender as unidades 
 Justificativa: Suplementar recursos visando a melhoria da oferta dos serviços de saúde prestados à população município de Rorainópolis, através de Emenda Parlamentar Individual Impositiva, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, Inciso I c/c § 6º, da Constituição Estadual do Estado de Roraima. Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 140
 
 PROJETO DE LEI Nº 288/2-24 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Odilon Filho \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_121
 
@@ -3155,8 +2869,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 141
-
 PROJETO DE LEI Nº 288/2-24 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Odilon Filho \_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_\_122
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -3179,8 +2891,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 142
-
 PROJETO DE LEI Nº 288/2-24 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Odilon Filho \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_123
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -3202,8 +2912,6 @@ Justificativa: Disponibilizar recursos Disponibilizar recursos objetivando ofere
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 143
 
 PROJETO DE LEI Nº 288/2-24 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Odilon Filho \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_124
 
@@ -3229,8 +2937,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 144
-
 PROJETO DE LEI Nº 288/2-24 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Odilon Filho \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_125
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -3250,8 +2956,6 @@ META: Custeio na área da saúde, serviços de dedetização, capina orgânica, 
 Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de saúde prestados à população do município de Caracaraí, através de recursos orçamentários de Emenda Parlamentar Individual Impositiva, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, inciso I c/c § 6º, da Constituição do .Estado de Roraima Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 145
 
 AUTORIA: Dep. Rarison Barbosa \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_126
 
@@ -3275,8 +2979,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 146
-
 AUTORIA: Dep. Rarison Barbosa \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_127
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -3297,8 +2999,6 @@ Justificativa: Disponibilizar recursos objetivando manter o contínuo funcioname
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 147
-
 AUTORIA: Dep. Rarison Barbosa \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_128
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -3318,8 +3018,6 @@ Justificativa: Disponibilizar recursos objetivando manter o contínuo funcioname
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 148
 
 AUTORIA: Dep. Rarison Barbosa \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_129
 
@@ -3343,8 +3041,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 149
-
 AUTORIA: Dep. Rarison Barbosa \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_130
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -3366,8 +3062,6 @@ Justificativa: Disponibilizar recursos objetivando a ampliação da secretaria d
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 150
 
 AUTORIA: Dep. Rarison Barbosa \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_131
 
@@ -3391,8 +3085,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 151
-
 AUTORIA: Dep. Rarison Barbosa \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_132
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -3414,8 +3106,6 @@ Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviço
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 152
 
 AUTORIA: Dep. Rarison Barbosa \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_133
 
@@ -3439,8 +3129,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 153
-
 AUTORIA: Dep. Rarison Barbosa \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_134
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -3462,8 +3150,6 @@ Justificativa: . Disponibilizar recursos objetivando atender a população local
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 154
 
 AUTORIA: Dep. Rarison Barbosa \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_135
 
@@ -3487,8 +3173,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 155
-
 AUTORIA: Dep. Renato Silva \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_136
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -3510,8 +3194,6 @@ Justificativa: Disponibilizar recursos objetivando a melhoria urbanística da lo
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 156
 
 AUTORIA: Dep. Renato Silva \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_137
 
@@ -3535,8 +3217,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 157
-
 ROJETO DE LEI Nº 288/2024 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Soldado Sampaio \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_138
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -3558,8 +3238,6 @@ Justificativa: Disponibilizar recursos visando contribuir com a oferta dos servi
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 158
 
 ROJETO DE LEI Nº 288/2024 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Soldado Sampaio \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_139
 
@@ -3583,8 +3261,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 159
-
 ROJETO DE LEI Nº 288/2024 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Soldado Sampaio \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_140
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -3606,8 +3282,6 @@ Justificativa: Disponibilizar recursos visando contribuir com a oferta dos servi
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 160
 
 ROJETO DE LEI Nº 288/2024 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Soldado Sampaio \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_141
 
@@ -3631,8 +3305,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 161
-
 AUTORIA: Dep. Soldado Sampaio \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_142
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -3654,8 +3326,6 @@ Justificativa: Destinar recursos objetivando promover as atividades inerentes ao
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 162
 
 AUTORIA: Dep. Soldado Sampaio \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_143
 
@@ -3679,8 +3349,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 163
-
 AUTORIA: Dep. Soldado Sampaio \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_144
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -3703,8 +3371,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 164
-
 ROJETO DE LEI Nº 288/2024 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Soldado Sampaio \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_145
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -3726,8 +3392,6 @@ Justificativa: Disponibilizar recursos para atender rede elétrifica e iluminaç
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 165
 
 PROJETO DE LEI Nº 288/288 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Tayla Peres \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_146
 
@@ -3753,8 +3417,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 166
-
 PROJETO DE LEI Nº 288/288 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Tayla Peres \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_147
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -3776,8 +3438,6 @@ Justificativa: . Disponibilizar recursos visando a melhoria da oferta dos servi�
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 167
 
 PROJETO DE LEI Nº 288/288 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Tayla Peres \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_148
 
@@ -3803,8 +3463,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 168
-
 PROJETO DE LEI Nº 288/288 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Dep. Tayla Peres \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_149
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -3824,8 +3482,6 @@ META:.Atender despesas com serviços de pavimentação em paralelepípedo no mun
 Justificativa: Disponibilizar recursos objetivando a melhoria urbanística da localidade, oferecendo maior conforto, acessibilidade e qualidade de vida aos moradores do município Caracaraí, com execução na modalidade de transferência especial, de acordo com o previsto no art. 113-A, Inciso I c/c § 6º, da Constituição Estadual do Estado de Roraima. Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 169
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_150
 
@@ -3847,8 +3503,6 @@ Justificativa: Disponibilizar recursos para contribuir com a melhoria da Infraes
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 170
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_151
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -3869,8 +3523,6 @@ Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviço
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 171
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_152
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -3890,8 +3542,6 @@ META:.Oferta curso de capacitação para mulheres empreendedoras pela Associaç�
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de assistência social prestados pela Associação Instituto Vitória, através de Emenda Parlamentar .Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 172
 
 Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -3915,8 +3565,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 173
-
 Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda
 
 Emenda Nº\_\_\_\_\_\_\_\_\_154 Nº
@@ -3939,8 +3587,6 @@ Justificativa: Disponibilizar recursos para fortalecer agricultura familiar, atr
 
 .Constituição do Estado de Roraima FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 174
-
 Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda
 
 Emenda Nº\_\_\_\_\_\_\_155 Nº
@@ -3960,8 +3606,6 @@ TOTAL 500.000,00 TOTAL 500.000,00
 META: Locação de serviços para mecanizar áreas de plantio voltadas para agricultura por execução pela Prefeitura de Normandia
 
 Justificativa: Disponibilizar recursos para auxiliar o desenvolvimento da produção agrícola da agricultura familiar , através de Emenda Parlamentar Coletiva Impositiva, de .acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima FRANCISCO Assinado digitalmente por FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 175
 
 Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda
 
@@ -3985,8 +3629,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 176
-
 Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda
 
 Emenda Nº\_\_\_\_\_\_\_\_157 Nº
@@ -4009,8 +3651,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 177
-
 Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda
 
 Emenda Nº\_\_\_\_\_\_\_\_158 Nº ## TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -4028,8 +3668,6 @@ META: .Construção de castelo de água, extensão de rede e poço artesiano na 
 Justificativa: Disponibilizar recursos objetivando atender a demanda de água tratada no municpio de Bonfim, através de Emenda Parlamentar Coletiva, Impositiva de acordo com o .previsto no art. 113, § 6º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 178
 
 Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda
 
@@ -4053,8 +3691,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 179
-
 Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda
 
 Emenda Nº\_\_\_\_\_\_\_\_\_160 Nº
@@ -4074,8 +3710,6 @@ META: Realização da Festa de Campeonato Integrado de Esporte Equestre no Estad
 Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviços de assistência social prestados pelo Instituto Hildete Albuquerque de Desenvolvimento Humano, .através de Emenda Parlamentar Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 180
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_161
 
@@ -4097,8 +3731,6 @@ Justificativa: Recursos para Disponibilizar recursos objetivando incentivar a pr
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 181
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_162
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -4118,8 +3750,6 @@ META: .Manutenção do Parque Anauá
 Justificativa: Disponibilizar recursos objetivando a manutenção física e a conservação do Parque Anauá, através de Emenda Parlamentar Coletiva Impositiva de acordo com o previsto .no art. 113, § 6º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 182
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_163
 
@@ -4143,8 +3773,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 183
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_164
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -4164,8 +3792,6 @@ META:. .Construção de Escola Municipal em Martins Pereira, no município de Ca
 Justificativa: . Suplementar recursos destinados a atender a demanda educacional da região, oferecendo oportunidade de ensino e melhoria na qualidade de vida dos alunos .contemplados, através de Emenda Parlamentar Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 184
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_165
 
@@ -4189,8 +3815,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 185
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_166
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -4212,8 +3836,6 @@ Justificativa: Disponibilizar recursos objetivando melhores condições de lazer
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 186
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_167
 
@@ -4237,8 +3859,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 187
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_168
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -4260,8 +3880,6 @@ Justificativa: Disponibilizar recursos objetivando apoio ao Evento do 33º Feste
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 188
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Emenda Nº\_\_\_\_\_\_\_169
 
@@ -4285,8 +3903,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 189
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_170
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -4308,8 +3924,6 @@ Justificativa: Disponibilizar recursos objetivando a melhoria dos serviços de s
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 190
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_171
 
@@ -4333,8 +3947,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 191
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_172
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -4356,8 +3968,6 @@ Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviço
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 192
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_173
 
@@ -4381,8 +3991,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 193
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_174
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -4402,8 +4010,6 @@ META: .Construção do Centro de Recuperação e Fisioterapia, no município de 
 Justificativa: Disponibilizar recursos objetivando proporcionando um local adequado e com estrutura física adequada no município de Alto Alegre, para atender a população com dificuldade de locomoção, como idosos e cadeirantes, através de Emenda Parlamentar Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do .Estado de Roraima Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 194
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_175
 
@@ -4427,8 +4033,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 195
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_176
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -4449,8 +4053,6 @@ Justificativa: Disponibilizar recursos objetivando dar suporte às atividades cu
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 196
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_177
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -4468,8 +4070,6 @@ META: Oferta de cursos de capacitação na área de saúde do Projeto denominado
 Justificativa: Disponibilizar recursos objetivando promover a capacitação do público beneficiado promovendo o desenvolvimento de habilidades e oportunizando o conhecimento e acesso a área de interesse, aumentando o número de pessoas qualificadas para o mercado de trabalho, através de Emenda Parlamentar Coletiva Impositiva de acordo .com o previsto no art. 113, § 6º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 197
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_178
 
@@ -4495,8 +4095,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 198
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_179
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -4516,8 +4114,6 @@ META: Reforma da Escola Municipal João Francisco da Silva, Vicinal 28, Municíp
 Justificativa: Disponibilizar recursos objetivando melhorar a infraestrutura física da unidade educacional, proporcionando condições adequadas à demanda do corpo docente e .discente, através de Emenda Parlamentar Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 199
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_180
 
@@ -4543,8 +4139,6 @@ Emenda Parlamentar Individual Impositiva, através de Emenda Parlamentar Coletiv
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 200
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_181
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -4569,8 +4163,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 201
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Emenda Nº\_\_\_\_\_\_\_182
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -4592,8 +4184,6 @@ Justificativa: Disponibilizar recursos objetivando promover as atividades da Ass
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 202
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_\_183
 
@@ -4617,8 +4207,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 203
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_184
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -4640,8 +4228,6 @@ Justificativa: Disponibilizar recursos objetivando promover as atividades da Ass
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 204
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_185
 
@@ -4665,8 +4251,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 205
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_186
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -4686,8 +4270,6 @@ META: Realização da Festa de Campeonato Integrado de Esporte Equestre no Estad
 Justificativa: Disponibilizar recursos objetivando promover as atividades Instituto Hildete Albuquerque de Desenvolvimento Humano-IHADH para fomentar em 2025 a realização de Festa de Campeonato Integrado de Esporte Equestre no Estado de Roraima em 2025, através de Emenda Parlamentar Coletiva Impositiva de acordo com o previsto no .art. 113, § 6º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 206
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_187
 
@@ -4709,8 +4291,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 207
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_188
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -4730,8 +4310,6 @@ Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviço
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 208
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_189
 
@@ -4753,8 +4331,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 209
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_190
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -4775,8 +4351,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 210
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_191
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -4796,8 +4370,6 @@ Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviço
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 211
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_192
 
@@ -4821,8 +4393,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 212
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_193
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -4844,8 +4414,6 @@ Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviço
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 213
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_194
 
@@ -4869,8 +4437,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 214
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_195
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -4890,8 +4456,6 @@ Justificativa: Disponibilizar recursos objetivando oferecer espaço físico adeq
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 215
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_196
 
@@ -4913,8 +4477,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 216
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_197
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -4935,8 +4497,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 217
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_198
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -4956,8 +4516,6 @@ Justificativa: Disponibilizar recursos objetivando a melhoria da trafegabilidade
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 218
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_199
 
@@ -4981,8 +4539,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 219
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_200
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -5003,8 +4559,6 @@ Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviço
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - II Emendas Impositivas Coletivas (16064134) SEI 13101.0000090/2025.54 / pg. 220
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_201
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -5022,8 +4576,6 @@ META: Contratação de empresa especializada na prestação de serviços de curs
 Justificativa: . Garantir recursos para a Secretaria de Estado do Trabalho e Bem - Estar Social, visando fortalecer o projeto vida ativa - atividades esportivas destinadas às pessoas em situação de vulnerabilidade social, através de Emenda Parlamentar Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de .Roraima Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 221 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_202
 
@@ -5045,8 +4597,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 222 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_203
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -5064,8 +4614,6 @@ META: .Construção de Rede de Eletrificação rural no município de Amajari
 Justificativa: Disponibilizar recursos objetivando atender obra de eletrificação rural para ampliação de redes de vicinais no município de Amajari, através de Emenda Parlamentar .Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 223 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_204
 
@@ -5086,8 +4634,6 @@ Justificativa: Disponibilizar recurso para apoiar ações voltada aos atletas Pa
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 224 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_205
 
@@ -5111,8 +4657,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 225 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_206
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -5134,8 +4678,6 @@ Justificativa: Promover a difusão de programas para incentivo da prática despo
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 226 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_207
 
@@ -5159,8 +4701,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 227 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_208
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -5180,8 +4720,6 @@ Justificativa: Disponibilizar prédio próprio e adequado para funcionamento da 
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 228 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_209
 
@@ -5203,8 +4741,6 @@ Justificativa: Disponibilizar recursos objetivando atender a alta demanda dos pr
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 229 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_210
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -5222,8 +4758,6 @@ META:Aquisição de 01 (um) caminhão com perfuratriz (conjunto perfuratriz pneu
 Justificativa: Disponibilizar recursos objetivando atender a alta demanda dos produtores rurais em todas as comunidades rurais do municpio de Mucajaí que infelizmente no período de estiagem vários produtores sofrem com a escassez de água. Com a aquisição da perfuratriz será realizado um grande incentivo principalmente aos pequenos produtores oriundos da agricultura familiar, servindo para irrigação de plantios e bebedouros, através de recursos orçamentários de Emenda Parlamentar Coletiva .Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 230 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_211
 
@@ -5247,8 +4781,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 231 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_212
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -5270,8 +4802,6 @@ Justificativa: Disponibilizar recursos objetivando oferecer melhores condições
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 232 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_213
 
@@ -5295,8 +4825,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 233 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_214
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -5316,8 +4844,6 @@ Justificativa: Disponibilizar recursos objetivando o fortalecimento da agricultu
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 234 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_215
 
@@ -5341,8 +4867,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 235 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_216
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -5360,8 +4884,6 @@ META: Contratação de serviços de confecção e instalação de sinalização 
 Justificativa: Garantir recursos objetivando fornecer informações que permitam aos usuários das vias adotarem comportamentos adequados, de modo a aumentar a segurança e fluidez do trânsito, ordenar o fluxo de tráfego, canalizar e orientar os usuários das vias públicas.urbana do município do Normandia, através de Emenda Parlamentar .Coletiva Impositiva de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 236 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_217
 
@@ -5381,8 +4903,6 @@ Justificativa: Disponibilizar recursos objetivando melhorar a estrutura física 
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 237 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_218
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -5401,8 +4921,6 @@ Justificativa: Garantir recursos para implementar e fortalecer o Programa “Pri
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 238 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_219
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -5420,8 +4938,6 @@ META: Contratação de serviços de confecção e instalação de placas para id
 Justificativa: Garantir recursos objetivando a identificação e a localização das comunidades indígenas, através de Emenda Parlamentar Coletiva Impositiva de acordo com o previsto .no art. 113, § 6º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 239 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_220
 
@@ -5445,8 +4961,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 240 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_221
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -5466,8 +4980,6 @@ Justificativa: Disponibilizar recursos objetivando a melhoria da trafegabilidade
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 241 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_222
 
@@ -5489,8 +5001,6 @@ Justificativa: Disponibilizar recursos objetivando manter o contínuo funcioname
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 242 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_223
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -5511,8 +5021,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 243 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_224
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -5532,8 +5040,6 @@ META: Construção de prédio para instalação de uma Fábrica de Gelo no munic
 Justificativa: Realização dessa obra trará benefícios para os munícipes, que necessitam desse produto com frequência e hoje não tem suporte do poder público, como é o caso dos pescadores da região, assim será de grande relevância para a população do município do Cantá, através de Emenda Parlamentar Coletiva Impositiva, de acordo com o .previsto no art. 113, § 6º, da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 244 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_225
 
@@ -5559,8 +5065,6 @@ FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria 
 
 . DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 245 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_226
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -5585,8 +5089,6 @@ FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria 
 
 . DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 246 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_227
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -5606,8 +5108,6 @@ META: Atender despesa com serviço de limpeza, remoção de entulhos e galhadas,
 Justificativa: Garantir recursos objetivando melhor qualidade de vida aos moradores dos municípios, com serviços de infraestrutura urbana adequada, através de .Emenda Parlamentar Coletiva Impositiva, de acordo com o previsto no art. 113, § 6º da Constituição do Estado de Roraima Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 247 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_228
 
@@ -5631,8 +5131,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS . RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 248 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_229
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -5654,8 +5152,6 @@ Justificativa: Disponibilizar recursos objetivando a continuidade dos serviços 
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS . RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 249 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_230
 
@@ -5679,8 +5175,6 @@ Justificativa: Suplementar recursos para fomentar evento cultural no município 
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 250 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_231
 
 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( )
@@ -5702,8 +5196,6 @@ Justificativa: Suplementar recursos visando a melhoria da infraestrutura de laze
 . Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 251 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle \_\_\_\_\_\_\_\_\_\_\_\_\_Emenda Nº\_\_\_\_\_\_\_\_\_232
 
@@ -5727,8 +5219,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS . RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 252 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 233
@@ -5750,8 +5240,6 @@ Justificativa: Recursos para atender despesas das atividades administrativas da 
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 253 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -5775,8 +5263,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 254 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 235
@@ -5794,8 +5280,6 @@ META:.Reforço de dotação ao orçamento da Tribunal de Contas do Estado de Ror
 Justificativa: Recursos para atender despesas das atividades administrativas do Tribunal de Contas do Estado de Roraima, visando garantir o pleno funcionamento de suas atividades .finalísticas, através de Emenda Parlamentar Coletiva Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 255 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -5817,8 +5301,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 256 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 PROJETO DE LEI Nº 241/2024 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 237
@@ -5834,8 +5316,6 @@ META: Reforço de dotação ao orçamento do Ministério Público do Estado de R
 Justificativa: Recursos para atender despesas das atividades administrativas do Ministério Público do Estado de Roraima visando garantir o pleno .funcionamento de suas atividades finalísticas, através de Emenda Parlamentar Coletiva Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 257 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -5857,8 +5337,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 258 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 239
@@ -5878,8 +5356,6 @@ Justificativa: Recursos para atender despesas das atividades administrativas Def
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 259 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -5903,8 +5379,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 260 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 241
@@ -5924,8 +5398,6 @@ Justificativa: Contribuir para o desenvolvimento do ensino e da aprendizagem de 
 Assinado digitalmente por FRANCISCO
 
 FRANCISCODOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 261 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -5947,8 +5419,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 262 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda N º 243
@@ -5969,8 +5439,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 263 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 244 TIPO DE EMENDA: Supressiva ( ) Substitutiva ( ) Modificativa ( X ) Aditiva ( ) Aglutinativa ( ) S( M A u o d g CANCELAMENTO SUPLEMENTAÇÃO p b dil X usrti ESPECIFICAÇÃO CÓDIGO ESPECIFICAÇÃO CÓDIGO e)tfi ÓRGÃO: ÓRGÃO: vi s ns c at Reserva de Contingência 39 Secretaria de Estado da Infra-estrutura 21 uai UNIDADE ORÇAMENTÁRIA: UNIDADE ORÇAMENTÁRIA: vt Reserva de Contingência 39.901 Secretaria de Estado da Infra-estrutura 21.101 ai v FUNCIONAL / PROGRAMÁTICA: 99.999.099 FUNCIONAL / PROGRAMÁTICA: 26.782.075 a
@@ -5988,8 +5456,6 @@ Justificativa: .Suplementação de recursos para garantir a melhoria da trafegab
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 264 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6010,8 +5476,6 @@ Justificativa: Garantir recursos objetivando melhor qualidade de vida aos morado
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 265 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6035,8 +5499,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 266 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 247
@@ -6057,8 +5519,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 267 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 248
@@ -6078,8 +5538,6 @@ META: .Recuperação de estradas vicinais no Estado de Roraima
 Justificativa: Disponibilizar recursos objetivando a melhoria da trafegabilidade, bem como facilitar o escoamento da produção nos municípios do Estado de Roraima, .através de Emenda Parlamentar Coletiva Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 268 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6102,8 +5560,6 @@ Justificativa: Disponibilizar recursos para implantar QR Code de identificação
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 269 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6129,8 +5585,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 270 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 251
@@ -6150,8 +5604,6 @@ Justificativa: Disponibilizar recursos objetivando a melhoria da trafegabilidade
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 271 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6175,8 +5627,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 272 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 253
@@ -6196,8 +5646,6 @@ Justificativa: Disponibilizar recursos objetivando a contratação de empresa es
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 273 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6219,8 +5667,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 274 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 255
@@ -6240,8 +5686,6 @@ Justificativa: .Suplementação de recursos para garantir a melhoria da trafegab
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 275 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6263,8 +5707,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 276 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 257
@@ -6285,8 +5727,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 277 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 258
@@ -6306,8 +5746,6 @@ Justificativa: Suplementação de recursos para garantir a melhoria da trafegabi
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 278 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6331,8 +5769,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 279 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 260
@@ -6354,8 +5790,6 @@ Justificativa: .Suplementação de recursos para garantir a melhoria da trafegab
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 280 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6379,8 +5813,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 281 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 262
@@ -6403,8 +5835,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 282 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 263
@@ -6424,8 +5854,6 @@ Justificativa: .Suplementação de recursos para garantir a melhoria da trafegab
 Assinado digitalmente por FRANCISCO
 
 FRANCISCODOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 283 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6447,8 +5875,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 284 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 265
@@ -6468,8 +5894,6 @@ Justificativa: Disponibilizar recursos objetivando a melhoria urbanística da lo
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 285 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6493,8 +5917,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 286 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 PROJETO DE LEI Nº 241/2024 que “Estima a Receita e fixa a Despesa do Estado de Roraima para o exercício financeiro de 2025". AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 267
@@ -6514,8 +5936,6 @@ Justificativa: Disponibilizar recursos visando a melhoria da oferta dos serviço
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 287 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6539,8 +5959,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 288 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 269
@@ -6560,8 +5978,6 @@ Justificativa: .Disponibilizar recursos objetivando a continuidade dos serviços
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 289 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6583,8 +5999,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 290 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 271
@@ -6604,8 +6018,6 @@ Justificativa: Disponibilizar recursos para manter a disponibilização de acerv
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 291 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6629,8 +6041,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 292 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 273
@@ -6652,8 +6062,6 @@ Justificativa: .Disponibilizar recursos para atender obra de eletrificação rur
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 293 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6677,8 +6085,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 294 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 275
@@ -6698,8 +6104,6 @@ Justificativa: . Disponibilizar recursos objetivando atender as comunidades ribe
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 295 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6721,8 +6125,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 296 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 277
@@ -6742,8 +6144,6 @@ Justificativa: .Disponibilizar recursos objetivando dar suporte às atividades c
 Assinado digitalmente por FRANCISCO
 
 FRANCISCODOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 297 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6765,8 +6165,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 298 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 279
@@ -6786,8 +6184,6 @@ Justificativa: .Disponibilizar recursos objetivando a promover a difusão de pro
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 299 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6809,8 +6205,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 300 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 281
@@ -6830,8 +6224,6 @@ Justificativa: .Suplementação de recursos para garantir a melhoria da trafegab
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 301 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6853,8 +6245,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 302 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 283
@@ -6874,8 +6264,6 @@ Justificativa: .Suplementação de recursos para garantir a melhoria da trafegab
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 303 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6897,8 +6285,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 304 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 285
@@ -6918,8 +6304,6 @@ Justificativa: .Disponibilizar recursos para atender obra de eletrificação rur
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 305 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6941,8 +6325,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 306 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 287
@@ -6962,8 +6344,6 @@ Justificativa: Disponibilizar recursos para atender obra de eletrificação rura
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 307 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -6985,8 +6365,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 308 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 289
@@ -7006,8 +6384,6 @@ Justificativa: .Suplementação de recursos para garantir a melhoria da trafegab
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 309 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -7029,8 +6405,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 310 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 291
@@ -7051,8 +6425,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 311 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 292
@@ -7072,8 +6444,6 @@ Justificativa: Disponibilizar recursos objetivando garantir recursos para pavime
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 312 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -7099,8 +6469,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 313 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 294
@@ -7124,8 +6492,6 @@ Justificativa: .Contratação de Empresa especializada para prestação de servi
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 314 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -7151,8 +6517,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 315 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 296
@@ -7176,8 +6540,6 @@ Justificativa: .Disponibilizar recursos objetivando dar suporte às atividades c
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 316 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -7203,8 +6565,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 317 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 298
@@ -7228,8 +6588,6 @@ Justificativa: .Disponibilizar recursos objetivando a melhor qualidade de vida d
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 318 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -7255,8 +6613,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 319 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 300
@@ -7280,8 +6636,6 @@ Justificativa: .Suplementação de recursos para garantir a melhoria da trafegab
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 320 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -7307,8 +6661,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 321 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 302
@@ -7333,8 +6685,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 322 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 303
@@ -7356,8 +6706,6 @@ Justificativa: Disponibilizar recursos objetivando manter o contínuo funcioname
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 323 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -7383,8 +6731,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 324 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 305
@@ -7406,8 +6752,6 @@ META:Contratação de serviço de tele atendimento receptivo para operação e g
 Justificativa: Disponibilizar recursos objetivando para atender as ações desenvolvidas pelo Departamento Estadual de Trânsito de Roraima- DETRAN/RR, através de Emenda .Parlamentar Coletiva Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 325 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -7435,8 +6779,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 326 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 307
@@ -7460,8 +6802,6 @@ Justificativa: .Disponibilizar recursos objetivando dar suporte às atividades c
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 327 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -7487,8 +6827,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 328 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 309
@@ -7508,8 +6846,6 @@ META: Aquisição de livros didáticos para atender às unidades educacionais de
 Justificativa: Contribuir para o desenvolvimento do ensino e da aprendizagem de forma contextualizada aos alunos do ensino fundamental da rede estadual, através de Emenda .Parlamentar Coletiva Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 329 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -7535,8 +6871,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 330 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 311
@@ -7560,8 +6894,6 @@ Justificativa: Disponibilizar recursos objetivando integrar as informações amb
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 331 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -7587,8 +6919,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 332 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 313
@@ -7613,8 +6943,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 333 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 314
@@ -7636,8 +6964,6 @@ Justificativa: .Disponibilizar recursos para contribuir o desenvolvimento do set
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 334 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -7663,8 +6989,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 335 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 316
@@ -7688,8 +7012,6 @@ Justificativa: Disponibilizar recursos objetivando a manutenção e conservaçã
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 336 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -7715,8 +7037,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 337 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 318
@@ -7740,8 +7060,6 @@ Justificativa: Disponibilizar recursos objetivando a melhoria da trafegabilidade
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 338 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -7767,8 +7085,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 339 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 320
@@ -7792,8 +7108,6 @@ Justificativa: Suplementação de recursos para dotar a Vila São José, municí
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 340 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -7819,8 +7133,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 341 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 322
@@ -7844,8 +7156,6 @@ Justificativa: Recursos para atender despesas das atividades administrativas da 
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 342 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -7871,8 +7181,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 343 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 324
@@ -7897,15 +7205,11 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 344 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 VETADA
 
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 345 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -7931,8 +7235,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 346 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 327
@@ -7954,8 +7256,6 @@ META: Contratação de empresa para a prestação de serviços de contratação 
 Justificativa: Disponibilizar recursos para contribuir com o funcionamento das atividades nas unidades do Instituto de Assistência Técnica e Extensão Rural de Roraima - IATER. , .através de Emenda Parlamentar Coletiva Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 347 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -7981,8 +7281,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 348 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 329
@@ -8006,8 +7304,6 @@ Justificativa: Disponibilizar recursos que se destinem a potencializar a mandioc
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 349 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -8035,8 +7331,6 @@ Justificativa: Disponibilizar recursos que se destinem às ações de incentivo 
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 350 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 331
@@ -8059,8 +7353,6 @@ Justificativa: Disponibilizar recursos para contribuir com o desenvolvimento de 
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 351 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 332
@@ -8080,8 +7372,6 @@ TOTAL 1.000.000,00 TOTAL 1.000.000,00
 META:Para realizar o diagnóstico da cadeia produtiva de açaí e cacau nos Municípios de Cantá, Caracaraí, Rorainópolis, São João da Baliza, São Luiz e Caroebe, mediante a celebração de convênio entre o Instituto de Assistência Técnica e Extensão Rural do Estado de Roraima – IATER e o Instituto Amazônia do Brasil – IABRA, CNPJ nº .15.098.370/0001-80 Justificativa: Disponibilizar recursos para contribuir com o desenvolvimento de ações coordenadas ao longo de toda a cadeia produtiva e com a efetiva adoção de práticas de produção .sustentáveis de açaí e cacau, através de Emenda Parlamentar Coletiva Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 352 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -8107,8 +7397,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 353 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 334
@@ -8132,8 +7420,6 @@ Justificativa: Disponibilizar recursos destinados ao suporte técnico e administ
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 354 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -8159,8 +7445,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 355 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 336
@@ -8184,8 +7468,6 @@ Justificativa: Disponibilizar recursos destinados ao suporte técnico e administ
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 356 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -8211,8 +7493,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 357 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 338
@@ -8236,8 +7516,6 @@ Justificativa: .Suplementação de recursos para garantir a melhoria da trafegab
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 358 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
 
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
@@ -8263,8 +7541,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 359 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 340
@@ -8287,8 +7563,6 @@ Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683 SANTOS SAMPAIO:68371764200
 
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 360 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'
-
 AUTORIA: Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle
 
 Emenda Nº 341
@@ -8310,5 +7584,3 @@ Justificativa: Suplementação de recursos para Necessidade de ampliar a oferta 
 Assinado digitalmente por FRANCISCO
 
 FRANCISCO DOS SANTOS SAMPAIO:68371764200 ND: C=BR, O=ICP-Brasil, OU= Secretaria da Receita Federal do Brasil - DOS SANTOS RFB, OU=RFB e-CPF A3, OU=EM BRANCO, OU=11825802000157, OU= PRESENCIAL, CN=FRANCISCO DOS SAMPAIO:683SANTOS SAMPAIO:68371764200
-
-Anexo V - III Emendas Coletivas não Impositivas (16064305) SEI 71764200 13101.0000090/2025.54 / pg. 361 Razão: Eu sou o autor deste documento Localização: Data: 2025.01.16 16:44:34-04'00'

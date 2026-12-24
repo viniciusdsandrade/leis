@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.875, DE 19 DE OUTUBRO DE 2023.
 
 Altera a Lei n° 1.257, de 06 de março de 2018, que dispõe sobre o novo Plano de Cargos, Carreiras e Remuneração - PCCR dos Servidores Públicos do Quadro de Pessoal do Instituto de Terras e Colonização de Roraima - ITERAIMA.
@@ -251,8 +249,6 @@ RETRIBUIÇÕES DE CARGOS DE PROVIMENTO EM COMISSÃO TABELA FINANCEIRA COMPOSTA P
 eletrônica
 
 13:04, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 10432739 e o código CRC 6B1AD1FE.
 
 9E/ 18301 AAR101/0092 00/nM E • 18301.006191/2023.99 10466492v3
 

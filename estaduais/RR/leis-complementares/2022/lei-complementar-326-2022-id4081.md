@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI COMPLEMENTAR Nº 326, DE 11 DE NOVEMBRO 2022.
 
 Inclui o inciso X ao artigo 75 e cria o parágrafo único do artigo 75, ambos da Lei Complementar nº 205, de 23 de janeiro de 2013.
@@ -46,9 +42,5 @@ Governador do Estado de Roraima
 Documento assinado eletronicamente por Antonio Denarium, sei. 9 Governador do Estado de Roraima, em 11/11/2022, às 10:15, assinatura eletrónica
 
 conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 6786574 e o código CRC 06C8B272.
-
-13101.0003946/2022.09 6847386v2
 
 CE12101 A0080152002 no ina1

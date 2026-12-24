@@ -45,8 +45,6 @@ O futiero 6 acue
 
 ERRATA Onde se lê: " Lei n° 282, de 27 de março de 2001", publicada no Diário Oficial do Estado, n° 061, de 29 de março de 2001, Leia-se: " Lei n° 283, de 27 de março de 2001ạồ JOSEMARA TERO COELHO Secretário Adjunto do Gabinete Civil ÅÅÅ
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP
-
 69.301-380
 
 > futuro é aque

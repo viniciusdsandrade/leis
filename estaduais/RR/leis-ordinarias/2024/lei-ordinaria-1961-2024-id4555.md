@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazânia: património dos brasileiros"
-
 LEI N9 1.961, DE 9 DE ABRIL DE 2024
 
 Dispõe sobre a obrigatoriedadede afixação de cartazes mencionandoa Lei Federalne 14.181,de IQ de julho de 2021 - Lei do Superendividamento.nos estabelecimentos comerciais, agências bancárias e afins no estado de Rora ima .
@@ -50,7 +48,5 @@ Palácio Senador Hélio Campos/RR, 9 de abril de 2024
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 09/04/2024, às 21:47, conforme Art. 5e, Xlll, ''b'', do Decreto Ne 27.971-E/201g.
 
 W A autenticidade do documento pode ser conferida no endereço informando o código verificador 12238175 e o código CRCAED01558.
-
-13101.0000645/2024.87 12391515v2
 
 Lei Ordinária CASA CIVIL/D.qTL/LEGISLATIVO ] 239] $1$ SEI ]3101.0C)0064$/2924.87/ Pg. 2

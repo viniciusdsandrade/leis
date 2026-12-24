@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certificá, para os devidos fins, que esta
+LEI Nº 9.617, DE 27 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DOE, Nesta D/0 ;;2 P l ( :l..L'J.1?.J./ L ~í(1 l-kt(j0 ~c:Á Ge~ncia Executiva de Registro da-Ãtõ-se- Leglliilaçtiio da Casa Civil do Governador
-
-ESTADO DA PARAiBA
-
-LEIN° 9.617 ,DE 27 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO JANDUHY CARNEIRO
+AUTORIA: DEPUTADO JANDUHY CARNEIRO
 
 Institui o Dia Estadual do Voluutariado
 

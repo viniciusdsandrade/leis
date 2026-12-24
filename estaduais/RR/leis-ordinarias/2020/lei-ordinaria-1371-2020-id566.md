@@ -5429,8 +5429,6 @@ a. [-
 
 15/01/2020 SEI/GRR - 0014977 - Decreto Executi
 
-Governo do Estado de Roraima 'Amazõnia: patrimõtüo dos brasileiros''
-
 DECRETO EXECUTIVO
 
 DECRETO N' 28.342-E, DE15 DE JANEIRO DE 2020

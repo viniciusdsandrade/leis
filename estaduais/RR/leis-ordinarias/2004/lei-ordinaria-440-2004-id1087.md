@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros\*\*
-
 LEI N° 440 DE 07 DE JUNHO DE 2004
 
 Dispõe sobre o livre acesso de todos os interessados na prática desportiva, cultural e educacional às dependências das escolas e ginásios públicos estaduais, sobretudo nos fins de semana, e dá outras providências.
@@ -46,5 +44,3 @@ Palácio Antônio Martins, 07 de junho de 2004.
 /TU
 
 Dep. MECIAS DE JESUS Presidente
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX (95) 621-4000 - Tetefax (95) 823-1420 CEP: 69.301-380 Boa Vista - Roraima •

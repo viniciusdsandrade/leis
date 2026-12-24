@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.126, DE 7 DE MARÇO DE 2025.
 
 Dispõe sobre princípios e diretrizes para a implementação da Política Estadual de Fortalecimento : Vínculos Familiares e Garantia da Convivência Familiar da Pessoa com Deficiência e Idosos.
@@ -74,11 +70,3 @@ Documento assinado eletronicamente por Antonio sei! &
 Denarium, Governador do Estado de Roraima, em 07/03/2025, às assinatura eletrónica 16:48, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
 
 ORATERO
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16583950 SEI 13101.0000369/2025.38! pg.2
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16445383 e o código CRC C5F8D257.
-
-13101.0000369/2025.38 16583950v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16583950 SEI 13101.0000369/2025.38 / pg. 3

@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8621"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8621/8621_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.250, de 18 de junho de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-1.-1\'"tlflco, para os aev1aos uns, ~u" t:~li.;.
-
-..u·. LEI foi publicada no DOE, nesta Data
-
-.. :~ ,. ~ ........v •','. ' IS~/~Y. :Gerén~ "" xecutlva de Registro de Alo6e l,.,..,... ,"'~t"~'"' tia Casa Civil do .Governador
-
-LEIN• 8.<!50 ,DE 18 DE JUNHO DE 2007
+LEI Nº 8.250, DE 18 DE JUNHO DE 2007.
 
 Dispõe sobre a criação do Conselho Estadual de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação - FUNDEB e dá outras providências.
 

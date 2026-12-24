@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima Amazõnia: património dos brasileiros"
-
 LEI Ne 2.136, DE 8 DE MARÇO DE 2025
 
 Institui a Semana Estadual da Saúde do trabalhador ha Agricultura Familiar no estado de Rorairna.

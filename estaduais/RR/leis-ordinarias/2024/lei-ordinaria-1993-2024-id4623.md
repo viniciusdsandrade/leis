@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.993, DE 1º DE JULHO DE 2024.
 
 Dispõe sobre a obrigatoriedade da divulgação de campanhas contra assédio ou importunação sexual contra mulheres (campanha Não é Não) em shows e festas que sejam realizadas e/ou que tenham patrocínio do Governo do Estado de Roraima.
@@ -45,8 +41,6 @@ IV - presença dos órgãos competentes durante o evento para receber denúncias
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 13478042 SEI 13101.0001461/2024.34/ pg. 1
-
 Palácio Senador Hélio Campos/RR, 1º de julho de 2024.
 
 (assinatura eletrônica) ANTONIO DENARIUM
@@ -58,9 +52,3 @@ Documento assinado eletronicamente por Antonio sei.
 Denarium, Governador do Estado de Roraima, em 01/07/2024, às assinatura eletronica
 
 20:17, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 13398154 e o código CRC 7D547428.
-
-13101.0001461/2024.34 13478042v2
-
-Lei Ordinária CASA CIVIL DATL/LEGISLATIVO 13478042 SEI 13101.0001461/2024.34/ pg.2

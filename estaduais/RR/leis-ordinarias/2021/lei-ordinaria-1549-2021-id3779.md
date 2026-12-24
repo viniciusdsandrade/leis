@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.549, DE 22 DE NOVEMBRO DE 2021
 
 Dispõe sobre a criação da semana estadual de conscientização sobre alergia alimentar e dá outras providências.
@@ -47,10 +43,6 @@ Denarium, Governador do Estado de Roraima, em 22/11/2021, às assinatura eletron
 
 11:09, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código
-
 TOI ATAIO GARAARA
 
-elli verificador 3397640 e o código CRC 6474ED4C.
-
-13101.0004225/2021.27 3436484v2
+elli

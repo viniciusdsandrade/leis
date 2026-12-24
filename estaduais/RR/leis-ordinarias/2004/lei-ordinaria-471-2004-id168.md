@@ -35,8 +35,6 @@ I - a União, Estados e Municípios, inclusive suas autarquias e as fundações 
 
 II - os partidos políticos, inclusive suas-Amdações, os templos de qualquer culto, as entidades sindicais dos trabalhadores, asinstituições de educação e de assistência social, sem fins lucrativos e reconhecidas como dòoitilidade pública; Dl - as pessoas que, mediante a apresentação de atestado passado porautoridade judiciária ou policial, provarem seu estado de/pobreza; e
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 TV - os atos de expediçãode documentosrelativos:
 
 a) a finalidades escolares, militares ou eleitorais;
@@ -54,8 +52,6 @@ Art. T Revogam-se as disposições em contrário.
 Palácio Senador Hélio Campos/RR, 17 de Dezembro de 2004.
 
 OTTOMAR^DE SOUSA PINTOi/ Governador do Estado de Roraima
-
-Praça do Centro CMco s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
 
 , r-\,----//i.,
 

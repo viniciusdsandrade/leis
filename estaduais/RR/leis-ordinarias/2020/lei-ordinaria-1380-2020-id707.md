@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI ORDINÁRIA N° 1.380 DE 19 DE MARÇO DE 2020.
 
 Altera a gestão do Fundo de Compensação dos Atos Gratuitos Praticados pelos Notários e Registradores e de Complementação da Receita Mínima das Serventias Deficitárias - FECOM e dá outras providências.
@@ -47,8 +43,6 @@ III - 5% (cinco por cento) sobre o valor do emolumento para o Fundo de Compensa�
 
 **Art. 3º** O Poder Judiciário do Estado de Roraima poderá editar os atos necessários à operacionalização e organização administrativa do Fundo de Compensação dos Atos Gratuitos Praticados pelos Notários e Registradores e de Complementação da Receita Mínima das Serventias Deficitárias FECOM.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=108165&infra\_sistema=./
-
 **Art. 4°** Revogam-se os parágrafos 2° e 3° do artigo 49 da referida lei.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
@@ -60,5 +54,3 @@ fesstnatura eletronica) ANTONIO DENARIUM
 Governador do Estado de Roraima
 
 13101.001886/2020.74 00903967
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=108165&infra\_sistema=... 2/2

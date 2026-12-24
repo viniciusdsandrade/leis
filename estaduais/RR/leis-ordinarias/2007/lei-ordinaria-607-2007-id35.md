@@ -49,8 +49,6 @@ CAPmiLQn DA ORGANIZAÇÃO E ESTiWTURA DOS ORÇAMENTOS
 
 **Art. 4o** OProjeto de Lei Orçamentaria^Se 2008 que o Poder Executivo encaminhará à Assembléia Legislativa e a respectiva Lei serão constituídos de:
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 •Fax: 0\*\*(95) 3623^2344/3623-9945 -13/7/200716.-5159
-
 I - texto da Lei;
 
 II - quadros orçamentários consolidados;
@@ -95,10 +93,6 @@ V - demonstrativo da compatibilidade das me/as programáticas constantes da Prop
 
 VI - descrição sucinta das principais finalidade; ?/aos órgãos e entidades da Administração Pública Estadual, com a indicação da respectiva legislação bási ;a.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vlsta-RR - Brasil PABX: 0\*\*(95)3623-1410 • Fax: 0\*\*(95)3623-2344/3623-8945 -13/7/200716:51:59
-
-"Amazônia: Patrimônio dos Brasileiros "
-
 Art 5o A receita será detalhada na proposta e na Lei Orçamentária Anual, por sua natureza e fontes, segundo o detalhamento constante da Portaria STN n° 245, de 27 de abril de 2007, do Secretário do Tesouro Nacional do Ministério da Fazenda, observadas suas alterações posteriores e demais normas complementares pertinentes.
 
 Art 6o Para fins de integração do planejamento e orçamento, assim como, de elaboração e execução dos orçamentos e dos seus créditos adicionais, a despesa orçamentária será especificada mediante a identificação do tipo de orçamento, das classificações institucional e funcional, da natureza da despesa, da estrutura programática discriminada em programa e projeto, atividade ou operação especial, de forma a dar transparência aos recursos alocados e aplicados para consecução dos objetivos e das metas governamentais correspondentes.
@@ -122,8 +116,6 @@ V - Atividade: instrumento de programação para alcançar o objetivo de um prog
 VI - Operação Especial: instrumento que engloba^dêspesas que não contribuem para a manutenção das ações de governo, das quais não resulta um prpduto, p não geram contraprestação direta sob a forma de bens e serviços.
 
 § Io Para fins de planejamento e orçamento, considera-se categoria de programação a denominação genérica que engloba programa, atividade, projetc/e operação especial; e o termo ação, a que engloba as três últimas categorias.
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa vista-RR - Brasil PABX: 0\*\*(95)3623-1410 • Fax: 0\*\*(95)3623-2344/3623-9945 -13/7/200716:51:59
 
 § 2o Os programas da Administração Pública Estadual, com sua identificação e composição em objetivos, ações, metas e recursos financeiros, serão instituídos no Plano Plurianual ou mediante lei que autorize a inclusão de novos programas.
 
@@ -165,8 +157,6 @@ VII - aplicação direta decorrente de operação entre órgãos, fundos e entid
 
 § 6o O elemento de despesa tem por finalidade identificarmos objetos de gasto, mediante o desdobramento da despesa com pessoal, material, serviços, obras k outros meios utilizados pela Administração Pública para consecução dos seus fins. I / § T Para os fins de registro, avaliação e controle da execuçã^rorçarnentária e financeira da despesa pública, é facultado o desdobramento suplementar dos elementos de despesa pelos órgãos centrais de planejamento e de contabilidade do Estado. /y
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 -13/7/2007 165159
-
 **Art. 10.** Na apreciação do Projeto de Lei Orçamentária e dos seus créditos adicionais, não será permitido o aumento do valor global da despesa, inclusive mediante criação de novos projetos ou atividades, em cumprimento ao disposto no inciso I do art. 78, combinado como disposto no art. 160, da Constituição Estadual.
 
 **Art. 11.** As propostas de modificação do Projeto de Lei Orçamentária Anual e os relativos a créditos adicionais, inclusive suas solicitações, serão apresentadas acompanhadas de exposição de motivos que as justifique.
@@ -196,8 +186,6 @@ IV - garantir o atendimento de passivos contingentes e outros riscos fiscais cap
 I - por programa, projeto, atividade e operação especial, observadas as classificações orçamentárias dadespesa pública; \/
 
 II - diretamente à unidade orçamentária responsável pela execução do projeto, atividade ou operação especial correspondentes, excetuados os créditosyflue necessitarem de gestão e controle centralizados. ^
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 - Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0"(95) 3623-234473623-9945 -13/7/200716:51:59
 
 **Art. 15.** Os recursos ordinários do Tesouro Estadual serão alocados para atender adequadamente, em ordem de prioridade, as seguintes despesas:
 
@@ -235,8 +223,6 @@ V - investimentos e inversões financeiras.
 
 § Io O atendimento total de uma das despesas referidas neste artigo, com recursos do Tesouro Estadual, deverá ser compensado com a alocação de\rçcur/os próprios para cobrir o outro tipo de despesa subseqüente, observada a ordem de prioridades estabe)
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 -13/7/20071651:59
-
 § 2o Os recursos oriundos de contratos, convênios ou outros ajustes serão programadosem conformidade com o previsto nos termos pertinentes.
 
 Art 18. Não serão destinados recursos para atender despesas com pagamento, a qualquer
@@ -271,8 +257,6 @@ c) fundos estaduais: de acordo com a origem das rc
 
 d) demais receitas próprias: índice Nacional de Preço ao/Consumidor Amplo (IPCA), da Fundação Instituto Brasileiro de Geografia e Estatística (FIBGE)J e oinros índices de preços, avaliada a compatibilidade com o desempenho de cada item da receita. § Io As metas fiscais constantes dos anexos desta Lipypoderão ser revistas, obedecidos os limites do Programa de Ajuste Fiscal firmado com a União/Secreta do Tesouro Nacional, e caso haja
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623^9945 -13/7/200716:51:59
-
 '\^^jL
 
 necessidade de limitação de empenho e da movimentação financeira de que trata o art. 9° da Lei Complementar Federal n° 101, de 4 de maio de 2000, os percentuais e o montante necessário da limitação serão distribuídos, de forma proporcional à participação de cada um dos Poderes e do Ministério Público, no conjunto de Outras Despesas Correntes e no montante de Investimentos e Inversões Financeiras constantes na programação inicial da Lei Orçamentária, excetuando-se as despesas que constituem obrigações constitucionais ou legais.
@@ -290,8 +274,6 @@ Art 22. Os Poderes Executivo, Legislativo e Judiciário, o Ministério Público 
 § 3o Durante a execução orçamentária do exercício, não poderá haver a realização de despesas ou a assunção de obrigações que extrapolem os limites estabelecidos na Lei de Diretrizes Orçamentárias, exceto se previamente autorizadas, mediante a abemira (|e créditos suplementares ou especiais.
 
 § 4o O Poder Executivo apresentará, até o dia 23 de juuurde 2007, aos demais Poderes, ao Ministério Público e à Defensoria Pública as informações das recççjas orçamentárias estimadas para o exercício de 2008, inclusive da receita corrente líquida.
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0"(95) 3623-2344/3623-9945 -13/7/200716:51:59
 
 Art 23. No Projeto de Lei Orçamentária de 2008, as receitas e as despesas serão orçadas a preços correntes de 2008, com base nos parâmetros macroeconômicos projetados para 2008, conforme discriminado nos anexos de Metas Fiscais desta Lei.
 
@@ -326,8 +308,6 @@ V - do Fundo de Manutenção e Desenvolvimento da/Édu$ação Básica e de Valor
 VI - de receitas vinculadas a convênios e operações descréditos;
 
 VII - de receitas diretamente arrecadadas por órgã^sf fundos, autarquias, fundações, empresas públicas e sociedades de economia mista;
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 -13/7/200716:5159
 
 VIII - do limite mínimo para área de saúde, estipulada pela Emenda Constitucional n° 29; e
 
@@ -373,8 +353,6 @@ III - a não-afetação das metas fiscais, conforme estabelece o J§ 2o do art. 
 
 **Art. 33.** E vedada a destinação de recursos a título de subvenções sociais, ressalvadas aquelas destinadas a entidades privadas sem fins lucrativos, de atividadesjfcje natureza continuada, que preencham uma das seguintes condições:
 
-Praça do Centro Cívico s/nQ • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 -13/7/200716:51:59
-
 I - sejam de atendimento direto ao público, de forma gratuita, nas áreas de assistência social, saúde ou educação, esporte, cultura e lazer, e estejam registradas como Entidades de Utilidade Pública Estadual ou registradas no Conselho Nacional de Assistência Social - CNAS; e
 
 II - sejam vinculadas a organismos internacionais de natureza filantrópica, institucional ou assistencial. § Io Para habilitar-se ao recebimento de subvenções sociais, a entidade privada sem fins lucrativos deverá apresentar declaração de funcionamento regular nos últimos cinco anos, emitida no exercício de 2008 por três autoridades locais, e comprovante de regularidade do mandato de sua diretoria.
@@ -398,8 +376,6 @@ subseção ra Das Disposições sobre Precatórios
 **Art. 37.** As despesas com o pagamento de precatórios judiciários correrão à conta de dotações consignadas com esta finalidade e serão identificadas como operações especiais específicas. § Io Os recursos destinados a precatórios judiciários, até que sejam) extintos, não serão cancelados para abertura de crédito adicional com outra finalidade.
 
 § 2o Os recursos destinados ao pagamento de precatórios judiciários7 derivados de órgãos da administração direta do Poder Executivo serão alocados na Unidade Orçamentaria 22005 - Operações Especiais.
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 -13/7/2007165159
 
 § 3o Os recursos destinados ao pagamento de precatórios judiciários derivados de órgãos da administração indireta serão alocados nas unidades orçamentárias responsáveis pelo débito.
 
@@ -435,8 +411,6 @@ II - os precatórios originários de desapropriação de imóvel residencial do 
 
 III - será incluída a parcela a ser paga em 2008, d nte do valor parcelado dos precatórios relativos aos exercícios de 2001 a 2007; e
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 -13/7/20071651:59
-
 '\-^Jh
 
 IV - os juros legais, à taxa de 6% a.a. (seis por cento ao ano), serão acrescidos aos precatórios objeto de parcelamento, a partir da segunda parcela, tendo como termo inicial o mês de janeiro do ano em que é devida a segunda parcela.
@@ -467,8 +441,6 @@ II - atendam ao disposto no art. 204 da Constituirão Federal, no caso de presta
 
 IV - sejam qualificadascomo organizações.
 
-Praça do Centro Cívico siri\* • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0"(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 -13/7/2007 16:51:59
-
 § Io A execução das dotações sob os títulos especificadosneste artigo, além das condições nele estabelecidas, dependerá da assinatura de convênio, conforme o disposto no art. 116 e seus parágrafos, da Lei Federal n° 8.666, de 21 de junho de 1993, com as alterações posteriores, salvo quando submetida a contrato de gestão.
 
 § 2o Aos órgãos ou entidades responsáveis pela concessão de subvenções sociais, contribuições ou auxílios, conforme previsto no caput deste artigo, competirá verificar, quando da assinatura de convênio, contrato de gestão ou outros ajustes, o cumprimento das exigências, inclusive da prévia autorização por lei específica, constantes do art. 26 da Lei Complementar n° 101/2000.
@@ -493,8 +465,6 @@ Art 44. O orçamento da seguridade social abrangerá os recursos e dotações de
 
 seção ra Das Diretrizes do Orçamento de Inveátíhiento das Empresas
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623^9945 -13/7/2007165159
-
 **Art. 45.** O orçamento de investimento compreenderá as empresas em que o Estado, direta ou indiretamente, detenha a maioria do capital social, com direito a voto, e que recebam recursos do Tesouro Estadual pelas formas previstas no § 2o do art. 43 desta Lei. § Io O orçamento de investimento detalhará, por empresa, as fontes de financiamento, de modo a evidenciar a origem dos recursos e a despesa, segundo a classificação funcional, as categorias programáticas até seu menor nível, categoria econômica e o grupo de despesa, nos quais serão aplicados os recursos.
 
 § 2o As empresas estatais cujas receita e despesa constem integralmente no orçamento fiscal, de acordo com o disposto nesta Lei, não comporão o orçamento de que trata este artigo.
@@ -518,8 +488,6 @@ II - o Poder Executivo comunicará aos demais Poderes, ao Ministério Público e
 III - os Poderes Legislativo, Judiciário, o Ministi üblico e a Defensoria Pública, com base nacomunicação referida noinciso anterior, publicarão ato própho, atéo final do mês subseqüente ao encerramento do bimestre pertinente, fixando os montantes dis iveis para empenho e movimentação financeira, detalhado por grupo de despesa, de acordo coma de iição do § 2o do art. 9o desta Lei.
 
 IV - a limitação de empenho e a movim tção financeira deverão ser efetuadas observando-se a seguinte ordem decrescente
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410• Fax: 0\*\*(95) 3623-2344/3623-9945 -13/7/200716:51:59
 
 a) investimentos e inversões financeiras;
 
@@ -553,8 +521,6 @@ Art 53. A Lei Orçamentária Anual conterá autorizarão para abertura de crédi
 
 CAPITULO IV DAS DISPOSIÇÕES RELATIVAS ÀS DESPESAS DO EST4Í00 COM PESSOAL E ENCARGOS SOCIAIS
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 -13/7/20071651.-59
-
 **Art. 54.** As despesas totais com pessoal dos Poderes Executivo, Legislativo e Judiciário, do Ministério Público e da Defensoria Pública observarão, além da legislação pertinente em vigor, os limites previstos na Lei Complementarn° 101/2000.
 
 **Parágrafo único.** As propostas orçamentárias referentes ao grupo "Pessoal e Encargos Sociais" serão calculadas com base na despesa com a folha de pagamento vigente em junho de 2007, projetada para o exercício de 2008, considerando os eventuais acréscimos gerais, alterações de planos de carreiras e admissões para preenchimento de cargos.
@@ -576,8 +542,6 @@ I - sejam acessórias, instrumentais ou complementares aos assuntos que constitu
 II - não sejam inerentes às categoriasfuncionais abrangidas^por plano de cargos do quadro de pessoal do órgão ou entidade, salvo expressa disposição legal em^cont/ário, ou quando se tratar de cargo ou categoria em extinção.
 
 § 2o Para os efeitos deste artigo, não serão considerádos/os contratos de terceirização de mão-de-obra para execução de serviços de limpeza, vigilância i segurança patrimonial e outros de atividades-meio, desde que as categorias funcionais específicas existentes no quadro de pessoal do órgão ou entidade sejam remanescentes de fusões institucionais ou de oj^aYos anteriores, não comportando a existência de vagas para novas admissões ou contratações.
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95)3623-1410 • Fax: 0\*\*(95)3623-2344/3623-9945 -13/7/2007 16:51:59
 
 #### CAPÍTULO V DA POLÍTICA DE APLICAÇÃO DE RECURSOS PELAS AGÊNCIAS FINANCEIRAS OFICIAIS DE FOMENTO
 
@@ -617,8 +581,6 @@ IV - saldos atuais.
 
 **Art. 60.** Em caso de necessidade, o Poder Exraítivo encaminhará à Assembléia Legislativa projeto de lei dispondo sobre alterações na legislaçãoJ/ributária estadual e incremento da receita ou emitirá orientações e procedimentos específicos sobre:
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista/RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 -13/7/200716:51:59
-
 I - adaptação e ajustamentos da legislação tributária às alterações da correspondente legislação federal e demais recomendações oriundas da União;
 
 II - revisões e simplificações da legislação tributária e das contribuições sociais da sua competência;
@@ -651,8 +613,6 @@ Palácio Senador Hélio Campos/RÍL/T7 de j ulho de^2007.
 
 OTTOMAR DE SOUSA PINTO Governador do Estado4e Roraima
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 -13/7/2007165159
-
 LEI N° 607 DE 17 DE JULHO DE 2007.
 
 ## ANEXO I
@@ -676,8 +636,6 @@ Total das Despesas Fiscais (II) / 1.244^49 1.373.585 1.442.265 1.507.167 1.582.5
 m-RESULTADO PRIMÁRIO a-II) J^> "" 32.705 35.886 37.680 39.375 41.344 43.205
 
 FONTE: Secretaria de Estado da Fazenda/ Lei Orçi Anual 2007.
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 -13/7/2007 13:47:58
 
 LEI N° 607 DE 17 DE JULHO DE 2007.
 
@@ -711,10 +669,6 @@ RESULTADO NOMINAL (B - A) 12.291.855 J^ 86.231.361 33.453.049 37.629.841 41.289.
 
 FONTE: Secretaria de Estado da Fazenda/Balanços Gerais do Estado. Obs: 1) para o caladas proj. ref. ao ano de 2007 considerou-sePIB=4.75% e IGP-DI=4,5%; 2008 considerou-: :A= 4.5%;para 2009 PIB=5% e IPCA=4.5% e para o ano de 2010 PIB=5% e !PCA=4,5%.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 -13/7/2007 13:47:58
-
-"Amazônia: Patrimônio dos Brasileiros'
-
 LEI N° 607 DE 17 DE JULHO DE 2007.
 
 ANEXO ra EVOLUÇÃO DO PATRIMÔNIO LÍQUIDO DETALHAMENTO DO BALANÇO PATRIMONIAL DO ESTADO
@@ -739,10 +693,6 @@ Outras Despesas de Capital 0,00 0,00 / 0,00
 
 III- SALDO A APLICAR (MD 0,00 0,00 \ oíoo\ Ponte: Balanços Gerais do Estado de Roraima Secretaria de Estado da Fazenda - Departamento de Contabilidade
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 - Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 -13/7/200713:4758
-
-"Amazônia: Patrimônio dos Brasileiros'
-
 QUADRO 5- Projeção Atuarial (continuação)
 
 '::"».",, : " Si^ ^^M^^^^^^B m^ 2036 3.837.473.31 233.605.926.64 1.122216.74Ô.28 2037 7.030.836.43 238.046.542.03 357.734.047.57 2036 5.227.235.79 243.514.325.63 778.810.oOO.do 2039 3.441.322.53 243.062.326.22 573.796.126.93 204C 2.374.689.90 249.451.460.90 366.449.243.55 2041 1.493.595.34 249.o36.213.27 140.093.530.23 2042 930.340.66 248.667.725.33 -93.256.109.68
@@ -761,10 +711,6 @@ QUADRO 5- Projeção Atuarial (continuação)
 
 2065 0.00 1 31.533.344.65 -61.539.644^
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 -13/7/2007 13:4758
-
-"Amazônia: Patrimônio dos Brasileiros'
-
 QUADRO 5 - Projeção Atuarial (continuação) mmmmããM •••«••• WÊÊÊÊÊmmEmÊÊUÊÊÊÊÊÊÊmmmÊÊÊÊÊm 2C66 72.399.312.35 -72.399.ÔI2.35 2CS7 83.803.493.34 -63.803.493.34 n rtf\ 20Sà U.üu 55.25â.S79.97 -55.259.679.97 2089 47.427.689.00 -47.427.669.09 2070 40.172.554.17 -40.172.554.17 2071 33.543.495.90 •33.543.4Ò5.90 2072 27.577.127.66 •27.577.127.88 2073 U.Uu 22.294.050.55 -22.294.050.55 2074 17.897.535.80 -17.897.535^0 2075 0 T 13.774.810.90 -13.774.5/0.90\ 2078 10.495.711.92 -10.495.7Í11.32 2077 7.916.759.71 -7.918.75^71 207Ò 5.691.397.97 -5.691.3ô7.è?/ 2079 4.024.422.91 -4.024.422.9Ifj
 
 } GLJADRO 5 - Parecer Atuar ial
@@ -772,8 +718,6 @@ QUADRO 5 - Projeção Atuarial (continuação) mmmmããM •••«••• W�
 NoTisda atuaria: Adilson oosta
 
 Mical.032MTb'RJ Telefone: 161; 2344435
-
-Praça do Centro Cívico s/n° - CER 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 - Fax: 0\*\*(95) 3623-2344/3623-9945 -13/7/2007 13:4758
 
 LEI N° 607 DE 17 DE JULHO DE 2007.
 
@@ -794,10 +738,6 @@ SUB- TOTAL02 748 818 l 895 \/ TOTAL 34.491 38.425 42.í s98 (1+2)
 1 - FONTE: SEF/ADEPTO DARECETTA 2 - Projeção 2008--2010: feita com t j a s e n o s s e >uiúes índices: 2008 - PIB Real 5,0% e o IPCA 4,50%, 2009 - PIB Real 5,0% e o
 
 í PCA 4,50% e 201[0-PIB Real 5,0\*VoeoWCAi4,>0%
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 - Fax: 0\*\*(95) 3623-2344/3623-9945 -13/7/2007 13.4758
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 LEIN°607 DE 17 DE JULHO DE 2007.
 
@@ -821,8 +761,6 @@ IPCA 4,5% 4,5% 4,5%
 
 Desse modo, as Receitas Fiscais e Despesas Fiscais do Estado projetadas para 2008, conforme anexo I, contam com o valor total de R$ 1.409.471,00 (um milhão, quatrocentos e nove mil, quatrocentos e setenta e um reais) e o resultado primário estimado atinge um montante de R$ 35.000.000,00 (trinta e cinco milhões de reais). O Estado de Roraima acumulou, ao longo de sua trajetória fiscal, diversos compromissos que podem afetar o equilíbrio fiscal. Não obstante, esses compromissos estão àendo avaliados e liquidados. Além disso, oEstado busca oequilíbrio financeiro, adotando medidas|conuj|: I. Renegociação da dívida fundada e flutuante; II. Incremento de receitas próprias através da melhoria na qualidade^cjápributação, combate à sonegação e evasão fiscal; m. Contingenciamento de recursos e normalização da execução orç4r#entária; IV. Implementação do ComitêGestor do Estado de Roraima; e
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 -13/7/2007 1758:41
-
 V. Implantação do Programa Nacional de Apoio à Modernização da Gestão e do Planejamento do Estado - PNAGE, coordenado pelo Ministério do Planejamento e financiado com recursos do Banco Interamericano - BID, e contrapartida do Estado, tendo sido a primeira parcela repassada em abril do corrente exercício, no valor de R$ 209.000,00 (duzentos e nove mil reais). O valor total do Programa para o período 2006-2011 é de R$ 6.094.639,73 (seis milhões, noventa e quatro mil, seiscentos e trinta e nove reais e setenta e três centavos), sendo R$ 3.979.190,28 (três milhões, novecentos e setenta e nove mil, cento e noventa reais e vinte e oito centavos) financiados pelo BID e R$ 2.115.449,45 (dois milhões, cento e quinze mil, quatrocentos e quarenta e nove reais e quarenta e cinco centavos) financiados pelo Estado. Paralelamente a essas ações, o Estado em parceria com o Governo Federal, via Secretaria do Tesouro Nacional do Ministério da Fazenda, implantou o Programa de Reestruturação e Ajuste Fiscal, que se propõe a alcançar metas fiscais de modo a assegurar o equilíbrio das contas do Governo e, principalmente, que possibilite manter um nível de investimento capaz de garantir um contínuo desenvolvimento do Estado. Dessa forma, Roraima compatibiliza sua política econômica doméstica com a política econômica nacional.
 
 n - DOS RISCOS n.i-DÍVIDA
@@ -833,11 +771,7 @@ n.n-RECEITA
 
 As receitas do Estado, projetadas com base no PIB e IPCA (Anexo I) para os anos de 2008-2010, podem sofrer impacto de mudanças no cenário econômico nacional e, assim, ocorrer frustrações ou excesso de arrecadação. No caso de frustrações as metas deverão ser reavaliadas e o Estado adotaráas medidas necessárias, em termos de aumento de outras receitas e/ou diminuição de despesas, de forma a alcançar o superávit primário estabelecido, garantindo, dessa forma,[a sustentação fiscal e financeira do Estado em bases permanentes. A renúncia de receitas é um outro fator que afeta as receitas do\Tésoufo, visto que o Estado deixa de arrecadar devido à concessão de algum beneficio fiscal a certoVsetores e empresas, todavia, espera-se que o beneficio social em termos de geração de emprego e rend^\qfnipense a parcela de receita não arrecadada.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 -13/7/2007 1728:41
-
 Poroutro lado, o Estado deve buscaruma política de expansão da arrecadação própria, por incremento do esforço de arrecadação e do crescimento econômico. Por fim, as metas fiscais podem ser afetadas por vários fato epo momento evidenciam-se as mais coerentes. Em suma, as metas fixadas confirmam o comprometimento Governo Estadual com a responsabilidade fiscal, contribuindo para a estabilidade das contas públic propiciando a criação das condições necessárias para o crescimento sustentado com inclusão social
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 -13/7/20071728:41
 
 LEI N° 607 DE 17 DE JULHO DE 2007.
 
@@ -897,8 +831,6 @@ b) META 2 = RESULTADO PRIMÁRIO
 
 A Meta 2 consiste na obtenção de resultado pri sitivo suficiente para, em conjunto com as demais fontes de financiamento, possibilitar a cobertura rviço da dívida. Caso o Estado não cumpra a meta prevista, comprometerá a adotar medidas necessárias em termos de aumento de receita e/ou diminui despesas, de forma a alcançar os resultados estabelecidos.
 
-Praça do Centro CMco s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623Í-9945 -13/7/20071728:41
-
 Registra-se, conforme abaixo especificado, que o Estado cumpriu a meta estabelecida, alcançando um resultado primário positivo de R$ 62 milhões, bem acima do previsto, que era de R$ 30 milhões.
 
 Resultado Primário em R$ milhões Prevista Realizada 30 62 Fonte: Balanços Gerais/Sefaz
@@ -919,8 +851,6 @@ Receitas de Arrecadação Própria em R$ milhões Prevista Realizada 234 259 Fon
 
 Os valores acima consideraram as projeções e as arrecadações no exercício 2006, as receitas tributárias (ICMS, IPVA, Taxa e ITCD), receitas de contribuiçõ patrimoniais, receitas de serviços e outras receitas correntese de capital. O resultado obtido se deu em decorrência da intensificação do Co e do Sistema de Arrecadação por substituição tributária; monitoramento e fiscalização efetiv; cem maiores contribuintes do Estado; e à utilização do Sistema de Controle Tributário da Sefaz / Encate.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 - Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax 0\*\*(95) 3623-2344/3623-8945 -13/7/200717:28:41
-
 e) META 5=REFORMA DO ESTADO, AJUSTE PATRIMONIAL E ALIENAÇÃO DE ATIVOS
 
 A Meta 5 do Programa de Ajuste Fiscal consiste em alcançar alguns compromissos assumidos pelo Estado, quais sejam:
@@ -937,8 +867,6 @@ e) Limitar as outras Despesas Correntes ao percentual de 44,35%da Receita Liquid
 
 f) Manter atualizado oSistema de Coleta de Dados Contábei^- pISTN, junto aCaixa Econômica Federal.
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 -13/7/20071728:41
-
 OEstado cumpriu o compromisso, uma vez que as informações do Sistema encontram-se atualizadas. Fonte: Contabilidade/SEFAZ
 
 g) Manter estrutura técnico-institucional de acompanhamento do Programa de Ajuste Fiscal. Foi constituída e implantada a Comissão de Orçamento, Finanças e Administração, criada pelo Dec. 5.253-E, de 14.04.03, com a participação das Secretarias de Planejamento, Fazenda, Administração, alémda Procuradoria-Geral do Estado e Controladoria do Estado. Fonte: Contabilidade/SEFAZ
@@ -952,5 +880,3 @@ f) META 6 = DESPESAS COM INVESTIMENTO
 A Meta 6 consiste em limitar os gastos com investimentos aos percentuais da Receita Líquida Real indicada no Programa de Reestruturação e Ajuste Fiscal. y0rqifydro abaixo expressa o percentual fixado para o exercício 2006 e o realizado.
 
 Despesas com Investimento/Receita Líquidj/keaí em % Prevista 1L28 Fonte: Balanços Gerais/Sefaz
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX. 0\*\*(95) 3623-1410 • Fax: 0\*»(95) 3623-2344/3623-9945 -13/7/200717:28:41

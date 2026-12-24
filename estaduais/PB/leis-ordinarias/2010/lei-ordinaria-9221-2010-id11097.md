@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que este.
-
-LEI foi publicada no DOE, nesta Dala 2210912010
-
-Gerência Executiva de Registro de Atos e Legistação da Casa Civil do Governado'
-
-LEI N° 9.221 , DE 21 DE SETEMBRO DE 2010
+LEI Nº 9.221, DE 21 DE SETEMBRO DE 2010.
 
 AUTORIA: DEPUTADO JOÃO GONÇALVES
 

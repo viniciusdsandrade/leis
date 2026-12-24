@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.001, DE 2 DE JULHO DE 2024.
 
 Dispõe sobre diretrizes para ações de Incentivo à Inclusão Digital e Tecnológica em Áreas Rurais, visando promover a erradicação do analfabetismo digital, no âmbito do estado de Roraima
@@ -46,8 +42,6 @@ IV - promover ações de inclusão social e digital àqueles que se encontram à
 V - integrar o meio rural aos recursos da informática, de modo a ter acesso à tecnologia do mundo digital, incluindo conhecimentos sobre rede social, uso de conteúdos de internet, edição de textos e demais recursos digitais afins;
 
 VI - promover o aprendizado sobre desenvolvimento de aplicativos;
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14875127&infra\_sistem... 1/3
 
 VII - priorizar o uso consciente da tecnologia para o desenvolvimento pessoal e profissional;
 
@@ -89,12 +83,6 @@ sei Documento assinado eletronicamente por Antonio Denarium, Governador do Estad
 
 5/2019:a, em 02/07/2024, às 22:08, conforme Ar. 5°, XIII, "b", do Decreto N° 27.971- letrônic
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11875127&infra\_sistem... 2/3 02107/2024, 23:09 SEI/GRR - 13496857 - Lei Ordinária
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 13453322 e o código CRC CA9E389C.
-
-13101.0001490/2024.04 13496857v2
+2/3 02107/2024, 23:09 SEI/GRR - 13496857 - Lei Ordinária
 
 3/3
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14875127&infra\_sistem...

@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.643, DE 29 DE DEZEMBRO DE 2011.
 
-LEI fcí p"ub!icada no DO~::,
-
-No",,~QLrt~-.J3Sj 1 \_\_\_ \_.@i2L~ç,:e.....".0..\_.\_. GBrêncitl [x8cl.ll;va de Hegislro C'3 Alos 8 Legislação da Casa Ci"/H do Governador
-
-ESTADO DA PARAIBA
-
-LEI N° 9,643 ,DE 29 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO ASSIS QUINTANS
+AUTORIA: DEPUTADO ASSIS QUINTANS
 
 Dispõe sobre a coleta, o recolhimento e o destino final das embalagens plásticas de óleos lubrificantes e adota outras providências.
 

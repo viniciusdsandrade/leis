@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 \--^-^£i
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEIN°609 DE 06 DE AGOSTO DE 2007. S!
 
 "Dispõe sobre a carreira do Magistério Público do 1 Estado de Roraima e dá outras providências." ~
@@ -54,8 +52,6 @@ b) coleta e disponibilização de informações acerca da qualidade e das defici
 Praçado Centro Cívico s/n°• CEP: 69.301-380 • BoaVísta-RR/Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95)3623-2344A3623-9Í - 2/8/2007 12:18:37
 
 \^M
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 seu cargo, de modo a viabilizar ações, políticas e estratégias de melhoria da qualidade dos serviços demandados pela sociedade.
 
@@ -97,13 +93,9 @@ Art 4o O concurso público para ingresso na Carreira do Magistério Público do 
 
 § 2o O concurso público para provimento de cargo de Professor II dar-se-á na Classe Pleno, área de atuação 2, no nível de vencimento A, constante do Aftexo V desta Lei.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vísta-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 -2/8/200712:18:37
-
 -v
 
 e,
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 5o** Para o exercício dos cargos são exigidas as seguintes formações:
 
@@ -147,10 +139,6 @@ I - formação de nível superior, Licenciatura Plena, com pps^gra)mação, para
 
 II- formação de nível superior em Pedagogia, com hah|ílitaçji6 específica, para o exercício de função de suporte pedagógico; HI - formação de nível superior, Normal Superior ou I^ioénciatura Plena, com experiência de, no mínimo, três anos na função de docência.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0"(95) 3623-2344/3623-9945 -2/8/2007 12:18:37
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 ##### Seção V Da Extinção e do Enquadramento na Carreira
 
 **Art. 9o** Ficam extintos do quadro de pessoal da Carreira do Magistério Público do Estado de Roraima os níveis PM-I e PLP-I do cargo de Professor I.
@@ -181,13 +169,9 @@ VII - integrarão o nível de vencimento A da Classe Titular do cargo de Profess
 
 §4o Após oenquadramento, será considerado, para efeito de^rogressão funcional, otempo de serviço acumulado e não computado, anterior aesta Lei. Th
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 -2/8/200712:18:37
-
 \^^JL'
 
 \*è
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ##### Seção VI Da Jornada de Trabalho
 
@@ -221,10 +205,6 @@ I - estiver em período de estágio probatório;
 
 II - estiver em gozo de licença sem remuneração, nos\t£rmos da Lei Complementar n° 053, de 31 de dezembro de 2001, na data da progressão ou quando operíodo de licença corresponder, de forma parcial ou integral, ao período aquisitivo decada progressão;
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX; 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 -2/8/200712:18:37
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 HI- estiver na data da progressão ou nos respectivos períodos aquisitivos, à disposição de qualquer outro órgão, instituição ou entidade, exceto para exercício de cargo em comissão no sistema de educação ou para exercício de desempenho de mandato em entidades representativas da categoria constante no artigo 37 desta Lei;
 
 IV - tiversofrido pena disciplinar de suspensão no período aquisitivo de cadaprogressão;
@@ -254,10 +234,6 @@ CAPÍTULO m DA REMUNERAÇÃO,ATRIBUIÇÕES,E LI
 ##### Seção I Da Remuneração
 
 Art 20 A remuneração do servidor da Carreira do Magistério Público do Estado de Roraima não poderá exceder o subsídio mensal, em espécie, do Governaqf)/ do Estado, nos termos da Constituição Federal.
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 •2/8/200712:18:37
-
-'Amazônia: Patrimônio dos Brasileiros"
 
 Sub-Seção I Do Vencimento
 
@@ -292,10 +268,6 @@ art. 13 desta Lei.
 **Art. 25** O servidor da Carreira fará jus a outras vantagens pecuniárias devidas aos demais servidores do PoderExecutivo, quando não conflitantes com o disposto nèsta~Lei.
 
 **Parágrafo único** As vantagens serão mantidas nos casos^pe afastamentos compulsórios previstos em Lei.
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 - Boa Vlsta-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 -2/8/200712:18:37
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ##### Seção II Das Atribuições do Servidor do Magistério Público
 
@@ -333,10 +305,6 @@ Art 29 É instituído o Sistema de Avaliação de Desempenho - SAD, integrado pe
 
 **Parágrafo único** Compete à Comissão de Gestão do PlanoMé Carreira Magistério Público Estadual - CGM, a operacionalização do Sistema de Avaliação de Desempenho - SAD.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa vlsta-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 -2/8/200712:18:37
-
-"Amazônia: Patrimônio dos Brasileiros "
-
 **Parágrafo único** Caracteriza-se como desvio de função do magistério a situação em que o servidor é colocado à disposição de qualquer órgão, instituição ou entidade, não podendo ser remunerado com os recursos vinculados à Educação, exceto nos casos previstos em Lei.
 
 **Art. 38** A Comissão de Gestão do Plano de Carreira do Magistério Estadual - CGM, de caráter permanente, com exercício de 3 (três) anos e com renovação de 1/3 (um terço) dos membros, em igual período, é constituída por representantes da Secretaria de Estado da Educação, Cultura e Desportos - SECD; da Secretaria de Estado da Gestão Estratégica e Administração - SEGAD; da Secretaria de Estado da Fazenda - SEFAZ; e do Conselho Estadual de Educação - CEE/RR, sendo 1 (um) representante de cada um dos órgãos ou entidades, 3 (três) representantes do Sindicato dos Trabalhadores em Educação de Roraima - SINTER, e 1 (um) representante da Organização dos Professores Indígenas de Roraima - OPIR, presidida pelo Secretário de Estado da Educação, Cultura e Desportos.
@@ -359,21 +327,13 @@ Art 40 Ao servidor afastado para Qualificação Profissional, antes da vigência
 
 **Art. 44** O número de horas-aula disposto no art. 13, inciso I, d entrará em vigor ano letivo de 2008.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-8945 -2/8/200712:18:37
-
-"Amazônia: Patrimônio dos Brasileiros'
-
 **Art. 45** As despesas decorrentes da aplicação desta Lei correrão à conta dos recursos consignados em orçamento da Secretaria de Estado da Educação, Cultura e Desportos de Roraima.
 
 **Art. 46** Esta Lei entra em vigor na data de sua publicação.
 
 Palácio Senador Hélio Campos/RR, 06 de agosto de 2007.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vlsta-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 -2/3/200712:18:37
-
 ^ -~^JU
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 LEIN°609 DE 06 DE AGOSTO DE 2007
 
@@ -407,10 +367,6 @@ jL A a E
 
 Área de AtuaçãoX 2 ^ PROF. PLBNO A a E n (40 h) Área de 21 Atuação 2 PLP A a F /
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9946 -2/8/200712:18:37
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 609 DE 06 DE AGOSTO DE2007
 
 ANEXO n
@@ -421,15 +377,9 @@ QUADRO DE CARGO DE PROFESSOR I JORNADA DE TRABALHO DE 25 HORAS SEMANAIS
 
 EDUCAÇÃO INDÍGENA L EDUCAÇÃO DE JOVENS E ADULTOS
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 -2/8/2007 12:18:37
-
 "Amazônia: Patrimônio dos Brasileiros' LEIN°609 DE 06 DE AGOSTO DE 2007
 
 anexo m QUADRO DE CARGO DE PROFESSOR H JORNADA DE TRABALHO DE 25 HORAS SEMANAIS ^^^ ÁREA DE ATUAÇÃO 2 CARGO QUANT^ATTVO ENSINO FUNDAMENTAL / ENSINO MÉDIO EDUCAÇÃO PROFESSOR H V PROFISSIONAL F EDUCAÇÃO DE JOVENS E ADULTOS
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 -2/8/200712:18:37
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 LEIN° 609 DE 06 DE AGOSTO DE 2007
 
@@ -445,11 +395,7 @@ B 2.957.72 2.816,88 E 2.600,19 ENSINO FUNDAMENTAL D 2.491,85 ENSINO MÉDIO TITUL
 
 JÚNIOR
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 - 2/8/2007 12:18:37
-
 V- «V
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 LEI N° 609 DE 06 DE AGOSTO DE 2007
 
@@ -460,8 +406,6 @@ TABELA DE VENCIMENTO DO CARGO DE PROFESSOR H JORNADA DE TRABALHO DE 25 HORAS SEM
 NÍVEIS DE ÁREA DEATUAÇÃO 2 CARGO CLASSE VENCIMENTO
 
 ESPECIAL ÚNICO 3.661,94 E 3.380,26 D 3.239,41 SÊNIOR C 3.098,57 B 2.957,72 ENSINO FUNDAMENTAL A 2.816,88 ENSINO MÉDIO E 2.600,19 D 2.491,85 EDUCAÇÃO PROFESSOR H PROFISSIONAL TITULAR C 2.383,51 B 2.275,17 EDUCAÇÃO DE JOVENS E A 2.p6,83 ADULTOS E 1.857,28 D 1.7jp,90 PLENO C l.TO2,51 B ip$,12 A m54W4
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 - 2/8/200712:18:37
 
 LEI Nº 609, DE 06 DE AGOSTO DE 2007
 

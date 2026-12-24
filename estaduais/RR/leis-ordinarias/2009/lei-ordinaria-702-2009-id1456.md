@@ -43,8 +43,6 @@ JOSÉ DE ANCHIETA JÚNIOR Governador idordo Estado de Roraima
 
 PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930
 
-"Amazônia: Patrimônio dos Brasileiros''
-
 LEI N° 702 DE 15 DE JANEIRO DE 2009.
 
 ## ANEXO I
@@ -60,8 +58,6 @@ CARGOS DE NÍVEL MÉDIO DE PROVIMENTO EFETIVO
 ild^íD^^riMHHfel^UÉHÉtflHIlItÉÉ UwfKnjifgjí^^^B ALE/NM-1 Assistente Legislativo 1.107,25 ALE/NM-1 Programador 1.107,25 ALE/NM-1 Repórter Fotográfico 1.107,25 ALE/NM-1 Taquíorafo 1.107,25 ALE/NM-1 Técnico em Contabilidade 1.107,25 ALE/NM-1 Técnico em Manutenção 1.107,25 ALE/NM-1 Técnico em Edificações 1.107,25 ALE/NM-1 Técnico em Informática 1.107,25 ALE/NM-1 Auxiliar de Enfermagem 1.107,25 ALE/NM-1 Secretaria 1.107,25 ALE/NM-2 Digitador 881,04
 
 PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930
-
-"Amazônia: Patrimônio dos Brasileiros''
 
 LEI N° 702 DE 15 DE JANEIRO DE 2009.
 
@@ -80,8 +76,6 @@ WÊmmÊBà^ÉÊàMÉ^alÊmà^G^ssiítíÊÉà^àÈ^ÈÈÉIàMIIÊÈáà n&smffim
 PABX 0\*\*(95) 3623-1410 • Fax: 0"(95) 2121-7926/2121-7930
 
 . \*' '
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 LEI N° 702 DE 15 DE JANEIRO DE 2009.
 

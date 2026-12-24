@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-LEI foi publicada no DOE. nesta Dea 22 112 Lucia Gerência Executiva de Registro de Aios s Legislação da Casa Civil do Governade:
-
-LEI N° 9.231 1 DE 21 DE SETEMBRO DE 2010
+LEI Nº 9.231, DE 21 DE SETEMBRO DE 2010.
 
 AUTORIA: DEPUTADO ASSIS QUINTANS
 

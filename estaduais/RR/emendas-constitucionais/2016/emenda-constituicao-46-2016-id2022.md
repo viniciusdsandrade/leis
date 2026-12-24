@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros—
-
 • DE RORAIMA
 
 EMENDA CONSTITUCIONAL N° 046/2016.
@@ -42,5 +40,3 @@ Deputado NALDO DA L CRIA 1° Secretário
 4111/05111114--- II Deputado V.
 
 2° Secretário
-
-Praça do Centro Cívico n2 202 — Centro — Fone (95) 4009-5500 — CEP 69.309-380 Boa Vista — Roraima — Brasil — ALE na Internet: www.al.rr.Ieg.br

@@ -38,5 +38,3 @@ Palácio Antônio Augusto Martins, 13 de setembro de 2019.
 Deputado Estadual JALSER RENIER
 
 presidente da Assembleia legislativa o Eirado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax: (95) 3623-3623 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - ALE-RR na internet: www.al.rr.gov.br

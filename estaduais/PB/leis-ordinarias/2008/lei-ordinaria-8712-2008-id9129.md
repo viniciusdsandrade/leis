@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins, que esta
-
-LEI foi publicada no DOE. nesta Data 06/42108
-
-Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.712 , DE 05 DE DEZEMBRO DE 2008
+LEI Nº 8.712, DE 05 DE DEZEMBRO DE 2008.
 
 Autoriza a abertura de Crédito Especial no Orçamento Geral do Estado, no valor de R$ 15.500.000,00 (quinze milhões e quinhentos mil reais), e dá outras providências.
 

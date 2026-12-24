@@ -38,5 +38,3 @@ Palácio Antônio Martins, 19 de julho de 2024.
 Deputado Estala SOLDADO SAMPAIO
 
 Presidente da Assembl 1 Legislativa do Estado de Roraima
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: https://al.rr.leg.br

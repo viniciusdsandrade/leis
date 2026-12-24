@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos rins . que est~
+LEI Nº 8.927, DE 27 DE OUTUBRO DE 2009.
 
-LEI fOI publicada no DOE. nesta Data
-
-U .-ft -j;yJ<A o: S Gerência Executiva de Registro de Ai,,<: e l"(;I~IJdl o da Casa Civil do G('\IJ,'lrn~d0'
-
-LEI N° 8.927 , DE 27 DE OUTUBRO DE 2009 AUTORIA: DEPUTADO DUNGA JÚNIOR
+AUTORIA: DEPUTADO DUNGA JÚNIOR
 
 Concede o título de Cidadã Paraibana à Dra. Bianca Etelvina Santos de Oliveira.
 

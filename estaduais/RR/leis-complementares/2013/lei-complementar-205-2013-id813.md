@@ -133,8 +133,6 @@ IV - diretrizes, objetivos, metas, planos, programas, sistemas, quadros e priori
 
 **Art. 5o** A fiscalização contábil, financeira, orçamentária, operacional e patrimonial do Ministério Público de Contas, quanto àlegalidade, legitimidade e economicidade, aplicação de dotações^ e recursos próprios e renúncia de receitas, será exercida pelo Poder Legislativo, mediante controleu externo epelo sistema de controle interno. r\ yV
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 DATlACasa Civil - datl.casacivil.rr@bol.com.br
 
 #### CAPÍTULO III Dos instrumentos de atuação
@@ -265,8 +263,6 @@ XIV - tomar assento, imediatamente à direita e no mesmo plano do Presidente do 
 
 I - exercer os direitos relativos à livre associação sindical;
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil
-
 II - ser custodiado ou recolhido à prisão domiciliar ou à sala especial de Estado Maior, por ordem e à disposição do Tribunal competente, quando sujeito a prisão antes do julgamento filial;
 
 III - ser preso somente por ordem escrita e fundamentada de autoridade judiciária competente, salvo em flagrante de crime inafiançável, caso em que a autoridade fará, no prazo máximo de 24 (vinte e quatro) horas, sob pena de responsabilidade, a imediata comunicação e apresentação do membro do Ministério Público de Contas ao Procurador Geral de Contas;
@@ -368,8 +364,6 @@ Praçado Centro Cívicos/n°• CEP:69.301-380 • Boa Vista-RR- Brasil Fone/Fax
 § 8o Não se procederá nova eleição se a vacância ocorrer dentro dos 180 ( cento e oitenta) dias anteriores ao término do mandato, assumindo as funções o Procurador Ouvidor até o final do período.
 
 § 9o O Procurador Geral de Contas eleito tomará posse na primeira quinzena do mês de janeiro do ano subsequente ao das eleições para a respectiva lista tríplice, em sessão solene do Colégio . de Procuradores de Contas, salvo em caso de vacância, quando a posse ocorrerá na própria sessão da n eleição. [\ MT
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil
 
 **§ 10.** Na mesma sessão referida no parágrafo anterior, após a posse e investidura do Procurador Geral de Contas, será realizada a eleição e respectiva posse do Procurador Corregedor e Procurador Ouvidor.
 
@@ -481,8 +475,6 @@ XXXI - celebrar convênios, com quaisquer órgãos municipais, estaduais ou fedi
 
 XXXII - celebrar Termo de Ajustamento de Gestão ou qualquer outro mecanismo de| controle voluntário com o chefe de quaisquer dos Poderes do Estado e Municípios, Presiden^d^ Tribunal de Contas ou Procurador Geral de Justiça;
 
-Praça do Centro Cívico s/n° •CEP: 69.301-380 •Boa Vista-RR - Brasil
-
 DATIACasa Civil - datl.casacivil.rr@bol.com.br
 
 XXXIII - proferir voto de qualidade nos órgãos colegiados da Administração Superior, salvo em matéria disciplinar, quando prevalecerá a decisão mais favorável ao membro do Ministério Público de Contas;
@@ -516,8 +508,6 @@ XLVI - designar e dispensar estagiários do Ministério Público de Contas;
 XLVII - adquirir bens, contratar serviços, expedir atos de dispensa ou inexigibilidade de licitação, homologar procedimentos licitatórios, adjudicar seus objetos e decidir recursos inerentes à licitação;
 
 XLVIII - conceder licenças, férias e autorização para o afastamento de membros servidores do Ministério Público de Contas;
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • BoaVista-RR - Brasil
 
 DATLVCasa Civil - datl.casacivil.rr@bol.com.br
 
@@ -557,8 +547,6 @@ Praça doCentro Cívico s/n° •CEP: 69.301-380 • Boa Vista-RR-Brasil
 
 DATIACasa Civil - datl.casacivil.rr@bol.com.br
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 **§ 3** ° O Procurador Geral de Contas poderá delegar ao Diretor Geral a prática de atos de gestão administrativa, financeira, patrimonial e de pessoal, estes apenas em relação aos servidores e serviços auxiliares.
 
 ##### SEÇÃO II Do Colégio de Procuradores de Contas
@@ -594,8 +582,6 @@ d) do Procurador Geral de Contas, que afete direta ou indiretamente os membros d
 e) contra decisão de afastamento temporário de Procurador de Contas.
 
 IX- desempenhar outras atribuições que lhe sejam conferidas por Lei;
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • BoaVista-RR-Brasil Fone/Fax: 0\*\*(95) 21217926/21217930
 
 DATlACasa Civil - datl.casacivil.rr@bol.com.br
 
@@ -633,8 +619,6 @@ V - determinar a instauração de processo administrativo em que o acusado seja 
 
 VI - determinar o afastamento preventivo do exercício de suas funções, do membro ao Ministério Público de Contas, indiciado ou acusado em processo administrativo disciplinar, e o seu retorno;
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR-Brasil Fone/Fax: 0\*\*(95) 21217926/21217930
-
 DATLACasa Civil - datl.casaciviI.rr@bol.com.br
 
 VII - designar a comissão de processo administrativo em que o acusado seja membro do Ministério Público Contas;
@@ -666,8 +650,6 @@ XIX - homologar o resultado final de concurso público para provimento de cargos
 XX - exercer outras funções estabelecidas em lei.
 
 **§1°** Qualquer membro do Conselho Superior estará impedido de participar das decisões nos casos previstos nas leis processuais para oimpedimento easuspeição de membro do Ministério Público de Contas.
-
-Praça do Centro Cívico s/n° •CEP: 69.301-380 •Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926/21217930
 
 DATlACasa Civil - datl.casacivil.rr@bol.com.br
 
@@ -701,8 +683,6 @@ XI - apurar infração penal praticada por membro do Ministério Público, pross
 
 **Parágrafo único.** O Procurador Corregedor fará jus à gratificação de representação, nb valor correspondente a 25% (vinte e cinco porcento) de seusubsídio.
 
-Praça do Centro Cívico s/n° •CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926/21217930 maria.consolata -23/01/2013 14:42:51 DATIACasa Civil - datl.casacivil.rr@bol.com.br
-
 **Art. 25.** Os assentamentos funcionais dos membros e servidores do Ministério Público de Contas serão guardados, atualizados e mantidos em sigilo, salvo para o próprio interessado, pela Corregedoria Geral de Contas.
 
 **Parágrafo único.** Deverão constar nos assentamentos funcionais:
@@ -730,8 +710,6 @@ III - as anotações desabonatórias ou de mérito, as quais serão lançadas ap
 **Art. 27.** As Procuradorias de Contas, que tem por titulares os Procuradores de Contas, são órgãos de administração do Ministério Público de Contas, com serviços auxiliares necessários^ao desempenho de suas funções.
 
 **Art. 28.** As atribuições e divisões internas dos trabalhos das Procuradorias de Contas s< fixadas mediante proposta do Procurador Geral de Contas, aprovada pelo Conselho Superior.
-
-Praça do Centro Cívico s/n° •CEP: 69.301-380 • Boa Vista-RR- Brasil Fone/Fax: 0\*\*(95) 21217926/21217930
 
 DATLNCasa Civil - datl.casacivil.rr@boI.com.br
 
@@ -765,8 +743,6 @@ V - executar outras tarefas que lhe sejam delegadas ou atribuídas por ato do Pr
 
 I - realizar ações externas e internas de fiscalização e investigação por meio de delegaçã expressa do Procurador de Contas, quando este entender necessário estender os trabalhos a campo em busca de elementos para instruir os feitos em que atua;
 
-Praça do Centro Cívico s/n° •CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95)21217926 / 21217930
-
 DATLACasaCivil - datl.casacivil.rr@bol.com.br
 
 II - prestar auxílio aos órgãos de execução do Ministério Público de Contas na instrução de procedimentos investigatórios ou na preparação de medidas processuais;
@@ -799,8 +775,6 @@ VII - exercer outras funções compatíveis com suas finalidades.
 
 I - elaborare publicaro edital regulador do certame;
 
-Praça do Centro Cívico s/n° •CEP: 69.301-380 •Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95)21217926/ 21217930
-
 II - dirimir dúvidas sobre o edital ou requisitos para a inscrição no Concurso de Ingresso à Carreira do Ministério Público de Contas;
 
 III - apreciar recurso interposto por candidato ou interessado; I
@@ -826,8 +800,6 @@ VII - fazer a inscrição, elaborar, aplicar e julgar as provas e os títulos;
 **Art. 37.** Nos termos desta Lei e de Regulamento, por ato do Procurador Geral pe Contas, poderão ser estagiários do Ministério Público de Contas, como auxiliares das Procuradorias de Contas, os alunos dos três últimos anos do Curso de Bacharelado em Direito, de escolas oficiais ou reconhecidas, designados para um período não superior a trêsanos. § Io OEstagiário poderá ser dispensado, aqualquer tempo, pelo Procurador Geral de Contas e, obrigatoriamente, quando concluir o curso. j
 
 § 2o O estagiário que exercer as suas funções por no mínimo 01 (um) ^ano, com aproveitamento satisfatório, receberá certificado válido como título no concurso para ingresso na carreira do Ministério Público de Contas.
-
-Praça do Centro Cívico s/n° •CEP: 69.301-380 • Boa Vista-RR - Brasil
 
 DATIACasa Civil - datl.casacivil.rr@bol.com.br
 
@@ -899,8 +871,6 @@ V - gozar de saúde física e mental;
 
 VI - possuir, no mínimo, 3 (três) anos de atividade jurídica; e
 
-Praça do Centro Cívico s/n° •CEP: 69.301-380 •Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926/21217930
-
 VII - satisfazer os demais requisitos estabelecidos no Regulamento de Concurso e no respectivo Edital de Abertura.
 
 **Parágrafo único.** Os requisitos para inscrição no concurso para ingresso nos cargos iniciais da carreira serão comprovados na forma do Regulamento de Concurso e do respectivo Edital de Abertura.
@@ -924,8 +894,6 @@ II - fizer uso, durante a realização da prova preambular e das provas discursi
 **Art. 49.** O prazo de eficácia do concurso, para efeito de nomeação, será de 2 (dois) anos contado da publicação do ato homologatório, prorrogável uma única vez por igual período, acritério^ Conselho Superior do Ministério Público de Contas. i
 
 **Art. 50.** O Ministério Público de Contas, após deliberação da Comissão de iConcurâ poderá contratar órgão ou entidade, pública ou privada, para realizar as etapas do certame descritas no inciso VII do art. 33 desta Lei.
-
-Praça do Centro Cívico s/n° •CEP: 69.301-380 •Boa Vista-RR - Brasil Fone/Fax:0\*\*(95) 21217926/21217930
 
 ##### SEÇÃO II Da nomeação
 
@@ -1181,8 +1149,6 @@ XV - atender aos interessados, a qualquer momento, nos casos urgentes.
 
 **Parágrafo único.** É assegurada, também, ao membro do Ministério Público de Contas, no zelo pelo efetivo respeito dos poderes públicos e dos serviços de relevância pública aos direitos assegurados nas Constituições Federal e Estadual e nas leis, a expedição de recomendações! visando à melhoria dos serviços públicos e de relevância pública, bem como ao respeito aos interesses^ direitos e bens cuja defesa lhe cabe promover, fixando prazo razoável para a adoção das providências cabíveis. ^
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 •BoaVista-RR-Brasil Fone/Fax: 0\*\*(95)21217926/21217930 maria.consolata -23/01/2013 14:42:51
-
 ##### SEÇÃO III Da remuneração
 
 **Art. 73.** Os membros do Ministério Público de Contas serão remunerados por subsídio mensal, cujo valor corresponderá a noventa inteiros e vinte e cinco centésimos por cento do subsídio mensal, em espécie, dos Ministros do Supremo Tribunal Federal.
@@ -1217,8 +1183,6 @@ IX - auxílio-funeral.
 
 **Art. 76.** Os valores percebidos pelos membros do Ministério Público de Contas sújeitam-se às limitações impostas pelo artigo 37, XI da Constituição Federal, à exceção das verbas |de caráter indenizatório previstas em lei. \*^
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • BoaVista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926/21217930 maria.consolata -23/01/2013 14:42:51 DATIACasa Civil - datl.casaciviI.rr@bol.com.br
-
 ###### SUBSEÇÃO I Das gratificações
 
 **Art. 77.** No caso de substituição do Procurador Geral de Contas, do Procurador Corregedor e do Procurador Ouvidor, o substituto perceberá a diferença entre a remuneração de seu cargo e a do substituído.
@@ -1244,8 +1208,6 @@ Praça do Centro Cívico s/n° • CEP: 69.301-380 • BoaVista-RR - Brasil Fone
 **Art. 80.** Para atender as despesas de alimentação e pousada, o membro do Ministério Público de Contas que se deslocar temporariamente da sede em objeto de serviço terá jdireito ao recebimento de diárias, antecipadamente pagas pelo órgão competente, mediante requisição, no valor máximo equivalente a 1/30 (um trinta avós), 1/15 (um quinze avós) e 1/10 (um dez avós) do valor da remuneração do beneficiário, se o deslocamento se der dentro do estado, fora do estado e fora do território nacional, respectivamente.
 
 § Io A diária será concedida por dia de afastamento, sendo devida pela metade quando o deslocamento não exigir pernoite fora da sede.
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926/21217930
 
 DATLACasa Civil-datl.casaciviI.rr@boI.com.br
 
@@ -1323,8 +1285,6 @@ V - paternidade;
 
 VI - para casamento;
 
-Praça do Centro Cívico s/n° •CEP: 69.301-380 • Boa Vista-RR-Brasil Fone/Fax: 0\*\*(95)21217926 / 21217930
-
 "Amazônia: Patrimônio dos Brasileiros" \ i
 
 VII - para aperfeiçoamento jurídico;
@@ -1393,8 +1353,6 @@ IV- em caso de aborto, atestado por médico oficial, a licença dar-se-á por 30
 
 I - poderá ser interrompida, a qualquer tempo, a pedido do interessado ou no interesse
 
-Praça do Centro Cívico s/n°• CEP: 69.301-380• BoaVista-RR- Brasil Fone/Fax: 0\*\*(95) 21217926/21217930
-
 DATLACasa Civil - datl.casacivil.rr@boI.com.br
 
 serviço;
@@ -1428,10 +1386,6 @@ III - poderá ser gozada no todo ou emparcelas não inferiores a 1 (um) mês;
 **Art. 103.** As licenças serão concedidas pelo Procurador Geral de Contas, a requerimento do interessado.
 
 **Parágrafo único.** As licenças do Procurador Geral de Contas serão concedidas pelo Conselho Superior do Ministério Público de Contas.
-
-Praça do Centro Cívico s/n°• CEP:69.301-380• BoaVista-RR - Brasil
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 ###### SUBSEÇÃO IV Do afastamento
 
@@ -1483,8 +1437,6 @@ I - ao valor da totalidade dos proventos do Procurador falecido, até o limite m
 
 II - ao valor da totalidade da remuneração do Procurador no cargo vitalício em que se deu o falecimento, até o limite máximo estabelecido para os benefícios do regime geral de previdência social de que trata o art. 201 da Constituição Federal, acrescido de setenta por cento da parcela excedente a este limite, caso em atividade na data do óbito.
 
-Praça do Centro Cívico s/n° • CEP:69.301-380 • BoaVista-RR - Brasil
-
 Parágrafo Único. A pensão obrigatória não impedirá a percepção de benefícios decorrentes de contribuição voluntária para qualquer entidade de previdência.
 
 **Art. 110.** Para os efeitos desta Seção, são considerados dependentes do rhembro do Ministério Público de Contas: j
@@ -1516,8 +1468,6 @@ III - extraordinárias.
 § Io Verificada falta na atuação do membro do Ministério Público de Contas, o Çorregedor- Geral far-lhe-á, confidencialmente, por ofício, as recomendações que julgar convenientes, j
 
 § 2o Nos casos passíveis de pena, o Procurador Geral de Contas determinará a instauraçã<p4e sindicância ou de processo administrativo, conforme natureza da falta.
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • BoaVista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926/21217930
 
 **Art. 113.** As correições ordinárias serão realizadas pelo Corregedor Geral, para verificar a regularidade do serviço, a efíciência e a pontualidade dos membros do Ministério Público dé Contas no exercício das funções.
 
@@ -1554,8 +1504,6 @@ I - negligência no exercício da função;
 II - desobediência de determinações e/ou instrução dos Órgãos da Administração Superior do Ministério Público de Contas;
 
 III - descumprimento injustificado de designações oriundas dos Órgãos da Administrarão Superior do Ministério Público de Contas;
-
-Praça do CentroCívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926/21217930 maria.consolata -23/01/2013 14:42:51
 
 IV - inobservância dos deveres inerentes ao cargo, quando o fato não se enquadrar nos incisos anteriores ou nos artigos posteriores.
 
@@ -1779,8 +1727,6 @@ Praça doCentro Cívico s/n° • CEP: 69.301-380 • BoaVista-RR - Brasil
 
 §6o Verificada aexistência de crime de ação pública ou outro ilícito, oConselho Superior do f\ Ministério Público de Contas remeterá cópia dos autos ao Procurador Geral de Justiça para asA) providências cabíveis. |\ ^
 
-Praça do Centro Cívico s/n°• CEP: 69.301-380 • BoaVista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926/21217930
-
 SUBSEÇÃOV Do afastamento preventivo
 
 **Art. 161.** O Conselho Superior do Ministério Público de Contas, de ofício ou a pedido das presidências do inquérito administrativo e do processo administrativo disciplinar, poderá, mediante decisão motivada, determinar o afastamento preventivo do acusado das suas funções por até 90 (noventa dias), prorrogáveis por mais 60 (sessenta), desde que sua permanência em exercício seja reputada inconveniente à realização da apuração.
@@ -1812,8 +1758,6 @@ IV- de outras decisões proferidas pelo Conselho Superior do Ministério Públic
 **Art. 166.** São irrecorríveis as decisões que determinarem a instauração de inquérit administrativo proposta pelo Conselho Superior do Ministério Público de Contas, bem como as decisões deste que homologarem o arquivamento de inquérito administrativo proposto.
 
 Praça doCentro Cívico s/n° • CEP: 69.301-380 • BoaVista-RR - Brasil
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 **Art. 167.** Todos os recursos têm efeito suspensivo.
 
@@ -1850,8 +1794,6 @@ o Presidente do Colégio de Procuradores de Contas o prazo de 10 (dez) dias para
 Praça doCentro Cívico s/n° • CEP: 69.301-380 • BoaVista-RR - Brasil
 
 DATL\Casa Civil - datI.casacivil.rr@bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 ##### SEÇÃO IV Da reabilitação
 
@@ -1902,5 +1844,3 @@ Praça doCentro Cívico s/n° • CEP: 69.301-380 • BoaVista-RR - Brasil
 Palácio Senador Hélio Campos/RR, 23 de K janeiro de 2013.
 
 JOSÉ DE ÍANCHIETA JÚNIOR Governador do Estado de Roraima
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926/21217930 Dyuske.Rodrigues - 23/01/2013 17:08:11

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima Amazânia: patrimânío dos brasileiros
-
 LEI N9 1.584, DE 13 DE DEZEMBRO DE 2021
 
 Institui, no âmbito do Estado de Roraima, piso remuneratório para o advogado em exercício profissional na iniciativa privada.

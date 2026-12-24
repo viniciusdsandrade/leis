@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEi foi publicada no DOE, nesta Data 12012
-
-Gerência Executiva de Registro de e 1 seulacho da Casa Coni do Riover aur
-
-LEIN° 9.148 , DE 10 DE JUNHO DE 2010
+LEI Nº 9.148, DE 10 DE JUNHO DE 2010.
 
 AUTORIA: DEPUTADO QUINTO DE SANTA RITA
 

@@ -105,8 +105,6 @@ VII - avaliação de desempenho funcional dos servidores, como processo pedagóg
 
 VIII - oportunidade de acesso às atividades de direção, assessoramento, chefia, coordenação jsl assistência, respeitadas as normas específicas. ~ ^\J
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil Fone / Fax: 0\*\*(95) 2121-7926/2121-7930
-
 **Art. 8o** Caberá à Secretaria de Estado da Educação e Desportos - SEED avaliar anualmente a adequação do quadro de pessoal às suas necessidades, propondo, se for o caso, o seu redimensionamento, consideradas, entre outras, as seguintes variáveis:
 
 I - proporção entre os quantitativos de servidores do PCCREB e usuários;
@@ -249,11 +247,7 @@ III - para Classe "D": formação de nível superior, Licenciatura Plena, acumul
 
 § 2o VETADO
 
-**Art. 24.** A qualificação profissional visa aprimorar o desempenho do servidor nas funções do cargo integrante da Carreira de Magistério da Educação Básica, e ocorrerá por meio de participação em cursos de formação continuada, especialização ou aperfeiçoamento, mestrado e doutorado, observados
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil Fone / Fax: 0\*\*(95) 2121-7926/2121-7930
-
-programas prioritários e segundo normas a serem definidas, pelo Fórum Permanente de Educação Básica ou órgão equivalente.
+**Art. 24.** A qualificação profissional visa aprimorar o desempenho do servidor nas funções do cargo integrante da Carreira de Magistério da Educação Básica, e ocorrerá por meio de participação em cursos de formação continuada, especialização ou aperfeiçoamento, mestrado e doutorado, observados programas prioritários e segundo normas a serem definidas, pelo Fórum Permanente de Educação Básica ou órgão equivalente.
 
 ##### SEÇÃO IV Da Remuneração
 
@@ -789,11 +783,7 @@ I - de 5% (cinco por cento), para acesso por estradas ao território etnoeducaci
 
 II - de 10% (dez por cento), para acesso por estradas ao território etnoeducacional em que se encontram escolas nos municípios de Alto Alegre, Amajari, Bonfim e Iracema;
 
-III - de 15% (quinze por cento), para acesso por estradas ao território etnoeducacional em^ue se
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil Fone / Fax: 0\*\*(95) 2121-7926/2121-7930
-
-encontram escolas nos municípios de Caracaraí, Normandia e Pacaraima;
+III - de 15% (quinze por cento), para acesso por estradas ao território etnoeducacional em^ue se encontram escolas nos municípios de Caracaraí, Normandia e Pacaraima;
 
 IV - de 20% (vinte por cento), para acesso por estradas ao território etnoeducacional em que se encontram escolas nos municípios de Caroebe, Rorainópolis, São João da Baliza e São Luiz do Anauá;
 
@@ -890,8 +880,6 @@ CAPITULO XIII DO ENQUADRAMENTO
 **§4°** O enquadramento em novo cargo de provimento efetivo diverso do original implica na extinção do cargo anterior.
 
 **§5°** Fica assegurado o tempo de serviço acumulado e não computado, para efeito de pfroferessão nas Carreiras, observados os Anexos V, VI eVII desta Lei. [\ fi L/
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil Fone/ Fax; 0\*\*(95) 2121-7926/2121-7930
 
 DATL/Casa Civil - datl.casaciviI.rr@bol.com.br
 
@@ -1047,8 +1035,6 @@ A III II
 
 I
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil
-
 QUADRO 2 TABELA DE VENCIMENTO BÁSICO DO CARGO DE PROVIMENTO EFETIVODE PROFESSOR DE EDUCAÇÃO BÁSICA, JORNADA DE TRABALHO DE 25 HORAS SEMANAIS
 
 VENCIMENTO BÁSICO
@@ -1098,8 +1084,6 @@ B II
 A A E
 
 D I JÚNIOR C B A
-
-'Amazônia: Patrimônio dos Brasileiros'
 
 QUADRO 4 TERMO DE OPÇÃO
 
@@ -1219,10 +1203,6 @@ B II
 
 A I í
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR-Brasil
-
-'Amazônia: Patrimônio dos Brasileiros'
-
 QUADRO 4 TERMO DE OPÇÃO
 
 CARREIRA DE MAGISTÉRIO DA EDUCAÇÃO INDÍGENA Nome: Cargo:
@@ -1270,8 +1250,6 @@ CNM-II AaD IaV 300 Técnico em Infraestrutura Escolar
 CNM-II AaD IaV 300 Técnico em Multimeios Didáticos
 
 CNM-II AaD IaV 160 r> Técnico em Secretaria Escolar \
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil
 
 DATL/Casa Civil - datI.casacivil.rr@bol.com.br
 
@@ -1346,8 +1324,6 @@ I 6-D IV A
 Fone / Fax: 0\*\*(95) 2121-7926/2121-7930
 
 DATL/Casa Civil - datI.casacivil.rr@bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 QUADRO 6 TERMO DE OPÇÃO
 
@@ -1451,8 +1427,6 @@ D 1.284,09 1.309,77 1.335,97 1.362,69 1.389,94
 
 DATL/Casa Civil - datI.casaciviI.rr@bol.com.br
 
-'Amazônia: Patrimônio dos Brasileiros'
-
 QUADRO 7 TABELA DE VENCIMENTO BÁSICO DOS CARGOS DE PROVIMENTO EFETIVO DE NÍVEL MÉDIO II, JORNADA DE TRABALHO DE 40 HORAS SEMANAIS
 
 VENCIMENTO BÁSICO REGIME DE TRABALHO 40 HORAS
@@ -1514,8 +1488,6 @@ Assinatura
 Recebido em:
 
 Assinatura/Matrícula ou carimbo do servidor do órgão
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil
 
 DATL/Casa Civil - datl.casaciviI.rr@bol.com.br
 
@@ -1601,8 +1573,6 @@ III 14-E 14-F 14-G 15-A 15-B 15-C 15-D
 
 DATL/Casa Civil - datI.casacivil.rr@bol.com.br
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 ANEXO VI CARGOS EXTINTOS PELA LEI N° 609, DE 2007
 
 QUANTITATIVO DE CARGOS CÓDIGO VAGAS EXTINTAS
@@ -1655,8 +1625,6 @@ NIGM-413
 
 Grupo Ocupacional, instituído pela Lei n° 110, de 1995. (GM) Grupo Magistério; (NSGM) Nível Superior Grupo Magistério; (NIGM) Nível Intermediário Grupo Magistério.
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 ANEXO VIII REQUISITOS DE INVESTIDURA E ATRIBUIÇÕES GENÉRICAS DOS CARGOS EFETIVOS
 
 TABELA 1 CARREIRA DE MAGISTÉRIO DA EDUCAÇÃO BÁSICA, CARGO DE PROVIMENTO EFETIVO DE PROFESSOR DE EDUCAÇÃO BÁSICA
@@ -1682,8 +1650,6 @@ CARGO TRADUTOR E ENTERPRETE DE LIBRAS NÍVEL CNM-I REQUISITOS PARA INGRESSO ESCO
 CARGO TÉCNICO EM ALIMENTAÇÃO ESCOLAR NÍVEL CNM-II
 
 DATL/Casa Civil - datI.casacivil.rr@bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 REQUISITOS PARA INGRESSO ESCOLARIDADE Nível Médio CURSO ESPECIFICO Técnico em Alimentação Escolar ATRIBUIÇÕES Profissional que possui habilidades para preparar a alimentação dos estudantes, conforme o cardápio e orientações definidas por nutricionista. Organizar e executar os fluxos de aquisição e armazenamento de alimentos e insumos necessários ao preparo da alimentação escolar. Organizar e controlar os ambientes de preparo e de fornecimento da alimentação aos estudantes. Organizar, controlar e executar os processos de higienização dos alimentos, de preparo e do fornecimento das refeições. Atuar como educadoralimentar na escola, sob supervisão de nutricionista.
 
@@ -1714,8 +1680,6 @@ CARGO TÉCNICO EM INFRAESTRUTURA ESCOLAR NÍVEL CNM-II REQUISITOS PARA INGRESSO 
 Fone / Fax: 0\*\*(95) 2121-7926/2121-7930
 
 DATL/Casa Civil - datl.casaciviI.rr@boI.com.br
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 Profissional que possui habilidades para atuar na definição e execução de processos e fluxos de manutenção preventiva e corretiva dos equipamentos escolares e sistemas hidrossanitários. Organizar, administrar e operacionalizada procedimentos de racionalização e economicidade no uso dos recursos energéticos e hidráulicos da escola. Auxiliar na gestão dos vários espaços escolares na perspectiva de mantê-los como espaços educativos. Colaborar na mediação de conflitos com o entorno ambiental, atua na preservação e conservação do meio ambiente intra e extraescolar.
 

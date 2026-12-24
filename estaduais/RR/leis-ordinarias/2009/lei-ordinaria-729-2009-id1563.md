@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 \^^^jl^
 
-'Amazônia: Patrimônio dos Brasileiros'
-
 LEIN° 729 DE 13 DEJÜLHO DE 2009. g CD
 
 "Autoriza o Poder Executivo a contratar |? operação de crédito interna, junto ao Banco do è Brasil S/A, no âmbito do Programa Emergencial §? de Financiamento aos Estados e ao Distrito \* Federal - PEF/BNDES, e a oferecer garantias e alteração de Programa constante na Lei n° 633, de 07 de janeiro de 2008 - Plano Plurianual - PPA.

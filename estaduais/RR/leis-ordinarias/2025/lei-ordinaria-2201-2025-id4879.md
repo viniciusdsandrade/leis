@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 07/05/25, 15:01 SEI/GRR - 17386052 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.201, DE 7 DE MAIO DE 2025.
 
 Dispõe sobre a Revisão Geral Anual da remuneração dos servidores públicos ativos do Tribunal de Contas do Estado de Roraima, e dá outras providências.
@@ -42,9 +38,3 @@ Palácio Senador Hélio Campos/RR, 7 de maio de 2025.
 Governador do Estado de Roraima
 
 sei! a Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de i assinatura Roraima, em 07/05/2025, às 14:26, conforme Art. 5°, XIII, "'", do Decreto N° 27.971-E/2019. eletrónica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 17367394 e o código CRC 48817F1B.
-
-13101.0001325/2025.25 17386052v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19085601&infra\_sistem... 1/1

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA 'Amazônia: Patrimônio dos Brasileiros'
-
 LEIN° 824 DE 11 DE NOVEMBRO DE 2011
 
 "Institui no Estado de Roraima o Dia do Agente Comunitário de Saúde.'1
@@ -32,5 +30,3 @@ Art. 2" Esta Lei entra cm vigor na data de sua publicação.
 Palácio Senador Hélio Campos/RR, 11 denovembro de 2011
 
 "l JOSÉ DE ÁNCHIFfTA JÚNIOR Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone • Fax: (95)2121-7926 / 2121-7930 Lebb DATL/Casa Civil

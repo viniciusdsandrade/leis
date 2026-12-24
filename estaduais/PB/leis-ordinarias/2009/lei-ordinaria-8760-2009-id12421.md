@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI fol prbicaria no DOE, nesta Data 10/ 041 09
-
-Gerência ilus Diva de Registro de Atos e Legislaçao de Case Civil do Geverneder
-
-ESTADO DA PARAIBA
-
-LEI N° 8.760 DE 15 DE ABRIL DE 2009.
+LEI Nº 8.760, DE 15 DE ABRIL DE 2009.
 
 Concede o Título de Cidadão Paraibano a0 Senhor Marco Antônio Viesti.
 

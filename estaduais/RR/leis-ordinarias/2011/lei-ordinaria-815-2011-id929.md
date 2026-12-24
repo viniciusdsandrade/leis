@@ -39,8 +39,6 @@ Art. Io A Fundação Estadual do Meio Ambiente, Ciência e Tecnologia do Estado 
 
 **Art. 5o** Opatrimônio da FEMARFI-RR será constituído pelos bens e direitos daFEMACT- RR, exceto os que forem objeto de aquisição através de recursos provenientes de convênios federais com destinação específica, relacionados às atividades de ciência, tecnologia e pesquisa, e os alocados nas Diretorias de Ciência, Tecnologia e Desenvolvimento Sustentável (DCTDS) e de Pesquisas e Estudos Amazônicos (DIPEA) da FEMACT-RR, que passam aintegrar opatrimônio do IACTI-RR , aem daqueles que essa entidade venha aadquirir, incluindo os bens que lhe venham aser doados pela1 Umao, Estados e Municípios e por outras entidades públicas e particulares.
 
-Praça do Centro Cívico s/n° •CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 Lebb- 07/07/2011 19:32:40
 
 **Parágrafo único.** A FEMARH-RR só receberá em doação bens livres e desembaraçados de quaisquer ônus.
@@ -126,8 +124,6 @@ VII - de Recursos Hídricos.
 **Parágrafo único.** O IACTI-RR tem sede e foro na Cidade de Boa Vista e exercerá suas atribuições em todo Estado de Roraima.
 
 **Art. 13.** O patrimônio do IACTI-RR será constituído pelos atuais bens e direitos do ora transformado Instituto de Desenvolvimento Florestal do Estado de Roraima - IDEFER, bem como, todos aqueles que, na data da publicação desta Lei, estejam sendo utilizados pelas Diretorias de Ciência, Tecnologia e Desenvolvimento Sustentável (DCTDS) e de Pesquisas e Estudos Amazônicos (DIPEA) da FEMACT-RR, incluídos os adquiridos através de convênios federais com destinação especifica, relacionados às atividades de ciência, tecnologia epesquisa, além daqueles que venha a ser doados pela União, Estados eMunicípios epor outras entidades públicas e particulares.
-
-Praça do Centro Cívico s/n° •CEP: 69.301-380 • Boa Vista-RR - Brasil
 
 **Parágrafo único.** O IACTI-RR só receberá em doação bens livres e desembaraçados de quaisquer ônus, inclusive os decorrentes de demandas judiciais.
 
@@ -233,8 +229,6 @@ Palácio Senador Hélio Campos/RR, 7 dejulho de 2011.
 
 Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb - 07/07/2011 19:34:03
 
-'Amazônia: Patrimônio dos Brasileiros'
-
 ## ANEXO I
 
 QUADRO DE CARGOS COMISSIONADOS DA FEMARH-RR
@@ -271,11 +265,7 @@ Lebb - 07/07/2011 19:34:23
 
 ATRIBUIÇÕES DOS CARGOS EM COMISSÃO DA FEMARH-RR E DO IACTI-RR Descrição das atribuições dos cargos em comissão Presidente Administrar a autarquia, praticando os atos de gestão necessários e exercendo a coordenação das Diretorias e assessorias imediatas, além de convocar e presidir as reuniões da Diretoria, admitida a delegação de competência; representar ativa e passivamente, em juízo e fora dele, e na celebração de convênios, contratos, termos de ajustamento de conduta e outros ajustes; promover a articulação entre a autarquia e outras instituições públicas e privadas, para a consecução dos objetivos; firmar, juntamente com o diretor competente, convênios, contratos; realizar os encaminhamentos da prestação de contas anual; fixar prioridades para elaboração dos orçamentos anuais e plurianuais de investimentos e programas; prover as funções de chefia, constituir comissões e grupos de trabalho. Diretor Assessorara Presidência nos assuntos relativos à sua esfera de atribuições; coordenar, controlar, supervisionar, os planos, programas e projetos desenvolvidos; exercer, no ambiente organizacional e universo de ação, quando se fizer necessário e estritamente na ausência do titular, atos relativos à "atividade meio", os quais preservem a dinâmica operacional, desde que alicerçados em bases normativas e regulamentares; opinar, sobre a viabilidade técnica e econômica na celebração de convênios, acordos, contratos e ajustes inerentes à execução de serviços de natureza técnica; apoiar a capacitação de Recursos Humanos dentro de sua esfera de atribuições. Procurador Jurídico Representar a entidade nas ações judiciais em que for parte, na condição de autora, ré ou interessada; opinar e examinar minutas de edital, convênio ou ajuste, contrato, projetos provenientes de contratos, acordos nacionais e internacionais relativos às atividades fim da entidade. Chefe de divisão Assessorar os respectivos Diretores em assuntos referentes às suas áreas de competência; planejar, orientar, coordenar e controlar as atividades inerentes às competências da respectiva unidade; desempenhar atribuições de natureza administrativa e técnico-especializada que lhes forem imputadas por seus superiores; representar seus Diretores, quando por eles designados; supervisionar os procedimentos relacionados à execução das atividades que lhes são atribuídas; manter a diretoria permanentemente informada das atividades das divisões; exercer outras atividades que lhes forem conferidas ou delegadas. Assessores Assessorar e assistir o Presidente, Chefe de Gabinete, Procurador Jurídico e Diretores em assuntos de suas respectivas competências; acompanhar matérias veiculadas por meios de comunicação; coordenar, controlar e acompanhar o desenvolvimento das atividades nas suas áreas de competência; elaborar relatórios afetos às suas áreas de atuação; exercer outras atividades que lhes forem conferidas ou delegadas. Assistentes Assistir às chefias imediatas em assuntos de natureza técnico-administrativo; elaborar ou auxiliar a elaboração de minutas de atos ou outras comunicações a serem expedidas pelas unidades em que estiverem lotados; receber, transmitir, controlar e registrar as comunicações recebidas e expedidas e os processos e documentos que tramitem nas suas unidades de lotação; analisar informações e dados e emitir parecer sobre matérias de competência da área em que estiverem lotados; exercer outras atividades que lhes forem conferidas ou delegadas. Secretários Marcar audiência, receber e orientar pessoas, organizar e controlar a agenda da respectiva chefia; agendar viagens e reservar passagens e hotéis; transmitir, acompanhar e orientar o cumprimento das instruções emanadas da chefia imediata; executar serviços de digitação e reprodução de documentos; receber e transmitir mensagens; fazer e receber ligações telefônicas; organizar e manter o arquivo de mensagens recebidas e transmitidas; manter controle de material de expediente, elaborando os pedidos necessários para supr necessidades; exercer outras atividades que lhes forem conferidas ou delegadas.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 Boa Vista-RR - Brasil
-
 Chefe de controle interno Controlar os processos e procedimentos administrativos, visando o acompanhamento, monitoramento e avaliação das ações da instituição;emitir pareceres. outras atividades correlatas. Presidente da CPL Elaborar e instruir os processos licitatórios e procedimentos administrativos, visando a compra de bens e serviços necessários a atender as necessidades da instituição; presidir os certames de interesse da entidade. Membros da CPL Elaborar e instruir os processos licitatórios e procedimentos administrativos, visando a compra de bens e serviços necessários a atenderas necessidades da instituição; participar dos certames de interesse da entida
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 ## ANEXO V
 
@@ -320,8 +310,6 @@ GESTÃO DE
 COOUAATIVAS C divisão oe gutAooc
 
 IMPAZSAS IICSESTAS PUEUCAS
-
-'Amazônia: Patrimônio dos Brasileiros'
 
 ## ANEXO VI
 

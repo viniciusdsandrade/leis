@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEI N.£ 379 DE 04 DE JULHO DE 2003.
 
 Abre ao Orçamento Fiscal do Estado, emg favor da Fundação do Meio Ambiente^ Ciência e Tecnologia de Roraima, creditou, especial no valor global de R$ 3.652.216,0Cg (três milhões, seiscentos e cinqüenta e doisg mil, duzentos e dezesseis reais), para os fins? que especifica. 5

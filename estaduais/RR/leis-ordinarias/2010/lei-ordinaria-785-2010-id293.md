@@ -121,8 +121,6 @@ I - Função, maior nível de agregação das diversas áreas de despesas que co
 
 II - Subfunção, partição da função que agrega determinado subconjunto de despesa do setor público;
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 III - Programa, instrumento de organização da ação governamental, visando à concretização dos objetivos pretendidos, sendo mensurado por indicadores estabelecidos no plano plurianual;
 
 IV - Projeto, instrumento de programação para alcançar o objetivo de um programa, envolvendo um conjunto de operações, limitadas no tempo, das quais resulta um produto que concorre para a expansão ou o aperfeiçoamento da ação de governo;
@@ -199,11 +197,7 @@ II - evidenciar a responsabilidade da gestão fiscal, compreendendo uma ação p
 
 III - aumentar a eficiência na utilização dos recursos públicos disponíveis e elevar a eficácia dos programas por eles financiados; e
 
-IV - garantir o atendimento de passivos contingentes e outros riscos fiscais capazes de
-
-"Amazônia: Patrimônio dos Brasileiros"
-
-afetar as contas públicas, constantes do Anexo III desta Lei.
+IV - garantir o atendimento de passivos contingentes e outros riscos fiscais capazes de afetar as contas públicas, constantes do Anexo III desta Lei.
 
 **Art. 11.** O projeto de Lei Orçamentária Anual poderá incluir a programação constante de propostas de alteração do PPA 2008-2011 que lenha sido objeto de projetos de lei específicos.
 
@@ -232,8 +226,6 @@ V - outras despesas administrativas, investimentos e inversões financeiras.
 **Art. 15.** A programação das ações de investimento e linalísticas da Administração Pública, direta e indireta, na Lei Orçamentária e em seus créditos adicionais, além do atendimento às prioridades e metas estabelecidas na Lei n° 633 e suas alterações, de 07 de janeiro de 2008, que dispõe sobre o PPA para o quadriênio 2008/2011, deverão observar, de acordo com o disposto na Lei Complementar n° 101/2000, as seguintes regras:
 
 I - não será consignada dotação para investimento com duração superior a um exercício financeiro que não esteja previsto no Plano Plurianual ou cm lei que autorize a sua inclusão, confon disposto no § Io do art. 167 da Constituição e no §5° do art. 5° da Lei Complementar n° 101/2000;
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-PxR - Brasil
 
 GOVIÍKNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
@@ -269,10 +261,6 @@ I - despesas com a admissão de pessoal sob regime especial de contratação, no
 
 II - auxílios ou serviços concedidos ou prestados, de modo total ou parcial, a sei servidores ou empregados, inclusive a seus dependentes, tais como os referentes a:
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Visla-RR - Brasil
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 a) refeição, alimentação, transporte ou outros assemelhados;
 
 b) assistência pré-escolar;
@@ -303,8 +291,6 @@ d) demais receitas próprias, conforme índice Nacional de Preço ao Consumidor 
 
 Pone/Fax: (95) 2121-7926 / 2121-7930
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 especificando os parâmetros adotados e as estimativas de receita e de despesa, ficando facultada aos mesmos a distribuição da contenção entre os conjuntos de despesas citados no § Io e, conseqüentemente, entre os projetos/atividades/operações especiais contidos nas suas programações orçamentárias.
 
 **§3°** Os Poderes, o Ministério Público e a Defensoria Pública, com base na comunicação de que trata o §2° deste artigo, publicarão ato próprio, até o final do mês subseqüente ao encerramento do respectivo bimestre, promovendo limitação de empenho e movimentação financeira, nos montantes necessários, e estabelecendo os montantes disponíveis para empenho e movimentação financeira em cada um dos conjuntos de despesas mencionados no § I,° deste artigo.
@@ -330,8 +316,6 @@ II - Tribunal de Justiça do Estado de Roraima - R$ 14.000.000,00, destinados a 
 **§4°** O Poder Eixecutivo apresentará, até o dia 30 de julho de 2010, aos demais Poderes, ao Ministério Público c à Defensoria Pública as informações das receitas orçamentárias estimadas para o exercício de 2011, inclusive da receita corrente líquida.
 
 **Art. 22.** No Projeto de Lei Orçamentária de 2011, as receitas e as despesas serão orçadas a preços correntes de 2011, com base nos parâmetros macroeconômicos projetados para 2011, conforme discriminado nos anexos de Metas Fiscais desta Lei.
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 23.** Para fins de consolidação e encaminhamento da Proposta Orçamentária do Estado à Assembléia Legislativa, observadas as disposições desta Lei, os Poderes Executivo, Legislativo e Judiciário, bem como, o Ministério Público c a Defensoria Pública deverão:
 
@@ -362,8 +346,6 @@ a) dotações para pessoal e seus encargos;
 b) serviço da dívida; e
 
 c) transferências para Municípios.
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 III - sejam relacionados:
 
@@ -407,11 +389,7 @@ b) à custa de anulação de dotações destinadas a projetos em andamento.
 
 **Art. 32.** A criação, a expansão ou o aperfeiçoamento de ação governamental que acarrete aumento da despesa fica condicionado à:
 
-I - apresentação de declaração do ordenador da despesa de que o aumento tem adequação
-
-"Amazônia: Patrimônio dos Brasileiros"
-
-orçamentária e financeira com a Lei Orçamentária Anual c compatibilidade com a Lei n° 633 c suas alterações, de 07 dejaneiro de 2008, que dispõe sobre o PPA para o quadriênio 2008/2011 e com a Lei de Diretrizes Orçamentárias;
+I - apresentação de declaração do ordenador da despesa de que o aumento tem adequação orçamentária e financeira com a Lei Orçamentária Anual c compatibilidade com a Lei n° 633 c suas alterações, de 07 dejaneiro de 2008, que dispõe sobre o PPA para o quadriênio 2008/2011 e com a Lei de Diretrizes Orçamentárias;
 
 II - indicação da origem dos recursos para seu custeio e da estimativa prevista no art. 16, inciso I, da Lei Complementar n° 101/2000; e
 
@@ -436,8 +414,6 @@ II - sejam vinculadas a organismos internacionais de natureza filantrópica, ins
 **Parágrafo único.** Não se aplica o disposto neste artigo a pesquisadores de instituições de pesquisas e a instrutores de programas de treinamento de recursos humanos.
 
 **Art. 36.** São vedados quaisquer procedimentos pelos ordenadores de despesa que viabilizem a execução de despesas sem comprovada e suficiente disponibilidade de dotação orçamentária.
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 §1" A contabilidade registrará os atos e fatos relativos à gestão orçamentária-financeira efetivamente ocorrida, sem prejuízo das responsabilidades e providências derivadas da inobservância do caput deste artigo.
 
@@ -471,8 +447,6 @@ I - certidão de trânsito em julgado dos embargos à execução; e
 
 II - certidão de que não tenham sido apostos embargos ou qualquer impugnaçãaaof) respectivos cálculos. Ij r\ Palácio Senador Hélio Campos ^K Praça do Centro Cívico s/n°- Centro -CEP: 69.301-380 •Boa Vista-RR - Brasil \
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 **§3°** Os precatórios judiciais não pagos durante a execução do orçamento cm que houverem sido incluídos integram a dívida consolidada para fins de aplicação dos limites.
 
 **§4°** Para fins de acompanhamento e controle centralizados, os órgãos e entidades da Administração Pública Estadual, direta e indireta, submeterão os processos referentes a pagamento de precatórios à apreciação da Procuradoria Geral do Estado, observadas as orientações e os procedimentos por ela baixados.
@@ -498,10 +472,6 @@ I - instituiu, regulamentou e arrecadou Iodos os tributos previstos no art. 156 
 II - atende ao disposto no art. 25 da Lei Complementar Federal n° 101/2000; e
 
 III - existe previsão de contrapartida, que será estabelecida de modo compatível com a capacidade financeira da respectiva unidade beneficiada, tendo como limite mínimo 2% (dois por cento) do valor da transferência.
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Visla-RR - Brasil
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 Art 41. As transferências voluntárias de recursos para os municípios, consignadas nos orçamentos do Estado e em seus créditos adicionais, a título de cooperação, auxílios, assistência financeira c outros assemelhados, serão realizadas mediante convênio, acordo ou outro ajuste, somente podendo ser concretizadas se, no ato da assinatura dos referidos instrumentos, a unidade beneficiada comprovar a observância do disposto na Lei Complementar n° 101/2000.
 
@@ -537,8 +507,6 @@ lei específica, constantes do art. 26 da Lei Complementar n° 101/2000.
 
 Praça cio Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Bmsil
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 ##### SEÇÃO II Das Diretrizes dos Orçamentos Fiscal c da Seguridade Social
 
 Art 43. Os orçamentos fiscal e da seguridade social compreenderão as receitas e as despesas dos Poderes, do Ministério Público do Estado e da Defensoria Pública, seus órgãos, fundos, autarquias e fundações, instituídas e mantidas pelo Poder Público, bem como, das empresas públicas, das sociedades de economia mista e das demais entidades em que o Estado, direta ou indiretamente, detenha a maioria do capital social, com direito a voto, e que dele recebam recursos do Tesouro Estadual.
@@ -565,13 +533,7 @@ Emenda Constitucional n° 29, de 13 de setembro de 2000.
 
 **Art. 45.** O orçamento de investimento compreenderá as empresas em que o Estado, direta ou indiretamente, detenha a maioria do capital social, com direito a voto, e que recebam recursos do Tesouro Estadual pelas formas previstas no § 2° do art. 43 desta Lei.
 
-**§1°** O orçamento de investimento detalhará, por empresa, as fontes de financiamento, de mod
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Visla-RR - Brasil
-
-"Amazônia: Patrimônio dos Brasileiros"
-
-evidenciar a origem dos recursos e a despesa, segundo a classificação funcional, as categorias programáticas até seu menor nível, a categoria econômica c o grupo de despesa, nos quais serão aplicados os recursos.
+**§1°** O orçamento de investimento detalhará, por empresa, as fontes de financiamento, de mod evidenciar a origem dos recursos e a despesa, segundo a classificação funcional, as categorias programáticas até seu menor nível, a categoria econômica c o grupo de despesa, nos quais serão aplicados os recursos.
 
 **§2°** As empresas estatais cujas receita e despesa constem integralmente no orçamento fiscal, de acordo com o disposto nesta Lei, não comporão o orçamento de que trata este artigo.
 
@@ -627,13 +589,7 @@ Art 49. As fontes de recursos aprovados na Lei Orçamentária e em seus crédito
 
 **Art. 52.** A reabertura de créditos especiais e extraordinários, conforme disposto no art. 167, § 2o, da Constituição Federal, será efetivada mediante decreto do Governador.
 
-**Art. 53.** A Lei Orçamentária Anual poderá conter autorização para abertura de crédit
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR- Brasil Fone/Fax: (95)2121-7926 / 2121-7930
-
-"Amazônia: Patrimônio dos Brasileiros"
-
-suplementares, conforme o disposto no art. 7°. inciso I, da Lei no 4.320/1964, com a finalidade de:
+**Art. 53.** A Lei Orçamentária Anual poderá conter autorização para abertura de crédit suplementares, conforme o disposto no art. 7°. inciso I, da Lei no 4.320/1964, com a finalidade de:
 
 I - atender a insuficiência de dotações orçamentárias, até o limite de vinte por cento da despesa orçamentária fixada na Lei Orçamentária Anual 2011, mediante a utilização de recursos provenientes:
 
@@ -747,10 +703,6 @@ III - aperfeiçoamento dos instrumentos de proteção dos créditos tributários
 
 IV - geração de receita própria pelas entidades da administração indireta, inclusifè?
 
-Praça do Centro Cívico s/n0- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil
-
-"Amazônia: Patrimônio dos Brasileiros'
-
 empresas públicas e sociedades de economia mista.
 
 **Parágrafo único.** Os recursos, eventualmente decorrentes das alterações previstas neste artigo, serão incorporados aos orçamentos do Estado mediante a abertura de créditos adicionais, no decorrer do exercício, e daquelas propostas através de projeto de lei, somente após a devida aprovação legislativa.
@@ -795,10 +747,6 @@ Fundo Operacionalizado unidade AT I PROGRAMA: Defesa da Ordem Jurídica c dos In
 
 Direito Garantido pessoa AT 5.500 => Informatização do Sistema de Controle de MPE Processos Sistema Modernizado unidade /'./ / => Operacionalizaçâo do Fundo Especial do FUEMPRR Ministério Público do Listado de Roraima b'undo Operacionalizado unidade AT I PROGRAMA: Divulgação e Difusão de Informações METAS FÍSICAS Ações Unidade Tipo 2011 Unidade Produto Medida Executora => Operacionalizaçâo das Ações de SECOM Tempo de Programação hora AT 8.640 r\ => Produção e Divulgação de Matérias SECOM Institucionais Matéria Divulgada unidade AT 90.000 PROGRAMA: Promoção do Desenvolvimento Municipal METAS FÍSICAS
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-330 • Boa Vista-RR - Brasil
-
-"Amazônia: Patrimônio dos Brasileiros'
-
 Ações Unidade Tipo 2011 Unidade Produto ,1ledida Executora => Cooperação Técnica aos Municípios SEAM Evento Realizado unidade AT 30 => Fomento às Ações de Desenvolvimento SEAM Municipal Município Atendido imidadí AT 15 -> Formulação e Implementação de Projetos de SEAM
 
 Indução ao Desenvolvimento Local e Sustentável e de Fortalecimento a Projeto Elaborado unidadí PJ 30 => Monitoramento das Ações Municipais e dos SEAM
@@ -818,8 +766,6 @@ de Saúde e Segurança no Trabalho Programa Implementado percentual AT 25 => Imp
 do Servidor Pessoa Qualificada pessoa AT 3.000 PROGRAMA: Gestão de Patrimônio METAS FÍSICAS Ações Unidade Tipo 2011 Unidade Produto Medida Executora => Construção do Edifício Sede da SEGAI) SEGAD Unidade Construit Ia unidade PJ 0 => Administração dos Bens Patrimoniais SEGAD I'atrimõnio Gerenciado unidade AT 1 => Reforma de Edificações das Unidades da SEGAD
 
 Administração Unidade Reformada unidade AT => Aparelbainento das Unidades da SEGAD Administração Unidade Aparelhada unidade PJ —> Ampliação de Edificações das Unidades da SEGAI Administração Unidade Ampliada unidade PJ PROGRAMA: Gestão de Compras e Suprimento
-
-'Amazônia: Patrimônio dos Brasileiros'
 
 METAS FÍSICAS Ações Unidade Tipo 2011 Unidade Produto Medida Executora => Administração de Suprimento SEGAD
 
@@ -863,8 +809,6 @@ Evento Realizada unidade AT 240 => Articulação Político Institucional RG
 
 Unidades construídas percentual AT 300 PROGRAMA: Operações Especiais METAS FÍSICAS Ações Unidade Pipo 2011 Unidade Produto Hledida Executora => Execução de Sentenças Judiciais SEFAZ Precatório Pago unidade OE 30 => Amortização de Encargos de Financiamento SEFAZ da Dívida Interna Divida ínterim Amortizada unidade OE I => Transferênciade Recursos a Municípios SEEA/.
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 Escolha o Produto nr OE 15 -> Amortização de Encargos de Financiamento SEFAZ da Divida Externa Dívida Externa Amortizada unidade OE 1 => Contribuição para a Formação do SEIAZ
 
 Patrimônio do Servidor Público - PASEP Patrimônio do Servidor Formado unidade OE I —> Transferencia de Recursos ao Fundo DETRAN
@@ -894,8 +838,6 @@ Profissional Aluno Beneficiado pessoa AT 420 => Manutenção e Fortalecimento da
 Profissional Unidade Mantida unidade AT 9 PROGRAMA: Qualificação de Profissionais para a Educação METAS FÍSICAS Ações Unidade Pipo 2011 Unidade Produto i\ ledida Executora => Capacitação c Habilitação de Profissionais SECD para a Educação
 
 \-~~A.
-
-'Amazônia: Patrimônio dos Brasileiros'
 
 Profissionais Habilitados pessoa AT 1.650 => Qualificação de Profissionais para a EUNDEB
 
@@ -933,8 +875,6 @@ Pessoa Custodiada pessoa AT 2.495 => Gestão do Fundo Penitenciário do Estado 1
 
 de Roraima bundo Operacionalizado unidade AT I => Construção de Unidades Prisionais Unidades Construídas percentual PJ 40 => Reforma de Unidades Prisionais Unidade Reformada unidade AT I => Ampliação de Unidades Prisionais Unidade Ampliada unidade PJ I => Aparelhamento de Unidades Prisionais Unidade Aparelhada unidade /'./ 3
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 PROGRAMA: Segurança c Defesa do Cidadão METAS FÍSICAS Ações Unidade 'Pipo 2011 Unidade Produto Medida Executora => Reforma de Quartéis e Casas de Apoio da PMRR PMRR Unidade Reformada unidade AT 2 => Ampliação de Quartéis e Casas de Apoio da PMRR
 
 PMRR Unidade Ampliada unidade PJ 3 => Reforma das Unidades de Bombeiros C1IMRR
@@ -962,8 +902,6 @@ Pessoa Atendida pessoa AT 2.000 —> Prevenção e Combate a Sinistros CBMRR Pes
 Veículo Licenciado unidade AT 71.710 => Campanhas Educativas DETRAN
 
 Campanha Realizada unidade AT 550 => Emissão e Renovação da Carteira Nacional DETRAN de Habilitação Cidadão Habilitado unidade AT 40.000 => Formulação e Implementação de Política de SEJUC Garantia dos Direitos do Cidadão Cidadão Atendido pessoa AT 9.000 => Gestão de Projetos de Fortalecimento da SEJUC Cidadania Evento Realizado unidade AT 4 => Policiamento Preventivo EMRR Pessoa.A tendida pessoa AT 38.000
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 => Construção de Quartéis e Casas de Apoio PMRR
 
@@ -997,10 +935,6 @@ Qualificação e Requalificação Profissional Pessoa Qualificada pessoa AT 1.65
 
 Renda Pessoa Atendida pessoa AT 400 => Implementação do Meu Primeiro Emprego SETRABES Ação Implementada percentual AT 100 => Reforma das Unidades de Atendimento para SETRABES^k Geração de Trabalho, Emprego e Renda
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-330 • Boa Vista-RR - Brasil
-
-"Amazônia: Patrimônio dos Brasileiros'
-
 Unidade Reformada unidade AT 2 => Aparelhamcnto das Unidades de SETRABES
 
 Atendimento para Geração de Trabalho. Unidade Aparelhada unidade PJ 7 PROGRAMA: Proteção Social Especial METAS FÍSICAS Ações Unidade Tipo 2011 Unidade Produto Medida Executora => Apoio ao Programa de ProteçãoSocial EEAS
@@ -1027,11 +961,7 @@ Educação Superior Unidade Ampliada unidade PJ 2 => Reforma das Unidades Educac
 
 Educação Superior Unidade Reformada unidade AT I => Aparelhamcnto das Unidades Educacionais UERR da Educação Superior Unidade Aparelhada unidade PJ 5 => Desenvolvimento do Ensino Superior Aluno Atendido pessoa AT 5.605 => Gestão da Política de Educação Superior Aluno Beneficiado pessoa AT 2.000 PROGRAMA: Segurança Alimentar METAS FÍSICAS
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR- Brasil
-
 \.^Ã-
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 Ações Unidade Pipo 2011 Unidade Produto Medida Executora => Implementação de Ações de Segurança SETRABES
 
@@ -1074,8 +1004,6 @@ Ensino Médio Unidade Construída unidade PJ -> Reforma de Unidades Educacionais
 Ensino Médio Unidade Reformada unidade AT => Ampliação de Unidades Educacionais do FUNDEIS
 
 Ensino Médio Unidade Ampliada unidade PJ
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 => Fortalecimento da Educação de Jovens e FUNDEIS
 
@@ -1121,8 +1049,6 @@ Vulnerabilidade Social Projeto Apoiado unidade PJ => Co Financiamento de Ações
 
 \. /
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 => Apoio ao Programa de Proteção Social EEAS
 
 Evento Apoiado unidadi AT 25 PROGRAMA: Desenvolvimento Social METAS FÍSICAS Ações Unidade Tipo 20II Unidade Produto Medida Executora => Construção de Unidades de Atendimento SETRABES
@@ -1154,8 +1080,6 @@ PROGRAMA: Proteção Integral a Criança e ao Adolescente METAS FÍSICAS Ações
 ONGs para Execução de Ações de Proteção a Criança c ao Adolescente Projeto. Ipoiado unidade AT 36 => Implementação de MedidasSÓcio- FEAC
 
 educalivas para Adolescentes Autores de Atos Infracionais. Pessoa Atendida pessoa AT 40 => Apoio Técnico c Financeiropara Projetos Complementares na Arca de Saúde e Educação Projeto Apoiado unidade PJ 15
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 PROGRAMA: Gestão da Política de Saúde METAS FÍSICAS Ações Unidade Tipo 2011 Unidade Produto Medida Executora => Formulação e Implementação da Política de FUNDES Saúde. Município Assistido unidade AT 15 => Geslão do Processo de Descentralização e FUNDES
 
@@ -1243,8 +1167,6 @@ Hidrelétrica Ampliada mw PJ 3
 
 :\\_- /;'
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 => Desenvolvimento da Política Energética no CERR Estado Política Implementada unidade AT 2 => Manutenção Administrativa da CERR CERR
 
 Unidade Mantida unidade AT 1 PROGRAMA: Transmissão c Distribuição de Energia Elétrica METAS FÍSICAS Ações Unidade Pipo 2011 Unidade Produto Medida Executora —> Expansão das Linhas de Sub-Transmissão CERR
@@ -1282,8 +1204,6 @@ Técnica e Extensão Rural Produtor Assistido pessoa AT 14.000 => Capacitação 
 Assistência Técnica c Extensão Rural Unidade Atendida unidade PJ 10 => Apoio a Produção c Difusão de Tecnologias SEAPA
 
 Agropecuárias Comunidade Beneficiada unidade AT 150 => Promoção c Apoio a Eventos Agropecuários SEAPA
-
-'Amazônia: Patrimônio dos Brasileiros'
 
 Evento Apoiado unidade PJ 15 PROGRAMA: Desenvolvimento dos Setores Produtivos METAS FÍSICAS Ações Unidade Pipo 2011 Unidade Produto Medida Executora => Fortalecimento dos Arranjos Produtivos SEPLAN
 
@@ -1373,8 +1293,6 @@ Florestais Concessões Realizadas unidade AT => Geslão do Sistema de Monitorame
 
 Ambiental Sistema Monitorado percentual AT 100
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 => Operacionalizaçâo do Planejamento FEMACT
 
 Territorial Território Ordenado percentual PJ 15 => Promoção da Educação Ambiental FEMACT Evento Realizado unidade AT 180 => Gestão do Fundo Estadual do Meio- FEMA
@@ -1406,8 +1324,6 @@ Território do Estado de Roraima Carta Topográfica Produzida unidade AT 20 => I
 e Orçamento Documento Elaborado unidade AT 13 => Gestão de Convênios c Captação de SEPLAN
 
 Recursos Públicos Termo Celebrado unidade AT 420 => Operacionalizaçâo do PNAGE Projeto Implementado unidade PJ 1 => Implantação e Gestãodos Sistemasde Ciência. Tecnologia e Meio Ambiente Sistema Implantado percentual OA 25
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 ## ANEXO II
 
@@ -1449,8 +1365,6 @@ FONTE: Secretaria de Estado da Fazenda/ Lei Orçamentária Anual 2010/PLDO Feder
 
 Praça do Ceniro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: (95)2121-7926 / 2121-7930
 
-'Amazônia: Patrimônio dos Brasileiros"
-
 ## ANEXO III
 
 ANEXO DE METAS FISCAIS
@@ -1485,8 +1399,6 @@ Fone/Fax: (95)2121-7926 / 2121-7930
 
 \^^jíu
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 ANEXO IV EVOLUÇÃO DO PATRIMÔNIO LIQUIDO DETALHAMENTO DO BALANÇO PATRIMONIAL DO ESTADO (Art. 4°, § 2o, Inciso III da Lei Complementar n° 101/2000)
 
 R$1,00 2008 2009 2010 PATRIMÔNIO LÍQUIDO % Valor % Valor % Valor
@@ -1502,8 +1414,6 @@ Resultado Acumulado -
 FONTE: Secretaria de Estado da Fazenda/Balanço Geral do Estado OBS: Para os cálculos de Projeção 2010 considerou-se: PIB de 1,055 e IPCA de L045
 
 Fone/Fax: (95)2121-7926 / 2121-7930
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 DEMONSTRATIVO DA RECEITA DE ALIENAÇÃO DE ATIVOS E APLICAÇÃO DOS RECURSOS
 
@@ -1945,13 +1855,9 @@ Gustavo Carrozzino Miba 1.018 MTb/RJ
 
 Avaliação Atuarial 18
 
-'Amazônia: Patrimônio dos Brasileiros'
-
 ANEXO VI -ANEXO DE METAS FISCAIS - LEI DE DIRETRIZES ORÇAMENTÁRIAS - RENÚNCIA FISCAL (Art. 4o, § 2o, V, da Lei Complementar n° 101, de 2000) Em RS MIL ESPÉCIE 2011 2012 2013 NATUREZA/DISPOSITIVO LEGAL COMPENSAÇÃO ICiVIS 12.747 14.053 15.493 Redução de carga tributária, decorrente do Simples Nacional - Lei Aumento do consumo e. consequentemente da arrecadação de Complementar n° 123/06 e Lei Estadual n° 602/07. ICMS. em função da elevação do emprego e renda. ICMS 1.202 1.325 1.460 Isenção hortifrutiarangeiros - Convênio 44r75. ICMS 5.617 6.192 6.826 isenção. Redução de Base de cálculo Insurno Agropecuário - Convênio 100/07. ICMS 616 679 748 Isenção CODESAIMA - Convênio 16/91. [CMS 7.074 7.79S 8.597 Isenção- operações para ZFM - convênio 65/88 ICMS 9.937 10.955 12.077 Outras isenções, concedidas através de convênios. ICMS 468 515 567 Outras reduções de base de cálculo concedidas através de convênios. ICMS S.099 S.92S j 9.842 Isenção Grão Norte- Lei 215/98: Maq. e Impl. Agríc. - Conv. 62/03. Incentivo à produção agropecuária do Estado. ICMS 476 524 577 Credito Prosrama Meu 1° Emprego - Lei 334/02. Incremento da geração de emprego e renda. ICMS 9 10 11 Isenção Artesanato - Convênio 32/95. ICMS 25 28 30 Isenção cadeira de rodas para deficiente tísico - Convênio/ 47/97. Proporcionar mecanismos à inclusão social. ICMS 11 12 13 Isenção Veiculo adaptado para deficiente tísico - Convênio 07/07. SUB-TOTAL 46.281 51.019 56.241 (D IPVA 105 110 121 Redução de alíquota- Lei 291/01. Incentivar à substituição da frota de veículos e a redução de custos à locação. IP VA 13 14 19 Isenção veículo de propriedade de deficiente físico - Lei 497/2005. Proporcionar mecanismos à inclusão social. IPVA 869 958 1.056 Isenção Táxi e Máq. e Impl. Agríc. - Lei 059/93; Proj. Grão Morte - Lei Incentivo à produção agropecuária do Estado e ao Incremento da 215/98. geração de emprego e renda. SUB-TOTAL 987 1.082 1.196 (2) TOTAL(l+2) 47.268 52.101 57.437 NOTA: 1 - Fo nte: SE3-AZ/DEPARTAMENTO DA RECEITA: 2 - Projeção com base na reestimativa da receita orçada para 2011, mais o PIB 5,5% e IPCA 4,5%; para 2012 - PIB 5,5% e IPCA 4,50%; e para 2013 PIB5,5%eIPCAde4,5%.
 
 &^J.
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ## ANEXO VII
 
@@ -1985,8 +1891,6 @@ V - Implantação do Programa Nacional de Apoio à Modernização da Gestão e d
 
 rV. á-
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 Paralelamente a essas ações, o listado, em parceria com o Governo Federal via Secretaria do Tesouro Nacional do Ministério da Fazenda, implantou o Programa de Reestruturação e Ajuste Fiscal que se propõe a alcançar metas fiscais de modo a assegurar o equilíbrio das contas do Governo e, principalmente, que possibilite manter um nível de investimento capaz de garantir um contínuo desenvolvimento do Estado. Dessa forma, Roraima compatibiliza sua política econômica doméstica com a política econômica nacional.
 
 II - DOS RISCOS
@@ -2011,8 +1915,6 @@ d) Intensificar vistoria dos programas aplicados em ECF's; ~
 
 e) Enviar para o Ministério Público Estadual os processos com indícios da prática de crimes contra a ordem Palácio Senador Hélio Campos \ \ l \
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 tributária;
 
 f) Enviar mensalmente "avisos de débitos" para a cobrança de débitos do ICMS declarados vencidos e não pagos;
@@ -2032,8 +1934,6 @@ I) Implantar REFIS para arrecadação de débitos de exercícios anteriores;
 m) Estabelecer e manter atualizados e operantes os mecanismos de controle para assegurar o correto recebimento e digitação das notas fiscais no "Sistema Fronteira" e o seu envio para arquivo.
 
 n) Interagir nas transferências dos veículos utilitários c passeios com placas de outros Estados da federação com circulação no Estado de Roraima, o que incrementará a arrecadação do IPVA a partir de 2009. Em suma, as metas fiscais podem ser afetadas por vários fatores e, no momento, evidenciam-se as mais coerentes. As metas lixadas confirmam o comprometimento do Governo Estadual com a responsabilidade fiscal, contribuindo para a estabilidade e transparência das contas públicas, com o objetivo de assegurar um atendimento adequado das demandas da população, propiciando a criação das condições necessárias para o crescimento sustentado com inclusão social. \_ kA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ANEXO VIII RELATÓRIO DE AVALIAÇÃO DAS METAS - EXERCÍCIO 2009 (Art. 4" ,§ 2", Inciso í, da Lei Complementar n° 101, cie 2000)
 
@@ -2093,8 +1993,6 @@ Nesta mela do Programa, o Estado se comprometeu a alcançar o valor mínimo de R
 
 Considerando as arrecadações efetivadas no exercício 2009 das receitas tributárias (ICMS, EPVA, Taxa e ITCD), receitas de contribuições, reccilas patrimoniais, receitas de serviços e de outras receitas correntes e de^
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 capital, o Estado alcançou o total de RS 429 milhões, ficando 14,71% acima da previsão. Portanto, o Estado cumpriu esta mela. e esse resultado, no tocante ao ICMS, deveu-se ao melhor planejamento e controle dentro do Departamento de Receita, especificadamente nas Divisões de Fiscalização e Fiscalização de Mercadoria em Trânsito, onde houve de forma significativa, controle nos postos fiscais de entrada e fiscalizações de profundidade em grandes contribuintes, além dos reflexos apresentados pela implantação da Área de Livre Comércio nos municípios de Boa Vista e Bonfim. No tocante ao IPVA, a elevação da arrecadação deu-se em conseqüência do aumento da frota de veículos a atualização do valor venal dos veículos.
 
 e) Meta 5 - Reforma do Estado, Ajuste Patrimonial c Alienação de Ativos
@@ -2111,8 +2009,6 @@ d) Intensificar o Programa Nacional de Educação Fiscal - PNEF, com a finalidad
 
 "No ano de 2009, o Programa de Educação Fiscal em Roraima cumpriu um calendário rigoroso para intensificação- do Programa, destacando-se a capacitação de professores da rede de ensino estadual, municipal e particular? Palácio Senador Hclio Campos Praça do Cenlro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 capacitação de servidores públicos nas três esferas de governo; certificação de disseminadores de Educação Fiscal e as constantes palestras de sensibilização ã sociedade civil organizada, bem como, a realização de oficinas com servidores fazendários. Fonte: Contabilidade/SEFAZ
 
 c) Promover, até 2010, o aperfeiçoamento da contabilidade do Estado, por meio do melhoramento do sistema contábil, da capacitação dos servidores que trabalham na área contábil, apoiando a participação ativa de representantes junto ao Grupo de Gestores Financeiros (GEFIN); No ano de 2009, continuou-se o processo de implantação do Sistema Integrado de Planejamento, Contabilidade e Finanças (FÍPLAN) desenvolvido e utilizado atualmente pelo Eslado de Mato Grosso. Foram feitas algumas visitas técnicas, em Mato Grosso, para teste e implantação das tabelas de lançamentos e base de dados da Contabilidade de Roraima no Sistema e conhecimento da funcionalidade do FIPLAN.
@@ -2126,8 +2022,6 @@ Para cumprimento do Plano de Trabalho do Projeto FIPLAN foi contratada uma consu
 g) Encaminhar à STN, até o dia 31 de maio de cada ano, relatório da execução do Programa relativo ao exercício anterior, contendo análise detalhada do cumprimento ou ílcscuniprimento de cada meta ou compromisso, bem como, as ações executadas; Mela cumprida, com a apresentação deste Relatório. Fonte: Contabilidade/SEFAZ
 
 5) Além disso, o listado adotará as seguintes ações:
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 a) Exercer ações de controle sobre os gastos da Companhia de Desenvolvimento do Estado de Roraima - CODESAIMA e da Companhia Energética de Roraima - CER, objetivando o saneamento financeiro das mesmas;
 

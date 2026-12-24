@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 30/12/2025, 19:24 SEI/GRR - 20652891 - Lel Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEIN° 2307, DE 31 DE DEZEMBRO DE 2025.
 
 Revoga o parágrafo único do art. 5º da Lei Ordinária n° 1.641, de 25 de janeiro de 2022, que institui a Fundação de Amparo à Pesquisa do Estado de Roraima - FAPERR e dá outras providências.
@@ -37,8 +33,4 @@ Palácio Senador Hélio Campos/RA, 31 de VEIGA de 2025.
 
 (assinatura eletrônica) \* ANTONIO DENARIOM, •
 
-Govemador do Estado de Roraima
-
-13101.0003464/2025.93 20652891v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_Imprimif\_weböacao\_origem=arvore\_visualizsr&id\_documento=22593843ainfra\_sistem... 1/1
+Govemador do Estado de Roraima https://sei.rr.gov.br/sei/controlador.php?acao=documento\_Imprimif\_weböacao\_origem=arvore\_visualizsr&id\_documento=22593843ainfra\_sistem... 1/1

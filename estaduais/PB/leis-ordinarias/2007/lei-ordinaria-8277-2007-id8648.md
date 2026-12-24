@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-'> rllfi(.v, para 09 devidos fin:;,~. r : .!:'
-
-c..EI foi publicada no DOE, nesta Data O:t I tA- I ºx
-
-., ESTADO DA PARAÍBA k Gerência éi'ecutlva de Registro de At~ ". I ,..n,.I,.~Il,.., ria Casa Civil do Governad()'
-
-LEI N° 8. 277 ,DE 06 DE JULHO DE 2007
+LEI Nº 8.277, DE 06 DE JULHO DE 2007.
 
 Reconhece de Utilidade Pública Estadual a Associação para o Desenvolvimento da Ciência e Tecnologia SCIENTEC, da Universidade Federal da Paraíba, e dá outras providências.
 

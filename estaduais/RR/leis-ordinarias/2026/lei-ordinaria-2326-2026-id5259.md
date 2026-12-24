@@ -117,7 +117,7 @@ Palácio Senador Hélio Campos/RR, 16 dejaneiro de 2026
 
 Documentoassinadoeletronicamentepor Antonio Denarium, Governador do Estado de Roraima, em 16/01/2026, às 19:52, conforme Art. 5', Xlll, "b", do Decreto N' 27.971-E/20 19.
 
-A autenticidade do documento pode ser conferida no endereço11112s;ZZsÊj:n:gçlv:blZaulÊ1111car infomlando o código verificador 20653162 e o código CRC D7DF1387.
+A autenticidade do documento pode ser conferida no endereço11112s;ZZsÊj:n:gçlv:blZaulÊ1111car infomlando o
 
 ANEXOI CARGOS DE NÍVEL SUPERIOR DE PROVIMENTO EFETIVO CODIGO CARGOS QUANT. VENCIMENTOS(R$) 1 SUBTOTALTR$) DPE/NS- l Administrador 2 7.912,47 15.824.94 DPE/NS-l Analista de Sistemas 2 7.912,47 15.824.94 DPE/NS-] Analista de ComunicaçãoSocia] 7.912.47 7.912.47 DPE/NS-l AssistenteSocial 2 7.912,47 15.824.94 DPE/NS-l Biblioteconomista 7.912.47 7.912.47 DPE/NS-l Contador 7.912.47 7.912.47 DPE/NS- l EngenheiroCivil l 7.912.47 7.912.47 DPE/NS- l Engenheiro Elétrico/Mecatrõnico 7.912.47 7.912.47 DPE/NS-l Psicologia 2 7.912.47 15.824.94 DPE/NS-] Secretária Executiva 2 7.912,47 15.824.94 TOTAL 15
 

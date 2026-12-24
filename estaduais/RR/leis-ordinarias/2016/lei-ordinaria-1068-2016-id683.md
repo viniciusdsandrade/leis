@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 1068 DE 12 DE JULHO DE 2016.
 
 "Torna obrigatória a disponibilidade de exemplar do Estatuto do Idoso nos estabelecimentos bancários, comerciais c de prestação de serviços no estado de Roraima."
@@ -34,5 +32,3 @@ Art. Io Os estabelecimentos bancários, comerciais e de prestação de serviço,
 Palácio Senador Hélio Campos/RR, 12 de julho de 2016.
 
 ILYCAMPOS Governadora do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n"- CEP: 69.301-380 -Boa Vista-RR- Brasil E-mail.:gabinete @gabgov.rr.gov.hr Fone/Fax: (95) 21217930 / 21217932

@@ -41,8 +41,6 @@ V - em até 60 (sessenta) parcelas mensais e iguais, atualizadas pelo IGPM, e ju
 
 Art 3o A formalização do pedido de parcelamento implica o reconhecimento dos débitos, ficando condicionado à desistência de eventuais ações judiciais, com renúncia ao direito sobre o qua| s< fundam.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa vlsta-RR - Brasil
-
 » -28/12/200713:01:09
 
 **Parágrafo único.** O parcelamento dar-se-á por formalização do mutuário/devedor junto à Secretaria de Estado da Fazenda, queo homologará, se atendidas as seguintes condições:
@@ -74,7 +72,5 @@ Art 9o As empresas e pessoas físicas que não repactuarem suas dívidas ou esti
 Palácio Senador Hélio Campos/RR, 28 de Dezembro de 2007.
 
 JOSÉ DE WNCHIÉTA JÚNIOR Governadondo Estado de Roraima
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil
 
 -28/12/200713:01:09

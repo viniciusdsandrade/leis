@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, nesta Data 072 10109 Il alenne Prime Gerência Executiva de Registro de Atos e 1 prestacão ria Casa Civil do Governado:
-
-LEI N°. 8.916 DE 06 DE OUTUBRO DE 2009
+LEI Nº 8.916, DE 06 DE OUTUBRO DE 2009.
 
 AUTORIA: DEPUTADO BRANCO MENDES
 

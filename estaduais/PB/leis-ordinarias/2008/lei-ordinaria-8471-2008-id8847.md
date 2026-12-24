@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-\* C:ertlfi~o, para os devidos fins, que esta . 5J'f
-
-LEI foi publicada no DOE ~'ir 8 ' . nes a Data t
-
-• -~-:-.,---:-L - ~"' se(' Get •.::ncra Executiva deRa · lt'r•c;•:,,. ·'·'l C ..."g1stro de Atos ESTADO DA PARAÍBA . , ~ ... ·.: asaC!vlldcGovernado, "
-
-LEI N° 8.471 ,DE 08 DE JANEIRO DE 2008
+LEI Nº 8.471, DE 08 DE JANEIRO DE 2008.
 
 Obriga a inscrtçao do Grupo Sanguíneo e do fator RH, nas fichas escolares dos alunos da rede pública e privada no Estado da Paraíba.
 

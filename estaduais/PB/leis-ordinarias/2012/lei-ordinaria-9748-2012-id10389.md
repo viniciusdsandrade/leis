@@ -15,19 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fiM, Q"" 081a
+LEI Nº 9.748, DE 08 DE JUNHO DE 2012.
 
-LEI fo,' pl)b!;"'~~4'-~~'~1 , H ... \_ no r . ,."~r-',", .
-
-Nest~<:I [kc8, " \_" ""1' 0(./' ~I
-
-L-~ , \_. ) .y(JlJl... '/'1
-
-~\ .--"- \_ ..... ~'1(-'\ .. C~ (7\ v (~ Ger~;;cl.~ [:~-,"--. . .. , i
-
-ESTADO DA PARAíBA
-
-LEI N° 9.748 • DE 08 DE JUNHO DE 2012 AUTORIA: DEPUTADO ASSIS QUINTANS
+AUTORIA: DEPUTADO ASSIS QUINTANS
 
 Denomina de Luismar Melo a Rodovia PB-027. que interliga a BR- 010 a PB-025.
 

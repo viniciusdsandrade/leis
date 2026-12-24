@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 •4-J:;—2317 11:4 rie3976 14
 
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
-
 LEIN.° 1.163 DE 4 DE JANEIRODE2OI7.
 
 “Determina que os hospitais públicos e privados do Estado de Roraima enviem comunicação ao Juizado da Infância e da Juventude e ao Ministério Público Estadual dos atendimentos médicos às crianças e adolescentes vítimas de violências físicas e sexuais e dá outras providências.”
@@ -35,15 +33,9 @@ A GOVERNADORA DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa apr
 
 **§ 3°** Nos casos em que inexistam acompanhantes que sejam responsáveis pelas crianças ou adolescentes em atendimento emergencial, acionar-se-á o Conselho Tutelar da jurisdição.
 
-Art 3° VETADO
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° CEP: 69.301-380 -Boa Vista-kR - — Brasil E-mail.:gabinete gabgov.rr.gov.br Fone/Fax: (95)21217930/21217932
-
-á 9-o rj C\- r —
+Art 3° VETADO á 9-o rj C\- r —
 
 -2 I
-
-GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
 
 **Art. 4°** Quando o atendimento médico ocorrer fora do horário de expediente, a comunicação de que trata esta Lei deverá ser efetuada utilizando-se o serviço de plantão central ou através dos mecanismos de acionamento de plantonistas de sobreaviso dos referidos órgãos.
 

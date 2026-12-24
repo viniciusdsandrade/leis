@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-vertifico, para os devidos fins, que esta 1 соленк вір.002а 20 00 07 12/2013, era ouça Executiva de registro de Atos Legislação dia Caso Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI COMPLEMENTAR N° 121 DE 06 DE DEZEMBRO DE 2013.
+LEI COMPLEMENTAR Nº 121, DE 06 DE DEZEMBRO DE 2013.
 
 AUTORIA: MINISTÉRIO PÚBLICO DA PARAÍBA
 

@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico . para os devidos tln:::. q ·~ -:sló
+LEI Nº 8.902, DE 23 DE SETEMBRO DE 2009.
 
-â ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA L~ foi publicada no DOE, nesta D<:~ta
-
-,&~~"' GerênciaExecutíva de F~egi.stro de~:;;-;·~· . . . v, ~,.., Lf!q•sl::-··· ,·. •,-~!'" SR{ ....... "' c,·vl' <""···~· kJ .~c Ç! ·' u ·• (,0 . . . ,\_,('\V(,rr!étt)Q~
-
-Casa de Epitácio Pessoa
-
-LEI No 8.902, DE 23 DE SETEMBO DE 2009. AUTORIA: DO DEPUTADO ZENÓBIO TOSCANO
+AUTORIA: DO DEPUTADO ZENÓBIO TOSCANO
 
 Concede o Título de Cidadão Paraibano ao Dr. Pedro Aurélio Mendes Brito.
 

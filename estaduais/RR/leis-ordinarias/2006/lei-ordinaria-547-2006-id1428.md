@@ -51,8 +51,6 @@ e) considerar os aspectos econômicos^ sociai/e ambientais na utilização da á
 
 f) assegurar a utilização eficientá dos Hfecursos Hídricos, garantindo a sustentabilidade dos recursos, mesmo em caso de alterações lud/ológicas.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 \
 
 CAPÍTULO H DOS OBJETIVOS
@@ -97,8 +95,6 @@ X - a execução e manutenção de cara^anhas, visando à conscientização da s
 
 ./ "/ Palácio Senador Héfio Campos / y \* ? praça do centro Cívico s/n° •CEP: 69.301-380 • Boa Vista-RR - Brasil
 
-"AMAZÔNIA PATRIMÔNIO DOS BRASILEIROS"
-
 **§ 2°** O Estado realizará programas integrados com os Municípios, mediante convênios de mútua cooperação, assistência técnica, econômico-financeira e ambiental, com vistas:
 
 I - à instituição de áreas de proteção e conservação das águas utilizáveis para abastecimento das populações; IT - à instalação e operação de reservatórios artificiais para acumulação de água, com prévio licenciamento ambiental; m - à proteção das áreas de preservação permanente, além daquelas consideradas de risco aos múltiplos usos dos Recursos Hídricos;
@@ -137,8 +133,6 @@ VII - a capacitação, desenvolvimento tecnológico e educação ambiental.
 
 X^u
 
-"AMAZÔNIA PATRIMÔNIO DOS BRASILEIROS"
-
 **§ 2°** O planejamento dos Recursos Hídricos consubstanciar-se-á em Planos de Recursos Hídricos, elaborados por bacias hidrográficas localizadas no Estado, que integrarão o Plano Estadual de Recursos Hídricos.
 
 Art. T Os Planos de Recursos Hídricos são de longo prazo, com horizonte de planejamento compatível com o período de implementação de seus programas e projetos, e terão o seguinte conteúdo mínimo:
@@ -176,8 +170,6 @@ XVII - diretrizes para o transporte fluvjál nos cursjos de água onde haja trá
 XVIII - estudos de gestão de águas subterrânea^, compreendendo a pesquisa, o planejamento, o mapeamento da vulnerabilidade à po|ujção, a qelimitação de áreas destinadas a sua proteção, o controle e o monitoramento.
 
 Palácio Senador Hélio Campos ;';' Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
-"AMAZÔNIA PATRIMÔNIO DOS BRASILEIROS"
 
 **Art. 8o** Os Planos de Bacias Hidrográficas serão elaborados pelas respectivas Agências de Bacias Hidrográficas, com atualizações periódicas de no máximo, quatro anos, e aprovados pelo respectivo Comitê de Bacia Hidrográfica § IoNa inexistência da Agência de BaciaHidrográfica, os Planos de Bacias Hidrográficas poderão ser elaborados pelo órgão gestor dos Recursos Hídricos do Estado e aprovados pelos respectivos Comitês.
 
@@ -250,8 +242,6 @@ V - necessidade de se atender a usos prioritários de interesse coletivo, para o
 Art 17. Nas outorgas de direito de uso d ecuisos Hídricos, serão respeitados os seguintes limites de prazos, contados da data de publi ios respectivos atos administrativos de autorização:
 
 V Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410• Fax: 0\*\*(95) 623-2344/623-9945
-
-"AMAZÔNIA PATRIMÔNIO DOS BRASILEIROS"
 
 I - até 02 (dois) anos, para início da implantação do empreendimento objeto da outorga; n - até 06 (seis) anos, para conclusão da implantação do empreendimento projetado; e
 
@@ -405,8 +395,6 @@ II - a construção de obras de interesse comum ou coletivo dependerá de estudo
 
 § 2o Os subsídios a que se refere o parágrafd anterior soijnente serão concedidos no caso de interesse público relevante ou na impossibilidadeXprática de para conseqüente rateio dos custeios inerentes às obras pe^ uso múltiplo de Recursos Hídricos, de interesse comum ou coletivo.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico a/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 CAPITULO VI DAAÇÃO DO PODER PÚBLICO
 
 **Art. 38.** Na implementação da Política Estadual de Recursos Hídricos, compete ao Poder Executivo Estadual:
@@ -444,8 +432,6 @@ IV - planejar, regular e controlar o usoy\a preservação e a recuperação dos 
 s \ y Palácio Senador Hélio Campos Praça do Centro Cívico s/n° •CEP: 69.301-380 • Boa yísta-RR - Brasil PABX: 0\*\*(95) 623-1410 •Fax: 0\*\*(95) 623-2344/623^9945 (
 
 r\—^~Ma
-
-"AMAZÔNIA PATRIMÔNIO DOS BRASILEIROS"
 
 V - promover a cobrança pelo uso dos Recursos Hídricos.
 
@@ -533,10 +519,6 @@ VI - coordenar o Sistema Estadual de Informações sobrei Recursos Hídricos; e
 
 VII - coordenar a elaboração dos programas estaduai/ de capacitação, desenvolvimento tecnológico eeducação ambiental focada em gestão dois/Recursos Hídricos.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
-"AMAZÔNIA PATRIMÔNIO DOS BRASILEIROS"
-
 capítulo m DOS COMITÊS DE BACIAS HIDROGRÁFICAS
 
 **Art. 47.** Os Comitês de Bacias Hidrográficas terão como área de atuação:
@@ -573,8 +555,6 @@ V - de representantes das comunidades indígenas residentes na bacia hidrográfi
 
 § 6o Asomatória dos representantes das entidades da so^ed^de civil será de no mínimo 20% (vinte por cento) do total de membros.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 § 7o Os Comitês de Bacias Hidrográficas terão um Presidente, um Vice-Presidente e um Secretário Executivo, eleitos por seus membros para um mandato de dois anos, permitida a reeleição uma única vez.
 
 § 8o As reuniões dos Comitês de Bacias Hidrográficas serão públicas.
@@ -608,8 +588,6 @@ XII - aprovar o Plano de Contas da Agência de Bacia Hidrográfica;
 XIII - exercer outras atribuições estabelecidas em lei ou regulamento, compatíveis com a gestão dos Recursos Hídricos; XTV - desenvolver e apoiar iniciativas na área de Educação Ambiental, em consonância com a Lei Federal n° 9.795, de 27 de abril de 1999, que instituiu a Política Nacional de Educação Ambiental; e ^—^
 
 XV - aprovar os Programas de Capacitação, Desenvolvimento Tecnológico e Educação Ambiental focada em Recursos Hídricas para arespectiva bacia hidrográfica § Io Os Comitês de Bacias Hidrográfica^ organizar-se-ão de acordo com as peculiaridades e realidades físicas, sociais, econôinWs e ambientais de suas respectivas bacias, na forma de regimento interno próprio. / N
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
 
 **§ 2°** Os Comitês de Bacias Hidrográficas poderão criar Câmaras Técnicas, de caráter consultivo, para o tratamento de questões específicas de interesse para o gerenciamento integrado dos Recursos Hídricos.
 
@@ -715,8 +693,6 @@ V - outras organizações reconhecidas pelo Conselho Estadual de Recursos Hídri
 
 **Art. 63.** O Estado poderá delegar ao Município que se organizar técnica e administrativamente o gerenciamento de Recursos Hídricos de interesse exclusivamente local, compreendendo, dentre outros, os de bacias hidrográficas que se situem exclusivamente no território do Município e os aqüíferos subterrâneos situados em sua área de domínio.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 **Parágrafo único.** Os critérios, normas e condições gerais a serem observados pelos convênios entre o Estado e o Município, tendo como objetivo a delegação a que se refere o "caput" deste artigo, serão estipulados em regulamento próprio, proposto pelo órgão gestor dos Recursos Hídricos e aprovado pelo Conselho Estadual de Recursos Hídricos.
 
 TÍTULO ffl DAS ÁGUAS SUBTERRÂNEAS
@@ -805,8 +781,6 @@ V - efetuar outras atividades definidas pelo órgão competente;
 
 I - derivar ou utilizar Recursos Hídricos/sem a/respectiva outorga de direito de uso;
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0"(95) 623-2344/623-9945
-
 jnX^xs^,^
 
 II - iniciar a implantação ou implantar empreendimentos relacionados com a derivação ou utilização de Recursos Hídricos superficiais, subterrâneos e meteóricos que impliquem alterações no regime, quantidade ou qualidade dos membros, sem a autorização dos órgãos ou entidades competentes;
@@ -864,5 +838,3 @@ Art. 88.Esta Lei Complementar entra emvigor nadatade suapublicação.
 **Art. 89.** Ficam revogadas as disposições em contrário.
 
 Palácio Senador Hélio Campes/RR^2 3 dejunho de 20(
-
-Palácio Senador HélioCampos Praça do Centro Cívico s/n° •CEP: 69.301-38çK Boa Vista-RR - Brasil

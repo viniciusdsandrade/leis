@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-•AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 de 09 de Janeiro de 2003,
 
 LEI N° 362 cr--«
@@ -130,8 +128,6 @@ IV - Grupo de Atividade Nível Médio - TC/NM; e
 V - Grupo de Atividade de Nível Básico - TC/NB.
 
 I^T. GABINETE DO GOVERNADOR Palácio Senador HélioCampos - Praça do Centro Cívico- Centro - Boa Vista- Roraima - Brasil- CEP 69.301-380 oovkmo06Roraima Tels.: (095)623-1663/623-1979/623-1410 - Fax: (095)623-2410
-
-•AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 **Parágrafo único.** A denominação dos cargos, os quantitativos e as referências constam dos
 
@@ -329,8 +325,6 @@ GEA: (Gratificação Especial de Atividade):
 
 è
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico • Centro • Boa Vista - Roraima - Brasil - CEP69.301-380 OOVEBNOM RORAIMA Tels.: (095) 623-1663/623-1979/623-1410-Fax: (095) 623-2410 Afinem t\*A\* imm# emtitrJ» m4
-
 ANEXO m
 
 CARGOS EM COMISSÃO TABELA DE VENCIMENTOS
@@ -338,8 +332,6 @@ CARGOS EM COMISSÃO TABELA DE VENCIMENTOS
 c<&im <&&<&$ Yl$€IWr$0 W#t$t
 
 TC/DAS 3 CONSULTOR JURÍDICO 4 410 00 01 1 SECRETÁRIO GERAL DE CONT. EXTERNO 01 SECRETÁRIO GERAL DE ADM. E FINANÇAS 01 SECRETÁRIO GERAL DAS SESSÕES 01 SECRETÁRIO DE CONTROLE INTERNO 01 TC/DAS-2 INSPETOR CHEFE 3.990,00 05 CONSULTOR TÉCNICO 16 CHEFE DE GABINETE DA PRESIDÊNCIA 01 ASSESSOR TÉCNICO 15 ASSESSOR DE COMUNICAÇÃO 01 TC/DAS-1 CHEFE DE GABINETE DE CONSELHEIRO, VICE- 3.570,00 PRESIDENTE E CORREGEDOR 09 CHEFE DE GAB. DO PROCURADOR-GERAL DE CONTAS 01 TC/DA1-3 SECRETÁRIO DO PLENÁRIO 2.625,00 01 SECRETÁRIO DAS CÂMARAS 01 DIRETOR DE DEPARTAMENTO 04 TC/DAI-2 PRESIDENTE DA CPL 2.310,00 01 COORDENADOR DA CPJ 01 TC/DAM CHEFE DE DIVISÃO 1890,00 09 TC/CAI-4 SECRETÁRIA DE GABINETE 1.890,00 16 TC/CAI-3 ASSISTENTE DE INFORMÁTICA 1.260,00 11 ASSISTENTE DE GABINETE 11 TC/CAI-2 MOTORISTA / SEGURANÇA 861,00 09 TC/CAI-1 SECRETARIA ADMINISTRATIVA 630,00 06 TOTAL | 123
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista • Roraima - Brasil - CEP 69.301-380 OOKBNODÇROBAIMA Teb.: (095) 623-1663/623-1979/623-1410- Fax: (095) 623-2410
 
 ## ANEXO IV
 
@@ -387,8 +379,6 @@ TOTAL 11 15.533,64
 
 • O PROCURADOR-GERAL RECEBERA GRATIFICAÇÃO DE 20 % A TITULO DEREPRESENTAÇÃO.
 
-Palácio Senador HélioCampos - Praça do Centro Cívico- Centro - Boa Vista - Roraima - Brasil - CEP69.301-380 OOVBMO M RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
-
 GRUPO DE ATTVTDADE DE NÍVEL SUPERIOR, NÍVEL MÉDIO E NÍVEL BÁSICO SiljSS ^^ffSmS^^^xSS^^WKK^MKÍ^^^KO^^^^K SWM^M&:y.->.y>>^:'.^.'.'/:w TC/NSIN 03 1.680,00 5.040,00 TC/NS 27 1.449,00 39.123,00 TC/ACE 45 1.732,50 77.962,50 TC/NMIN-2 03 1.200,00 3.600,00 TC/NM-2 41 976,50 40.036,50 TC/NMIN-1 30 976,50 29.295,00 TC/NM-1 06 642,50 3.855,00 TC/NB-2 10 441,00 4.410,00 TC/NB-1 30 336,00 10.080,00 TOTAL 195 - 212.038,50
 
 ANEXO vn
@@ -398,8 +388,6 @@ CARGOS EM COMISSÃO
 -xirili-l"l •-•-•- Jf-f1--JÍ---< 11 A£A AA 1W / UAÜ-i ÍZ.UJU,UU
 
 TC/DAS-2 38 3.990,00 151.620,00 TC/DAS-1 10 3.570,00 35.700,00 TC/DAI-3 06 2.625,00 15.750,00 TC/DAI-2 02 2.310,00 4.620,00 TC/DAI-1 09 1.890,00 17.010,00 TC/CAI-4 16 1.890,00 30.240,00 TC/CAI-3 22 1.260,00 27.720,00 TC/CAI-2 09 861,00 7.749,00 TC/CAI-1 06 630,00 3.780,00 TOTAL 123 - 316.239,00
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico • Centro • Boa Vista - Roraima - Brasil • CEP 69.301-380 OOVEHMMMKtMMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 .l\*\*r\*M jnii mmhw cuidara\* t<uf
 
 anexo v m
 
@@ -420,8 +408,6 @@ DESCRIÇÃO DAS TAREFAS
 REQUISITOS PARA PROVIMENTO
 
 ESCOLARIDADE: Nível Superior em Ciências Jurídicas, ou Contábeis, ou Econômicas ou Ciência da Administração.
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil • CEP69.301-380 OOVBiMODEJÇOBAJMA Tels.: (095) 623-1663/623-1979/623-1410- Fax: (095) 623-2410
 
 ## ANEXO IX
 
@@ -459,10 +445,6 @@ DESCRIÇÃO DAS TAREFAS
 
 ESCOLARIDADE: Nível Superior.
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro • Boa Vista • Roraima • Brasil - CEP 69.301-380 OOVgWOPtltOttftlMA Teb.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
-
-"AMAZÔNIAi PATRIMÔNIO DOS BRASILEIROS"
-
 ## ANEXO XI
 
 ATIVIDADE D£ ADMINISTKADGK NÍVEL -1C/W-
@@ -475,10 +457,6 @@ DESCRIÇÃO DAS TAREFAS 1. Elaborar estudos para a determinação de princípios
 
 ESCOLARIDADE: Nível Superior em Administração.
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 OOvtBWOMHOaAiMA Tels.: (095)623-1663/623-1979/623-1410- Fax: (095) 623-2410 Aufmm mAé rmmntímídsrjãwacé
-
-"AMAZÔNIAi PATRIMÔNIO DOS BRASILEIROS"
-
 ANEXO xn
 
 Gnvmm ATfVTFM»ED£
@@ -490,8 +468,6 @@ Desenvolvimento de atividades na área de Processamento de Dados, destinadas, pr
 DESCRIÇÃO DASTAREFAS 1. Estudar as características e planos dos diversos órgãos do Tribunal, estabelecendo contatos com o corpo diretivo, para verificar as possibilidades e conveniências da sua informatização; 2. Fazer estudos sobre a viabilidade e o custo da utilização de sistemas de processamento de dados, levando em conta os recursos disponíveis e necessários; 3. Examinar os dados de entrada disponíveis, estudando as modificações necessárias a sua normalização, para determinar os planos e seqüências de elaboração de programas de operação; 4. Estabelecer os métodos e procedimentos possíveis, idealizando-os ou adaptando os já conhecidos, segundo sua economicidade e eficiência, para obter os dados que se prestamao tratamento cm computador; 5. Preparar diagramas de fluxo e outras instruções referentes ao sistema de processamento de dados e demais procedimentos correlates, elaborando segundo linguagemapropriada, para orientar os programadores e outros envolvidos na operação do computador, 6. Verificar o desempenho do sistema proposto, realizando experiências práticas, para assegurar-se de sua eficiência e introduzir-se as modificações necessárias; 7. Executar outras atividades correlatas, inerentes ao exercício profissional.
 
 ESCOLARIDADE: Nível Superiorem Processamento de Dados.
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico • Centro • Boa Vista - Roraima • Brasil -CEP69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
 
 ## ANEXO XIII
 
@@ -506,8 +482,6 @@ DESCRIÇÃO DASTAREFAS
 1. Planejar sistemas debibliotecas, centros ou serviços dedocumentação e de informação; 2. Promover intercâmbio e colaboração técnica com bibliotecas, centros culturais e demais entidades afins; 3. Zelar, recuperar, catalogar e controlar documentos diversos; 4. Manter atualizadas as assinaturas de revistas, periódicose diários oficiais; 5. Realizar estudos administrativos para o dimensionamento de equipamentos, recursos humanos e "layouí" dasdiversas unidades da área da biblioteca; 6. Orientar, coordenar e supervisionar trabalhos de catalogação, classificação e recuperação do acervo bibliográfico; 7. Planejar e executar serviços de disseminação de informações, incluindo a elaboração de perfisde interessedos usuários; 8. Estabelecer, coordenar e executar a política deseleção e aferição do material integrante das coleções de acervo, estabelecendo propriedades para aquisição dos bens patrimoniais; 9. Elaborar relatórios técnicos e emitirpareceres em suaárea de competência; 10. Executar outras atividades correlatas, inerentes ao exercício profissional.
 
 ESCOLARIDADE: Nível Superior em Biblioteconomia.
-
-Palácio SenadorHélio Campos - Praça do Centro Cívico - Centro • Boa Vota - Roraima - Brasil - CEP 69.301\*380 OOVTtHOMROBAlMA Teb.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 tatmimm~rJ»maak
 
 X^J.
 
@@ -539,10 +513,6 @@ DESCRIÇÃO DAS TAREFAS 1. Proceder à análise e assinatura de balanços, balan
 
 ESCOLARIDADE: Nível Superior em Ciências Contábeis.
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico • Centro - Boa Vista • Roraima - Brasil - CEP 69.301-380 GOVIBNO MBOBMMA Tels.: (095) 623-1663/623-1979/623-1410-Fax: (095)623-2410
-
-"AMAZÔNIAi PATRIMÔNIO DOS BRASILEIROS"
-
 ## ANEXO XVI
 
 r\*\*\* ECONOMISTA -1C/W-
@@ -557,8 +527,6 @@ DESCRIÇÃO DASTAREFAS
 
 ESCOLARIDADE: Nível Superiorem Ciências Econômicas.
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista• Roraima - Brasil - CEP 69.301-380 OOVSBW D8MBMMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 ,V\*m mJtm www a/tlã\* A \*otfé
-
 ANEXO xvn
 
 JffVÇjU •TC/NS\*
@@ -570,8 +538,6 @@ Atividade de nível superior, no exercício do Controle Externo, voltada à vist
 DESCRIÇÃO DASTAREFAS 1. Analisarprojetos e orçamentos de obras e serviços públicos; 2. Realizarlevantamento de obras e serviços das diversas entidades, para fins de fiscalização, através dos documentos apresentados; 3. Participar de inspeções e auditagens realizadas pelo Tribunal, promovendo vistoria em obras e serviços públicos; 4. Avaliar, por método adequado, custo deobras e serviços públicos e elaborar os respectivos laudos; 5. Elaborar relatórios inerentes a sua área de atuação; 6. Realizar, quando solicitado pela Presidência, serviços de engenharia de manutenção e conservaçãodo prédio do Tribunal; 7. Executar outras atividades correlatas, inerentes ao exercício profissional.
 
 ESCOLARIDADE: Nível Superior em Engenharia Civil ou Engenharia Elétrica.
-
-Palácio Senador HélioCampos - Praça do Centro Cívico- Centro - Boa Vista - Roraima - Brasil • CEP69.301-380 OOVHWOMíOmima Tels.: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410
 
 anexo xvra
 
@@ -601,10 +567,6 @@ DESCRIÇÃO DASTAREFAS
 
 ESCOLARIDADE: Nível Superior em Comunicação Social.
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 OOVBMO OfBMMMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax (095) 623-2410
-
-"AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
-
 ## ANEXO XX
 
 müpom ATtVtOÀ»«DE Nfvm .«C/MIM\* mèmú
@@ -617,10 +579,6 @@ DESCRIÇÃO DASTAREFAS Executar serviços administrativos, tais como: arquivo e 
 
 ESCOLARIDADE: 2o Grau Completo.
 
-Palácio Senador HélioCampos - Praça do Centro Cívico- Centro - Boa Vista - Roraima - Brasil - CEP69.301-380 OOVKNOMBORAIMft Teb.: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 4»a\*m míãramem emiJm\* JL tnaà
-
-"AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
-
 ## ANEXO XXI
 
 ATIV0>A»E0E TÉCNICO KMCONTASBJ0AW& \*TC/NM4\* rfái^Mi^^afa
@@ -632,8 +590,6 @@ Atividades relativas à contabilidade, escrituração e verificação da regular
 DESCRIÇÃO DASTAREFAS 1. Executar serviços auxiliares de contabilidade; 2. Emitir empenhos, notas de empenho c notas de anulação de despesas; 3. Elaborar prestação, acertos e ajustes de contas do Tribunal; 4. Efetuar escriturações de lançamentos contábeis; 5. Levantar balancetes e balanços financeiros, orçamentáriose patrimoniais; 6. Escriturar o movimento de cheques, efetuando conciliações bancárias; 7. Organizar boletins de receitae despesa; 8. Acompanhar processos de contas a pagar e preparar notas de pagamento de despesas orçamentáriase sua liquidação; 9. Executar outras atividades correlatas.
 
 ESCOLARIDADE: 2o Grau Completo - Técnico em Contabilidade.
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraimo • Brasil - CEP69.301-380 OOVEBNODt RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fojc (095) 623-2410 .|f\*nM mám tmmn\* <\*AsW Jt»\*\*cò
 
 anexo x x n
 
@@ -649,8 +605,6 @@ ESCOLARIDADE: 2oGrau Completo.
 
 Palácio Senodor Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista • Roraima - Brasil - CEP 69.301-380 QOVTBWOM RORAIMA Tels.: (095) 623-1663/623-1979/623-1410-Fax: (095)623-2410 Apurn mfiê mm \*\*lim\* Jm moÍ
 
-"AMAZÔNIAi PATRIMÔNIO DOS BRASILEIROS"
-
 ANEXO xxm
 
 AUVTDAWEWe -TC/PÍM-1-
@@ -662,8 +616,6 @@ Atividades que envolvam registros taquigráficos, de gravações e elaboração 
 DESCRIÇÃO DASTAREFAS 1. Executar registros taquigráficos durante a realização das sessões plenárias e reuniões, quando convocado; 2. Efetuar traduções das notas taquigráficas, bem como sua datilografia ou digitação; 3. Efetuar degravações; 4. Elaborar, com base nos registrostaquigráficos e degravações, as atas das sessões plenárias; 5. Auxiliar os Secretários do Plenário e das Câmaras na organização e providências vinculadas ao apoio logístico das reuniões desses Órgãos; 6. Executar outras atividades correlatas.
 
 ESCOLARIDADE: 2oGrau Completo. OUTROS: Curso de taquigrafia.
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista • Roraima - Brasil - CEP69.301-380 OOVERNO PE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax (095) 623-2410
 
 ## ANEXO XIV
 
@@ -679,10 +631,6 @@ DESCRIÇÃO DAS TAREFAS
 
 ESCOLARIDADE: 2o Grau Completo OUTROS: Curso em Programação.
 
-Palácio Senador HélioCampos - Praça do Centro Cívico- Centre - Boa Vista - Roraima - Brasil - CEP 69.301-380 OOVaHQPg RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Af\*\*m «ri\* \*••\*>•\* <\*td\*r Jm \*att
-
-"AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
-
 ## ANEXO XXV
 
 mwom ATIVTDADED» HKJSTA80\* nível •TC/UM\*\*-
@@ -694,8 +642,6 @@ Atividades destinadas à execução de tarefas de operação e digitação de co
 DESCRIÇÃO DASTAREFAS 1. Analisar, antes do processamento, o programa a ser executado, estudando as indicações do sistema determinado, para assegurar-se da correta definição de todas as informações necessárias às operações; 2. Regular o mecanismo de controle do computador e equipamentos complementares, baseando-se na programação recebida, para assegurar o perfeito funcionamento do mesmo; 3. Selecionare montar, nas unidadescorrespondentes, as fitas e discos necessários à execução do programa, guiando-se pelo fluxograma do sistema fornecido e outras indicações, para possibilitar o processamento dos dados; 4. Acompanhar as operações em execução, interpretando as mensagens dadas pelo computador, verificando a alimentação do equipamento, regularidade de impressão, concordância aparente de resultados e outros fatores de importância para detectar eventuais falhas de funcionamento, identificando erros e adotando as medidas prescritasparacorrigi los ou reportá-los ao responsável; 5. Manter organizados e atualizados os arquivos de discos, cd-rom, relatórios e outros materiais de operação; 6. Zelar pela limpeza e conservaçãodo local de trabalhoe equipamentos; 7. Executar trabalhos de digitação; 8. Executar outras atividades correlatas.
 
 ESCOLARIDADE: 2o Grau Completo OUTROS: Curso de Digitação.
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico • Centro - Boa Vista • Roraima - Brasil - CEP 69.301-380 D8 RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 m»iii<JUrUi múí
 
 ANEXO xxvn
 
@@ -711,10 +657,6 @@ DESCRIÇÃO DAS TAREFAS
 
 ESCOLARIDADE: 2o Grau Completo
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 OOVtHNOMMMMMA Tels.: (095) 623-1663/623-1979/623-1410-Fax: (095) 623-2410 .ttpwm má\* mim» tmfà\»Jm múÍ
-
-"AMAZÔNIA» PATRIMÔNIO DOS BRASILEIROS"
-
 ## ANEXO XXVI
 
 mmvm ATTVJ»A»EJ>E TEtfctfOMMA ' NÍVEL J1M«
@@ -727,10 +669,6 @@ DESCRIÇÃO DAS TAREFAS 1. Efetuar, recebere transmitir chamadas telefônicas in
 
 ESCOLARIDADE: 2oGrau Completo
 
-Palácio Senador HélioCampos - Praça do Centro Cívico- Centro • Boa Vista • Roraima - Brasil - CEP 69.301-380 OOVBHODtaORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
-
-"AMAZÔNIAi PATRIMÔNIO DOS BRASILEIROS"
-
 ANEXO XXVffl
 
 ATtVIOAUEM MOTORISTA NÍVEi, #dUÉÜta^dk
@@ -742,10 +680,6 @@ Atividades que se destinam a dirigir e cuidar da limpeza e manutenção dos veí
 DESCRIÇÃO DAS TAREFAS 1. Dirigir os veículos empregados no transporte oficial de passageiros, inclusive em viagens paraoutras localidades, quando determinado; 2. Fazer as verificações rotineiras no veículo, para o seu perfeito funcionamento, informando à chefia as irregularidades constatadas; 3. Transportar funcionários que necessitem de veículo, a partir de solicitação efetuada em impressos próprios, autorizado pela chefia; 4. Transportarvisitantes, quando devidamente autorizado; 5. Solicitar vistoriaperiódica do veiculoao ser atingida a quilometragem estabelecida; 6. Comunicar à chefia as falhas verificadas ou, se for o caso, recuperarpequenos defeitos; 7. Comunicar a ocorrência de fatos e avarias relacionadas com a viatura sob sua responsabilidade, para que sejamtomadas as devidas providências; 8. Recolher o veículo apósa jornada de trabalho em local previamente definido; 9. Registrar na ficha do veiculo sob sua responsabilidade todas as ocorrências, tais como saída, retorno, quilômetrosrodados, motivo de saída, abastecimento, etc.; 10. Manter o veiculo sob sua responsabilidade em bom estado de conservação, zelando pela aparência interna e externa, providenciando a sualimpezageral, quando necessário; 11. Executar outras atividades correlatas.
 
 ESCOLARIDADE: Io Grau Completo OUTROS: Carteira Nacional de Habilitação (Classe "C")
-
-Palácio Senador HélioCampos - Praça do Centro Cívico- Centro - Boa Vista • Roraima - Brasil - CEP69.301-380 OOVIBHO 0CRMMMA Teb.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Aprmm Mrt\* watmttM atSÃmr J\* wnci
-
-"AMAZÔNIAi PATRIMÔNIO DOS BRASILEIROS"
 
 ## ANEXO XXIX
 
@@ -770,8 +704,6 @@ Palácio Senador Hélio Campos • Praça do Centro Cívico - Centro - Boa Vista
 Consultoria Jurídica do Tribunal, levantamento CONSULTORIA de dados, análise e emissão de pareceres sobre ESCOLARIDADE: JURÍDICA matérias jurídicas, incluindo as atividades de - 3° Grau Completo (TC/DAS-3) representação jurídica da instituição. (Bacharel em Direito) Gerenciamento do Controle Externo, SECRETARIO orientandoe controlandoas atividades de inspeçãode ESCOLARIDADE: GERAL contas públicas, no que tange aos procedimentos - 3"Grau Completo DE CONTROLE técnicos, administrativos da área, inclusive quanto a EXTERNO banco de dados (legislação, instruções internas, (TC/DAS-3) bibliografias e dados sobre os órgãos jurisdicionados). Avaliação e controle dos sistemas de SECRETÁRIO DE administração, orçamento, finanças e contabilidade, ESCOLARIDADE: CONTROLE INTERNO emissão de despachos e pareceres em Processos -3"Grau Completo (TC/DAS-3) Administrativos, elaboração de estudos e projetos, visando à eficiência e à eficácia das rotinas administrativas do Tribunal.Coordenação e execução das atividades inerentesà Divisão que esteja sob sua direção. Gerenciamento Técnico e Administrativo do SECRETÁRIO funcionamento do Tribunal, nas áreas de recursos ESCOLARIDADE: GERAL humanos, de material, financeira, contábil, -3o Grau Completo DEADMINISTRAÇÃO comunicação, segurança e serviços gerais, E promovendo as ações de planejamento, coordenação, FINANÇAS avaliação e controle das ações desenvolvidas pelos (TC/DAS-3) órgãosque lhes são subordinados.
 
 SECRETARIO Assessoramento e apoio aos Conselheiros, ESCOLARIDADE: GERAL Auditores e representante do Ministério Publico,bem - 3° GrauCompleto DAS como registro e encaminhamento das decisões SESSÕES deliberadas. (TC/DAS-3) INSPETOR Coordenação, assessoramento, direção, ESCOLARIDADE: CHEFE avaliação e execução de tarefas inerentes a Inspeções e - 3° Grau Completo (TC/DAS-2) Auditorias. CONSULTOR Tem a competência de realizar a TÉCNICO sistematização atualizada das leis editadas para ESCOLARIDADE: (TC/DAS-2) utilização pelos jurisdicionados, elaborar normas - 3° Grau Completo regimentais e, essencialmente, fornecer subsídios ás discussões nas fases decisivas dos julgamentos em Plenário. CHEFE Administração das atividades inerentes ao ESCOLARIDADE: DE funcionamento do gabinete, incluindo os serviços de -2o Grau Completo GABINETE DA agenda, despachos, redação de correspondências PRESIDÊNCIA oficiais, relatórios e outros expedientes de natureza (TC/DAS-2) administrativa que envolvam maior complexidade, bem comorelacionamento com o público.
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Visto - Roraima - Brasil-CEP 69.301-380 OOVBMO DBKNUUMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 AfX-m mMrmmm <mlmar X \*otê
 
 ANEXO XXX DESCRIÇÃO SUMÁRIA DAS ATIVIDADES CARGOS EM COMISSÃO
 

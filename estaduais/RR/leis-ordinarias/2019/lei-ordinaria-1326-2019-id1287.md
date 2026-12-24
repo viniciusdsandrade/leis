@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA :Amazõnia: Património dos Brasileiros
-
 LEI N' /3 Zá DE 3 } DEJULHO DE 2019
 
 Dispõe sobre a isenção do pagamento de taxa de inscrição para concursos públicos estaduais aos doadores de medula óssea e dá outras providências.
@@ -36,5 +34,3 @@ Art. 5' Esta lei entra em vigor na data de sua publicação
 Palácio Senador Hélio Campos, 3- ãaõSQ 19
 
 ANTONIO DENARIUM Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n' - CEP: 69.301-380 -Boa Vista-RR -- Brasil E-mail.:gabincte@gabgov.rr.gov.br cone/Fax:(95) 21217930/ 21217932

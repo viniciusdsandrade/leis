@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico. para os devidos lins, que esta
-
-LEI foi publicada no DOE, neste Data 20103/08
-
-Gerência Executiva de Registro de Atos e Lepslação da Casa Civil do Govemado
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.499 , DE 19 DE MARÇO DE 2008
+LEI Nº 8.499, DE 19 DE MARÇO DE 2008.
 
 Reconhece de Utilidade Pública Estadual a Fundação Cultural Ilê Axê D'Oyá - FICIAD, localizada na cidade de Guarabira, no município e dá outras providências.
 

@@ -10,20 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/11527"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2014/11527/11527_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 122, de 10 de abril de 2014
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-vortifico, para os devidos fins, que esta
-
-LEI COMPLEMENTAR foi publicada no D0E Nasty Dara 11. 104/2314
-
-Gerência Executiva de Registro dn Atos Legislação da Casa Civil do Governador
-
-ESTADO DA PARAIBA
-
-LEI COMPLEMENTAR N" 123, DE 10 DE AGRIL DE 2014.
+LEI COMPLEMENTAR Nº 122, DE 10 DE ABRIL DE 2014.
 
 AUTORIA: PODER JUDICIÁRIO DA PARAÍBA
 

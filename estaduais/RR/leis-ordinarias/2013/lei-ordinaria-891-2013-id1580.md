@@ -37,11 +37,7 @@ JOSÉ DE ANCHIETA JUNIOR
 
 Governador do Estado de Roraima
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb - 21/01/2013 10:35:06
-
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ANEXO I DA LEI N° 891 DE 23 DE JANEIRO 2013
 
@@ -65,5 +61,3 @@ Fonte: 171 - Operações de Créditos Internas
 | Despesa Corrente : |  |  |  |  |  |
 | Despesa de Capital: |  |  | 50.000.000,00 10.000.000,00 10.000.000,00 | 10.000.000,00 | 80.000.000,00 |
 | Subtotal : | 50.000.000.00 |  | 10.000.000,00 10.000.000,00 | 10.000.000,00 | 80.000.000,00 |
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 Lebb - 21/01/2013 10:19:53

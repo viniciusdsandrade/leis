@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.504, DE 23 DE SETEMBRO DE 2021. Institui a Semana Estadual de Conscientização da Síndrome de Prader-Willi.
 
 O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
@@ -31,4 +29,4 @@ O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do E
 
 **Art. 3°** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 23 de setembro de 2021. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima CEI 12101 000265, ATRO 9000272
 
-Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 23/09/2021, às assinatura 21:16, conforme Art. 5°, XIII, b, do Decreto Nº 27.971-E/2019. eletrônica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 2884896 e o código CRC 64E33D36. 2990673v2 13101.0003554/2021.51 CE1 12101 0003554/2021 E1 704 2
+Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 23/09/2021, às assinatura 21:16, conforme Art. 5°, XIII, b, do Decreto Nº 27.971-E/2019. eletrônica 2990673v2 13101.0003554/2021.51 CE1 12101 0003554/2021 E1 704 2

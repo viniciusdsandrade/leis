@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 tS» WllltUU<l«IIMU)I<l»»D1
 
-ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'5
-
 EMENDA CONSTITUCIONAL N° 016, DE 19 DE OUTUBRO DE 2005.
 
 Altera e acresce dispositivos à Constituição do Estado de Roraima.

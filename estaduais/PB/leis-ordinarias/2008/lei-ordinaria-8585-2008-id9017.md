@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEi foi publicada no DOE, nesta Data 19/06108 ano dicia Já Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.585 , DE 18 DE JUNHO DE 2008
+LEI Nº 8.585, DE 18 DE JUNHO DE 2008.
 
 Denomina de Walnyza Borborema Cunha Lima, a Creche Estadual, localizada uo Bairro da Glória, município de Campina Grande, neste Estado, dá outras providências.
 

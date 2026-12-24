@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-eertilieo, pata 0& devidos fins, que esta
+LEI Nº 9.620, DE 27 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DOE, N.sfa Dato,.2. L.Jd,.\_L~:/.{ : f.>()/: \_\_ '
-
-Ge ncia Ex&cut;va de Registro ~i~·.'.· €I Legislaçlo da Caaa Civil do Governador
-
-LEI N° 9,620 ,DE 27 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO CAIO ROBERTO
+AUTORIA: DEPUTADO CAIO ROBERTO
 
 Institui a Semana Estadual da Campanha de Respeito à Faixa de Pedestre.
 

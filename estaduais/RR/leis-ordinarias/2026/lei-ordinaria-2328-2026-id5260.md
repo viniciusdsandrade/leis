@@ -14,8 +14,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.328, de 23 de janeiro de 2026
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
-
 LEI Nº 2.328, DE 23 DE JANEIRO DE 2026
 
 Altera a Lei nº 1.914, de 18 de janeiro de 2024, que dispõe sobre o Plano Plurianual – PPA 2024 – 2027.
@@ -70,8 +68,6 @@ e) 23.602 - FUNDO ESTADUAL PARA CRIANÇA E O ADOLESCENTE – FECA
 
 Programa: 085 - Desenvolvimento Social Ação: 2542 - Fortalecimento da Política de Enfrentamento a Violência contra Crianças e Adolescentes Cód/Função: 08 - Assistência Social - Cód/Subfunção: 243 - Assistência à Criança e ao Adolescente Tipo: Atividade - Unid. Executora: 23.602 - FECA - Modo Implementação: Direta Produto: 0113 - Pessoa Atendida Unid. Medida: Pessoa Região: Estado
 
-Projeto de Lei CASA CIVIL/DATL/LEGISLATIVO 19479462 SEI 16101.001347/2025.38 / pg. 5
-
 Ano Meta Física 2026 3.500 2027 3.500
 
 1.500-Recursos não Vinculados de Impostos CO: 0000 ANO DESPESA CORRENTE DESPESA DE CAPITAL TOTAL 2026 155.000,00 155.000,00 2027 155.000,00 155.000,00
@@ -85,8 +81,6 @@ Região Meta Física Quantidade 2026 07 Alto Alegre 2027 07 2026 15 Amajarí 202
 Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 ANO DESPESA CORRENTE DESPESA DE CAPITAL TOTAL 2026 100.000,00 100.231,00 200.231,00 2027 100.000,00 100.231,00 200.231,00
 
 Fonte: 1.700-Outras Transferências de Convênios ou Instrumentos Congêneres da União - CO: 0000
-
-Projeto de Lei CASA CIVIL/DATL/LEGISLATIVO 19479462 SEI 16101.001347/2025.38 / pg. 6
 
 ANO DESPESA CORRENTE DESPESA DE CAPITAL TOTAL 2026 0,00 107.310,00 107.310,00
 
@@ -112,8 +106,6 @@ Ação: 4210 - Manutenção de Serviços de Transportes da SEPLAN Unid. Executor
 
 Ação: 4310 - Manutenção de Serviços Administrativos Gerais da SEPLAN Unid. Executora: 16.101 - SEPLAN
 
-Projeto de Lei CASA CIVIL/DATL/LEGISLATIVO 19479462 SEI 16101.001347/2025.38 / pg. 7
-
 Ação: 4410 - Administração de Recursos Humanos da SEPLAN Unid. Executora: 16.101 - SEPLAN
 
 Ação: 4510 - Ações de Informática da SEPLAN Unid. Executora: 16.101 - SEPLAN
@@ -135,8 +127,6 @@ Programa: 051 - Fortalecimento e Modernização da Gestão Fiscal Ação: 2512-A
 g) 22.101-Secretaria de Estado da Fazenda – SEFAZ
 
 Programa: 051-Fortalecimento e Modernização da Gestão Fiscal Ação: 3317 - Construção de Unidades do Aparelho Arrecadador Unid. Executora: 22.101 - SEFAZ
-
-Projeto de Lei CASA CIVIL/DATL/LEGISLATIVO 19479462 SEI 16101.001347/2025.38 / pg. 8
 
 Ação: 2372 - Reforma de Unidades do Aparelho Arrecadador Unid. Executora: 22.101 - SEFAZ
 
@@ -160,8 +150,6 @@ Programa: 018 - Gestão do Planejamento Governamental Ação: 3572 - Construçã
 
 k) 17.101 - SECRETARIA DE ESTADO DE EDUCAÇÃO E DESPORTO – SEED
 
-Programa: 080 - Desenvolvimento da Educação Básica Projeto de Lei CASA CIVIL/DATL/LEGISLATIVO 19479462 SEI 16101.001347/2025.38 / pg. 9
-
 Ação: 2202 - Manutenção e Fortalecimento do Ensino Médio Unid. Executora: 17.101 - SEED
 
 Ação: 2320 - Manutenção e Fortalecimento do Ensino Médio - MDE 30% Unid. Executora: 17.601 -SEED
@@ -180,12 +168,6 @@ Programa: 037 - Segurança e Defesa do Cidadão Ação: 2260 - Promoção da Cid
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 30/09/2025, às 15:53, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 19467434 e o código CRC EAF0DB64.
-
-16101.001347/2025.38 19479462v2
-
-Projeto de Lei CASA CIVIL/DATL/LEGISLATIVO 19479462 SEI 16101.001347/2025.38 / pg. 10
-
 ANEXO II - ATRIBUTOS DE PROGRAMAS N° Programa 001-Atuação do Poder Legislativo Ação 2011-Implementação das Atividades Legislativas Unid. Executora: 01101-ALE Metas Físicas: Quantidade: 2026 1000 2027 1000 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 452.611.579,00 2.545.000,00 455.156.579,00 2027 470.716.842,00 2.646.000,00 473.362.842,00
 
 Ação 2318-Operacionalização do Fundo Especial do Poder Legislativo - FUNESPLE Unid. Executora: 01601-FUNESPLE Metas Físicas: Quantidade: 2026 20 2027 20 Dados Financeiros Fonte: 1.759 - Recursos Vinculados a Fundos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 399.191,00 81.580,00 480.771,00 2027 415.158,00 84.844,00 500.002,00
@@ -199,8 +181,6 @@ Ação 2422-Fiscalização e Controle Externo Unid. Executora: 33101-MPC Metas F
 Ação 2433-Operacionalização do Fundo de Modernização e Aparelhamento do Ministério Público de Contas do Estado de Roraim Unid. Executora: 33601-FMMPC Metas Físicas: Quantidade:
 
 SEPLAN / CGPLAN 1
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 11
 
 2026 1 2027 1 Dados Financeiros Fonte: 1.759 - Recursos Vinculados a Fundos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 156.683,00 0,00 156.683,00 2027 162.950,00 0,00 162.950,00
 
@@ -216,8 +196,6 @@ Ação 2438-Gestão da Infraestrutura das Instalações Físicas Unid. Executora
 
 SEPLAN / CGPLAN 2
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 12
-
 Ação 2454-Manutenção das Atividades de Apoio Unid. Executora: 12101-TJ/RR Metas Físicas: Quantidade: 2026 90 2027 90 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 50.497.000,00 0,00 50.497.000,00 2027 53.800.600,00 0,00 53.800.600,00
 
 Ação 2455-Modernização e Expansão da Infraestrutura das Instalações Físicas Unid. Executora: 12101-TJ/RR Metas Físicas: Quantidade: 2026 1 2027 1 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 1.000,00 0,00 1.000,00 2027 1.000,00 0,00 1.000,00
@@ -231,8 +209,6 @@ Ação 2458-Aprimoramento da Segurança do Poder Judiciário Unid. Executora: 12
 Ação 2464-Desenvolvimento e Capacitação de Servidores e Magistrados Unid. Executora: 12101-TJ/RR Metas Físicas: Quantidade: 2026 80 2027 80 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total:
 
 SEPLAN / CGPLAN 3
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 13
 
 2026 500.000,00 0,00 500.000,00 2027 500.000,00 0,00 500.000,00
 
@@ -250,8 +226,6 @@ Ação 4104- Manutenção e Conservação de Bens Imóveis da Vice Governadoria 
 
 SEPLAN / CGPLAN 4
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 14
-
 Metas Físicas: Quantidade: 2026 1 2027 1 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 1.941,00 4.092,00 6.033,00 2027 3.900,00 4.500,00 8.400,00
 
 Ação 4105-Manutenção e Conservação de Bens Imóveis da SECOM Unid. Executora: 13104-SECOM Metas Físicas: Quantidade: 2026 1 2027 1 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 456.000,00 75.000,00 531.000,00 2027 506.000,00 75.000,00 581.000,00
@@ -265,8 +239,6 @@ Ação 4109-Manutenção e Conservação de Bens Imóveis do IPER Unid. Executor
 Ação 4111-Manutenção e Conservação de Bens Imóveis da SEED Unid. Executora: 17101-SEED Metas Físicas: Quantidade: 2026 13 2027 13 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 1001
 
 SEPLAN / CGPLAN 5
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 15
 
 Despesa Corrente Despesa Capital Total: 2026 7.300.000,00 0,00 7.300.000,00 2027 10.000.000,00 0,00 10.000.000,00
 
@@ -284,8 +256,6 @@ Ação 4117-Manutenção e Conservação de Bens Imóveis da SESAU
 
 SEPLAN / CGPLAN 6
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 16
-
 Unid. Executora: 20601-FUNSESAU Metas Físicas: Quantidade: 2026 50 2027 50 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 1002 Despesa Corrente Despesa Capital Total: 2026 13.583.599,00 0,00 13.583.599,00 2027 15.583.599,00 0,00 15.583.599,00
 
 Ação 4118-Manutenção e Conservação de Bens Imóveis da SEINF Unid. Executora: 21101-SEINF Metas Físicas: Quantidade: 2026 1 2027 1 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 1.076.715,00 0,00 1.076.715,00 2027 1.109.784,00 10.000,00 1.119.784,00
@@ -299,8 +269,6 @@ Ação 4129-Manutenção e Conservação de Bens Imóveis da SEJUC Unid. Executo
 Ação 4130-Manutenção e Conservação de Bens Imóveis da SEPI Unid. Executora: 27101-SEPI Metas Físicas: Quantidade: 2026 1 2027 1 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 90.957,00 0,00 90.957,00 2027 90.957,00 0,00 90.957,00
 
 SEPLAN / CGPLAN 7
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 17
 
 Ação 4131-Manutenção e Conservação de Bens Imóveis do DETRAN Unid. Executora: 19301-DETRAN/RR Metas Físicas: Quantidade: 2026 18 2027 18 Dados Financeiros Fonte: 1.501 - Outros Recursos não Vinculados - CO: 0150 Despesa Corrente Despesa Capital Total: 2026 986.664,00 162.000,00 1.148.664,00 2027 986.664,00 162.000,00 1.148.664,00
 
@@ -316,8 +284,6 @@ Ação 4139-Manutenção e Conservação de Bens Imóveis da UERR Unid. Executor
 
 SEPLAN / CGPLAN 8
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 18
-
 2027 1 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 2.493.294,00 0,00 2.493.294,00 2027 2.580.559,00 0,00 2.580.559,00
 
 Ação 4150-Manutenção e Conservação de Bens Imóveis da ADERR Unid. Executora: 18302-ADERR Metas Físicas: Quantidade: 2026 20 2027 20 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 672.200,00 0,00 672.200,00 2027 672.200,00 0,00 672.200,00 Fonte: 1.501 - Outros Recursos não Vinculados - CO: 0150 Despesa Corrente Despesa Capital Total: 2026 359.500,00 15.000,00 374.500,00 2027 374.500,00 0,00 374.500,00
@@ -331,8 +297,6 @@ Ação 4157-Manutenção e Conservação de Bens Imóveis da CODESAIMA Unid. Exe
 Ação 4159-Manutenção e Conservação de Bens Imóveis da SECULT Unid. Executora: 34101-SECULT Metas Físicas: Quantidade: 2026 5 2027 5 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 2.810.371,00 0,00 2.810.371,00
 
 SEPLAN / CGPLAN 9
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 19
 
 2027 2.810.371,00 0,00 2.810.371,00
 
@@ -350,8 +314,6 @@ Ação 4207-Manutenção de Serviços de Transportes da PROGE Unid. Executora: 1
 
 SEPLAN / CGPLAN 10
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 20
-
 Despesa Corrente Despesa Capital Total: 2026 167.161,00 0,00 167.161,00 2027 167.161,00 0,00 167.161,00
 
 Ação 4208-Manutenção de Serviços de Transportes da SEGAD Unid. Executora: 15101-SEGAD Metas Físicas: Quantidade: 2026 11 2027 11 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 435.000,00 0,00 435.000,00 2027 541.000,00 0,00 541.000,00
@@ -367,8 +329,6 @@ Ação 4213-Manutenção de Serviços de Transportes do ITERAIMA Unid. Executora
 Ação 4214-Manutenção de Serviços de Transportes da Polícia Civil Unid. Executora: 19105-PCRR Metas Físicas: Quantidade: 2026 217 2027 217
 
 SEPLAN / CGPLAN 11
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 21
 
 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 3.965.000,00 65.000,00 4.030.000,00 2027 4.060.000,00 70.000,00 4.130.000,00
 
@@ -386,8 +346,6 @@ Ação 4221-Manutenção de Serviços de Transportes da SETRABES Unid. Executora
 
 SEPLAN / CGPLAN 12
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 22
-
 2026 110 2027 110 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 7.895.000,00 0,00 7.895.000,00 2027 9.250.000,00 0,00 9.250.000,00
 
 Ação 4229-Manutenção de Serviços de Transportes da SEJUC Unid. Executora: 26101-SEJUC Metas Físicas: Quantidade: 2026 105 2027 105 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 60.000,00 0,00 60.000,00 2027 60.000,00 0,00 60.000,00
@@ -404,8 +362,6 @@ Ação 4235-Manutenção de Serviços de Transportes do IPEM
 
 SEPLAN / CGPLAN 13
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 23
-
 Unid. Executora: 22302-IPEM/RR Metas Físicas: Quantidade: 2026 19 2027 19 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 204.338,00 0,00 204.338,00 2027 204.338,00 0,00 204.338,00 Fonte: 1.700 - Outras Transferências de Convênios ou Instrumentos Congêneres da União - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 163.148,00 0,00 163.148,00 2027 163.148,00 0,00 163.148,00
 
 Ação 4236-Manutenção de Serviços de Transportes da SECIDADES Unid. Executora: 30101-SECIDADES Metas Físicas: Quantidade: 2026 21 2027 21 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 2.524.500,00 0,00 2.524.500,00 2027 2.604.500,00 0,00 2.604.500,00
@@ -420,8 +376,6 @@ Ação 4256-Manutenção de Serviços de Transportes da SERBRAS Unid. Executora:
 
 SEPLAN / CGPLAN 14
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 24
-
 Metas Físicas: Quantidade: 2026 2 2027 2 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 544.000,00 0,00 544.000,00 2027 610.000,00 0,00 610.000,00
 
 Ação 4257-Manutenção de Serviços de Transporte da CODESAIMA Unid. Executora: 18501-CODESAIMA Metas Físicas: Quantidade: 2026 2 2027 2 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 1.469.450,00 0,00 1.469.450,00 2027 1.469.450,00 0,00 1.469.450,00
@@ -435,8 +389,6 @@ Ação 4273-Manutenção de Serviços de Transportes do IERR Unid. Executora: 17
 Ação 4303-Manutenção de Serviços Administrativos Gerais da CASA CIVIL Unid. Executora: 13101-CASA CIVIL Metas Físicas: Quantidade: 2026 1 2027 1 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 1.198.720,00 10.000,00 1.208.720,00 2027 1.318.720,00 10.000,00 1.328.720,00 Fonte: 1.501 - Outros Recursos não Vinculados - CO: 0000
 
 SEPLAN / CGPLAN 15
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 25
 
 Despesa Corrente Despesa Capital Total: 2026 3.028.000,00 250.000,00 3.278.000,00 2027 3.028.000,00 250.000,00 3.278.000,00
 
@@ -454,8 +406,6 @@ Ação 4311-Manutenção de Serviços Administrativos Gerais da SEED Unid. Execu
 
 SEPLAN / CGPLAN 16
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 26
-
 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 1001 Despesa Corrente Despesa Capital Total: 2026 3.099.999,00 0,00 3.099.999,00 2027 7.000.000,00 0,00 7.000.000,00
 
 Ação 4312-Manutenção de Serviços Administrativos Gerais da SEADI Unid. Executora: 18101-SEADI Metas Físicas: Quantidade: 2026 1 2027 1 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 1.704.183,00 0,00 1.704.183,00 2027 1.794.183,00 0,00 1.794.183,00
@@ -469,8 +419,6 @@ Ação 4315-Manutenção de Serviços Administrativos Gerais do CBMRR Unid. Exec
 Ação 4316-Manutenção de Serviços Administrativos Gerais da PMRR Unid. Executora: 19103-PMRR Metas Físicas: Quantidade: 2026 53 2027 53 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 20.407.683,00 0,00 20.407.683,00 2027 21.000.000,00 0,00 21.000.000,00
 
 SEPLAN / CGPLAN 17
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 27
 
 Ação 4317-Manutenção de Serviços Administrativos Gerais da SESAU Unid. Executora: 20601-FUNSESAU Metas Físicas: Quantidade: 2026 1 2027 1 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 1002 Despesa Corrente Despesa Capital Total: 2026 18.750.236,00 130.000,00 18.880.236,00 2027 20.750.236,00 130.000,00 20.880.236,00
 
@@ -486,8 +434,6 @@ Ação 4330-Manutenção de Serviços Administrativos Gerais da SEPI Unid. Execu
 
 SEPLAN / CGPLAN 18
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 28
-
 2026 428.169,00 120.000,00 548.169,00 2027 428.169,00 120.000,00 548.169,00
 
 Ação 4331-Manutenção de Serviços Administrativos Gerais do DETRAN Unid. Executora: 19301-DETRAN/RR Metas Físicas: Quantidade: 2026 12 2027 12 Dados Financeiros Fonte: 1.501 - Outros Recursos não Vinculados - CO: 0150 Despesa Corrente Despesa Capital Total: 2026 5.213.757,00 6.000,00 5.219.757,00 2027 5.603.748,00 6.000,00 5.609.748,00 Fonte: 1.752 - Recursos Vinculados ao Trânsito - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 1.165.292,00 0,00 1.165.292,00 2027 1.443.753,00 0,00 1.443.753,00
@@ -501,8 +447,6 @@ Ação 4335-Manutenção de Serviços Administrativos Gerais do IPEM Unid. Execu
 Ação 4336-Manutenção de Serviços Administrativos Gerais da SECIDADES Unid. Executora: 30101-SECIDADES Metas Físicas: Quantidade: 2026 2 2027 2 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 342.200,00 0,00 342.200,00
 
 SEPLAN / CGPLAN 19
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 29
 
 2027 342.200,00 0,00 342.200,00
 
@@ -518,8 +462,6 @@ Ação 4357-Manutenção de Serviços Administrativos Gerais da CODESAIMA Unid. 
 
 SEPLAN / CGPLAN 20
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 30
-
 Fonte: 1.501 - Outros Recursos não Vinculados - CO: 0150 Despesa Corrente Despesa Capital Total: 2026 120.657,00 0,00 120.657,00 2027 125.483,00 0,00 125.483,00
 
 Ação 4359-Manutenção de Serviços Administrativos Gerais da SECULT Unid. Executora: 34101-SECULT Metas Físicas: Quantidade: 2026 1 2027 1 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 1.543.000,00 105.000,00 1.648.000,00 2027 1.543.000,00 105.000,00 1.648.000,00
@@ -533,8 +475,6 @@ Ação 4403-Administração de Recursos Humanos da CASA CIVIL Unid. Executora: 1
 Ação 4404- Administração de Recursos Humanos da Vice Governadoria Unid. Executora: 13102-VICE Metas Físicas: Quantidade: 2026 49 2027 49 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 2.409.939,00 0,00 2.409.939,00 2027 2.506.337,00 0,00 2.506.337,00
 
 SEPLAN / CGPLAN 21
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 31
 
 Ação 4405-Administração de Recursos Humanos da SECOM Unid. Executora: 13104-SECOM Metas Físicas: Quantidade: 2026 93 2027 93 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 7.350.930,00 0,00 7.350.930,00 2027 7.644.968,00 0,00 7.644.968,00
 
@@ -550,8 +490,6 @@ Ação 4412-Administração de Recursos Humanos da SEADI Unid. Executora: 18101-
 
 SEPLAN / CGPLAN 22
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 32
-
 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 45.038.962,00 0,00 45.038.962,00 2027 46.840.520,00 0,00 46.840.520,00
 
 Ação 4413-Administração de Recursos Humanos do ITERAIMA Unid. Executora: 18301-ITERAIMA Metas Físicas: Quantidade: 2026 217 2027 217 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 21.817.096,00 0,00 21.817.096,00 2027 22.689.780,00 0,00 22.689.780,00
@@ -565,8 +503,6 @@ Ação 4416-Administração de Recursos Humanos da PMRR Unid. Executora: 19103-P
 Ação 4417-Administração de Recursos Humanos da SESAU Unid. Executora: 20601-FUNSESAU Metas Físicas: Quantidade: 2026 9680 2027 9680 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 293.199.227,00 0,00 293.199.227,00 2027 304.927.197,00 0,00 304.927.197,00 Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 1002 Despesa Corrente Despesa Capital Total: 2026 901.382.219,00 0,00 901.382.219,00 2027 937.437.505,00 0,00 937.437.505,00
 
 SEPLAN / CGPLAN 23
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 33
 
 Fonte: 1.605 - Assistência Financeira da União - Complementação dos Pisos Salariais dos Profissionais da Enfermage - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 80.130,00 0,00 80.130,00
 
@@ -584,8 +520,6 @@ Ação 4431-Administração de Recursos Humanos do DETRAN Unid. Executora: 19301
 
 SEPLAN / CGPLAN 24
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 34
-
 Dados Financeiros Fonte: 1.501 - Outros Recursos não Vinculados - CO: 0150 Despesa Corrente Despesa Capital Total: 2026 51.662.469,00 0,00 51.662.469,00 2027 53.728.968,00 0,00 53.728.968,00
 
 Ação 4433-Administração de Recursos Humanos da FEMARH-RR Unid. Executora: 18201-FEMARH Metas Físicas: Quantidade: 2026 300 2027 320 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 33.159.242,00 0,00 33.159.242,00 2027 34.496.428,00 0,00 34.496.428,00
@@ -600,8 +534,6 @@ Ação 4439-Administração de Recursos Humanos da UERR Unid. Executora: 17201-U
 
 SEPLAN / CGPLAN 25
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 35
-
 Ação 4450-Administração de Recursos Humanos da ADERR Unid. Executora: 18302-ADERR Metas Físicas: Quantidade: 2026 291 2027 291 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 50.386.975,00 0,00 50.386.975,00 2027 52.402.454,00 0,00 52.402.454,00
 
 Ação 4455-Administração de Recursos Humanos da SESP Unid. Executora: 19101-SESP Metas Físicas: Quantidade: 2026 165 2027 165 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 8.930.683,00 0,00 8.930.683,00 2027 9.287.910,00 0,00 9.287.910,00
@@ -615,8 +547,6 @@ Ação 4459-Administração de Recursos Humanos da SECULT Unid. Executora: 34101
 Ação 4472-Administração de Recursos Humanos do IATER Unid. Executora: 18303-IATER-RR Metas Físicas: Quantidade: 2026 163 2027 163 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total:
 
 SEPLAN / CGPLAN 26
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 36
 
 2026 10.588.447,00 0,00 10.588.447,00 2027 11.011.985,00 0,00 11.011.985,00
 
@@ -634,8 +564,6 @@ Ação 4508-Ações de Informática da SEGAD Unid. Executora: 15101-SEGAD
 
 SEPLAN / CGPLAN 27
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 37
-
 Metas Físicas: Quantidade: 2026 5 2027 5 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 4.580.000,00 60.000,00 4.640.000,00 2027 3.970.000,00 129.893,95 4.099.893,95
 
 Ação 4509-Ações de Informática do IPER Unid. Executora: 15301-IPER Metas Físicas: Quantidade: 2026 1 2027 1 Dados Financeiros Fonte: 1.802 - Recursos Vinculados ao RPPS - Taxa de Administração - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 2.762.200,00 600.000,00 3.362.200,00 2027 2.872.688,00 624.000,00 3.496.688,00
@@ -649,8 +577,6 @@ Ação 4513-Ações de Informática do ITERAIMA Unid. Executora: 18301-ITERAIMA 
 Ação 4514-Ações de Informática da Policia Civil Unid. Executora: 19105-PCRR Metas Físicas: Quantidade: 2026 4300 2027 4300 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000
 
 SEPLAN / CGPLAN 28
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 38
 
 Despesa Corrente Despesa Capital Total: 2026 850.000,00 50.000,00 900.000,00 2027 950.000,00 50.000,00 1.000.000,00
 
@@ -668,8 +594,6 @@ Ação 4521-Ações de Informática da SETRABES Unid. Executora: 23101-SETRABES 
 
 SEPLAN / CGPLAN 29
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 39
-
 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 1.561.000,00 0,00 1.561.000,00 2027 1.660.000,00 0,00 1.660.000,00
 
 Ação 4529-Ações de Informática da SEJUC Unid. Executora: 26101-SEJUC Metas Físicas: Quantidade: 2026 280 2027 280 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 50.000,00 0,00 50.000,00 2027 50.000,00 0,00 50.000,00
@@ -683,8 +607,6 @@ Ação 4533-Ações de Informática da FEMARH-RR Unid. Executora: 18201-FEMARH M
 Ação 4534-Ações de Informática da JUCERR Unid. Executora: 22301-JUCERR Metas Físicas: Quantidade: 2026 1 2027 1 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 591.264,00 0,00 591.264,00 2027 614.915,00 0,00 614.915,00 Fonte: 1.501 - Outros Recursos não Vinculados - CO: 0150 Despesa Corrente Despesa Capital Total: 2026 465.105,00 0,00 465.105,00 2027 470.105,00 0,00 470.105,00
 
 SEPLAN / CGPLAN 30
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 40
 
 Ação 4535-Ações de Informática do IPEM Unid. Executora: 22302-IPEM/RR Metas Físicas: Quantidade: 2026 50 2027 50 Dados Financeiros Fonte: 1.700 - Outras Transferências de Convênios ou Instrumentos Congêneres da União - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 161.600,00 50.000,00 211.600,00 2027 158.288,00 50.000,00 208.288,00
 
@@ -700,8 +622,6 @@ Ação 4556-Ações de Informática da SERBRAS Unid. Executora: 13111-SERBRAS Me
 
 SEPLAN / CGPLAN 31
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 41
-
 2027 34 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 534.184,00 100.000,00 634.184,00 2027 397.203,00 100.000,00 497.203,00
 
 Ação 4557-Ações de Informática da CODESAIMA Unid. Executora: 18501-CODESAIMA Metas Físicas: Quantidade: 2026 265 2027 265 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 88.600,00 240.000,00 328.600,00 2027 88.600,00 240.000,00 328.600,00
@@ -715,8 +635,6 @@ Ação 4573-Ações de Informática do IERR Unid. Executora: 17301-IERR Metas F�
 N° Programa 012-Prevenção, Combate a Sinistro e Defesa Civil ao Cidadão Ação 2016-Execução das Atividades de Defesa Civil Unid. Executora: 19102-CBMRR Metas Físicas: Quantidade: 2026 4 2027 4 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 6.514.960,00 0,00 6.514.960,00 2027 6.749.872,00 0,00 6.749.872,00
 
 SEPLAN / CGPLAN 32
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 42
 
 Ação 2050-Prevenção e Combate a Sinistros Unid. Executora: 19102-CBMRR Metas Físicas: Quantidade: 2026 12500 2027 12600 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 1.230.000,00 0,00 1.230.000,00 2027 1.230.000,00 0,00 1.230.000,00 Fonte: 1.703 - Outras Transferências de Convênios ou Instrumentos Congêneres de outras Entidades - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 2.600.000,00 550.296,00 3.150.296,00 2027 2.672.000,00 574.296,00 3.246.296,00
 
@@ -732,8 +650,6 @@ Ação 2521-Ações Sociais do Corpo de Bombeiro Militar de Roraima
 
 SEPLAN / CGPLAN 33
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 43
-
 Unid. Executora: 19102-CBMRR Metas Físicas: Quantidade: 2026 4000 2027 4200 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 300.000,00 100.000,00 400.000,00 2027 300.000,00 100.000,00 400.000,00
 
 Ação 3477-Construção das Unidades de Bombeiros Militares Unid. Executora: 19102-CBMRR Metas Físicas: Quantidade: 2026 4 2027 4 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 0,00 2.117.410,00 2.117.410,00 2027 0,00 2.117.410,00 2.117.410,00
@@ -747,8 +663,6 @@ Ação 2018-Operacionalização das Ações de Radiodifusão e de Multiplataform
 N° Programa 015-Segurança e Defesa do Estado Ação 2022-Acompanhamento de Processos e Assessoramento Jurídico Unid. Executora: 13107-PROGE
 
 SEPLAN / CGPLAN 34
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 44
 
 Metas Físicas: Quantidade: 2026 26569 2027 26569 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 3.264.588,00 300.000,00 3.564.588,00 2027 3.584.606,00 300.000,00 3.884.606,00
 
@@ -764,8 +678,6 @@ Ação 2481-Implementação do Zoneamento Ecológico-Econômico do Estado de Ror
 
 SEPLAN / CGPLAN 35
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 45
-
 2027 630.000,00 0,00 630.000,00
 
 Ação 2526-Gestão de Licitação e Contratação Unid. Executora: 35101-SELC Metas Físicas: Quantidade: 2026 150 2027 180 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 12.165.930,00 808.632,00 12.974.562,00 2027 13.493.545,00 0,00 13.493.545,00
@@ -780,8 +692,6 @@ N° Programa 029-Qualificação de Profissionais para a Educação Ação 2196-C
 
 SEPLAN / CGPLAN 36
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 46
-
 Ação 2394-Habilitação e Capacitação de Profissionais do IERR Unid. Executora: 17301-IERR Metas Físicas: Quantidade: 2026 244 2027 244 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 1.000,00 0,00 1.000,00 2027 1.000,00 0,00 1.000,00
 
 N° Programa 030-Desenvolvimento do Desporto e do Lazer Ação 2275-Apoio a Eventos Desportivos e de Lazer Comunitário Unid. Executora: 17101-SEED Metas Físicas: Quantidade: 2026 6 2027 6 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 2.453.557,00 0,00 2.453.557,00 2027 2.700.000,00 0,00 2.700.000,00 Fonte: 1.599 - Outros Recursos Vinculados à Educação - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 545.782,00 0,00 545.782,00 2027 567.614,00 0,00 567.614,00
@@ -793,8 +703,6 @@ Ação 2363-Ampliação da Rede Física de Unidades Desportivas Unid. Executora:
 N° Programa 031-Proteção, Produção e Difusão Cultural Ação 2425-Fomento à Difusão Cultural Unid. Executora: 34101-SECULT Metas Físicas: Quantidade: 2026 30 2027 30 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 12.351.735,00 0,00 12.351.735,00 2027 13.316.732,00 0,00 13.316.732,00
 
 SEPLAN / CGPLAN 37
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 47
 
 Ação 2426-Reforma de Unidades e Áreas de Lazer Componentes do Patrimônio Cultural Unid. Executora: 34101-SECULT Metas Físicas: Quantidade: 2026 2 2027 2 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 50.000,00 0,00 50.000,00 2027 50.000,00 0,00 50.000,00
 
@@ -810,8 +718,6 @@ Ação 3544-Construção de Unidades e Áreas de Lazer Componentes do Patrimôni
 
 SEPLAN / CGPLAN 38
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 48
-
 2027 0,00 80.000,00 80.000,00
 
 Ação 3545-Ampliação de Unidades e Áreas de Lazer Componentes do Patrimônio Cultural Unid. Executora: 34101-SECULT Metas Físicas: Quantidade: 2026 1 2027 1 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 0,00 80.000,00 80.000,00 2027 0,00 80.000,00 80.000,00 Fonte: 1.700 - Outras Transferências de Convênios ou Instrumentos Congêneres da União - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 0,00 2.000.000,00 2.000.000,00 2027 0,00 2.080.000,00 2.080.000,00
@@ -825,8 +731,6 @@ Ação 2380-Serviços de Inspeção e Fiscalização Vegetal Unid. Executora: 18
 Ação 2381-Defesa Sanitária Animal Unid. Executora: 18302-ADERR Metas Físicas: Quantidade: 2026 10742
 
 SEPLAN / CGPLAN 39
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 49
 
 2027 10742 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 2.124.097,00 0,00 2.124.097,00 2027 1.691.000,00 0,00 1.691.000,00 Fonte: 1.501 - Outros Recursos não Vinculados - CO: 0150 Despesa Corrente Despesa Capital Total: 2026 724.069,00 0,00 724.069,00 2027 733.000,00 0,00 733.000,00
 
@@ -842,8 +746,6 @@ N° Programa 035-Regularização Fundiária Ação 2345-Implementação da Polí
 
 SEPLAN / CGPLAN 40
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 50
-
 Metas Físicas: Quantidade: 2026 2000 2027 2000 Dados Financeiros Fonte: 1.501 - Outros Recursos não Vinculados - CO: 0150 Despesa Corrente Despesa Capital Total: 2026 195.000,00 0,00 195.000,00 2027 215.000,00 0,00 215.000,00 Fonte: 1.756 - Recursos de Alienação de Bens/Ativos - Administração Indireta - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 0,00 5.104.373,00 5.104.373,00 2027 0,00 4.110.000,00 4.110.000,00
 
 Ação 2529-Implementação de TI e Comunicação para a Regularização Fundiária Unid. Executora: 18301-ITERAIMA Metas Físicas: Quantidade: 2026 11 2027 11 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 157.000,00 0,00 157.000,00 2027 150.000,00 0,00 150.000,00
@@ -855,8 +757,6 @@ Ação 3512-Gestão e Regularização de Áreas de Propriedade do Estado Unid. E
 Ação 3570-Ampliação da Sede do ITERAIMA Unid. Executora: 18301-ITERAIMA Metas Físicas: Quantidade: 2026 60
 
 SEPLAN / CGPLAN 41
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 51
 
 2027 40 Dados Financeiros Fonte: 1.756 - Recursos de Alienação de Bens/Ativos - Administração Indireta - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 0,00 4.000.000,00 4.000.000,00 2027 0,00 2.500.000,00 2.500.000,00
 
@@ -871,8 +771,6 @@ Ação 3304-Construção de Unidades Prisionais Unid. Executora: 26101-SEJUC Met
 Ação 3307-Aparelhamento de Unidades Prisionais Unid. Executora: 26101-SEJUC Metas Físicas: Quantidade: 2026 8 2027 8 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000
 
 SEPLAN / CGPLAN 42
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 52
 
 Despesa Corrente Despesa Capital Total: 2026 0,00 400.000,00 400.000,00 2027 0,00 400.000,00 400.000,00
 
@@ -890,8 +788,6 @@ Ação 2185-Gestão de Políticas de Garantia dos Direitos do Cidadão Unid. Exe
 
 SEPLAN / CGPLAN 43
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 53
-
 2026 2330 2027 2330 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 2.030.706,00 0,00 2.030.706,00 2027 2.030.706,00 0,00 2.030.706,00
 
 Ação 2186-Gestão de Projetos de Fortalecimento da Cidadania Unid. Executora: 26101-SEJUC Metas Físicas: Quantidade: 2026 3 2027 3 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 10.000,00 0,00 10.000,00 2027 10.000,00 0,00 10.000,00
@@ -905,8 +801,6 @@ Ação 2367-Reforma de Unidades da Polícia Civil Unid. Executora: 19105-PCRR Me
 Ação 2369-Reforma de Quartéis e Casas de Apoio da PMRR Unid. Executora: 19103-PMRR Metas Físicas: Quantidade: 2026 5
 
 SEPLAN / CGPLAN 44
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 54
 
 2027 5 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 10.000,00 0,00 10.000,00 2027 50.000,00 0,00 50.000,00
 
@@ -924,8 +818,6 @@ Ação 2485-Desenvolvimento de Políticas de Segurança Pública, Prevenção e 
 
 SEPLAN / CGPLAN 45
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 55
-
 Metas Físicas: Quantidade: 2026 25 2027 25 Dados Financeiros Fonte: 1.713 - Transferências Fundo a Fundo de Recursos do Fundo de Segurança Pública - FSP - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 2.626.408,00 7.626.408,00 10.252.816,00 2027 3.412.930,00 6.480.129,00 9.893.059,00
 
 Ação 2486-Valorização dos Profissionais de Segurança Pública Unid. Executora: 19604-FESP/RR Metas Físicas: Quantidade: 2026 25 2027 25 Dados Financeiros Fonte: 1.713 - Transferências Fundo a Fundo de Recursos do Fundo de Segurança Pública - FSP - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 2.939.615,00 5.467.174,00 8.406.789,00 2027 5.512.930,00 4.000.000,00 9.512.930,00
@@ -939,8 +831,6 @@ Ação 3494-Construção de Quartéis e Casas de Apoio da PMRR Unid. Executora: 
 Ação 3496-Ampliação de Quartéis e Casas de Apoio da PMRR Unid. Executora: 19103-PMRR Metas Físicas: Quantidade: 2026 3 2027 3 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000
 
 SEPLAN / CGPLAN 46
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 56
 
 Despesa Corrente Despesa Capital Total: 2026 0,00 10.000,00 10.000,00 2027 0,00 50.000,00 50.000,00
 
@@ -958,8 +848,6 @@ N° Programa 043-Infraestrutura em Obras Públicas e Urbanismo
 
 SEPLAN / CGPLAN 47
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 57
-
 Ação 2414-Reforma de Prédios Públicos Unid. Executora: 21101-SEINF Metas Físicas: Quantidade: 2026 13 2027 13 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 16.206.668,00 0,00 16.206.668,00 2027 13.328.943,00 0,00 13.328.943,00
 
 Ação 3342-Elaboração e Gestão de Projetos de Obras Públicas Unid. Executora: 21101-SEINF Metas Físicas: Quantidade: 2026 1 2027 2 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2027 0,00 900.000,00 900.000,00 Fonte: 1.501 - Outros Recursos não Vinculados - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 0,00 1.000,00 1.000,00
@@ -970,8 +858,6 @@ Ação 3536-Obras de Infraestrutura Urbanística Unid. Executora: 21101-SEINF Me
 
 SEPLAN / CGPLAN 48
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 58
-
 Ação 3537-Ampliação de Prédios Públicos Unid. Executora: 21101-SEINF Metas Físicas: Quantidade: 2026 2 2027 2 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 0,00 81.454,00 81.454,00 2027 0,00 2.000.000,00 2.000.000,00 Fonte: 1.700 - Outras Transferências de Convênios ou Instrumentos Congêneres da União - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 0,00 1.146.000,00 1.146.000,00 Fonte: 1.708 - Transferência da União Referente à Compensação Financeira de Recursos Minerais - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 0,00 23.157,00 23.157,00
 
 N° Programa 047-Geração de Energia Ação 2405-Apoio, Promoção e Pesquisa em Energia por Fontes Sustentáveis Unid. Executora: 18101-SEADI Metas Físicas: Quantidade: 2026 1 2027 1 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 400.000,00 0,00 400.000,00 2027 400.000,00 0,00 400.000,00
@@ -981,8 +867,6 @@ Ação 3523-Execução e Gestão de Projetos de Infraestrutura de Geração de E
 N° Programa 048-Transmissão, Distribuição e Comercialização de Energia Elétrica Ação 3450-Execução e Gestão de Projetos de Infraestrutura em Energia Elétrica Unid. Executora: 21101-SEINF Metas Físicas: Quantidade: 2026 153 2027 153 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 1.000.000,00 367.697,00 1.367.697,00 2027 1.000.000,00 157.193,00 1.157.193,00 Fonte: 1.501 - Outros Recursos não Vinculados - CO: 0000 Despesa Corrente Despesa Capital Total: 2027 0,00 1.004.219,00 1.004.219,00 Fonte: 1.700 - Outras Transferências de Convênios ou Instrumentos Congêneres da União - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 0,00 4.830.000,00 4.830.000,00
 
 SEPLAN / CGPLAN 49
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 59
 
 Fonte: 1.700 - Outras Transferências de Convênios ou Instrumentos Congêneres da União - CO: 3120 Despesa Corrente Despesa Capital Total: 2026 0,00 10.625.370,00 10.625.370,00 2027 0,00 14.964.320,00 14.964.320,00 Fonte: 1.700 - Outras Transferências de Convênios ou Instrumentos Congêneres da União - CO: 3140 Despesa Corrente Despesa Capital Total: 2026 0,00 2.800.000,00 2.800.000,00 2027 0,00 2.912.000,00 2.912.000,00 Fonte: 1.720 - Transferências da União Ref. às Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 0,00 3.800.000,00 3.800.000,00
 
@@ -995,8 +879,6 @@ N° Programa 051-Fortalecimento e Modernização da Gestão Fiscal Ação 2215-G
 Ação 2252-Operacionalização do Fundo de Modernização e Desenvolvimento Fazendário-FUNSEFAZ Unid. Executora: 22601-FUNSEFAZ Metas Físicas: Quantidade: 2026 1 2027 1 Dados Financeiros Fonte: 1.759 - Recursos Vinculados a Fundos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 130.000,00 257.403,00 387.403,00
 
 SEPLAN / CGPLAN 50
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 60
 
 2027 150.000,00 252.899,00 402.899,00
 
@@ -1014,8 +896,6 @@ N° Programa 054-Mais Emprego Ação 2348-Fortalecimento da Qualificação Socia
 
 SEPLAN / CGPLAN 51
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 61
-
 2026 4320 2027 4320 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 312.000,00 25.000,00 337.000,00 2027 450.000,00 25.000,00 475.000,00
 
 Ação 2350-Fomento a Geração de Trabalho, Emprego e Renda Unid. Executora: 23101-SETRABES Metas Físicas: Quantidade: 2026 1700 2027 1700 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 288.200,00 0,00 288.200,00 2027 460.000,00 0,00 460.000,00
@@ -1027,8 +907,6 @@ N° Programa 055-Proteção Social Especial Ação 2244-Fortalecimento da Prote�
 Ação 2352-Cofinanciamento da Proteção Social Especial Unid. Executora: 23601-FEAS Metas Físicas: Quantidade: 2026 15 2027 15 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 1.150.804,00 0,00 1.150.804,00 2027 1.150.804,00 0,00 1.150.804,00 Fonte: 1.660 - Transferência de Recursos do Fundo Nacional de Assistência Social - FNAS - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 410.207,00 0,00 410.207,00
 
 SEPLAN / CGPLAN 52
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 62
 
 2027 410.207,00 0,00 410.207,00
 
@@ -1043,8 +921,6 @@ Ação 2382-Operacionalização do Fundo Especial da Assistência Técnica e Ext
 Ação 3387-Fortalecimento das Unidades de Assistência Técnica e Extensão Rural Unid. Executora: 18303-IATER-RR Metas Físicas: Quantidade: 2026 15 2027 15 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 816.000,00 1.500.000,00 2.316.000,00 2027 816.000,00 1.500.000,00 2.316.000,00 Fonte: 1.501 - Outros Recursos não Vinculados - CO: 0000 Despesa Corrente Despesa Capital Total:
 
 SEPLAN / CGPLAN 53
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 63
 
 2026 0,00 3.000.000,00 3.000.000,00 2027 0,00 3.000.000,00 3.000.000,00
 
@@ -1062,8 +938,6 @@ N° Programa 061-Operações Especiais Ação 2037-Execução de Sentenças Judi
 
 SEPLAN / CGPLAN 54
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 64
-
 Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 308.329.994,00 0,00 308.329.994,00 2027 308.973.532,00 0,00 308.973.532,00
 
 Ação 2073-Amortização de Encargos de Financiamento da Dívida Interna Unid. Executora: 22102-OE Metas Físicas: Quantidade: 2026 1 2027 1 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 93.268.325,00 293.449.345,00 386.717.670,00 2027 93.268.325,00 325.002.256,00 418.270.581,00
@@ -1075,8 +949,6 @@ Ação 2114-Contribuição para a Formação do Patrimônio do Servidor Público
 Ação 2120-Amortização de Encargos de Financiamento da Dívida Externa Unid. Executora: 22102-OE Metas Físicas: Quantidade: 2026 1 2027 1 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 46.000,00 0,00 46.000,00 2027 46.000,00 0,00 46.000,00
 
 SEPLAN / CGPLAN 55
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 65
 
 Ação 2126-Transferência de Recursos ao Fundo Nacional de Segurança e Educação de Trânsito - FUNSET Unid. Executora: 19301-DETRAN/RR Metas Físicas: Quantidade: 2026 12 2027 12 Dados Financeiros Fonte: 1.752 - Recursos Vinculados ao Trânsito - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 366.000,00 0,00 366.000,00 2027 366.000,00 0,00 366.000,00
 
@@ -1092,8 +964,6 @@ Ação 2462-Operacionalização do Fundo Estadual de Defesa do Consumidor Unid. 
 
 SEPLAN / CGPLAN 56
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 66
-
 Fonte: 1.759 - Recursos Vinculados a Fundos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 276.684,00 0,00 276.684,00 2027 287.751,00 0,00 287.751,00
 
 Ação 3548-Construção de Unidades de Fiscalização e Aferição do IPEMRR Unid. Executora: 22302-IPEM/RR Metas Físicas: Quantidade: 2026 1 2027 1 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 0,00 10.000,00 10.000,00 2027 0,00 5.000,00 5.000,00 Fonte: 1.700 - Outras Transferências de Convênios ou Instrumentos Congêneres da União - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 0,00 85.949,00 85.949,00 2027 0,00 52.389,00 52.389,00
@@ -1108,8 +978,6 @@ Ação 2383-Educação Previdenciária Unid. Executora: 15301-IPER Metas Física
 
 SEPLAN / CGPLAN 57
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 67
-
 Despesa Corrente Despesa Capital Total: 2026 453.000,00 0,00 453.000,00 2027 471.120,00 0,00 471.120,00
 
 Ação 2384-Gestão do Fundo Financeiro da Previdência Social ao Servidor Contribuinte do Estado de Roraima Unid. Executora: 15601-FUNFIPER Metas Físicas: Quantidade: 2026 1 2027 1 Dados Financeiros Fonte: 1.801 - Recursos Vinculados ao RPPS - Fundo em Repartição (Plano Financeiro) - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 26.761.596,00 0,00 26.761.596,00 2027 28.072.060,00 0,00 28.072.060,00 Fonte: 1.801 - Recursos Vinculados ao RPPS - Fundo em Repartição (Plano Financeiro) - CO: 2111 Despesa Corrente Despesa Capital Total: 2026 330.480.000,00 0,00 330.480.000,00 2027 343.699.200,00 0,00 343.699.200,00 Fonte: 1.801 - Recursos Vinculados ao RPPS - Fundo em Repartição (Plano Financeiro) - CO: 2121 Despesa Corrente Despesa Capital Total: 2026 5.320.000,00 0,00 5.320.000,00 2027 5.532.800,00 0,00 5.532.800,00 Fonte: 1.801 - Recursos Vinculados ao RPPS - Fundo em Repartição (Plano Financeiro) - CO: 2122 Despesa Corrente Despesa Capital Total: 2026 12.820.000,00 0,00 12.820.000,00 2027 13.332.800,00 0,00 13.332.800,00 Fonte: 1.801 - Recursos Vinculados ao RPPS - Fundo em Repartição (Plano Financeiro) - CO: 2131 Despesa Corrente Despesa Capital Total: 2026 17.670.000,00 0,00 17.670.000,00 2027 18.376.800,00 0,00 18.376.800,00 Fonte: 1.801 - Recursos Vinculados ao RPPS - Fundo em Repartição (Plano Financeiro) - CO: 2141 Despesa Corrente Despesa Capital Total: 2026 1.466.000,00 0,00 1.466.000,00 2027 1.524.640,00 0,00 1.524.640,00 Fonte: 1.801 - Recursos Vinculados ao RPPS - Fundo em Repartição (Plano Financeiro) - CO: 2151 Despesa Corrente Despesa Capital Total: 2026 2.744.000,00 0,00 2.744.000,00 2027 2.853.760,00 0,00 2.853.760,00
@@ -1117,8 +985,6 @@ Ação 2384-Gestão do Fundo Financeiro da Previdência Social ao Servidor Contr
 Ação 2385-Gestão do Fundo Previdenciário da Previdência Social ao Servidor Contribuinte do Estado de Roraima Unid. Executora: 15602-FUNPREIPER Metas Físicas: Quantidade: 2026 1 2027 1 Dados Financeiros Fonte: 1.800 - Recursos Vinculados ao RPPS - Fundo em Capitalização (Plano Previdenciário) - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 26.952.398,00 0,00 26.952.398,00 2027 33.066.240,00 0,00 33.066.240,00 Fonte: 1.800 - Recursos Vinculados ao RPPS - Fundo em Capitalização (Plano Previdenciário) - CO: 1111 Despesa Corrente Despesa Capital Total: 2026 62.683.000,00 0,00 62.683.000,00 2027 65.190.320,00 0,00 65.190.320,00 Fonte: 1.800 - Recursos Vinculados ao RPPS - Fundo em Capitalização (Plano Previdenciário) - CO: 1121 Despesa Corrente Despesa Capital Total: 2026 312.000,00 0,00 312.000,00 2027 324.480,00 0,00 324.480,00 Fonte: 1.800 - Recursos Vinculados ao RPPS - Fundo em Capitalização (Plano Previdenciário) - CO: 1122 Despesa Corrente Despesa Capital Total: 2026 290.000,00 0,00 290.000,00 2027 301.600,00 0,00 301.600,00 Fonte: 1.800 - Recursos Vinculados ao RPPS - Fundo em Capitalização (Plano Previdenciário) - CO: 1131 Despesa Corrente Despesa Capital Total: 2026 1.892.000,00 0,00 1.892.000,00
 
 SEPLAN / CGPLAN 58
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 68
 
 2027 1.967.680,00 0,00 1.967.680,00 Fonte: 1.800 - Recursos Vinculados ao RPPS - Fundo em Capitalização (Plano Previdenciário) - CO: 1141 Despesa Corrente Despesa Capital Total: 2026 3.678.000,00 0,00 3.678.000,00 2027 3.825.120,00 0,00 3.825.120,00 Fonte: 1.800 - Recursos Vinculados ao RPPS - Fundo em Capitalização (Plano Previdenciário) - CO: 1151 Despesa Corrente Despesa Capital Total: 2026 45.000,00 0,00 45.000,00 2027 46.800,00 0,00 46.800,00
 
@@ -1134,8 +1000,6 @@ Ação 9003-Reserva do RPPS - Fundo de Proteção Social dos Militares do Estado
 
 SEPLAN / CGPLAN 59
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 69
-
 Fonte: 1.803 - Recursos Vinculados ao Sistema de Proteção Social dos Militares (SPSM) - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 40.007.190,00 0,00 40.007.190,00 2027 41.607.477,00 0,00 41.607.477,00
 
 N° Programa 066-Extinção e Liquidação de Entidades Públicas Estaduais Ação 3377-Departamento de Estradas de Rodagens em Extinção Unid. Executora: 28301-DER/RR em Extinção Metas Físicas: Quantidade: 2026 100 2027 100 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 1.226.602,00 199.200,00 1.425.802,00 2027 1.282.639,00 200.195,00 1.482.834,00
@@ -1150,8 +1014,6 @@ Ação 2331-Reforma das Unidades Educacionais da Educação Superior Unid. Execu
 
 SEPLAN / CGPLAN 60
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 70
-
 2026 2 2027 2 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 2.905.115,00 0,00 2.905.115,00 2027 3.006.795,00 0,00 3.006.795,00
 
 Ação 2396-Atividade de Extensão, Graduação e Pós-Graduação Unid. Executora: 17301-IERR Metas Físicas: Quantidade: 2026 2800 2027 2800 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 32.000,00 0,00 32.000,00 2027 34.000,00 0,00 34.000,00
@@ -1165,8 +1027,6 @@ Ação 3396-Aparelhamento das Unidades Educacionais da Educação Superior Unid.
 Ação 3472-Ampliação de Unidades Educacionais da Educação Superior Unid. Executora: 17201-UERR Metas Físicas: Quantidade: 2026 1 2027 1 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total:
 
 SEPLAN / CGPLAN 61
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 71
 
 2026 0,00 2.023,00 2.023,00 2027 0,00 2.094,00 2.094,00
 
@@ -1184,8 +1044,6 @@ N° Programa 072-Desenvolvimento dos Setores Produtivos
 
 SEPLAN / CGPLAN 62
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 72
-
 Ação 2270-Implementação do Programa de Regionalização do Turismo Unid. Executora: 34101-SECULT Metas Físicas: Quantidade: 2026 15 2027 15 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 100.000,00 26.701,00 126.701,00 2027 100.000,00 26.701,00 126.701,00
 
 Ação 2272-Promoção e Desenvolvimento Industrial e Agro-Industrial Unid. Executora: 18101-SEADI Metas Físicas: Quantidade: 2026 80 2027 80 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 452.000,00 0,00 452.000,00 2027 814.000,00 0,00 814.000,00
@@ -1199,8 +1057,6 @@ Ação 2356-Apoio Financeiro ao Setor Produtivo - FUNDER Unid. Executora: 18606-
 Ação 2357-Apoio Financeiro ao Setor Produtivo - FUNAVAL
 
 SEPLAN / CGPLAN 63
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 73
 
 Unid. Executora: 18602-FUNAVAL Metas Físicas: Quantidade: 2026 125 2027 125 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 203.620,00 0,00 203.620,00 2027 211.765,00 0,00 211.765,00
 
@@ -1216,8 +1072,6 @@ Ação 2511-Fortalecimento do Associativismo, Cooperativismo e Empreendimentos R
 
 SEPLAN / CGPLAN 64
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 74
-
 Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 348.000,00 300.000,00 648.000,00 2027 348.000,00 300.000,00 648.000,00
 
 Ação 2514-Fomentar a Criação de Startups e Negócios Inovadores, a Transformação Digital, e o Empreendedorismo Inovador Unid. Executora: 18101-SEADI Metas Físicas: Quantidade: 2026 10 2027 10 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 400.000,00 0,00 400.000,00 2027 600.000,00 0,00 600.000,00 Fonte: 1.700 - Outras Transferências de Convênios ou Instrumentos Congêneres da União - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 786.167,00 2.213.833,00 3.000.000,00
@@ -1231,8 +1085,6 @@ N° Programa 073-Desenvolvimento e Fortalecimento da Agropecuária Ação 2208-A
 Ação 2231-Recuperação de Áreas Degradadas e Apoio a Projetos de Sistemas Agroflorestais Unid. Executora: 18101-SEADI Metas Físicas: Quantidade: 2026 2 2027 2 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 10.080,00 0,00 10.080,00 2027 85.000,00 0,00 85.000,00
 
 SEPLAN / CGPLAN 65
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 75
 
 Ação 2278-Desenvolvimento de Projetos de Irrigação e Drenagem Unid. Executora: 18101-SEADI Metas Físicas: Quantidade: 2026 98 2027 98 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 352.200,00 3.026.000,00 3.378.200,00 2027 3.500.000,00 0,00 3.500.000,00
 
@@ -1248,8 +1100,6 @@ Ação 3556-Ampliação do Prédio da SEADI Unid. Executora: 18101-SEADI Metas F
 
 SEPLAN / CGPLAN 66
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 76
-
 2026 0,00 51.000,00 51.000,00 2027 0,00 200.000,00 200.000,00
 
 Ação 3557-Aparelhamento do Prédio da SEADI Unid. Executora: 18101-SEADI Metas Físicas: Quantidade: 2026 1 2027 1 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 0,00 1.755.000,00 1.755.000,00 2027 0,00 290.000,00 290.000,00
@@ -1264,8 +1114,6 @@ Ação 2226-Manutenção de Estradas Vicinais Unid. Executora: 21101-SEINF Metas
 
 SEPLAN / CGPLAN 67
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 77
-
 2027 22.837.471,00 0,00 22.837.471,00 Fonte: 1.501 - Outros Recursos não Vinculados - CO: 0000 Despesa Corrente Despesa Capital Total: 2027 7.837.471,00 0,00 7.837.471,00 Fonte: 1.700 - Outras Transferências de Convênios ou Instrumentos Congêneres da União - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 774.261,00 0,00 774.261,00 Fonte: 1.700 - Outras Transferências de Convênios ou Instrumentos Congêneres da União - CO: 3130 Despesa Corrente Despesa Capital Total: 2026 4.595.019,00 0,00 4.595.019,00 2027 2.000.000,00 0,00 2.000.000,00 Fonte: 1.720 - Transferências da União Ref. às Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 13.000.000,00 0,00 13.000.000,00 2027 17.541.025,00 0,00 17.541.025,00
 
 Ação 2227-Manutenção de Obras de Artes Especiais Unid. Executora: 21101-SEINF Metas Físicas: Quantidade: 2026 2159 2027 2200 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 15.000.000,00 0,00 15.000.000,00 2027 20.000.000,00 0,00 20.000.000,00 Fonte: 1.720 - Transferências da União Ref. às Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 6.597.429,00 0,00 6.597.429,00 2027 12.754.279,00 0,00 12.754.279,00
@@ -1276,8 +1124,6 @@ Ação 2229-Pavimentação de Rodovias Estaduais Unid. Executora: 21101-SEINF Me
 
 SEPLAN / CGPLAN 68
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 78
-
 Ação 2440-Implantação e Gestão de Aeródromos Unid. Executora: 21101-SEINF Metas Físicas: Quantidade: 2026 1 2027 1 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 0,00 40.000,00 40.000,00 2027 0,00 40.000,00 40.000,00 Fonte: 1.700 - Outras Transferências de Convênios ou Instrumentos Congêneres da União - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 0,00 10.000.000,00 10.000.000,00 2027 0,00 12.000.000,00 12.000.000,00
 
 Ação 3340-Construção de Estradas Vicinais Unid. Executora: 21101-SEINF Metas Físicas: Quantidade: 2026 176 2027 121 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 0,00 7.090.023,00 7.090.023,00 2027 0,00 11.187.843,00 11.187.843,00 Fonte: 1.501 - Outros Recursos não Vinculados - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 0,00 4.021.300,00 4.021.300,00 Fonte: 1.700 - Outras Transferências de Convênios ou Instrumentos Congêneres da União - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 0,00 31.865.000,00 31.865.000,00 2027 0,00 18.471.000,00 18.471.000,00 Fonte: 1.700 - Outras Transferências de Convênios ou Instrumentos Congêneres da União - CO: 3120 Despesa Corrente Despesa Capital Total: 2026 0,00 8.263.802,00 8.263.802,00 2027 0,00 1.800.000,00 1.800.000,00 Fonte: 1.700 - Outras Transferências de Convênios ou Instrumentos Congêneres da União - CO: 3130 Despesa Corrente Despesa Capital Total: 2026 0,00 4.020.404,00 4.020.404,00 2027 0,00 2.500.000,00 2.500.000,00 Fonte: 1.720 - Transferências da União Ref. às Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 0,00 4.562.369,00 4.562.369,00
@@ -1285,8 +1131,6 @@ Ação 3340-Construção de Estradas Vicinais Unid. Executora: 21101-SEINF Metas
 Ação 3341-Construção de Obras de Artes Especiais Unid. Executora: 21101-SEINF Metas Físicas: Quantidade: 2026 422 2027 422 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 0,00 1.797.713,00 1.797.713,00 2027 0,00 20.000.000,00 20.000.000,00 Fonte: 1.501 - Outros Recursos não Vinculados - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 0,00 2.926.113,00 2.926.113,00 Fonte: 1.700 - Outras Transferências de Convênios ou Instrumentos Congêneres da União - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 0,00 14.113.605,00 14.113.605,00 2027 0,00 26.136.523,00 26.136.523,00 Fonte: 1.700 - Outras Transferências de Convênios ou Instrumentos Congêneres da União - CO: 3130 Despesa Corrente Despesa Capital Total:
 
 SEPLAN / CGPLAN 69
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 79
 
 2026 0,00 3.350.814,00 3.350.814,00 2027 0,00 5.000.000,00 5.000.000,00 Fonte: 1.720 - Transferências da União Ref. às Part. na Exploração de Petróleo e Gás Natural Destinadas ao FEP - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 0,00 2.384.175,00 2.384.175,00 2027 0,00 5.000.000,00 5.000.000,00
 
@@ -1300,8 +1144,6 @@ Ação 2251-Assistência Farmacêutica e Insumos Estratégicos Unid. Executora: 
 
 SEPLAN / CGPLAN 70
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 80
-
 Fonte: 1.600 - Transferências Fundo a Fundo SUS - Bloco de Manutenção das Ações e Serv. Púb. de Saúde - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 33.749.580,00 0,00 33.749.580,00 2027 41.239.189,00 0,00 41.239.189,00
 
 Ação 2370-Reforma de Unidades de Saúde Unid. Executora: 20601-FUNSESAU Metas Físicas: Quantidade: 2026 70 2027 70 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 1002 Despesa Corrente Despesa Capital Total: 2026 800.000,00 0,00 800.000,00 2027 900.000,00 0,00 900.000,00
@@ -1313,8 +1155,6 @@ Ação 2435-Regulação em Saúde Integrada aos Serviços do SUS Unid. Executora
 Ação 3297-Ampliação de Unidades de Saúde Unid. Executora: 20601-FUNSESAU Metas Físicas: Quantidade: 2026 70 2027 70 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 0,00 200.000,00 200.000,00 2027 0,00 200.000,00 200.000,00 Fonte: 1.631 - Transferências do Governo Federal - Convênios e Instrumentos Congêneres Vinculados à Saúde - CO: 0000
 
 SEPLAN / CGPLAN 71
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 81
 
 Despesa Corrente Despesa Capital Total: 2026 0,00 21.400.000,00 21.400.000,00 2027 0,00 22.256.000,00 22.256.000,00
 
@@ -1328,8 +1168,6 @@ N° Programa 079-Gestão da Política de Saúde Ação 2178-Formulação e Imple
 
 SEPLAN / CGPLAN 72
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 82
-
 Ação 2499-Recursos de Emendas Parlamentares na Modalidade Transferências Especiais Destinadas a Ações de Saúde Unid. Executora: 20601-FUNSESAU Metas Físicas: Quantidade: 2026 1 2027 1 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 1002 Despesa Corrente Despesa Capital Total: 2026 0,00 120.000,00 120.000,00 2027 0,00 120.000,00 120.000,00
 
 Ação 3300-Gestão do Processo de Regionalização e Descentralização da Saúde Unid. Executora: 20601-FUNSESAU Metas Físicas: Quantidade: 2026 13 2027 13 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 1002 Despesa Corrente Despesa Capital Total: 2026 100.000,00 0,00 100.000,00 2027 100.000,00 0,00 100.000,00
@@ -1342,8 +1180,6 @@ Ação 2534-Fortalecimento da Alimentação Escolar da Educação Básica
 
 SEPLAN / CGPLAN 73
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 83
-
 Unid. Executora: 17101-SEED Metas Físicas: Quantidade: 2026 78000 2027 78000 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 95.796,00 0,00 95.796,00 2027 100.000,00 0,00 100.000,00 Fonte: 1.550 - Transferência do Salário-Educação - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 41.520.433,00 0,00 41.520.433,00 2027 43.181.250,00 0,00 43.181.250,00 Fonte: 1.552 - Transferências de Recursos do FNDE - Programa Nacional de Alimentação Escolar (PNAE) - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 9.912.379,00 0,00 9.912.379,00 2027 10.308.874,00 0,00 10.308.874,00
 
 Ação 2536-Manutenção de Serviços de Transporte Escolar da Educação Básica Unid. Executora: 17101-SEED Metas Físicas: Quantidade: 2026 78000 2027 78000 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 1001 Despesa Corrente Despesa Capital Total: 2026 221.609.967,00 0,00 221.609.967,00 2027 214.008.404,00 0,00 214.008.404,00 Fonte: 1.553 - Transferências de Recursos do FNDE - Programa Nacional de Apoio ao Transporte Escolar (PNATE) - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 2.438.894,00 0,00 2.438.894,00 2027 2.536.450,00 0,00 2.536.450,00
@@ -1353,8 +1189,6 @@ Ação 3318-Ampliação da Rede Física de Centros e Unidades Administrativas da
 Ação 3481-Ampliação da Rede Física de Unidades Educacionais da Educação Básica Unid. Executora: 17101-SEED Metas Físicas: Quantidade: 2026 2 2027 2 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 0,00 1.500.000,00 1.500.000,00 2027 0,00 1.304.699,00 1.304.699,00 Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 1001 Despesa Corrente Despesa Capital Total: 2026 0,00 100.000,00 100.000,00 2027 0,00 100.000,00 100.000,00 Fonte: 1.570 - Transferências do Governo Federal - Convênios e Instrumentos Congêneres vinculados à Educação - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 0,00 3.341.587,00 3.341.587,00 2027 0,00 3.475.250,00 3.475.250,00 Fonte: 1.575 - Outras Transferências de Convênios e Instrumentos Congêneres vinculados à Educação - CO: 0000 Despesa Corrente Despesa Capital Total:
 
 SEPLAN / CGPLAN 74
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 84
 
 2026 0,00 1.329.524,00 1.329.524,00 2027 0,00 1.500.000,00 1.500.000,00
 
@@ -1372,8 +1206,6 @@ Ação 2334-Gestão do Monitoramento e Fiscalização Ambiental Unid. Executora:
 
 SEPLAN / CGPLAN 75
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 85
-
 2027 650 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 219.400,00 41.000,00 260.400,00 2027 220.000,00 52.000,00 272.000,00
 
 Ação 2335-Licenciamento e Gestão Ambiental Unid. Executora: 18201-FEMARH Metas Físicas: Quantidade: 2026 12000 2027 12500 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 142.400,00 57.600,00 200.000,00 2027 156.000,00 65.000,00 221.000,00
@@ -1388,8 +1220,6 @@ Ação 2489-Gestão e Controle Florestal Unid. Executora: 18201-FEMARH Metas Fí
 
 SEPLAN / CGPLAN 76
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 86
-
 Ação 2503-Apoio ao Sistema Estadual de Unidade de Conservação - SEUC/RR Unid. Executora: 18201-FEMARH Metas Físicas: Quantidade: 2026 20 2027 20 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 168.000,00 32.000,00 200.000,00 2027 180.000,00 35.000,00 215.000,00
 
 Ação 2504-Programa de Regularização Ambiental do Estado de Roraima Unid. Executora: 18201-FEMARH Metas Físicas: Quantidade: 2026 2700 2027 3500 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 200.000,00 0,00 200.000,00 2027 208.412,00 0,00 208.412,00
@@ -1403,8 +1233,6 @@ Ação 2474-Apoio a Gestão do Programa ACESSUAS TRABALHO Unid. Executora: 23601
 Ação 2475-Apoio a Gestão do Programa Benefício de Prestação Continuada - BPC Unid. Executora: 23601-FEAS Metas Físicas: Quantidade: 2026 15 2027 15 Dados Financeiros
 
 SEPLAN / CGPLAN 77
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 87
 
 Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 20.000,00 0,00 20.000,00 2027 20.000,00 0,00 20.000,00
 
@@ -1422,8 +1250,6 @@ Ação 2420-Apoio a Iniciativa de Inovações no Âmbito Rural Unid. Executora: 
 
 SEPLAN / CGPLAN 78
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 88
-
 Metas Físicas: Quantidade: 2026 300 2027 300 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 175.000,00 250.000,00 425.000,00 2027 175.000,00 250.000,00 425.000,00
 
 Ação 2502-Promoção da Pesquisa do Conhecimento Científico, Tecnológico e Inovador Unid. Executora: 18202-FAPERR Metas Físicas: Quantidade: 2026 476 2027 476 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 16.432.252,00 560.000,00 16.992.252,00 2027 17.051.056,00 600.000,00 17.651.056,00
@@ -1437,8 +1263,6 @@ Ação 3565-Fomento a Programas de Empreendimentos Inovadores, Tecnológicos e C
 N° Programa 085-Desenvolvimento Social Ação 2339-Fortalecimento do Sistema Sócioeducativo Unid. Executora: 23602-FECA Metas Físicas: Quantidade: 2026 417 2027 417
 
 SEPLAN / CGPLAN 79
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 89
 
 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 3.243.911,00 25.000,00 3.268.911,00 2027 3.395.867,00 10.000,00 3.405.867,00
 
@@ -1454,8 +1278,6 @@ Ação 2470-Mais Esporte - Mais Cidadania Unid. Executora: 23101-SETRABES Metas 
 
 SEPLAN / CGPLAN 80
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 90
-
 2026 20000 2027 20000 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 5.997.000,00 0,00 5.997.000,00 2027 6.000.000,00 0,00 6.000.000,00
 
 Ação 2479-Fortalecimento da Política de Inclusão e Atenção Integral à Pessoa com Deficiência Unid. Executora: 23603-FEPEDE Metas Físicas: Quantidade: 2026 3715 2027 3715 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 1.194.000,00 30.000,00 1.224.000,00 2027 1.438.983,00 30.000,00 1.468.983,00 Fonte: 1.501 - Outros Recursos não Vinculados - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 1.536.868,00 0,00 1.536.868,00 2027 1.651.440,00 0,00 1.651.440,00
@@ -1470,8 +1292,6 @@ Ação 3551-Fortalecimento do Sistema de Segurança Alimentar e Nutricional de R
 
 SEPLAN / CGPLAN 81
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 91
-
 2026 65.000,00 0,00 65.000,00 2027 85.000,00 0,00 85.000,00
 
 N° Programa 087-Gestão das Politicas de Etnodesenvolvimento Ação 2235-Fomento as Atividades Produtivas Auto Sustentáveis em Terras Indígenas Unid. Executora: 27101-SEPI Metas Físicas: Quantidade: 2026 7410 2027 7410 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 3.130.000,00 269.875,00 3.399.875,00 2027 3.520.333,00 269.875,00 3.790.208,00 Fonte: 1.700 - Outras Transferências de Convênios ou Instrumentos Congêneres da União - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 0,00 12.779.200,00 12.779.200,00 2027 0,00 13.401.970,00 13.401.970,00
@@ -1485,8 +1305,6 @@ Ação 2541-Articulação e Avaliação das Estratégias das Políticas Indígen
 N° Programa 093-Planejamento e Gestão da Política de Assistência Social Ação 2343-Apoio às Ações de Planejamento, Monitoramento e Controle do SUAS-RR Unid. Executora: 23601-FEAS Metas Físicas: Quantidade: 2026 55 2027 55 Dados Financeiros
 
 SEPLAN / CGPLAN 82
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 92
 
 Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 345.000,00 0,00 345.000,00 2027 340.910,00 0,00 340.910,00
 
@@ -1504,8 +1322,6 @@ Ação 2497-Fortalecimento do Conselho Estadual da Crianca e do Adolescente - CE
 
 SEPLAN / CGPLAN 83
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 93
-
 Unid. Executora: 23101-SETRABES Metas Físicas: Quantidade: 2026 73 2027 73 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 425.000,00 30.000,00 455.000,00 2027 130.000,00 30.000,00 160.000,00
 
 Ação 2516-Fortalecimento da Vigilância Socioassistencial Unid. Executora: 23601-FEAS Metas Físicas: Quantidade: 2026 57 2027 57 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 92.000,00 0,00 92.000,00 2027 160.000,00 0,00 160.000,00
@@ -1520,8 +1336,6 @@ N° Programa 096-Prestação da Defesa Jurídica e da Cidadania aos Necessitados
 
 SEPLAN / CGPLAN 84
 
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 94
-
 Metas Físicas: Quantidade: 2026 205247 2027 205247 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 115.415.253,00 2.150.000,00 117.565.253,00 2027 120.017.863,00 2.250.000,00 122.267.863,00
 
 Ação 2378-Operacionalização do Fundo Especial da Defensoria Pública - FUNDPE/RR Unid. Executora: 32601-FUNDPE/RR Metas Físicas: Quantidade: 2026 1 2027 1 Dados Financeiros Fonte: 1.759 - Recursos Vinculados a Fundos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 400.474,00 170.000,00 570.474,00 2027 393.293,00 200.000,00 593.293,00
@@ -1533,5 +1347,3 @@ Ação 3422-Aparelhamento das Unidades da SETRABES Unid. Executora: 23101-SETRAB
 N° Programa 098-Gestão do Consórcio Interestadual de Desenvolvimento Sustentável da Amazônia Legal Ação 2484-Implementação de Políticas Públicas para o Desenvolvimento Sócioeconômico da Amazônia Legal Unid. Executora: 18101-SEADI Metas Físicas: Quantidade: 2026 1 2027 1 Dados Financeiros Fonte: 1.500 - Recursos não Vinculados de Impostos - CO: 0000 Despesa Corrente Despesa Capital Total: 2026 580.000,00 220.000,00 800.000,00 2027 500.000,00 500.000,00 1.000.000,00
 
 SEPLAN / CGPLAN 85
-
-Anexo II Revisão PPA 2026-2027 (19469824) SEI 16101.001347/2025.38 / pg. 95

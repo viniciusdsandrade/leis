@@ -43,8 +43,6 @@ proporcionar a divulgação da profissão de cuidador de idosos no âmbito do es
 
 a formação de cuidadores de idosos no estado;
 
-Praça do Centro Cívico, 202 Centro -- CEP 69301-380 -- Boa Vista Roraima -- Brasil. Fome(95) 4009-5500/5501 ALE-RR na internet: httDs://al.rr.leg.br/.
-
 '\
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA ;Am azânia: Patrbnõnio dos Bmsileiros"
@@ -60,5 +58,3 @@ Art. 5' O Poder Executivo regulamentará a presente lei no que couber.
 Art. 6' Esta lei entra em vigor na data de sua publicação.
 
 Palácio Antõnio Martins, 14 de dezembro de 2022
-
-Praça do Centro Cívico, 202 -- Centro -- CEP 69301-380 Boa Vista Roraima Brasil. Fone (95) 4009-5500/5501 ALE-RR na internet: https:#al rr:lea.br/.

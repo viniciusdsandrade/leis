@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta I.EI foi publicada no DO'"
+LEI Nº 9.515, DE 22 DE NOVEMBRO DE 2011.
 
-Ne,t. D~ta •.~~ /).(.,"10 r" dc;/~,!j . 'o. ",:.,.Ç?, Gerência Executiva de Registro de Atos v Legislação da Caso Civil do Governador
-
-ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATNA casa de Epitécio Pessoa
-
-LEI N° 9.515, DE 22 DE NOVEMBRO DE 2011 AUTORIA: DEPUTADO RANIERY PAULINO
+AUTORIA: DEPUTADO RANIERY PAULINO
 
 Dispõe sobre a reserva preferencial para distribuição ou venda de unidades habitacionais populares ou lotes individuais urbauos para pessoas portadores de deficiência.
 

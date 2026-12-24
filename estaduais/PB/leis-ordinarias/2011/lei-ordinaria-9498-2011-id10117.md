@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins. quê esla
+LEI Nº 9.498, DE 27 DE OUTUBRO DE 2011.
 
-LEI foi publicada no DOE, 'iCJ N"ta Data, '\_\_ .... l \_. ~. 10 1'20 .i~~\_I:...\_~." II ~' /, /r (L.>610\ .\_\_ LA 0\ '" CL. :::\_=~'a-éExecuthia de Registro de Atos 8 ESTADO DA P ARAíJJNialaçãO d. c••• C'vll do Governador
-
-LEI N° 9.498 , DE 27 DEoUTUBRO DE 2011 AUTORIA: DEPUTADO BRANCO MENDES
+AUTORIA: DEPUTADO BRANCO MENDES
 
 Dispõe sobre a criação de um programa de identificação, catalogação e preservação de nascentes de água no Estado da Paraíba, que será denominado Bolsa Verde.
 

@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que eSlf.
-
-LEi io' puolic."d;:; '10 DOE, nesta Data
-
-~+~~:~. 5-[\_\_\_. Gf!1 (·,-, r;i :3: f. 'if2'clJti'/a de R.eg:str~) d ~! ,j,rn~ e l.eg lslFlçáo dil Casa CiWl do Govemaçlc!
-
-ESTADO DA PARAÍBA
-
-LEI N" 8.578 , DE 16 DE JUNHO DE 2008
+LEI Nº 8.578, DE 16 DE JUNHO DE 2008.
 
 Concede o Título de Cidadão Paraibano ao Artista Plástico .Jonas Lourenço.
 

@@ -81,8 +81,6 @@ Procuradoria G. do Estado 500.000 500.000
 
 Sec. de Administração 18.377.000 18.377.000
 
-Governo do Estado de Roraima - Palácio Senador Hélio Campos Praça do CentroCívico - Centro - BoaVista - Roraima - Brasil - CEP: 69.301-970 Tels.: (095) 623 1663 / 623 1979/ 623 1410 - Fax: (095) 623 2440
-
 y
 
 Sec. de Planj. Ind. Comércio 19.440.000 19.440.000

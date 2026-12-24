@@ -49,8 +49,6 @@ Fone/Fax: 0\*\*(95) 21217926/212I7930
 
 DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
-"Amazônia: Patrimônio dos Brasileiros''
-
 **Art. 3o** A Lei n° 857, de 18 dejulho de 2012, passa a vigorar acrescida dos artigos 7°-Á, 7°-B, 7°-C, 7°-D e 7°-E, com a seguinte redação: i
 
 **Art. 7°-A.** A Divisão de Parcelamento e Dívida Ativa do Departamento da Receita passa a denominar-se Divisão de Parcelamento de Tributos Estaduais. (AC) \ •
@@ -80,8 +78,6 @@ VI - um cargo de Chefe do Posto Macuxi (CDI-II), em Chefe do Posto Fiscal Metrop
 Art. 7"-E. À Seção de Ordem Bancária, item 2.1.3.2, do inciso V do
 
 art. 4o, integrante da Coordenadoria-Geral do Tesouro EstadualltsJica
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil
 
 DATIACasa Civil - datl.casacivil.rr@bol.com.br
 

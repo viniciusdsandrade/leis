@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-'d fins que eStd Certifico. para os devias I •
-
-\Mm!:~~E "'~,. 0"' ~':iL~J!{f.Viil:~~5~~"~~()lll' 1 fi -
-
-LEI N° 8.517 '\*
-
-,DE 23 DE ABRIL DE 2008
+LEI Nº 8.517, DE 23 DE ABRIL DE 2008.
 
 Au toriza o Poder Executivo a con tratar operação de crédito junto ao Banco Nacional de Desenvolvimento Econômico e Social - BNDES, no âmbito do Programa de Modernização da Admin istração da Receitas e da Gestão Fiscal, Financeira e Patrimonial das Administrações Esta duais - PMAE, e a oferecer garantias.
 

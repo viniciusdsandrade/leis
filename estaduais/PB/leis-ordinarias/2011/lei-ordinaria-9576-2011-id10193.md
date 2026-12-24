@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.576, DE 07 DE DEZEMBRO DE 2011.
 
-LEI foi pubíicada no DOE.
-
-Ne't O 1 ',!' . .aR.LH.. L:t.ct / l1i:' /r .,.+,:,-'50",'",J."º, \_., ..\_.\_.~ .. ~-,C",21~:- Gerência E.WCllL'.:J do:: RE:gis\r,J de Atos e legislação da Casa Civil do Goyernador
-
-ESTADO DA PARAíBA
-
-LEI N° 9.576 ,DE 07 DE DEZEMBRO DE 2011 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Altera o Art. 1° da Lei n° 8.973, de 23 de novembro de 2009, e dá outras providências.
 

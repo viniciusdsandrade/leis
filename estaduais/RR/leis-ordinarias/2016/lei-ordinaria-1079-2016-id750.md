@@ -33,8 +33,6 @@ Art. Io Fica o Poder Executivo autorizado a abrir ao Orçamento Fiscal do Estado
 
 IELY CAlVjFÜS Governadora do Est>mo de Roraima '..• Sá S>
 
-Praça do Centro Cívico s/n"- CEP: 69J01-380 -Boa Vista-RR - Brasil § E-mail.:gabinetc (a.gabgov.rr.gov.br ^
-
 ## ANEXO I
 
 21 SECRETARIA DE ESTADO DE INFRAESTRUTURA 21101SECRETARIA DE ESTADO DE INFRAESTRUTURA - SEINF
@@ -59,10 +57,6 @@ DESPESAS CAPITAL 102 - - -
 
 TOTAL - 10.500.000,00 10.500.000,00
 
-Praça do Centro Cívico s/nn- CEP: 69.301-380 -Boa Visla-RR - Brasil E-maiI.:gabinetc (agabgov.rr.gov.br
-
-"Amazônia: Patrimônio dos Brasileiros'
-
 ## ANEXO II
 
 21 SECRETARIA DE ESTADO DE INFRAESTRUTURA
@@ -76,5 +70,3 @@ FONTE: 102 - IMPOSTO DE RENDA RETIDO NAS FONTES SOBRE OS CREDITO SUPLEMENTAR REN
 CÓDIGO VALOR ESPECIFICAÇÃO (RS 1,00) 1000.00.00 Receitas Correntes 10.500.000,00 1100.00.00 Receitas Tributárias i 0.500.000.00 1110.00.00 Impostos 10.500.000,00 112.00.00 Impostos sobre o Patrimônio e a Renda 10.500.000.00 1112.04.31 Impostos de Renda Retido nas Fontes sobre os Rendimentos do Trabalho 10.500.000.00
 
 Total 10.500.000,00
-
-Praça do Centro Cívico s/n" -CEP: 69.301 -380 -Boa Vista-RR - Brasil E-mail.:gabineie (agabgov.rr.gov.br

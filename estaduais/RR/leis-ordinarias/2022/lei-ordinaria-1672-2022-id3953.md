@@ -119,8 +119,6 @@ II - em casos previstos em leis específicas.
 
 **§3°** A cessão far-se-á mediante decreto publicado no Diário Oficial do Estado de Roraima, no qual fará constar o prazo de duração, o cargo comissionado ou a função de confiança que será exercida e as condições em que se dará o afastamento
 
-Praça do Centro Cívico, 202 - Centro CEP 69309-380 - 30a Vista - Roraima
-
 "Amazónia: Património dos Brasileiros" Roraima sambina Legislativa
 
 ##### Seção IV Do Enquadramento
@@ -193,8 +191,6 @@ VI - reconhecimento das características específicas de cada tarefa desempenhad
 
 **Art. 16.** São objetivos do SAD, alcançados por meio do SAED e do SAPD:
 
-Praça do Centro Cívico, 202 - Centro CEP 69309-380 — Boa Vista - Roraima
-
 "Amazonia: Parrimónio dos Brasileiros" Roraima Assembleia Legielativa
 
 1 - mensurar os graus de eficiência e eficácia do servidor na Rede Pública Estadual de Educação Básica do Estado de Roraima, no desempenho de suas competências e na prestação de serviços públicos;
@@ -238,8 +234,6 @@ VII - eficácia.
 **§ 3º** Reprovado em conformidade com o parágrafo anterior, o servidor será submetido a processo administrativo, do qual, após ser-lhe garantida a ampla defesa, sendo confirmada a reprovação, decorrerá a sua exoneração.
 
 ##### Seção III Do Subsistema de Avaliação Periódica de Desempenho - SAPD
-
-Praça do Centro Cívico, 202 - Centro CEP 69309-380 - Boa Vista - Roraima
 
 E-mail: superintendencialegislativarr@hotmail.com
 
@@ -758,8 +752,6 @@ CARGOS DE NÍVEL MÉDIO EM EXTINÇÃO (CNME)
 CURSO ESPECÍFICO ATRIBUIÇÕES GENÉRICAS
 
 Assistir e orientar os alunos no aspecto de disciplina, lazer, segurança, saúde, pontualidade e higiene, dentro das dependências escolares e subsidiar o trabalho dos professores.
-
-Praça do Centro Cívico, 202 - Centro CEP 69309-380 - Boa Vista - Roraima
 
 E-mail: superintendencialegislativarr@hotmail.com
 

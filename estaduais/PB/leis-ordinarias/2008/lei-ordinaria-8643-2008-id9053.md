@@ -10,22 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/9053"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/9053/9053_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.643, de 28 de agosto de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cmtlflco . para os devido~ ftns, C:' 1c '-'~ta
-
-:ww )/fb.o.
-
-LEI foi publicada no DOE, naste
-
-Se-. ,.9Pta
-
-Gerência Executiva de Registro de Atos a L~(liSlaçào da Casl!! Civil do G\wcn12(1N
-
-8 . 643 ,DE 28 DE AGOSTO DE 2008
+LEI Nº 8.643, DE 28 DE AGOSTO DE 2008.
 
 Cria a Brigada de Prevenção e Combate ao Incêndio no âmbito da Assembléia Legislativa, e dá outras providências.
 

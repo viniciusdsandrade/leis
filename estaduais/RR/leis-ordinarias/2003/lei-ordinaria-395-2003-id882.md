@@ -51,8 +51,4 @@ Art. 3"A concessão de vagas aos estudantes obedecerá aos critérios estabeleci
 
 Palácio Senador Hélio Campos - RR, 09 de setembro de 2003.
 
-FRANCISCO FLAMARIOIK PORTELA Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380
-
-govtrnoaebomima wlss \_ , \_ 09/09/03 17.56:22 Cui.litn.ii, .!•• r.vJ
+FRANCISCO FLAMARIOIK PORTELA Governador do Estado de Roraima govtrnoaebomima wlss \_ , \_ 09/09/03 17.56:22 Cui.litn.ii, .!•• r.vJ

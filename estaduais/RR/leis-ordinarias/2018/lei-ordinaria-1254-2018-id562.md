@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazónia: Patrimônio dos Brasileiros"
-
 LEI N° 1254 DE 19 DE FEVEREIRO DE 2018.
 
 "Altera e acresce dispositivos normativos à Lei n" 072, de 30 de junho de 1994, que dispõe sobre a organização, estrutura e competência do Contencioso Administrativo Fiscal, sobre os respectivos processos e dá outras providências."
@@ -38,5 +36,3 @@ A GOVERNADORA DO ESTADO DE RORAIMA, no uso de suas atribuições legais, faz sab
 Palácio Senador Hélio Campos, 19 de fevereiro de 2018.
 
 SITE CAM Governadora do Estadt de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Ch'ice sin" - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail:gabinete ideabgw, .rr.gov.br Fone/Fax: (951 21217930 / 21217932

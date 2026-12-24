@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 BSSDBLEIfl l£6ISUm / RORAIMA 22-JW-2814 18:17 600110 1/2
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 951 DE 22 DE JANEIRO DE 2014
 
 "Estima a Receita e fixa a Despesa do Estado para o Exercício Financeiro de 2014."
@@ -47,11 +45,7 @@ QUADRO I RECEITA ORÇAMENTÁRIA R$ 1,00
 
 Receita Tributária \_\_ | 701.490.388 Receitade Contribuição 160.695.38
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • BoaVista-RR - Brasil
-
 DATL/Casa Civil - datl.casacivil.rr@boI.com.br
-
-"Amazônia: Patrimônio dos Brasileiros\*
 
 Receita Patrimonial 62.146.556
 
@@ -309,8 +303,6 @@ b) do excesso de arrecadação, nos termos do art. 43, § 3o, da Lei n° 4.320, 
 
 Fone /Fax: (95) 2121-7926 / 2121-7930 ^
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 c) do superávitfinanceiro do Estado, apurado no balanço patrimonial do exercício de 2013, nos termos do art. 43, § 2o, da Lei n° 4.320, de 1964;
 
 d) do produto de operações de crédito e das respectivas variações monetária e cambial, até o limite autorizado por esta Lei.
@@ -352,5 +344,3 @@ XI - Transpor, remanejar ou transferir recursos de uma categoria de programaçã
 Palácio Senador Hélio Campos/RR, 22 de janeiro de 2014.
 
 JOSÉ 0E ANCHIETA JÚNIOR Governador do Eptado de Roraima
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-1380 • Boa Vista-RR - Brasil Fone /Fax: (95) 2121-7926 / 2121-7930

@@ -10,20 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/15877"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2022/15877/15877_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 181, de 14 de dezembro de 2022
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins que est2
+LEI COMPLEMENTAR Nº 181, DE 14 DE DEZEMBRO DE 2022.
 
-LEI COMPLEMENTAR foi publicada no ,-:·/0 v, fa ·Vm 1!% /'
-
-DOE. Nesta Data � 5 / /\1- I {J.J):Z� , l.v
-
-@-90.\_,..::�..:..-�- Gerência E)(ec utiva de Registro de Atos e ESTADO DA PARAÍBA Leaislacão da Casa Cívil do Governado·
-
-LEI COMPLEMENTAR Nº 1 g,1 DE � � DE DEZEMBRO DE 2022. AUTORIA: TRIBUNAL DE JUSTIÇA DO ESTADO DA PARAÍBA
+AUTORIA: TRIBUNAL DE JUSTIÇA DO ESTADO DA PARAÍBA
 
 Altera o anexo IV da Lei Complementar nº 96, de 3 de dezembro de 2010.
 

@@ -63,8 +63,4 @@ Denarium, Governador do Estado de Roraima, em 13/12/2021, às assinatura eletró
 
 23:40, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3618306 e o código CRC 04FD3A51.
-
-13101.0004588/2021.62 3628708V2
-
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 3628708 SEI 13101 0004588/2021.62/ pg. 2

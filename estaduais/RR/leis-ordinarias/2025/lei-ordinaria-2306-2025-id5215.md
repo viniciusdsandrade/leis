@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 30/12/2025, 19:23 SEI/GRR - 20652073 - Lei Ordinária
 
-Estado de Roraima
-
 LEIN• 2306 DE 31 DE DEZEMBRO DE 2025.
 
 Altera dispositivo da Lei n° 025, de 21 de dezembro de 1992, que dispõe sobre a concessão de incentivos fiscais nas operações de internação de mercadorias industrializadas, nas áreas de livre comércio de Bonfim e Boa Vista e dá outras providências.
@@ -47,6 +45,4 @@ Palácio Senador Hélio Campos/RR, 31. de 2025.
 
 Governador do Estado de Roraima
 
-13101.0000557/2025.66 20652073v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore visualizar&id dorammonts=33ennnzne...
+visualizar&id dorammonts=33ennnzne...

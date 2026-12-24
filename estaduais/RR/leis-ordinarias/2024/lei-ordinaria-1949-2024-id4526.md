@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.949, DE 8 DE MARÇO DE 2024.
 
 Estabelece a Política Estadual de Proteção dos Direitos da Pessoa com Fibromialgia no âmbito do Estado de Roraima e institui o dia 12 de maio como o Dia Estadual de Conscientização da Fibromialgia no Calendário de Eventos do Estado de Roraima.
@@ -66,9 +62,5 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio
 
 Denarium, Governador do Estado de Roraima, em 08/03/2024, às assinatura eletrôniza 16:48, conforme Art. 5º, XIII, "'", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 11802095 e o código CRC 0304FEB5.
-
-13101.0000372/2024.71 12002101V2
 
 loi Prinório MACA CIMATIA AMICI ATIVA 10002101 ac 12101 Annano meno

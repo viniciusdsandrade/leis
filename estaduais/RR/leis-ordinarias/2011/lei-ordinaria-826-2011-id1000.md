@@ -62,5 +62,3 @@ Art. T O Certificado de Habilitação poderá ser cancelado ou suspenso pelo ór
 Palácio Senador Hélio Campos/RR, 24 de novembro de 2011.
 
 FRANCISCO Ütí ASSIS RODRIGUES Governador do Estado de Roraima, em exercício
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil

@@ -98,5 +98,3 @@ E-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932 2
 Palácio Senador Hélio Campos - RR, / \* de janeiro de 2019.
 
 ANTONIO DENARIUM Governador do Estado de Roraima
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail.:gabinete eugabgovar.gov.hr Fone/Fax: (95) 21217930 / 21217932 3

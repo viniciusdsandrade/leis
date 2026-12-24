@@ -181,8 +181,6 @@ III - a desafetação, total ou parcial, dos recursos garantidores.
 
 **§ 4º** O militar estadual permanece filiado ao RPPM, nas seguintes situações:
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 21/07/2017 18:15:02renata.carvalho
 
 \* /02306800885
@@ -343,11 +341,7 @@ III - No mínimo, 20 (vinte) anos de efetivo serviço na Polícia Militar ou no 
 
 **Art. 27.** A transferência para a reserva remunerada ex-officio verificar-se-á sempre que o militar:
 
-Praça do Centro Cívico s/nº - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 21/07/2017 18:15:02renata.carvalho
-
-"Amazônia: Patrimônio dos Brasileiros
 
 I - atingir 60 (sessenta) anos de idade para os oficiais e 58 (cinquenta e oito) para as praças;
 
@@ -547,8 +541,6 @@ II - cessará com a morte do aposentado, não sendo incorporável ao valor da pe
 
 **§ 15** Nos casos de adoção, se ambos os adotantes forem militares, será pago um único benefício.
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 21/07/2017 18:15:02renata.carvalho
 
 **§ 16** Na hipótese citada no parágrafo anterior, caberá aos adotantes indicar qual destes usufruirá o benefício.
@@ -576,8 +568,6 @@ II - à totalidade do subsídio do militar estadual no posto ou graduação, que
 **Art. 41.** Será concedida pensão provisória por morte presumida do militar estadual nos seguintes casos:
 
 I - sentença declaratória de ausência, expedida pela autoridade judicial competente;
-
-Praça do Centro Cívico s/nº - CEP: 69.301-380 - Boa Vista-RR - Brasil
 
 II - desaparecimento ou extravio, no desempenho de qualquer serviço, em viagem, em operações militares, ou em caso de calamidade pública, nos termos do Estatuto dos Militares estaduais;
 
@@ -618,8 +608,6 @@ III - para filho ou irmão inválido, pela cessação da invalidez;
 IV - pelo decurso do prazo de recebimento de pensão pelo cônjuge, companheiro ou companheira, nos termos do inciso V deste artigo.
 
 V - para cônjuge ou companheiro:
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 a) se inválido ou com deficiência, pela cessação da invalidez ou pelo afastamento da deficiência, respeitados os períodos mínimos decorrentes da aplicação das alíneas "b" e "c" deste artigo;
 
@@ -710,8 +698,6 @@ III -terceira ordem de prioridade - o irmão não emancipado, de qualquer condi�
 **§ 9º** Ressalvado o direito do nascituro, não será admitida a inscrição de dependente posteriormente à data da prisão.
 
 **§ 10** Para os efeitos desta Lei Complementar, o beneficiário do auxílio-reclusão equipara-se ao pensionista, no que couber.
-
-Praça do Centro Cívico s/nº - CEP: 69.301-380 - Boa Vista-RR - Brasil
 
 **§ 11** Para a instrução do processo de concessão do auxílio-reclusão, além da documentação comprobatória da condição de segurado e da condição de dependente, prevista em regulamento, serão exigidos:
 
@@ -873,8 +859,6 @@ II - da data em que se tornar definitiva a decisão que houver anulado, por víc
 
 **Parágrafo único.** A documentação será restituída ao interessado depois de certificados pelo comandante, diretor ou chefe, na própria declaração, as espécies dos documentos apresentados com os dados relativos aos ofícios do registro civil que os expediram, bem como os livros, números de ordem e respectivas folhas que contêm os atos originais.
 
-Praça do Centro Cívico s/nº - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 #### CAPÍTULO VI DO TEMPO DE CONTRIBUIÇÃO E DA AVERBAÇÃO
 
 **Art. 79.** O militar estadual terá direito de computar, para fins de concessão dos benefícios dos regimes de que trata esta Lei Complementar, o tempo de contribuição ao Regime Geral de Previdência Social e aos Regimes Próprios de Previdência Social Municipal, Estadual, do Distrito Federal e da União, prestado sob a égide de qualquer regime jurídico.
@@ -973,8 +957,6 @@ X - os valores decorrentes da alienação de bens móveis e imóveis e de direit
 
 **Art. 96.** A avaliação atuarial será realizada anualmente e servirá de base para a revisão ou manutenção da alíquota previdenciária prevista nesta Lei Complementar.
 
-Praça do Centro Cívico s/nº - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 ##### Seção III Da Contribuição e das Obrigações do Estado
 
 **Art. 97.** O plano de custeio do RPPM será revisto anualmente, com base em critérios e estudos atuariais que objetivem o seu equilíbrio financeiro e atuarial, consideradas as características dos respectivos segurados e beneficiários.
@@ -1019,8 +1001,6 @@ I - se for possível serem identificadas as competências a que se refere o paga
 
 II - em caso de impossibilidade de identificação das competências a que se refere o pagamento, aplicar-se-á a alíquota vigente na competência em que for efetuado o pagamento;
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 III - em qualquer caso, as contribuições correspondentes deverão ser repassadas à unidade gestora no mesmo prazo fixado para o repasse das contribuições relativas à competência em que se efetivar o pagamento dos valores retroativos.
 
 **§ 11** As contribuições dos segurados em atividade são devidas mesmo que se encontrem sob o regime de disponibilidade ou gozo de benefícios.
@@ -1041,8 +1021,6 @@ III - em qualquer caso, as contribuições correspondentes deverão ser repassad
 
 **Art. 102.** É vedada a quitação de dívida previdenciária do RPPM mediante a dação em pagamento com bens imóveis ou móveis de qualquer natureza, ações ou quaisquer outros títulos, exceto para amortizar o aporte do desequilíbrio atuarial do Fundo dos militares estaduais.
 
-"Amazônia: Patrimônio dos Brasileiros»
-
 **Art. 103.** O repasse das contribuições devidas ao Gestor do RPPM deverá ser feito por documento próprio, contendo as informações definidas em ato normativo do Conselho Estadual de Previdência.
 
 **Art. 104.** É obrigação do Estado proceder, mensalmente, ao desconto sobre o respectivo subsídio, da contribuição dos segurados ativos, e efetuar até o 15° (décimo quinto) dia do mês seguinte ao de competência, a transferência, em espécie, das contribuições mensais que lhe couberem, para o respectivo Fundo militar.
@@ -1058,8 +1036,6 @@ III - em qualquer caso, as contribuições correspondentes deverão ser repassad
 **Art. 105.** A representação judicial e extrajudicial do RPPM será exercida exclusivamente pelo órgão jurídico do IPER, integrado por profissionais de carreira habilitados para o exercício da profissão, inclusive inscritos na Ordem dos Advogados do Brasil - OAB competindo receber citações em nome do RPPM.
 
 **§ 1º** A execução de créditos tributários, créditos ordinários, extraordinários e multas aplicadas pelo IPER serão realizados pelo órgão jurídico da Autarquia com competência para o feito.
-
-Praça do Centro Cívico s/nº - CEP: 69.301-380 - Boa Vista-RR - Brasil
 
 **§ 2º** A verba de honorários de sucumbência será remetida ao Fundo Jurídico da autarquia e somente poderá ser utilizado para o desenvolvimento de ações direcionadas ao aperfeiçoamento de pessoal e de serviços prestados, excluídas, terminantemente, as que impliquem dispêndios com a remuneração de seu quadro de pessoal e concessão de vantagens aos servidores.
 
@@ -1185,8 +1161,6 @@ IV - a aquisição ou construção de bens imóveis com os recursos destinados �
 
 **§ 3º** Não serão computados, no limite da Taxa de Administração de que trata este artigo, o valor das despesas do IPER custeadas diretamente pelo Estado e os valores transferidos pelo ente ao RPPM para o
 
-Praça do Centro Cívico s/nº - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 pagamento de suas despesas correntes e de capital, desde que não sejam deduzidos dos repasses de recursos previdenciários.
 
 **§ 4º** Cada entidade militar contabilizará como despesa a taxa de administração estabelecida no caput deste artigo, proporcionalmente ao valor da respectiva folha de pagamento do pessoal vinculado ao RPPM, relativamente ao exercício financeiro anterior.
@@ -1247,8 +1221,6 @@ IV - promoverá escrituração contábil distinta da mantida pelo Tesouro Estadu
 
 **§ 4º** Os bens, direitos e ativos de qualquer natureza deverão ser avaliados em conformidade com a Lei n° 4.320, de 17 de março de 1964, e reavaliados periodicamente na forma estabelecida na Portaria MPS n° 916/2003, e suas alterações posteriores.
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 #### CAPÍTULO III DO REGISTRO INDIVIDUALIZADO DOS SEGURADOS
 
 **Art. 127.** O Gestor do RPPM manterá registro individualizado dos seus segurados, que conterá as seguintes informações: 1 - nome e demais dados pessoais, inclusive dos dependentes;
@@ -1295,8 +1267,6 @@ Bombeiros Militares do Estado de Roraima, acometidos de doenças, enfermidades o
 
 **§ 3º** Em caso de cessão do militar estadual, o responsável pelo pagamento do abono de permanência será o órgão ou entidade ao qual se incumbe o ônus pelo pagamento da remuneração ou
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
-
 ПРОБОЇ ВОНО А BRAN
 
 subsídio, salvo disposição expressa em sentido contrário no termo, ato, ou outro documento de cessão ou afastamento do segurado.
@@ -1330,5 +1300,3 @@ subsídio, salvo disposição expressa em sentido contrário no termo, ato, ou o
 **Art. 144.** Esta Lei Complementar será regulamentada, no que couber, pelo Chefe do Poder Executivo.
 
 **Art. 145.** Esta Lei Complementar entra em vigor na data de sua publicação ficando revogados os dispositivos da Lei Complementar n° 51, de 28 de dezembro de 2001 e Lei Complementar n° 194, de 13 de fevereiro de 2012, que com esta conflitarem, e as demais disposições em contrário. Palácio Senador Hélio Campos- RR, 24de julho de 2017. SUELY CAMPOS Governadora do Estado de Roraima
-
-Praça do Centro Cívico s/nº - CEP: 69.301-380 - Boa Vista-RR - Brasil

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
--
-
 PRSSERBLEIA LESISATIUR / PRINA
 
 | Expediente |  | 28-960-281311:16 002187212 |
@@ -54,5 +52,3 @@ Palácio Senador Hélio Campos/RR, 28 de Agosto de 2013.
 1A
 
 JOSÉ DE ANCHIETA JUNIOR Governador do Estado de Roraima -
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926/21217930 carol.melo - 27/08/2013 13:38:08 DATLICasa Civil - datl.casacivil.rr@bol.com.br

@@ -39,8 +39,6 @@ III - nas janelas laterais traseiras e vidros traseiros, desde que o conjunto vi
 
 **Art. 4°.** Esta Lei entrará em vigor na data de sua publicação.
 
-Palácio Antonio Martins - Praça do Centro Cívico, 202 - PABX (095) 623-1516 - Telefax (095) 623-1420 BARA CEP 69.301-380 Boa Vista Roraima Brasil
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
 
 **Art. 5°.** Revogam-se as disposições en contrário.

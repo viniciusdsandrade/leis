@@ -43,19 +43,13 @@ Palácio Senador Hélio Campos/~R, de dezembro de 2011
 
 JOSÉ DF ANC<1IETAJUNIOR Governad r do E tado de Roraima
 
-Praça do Centro Cívico sin°- Centro - CEP: 69.301-3d0 • Boa ista-RR — Brasil
-
 ANEXO A i )A LEI COMPLEMENTAR N° 189 DE 2 DE DEZEMBRO DE 201 I
 
 TÍTULO DO CARGO: COORDENADOR DO NÚCLEO DE PRECATÓRIOS — TJ/DCA-3 DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Coordenar e fiscalizar as etapas de registro, cadastramento, análise, emissão de intimações a entidades devedoras, conferência e acompanhamento dos precatórios, em compatibilidade com a legislação em vigor. DESCRIÇÃO DAS TAREFAS: 1. Assessorar o Presidente do Tribunal na observância da ordem cronológica de quitação dos precatórios, no âmbito de competência do Tribunal; 2. Receber, registrar, analisar e conferir as peças exigidas para formação dos precatórios, certificando sua regularidade; 3. Manter registro atualizado dos precatórios, segmentado por natureza e preferência; 4. Preparar os ofícios requisitórios aos entes devedores; 5. Expedir certidão, indicando os precatórios por ente, para fins de encaminhamento para inclusão no orçamento do exercício seguinte; 6. Propor atos normativos que disciplinem procedimentos relativos ao processamento e ao cumprimento de precatórios, no âmbito do Tribunal; 7. Promover a atualização permanente dos instrumentos e procedimentos inerentes à gestão de precatórios, em compatibilidade com as mudanças e inovações no ordenamento jurídico; 8. Efetivar o levantamento de precatórios pendentes, solicitando às áreas competentes dados ou informações para agilizar sua tramitação no Tribunal; 9. Proporcionar apoio técnico e administrativo ao Presidente e subsidiar o funcionamento de atividades que visem à conciliação, na quitação de precatórios; 10. Manter controle das conciliações efetivadas, para baixa dos precatórios nos registros do Tribunal; 11. Manter o pronto atendimento às partes, prestando as informações demandadas; 12. Cumprir fielmente a legislação sobre a matéria, acompanhando as mudanças na legislação e na tecnologia disponível para aplicação no alcance dos objetivos do Núcleo; 13. Exercer outras atividades inerentes à sua área de atuação. REQUISITOS: Certificado de nível superior em Administração, Ciências Contábeis, Direito or Economia, expedido por instituição de ensino reconhecida pelo MEC. LOTAÇÃO: Núcleo de Precatórios. VINCULAÇÃO ADMINISTRATIVA: Presidência.
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR — Brasil
-
 ANEXO B DA LEI COMPLEMENTAR N° 189DE 2 DE DEZEMBRO DE 2011
 
 TÍTULO DO CARGO: ASSESSOR ESTATÍSTICO — TJIDCA-6 DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Desenvolver atividades inerentes a cálculos estatísticos em geral, criação, análise e interpretação de índices, levantamentos, pesquisas, estudos e análise de dados. DESCRIÇÃO DAS TAREFAS: 14. Auxiliar na realização de levantamentos estatísticos e informações a serem encaminhados ao Conselho Nacional de Justiça referente a insumos, dotação e graus de utilização; litigiosidade; acesso à justiça; perfil das demandas e atividades disciplinares e de correição; 15. Efetuar análises estatísticas e interpretações de dados, emitindo relatórios; 16. Comprovar a validade e a adequação aos objetivos específicos de novos métodos, fórmulas, sistemas de cálculos e outras técnicas, através da realização de estudos e/ou implementação; 17. Emitir pareceres técnicos e subsidiar, através de números, índices e de dados depurados, estudos, programas, planos e ações; 18. Executar outras atividades correlatas. REQUISITOS: Diploma, devidamente registrado, de conclusão de curso de graduação de nível superior em Estatística, emitido por instituição oficial de ensino reconhecida pelo MEC e registro no órgão de classe correspondente. LOTAÇÃO: Núcleo de Planejamento Estratégico e Estatística e Corregedoria Geral de Justiça.
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil
 
 5-
 
@@ -71,12 +65,8 @@ Coordenador 13 4.554,01 59.202,18 I7/DCA-8 Assessor Especial Il 27 3.710,68 100.
 
 Chefe de Gabinete Administrativo 1I 2.530,01 27.830,16 '1'.1/DCA-1 I T.I/DCA-12 1 2.192,66 2.192.66 Assessor Militar Adjunto TRDCA-12 6 2.192.66 13. 155,98 Membro de Comissão Permanente Chefe de Segurança e Transporte de Gabinete 13 2.192,66 28.504,62 TJ/DCA-12 305 1.532.565,22 TOTAL
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil
-
 ANEXO D DA LEI COMPLEMENTAR N° 189 DE 2 DE DEZEMBRO DE 2W 1
 
 Anexo D Resumo do Quadro de Pessoal Cargos Quantidade Subtotal (RS) Efetivos 702 2.150.291,03 Comissionados 305 1.532.565,22, TOTAL 1007 3.682.856,25
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil
 
 110Z3(.1021EWRZSG3G 3G 68.1 oN21VIN31A131 OD13'1 VG3 OX3NV

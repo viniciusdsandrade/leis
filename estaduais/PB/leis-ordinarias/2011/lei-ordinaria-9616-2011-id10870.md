@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, pará o~ devldMllns, que esta
+LEI Nº 9.616, DE 27 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DOE, Ne.ta D.t~g28' I fi? I :;wL( (. ).." /' ( /01 C1\.. ["'-"(..:1 ((\ :.;.,~~ Gerência Executiva de Registro da Aios e legislação da Casa ClvU do Govemsdor
-
-ESTADO DA PARAiBA
-
-LEI N" 9.616 , DE 27 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO CAIO ROBERTO
+AUTORIA: DEPUTADO CAIO ROBERTO
 
 Institui a Semana Estadual da Campanha de Respeito ao Tráfego Aquaviário e de Banhistas.
 

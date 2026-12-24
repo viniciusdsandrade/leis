@@ -347,10 +347,6 @@ FORMA DE PROVIMENTO - Concurso Público. ATRIBUIÇÕES
 
 Exercer função técnica junto à Presidência da Fundação e seus Órgãos de Apoio, Diretorias, Laboratório, Coordenações e Gerências dos Institutos, podendo ser eventualmente nomeado p#ra função de chefia.
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico- Centro - Boa Vista - Roraima - Brasil - CEP69.301 -380 GOVERNO Tels.: (095)623-1663/ 623-1979/ 623-1410 - Fax: (095)623-2410 flids DE RORAIMA O /utidur é> aqui,
-
--AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 DENOMINAÇÃO DO CARGO Empregado de Nível Médio.
 
 FORMA DE PROVIMENTO - Concurso Publico.

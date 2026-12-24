@@ -10,20 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10211"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2011/10211/10211_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.594, de 15 de dezembro de 2011
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os daviaos fins, que esta
+LEI Nº 9.594, DE 15 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DOE, 6 \_\_\_ LK.L'P!:1.( ., No.'. Da! :J<.;'1L;;:~",·:::·.","Co 10; :; c( G"'.:-:r!..:n~cf.'i.~E~-6cutiva d-õ H~gj~tro d'e'Ã't',::~'-;~- Legislação da Casa Civil do Governador
-
-ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-9,594
-
-LEI N ° , DEi5 DE DEZEMBRO DE 2011 AllTORIA: DEPUTADA DANIELLA RlBEffiO
+AllTORIA: DEPUTADA DANIELLA RlBEffiO
 
 Institui o Programa de Acolhida aos Moradores de Rua e dá outras providências.
 

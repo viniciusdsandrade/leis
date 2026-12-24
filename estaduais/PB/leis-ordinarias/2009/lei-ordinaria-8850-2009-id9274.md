@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, neste Data 261 06 107 Vira Live Fá Gerência Executiva de Registro de Atos e Lerslação da Casa Civil do Governador
-
-LEI N° 8.850 , DE 25 DE JUNHO DE 2009
+LEI Nº 8.850, DE 25 DE JUNHO DE 2009.
 
 AUTORIA: PODER EXECUTIVO
 

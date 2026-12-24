@@ -49,8 +49,6 @@ Governadora do Estado de Roraima
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail. gabinele @gabgov.rr.gav.br Fone/Fax: (95) 21217930 / 212|7933 Assembléia Legislativo do Estado de Roraima Protocolo em 28/12 2216
 
 \_hs. 21 mir Bichun sinto
@@ -58,8 +56,6 @@ E-mail. gabinele @gabgov.rr.gav.br Fone/Fax: (95) 21217930 / 212|7933 Assembléi
 01 P8
 
 ESTADO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ## ANEXO I
 
@@ -101,8 +97,6 @@ Praça do Contro Cico sin CEdo 830 380-Boa Vista-R - Brasil
 
 ESTADO DE RORAIMA
 
-"Amazônia: Património dos Brasileiros"
-
 ## ANEXO II
 
 21 SECRETARIA DE ESTADO DE INFRAESTRUTURA
@@ -121,8 +115,6 @@ FONTE: 100 - RECURSO ORDINÁRIOS - RO
 |  | Total | 1.097.263,10 |
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n"- CEP: 69,301-380 -Boa Vista-RR — Brasil
 
 E-mail. gabinele @gabgov.r.gov.br Fone/Fax: (95) 21217930 / 21217932 Assembléin Legislativo do Estado de Roraima Protocolo em 28/12/2046 Centro te mn
 

@@ -10,16 +10,15 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9266"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2009/9266/9266_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.842, de 25 de junho de 2009
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins. que esta
+LEI Nº 8.842, DE 25 DE JUNHO DE 2009.
 
-LEI . ; - . . · '; : . .. : foi publicada no DOE, nesta Pata 1 c; I c-b I o 7' (Ã TI L4 rJM 0\ 0. :; ~'\~ - ~ Gerência Executiva de Registro de Atos e ~ Leo;<t•cao da Casa Civil do Governador
-
-LEI No 8.811? , DE 25 DE JUNHO DE 2009 AUTORIA: DEPUTADO DINALDO WANDERLEY
+AUTORIA: DEPUTADO DINALDO WANDERLEY
 
 Concede o Titulo de Cidadão Paraibano ao Doutor José Bonifácio de Souza.
 

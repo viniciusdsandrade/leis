@@ -45,7 +45,7 @@ III - o orçamento de investimentos das empresas de que o Estado detenha, direta
 
 **Art. 32** - Os valores das receitas e das despesas conti das na Lei Orçamentária Anual e nos quadros que a integram serão expressos segundo os preços correntes em 1994.
 
-**§ 12** - a mensagem governamental que encaminha o projeto orçamentário explicitará:
+**§ 1º** - a mensagem governamental que encaminha o projeto orçamentário explicitará:
 
 I - as hipóteses inflacionárias adotadas para os
 
@@ -55,13 +55,13 @@ períodos de julho a dezembro de 1993 e de janeiro a dezembro de 1994; e
 
 II - os critérios utilizados para a estimativa das receitas do Orçamento Fiscal.
 
-**§ 22** - As propostas orçamentárias parciais serão elabo radas segundo os preços vigentes em junho de 1993.
+**§ 2º** - As propostas orçamentárias parciais serão elabo radas segundo os preços vigentes em junho de 1993.
 
 Art. 42-0 Projeto de Lei Orçamentária será acompanhado de demonstrativo regionalizado do efeito sobre as despesas decor rentes de isenções, anistias, remissões, subsídios e benefícios de natureza financeira, tributária e creditícia.
 
-**§ 12** - Não poderão ser fixadas despesas sem que estejam definidas as fontes de recursos.
+**§ 1º** - Não poderão ser fixadas despesas sem que estejam definidas as fontes de recursos.
 
-**§ 22** - a manutenção de atividades terá prioridade sobre as ações de expansão.
+**§ 2º** - a manutenção de atividades terá prioridade sobre as ações de expansão.
 
 **Art. 52** - Acompanharão a proposta orçamentária, além dos quadros exigidos pela legislação em vigor, os seguintes:
 
@@ -281,11 +281,11 @@ I - natureza da despesa, obedecendo à seguinte classi ficação:
 
 b) despesas de capital: - Investimentos; - Inversões Financeiras; - Amortização da Dívida; - Outras Despesas de Capital.
 
-**§ 12** - A classificação a que se refere o inciso I,des te artigo, corresponde aos agrupamentos de elementos de despesa.
+**§ 1º** - A classificação a que se refere o inciso I,des te artigo, corresponde aos agrupamentos de elementos de despesa.
 
-**§ 22** - Endende-se por categoria de programação o sub-projeto e a subatividade.
+**§ 2º** - Endende-se por categoria de programação o sub-projeto e a subatividade.
 
-**§ 32** - os projetos e atividades descreverão objetivos que caracterizem a ação pública esperada.
+**§ 3º** - os projetos e atividades descreverão objetivos que caracterizem a ação pública esperada.
 
 **Art. 19** - Sem prejuízo das metas e prioridades incorpora das no Plano Plurianual de Investimentos, relativo ao quadriê nio 1992/1995, são considerados prioritários para a administra ção Pública Estadual:
 
@@ -337,11 +337,11 @@ III - a agropecuária como atividade econômica.
 
 **Art. 22** - Se a Lei Orçamentária não for aprovada até o final do exercício de 1993, fica autorizada, até sua aprovação, a exe cução dos créditos orçamentários propostos nos projetos de Lei Orçamentária, à razão de 1/12 (um doze avós) ao mês.
 
-**§ 12** - considerar-se-á antecipação de crédito à conta da
+**§ 1º** - considerar-se-á antecipação de crédito à conta da
 
 Lei Orçamentária a utilização dos recursos autorizados no caput deste artigo.
 
-**§ 22** - Os eventuais saídos negativos apurados serão ajus tados, após a sanção do Governador do Estado, mediante a abertu ra, de créditos adicionais, por meio de remanejamento de dotações.
+**§ 2º** - Os eventuais saídos negativos apurados serão ajus tados, após a sanção do Governador do Estado, mediante a abertu ra, de créditos adicionais, por meio de remanejamento de dotações.
 
 **Art. 23** - A abertura de créditos suplementares e especiais será feita por decreto, nos termos do artigo 42, da lei n2 4.320 de 17 de março de 1964, sem prejuízo de atos preparatórios e com 1ementares no âmbito de cada Poder.
 

@@ -10,20 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/11161"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/11161/11161_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.248, de 11 de novembro de 2010
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOs,
-
-Nesta Data, 12111 - 12010
-
-Gerência Execuriva de Registro da Atos a Legislação da Casa Civil do Governador
-
-LEI N° 9.248 DE NOVEMBRO DE 2010
+LEI Nº 9.248, DE 11 DE NOVEMBRO DE 2010.
 
 AUTORIA: PODER EXECUTIVO DE 11
 

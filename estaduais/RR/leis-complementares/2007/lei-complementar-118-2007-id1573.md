@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia; Patrimônio dos Brasileiros''
-
 LEI COMPLEMENTAR Nm8 DE 24 DE ABRIL DE 2007
 
 "Altera os Anexos da Lei Complementar i n° 018, de 5 de Julho de 1996, que dispõe | sobre a Organização do Quadro de s Pessoal e Plano de Carreira do Poder g Judiciário". ^
@@ -47,8 +45,6 @@ Palácio Senador Hélio Campos / Praça do CentroCívico s/n® • CEP; 301-380 
 
 \
 
-"Amazônia; Patrimônio dos Brasileiros''
-
 LEI COMPLEMENTARN°118 DE24 DEABRIL DE 2007
 
 ANEXO I Cargos Efetivos de Nível Superior Código Cargo Quantidade Venc. Inicial Sub-total TJ/NS -1 Escrivão 30 3.465,00 103.950,00 TJ/NS -1 Analista Processual 30 3.465,00 103.950,00 TJ/NS - 1 Analista de Sistemas 5 3.465,00 17.325,00 TJ/NS - 1 Administrador 3 3.465,00 10.395,00 TJ/NS - 1 Assistente Social 3 3.465,00 10.395,00 TJ/NS - 1 Contador 3 3.465,00 10.395,00 TJ/NS -1 Psicólogo 3 3.465,00 10.395,00 TJ/NS - 1 Biblioteconomista 2 3.465,00 6.930,00 TJ/NS - 1 Pedagogo 2 3.465,00 6.930,00 TOTAL 81 280.665,00
@@ -58,10 +54,6 @@ ANEXO n Cargos Efetivos de Nível Médio Código Cargo Quantidade Venc. Inicial 
 ANEXO ra Cargos Efetivos de Nível Fundamental Código Cargo Quantidade Venc. Inicial Sub-total TJ/NF-1 Auxiliar Administrativo 20 924,00 18.480,00 TJ/NF-2 Motorista 20 693,00 13.860,00 TOTAL 40 ^ 32.340,00
 
 ANEXO IV / Vencimentos Iniciais dos Cargos Afetivos Código VencimentV TJ/NS -1 \ 3.465,00 TJ/NM- 1 ^732,50 TJ/NM-2 M01,50/ TJ/NM-3 pno,5f) TJ/NF-1 / à24,0O TJ/NF - 2 [Jbtoo
-
-Praça do Centro Cívico s/n° • CEP; 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax; 0\*\*(95) 3623-2344/3623-9945
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 LEI COMPLEMENTAR N" 118 DE 24 DE ABRIL DE 2007
 
@@ -76,8 +68,6 @@ TJ/NM- Assistente Judiciário, 1.501,50 1.576,58 1.655,40 1.738,17 1.825,08 1.91
 TJ/NF-2 Motorista 693,00 727,65 764,03 802,23 842,35 884,46 928,69 975,12 1.023,88 1.075,07 1.128,82 1.185,27 1.244,53 1.306,75 1.3
 
 PABX; 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 LEI COMPLEMENTAR N°118 DE 24 DE ABRIL DE 2007
 
@@ -132,8 +122,6 @@ TJ/DAS-411 Agente de Segurança/Motorista 10 1.501,50 li / í!:^i5^ TOTAL 185 5.
 L/^
 
 PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 LEI COMPLEMENTAR N"118 DE 24 DE ABRIL DE 2007
 

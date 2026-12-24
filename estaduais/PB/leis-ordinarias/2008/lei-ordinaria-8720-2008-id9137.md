@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-tentifico, para os devidos fins. que esta El foi publicada no DOE, nesta Data 07 1210
-
-Gerencia Exe Cutiva de Registro de Atos e a Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.720 , DE 06 DE DEZEMBRO DE 2008
+LEI Nº 8.720, DE 06 DE DEZEMBRO DE 2008.
 
 Denomina a Escola Estadual Dr. Gustavo Fernandes de Lima Sobrinho, localizada no município de Mamanguape, neste Estado.
 

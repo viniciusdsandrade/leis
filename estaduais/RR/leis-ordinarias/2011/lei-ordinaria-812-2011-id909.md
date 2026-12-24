@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 •MNMttunsim mmm mm VM>liôm 3X:68
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN0 812 DE 7 DE JULHO DE 2011.
 
 "Dispõe sobre a extinção, por remissão, de créditos tributários relativos ao ICMS da Companhia Energética de Roraima - CERR."
@@ -34,5 +32,3 @@ Art. Io Ficam extintos, por remissão, os créditos tributários relativos ao Im
 Palácio Senador Hélio Campos/RR, 7 de julho de 2011.
 
 JOSÉ DÉ ANCHIÉTA JÚNIOR Governaaor do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930 DATL/Casa Civil

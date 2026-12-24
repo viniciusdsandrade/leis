@@ -47,11 +47,7 @@ XIV - 4° Juizado Especial Civel e Criminal. (AC).
 
 contra criança e adolescente, ressalvados aqueles de competência do Tribunal do Júri. (AC)
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
-
 1, 25 de outubro de 2002
-
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 **Art. 112** 1 - verba de representação no valor de 260% (duzentos e sessenta por cento), incidente sobre o vencimento básico.
 
@@ -72,5 +68,3 @@ Palácio Senador Hélio Campos - RR, 22 de outubro de 2002.
 FRANCISCO FLAMARION/PORTELA
 
 Governador do Estado de Roraima
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Leo rete rosare coidar de tind 3, 25 de outubro de 2002

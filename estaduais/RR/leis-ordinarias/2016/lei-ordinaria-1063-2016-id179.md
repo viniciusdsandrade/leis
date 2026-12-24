@@ -221,8 +221,6 @@ III — instrumento de instituição e convenção de condomínio se for o caso.
 
 **§1°** O registro do parcelamento decorrente de projeto de regularização fundiária de interesse social independe do atendimento aos requisitos constantes na Lei n° 6.766, de 19 de dezembro de 1979.
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR — Brasil
-
 ültitiàténit: Patrittiatilõ dos Brasileiros"
 
 **§2°** Nos termos do Art. 68 da Lei no 11.977, de 7 de julho de 2009, não são devidos custas ou emolumentos notariais ou de registro decorrentes de regularização fundiária de interesse social.
@@ -315,10 +313,6 @@ V —programas e projetos de provisão habitacional desenvolvidos por entidades 
 
 VI — movimentos e associações sem fins lucrativos, para edificação de suas s
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR — Brasil
-
-"Amazónia: Patrimônio dos Brasiloitos"
-
 **§1°** No ato autorizativo e na respectiva escritura constarão a finalidade da doação e o prazo para seu cumprimento.
 
 **§2°** O encargo de que trata o parágrafo anterior será permanente e resolutivo, revertendo automaticamente o imóvel à propriedade do doador, independentemente de qualquer indenização por benfeitorias realizadas se:
@@ -331,7 +325,7 @@ III — ao imóvel, no todo ou em parte, vier a ser dada aplicação diversa da 
 
 **§3°** Nas hipóteses de que tratam os incisos I, II, III, IV e VI do caput deste artigo, é vedada a possibilidade de alienar o imóvel recebido em doação, exceto quando a finalidade for a execução, por parte do donatário, de projeto de assentamento de famílias carentes ou de baixa renda, e desde que, no caso de alienação onerosa, o produto da venda seja destinado à instalação de infraestrutura, equipamentos básicos ou de outras melhorias necessárias ao desenvolvimento do projeto.
 
-**§ 42** Na hipótese de que trata o inciso V, do caput deste artigo:
+**§ 4º** Na hipótese de que trata o inciso V, do caput deste artigo:
 
 I - não se aplica o disposto no § 2's deste artigo ao beneficiário pessoa física, devendo o contrato dispor sobre eventuais encargos e conter cláusula de inalienabilidade por um período de 5 (cinco) anos; e
 
@@ -346,8 +340,6 @@ II - não ser proprietário de outro imóvel urbano.
 **§6°** Se no curso do prazo de vigência da cláusula de inalienabilidade a que se refere o inciso I, do §4° deste artigo, vier o beneficiário a falecer sem deixar herdeiros, o bem retornará ao patrimônio do doador.
 
 **§7°** Nas hipóteses previstas nos incisos V e VI do caput deste artigo, a doação será precedida de oitiva e anuência do Conselho Estadual das Cidades.
-
-"Amazônia: Património dos Brasileiros"
 
 ### TÍTULO IV
 
@@ -376,8 +368,6 @@ VI - o ocupante possuir renda familiar de até 5 (cinco) salários mínimos vige
 **Parágrafo único.** Na composição da Comissão de Avaliação de que trata o caput deste artigo, haverá 01 (um) representante do Conselho Estadual das Cidades.
 
 **Art. 22.** A venda poderá ser parcelada em até 240 (duzentos e quarenta) prestações mensais e consecutivas, com correção monetária anual pelo (IPCA) observada, como parcela mínima, a quantia correspondente a 10% (dez por cento) do salário mínimo vigente.
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR — Brasil
 
 "Ãmarônia: Patrimônio dos Brendloiros"
 
@@ -443,10 +433,6 @@ IV — a posse mansa e pacífica, consolidada ou em consolidação.
 
 **Parágrafo único.** O pagamento integral do preço, se à vista, ou do sinal mínimo, em se tratando de venda e compra parcelada, deverá ser realizado pelo adquirente no prazo máximo de 30 (trinta) dias, contados da cientificação do interessado.
 
-Praça do Centro Cívico s/& - CEP: 69.301-380 -Boa Vista-RR — Brasil
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 **Art. 37.** Enquanto não liquidadas suas obrigações, o adquirente não poderá doar ou vender o imóvel, sob pena de rescisão contratual e de reversão do imóvel ao domínio do Estado, independentemente da devolução dos valores pagos pela aquisição e de qualquer indenização por benfeitorias e acessões realizadas.
 
 **Parágrafo único.** O adquirente ou seu representante legal, durante o processo administrativo de regularização urbana, não poderá abandonar o imóvel por mais de 06 (seis) meses ininterruptos, exceto se comprovar mediante documentos ou prova testemunhal dos circunvizinhos, motivo de caso fortuito ou força maior, sob pena de reintegração da área ao Estado, independentemente de qualquer indenização por benfeitorias e acessões realizadas.
@@ -464,8 +450,6 @@ DA CONCESSÃO DE USO ESPECIAL PARA FINS DE MORADIA
 **Art. 41.** A regularização fundiária poderá ser realizada por meio de concessão de uso especial para fins de moradia ao ocupante de imóvel urbano de domínio do Estado, quando não atendidos os requisitos de doação ou venda.
 
 **Art. 42.** Para a outorga de concessão de uso especial para fins de moradia deverão ser atendidos os seguintes requisitos:
-
-"Amazônia: Património dos Brasileiros"
 
 I — a área ocupada deverá ser igual ou inferior a 250m2 (duzentos e cinquenta metros quadrados);
 
@@ -522,8 +506,6 @@ TITULO VI
 DA CONCESSÃO DE DIREITO REAL DE USO PARA FINS DE MORADIA E MISTA
 
 **Art. 49.** A regularização poderá ser realizada por concessão de direito real de uso para fins de moradia e mista, gratuitamente ou não, por tempo certo ou indeterminado, para fins específicos de regularização fundiária de interesse social, urbanização, industrialização, edificação, cultivo da terra, aproveitamento sustentável das várzeas, preservação das comunidades tradicionais e seus meios de subsistência ou outras modalidades de interesse social em áreas urbanas, quando o ocupante não preencher os requisitos dos Títulos III, IV e V desta Lei.
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR — Brasil
 
 di4Inatônis: Patfiltrahlo dos BrasitoIr00
 
@@ -615,11 +597,7 @@ III — responder pelas tarifas dos serviços públicos e encargos tributários.
 
 I — dar ao imóvel destinação diversa daquele objeto da concessão;
 
-II — adquirir a propriedade ou concessão de uso sobre outro imóvel urba que não seja
-
-"Amazônia: Patrimônio dos Brasileiros"
-
-para uso residencial;
+II — adquirir a propriedade ou concessão de uso sobre outro imóvel urba que não seja para uso residencial;
 
 III — transferir o exercício da atividade objeto da concessão.
 
@@ -647,8 +625,6 @@ DISPOSIÇÕES FINAIS
 
 **Art.67.** O Poder Executivo estadual, quando em área rural de até gdatro módulos
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR — Brasil
-
 ESTAM) DE RORAIMA "Amazônia: Patrimônio dos Brasileiros" fiscais, ao conceder o título de propriedade emitirá de igual forma a licença ambiental para exploração de 20% (vinte por cento) da área, sujeitando àquele a quem foi concedido o título ao pagamento da taxa de licença, cujos documentos de arrecadação serão parte da licença.
 
 **§1°** O não pagamento da licença até 180 (cento e oitenta) dias tornará a licença sem efeito.
@@ -672,8 +648,6 @@ II - declaração firmada pelo requerente, sob as penas da lei, de que não seja
 III - declaração firmada pelo requerente, sob as penas da lei, de que não há contestação de terceiro sobre a área a ser regularizada.
 
 **§1°** Em se tratando de beneficiários de assentamento rural e de agricultura iliar, a
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR — Brasil
 
 "Amaiânia: Patrimenlo dos Brasileiros" declaração prevista no inciso II deste artigo não inclui ser proprietário, ocupante ou possuidor de imóvel urbano e rural.
 
@@ -699,8 +673,6 @@ III — de interesse da segurança pública, da preservação ambiental e da pro
 
 IV — em que presentes condições topográficas, sanitárias e ecológicas que desaconselhem à edificação; (-7
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR — Brasil
-
 "Amazônia: PatrIrnohi0 dos Brasileiros°
 
 V — reservado à construção de represas e obras congêneres; ou
@@ -723,8 +695,6 @@ VI — situado em via de comunicação.
 
 **Art. 81.** Fica vedada a regularização fundiária, a título oneroso ou não, de bens imóveis do Estado com área superior a 3.000m2, sem autorização prévia da Assembléia Legislativa do Estado de Roraima.
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR — Brasil
-
 "Antatania: Patrimonlo dos BrasIlefros"
 
 **Art. 82.** Os títulos definitivos, ou documentos de certidão de posse ou licença de ocupação emitida pelo ITERAIMA, que estejam de acordo com os processos originários do INCRA, são válidos e passam ter valor legal em qualquer órgão ou Instituição Federal, Estadual ou Municipal, desde que não haja demandas ou conflitos em relação às terras.
@@ -746,5 +716,3 @@ Decreto, a regularização dos imóveis que se subsumem a esta Lei e necessitem 
 Palácio Senador Hélio Campos/RR, JUNHO de 2016.
 
 GoveriT ora do Estado e Roraima
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR — Brasil

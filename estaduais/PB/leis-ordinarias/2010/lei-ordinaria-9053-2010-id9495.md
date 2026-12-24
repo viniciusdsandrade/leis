@@ -10,14 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/9495"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/9495/9495_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.053, de 16 de março de 2010
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-~ertifico, para os devidos fins, que e51<:. ':a 9' o publicada no DOE, na.l. Data I 03 I j Q fdÔr 0\ rb, ,- ' ~ " Gerência E- )COC(jl,\~ (J- R'" P\ ...... " ESTADO DA PARAIBA t 8Oi!ilncao da c"as. ~ . a9!~!ro de A!os f a IVII ( 1(1 :~(Jvf"rlado ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI N" 9 . 053 , DE 1 6 DE MARÇO DE 2010.
+LEI Nº 9.053, DE 16 DE MARÇO DE 2010.
 
 Autoriza o Estado da Paraíba, por intermédio da Secretaria de Estado do Desenvolvimento da Agropecuária e da Pesca, a instituir medidas de estímulo à renegociação de dividas oriundas do Programa Nacional de Fortalecimento da Agricultura Familiar - PRONAF c dá outras providencias.
 

@@ -71,8 +71,6 @@ III - às vias públicas e aos espaços ao ar livre;/ /
 
 IV - às residências; pH7
 
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX (95) 3621-4000 - Telefax: (95) 3623- 0033 / 3623- 9409
-
 (j£
 
 00 ESTADO DE RORAIMA

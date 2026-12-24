@@ -28,5 +28,3 @@ Art. Io - Fica denominado de Hospital Estadual José Guedes Catão, a unidade ho
 **Art. 3o** - Revogam-se as disposições em contrário.
 
 Palácio SenadorHéJie-Cámpos -"RR, 03 de Abril de 1997.
-
-Governo do Estado de Roraima - Palácio Senador Hélio Campos Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP: 69.301-970 Tels.: (095) 623 1663 / 623 1979 / 623 1410 - Fax: (095) 623 2440

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.331, de 11 de fevereiro de 2026
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.331, DE 11 DE FEVEREIRO DE 2026.
 
 Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2026.
@@ -129,15 +127,11 @@ XI - recursos de operações de crédito autorizadas.
 
 Palácio Senador Hélio Campos/RR, 11 de fevereiro de 2026.
 
-(assinatura eletrônica)
-
 ANTONIO DENARIUM Governador do Estado de Roraima
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 11/02/2026, às 10:50, conforme
 
 Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 21124521 e o código CRC 39B8C6B7.
 
 ## ANEXO I
 

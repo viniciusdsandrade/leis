@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cerlifico, parn os devidos fins que est2
+LEI COMPLEMENTAR Nº 173, DE 20 DE ABRIL DE 2022.
 
-LEI COMPLEMEt~TAR foi publicada no DOE\_,Ns~\J ~~-/~ /ma Ç16 - - ' - - - " - - --<--=-..>..----'-'-- Gerência E,.:0cutiva de Registro de .A.tos e ESTADO DA PARAÍBA lec1isLx2io da Casa Civil do Governad 0 •
-
-LEI COMPLEMENTAR Nº 173 DE 20 DE ABRIL DE 2022. AUTORIA: PODER JUDICIÁRIO
+AUTORIA: PODER JUDICIÁRIO
 
 Eleva a Comarca de Patos para a 3ª Entrância do Poder Judiciário do Estado da Paraíba.
 

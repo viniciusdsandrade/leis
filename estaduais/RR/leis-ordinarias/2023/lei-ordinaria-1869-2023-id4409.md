@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.869, DE 2 DE OUTUBRO DE 2023.
 
 Acrescenta alínea "d" ao inciso IV do art. 132 da Lei n° 59, de 28 de dezembro de 1993, que dispõe sobre o Sistema Tributário Estadual e dá outras providências.
@@ -49,12 +45,4 @@ sei! Documento assinado eletronicamente por Antonio
 
 Denarium, Governador do Estado de Roraima, em 02/10/2023, às 5sinatur eletronic 18:49, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 10293404 SEI 13101.0002818/2023.11/ pg. 1
-
-endereço https://sei.rr.gov.br/autenticar informando o código verificador 10233689 e o código CRC 7F52A1F8.
-
-13101.0002818/2023.11 10293404v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 10293404 SEI 13101.0002818/2023.11/ pg. 2
+A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o

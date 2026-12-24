@@ -37,10 +37,6 @@ i •
 
 ••-'
 
-Praça do Centro Cívico s/n"- CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinctc (ogabgov.rr.gov.br
-
-'Amazônia: Patrimônio dos Brasileiros"
-
 ## ANEXO I
 
 21 SECRETARIA DE ESTADO DA INFRAESTRUTURA
@@ -79,8 +75,6 @@ DESPESAS CAPITAL 102
 
 TOTAL - 3.385.000,00 3.385.000.00
 
-Praça do Centro Cívico s/n°- CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinctc (agabgov.rr.gov.br
-
 F-A-—^^-^
 
 ## ANEXO II
@@ -96,5 +90,3 @@ FONTE: 102 - IMPOSTO DE RENDA RETIDO NAS FONTES SOBRE CREDITO SUPLEMENTAR OSREND
 CÓDIGO ESPECIFICAÇÃO VALOR(RS 1,00) 1000.00.00 Receitas Correntes 3.385.000,00 1100.00.00 Receitas Tributárias 3.385.000.00 1110.00.00 Impostos 3.385.000.00 1112.00.00 Imposto sobre o Patrimônio e a Renda 3.385.000,00 1112.04.31 Imposto de Renda Retido nas Fontes sobre os Rendimentos do Trabalho 3.385.000.00
 
 Total 3.385.000.00
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinetc (".-gabgov.rr.gov.br

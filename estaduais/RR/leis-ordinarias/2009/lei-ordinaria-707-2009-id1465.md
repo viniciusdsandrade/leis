@@ -90,5 +90,3 @@ Subtotal: 0,00 0,00 0,00
 Demais Fontes: 0,00 0,00 0,00
 
 Total: 1.000.000,00 100.000,00 1.210.000,00
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vlsta-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 2121-7926/2121-7930

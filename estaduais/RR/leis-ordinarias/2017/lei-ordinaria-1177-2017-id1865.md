@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N.° 1177 DE 27 DE ABRIL DE 2017.
 
 Altera o Art. 3° da Lei n° 232, de 30 de setembro de 1999, que cria o Fundo de Desenvolvimento Industrial do Estado de Roraima — FDI e o Conselho Diretor do Fundo de Desenvolvimento Industrial do Estado de Roraima - CDI.
@@ -32,5 +30,3 @@ A GOVERNADORA DO ESTADO DE RORAIMA, no uso de suas atribuições legais, faz sab
 Palácio Senador Hélio Campos, 27 de abril de 2017.
 
 t 0- co co cn P Governadora do Estado d¢ Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-maiL:gabinete agabgov.rr.gov.br Fone/Fax: (95) 21217930/ 21217932

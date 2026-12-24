@@ -114,6 +114,14 @@
    "epigrafe": "LEI Nº 9.931, DE 8 DE JUNHO DE 2026."
   },
   {
+   "caminho": "AL/leis-ordinarias/2026/lei-ordinaria-10130-2026-id4161.md",
+   "titulo": "LEI ORDINARIA nº 10.130, de 04 de dezembro de 2026",
+   "fonte": "https://sapl.al.al.leg.br/norma/4161",
+   "texto_de": "AL/leis-ordinarias/2026/lei-ordinaria-10030-2026-id4034.md",
+   "titulo_do_texto": "LEI ORDINARIA nº 10.030, de 25 de agosto de 2026",
+   "epigrafe": "LEI Nº 10.030, DE 25 DE AGOSTO DE 2026"
+  },
+  {
    "caminho": "AL/leis-ordinarias/2026/lei-ordinaria-9831-2026-id3792.md",
    "titulo": "LEI ORDINARIA nº 9.831, de 25 de março de 2026",
    "fonte": "https://sapl.al.al.leg.br/norma/3792",
@@ -336,6 +344,14 @@
    "texto_de": "AM/leis-ordinarias/2026/lei-ordinaria-8110-2026-id14710.md",
    "titulo_do_texto": "Lei Ordinária nº 8.110, de 18 de março de 2026",
    "epigrafe": "LEI Nº 8.110, DE 18 DE MARÇO DE 2026."
+  },
+  {
+   "caminho": "AM/leis-ordinarias/2026/lei-ordinaria-8655-2026-id15326.md",
+   "titulo": "Lei Ordinária nº 8.655, de 15 de dezembro de 2026",
+   "fonte": "https://sapl.al.am.leg.br/norma/15326",
+   "texto_de": "AM/resolucoes/2026/resolucao-legislativa-1185-2026-id15326.md",
+   "titulo_do_texto": "Resolução Legislativa nº 1.185, de 15 de dezembro de 2026",
+   "epigrafe": "RESOLUÇÃO LEGISLATIVA Nº 1.185, DE 15 DEZEMBRO DE 2026"
   },
   {
    "caminho": "AM/resolucoes/2020/resolucao-legislativa-1-2020-id10736.md",
@@ -2408,6 +2424,14 @@
    "texto_de": "RO/decretos-legislativos/2026/decreto-legislativo-3442-2026-id13779.md",
    "titulo_do_texto": "Decreto Legislativo nº 3.442, de 15 de abril de 2026",
    "epigrafe": "DECRETO LEGISLATIVO N° 3.442, DE 15 DE ABRIL DE 2026. Concede o Título"
+  },
+  {
+   "caminho": "RO/decretos-legislativos/2026/decreto-legislativo-3771-2026-id14345.md",
+   "titulo": "Decreto Legislativo nº 3.771, de 02 de dezembro de 2026",
+   "fonte": "https://sapl.al.ro.leg.br/norma/14345",
+   "texto_de": "RO/decretos-legislativos/2026/decreto-legislativo-3778-2026-id14365.md",
+   "titulo_do_texto": "Decreto Legislativo nº 3.778, de 02 de dezembro de 2026",
+   "epigrafe": "DECRETO LEGISLATIVO Nº 3.778, DE 2 DE DEZEMBRO DE 2026"
   },
   {
    "caminho": "RO/leis-ordinarias/2007/lei-ordinaria-1727-2007-id3703.md",

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1521, DE 13 DE OUTUBRO DE 2021 Dispõe sobre o Programa de Incentivo à Aposentadoria - PIA, destinado aos servidores efetivos do Tribunal de Contas do Estado de Roraima, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA, Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
@@ -75,4 +73,4 @@ No mês de MAIO/2022 No mês de JUNHO/2022
 
 No mês de JULHO/2022 No mês de AGOSTO/2022 No mês de SETEMBRO/2022 No mês de OUTUBRO/2022 No mês de NOVEMBRO/2022 No mês de DEZEMBRO/2022
 
-Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 13/10/2021, às 18:49, conforme Art. 5° °, XII, bi, do Decreto N° 27.971-E/2019. A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 3125401 e o código CRC 0925A0A0.
+Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 13/10/2021, às 18:49, conforme Art. 5° °, XII, bi, do Decreto N° 27.971-E/2019.

@@ -68,8 +68,4 @@ Código Quantidade Vencimento (R$) Subtotal (R$) TJ/FC-1 10 10.284,58 102.845,80
 | assinatura |  |  |  |
 | eletronica do Decreto N° 27.971-E/2019. |  |  |  |
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 8282360 e o código CRC D2E14596.
-
-13101.0001070/2023.39 8282360v5
-
 88114101 008020/0092201n7

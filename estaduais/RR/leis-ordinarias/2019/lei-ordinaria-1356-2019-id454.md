@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-"Amazônia: Património dos Brasileiros"
-
 LEIN° 1.356 DE 25 DE NOVEMBRO DE 2019.
 
 Dispõe sobre a Instituição do Fundo Estadual de Trabalho de Roraima-FET/RR e da Criação do Conselho Estadual do Trabalho, Emprego e Renda/CETER-RR e dá outras providências.
@@ -40,8 +38,6 @@ DOS RECURSOS DO FUNDO ESTADUAL DO TRABALHO DE RORAIMA-FET/RR
 I - dotação específica consignada anualmente no orçamento estadual destinada ao Fundo Estadual do Trabalho de Roraima-FET/RR;
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 E-mail.:governadon@govemadoria.rr.gov.br
 
@@ -80,8 +76,6 @@ XI - outros recursos que lhe forem destinados.
 DA APLICAÇÃO DOS RECURSOS DO FUNDO ESTADUAL DO TRABALHO DE RORAIMAFET/RR
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Civico s/o® - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 :-mail.:governadori@:eovernadoria.rr.eov.b
 
@@ -125,8 +119,6 @@ X - custeio, manutenção e pagamento das despesas conexas aos objetivos do Fund
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail. governadon@governadoria.rr.gov.br
 
 Fone/Fax: (95) 21217930/ 21217932
@@ -161,13 +153,9 @@ III - estimular a efetivação das receitas a que se refere o artigo 2º.
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail :govemador@govcmadoria.r.gov.br
 
 Fone/Fax: (95) 21217930/ 21217032
-
-"Amazônia: Património dos Brasileiros"
 
 **Art. 6°** O Órgão Estadual responsável pela execução das ações e serviços da politica de trabalho, emprego e renda prestará contas trimestralmente e anualmente ao Conselho do Trabalho, Emprego e Renda de Roraima- CETER-RR, sem prejuízo da demonstração da execução das ações ao Conselho Deliberativo do Fundo de Amparo ao Trabalhador - CODEFAT;
 
@@ -188,8 +176,6 @@ CAPITULO V DO CONSELHO ESTADUAL DO TRABALHO, EMPREGO E RENDA
 **§ 2°** O Conselho poderá criar Grupo Técnico para assessoramento Conselheiros nos assuntos de sua competência.
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 E-mail.:governadon@governadoria.rr.gov.br
 
@@ -226,8 +212,6 @@ XIII - incentivar a instituição de Conselhos Municipais do Trabalho, pela Câm
 XIV - propor programas, projetos e medidas que incentivem o associativismo e a auto-organização como forma de enfrentar o impacto do desemprego nas áreas urbana e rural do Estado,
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 E-mail.:governador@goveradoria.rr.gov.br
 
@@ -277,8 +261,6 @@ b) Empresa Brasileira de Pesquisa Agropecuária- EMBRAPA:
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico sin° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail.:governadon@governadoria.rr.gov.br
 
 Fone/Fax: (95) 21217930 / 21217932
@@ -308,8 +290,6 @@ Parágrafo único, A Secretaria Executiva do Conselho será exercida por servido
 **Art. 13.** Ficará a cargo do Governo Estadual, através do Órgão vinculado, por intermédio das Unidades Estaduais do SINE, o apoio e os suportes administrativos necessários para a implantação, organização, estrutura e funcionamento do Conselho Estadual do Trabalho, Empregos Renda-CETER/RR e de sua Secretaria Executiva.
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 E-mail.:governadon@governadoria.rr.gov.br
 
@@ -346,8 +326,6 @@ ANTONIO DENARIUM
 Governador do Estado de Roraima
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 E-mail.: governadon@ governadoria.rr.gov.br
 
@@ -406,8 +384,6 @@ Conselheiros da COER - Função não remunerada, conforme (RESOLUÇÃO N" 827, d
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n°- CEP: 69.301-380 Boa Vista-RR - Brasil
-
 E-mail.:governador@governadoria.ir.gov.br
 
 Fone/Fax: (95) 21217930/21217932
@@ -458,8 +434,6 @@ mãe:2. 1 Flash bios Plug & "Play, atualizavel por software;2. 2
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico sin? - CEP: 69.301-380 -Boa Vista-RR~-Brasil
-
 E-mail governador@governadoria.degox.bE
 
 Fonc/Fax: (95) 21217930/21217932
@@ -500,8 +474,6 @@ Bandeja de entrada de pelo menos 250 folhas.
 
 Palácio Senador Helin Compor
 
-Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:govcrnador@governadoria.rr.gov.br Fone/Fax: (95) 21217930/21217932
-
 5 PAPEIS SUPORTADOS - NO MINIMO 5.I Papel A4 5.2 Folio 5.3 Oficio 11 5.4 Carta 6 PORTAS 6.1 USB Compativel com especificação USB 2.0 7 CICLO DE TAREFA, MÁXIMO. 7.1 Pelo menos 25.000 páginas/mês 8 EMULAÇÃO 8.2 Pelo menos PCL 5 9 COMPLEMENTOS 9.1 Manuais em português 9.2 Cabo de força 9.3 Cabo USB 10 CERTIFICADOS E GARANTIAS 10.1 ISO 9002 ou superior do fabricante 10.2 Garantia Local On site de no mínimo 01 ano GRAVADOR DE VOZ DIGITAL Características Marca Sony Linha PX Series Modelo PX470 Memória interna 4 GB Tipos de cartão de memória micro SD Card Formato de gravação AUDIO Formato de reprodução AUDIO Tempo máximo de gravação 1093 h Peso 74 g 300,00 300,00
 
 Descrição Ligação direta USB para a transferência rápida de ficheiros ESPECIFICAÇÕES, - Memória interna de 4 GB, expansivel até 32 GB com cartão microSD - O sistema de microfone S regista nitidamente sons distantes ou 6. suaves UND 01
@@ -511,8 +483,6 @@ Descrição Ligação direta USB para a transferência rápida de ficheiros ESPE
 MEMÓRIA INCORPORADA 4 GB TEMPO MAX. GRAVAÇÃO MP3 A 128 KBPS 59 horas 35 minutos DUR. BATERIA PARA GRA. MP3 A 128 KBPS 57 horas TERMINAIS DE SAÍDA E ENTRADA [PC I/F] USB de alta velocidade [Entrada] Tomada de entrada para microfone estéreo [Saída] Tomada de auriculares estéreo PESO 74 g 2,7 oz Total: 13.549,90
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Civico s/n" - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:governador@govcrnadoria.rr.gov.br Fone/Fax: (95) 21217930/ 21217932
 
 ## ANEXO III
 
@@ -551,8 +521,6 @@ MATERIAL DE EXPEDIENTE - CETER/RR
 | 11 (normal a escrita, tinta na cor preta, caixa com 50 unidades. |  | 50,00 100,00 |
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 B-mail.:governador@governadoria.rr.gov.br
 
@@ -596,8 +564,6 @@ Fonc/Fax: (95) 21217930/ 21217932
 | 26 ¡identificação do fabricante, marca do produto, prazo de validade. |  |  | 11,47 | 22,94 |
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Civico s/n° - CEP: 69.301-380-Boa Vista-RR -- Brasil
 
 E-mail.:governadon@governadoria.rr.gov.br
 
@@ -645,8 +611,6 @@ Livro Protocolo com 200 folhas, capa dura em papelão revestida em papel Und off
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Civico s/n° - CEP: 69.301-380-Boa Vista-RR - Brasil
-
 E-mail.:governadon@governadoria.rr.gov.br
 
 Fone/Fax: (95) 21217930/ 21217932
@@ -688,13 +652,9 @@ R$ 1.038,86 R$ 2.212,90 BV-RR, 20/05/20 TS
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Civico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail.:governador@governadoria.rr.gov.br
 
 Fone/Fax: (95) 21217930/ 21217932
-
-"Amazônia: Património dos Brasileiros"
 
 ## ANEXO IV
 
@@ -721,5 +681,3 @@ Copos plásticos: descartáveis para café, termotornados, 1" linha,
 |  |  |  | 10,14 | 57,03 |
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n\* - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:governador@govcmadoria.rr.gov.br Fone/Fax: (95) 21217930/21217932

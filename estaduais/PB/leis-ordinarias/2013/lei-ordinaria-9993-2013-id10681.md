@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-éertiíico, p2ra os do.vidos fins , que esta . . . ':: I füt t,u blic.ada no D O El
+LEI Nº 9.993, DE 29 DE MAIO DE 2013.
 
-NO"t<1 D~ .J?E~\_L~:;/~ ~J..4,...\_...Kê.J ..\_.. .....\~b.L.....~. Geréncj() t:·xí;!clIl iva dü Renistl'O de Atos e Legislação dfl Casa Civil do Governador
-
-ESTADO DA PARAÍBA ASSEMBLEIA LEGISLA TIV A Casa de Epitácio Pessoa
-
-LEI N° 9.993, DE 29 DE MAIO DE 2013. AUTORIA: DEPUTADO FREI ANASTÁCIO
+AUTORIA: DEPUTADO FREI ANASTÁCIO
 
 Dispõe sobre a obrigatoriedade da exposição em todas as unidades de saúde de cartaz informativo sobre a distribuição gratuita de medicamentos e dá outras providências.
 

@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.329, DE 11 DE JANEIRO DE 2011.
 
-LEI foi publicada no DOE, Nesta Data. ?"""L:-'-'-I-.L:;~U , ,")' ',<" --- ;;:;=~:::~~~" V./' Li C\ Ger~nCl8 Executjva de RFJgistfO de Atos 6' LeglstaçAo da Cau Civil do Governador
-
-LEI N° 9 .329 ,DE 11 DE JANEIRO DE 2011 AUTORIA: DEPUTADO RICARDO BARBOSA
+AUTORIA: DEPUTADO RICARDO BARBOSA
 
 Institui o Programa de Inspeção de Segurança Veicular e Emissões de Gases Poluentes e Ruidos, destiuado à realização de vistoria obrigatória uos veiculos automotores com mais de 10 anos de publicação.
 

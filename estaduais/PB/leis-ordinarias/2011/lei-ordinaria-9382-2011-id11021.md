@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Gertilico, para os devidos fins, que e~~a
+LEI Nº 9.382, DE 15 DE JUNHO DE 2011.
 
-LEi foi publicada no DO-,
-
-" ·.w N ~~~LL.i:L el~'~=~18' -S-o(:.,\_ & "..l-ir -'-'" ESTADO DA PARAiBA A.SSEMBLtlA LRGlSLADVA Cam bEpilAdo P \_ Gêi"tncla Executiva de RegIstro de Atu ... e Leglslaçlo da Casa Civil do Governador
-
-LEI N° 9.382, DE 15 DE JUNHO DE 2011 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Concede remissllo dos créditos tributários relacionados a Imposto e Taxas Estaduais, nas condições que especifica, e dá outras providências.
 

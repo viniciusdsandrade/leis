@@ -281,8 +281,6 @@ IV - criação de instrumentos específicos d estímulo à atividade associativa
 
 **Art. 30.** Os órgãos e as entidades da admin stração pública estabelecerão uma política de estímulo à inovação de produtos e processos de estão e operação das microempresas
 
-Praça do Centro Cívico, n° 202 - Centro - Fone (95) 3623- 395 - Telefax: (95) 3623-3623 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE- na internet: www.al.rr.gov.br
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA — Amazônia: Patrimônio dos Brasileiros'. ASSEMBLEIA LEGISLATIVA
 
 e empresas de pequeno porte, inclusive apoiando a constituição de incubadoras, com os seguintes objetivos:
@@ -353,8 +351,6 @@ IV - recebimento de editais e encaminhamento a entidades representativas das mic
 
 V - promoção de seminários sobre modalidades de apoio tecnológico, suas características e forma de operacionalização.
 
-Praça do Centro Cívico, n° 202 - Centro - Fone (95) 3623- 395 - Telefax: (95) 3623-3623 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE- na Internet: ww w.al.rr.gov.br
-
 ASSEMBLEIA LEGISLATIVA DO ESTAM O DE RORAIMA "Amazônia: Patrimônio dos BrasihÁiros" 411r) ASSEMBLEIA LEGISLATIVA
 
 ##### Seção II Incentivos Fiscais à Inovação
@@ -378,8 +374,6 @@ I — apoiar programas de inovação voltados às microempresas e empresas de pe
 II — promover a transferência de conhecim nto das instituições científicas e tecnológicas do estado de Roraima para as microempresas e empresas de pequeno porte, contribuindo para melhorar seus produtos, processos e serviços; e
 
 III — estimular a pesquisa, o desenvolvimento e a inovação nas microempresas e empresas de pequeno porte.
-
-Praça do Centro Cívico, n° 202 - Centro - Fone (95) 3623- 395 - Telefax: (95) 3623-3623 CEP: 69.300-000 — Boa Vista — Roraima — Brasil — ALE- na internet: www.al.rrlov.br
 
 ASSEMBLEIA LEGISLATIVA DO ESTAIX) DE RORAIMA -Anuce.ôni.1: 1.11 du. BraNihfirox- I r ) ASSE MBLEIA LEGISLATIVA
 

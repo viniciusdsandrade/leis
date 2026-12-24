@@ -17,8 +17,6 @@ baixado_em: 2026-10-15
 
 (-1] Roraima
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
-
 DECRETO LEGISLATIVO N. 003/2026
 
 Declara de utilidade pública o Instituto Amazônia do Brasil - labra.
@@ -36,5 +34,3 @@ Palácio Antônio Augusto Martins, 31 de março de 2026.
 Deputado Est dual SOLDADO SAMPAIO
 
 Presidente da Assemble a Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

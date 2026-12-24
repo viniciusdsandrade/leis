@@ -33,8 +33,6 @@ art.43 da Constituição Estadual, promulgo a seguinte Lei:
 
 Deputado Estadual JALSER RENTER Presidente da Assembleia Legislatíva do Estado de Roraima Praça do Centro Cívico N° 202 - Bairro - Centro - Fone (95) 3623 - 1395 - Telefax: (95) 3623-3623
 
-"Amazônia: Património dos Brasilciros
-
 \*auxiliares da vida escolar" e dá outras
 
 art. 43 da Constituição Estadual, promulgo a seguinte Lei:

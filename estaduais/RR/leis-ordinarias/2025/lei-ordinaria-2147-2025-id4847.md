@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.147, DE 13 DE MARÇO DE 2025.
 
 Estabelece obrigatoriedade academias, estabelecimentos prestadores de atividades físicas e afins adotarem medidas de auxílio e segurança à mulher em situação de risco, assédio e/ou importunação sexual em suas dependências no estado de Roraima.
@@ -52,7 +48,3 @@ Governador do Estado de Roraima
 Documento assinado eletronicamente por Antonio sei!
 
 Denarium, Governador do Estado de Roraima, em 13/03/2025, às assinatura eletrónica 20:19, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código ai verificador 16651163 e o código CRC 15F83B12.
-
-13101.0000461/2025.06 16670996v2

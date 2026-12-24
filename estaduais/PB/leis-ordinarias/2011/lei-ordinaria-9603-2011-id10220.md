@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins. que esta
+LEI Nº 9.603, DE 21 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DOE. '" , .iq !.CJolí "0L1i.'De" 2ES.-'-~--"'·-4- .\..(" ~;:-- }0,'K.l\ ...~Y.ôJ2>.\_ , .. "' \_\_:l.C\_ \_ 'Gêrimcb E"':l)cl.;\h,,,, d<;' h'('\""iS'd':.J ül': Atos a Legislação da Caf>a Ci'/il do GDvemador
-
-ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI N° 9.603, DE 21 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO LUCIANO CARTAXO
+AUTORIA: DEPUTADO LUCIANO CARTAXO
 
 Dispõe sobre a fIXação das tabelas de preços dos serviços prestados pelas agências bancárias no Estado da Paraiba.
 

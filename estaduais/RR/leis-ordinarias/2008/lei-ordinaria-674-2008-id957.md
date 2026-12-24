@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 LEI N° 674 DE 7 DE JULHO DE 2008.
 
 "Altera os Anexos IV e V e o parágrafo único dcg
@@ -42,8 +40,6 @@ SÊNIOR C 3.563,35 B 3.401,38 A 3.239,41 E 2.990,23
 ENSINO FUNDAMENTAL D 2.865,63 TITULAR C 2.741,04 ENSINO MÉDIO B 2.616,45 EDUCAÇÃO ESPECIAL PROFESSOR I A 2.491,85 E 2.135,88 EDUCAÇÃO INDÍGENA D 2.046,89 EDUCAÇÃO DE JOVENS E ADULTOS PLENO C 1.957,89 B 1.868,90 A 1.779,90 E 1.538,02 D 1.473,94 JÚNIOR C 1.409,86 B 1.345,77 A 1.281^9
 
 Palácio Senador Hélio Campos Publicado no Diário Oficial Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa vlsta-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0"(95) 2121-7926/2121-7930
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 ## ANEXO V
 

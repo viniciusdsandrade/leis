@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 ^ "lEMEGISUTO / RORflWfl 85-fiS0-2814 11:24 901552 1/3
 
-GOVERNO DE RORAIMA
-
 Ofício n° 2098/2014/DATL/Casa Civil Boa Vista, 5 de agosto de 2014.
 
 À Sua Excelência o Senhor Deputado Estadual FRANCISCO DE SALES GUERRA NETO Presidente da Assembléia Legislativa do Estado de Roraima NESTA/
@@ -58,8 +56,6 @@ CAPITULO II DO QUADRO DE PESSOAL
 **Art. 5o** Cargo é o conjunto de atribuições e responsabilidades acometidas a um servidor e que tem como características essenciais a criação por lei, denominação própria e pagamento pólos cofres do Estado.
 
 Fone/Fa\: 0\*\*(95) 21217926 / 21217930 Ediangcla. Siqueira DATLACasa Civil - datl.casacivil.rr@bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 **Art. 6°** A carreira do Quadro de Pessoal do Poder Judiciário do Estado de Roraima, instituída nos termos desta Lei, tem fundamentos no Código de Organização Judiciária do Estado de Roraima e suas alterações, e visa proporcionar:
 
@@ -124,8 +120,6 @@ Fone/Fax: 0\*\*(95) 21217926/ 21217930 Ediangela.Siqueira DATLACasa Civil - datl
 ###### SUBSEÇÃO III Da Avaliação de Desempenho „ /l/fo,L
 
 **Art. 13.** Os procedimentos e os critérios para a avaliação de desempenho e a/parficjpação em cursos de qualificação serão estabelecidos em Resolução do Tribunal Pleno. 1/
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil Fone/Fax: 0\*\*(95) 21217926/21217930 Ediangela.Siqueira DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
 **Parágrafo único.** A avaliação terá periodicidade anual para os servidores com estabilidade adquirida e semestral para os servidores em estágio probatório e os procedimentos terão orientação técnica e acompanhamento da Secretaria de Gestão de Pessoas.
 
@@ -325,10 +319,6 @@ Palácio Senador Hélio Campos/RR, '4 de agosto de 2014.
 
 FRANCISCO DE ASSIS RODRIGUES Governador do Estado do'Roraima
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil Fone/Fax: 0\*\*(95) 21217926/21217930 Ediangela.Siqueira DATLACasa Civil -datl.casacivil.rr@boI.corn.br
-
-"Amazônia: Patrimônio dos Brasileiros'
-
 ANEXO A - Cargos efetivos de Nível Superior
 
 Código Cargo Quantidade Venc. Inicial Sub Total
@@ -354,8 +344,6 @@ TJ/NS 5.578.66
 TJ/NM 2.789,3 TJ/NF 1.597,52
 
 Fone/Fax: 0\*\*(95) 21217926/21217930 Ediangela.Siqueira DATLACasa Civil - datI.casacivil.rr@bol.com.br
-
-'Amazônia: Patrimônio dos Brasileiros"
 
 ANEXO F - Cargos em Comissão
 
@@ -385,8 +373,6 @@ TOTAL 1174
 
 Fone/Fax: 0\*\*(95) 21217926/21217930 Ediangela.Siqueira DATL\Casa Civil - datl.casaciviI.rr@bol.com.br
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 ANEXO H - Descrição sumária das atividades e requisitos dos Cargos Efetivos
 
 NÍVEL SUPERIOR - TJ/NS
@@ -401,8 +387,6 @@ TITULO DO CARGO: ANALISTA JUDICIÁRIO ESPECIALIDADE: ARQUITETURA DESCRIÇÃO SUM
 
 Fone/Fax: 0\*\*(95) 21217926 / 21217930 Ediangela.Siqueira DATL\Casa Civil - datl.casacivil.rr@bol.com.br
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 TITULO DO CARGO: ANALISTA JUDICIÁRIO ESPECIALIDADE: ARQUIVOLOGIA DESCRIÇÃO SUMARIA DAS ATIVIDADES: Executar a política de gestão documental, avaliação e controle dos trabalhos realizados no âmbito da instituição e disseminar as técnicas e cultura arquivísticas. REQUISITOS DE ESCOLARIDADE: Ensino Superior completo. FORMAÇÃO ESPECIALIZADA: Diploma, devidamente registrado, de curso de graduação de nível superior em Arquivologia, emitido por instituição oficial de ensino reconhecida pelo MEC.
 
 TITULO DO CARGO: ANALISTA JUDICIÁRIO ESPECIALIDADE: BIBLIOTECONOMIA DESCRIÇÃO SUMARIA DAS ATIVIDADES: Realizar atividades relativas à catalogação, classificação e indexação de documentos e informações e à consulta para atendimento a usuários. REQUISITOS DE ESCOLARIDADE: Ensino Superior completo. FORMAÇÃO ESPECIALIZADA: Diploma, devidamente registrado, de conclusão de curso de graduação de nível superior em Biblioteconomia, emitido por instituição oficial de ensino reconhecida pelo MEC e registro no órgão de classe correspondente.
@@ -416,8 +400,6 @@ TITULO DO CARGO: ANALISTA JUDICIÁRIO ESPECIALIDADE: ENGENHARIA ELÉTRICA DESCRI
 TITULO DO CARGO: ANALISTA JUDICIÁRIO ESPECIALIDADE: OFICIAL DE JUSTIÇA AVALIADOR DESCRIÇÃO SUMARIA DAS ATIVIDADES: Fazer cumprir as ordens da Justiça de Ia e apitai e do interior. REQUISITOS DE ESCOLARIDADE: Ensino Superior completo. FORMAÇÃO ESPECIALIZADA: Diploma, devidamente registrado, de conclusão de curso de graduação de nível superior em Direito, emitido por instituição oficial de ensino reconhecida pelo MEC.
 
 Fone/Fax: 0\*\*(95) 21217926 / 21217930 Cdiangela.Siqueira DATL\Casa Civil - datl.casacivil.rr@bol.com.br
-
-'Amazônia: Patrimônio dos Brasileiros"
 
 TITULO DO CARGO: ANALISTA JUDICIÁRIO ESPECIALIDADE: PEDAGOGIA DESCRIÇÃO SUMARIA DAS ATIVIDADES: Assessorar a Justiça na área da Infânciae da Juventude e de Execução Penal no diagnóstico, avaliação e execução de práticas pedagógicas que visem ao desenvolvimento do reeducando e, ainda, planejar, coordenar, supervisionar e executar atividades pedagógicas nos assuntos relacionados à formação continuada de magistrados e servidores. REQUISITOS DE ESCOLARIDADE: Ensino Superior completo. FORMAÇÃO ESPECIALIZADA: Diploma, devidamente registrado, de conclusão de curso de graduação de nível superior em Pedagogia, emitido por instituição oficial de ensino reconhecida pelo MEC.
 
@@ -435,8 +417,6 @@ TITULO DO CARGO: TÉCNICO JUDICIÁRIO DESCRIÇÃO SUMARIA DAS ATIVIDADES: Execut
 
 Fone/Fax: 0\*\*(95) 21217926/21217930 Ediangela.Siqueira DATL\Casa Civil - datl.casacivil.rr@bol.com.br
 
-'Amazônia: Patrimônio dos Brasileiros'
-
 TITULO DO CARGO: TÉCNICO JUDICIÁRIO ESPECIALIDADE: ACOMPANHAMENTO DE PENAS E MEDIDAS ALTERNATIVAS DESCRIÇÃO SUMARIA DAS ATIVIDADES: Promover a execução das leis referente às penas restritivas de direitos e medidas alternativas. REQUISITOS DE ESCOLARIDADE: Ensino Médio completo. COMPETÊNCIAS ESPECÍFICAS: Conhecimentos específicos da legislação de execução de penas restritivas de direito e medidas alternativas.
 
 TITULO DO CARGO: TÉCNICO JUDICIÁRIO ESPECIALIDADE: TECNOLOGIA DA INFORMAÇÃO DESCRIÇÃO SUMARIA DAS ATIVIDADES: Executar atividades relacionadas com a implantação de sistemas, operação, suporte e manutenção de rede e equipamentos, instalação e operação de softvvares básicos, aplicativos e corporativos. REQUISITOS DE ESCOLARIDADE: Ensino Médio completo. COMPETÊNCIAS ESPECÍFICAS: Conhecimentos específicos na área da Tecnologia da Informação, com ênfase em rede, operação de computação e hardware.
@@ -448,5 +428,3 @@ NÍVEL FUNDAMENTAL - TJ/NF
 TITULO DO CARGO: AUXILIAR ADMINISTRATIVO DESCRIÇÃO SUMARIA DAS ATIVIDADES: Executar serviços auxiliares nos cartórios e setores administrativos do Poder Judiciário do Estado de Roraima. REQUISITOS DE ESCOLARIDADE: Ensino Fundamental completo. COMPETÊNCIAS ESPECÍFICAS: Não há necessidade.
 
 TITULO DO CARGO: MOTORISTA - EM EXTINÇÃO DESCRIÇÃO SUMARIA DAS ATIVIDADES: Dirigir veículos do Poder Judiciário do Esta REQUISITOS DE ESCOLARIDADE: Ensino Fundamental completo. COMPETÊNCIAS ESPECÍFICAS: Carteira Nacional de Habilitação, Categoria "A e D" ou
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil Fone/Fax: 0\*\*(95) 21217926/21217930 Ediangela.Siqueira DATL\Casa Civil - datl.casacivil.rr@bol.com.br

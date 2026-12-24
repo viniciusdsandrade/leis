@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEIN0 288 DE 17 DE maxo DE 2001.
 
 "Cria cargos comissionados de natureza temporária com as respectivas remunerações que indica e dá outras providências.\*\*
@@ -44,8 +42,6 @@ hhhn GABINETE DO GOVERNADOR GOVERNO PalácioSenador HélioCampo - Praça do Cent
 :f-i~..;'AO
 
 .•i '••'• ::.'ivA;\oiuO \:<); ;ibv'::r;;ií;0'
-
-GOVERNO DE RORAIMA 'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 ANEXO ÚNICO
 

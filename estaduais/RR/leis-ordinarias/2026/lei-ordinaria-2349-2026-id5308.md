@@ -92,7 +92,3 @@ Palácio Senador Hélio Campos/RR, 5 de março de 2026.
 Governador do Estado de Roraima
 
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 05/03/2026, às 16:41, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletrónica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 21424603 e o código CRC F4106A26.
-
-13101.0000375/2026.76 21426973v2

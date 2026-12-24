@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.118, DE 27 DE FEVEREIRO DE 2025.
 
 Dispõe sobre o pagamento imediato de débitos de veículos automotores motocicletas no ato de fiscalização e dá outras providências.
@@ -43,7 +39,7 @@ recolhimento ao pátio de retenção, desde que o condutor atenda aos demais req
 
 **Art. 4º** Esta Lei não se aplica aos casos em que o veículo esteja com o licenciamento vencido há mais de 60 (sessenta) dias ou esteja envolvido em infrações de trânsito que, por sua gravidade, demandem a remoção imediata do veículo, conforme disposto no Código de Trânsito Brasileiro.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=18138742&infra\_sistem... 1,
+1,
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
 
@@ -58,5 +54,3 @@ sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Esta
 A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16405374 e o código
 
 13101.0000317/2025.61 16509332
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=18138742&infra\_sistem...

@@ -43,8 +43,6 @@ JOSÉ DE ÁNCHIETA JÚNIOR Governado/ do Estado de Roraima
 
 Efs
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil Fone/Fax: 0\*\*(95) 21217926/21217930 DATLACasa Civil - datl.casacivil.rr@bol.com.br
-
 ## ANEXO I
 
 INCLUSÕES DE AÇÕES DE PROGRAMA
@@ -58,8 +56,6 @@ No Programa 62: Proteção e Segurança ao Consumidor Ação 3547 - Construção
 Metas Físicas Quantidade 2014 30 20 L5 70 Fonte: 108-Convênios com Órgãos Federais Despesa Corrente Despesa de Capital Total 2014 0,00 7.500,00 7.500,00 2015 0.00 17.500,00 17.500,00 Total 0,00 25.000,00 25.000,00 Ação 3548 - Construção do Posto de Aferição do IPEM Cód/Função: 04-Administração Cód/Subfunção: 125-Normatização e Fiscalizaçã
 
 Fone/Fax: 0\*\*(95) 21217926/21217930 DATLACasa Civil - datl.casacivil.rr@bol.coni.br
-
-'Amazônia: Patrimônio dos Brasileiros'
 
 Tipo: Projeto Unid. Executora: 22.302-IPEM/RR Modo Implementação: Direta Produto: 0222-Unidade Construída Unid. Medida: Percentual Região: Boa Vista Metas Físicas Quantidade 2014 30 2015 70 Fonte: 108-Convênios com Órgãos Federais Despesa Corrente Despesa de Capital Total 2014 0.00 7.500,00 7.500,00 2015 0,00 17.500,00 17.500,00 Total 0,00 25.000,00 25.000,00
 
@@ -227,8 +223,6 @@ Fonte: 101 - Cota-Parte do Fundo de Participação dos Estados e do Distrito Fed
 
 Fone/Fax: 0\*\*(95) 21217926/21217930 DATL\Casa Civil - datl.casacivil.rr@bol.com.br
 
-'Amazônia: Patrimônio dos Brasileiros'
-
 Ação 2022-Acompanhamento de Processos Unid. Executora: 13107-PROGE Metas Físicas: Quantidade: 2014 18000 2015 18000 Dados Financeiros Fonte: 101 - Cota-Parte do Fundo de Participação dos Estados e do Distrito Federal - FPE Despesa Corrente Despesa Capital Total: 2014 1.151.845,00 59.995,00 1.211.840,00 2015 1.573.877,00 59.995,00 1.633.872,00
 
 Ação 2156-Segurançade Autoridades Unid. Executora: 13103-CASA MILITAR Metas Físicas: Quantidade: 2014 55
@@ -248,8 +242,6 @@ Unid. Executora: 3601-FUNDEPRO/RR
 Metas Físicas: Quantidade: 2014 1 2015 1 Dados Financeiros
 
 Fonte: 150 - Recurso Próprio da Entidade Despesa Corrente Despesa Capital Total:
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil Fone/Fax: 0\*\*(95) 21217926/21217930 DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
 2014 493.524,00 29.638,00 523.162,00 2015 544.401,00 29.638,00 574.039,00
 
@@ -301,8 +293,6 @@ Metas Físicas: Quantidade: 2014 1
 
 2015 1 Dados Financeiros
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil Fone/Fax: 0\*\*(95) 21217926/21217930 DATLACasa Civil - datl.casacivil.rr@bol.com.br
-
 Fonte: 101 - Cota-Parte do Fundo de Participação dos Estados e do Distrito Federal - FPE Despesa Corrente Despesa Capital Total: 2014 769.790,00 0,00 769.790,00 2015 842.920,00 0,00 842.920,00
 
 N°Programa 029-Qualificação de Profissionais paraa Educação Ação 2196-Capacitação e Habilitação de Profissionais para a Educação Unid. Executora: 17101-SEED Metas Físicas: Quantidade: 2014 5444 2015 5444 Dados Financeiros Fonte: 145 - Transferências Constitucionais para a Educação Despesa Corrente Despesa Capital Total: 2014 2.180.000,00 0,00 2.180.000,00 2015 2.543.058,00 0,00 2.543.058,00
@@ -318,8 +308,6 @@ Dados Financeiros Fonte: 134 - Transferências do FUNDEB Despesa Corrente Despes
 Ação 2394-Habililação e Capacitação de Profissionais da UNIVIRR Unid. Executora: 17202-UNIVIRR. Metas Físicas: Quantidade: 2014 60
 
 Fone/Fax: 0\*\*(95) 21217926/21217930 DATLACasa Civil - datl.casacivil.rr@bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 2015 60 Dados Financeiros Fonte: 100 - Recursos Ordinários - RO Despesa Corrente Despesa Capital Total:
 
@@ -412,10 +400,6 @@ Ação 2380-Serviços de Inspeção e Fiscalização Vegetal Unid. Executora: 18
 Ação 2381-Dejêsa Sanitária Animal Unid. Executora: 18302-ADERR
 
 Metas Físicas: Quantidade: 2014 3670 2015 3670 Dados Financeiros Fonte: 101 - Cota-Parte do Fundo de Participação dos Estados e do Distrito Federal - FPE Despesa Corrente Despesa Capital Total: 2014 801.923.00 280.000,00 1.081.923,00 2015 880.000,00 308.000,00 1.188.000,00 Fonte: 150 - Recurso Próprio da Entidade Despesa Corrente Despesa Capital Total: 2014 98.043,00 470.000,00 568.043,00 2015 105.005,00 517.000,00 622.005,00
-
-Praça do Centro Cívico s/n" • CEP: 69.301-380 • Boa Vista-RR- Brasil Fone/Fax: 0\*\*(95) 21217926 / 21217930 DATLACasa Civil - datl.casacivil.rr@bol.com.br
-
-'Amazônia: Patrimônio dos Brasileiros"
 
 N° Programa 034-Abastecimento Agroalimentar Ação 2284-Apoio a Comercialização da Produção Agropecuária Unid. Executora: 18101-SEAPA Metas Físicas: Quantidade: 2014 19800 2015 19800
 
@@ -607,8 +591,6 @@ Metas Físicas: Quantidade: 2014 2000
 
 Dados Financeiros Fonte: 101 - Cota-Parte do Fundo de Participação dos Estados e do Distrito Federal - FPE Despesa Corrente Despesa Capital Total: 2014 1.165.142,00 441.670,00 1.606.812,00
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil Fone/Fax: 0\*\*(95) 21217926 / 21217930 DATLACasa Civil - datl.casacivil.rr@bol.com.br
-
 2015 .278.429,00 484.646,00 1.763.075,00
 
 Ação 2288-Educação Para o Trânsito Unid. Executora: 19301 -DETRAN/RR Metas Físicas: Quantidade: 2014 250 2015 250 Dados Financeiros Fonte: 108 - Convênios com Órgãos Federais Despesa Corrente Despesa Capital Total:
@@ -670,8 +652,6 @@ Metas Físicas: Quantidade: 2014 1
 2015 1
 
 Dados Financeiros Fonte: 108 - Convênios com Órgãos Federais Despesa Corrente Despesa Capital Total:
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil Fone/Fax: 0\*\*(95) 21217926 / 21217930 DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
 c :.. \_ g
 
@@ -757,8 +737,6 @@ N° Programa 043-Execução de Obras Públicas e Urbanismo Ação 2414-Refonna d
 
 Metas Físicas: Quantidade:
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil Pone/Fax: 0\*\*(95) 21217926/ 21217930 DATL\Casa Civil - datl.casacivil.rr@bol.com.br
-
 2014 7
 
 2015 7 Dados Financeiros Fonte: 100 - Recursos Ordinários - RO Despesa Corrente Despesa Capital Total:
@@ -827,8 +805,6 @@ Fone/Fax: 0\*\*(95) 21217926 / 21217930 DATlACasa Civil - datl.casacivil.rr@bol.
 
 -WW-1,
 
-'Amazônia: Patrimônio dos Brasileiros'
-
 Despesa Corrente Despesa Capital Total:
 
 2014 1.738.521,00 0,00 1.738.521,00
@@ -856,8 +832,6 @@ Dados Financeiros Fonte: 150 - Recurso Próprio da Entidade Despesa Corrente Des
 2014 400.000,00 0,00 400.000.00
 
 Fone/Fax: 0\*\*(95) 21217926/ 21217930 DATLACasa Civil - datl.casacivil.rr@bol.com.br
-
-'Amazônia: Patrimônio dos Brasileiros"
 
 2015 600.000,00 0,00 600.000,00
 
@@ -910,8 +884,6 @@ Fonte: 150 - Recurso Próprio da Entidade Despesa Corrente Despesa Capital Total
 2014 389.012,00 0,00 389.012,00 2015 228.989,00 0,00 228.989,00
 
 Ação 3450-Elaboração, Execução e Gestão de Projetos de Infra-estrutura em Energia E/é/ricq Unid. Executora: 21101-SEINF Metas Físicas: Quantidade:
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil Fone/Fax: 0\*\*(95) 21217926 / 21217930 DATL\Casa Civil - datl.casacivil.rr@bol.com.br
 
 2014 49 2015 49 Dados Financeiros Fonte: 101 - Cota-Parte do Fundo de Participação dos Estados e do Distrito Federal - FPE Despesa Corrente Despesa Capital Total: 2014 0,00 100.000,00 100.000,00 2015 0,00 500.000,00 500.000,00 Fonte: 200 - Recursos a Contratar - Convênios Despesa Corrente Despesa Capital Total: 2014 0,00 125.000.000,00 125.000.000,00 2015 0,00 100.000.000,00 100.000.000,00
 
@@ -1009,8 +981,6 @@ Ação 3315-Aparelhamento de Unidades do Aparelho Arrecadador Unid. Executora: 2
 
 Fone/Fax: 0\*\*(95) 21217926/21217930 DATLACasa Civil - datl.casacivil.rr@bol.com.br
 
-'Amazônia: Patrimônio dos Brasileiros'
-
 Metas Físicas: Quantidade: 2014 9 2015 9 Dados Financeiros Fonte: 100 - Recursos Ordinários - RO Despesa Corrente Despesa Capital Total:
 
 2014 0,00 68.005,00 68.005,00 2015 0,00 68.005.00 68.005,00
@@ -1026,8 +996,6 @@ Ação 3538-Programa de Modernização da Gestão Fiscal - PROFISCO Unid. Execut
 2015 1 Dados Financeiros Fonte: 101 - Cota-Parte do Fundo de Participação dos Estados e do Distrito Federal - FPE Despesa Corrente Despesa Capital Total: 2014 0,00 1.023.179,00 1.023.179,00 2015 0,00 1.249.715,00 1.249.715,00 Fonte: 118 - Operações de Créditos Externas Despesa Corrente Despesa Capital Total:
 
 Fone/Fax: 0\*\*(95) 21217926/21217930 DATLACasa Civil - datl.casacivil.rr@bol.com.br
-
-'Amazônia: Patrimônio dos Brasileiros"
 
 2014 2.516.907,00 278.378,00 2.795.285,00 2015 2.853.700,00 213.425,00 3.067.125,00
 
@@ -1125,8 +1093,6 @@ N° Programa 058-Assistência Técnica e Extensão Rural Ação 2209-lmplementa�
 
 Metas Físicas: Quantidade: 2014 12000
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil Fone/Fax: 0\*\*(95) 21217926 / 21217930 DATL\Casa Civil - datl.casacivil.rr@bol.com.br
-
 2015 12000 Dados Financeiros Fonte: 100 - Recursos Ordinários - RO Despesa Corrente Despesa Capital Total: 2014 2.137.011,00 191.707,00 2.328.718,00 2015 4.100.746,00 1.231.640,00 5.332.386,00 Fonte: 101 - Cota-Parte do Fundo de Participação dos Estados e do Distrito Federal - FPE Despesa Corrente Despesa Capital Total: 2014 1.608.065,00 932.975,00 2.541.040,00
 
 Ação 2283-Apoio a Produção e Difusão de Tecnologias Agropecuárias Unid. Executora: 18101-SEAPA Metas Físicas: Quantidade: 2014 120
@@ -1152,8 +1118,6 @@ Ação 3387-Fortalecimento das Unidades de Assistência Técnica e Extensão Rur
 Dados Financeiros
 
 Fonte: 100 - Recursos Ordinários - RO Despesa Corrente Despesa Capital Total:
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil Fone/Fax: 0\*\*(95) 21217926/21217930 DATLACasa Civil -datl.casacivil.rr@bol.com.br
 
 2014 65.700,00 0,00 65.700,00 Fonte: 101 - Cota-Parte do Fundo de Participação dos Estados e do Distrito Federal - FPE Despesa Corrente Despesa Capital Total: 2014 0,00 984.618.00 984.618,00 2015 71.950,00 1.078.149,00 1.150.099,00
 
@@ -1184,10 +1148,6 @@ Dados Financeiros
 Fonte: 101 - Cota-Parte do Fundo de Participação dos Estados e do Distrito Federal - FPE Despesa Corrente Despesa Capital Total: 2014 2.000,00 0,00 2.000,00 2015 3.000,00 0,00 3.000,00
 
 Ação 5001-Assessoramento em Assuntos Técnicos e Sócio-Políticos Unid. Exeeutora: 13101-CASA CIVIL
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil Fone/Fax: 0\*\*(95) 21217926 / 21217930 DATLACasa Civil - datl.casaciviI.rr@boI.com.br
-
-'Amazônia: Patrimônio dos Brasileiros'
 
 Metas Físicas: Quantidade: 2014 350
 
@@ -1222,8 +1182,6 @@ Fonte: 100 - Recursos Ordinários - RO Despesa Corrente Despesa Capital Total:
 Ação 2074-Transferência de Recursos a Municípios Unid. Executora: 22102-OE Metas Físicas: Quantidade:
 
 Fone/Fax: 0\*\*(95) 21217926/ 21217930 DATLACasa Civil - datl.casacivil.rr@bol.com.br
-
-'Amazônia: Patrimônio dos Brasileiros"
 
 2014 15 2015 15 Dados Financeiros Fonte: 116 - Transferências Constitucionais Para os Municípios Despesa Corrente Despesa Capital Total:
 
@@ -1301,8 +1259,6 @@ Ação 2384-Gestão do Fundo Financeiro da Previdência Social ao Servidor Contr
 
 Ação 2385-Gestão do Fundo Previdenciário da Previdência Social ao Servidor Contribuinte do Estado d\ Roraima Unid. Executora: 15602-FUNPREIPER R Metas Físicas: Quantidade: 2014 1 2015 1 Dados Financeiros
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • BoaVista-RR - Brasil Fone/Fax: 0\*\*(95) 21217926/21217930 DATL\Casa Civil - datl.casacivil.rr@bol.com.br
-
 Fonte: 180 - Recursos Próprios da Entidade - IPER Despesa Corrente Despesa Capital Total: 2014 3.456.000,00 0,00 3.456.000,00 2015 4.967.654,00 0,00 4.967.654,00
 
 Ação 3508-Aquisição do Imóvel Sede IPER Unid. Executora: 15301-IPER Metas Físicas: Quantidade: 2014 1 2015 1 Dados Financeiros Fonte: 180 - Recursos Próprios da Entidade - IPER Despesa Corrente Despesa Capital Total: 2014 0,00 992.000,00 992.000,00 2015 0,00 1.800.000,00 1.800.000,00
@@ -1330,8 +1286,6 @@ Ação 2330-Apoio a Pesquisa e Produção Científica Docente e Discente Unid. E
 Dados Financeiros Fonte: 101 - Cota-Parte do Fundo de Participação dos Estados e do Distrito Federal - FPE Despesa Corrente Despesa Capital Total: 2014 100.500,00 0,00 100.500,00 2015 110.274,00 0,00 110.274,00
 
 Fone/Fax: 0\*\*(95) 21217926/21217930 DATL\Casa Civil - datl.casacivil.rr@bol.com.br
-
-'Amazônia: Patrimônio dos Brasileiros'
 
 Ação 2331-Reforma das Unidades Educacionais da Educação Superior Unid. Executora: 17201-UERR Metas Físicas: Quantidade: 2014 1 2015 1 Dados Financeiros Fonte: 101 - Cota-Parte do Fundo de Participaçãodos Estados e do Distrito Federal - FPE Despesa Corrente Despesa Capital Total: 2014 400.000,00 0,00 400.000,00 2015 438.900,00 0,00 438.900,00
 
@@ -1415,8 +1369,6 @@ Fonte: 100 - Recursos Ordinários - RO Despesa Corrente Despesa Capital Total:
 
 N° Programa 071-Gestão de Compras e Suprimento Ação 2309-Gestão do Sistema de Licitação Estadual Unid. Executora: 13108-CPL Metas Físicas: Quantidade: 2014 500
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR-Brasil Fone/Fax: 0\*\*(95) 21217926/21217930 DATLACasa Civil - datl.casacivil.rr@bol.com.br
-
 2015 500 Dados Financeiros Fonte: 101 - Cota-Parte do Fundo de Participação dos Estados e do Distrito Federal - FPE Despesa Corrente Despesa Capital Total: 2014 336.000,00 146.400,00 482.400,00 2015 337.840,00 246.000,00 583.840,00
 
 N° Programa 072-Desenvolvimento dos Setores Produtivos Ação 2270-Programa de Regionalização do Turismo Unid. Executora: 16101-SEPLAN Metas Físicas: Quantidade: 2014 15 2015 15 Dados Financeiros Fonte: 101 - Cota-Parte do Fundo de Participaçãodos Estados e do Distrito Federal - FPE Despesa Corrente Despesa Capital Total: 2014 502.000,00 60.000,00 562.000,00 2015 572.280,00 68.400,00 640.680,00
@@ -1490,8 +1442,6 @@ N° Programa 073-Desenvolvimento do Agronegócio Ação 2187-Manutenção das Un
 Ação 2208-Apoio ao Desenvolvimento da Produção Vegetal Unid. Executora: 18101-SEAPA Metas Físicas: Quantidade: 2014 2700 2015 2700 Dados Financeiros
 
 Fonte: 100 - Recursos Ordinários - RO Despesa Corrente Despesa Capital Total: 2014 1.530.488,00 0,00 1.530.488,00 2015 7.158.767,00 129.180,00 7.287.947,00 Fonte: 101 - Cota-Parte do Fundo de Participação dos Estados e do Distrito Federal - FP Despesa Corrente Despesa Capital Total: 2014 5.007.200,00 117.973,00 5.125.173,0
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil Fone/Fax: 0\*\*(95) 21217926 / 21217930 DATLACasa Civil - datl.casaciviI.rr@bol.com.br
 
 Fonte: 172 - FEX - Auxilio Financeiro as Exportações Despesa Corrente Despesa Capital Total: 2014 0,00 486.497,00 486.497,00 2015 0,00 533.809,00 533.809,00
 
@@ -1596,8 +1546,6 @@ Ação 2291-Manutenção de Portos Fluviais Unid. Executora: 21101-SEINF Metas F
 Ação 2371-Reforma de Terminais Rodoviários Unid. Executora: 21101-SEINF Metas Físicas: Quantidade: 2014 1 2015 1 Dados Financeiros Fonte: 100 - Recursos Ordinários - RO Despesa Corrente Despesa Capital Total: 2015 100.000,00 0,00 100.000,00 Fonte: 101 - Cota-Parte do Fundo de Participação dos Estados e do Distrito Federal - FPE Despesa Corrente Despesa Capital Total: 2014 100.000,00 0,00 100.000,00
 
 Ação 3340-Construção de Estradas Vicinais Unid. Executora: 21101-SEINF Metas Físicas: Quantidade: 2014 80 2015 80 Dados Financeiros Fonte: 101 - Cota-Parte do Fundo de Participação dos Estados e do Distrito Federal - FPE Despesa Corrente Despesa Capital Total: 2014 0,00 100.000,00 100.000,00
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • BoaVista-RR- Brasil Fone/Fax: 0\*\*(95) 21217926/21217930 DATLVCasa Civil - datl.casacivil.rr@bol.com.br
 
 2015 0,00 6.000.000,00 6.000.000,00 Fonte: 200 - Recursos a Contratar - Convênios Despesa Corrente Despesa Capital Total: 2014 0,00 30.000.000,00 30.000.000,00 2015 0,00 60.000.000,00 60.000.000,00
 
@@ -1735,8 +1683,6 @@ Ação 2205-Manutenção e Fortalecimento da Educação Especial Unid. Executora
 
 Ação 2319-Manulenção e Fortalecimento do Ensino Fundamental Unid. Executora: 17601-FUNDEB Metas Físicas: Quantidade: 2014 52307 2015 52307 Dados Financeiros Fonte: 104 - Transferências do Salário Educação Despesa Corrente Despesa Capital Total:
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil Fone/Fax: 0\*\*(95) 21217926/21217930 DATL\Casa Civil - datl.casaciviI.rr@bol.com.br
-
 2014 2.000.000,00 3.889.967,00 5.889.967,00 2015 2.196.626,00 4.266.140,00 6.462.766,00 Fonte: 134 - Transferências do FUNDEB Despesa Corrente Despesa Capital Total:
 
 2014 337.512,00 0,00 337.512,00 2015 24.369.576,00 0,00 24.369.576,00
@@ -1755,8 +1701,6 @@ Ação 2324-Fortalecimento da Educação deJovens e Adultos paraEducação Bási
 
 Ação 2359-Reforma de Unidades Educacionais e de Apoio Pedagógico Unid. Executora: 17101-SEED Metas Físicas: Quantidade:
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR-Brasil Fone/Fax: 0\*\*(95) 21217926 / 21217930 DATLACasa Civil - datl.casacivil.rr@bol.com.br
-
 2014 1 2015 1 Dados Financeiros Fonte: 145 - Transferências Constitucionais para a Educação Despesa Corrente Despesa Capital Total: 2014 390,00 0,00 390,00 2015 927,00 0,00 927,00
 
 Ação 2364-Reforma de Unidades Educacionais do Ensino Fundamental Unid. Executora: 17601-FUNDEB Metas Físicas: Quantidade: 2014 10 2015 10 Dados Financeiros
@@ -1768,8 +1712,6 @@ Ação 2365-Reforma de Unidades Educacionais doEnsino Médio Unid. Executora: 17
 Ação 2429-Reforma daSecretaria de Estado daEducação e Desportos Unid. Executora: 17101-SEED Metas Físicas: Quantidade: 2014 1 2015 1 Dados Financeiros Fonte: 145 - Transferências Constitucionais para a Educação Despesa Corrente Despesa Capital 2014 10,00 0,00 2015 11,00 0,00
 
 Ação 3318-Construção de Unidades Educacionais e de Apoio Pedagógico Unid. Executora: 17101-SEED
-
-Praça do Centro Cívico s/n° • CEP:69.301-380 • BoaVista-RR- Brasil Fone/Fax: 0\*\*(95) 21217926/21217930 DATL\Casa Civil - datl.casacivil.rr@bol.com.br
 
 -~^-"l.
 
@@ -1947,8 +1889,6 @@ Ação 3339-Construção de Unidades de Atendimento Comunitário Unid. Executora
 
 Ação 3469-Aparelhamento de Unidades de Atendimento Comunitário
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil Fone/Fax: 0\*\*(95) 21217926 / 21217930 DATL\Casa Civil - datI.casacivil.rr@bol.com.br
-
 Unid. Executora: 23101-SETRABES Metas Físicas: Quantidade: 2014 3 2015 3 Dados Financeiros Fonte: 101 - Cota-Parte do Fundo de Participação dos Estados e do Distrito Federal - FPE Despesa Corrente Despesa Capital Total: 2014 0,00 1.460.600,00 1.460.600,00 2015 0,00 1.592.054,00 1.592.054,00
 
 N°Programa 087-Gestão das Políticas deEtnodesenvolvimento Ação 2235-Fomento asAtividades Produtivas Auto Sustentáveis em Terras Indígenas Unid. Executora: 27101-SEI Metas Físicas: Quantidade: 2014 500 2015 500 Dados Financeiros Fonte: 101 - Cota-Parte do Fundo de Participação dos Estados e do Distrito Federal - FPE Despesa Corrente Despesa Capital Total: 2014 1.818.213,00 0,00 1.818.213,00 2015 1.868.412,00 0,00 1.868.412,00
@@ -2008,8 +1948,6 @@ N° Programa 094-Execução do ControleInterno Ação 2328-Acompanhamento e Cont
 N° Programa 095-Proíeção Integral a Criança e ao Adolescente Ação 2310-Apoio Técnico e Financeiro aos Municípios, ONGS para Execução de Ações de Proteção a Criança e ao Adolescente
 
 Unid. Executora: 23602-FECA Metas Físicas: Quantidade:
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil Fone/Fax: 0\*\*(95) 21217926/21217930 DATL\Casa Civil - datl.casacivil.rr@bol.com.br
 
 2014 36 2015 36 Dados Financeiros Fonte: 101 - Cota-Parte do Fundo de Participação dos Estados e do Distrito Federal - FPE Despesa Corrente Despesa Capital Total: 2014 403.300,00 0,00 403.300,00 2015 445.000,00 0,00 445.000,00
 

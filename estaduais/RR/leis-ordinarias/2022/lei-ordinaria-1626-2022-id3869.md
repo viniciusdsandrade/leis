@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 S g
 
-Estado de Roraima 'Amazânia: património dos brasileiros"
-
 LEI N9 1.626, DE 14 DE JANEIRO DE 2022
 
 Cria,no Quadrode Pessoaldo Estadode Roraima.o Plano de Cargose Salários da Carreira de Planejamento e Orçamento, fixa os seus vencimentos e dá outras providências.

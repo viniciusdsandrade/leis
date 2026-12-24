@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-.AHtifico, para os devidos tHb, 1.: ..• •·•
-
-LEI foi publicada no DOE, nesta Dat;;
-
-\* ESTADO DA PARAiBA ASSEWIBLÉIA LEGISLATIVA Casa de Epitácio Pessoa !Jio7;}\_o'l .~~.~a :.~-··-- . .. c --c, > Gerência Executiva de Registro d(:} Ato c; Leq,slaC<JO da Casa Civil do ()OV(:.~rn::-1;.:).;.)
-
-LEI No 8. 872 , DE 18 DE AGOSTO DE 2009
+LEI Nº 8.872, DE 18 DE AGOSTO DE 2009.
 
 Dispõe sobre a criação dos Cargos de Delegado Titular e de Chefe de Cartório da Delegacia Especializada de Atendimento às Pessoas Idosas da Capital, e dá outras providências.
 

@@ -70,8 +70,6 @@ XX - Ronadson Raposo da Silva - agente de Polícia Civil;
 
 XXI - Amauri de Oliveira Carvalho - escrivão de Polícia;
 
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA (II] Roraima
 
 XXII - Carlos Alberto Bicudo - agente de Polícia Civil;
@@ -93,5 +91,3 @@ Palácio Antônio Augusto Martins, 13 de dezembro de 2023.
 Deputado Estadual
 
 Presidente da Assemb gislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

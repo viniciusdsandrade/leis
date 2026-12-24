@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.263, DE 14 DE OUTUBRO DE 2025.
 
 Dispõe sobre a criação do Conselho de Líderes de Turmas nas escolas públicas da rede estadual de ensino do estado de Roraima.
@@ -45,8 +41,6 @@ VI - o Conselho funcionará com a presença da maioria absoluta de seus membros,
 
 **Parágrafo único.** Para os líderes e vice-líderes de turmas do Ensino Fundamental, a atuação será por meio de tutoria realizada pelo pedagogo ou pela coordenação pedagógica e, para os líderes e vice-líderes de turmas de alunos do Ensino Médio, a atuação será acompanhada pelo diretor ou gestor escolar.
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 19703934 SEI 13101.0002668/2025.15/ pg. 1
-
 **Art. 3º** As ações propostas pelo Conselho de Líderes de Turma devem integrar o Plano de Ação de unidade escolar.
 
 **Art. 4º** A direção ou gestão da escola deve propor uma minuta de Regimento Interno do Conselho, o qual regulará seu funcionamento.
@@ -70,9 +64,3 @@ sei! Documento assinado eletronicamente por Antonio
 Denarium, Governador do Estado de Roraima, em 14/10/2025, às assinatura eletrônica
 
 16:44, conforme Art. 5º, XIII, "'", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código 2 verificador 19671778 e o código CRC 835CC709.
-
-13101.0002668/2025.15 19703934v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 19703934 SEI 13101.0002668/2025.15/ pg. 2

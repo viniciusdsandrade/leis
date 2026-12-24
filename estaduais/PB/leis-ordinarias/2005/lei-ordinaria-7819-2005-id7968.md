@@ -10,14 +10,13 @@ publicacao: "Diario Oficial"
 fonte: "https://sapl.al.pb.leg.br/norma/7968"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/7968/7968_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.819, de 29 de setembro de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certine6, pafá M devldo§ fln~, ~iJol óm L E I foi publicada no O O E, O floo
-
-LEIN 0 7.819 ,DE 29 DE SETEMBRO DE 2005
+LEI Nº 7.819, DE 29 DE SETEMBRO DE 2005.
 
 AJtera OS Artigos 31 e 64, da Lei nO 7.780, de 07 de julho de 2005.
 

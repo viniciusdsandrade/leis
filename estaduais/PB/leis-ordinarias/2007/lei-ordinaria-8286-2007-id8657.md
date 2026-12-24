@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-C~rtl~lco, para os devidos fins, que esta
-
-• LEI foi publicada no DOE, nesta Data "!.J? 0+ ~~-"i • ' i>:' " ,I ~~ ;,~, .- ... - :". .. ... .~. ' ~ Gerénc xecutiva de Registro de Atos e Leg's'3r~ da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEIN° 8.286 ,DE 06 DE JUlHO DE 2007
+LEI Nº 8.286, DE 06 DE JULHO DE 2007.
 
 Reconhece de Utilidade Pública Estadual a Federação Paraibana de Motociclismo - FEPAMO, localizada na cidade de João Pessoa, neste Estado, e dá outras providências.
 

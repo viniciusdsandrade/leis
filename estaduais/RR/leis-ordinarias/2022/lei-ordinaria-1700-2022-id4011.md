@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1700, DE 19 DE JULHO DE 2022 Altera a Lei n° 1.660, de 1º de abril de 2022, que dispõe sobre o Plano de Cargos, Carreiras e Remunerações do quadro de professores efetivos da Universidade Estadual de Roraima - UERR.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -37,8 +35,6 @@ II - por decisão do Reitor, mediante processo administrativo disciplinar no qua
 
 **§ 1º** Na licença para tratamento de saúde, o professor efetivo fará jus à integralidade de sua remuneração, que lhe será paga pela UERR. (NR)
 
-**§ 2º** O professor efetivo licenciado para tratamento de SEI 17201.001961/2022.91 / pg. 1
-
 saúde não faz jus ao auxílio-doença, de acordo com o previsto na legislação previdenciária estadual. (NR)
 
 **Art. 109.** Será licenciado, com remuneração integral, o professor efetivo acidentado em serviço, aplicando-se o disposto nos §§1° e 2° do art. 105. (NR)
@@ -53,4 +49,4 @@ saúde não faz jus ao auxílio-doença, de acordo com o previsto na legislaçã
 
 **§ 7º** Se após o enquadramento o professor efetivo for posicionado no último nível da classe de Associado, este deverá cumprir o interstício de dois anos e o requisito do §4º do artigo 6º para ascender à classe de Professor Titular. (NR)
 
-**Art. 2º** Esta lei entra em vigor na data de sua publicação, com efeitos a partir de 1- de abril de 2022. Palácio Senador Hélio Campos/RR, 1º de julho de 2022. (assinatura eletrônica) ANTÔNIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 01/07/2022, às assinatura 19:21, conforme Art. 59, XIII, "b", do Decreto N° 27.971-E/2019. eletronica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 5393414 e o código CRC 9DC7958B. 17201.001961/2022.91 5406216v2 SEI 17201.001961/2022.91 / pg. 2
+**Art. 2º** Esta lei entra em vigor na data de sua publicação, com efeitos a partir de 1- de abril de 2022. Palácio Senador Hélio Campos/RR, 1º de julho de 2022. (assinatura eletrônica) ANTÔNIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 01/07/2022, às assinatura 19:21, conforme Art. 59, XIII, "b", do Decreto N° 27.971-E/2019. eletronica 17201.001961/2022.91 5406216v2 SEI 17201.001961/2022.91 / pg. 2

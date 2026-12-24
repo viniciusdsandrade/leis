@@ -147,8 +147,6 @@ III - 01 (um) Tesoureiro.
 
 **Parágrafo único.** Os recursos humanos necessários para desenvolver as atividades financeiras, de cadastro, de fiscalização e de execução orçamentária serão providos pela Secretaria de Estado da Gestão Estratégica e Administração, através de remanejamento de servidores, no que convier, por solicitação do Comandante-Geral do Corpo de Bombeiros Militar.
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 **Art. 13.** O Fundo de Reequipamento do Corpo de Bombeiros Militar de Roraima - FREBOM terá como gestor o Comandante-Geral do Corpo de Bombeiros, tendo escrituração contábil própria, independentemente de qualquer unidade da Secretaria de Estado de Segurança Pública ou do Corpo de Bombeiros Militar.
 
 **Art. 14.** Aplica-se à administração financeira do fundo, no que couber, o disposto na Lei Federal n° 4.320, de 17 de março de 1964, no Código de Contabilidade e na Legislação pertinente a contratos e licitações, bem como as normas e instruções baixadas pelo Tribunal de Contas de Roraima.
@@ -166,5 +164,3 @@ Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 **§3°** O crédito de que trata o caput deste artigo poderá ser suplementado, nos termos do inciso II, Artigo 43, da Lei Federal n° 4.320, de 17 de março de 1964.
 
 **Art. 18.** Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio Senador Hélio Campos/RR, 10 de junho de 2016. SUELY CAMPOS Governadora do Estado de Roraima
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil

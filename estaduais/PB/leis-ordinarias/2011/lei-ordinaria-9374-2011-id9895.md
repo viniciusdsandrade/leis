@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certilico, para os devidos lins, que esta
+LEI Nº 9.374, DE 03 DE JUNHO DE 2011.
 
-LEI foi publicada no DOE,
-
-. N•• ,~O WlV';;' ÇU/!: ~oF r. (?: l ..... . ( ó . - Gerbncia Executiva de Registro de Atos e ESTADO DA PARAÍBA Legislaçêo da Casa Ci..,H do GO'lernador
-
-LEI N° 9.374 ,DE 03 DE JUNHO DE 2011 AUTORIA: DEPUTADO RANIERY PAULINO
+AUTORIA: DEPUTADO RANIERY PAULINO
 
 Ohriga a impressão do Calendário Oficial de Vacinação na contracapa dos cadernos distribuídos gratuitamente aos alunos das Escolas PÚ blicas do Estado da Paraíba e dá outras providências.
 

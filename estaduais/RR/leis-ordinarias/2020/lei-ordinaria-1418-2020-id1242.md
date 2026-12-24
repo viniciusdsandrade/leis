@@ -37,7 +37,7 @@ I - cancelamento de dotações orçamentárias, da Unidade Orçamentária Secret
 
 **§ 4°** VETADO
 
-**Art. 4°** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 2 de julho de 2020. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, https://sei.r.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=350897&infra\_sistema=... 1/2
+**Art. 4°** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 2 de julho de 2020. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima,
 
 23.604 FUNDO ESTADUAL DO TRABALHO DE RORAIMA - FET/RR
 

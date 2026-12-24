@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA
-
 LEI N° 167/97
 
 "Dispõe sobre a isenção do pagamento de taxa para inscrição em concursos públicos estaduais aos doadores de sangue e dá outras providências".

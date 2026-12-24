@@ -57,8 +57,6 @@ XVI - Getúlio Alberto de Souza Cruz;
 
 XVII - lima Cruz Paracat;
 
-Praça do Centro Cívico n° 202 - Centro -CEP 69.309-380
-
 Boa Vista - Roraima-Brasil-ALE na Internet: www.al.rr.leg.br
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 121] Roraima Assembleia Legislativa
@@ -115,8 +113,6 @@ XLII - Waldisio Moreira e Lucia Silva Moreira;
 
 XLIII - Família de Walter Bastos de Melo; e
 
-Praça do Centro Cívico n° 202 - Centro - Fone (95) 4009-5602 - CEP 69.309-380
-
 -
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 1] raima Assembleia Legislativa - Dade do som
@@ -136,5 +132,3 @@ Dados: 2024.07.15
 Deputado Estadual SOLDADO SAMPAIO
 
 Presidente da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico nº 202 - Centro - Fone (95) 4009-5602 - CEP 69.309-380

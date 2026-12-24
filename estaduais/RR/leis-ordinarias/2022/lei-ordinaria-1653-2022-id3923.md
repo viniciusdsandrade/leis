@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"'Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.653, DE 04 DE MARÇO DE 2022.
 
 Altera a Lei n° 059, de 28 de dezembro de 1993, que dispõe sobre o Sistema Tributário Estadual e dá outras providências.
@@ -56,7 +52,3 @@ Palácio Senador Hélio Campos/RR, 04 de março de 2022.
 Governador do Estado de Roraima
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 04/03/2022, às 17:20, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 4197380 e o código CRC 999C3F83.
-
-22101.000564/2022.61 4273836v2

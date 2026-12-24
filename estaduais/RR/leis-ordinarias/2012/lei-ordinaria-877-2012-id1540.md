@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 isseatia lEGisMUmir 13-02-2012 68:58 0010231/3
 
-'Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 877 DE 12 DE DEZEMBRO DE 2012.
 
 "Dispõe sobre a transferência de patrimônio público estadual especificado, em favor da Companhia Energética de Roraima - CERR".
@@ -40,8 +38,6 @@ Palácio Senador Hélio Campos/RR, 12 de dezembro de 2012.
 JOSÉ DÊ ANCHIETA JÚNIOR Governador do E stado de Roraima
 
 DATUCasa Civil - datl.casacivil.rr@bol.com.br
-
-'Amazônia: Patrimônio dos Brasileiros'
 
 ANEXO ÚNICO DA LEIN° 877 DE 12 DE DEZEMBRO DE2012
 
@@ -65,8 +61,6 @@ J para atender os moradores da Vila do Taiano, no Município de Alto Alegre - RR
 
 DATL/Casa Civil - datl.casacivil.rr@bol.com.br
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 Construção de 25,65 Km de rede elétrica trifásica em cabo 2/0 AWG-CAA - em média tensão 13,8 Kv para atender consumidores ao longo da RR R$ 1.371.427,29 9981/10 25,65 176/10 205, trecho compreendido entre subestação de 69/345/13,8 Kv, Sucuba e o Igarapé Caiçara, no Município de Alto Alegre - RR.
 
 Construção e adequação de rede elétrica de baixa e média tensão para atender as Vilas Félix Pinto, 11472/09 7,77 R$ 834.272,29 044/10 Santa Rita e São José, no município do Canta - RR
@@ -87,8 +81,6 @@ Construção de rede elétrica no entroncamento 11089/09 Ereu, Vicinais Mutanca,
 
 DATUCasa Civil - datl.casacivil.rr@bol.com.br
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 Construção de rede trifásica em estrutura de concreto armado, padrão rural, trecho BR- 174- 08324/08 27,7 R$ 2.269.242,59 025/12 210, até a Vila são José, no Município de Caracaraí-RR..
 
 Construção de rede elétrica na vicinal 29, no 07849/09 3,59 R$294.645,12 052/10 município de São João da Baliza - RR.
@@ -106,8 +98,6 @@ Ampliação e adequação de rede elétrica em baixa e media tensão, incluindo 
 Construção de rede monofásica em 7,96 KV, c/ carta de r 9978/10 Vicinal 40 - Novo Paraíso, Município de 22,687 R$645.216,23 recebimento Caracaraí - RR. ^J,
 
 DATL/Casa Civil - datI.casacivil.rr@bol.com.br
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 Construção de rede elétrica de distribuição rural trifásica 13,8 KV, com 39,59 KM de extensão, c/ carta de 7268/10 39,59 R$3.301.424,36 cabo 4/0 de alumínio AWG-AA, na RR-203 da recebimento Vila Brasil, no Município de Amajarí - RR.
 

@@ -31,8 +31,6 @@ Art. 2' A fase preparatória das contratações disciplinadas por esta resoluç�
 
 Art. 3' As contrataçõesde que trata esta Resoluçãoobservarãoos princípios da legalidade, impessoalidade, moralidade, publicidade, eficiência, planeamento, motivação, economicidade, transparência,razoabilidade, proporcionalidade, segregação de funções, continuidade do serviço público e supremacia do interesse público..
 
-Praça do Centro Cívico N9 202 - Bairro - Centro - Fone (95) 3623 1395-Telefax:(95)3623-3623
-
 @ i13i#ülK ASSXMBI,EIA i.Ecisi,ATiçA DO ESTADO DZ ROnAluA lil:ilhra;u= CAPITULOll DASDEFTNIÇÕES
 
 Art. 4' Para os fins desta Resolução, considera-se:
@@ -62,8 +60,6 @@ CAPÍTULOlll DO PLANEJAMENTO DA CONTRATAÇÃO
 ##### Seção l Do Documento de Formalização da Demanda -- DFD
 
 Art. 6' O processo administrativo destinado à locação de imóveis será. iniciado mediante Documento de Formalização da Demanda DFD.
-
-Praça do Centro Cívico Ne 202 - Bairro - Centro - Fine (95) 3623 1395-Telefax:(95)3623-3623
 
 @ I$11ãHII ASSEMBI,EIA LEGISLATIVA DO ESI'ADO DE RORAIMA H:III E91.cima
 
@@ -96,8 +92,6 @@ Art. 9' O ETP deverá conter, no mínimo: 1 -- descrição da necessidade admini
 V - estimativa do custo total de ocupação; VI resultadospretendidos; Vll identificação dos riscos envolvidos; Vlll justificativa da solução escolhida; e
 
 IX -- conclusão quanto à vant4osidade da contratação.
-
-Praça do Centro Cívico Ng 202 - Bairro - Centro - cone (95) 3623 1395 -Telefax:(95)3623-3623
 
 i15]Z$ãgKASSEMBLEIA i.EGlsi.ALVA oo ESTADO DE RORAiMA Ülii'lN :=:=wlua
 
@@ -160,8 +154,6 @@ V -- a amortização de investimentos.
 g I' O Aviso de Procura de Imóvel possui naturezaexclusivamenteprospectiva e não constitui procedimento licitatório nem procedimento auxiliar previsto no art. 78 da Lei Federal n' 14.133, de 2021. g 2' A publicação do Aviso não gera direito subjetivo à contratação.
 
 **Art. 21.** O Aviso de Procurade Imóvel poderáser dispensado,mediantejustificativa técnica expressaconstante do Estudo Técnico Preliminar ETP, quando demonstrada,
-
-Praça do Centro Cívico Ng 202 - Bairro - Centro - Fine (95) 3623 1395-Telefax:(95) 3623-3623
 
 9K ASSEMBLEIA i.EGlsi.ATavA DO ESTADO DE RORAIMA Ütlãl jloraima
 
@@ -329,8 +321,6 @@ IV - demonstraçãoda compatibilidadeda previsão de recursosorçamentárioscom 
 
 V - comprovação de que o contratado preenche os requisitos de habi.lotaçãoe qualificação mínima necessária;
 
-Praça do Centro Cívico Ng 202 Bairro-Centro-Fine(95)3623 1395 -Telefax:(95)3623-3623
-
 @ @ @l ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA 111
 
 VI - razão da escolha do contratado;
@@ -365,8 +355,6 @@ CAPÍTULOVll DAS DISPOSIÇÕESFINAIS E TRANSITÓRIAS
 
 **Art. 40.** Aplicam-se às contratações disciplinadas por esta Resolução, no que -couber 1 -- a Lei Federal n' 14.133, de 2021 ; 11-- a Lei Federal n' 8.245, de 1991;
 
-Praça do Centro Cívico Ng 202 - Bairro - Centro - Fine (95) 3623 1395-Telefax:(95) 3623-3623
-
 @ gK ASSEMBI.EIA i.EGiSI.Anca DO ESTADO nE RORAiMA Rii'llÍ j3oraima
 
 ]ll a Resolução Legislativa n' 00 1, de 2024 IV o Decreto Estadual n' 3 1.407, de 2021.
@@ -378,5 +366,3 @@ Praça do Centro Cívico Ng 202 - Bairro - Centro - Fine (95) 3623 1395-Telefax:
 **Art. 43.** Esta Resolução Legislativa entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Palácio Antõnio Marfins, 23 de junho de 2026
-
-Praça do Centro Cívico Ne 202 - Bairro - Centro - Fine (95) 3623 -- 1395 - Telefax: (95) 361Z3-3623 CEP:69.300-000 -- BoaVista -- Roraíma-- Brasil-- ALE-RRna internet: www.al.rr.aov.br

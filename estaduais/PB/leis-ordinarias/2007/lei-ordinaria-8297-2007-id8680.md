@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8680"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8680/8680_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.297, de 16 de agosto de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins , que esl< LE! foi pu!.~licada no DOE, nesta Data
-
--~ .. :ti! 'f;f:. . ~ ~~o, r- "" P> Gcréncin Executiva de r~e9islrn de Atos o Lcr,1.~l::·~~fü, ~!~ C~sa Civil do Govomacor
-
-ESTADO DA PARAISA ASSEMBLÉIA LEGISLATIVA "Casa de Epitácio Pessoa"
-
-LEI Nº s. 291 DE 16 DE AGOSTO DE 2007
+LEI Nº 8.297, DE 16 DE AGOSTO DE 2007.
 
 Cria empregos públicos na Administração Direta do Poder Executivo e dá outras providências.
 

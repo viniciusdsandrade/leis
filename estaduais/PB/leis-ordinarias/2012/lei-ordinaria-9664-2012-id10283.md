@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.664, DE 23 DE FEVEREIRO DE 2012.
 
-LEI foi publicada no DOE,
-
-NcSla De)' ~~\_Jj- ""\i)Q~ ~ \_\_\_I.L\_!,J:J.", '" ,~\_QL Gerência CJ>;S4:UÜ\'il de Registro dn Aios e Legislação da Casa Civil do Governador
-
-ESTADO DA PARAíBA
-
-LEI N° 9.664 , DE 23 DE FEVEREIRO DE 2012 AUTORIA: DEPUTADO LUCIANO CARTAXO
+AUTORIA: DEPUTADO LUCIANO CARTAXO
 
 Institui o Dia Estadual do Auditor Fiscal, a ser celebrado anualmente no dia 13 de março.
 

@@ -53,8 +53,6 @@ $ 9o O auxílio-saúde previsto no incíso Vll será regulamentado pelo Conselho
 
 **Art. 94-A.** Fica instituído, no âmbito da DefensoriaPública Geral, o regime de plantio para o desempenhopor seus membros, sempre presencial, de
 
-Praça do Centro Cívico, 202 --Centro Fone (95) 3623-1395 Telefax (95) 3224-7777 CEP 69309-380 Boa Vista Roraima -- Brasil ALE na Intemet: )yuu:a!:!r:lsa:lzr
-
 ASSEMBLEIA LEGISLAHVA DO ESTADO DE ROR.MMA ;Amazõnia: Patrhiânio dos Bmsileiros
 
 atividades,em fins de semanae feriados,que exijam atendimentourgente em matéria penal, saúde ou relacionada ao disposto no Título 111da Parte Especial da Lei Federal n' 8.069, de 13 dejulho de 1990. (AC)
@@ -68,5 +66,3 @@ Art. 2' Ficam revogadas as disposições em contrário
 Art. 3' Esta lei complementar entra em vigor na data de sua publicação
 
 Palácio Antõnio Martins, 2 de fevereiro de 2023
-
-Praça do Centro Cívico, 202 Centro Fone (95) 3623-1395 -- Telefax (95) 3224-7777 -- CEP 69309-380 BoaVista Roraima Brasil-- ALE na Intemet:www.al.rr.leg.br

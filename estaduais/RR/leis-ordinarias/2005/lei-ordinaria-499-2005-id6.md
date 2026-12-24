@@ -277,8 +277,6 @@ Art 18. A Governadoria é composta pelo oonjénto de Órgãos auxiliares do Gove
 
 ##### SEÇÃO I Da Vice-Governa
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n" • CEP: 69.301-380• Boa Vista-RR - Brasil PABX: 0\*\*(95) 623-1410 • Fax: 0"(95) 623-2344/623-9945
-
 **Art. 19.** À Vice-Govemadoria do Estado compete:
 
 I - assessorar o Vice-Governador nos atos da gestão e da Administração dos negócios públicos, em todos os assuntos atinentes ao Governo;
@@ -356,8 +354,6 @@ VIII - coordenar, quando determinado, a\_execução das programações de comemo
 IX - exercer outras atividades correia
 
 ##### SEÇÃO IV Da Assessoria de Imprensa e Comunicação
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX- 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
 
 IV - realizar inspeções junto aos Órgãos, visando à salvaguarda dos bens, a execução do orçamento, a verificação, exatidão e regularidade das contas;
 
@@ -885,8 +881,6 @@ c) Ouvidoria do Estado.
 
 **Art. 62.** A Secretaria de Estado da Administração/passa a denominar-se Secretaria de Estado da Gestão Estratégica e Administração - SEGAD.
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0"(95) 623-1410 • Fax 0\*\*(95)623-2344/623-9945
-
 **Art. 63.** A Secretaria de Estado da Agricultura e do Abastecimento - SEAAB, passa a denominar-se Secretaria de Estado da Agricultura, Pecuária e Abastecimento - SEAPA.
 
 **Art. 64.** A Comissão Permanente de Licitação do Governo do Estado - CPL, da antigaSecretariade Estadoda Administração, passa a ser subordinada à Govemadoria
@@ -921,8 +915,6 @@ Palácio Senador Hélio Campos/BR,19 de julho de 2005.
 
 OTTOMAR DE SOUSA/PINTO Governador do Estado de Roraima
 
-Palácio Senador Hélio Campos Praça do Centro Civico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX 0\*\*(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945
-
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA
 
 LEI N° 499, DE 19 DE JULHO DE 2005
@@ -944,8 +936,6 @@ Art 70. A partir da vigência desta Lei, os atuais ocupantes de cargos em comiss
 **Art. 75.** OMISSIS.
 
 I / Palácio Antônio Martins. 08 de setembro de 2005. 'i^jo.i7 Deputado MECIAS IHWESBy Presidente
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 • PABX: (95) 621-4000 •Telefax: (95) 623-0033 / 623-9409 CEP: 69301-380 - Boa Vista - Roraima • Brasil - ALE-RR na Internet: www.al.rr.gov.br
 
 •i"\*"Ti"UMtajtfmBom\*PO«
 
@@ -972,5 +962,3 @@ Art 74. A parte promulgada desta Lei, neste ato, entra em vigor na data de sua p
 I / PalácioAntônio Martins, 08 de setembro de 2005.
 
 Deputado MECIAS DE JESUS Presidente
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX: (95) 621-4000 -Telefax: (95) 623-0033 / 623-9409 CEP: 69301-380 - Boa Vista - Roraima - Brasil - ALE-RR na Internet: www.al.rr.gov.br

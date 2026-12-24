@@ -41,7 +41,7 @@ Denai'ium. Govet'nados do Estado de Rot'atina, en] 26/12/20125, às 20:53, con6o
 
 Art. 5'
 
-A autenticidade do documento pode ser conferida no endereço !Üi2s;ZZsej:ngal:,bda!!!a infonnando o código veriíicador 2065241]2 e o código CRC 7FD2CD4E. ' '
+' '
 
 26/12/2025, 22:31 SEI/GRR - 206681 73 - Lei Ordinária i!)iEX01DQIRQ3ET0 DE LEI ?P DE nE DOZE XIBRODE2025
 
@@ -72,5 +72,3 @@ E$mcmc Üo l fx
 EXC:iRGOSESPECljL8 ' "'' '' '" ' ' ! SW\lç00Âni\lo.xamXg. ' ''' ' ' ''l opimçõisupECLus ' ' ' " "'' « " l
 
 :: n \? TmEwi\ :::nÊâss ã:==m!= iüíOaT:ZàçÃOOEXNCÂacüso=rwÀxclÀÀz:aaoAoRaoÂceziwÁ " } ] "s':;'; nE '\*'nn I'i... l }$®?i-pi!!Nm'.uoA})í\?!}.)Â,ca:ÇIR.ATUM.L}ESG.âTi4DO " l l
-
-22101.016030/2025.07 20668173v2

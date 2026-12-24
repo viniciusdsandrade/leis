@@ -43,10 +43,6 @@ Deputado MARCELO CABRAL
 
 2° Secretário
 
-Praça do Centro Cívico nº 202 - Centro - Fone (95) 4009-5500 - CEP 69.309-380
-
-Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br
-
 "Amazónia: Património dos Brasileiros" ASSEMBLEV DE RORAIMA
 
 REQUERIMENTO N°O4g2016
@@ -70,7 +66,5 @@ Sala das Sessões, 12 de julho de 2016.
 7B. 8.
 
 Rodrigos
-
-Praça do Centro Cívico n° 202 - Centro - Fone (95) 4009-5500 - CEP 69.309-380
 
 Boa Vista - Roraima - Brasil - ALE na Internet: www.al.r.leg.br

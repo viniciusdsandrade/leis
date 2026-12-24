@@ -45,8 +45,6 @@ IV - dotar as carreiras típicas do Estado de Roraima de profissionais bem quali
 
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 **Art. 7°** Ao encerrar os estudos, o servidor voltará ao cargo que ocupava, não podendo afastar-se antes de cumprir igual período de trabalho no Estado.
 
 **Art. 8°** Aqueles que não desejarem permanecer nos quadros do Estado ressarcirão os cofres públicos com um valor equivalente aos seus vencimentos, de acordo com a totalidade do tempo em que estiveram frequentando os cursos.

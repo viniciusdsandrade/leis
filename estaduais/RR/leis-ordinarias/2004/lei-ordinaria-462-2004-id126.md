@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS\*
-
 LEIN°462 DE 1« DE OUTUBRO DE 2004.
 
 "Altera o Anexo II - Cargos Comissionados do
@@ -43,11 +41,7 @@ Palácio Senador Hélio Campos/RR, 1© de Outubro de 2004.
 
 FRANCISCO FLAMAHIONPORTELA Governador do Estado de Roraima
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil- CEP 69.301-380 GOVRNOMromima Tels.: (095) 623-1663/ 623-1979/ 623-1410- Fax: (095) 623-2410 ~Or«.\*^' Jnrc- 2- MW04 15:42:35
-
 \^J.
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 ANEXO ÚNICO DA LEI N° 462 DE Io DE OUTUBRO DE 2004.
 
@@ -58,5 +52,3 @@ QUADRO I
 QUANT. N° CARGO CÓD. Necessidade OBSERVAÇÃO 01 Diretor de Escola Especializada CDS-I 08 Escola de Natureza Especial 02 Vice-Diretor de Escola Especializada CDI-I 16 Escola de Natureza Especial 03 Diretor de Escola - ZU - mais de 1.000 alunos CDI-I 51 Escola que funciona em 3 turnos 04 Diretor de Centro Regional CDI-I 17 De 15 Municípios e 2 indígenas 05 Diretor de Escola - ZU - até 1.000 alunos CDI-II 204 Escola que funciona em 2 e 3 turnos 06 Diretor de Escola - ZR - acima de 150 alunos CDI-III 70 07 Vice-Diretor de Escola - acima de 1.000 alunos CDI-III 102 Escola que funcionam em 3 turnos 08 Vice-Diretor de Escola - ZU - até 1.000 alunos CDI-III 306 Escola que funciona em 2 e 3 turnos 09 Diretor de Escola - de 60 a 150 alunos CDI-IV 98 Vice-Diretor de Escola - ZR - acima de 150 CDI-IV 10 70 alunos
 
 TOTAL 942
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico- Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 OOVOMO M KMAIMA leis.: (095) 623-1663/ 623-1979/ 623-1410 - Fax (095)623-2410 Jnrc-2- 13/10/04 16:28:39 Cúratrm de nmdnr

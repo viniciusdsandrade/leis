@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta 49 dei publicata ne 0E nasia Data
-
-mência Executiva de Registro ce Atos es Lea sacho da Casa Civil do Govemador ESTADO DA PARAÍBA
-
-LEI N" 8.702 , DE 27 DE NOVEMBRO DE 2008
+LEI Nº 8.702, DE 27 DE NOVEMBRO DE 2008.
 
 Altera o Anexo Il da Lei n° 8.322, de 10 de setembro de 2007, e dá outras providências.
 

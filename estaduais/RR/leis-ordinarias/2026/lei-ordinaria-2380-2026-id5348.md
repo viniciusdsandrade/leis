@@ -49,6 +49,4 @@ V - atividades em escolas públicas e privadas com a participação de pais e pr
 
 Palácio Senador Hélio Campos/RR, 13 de maio de 2026.
 
-(assinatura eletrônica)
-
 FRANCISCO DOS SANTOS SAMPAIO

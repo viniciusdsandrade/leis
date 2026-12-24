@@ -41,13 +41,9 @@ VI - reprimir atos de agressão, discriminação, humilhação, diferenciação,
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail.:gabinete @gabgov.r.gov.br
 
 GOVERNO DE RORAIMA
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 VII - realizar debates e reflexões a respeito do tema, com ensinamentos que busquem a compreensão acerca dos problemas gerados pelas práticas machistas; e
 
@@ -66,7 +62,5 @@ ANTONIO DENARIUM
 Governador do Estado de Roraima
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil
 
 E-mail.:gabinete@gabgov.rr.gov.br

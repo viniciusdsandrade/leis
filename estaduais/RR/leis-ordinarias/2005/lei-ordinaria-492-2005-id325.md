@@ -77,8 +77,6 @@ V - propor e avaliar os programasejn andamento ns suas diversas etapas e legisla
 
 VI - propor e avaliar o sislema áé gestão e implementação das políticas públicas de âmbitos estadual emunicipal, imeitné^Iiando arelação com asociedade na busca da construção de uma esfera público-participath
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa vlsta-RR - Brasil PABX 0"(95) 623-1410 • Fax: 0\*\*(95) 623-2344/623-9945 UtfCM • JQW80S113S49 ce«\*-a \*» «\*•\*
-
 VII - propor e avaliar os instrumentos de participação popular na elaboração e implementação das diretrizes públicas; VIU - propor a edição de normas específicas de direito urbanístico e manifestar-se, quando solicitado, sobre propostas de alteração da legislação pertinente ao desenvolvimento urbano;
 
 IX - emitir orientações e recomendações sobre a aplicação da Lei 10.257 - O Estatuto da Cidade, de 10 de julho de 2001, e dos demais atos normativos relacionados ao desenvolvimento urbano;

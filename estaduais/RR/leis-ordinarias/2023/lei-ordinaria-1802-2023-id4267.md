@@ -42,5 +42,3 @@ Palácio Antônio Augusto Martins, 31 de março de 2023.
 Deputado Estadual SOLBADO SAMPAI
 
 Presidente da Assenticia esgislativa do Estado de Roraim
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

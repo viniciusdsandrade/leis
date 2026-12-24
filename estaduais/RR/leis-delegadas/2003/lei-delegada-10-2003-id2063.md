@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEI DELEGADA N.10 DE 16 DE JANEIRO DE 2003.
 
 Dispõe sobre a criação do Cargo de Secretário de Estado Extraordinário da Juventude, e dá outras providências.
@@ -38,7 +36,5 @@ O GOVERNADOR DO ESTADO DE RORAIMA, no uso da atribuição que lhe foi conferida 
 Palácio Senador Hélio Campos - RR, 16 de janeiro de 2003.
 
 FRANCISCO N PORTELA Go de Roraima
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tele: (095) 623-1663/ 623-1979/ 623-1410 - Fax (095) 623-2410 GOVE1110 171101tAIMA
 
 Cuidando do -...a

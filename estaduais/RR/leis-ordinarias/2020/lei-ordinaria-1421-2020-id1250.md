@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 REPUBLIQUE-SE a Lei n° 1.42l, de 13 de julho de 2020, por erro material, considerando o expediente encaminhado pela Assembleia Legislativa do Estado de Roraima, OFÍCIO N° 89/2020-SL/ALERR, datado de 8 de julho de 2020.
 
 LEI N° 1.421 DE 13 DE JULHO DE 2020.
@@ -58,8 +54,6 @@ III - alienação bens públicos estaduais é a transferência de propriedade, r
 I - alteração de cláusulas regulamentares;
 
 II - rescisão antecipada.
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=587266&infra\_sistema=.. 1/4
 
 **§ 4º** A concessão administrativa será remunerada, por tempo certo e determinado, de acordo com as exigências do interesse público.
 
@@ -123,8 +117,6 @@ V - licenciamento da atividade junto aos órgãos governamentais pertinentes.
 
 **§ 2º** Além dos termos dispostos no § 1° deste artigo, o contrato de permissão de uso deverá conter, exceto quanto à forma, todos os requisitos essenciais ao contrato de concessão administrativa de uso de bem público a ser posteriormente pactuado.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=587266&infra\_sistema=... 2/4
-
 **§ 3°** Na eventualidade da ocorrência de eventos novos, imprevisiveis ou não imputáveis ao poder público estadual, que tenham reflexos sobre a economia ou a execução do contrato, fica facultada sua revisão, recomposição, revogação ou anulação para ajustamento às circunstâncias supervenientes, hipótese em que deve ser observado, como critério balizador, o valor desembolsado pelo particular ao erário em razão do ajuste e do lapso temporal decorrido na ocupação do imóvel.
 
 **§ 4°** A permissão de uso de imóvel estadual para exploração lucrativa de serviços de utilidade pública, em área de dependência predeterminada e sob condições prefixadas, dependerá de chamamento público.
@@ -167,13 +159,9 @@ sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Esta
 
 eletrônica
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 0506451 e o código CRC F9E5952B.
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=587266&infra\_sistema=... 3/4
-
 18101.001194/2020.40 050645lv15
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=587266&infra\_sistema=... 4/4 25/08/2020 SEI/GRR - 0508901 - Anexo
+4/4 25/08/2020 SEI/GRR - 0508901 - Anexo
 
 Governo do Estado de Roraima Casa Civil do Estado de Roraima 1mazônia: patrimônio dos brasileiros
 
@@ -221,7 +209,7 @@ Item 10 - Tombamento n° 387.663, Quadro de Comando Geral (Distribuição e alim
 
 Item 11 - Tombamento n° 387.596, Queimador (Fornalha de Gases Quentes de Óleo) para secador 3, em aço galvanizado marca WECO, modelo GAQE-530, acoplado c/motor elétrico trifásico 380V marca WEG de 25CV, c/ 3925RPM modelo MP-75, série 06/02BD90673;
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=590049&infra\_sistema=... 1/2 25/08/2020 SEI/GRR - 0508901 - Anexo
+1/2 25/08/2020 SEI/GRR - 0508901 - Anexo
 
 - Item 12 - Tombamento n° 387.595, Aerador com Aquecedor de Óleo marca WEGO modelo AFE530, c/ capacidade de 220/380V;
 
@@ -262,9 +250,3 @@ Item 29 -Tombamento n° 387.554 e 387.660, 01-(uma) Subestação Elétrica compo
 Item 30 -Tombamento n° 387.670, 01-(um) Bebedouro elétrico marca KTN - 220v, modelo KSE-200, com 04 torneiras.
 
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 25/08/2020, às 11:25, assinatura conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 0508901 e o código CRC 9E15F846.
-
-18101.001194/2020.40 0508901v8
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=590049&infra\_sistema=... 2/2

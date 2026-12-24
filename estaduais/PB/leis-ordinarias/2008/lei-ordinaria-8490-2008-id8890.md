@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os d!Wkfos fins, que esta t E 1 foi publicada no D O E, •) 9 ~ta r~~-"i~\_\_t,\_0\_3\_il008 \_\_\_ L/\_0ITTQ ~·J; ' <cL .·.~erênéiãEÃecutiva de Registro de Ato~ 'teaislai;ão .... , da Casa Civil do Governado
-
-ESTADO DA PARAÍBA
-
-LEI Nº 8.490 , DE 11 DE MARÇO DE 2008
+LEI Nº 8.490, DE 11 DE MARÇO DE 2008.
 
 Concede Título de Cidadão Paraibano ao Senhor Álvaro Luiz Dias de Oliveira, e dá outras providências.
 

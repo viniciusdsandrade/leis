@@ -40,5 +40,3 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apro
 Palácio Senador Hélio Campos/RR, 23 de julho de 2013.
 
 JOSÉ TA JaIOR Gove or do Es o de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico sio° • CEP: 69.301-380 • Boa Vista-RR — Brasil Fone/Fax: 0995) 21217926 / 21217930 josalessa - 23/07201315:46:40 DATL \ Casa Civil — datl.casacivil.rr@boLeom.br

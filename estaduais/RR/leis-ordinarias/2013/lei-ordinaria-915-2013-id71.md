@@ -31,8 +31,6 @@ Art. Io Fica instituída, a aplicação de multa ao proprietário de linha telef
 
 **Art. 3o** A multa a que se refere o art.Io desta Lei será de 02 (duas) UFERR (Unidade Fiscal do Estado de Roraima) e cobrada em dobro no caso de reincidência.
 
-Praça do Centro Civíco. 202 - Centro - PABX: (95) 4009-5500 CEP 69.301-380 - Boa Vista - Roraima - Brasil - Site: www.alrr gov.br
-
 X -; à: ASSI-Aim.l.IA I.IXilSl.ATIYA DO I STADO Dl:. RORAIMA W>\ r—:„ J. \i-u .<.••!::.• IV.iü i...!..nHm>!|.':!.n !,W1 • •. ? J-i.vSsL...^ A Foi (a da Povo
 
 **Art. 4o** Não havendo o pagamento da multa pela via administrativa, o Estado poderá realizar a cobrança por via judicial.
@@ -46,5 +44,3 @@ Art. V Esta Lei entra em vigor na data de sua publicação
 Palácio Antônio Martins, 02 de julho de 2013.
 
 \*à^4 Deputado FRANCISCO DE SALES GUERRA NETO Presidente da Assembléia Legislativa de Roraima
-
-Praça do Centro Cívico. 202 - Centro • PABX: (95) 4009-5500 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: www.al.rr.gov.br

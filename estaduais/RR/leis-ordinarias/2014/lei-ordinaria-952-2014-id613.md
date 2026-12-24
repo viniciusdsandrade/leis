@@ -47,8 +47,6 @@ VIII — o aparelhamento tecnológico indispensável ao desenvolvimento de suas 
 
 I — os créditos que lhes sejam consignados para este fim no orçamento estadual1) especiais;
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR — Brasil Fone/Fax: 0995) 21217926111217930 DATL Casa Civil — datl.casacivil.rr@bol.com.br
-
 II — saldos financeiros resultantes da execução orçamentária do Ministério Público de Contas disponível ao final de cada exercício, ressalvado o valor inscrito em Restos a Pagar;
 
 III — saldo financeiro apurado no balanço anual do próprio Fundo;
@@ -87,10 +85,6 @@ XVI — outros recursos que lhe forem destinados.
 
 **Parágrafo único.** Aplica-se à administração financeira do FMAMPC/RR, no que couber, o disposto na Lei Federal n° 4.320, de 17 de março de 1964, e na legislação pertinente, bem pgmo as normas e instruções baixadas pelo Ministério Público de Contas.
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa vista-RR — Brasil
-
-"Amazónia: Patrimônio dos Brasileiros"
-
 **Art. 5°** Os bens adquiridos com recursos do FMAMPC/RR serão incorporados ao patrimônio do Ministério Público de Contas.
 
 **Art. 6°** O FMAMPC/RR prestará contas da arrecadação e aplicação de seus recursos nos prazos e na forma da legislação vigente.
@@ -102,5 +96,3 @@ Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa vista-RR — Brasil
 Palácio Senador Hélio Campos/RR, 22 de janeiro de 2014.
 
 JOSÉ DE ANCHIE A JUNIOR Govemad r do Estad de Roraima
-
-Praça do Centro Cívico siri° • CEP: 69.301-380 • Boa vista-RR —Brasil

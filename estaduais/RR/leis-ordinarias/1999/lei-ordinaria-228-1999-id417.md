@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GABINETE DO GOVERNADOR
-
 LEI N" 228 de 09 de agosto de 1999.
 
 'Dispõe sobre a instalação de dispositivos detectores de metais nas entradas das Escolas públicas Estaduais e dá outras providências."
@@ -34,5 +32,3 @@ Art. 4" Revogam-se as disposições cm contrário.
 Palácio Senador Hélio Campos - RR, o9 de agosto de 1999.
 
 NEjJDO lUBjgÍRO CAMPOS Governador dÕTÍstado deRoFaima
-
-Governo do Estado de Roraima - Palácio Senador Hélio Campos Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP 69 .101-970 i Tcls.: (095) 623 1663 /623 1979 /623 1410 -Fax: (095) 623 2440 '|

@@ -39,7 +39,7 @@ III - o orçamento de investimentos das empresas de que o Estado detenha, direta
 
 **Art. 32** - Os valores das receitas e das despesas con tidas na Lei Orçamentária Anual e nos quadros que a integram serão expressos segundo os preços correntes em 1995.
 
-**§ 12** - A mensagem governamental que encaminhar o projeto orçamentário explicitará:
+**§ 1º** - A mensagem governamental que encaminhar o projeto orçamentário explicitará:
 
 I - as hipóteses inflacionárias adotadas para os períodos de julho a ydTez>embro de 1994 e de janeiro a dezembro de 1995; e
 
@@ -49,13 +49,13 @@ II • os critérios utilizados para a estimativa das receitas do Ornamento Fisc
 
 ^
 
-**§ 22** - As propostas orçamentárias parciais se rão elaboradas segundo os preços vigentes em julho de 1994.
+**§ 2º** - As propostas orçamentárias parciais se rão elaboradas segundo os preços vigentes em julho de 1994.
 
 Art. 42-0 Projeto de Lei Orçamentária será acompanhado de demonstrativo regionalizado do efeito sobre as des pesas decorrentes de isenções, anistias, subsídios e benefícios de natureza financeira, tributária e creditícia.
 
-**§ 12** - Não poderão ser fixadas despesas sem que estejam definidas as fontes de recursos.
+**§ 1º** - Não poderão ser fixadas despesas sem que estejam definidas as fontes de recursos.
 
-**§ 22** - A manutenção de atividades terá priorida des sobre as ações de expansão.
+**§ 2º** - A manutenção de atividades terá priorida des sobre as ações de expansão.
 
 **Art. 52** - Acompanharão a proposta orçamentária, além dos quadros exigidos pela legislação em vigor, os seguintes: i:
 

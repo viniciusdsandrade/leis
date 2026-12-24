@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.295, DE 24 DE DEZEMBRO DE 2025.
 
 Altera a Lei n. 367, de 28 de janeiro de 2003, que dispõe sobre a criação do
@@ -59,8 +57,6 @@ VIII - [-]
 
 IX - REVOGADO; \* - estimular o consumo do mel e de seus subprodutos por meio de eventos junto à população roraimense, bem como a inclusão do mel na merenda escolar em toda rede de ensino;
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=22596089&infra\_sistem... 1/2
-
 XI - celebrar convênios e termos de cooperação com entidades públicas e privadas ligadas ao setor, visando o desenvolvimento da atividade apícola no estado;
 
 XII - buscar e promover incentivos creditícios e fiscais que estimulem o desenvolvimento da atividade, dotando os agentes financeiros de linha de crédito especifica para a atividade apícola;
@@ -97,8 +93,4 @@ Governador do Estado de Roraima
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 24/12/2025, às 15:58, conforme Art. 5º, XIII, "'", do Decreto N° 27.971-E/2019. eletrónica
 
-A autenticidade do documento pode ser conferida no endereço https://sei.r.gov.br/autenticar informando o código verificador 20651503 e o código CRC F6125564.
-
-18101.003450/2023.86 20654982v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao origem=arvore visualizar&id documento=22596089&infra sistem 210
+origem=arvore visualizar&id documento=22596089&infra sistem 210

@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que e~ta
+LEI Nº 9.763, DE 08 DE JUNHO DE 2012.
 
-LEI foi publicno<t nç: 1)0::: , N~st't,> .Q..9.·J\_pk . :~j!?I.'J.. G ê j -\<'].0.. \_\_~s;..:1.'?S\_ , ;;.f2( \_\_ .\_ ar nela E xeCi; ;ilfii d!":! HI?ilis.~;i.lIJ d 1\10 $ li! Leglslaç:!:o da Casa Civil do GoV l:l rnaO Of
-
-LEI N° 9.763 , DE 08 DE JUNHO DE 2012 AUTORIA: DEPUTADO JANDUHY CARNEIRO
+AUTORIA: DEPUTADO JANDUHY CARNEIRO
 
 Dispõe sobre fornecimento de exames laboratoriais via INTERNET, e dá outras providências.
 

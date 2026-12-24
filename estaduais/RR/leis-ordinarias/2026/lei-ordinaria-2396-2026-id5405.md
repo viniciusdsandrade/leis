@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 2.396, de 02 de julho de 2026
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.396, DE 2 DE JULHO DE 2026.
 
 Altera a Lei nº 484, de 28 de março de 2005, que institui o Fundo Especial da Procuradoria-Geral do Estado de Roraima - FUNDEPRO/RR, para dispor sobre o auxílio-saúde, o auxílio-alimentação complementar, a destinação dos honorários advocatícios e a aplicação dos recursos do Fundo, e dá outras providências.
@@ -34,8 +32,6 @@ X - custeio de auxílio-alimentação complementar, de natureza indenizatória, 
 **Parágrafo único.** A destinação dos honorários advocatícios de que trata o inciso VI do art. 3º desta Lei observará o disposto no art. 3º-A.” (NR)
 
 **Art. 2º** A Lei nº 484, de 2005, passa a vigorar acrescida do art. 3º-A, com a seguinte redação: “Art. 3º-A. Os honorários advocatícios arrecadados nos termos do inciso VI do art. 3º desta Lei destinam-se à composição do FUNDEPRO/RR, ao custeio das despesas legalmente autorizadas, à formação de reserva técnica, quando cabível, e à distribuição aos Procuradores do Estado ativos, em efetivo exercício, ao Procurador-Geral do Estado, ainda que não integrante da carreira, enquanto investido no cargo, e aos Procuradores do Estado aposentados, observada esta Lei e a regulamentação do Conselho de Procuradores.
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25290493&infra\_sistem… 1/5
 
 **§ 1º** A participação dos Procuradores do Estado ativos e do Procurador-Geral do Estado, ainda que não integrante da carreira, na distribuição de que trata o caput observará o efetivo exercício no período de competência, fazendo jus à distribuição desde a entrada em exercício ou desde a investidura no cargo, conforme o caso, vedada a exigência de carência, interstício ou tempo mínimo de exercício como condição para participação.
 
@@ -61,11 +57,7 @@ V - 0% (zero por cento) da cota, a partir do 49º (quadragésimo nono) mês cont
 
 **§ 7º** A distribuição dos honorários advocatícios observará o limite constitucional remuneratório, quando aplicável, e os demais controles legais incidentes sobre a matéria.
 
-**§ 8º** Os saldos de honorários advocatícios existentes no FUNDEPRO/RR, inclusive os arrecadados anteriormente à vigência desta Lei, desde que ainda não individualizados, distribuídos, pagos, empenhados, vinculados a obrigação contratual ou formalmente destinados à reserva técnica ou ao custeio de despesa específica, constituem receita comum do Fundo e integrarão a base de apuração das cotas individuais dos Procuradores do Estado ativos, em efetivo exercício, do Procurador-Geral do Estado, ainda que não integrante da carreira, enquanto investido no cargo, e dos Procuradores do Estado aposentados legalmente habilitados à participação na
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25290493&infra\_sistem… 2/5
-
-data da respectiva apuração, observados os critérios operacionais definidos em regulamento.” (NR)
+**§ 8º** Os saldos de honorários advocatícios existentes no FUNDEPRO/RR, inclusive os arrecadados anteriormente à vigência desta Lei, desde que ainda não individualizados, distribuídos, pagos, empenhados, vinculados a obrigação contratual ou formalmente destinados à reserva técnica ou ao custeio de despesa específica, constituem receita comum do Fundo e integrarão a base de apuração das cotas individuais dos Procuradores do Estado ativos, em efetivo exercício, do Procurador-Geral do Estado, ainda que não integrante da carreira, enquanto investido no cargo, e dos Procuradores do Estado aposentados legalmente habilitados à participação na data da respectiva apuração, observados os critérios operacionais definidos em regulamento.” (NR)
 
 **Art. 3º** A Lei nº 484, de 2005, passa a vigorar acrescida dos arts. 7º-A, 7º-B, 7º-C, 7º-D, 7º- E e 7º-F, com a seguinte redação: “Art. 7º-A. Fica instituído, no âmbito do FUNDEPRO/RR, o Auxílio-Saúde dos Procuradores do Estado de Roraima e do Procurador-Geral do Estado, ainda que não integrante da carreira, enquanto investido no cargo, a ser custeado com recursos provenientes dos honorários advocatícios arrecadados e geridos pelo Fundo.
 
@@ -95,8 +87,6 @@ IV - aquisição de medicamentos de uso contínuo ou de uso vinculado a tratamen
 
 V - outras despesas assistenciais de saúde expressamente admitidas em regulamento.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25290493&infra\_sistem… 3/5
-
 **Parágrafo único.** É vedado o ressarcimento de despesas de natureza exclusivamente estética, de despesas incompatíveis com a finalidade assistencial do benefício e de tratamentos experimentais sem reconhecimento técnico competente, ressalvados os casos em que laudo médico fundamentado demonstre a necessidade do tratamento.
 
 **Art. 7º-D.** O beneficiário titular deverá comprovar as despesas por meio de documentos idôneos, em prazo, forma e sistema definidos em regulamento do Conselho de Procuradores, admitida a edição de atos operacionais pela Procuradoria-Geral do Estado em conformidade com o regulamento.
@@ -117,8 +107,6 @@ https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_or
 
 **Art. 4º** As despesas decorrentes da implementação do Auxílio-Saúde e do Auxílio- Alimentação Complementar serão custeadas exclusivamente com recursos provenientes de honorários advocatícios arrecadados e geridos pelo FUNDEPRO/RR, observada a disponibilidade financeira da respectiva fonte e o saldo da cota individual de honorários advocatícios do beneficiário titular, incluído o Procurador-Geral do Estado, ainda que não integrante da carreira, quando habilitado nos termos desta Lei, com abatimento dos valores pagos ou reembolsados do saldo da respectiva cota, inclusive quando formada a partir dos saldos comuns existentes no Fundo, sem prejuízo da formação de reserva técnica e do atendimento das demais finalidades legais do Fundo.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25290493&infra\_sistem… 4/5
-
 **Art. 5º** A Procuradoria-Geral do Estado e o Conselho de Procuradores adotarão as providências necessárias à regulamentação, implantação, controle e prestação de contas dos benefícios e das destinações previstas nesta lei.
 
 **Art. 6º** Esta lei entra em vigor na data de sua publicação, produzindo efeitos financeiros apenas a partir do primeiro dia do mês subsequente ao da edição dos atos regulamentares necessários à sua execução, vedado o pagamento retroativo de Auxílio-Saúde ou de Auxílio-Alimentação Complementar, relativos a período anterior à regulamentação.
@@ -128,9 +116,3 @@ https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_or
 Palácio Senador Hélio Campos/RR, 2 de julho de 2026.
 
 (assinatura eletrônica) FRANCISCO DOS SANTOS SAMPAIO Governador do Estado de Roraima - Interino Documento assinado eletronicamente por Francisco dos Santos Sampaio, Governador do Estado de Roraima, em 02/07/2026, às 20:20, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 23131268 e o código CRC 1580AA15.
-
-13107.005665/2026.19 23145905v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25290493&infra\_sistem… 5/5

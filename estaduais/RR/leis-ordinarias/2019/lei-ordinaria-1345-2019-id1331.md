@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° 1345 DE 04 DE NOVEMBRO DE 2019.
 
 Obriga as empresas prestadoras de serviços a, previamente, informar aos consumidores dados dos funcionários que executarão os serviços demandados em suas residências ou sedes.
@@ -45,11 +43,7 @@ V - concessionárias de energia elétrica; e
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Civico s/n" - CEP: 69.301-380 -Boa Vista-RR - Brasil
-
 E-mail. gabinete @gabgov.r.gov.br Fone/Fax: (95) 21217930/ 21217932
-
-"Amazônia: Património dos Brasileiros"
 
 VI - seguro residencial, saúde e outros.
 
@@ -70,7 +64,5 @@ ANTONIO DENARIUM
 Governador do Estado de Roraima
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 - Boa Vista-RR - Brasil
 
 E-mail.:gabinete@gabgov.rr.gov.br Fone/Fax: (95) 21217930/21217932

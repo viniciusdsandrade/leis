@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-, "" '· Gerência Executiv; de R ,.\_\_,\_ ESTADO DA PARAiBA legislação da Casa Civil~sg~v:-:~·e ASSEMBLtiA LEGISLATIVA '"=-.tor "Casa de Epitácio Pessoa"
-
-LEI No 8.430 , DE 12 DE DEZEMBRO DE 2007.
+LEI Nº 8.430, DE 12 DE DEZEMBRO DE 2007.
 
 Altera dispositivos da Lei D 0 8.243, de 01 de junho de 2007, e dá outras providências.
 

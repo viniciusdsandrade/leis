@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.657, DE 30 DE MARÇO DE 2022.
 
 Fixa o índice de revisão geral anual, preceituado no art. 37, CF/88, exercício 2022, remunerações proventos e pensões dos servidores ativos, inativos e pensionistas da Defensoria Pública do Estado de Roraima.
@@ -42,9 +38,5 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio assinalura Denarium, Governador do Estado de Roraima, em 30/03/2022, às eletrónica
 
 12:52, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
-
-: A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código 6Li verificador 4506256 e o código CRC 6DD807C4.
-
-13101.0001140/2022.78 4531227v2
 
 - . . - 4091317 A 111 101 HENRY ?R0x

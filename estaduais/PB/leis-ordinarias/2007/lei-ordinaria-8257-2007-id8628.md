@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-r: ertlfico, para os devidos fins, QGe esm ,-EI foi publicada no DOE, nesta Data J6 06 O
-
-Gerên . Executiva de Registro de Atos t:. Leg.s1ac:'" .fel Casa Civil do Governador
-
-LEI N° 8.257 ,DE 25 DE JUNHO DE 2007
+LEI Nº 8.257, DE 25 DE JUNHO DE 2007.
 
 Autoriza o Poder Executivo a instituir o Conselho de Estado da Biotecnologia.
 

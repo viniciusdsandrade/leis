@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8846"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/8846/8846_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.470, de 08 de janeiro de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certlflco, para os devidos fins, que esta L~/!{ublicada no ODE. nesta Data o :;tU!; VI Gerêncla Executiva de Registro de Atos e Lcgistac:\0 da Casa Civil do Governador
-
-ESTADO DA PARAÚIA
-
-LEI N° 8.470 ,DE os DE JANEIRO DE 2008
+LEI Nº 8.470, DE 08 DE JANEIRO DE 2008.
 
 Adapta a atual estrutura dos cargos comissionados do Quadro de Servidores Auxiliares do Ministério Público do Estado da Paraíba às exigências do inciso V do art. 37 da Constituiçio da República, às recomendações do Conselho Nacional do Ministério Público (Resoluções nos 6/2006 e 19/2007), e dá outras providências.
 

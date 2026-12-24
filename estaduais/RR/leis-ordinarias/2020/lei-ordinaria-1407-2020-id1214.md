@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA
-
 "Amazônia: Patrimônio dos Brasileiros"\* SSEMBLEIA GUIOLAIIV
 
 LEIN° 1.407, DE 3 DE JUNHO DE 2020
@@ -48,5 +46,3 @@ III - o local de armazenamento, estocagem e distribuição dos alimentos recebid
 Palácio Antônio/Augusto Martins, 3 de junho de 2020.
 
 Presidente da Assembleia Legislativa dó Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax: (95) 3623-3623 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - ALE-RR na internet: www.al.rr.gov.br

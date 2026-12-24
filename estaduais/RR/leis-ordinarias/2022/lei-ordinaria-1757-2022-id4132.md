@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.757, DE 27 DE DEZEMBRO DE 2022.
 
 Cria a Campanha Coração Azul e institui o Dia Estadual em Enfrentamento ao Tráfico de Pessoas no Estado de Roraima.
@@ -48,9 +44,5 @@ Palácio Senador Hélio Campos/RR, 27 de dezembro de 2022.
 Governador do Estado de Roraima
 
 Documento assinado eletronicamente por Antonio Denarium, sei! Governador do Estado de Roraima, em 27/12/2022, às 12:35, assinatura eletrônica conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 7185092 e 2 o código CRC DD5C5AF3.
-
-13101.0004301/2022.85 7278307V2
 
 APROPRIe/0 00000 2970207 1O004R01

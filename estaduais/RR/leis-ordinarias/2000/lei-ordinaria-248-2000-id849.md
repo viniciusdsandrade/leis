@@ -43,8 +43,6 @@ I - alterações da realidade social, econômica e financeira do Estado de Rorai
 
 II - mudanças ocorridas na legislação que trata das finanças públicas.
 
-Praça do Centro Chico - Centro - Boa Vista - Roraima - BrasilCEP: 69.301-970
-
 Art 5o Durante a vigência do Plano Plurianual - PPA para o quadriênio 2000-2003, as Leis de Diretrizes Orçamentárias Anuais, assim como os planos de programas setoriais que vierem a ser executados pela Administração Pública Estadual, deverão guardar coerência com as orientações estratégicas e os programas constantes dos Anexos I e II, previstos no Art. Io desta Lei, ressalvadas as alterações previstas no Art. 4o desta Lei.
 
 Art 6o Anualmente, por ocasião do encaminhamento da Lei de Diretrizes Orçamentárias, o Poder Executivo submeterá à Assembléia Legislativa um relatório de avaliação de desempenho gerencial dos programas e dos resultados do Plano Plurianual - PPA 2000-2003.
@@ -56,5 +54,3 @@ Art 8oRevogam-se as disposições em contrário.
 Palácio Senador Hélio Campos - RR, 11 de janeiro de 2000.
 
 FRANCISCpFLAMARION PORTELA Governador do Estado de Roraima em Exercício
-
-Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970

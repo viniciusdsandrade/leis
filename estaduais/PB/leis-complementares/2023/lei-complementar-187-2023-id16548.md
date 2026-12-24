@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/16548"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2023/16548/16548_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 187, de 13 de dezembro de 2023
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins que esta
+LEI COMPLEMENTAR Nº 187, DE 13 DE DEZEMBRO DE 2023.
 
-LEI COMPLEMENTAR foi publicada no DOE, Nesta Data W I J\% I ã Q B
-
-C^JK k ( j u c t o , ESTADO DA PARAÍBA Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governado'
-
-LEI COMPLEMENTAR Nü 1 8 3 DE 1 3 DE DEZEMBRO DE 2023. AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Dá nova redação ao art. 35 da Lei Complementar n° 157, de 17 de fevereiro de 2020, para possibilitar a incorporação do Hospital Metropolitano Dom José Maria Pires ao patrimônio da Fundação Paraibana de Gestão em Saúde - PB Saúde.
 

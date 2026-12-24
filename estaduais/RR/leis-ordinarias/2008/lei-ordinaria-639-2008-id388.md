@@ -77,8 +77,6 @@ c) habilidades sociais;
 
 d) utilização da comunidade;
 
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX (95) 3821-4000 - Tetefax. (95) 3623-0033 / 3623-9409 CEP: 69.301-380 - Boa Vista - Roraima - Brasa l- ALE-RR na internet: www.al.rr.gov.br
-
 ,\^l
 
 "Amazônia: Patrimônio dos Brasileiros ESTADO DE RORAIMA
@@ -158,5 +156,3 @@ Art 17. Revogam-se as disposições em contrário, em especial, a Lei n° 305, d
 Palácio Antônio Martins, 20 de fevereiro de 2008.
 
 Depu JESUS
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX (95) 362M000 - Tetefax: (95) 3623 -0033 / 3623 -9409 CEP: 69.301-380 • Boa Vista - Roraima - Brasa - ALÊ-RR na internet www.al.rr.gov.br

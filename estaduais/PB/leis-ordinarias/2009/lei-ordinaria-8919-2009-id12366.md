@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, nesta Data 072 10 109 Palomi Pime Serência Executiva de Registro de Atos e Legslacão da Casa Civil do Governador
-
-LEI N° 8.919 , DE 06 DE OUTUBRO DE 2009
+LEI Nº 8.919, DE 06 DE OUTUBRO DE 2009.
 
 AUTORIA: DEPUTADO AGUINALDO RIBEIRO
 

@@ -19,10 +19,6 @@ D.O=N 176
 
 21/09/04
 
-GOVERNO DE RORAIMA
-
-"AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 LEI COMPLEMENTAR N° 77 DE 20 SETEMBRO DE 2004.
 
 "Altera a Lei Complementar n° 049, de 31 de dezembro de 2001, que alterou a Lei Complementar n° 043; de 30 de agosto de 2001 que "Autoriza o Poder executivo a instituir a Fundação de Educação Superior de Roraima -FESUR"; dá nova redação ao art. 3°, acresce dispositivos normativos e dá outras providências."
@@ -49,8 +45,6 @@ VI - o Departamento Estadual de Trânsito.
 
 +
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
-
 **Parágrafo único.** Atendendo a Políticas Governamentais, poderão ser disponibilizadas vagas para instituições de outras unidades federadas ou países, havendo reciprocidade de atendimento em relação ao Estado de Roraima. (AC)
 
 **Art. 3°** B. O ISSeC/API-RR oferecerá cursos de graduação, pós-graduação "lato sensu" e "stricto sensu", com o objetivo de atender às demandas das instituições que integram o Sistema de Segurança e Defesa Social de Roraima e da comunidade.(AC)
@@ -66,8 +60,6 @@ III - a Educação em Segurança Pública e Defesa Social, entendida como um pro
 IV- os processos educativos de interação entendidos como espaços de encontro, de busca de motivações, de escuta das contribuições diferenciadas, sustentadas pela ética da tolerância e da argumentação, estimulando a capacidade reflexiva, a autonomia dos sujeitos e a elaboração de novos desafios voltados à construção democrática de saberes renovados, numa visão que ultrapassa a abordagem pedagógica tradicional de mera transmissão de conhecimentos;
 
 V - as ações formativas serão submetidas a processos de avaliação sistemática, realizados segundo os princípios previstos nesta Lei, e devem concretizar o compromisso com a qualidade, em consonância com os critérios de excelência.
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/623-1979/623-1410-Fax: (095) 623-2410 Corgem de muder Mcp - 20/09/2004 10:48:17
 
 **Art. 3º** D. Observado o disposto nesta Lei, os cursos ministrados no ISSeC/API-RR, para atender às demandas dos integrantes das Instituições de Segurança Pública e Defesa Social, serão organizados de modo a formar profissionais aptos a: (AC) 1 - desenvolver suas potencialidades e habilidades necessárias ao eficaz desempenho de suas atividades profissionais;
 
@@ -85,8 +77,6 @@ III - proporcionar a formação profissional e humanística aos integrantes dos 
 
 **Art. 3°** G. Além da dotação orçamentária oriunda da Fundação de Educação Superior de Roraima - FESUR, a nova estrutura implantada poderá contar com recursos financeiros oriundos de Projetos aprovados pela União, com a transferência de recursos oriundos das Secretarias Estaduais parceiras, como contrapartida durante a execução de cursos, e, ainda, de outros Países e Estados da Federação, em forma de convênio. (AC)
 
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410
-
 **Art. 11.** As Estruturas do Instituto Superior de Educação - ISE, do Instituto Superior de Educação de Rorainópolis - ISER, e do Instituo Superior de Segurança e Cidadania/ Academia de Polícia Integrada - ISSeC/API-RR serão organizadas e definidas em seus regimentos gerais, elaborados pelos respectivos Conselhos Pedagógicos e aprovados pelo Conselho Diretor da Fundação, garantindo-se, o quanto possível, a participação de representantes das Instituições envolvidas nos projetos a serem executados. (AC)
 
 **Art. 2°** O Instituto Superior de Segurança e Cidadania, criado através da Lei Complementar n° 049, de 31 de dezembro de 2001, passa a denominar-se Instituto Superior de Segurança e Cidadania/Academia de Polícia Integrada - ISSeC/API/RR.
@@ -100,5 +90,3 @@ Palácio Senador Hélio Campos/RR, 20 de setembro de 2004.
 FRANCISCO FLAMARION PORTELA
 
 Governador do Estado de Roraima
-
-GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO DE RORAIMA Tels.: (095) 623-1663/623-1979/623-1410- Fax: (095) 623-2410

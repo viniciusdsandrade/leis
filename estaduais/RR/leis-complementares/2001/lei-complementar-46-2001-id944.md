@@ -40,5 +40,3 @@ sC 4° As representacoes previstas no inciso XII nao se incorporam aos venciment
 io Antonio Martins, 18 de outubro de 2001.
 
 Dep. IG ANDERLEY Presidente em exercicio
-
-Palacio Antonio Martins - Praca do Centro Civico, 202 - PABX: (95) 623-1516 - Telefax: (95) 623-0033 CEP: 69301-380 Boa Vista Roraima Brasil

@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certjfico . para os devidos fins. que esta
-
-LEI foj pUblicada no DOE. nesta Data /.2 I Oj I O t , k Gerência E)(Juliva de Registro de Atos e Leglslaç.~0 d3 Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8 .289 ,DE 11 DE JULHO DE 2007
+LEI Nº 8.289, DE 11 DE JULHO DE 2007.
 
 Denomina de Estevão Felinto dos Santos o Complexo Educacional da Escola Estadual de Ensino Fundamental Levi Olímpio Ferreira, localizada no Município de São Bentinho, neste Estado, e dá outras p rovidênc ias.
 

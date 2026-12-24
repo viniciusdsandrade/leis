@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.378, DE 25 DE ABRIL DE 2026.
 
 Institui no âmbito do estado de Roraima, o Programa Papo Reto e Consciente nas escolas da Rede Pública Estadual de Ensino, e dá outras providências:;
@@ -57,7 +53,7 @@ IV - envolvimento da comunidade escolar, com participação de pais, professores
 
 **Art. 6º** VETADO.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=24246315&infra sistem... 1/2
+sistem... 1/2
 
 **Art. 7°** VETADO.
 
@@ -65,19 +61,13 @@ https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_or
 
 Palácio Senador Hélio Campos/RR, 25 de abril de 2026.
 
-(assinatura eletrônica)
-
 EDILSON DAMIÃO LIMA
 
 Governador do Estado de Roraima
 
 sei! Documento assinado eletronicamente por Edilson Damião Lima, Governador do Estado de assinatura eletrónica Roraima, em 25/04/2026, às 18:45, conforme Art. 5°, XIII, "'", do Decreto N° 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço https://sei.r. gov.br/autenticar informando o código verificador 22038560 e o código CRC 7661ED57
-
-13101.0000995/2026.13 22174972v3
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao oridem=arvore visualizardid dnrumontn=2121621EDinfra
+oridem=arvore visualizardid dnrumontn=2121621EDinfra
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA il Roraima Assembleia Legislativa O PAS 189 FONO
 
@@ -104,5 +94,3 @@ Palácio Antônio Augusto Martins, 26 de junho de 2026.
 Deputado Estadual JORGE EVERTON
 
 Presidente em exercício da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

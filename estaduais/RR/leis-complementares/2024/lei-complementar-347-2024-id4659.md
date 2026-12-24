@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 01/08/2024, 19:40 SEI/GRR 13879 45 - Lei Complementar
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI COMPLEMENTAR N° 347, DE 1° DE AGOSTO DE 2024.
 
 Reestrutura o quadro da carreira do Ministério Público do Estado de Roraima, qualificando as Promotorias de Justiça do interior como primeira entrância e as Promotorias de Justiça da capital como segunda entrância e dá outras
@@ -53,7 +49,7 @@ c) 07 (sete) cargos de promotor de justiça substituto. (NR)
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15288916&infra\_sistem... 1/2 01/08/2024, 19:40 ottonh- 100/9195 -cel Complementar
+1/2 01/08/2024, 19:40 ottonh- 100/9195 -cel Complementar
 
 **Art. 6°** Revogam-se as disposições em contrário.
 
@@ -65,10 +61,4 @@ Governador do Estado de Roraima
 
 sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 01/08/2024, às 12:37, conforme Art. 5°, XIII, "'", do Decreto N° 27.971-E/2019. eletrônica
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 13662209 e o código CRC 7B1FA461.
-
 DAe!
-
-13101.0001796/2024.52 13879145v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15288916&infra\_sistem.. 2/2

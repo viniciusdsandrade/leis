@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA •AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS\*
-
 LEI N°305 de 10 de DEZEMBRO de 2001.
 
 "Concede passe livre às pessoas portadoras de deficiência física, mental, auditiva ou visual, no sistema de transporte coletivo intermunicipal de passageiros e dá outras providências".

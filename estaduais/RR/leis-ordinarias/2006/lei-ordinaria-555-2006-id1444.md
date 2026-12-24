@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 ^T)\cvn'o 3 -?f - í tf .07 c\*
 
-"Amazônia: Patrimônio dos Brasileiros "
-
 LEI N° 555 DE 15 DE JULHO DE 2006.
 
 "Cria a Área de Proteção Ambiental Baixo s Rio Branco (APABRB), no Estado de g Roraima, e dá outras providências". s
@@ -36,8 +34,6 @@ Art 2o A Área de Proteção Ambiental Baixo Rio Branco (APABRB), tem uma área 
 r\^^M\*
 
 />
-
-"Amazônia: Patrimônio dos Brasileiros'
 
 rio Anauá com as seguintes coordenadas N01°00'56,14" e W61°04'50,45" e deste segue pela margem esquerda do rio Anauá até alcançar o ponto número 01 fechando o polígono.
 
@@ -64,8 +60,6 @@ Art. 4- O limite da zona de amortc íto/da Área de Proteção Ambiental Baixo R
 .&
 
 r-\^^^^M^
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **Art.52** As terras contidas nos limites da Área de Proteção Ambiental Baixo Rio Branco (APABRB), de que trata o art. 2~ desta Lei, pertencentes ao Estado de Roraima, serão cedidas à FEMACT/RR pelo Instituto de Terras de Roraima - ITERAIMA, na forma da lei.
 

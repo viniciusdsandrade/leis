@@ -33,8 +33,6 @@ Art 3o O Programa consiste em oferecer ao trabalhador desempregado curso de educ
 
 Parágrafo única. As condições para ingresso nos cursos de treinamento e capacitação profissional, bem como as atividades a serem atendidas e as demais providências necessárias ao cumprimento desta Lei, serão disciplinadas em regulamento no prazo de 30 dias a contar de sua publicação.
 
-Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970 Tels.: (095) 623 1663 / 623 1979 / 623 1410 - Fax: (095) 623 2440
-
 Art 4° Os trabalhadores desempregados, cadastrados e selecionados dentro do programa e que freqüentarem os cursos referidos no artigo anterior farão jus a uma bolsa-qualificação, destinada ao pagamento de suas despesas básicas, e constituída por:
 
 I - auxílio pecuniário no valor de até 01 (um) salário mínimo;
@@ -56,5 +54,3 @@ Art 8o Revogam-se as disposições em contrário.
 Palácio Senador Hélio Campos julho de 1999.
 
 Roraima
-
-Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970 Tels.: (095) 623 1663 / 623 1979/623 1410 - Fax: (095) 623 2440

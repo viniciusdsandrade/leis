@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-(~t;rtWjC(). r.ar~ O~ devId os fm'.> , ~: .". '. s;i·
-
-LEI 10; publicada no DOE , nestú D2t:1
-
--!fX!c; ,~~t :iR "\_ Gerênci.1 Execu!.iva de Rr::gi stm de ;\1,)~~ .? !. (':l'';.fac..i C! (j a C af;" C ivrf d:.,; Govl?rrwnn'
-
-LEI N° 8 .410 ,DE 29 DE NOVEMBRO DE 2007
+LEI Nº 8.410, DE 29 DE NOVEMBRO DE 2007.
 
 Autoriza a transferência de um terreno do domínio do Estado da Paraíba, por doação, ao Município de Lagoa e dá outras providências.
 

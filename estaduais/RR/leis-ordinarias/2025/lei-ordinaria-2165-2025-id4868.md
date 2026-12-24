@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.165, DE 24 DE ABRIL DE 2025.
 
 Dispõe sobre a divulgação de mensagem ao consumidor quando da contratação de produtos e serviços fora do estabelecimento comercial.
@@ -44,7 +40,3 @@ Governador do Estado de Roraima
 sei! Documento assinado eletronicamente por Antonio
 
 Denarium, Governador do Estado de Roraima, em 24/04/2025, às assinatura eletrônica 19:44, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 17133824 e o código CRC 9C739DF3.
-
-13101.0000985/2025.99 17250975v2

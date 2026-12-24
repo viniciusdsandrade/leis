@@ -39,10 +39,6 @@ III - diretrizes gerais e específicas.
 
 Art. 4" O diagnóstico a que se refere o inciso I do art. 3° deverá conter, no min í o, os seguintes critérios técnicos:
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR — Brasil
-
-"Amazônia: Património dos Brasileiros"
-
 I - demonstrativo da potencialidade natural, dos ecossistemas e dos recursos naturais disponíveis, incluindo, dentre outros, a aptidão agrícola, o potencial madeireiro e o potencial de produtos florestais não-madeireiros, os quais incluem o potencial para a exploração de produtos derivados da biodiversidade;
 
 II - demonstração da eventual fragilidade natural potencial, definida por indicadores de perda da biodiversidade, vulnerabilidade natural à perda de solo, quantidade e qualidade dos recursos hídricos superficiais e subterrâneos;
@@ -71,8 +67,6 @@ II - demonstração dc necessidades de proteção ambiental e conservação das 
 
 IV - critérios para orientar as atividades madeireira e não-madeireira, agrícola, pecuária, pesqueira. e de piscicultura, de urbanização, de industrialização, de mineração e de outras opçõ de uso dos recursos ambientais;
 
-Praça do Centro Cívico s/n°- Centro - CEP: (39.301-380 Boa Vista-RR — Brasil
-
 V - medidas destinadas a promover, dc forma ordenada e integrada, o desenvolvimento ecológico e economicamente sustentável do setor rural, com o objetivo de melhorar a convivência entre a população e os recursos ambientais, inclusive com a previsão de diretrizes para implantação de infraestrutura de fomento às atividades econômicas; e
 
 VI - medidas de controle e de ajustamento de planos de zoneamento de atividades econômicas e sociais, visando compatibilizar, no interesse da. proteção ambiental, usos conflitantes em espaços municipais contíguos e integrar iniciativas regionais amplas e não restritas às cidades.
@@ -94,5 +88,3 @@ Art. .10. As propriedades que dispõem dc licença de operação não poderão s
 Palácio Senador Hélio Campos, 14 de outubro de 2010.
 
 JOSÉ DE A J?NIOR Governado do Estad dc Roraima
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil

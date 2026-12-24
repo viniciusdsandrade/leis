@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
-
 LEI N° 588 DE 16 DE ABRIL DE 2007.
 
 "Dispõe sobre a revisão anual dos vencimentos e proventos dos servidores públicos do Poder Judiciário Estadual e dá outras providências."
@@ -71,8 +69,6 @@ CARGOS COMISSIONADOS DE DIREÇÃO,CHEFIA E ASSESSORAMENTO E ASSISTÊNCIA CÓDIGO
 
 <r
 
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX (95) 3621-4000 Telefax: (95) 3623-0033 / 3623-9409 CEP: 69.301-380 - Boa Vista - Roraima - Brasil ALE-RR na internet: www.al.rr.gov.br
-
 Art 6oO Anexo VI da Lei Estadual n° 153/96, de Iode outubrode 1996, passa a vigorar com a seguinte redação:
 
 TABELA DE VENCIMENTO INICIAL DOS CARGOS DE PROVIMENTO EFETIVO
@@ -98,5 +94,3 @@ Art 9o Revogam-se as disposições em contrário.
 Palácio Antônio Martins, 27 de março de 2007.
 
 Dep. FRANCISCO D NETO Presidem
-
-Palácio Antônio Martins - Praça do Centro Cívico, 202 - PABX (95) 3621-4000 Telefax: (95) 3623-0033 / 3623-9409 CEP: 69.301-380 - Boa Vista - Roraima - Brasil ALE-RR na internet: www.al.rr.gov.br

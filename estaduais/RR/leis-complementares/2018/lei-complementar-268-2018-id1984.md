@@ -93,8 +93,6 @@ IV - alienação mental, neoplasia maligna, perda total da visão, hanseníase r
 
 Palácio Senador Hélio Campos
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista- RR — Brasil
-
 V - acidente ou doença, moléstia ou enfermidade sem relação de causa e efeito com o serviço.
 
 **§ 5°** Considera-se alienação mental todo caso de distúrbio mental ou neuromental grave persistente, no qual, esgotados os meios habituais de tratamento, permaneça a alteração completa ou considerável na personalidade, destruindo a autodeterminação do pragmatismo e tornando o indivíduo total e permanentemente impossibilitado para qualquer trabalho.
@@ -148,8 +146,6 @@ e) o policial civil que, intimado ou citado, for pre tar, no período de folga o
 **§ 2°** Havendo recusa do policial em se submeter à perícia da Junta Médica Oficial do IPER, será determinada a suspensão do pagamento de seu proventos até que seja efetivada a perícia.
 
 Palácio Senador Hélio Campo
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -B Vista-RR — Brasil Fone/Fax: (95) 21217930 / 21217' 32
 
 **§ 3°** No transcurso dos primeiros 5 (cinco) anos de aposentadoria por invalidez permanente, se for verificada, por intermédio de laudo médico-pericial da Junta Médica Oficial, a cessação dos motivos de doença determinantes da aposentadoria, cessar-se-á o beneficio previdenciário, revertendo o policial à situação anterior à aposentadoria.
 

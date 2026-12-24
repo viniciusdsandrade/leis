@@ -71,15 +71,9 @@ II - veículos de comunicação e plataformas digitais, para campanhas de inform
 
 Palácio Senador Hélio Campos/RR, 13 de maio de 2026.
 
-(assinatura eletrônica)
-
 FRANCISCO DOS SANTOS SAMPAIO Governador do Estado de Roraima - Interino Documento assinado eletronicamente por Francisco dos Santos Sampaio, Governador do sei!
 
 Estado de Roraima, em 13/05/2026, às 19:43, conforme Art. 5°, XIII, "b", do Decreto N° assinatura eletronica 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 22388891 e o código CRC A42E6804.
-
-13101.0001157/2026.59 22438785v2
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA Roraima Assembleia Legislativa - • Poukr do rayx
 
@@ -110,5 +104,3 @@ VII - buscar assegurar que o diagnóstico do TEA em adultos e idosos seja aceito
 Estadual JORGE EVERTON
 
 Presidente em exercicio embleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/.

@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico,yara os devidos fins, que estó
+LEI Nº 9.504, DE 14 DE NOVEMBRO DE 2011.
 
-LEI fOI publicada no DOE, N•• 'a Da,•• -~.!LL..:LLjJK!.lJ ~ '1<." ....d,.. . q A Ç,l C2i.. .... Q.,r- Ge~ia ExecutIva da HI/Jgistro de Aios e Leg,..8ÇAo da Casa Civil do Governador
-
-ESTADO DA PARAíBA
-
-LEI N° 9.504 ,DE 14 DE NOVEMBRO DE 2011 AUTORIA: DEPUTADO BRANCO MENDES
+AUTORIA: DEPUTADO BRANCO MENDES
 
 Dispõe sobre a inclusão dos acometidos pela Síndrome de ReckIingbausen neurofibromatose-na condição de portadores de necessidades especiais e beneficiados pelas políticas públicas para a pessoa com deficiência do Estado da Paraíba.
 

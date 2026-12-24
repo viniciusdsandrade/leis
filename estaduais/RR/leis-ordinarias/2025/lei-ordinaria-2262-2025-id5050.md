@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazânia: património dos brasileiros"
-
 LEI N9 2.262, DE 14 DE OUTUBRO DE 2025
 
 Altera a Lei ne 072 de 30 junho de 1994,e dá outras providências.

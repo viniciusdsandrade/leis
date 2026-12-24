@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEI N° 959 DE 23 DE JANEIRO DE 2014
 
 "Dispõe sobre a obrigatoriedade da aplicação de teste vocacional aos alunos do ensino médio das escolas da rede pública e particular, no âmbito do Estado de Roraima, e dá outras providências."
@@ -46,5 +44,3 @@ iS
 **Art. 6°** Esta Lei entra em vigor na data de sua publicação. 2 Palácio Senador Hélio Campos/RR, 23 d janeiro de 2014.
 
 JOSÉ DE TA JUNIOR Govemad o de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° CEP: 69.301-380 • Boa Vista- — Brasil Fone/Fax: 0\*\*(95) 21217926 / 21217930 DATL\Casa Civil — datl.casacivil.rr@bol.com.br

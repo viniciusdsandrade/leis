@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.957, DE 5 DE ABRIL DE 2024. Dispõe sobre a revisão geral anual da remuneração dos servidores públicos ativos do Tribunal de Contas do Estado de Roraima e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -25,4 +23,4 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apro
 
 **Art. 2º** As despesas decorrentes da aplicação desta Lei correrão à conta de dotação orçamentária do Tribunal de Contas do Estado de Roraima.
 
-**Art. 3°** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 5 de abril de 2024. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 05/04/2024, às assinatura 11:53, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletronica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 12327127 e o código CRC 20046BF4. 12344729v2 13101.0000776/2024.64
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 5 de abril de 2024. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 05/04/2024, às assinatura 11:53, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. eletronica 12344729v2 13101.0000776/2024.64

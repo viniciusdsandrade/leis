@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Roraima Assembleia Legislativa
-
 EMENDA À CONSTITUIÇÃO N° 080, DE 10 DE MAIO DE 2022 Acrescenta o inciso IV ao artigo 149 da Constituição do Estado de Roraima.
 
 A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:

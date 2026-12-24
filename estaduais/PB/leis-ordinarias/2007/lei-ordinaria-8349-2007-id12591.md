@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-é crtliico, pará os devidos fins, que esta
-
-LEI foi publicada no DOE, nesta Data .21 , (O IOi . .4u s. , Gerênci;i:;;ecutiva de Registro de Atos e' Leg<slação da Casa Civil do Governador
-
-LEI N° 8. 3 49 ,DE 19 DE OUTUBRO DE 2007
+LEI Nº 8.349, DE 19 DE OUTUBRO DE 2007.
 
 Autoriza o Governo do Estado da Paraíba a distribuir leite para crianças nascidas de mães portadoras de mv e doenças infecto-contagiosa, e dá outras pl"Ovidências.
 

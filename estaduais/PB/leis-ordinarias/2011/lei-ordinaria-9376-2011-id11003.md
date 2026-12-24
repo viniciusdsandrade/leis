@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-tertifico, para os devidos fins, que esta
+LEI Nº 9.376, DE 03 DE JUNHO DE 2011.
 
-LEI foi publicada no DOE, Nesta lI>'a, çyÇ I"" {; t'}.o.lf I / I,,~\_ \/ W7 O\. JvI..A v-. C>., '-' CI\ Gerência Executiva de Registro de Aios e LegislaçAo da Casa CIV« do Governador
-
-LEI N° 9.376 ,DE 03 DE JUNHO DE 2011 AllTORlA: DEPUTADO RANIERY PAULlNO
+AllTORlA: DEPUTADO RANIERY PAULlNO
 
 Dispõe sobre a obrigação das Escolas da Rede PúbliclI Estadual de implementar Campanha Educativa contra os Trotes e dá outras providêucias.
 

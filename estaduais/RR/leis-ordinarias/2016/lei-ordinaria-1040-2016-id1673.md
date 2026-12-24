@@ -51,8 +51,6 @@ Deficiência Auditiva Profunda oferecerá fonoterapia e musicoterapia, com hora 
 
 deficientes auditivos.
 
-Praça do Centro Cívico n°202 — Centro — Fone (95) 3623-1395 — Telefax (95) 3224-7777 — CEP 69.309-380 Boa Vista — Roraima — Brasil — ALE na Internet: www.alsrlee.br
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE Re l.: ‘1\1‘ -.4m.uónis- Paula:Ao hrAultao." V,DE RORAIMA
 
 MI. 5°. As eventuais despesas decorrentes da aplicação desta Lei correrão à conta de dotações orçamentárias próprias, consignadas no orçamento vigente. e suplementadas. se necessário.
@@ -64,5 +62,3 @@ Art. 6". O Poder Executivo regulamentará esta Lei no prazo de 120(cento e vinte
 Palácio Antônio Martins, 4 de maio de 2016.
 
 Deputado IER Presidente da Assembleia e sl iva do listado de Roraima
-
-Praça do Centro Civico n° 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69.309-380 Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.Ieg.br

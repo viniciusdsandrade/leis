@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidas fins, Que esta
+LEI Nº 9.456, DE 06 DE OUTUBRO DE 2011.
 
-LEI f OI· pU ...~!' I.ICa(..~- ,8 no. ,,· .... -.,.c ~\_."""\_'";,
-
--.0 No.t. Dota,/\_. L.\ L...~.~·O........•. (/<&'l~~~1.1!.Q\_,:~~~.\_ /' / f @.0 .'-'0 / , , .. Gerência Exe~utiva de Registro de Atos t) ESTADO DA PARAiBA Leglslaçao da Casa Civil do GovGrnador ASSEMBLtlA LEGISLATIVA CQ.f1l tU Eplldclo Pt:!JSOIl
-
-LEI N° 9.456, DE 06 DE OUTUBRO DE 2011 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Institui o Prêmio Educação Exemplar, no âmbito do Poder Executivo Estadual, e dá outras providências.
 

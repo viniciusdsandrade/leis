@@ -19,10 +19,6 @@ baixado_em: 2026-10-13
 
 :
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.325, DE 14 DE JANEIRO DE 2026.
 
 Altera o art. 1° da Lei Estadual n° 765, de 28 de janeiro de 2010, que institui o auxílio transporte aos Membros do Tribunal de Contas do Estado de Roraima.
@@ -48,9 +44,5 @@ Governador do Estado de Roraima - em exercício
 sei. Documento assinado eletronicamente por Edilson Damião Lima, Governador do Estado de
 
 Roraima em Exercício, em 14/01/2026, às 20:46, conforme Art. 5°, XIII, "b", do Decreto N° assinatura eletrónica 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.r. gov.br/autenticar informando o código verificador 20653109 e o código CRC 3721126A.
-
-13101.0003492/2025.19 20815105v2
 
 https://sei.rr.aov.br/sei/controlador.php?acao=documento imprimir web&acao oridem=arvore visualizar&id documento=22775067&infra sistem 1/1

@@ -43,10 +43,6 @@ VI - Caberá à Mesa Diretora remeter a comissão especial, listagem com os nome
 
 **§1°** Depois de feita a indicação, quando possível, deverá ser entregue a comissão avaliadora, uma fotografia da pessoa homenageada, de preferência em tamanho 3x4 (três por quatro), uma cópia do currículo ou biografia e/ou outros documentos que contribuam para seu histórico profissional, os
 
-Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380
-
-Boa Vista - Roraima - Brasil - ALE na Internet: www.al.rr.leg.br
-
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA [-] Roraima
 
 quais constarão dos processos, que após a juntada de cópia da ata do cerimonial, serão arquivados nos anais da Assembleia Legislativa, passando a fazer parte de seu patrimônio histórico.
@@ -66,7 +62,5 @@ Palácio Antônio Augusto Martins, 07 de junho de 2023.
 Deputado Estadual SOLDADO SAMPAIO
 
 Presidente da Assembleia figislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - Fone (95) 3623-1395 - Telefax (95) 3224-7777 - CEP 69309-380
 
 Boa Vista - Roraima - Brasil-ALE na Internet: www.al.rr.leg.br

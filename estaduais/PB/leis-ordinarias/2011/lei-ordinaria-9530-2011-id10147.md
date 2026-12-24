@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, qü& ""i<I>
+LEI Nº 9.530, DE 25 DE NOVEMBRO DE 2011.
 
-LEI foi publicada no Doe, Nesta Data, ~\_i~\_.L (/ . :;ii:". -f!" .i .."...,- r- I /;,u'1CA .. \_ 4.0 -:>0,. Gerên·cia ExocuU'Ia de Reg:slru Cc", ,"-' 'Y LegislaçãO da Casa Civil do GovernadVf
-
-LEI N° 9;530 ,DE 25 DE NOVEMBRO DE 2011 AUTORIA:PODEREXECUTlVO
+AUTORIA:PODEREXECUTlVO
 
 Altera dispositivos da Lei n° 8.981, de 15 de dezembro de 2009.
 

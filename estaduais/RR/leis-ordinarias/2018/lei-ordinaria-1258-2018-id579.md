@@ -71,8 +71,6 @@ I-Nível de Administração Superior: a)Conselho de Administração; b)Presidên
 
 II— Nível de Assessoramento: a)Gabinete; b)Procuradoria Jurídica; c)Assessoria Técnica; d)Controle Interno; e)Comissão Permanente de Licitação — CPL; f)Assessoria de Comunicação; g)Assessoria de Tecnologia da Informação; h)Coordenadoria de Crédito Rural;
 
-Praça do Centro Cívico s/n'' - CEP: 69.301-380 -Boa Vista-RR — Brasil
-
 i)Coordenadoria de Organização Rural.
 
 III— Nível de Execução Instrumental — Diretoria Administrativa e Financeira: a)Gerência de Planejamento e Orçamento: 1)Núcleo de Programação Orçamentária; 2)Núcleo Financeiro e Contábil. b)Gerência de Recursos Humanos: 1)Núcleo de Desenvolvimento de Recursos Humanos; 2)Núcleo de Elaboração e Controle da Folha de Pagamento; 3)Centro de Treinamento. c)Gerência de Contratos e Convênios; d)Gerência de Administração: 1)Núcleo de Logística; 1.1) Setor de Almoxarifado; 1.2) Setor de Patrimônio; 1.3) Setor de Serviços Gerais; 2) Núcleo deTransporte; 3) Núcleo de Compras.
@@ -113,8 +111,6 @@ IV — bens móveis e imóveis pertencentes ao Dep ento de Assistência Técnica
 
 V— O que vier a ser constituído na forma legal.
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa sta-RR — Brasil
-
 f i ‘ r1
 
 #### CAPÍTULO V DO PESSOAL
@@ -143,8 +139,6 @@ Art. 13.VETADO
 
 **Art. 14.** Fica o Poder Executivo autorizado a e pedir os demais atos constitutivos regulamentares para execução da presente Lei.
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa ista-RR — Brasil
-
 Art. 15.VETADO
 
 Art. 16.Esta Lei entra em vigor na data da sua publicação e a implantação do Instituto de Assistência Técnica e Extensão Rural dar-se-á no ano de 2018.
@@ -154,8 +148,6 @@ Art. 16.Esta Lei entra em vigor na data da sua publicação e a implantação do
 Palácio Senador Hélio Campos, 07 de março de 201
 
 SUELY CA POS Governadora do Estado de Roraima
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa ista-RR — Brasil
 
 ---.\----1/-
 
@@ -204,8 +196,6 @@ r COORDENADORIA DE CRÉDITO RURAL ASSESSORIA DE TECNOLOGIA DA INFORMAÇÃO
 COORDENADORIA DE ORGANIZAÇÃO RURAL
 
 DIRETORIA DE ADMINISTRAÇÃO E DIRETORIA DE OPERAÇÕES FINANCEIRA
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa V:sta-RR — Brasil
 
 ## ANEXO II
 

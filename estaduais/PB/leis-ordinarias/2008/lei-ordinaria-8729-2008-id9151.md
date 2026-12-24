@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fire. c
-
-LEI for publicada no DOE, nesta 24117 108
-
-Gerencia Execuliva de
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.729 , DE 23 DE DEZEMBRO DE 2008
+LEI Nº 8.729, DE 23 DE DEZEMBRO DE 2008.
 
 Dispõe sobre a proibição das empresas locadoras de automóveis que atuam no Estado da Paraíba de utilizarem veículos licenciados em outros Estados da Federação e dá outras providências.
 

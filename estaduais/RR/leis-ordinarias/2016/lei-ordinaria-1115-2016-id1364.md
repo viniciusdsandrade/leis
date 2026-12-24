@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 v /,
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEIN° Ü15 DE 27 DE OUTUBRO DE 2016.
 
 Autoriza o Poder Executivo a abrir ao Orçamento Fiscal do Estado, em favor do Fundo Estadual de Saúde, Crédito Suplementar, no valor global de RS 1.345.612,59 (um milhão, trezentos e quarenta e cinco mil, seiscentos e doze reais e cinqüenta e nove centavos), para reforço de dotações constante da Lei Orçamentária vigente.
@@ -41,13 +39,9 @@ Palácio Senador Hélio Campos, 27 de outubro de 2016.
 
 IUELY CAMBÚS j Governadora do Estaqo de Roraima
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Visia-RR - Brasil F-mail.:gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 Assembléia Legislativo do Estado de Rcraima Protocolo em ¥>l /iQf/8 As JQ «hs. ?T\ min
 
 \-~J1
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 ## ANEXO I
 
@@ -71,15 +65,11 @@ ATENÇÃO INTEGRAL A SAÚDE 1.345.612.59 1.345.612.59 AMPLIAR E MELHORAR AS COND
 
 TOTAL 1.345.612.59 - 1.345.612,59
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-Biail.igabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
-
 Assembléia Legislativo do Estado de Rcraima Protocolo em Bf/âQffô As JQ hs. ^X) min
 
 Pô.OcX
 
 V /
-
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
 
 •
 
@@ -106,8 +96,6 @@ Rendimento de Aplicação Financeira 1.345.612.59 1390.02.00.00
 Receita de Renda de Aplicação Financeira, Exceto FUNDEB 1390.02.01.02 1.345.612,59
 
 Total 1.345.612,59
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil I:-mail.:gabineic </gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932
 
 >•
 

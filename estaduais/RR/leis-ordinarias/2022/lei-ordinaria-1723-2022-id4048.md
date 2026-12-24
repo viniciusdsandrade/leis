@@ -32,5 +32,3 @@ Art. 2' A comprovação referida no art. l.' será apresentadano momento da insc
 Art. 3' Esta lei entra em vigor na data de sua publicação
 
 Palácio Antõnio Augusto Marfins, 2 de agosto de 2022
-
-Praça do Centro Cívico, 202 -- Centro -- CEP 69301-380 Boa Vista Roraima Brasil. Pane (95) 4009-5500/5501 ALE-RR na internet: https://al.rr.leg:blr.

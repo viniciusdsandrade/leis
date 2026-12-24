@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Gerência Executiva de Registro de Atosd e Legislação da Casa Civil do Governa or
-
-LEI N° 8.437 ,DE 17 DE DEZEMBRO DE 2007
+LEI Nº 8.437, DE 17 DE DEZEMBRO DE 2007.
 
 Institui o Plano de Cargos, Carreira e Remuneração do Instituto de Metrologia e Qualidade Industrial da Paraíba - IMEQ/PB e define normas para sua consolidação.
 

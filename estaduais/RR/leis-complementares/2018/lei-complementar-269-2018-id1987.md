@@ -47,10 +47,6 @@ Anexos I e II, os quais já incorporam a revisão geral anual prevista na Lei n�
 
 **§2°** O Anexo VI da Lei Complementar n° 55, de 31 de dezembro de 2001, com redação dada pela Lei Complementar n° 222, de 27 de janeiro de 2014, passa a vigorar com a redação constante do Anexo II desta Lei Complementar.
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR — Brasil Fone/Fax: (95) 21217930/ 21217932
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 **Art. 4°** O enquadramento dos servidores ocupan es da Carreira Policial Civil do Estado de Roraima nas novas classes, observará a correlação e tre a situação existente (atual) e a nova situação, far-se-á de acordo com a Tabela de Enquadrame to constante do Anexo III.
 
 **Art. 5°** As despesas decorrentes da aplicação desta Lei correrão à conta das dotações orçamentárias próprias do Poder Executivo no orçamento da Po ida Civil.
@@ -61,24 +57,14 @@ Palácio Senador Hélio Campos, 26 de julho de 201
 
 SUELY CAMPOS Governadora do Estado de Ror ma
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa ista-RR — Brasil
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 ANEXO I (ANEXO I da Lei Complementar n° 131, de 0 de abril de 2008) QUADRO DA CARREIRA DE DELEGADOS DA POLÍCIA C VIL DO ESTADO DE RORAIMA
 
 CARGO VALOR DO SUBSÍDIO QTDE Delegado de Polícia Classe Especial 22.700,57 36 Delegado de Polícia Classe Intermediária 20.430,48 37 Delegado de Polícia Classe Substituta 18.387,42 77 VALORES EM R$ 1,00.
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR — Brasil
 
 "Amazônia: Patrimônio dos Brasil ros"
 
 ANEXO II (ANEXO VI da Lei Complementar N° 55 de 31 e dezembro de 2001) QUADRO DA CARREIRA DA POLÍCIA CIVIL DO ESTADO DE RORAIMA CARREIRA POLICIAL CIVIL CARGO CLASSE SUBSÍDIO Especial 22.700,53 Intermediária 18.160,43 Médico Legista, Odontolegista e Perito Criminal Substituta 14.528,34 Ini :iai 11.622,68 Esp rxial 9.464,77 Escrivão de Polícia, Agente de Polícia, Agente Intermediária 7.415,92 Carcerário (Cargo em Extinção) e Papiloscopista Substituta 5.809,44 Inicial 4.552,75 Especial 6.309,86 Intermediária 4.943,95 Auxiliar de Perito Criminal e Auxiliar de Necropsia Substituta 3.873,71 Inicial 3.035,16 VALORES EM R$ 1,00.
 
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa V sta-RR — Brasil
-
 "Amazônia: Patrimônio dos Brasil iros"
 
 ANEXO III CARREIRA POLICIAL CIVIL TABELA DE ENQUADRAMENTO CLASSE SITUAÇÃO CARGO SITUAÇÃO ANTERIOR NOVA (ATUAL) D Especial Intermediária Médico Legista, Odontolegista e Perito Criminal Substituta A Inicial Especial Escrivão de Polícia, Agente de Polícia, Agente Intermediária Carcerário (Cargo em Extinção) e Papiloscopista Substituta Inicial Especial Intermediária Auxiliar de Perito Criminal e Auxiliar de Necropsia Substituta Inicial
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR — Brasil 5

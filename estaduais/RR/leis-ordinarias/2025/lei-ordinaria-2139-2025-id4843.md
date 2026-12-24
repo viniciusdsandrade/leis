@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 2.139, DE 8 DE MARÇO DE 2025.
 
 Dispõe sobre a garantia e direitos dos consumidores em relação a débitos de serviços essenciais.
@@ -45,8 +41,6 @@ Ili - coleta e tratamento de esgoto doméstico.
 
 1 - a multa será estabelecida em 100% do valor do débito indevidamente transferido;
 
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16598316 SEI 13101.0000431/2025.01/pg.1
-
 " - a multa mínima aplicável, independentemente do valor do débito, será de 10 (dez) Unidades Fiscais do Estado de Roraima - Uferr;
 
 III - em caso de reincidência, a multa será aumentada em 50% sobre o valor anteriormente aplicado a cada nova infração;
@@ -71,9 +65,3 @@ Governador do Estado de Roraima
 |---|---|
 | assinatura | Denarium, Governador do Estado de Roraima, em 08/03/2025, às |
 | eletrónica | 00:50, conforme Art. 5º, XIII, "'", do Decreto Nº 27.971-E/2019. |
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 16582497 e o código CRC 2396C74E.
-
-13101.0000431/2025.91 16598316v2
-
-Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 16598316 SEI 13101.0000431/2025.91 / pg.2

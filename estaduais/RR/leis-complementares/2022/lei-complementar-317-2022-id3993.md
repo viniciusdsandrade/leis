@@ -39,8 +39,4 @@ Documento assinado eletronicamente por Antonio seil e Denarium, Governador do Es
 
 C 1310 Anosasemana na ina 1
 
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 5266130 e o código CRC F0088100.
-
-13101.0002526/2022.05 5300163v4
-
 Irammaman PACA BMATACCCIATNVA GRANIER CE 12106 00025000099 AERA

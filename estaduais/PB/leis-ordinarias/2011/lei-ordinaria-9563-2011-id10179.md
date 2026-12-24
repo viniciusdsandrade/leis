@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins, que est8
+LEI Nº 9.563, DE 06 DE DEZEMBRO DE 2011.
 
-LEI foi publicado::l no DOE, Nesta Data. • l'/~ LQ\_\_ ,b~. Q.1.1 O];)2' (, / \_\_\_ I< l&1C\ \0 (2\ ~ ~\_ Gerência Executiva de Registro de Atos e LeglstaçAO da Casa Civil do Governador
-
-ESTADO DA PARAíBA
-
-LEI N° 9.563 ,DE 06 DE DEZEMBR8 DE 2011 AUTORIA: DEPUTADO LUCIANO CARTAXO
+AUTORIA: DEPUTADO LUCIANO CARTAXO
 
 Institni O Dia de Conscientização sobre o Autismo no Estado da Paraíba.
 

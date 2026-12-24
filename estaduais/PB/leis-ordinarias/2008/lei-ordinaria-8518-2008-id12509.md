@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-,", ,-:;erência Executiva de Reflistro de Atos e LPr-; S':'l.:-"1 ..... ~ :J Casa Civi: \J oJ .3overna~('Ir
-
-ESTADO DA P ARAÍBA
-
-LEI N° 8.518 , DE 23 DE ABRIL DE 2008
+LEI Nº 8.518, DE 23 DE ABRIL DE 2008.
 
 Autoriza o Governador do Estado a realizar t'emanejamento de dotações orçam entárias até o valor de R$ 9,434.000,00 e dá outras providências.
 

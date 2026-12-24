@@ -15,19 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fir.'.i, que estl
+LEI Nº 9.696, DE 04 DE MAIO DE 2012.
 
-LEI foi publicada no DOE, \* ~n '7 ",)1
-
-W Nesta Data,) ~".~~"~.~".,,.;x.~\_,.~ '
-
-I ,,\_ '
-
-i,' "<"'1 (~~.\.ó10,\_" ..,(!.'l,\_ Gerência Executiva tla HGgi.;tl G u,,· i\r~;; II ESTADO DA PARA(BA LegislaçãO da G2ISd Civil de. Governador
-
-ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI N° 9.696, DE 04 DE MAIO DE 2012 AUTORIA: DEPUTADO ADRIANO GALDINO
+AUTORIA: DEPUTADO ADRIANO GALDINO
 
 Institui a obrigatoriedade de contratação de, no minimo, um artista, grupo ou banda musical genuinamente paraibano quando da realização de festas custeadas com recursos federais, estaduais e10u municipais, no âmbito do Estado da Paraíba.
 

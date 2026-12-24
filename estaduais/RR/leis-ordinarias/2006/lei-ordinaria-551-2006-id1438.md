@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 "3 o o€ o"ó
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
-
 LEI N° 551 DE 30 DE JUNHO DE 2006.
 
 "Dispõe sobre a criação do cargo de Secretário de Estado Extraordinário da Produção do esi Agronegócio e dá outras providências." CS3 CS» cxa CD «S3

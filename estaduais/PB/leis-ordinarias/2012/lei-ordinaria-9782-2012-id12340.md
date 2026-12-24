@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devld06 fins, que R" !';
+LEI Nº 9.782, DE 08 DE JUNHO DE 2012.
 
-LEI foi publicada no DOi: ". oqJ. O ~ r '§..ofJ.. Nesta Q~"" j. \_~ .. ~ ...~.,\.\_. \_\_\_\_\_ ,.,- ( " .'=-:..\...\_ À ' v I"" \_\_~ ~\_l.. ~ , ~ .•... C-\.• \_ Gerêncfa EX9cu th::i rJ e RBglt;~i'tJ ''\::: ,. . \ C!:~ ,', Legl8la~o da C9"~ Civil do Co"', nad:;,
-
-LEI N° 9.782 , DE 08 DE JUNHO DE 2012 AUTORIA: DEl'UTADO JANDUHY CARNEIRO
+AUTORIA: DEl'UTADO JANDUHY CARNEIRO
 
 Dispõe sobre a obrigatoriedade das instituições financeiras, inserirem mensagem educativa, e dá outras providências.
 

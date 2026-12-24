@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 ITIUfl / RDRMNR 18-02-2814 16:52 092378 1/2
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 LEI COMPLEMENTAR N° 230 DE 18 DE DEZEMBRO DE 2014
 
 "Altera dispositivos da Lei Complementar n° 227, de 4 de agosto de 2014, que dispõe sobre a Organização do Quadro de Pessoal e o Plano de Carreira dos Servidores do Poder Judiciário do Estado de Roraima e dá outras providências".

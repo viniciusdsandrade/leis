@@ -115,8 +115,6 @@ C VI do art. 3', serão solicitadas pela Assembleia Legislativa, em caráter de 
 
 órgãos: - ao Instituto Brasileiro dc Geografia e Ustatíst ca - IBGE ou outro órgão público qt e
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 Boa Vista-RR — Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930
-
 RORAIMA
 
 disponha dos dados em questão, relativa ao inciso I;
@@ -177,8 +175,6 @@ que se fizerem necessárias à obtenção da fidelidade das informações.
 
 §1" A Mesa Diretora podoa, a seu critrio, constituir unia ou mais Comissões Temporária
 
-Praça do Centro Cívico sino CEP: (39.301-3N Boa V ,i-Rk — Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7970
-
 ÇIIOVERI\R) IWR,..‘111\iiA
 
 compostas no mínimo de 05 (cinco) Deputados, respeitada a composição pela proporcionalidade partidária, para, mediante delegação formal de poderes, realizar os Estudos de Viabilidade Municipal.
@@ -198,8 +194,6 @@ Art. 7" Constatado, pela Mesa Diretora ou Comissão Temporária responsável pel
 **Parágrafo único.** A consulta plebiscitaria a ser promovida pelo Tribunal Regional Eleitoral TRE, deverá ser realizada com pelo menos 01 (um) ano antes das eleições municipais.
 
 **Art. 9°** Considerar-se-á o resultado Favorável do plebiscito, devidamente homologado
-
-Praça do Centro Cívico s/n° • CEP: 69.301-320 Boa Vista-RB --- Brasil Fone/Fax: 0195) 2121-7926/2121-7930
 
 z)r, RORANNIA
 
@@ -261,8 +255,6 @@ confrontação norte.
 
 Paríigraio aáaaicar. As Cãnmnis IVIiinicipt is, ao criarem Ou alterarem área de distrito, enviai
 
-Palácio Senador Helio Campos Praça do Centro Cívico s/n" • CEP: 60.301-380 Boa Visto-Rh -- Brasil Fone/Fax: 0195) 2121-7926/2121-7030
-
 RORAIMA
 
 cópia da descrição dc limites e respectivos mapas à Secretaria de Estado de Planejamento, Indústria e
@@ -321,8 +313,6 @@ hierarquia, conservará a denominação quem a tiver lia mais tempo: e
 
 11 - na designação de novos toponinios não serão utilizados nomes de pessoas vivas.
 
-Praça do Centro Cívico s/n° CEP: 69.301-330 Boa Vista-RR -- Brasil Fone/Fax: 0\*\*(95) 2121-7926/2121-7930
-
 ,:,:&Nrk- ) RORAINI A
 
 **Parágrafo único.** Havendo mais de uma vila na localidade a ser emancipada, o nome do novo
@@ -379,8 +369,6 @@ outro Município, serão observadas as disposições da presente Lei, relativas 
 
 naquilo em que forem aplicáveis.
 
-Praça do Centro Cívico s/n" - CEP: 66.301 30 ER Fone/Fax: 0'195) 2121-7026/2121-7930
-
 Y;QRAINFLA
 
 [7,;M:NS PT.(ii;31LECOS
@@ -410,8 +398,6 @@ poderá extingui-lo, anexando o respectivo território ao de outros municípios,
 **§2°** A extinção será feita mediante aprovação do Poder Legislativo, precedida de parecer
 
 técnico cio Tribunal de Contas do Estado. após consulta plebiscitaria à população envolvida.
-
-Praça do Centro Cívico s/n° • CEP: 69.301-3ttO - 13oa ttisItt-PP -- Brasil Fone/Fax: Crt(95) 2121-7926/2121-7930
 
 tW RORMMA
 
@@ -446,5 +432,3 @@ Complementares n''s 001, dc I I dc abri! de 1992; e 029, de 23 de abril de 1999.
 Palácio Senador Hélio Campos/RR. 4 dc agostode 2010.
 
 30SÉ, D , t..0 TA JUNIOR Governados do Esta lo de Roraima
-
-Praça do Centro Cívico sin'' • CEP: 69.301-380 Boa Vista-RR— Brasil Fone/Fax: 9\*\*(95) 2121-7926/2121-7930

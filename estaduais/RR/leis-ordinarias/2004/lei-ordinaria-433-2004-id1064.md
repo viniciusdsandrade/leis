@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 rÀ^-^i
 
-"AMAZÔNIA! PATRIMÔNIO DOS BRASILEIROS"
-
 LEI N° 433 DE 07 DE Maio DE 2004
 
 "Institui a Escola Técnica de Saúde em Roraima - ETSUS/RR, vinculada à Secretaria de Estado da Saúde e ao Fundo Estadual de Saúde - FUNDES/RR, ^ e dá outras providências." c?
@@ -173,10 +171,6 @@ a) coordenando a elaboração do Plano Escolar;
 
 b) assegurando a compatibilização do Plano Escolar com as diretrizes do Conselho Estadual de Educação e do Sistema Estadual de Ensino, no que couber;
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraimo - Brosil - CEP 69.301-380 OOVTBNO Dl INXIAIMA Tels.: (095)623-1663/623-1979/623-1410 - Fax:(095)623-2410 ^««.iuk Jnrc III - 6/5/2004 11:37:26
-
-"AMAZÔNIA) PATRIMÔNIO DOS BRASILEIROS"
-
 c) subsidiando o planejamento educacional, prevendo os recursos físicos, materiais humanos e financeiros para atenderàs necessidades da escola a curto, médio e longo prazo;
 
 V - coordenar e supervisionar as atividades técnico-pedagógico-administrativas e financeiras da Escola;
@@ -227,11 +221,7 @@ XXI - operacionalizar, em conjunto com a Diretoria Administrativa, os recursos q
 
 XXII - exercer as demais atividades correlatas ou inerentes à Direção Geral da Escola e outras que forem legal ou regularmente estabelecidas;
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil • CEP 69.301-380 govesmodibobaima Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 .<„w. J. .«\*, Jnrc III - 6/5/2004 11:37:26
-
 h\\_--^
-
-"AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
 
 XXIII - observado o procedimento próprio, admitir, promover, elogiar, designar, transferir, licenciar, punir, dispensar pessoal da ETSUS/RR e requerer pessoal do quadro próprio da SESAU, respeitando o Regimento Interno; e
 
@@ -307,8 +297,6 @@ XXV - exercer outras atividades correlatas ou inerentes à Direção Pedagógica
 
 Palácio Senador HélioCompôs - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP69.301-380 OOVISNO Df OOIUIMA Tels.: (095) 623-1663/623-1979/623-1410-Fax: (095)623-2410 A.«w». j, ~«b, Jnrc III - 6/5/2004 11:37:26
 
-"AMAZÔNIA) PATRIMÔNIO DOS BRASILEIROS"
-
 ###### SUBSEÇÃO III Da Diretoria Administrativa e Financeira
 
 **Art. 12.** Caberá ao Diretor da Área Administrativa e Financeira as atividades de apoio administrativo e financeiro, visando garantir os recursos e praticar os atos necessários para efetivação da missão e das políticas da Escola.
@@ -355,8 +343,6 @@ XIX - desenvolver e implantar sistemas administrativos, de informática, de cont
 
 <f} PalácioSenador HélioCampos - Praça do Centro Cívico - Centro • Boa Visto • Roraima- Brasil - CEP69.301-380 oovuwooiBOüAtMA Tels.: (095) 623-1663/623-1979/623-1410 - Fax: (095) 623-2410 tn^pmAm^br Jnrc III - 6/5/2004 11:37:26
 
-"AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
-
 XX - subsidiar o setor de Integração Escola - Empresa com dados e informações para viabilidade e composição de custos das atividades externas propostas.
 
 **Parágrafo único.** A Diretoria Administrativa e Financeira da ETSUS/RR é subordinada diretamente à Diretoria-Geral da mesma Escola, sendo dirigida, preferencialmente, por profissional de nível superior, com perfil para exercer as funções, ocupante do cargo de provimento em comissão de Diretor Administrativo da ETSUS/RR.
@@ -396,8 +382,6 @@ a) receber, registrar, distribuir e expedir correspondências, processos, papéi
 s\
 
 Palácio Senador Hélio Compôs • Praça do Centro Cívico - Centro • Boa Visto - Roraima - Brasil - CEP 69.301-380 OOVBWO OI ROUUMA Tels.: (095)623-1663/623-1979/623-1410 Fax: (095)623-2410 .)..««,»\*»«\*, Jnrc III - 6/5/2004 11:37:2ó
-
-"AMAZÔNIAt PATRIMÔNIO DOS BRASILEIROS"
 
 b) requisitar, receber e controlar os materiais de consumo;
 
@@ -495,8 +479,6 @@ Palácio Senador HélioCampos • Praça do Centro Cívico - Centro - Boa Vista 
 
 r\.,-\_X
 
-"AMAZÔNIAi PATRIMÔNIO DOS BRASILEIROS"
-
 III - aprovar, ouvido o Secretário de Estado da Saúde, os planos, programas e Projetos relativos à Escola;
 
 IV - desenvolver ações destinadas à obtenção de recursos, observada a legislação pertinente, com vistas à execução e ao desenvolvimento dos programas, projetos, ações e atividades, a cargo da Unidade Escolar;
@@ -580,8 +562,6 @@ v[-\-^-^~jt-
 Palácio Senador Hélio Campos-RR, 07 de Maio de 2004.
 
 FRANCISCO PORTELA Governado Roraima
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico • Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 QOVUtKO OI RORAIMA Tels.: (095) 623-1663/623-1979/6231410 Fax: (095)623-2410 Jnrc III - 6/5/2004 11:37:26
 
 PROJETO DE LEI N° 006/04
 

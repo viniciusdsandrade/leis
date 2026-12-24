@@ -39,8 +39,6 @@ es © to
 
 -.7:. Praça do Cenlro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabincle (agabgov.rr.gov.br
 
-"Amazônia: Patrimônio dos Brasileiros"
-
 ## ANEXO I
 
 13 GOVERNADORIA DO ESTADO DE RORAIMA 13.101 CASA CIVIL FONTE: 101 - COTA-PARTE DO FUNDO DE PARTICIPAÇÃO DOS ESTADOS E DO DISTRITO FEDERAL -FPE RS 1.00
@@ -64,8 +62,6 @@ DESPESAS DE CAPITAL 101 - -
 TOTAL GERAL - 1.685.61634 1.685.616.34
 
 es CD -—
-
-Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinetc (rigabgov.rr.gov.br
 
 ## ANEXO II
 
@@ -94,8 +90,6 @@ EDUCAÇÃO 455.983,00 455.983,00 ENSINO FUNDAMENTAL - 455.983,00 455.983,00 DESE
 DESPESAS CORRENTES 101 \_ 455.983,00 455.983,00 DESPESAS DE CAPITAL 101
 
 TOTAL - 455.983,00 455.983,00
-
-Praça do Centro Cívico s/n°- CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete (agabgov.rr.gov.br
 
 ^JU
 
@@ -133,10 +127,6 @@ PROVER OS ÓRGÃOS DO ESTADO DOS - 171.516,67 171.516,67 MEIOS ADMINISTRATIVOS P
 
 TOTAL - 171.516,67 171.516,67
 
-Praça do Centro Cívico s/n°- CEP: 69.301-3S0 -Boa Vista-RR - Brasil E-mail.:gabinete (qgabgov.rr.gov.br
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 19 SECRETARIA DE ESTADO DA SEGURANÇA PUBLICA 19.101 SECRETARIA DE ESTADO DA SEGURANÇA PÚBLICA RS 1,00
 
 CÓDIGO ESPECIFICAÇÃO FTE PROJETO ATIVIDADE TOTAL
@@ -173,8 +163,6 @@ DESPESAS CORRENTES 101 - 158.966,67 158.966,67 DESPESAS DE CAPITAL 101 -
 
 TOTAL - 158.966,67 158.966,67
 
-Praça do Centro Cívico s/n"- CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinetc (o;gabgov.rr.gov.br
-
 13 GOVERNADORIA DO ESTADO DE RORAIMA 13.105 CONTROLADORIA-GERAL DO ESTADO RS 1.00
 
 CÓDIGO ESPECIFICAÇÃO FTE PROJETO ATIVIDADE TOTAL
@@ -207,10 +195,6 @@ TOTAL 58.566,67 .
 
 58.566,67
 
-Praça do Centro Cívico s/n"- CEP: 69.301-380 -Boa Vista-RR - Brasil E-m;iil.:gabinete(agabgov.rr.gov.br
-
-"Amazônia: Patrimônio dos Brasileiros"
-
 15- SECRETARIA DE ESTADO DA GESTÃO ESTRATÉGICA E ADMINISTRAÇÃO 15.101 SECRETARIA DE ESTADO DA GESTÃO ESTRATÉGICA E ADMINISTRAÇÃO RS 1,00
 
 CÓDIGO ESPECIFICAÇÃO FTE PROJETO ATIVIDADE TOTAL
@@ -234,5 +218,3 @@ DESPESAS DE CAPITAL 101 30.000,00 - 30.000,00
 TOTAL 58.500,00 50.000,00 108.500,00
 
 TOTAL GERAL 117.066,67 1.568.549,67 1.685.616,34
-
-Praça do Centro Cívico s/n"- CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.:gabinete (agabgov.rr.gov.br

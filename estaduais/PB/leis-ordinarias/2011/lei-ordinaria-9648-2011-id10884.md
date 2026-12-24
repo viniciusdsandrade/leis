@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.648, DE 29 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no Doe """ A1'~0H Nesta rt/:;-LJ,...!m~~.\_.. ,;~~U:,. ~=:::,.J(~)1~Q,ft::' ' ',0",,",<21.-,,, Gerência E)(ecuti~'a ~1"J 1'l,"~.lii.i'(;O QlO AIUS e Legislação da Ce.58 Civil do Governador
-
-ESTADO DA PARAIBA
-
-LEI N° 9.648 ,DE 29 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO ARNALDO MONTEIRO
+AUTORIA: DEPUTADO ARNALDO MONTEIRO
 
 Institui a Política Estadual de Iuceutivo à Cultura da Leitura.
 

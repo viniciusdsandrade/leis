@@ -31,5 +31,3 @@ Art. 2' A Mesa Diretora adotará as providências necessárias à realização d
 Art. 3' Este decreto legislativo entra em vigor na data de sua publicação
 
 Palácio Antânio Augusto Martins, 5 de dezembro de 2023
-
-Praça do Centro Cívico, 202 -- Centro CEP 69301 -380 -- Boa Vista -- Roraima -- Brasil. Fode (95) 4009-5500/5501 ALE-RR na internet: M:ps://al.rr.lea:br/.

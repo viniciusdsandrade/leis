@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 / \
 
-Estado de Roraima Amazânia: património dos brasileiros
-
 LEI Ng 1.661, DE IQ DE ABRIL DE 2022
 
 Dispõe sobre a redistribuiçãoe reorganização das vagas do Quadro de Oficiais e Praças da Polícia Militar, constantes no Anexo Único da Lei nQ1.199, de 24 de julho de 2017, e dá outras providências.
@@ -72,5 +70,3 @@ Documento assinado eletronicamente por Antonio
 A autenticidadedo documento pode ser conferida no
 
 W endereço informando o código verificador 4559247 e o código CRC88B993CD.
-
-13103.000424/2022.81 4566285v4

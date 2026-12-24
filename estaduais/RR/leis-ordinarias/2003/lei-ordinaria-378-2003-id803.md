@@ -81,8 +81,6 @@ Palácio Senador Hélio Campos, 04 de julho de 2003.
 
 FRANCISCO FLAMÀRION PORTELA GovernadoA do Es ado de Roraima
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro • Boa Vista - Roraima - Brasil- CEP 69.301 -380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO D£ RORAIMA Ldrv-2- 04/07/0310:37:40 C:tiJ.ttí.ln A,' \*•.•>
-
 X.^A
 
 ANEXO I Plano Plurianual Secretaria de Planejamento e Orçamento 2000 - 2003
@@ -104,8 +102,6 @@ Natureza da Despesa 2000 2001 2002 2003 TOTAL
 Despesa Corrente: 0,00 0,00 0,00 60.000,00 60.000,00 Despesa de Capital: 0,00 0,00 0,00 15.000,00 15.000,00 Subtotal: 0,00 0,00 0,00 75.000,00 75.000,00 Demais Fontes: 0,00 0,00 0,00 0,00 0,00 Total 0,00 0,00 0,00 75.000,00 75.000,00
 
 Ação: Fiscalização da Qualidade e Produtos Pré-Medidos CóuVFunção: 04 - Administração Cód/Subfunção: 125 - Normalização e Fiscalização Tipo: Atividade Unid. Executora: IPEM-RR Mod. Implementação: Direta Produto: Estabelecimento Fiscalizado Unid. Medida: Unidade Região: Estado Metas Físicas 2000 2001 2002 2003 TOTAL Quantidade . . .
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 -380 Tels.: (095) 623-1663/ 623-1979/623-1410- Fax: (095) 623-2410
 
 ldrv-2- 04/07/03 10:37:40 ChíJ.uuI. A.- „„•.'
 

@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-'. ;~:'~1 f ~ çc" para os devidos fin s. que estCa ,. d fO I publicada no DOE, neste Data
-
-.....iQL,J,J !oj. ..- '
-
-Gerência Ex:lcutiva da Registro de Atos e , Le(l's!e0-' <la Casa Cr.'ÍI do Govemador ESTADO DA PARAIBA
-
-LEI N° 8.366 ,DE 09 DE NOVEMBRO DE 2007
+LEI Nº 8.366, DE 09 DE NOVEMBRO DE 2007.
 
 Concede a Comenda de Incentivo à Educação Darcy Ribeiro ao Ministro da Educação Fernando Haddad e dá outras providências.
 

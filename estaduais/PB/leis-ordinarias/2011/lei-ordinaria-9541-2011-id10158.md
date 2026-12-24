@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.541, DE 30 DE NOVEMBRO DE 2011.
 
-LEI foi publicada no DOE, Ne.ta Oat., f~/ .Q-'J;I, \_f.Jd.m . L2Fi( -r \/.lU:l,e, '-'I CPQ\_";',..C~.. \_\_ Gerência Executiva da r,'f"\1i:';(-'o de /~tos e Legislação da Casa Civil do Go'{(:mildor
-
-LEI N° 9.541 ,DE 30 DE NOVEMBRO DE 2011 AUTORIA: DEPUTADA DANIELLA RIBEIRO
+AUTORIA: DEPUTADA DANIELLA RIBEIRO
 
 Torna obrigatória a instalação de dispositivos que inutilizem as cédulas nos casos de violação de caixas eletrônicos.
 

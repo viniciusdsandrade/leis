@@ -15,10 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI Nº 1.649, DE 22 DE FEVEREIRO DE 2022.
 
 Dispõe sobre a revisão dos vencimentos e proventos dos servidores públicos ativos e inativos do Ministério Público de Contas do Estado de Roraima.
@@ -157,7 +153,3 @@ CARGOS COMISSIONADOS DE DIREÇÃO, CHEFIA E ASSESSORAMENTO
 sei. Documento assinado eletronicamente por Antonio
 
 Denarium, Governador do Estado de Roraima, em 22/02/2022, às assinatura eletrônica 21:09, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 4193389 e o código CRC 8D497EC4.
-
-13101.0000602/2022.30 4209728v2

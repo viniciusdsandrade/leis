@@ -37,8 +37,6 @@ Yn\o\ l 'Zob\.
 
 ü& q.. e.J&
 
-Estado de Roraima 'Amazõnia: património dos brasileiros"
-
 LEI N' 1.451 DE 18 DE JANEIRO DE 2021
 
 "Estima a Receita e fixa a Despesa do Estado para o Exercício Financeiro de 2021."

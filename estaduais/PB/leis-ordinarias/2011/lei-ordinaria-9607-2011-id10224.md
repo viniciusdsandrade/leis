@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10224"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2011/10224/10224_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.607, de 21 de dezembro de 2011
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins. que esta
+LEI Nº 9.607, DE 21 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DOE, Na"" >C,.2i!:,\_Lj.:J... ...L:2.(>(( \_l:. . &:'l. !2l....cli:í.c,0.....~z(\_\_ Gerência t:.xeGulhnl de P.Uqi!'h"o de }\tos e ESTADO DA PARAíBA legisla';3o da Cata Civil do Govornador ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI N" 9.607 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADA GILMA GERMANO
+AUTORIA: DEPUTADA GILMA GERMANO
 
 Dispõe sobre a inclusão do critério de prioridade à mulher vítima de violência na inscrição para aquisição de unidade habitacional destinada às mulheres iuseridas em programas de assistência.
 

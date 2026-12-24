@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, nesta Data 10182 глава
-
-Gerência Executiva de Registro de Atos e Legisiação da Casa Civil do Governador
-
-ESTADO DA PARAIBA
-
-LEI N.º 9.051 DE, 09 DE MARÇO DE 2010.
+LEI Nº 9.051, DE 09 DE MARÇO DE 2010.
 
 AUTORIA: Poder Executivo
 

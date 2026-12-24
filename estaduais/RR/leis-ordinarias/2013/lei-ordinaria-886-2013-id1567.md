@@ -38,5 +38,3 @@ Art. 3" A presente lei entra em vigor na data de sua publicação.
 Palácio Antônio Martins, 09 de janeiro de 2013.
 
 Deputado FRANCISCO DE SALES GUERRA NETO Presidente
-
-PALÁCIO ANTÔNIO AUGUSTO MARTINS Praça do Centro Cívico, 202- Centro - PABX: (95)4009-5500 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: www.ai rr.gov.br

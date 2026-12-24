@@ -39,11 +39,7 @@ O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assembléia Legislativa pro
 
 ##### SEÇÃO I Disposições Gerais
 
-Palácio Senador Helio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 ;tia GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 Fax: (095) 623-2410 DE RORAIMA Idrv
-
 ,
-
-"AMAZÔNIA: PATRIMÓNIO DOS BRASILEIROS"
 
 **Art. 5°** A investidura em cargo público depende de aprovação prévia em concurso público de Pr vas ou de provas e títulos, de acordo com a natureza e a complexidade do cargo, na forma prevista em
 
@@ -85,8 +81,6 @@ V - aproveitamento;
 
 VI - reintegração; e 0 0 0 0
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 -- Fax (095) 623-2410 RORAIMA ldrv e aqui.
-
 VII - recondução.
 
 ##### SEÇÃO II
@@ -114,8 +108,6 @@ SEÇÃO In Do Concurso Público
 **§ 1°** O prazo de validade do concurso e as condições de sua realização serão fixados em edital, e será publicado no Diário Oficial do Estado e em jornal diário de grande circulação.
 
 **§ 2°** Durante o prazo improrrogável previsto no edital de convocação, aquele aprovado em c incurso público de provas ou de provas e títulos será convocado com prioridade sobre novos c ncursados para assumir o cargo na carreira.
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tela.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA ldrv O ii.row- e aqui,
 
 ##### SEÇÃO IV Da Posse e do Exercício
 
@@ -146,8 +138,6 @@ Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista -
 **§ 3°** À autoridade competente do órgão ou entidade para onde for nomeado ou designado o s rvidor compete dar-lhe exercício.
 
 **§ 4°** O início do exercício de função de confiança coincidirá com a data de publicação do ato de signação, salvo quando o servidor estiver em licença ou afastado por qualquer outro motivo al, 0 0 0 0
-
-Palácio Senador Helio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 DE RORAIMA ldrv O!riamé agiu,
 
 hi iótese em que recairá no primeiro dia útil após o término do impedimento, que não poderá exceder a tri ta dias da publicação.
 
@@ -181,8 +171,6 @@ V - responsabilidade.
 
 0 0 0
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tela.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 RORAIMA Idrv e aqui,
-
 **§ 1°** Quatro meses antes de findo o período do estágio probatório, será submetido à homologação a autoridade competente a avaliação do desempenho do servidor, realizada de acordo com o que ispuser a lei ou o regulamento do sistema de carreira, sem prejuízo da continuidade de apuração dos tores enumerados nos incisos I a V deste artigo.
 
 **§ 2°** O servidor não aprovado no estágio probatório será exonerado ou, se estável, reconduzido o cargo anteriormente ocupado, observado o disposto no parágrafo único do art. 26.
@@ -208,8 +196,6 @@ II - mediante processo administrativo disciplinar no qual lhe seja assegurada am
 ##### SEÇÃO VI Da Readaptação
 
 o o o o GABINETE DO GOVERNADOR Pal6cio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-38 GOVERNO Tela.: (095) 623-1663/ 623-1979/ 623-1410 -- Fax: (095) 623-2410 RORAIMA ldrv
-
-"AMAZÔNIA: PATRIMÓNIO DOS BRASILEIROS"
 
 **Art. 23.** Readaptação é a investidura do servidor em cargo de atribuições e responsabilidades c•mpativeis com a limitação que tenha sofrido em sua capacidade fisica ou mental verificada em inspeção m 'dica oficial.
 
@@ -243,8 +229,6 @@ e) haja cargo vago.
 
 **§ 4°** O servidor que retornar à atividade por interesse da administração perceberá, em substituição a s proventos da aposentadoria, a remuneração do cargo que voltou a exercer, inclusive com as vanta ns d natureza pessoal que percebia anteriormente à aposentadoria. 000 GABINETE DO GOVERNADOR l GOVERNO Palácio Senador Helio Campos - Praça do Centro Cívico - Centro - Boa Vista Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 DE RORAIMA Idrv O é. aqui.
 
-"AMAZÓNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 **§ 5°** O servidor de que trata o inciso II somente terá os proventos calculados com base nas regras a uais se permanecer pelo menos cinco anos no cargo. ° O Poder Executivo regulamentará o disposto neste artigo.
 
 SEÇÃO WH Da Reintegração
@@ -272,8 +256,6 @@ II - reintegração do anterior ocupante.
 **Art. 28.** A Secretaria de Estado da Administração, através do Departamento de Pessoal, eterminará o imediato aproveitamento de servidor em disponibilidade em vaga que vier a ocorrer os rgãos ou entidades da administração pública estadual.
 
 0 0 0 0 GABINETE DO GOVERNADOR Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 DE RORAIMA I drv O ftr« é aqui.
-
-"AMAZÓNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 **Art. 29.** O servidor estável colocado em disponibilidade terá sua remuneração proporcional ao empo de serviço, até seu adequado aproveitamento em outro cargo.
 
@@ -317,8 +299,6 @@ II - a pedido do próprio servidor.
 
 A4A4I, Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.3W -380 TeLs.: (095) 623-1663/ 623-1979/ 623-1410 -- Fax (095) 623-2410 GOVERNO DE RORAIMA Idry O /;,n,, .„, é
 
-"AMAZÓNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 **Art. 34.** Remoção é o deslocamento do servidor, a pedido ou de oficio, no âmbito do mesmo q adro, com ou sem mudança de sede.
 
 **Parágrafo único.** Para fins do disposto neste art., entende-se por modalidades de remoção:
@@ -348,8 +328,6 @@ c) em virtude de processo seletivo promovido, na hipótese em que o número de i
 o GABINETE DO GOVERNADOR 4 Palácio Senador hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 GOVERNO DE RORAIMA Imo" /i<ã'vro, c esq w,
 
 '7Á",..y - -W...",?..
-
-"AMAZÓNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 ### TÍTULO III DOS DIREITOS E VANTAGENS
 
@@ -415,8 +393,6 @@ I - indenizações;
 
 0 0 0 0
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tcls.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA Idrv O riiVOur aq
-
 II - gratificações;
 
 III - adicionais.
@@ -446,8 +422,6 @@ III - transporte.
 **§ 1°** Correm por conta da administração as despesas de transporte do servidor e de sua família, ompreendendo passagem, bagagem e bens pessoais.
 
 **§ 2°** À família do servidor que falecer na nova sede são assegurados ajuda de custo e transp ara a localidade de origem, dentro do prazo de seis meses, contado do óbito.
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 - 38 GOVERNO Teis.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 DE RORAIMA ldrv o 4itim,, aqu,
 
 **Art. 50.** A ajuda de custo é calculada sobre a remuneração do servidor, conforme se dispuser em r ulamento, não podendo exceder a importância correspondente a três meses.
 
@@ -537,8 +511,6 @@ SUBSEÇÃO In Dos Adicionais de Insalubridade, Periculosidade ou Atividades Peno
 
 0 0 0 0
 
-Palácio Senador Helio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 DE RORAIMA Idrv O lei s f. aqw,
-
 **Art. 68.** Na concessão dos adicionais de atividades penosas, de insalubridade e de periculosidade, SC ao observadas as situações estabelecidas em legislação específica.
 
 **Art. 69.** Os locais de trabalho e os servidores que operam com Raios X ou substâncias ra ioativas serão mantidos sob controle permanente, de modo que as doses de radiação ionizante não ul rapassem o nível máximo previsto na legislação própria.
@@ -625,8 +597,6 @@ VII - para desempenho de mandato classista.
 
 0 0 0 0
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 - 380 GOVERNO Tels.: (095) 623-16631623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA ldrv O lúirn, é aqui,
-
 **§ 2°** A licença será concedida sem prejuízo da remuneração do cargo efetivo, até trinta dias, dendo ser prorrogada por até trinta dias, mediante parecer de junta médica oficial e, excedendo estes pr os, sem remuneração, por até noventa dias.
 
 **§ 3°** No caso de licença por motivo de doença em pessoa da família concedida por prazo superior a 5 dias, aplicam-se, observados os limites do parágrafo anterior, as disposições dos parágrafos 1° e 2° d. art. 180.
@@ -652,8 +622,6 @@ I Parágrafo único. Concluído o serviço militar, o servidor terá até quinze
 **Art. 83.** O servidor que concorrer a mandato público eletivo será licenciado na forma da e isláção eleitoral vigente.
 
 0 0 0 0
-
-Palácio Senador Helio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301.380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095)623-2410 RORAIMA Idrv
 
 ##### SEÇÃO VI Da Licença para Capacitação
 
@@ -683,8 +651,6 @@ II - em casos previstos em leis específicas.
 
 0 0
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301- 380 GOVERNO Tela.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 RORAIMA ldrv é c,..q ,„„
-
 **§ 1°** Na hipótese do inciso I, sendo a cessão para órgãos ou entidades, o ônus da remuneração se do órgão ou entidade cessionária, mantido o ônus para o cedente nos demais casos.
 
 **§ 2°** A cessão far-se-á mediante portaria publicada no Diário Oficial do Estado.
@@ -712,8 +678,6 @@ b) não havendo compatibilidade de horário, será afastado do cargo, sendo-lhe 
 SEÇÃO Hl Do Afastamento para Estudo ou Missão no Exterior
 
 0 0 0 0
-
-Palácio Senador Helio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil • CEP 69.301-380 GOVERNO "Tela.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 RORAIMA ldrv aq
 
 **Art. 89.** O servidor não poderá ausentar-se do País para estudo ou missão oficial, sem a orização do Governador do Estado, Presidente dos órgãos do Poder Legislativo, Judiciário e Tribunal d Contas do Estado.
 
@@ -809,8 +773,6 @@ IV - o tempo correspondente ao desempenho de mandato eletivo federal, estadual, 
 
 V - o tempo de serviço em atividade privada, vinculada à Previdência Social; c n GABINETE DO GOVERNADOR Palácio Senador Helio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 RORAIMA ldrv fave,., é
 
-"AMAZÓNIA: PATRIMÓNIO DOS BRASILEIROS"
-
 VI - o tempo de serviço relativo a tiro de guerra;
 
 VII - o tempo de licença para tratamento da própria saúde que exceder o prazo a que se refere à al nea "b" do inciso VII do art. 95.
@@ -842,10 +804,6 @@ II - das decisões sobre os recursos sucessivamente interpostos.
 **Art. 101.** O prazo para interposição de pedido de reconsideração ou de recurso é de trinta dias, a c r da publicação ou da ciência, pelo interessado, da decisão recorrida.
 
 0 0 0
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO TeLs.: (095) 623-1663/ 623-1979/ 623-1410 - l'a)c (095) 623-2410 RORAIMA ldrv e ale,
-
-"AMAZÓNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 **Art. 102.** O recurso poderá ser recebido com efeito suspensivo, a pedido da autoridade c i mpetente.
 
@@ -880,8 +838,6 @@ I - ser assíduo e pontual ao serviço;
 II - tratar com urbanidade as pessoas;
 
 III - exercer com zelo e dedicação as atribuições legais e regulamentares inerentes ao cari u f nção;
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-38 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA ldrv O 1;,n,to é asle.o,
 
 IV - ser leal às instituições a que servir;
 
@@ -953,8 +909,6 @@ XV - receber propina, comissão, presente ou vantagem de qualquer espécie, em r
 
 Pal6cio Senador Helio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tela.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 ldrv
 
-'AMAZÔNIA: PATRIMÔNIO DOS BRASILEIROS"
-
 XVI - aceitar comissão, emprego ou pensão de estado estrangeiro;
 
 XVII - praticar usura sob qualquer de suas formas;
@@ -982,10 +936,6 @@ CAPÍTULO 111 DA ACUMULAÇÃO
 **Parágrafo único.** O disposto neste art. não se aplica à remuneração devida pela participação em onselhos de administração e fiscal das empresas públicas e sociedades de economia mista, suas ubsidiárias e controladas, bem como quaisquer empresas ou entidades em que o Estado direta ou diretamente detenha participação no capital social, observado o que, a respeito, dispuser legislação speci fica.
 
 **Art. 113.** O servidor vinculado ao regime desta lei, que acumular licitamente dois cargos fetivos, quando investido em cargo de provimento em comissão, ficará afastado de ambos os cargos fetivos, salvo na hipótese em que houver compatibilidade de horário e local com o exercício de um eles, declarada pelas autoridades máximas dos órgãos ou entidades envolvidas.
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Visto - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 DE RORAIMA Idrv O licU..cto é aqu,
-
-"AMAZÓNIA: PATRIMÔNIO DOS BRASILEIROS"
 
 #### CAPÍTULO IV DAS RESPONSABILIDADES
 
@@ -1113,8 +1063,6 @@ art. 33 será convertida em destituição de cargo em comissão.
 
 0 0 0 0
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301 - 380 GOVERNO Tcls.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA Idrv O /i<n.t., e alta.
-
 **Art. 130.** A demissão ou a destituição de cargo em comissão, nos casos dos incisos IV, VIII, X e o art. 126, implica a indisponibilidade dos bens e o ressarcimento ao erário, sem prejuízo da ação 1 cabível.
 
 **Art. 131.** A demissão ou a destituição de cargo em comissão por infringência do art. 110, incisos e XIV, incompatibiliza o ex-servidor para nova investidura em cargo público estadual, pelo prazo de o anos.
@@ -1142,8 +1090,6 @@ I - pelo Governador do Estado, Presidente do Poder Legislativo e dos Tribunais E
 II - pelas autoridades administrativas de hierarquia imediatamente inferior àquelas mencionadas nciso anterior, quando se tratar de suspensão superior a trinta dias;
 
 0 0 0
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 OVERNO 'reis.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 RORAIMA Idrv fi,n", é afta,
 
 III - pelo chefe da repartição e outras autoridades na forma dos respectivos regimentos ou egulamentos, nos casos de advertência ou de suspensão de até trinta dias;
 
@@ -1261,8 +1207,6 @@ SEÇÃO 1 Do Inquérito
 
 **§ 1°** No caso de mais de um acusado, cada um deles será ouvido separadamente e, sempre que di ergirem em suas declarações sobre fatos ou circunstâncias, será promovida a acareação entre eles.
 
-Palácio Senador Helio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 OVERNO Tela.: (095) 623-1663/ 623-1979/ 623-1410 -- Fax: (095) 623-2410 E RORAIMA Idry fu4uu, é aqui,
-
 § 2' O procurador do acusado poderá assistir ao interrogatório, bem como à inquirição das testemunhas, sendo-lhe vedado interferir nas perguntas e respostas, facultando-se-lhe, porém, reinquiri-las, por intermédio do presidente da comissão.
 
 **Art. 154.** Quando houver dúvida sobre a sanidade mental do acusado, a comissão proporá à autoridade competente que ele seja submetido à exame por junta médica oficial, da qual participe pelo menos um médico psiquiatra.
@@ -1288,8 +1232,6 @@ Palácio Senador Helio Campos - Praça do Centro Cívico - Centro - Boa Vista - 
 **Art. 158.** Considerar-se-á revel o indiciado que, regularmente citado, não apresentar defesa no razo legal.
 
 **§ 1°** A revelia será declarada, por termo, nos autos do processo e devolverá o prazo para a defesa.
-
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 DE RORAIMA ldrv O l<72</f<, aqe,i
 
 **§ 2°** Para defender o indiciado revel, a autoridade instauradora do processo designará um servi i or como defensor dativo, que deverá ser ocupante de cargo efetivo superior ou de mesmo nível, ou ter ní el de escolaridade igual ou superior ao do indiciado.
 
@@ -1320,8 +1262,6 @@ Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista -
 **Art. 163.** Verificada a ocorrência de vício insanável, a autoridade que determinou a instauração de p •cesso ou outra de hierarquia superior declarará a sua nulidade, total ou parcial, e ordenará, mes o ato, a constituição de outra comissão para instauração de novo processo. O O O
 
 A G A 4 ERNO Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista Roraima - Brasil - CEP 69.301-380 Tais.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 DE ORAIMA ldry O /i é agr..
-
-"AMAZÓNIA: PATRIMÓNIO DOS BRASILEIROS"
 
 **§ 1°** O julgamento fora do prazo legal não implica nulidade do processo.
 
@@ -1417,8 +1357,6 @@ c) licença por acidente em serviço.
 
 0 0 0
 
-Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 OVERNO Tela.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 RORAIMA Idrv o
-
 **§ 2°** Inexistindo o médico no órgão ou entidade no local onde se encontra ou tenha exercício em c ráter permanente o servidor, .será aceito atestado passado por médico particular, ficando os respectivos e eitos, porém, condicionados à sua homologação por médico ou junta oficial.
 
 **§ 3°** No caso do parágrafo anterior, o atestado somente produzirá efeitos depois de homologado p lo setor médico do respectivo órgão ou entidade.
@@ -1444,8 +1382,6 @@ Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista -
 I - decorrente de agressão sofrida e não provocada pelo servidor no exercício do cargo;
 
 II - sofrido no percurso da residência para o trabalho e vice-versa. 0 0 0 0
-
-Palácio Senador Helio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 RORAIMA Idrv hva,.-ta e ao.,
 
 4'
 

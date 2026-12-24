@@ -63,8 +63,6 @@ Palácio Senador Hélio Campos/RR, 3 de junho de 2013.
 
 JOSÉ Òtí ANCrflETA JÚNIOR Governador do Estado de Roraima
 
-Praça do Centro Cívicos/n° • CEP: 69.301-380 • Boa Vista-rtR - Brasil Fone / Fax: 0\*\*(95) 2121-7926/2121-7930 DATL/Casa Civil - datl.casacivil.rr@bol.com.br
-
 ANEXO I DA LEI N° 908 DE 3 DE JUNHO DE 2013.
 
 QUADRO GERAL DE PESSOAL DO PODER EXECUTIVO DE RORAIMA

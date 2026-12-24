@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 h\\_^--^í-
 
-"Amazônia: Patrimônio dos Brasileiros'
-
 LEIN° 619 DE 5 DE NOVEMBRO DE 2007.
 
 "Disciplina a prática de modalidades esportivas | de lutas no Estado de Roraima e dá outras ~ CE
@@ -47,13 +45,9 @@ II - alunos que atinjam grau d^ faixa- )reta, mestre ou similar, com indicação
 
 Art 5o O cadastro de que tratajsojart. 3o deve ser atualizado pela academias, clubes e estabelecimentos congêneres sempre que hxnrj
 
-Praça do Centro Cívico s/n° - CEP: 69.301-380 • Boa Vista-RR - Brasil
-
 PtfWlcfido no Diário Oficiai
 
 \^-^
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 I - alteração de dados técnico-profissionais de professor ou instrutor; e n - mudança de graduação de alunos.
 
@@ -76,5 +70,3 @@ Art 8o Esta Lei entra em vigor na data de sua publicação.
 Palácio Senador Hélio Campos/RR, 5 de novembro de 2007.
 
 OTTOMAR DE SOUSA PINTj Governador do Estado de Roraima
-
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil

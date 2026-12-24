@@ -15,21 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Canifico, para os dovidos fins, quo esta
-
-LEI foi pubifiada no DO: M0sinDi 101 02: 2012
-
-Legislação da Casa Civil do Governado:
-
-103.
-
-ESTADO DA PARAIBA
-
-ASSEMBLÉIA LEGISLATIVA
-
-Casa de Epitácio Pessoa
-
-LEI N° 9.791, DE 14 DE JUNHO DE 2012
+LEI Nº 9.791, DE 14 DE JUNHO DE 2012.
 
 AUTORIA: DEPUTADO FREI ANASTÁCIO
 

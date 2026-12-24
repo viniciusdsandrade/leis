@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8972"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/8972/8972_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.602, de 30 de junho de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certi fico, pai::t os devidos fins. qu8 e. ~ I El foi publicada no DOE. nesta Date :dLoLl o[ . r ~~~-a..§..S- -·-· ên-..cla Execu\IV8 de Regl~tro da Atos e G-;r... LNllSiaçjo da Casa Civil do Governadc'
-
-ESTADO DA PARAÍBA
-
-LEI No s .602 ,DE 30 DE JUNHO DE 2008
+LEI Nº 8.602, DE 30 DE JUNHO DE 2008.
 
 Reconhece de Utilidade Pública Estadual o Projeto Sou do Bairro, localizado na cidade de João Pessoa, neste Estado.
 

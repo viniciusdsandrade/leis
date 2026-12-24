@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 23/12/2021,22:30 SEI/GRR - 3718697 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.587, DE 23 DE DEZEMBRO DE 2021.
 
 Proíbe farmácias e drogarias de exigir o CPF do consumidor, no ato da compra, sem informar de forma adequada e clara sobre a concessão de descontos no estado e dá outras providências.
@@ -49,14 +45,10 @@ sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Esta
 
 Roraima, em 23/12/2021, às 22:20, conforme Art. 5º, XIII, "b", do Decreto N° 27.971-E/2019.
 
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4171296&infra\_sistema=100000100&infr..
-
 23/12/2021, 22:30 SEI/GRR - 3718697 - Lei Ordinária
 
 FERO A autenticidade do documento pode ser conferida no
 
-endereço https://sei.rr.gov.br/autenticar informando o código verificador 3697740 e o código CRC C61928D6.
+endereço https://sei.rr.gov.br/autenticar informando o
 
-13101.0004828/2021.29 3718697v2
-
-https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4171296&infra\_sistema=100000100&infi... 2/
+2/

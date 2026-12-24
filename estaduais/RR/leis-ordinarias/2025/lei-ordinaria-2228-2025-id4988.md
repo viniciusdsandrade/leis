@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Estado de Roraima "Amazônia: patrimônio dos brasileiros"
-
 LEI N° 2.228, DE 2 DE JULHO DE 2025. Institui no Calendário Oficial do Estado de Roraima o Dia Estadual do Vigilante.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
@@ -25,4 +23,4 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apro
 
 **Parágrafo único.** O Dia Estadual do Vigilante tem por desiderato reconhecer e enaltecer os vigilantes, cuja dedicação é voltada à preservação da segurança e da concórdia nos espaços públicos e privados.
 
-**Art. 2°** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 2 de julho de 2025. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 02/07/2025, às assinatura 17:49, conforme Art. 5°, XIII, bi, do Decreto Nº 27.971-E/2019. eletrônica A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 18084930 e o código CRC B16A94B1. 13101.0001701/2025.81 18194860v2
+**Art. 2°** Esta Lei entra em vigor na data de sua publicação. Palácio Senador Hélio Campos/RR, 2 de julho de 2025. (assinatura eletrônica) ANTONIO DENARIUM Governador do Estado de Roraima Documento assinado eletronicamente por Antonio sei! Denarium, Governador do Estado de Roraima, em 02/07/2025, às assinatura 17:49, conforme Art. 5°, XIII, bi, do Decreto Nº 27.971-E/2019. eletrônica 13101.0001701/2025.81 18194860v2

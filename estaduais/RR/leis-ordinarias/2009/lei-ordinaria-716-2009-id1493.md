@@ -33,8 +33,6 @@ Palácio Senador Hélio Campos/RR, 26 de maio de 2009.
 
 JOSÉ DE ÂNCHIETÁ JÚNIOR Governador do EstadoJde Roraima
 
-Palácio Senador Hélio Campos Praça do CentroCívico s/n°-Centro- CEP: 69.301-380 • BoaVista-RR - Brasil Fone/Fax: (95) 2121-7926 / 2121-7930 GOVERNO DO ESTADO DE RORAIMA Publicado no DOE/RR N° /• Õ?J Em JK I \* I OQ
-
 .ít-
 
 t-.y './M')Si :-«.í.j o-o»

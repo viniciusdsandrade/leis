@@ -17,10 +17,6 @@ baixado_em: 2026-10-13
 
 27/12/2023, 13:32 SEI/GRR - 11236378 - Lei Ordinária
 
-Estado de Roraima
-
-"Amazônia: patrimônio dos brasileiros"
-
 LEI N° 1.909, DE 27 DE DEZEMBRO DE 2023.
 
 Altera a Lei n° 1.666, de 8 de abril de 2022, que dispõe sobre a extinção da Companhia Energética de Roraima - CERR.
@@ -41,10 +37,4 @@ Palácio Senador Hélio Campos/RR, 27 de dezembro de 2023.
 
 Governador do Estado de Roraima
 
-sei. Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 27/12/2023, às 12:43, conforme Art. 5º, XIII, "'", do Decreto N° 27.971-E/2019. eletrônica
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 11005513 e o código CRC B18F7F47.
-
-13101.0003325/2023.06 11236378v3
-
-https://soi.rr.gov.br/selicontrolador.php?acac=documento\_Imprimir\_web&acao\_origem=arvore\_visualizardic\_documento=1241/415 intra siste... 1/1
+sei. Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de assinatura Roraima, em 27/12/2023, às 12:43, conforme Art. 5º, XIII, "'", do Decreto N° 27.971-E/2019. eletrônica https://soi.rr.gov.br/selicontrolador.php?acac=documento\_Imprimir\_web&acao\_origem=arvore\_visualizardic\_documento=1241/415 intra siste... 1/1

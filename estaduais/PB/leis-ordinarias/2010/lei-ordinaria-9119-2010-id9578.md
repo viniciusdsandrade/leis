@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-'ê.êr\;1icO, para oS devidos fins, que estC· LEI. foi publicada no DOE, neste Data
+LEI Nº 9.119, DE 13 DE MAIO DE 2010.
 
-l/L~Z!!f}!t ~ id \_ :::erênCi3 Executiva de Registro de Atos,e ~ - d Casa f"ivil do Governado LeqlslaçaO a 'J
-
-ESTADO DA PARAíBA ASSEMBLÉIA lEGISLATWA Casa de Epitácio Pessoa
-
-LEI N° 9.119, DE 13 DE MAIO DE 2010. AUTORIA: MESA DIRETORA DA ASSEMBLÉIA
+AUTORIA: MESA DIRETORA DA ASSEMBLÉIA
 
 Fixa o Subsídio dos ocupantes do Cargo de Procurador da Assembléia Legislativa do Estado da Paraíba e dá outras providências.
 

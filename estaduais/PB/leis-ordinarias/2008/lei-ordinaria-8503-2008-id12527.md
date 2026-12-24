@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos ins " -sla
-
-PX LEI foi publicada no DOE, nesta Data 20/03/08
-
-Gerência Executiva de Registro de Atos e L epislação de Casa Civil do Govemador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.503 , DE 19 DE MARÇO DE 2008
+LEI Nº 8.503, DE 19 DE MARÇO DE 2008.
 
 Reconhece de Utilidade Pública Estadual a Associação Comunitária Rural Otília Coura de Brito da Comunidade do Sítio CACARÉ - São José da Lagoa Tapada, neste Estado, e dá outras providências.
 

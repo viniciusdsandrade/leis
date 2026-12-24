@@ -15,17 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, nesta Data 14/ 11107 pra dúçà sa Gerência Executiva de Registro de Atos e Legislacapia Caso Civil do Governador
-
-ESTADO DA PARAIBA
-
-ASSEMBLÉIA LEGISLATIVA
-
-"Casa de Epiléolo Passoa"
-
-LEI N° 8.380 , DE 13 DE NOVEMBRO DE 2007
+LEI Nº 8.380, DE 13 DE NOVEMBRO DE 2007.
 
 Dispõe sobre a extinção e a criação de cargos de provimento em comisão, na estrutura organizacional do Poder Executivo Estadual, e dá outras providências.
 

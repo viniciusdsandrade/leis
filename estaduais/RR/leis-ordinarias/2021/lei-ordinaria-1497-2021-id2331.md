@@ -111,8 +111,6 @@ Insc.Cadastral Matricula Detentor GO\'ERNODOESTADODEROR/UNIA R,T. :cp Qos mam :i
 
 Documentoassinadoeletronicamentepor Antonio Denarium, Governador do Estado de Roraima, em 09/08/2021, às 16:50, conforme Art. 5', Xlll, "b", do Decreto N' 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço llÜI Ü \*gov.br/aui informando o código veriHicador2471439 e o código CRC F9037611.
-
 13101.0000044/2021.21 2471439vll
 
 https://sel.rr.gov. br/seí/controlador.php?acao=documento.imprimi r:web&acao.origem=arvore.visualizar&iddocumento=2796643&infrasistema 4/4

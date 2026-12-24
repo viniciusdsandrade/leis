@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-"Amazônia: Património dos Brasileiros"
-
 LEI COMPLEMENTAR N° 149 DE 15 DE OUTUBRO DE 2009.
 
 "Cria o Programa Roraimense de Regularização g\_.\* Ambiental Rural — RR SUSTENTÁVEL, :g disciplina as etapas do Processo de Licenciamento g Ambiental de Imóveis Rurais e dá outras ".
@@ -51,8 +49,6 @@ I — Cadastro Ambiental Rural — CAR; e
 
 II —Licença Ambiental Única- LAU.
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR — Brasil
-
 ##### SEÇÃO I Do Cadastro Ambiental Rural - CAR
 
 **Art. 4°** O Cadastro Ambiental Rural — CAR, consiste no registro dos imóveis rurais junto à FEMACT, por meio eletrônico, para fins de controle e monitoramento.
@@ -80,8 +76,6 @@ III — apresentar cópia autenticada dos documentos pessoais do proprietário o
 **Art. 8°** A FEMACT, no exercício de sua competência de controle, expedirá a Licença Ambiental Única - LAU, para fins de planejamento, instalação, operação e regularização de empreendimentos rurais, com validade de 10 (dez) anos, na qual são indicadas todas as atividades que poderão ser exploradas na referida posse e/ou propriedade.
 
 **Art. 9°** O empreendedor deverá apresentar ao órgão ambiental estadual proposta de recuperação da área de preservação permanente degradada, a qual priorizará a regeneração natural vegetação e/ou plantio de espécies nativas.
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR — Brasil
 
 **Art. 10.** Aprovado o cadastramento, o proprietário e/ou possuidor de imóvel rural deverá providenciar a localização e averbação da reserva legal, mediante a apresentação dos documentos exigidos no roteiro disponibilizado pela FEMACT, nos seguintes prazos:
 
@@ -119,11 +113,7 @@ III — compensar a reserva legal por outra área equivalente em importância ec
 
 IV — desonerar-se das obrigações previstas nos incisos anteriores, adotando as seguintes medidas:
 
-a) doação ao órgão ambiental competente de área equivalente em importância ecológica e extensão do passivo ambiental, localizada no interior de unidade de conservação de domín
-
-Praça do Centro Cívico sin°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil
-
-público, pendente de regularização, respeitados os critérios previstos no inciso III do art. 44 da Lei 4.771/65, de 15 de setembro de 1965;
+a) doação ao órgão ambiental competente de área equivalente em importância ecológica e extensão do passivo ambiental, localizada no interior de unidade de conservação de domín público, pendente de regularização, respeitados os critérios previstos no inciso III do art. 44 da Lei 4.771/65, de 15 de setembro de 1965;
 
 b) mediante o depósito, em conta específica do Fundo Estadual do Meio Ambiente — FEMA, de valor definido pelo Instituto de Terras e Colonização de Roraima — ITERAIMA, correspondente à área de reserva legal degradada, podendo ser parcelado na forma do regulamento, destinando-se estes recursos exclusivamente à regularização de Unidades de Conservação.
 
@@ -238,8 +228,6 @@ LEI COMPLEMENTAR N° 149 DE 16 DE OUTUBRO DE 2009.
 **Art. 3°** O processo de licenciamento ambiental de imóveis rurais obedecerá às seguintes etapas:
 
 I — Cadastro Ambiental Rural — CAR; e GOVERNO DO ESTADO DE RORA Publicado no DOEJRR N° ,./S8
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil Em 52 O / / 09 Fone/Fax: (95) 2121-7926 / 2121-7930 ,snreaMilniesrevemarsis
 
 II —Licença Ambiental Única- LAU.
 

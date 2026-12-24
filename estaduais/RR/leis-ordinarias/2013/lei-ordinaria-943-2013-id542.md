@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 flSSEfBLEIfl LEGISLAI!'\* / RORfiKS B2-JM14 10:27 09000b W
 
-'Amazônia: Patrimônio dos Brasileiros'
-
 LEI N° 943 DE 30 DE DEZEMBRO DE 2013.
 
 "Institui o Programa de Gestão Sócioassistencial da Proteção Social Básica, e dá outras providências."
@@ -40,8 +38,6 @@ II - o amparo às crianças e aos adolescentes carentes.
 **Art. 4o** Os recursos para aplicação no Programa de Gestão Sócioassistencial da Proteção Social Básica do Estado de Roraima correrão à conta das dotações alocadas na Secretaria de Estado do Trabalho e Bem-Estar Social - SETRABES, constante no Programa083, previstos no PPA-2012/2015, na
 
 Lei de Diretrizes Orçamentária - LDO e na Lei Orçamentária Anual - LOA, FuncionalProgramática23.601.08.244.083.2297- Natureza de Despesa 339032.
-
-"Amazônia: Patrimônio dos Brasileiros"
 
 **Art. 5o** Os itens incluídos no Programa de Gestão Sócioassistencial da Proteção Social Básica do Estado de Roraima, com a distribuição gratuita, são os daAssistência Social e Comunitária, com distribuição de:
 

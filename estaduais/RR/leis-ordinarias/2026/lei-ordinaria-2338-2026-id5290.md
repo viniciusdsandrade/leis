@@ -43,12 +43,6 @@ Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
 Palácio Senador Hélio Campos/RR, 4 de março de 2026.
 
-(assinatura eletrônica)
-
 ANTONIO DENARIUM
 
 Governador do Estado de Roraima sei! Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Sinatur Roraima, em 04/03/2026, às 16:40, conforme Art. 5°, XIII, "b", do Decreto N° 27.971-E/2019. etrónic
-
-A autenticidade do documento pode ser conferida no endereço https://sei.rr.gov.br/autenticar informando o código verificador 21379076 e o código CRC 64A5E688.
-
-13101.0000350/2026.72 21403241v3

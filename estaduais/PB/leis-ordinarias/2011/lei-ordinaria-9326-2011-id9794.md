@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-d 'dos fins que esta Certifico,.para oSI' aVI da n~ DOr:..
+LEI Nº 9.326, DE 11 DE JANEIRO DE 2011.
 
-LEI fOI pub I C B , , .1jlo ir Nesta D3ta'r'La"l~,;+-~ ~ ç{ ..Q) CA I lAO~' . de Registro de Atos ü Gerência 'Executiva Civil do GO'o'ernador LegislaçAo da Casa
-
-ESTADO DA PARAÍBA
-
-LEI N" 9,326 , DE 11 DE JANEIRO DE 2011 AUTORIA: DEPUTADO GERVÁSIO MAIA
+AUTORIA: DEPUTADO GERVÁSIO MAIA
 
 Denomina de Maria Alice Moraes Bezerra Cavalcanti o Conjnnto Habitacional em construção no Bairro Colinas do Sul, localizado no Município de João Pessoa, neste Estado.
 

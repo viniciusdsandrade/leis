@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins.
-
-E) Mi publicada no DOE, nesta Dat 16/ 07108 • Se
-
-Gerênce Executiva de Registro de Atos e Legistação da Casa Civil do Govemador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.619 , DE 15 DE JULHO DE 2008
+LEI Nº 8.619, DE 15 DE JULHO DE 2008.
 
 Autoriza • Poder Executivo a instalar berçários e creches nos presídios e penitenciárias femininos.
 

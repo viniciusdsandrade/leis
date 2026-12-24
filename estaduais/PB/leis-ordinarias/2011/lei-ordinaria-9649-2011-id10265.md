@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico,.para os devidos fins, QUf! esta
+LEI Nº 9.649, DE 29 DE DEZEMBRO DE 2011.
 
-LEI fOI publicada no Dato,
-
-Nesta o" "~ ~~~1i~;:i:t Ger~nc a ExeCI..lIi'/il \10 Hi:: 9 1 ~lrõ "(h; ''!-.Iú .'i e Legl~ação da Casa Civil .10 Governador
-
-ESTADO DA PARAlsA
-
-LEI N° 9.649 , DE 29 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO GENIV AL MATIAS
+AUTORIA: DEPUTADO GENIV AL MATIAS
 
 Estadualiza a estrada de Mituaçú, localizada a 10 Km da BR-I01 e divisa com a cidade de João Pessoa no Município de Conde-PB, e dá outras providências.
 

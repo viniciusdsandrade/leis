@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Gerência Executiva de Reglatro de Atos e L('r:··~ 1 1q"''0 ':ia Casa CivildeGevemador
-
-LEI No 8.388 ,DE 14 DE NOVEMBRO DE 2007
+LEI Nº 8.388, DE 14 DE NOVEMBRO DE 2007.
 
 Disciplina o uso de capacetes pelo condutor de motocicleta e passageiro nos estabelecimentos de acesso público no Estado da Paraíba e dá outras providências.
 

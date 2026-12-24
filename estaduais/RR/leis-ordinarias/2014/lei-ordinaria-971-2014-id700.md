@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 A Á. ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RORAIMA "Amazônia: Palrimônio dos Brasileiros IP ! IA t fGIStATIW»
 
-A Força do Povo
-
 LEI N° 971, DE 14 DE MAIO DE 2014.
 
 Dispõe sobre a revisão geral anual dos vencimentos dos servidores públicos ativos do Tribunal de Contas do Estado de Roraima e dá outras providências.
@@ -36,5 +34,3 @@ Palácio Antônio Martins, 14 de maio de 2014.
 «- c
 
 Deputado FRANCISCO DE SALES GUERRA NETO Presidente da Assembléia Legislativa do Estado de Roraima
-
-PALÁCIO ANTÔNIO AUGUSTO MARTINS Praça do Centro Cívico, 202 - Centro - PABX: (95) 4009-5500 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: www.al.rr.qov.br

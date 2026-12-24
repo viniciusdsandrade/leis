@@ -49,8 +49,6 @@ b) com indução ou instigação para que a pessoa cometa suicídio ou se automu
 
 Art. 3' Para os efeitos desta Lei, a notificação deve ser processada em formulário próprio com as seguintes informações: 1 - identiHlcaçãodo paciente, com nome, etnia, escolaridade e endereço; 11- identificação do acompanhante,com nome, etnia, profissão e endereço;
 
-Praça do Centro Cívico, 202 -- Centro -- Fine(95) 3623-1395 Telefax:(95) 3623-3623 CEP: 69.301-380 Boa Vista -- Roraima Brasil ALE-RR na internet: lõílâ:lõL:alar:gçlv::br
-
 ASSENw3t,ETAT,E(}TST,ATTVA D(') ESTAR)o r)E R(')RATMA .Mnazõnia : Pittiinlânio (los 13rasileiros ASSEMBLEIA LE(31SLA]'tVA
 
 WFnam
@@ -108,5 +106,3 @@ Art. 8' O poder Executivo indicará, por meio de regulamento,o órgão ou entida
 Art. 9' Esta lei entra em vigor na data de sua publicação
 
 Palácio Antânio Augusto Martins, 18 de dezembro de 2019
-
-Praça do Centro Cívico, 202 Centro -- Fone(95) 3623-1395 -- Telefax:(95) 3623-3623 CEP: 69.301-380 -- Boa Vista Roraima -- Brasil -- ALE-RR na internet: D:llw:aL!.Lza)!:b.

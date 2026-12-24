@@ -41,8 +41,6 @@ Palácio Senador Hélio Campos/RR, 17 de junho de 2010.
 
 JOSÉ DEJ ANCHIETA JÚNIOR Governad )r do Estado de Roraima
 
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone • Fax: (95) 2121-7926 / 2121-7930 5/25/2010 2:24:48 PM
-
 ANEXO I DA LEI N° 779 DE 17 DE JUNHO DE 2010.
 
 17000 SECRETARIA DE ESTADO DA EDUCAÇÃO, CULTURA E DESPORTOS 17007 UNIVERSIDADE VIRTUAL DO ESTADO DE RORAIMA - UNIVIRR

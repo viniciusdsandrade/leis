@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
-
 LEINº 1•377 DE 3 DE FEVEREIRO DE 2020.
 
 Declara o Festejo de Bonfim, do Município de Bonfim, patrimônio cultural imaterial do Estado de Roraima.
@@ -34,5 +32,3 @@ Palácio Senador Hélio Campos, 3 de fevereiro de 2020.
 ANTONIO DENARIUM Governador do Estado de Roraima
 
 Palácio Senador Hélio Campos
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR - Brasil E-mail.gabinete @gabgov.rr.gov.br Fone/Fax: (95) 21217930 / 21217932

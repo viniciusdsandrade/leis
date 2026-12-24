@@ -35,5 +35,3 @@ Art. 2' Revogam-se as disposições em contrário
 Art. 3' Este decreto legislativo entra em vigor na data de sua publicação
 
 Palácio Antânio Augusto Martins, 05 de setembro de 2023
-
-Praça do Centro Cívico, 202Centro CEP 69301-380 -- Boa Vista -- Roraima Brasil. Fone (95) 4009-5500/5501 ,4LE-RR na intemet: https://al.rr.lee.br/.

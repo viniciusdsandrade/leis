@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certnico, para os devidos fins, que esla
+LEI Nº 9.701, DE 04 DE MAIO DE 2012.
 
-LEI foi publicada no DOE. ,..' "'1M\_-:.;;J...\_~~fi"?':""JO<. Nesta Data, ~:!..-;J.... OC I '101"}
-
-, : /i;7 (7\..d.M~~~\_,~';\_ Gerência F.,xa0utiva <le Hsg!stro as Atos o Legislaçlo da Casa Gtvll dv GC\I(lrnador
-
-ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA Casa de Epitacio Pessoa
-
-LEI N° 9.701, DE 04 DE MAIO DE 2012 AUTORIA: DEPUTADO DOUTOR ANÍBAL
+AUTORIA: DEPUTADO DOUTOR ANÍBAL
 
 Dispõe sobre a proibição da cobrança da taxa de primeira emissão de diplomas e certificados em estabelecimentos de ensino públicos e privados no Estado da Paraíba.
 

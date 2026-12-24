@@ -45,8 +45,6 @@ VI - CONTROLE OFICIAL - toda medida fitossanitária efetivamente fiscalizada e/o
 
 IX - CONTROLE (de uma praga)- contenção, sfupervisão ou erradicação da população de uma praga; ty\
 
-Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vlsta-RR - Brasil PABXj 0\*\*(95) 623-1410 - Fax: 0\*\*(95) 623-2344/623-9945
-
 -u.
 
 X - INSPEÇÃO - exame visual oficial de vegetais, produtos vegetais e outros objetos de normatização, para determinar se existem pragas presentes e/ou para determinar o cumprimento das regulamentações e regulações fitossanitárias;
@@ -272,8 +270,6 @@ I - um representante indicado pela SEAPA;
 II - um representante indicado pela Superintendência^Federal da Agricultura - SFA/RR; Dl - um representante indicado pela Universidade Federá! de Roraima - UFRR;
 
 IV - um representante da Empresa Brasileira dò/Pesquisa Agropecuária - EMBRAPA;
-
-Praça do Centro Cívico s/n° - CEP: 69.301-380 • Boa Vista-RR - Brasil
 
 V - um representante indicado pelo Conselho Regional de Engenharia - CREA/RR;
 

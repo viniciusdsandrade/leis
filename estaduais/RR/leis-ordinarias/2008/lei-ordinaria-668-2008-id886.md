@@ -64,5 +64,3 @@ Art 7o Esta Lei entra em vigor na data de sua publicação.
 Palácio Antônio Martins, 27 de maio de 2008.
 
 Deputado FRANCISCO DE SALES GUERRA NETO Vice-Presidente
-
-Palácio Antônio Martins - Praça do Centro Cívico. 202 - PABX (95) 3621-4000 - Tetefax: (95) 3623-0033 / 3623-9409 CEP: 69.301-380 - Boa Vista - Roraima - Brasil - ALE-RR na internet: www.al.rr.gov.br

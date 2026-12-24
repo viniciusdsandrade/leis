@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.534, DE 30 DE NOVEMBRO DE 2011.
 
-LEI foi publicada no DOE, Ne.te Data, • .Qfj;~.~f.Liir/{ C ,,]7 Q, /"'j " . \_ " ••.. \_ ..Q\.-.•.•.....• ''''(Ã ~ ,
-
-Gerência Ex&Cutiva de Regl!:itro d~, f\ll..l~: .u Legislação da Casa CIvil do COl/ornadür
-
-ESTADO DA PARAisA
-
-LEI N° 9.534,DE 30 DE NOVEMBRO DE 2011 AUTORIA: DEPUTADO JANDUHY CARNEIRO
+AUTORIA: DEPUTADO JANDUHY CARNEIRO
 
 Dispõe sobre direitos e obrigações das entidades filantrópicas e empresas concessionárias de serviços públicos, e dá outras providências.
 

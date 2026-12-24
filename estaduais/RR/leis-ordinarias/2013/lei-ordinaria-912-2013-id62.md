@@ -17,8 +17,6 @@ baixado_em: 2026-10-13
 
 ftSSEfêLEIfi LEGISgfiHfiá^ifflS 24-JUN-2813 89:58 081434 2/3
 
-GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros'
-
 LEIN° 912 DE 21 DE JUNHO DE 2013.
 
 "Aprova prorrogação do prazo de duração da Secretaria de Estado Extraordinária da Promoção Humana e Desenvolvimento - SEPHD."
@@ -34,5 +32,3 @@ Art. Io Fica aprovada a prorrogação do prazo de duração da Secretaria de Est
 **Art. 2o** Esta Lei entra em vigor na data de sua publicação. I Palácio Senador Hélio Campos/RR, 21 de junho de 2013.
 
 ~) JOSÉ DE ANCHIETA JÚNIOR Governador do Estado de Roraima
-
-Palácio Senador Hélio Campos Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR - Brasil Fone/Fax: (95) 2121-7926 / 2121-7930 carol.melo -21/06/2013 09:56:48 DATL/Casa Civil - datl.casacivil.rr@bol.com.br

@@ -15,8 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RORAIMA
-
 LEIN0 135/96 Boa Vista - RR, 26 de junho de 1996.
 
 "Autoriza o Poder Executivo através da Companhia Energética de Roraima a firmar Acordo de Parcelamento e Reparcelamento de dívida, junto à Caixa Econômica Federal, relativo a débito para com Fundo de Garantia por Tempo de Serviço".

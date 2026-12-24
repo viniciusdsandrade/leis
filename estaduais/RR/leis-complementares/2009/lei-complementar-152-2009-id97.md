@@ -33,8 +33,6 @@ Palácio Senador Hélio Campos/RR, 30 de Novembro de 2009.
 
 JOSÉ DEIANCHII TA JUNIOR Governad r do Est o de Roraima
 
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 • Boa Vista-RR — Brasil
-
 ANEXO II CARGOS EFETIVOS DE NÍVEL MÉDIO
 
 CÓDIGO CARGO QUANT. VENC. INICIAL SUB TOTAL (RS) (RS) Oficial de Justiça - em extinção 60 2.095,25 125.715,00 TJ/NM-1 Oficial Contador / Distribuidor / Partidor 10 2.095,25 20.952,50 TJ/NM-1 Técnico em Informática 25 2.095,25 52.381,25 TJ/NM-1 Técnico Judiciário 100 2.095,25 209.525,00 TJ/NM-1 Assistente Judiciário 250 2.095,25 523.812,50 TJ/NM-1 Agente de Proteção 20 2.095,25 41.905,00 TJ/NM-1 Agente de Acompanhamento 20 2.095,25 41.905,00 TJ/NM-1 Operador de Som 2 2.095,25 I 4.190,50 TJ/NM-1 --- 1 2.095.25 6.285,75 IJIIVlVp .
@@ -46,5 +44,3 @@ ANEXO VII RESUMO DO QUADRO DE PESSOAL
 RESUMO QUANTIDADE SUB TOTAL (R$) 714 1.845.722,66 Efetivos Comissionados 250 989.095,08
 
 LTOTAL 964 2.834.817,74
-
-Praça do Centro Cívico s/n°- Centro - CEP: 69.301-380 Boa Vista-RR — Brasil

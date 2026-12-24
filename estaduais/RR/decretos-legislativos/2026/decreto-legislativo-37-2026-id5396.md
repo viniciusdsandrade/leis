@@ -36,5 +36,3 @@ Palácio Antônio Augusto Martins, 25 de junho de 2026.
 › Estadual JORGE EVERTON
 
 Presidente em exercicio da Assembleia Legislativa do Estado de Roraima
-
-Praça do Centro Cívico, 202 - Centro - CEP 69301-380 - Boa Vista - Roraima - Brasil. Fone (95) 4009-5500/5501. ALE-RR na internet: https://al.rr.leg.br/

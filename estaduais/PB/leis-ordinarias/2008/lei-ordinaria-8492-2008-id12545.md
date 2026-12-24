@@ -15,19 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-&li . \* C-:.r...- 0':C~ I pE:ra Os L:
-
-'"b.'''''''!!OE, -~ ttt L"' ~' l . d"v'I...."os i ,I':n ~
-
-CA'G "'li" 1;,:t, '1
-
-nesta Data
-
-• :!r,~nci2 Executtvn de Registro de Atos e $& "S'n ... .. -' ~.
-
-, .. ~,;laç~oda CasaCMldoGovemador ESTADO DA PARAIBÁ J •
-
-LEI N° 8.492 ,DE 11 DE MARÇO DE 2008
+LEI Nº 8.492, DE 11 DE MARÇO DE 2008.
 
 Denomina de Vila Pompeu o Conjunto Habitacional construído pelo Programa Promoradia, na Comunidade São Francisco, localizado no Município de Catolé do Rocha, neste Estado.
 
